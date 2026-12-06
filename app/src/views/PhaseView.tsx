@@ -50,9 +50,11 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   const visibleIds = new Set(visible.map((s) => s.id));
   const idx = m.phases.indexOf(phase);
   const nextPhase = m.phases.slice(idx + 1).find((p) => phaseVisible(p, prog.activeMods));
+  // A finished phase shows its own "Continue" button, so the floating Next would be redundant.
+  const showContinue = st.complete && !!nextPhase;
 
   return (
-    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab>
+    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab={!showContinue}>
       <div class="phase-header">
         <div class="phase-header-row">
           <strong>{st.done + st.skipped}/{st.total}</strong>
@@ -78,7 +80,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
               />
             );
           })}
-          {st.complete && nextPhase && (
+          {showContinue && nextPhase && (
             <button class="btn primary block next-phase" onClick={() => { markPhaseReached(m.id, nextPhase.id); navigate(`/g/${m.id}/p/${nextPhase.id}`); }}>
               Phase complete. Continue to {phaseOpen(m, prog, nextPhase.id) ? nextPhase.title : nextPhase.spoilerTitle} <Icon name="next" size={18} />
             </button>
