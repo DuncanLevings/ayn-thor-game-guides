@@ -13,6 +13,11 @@ export function modLabel(m: GameManifest, when?: string): string | null {
   return (when?.startsWith('!') ? 'No ' : '') + names.join(' + ');
 }
 
+/** Icon-only status badge. The meaning lives in the help legend and the accessible label. */
+function IconBadge({ cls, icon, label }: { cls: string; icon: string; label: string }) {
+  return <span class={`badge ${cls}`} role="img" aria-label={label} title={label}><Icon name={icon} size={14} /></span>;
+}
+
 export function Badges({ m, s, status }: { m: GameManifest; s: StepMeta; status?: string }) {
   const mod = modLabel(m, s.when);
   return (
@@ -21,9 +26,9 @@ export function Badges({ m, s, status }: { m: GameManifest; s: StepMeta; status?
       <span class={`badge b-kind k-${s.kind}`}>{KIND_LABEL[s.kind]}</span>
       {s.priority !== 'required' && <span class="badge b-priority">{s.priority}</span>}
       {s.est && <span class="badge b-est">{s.est}</span>}
-      {s.missable && <span class="badge b-missable"><Icon name="warn" size={13} /> Missable</span>}
-      {s.risk && <span class="badge b-risk"><Icon name="skull" size={13} /> Risk</span>}
-      {s.verify && <span class="badge b-verify">? Unverified</span>}
+      {s.missable && <IconBadge cls="b-missable" icon="warn" label="Missable" />}
+      {s.risk && <IconBadge cls="b-risk" icon="skull" label="Death risk" />}
+      {s.verify && <IconBadge cls="b-verify" icon="help" label="Unverified" />}
       {mod && <span class="badge b-mod"><Icon name="mod" size={13} /> {mod}</span>}
     </span>
   );

@@ -37,9 +37,9 @@ export function HelpView() {
           <ul class="badge-legend">
             <li><span class="badge b-priority">optional</span> / <span class="badge b-priority">recommended</span> Not needed for the main route; skippable.</li>
             <li><span class="badge b-est">30m</span> Estimated play time.</li>
-            <li><span class="badge b-missable"><Icon name="warn" size={13} /> Missable</span> Lost forever if you pass the deadline shown.</li>
-            <li><span class="badge b-risk"><Icon name="skull" size={13} /> Risk</span> A character can permanently die here.</li>
-            <li><span class="badge b-verify">? Unverified</span> The guide isn't fully sure; details inside the step.</li>
+            <li><span class="badge b-missable"><Icon name="warn" size={14} /></span> Missable: lost forever after a deadline. Open the step to see when.</li>
+            <li><span class="badge b-risk"><Icon name="skull" size={14} /></span> Death risk: a character can permanently die here.</li>
+            <li><span class="badge b-verify"><Icon name="help" size={14} /></span> Unverified: the guide isn't fully sure. Details are inside the step.</li>
             <li><span class="badge b-mod"><Icon name="mod" size={13} /> Mod</span> Only applies with (or without) a mod.</li>
             <li><span class="badge b-skipped">Skipped</span> You skipped this step.</li>
           </ul>

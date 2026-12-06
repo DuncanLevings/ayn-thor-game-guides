@@ -96,15 +96,15 @@ These status treatments are **global and not themable**, so meaning stays consis
 | Required step | Default card |
 | Optional / recommended | Muted `OPTIONAL` / `RECOMMENDED` label |
 | Grind | Shows `est`; `Done when:` highlighted |
-| Missable | Strong warning badge plus text |
-| Danger / permadeath risk | Red badge plus skull-style icon plus text |
-| Unverified | Outlined `?` badge; tap shows the `verify` text |
+| Missable | Warning-colour badge, warning icon only; the deadline is in the step body |
+| Danger / permadeath risk | Red badge, skull icon only |
+| Unverified | Dashed outlined badge, `?` circle icon only; the `verify` text is in the step body |
 | Skip-impact banner | Amber left-border note at the top of the affected step |
 | Mod-specific content | Small mod tag on the step/variant (`OVERLORD`) |
 | Video | Play icon plus "needs internet" label when offline |
 | Spoiler span | Obscured block; tap to reveal |
 
-Use colour **plus** an icon or label for every status, never colour alone.
+Use colour **plus** an icon or label for every status, never colour alone. Status badges with an icon show **only the icon** (plus an `aria-label`); their meaning is explained in the help legend. Badges that carry data (kind, priority, time, mod name) keep their text.
 
 ## Themes
 
