@@ -48,6 +48,7 @@ For every game (and every mod the owner chose):
 - Search for reports on the **Ayn Thor** first, then on handhelds with the same chip and runtime: other Snapdragon 8 Gen 2 Android handhelds such as the Ayn Odin 2 family and the Retroid Pocket 5/Mini. Use similar emulator/Windows-layer setups too.
 - Good sources: community compatibility spreadsheets and databases for Android handhelds, Reddit (r/SBCGaming, r/EmulationOnAndroid, r/AYN), YouTube performance tests, emulator/Windows-layer compatibility lists.
 - Record: runtime and version, key settings, expected performance, known issues and workarounds, and dual-screen behaviour (does the game/emulator use the bottom screen?).
+- For emulated games, also research the **save lockdown** (`guide-authoring.md` → Save discipline): the exact settings to unbind, disable and hide save states, load states, slots and rewind in that emulator version; a menu/hotkey combo that doesn't collide with the soft-reset combos; the emulator's core Restart path; the game's own soft-reset combo; and whether the emulator loses SRAM writes if killed rather than quit.
 - Single-screen games leave the bottom screen free for the guide. Note if the emulator wants the bottom screen (e.g. DS/3DS), because then the guide needs swapping in and out.
 - It's always `verify` until the owner confirms it on device.
 

@@ -30,7 +30,8 @@ The guides are **not** generic wikis. Each game has:
 | Guide shape | **Handbook + walkthrough first**, databases second |
 | Default goal | **Full 100%**: every grind, collectible, boss, achievement, strongest possible state. Every *optional* grind is **skippable**, and skipping **adapts downstream** |
 | Difficulty | **Max difficulty** always. All targets and strategies calibrated for it |
-| Permadeath | Supported. Default policy **zero-loss** (reset/rewind on any death) |
+| Permadeath | Supported. Default policy **zero-loss** (soft reset to the last in-game save on any death) |
+| Saves & resets | **In-game saves only.** Never emulator save states or rewind; `00-setup` locks them out. Resets use the game's soft-reset combo or the emulator's core Restart. Hotkeys never collide with reset combos. See `guide-authoring.md` → Save discipline |
 | Mods | Supported per game. The owner toggles active mods in the app; content uses `when` conditions |
 | Spoilers | **Progressive reveal** |
 | Media | Images sparingly (SVG preferred, strict size budget); YouTube links for real-time content text can't capture |
@@ -84,3 +85,4 @@ Game slug: lowercase kebab-case of the exact edition, e.g. `games/pc/disgaea-5-c
 9. **Any change to app interactions or badges updates the in-app help** (`app/src/help/`) in the same change.
 10. Run the validator (`npm run validate`) before declaring content done.
 11. **Code is professional-grade but simple**: maintainable, reusable, readable, fast on the device. No over-engineering for unlikely edge cases. See `code-standards.md`.
+12. **Never recommend emulator save states, load states or rewind**, not even as an option or fallback. Retries are a soft reset plus loading an in-game save. See `guide-authoring.md` → Save discipline.

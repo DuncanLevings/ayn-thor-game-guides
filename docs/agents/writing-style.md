@@ -85,7 +85,8 @@ The handbook teaches; steps instruct. A handbook topic explains a mechanic thoro
 
 - **Turn-based / tactical**: setup (team, levels, gear), threats (what kills you and when), plan (ordered actions per turn or phase), fallback (what to do if it goes wrong).
 - **Real-time / action**: the same structure, plus the boss's tells and the correct response to each, phase changes, and safe damage windows. If precise movement or timing still can't be captured in text, add a `::video` link *in addition to* the text.
-- **Permadeath games**: name which units are at risk and how to protect them (`risk=`), and when to save to a separate slot.
+- **Permadeath games**: name which units are at risk and how to protect them (`risk=`), and when to make a manual in-game save to a separate slot.
+- **Fallback = reset, not rewind.** When a fight can go wrong, say how to recover with the game's own tools only: "soft reset (L + R + Start + Select) and load the save from [step]" or "Restart Chapter". Link the handbook's reset section.
 
 ## Spoilers
 
@@ -99,4 +100,5 @@ The handbook teaches; steps instruct. A handbook topic explains a mechanic thoro
 - No tables wider than 2 columns in step bodies. Use lists or link a database.
 - No "see the wiki". The guide must be self-sufficient; sources go in `sources.md`.
 - No guessing dressed up as fact — use `verify=`.
+- No emulator save states, load states or rewind, not even "if you use save states…". The owner plays with in-game saves only (`guide-authoring.md` → Save discipline).
 - No copy-pasted or lightly reworded text from other guides (see `research-and-sourcing.md`).

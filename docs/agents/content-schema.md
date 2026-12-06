@@ -55,8 +55,8 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
 
   "permadeath": {                       // omit entirely if the game has none
     "enabled": false,
-    "policy": "zero-loss",              // zero-loss (reset/rewind on any death) | accept-losses
-    "rewind": "Name of in-game rewind mechanic, if any"
+    "policy": "zero-loss",              // zero-loss (soft reset to last in-game save on any death) | accept-losses
+    "rewind": "Name of a game-native rewind mechanic, if any (never an emulator feature)"
   },
 
   "theme": {
@@ -228,8 +228,9 @@ When `permadeath.enabled` is true:
 - Every phase sets `deathRisk`. The phase header shows it.
 - Steps that put a specific unit at real risk carry `risk=` with the threat and the counter (positioning, bait, what to kill first).
 - Recruitment chains that need a specific unit alive MUST list that in the recruit step (e.g. "X must be alive and deployed"), plus an `affects` link from the earlier step where that unit is at risk.
-- With policy `zero-loss`, boss/map steps say when to save to a separate slot and how to use the game's rewind mechanic.
-- The handbook MUST have a permadeath topic: how death works, rewind/reset options, and which characters' deaths lock out content.
+- With policy `zero-loss`, boss/map steps say when to make a manual in-game save (and in which slot) and how to reset if someone dies: the soft-reset combo or emulator Restart, then which save to load (or Restart Chapter). Mention a game-native rewind only if the owner opted in at intake.
+- The handbook MUST have a permadeath topic: how death works, how to reset (see `guide-authoring.md` → Save discipline), any game-native rewind, and which characters' deaths lock out content.
+- Never mention emulator save states or rewind (AGENTS.md rule 12).
 
 ### Media
 

@@ -7,7 +7,40 @@ How to create (or extend) a game guide. Follow the stages in order. **Stages 1 a
 - **Goal: full 100%.** Every grind, collectible, boss, achievement and the strongest possible state. Every *optional* grind stays skippable, and skipping adapts later steps.
 - **Max difficulty.** The hardest available setting, so grinds and optional unlocks actually matter. All recommended levels, targets and strategies are calibrated for it.
 - **Progressive spoiler reveal.**
-- **Permadeath games: zero-loss.** Every death means reset or rewind, because a dead unit usually locks out recruits, supports or endings.
+- **Permadeath games: zero-loss.** Every death means a reset to the last in-game save, because a dead unit usually locks out recruits, supports or endings.
+- **Save discipline: in-game saves only.** No emulator save states or rewind, ever. See the next section; it applies to every game.
+
+## Save discipline (owner rule, every game)
+
+The owner deliberately removes every shortcut that would undo a mistake outside the game's own rules: *if a quick-undo exists, it will eventually get used*. Guides must make those shortcuts **near impossible to use**, not just unmentioned.
+
+**Never** recommend, mention as an option, or bind:
+- Emulator save states: Save State, Load State, State Slot +/−, Undo Save/Load State, auto save/load state on close/open.
+- Emulator rewind (and its buffer).
+
+**Progress relies only on the game's own saves** (SRAM `.srm`/`.sav`, or native save data written by the game). Manual in-game saves before a gym or a chapter are fine and expected; that's the game's design.
+
+**Resetting** (after a death in a zero-loss permadeath game, a lost major battle, etc.) uses only:
+1. **The game's soft reset**, i.e. the console reset combo sent to the game. Owner-supplied defaults (confirm per game, some games differ or have none):
+
+   | Platform | Soft reset |
+   |---|---|
+   | GB / GBC / GBA | A + B + Start + Select (some GBA Fire Emblem titles: A + B + L + R) |
+   | SNES / DS / Switch (Fire Emblem) | L + R + Start + Select |
+   | 3DS (Fire Emblem, Pokémon) | L + R + Start, or L + R + Select |
+   | GameCube (Path of Radiance) | Hold B + X + Start (~0.5 s) |
+
+2. **The emulator's core reset** (RetroArch Quick Menu → Restart; the Restart item in Azahar/Dolphin and similar). It acts like a console power cycle and boots back to the title screen, so the owner reloads the last manual save, or picks *Restart Chapter* (Fire Emblem) to skip a mid-map suspend save.
+
+Steps and handbook text say exactly this: "soft reset (combo) and load the save from [step]", never "load a state" or "rewind".
+
+**Clean exits.** Android emulators (RetroArch especially, possibly others) may not flush buffered SRAM writes if the app is swiped away from Recents, so the save can be lost. Assume the owner always quits via the emulator's Close Content / Quit, and tell them to in `00-setup`.
+
+**Hotkeys must not collide with the reset combos.** No emulator hotkey or menu-toggle combo may use Start + Select, L + R + Start + Select, or any other soft-reset combo above (or the current game's own reset combo). Research a combo or dedicated button that's free for that emulator on the Thor.
+
+**`00-setup` for every emulated game** includes a lockdown step: unbind every save-state, load-state, slot and rewind hotkey; turn rewind and auto save/load state off; hide those entries from the emulator's menus where it allows (e.g. menu-visibility settings). It also includes a step to learn the game's reset method and the clean-exit routine. Research the exact settings for that emulator; don't guess menu paths.
+
+**Grey areas: ask at intake, don't decide.** Game-native undo mechanics (a limited-use in-game turn rewind, for example) are part of the game, not the emulator. Ask whether the owner wants to use them. For non-emulated games (native PC), ask whether restoring backed-up save files to undo an outcome is off-limits too. Backups for data safety are always fine.
 
 ## Stage 0 — Scaffold
 
@@ -24,6 +57,7 @@ Ask the owner (batch the questions, offer defaults) and record answers in `intak
 - **How it runs on the Thor**: don't ask the owner to know this. Research it in Stage 2 and present the findings. Ask only whether they've already tested it.
 - **Difficulty**: confirm max. If the game has no difficulty menu, propose what "max" means (in-game levers, self-imposed rules) based on research.
 - **Permadeath** (if the game has it): confirm the zero-loss policy.
+- **Save discipline grey areas** (see Save discipline): game-native undo/rewind mechanics, and for native PC games, save-file restores.
 - **Skip tolerance**: grind types the owner already knows they dislike.
 - **Exploit policy**: fastest methods including exploits, or legitimate only?
 - **Prior experience** with this game or series (sets handbook depth).
@@ -35,7 +69,7 @@ Don't proceed until the answers are in `intake.md`.
 
 Follow `research-and-sourcing.md`: start from `docs/research/source-registry.md`, and add any new useful sites to it when done. Produce, in `research/` (not shipped):
 
-- `thor-compat.md`: how the game (and each chosen mod) runs on the Ayn Thor, or failing that on same-chip handhelds. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. This feeds `game.json` `thor` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
+- `thor-compat.md`: how the game (and each chosen mod) runs on the Ayn Thor, or failing that on same-chip handhelds. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. For emulated games it also covers the **save lockdown** (exact settings to unbind/hide save states and rewind), a hotkey layout that avoids the reset combos, the game's soft-reset combo, and the clean-exit path. This feeds `game.json` `thor` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
 - `systems.md`: every system that matters for 100% and for playing well: how it unlocks and when it becomes efficient. This becomes the **handbook outline**.
 - `difficulty.md`: what max difficulty means here and how it shifts the route (higher level targets, mandatory prep, harder bosses).
 - `missables.md`: everything permanently missable and its deadline. For permadeath games, also every character whose death locks content.
@@ -93,6 +127,7 @@ Before setting `status: "complete"`:
 - [ ] `verify` flags are listed in a summary for the owner
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content
+- [ ] No text recommends save states, load states or rewind; every retry says how to soft reset and which save to load; emulated games have the lockdown and clean-exit steps in `00-setup`
 - [ ] Previewed at every Thor preset in the app's preview mode; nothing scrolls horizontally
 
 ## Extending or correcting a guide later

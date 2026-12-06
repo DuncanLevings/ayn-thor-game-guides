@@ -5,6 +5,9 @@
 - **Already tested on Thor?:** no (agent researches compatibility)
 - **Difficulty:** max (confirm what "max" means for this game)
 - **Permadeath policy:** n/a / zero-loss (default)
+- **Save discipline:** in-game saves only, no save states/rewind (fixed owner rule)
+  - Game-native undo/rewind mechanic (if any): use / don't use
+  - Native PC games: save-file restores to undo outcomes allowed? yes / no
 - **Grind types to de-prioritise:**
 - **Exploit policy:** exploits OK / legitimate only
 - **Prior experience:**
