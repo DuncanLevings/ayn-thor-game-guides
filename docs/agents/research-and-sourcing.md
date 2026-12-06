@@ -81,6 +81,7 @@ For every game (and every mod the owner chose):
 - If sources conflict, or you only have one weak source: write the most likely version, add `verify="<what's uncertain>"` to the step, and note the conflict in `sources.md`.
 - Never fill gaps from memory alone for niche specifics (exact numbers, recruitment conditions). If you can't confirm it, flag it.
 - Efficiency claims ("fastest method") need a source or must be phrased as a recommendation.
+- **Classify every fastest method** against the exploit policy (AGENTS.md → Fixed decisions): is it a bug or exploit (a glitch, a patched or patch-worthy behaviour), or an intended system? Record the evidence for that call in the research notes. Intended systems are routed without asking; possible bugs go to the owner.
 - Max-difficulty specifics: many sources assume normal difficulty. Check that level targets and boss strategies hold at the hardest setting, or flag them.
 
 ## `sources.md` format

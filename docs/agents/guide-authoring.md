@@ -59,7 +59,7 @@ Ask the owner (batch the questions, offer defaults) and record answers in `intak
 - **Permadeath** (if the game has it): confirm the zero-loss policy.
 - **Save discipline grey areas** (see Save discipline): game-native undo/rewind mechanics, and for native PC games, save-file restores.
 - **Skip tolerance**: grind types the owner already knows they dislike.
-- **Exploit policy**: fastest methods including exploits, or legitimate only?
+- **Exploit policy**: fixed by the owner, no need to ask. Only **actual exploits and bugs** are excluded (glitches, unintended behaviour the game was never meant to allow, things a patch fixed or would fix). Everything reached through intended systems is fair game, however extreme the result: formula quirks hit through normal settings, Evility/skill stacking, AFK or auto-battle loops. Route the fastest method that qualifies.
 - **Prior experience** with this game or series (sets handbook depth).
 - **Starting point**: new game, or already partway (where)?
 
@@ -94,7 +94,7 @@ Write `research/gate.md` with this checklist, each item ticked or listed as an o
 - [ ] Every grind the route needs is in `rates.md` with a sourced rate and time
 - [ ] Post-game is mapped to its end: every unlock chain, every superboss, the strongest-state targets
 - [ ] Each chosen mod's changes come from its own changelog or files, mapped to systems and phases
-- [ ] Every fastest method is classified against the owner's exploit policy; borderline cases are listed for an owner ruling
+- [ ] Every fastest method is classified against the exploit policy (bug/exploit vs intended system); only genuinely unclear cases (e.g. a possible bug) go to the owner
 - [ ] Thor compatibility research is done (or the lack of reports is stated) and `00-setup` is planned
 - [ ] Every relay request is answered and folded in, or the owner has accepted the gap
 - [ ] New useful sites are in `docs/research/source-registry.md`, including which ones block agents

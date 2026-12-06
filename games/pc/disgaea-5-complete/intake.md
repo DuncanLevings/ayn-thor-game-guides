@@ -21,7 +21,7 @@ Interview held 2026-12-06. Owner answers are recorded as given. Agent notes in *
 - **100% scope** (decided 2026-12-06): all 51 achievements, every class at 5★, every recruitable character, the strongest-state targets, **plus the in-game encyclopedias/records (Data/Memories NPCs) and all 51 unique Innocents**.
 - **CD5E and "Switching to Overload!":** **excluded under CD5E** (Overloads are removed); vanilla and Overlord runs earn it normally.
 - **Grind types to de-prioritise:** none. Route purely by efficiency.
-- **Exploit policy:** **legitimate only**, intended mechanics only. *Stage 2: when the community's fastest method is an exploit, route the best legitimate alternative and label it as such.*
+- **Exploit policy:** **legitimate only**: actual exploits and bugs are excluded; any intended system is fair game, however extreme. *Owner ruling 2026-12-06: the "level 99 trick" (EXP curve via Cheat Shop levels) and Prinny Instructor stacking are both allowed and routed. When the fastest method is a real exploit/bug, route the best legitimate alternative and label it as such.*
 - **Prior experience:** **new to the series.** The handbook explains everything from scratch: Item World, Innocents, reincarnation, Geo Panels, Cheat Shop, Netherworld Investigation and the rest.
 - **Starting point:** new game.
 - **Extra spoiler notes:** none given (default progressive reveal).

@@ -15,9 +15,9 @@ Working notes; fold into systems/endgame/difficulty when the pass completes.
 - Magichanged monsters get 100% of their host's EXP (level 4 monsters alongside a hitter).
 - Opening the Carnage Dimension raises Cheat Shop multipliers to 1000% (from Fandom; verify against the 0–1000% table).
 
-## Flags for the owner ("legitimate only")
-- **"Level 99 trick"**: the EXP formula gives enemies at Lv 99 outsized EXP (a level-curve quirk, reached with Cheat Shop stars). It's intended settings plus formula behaviour, not a bug; widely used. **Needs owner ruling.**
-- **Prinny Instructor stacking**: Prinny Instructor (Valvatorez) stacks per squad member; with Prinny Hat (Fuka) one unit gets ×20–21 EXP from all sources. Intended Evilities, extreme result. **Needs owner ruling.**
+## Exploit-policy rulings (owner, 2026-12-06: both allowed)
+- **"Level 99 trick"**: the EXP formula gives enemies at Lv 99 outsized EXP (a level-curve quirk, reached with Cheat Shop stars). It's intended settings plus formula behaviour, not a bug; widely used. **Allowed** (verify the Lv 99 EXP jump with a primary source in the levelling pass).
+- **Prinny Instructor stacking**: Prinny Instructor (Valvatorez) stacks per squad member; with Prinny Hat (Fuka) one unit gets ×20–21 EXP from all sources. Intended Evilities, extreme result. **Allowed.**
 - Unopened Soda levelling (buy and use food items for 1/8 level each, to about Lv 150) is intended and slow; probably not worth routing.
 
 ## Time data

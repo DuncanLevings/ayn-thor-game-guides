@@ -30,6 +30,7 @@ The guides are **not** generic wikis. Each game has:
 | Guide shape | **Handbook + walkthrough first**, databases second |
 | Default goal | **Full 100%**: every grind, collectible, boss, achievement, strongest possible state. Every *optional* grind is **skippable**, and skipping **adapts downstream** |
 | Difficulty | **Max difficulty** always. All targets and strategies calibrated for it |
+| Exploit policy | Only **actual exploits and bugs** are excluded. Every intended system is fair game, however extreme (formula quirks reached through normal settings, skill stacking, auto-battle loops). Route the fastest method that qualifies. See `guide-authoring.md` → Stage 1 |
 | Permadeath | Supported. Default policy **zero-loss** (soft reset to the last in-game save on any death) |
 | Saves & resets | **In-game saves only.** Never emulator save states or rewind; `00-setup` locks them out. Resets use the game's soft-reset combo or the emulator's core Restart. Hotkeys never collide with reset combos. See `guide-authoring.md` → Save discipline |
 | Mods | Supported per game. The owner toggles active mods in the app; content uses `when` conditions |

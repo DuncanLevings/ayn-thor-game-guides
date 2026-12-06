@@ -9,7 +9,7 @@
   - Game-native undo/rewind mechanic (if any): use / don't use
   - Native PC games: save-file restores to undo outcomes allowed? yes / no
 - **Grind types to de-prioritise:**
-- **Exploit policy:** exploits OK / legitimate only
+- **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
 - **Prior experience:**
 - **Starting point:** new game / already at …
 - **Extra spoiler notes:**
