@@ -81,8 +81,10 @@ Game slug: lowercase kebab-case of the exact edition, e.g. `games/pc/disgaea-5-c
 5. **Every optional grind needs** what it grants, a concrete done condition, and what happens if it's skipped.
 6. **100% coverage is checked, not assumed**: every achievement/collectible maps to a step or is excluded with a reason, for each supported mod setup.
 7. **Bottom-screen first**: no horizontal scrolling, no wide tables, ever. Design baseline is the measured bottom-screen viewport, 538×468 CSS px (DPR 2.30625), and it must still work at 538×412 (browser tab).
-8. **Ask the owner** at the checkpoints in `guide-authoring.md` (intake, route skeleton).
+8. **Ask the owner** at the checkpoints in `guide-authoring.md` (intake, research gate, route skeleton).
 9. **Any change to app interactions or badges updates the in-app help** (`app/src/help/`) in the same change.
 10. Run the validator (`npm run validate`) before declaring content done.
 11. **Code is professional-grade but simple**: maintainable, reusable, readable, fast on the device. No over-engineering for unlikely edge cases. See `code-standards.md`.
 12. **Never recommend emulator save states, load states or rewind**, not even as an option or fallback. Retries are a soft reset plus loading an in-game save. See `guide-authoring.md` → Save discipline.
+13. **Research before design, and before every phase.** No route design until the research gate in `guide-authoring.md` passes; each phase gets its own research pass before it's written. Nothing in the 100% scope may be left to inference.
+14. **Blocked sources are flagged, never worked around.** Write a relay request (a ready-made ChatGPT prompt, `docs/research/relay-request-template.md`) and flag it to the owner. See `research-and-sourcing.md` → Blocked sources.

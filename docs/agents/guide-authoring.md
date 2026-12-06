@@ -1,6 +1,6 @@
 # Guide authoring workflow
 
-How to create (or extend) a game guide. Follow the stages in order. **Stages 1 and 3 end with an owner checkpoint: stop and wait for approval.**
+How to create (or extend) a game guide. Follow the stages in order. **Stages 1, 2 (the research gate) and 3 end with an owner checkpoint: stop and wait for approval.** Never start a stage until the previous one's gate or checkpoint has passed.
 
 ## Owner defaults (assume unless intake says otherwise)
 
@@ -65,9 +65,11 @@ Ask the owner (batch the questions, offer defaults) and record answers in `intak
 
 Don't proceed until the answers are in `intake.md`.
 
-## Stage 2 — Research & system map
+## Stage 2 — Research & system map ⛔ research gate
 
-Follow `research-and-sourcing.md`: start from `docs/research/source-registry.md`, and add any new useful sites to it when done. Produce, in `research/` (not shipped):
+Research is the foundation. A route or step built on thin research gets rewritten later, and a step ID is permanent once published. So **no design work (Stage 3) starts until the research gate below passes.** The interview comes first only because it decides the scope (mods, difficulty, what counts as 100%). Everything inside that scope is researched completely here.
+
+Follow `research-and-sourcing.md`: start from `docs/research/source-registry.md`, and add any new useful sites to it when done. When a source blocks you, follow its **Blocked sources** rule: flag it to the owner and log it in `research/relay/requests.md`; never work around the block. Produce, in `research/` (not shipped):
 
 - `thor-compat.md`: how the game (and each chosen mod) runs on the Ayn Thor, or failing that on same-chip handhelds. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. For emulated games it also covers the **save lockdown** (exact settings to unbind/hide save states and rewind), a hotkey layout that avoids the reset combos, the game's soft-reset combo, and the clean-exit path. This feeds `game.json` `thor` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
 - `systems.md`: every system that matters for 100% and for playing well: how it unlocks and when it becomes efficient. This becomes the **handbook outline**.
@@ -75,7 +77,27 @@ Follow `research-and-sourcing.md`: start from `docs/research/source-registry.md`
 - `missables.md`: everything permanently missable and its deadline. For permadeath games, also every character whose death locks content.
 - `endgame.md`: what "strongest possible state" concretely means (stat caps, gear targets, key unlocks) and the known efficient routes to it.
 - `mods.md`: for each chosen mod, what it adds, removes or changes relative to vanilla, mapped to the systems and phases it affects.
-- Fill `coverage.json` with the **full** achievement list for the platform and the collectible lists. Steps can be empty for now.
+- `stages.md`: every story and optional map in order (chapter/episode, map name, enemy levels, what it unlocks, who joins, bosses, chests and one-off events), from **at least two complete walkthroughs** cross-checked. This is what makes "nothing missed" checkable.
+- `rates.md`: every grind the route will use, with its setup, a sourced rate (levels, currency or drops per run/hour) and the time to its done condition. Phase time estimates are computed from this file, never guessed.
+- `relay/`: a relay request for every source that blocked you, and the responses (see `research-and-sourcing.md` → Blocked sources and `docs/research/relay-request-template.md`).
+- Fill `coverage.json` with the **full** achievement list for the platform and the collectible lists (including whatever the owner put in the 100% scope, such as encyclopedias). Steps can be empty for now.
+
+### Research gate (end of Stage 2)
+
+Write `research/gate.md` with this checklist, each item ticked or listed as an open gap with the reason. Present it to the owner, with the open relay requests, and get approval before Stage 3. An open gap is acceptable only if the owner accepts it.
+
+- [ ] Every story chapter and map is in `stages.md` with enemy levels and unlocks, from two sources that agree (or the conflict is noted)
+- [ ] Every system in the 100% scope is in `systems.md` with its unlock point, caps and efficient use
+- [ ] Every recruitable character and unlockable class/job has a known condition and timing
+- [ ] Every coverage item (achievements, collectibles, records) has a known method and the phase it fits in
+- [ ] Every missable has a deadline from a reliable source (or is flagged `verify` with what's uncertain)
+- [ ] Every grind the route needs is in `rates.md` with a sourced rate and time
+- [ ] Post-game is mapped to its end: every unlock chain, every superboss, the strongest-state targets
+- [ ] Each chosen mod's changes come from its own changelog or files, mapped to systems and phases
+- [ ] Every fastest method is classified against the owner's exploit policy; borderline cases are listed for an owner ruling
+- [ ] Thor compatibility research is done (or the lack of reports is stated) and `00-setup` is planned
+- [ ] Every relay request is answered and folded in, or the owner has accepted the gap
+- [ ] New useful sites are in `docs/research/source-registry.md`, including which ones block agents
 
 ## Stage 3 — Route skeleton ⛔ checkpoint
 
@@ -85,7 +107,7 @@ Write `phases` and `handbook` in `game.json`, plus a stub for each:
 
 Present to the owner:
 - The handbook topic list
-- The phase list with time estimates
+- The phase list with time estimates computed from `rates.md`, and the total (no phase over about 90 minutes; long grinds are split and interleaved)
 - Where the big grinds sit and which are optional
 - Where missables (and, for permadeath games, high-risk maps) are handled
 - How the chosen mods change the route
@@ -107,17 +129,25 @@ Get explicit approval. Adjust and re-present if asked.
 ## Stage 4 — Write the handbook, then the phases
 
 1. Write the handbook topics that early phases need first (`01-basics` at least), then the rest alongside the phases that introduce them.
-2. Write phases in order, **one or a few per session**. Update `writtenThrough` and set `status: "in-progress"`.
-3. Follow `writing-style.md` and `content-schema.md` exactly.
-4. Fill the `coverage.json` step mappings as you go.
-5. Add database entries only when something links to them.
-6. Add a `::video` only for real-time or precision content where text can't carry the strategy alone. Add images only where the media rules allow.
-7. Run `npm run validate` after each phase. Fix all errors.
+2. **Before writing each phase, do a phase research pass**, and note it in `research/phase-notes/<phase-id>.md`:
+   - Re-read the phase's maps in `stages.md` and the matching parts of at least two complete sources, looking for anything the stub doesn't cover: chests, quests that open or close, one-off events, recruits, unlocks, achievements and records that can be earned here.
+   - For every planned step, confirm the facts the self-sufficiency rule needs (`writing-style.md`): exact location or menu path, names, numbers, costs, done condition. Two sources for anything that changes what the player does (`research-and-sourcing.md` → Verification).
+   - Check each active mod's changes against the phase.
+   - Anything new goes into the phase stub and the research files first. If it changes the route or another phase, tell the owner before writing.
+   - Blocked sources: write a relay request and flag it to the owner. Write the phase only once they're resolved, or mark the affected steps `verify` and say so.
+3. Write phases in order, **one or a few per session**. Update `writtenThrough` and set `status: "in-progress"`.
+4. Follow `writing-style.md` and `content-schema.md` exactly.
+5. Fill the `coverage.json` step mappings as you go.
+6. Add database entries only when something links to them.
+7. Add a `::video` only for real-time or precision content where text can't carry the strategy alone. Add images only where the media rules allow.
+8. Run `npm run validate` after each phase. Fix all errors.
 
 ## Stage 5 — Review pass
 
 Before setting `status: "complete"`:
 
+- [ ] `research/gate.md` passed and every phase has its `phase-notes` research pass
+- [ ] No open relay request that a written step depends on
 - [ ] Every coverage item is mapped, or excluded with a reason, for vanilla **and** each supported mod setup
 - [ ] Every `grind` has `est`, `grants` and `Done when:`
 - [ ] Every boss has prep / `:::threats` / `:::plan`, and no layer leaks the next one (prep never says what the boss does)

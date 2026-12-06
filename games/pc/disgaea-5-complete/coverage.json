@@ -1,0 +1,810 @@
+{
+  "achievements": [
+    {
+      "id": "the-first-alliance",
+      "name": "The First Alliance",
+      "desc": "Clear Episode 1."
+    },
+    {
+      "id": "founding-an-army",
+      "name": "Founding an Army",
+      "desc": "Clear Episode 2."
+    },
+    {
+      "id": "some-kind-of-gale",
+      "name": "Some Kind of Gale",
+      "desc": "Clear Episode 3."
+    },
+    {
+      "id": "a-taste-of-curry-to-come",
+      "name": "A Taste of Curry to Come",
+      "desc": "Clear Episode 4."
+    },
+    {
+      "id": "frozen-wasteland-fight",
+      "name": "Frozen Wasteland Fight",
+      "desc": "Clear Episode 5."
+    },
+    {
+      "id": "bloodis-big-secret",
+      "name": "Bloodis' Big Secret",
+      "desc": "Clear Episode 6."
+    },
+    {
+      "id": "practice-makes",
+      "name": "Practice Makes...?",
+      "desc": "Clear Episode 7."
+    },
+    {
+      "id": "the-heart-of-an-innocent",
+      "name": "The Heart of an Innocent",
+      "desc": "Clear Episode 8."
+    },
+    {
+      "id": "the-supreme-one",
+      "name": "The Supreme One",
+      "desc": "Clear Episode 9."
+    },
+    {
+      "id": "toto-bunny-s-daughter",
+      "name": "Toto Bunny's Daughter",
+      "desc": "Clear Episode 10."
+    },
+    {
+      "id": "disaster-averted",
+      "name": "Disaster Averted",
+      "desc": "Clear Episode 11."
+    },
+    {
+      "id": "among-the-flowers",
+      "name": "Among the Flowers",
+      "desc": "Clear Episode 12."
+    },
+    {
+      "id": "one-is-better-than-two",
+      "name": "One Is Better Than Two",
+      "desc": "Clear Episode 13."
+    },
+    {
+      "id": "you-re-gorgeous",
+      "name": "You're Gorgeous",
+      "desc": "Clear Episode 14."
+    },
+    {
+      "id": "the-ultimate-skill",
+      "name": "The Ultimate Skill",
+      "desc": "Clear Episode 15."
+    },
+    {
+      "id": "crisis-averted",
+      "name": "Crisis Averted",
+      "desc": "Clear the Final Episode."
+    },
+    {
+      "id": "to-carnfinity-and-beyond",
+      "name": "To Carnfinity and Beyond",
+      "desc": "Enter the Carnage Dimension."
+    },
+    {
+      "id": "dimensional-devastation",
+      "name": "Dimensional Devastation",
+      "desc": "Clear the Carnage Dimension's final map (Evil God of Tyranny)."
+    },
+    {
+      "id": "plip-plip",
+      "name": "Plip! Plip!",
+      "desc": "Jump 1,000 times in the base."
+    },
+    {
+      "id": "love-with-an-iron-fist",
+      "name": "Love With an Iron Fist",
+      "desc": "Hit allies inside the base 100 times."
+    },
+    {
+      "id": "gooooooaaaaaallllll",
+      "name": "Gooooooaaaaaallllll!",
+      "desc": "Reach the goal in Chara World."
+    },
+    {
+      "id": "netherworld-solutions",
+      "name": "Netherworld Solutions",
+      "desc": "Force a bill through the Dark Assembly by defeating the senators who voted nay."
+    },
+    {
+      "id": "we-have-a-winner",
+      "name": "We Have a Winner!",
+      "desc": "Fill the Bonus Gauge completely."
+    },
+    {
+      "id": "demon-quest",
+      "name": "Demon Quest",
+      "desc": "Complete 20 quests."
+    },
+    {
+      "id": "netherworld-war-victory",
+      "name": "Netherworld War Victory!",
+      "desc": "Repel invaders in the Item World."
+    },
+    {
+      "id": "netherworld-in-my-pocket",
+      "name": "Netherworld in My Pocket",
+      "desc": "Summon your own Netherworld in battle for the first time."
+    },
+    {
+      "id": "gimme-a-trophy",
+      "name": "Gimme a Trophy!",
+      "desc": "Pass the bill that awards a trophy."
+    },
+    {
+      "id": "geo-master",
+      "name": "Geo Master",
+      "desc": "Clear every Geo Panel with a Geo chain of 5 or more."
+    },
+    {
+      "id": "making-it-rain",
+      "name": "Making It Rain",
+      "desc": "Pass a bill by paying 100,000,000 HL."
+    },
+    {
+      "id": "a-minor-set-back",
+      "name": "A Minor Set Back",
+      "desc": "Get a Game Over."
+    },
+    {
+      "id": "the-water-feels-nice",
+      "name": "The Water Feels Nice",
+      "desc": "Visit the hot springs Mystery Room in the Item World."
+    },
+    {
+      "id": "capture-master",
+      "name": "Capture Master",
+      "desc": "Capture 100 prisoners."
+    },
+    {
+      "id": "greater-netherworld",
+      "name": "Greater Netherworld",
+      "desc": "Reach a pocket Netherworld population of 100."
+    },
+    {
+      "id": "seasoned-rocket-rider",
+      "name": "Seasoned Rocket Rider",
+      "desc": "Discover 100 Netherworlds."
+    },
+    {
+      "id": "aren-t-you-tired-of-it",
+      "name": "Aren't You Tired of It...?",
+      "desc": "Eat a homemade curry aged through 100 battles."
+    },
+    {
+      "id": "netherworld-night-live",
+      "name": "Netherworld Night Live",
+      "desc": "Watch 20 skits."
+    },
+    {
+      "id": "switching-to-overload",
+      "name": "Switching to Overload!",
+      "desc": "Use an Overload for the first time."
+    },
+    {
+      "id": "this-calls-for-teamwork",
+      "name": "This Calls For Teamwork",
+      "desc": "Use a team (Alliance) skill for the first time."
+    },
+    {
+      "id": "take-a-chill-pill",
+      "name": "Take a Chill Pill",
+      "desc": "Enter Revenge Mode 100 times."
+    },
+    {
+      "id": "would-you-like-the-combo",
+      "name": "Would You Like the Combo?",
+      "desc": "Land a 20-hit combo."
+    },
+    {
+      "id": "bonus-master",
+      "name": "Bonus Master",
+      "desc": "Earn 50 One-Time Bonuses."
+    },
+    {
+      "id": "class-master",
+      "name": "Class Master",
+      "desc": "Unlock every class with every tier at 5 stars."
+    },
+    {
+      "id": "one-percenter",
+      "name": "One Percenter",
+      "desc": "Hold more than 10,000,000,000 HL."
+    },
+    {
+      "id": "item-polisher",
+      "name": "Item Polisher",
+      "desc": "Raise an item to its maximum level."
+    },
+    {
+      "id": "i-love-board-game-night",
+      "name": "I Love Board Game Night!",
+      "desc": "Reach the goal in Chara World on Super Overlord difficulty."
+    },
+    {
+      "id": "unlosing-ranger-status",
+      "name": "Unlosing Ranger Status",
+      "desc": "Defeat Proto Darkdeath (rare Mr. Egg encounter in the Item World)."
+    },
+    {
+      "id": "this-belongs-in-a-museum",
+      "name": "This Belongs in a Museum",
+      "desc": "Obtain an Epic (rarity 100) item."
+    },
+    {
+      "id": "a-legend-in-this-hand",
+      "name": "A legend in this hand",
+      "desc": "Obtain the legendary weapon from the Item World Mystery Room."
+    },
+    {
+      "id": "where-the-levels-end",
+      "name": "Where the Levels End",
+      "desc": "Raise a character to level 9999."
+    },
+    {
+      "id": "damage-oholic",
+      "name": "Damage-oholic",
+      "desc": "Deal over 10,000,000,000 damage in one battle."
+    },
+    {
+      "id": "vengeance-complete",
+      "name": "Vengeance Complete",
+      "desc": "Earn every other achievement."
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "class-warrior",
+      "group": "Humanoid classes",
+      "name": "Warrior"
+    },
+    {
+      "id": "class-valkyrie",
+      "group": "Humanoid classes",
+      "name": "Valkyrie"
+    },
+    {
+      "id": "class-martial-artist",
+      "group": "Humanoid classes",
+      "name": "Martial Artist"
+    },
+    {
+      "id": "class-fight-mistress",
+      "group": "Humanoid classes",
+      "name": "Fight Mistress"
+    },
+    {
+      "id": "class-magician",
+      "group": "Humanoid classes",
+      "name": "Magician"
+    },
+    {
+      "id": "class-witch",
+      "group": "Humanoid classes",
+      "name": "Witch"
+    },
+    {
+      "id": "class-cleric",
+      "group": "Humanoid classes",
+      "name": "Cleric"
+    },
+    {
+      "id": "class-clergy",
+      "group": "Humanoid classes",
+      "name": "Clergy"
+    },
+    {
+      "id": "class-maid",
+      "group": "Humanoid classes",
+      "name": "Maid"
+    },
+    {
+      "id": "class-thief",
+      "group": "Humanoid classes",
+      "name": "Thief"
+    },
+    {
+      "id": "class-archer",
+      "group": "Humanoid classes",
+      "name": "Archer"
+    },
+    {
+      "id": "class-gunner",
+      "group": "Humanoid classes",
+      "name": "Gunner"
+    },
+    {
+      "id": "class-armor-knight",
+      "group": "Humanoid classes",
+      "name": "Armor Knight"
+    },
+    {
+      "id": "class-magic-knight",
+      "group": "Humanoid classes",
+      "name": "Magic Knight"
+    },
+    {
+      "id": "class-ninja",
+      "group": "Humanoid classes",
+      "name": "Ninja"
+    },
+    {
+      "id": "class-kunoichi",
+      "group": "Humanoid classes",
+      "name": "Kunoichi"
+    },
+    {
+      "id": "class-professor",
+      "group": "Humanoid classes",
+      "name": "Professor"
+    },
+    {
+      "id": "class-lady-samurai",
+      "group": "Humanoid classes",
+      "name": "Lady Samurai"
+    },
+    {
+      "id": "class-pirate",
+      "group": "Humanoid classes",
+      "name": "Pirate"
+    },
+    {
+      "id": "class-wrestler",
+      "group": "Humanoid classes",
+      "name": "Wrestler"
+    },
+    {
+      "id": "class-sage",
+      "group": "Humanoid classes",
+      "name": "Sage"
+    },
+    {
+      "id": "class-sorcerer",
+      "group": "Humanoid classes",
+      "name": "Sorcerer"
+    },
+    {
+      "id": "class-dark-knight",
+      "group": "Humanoid classes",
+      "name": "Dark Knight"
+    },
+    {
+      "id": "class-celestial-host",
+      "group": "Humanoid classes",
+      "name": "Celestial Host"
+    },
+    {
+      "id": "class-celestial-hostess",
+      "group": "Humanoid classes",
+      "name": "Celestial Hostess"
+    },
+    {
+      "id": "class-asagi-fake",
+      "group": "Humanoid classes",
+      "name": "Asagi (Fake)"
+    },
+    {
+      "id": "class-prinny",
+      "group": "Monster classes",
+      "name": "Prinny"
+    },
+    {
+      "id": "class-imp",
+      "group": "Monster classes",
+      "name": "Imp"
+    },
+    {
+      "id": "class-orc",
+      "group": "Monster classes",
+      "name": "Orc"
+    },
+    {
+      "id": "class-sludge",
+      "group": "Monster classes",
+      "name": "Sludge"
+    },
+    {
+      "id": "class-undead",
+      "group": "Monster classes",
+      "name": "Undead"
+    },
+    {
+      "id": "class-slumber-cat",
+      "group": "Monster classes",
+      "name": "Slumber Cat"
+    },
+    {
+      "id": "class-winged-warrior",
+      "group": "Monster classes",
+      "name": "Winged Warrior"
+    },
+    {
+      "id": "class-flora-beast",
+      "group": "Monster classes",
+      "name": "Flora Beast"
+    },
+    {
+      "id": "class-nether-noble",
+      "group": "Monster classes",
+      "name": "Nether Noble"
+    },
+    {
+      "id": "class-rabbit",
+      "group": "Monster classes",
+      "name": "Rabbit"
+    },
+    {
+      "id": "class-fairy",
+      "group": "Monster classes",
+      "name": "Fairy"
+    },
+    {
+      "id": "class-shroom",
+      "group": "Monster classes",
+      "name": "Shroom"
+    },
+    {
+      "id": "class-sea-angel",
+      "group": "Monster classes",
+      "name": "Sea Angel"
+    },
+    {
+      "id": "class-chimera",
+      "group": "Monster classes",
+      "name": "Chimera"
+    },
+    {
+      "id": "class-nine-tails",
+      "group": "Monster classes",
+      "name": "Nine-Tails"
+    },
+    {
+      "id": "class-bear",
+      "group": "Monster classes",
+      "name": "Bear"
+    },
+    {
+      "id": "class-succubus",
+      "group": "Monster classes",
+      "name": "Succubus"
+    },
+    {
+      "id": "class-felynn",
+      "group": "Monster classes",
+      "name": "Felynn"
+    },
+    {
+      "id": "class-twin-dragon",
+      "group": "Monster classes",
+      "name": "Twin Dragon"
+    },
+    {
+      "id": "class-horseman",
+      "group": "Monster classes",
+      "name": "Horseman"
+    },
+    {
+      "id": "class-dragon-king",
+      "group": "Monster classes",
+      "name": "Dragon King"
+    },
+    {
+      "id": "char-killia",
+      "group": "Story characters",
+      "name": "Killia"
+    },
+    {
+      "id": "char-seraphina",
+      "group": "Story characters",
+      "name": "Seraphina"
+    },
+    {
+      "id": "char-red-magnus",
+      "group": "Story characters",
+      "name": "Red Magnus"
+    },
+    {
+      "id": "char-christo",
+      "group": "Story characters",
+      "name": "Christo"
+    },
+    {
+      "id": "char-usalia",
+      "group": "Story characters",
+      "name": "Usalia"
+    },
+    {
+      "id": "char-zeroken",
+      "group": "Story characters",
+      "name": "Zeroken"
+    },
+    {
+      "id": "char-asagi",
+      "group": "Post-game characters",
+      "name": "Asagi"
+    },
+    {
+      "id": "char-majorita",
+      "group": "Post-game characters",
+      "name": "Majorita"
+    },
+    {
+      "id": "char-void-dark",
+      "group": "Post-game characters",
+      "name": "Void Dark"
+    },
+    {
+      "id": "char-goldion",
+      "group": "Post-game characters",
+      "name": "Goldion"
+    },
+    {
+      "id": "overlord-overlord-of-revenge-logan",
+      "group": "Generic Overlords",
+      "name": "Overlord of Revenge (Logan)"
+    },
+    {
+      "id": "overlord-mushroom-king-erynder-z",
+      "group": "Generic Overlords",
+      "name": "Mushroom King (Erynder Z)"
+    },
+    {
+      "id": "overlord-dragon-overlord-drumdawn",
+      "group": "Generic Overlords",
+      "name": "Dragon Overlord (Drumdawn)"
+    },
+    {
+      "id": "overlord-prideful-king",
+      "group": "Generic Overlords",
+      "name": "Prideful King"
+    },
+    {
+      "id": "dlc-adell",
+      "group": "DLC characters",
+      "name": "Adell"
+    },
+    {
+      "id": "dlc-almaz",
+      "group": "DLC characters",
+      "name": "Almaz"
+    },
+    {
+      "id": "dlc-artina",
+      "group": "DLC characters",
+      "name": "Artina"
+    },
+    {
+      "id": "dlc-axel",
+      "group": "DLC characters",
+      "name": "Axel"
+    },
+    {
+      "id": "dlc-desco",
+      "group": "DLC characters",
+      "name": "Desco"
+    },
+    {
+      "id": "dlc-emizel",
+      "group": "DLC characters",
+      "name": "Emizel"
+    },
+    {
+      "id": "dlc-etna",
+      "group": "DLC characters",
+      "name": "Etna"
+    },
+    {
+      "id": "dlc-female-laharl",
+      "group": "DLC characters",
+      "name": "Female Laharl"
+    },
+    {
+      "id": "dlc-fenrich",
+      "group": "DLC characters",
+      "name": "Fenrich"
+    },
+    {
+      "id": "dlc-flonne",
+      "group": "DLC characters",
+      "name": "Flonne"
+    },
+    {
+      "id": "dlc-fuka",
+      "group": "DLC characters",
+      "name": "Fuka"
+    },
+    {
+      "id": "dlc-laharl",
+      "group": "DLC characters",
+      "name": "Laharl"
+    },
+    {
+      "id": "dlc-mao",
+      "group": "DLC characters",
+      "name": "Mao"
+    },
+    {
+      "id": "dlc-metallia",
+      "group": "DLC characters",
+      "name": "Metallia"
+    },
+    {
+      "id": "dlc-nisa",
+      "group": "DLC characters",
+      "name": "Nisa"
+    },
+    {
+      "id": "dlc-petta",
+      "group": "DLC characters",
+      "name": "Petta"
+    },
+    {
+      "id": "dlc-pleinair",
+      "group": "DLC characters",
+      "name": "Pleinair"
+    },
+    {
+      "id": "dlc-pram",
+      "group": "DLC characters",
+      "name": "Pram"
+    },
+    {
+      "id": "dlc-priere",
+      "group": "DLC characters",
+      "name": "Priere"
+    },
+    {
+      "id": "dlc-raspberyl",
+      "group": "DLC characters",
+      "name": "Raspberyl"
+    },
+    {
+      "id": "dlc-rozalin",
+      "group": "DLC characters",
+      "name": "Rozalin"
+    },
+    {
+      "id": "dlc-salvatore",
+      "group": "DLC characters",
+      "name": "Salvatore"
+    },
+    {
+      "id": "dlc-sapphire",
+      "group": "DLC characters",
+      "name": "Sapphire"
+    },
+    {
+      "id": "dlc-sicily",
+      "group": "DLC characters",
+      "name": "Sicily"
+    },
+    {
+      "id": "dlc-valvatorez",
+      "group": "DLC characters",
+      "name": "Valvatorez"
+    },
+    {
+      "id": "dlc-zetta",
+      "group": "DLC characters",
+      "name": "Zetta"
+    },
+    {
+      "id": "cd5e-tyrant-valvatorez",
+      "group": "Classic D5 Enhanced characters",
+      "name": "Tyrant Valvatorez",
+      "when": "mod:classic-enhanced"
+    },
+    {
+      "id": "cd5e-pure-flonne",
+      "group": "Classic D5 Enhanced characters",
+      "name": "Pure Flonne",
+      "when": "mod:classic-enhanced"
+    },
+    {
+      "id": "cd5e-awakened-killia",
+      "group": "Classic D5 Enhanced characters",
+      "name": "Awakened Killia",
+      "when": "mod:classic-enhanced"
+    },
+    {
+      "id": "cd5e-usalia-variant",
+      "group": "Classic D5 Enhanced characters",
+      "name": "Usalia (variant)",
+      "when": "mod:classic-enhanced"
+    },
+    {
+      "id": "cd5e-pricurry",
+      "group": "Classic D5 Enhanced characters",
+      "name": "Pricurry",
+      "when": "mod:classic-enhanced"
+    },
+    {
+      "id": "ole-class-majin",
+      "group": "Overlord Edition classes",
+      "name": "Majin",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-class-battle-suit",
+      "group": "Overlord Edition classes",
+      "name": "Battle Suit",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-class-android",
+      "group": "Overlord Edition classes",
+      "name": "Android",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-stella",
+      "group": "Overlord Edition characters",
+      "name": "Stella",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-rutile",
+      "group": "Overlord Edition characters",
+      "name": "Rutile",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-berserk-usalia",
+      "group": "Overlord Edition characters",
+      "name": "Berserk Usalia",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-liezerota-dark",
+      "group": "Overlord Edition characters",
+      "name": "Liezerota Dark",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-prinny-overlord",
+      "group": "Overlord Edition characters",
+      "name": "Prinny Overlord",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-baal",
+      "group": "Overlord Edition characters",
+      "name": "Baal",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-baal-bit-fire",
+      "group": "Overlord Edition characters",
+      "name": "Baal Bit (Fire)",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-baal-bit-ice",
+      "group": "Overlord Edition characters",
+      "name": "Baal Bit (Ice)",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-baal-bit-wind",
+      "group": "Overlord Edition characters",
+      "name": "Baal Bit (Wind)",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-baal-bit-star",
+      "group": "Overlord Edition characters",
+      "name": "Baal Bit (Star)",
+      "when": "mod:overlord-v3"
+    },
+    {
+      "id": "ole-char-proto-darkdeath",
+      "group": "Overlord Edition characters",
+      "name": "Proto Darkdeath",
+      "when": "mod:overlord-v3"
+    }
+  ]
+}

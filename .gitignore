@@ -4,3 +4,6 @@ app/public/content/
 *.log
 .DS_Store
 .claude/settings.local.json
+
+# Relay responses quote third-party guides: research input only, never committed
+games/**/research/relay/*.response.md

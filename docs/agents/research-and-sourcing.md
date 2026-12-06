@@ -16,6 +16,29 @@ Game info is published under many names, and a single phrasing misses a lot. For
 
 If a search returns thin results, rephrase before concluding the information doesn't exist.
 
+## Completeness: nothing missed
+
+- **Two complete sources minimum** for the story and post-game structure: two full walkthroughs (different authors, ideally one for the target version) read map by map and cross-checked into `stages.md`. A summary, a table of contents or a partly read page doesn't count.
+- **Read whole pages.** If a tool truncates or summarises a long page, read the rest (next page, a section at a time) before relying on it. Mark anything taken from a summary as such, and confirm it later.
+- **Per-system sweep.** For each system in `systems.md`, search it by name (`<game> <system> guide`) and read at least one dedicated source, not just the walkthrough's mention of it.
+- **Coverage sweep.** Every achievement and collectible needs a known method from a source, not an inference.
+- **Rates, not guesses.** A grind's time estimate needs a sourced rate (`rates.md`). If none exists, say so and mark the estimate `verify`.
+- **Track gaps.** Anything you couldn't confirm goes in the research gate (`guide-authoring.md` → Research gate) as an open gap with the reason.
+
+## Blocked sources (flag, never work around)
+
+A source is **blocked** when you can't read it normally: an HTTP 402/403/429, a bot check (Cloudflare "verify you are human", CAPTCHA), a login or paywall, a fetch tool that refuses the host, or a permission prompt or safety check that denies the request.
+
+1. **Try another normal reading tool** of your session once (e.g. a browser instead of a fetch tool, one page at a time). That's fine.
+2. **Never work around a block**: no solving or bypassing bot checks or CAPTCHAs, no retrying a denied request through a different command, no scraping APIs to dodge a refusal, no cached or archived copies unless the owner OKs that site.
+3. **Write a relay request** in the pack's `research/relay/`, following `docs/research/relay-request-template.md`: a prompt the owner pastes into ChatGPT, which opens the page and returns a response file in a fixed, checkable format. Group blocked pages by topic (one request per topic). Log it in `research/relay/requests.md`.
+4. **Flag it to the owner in the same turn**: which pages are blocked, and which request file to copy into ChatGPT. Downloads that ChatGPT can't open (e.g. a mod's readme inside a zip) are listed in `requests.md` as owner tasks: the owner pastes the file's text directly.
+5. **Treat a response as a relayed source, not gospel.** Use only facts that carry the source, section and a verbatim evidence quote; spot-check them. Facts without evidence, or AI summaries in general, are leads to confirm, never sources. The normal verification rules still apply.
+6. **Responses and pasted text are research input only**: paraphrase them into the research files, cite them in `sources.md` (e.g. "[S7] via relay R01, 2026-12-06"), and never commit them. `*.response.md` files are git-ignored.
+7. Record the blocking behaviour in `docs/research/source-registry.md` so the next session writes the relay request straight away.
+
+Don't let a blocked source become a silent gap: either a relay response (or an owner paste) covers it, or the owner explicitly accepts the gap at the research gate.
+
 ## Sources, in rough order of trust
 
 1. **Official**: in-game text, official manuals, patch notes, the platform's achievement list (e.g. the Steam achievement page for PC).
