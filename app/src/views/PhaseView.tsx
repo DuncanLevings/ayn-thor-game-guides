@@ -47,6 +47,22 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     if (!next.delete(id)) next.add(id);
     return next;
   });
+  // Finishing a step collapses it and opens the next unfinished step in this phase, scrolling to it if it's out of view.
+  const advanceFrom = (id: string) => {
+    const next = visible.slice(visible.findIndex((s) => s.id === id) + 1).find((s) => !prog.steps[s.id]);
+    setExpanded((prev) => {
+      const set = new Set(prev);
+      set.delete(id);
+      if (next) set.add(next.id);
+      return set;
+    });
+    if (!next) return;
+    requestAnimationFrame(() => {
+      const el = document.getElementById(`step-${next.id}`);
+      const top = el?.getBoundingClientRect().top ?? 0;
+      if (el && (top < 0 || top > innerHeight / 2)) el.scrollIntoView({ block: 'start' });
+    });
+  };
   const visibleIds = new Set(visible.map((s) => s.id));
   const idx = m.phases.indexOf(phase);
   const nextPhase = m.phases.slice(idx + 1).find((p) => phaseVisible(p, prog.activeMods));
@@ -76,7 +92,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
             return (
               <StepCard
                 key={b.id} m={m} prog={prog} s={m.steps[b.id]} titleHtml={b.titleHtml} html={b.html}
-                expanded={expanded.has(b.id)} onToggle={() => toggle(b.id)} highlight={b.id === stepId}
+                expanded={expanded.has(b.id)} onToggle={() => toggle(b.id)} onFinished={() => advanceFrom(b.id)} highlight={b.id === stepId}
               />
             );
           })}

@@ -85,7 +85,7 @@ The app explains itself, so that after months away the owner can relearn it with
 - **Bottom bar (thumb zone)**: `Route` · `Handbook` · `Data` · `Progress` · `More` (Notes, game settings and mods, help). Five items max, icon plus a short label.
 - A floating **"Next"** button jumps to the first incomplete step from anywhere in the game. On a completed phase it is hidden, because the phase's own "Continue to …" button does that job.
 - Phase view: sticky phase header with progress (`7/12`), open-missable count and (in permadeath games) the death-risk level.
-- Step cards: header row = check circle · title · badges. Body expands on tap. Completed steps auto-collapse. Skipped steps collapse with a "skipped" label.
+- Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done or skipped collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). Skipped steps collapse with a "skipped" label.
 
 ## Visual language
 

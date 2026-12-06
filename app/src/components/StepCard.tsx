@@ -19,16 +19,17 @@ interface Props {
   html: string;
   expanded: boolean;
   onToggle: () => void;
+  /** Called when the step becomes done/skipped (by any route: button, swipe, sheet), not on mount. */
+  onFinished: () => void;
   highlight?: boolean;
 }
 
-export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, highlight }: Props) {
+export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFinished, highlight }: Props) {
   const status = prog.steps[s.id]?.status;
 
-  // Auto-collapse when the step becomes done/skipped (not on mount, so done steps can still be reopened).
   const prevStatus = useRef(status);
   useEffect(() => {
-    if (status && status !== prevStatus.current && expanded) onToggle();
+    if (status && status !== prevStatus.current) onFinished();
     prevStatus.current = status;
   }, [status]);
 
