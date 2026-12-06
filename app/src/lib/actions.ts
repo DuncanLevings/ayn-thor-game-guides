@@ -10,7 +10,7 @@ export function changeStepStatus(m: GameManifest, s: StepMeta, status: StepState
   if (prev === status) return;
   setStepStatus(m.id, s.id, status, s.phase);
   haptic(status ? 18 : 10);
-  showToast(`${status ? LABEL[status] : 'Reset'}: ${s.title}`, 'Undo', () => setStepStatus(m.id, s.id, prev, s.phase));
+  showToast(status ? LABEL[status] : 'Reset', 'Undo', () => setStepStatus(m.id, s.id, prev, s.phase));
 }
 
 export const stepPath = (m: GameManifest, s: StepMeta) => `/g/${m.id}/p/${s.phase}/s/${s.id}`;

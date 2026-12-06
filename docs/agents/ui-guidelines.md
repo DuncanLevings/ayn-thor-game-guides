@@ -64,7 +64,7 @@ Show little at once and reveal on demand. Every gesture has a **visible alternat
 | Edge-swipe / back | Anywhere | System back = app back (history is real) |
 
 Rules:
-- **Every destructive or bulk action has an undo toast** (about 5 s). No confirmation dialogs for single-step actions.
+- **Every destructive or bulk action has an undo toast**: a compact pill at the bottom left (clear of the Next button) that lasts about 4 s, lets taps pass through it except on its button, and is dismissed by any tap elsewhere. It must never make the user wait. No confirmation dialogs for single-step actions.
 - **Bottom sheets over modals.** They keep context and are thumb-reachable.
 - **Progressive disclosure.** Collapsed by default: completed steps, skipped steps, long handbook sections, card details.
 - **Haptics** (`navigator.vibrate`, short) on long-press and swipe thresholds, with a setting to turn them off.

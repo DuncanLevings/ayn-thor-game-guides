@@ -24,7 +24,7 @@ export function HelpView() {
               <tr><th>Long-press, or <Icon name="more" size={14} /></th><td>Actions: done, skip, reset, add note, copy link</td></tr>
             </tbody>
           </table>
-          <p>Every action shows an <strong>Undo</strong> toast for a few seconds. Expanded steps also have Done / Skip / Reset buttons. Marking a step done or skipped closes it and opens the next unfinished step.</p>
+          <p>Every action shows a small <strong>Undo</strong> pill at the bottom left for a few seconds. It never blocks anything and disappears as soon as you tap elsewhere. Expanded steps also have Done / Skip / Reset buttons. Marking a step done or skipped closes it and opens the next unfinished step.</p>
         </section>
 
         <section>

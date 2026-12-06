@@ -5,7 +5,8 @@ import type { GameProgress } from '../lib/store';
 import { goBack, navigate, route } from '../lib/router';
 import { nextStep } from '../lib/content';
 import { stepPath } from '../lib/actions';
-import { toast } from '../lib/ui';
+import { useEffect } from 'preact/hooks';
+import { toast, dismissToast } from '../lib/ui';
 import { Icon } from './Icon';
 
 interface TopBarProps {
@@ -74,14 +75,22 @@ export function NextFab({ m, prog }: { m: GameManifest; prog: GameProgress }) {
   );
 }
 
+// Small pill above the nav. Taps pass through it (only its button is clickable), and any tap
+// elsewhere dismisses it, so it never blocks the next action.
 export function ToastHost() {
   const t = toast.value;
+  useEffect(() => {
+    if (!t) return;
+    const onDown = (e: PointerEvent) => { if (!(e.target as Element).closest('.toast')) dismissToast(); };
+    document.addEventListener('pointerdown', onDown, true);
+    return () => document.removeEventListener('pointerdown', onDown, true);
+  }, [t]);
   if (!t) return null;
   return (
     <div class="toast" role="status" key={t.id}>
       <span>{t.msg}</span>
       {t.actionLabel && (
-        <button onClick={() => { t.action?.(); toast.value = null; }}>{t.actionLabel}</button>
+        <button onClick={() => { t.action?.(); dismissToast(); }}>{t.actionLabel}</button>
       )}
     </div>
   );

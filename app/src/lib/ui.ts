@@ -7,10 +7,15 @@ export const toast = signal<Toast | null>(null);
 let toastTimer: ReturnType<typeof setTimeout> | undefined;
 let toastId = 0;
 
-export function showToast(msg: string, actionLabel?: string, action?: () => void, ms = 5000) {
+export function showToast(msg: string, actionLabel?: string, action?: () => void, ms = 4000) {
   clearTimeout(toastTimer);
   toast.value = { id: ++toastId, msg, actionLabel, action };
-  toastTimer = setTimeout(() => (toast.value = null), ms);
+  toastTimer = setTimeout(dismissToast, ms);
+}
+
+export function dismissToast() {
+  clearTimeout(toastTimer);
+  toast.value = null;
 }
 
 export type Sheet =
