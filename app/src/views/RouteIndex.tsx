@@ -2,6 +2,7 @@
 import type { PhaseMeta } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
+import { ProgressBar } from '../components/ProgressBar';
 import { phaseOpen, phaseStats, phaseVisible, gameStats, nextStep, parseEst, fmtMinutes } from '../lib/content';
 import { markPhaseReached } from '../lib/store';
 import { navigate } from '../lib/router';
@@ -21,9 +22,7 @@ export function RouteIndex({ m, prog }: GameViewProps) {
         {orn && <span class="ornament" dangerouslySetInnerHTML={{ __html: orn }} />}
         <h2>{m.title}</h2>
         <p class="muted">{m.edition}</p>
-        <div class="progress-bar" role="progressbar" aria-valuenow={stats.pct} aria-valuemin={0} aria-valuemax={100}>
-          <span style={{ width: `${stats.pct}%` }} />
-        </div>
+        <ProgressBar pct={stats.pct} />
         <p class="muted small">{stats.done} done · {stats.skipped} skipped · {stats.total} steps · {stats.pct}%</p>
         {next && (
           <button class="btn primary block" onClick={() => navigate(stepPath(m, next))}>
@@ -74,7 +73,7 @@ function PhaseRow({ m, prog, p }: GameViewProps & { p: PhaseMeta }) {
         </span>
         <span class="phase-count" aria-label={`${st.done + st.skipped} of ${st.total} steps`}>
           {st.complete ? <Icon name="check" /> : `${st.done + st.skipped}/${st.total}`}
-          <span class="mini-bar"><span style={{ width: `${pct}%` }} /></span>
+          <ProgressBar mini pct={pct} complete={st.complete} />
         </span>
       </a>
     </li>

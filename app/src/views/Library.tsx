@@ -2,6 +2,7 @@
 import type { LibraryEntry } from '../content-types';
 import { TopBar, Loading, ErrorView } from '../components/Chrome';
 import { Icon } from '../components/Icon';
+import { ProgressBar } from '../components/ProgressBar';
 import { loadLibrary, loadManifest, gameStats, useAsync } from '../lib/content';
 import { progress, settings, getProgress } from '../lib/store';
 import { navigate } from '../lib/router';
@@ -61,7 +62,7 @@ export function Library() {
                     <span class="tile-meta">{meta}</span>
                     {progress.value[g.id] && (
                       <span class="tile-progress">
-                        <span class="mini-bar"><span style={{ width: `${pct}%` }} /></span>
+                        <ProgressBar mini pct={pct} />
                         <span>{pct === 100 ? <><Icon name="check" size={14} /> 100%</> : `${pct}%`}</span>
                       </span>
                     )}

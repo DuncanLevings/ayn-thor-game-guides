@@ -166,6 +166,7 @@ p, li, dd { overflow-wrap: anywhere; }
 .big-number { font-size: 2.5rem; font-weight: 800; color: var(--accent); }
 .progress-bar, .mini-bar { display: block; height: 0.4rem; margin: 0.5rem 0; border-radius: 999px; background: var(--surface-alt); overflow: hidden; }
 .progress-bar span, .mini-bar span { display: block; height: 100%; background: var(--accent); }
+.progress-bar.is-complete span, .mini-bar.is-complete span { background: var(--ok); }
 .tile-progress { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.35rem; font-size: 0.75rem; font-weight: 600; color: var(--text-muted); }
 .tile-progress > span:last-child { display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; }
 .mini-bar { flex: 1; height: 0.25rem; margin: 0; }

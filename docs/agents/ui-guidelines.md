@@ -105,6 +105,7 @@ These status treatments are **global and not themable**, so meaning stays consis
 | Mod-specific content | Small mod tag on the step/variant (`OVERLORD`) |
 | Video | Play icon plus "needs internet" label when offline |
 | Spoiler span | Obscured block; tap to reveal |
+| Progress bar | Theme accent while in progress; the global done green once complete (`ProgressBar` component) |
 | Help tier (closed) | Full-width dashed button "Show threats" / "Show full plan"; when open, content with an accent left border and a small uppercase label |
 
 Use colour **plus** an icon or label for every status, never colour alone. Status badges with an icon show **only the icon** (plus an `aria-label`); their meaning is explained in the help legend. Badges that carry data (kind, priority, time, mod name) keep their text.

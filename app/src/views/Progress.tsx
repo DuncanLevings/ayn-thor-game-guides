@@ -2,6 +2,7 @@
 import type { CoverageItem } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
+import { ProgressBar } from '../components/ProgressBar';
 import { gameStats, phaseStats, phaseOpen, phaseVisible, coverageStats, visibleSteps } from '../lib/content';
 import { changeStepStatus, stepPath } from '../lib/actions';
 
@@ -17,7 +18,7 @@ export function ProgressView({ m, prog }: GameViewProps) {
     <GamePage m={m} prog={prog} title="Progress" fab>
       <section class="hero">
         <div class="big-number">{stats.pct}%</div>
-        <div class="progress-bar"><span style={{ width: `${stats.pct}%` }} /></div>
+        <ProgressBar pct={stats.pct} />
         <p class="muted small">{stats.done} done · {stats.skipped} skipped · {stats.total - stats.done - stats.skipped} left</p>
       </section>
 
