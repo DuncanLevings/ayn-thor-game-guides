@@ -5,7 +5,7 @@ import { Icon } from '../components/Icon';
 
 const CARDS = [
   { icon: 'route', title: 'Follow the route', body: 'Each game is a list of steps in the best order. Tap Next anytime to jump to where you are.' },
-  { icon: 'check', title: 'Tick things off', body: 'Tap the circle or swipe right to mark done. Swipe left to skip optional grinds. Undo is always one tap away.' },
+  { icon: 'check', title: 'Tick things off', body: 'Tap the circle or swipe left to mark done. Swipe right to skip optional grinds. Undo is always one tap away.' },
   { icon: 'more', title: 'Long-press for more', body: 'Long-press a step for actions like notes and links. Every gesture also has a visible button.' },
   { icon: 'book', title: 'Learn as you go', body: 'Underlined links open the handbook or data without leaving your step. Spoilers stay hidden until you tap them.' },
 ];

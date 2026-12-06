@@ -1,5 +1,5 @@
 // A walkthrough step: check circle, title, badges. Tap to expand, long-press for actions,
-// swipe right = done, swipe left = skip. Every gesture also has a visible button.
+// swipe left = done, swipe right = skip. Every gesture also has a visible button.
 import { useEffect, useRef } from 'preact/hooks';
 import type { GameManifest, StepMeta } from '../content-types';
 import type { GameProgress } from '../lib/store';
@@ -37,15 +37,15 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
   const { dx, handlers } = useGestures({
     onTap: onToggle,
     onLongPress: openActions,
-    onSwipe: (dir) => changeStepStatus(m, s, dir === 'right' ? 'done' : 'skipped'),
+    onSwipe: (dir) => changeStepStatus(m, s, dir === 'left' ? 'done' : 'skipped'),
   });
-  const swipeClass = dx === 0 ? '' : `${dx > 0 ? 'done' : 'skip'}${Math.abs(dx) >= SWIPE_THRESHOLD ? '' : '-pre'}`;
+  const swipeClass = dx === 0 ? '' : `${dx < 0 ? 'done' : 'skip'}${Math.abs(dx) >= SWIPE_THRESHOLD ? '' : '-pre'}`;
 
   return (
     <article id={`step-${s.id}`} class={`step ${status ? `is-${status}` : ''} ${expanded ? 'is-open' : ''} ${highlight ? 'is-target' : ''}`}>
       <div class={`swipe-bg ${swipeClass}`} aria-hidden="true">
-        <span><Icon name="check" /> Done</span>
-        <span>Skip <Icon name="skip" /></span>
+        <span><Icon name="skip" /> Skip</span>
+        <span>Done <Icon name="check" /></span>
       </div>
       <header class="step-head" style={dx ? { transform: `translateX(${dx}px)` } : undefined}>
         <button

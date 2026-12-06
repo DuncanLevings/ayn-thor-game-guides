@@ -53,8 +53,8 @@ Show little at once and reveal on demand. Every gesture has a **visible alternat
 | Tap | Step header | Expand/collapse the step |
 | Tap | Step's check circle (big, left side) | Mark done / undo |
 | Long-press (~450 ms, with haptic tick) | Step header | Action sheet: Done · Skip · Reset · Add note · Copy link |
-| Swipe right (past threshold) | Step header | Mark done (with undo toast) |
-| Swipe left (past threshold) | Step header | Skip (with undo toast) |
+| Swipe left (past threshold) | Step header | Mark done (with undo toast). A natural right-thumb flick |
+| Swipe right (past threshold) | Step header | Skip (with undo toast) |
 | Long-press | Database card | Pin to the game's quick list · Copy link |
 | Tap | Spoiler span | Reveal (remembered) |
 | Tap | Image | Full-screen viewer, pinch to zoom |

@@ -19,8 +19,8 @@ export function HelpView() {
             <tbody>
               <tr><th>Tap the title</th><td>Expand / collapse the step</td></tr>
               <tr><th>Tap the circle</th><td>Mark done (tap again to undo)</td></tr>
-              <tr><th>Swipe right</th><td>Mark done</td></tr>
-              <tr><th>Swipe left</th><td>Skip</td></tr>
+              <tr><th>Swipe left</th><td>Mark done</td></tr>
+              <tr><th>Swipe right</th><td>Skip</td></tr>
               <tr><th>Long-press, or <Icon name="more" size={14} /></th><td>Actions: done, skip, reset, add note, copy link</td></tr>
             </tbody>
           </table>

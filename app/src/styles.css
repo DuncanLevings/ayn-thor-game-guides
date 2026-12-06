@@ -208,9 +208,10 @@ p, li, dd { overflow-wrap: anywhere; }
   padding: 0 1rem; font-weight: 700; color: #000; visibility: hidden;
 }
 .swipe-bg span { display: inline-flex; align-items: center; gap: 0.3rem; }
-.swipe-bg.done, .swipe-bg.done-pre { visibility: visible; background: var(--ok); }
-.swipe-bg.skip, .swipe-bg.skip-pre { visibility: visible; background: var(--skipped); justify-content: flex-end; }
-.swipe-bg.done span:last-child, .swipe-bg.done-pre span:last-child, .swipe-bg.skip span:first-child, .swipe-bg.skip-pre span:first-child { display: none; }
+/* Swipe left = done (label revealed on the right), swipe right = skip (label on the left). */
+.swipe-bg.done, .swipe-bg.done-pre { visibility: visible; background: var(--ok); justify-content: flex-end; }
+.swipe-bg.skip, .swipe-bg.skip-pre { visibility: visible; background: var(--skipped); }
+.swipe-bg.done span:first-child, .swipe-bg.done-pre span:first-child, .swipe-bg.skip span:last-child, .swipe-bg.skip-pre span:last-child { display: none; }
 .swipe-bg.done-pre, .swipe-bg.skip-pre { opacity: 0.55; }
 
 .check {
