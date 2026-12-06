@@ -212,7 +212,7 @@ Rules:
 
 | Syntax | Use |
 |---|---|
-| `:spoiler[text]` | Inline blurred span; tap to reveal. Boss names, recruits, plot. |
+| `:spoiler[text]` | Inline blurred span; tap to reveal. Boss names, recruits, plot. Revealed automatically once the step becomes the current one, so only use it for things that would spoil while the step is still ahead. |
 | `::skipnote[text]{of=<step-id>}` | Shown only if `<step-id>` was skipped. |
 | `::callout[text]{type=tip\|warn\|missable\|danger}` | Highlighted box. `danger` is for permadeath and other irreversible risks. Use sparingly. |
 | `:::variant{when="mod:x"}` … `:::` | Mod-specific text inside a step or handbook topic. Needs a 4-colon parent. |

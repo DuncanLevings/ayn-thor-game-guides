@@ -3,7 +3,7 @@
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { GameManifest } from '../content-types';
 import { evalWhen } from '../lib/when';
-import { revealSpoiler, type GameProgress } from '../lib/store';
+import { revealSpoilers, type GameProgress } from '../lib/store';
 import { navigate } from '../lib/router';
 import { openSheet, online, haptic } from '../lib/ui';
 
@@ -44,7 +44,7 @@ export function Html({ html, m, prog, class: cls, inline }: Props) {
       e.preventDefault();
       e.stopPropagation();
       haptic();
-      revealSpoiler(m.id, sp.dataset.sp ?? '');
+      revealSpoilers(m.id, [sp.dataset.sp ?? '']);
       return;
     }
     const a = t.closest<HTMLAnchorElement>('a[data-ref]');

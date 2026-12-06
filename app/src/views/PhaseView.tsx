@@ -6,7 +6,7 @@ import { Html } from '../components/Html';
 import { Icon } from '../components/Icon';
 import { Loading, ErrorView } from '../components/Chrome';
 import { loadPhase, useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes } from '../lib/content';
-import { markPhaseReached } from '../lib/store';
+import { markPhaseReached, revealSpoilers } from '../lib/store';
 import { navigate } from '../lib/router';
 
 export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseId: string; stepId?: string }) {
@@ -15,12 +15,23 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
 
   const visible = phase ? visibleSteps(m, phase, prog.activeMods) : [];
-  const focusId = stepId ?? visible.find((s) => !prog.steps[s.id])?.id;
+  const currentId = visible.find((s) => !prog.steps[s.id])?.id;
+  const focusId = stepId ?? currentId;
+
+  // The step you're now on has nothing left to spoil: reveal every spoiler in its title and body.
+  const revealStep = (id: string) => {
+    const b = res.data?.blocks.find((x) => x.type === 'step' && x.id === id);
+    if (b?.type !== 'step') return;
+    const keys = [...(b.titleHtml + b.html).matchAll(/data-sp="([^"]+)"/g)].map((x) => x[1]);
+    if (keys.length) revealSpoilers(m.id, keys);
+  };
 
   // Expand + scroll to the focused step whenever the target changes (not on every progress change).
+  // Only the current step gets its spoilers revealed, not a future step opened from a link or search.
   useEffect(() => {
     if (!res.data || !focusId) return;
     setExpanded((prev) => new Set(prev).add(focusId));
+    if (focusId === currentId) revealStep(focusId);
     if (stepId) requestAnimationFrame(() => document.getElementById(`step-${focusId}`)?.scrollIntoView({ block: 'start' }));
   }, [res.data, phaseId, stepId]);
 
@@ -47,7 +58,8 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     if (!next.delete(id)) next.add(id);
     return next;
   });
-  // Finishing a step collapses it and opens the next unfinished step in this phase, scrolling to it if it's out of view.
+  // Finishing a step collapses it and opens the next unfinished step in this phase (spoilers revealed),
+  // scrolling to it if it's out of view.
   const advanceFrom = (id: string) => {
     const next = visible.slice(visible.findIndex((s) => s.id === id) + 1).find((s) => !prog.steps[s.id]);
     setExpanded((prev) => {
@@ -57,10 +69,12 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
       return set;
     });
     if (!next) return;
+    revealStep(next.id);
     requestAnimationFrame(() => {
       const el = document.getElementById(`step-${next.id}`);
       const top = el?.getBoundingClientRect().top ?? 0;
-      if (el && (top < 0 || top > innerHeight / 2)) el.scrollIntoView({ block: 'start' });
+      const headerBottom = document.querySelector('.phase-header')?.getBoundingClientRect().bottom ?? 0;
+      if (el && (top < headerBottom || top > innerHeight / 2)) el.scrollIntoView({ block: 'start' });
     });
   };
   const visibleIds = new Set(visible.map((s) => s.id));

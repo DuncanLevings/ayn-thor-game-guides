@@ -85,7 +85,8 @@ The app explains itself, so that after months away the owner can relearn it with
 - **Bottom bar (thumb zone)**: `Route` · `Handbook` · `Data` · `Progress` · `More` (Notes, game settings and mods, help). Five items max, icon plus a short label.
 - A floating **"Next"** button jumps to the first incomplete step from anywhere in the game. On a completed phase it is hidden, because the phase's own "Continue to …" button does that job.
 - Phase view: sticky phase header with progress (`7/12`), open-missable count and (in permadeath games) the death-risk level.
-- Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done or skipped collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). Skipped steps collapse with a "skipped" label.
+- Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done or skipped collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). The expanded body ends with a full-width **Done** button; **Skip**/**Reset** is a quiet text button beside it (still a full-height tap target), because Done is the action almost every time.
+- **The current step has no spoilers.** When a step becomes the one you're on (auto-opened after finishing the previous one, or opened via Next/resume), all `:spoiler[]` text in its title and body is revealed and remembered. A future step opened from a link or search stays hidden. Skipped steps collapse with a "skipped" label.
 
 ## Visual language
 

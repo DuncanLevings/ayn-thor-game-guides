@@ -24,7 +24,7 @@ export function HelpView() {
               <tr><th>Long-press, or <Icon name="more" size={14} /></th><td>Actions: done, skip, reset, add note, copy link</td></tr>
             </tbody>
           </table>
-          <p>Every action shows a small <strong>Undo</strong> pill at the bottom left for a few seconds. It never blocks anything and disappears as soon as you tap elsewhere. Expanded steps also have Done / Skip / Reset buttons. Marking a step done or skipped closes it and opens the next unfinished step.</p>
+          <p>Every action shows a small <strong>Undo</strong> pill at the bottom left for a few seconds. It never blocks anything and disappears as soon as you tap elsewhere. Expanded steps also have a big <strong>Done</strong> button, with a small <strong>Skip</strong> (or <strong>Reset</strong>) beside it. Marking a step done or skipped closes it and opens the next unfinished step, with its hidden text already revealed.</p>
         </section>
 
         <section>
@@ -47,7 +47,7 @@ export function HelpView() {
 
         <section>
           <h2>Spoilers</h2>
-          <p>Phases ahead of your progress are locked and show only a neutral title. Tap one to reveal it on purpose. Hidden text inside steps looks <span class="spoiler">like this</span>. Tap it to reveal (it stays revealed). Handbook topics and data entries unlock as you reach them.</p>
+          <p>Phases ahead of your progress are locked and show only a neutral title. Tap one to reveal it on purpose. Hidden text inside steps looks <span class="spoiler">like this</span>. Tap it to reveal (it stays revealed). Hidden text in the step you're currently on is revealed automatically. Handbook topics and data entries unlock as you reach them.</p>
         </section>
 
         <section>

@@ -116,8 +116,11 @@ export function markPhaseReached(gameId: string, phaseId: string) {
   updateProgress(gameId, (p) => (p.reachedPhases.includes(phaseId) ? p : { ...p, reachedPhases: [...p.reachedPhases, phaseId] }));
 }
 
-export function revealSpoiler(gameId: string, key: string) {
-  updateProgress(gameId, (p) => (p.revealedSpoilers.includes(key) ? p : { ...p, revealedSpoilers: [...p.revealedSpoilers, key] }));
+export function revealSpoilers(gameId: string, keys: string[]) {
+  updateProgress(gameId, (p) => {
+    const add = keys.filter((k) => !p.revealedSpoilers.includes(k));
+    return add.length ? { ...p, revealedSpoilers: [...p.revealedSpoilers, ...add] } : p;
+  });
 }
 
 export async function resetGame(gameId: string) {
