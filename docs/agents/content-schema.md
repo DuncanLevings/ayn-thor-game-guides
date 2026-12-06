@@ -216,11 +216,41 @@ Rules:
 | `::skipnote[text]{of=<step-id>}` | Shown only if `<step-id>` was skipped. |
 | `::callout[text]{type=tip\|warn\|missable\|danger}` | Highlighted box. `danger` is for permadeath and other irreversible risks. Use sparingly. In a step, `missable`/`danger` callouts are for things the step's own `missable=`/`risk=` doesn't already say (mostly handbook and phase-intro text). |
 | `:::variant{when="mod:x"}` … `:::` | Mod-specific text inside a step or handbook topic. Needs a 4-colon parent. |
+| `:::threats` … `:::` / `:::plan` … `:::` | Help-ladder tiers in a step. See "Help ladder". |
 | `::video{url="https://youtu.be/ID?t=95" title="…" creator="…" length="6m"}` | Video link (online only). See "Video". |
 | `![alt](media/file.webp "caption")` | Image. See "Media". |
 | `[label](db:<db-id>/<entry-id>)` or `(db:<db-id>)` | Link to a database entry, or to a whole database. |
 | `[label](step:<step-id>)` | Link to another step. |
 | `[label](hb:<topic-id>#<anchor>)` | Link to a handbook section. |
+
+### Help ladder (boss and tough-fight steps)
+
+The owner chooses how much fight strategy to see (app setting **Boss help**: Prep only (default) / Prep + threats / Everything), and can open more from the step. So a boss step splits its strategy into three layers:
+
+```markdown
+::::step{#03-chapter-2-boss kind=boss priority=required est=20m}
+### Defeat :spoiler[the Warden]
+**Prep:** everyone level 25+, two healers, 5 Elixirs. Save in a separate slot first.
+
+:::threats
+- Targets the lowest-HP unit.
+- Turn 4 and every 3rd turn after: a full-map attack for ~60.
+:::
+
+:::plan
+1. Turn 1: …
+:::
+
+Done when: the Warden is defeated with no losses.
+::::
+```
+
+Rules (validated):
+- **Body = prep.** Always visible. Text before, between or after the tiers is all prep-level (keep `Done when:` and `::skipnote`s outside the tiers).
+- At most one `:::threats` then one `:::plan`, in that order, directly in the step body (not inside a `:::variant`; put variants inside the tier instead). The step needs the 4-colon `::::step` fence.
+- **`kind=boss` steps MUST have both.** Other steps may use them for any hard fight.
+- `missable=`, `risk=` and `verify=` stay attributes. They're always shown, whatever the help level.
+- Tier text is left out of search, so hidden help never leaks into results.
 
 ### Permadeath games
 
@@ -301,4 +331,4 @@ The validator fails if an item has neither `steps` nor `excluded`, or if a step 
 
 ## Progress data (app-owned, for reference)
 
-Stored per game, keyed by step ID: `{ status: "done" | "skipped", at }`, plus active mods, reached phases, last route, pinned items, notes and revealed spoilers. Export format is versioned. Content authors don't touch this. It's why IDs are permanent.
+Stored per game, keyed by step ID: `{ status: "done" | "skipped", at }`, plus active mods, reached phases, last route, pinned items, notes, revealed spoilers and opened help tiers, and an optional per-game boss-help level. Export format is versioned. Content authors don't touch this. It's why IDs are permanent.

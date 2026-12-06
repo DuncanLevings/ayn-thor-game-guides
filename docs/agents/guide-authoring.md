@@ -120,6 +120,7 @@ Before setting `status: "complete"`:
 
 - [ ] Every coverage item is mapped, or excluded with a reason, for vanilla **and** each supported mod setup
 - [ ] Every `grind` has `est`, `grants` and `Done when:`
+- [ ] Every boss has prep / `:::threats` / `:::plan`, and no layer leaks the next one (prep never says what the boss does)
 - [ ] Every skippable step that affects others has `ifSkipped` and `affects`
 - [ ] Every missable has `missable=` and sits before its deadline
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked

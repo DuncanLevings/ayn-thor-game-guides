@@ -83,8 +83,12 @@ The handbook teaches; steps instruct. A handbook topic explains a mechanic thoro
 
 ## Boss & encounter steps
 
-- **Turn-based / tactical**: setup (team, levels, gear), threats (what kills you and when), plan (ordered actions per turn or phase), fallback (what to do if it goes wrong).
-- **Real-time / action**: the same structure, plus the boss's tells and the correct response to each, phase changes, and safe damage windows. If precise movement or timing still can't be captured in text, add a `::video` link *in addition to* the text.
+Boss steps use the **help ladder** (`content-schema.md` → Help ladder), so the owner can solve the fight themselves and only open more help when they want it. Write each layer so it stands alone and doesn't leak the next one:
+
+- **Prep (the step body, always visible)**: what to have before you start: levels, team, gear, items, and which in-game save to make. Prep never mentions what the boss does. "Bring fire resistance" is fine; "because it breathes fire on turn 4" belongs in threats.
+- **`:::threats`**: what can wipe you and roughly when: attacks, targeting rules, phase changes, gimmicks. Real-time bosses: the tells and what each one means. No solutions here, only the danger.
+- **`:::plan`**: the solution: ordered actions per turn or phase, the correct response to each tell, safe damage windows, and the fallback (how to reset if it goes wrong). A `::video` goes here, *in addition to* the text, when precise movement or timing can't be captured in text.
+- Other hard fights that aren't `kind=boss` (a brutal map, a gauntlet) may use the same ladder.
 - **Permadeath games**: name which units are at risk and how to protect them (`risk=`), and when to make a manual in-game save to a separate slot.
 - **Fallback = reset, not rewind.** When a fight can go wrong, say how to recover with the game's own tools only: "soft reset (L + R + Start + Select) and load the save from [step]" or "Restart Chapter". Link the handbook's reset section.
 

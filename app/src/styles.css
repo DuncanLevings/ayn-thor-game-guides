@@ -281,6 +281,17 @@ p, li, dd { overflow-wrap: anywhere; }
 .skipnote { margin: 0.75rem 0; padding: 0.5rem 0.75rem; border-left: 4px solid var(--warn); background: color-mix(in srgb, var(--warn) 10%, transparent); border-radius: 4px; }
 .skipnote::before { content: 'Because you skipped: '; font-weight: 700; }
 
+/* Help ladder (boss steps): a dashed "Show …" button until the tier is open, then the tier's content. */
+.help-tier { margin: 0.75rem 0; }
+.help-reveal {
+  display: flex; width: 100%; min-height: var(--tap); align-items: center; justify-content: center;
+  border: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent); border-radius: var(--radius); background: none; color: var(--accent); font-weight: 600; font-size: 15px;
+}
+.help-tier.is-open .help-reveal, .help-tier:not(.is-open) .help-body { display: none; }
+.help-body { padding: 0.1rem 0 0.1rem 0.75rem; border-left: 3px solid var(--accent); }
+.help-label { margin: 0 0 0.25rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); }
+.help-legend { display: inline-block; padding: 0 0.5rem; border: 1px dashed var(--border); border-radius: 6px; color: var(--accent); font-weight: 600; }
+
 .spoiler { padding: 0 0.2rem; border-radius: 3px; background: var(--text-muted); color: transparent; cursor: pointer; user-select: none; }
 .spoiler.revealed { background: none; color: inherit; cursor: auto; user-select: auto; }
 .spoiler a { color: transparent; }

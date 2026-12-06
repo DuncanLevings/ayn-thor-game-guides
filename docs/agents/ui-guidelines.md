@@ -57,6 +57,7 @@ Show little at once and reveal on demand. Every gesture has a **visible alternat
 | Swipe right (past threshold) | Step header | Skip (with undo toast) |
 | Long-press | Database card | Pin to the game's quick list · Copy link |
 | Tap | Spoiler span | Reveal (remembered) |
+| Tap | "Show threats" / "Show full plan" in a boss step | Open that help tier (remembered). Plan's button only appears once threats is open |
 | Tap | Image | Full-screen viewer, pinch to zoom |
 | Tap | `learn` chip / `hb:` link | Handbook topic in a **bottom sheet** (no page change), with "Open full topic" |
 | Tap | `db:` link | Entry card in a bottom sheet |
@@ -104,6 +105,7 @@ These status treatments are **global and not themable**, so meaning stays consis
 | Mod-specific content | Small mod tag on the step/variant (`OVERLORD`) |
 | Video | Play icon plus "needs internet" label when offline |
 | Spoiler span | Obscured block; tap to reveal |
+| Help tier (closed) | Full-width dashed button "Show threats" / "Show full plan"; when open, content with an accent left border and a small uppercase label |
 
 Use colour **plus** an icon or label for every status, never colour alone. Status badges with an icon show **only the icon** (plus an `aria-label`); their meaning is explained in the help legend. Badges that carry data (kind, priority, time, mod name) keep their text.
 

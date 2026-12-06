@@ -4,8 +4,12 @@ import { get, set, keys, del } from 'idb-keyval';
 
 export const PROGRESS_SCHEMA = 1;
 
+/** How much of a tough fight's help ladder shows by default: prep only, + threats, or everything (+ full plan). */
+export type HelpLevel = 'prep' | 'threats' | 'all';
+
 export interface Settings {
   fontSize: number; // px, root font size
+  helpLevel: HelpLevel;
   variant: 'normal' | 'dim';
   haptics: boolean;
   showDemo: boolean;
@@ -21,7 +25,10 @@ export interface GameProgress {
   activeMods: string[];
   modsChosen: boolean;
   steps: Record<string, StepState>;
+  /** Revealed spoiler spans and opened help tiers ("<step>#threats"), remembered. */
   revealedSpoilers: string[];
+  /** Per-game override of settings.helpLevel; undefined = use the app setting. */
+  helpLevel?: HelpLevel;
   reachedPhases: string[];
   pinned: string[];
   lastRoute: string;
@@ -31,7 +38,7 @@ export interface GameProgress {
 
 export const FONT_SIZES = [14, 15, 16, 17, 18, 20, 22];
 
-const defaultSettings: Settings = { fontSize: 17, variant: 'normal', haptics: true, showDemo: true, seenIntro: false };
+const defaultSettings: Settings = { fontSize: 17, helpLevel: 'prep', variant: 'normal', haptics: true, showDemo: true, seenIntro: false };
 
 export const settings = signal<Settings>({ ...defaultSettings });
 /** Map of gameId → progress. Replaced immutably on every change so signals fire. */

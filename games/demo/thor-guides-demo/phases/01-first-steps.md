@@ -41,23 +41,27 @@ With **Rebalance Plus**, slimes give double XP, so stop after ~15 minutes.
 Done when: everyone is level 8 or higher.
 ::::
 
-:::step{#01-first-steps-boss kind=boss priority=required est=10m achievement="first-win" learn="hb:02-permadeath#rewinding" risk="The boss targets the lowest-HP ally each turn."}
+::::step{#01-first-steps-boss kind=boss priority=required est=10m achievement="first-win" learn="hb:02-permadeath#rewinding" risk="Losing any ally here costs you their later recruit chain."}
 ### Defeat :spoiler[the Slime King]
-**Setup:** everyone level 8+, 5 potions, Time Crystal equipped.
+**Prep:** everyone level 8+, 5 potions, Time Crystal equipped. Save in a separate slot before entering.
 
-**Threats:** a big slam every 3rd turn hits for ~40.
+::skipnote[You skipped the slime grind: bring 3 extra potions, and use the Time Crystal if anyone falls.]{of=01-first-steps-slime-grind}
 
-**Plan:**
+:::threats
+- It always targets the ally with the lowest HP.
+- Every 3rd turn it slams the whole party for about 40 damage.
+:::
+
+:::plan
 1. Turn 1: buff ATK, keep Mira back.
 2. Turns 2–3: everyone attacks.
 3. Turn 3: heal anyone under 45 HP *before* the slam.
 
-::skipnote[You skipped the slime grind: heal at 60 HP instead of 45, and rewind with the Time Crystal if anyone falls.]{of=01-first-steps-slime-grind}
-
 ::video{url="https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=30" title="Example boss strategy video" creator="Example creator" length="4m"}
+:::
 
 Done when: the boss is defeated with no losses.
-:::
+::::
 
 :::step{#01-first-steps-bonus-dungeon kind=collect priority=optional est=20m when="mod:rebalance-plus" grants="Early access to a rare ring" verify="Exact ring drop rate unconfirmed"}
 ### Optional: clear the Rebalance Plus bonus dungeon

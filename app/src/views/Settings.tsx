@@ -1,7 +1,8 @@
-// Global settings: text size, theme variant, haptics, demo visibility, backup, storage and device info.
+// Global settings: text size, theme variant, haptics, demo visibility, boss help level, backup, storage and device info.
 import { useEffect, useState } from 'preact/hooks';
 import { TopBar } from '../components/Chrome';
 import { Icon } from '../components/Icon';
+import { HelpLevelPicker } from '../components/HelpLevelPicker';
 import {
   settings, updateSettings, FONT_SIZES, makeBackup, parseBackup, mergeBackup, storagePersisted, type Backup,
 } from '../lib/store';
@@ -31,6 +32,10 @@ export function SettingsView() {
         <Toggle label="Haptic feedback" checked={s.haptics} onChange={(v) => updateSettings({ haptics: v })} />
         <Toggle label="Show demo guide" checked={s.showDemo} onChange={(v) => updateSettings({ showDemo: v })} />
         <button class="btn" onClick={() => updateSettings({ seenIntro: false })}>Show intro cards again</button>
+
+        <h2 class="section-title">Boss help</h2>
+        <p class="muted">How much of a boss or tough fight's strategy shows by default. Each game can override this in its Game settings.</p>
+        <HelpLevelPicker value={s.helpLevel} onChange={(v) => v && updateSettings({ helpLevel: v })} />
 
         <h2 class="section-title">Backup</h2>
         <p class="muted small">Progress is saved on this device. Export a backup now and then, especially before resetting the browser or device.</p>

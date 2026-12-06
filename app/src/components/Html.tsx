@@ -1,11 +1,14 @@
 // Renders pre-compiled content HTML and wires up its interactive bits:
-// mod variants, skip notes, spoilers, cross-links (open in sheets), images, offline video state.
+// mod variants, skip notes, spoilers, help-ladder tiers, cross-links (open in sheets), images, offline video state.
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { GameManifest } from '../content-types';
 import { evalWhen } from '../lib/when';
-import { revealSpoilers, type GameProgress } from '../lib/store';
+import { revealSpoilers, settings, type GameProgress, type HelpLevel } from '../lib/store';
 import { navigate } from '../lib/router';
 import { openSheet, online, haptic } from '../lib/ui';
+
+const TIER_RANK: Record<string, number> = { threats: 1, plan: 2 };
+const LEVEL_RANK: Record<HelpLevel, number> = { prep: 0, threats: 1, all: 2 };
 
 interface Props {
   html: string;
@@ -18,6 +21,7 @@ interface Props {
 export function Html({ html, m, prog, class: cls, inline }: Props) {
   const ref = useRef<HTMLDivElement>(null);
   const isOnline = online.value;
+  const helpLevel = prog.helpLevel ?? settings.value.helpLevel;
 
   useLayoutEffect(() => {
     const el = ref.current;
@@ -35,7 +39,16 @@ export function Html({ html, m, prog, class: cls, inline }: Props) {
       s.classList.toggle('revealed', prog.revealedSpoilers.includes(s.dataset.sp ?? ''));
     });
     el.querySelectorAll<HTMLElement>('a.video').forEach((a) => a.classList.toggle('offline', !isOnline));
-  }, [html, prog, isOnline]);
+    // Help ladder: a tier is open if the help level covers it or it was revealed. A tier only shows its
+    // "Show …" button once the tier before it is open, so threats come before the plan.
+    let prevOpen = true;
+    el.querySelectorAll<HTMLElement>('.help-tier').forEach((t) => {
+      const open = TIER_RANK[t.dataset.tier ?? ''] <= LEVEL_RANK[helpLevel] || prog.revealedSpoilers.includes(t.dataset.key ?? '');
+      t.classList.toggle('is-open', open);
+      t.hidden = !open && !prevOpen;
+      prevOpen = open;
+    });
+  }, [html, prog, isOnline, helpLevel]);
 
   function onClick(e: MouseEvent) {
     const t = e.target as HTMLElement;
@@ -45,6 +58,13 @@ export function Html({ html, m, prog, class: cls, inline }: Props) {
       e.stopPropagation();
       haptic();
       revealSpoilers(m.id, [sp.dataset.sp ?? '']);
+      return;
+    }
+    const reveal = t.closest<HTMLElement>('.help-reveal');
+    if (reveal) {
+      e.stopPropagation();
+      haptic();
+      revealSpoilers(m.id, [reveal.closest<HTMLElement>('.help-tier')?.dataset.key ?? '']);
       return;
     }
     const a = t.closest<HTMLAnchorElement>('a[data-ref]');

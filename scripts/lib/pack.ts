@@ -10,7 +10,7 @@ import {
   type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock,
 } from '../../app/src/content-types.ts';
 import { parseWhen, modsInWhen } from '../../app/src/lib/when.ts';
-import { parseMarkdown, renderNodes, renderInline, slugify, toString, type RenderContext } from './markdown.ts';
+import { parseMarkdown, renderNodes, renderInline, slugify, toString, HELP_TIERS, type RenderContext } from './markdown.ts';
 
 export const ROOT = path.resolve(import.meta.dirname, '../..');
 export const GAMES_DIR = path.join(ROOT, 'games');
@@ -67,8 +67,8 @@ function splitFrontmatter(src: string): { fm: Record<string, unknown>; body: str
 
 const list = (v: string | undefined) => (v ? v.split(',').map((s) => s.trim()).filter(Boolean) : undefined);
 
-function newCtx(gameId: string, file: string, prefix: string, errors: string[]): RenderContext {
-  return { gameId, file, spoilerPrefix: prefix, errors, links: [], skipnotes: [], whens: [], images: [], videos: [], callouts: [], spoilerCount: 0 };
+function newCtx(gameId: string, file: string, prefix: string, errors: string[], inStep = false): RenderContext {
+  return { gameId, file, spoilerPrefix: prefix, errors, links: [], skipnotes: [], whens: [], images: [], videos: [], callouts: [], tiers: [], inStep, spoilerCount: 0 };
 }
 
 export function compilePack(dir: string): CompiledPack {
@@ -117,6 +117,7 @@ export function compilePack(dir: string): CompiledPack {
   const compiledPhases: CompiledPhase[] = [];
   const allRefs: { ctx: RenderContext; file: string }[] = [];
   const doneWhenMissing: string[] = [];
+  const searchHtml: Record<string, string> = {}; // step id → body HTML without hidden help tiers
 
   for (const pid of phaseIds) {
     const file = path.join(dir, 'phases', `${pid}.md`);
@@ -175,7 +176,7 @@ export function compilePack(dir: string): CompiledPack {
       if (hIdx !== 0) errors.push(`${sw}: body must start with a ### title`);
       const bodyNodes = children.filter((_, i) => i !== hIdx);
       const bodyText = bodyNodes.map((c) => toString(c)).join('\n');
-      const stepCtx = newCtx(gameId, sw, id, errors);
+      const stepCtx = newCtx(gameId, sw, id, errors, true);
       allRefs.push({ ctx: stepCtx, file: sw });
       const titleHtml = hIdx >= 0
         ? renderNodes([{ type: 'paragraph', children: (children[hIdx] as Heading).children } as RootContent], stepCtx).replace(/^<p>([\s\S]*)<\/p>$/, '$1')
@@ -201,6 +202,15 @@ export function compilePack(dir: string): CompiledPack {
       if (s.risk && !g.permadeath?.enabled) warnings.push(`${sw}: risk= set but game has no permadeath`);
       // The app already renders missable= as a callout at the top of the step; a second one just repeats it.
       if (s.missable && stepCtx.callouts.includes('missable')) errors.push(`${sw}: missable= is shown automatically; remove the ::callout{type=missable} (put all the missable detail in missable=)`);
+      // Help ladder: prep = body, then at most one :::threats and one :::plan, in that order. Bosses need both.
+      const tiers = stepCtx.tiers;
+      if (tiers.join() !== [...new Set(tiers)].join() || (tiers.includes('plan') && tiers.indexOf('plan') < tiers.indexOf('threats'))) {
+        errors.push(`${sw}: use at most one :::threats then one :::plan, in that order`);
+      }
+      if (s.kind === 'boss' && !(tiers.includes('threats') && tiers.includes('plan'))) errors.push(`${sw}: boss steps need a :::threats and a :::plan section (the body is the prep)`);
+      // Search must not leak hidden help: index the body without the tiers.
+      const isTier = (c: RootContent) => c.type === 'containerDirective' && HELP_TIERS.includes((c as { name: string }).name as never);
+      searchHtml[id] = tiers.length ? renderNodes(bodyNodes.filter((c) => !isTier(c)), newCtx(gameId, sw, id, [], true)) : html;
       for (const l of s.learn ?? []) stepCtx.links.push({ kind: 'hb', target: l.replace(/^hb:/, '') });
       if (s.learn?.some((l) => !l.startsWith('hb:'))) errors.push(`${sw}: learn= entries must start with hb:`);
 
@@ -370,7 +380,7 @@ export function compilePack(dir: string): CompiledPack {
       if (b.type !== 'step') continue;
       const s = steps[b.id];
       if (s.deprecated) continue;
-      search.push({ type: 'step', id: s.id, title: s.title, text: stripHtml(b.html), context: p.title, gate: p.id, when: s.when ?? p.when });
+      search.push({ type: 'step', id: s.id, title: s.title, text: stripHtml(searchHtml[b.id]), context: p.title, gate: p.id, when: s.when ?? p.when });
     }
   }
   for (const h of handbook) {

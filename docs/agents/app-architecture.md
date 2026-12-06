@@ -62,8 +62,8 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | `#/g/:game/search?q=` | Search (steps, handbook, databases; spoiler- and mod-aware) |
 | `#/g/:game/progress` | Progress: % per phase, coverage %, skipped list, open missables |
 | `#/g/:game/notes` | Personal notes |
-| `#/g/:game/settings` | Game settings: **active mods**, offline media, reset progress |
-| `#/settings` | Global: font size, theme variant (normal/dim), haptics, export/import, storage status, **Device info**, preview presets |
+| `#/g/:game/settings` | Game settings: **active mods**, boss help override, offline media, reset progress |
+| `#/settings` | Global: font size, theme variant (normal/dim), haptics, **boss help level** (per-game override in game settings), export/import, storage status, **Device info**, preview presets |
 | `#/help` | How to use the app |
 
 Navigation history persists across restarts (the last route per game is stored).

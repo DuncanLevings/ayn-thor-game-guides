@@ -28,6 +28,12 @@ export function HelpView() {
         </section>
 
         <section>
+          <h2>Boss help</h2>
+          <p>Boss and tough-fight steps come in layers so the guide doesn't solve the fight for you. The step itself is the <strong>prep</strong> (levels, team, items, when to save). Below it, <span class="help-legend">Show threats</span> reveals what can wipe you, and after that <span class="help-legend">Show full plan</span> reveals the turn-by-turn strategy. Whatever you open stays open.</p>
+          <p>Choose how much shows by default in <strong>Settings → Boss help</strong>, or per game in <strong>More → Game settings</strong>. Missables and death risks are always shown.</p>
+        </section>
+
+        <section>
           <h2>Skipping</h2>
           <p>Optional grinds can be skipped at any time. Later steps that depend on a skipped one show an <span class="impact-sample">amber note</span> explaining what's harder and what to do instead. Unskip from the step or from <strong>Progress → Skipped</strong>.</p>
         </section>

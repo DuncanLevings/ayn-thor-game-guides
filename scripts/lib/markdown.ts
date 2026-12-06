@@ -26,13 +26,20 @@ export interface RenderContext {
   images: string[];
   videos: string[];
   callouts: string[];
+  /** Help-ladder tiers (:::threats / :::plan) found, in order. Only allowed in steps. */
+  tiers: string[];
+  inStep: boolean;
   spoilerCount: number;
 }
+
+/** Help ladder for tough fights: prep is the step body, these tiers are hidden until revealed or the help level allows. */
+export const HELP_TIERS = ['threats', 'plan'] as const;
+const TIER_LABEL: Record<string, string> = { threats: 'Threats', plan: 'Full plan' };
 
 const parser = unified().use(remarkParse).use(remarkGfm).use(remarkDirective);
 const KNOWN_TEXT = new Set(['spoiler']);
 const KNOWN_LEAF = new Set(['skipnote', 'callout', 'video']);
-const KNOWN_CONTAINER = new Set(['variant', 'step']);
+const KNOWN_CONTAINER = new Set(['variant', 'step', ...HELP_TIERS]);
 const CALLOUT_TYPES = new Set(['tip', 'warn', 'missable', 'danger']);
 
 export function parseMarkdown(src: string): Root {
@@ -107,6 +114,24 @@ function transform(tree: Root, ctx: RenderContext): void {
       }
       if (!KNOWN_CONTAINER.has(n.name!)) {
         ctx.errors.push(`${ctx.file}: unknown directive :::${n.name}`);
+        return;
+      }
+      if ((HELP_TIERS as readonly string[]).includes(n.name!)) {
+        // <div class="help-tier"><button>Show threats</button><div class="help-body"><p class="help-label">Threats</p>…</div></div>
+        const tier = n.name!;
+        if (!ctx.inStep) ctx.errors.push(`${ctx.file}: :::${tier} is only allowed inside a step`);
+        if (parent?.type !== 'root') ctx.errors.push(`${ctx.file}: :::${tier} must sit directly in the step body, not nested`);
+        ctx.tiers.push(tier);
+        const label = TIER_LABEL[tier];
+        n.data = { hName: 'div', hProperties: { className: ['help-tier'], 'data-tier': tier, 'data-key': `${ctx.spoilerPrefix}#${tier}` } };
+        n.children = [
+          { type: 'paragraph', children: [{ type: 'text', value: `Show ${label.toLowerCase()}` }], data: { hName: 'button', hProperties: { type: 'button', className: ['help-reveal'] } } },
+          {
+            type: 'blockquote', // any block container works; hName turns it into a div
+            children: [{ type: 'paragraph', children: [{ type: 'text', value: label }], data: { hProperties: { className: ['help-label'] } } }, ...(n.children ?? [])],
+            data: { hName: 'div', hProperties: { className: ['help-body'] } },
+          },
+        ] as never;
         return;
       }
       if (!attrs.when) ctx.errors.push(`${ctx.file}: :::variant missing when=`);

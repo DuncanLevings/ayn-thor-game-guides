@@ -15,9 +15,18 @@ It's in the chest behind the breakable wall on the east side.
 Done when: the Dawn Blade is in your inventory.
 :::
 
-:::step{#02-the-tower-boss kind=boss priority=required est=15m}
+::::step{#02-the-tower-boss kind=boss priority=required est=15m}
 ### Defeat the tower guardian
-Equip the Dawn Blade and focus fire.
+**Prep:** Dawn Blade equipped on your strongest attacker.
+
+:::threats
+- Its shield blocks everything except light damage.
+:::
+
+:::plan
+1. Break the shield with the Dawn Blade.
+2. Focus fire while the shield is down.
+:::
 
 Done when: the guardian is defeated.
-:::
+::::

@@ -1,7 +1,8 @@
-// Smaller game views: Notes, More menu, Game settings (mods, offline media, reset).
+// Smaller game views: Notes, More menu, Game settings (mods, boss help, offline media, reset).
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
-import { updateProgress, resetGame } from '../lib/store';
+import { HelpLevelPicker } from '../components/HelpLevelPicker';
+import { updateProgress, resetGame, settings } from '../lib/store';
 import { navigate, route } from '../lib/router';
 import { openSheet, showToast, online } from '../lib/ui';
 import { cacheGameMedia } from '../lib/media';
@@ -22,7 +23,7 @@ export function MoreView({ m, prog }: GameViewProps) {
   const items = [
     { href: `#/g/${m.id}/notes`, icon: 'note', label: 'Notes', sub: 'Your personal notes for this game' },
     { href: `#/g/${m.id}/search`, icon: 'search', label: 'Search', sub: 'Steps, handbook and data' },
-    { href: `#/g/${m.id}/settings`, icon: 'mod', label: 'Game settings', sub: m.mods.length ? 'Mods, offline media, reset' : 'Offline media, reset' },
+    { href: `#/g/${m.id}/settings`, icon: 'mod', label: 'Game settings', sub: m.mods.length ? 'Mods, boss help, offline media, reset' : 'Boss help, offline media, reset' },
     { href: '#/help', icon: 'help', label: 'How to use', sub: 'Gestures, badges and features' },
     { href: '#/settings', icon: 'gear', label: 'App settings', sub: 'Text size, theme, backup' },
     { href: '#/', icon: 'home', label: 'Library', sub: 'All games' },
@@ -85,6 +86,16 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
               {prog.activeMods.length ? 'Continue with these mods' : 'Continue (vanilla)'}
             </button>
           )}
+        </section>
+      )}
+
+      {!firstSetup && (
+        <section>
+          <h2 class="section-title">Boss help</h2>
+          <HelpLevelPicker
+            value={prog.helpLevel} inherited={settings.value.helpLevel}
+            onChange={(v) => updateProgress(m.id, (p) => ({ ...p, helpLevel: v }))}
+          />
         </section>
       )}
 
