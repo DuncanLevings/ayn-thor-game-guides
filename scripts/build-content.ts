@@ -45,7 +45,7 @@ for (const dir of findPacks()) {
 
   library.games.push({
     id: m.id, title: m.title, series: m.series, platform: m.platform, status: m.status,
-    demo: m.demo, theme: m.theme, stepCount: Object.keys(m.steps).length,
+    demo: m.demo, theme: m.theme,
   });
   console.log(`✔ ${m.id}`);
 }

@@ -2,20 +2,27 @@
 import type { LibraryEntry } from '../content-types';
 import { TopBar, Loading, ErrorView } from '../components/Chrome';
 import { Icon } from '../components/Icon';
-import { loadLibrary, useAsync } from '../lib/content';
-import { progress, settings } from '../lib/store';
+import { loadLibrary, loadManifest, gameStats, useAsync } from '../lib/content';
+import { progress, settings, getProgress } from '../lib/store';
 import { navigate } from '../lib/router';
 import { tileStyle } from '../lib/theme';
 
-const STATUS: Record<LibraryEntry['status'], string> = { draft: 'Draft', 'in-progress': 'In progress', complete: 'Complete' };
-
-/** Done + skipped steps. Approximate (ignores mod filtering) to avoid loading every manifest. */
-function handledCount(g: LibraryEntry): number {
-  return Object.keys(progress.value[g.id]?.steps ?? {}).length;
-}
+/** The guide's writing status (not the player's progress), so it's labelled as such. Complete guides show nothing. */
+const GUIDE_STATUS: Record<LibraryEntry['status'], string> = { draft: 'Guide draft', 'in-progress': 'Guide in progress', complete: '' };
 
 export function Library() {
   const res = useAsync(loadLibrary, []);
+  // Progress bars use the same stats as the game screens (mod-aware), so manifests are loaded
+  // for started games only. They're small and precached, so this is cheap.
+  const startedIds = (res.data?.games ?? []).filter((g) => progress.value[g.id]).map((g) => g.id);
+  const manifests = useAsync(
+    () => Promise.all(startedIds.map(loadManifest)).then((ms) => new Map(ms.map((m) => [m.id, m]))),
+    [startedIds.join()],
+  );
+  const pctFor = (g: LibraryEntry) => {
+    const m = manifests.data?.get(g.id);
+    return m ? gameStats(m, getProgress(g.id)).pct : 0;
+  };
   const actions = (
     <>
       <button class="icon-btn" aria-label="How to use" onClick={() => navigate('/help')}><Icon name="help" /></button>
@@ -46,12 +53,18 @@ export function Library() {
             <h2 class="section-title">{series === 'Demo' ? 'Demo' : series.replace(/-/g, ' ')}</h2>
             <div class="tiles">
               {list.map((g) => {
-                const pct = g.stepCount ? Math.min(100, Math.round((handledCount(g) / g.stepCount) * 100)) : 0;
+                const pct = pctFor(g);
+                const meta = [g.platform.toUpperCase(), GUIDE_STATUS[g.status]].filter(Boolean).join(' · ');
                 return (
                   <a key={g.id} class="tile" href={`#/g/${g.id}`} style={{ background: tileStyle(g.theme) }}>
                     <span class="tile-title">{g.title}</span>
-                    <span class="tile-meta">{g.platform.toUpperCase()} · {STATUS[g.status]}</span>
-                    <span class="mini-bar"><span style={{ width: `${pct}%` }} /></span>
+                    <span class="tile-meta">{meta}</span>
+                    {progress.value[g.id] && (
+                      <span class="tile-progress">
+                        <span class="mini-bar"><span style={{ width: `${pct}%` }} /></span>
+                        <span>{pct === 100 ? <><Icon name="check" size={14} /> 100%</> : `${pct}%`}</span>
+                      </span>
+                    )}
                   </a>
                 );
               })}

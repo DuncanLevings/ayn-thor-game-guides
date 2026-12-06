@@ -11,6 +11,7 @@ export function HelpView() {
           <h2>The basics</h2>
           <p>Each game has a <strong>Route</strong> (ordered steps to follow), a <strong>Handbook</strong> (how the game's mechanics work), <strong>Data</strong> (lookup databases), <strong>Progress</strong> and <strong>More</strong> (notes, search, game settings) in the bottom bar.</p>
           <p>Tap <strong><Icon name="next" size={14} /> Next</strong> from anywhere to jump to your first unfinished step. When you finish a phase, a <strong>Continue</strong> button at the bottom of it takes its place and leads to the next phase. Opening a game returns you to where you left off.</p>
+          <p>Library tiles show your progress for your mod setup. "Guide draft" or "Guide in progress" means the guide itself isn't fully written yet.</p>
         </section>
 
         <section>

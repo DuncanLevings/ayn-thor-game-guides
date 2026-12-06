@@ -173,7 +173,6 @@ export interface LibraryEntry {
   status: GameManifest['status'];
   demo?: boolean;
   theme: ThemeRef;
-  stepCount: number;
 }
 
 export interface Library {
