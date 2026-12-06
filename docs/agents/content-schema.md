@@ -190,7 +190,7 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | `kind` | MUST | `story` · `prep` · `grind` · `collect` · `boss` · `recruit` · `unlock` · `achievement` · `info` |
 | `priority` | MUST | `required` · `recommended` · `optional` |
 | `est` | SHOULD | Time estimate: `5m`, `1h30m`. Required for `grind`. |
-| `missable` | — | `missable="Lost after you clear chapter 3"`. MUST on anything permanently missable. |
+| `missable` | — | `missable="Lost after you clear chapter 3"`. MUST on anything permanently missable. The app shows it as a "Missable:" box at the top of the step, so put the whole deadline here and don't repeat it in a `::callout{type=missable}` (the validator rejects that). |
 | `grants` | — | What you get. MUST on every `optional`/`recommended` grind. |
 | `ifSkipped` | — | Consequence of skipping. MUST on every skippable step that `affects` anything. |
 | `affects` | — | Comma-separated step IDs that show a skip warning if this step is skipped. |
@@ -198,9 +198,9 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | `learn` | — | Comma-separated `hb:` links shown as "Read first" chips. |
 | `achievement` | — | Comma-separated achievement IDs from `coverage.json`. |
 | `collects` | — | Comma-separated collectible IDs from `coverage.json`. |
-| `verify` | — | `verify="Unsure if it's 3 or 5 clears"`. Shows an "unverified" badge. |
+| `verify` | — | `verify="Unsure if it's 3 or 5 clears"`. Shows an "unverified" badge and an "Unverified:" note at the top of the step. |
 | `when` | — | Mod condition (see above). |
-| `risk` | — | Permadeath games: `risk="Unit X is targeted by the ambush on turn 3"`. Shows a danger badge. |
+| `risk` | — | Permadeath games: `risk="Unit X is targeted by the ambush on turn 3"`. Shows a danger badge and a "Risk:" box at the top of the step, so don't repeat it in a `danger` callout. |
 | `deprecated` | — | See "Deprecating a step". |
 
 Rules:
@@ -214,7 +214,7 @@ Rules:
 |---|---|
 | `:spoiler[text]` | Inline blurred span; tap to reveal. Boss names, recruits, plot. Revealed automatically once the step becomes the current one, so only use it for things that would spoil while the step is still ahead. |
 | `::skipnote[text]{of=<step-id>}` | Shown only if `<step-id>` was skipped. |
-| `::callout[text]{type=tip\|warn\|missable\|danger}` | Highlighted box. `danger` is for permadeath and other irreversible risks. Use sparingly. |
+| `::callout[text]{type=tip\|warn\|missable\|danger}` | Highlighted box. `danger` is for permadeath and other irreversible risks. Use sparingly. In a step, `missable`/`danger` callouts are for things the step's own `missable=`/`risk=` doesn't already say (mostly handbook and phase-intro text). |
 | `:::variant{when="mod:x"}` … `:::` | Mod-specific text inside a step or handbook topic. Needs a 4-colon parent. |
 | `::video{url="https://youtu.be/ID?t=95" title="…" creator="…" length="6m"}` | Video link (online only). See "Video". |
 | `![alt](media/file.webp "caption")` | Image. See "Media". |

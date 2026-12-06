@@ -25,6 +25,7 @@ export interface RenderContext {
   whens: string[];
   images: string[];
   videos: string[];
+  callouts: string[];
   spoilerCount: number;
 }
 
@@ -79,6 +80,7 @@ function transform(tree: Root, ctx: RenderContext): void {
       } else if (n.name === 'callout') {
         const type = attrs.type ?? 'tip';
         if (!CALLOUT_TYPES.has(type)) ctx.errors.push(`${ctx.file}: callout type "${type}" invalid`);
+        ctx.callouts.push(type);
         n.data = { hName: 'div', hProperties: { className: ['callout', `callout-${type}`] } };
       } else if (n.name === 'video') {
         const url = attrs.url ?? '';

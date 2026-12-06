@@ -18,12 +18,10 @@ The first real chapter. Everything here compounds, so don't rush it.
 Done when: you have at least 5 potions.
 :::
 
-:::step{#01-first-steps-recruit-mira kind=recruit priority=required est=10m missable="Gone forever once you leave the village" collects="ally-mira" risk="Mira starts at low HP; keep her behind the fence on turn 1."}
+:::step{#01-first-steps-recruit-mira kind=recruit priority=required est=10m missable="Leaving the village without talking to her locks her out permanently" collects="ally-mira" risk="Mira starts at low HP; keep her behind the fence on turn 1."}
 ### Recruit :spoiler[Mira] at the well
 1. Talk to the girl by the well **before** leaving the village.
 2. Choose "I'll help you" (the second option).
-
-::callout[Leaving the village without talking to her locks her out permanently.]{type=missable}
 
 Done when: she appears in your party menu.
 :::

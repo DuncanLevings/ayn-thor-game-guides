@@ -68,7 +68,7 @@ function splitFrontmatter(src: string): { fm: Record<string, unknown>; body: str
 const list = (v: string | undefined) => (v ? v.split(',').map((s) => s.trim()).filter(Boolean) : undefined);
 
 function newCtx(gameId: string, file: string, prefix: string, errors: string[]): RenderContext {
-  return { gameId, file, spoilerPrefix: prefix, errors, links: [], skipnotes: [], whens: [], images: [], videos: [], spoilerCount: 0 };
+  return { gameId, file, spoilerPrefix: prefix, errors, links: [], skipnotes: [], whens: [], images: [], videos: [], callouts: [], spoilerCount: 0 };
 }
 
 export function compilePack(dir: string): CompiledPack {
@@ -199,6 +199,8 @@ export function compilePack(dir: string): CompiledPack {
       }
       if (s.affects?.length && s.priority !== 'required' && !s.ifSkipped) errors.push(`${sw}: affects= requires ifSkipped=`);
       if (s.risk && !g.permadeath?.enabled) warnings.push(`${sw}: risk= set but game has no permadeath`);
+      // The app already renders missable= as a callout at the top of the step; a second one just repeats it.
+      if (s.missable && stepCtx.callouts.includes('missable')) errors.push(`${sw}: missable= is shown automatically; remove the ::callout{type=missable} (put all the missable detail in missable=)`);
       for (const l of s.learn ?? []) stepCtx.links.push({ kind: 'hb', target: l.replace(/^hb:/, '') });
       if (s.learn?.some((l) => !l.startsWith('hb:'))) errors.push(`${sw}: learn= entries must start with hb:`);
 
