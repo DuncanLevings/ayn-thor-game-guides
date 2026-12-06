@@ -1,0 +1,90 @@
+// A phase: sticky header with progress, intro, then step cards. Opens on the target step or the first incomplete one.
+import { useEffect, useState } from 'preact/hooks';
+import { GamePage, type GameViewProps } from '../components/GamePage';
+import { StepCard } from '../components/StepCard';
+import { Html } from '../components/Html';
+import { Icon } from '../components/Icon';
+import { Loading, ErrorView } from '../components/Chrome';
+import { loadPhase, useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes } from '../lib/content';
+import { markPhaseReached } from '../lib/store';
+import { navigate } from '../lib/router';
+
+export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseId: string; stepId?: string }) {
+  const phase = m.phases.find((p) => p.id === phaseId);
+  const res = useAsync(() => loadPhase(m.id, phaseId), [m.id, phaseId]);
+  const [expanded, setExpanded] = useState<Set<string>>(new Set());
+
+  const visible = phase ? visibleSteps(m, phase, prog.activeMods) : [];
+  const focusId = stepId ?? visible.find((s) => !prog.steps[s.id])?.id;
+
+  // Expand + scroll to the focused step whenever the target changes (not on every progress change).
+  useEffect(() => {
+    if (!res.data || !focusId) return;
+    setExpanded((prev) => new Set(prev).add(focusId));
+    if (stepId) requestAnimationFrame(() => document.getElementById(`step-${focusId}`)?.scrollIntoView({ block: 'start' }));
+  }, [res.data, phaseId, stepId]);
+
+  if (!phase || !phaseVisible(phase, prog.activeMods)) {
+    return <GamePage m={m} prog={prog} title="Not found" back={`/g/${m.id}/route`}><p>This phase isn't part of your current mod setup.</p></GamePage>;
+  }
+
+  if (!phaseOpen(m, prog, phaseId)) {
+    return (
+      <GamePage m={m} prog={prog} title={phase.spoilerTitle} back={`/g/${m.id}/route`}>
+        <div class="locked-phase">
+          <Icon name="lock" size={40} />
+          <h2>{phase.spoilerTitle}</h2>
+          <p>This phase is ahead of your progress. Revealing it may show spoilers.</p>
+          <button class="btn primary" onClick={() => markPhaseReached(m.id, phaseId)}>Reveal this phase</button>
+        </div>
+      </GamePage>
+    );
+  }
+
+  const st = phaseStats(m, prog, phase);
+  const toggle = (id: string) => setExpanded((prev) => {
+    const next = new Set(prev);
+    if (!next.delete(id)) next.add(id);
+    return next;
+  });
+  const visibleIds = new Set(visible.map((s) => s.id));
+  const idx = m.phases.indexOf(phase);
+  const nextPhase = m.phases.slice(idx + 1).find((p) => phaseVisible(p, prog.activeMods));
+
+  return (
+    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab>
+      <div class="phase-header">
+        <div class="phase-header-row">
+          <strong>{st.done + st.skipped}/{st.total}</strong>
+          {phase.est && <span>{fmtMinutes(parseEst(phase.est))}</span>}
+          {phase.recommendedLevel && <span>Lv {phase.recommendedLevel}</span>}
+          {st.openMissables > 0 && <span class="warn-text"><Icon name="warn" size={14} /> {st.openMissables} missable</span>}
+          {phase.deathRisk && <span class={`risk-${phase.deathRisk}`}><Icon name="skull" size={14} /> {phase.deathRisk} risk</span>}
+        </div>
+      </div>
+
+      {res.error && <ErrorView error={res.error} />}
+      {!res.data ? <Loading /> : (
+        <>
+          {phase.summary && <p class="phase-intro-summary">{phase.summary}</p>}
+          {res.data.introHtml && <Html html={res.data.introHtml} m={m} prog={prog} />}
+          {res.data.blocks.map((b, i) => {
+            if (b.type === 'html') return <Html key={i} html={b.html} m={m} prog={prog} />;
+            if (!visibleIds.has(b.id)) return null;
+            return (
+              <StepCard
+                key={b.id} m={m} prog={prog} s={m.steps[b.id]} titleHtml={b.titleHtml} html={b.html}
+                expanded={expanded.has(b.id)} onToggle={() => toggle(b.id)} highlight={b.id === stepId}
+              />
+            );
+          })}
+          {st.complete && nextPhase && (
+            <button class="btn primary block next-phase" onClick={() => { markPhaseReached(m.id, nextPhase.id); navigate(`/g/${m.id}/p/${nextPhase.id}`); }}>
+              Phase complete. Continue to {phaseOpen(m, prog, nextPhase.id) ? nextPhase.title : nextPhase.spoilerTitle} <Icon name="next" size={18} />
+            </button>
+          )}
+        </>
+      )}
+    </GamePage>
+  );
+}

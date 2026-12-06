@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "REPLACE-game-slug",
+  "title": "REPLACE Game Title",
+  "series": "REPLACE-series",
+  "platform": "REPLACE-platform",
+  "edition": "REPLACE exact edition / version / DLC",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "thor": {
+    "runsVia": "REPLACE runtime / emulator",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "REPLACE hardest available setting",
+    "notes": ""
+  },
+  "theme": { "family": "default" },
+  "mods": [],
+  "phases": ["00-setup"],
+  "handbook": ["01-basics"],
+  "databases": [],
+  "glossary": {}
+}

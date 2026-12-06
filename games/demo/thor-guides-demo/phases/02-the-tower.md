@@ -1,0 +1,23 @@
+---
+id: 02-the-tower
+title: "Chapter 2: The Tower of Dawn"
+spoilerTitle: "Chapter 2"
+summary: "Climb the tower and take the legendary sword."
+est: 1h30m
+recommendedLevel: "15"
+deathRisk: medium
+---
+
+:::step{#02-the-tower-sword kind=collect priority=required est=20m collects="sword-dawn"}
+### Grab the [Dawn Blade](db:items/dawn-blade) on floor 10
+It's in the chest behind the breakable wall on the east side.
+
+Done when: the Dawn Blade is in your inventory.
+:::
+
+:::step{#02-the-tower-boss kind=boss priority=required est=15m}
+### Defeat the tower guardian
+Equip the Dawn Blade and focus fire.
+
+Done when: the guardian is defeated.
+:::

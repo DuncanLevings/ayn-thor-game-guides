@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "guides-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "preview", "--config", "app/vite.config.ts", "--port", "4173", "--strictPort"],
+      "port": 4173
+    },
+    {
+      "name": "guides-dev",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--config", "app/vite.config.ts", "--port", "5173", "--strictPort"],
+      "port": 5173
+    }
+  ]
+}

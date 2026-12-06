@@ -1,0 +1,9 @@
+{
+  "name": "Default",
+  "accent": "#8ab4f8",
+  "accentAlt": "#c58af9",
+  "surface": "#111214",
+  "surfaceAlt": "#1a1c1f",
+  "radius": "soft",
+  "libraryTile": "linear-gradient(135deg, #1b2a44 0%, #0b0d12 100%)"
+}

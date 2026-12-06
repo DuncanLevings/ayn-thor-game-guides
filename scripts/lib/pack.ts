@@ -1,0 +1,462 @@
+// Loads, compiles and validates one game content pack.
+// Validation rules mirror the MUSTs in docs/agents/content-schema.md.
+import fs from 'node:fs';
+import path from 'node:path';
+import YAML from 'yaml';
+import type { RootContent, Heading } from 'mdast';
+import {
+  STEP_KINDS, PRIORITIES, COMPAT, DEATH_RISK,
+  type GameManifest, type StepMeta, type PhaseMeta, type HandbookMeta, type CompiledPhase,
+  type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock,
+} from '../../app/src/content-types.ts';
+import { parseWhen, modsInWhen } from '../../app/src/lib/when.ts';
+import { parseMarkdown, renderNodes, renderInline, slugify, toString, type RenderContext } from './markdown.ts';
+
+export const ROOT = path.resolve(import.meta.dirname, '../..');
+export const GAMES_DIR = path.join(ROOT, 'games');
+export const THEMES_DIR = path.join(ROOT, 'app/src/themes/families');
+
+const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const EST_RE = /^(\d+h)?(\d+m)?$/;
+const MEDIA_WARN = 120 * 1024, MEDIA_MAX = 250 * 1024, PACK_WARN = 3 * 1024 * 1024, PACK_MAX = 5 * 1024 * 1024;
+
+export interface CompiledPack {
+  dir: string;
+  manifest: GameManifest;
+  phases: CompiledPhase[];
+  handbook: CompiledHandbook[];
+  dbs: CompiledDb[];
+  search: SearchDoc[];
+  errors: string[];
+  warnings: string[];
+  publishedStepIds: string[];
+}
+
+export function findPacks(): string[] {
+  const out: string[] = [];
+  if (!fs.existsSync(GAMES_DIR)) return out;
+  for (const platform of fs.readdirSync(GAMES_DIR)) {
+    const pdir = path.join(GAMES_DIR, platform);
+    if (!fs.statSync(pdir).isDirectory()) continue;
+    for (const slug of fs.readdirSync(pdir)) {
+      const dir = path.join(pdir, slug);
+      if (fs.existsSync(path.join(dir, 'game.json'))) out.push(dir);
+    }
+  }
+  return out;
+}
+
+function readJson<T>(file: string, errors: string[]): T | null {
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8')) as T;
+  } catch (e) {
+    errors.push(`${rel(file)}: ${(e as Error).message}`);
+    return null;
+  }
+}
+
+function rel(p: string): string {
+  return path.relative(ROOT, p).replaceAll('\\', '/');
+}
+
+function splitFrontmatter(src: string): { fm: Record<string, unknown>; body: string } {
+  const m = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(src);
+  if (!m) return { fm: {}, body: src };
+  return { fm: (YAML.parse(m[1]) ?? {}) as Record<string, unknown>, body: m[2] };
+}
+
+const list = (v: string | undefined) => (v ? v.split(',').map((s) => s.trim()).filter(Boolean) : undefined);
+
+function newCtx(gameId: string, file: string, prefix: string, errors: string[]): RenderContext {
+  return { gameId, file, spoilerPrefix: prefix, errors, links: [], skipnotes: [], whens: [], images: [], videos: [], spoilerCount: 0 };
+}
+
+export function compilePack(dir: string): CompiledPack {
+  const errors: string[] = [];
+  const warnings: string[] = [];
+  const platform = path.basename(path.dirname(dir));
+  const slug = path.basename(dir);
+  const g = readJson<Record<string, any>>(path.join(dir, 'game.json'), errors) ?? {};
+  const gameId: string = g.id ?? slug;
+  const P = (f: string) => `games/${platform}/${slug}/${f}`;
+
+  // ---- manifest basics
+  for (const k of ['id', 'title', 'series', 'platform', 'edition', 'status', 'goal']) if (!g[k]) errors.push(`${P('game.json')}: missing "${k}"`);
+  if (g.id && g.id !== slug) errors.push(`${P('game.json')}: id "${g.id}" must equal folder name "${slug}"`);
+  if (g.platform && g.platform !== platform) errors.push(`${P('game.json')}: platform "${g.platform}" must equal folder "${platform}"`);
+  if (g.thor?.compat && !COMPAT.includes(g.thor.compat)) errors.push(`${P('game.json')}: thor.compat invalid`);
+  if (!g.theme?.family) errors.push(`${P('game.json')}: theme.family required`);
+  else if (!fs.existsSync(path.join(THEMES_DIR, `${g.theme.family}.json`))) errors.push(`${P('game.json')}: theme family "${g.theme.family}" not found in app/src/themes/families/`);
+  else {
+    const accentErr = checkAccentOverride(g.theme.accent, g.theme.family);
+    if (accentErr) errors.push(`${P('game.json')}: ${accentErr}`);
+  }
+  for (const f of ['intake.md', 'sources.md', 'coverage.json']) if (!fs.existsSync(path.join(dir, f))) errors.push(`${P(f)}: missing`);
+
+  const mods: any[] = g.mods ?? [];
+  const modIds = new Set<string>();
+  for (const m of mods) {
+    if (!m.id || !ID_RE.test(m.id)) errors.push(`${P('game.json')}: mod id "${m.id}" invalid`);
+    if (modIds.has(m.id)) errors.push(`${P('game.json')}: duplicate mod "${m.id}"`);
+    modIds.add(m.id);
+    if (m.thorCompat && !COMPAT.includes(m.thorCompat)) errors.push(`${P('game.json')}: mod ${m.id} thorCompat invalid`);
+  }
+  const allWhens: { when: string; where: string }[] = [];
+  const checkWhen = (when: unknown, where: string) => {
+    if (when === undefined || when === null || when === '') return undefined;
+    allWhens.push({ when: String(when), where });
+    return String(when);
+  };
+
+  // ---- phases
+  const phaseIds: string[] = g.phases ?? [];
+  const phaseFiles = listMd(path.join(dir, 'phases'));
+  syncList(phaseIds, phaseFiles, P('phases/'), 'phases', errors);
+  const steps: Record<string, StepMeta> = {};
+  const phases: PhaseMeta[] = [];
+  const compiledPhases: CompiledPhase[] = [];
+  const allRefs: { ctx: RenderContext; file: string }[] = [];
+  const doneWhenMissing: string[] = [];
+
+  for (const pid of phaseIds) {
+    const file = path.join(dir, 'phases', `${pid}.md`);
+    if (!fs.existsSync(file)) continue;
+    const { fm, body } = splitFrontmatter(fs.readFileSync(file, 'utf8'));
+    const where = P(`phases/${pid}.md`);
+    if (fm.id !== pid) errors.push(`${where}: frontmatter id "${fm.id}" must equal "${pid}"`);
+    if (!fm.title) errors.push(`${where}: frontmatter title required`);
+    if (fm.est && !EST_RE.test(String(fm.est))) errors.push(`${where}: est "${fm.est}" invalid (use 45m, 1h30m)`);
+    if (fm.deathRisk && !DEATH_RISK.includes(fm.deathRisk as never)) errors.push(`${where}: deathRisk invalid`);
+    if (g.permadeath?.enabled && !fm.deathRisk) errors.push(`${where}: permadeath game — deathRisk required`);
+
+    const tree = parseMarkdown(body);
+    const ctx = newCtx(gameId, where, pid, errors);
+    allRefs.push({ ctx, file: where });
+    const intro: RootContent[] = [];
+    const blocks: PhaseBlock[] = [];
+    let pending: RootContent[] = [];
+    const meta: PhaseMeta = {
+      id: pid,
+      title: String(fm.title ?? pid),
+      spoilerTitle: String(fm.spoilerTitle ?? fm.title ?? pid),
+      summary: fm.summary ? String(fm.summary) : undefined,
+      est: fm.est ? String(fm.est) : undefined,
+      recommendedLevel: fm.recommendedLevel ? String(fm.recommendedLevel) : undefined,
+      deathRisk: fm.deathRisk as PhaseMeta['deathRisk'],
+      when: checkWhen(fm.when, where),
+      steps: [],
+    };
+    const flush = () => {
+      if (!pending.length) return;
+      if (!blocks.length) intro.push(...pending);
+      else blocks.push({ type: 'html', html: renderNodes(pending, ctx) });
+      pending = [];
+    };
+
+    for (const node of tree.children) {
+      const n = node as any;
+      if (n.type !== 'containerDirective' || n.name !== 'step') {
+        pending.push(node);
+        continue;
+      }
+      flush();
+      const a: Record<string, string> = n.attributes ?? {};
+      const id = a.id;
+      const sw = `${where} step "${id ?? '?'}"`;
+      if (!id) { errors.push(`${where}: step without #id`); continue; }
+      if (!id.startsWith(`${pid}-`) || !ID_RE.test(id)) errors.push(`${sw}: id must be "<phase-id>-<kebab-slug>"`);
+      if (steps[id]) errors.push(`${sw}: duplicate step id`);
+      if (!STEP_KINDS.includes(a.kind as never)) errors.push(`${sw}: kind "${a.kind}" invalid`);
+      if (!PRIORITIES.includes(a.priority as never)) errors.push(`${sw}: priority "${a.priority}" invalid`);
+      if (a.est && !EST_RE.test(a.est)) errors.push(`${sw}: est "${a.est}" invalid`);
+
+      const children: RootContent[] = n.children ?? [];
+      const hIdx = children.findIndex((c) => c.type === 'heading' && (c as Heading).depth === 3);
+      if (hIdx !== 0) errors.push(`${sw}: body must start with a ### title`);
+      const bodyNodes = children.filter((_, i) => i !== hIdx);
+      const bodyText = bodyNodes.map((c) => toString(c)).join('\n');
+      const stepCtx = newCtx(gameId, sw, id, errors);
+      allRefs.push({ ctx: stepCtx, file: sw });
+      const titleHtml = hIdx >= 0
+        ? renderNodes([{ type: 'paragraph', children: (children[hIdx] as Heading).children } as RootContent], stepCtx).replace(/^<p>([\s\S]*)<\/p>$/, '$1')
+        : id;
+      // Spoiler-safe plain title for lists/banners/search.
+      const title = stripHtml(titleHtml);
+      const html = renderNodes(bodyNodes, stepCtx);
+
+      const s: StepMeta = {
+        id, phase: pid, title,
+        kind: a.kind as StepMeta['kind'], priority: a.priority as StepMeta['priority'],
+        est: a.est, missable: a.missable, grants: a.grants, ifSkipped: a.ifSkipped,
+        affects: list(a.affects), requires: list(a.requires), learn: list(a.learn),
+        achievement: list(a.achievement), collects: list(a.collects),
+        verify: a.verify, when: checkWhen(a.when, sw), risk: a.risk, deprecated: a.deprecated,
+      };
+      if (s.kind === 'grind') {
+        if (!s.est) errors.push(`${sw}: grind needs est=`);
+        if (!/^\s*Done when:/m.test(bodyText)) doneWhenMissing.push(sw);
+        if (s.priority !== 'required' && !s.grants) errors.push(`${sw}: optional/recommended grind needs grants=`);
+      }
+      if (s.affects?.length && s.priority !== 'required' && !s.ifSkipped) errors.push(`${sw}: affects= requires ifSkipped=`);
+      if (s.risk && !g.permadeath?.enabled) warnings.push(`${sw}: risk= set but game has no permadeath`);
+      for (const l of s.learn ?? []) stepCtx.links.push({ kind: 'hb', target: l.replace(/^hb:/, '') });
+      if (s.learn?.some((l) => !l.startsWith('hb:'))) errors.push(`${sw}: learn= entries must start with hb:`);
+
+      // drop undefined keys to keep the manifest small
+      steps[id] = Object.fromEntries(Object.entries(s).filter(([, v]) => v !== undefined)) as unknown as StepMeta;
+      meta.steps.push(id);
+      blocks.push({ type: 'step', id, titleHtml, html });
+    }
+    flush();
+    phases.push(meta);
+    compiledPhases.push({ id: pid, introHtml: intro.length ? renderNodes(intro, ctx) : '', blocks });
+  }
+  for (const w of doneWhenMissing) errors.push(`${w}: grind must contain a "Done when:" line`);
+
+  // ---- handbook
+  const hbIds: string[] = g.handbook ?? [];
+  syncList(hbIds, listMd(path.join(dir, 'handbook')), P('handbook/'), 'handbook', errors);
+  if (!hbIds.length) errors.push(`${P('game.json')}: handbook must list at least one topic`);
+  const handbook: HandbookMeta[] = [];
+  const compiledHb: CompiledHandbook[] = [];
+  for (const hid of hbIds) {
+    const file = path.join(dir, 'handbook', `${hid}.md`);
+    if (!fs.existsSync(file)) continue;
+    const where = P(`handbook/${hid}.md`);
+    const { fm, body } = splitFrontmatter(fs.readFileSync(file, 'utf8'));
+    if (fm.id !== hid) errors.push(`${where}: frontmatter id "${fm.id}" must equal "${hid}"`);
+    if (!fm.title) errors.push(`${where}: frontmatter title required`);
+    const tree = parseMarkdown(body);
+    const ctx = newCtx(gameId, where, `hb-${hid}`, errors);
+    allRefs.push({ ctx, file: where });
+    const headings = tree.children
+      .filter((c): c is Heading => c.type === 'heading' && (c as Heading).depth === 2)
+      .map((h) => ({ id: slugify(toString(h)), text: toString(h) }));
+    handbook.push({
+      id: hid, title: String(fm.title ?? hid), summary: fm.summary ? String(fm.summary) : undefined,
+      firstSeen: fm.firstSeen ? String(fm.firstSeen) : undefined, when: checkWhen(fm.when, where),
+    });
+    compiledHb.push({ id: hid, html: renderNodes(tree.children, ctx), headings });
+  }
+
+  // ---- databases
+  const dbs: CompiledDb[] = [];
+  for (const def of g.databases ?? []) {
+    const where = P(def.file ?? `data/${def.id}.json`);
+    const raw = readJson<{ id: string; entries: DbEntry[] }>(path.join(dir, def.file ?? ''), errors);
+    if (!raw) continue;
+    if (raw.id !== def.id) errors.push(`${where}: id "${raw.id}" must equal "${def.id}"`);
+    const textKeys = new Set<string>(def.fields.filter((f: any) => f.kind === 'text').map((f: any) => f.key).concat('notes'));
+    const seen = new Set<string>();
+    for (const e of raw.entries ?? []) {
+      const ew = `${where} entry "${e.id}"`;
+      if (!e.id || !ID_RE.test(e.id)) errors.push(`${ew}: invalid id`);
+      if (seen.has(e.id)) errors.push(`${ew}: duplicate id`);
+      seen.add(e.id);
+      if (!e.name) errors.push(`${ew}: name required`);
+      checkWhen(e.when, ew);
+      for (const k of Object.keys(e.variants ?? {})) checkWhen(k, `${ew} variants`);
+      const ctx = newCtx(gameId, ew, `db-${def.id}-${e.id}`, errors);
+      allRefs.push({ ctx, file: ew });
+      for (const k of textKeys) if (typeof e[k] === 'string') e[k] = renderInline(e[k] as string, ctx);
+      for (const v of Object.values(e.variants ?? {})) for (const k of textKeys) if (typeof v[k] === 'string') v[k] = renderInline(v[k] as string, ctx);
+    }
+    dbs.push({ id: def.id, entries: raw.entries ?? [] });
+  }
+  // ref fields
+  for (const def of g.databases ?? []) {
+    const db = dbs.find((d) => d.id === def.id);
+    for (const f of def.fields ?? []) {
+      if (f.kind !== 'ref') continue;
+      const target = dbs.find((d) => d.id === f.ref);
+      if (!target) { errors.push(`${P('game.json')}: database ${def.id} field ${f.key} refs unknown db "${f.ref}"`); continue; }
+      for (const e of db?.entries ?? []) {
+        const vals = ([] as unknown[]).concat(e[f.key] ?? []);
+        for (const v of vals) if (!target.entries.some((t) => t.id === v)) errors.push(`${P(def.file)} entry "${e.id}": ${f.key} → unknown ${f.ref}/${v}`);
+      }
+    }
+  }
+
+  // ---- coverage
+  const cov = readJson<{ achievements?: CoverageItem[]; collectibles?: CoverageItem[] }>(path.join(dir, 'coverage.json'), errors) ?? {};
+  const coverage = { achievements: cov.achievements ?? [], collectibles: cov.collectibles ?? [] };
+  const covIds = { achievement: new Set(coverage.achievements.map((c) => c.id)), collects: new Set(coverage.collectibles.map((c) => c.id)) };
+  for (const s of Object.values(steps)) {
+    // reverse mapping, so authors can map coverage from the step side only
+    for (const a of s.achievement ?? []) addStep(coverage.achievements, a, s.id);
+    for (const c of s.collects ?? []) addStep(coverage.collectibles, c, s.id);
+  }
+  for (const item of [...coverage.achievements, ...coverage.collectibles]) {
+    const cw = `${P('coverage.json')} "${item.id}"`;
+    checkWhen(item.when, cw);
+    if (!item.steps?.length && !item.excluded) {
+      (g.status === 'complete' ? errors : warnings).push(`${cw}: not mapped to any step and not excluded`);
+    }
+    for (const s of item.steps ?? []) if (!steps[s]) errors.push(`${cw}: unknown step "${s}"`);
+  }
+  for (const s of Object.values(steps)) {
+    for (const a of s.achievement ?? []) if (!covIds.achievement.has(a)) errors.push(`step "${s.id}": achievement "${a}" not in coverage.json`);
+    for (const c of s.collects ?? []) if (!covIds.collects.has(c)) errors.push(`step "${s.id}": collectible "${c}" not in coverage.json`);
+  }
+
+  // ---- cross-references
+  const hbHeadings = new Map(compiledHb.map((h) => [h.id, new Set(h.headings.map((x) => x.id))]));
+  for (const { ctx, file } of allRefs) {
+    for (const l of ctx.links) {
+      if (l.kind === 'step' && !steps[l.target]) errors.push(`${file}: link to unknown step "${l.target}"`);
+      if (l.kind === 'db') {
+        const [db, entry] = l.target.split('/');
+        const d = dbs.find((x) => x.id === db);
+        if (!d) errors.push(`${file}: link to unknown database "${db}"`);
+        else if (entry && !d.entries.some((e) => e.id === entry)) errors.push(`${file}: link to unknown entry "${l.target}"`);
+      }
+      if (l.kind === 'hb') {
+        const [topic, anchor] = l.target.split('#');
+        const hs = hbHeadings.get(topic);
+        if (!hs) errors.push(`${file}: link to unknown handbook topic "${topic}"`);
+        else if (anchor && !hs.has(anchor)) errors.push(`${file}: handbook "${topic}" has no section "#${anchor}"`);
+      }
+    }
+    for (const of of ctx.skipnotes) if (!steps[of]) errors.push(`${file}: skipnote of unknown step "${of}"`);
+    for (const w of ctx.whens) checkWhen(w, file);
+  }
+  for (const s of Object.values(steps)) {
+    for (const t of [...(s.affects ?? []), ...(s.requires ?? [])]) if (!steps[t]) errors.push(`step "${s.id}": references unknown step "${t}"`);
+  }
+  for (const h of handbook) if (h.firstSeen && !phaseIds.includes(h.firstSeen)) errors.push(`handbook "${h.id}": firstSeen "${h.firstSeen}" is not a phase`);
+  for (const d of dbs) for (const e of d.entries) if (e.firstSeen && !phaseIds.includes(e.firstSeen)) errors.push(`db ${d.id}/${e.id}: firstSeen "${e.firstSeen}" is not a phase`);
+  for (const { when, where } of allWhens) {
+    try {
+      for (const m of modsInWhen(parseWhen(when))) if (!modIds.has(m)) errors.push(`${where}: when="${when}" references undeclared mod "${m}"`);
+    } catch (e) {
+      errors.push(`${where}: ${(e as Error).message}`);
+    }
+  }
+  if (g.writtenThrough && !phaseIds.includes(g.writtenThrough)) errors.push(`${P('game.json')}: writtenThrough "${g.writtenThrough}" is not a phase`);
+
+  // ---- media
+  const mediaDir = path.join(dir, 'media');
+  const media = fs.existsSync(mediaDir) ? fs.readdirSync(mediaDir).filter((f) => !f.startsWith('.')) : [];
+  let total = 0;
+  for (const f of media) {
+    const size = fs.statSync(path.join(mediaDir, f)).size;
+    total += size;
+    if (!/\.(svg|webp|avif|png|jpe?g)$/i.test(f)) errors.push(`${P(`media/${f}`)}: unsupported type`);
+    if (!/\.svg$/i.test(f) && size > MEDIA_MAX) errors.push(`${P(`media/${f}`)}: ${(size / 1024) | 0} KB exceeds 250 KB cap`);
+    else if (!/\.svg$/i.test(f) && size > MEDIA_WARN) warnings.push(`${P(`media/${f}`)}: ${(size / 1024) | 0} KB exceeds 120 KB target`);
+  }
+  if (total > PACK_MAX) errors.push(`${P('media/')}: ${(total / 1048576).toFixed(1)} MB exceeds 5 MB pack budget`);
+  else if (total > PACK_WARN) warnings.push(`${P('media/')}: ${(total / 1048576).toFixed(1)} MB exceeds 3 MB pack target`);
+  const referenced = new Set(allRefs.flatMap((r) => r.ctx.images));
+  for (const r of referenced) if (!media.includes(r)) errors.push(`image media/${r} referenced but missing`);
+  for (const m of media) if (!referenced.has(m)) warnings.push(`${P(`media/${m}`)}: not referenced anywhere`);
+
+  // ---- ID lock (permanence)
+  const writtenIdx = g.writtenThrough ? phaseIds.indexOf(g.writtenThrough) : -1;
+  const publishedStepIds = phases.slice(0, writtenIdx + 1).flatMap((p) => p.steps);
+  const lockFile = path.join(dir, 'ids.lock.json');
+  if (fs.existsSync(lockFile)) {
+    const locked: string[] = JSON.parse(fs.readFileSync(lockFile, 'utf8')).steps ?? [];
+    for (const id of locked) if (!steps[id]) errors.push(`${P('ids.lock.json')}: published step "${id}" was removed or renamed — restore it and use deprecated= instead`);
+  }
+
+  // ---- search docs
+  const search: SearchDoc[] = [];
+  for (const p of phases) {
+    const cp = compiledPhases.find((c) => c.id === p.id)!;
+    for (const b of cp.blocks) {
+      if (b.type !== 'step') continue;
+      const s = steps[b.id];
+      if (s.deprecated) continue;
+      search.push({ type: 'step', id: s.id, title: s.title, text: stripHtml(b.html), context: p.title, gate: p.id, when: s.when ?? p.when });
+    }
+  }
+  for (const h of handbook) {
+    const ch = compiledHb.find((c) => c.id === h.id)!;
+    search.push({ type: 'hb', id: h.id, title: h.title, text: stripHtml(ch.html), context: 'Handbook', gate: h.firstSeen, when: h.when });
+  }
+  for (const def of g.databases ?? []) {
+    const d = dbs.find((x) => x.id === def.id);
+    for (const e of d?.entries ?? []) {
+      const fields: string[] = def.searchFields ?? ['name'];
+      search.push({
+        type: 'db', id: `${def.id}/${e.id}`, title: e.name,
+        text: fields.map((f) => stripHtml(String(e[f] ?? ''))).join(' · '),
+        context: def.title, gate: e.firstSeen, when: e.when,
+      });
+    }
+  }
+
+  const manifest: GameManifest = {
+    schemaVersion: 1,
+    id: gameId, title: g.title, series: g.series, platform, edition: g.edition,
+    status: g.status, demo: g.demo || undefined, writtenThrough: g.writtenThrough ?? null, goal: g.goal,
+    thor: g.thor, difficulty: g.difficulty, permadeath: g.permadeath,
+    theme: g.theme ?? { family: 'default' }, mods, glossary: g.glossary ?? {},
+    databases: g.databases ?? [], phases, handbook, steps, coverage, media,
+    builtAt: new Date().toISOString(),
+  };
+  return { dir, manifest, phases: compiledPhases, handbook: compiledHb, dbs, search, errors, warnings, publishedStepIds };
+}
+
+function addStep(items: CoverageItem[], id: string, step: string) {
+  const it = items.find((c) => c.id === id);
+  if (it && !it.steps?.includes(step)) it.steps = [...(it.steps ?? []), step];
+}
+
+const SPOILER_RE = /<span class="spoiler"[^>]*>[\s\S]*?<\/span>/g;
+
+/** Plain text from HTML. Spoiler contents are replaced so they never leak into titles or the search index. */
+function stripHtml(html: string): string {
+  return html.replace(SPOILER_RE, ' ••• ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
+}
+
+function listMd(dir: string): string[] {
+  return fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => f.slice(0, -3)) : [];
+}
+
+function syncList(listed: string[], files: string[], where: string, key: string, errors: string[]) {
+  for (const id of listed) if (!files.includes(id)) errors.push(`${where}${id}.md: listed in game.json ${key} but file missing`);
+  for (const f of files) if (!listed.includes(f)) errors.push(`${where}${f}.md: file exists but not listed in game.json ${key}`);
+  if (new Set(listed).size !== listed.length) errors.push(`game.json ${key}: duplicate entries`);
+}
+
+// ---- theme validation (contrast)
+export function validateThemes(): { errors: string[]; families: string[] } {
+  const errors: string[] = [];
+  const families: string[] = [];
+  if (!fs.existsSync(THEMES_DIR)) return { errors: ['app/src/themes/families/ missing'], families };
+  const TEXT = '#e8e6e3', TEXT_DIM = '#a9a7a4';
+  for (const f of fs.readdirSync(THEMES_DIR).filter((x) => x.endsWith('.json'))) {
+    const id = f.slice(0, -5);
+    families.push(id);
+    const t = JSON.parse(fs.readFileSync(path.join(THEMES_DIR, f), 'utf8'));
+    const w = `app/src/themes/families/${f}`;
+    for (const k of ['name', 'accent', 'accentAlt', 'surface', 'surfaceAlt']) if (!t[k]) errors.push(`${w}: missing ${k}`);
+    if (t.ornament && t.ornament.length > 4096) errors.push(`${w}: ornament exceeds 4 KB`);
+    for (const surf of ['surface', 'surfaceAlt']) {
+      if (!t[surf]) continue;
+      if (contrast(TEXT, t[surf]) < 4.5) errors.push(`${w}: text on ${surf} contrast < 4.5`);
+      if (contrast(TEXT_DIM, t[surf]) < 4.5) errors.push(`${w}: dim text on ${surf} contrast < 4.5`);
+      if (t.accent && contrast(t.accent, t[surf]) < 4.5) errors.push(`${w}: accent on ${surf} contrast ${contrast(t.accent, t[surf]).toFixed(2)} < 4.5`);
+    }
+  }
+  return { errors, families };
+}
+
+export function contrast(a: string, b: string): number {
+  const L = (hex: string) => {
+    const n = hex.replace('#', '');
+    const rgb = [0, 2, 4].map((i) => parseInt(n.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2];
+  };
+  const [x, y] = [L(a), L(b)].sort((p, q) => q - p);
+  return (x + 0.05) / (y + 0.05);
+}
+
+export function checkAccentOverride(accent: string | undefined, family: string): string | null {
+  if (!accent) return null;
+  const t = JSON.parse(fs.readFileSync(path.join(THEMES_DIR, `${family}.json`), 'utf8'));
+  for (const surf of [t.surface, t.surfaceAlt]) if (contrast(accent, surf) < 4.5) return `theme.accent ${accent} contrast on ${surf} < 4.5`;
+  return null;
+}

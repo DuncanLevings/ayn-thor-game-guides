@@ -1,0 +1,102 @@
+# Writing style
+
+The reader is playing **right now**, glancing down at a ~3.9" screen between actions. Every line must earn its place.
+
+## The self-sufficiency rule (most important)
+
+**A step must be executable without researching anything.** The owner should never have to look up what a step means, where something is, or how to do it. Linking to an earlier step, a handbook topic or a database entry is fine, because those are part of the guide. "Go find out how" is not.
+
+Test every step against these questions. If any answer is "you'd have to look it up", the step isn't done:
+
+1. **Where?** The exact location, map, menu path or NPC, including how to get there if it's not obvious.
+2. **What exactly?** Item, unit and skill names; quantities; which options to pick.
+3. **How?** The actual actions in order: setup, controls or menu inputs where they're non-obvious, the team or gear to use.
+4. **How much / how long?** Numbers: levels, counts, costs, rates, time estimates.
+5. **Done when?** A concrete condition you can check in-game.
+6. **What if it goes wrong?** For hard or risky steps, the likely failure and the fix.
+
+### Too vague vs. self-sufficient
+
+> ❌ **Grind levels in the Item World.** Get your team stronger before the next chapter.
+> Done when: you feel ready.
+
+> ✅ **Optional: Level the main team to 40 in the Item World**
+> 1. Equip your main attacker's weapon, then talk to the **Item World** NPC (left of the Dimension Guide in the Pocket Netherworld) → **Enter** → pick that weapon.
+> 2. On each floor, defeat only the enemies near the start and take the **Gatekeeper** exit panel. Don't clear full floors.
+> 3. Every 10 floors, beat the **Item General** and leave via **Mr. Gency's Exit** to bank progress (see [Item World](hb:item-world#floors-and-exits)).
+> 4. Rotate the deployed units so everyone shares EXP. Keep healers on [Heal](db:skills/heal) duty.
+>
+> Rate: about 2–3 levels per 10 floors at this point.
+> Done when: all five main units are level 40+.
+
+The demo pack (`games/demo/`) is a **feature test fixture with fictional, deliberately thin text**. It's not a style reference. Follow this file.
+
+## Voice
+
+- **Imperative, second person.** "Buy…", "Clear…", "Equip…". Not "You may want to consider…".
+- **Concrete over vague.** Names, numbers, locations, menu paths. "Raise Item World floor to 30" not "go deeper".
+- **Why in one line, at most.** If the reason for an order matters ("do this before X because Y is lost"), say it in one sentence. No essays.
+- **Assume competence with genre basics**, explain game-specific mechanics only when a step needs them — and then link the database entry instead of re-explaining.
+- **Plain English.** Define abbreviations once in `game.json` `glossary`.
+
+## Step anatomy
+
+```markdown
+:::step{#id kind=... priority=...}
+### <Verb-first title, ≤ 60 chars>
+<Optional one-line why.>
+
+1. <Action>
+2. <Action>
+   - <Sub-detail only if needed>
+3. <Action>
+
+Done when: <checkable condition>
+:::
+```
+
+- **Title starts with a verb**: "Unlock the Cheat Shop", "Grind Item World to floor 100".
+- **Numbered sub-actions** for anything with 2+ actions. Max ~8; split the step if longer.
+- **One outcome per step.** If a step would get two checkboxes in your head, it's two steps.
+- `Done when:` — required for grinds, encouraged for everything else.
+- **Bold** in-game names of menus, NPCs, items on first mention in a step.
+
+## Grinds
+
+Every grind must answer, in this order:
+
+1. **What you get** (`grants`) — in concrete terms.
+2. **The loop** — exact setup (team, gear, map/location, settings) and the repeated actions.
+3. **Rate** — approximate yield per run/minute if known ("≈ 2 levels per run at this stage").
+4. **Done when** — a number.
+5. **If skipped** (`ifSkipped`) — what gets harder and what to do instead.
+
+Optional grinds title-prefix with `Optional:`.
+
+## Handbook topics
+
+The handbook teaches; steps instruct. A handbook topic explains a mechanic thoroughly enough that the player can make good decisions without the guide. It covers what it is, why it matters, how it works (with numbers), how to use it well, and common mistakes.
+
+- Write for someone who has never played the series unless `intake.md` says otherwise.
+- Explain attributes and stats by what they *do* in practice ("each point of X adds ~Y% damage to Z skills"), not just their names.
+- Steps reference topics with `learn="hb:..."` or inline `[text](hb:...)`. They don't re-explain them.
+
+## Boss & encounter steps
+
+- **Turn-based / tactical**: setup (team, levels, gear), threats (what kills you and when), plan (ordered actions per turn or phase), fallback (what to do if it goes wrong).
+- **Real-time / action**: the same structure, plus the boss's tells and the correct response to each, phase changes, and safe damage windows. If precise movement or timing still can't be captured in text, add a `::video` link *in addition to* the text.
+- **Permadeath games**: name which units are at risk and how to protect them (`risk=`), and when to save to a separate slot.
+
+## Spoilers
+
+- Phase titles past the current phase show `spoilerTitle` — keep it neutral ("Chapter 6").
+- Wrap boss names, recruitable character names, plot reveals and late-game unlock names in `:spoiler[...]` **unless** the reader necessarily already knows them at that point.
+- Mechanical info is not a spoiler. "This boss is weak to fire" is fine; *who* the boss is might not be.
+
+## Things not to do
+
+- No walls of prose. No "In this chapter we will…".
+- No tables wider than 2 columns in step bodies. Use lists or link a database.
+- No "see the wiki". The guide must be self-sufficient; sources go in `sources.md`.
+- No guessing dressed up as fact — use `verify=`.
+- No copy-pasted or lightly reworded text from other guides (see `research-and-sourcing.md`).

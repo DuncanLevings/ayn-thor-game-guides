@@ -1,0 +1,182 @@
+// Markdown → HTML for content packs, with this project's directives.
+// See docs/agents/content-schema.md for the directive reference.
+import { unified } from 'unified';
+import remarkParse from 'remark-parse';
+import remarkGfm from 'remark-gfm';
+import remarkDirective from 'remark-directive';
+import remarkRehype from 'remark-rehype';
+import rehypeStringify from 'rehype-stringify';
+import { visit, SKIP } from 'unist-util-visit';
+import { toString } from 'mdast-util-to-string';
+import type { Root, RootContent, Parent, Link, Image, Heading, Text } from 'mdast';
+
+export interface LinkRef {
+  kind: 'db' | 'step' | 'hb';
+  target: string; // db:"<db>/<entry>", step:"<id>", hb:"<topic>#<anchor>"
+}
+
+export interface RenderContext {
+  gameId: string;
+  file: string;
+  spoilerPrefix: string;
+  errors: string[];
+  links: LinkRef[];
+  skipnotes: string[];
+  whens: string[];
+  images: string[];
+  videos: string[];
+  spoilerCount: number;
+}
+
+const parser = unified().use(remarkParse).use(remarkGfm).use(remarkDirective);
+const KNOWN_TEXT = new Set(['spoiler']);
+const KNOWN_LEAF = new Set(['skipnote', 'callout', 'video']);
+const KNOWN_CONTAINER = new Set(['variant', 'step']);
+const CALLOUT_TYPES = new Set(['tip', 'warn', 'missable', 'danger']);
+
+export function parseMarkdown(src: string): Root {
+  return parser.parse(src) as Root;
+}
+
+export function slugify(text: string): string {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+function esc(s: string): string {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+type AnyNode = RootContent & { data?: Record<string, unknown>; attributes?: Record<string, string>; name?: string; children?: AnyNode[] };
+
+/** Mutates the tree: turns directives/links/images into hast-ready nodes. */
+function transform(tree: Root, ctx: RenderContext): void {
+  visit(tree, (node, index, parent) => {
+    const n = node as AnyNode;
+    const attrs = n.attributes ?? {};
+
+    if (n.type === 'textDirective') {
+      if (!KNOWN_TEXT.has(n.name!)) {
+        // Not a directive, e.g. "HP:MP" — restore as literal text.
+        const label = n.children?.length ? `[${toString(n as never)}]` : '';
+        const restored: Text = { type: 'text', value: `:${n.name}${label}` };
+        (parent as Parent).children.splice(index!, 1, restored);
+        return SKIP;
+      }
+      const id = `${ctx.spoilerPrefix}:${ctx.spoilerCount++}`;
+      n.data = { hName: 'span', hProperties: { className: ['spoiler'], 'data-sp': id, role: 'button', tabIndex: 0 } };
+      return;
+    }
+
+    if (n.type === 'leafDirective') {
+      if (!KNOWN_LEAF.has(n.name!)) {
+        ctx.errors.push(`${ctx.file}: unknown directive ::${n.name}`);
+        return;
+      }
+      if (n.name === 'skipnote') {
+        if (!attrs.of) ctx.errors.push(`${ctx.file}: ::skipnote missing of=`);
+        else ctx.skipnotes.push(attrs.of);
+        n.data = { hName: 'div', hProperties: { className: ['skipnote'], 'data-of': attrs.of ?? '', hidden: true } };
+      } else if (n.name === 'callout') {
+        const type = attrs.type ?? 'tip';
+        if (!CALLOUT_TYPES.has(type)) ctx.errors.push(`${ctx.file}: callout type "${type}" invalid`);
+        n.data = { hName: 'div', hProperties: { className: ['callout', `callout-${type}`] } };
+      } else if (n.name === 'video') {
+        const url = attrs.url ?? '';
+        if (!/^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(url)) ctx.errors.push(`${ctx.file}: ::video url must be a YouTube https URL (${url})`);
+        ctx.videos.push(url);
+        const title = attrs.title ?? 'Video';
+        const meta = [attrs.creator, attrs.length].filter(Boolean).join(' · ');
+        n.data = {
+          hName: 'a',
+          hProperties: { className: ['video'], href: url, target: '_blank', rel: ['noopener', 'noreferrer'] },
+          hChildren: [
+            { type: 'element', tagName: 'span', properties: { className: ['video-title'] }, children: [{ type: 'text', value: title }] },
+            { type: 'element', tagName: 'span', properties: { className: ['video-meta'] }, children: [{ type: 'text', value: meta }] },
+          ],
+        };
+      }
+      return;
+    }
+
+    if (n.type === 'containerDirective') {
+      if (n.name === 'step') {
+        ctx.errors.push(`${ctx.file}: nested :::step is not allowed`);
+        return;
+      }
+      if (!KNOWN_CONTAINER.has(n.name!)) {
+        ctx.errors.push(`${ctx.file}: unknown directive :::${n.name}`);
+        return;
+      }
+      if (!attrs.when) ctx.errors.push(`${ctx.file}: :::variant missing when=`);
+      else ctx.whens.push(attrs.when);
+      n.data = { hName: 'div', hProperties: { className: ['variant'], 'data-when': attrs.when ?? '' } };
+      return;
+    }
+
+    if (n.type === 'link') {
+      const link = n as unknown as Link;
+      const m = /^(db|step|hb):(.+)$/.exec(link.url);
+      if (m) {
+        const kind = m[1] as LinkRef['kind'];
+        const target = m[2];
+        ctx.links.push({ kind, target });
+        const route =
+          kind === 'db' ? `#/g/${ctx.gameId}/db/${target}` :
+          kind === 'step' ? `#/g/${ctx.gameId}/s/${target}` :
+          `#/g/${ctx.gameId}/hb/${target.replace('#', '/')}`;
+        link.url = route;
+        link.data = { hProperties: { 'data-ref': kind, 'data-target': target, className: [`ref-${kind}`] } };
+      } else if (/^https?:/.test(link.url)) {
+        link.data = { hProperties: { target: '_blank', rel: ['noopener', 'noreferrer'], className: ['ext'] } };
+      }
+      return;
+    }
+
+    if (n.type === 'image') {
+      const img = n as unknown as Image;
+      if (!img.url.startsWith('media/')) {
+        ctx.errors.push(`${ctx.file}: images must live in the pack's media/ folder (${img.url})`);
+      } else {
+        ctx.images.push(img.url.slice('media/'.length));
+        img.url = `content/${ctx.gameId}/${img.url}`;
+      }
+      if (!img.alt) ctx.errors.push(`${ctx.file}: image ${img.url} needs alt text`);
+      img.data = { hProperties: { loading: 'lazy', decoding: 'async', className: ['zoomable'] } };
+      return;
+    }
+
+    if (n.type === 'paragraph' && /^Done when:/.test(toString(n as never))) {
+      n.data = { hProperties: { className: ['done-when'] } };
+      return;
+    }
+
+    if (n.type === 'paragraph' && /^:{2,}[a-z]/.test(toString(n as never))) {
+      ctx.errors.push(`${ctx.file}: malformed directive "${toString(n as never).slice(0, 40)}…" (syntax is ::name[label]{attrs})`);
+      return;
+    }
+
+    if (n.type === 'heading') {
+      const h = n as unknown as Heading;
+      h.data = { hProperties: { id: slugify(toString(h)) } };
+    }
+  });
+}
+
+const mdToHast = unified().use(remarkRehype);
+const hastToHtml = unified().use(rehypeStringify);
+
+export function renderNodes(nodes: RootContent[], ctx: RenderContext): string {
+  const root: Root = { type: 'root', children: structuredClone(nodes) };
+  transform(root, ctx);
+  const hast = mdToHast.runSync(root);
+  return hastToHtml.stringify(hast as never);
+}
+
+export function renderInline(src: string, ctx: RenderContext): string {
+  const tree = parseMarkdown(src);
+  // Unwrap a single paragraph for inline-ish fields.
+  const html = renderNodes(tree.children, ctx);
+  return html.replace(/^<p>([\s\S]*)<\/p>$/, '$1');
+}
+
+export { esc, toString };

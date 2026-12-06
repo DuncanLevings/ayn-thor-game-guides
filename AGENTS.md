@@ -1,0 +1,86 @@
+# AGENTS.md — Ayn Thor Game Guides
+
+Read this first. It is the entry point for any AI agent (Codex, Claude Code, etc.) working in this repo.
+
+## What this project is
+
+A personal, offline-first **game guide web app** for the **Ayn Thor Max** (dual-screen Android handheld).
+The game runs on the top screen; the guide runs on the **bottom screen** (3.92" AMOLED, 1240×1080 at 369 dpi ≈ 538×468 CSS px, touch only).
+For single-screen games the guide simply stays on the bottom screen permanently.
+
+The guides are **not** generic wikis. Each game has:
+
+- A **Handbook**: how to play this game well. Every mechanic and attribute worth understanding.
+- A **Route**: ordered, checkable steps:
+  1. Start by getting X
+  2. Progress until Y
+  3. Grind Z until <concrete done condition>
+
+  Each step has enough detail to execute without looking anything else up, and links into the handbook for the "why".
+
+## Fixed decisions (do not relitigate without the owner)
+
+| Area | Decision |
+|---|---|
+| Delivery | Installable **PWA**, hosted on **GitHub Pages** (public repo), fully offline after first load |
+| Architecture | **One shared app** + **per-game content packs** (data only, no per-game code) |
+| Stack | **Preact + TypeScript + Vite**, `vite-plugin-pwa`, **Fuse.js**, Markdown compiled to JSON **at build time** |
+| Persistence | IndexedDB on device + **JSON export/import** backup. No cloud sync, no accounts |
+| Content source | Agent **researches**, writes **original** text, cites sources, flags uncertainty; owner verifies while playing |
+| Guide shape | **Handbook + walkthrough first**, databases second |
+| Default goal | **Full 100%**: every grind, collectible, boss, achievement, strongest possible state. Every *optional* grind is **skippable**, and skipping **adapts downstream** |
+| Difficulty | **Max difficulty** always. All targets and strategies calibrated for it |
+| Permadeath | Supported. Default policy **zero-loss** (reset/rewind on any death) |
+| Mods | Supported per game. The owner toggles active mods in the app; content uses `when` conditions |
+| Spoilers | **Progressive reveal** |
+| Media | Images sparingly (SVG preferred, strict size budget); YouTube links for real-time content text can't capture |
+| Theming | Per-game theme from a **series theme family** built into the app; status colours stay global |
+| Connectivity | Zero network dependency at runtime (except opening video links) |
+
+## Repo layout
+
+```
+AGENTS.md                  ← you are here
+CLAUDE.md                  ← pointer to this file for Claude Code
+docs/agents/               ← rules for agents (read the one matching your task)
+  guide-authoring.md       ← workflow for creating/extending a game guide
+  content-schema.md        ← THE content format (manifest, mods, handbook, phases, steps, databases, media)
+  writing-style.md         ← how to write steps, handbook topics, boss strategies
+  research-and-sourcing.md ← research, Thor compatibility, transcripts, verification, copyright
+  app-architecture.md      ← shared app spec (stack, storage, routing, caching, build)
+  ui-guidelines.md         ← bottom-screen UI, gestures, in-app help, themes
+  code-standards.md        ← code quality rules for app/ and scripts/
+docs/research/
+  source-registry.md       ← useful research sites; read before researching, add to it after
+templates/game-pack/       ← copy this to start a new game
+app/                       ← the shared Preact app (src/lib = logic and state, src/components, src/views, src/help)
+scripts/                   ← content compiler + validator (lib/pack.ts is the single compile path)
+games/<platform>/<slug>/   ← one content pack per game
+```
+
+Platform folder slugs: `pc`, `switch`, `3ds`, `nds`, `gba`, `gbc`, `ps1`, `ps2`, `psp`, `vita`, `gc`, `wii`, `wiiu`, `n64`, `snes`, `dreamcast`, `saturn`, `android`. Add new ones in lowercase kebab-case.
+
+Game slug: lowercase kebab-case of the exact edition, e.g. `games/pc/disgaea-5-complete/`.
+
+## Which doc to read
+
+| Task | Read |
+|---|---|
+| Create a new game guide | `guide-authoring.md` → `content-schema.md` → `writing-style.md` → `research-and-sourcing.md` |
+| Add/fix content in an existing guide | `content-schema.md`, `writing-style.md` |
+| Add a theme family | `ui-guidelines.md` → Themes |
+| Build or change the app or scripts | `code-standards.md`, `app-architecture.md`, `ui-guidelines.md`, `content-schema.md` |
+
+## Hard rules
+
+1. **Step IDs are permanent.** Progress is keyed on them. Never rename or reuse a published ID; deprecate instead.
+2. **Content packs contain data only.** No JS/TS/HTML in `games/`. If a game needs a feature, add it to the app generically.
+3. **Never copy text or images** from FAQs, wikis, transcripts or guides. Research, then write original instructions. Record sources.
+4. **Never invent facts.** If you're uncertain, mark the step `verify` and say what is uncertain.
+5. **Every optional grind needs** what it grants, a concrete done condition, and what happens if it's skipped.
+6. **100% coverage is checked, not assumed**: every achievement/collectible maps to a step or is excluded with a reason, for each supported mod setup.
+7. **Bottom-screen first**: no horizontal scrolling, no wide tables, ever. Design baseline is the measured bottom-screen viewport, 538×468 CSS px (DPR 2.30625), and it must still work at 538×412 (browser tab).
+8. **Ask the owner** at the checkpoints in `guide-authoring.md` (intake, route skeleton).
+9. **Any change to app interactions or badges updates the in-app help** (`app/src/help/`) in the same change.
+10. Run the validator (`npm run validate`) before declaring content done.
+11. **Code is professional-grade but simple**: maintainable, reusable, readable, fast on the device. No over-engineering for unlikely edge cases. See `code-standards.md`.

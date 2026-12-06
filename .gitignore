@@ -1,0 +1,6 @@
+node_modules/
+dist/
+app/public/content/
+*.log
+.DS_Store
+.claude/settings.local.json

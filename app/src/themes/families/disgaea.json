@@ -1,0 +1,11 @@
+{
+  "name": "Disgaea",
+  "accent": "#ff7ab6",
+  "accentAlt": "#ffc94d",
+  "surface": "#150d16",
+  "surfaceAlt": "#21142a",
+  "headingFont": "'Trebuchet MS', 'Segoe UI', system-ui, sans-serif",
+  "radius": "sharp",
+  "ornament": "<svg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M4 20c2-6 2-10 0-16 3 3 5 4 8 4s5-1 8-4c-2 6-2 10 0 16-3-2-5-3-8-3s-5 1-8 3z' fill='currentColor'/></svg>",
+  "libraryTile": "linear-gradient(135deg, #5a1146 0%, #1a0a1f 60%, #0a0508 100%)"
+}

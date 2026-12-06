@@ -1,0 +1,112 @@
+# App architecture
+
+The shared app that renders every content pack. It lives in `app/`. This doc is the spec; keep it in sync with the code.
+
+## Stack
+
+- **Preact + TypeScript + Vite** (use `preact/compat` only if a dependency needs it)
+- **vite-plugin-pwa** (Workbox): the app works with zero network after first load
+- **Fuse.js**: client-side fuzzy search
+- **unified / remark-parse / remark-directive / remark-gfm**: used **at build time only**
+- **idb-keyval** (or a thin IndexedDB wrapper): persistence
+- Hand-written CSS with custom properties (theme tokens). No CSS framework, no runtime CSS-in-JS.
+- Hosting: **GitHub Pages** via a GitHub Actions workflow on push to `main`. Vite `base` is set to the repo path.
+
+Keep runtime dependencies minimal. Each one must justify its cost in battery and RAM on the Thor.
+
+## Build pipeline
+
+```
+games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id>/
+                                            ├─ manifest.json
+                                            ├─ phases/<phase-id>.json     (pre-rendered HTML + step metadata + when-conditions)
+                                            ├─ handbook/<topic-id>.json
+                                            ├─ data/<db-id>.json
+                                            ├─ media/*                    (copied, size-checked)
+                                            └─ search-index.json          (pre-built Fuse index)
+                                          app/public/content/library.json (all games: id, title, series, platform, status, theme)
+```
+
+- Markdown → HTML happens at build time. The device never parses Markdown.
+- `when` expressions are compiled to a small AST, evaluated at runtime against the active mods.
+- `scripts/validate-content.ts` (`npm run validate`) enforces every **MUST** in `content-schema.md`:
+  - IDs are unique and permanent (compared against the previous build's ID list to catch renames)
+  - required attributes are present
+  - all link targets exist (`db:` / `step:` / `hb:` / `affects` / `requires` / `skipnote of=` / `learn`)
+  - `when` expressions parse and reference declared mods
+  - coverage is complete for vanilla and each declared mod
+  - the `phases`/`handbook` lists match the files
+  - media budgets hold
+  - the theme family exists and passes the contrast checks
+- It runs in CI, and a failing validation blocks deploy. `research/` folders are never copied to the build.
+
+## Offline & caching
+
+- **Precached** (available offline immediately): the app shell, library, help, and every game's text content (manifest, phases, handbook, data, search index).
+- **Media**: cached at runtime per game. The game's settings have a **"Make available offline"** toggle that pre-fetches all of its media. It's on by default for any game opened while online.
+- **Videos**: never cached. They open in the YouTube app/browser. When offline, the link shows "needs internet".
+
+## Routing (hash-based for GitHub Pages)
+
+| Route | View |
+|---|---|
+| `#/` | Library: games grouped by series, themed tiles, "continue" on last played |
+| `#/g/:game` | Resume: last position, or the first incomplete step |
+| `#/g/:game/p/:phase` | Phase view (step list) |
+| `#/g/:game/p/:phase/s/:step` | Phase view scrolled to a step |
+| `#/g/:game/hb` | Handbook index |
+| `#/g/:game/hb/:topic` | Handbook topic (with `#anchor` support) |
+| `#/g/:game/db` | Database index |
+| `#/g/:game/db/:db` | Database list (cards, filter, search) |
+| `#/g/:game/db/:db/:entry` | Entry card |
+| `#/g/:game/search?q=` | Search (steps, handbook, databases; spoiler- and mod-aware) |
+| `#/g/:game/progress` | Progress: % per phase, coverage %, skipped list, open missables |
+| `#/g/:game/notes` | Personal notes |
+| `#/g/:game/settings` | Game settings: **active mods**, offline media, reset progress |
+| `#/settings` | Global: font size, theme variant (normal/dim), haptics, export/import, storage status, **Device info**, preview presets |
+| `#/help` | How to use the app |
+
+Navigation history persists across restarts (the last route per game is stored).
+
+## Persistence
+
+IndexedDB, one record per game plus a global settings record:
+
+```ts
+interface GameProgress {
+  progressSchemaVersion: 1;
+  gameId: string;
+  activeMods: string[];              // mod ids from game.json
+  steps: Record<string, { status: 'done' | 'skipped'; at: string }>;
+  revealedSpoilers: string[];
+  reachedPhases: string[];           // drives progressive reveal
+  pinned: string[];                  // db entries / handbook topics pinned for quick access
+  lastRoute: string;
+  notes: string;
+}
+```
+
+- Call `navigator.storage.persist()` on first run, and show the result in Settings.
+- **Export**: one JSON file with settings plus all games' progress (`thor-guides-backup-YYYY-MM-DD.json`). **Import**: validate the schema version, show a summary of the games and steps affected, confirm, then merge (newest status per step wins; notes are appended if they differ). Merging into an empty device is a full restore.
+- Write-through on every change (debounced ~300 ms), so nothing is lost if the app is killed.
+
+## Behaviour that matters
+
+- **Resume**: opening a game lands on the first step that is neither done nor skipped (and is visible under the active mods) in the current phase.
+- **Progressive reveal**: a phase is *reached* when any of its steps is done/skipped, or the user taps "Start this phase". Phases beyond the next unreached one show only `spoilerTitle`. Database entries and handbook topics whose `firstSeen` is unreached are hidden from lists and search.
+- **Mods**: changing active mods re-evaluates every `when`. Progress is never deleted. Steps hidden by the new mod set keep their status and reappear if the mod set changes back. A game with mods asks for the mod setup on first open, defaulting to vanilla.
+- **Skip propagation**: when a step with `affects` is skipped, each affected step shows a banner ("You skipped *<title>* — <ifSkipped>") plus any matching `::skipnote`. Un-skipping removes them.
+- **Missables / risk**: steps with `missable` or `risk` show badges. The phase header counts open missables.
+- **Themes**: entering a game applies its family tokens (plus the accent override) via CSS custom properties on the root. The library uses each game's tile style.
+- **Updates**: when a new service worker is available, show a small "Update available — reload" bar. Never auto-reload mid-session.
+- **Content updates must not break progress**: unknown step IDs in saved progress are kept, just not shown.
+
+## Desktop preview mode
+
+`?preview=thor` (or a Settings toggle on desktop) renders the app inside a frame sized to the Thor bottom screen, at the measured CSS size and DPR, with the presets from `ui-guidelines.md`: `thor` 538×468 @ DPR 2.30625 (default), `thor-browser` 538×412, `thor-lineage` 620×540 @ DPR 2. Optionally show a mock top screen (833×468) above it for realism. All UI testing happens here before the device arrives.
+
+## Non-goals
+
+- No backend, accounts, analytics or telemetry.
+- No per-game code paths. If a game needs something special, generalise it into the schema.
+- No runtime fetches outside the app's own origin (video links open externally, so they don't count).

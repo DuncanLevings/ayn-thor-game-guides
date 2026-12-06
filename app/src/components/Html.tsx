@@ -1,0 +1,78 @@
+// Renders pre-compiled content HTML and wires up its interactive bits:
+// mod variants, skip notes, spoilers, cross-links (open in sheets), images, offline video state.
+import { useLayoutEffect, useRef } from 'preact/hooks';
+import type { GameManifest } from '../content-types';
+import { evalWhen } from '../lib/when';
+import { revealSpoiler, type GameProgress } from '../lib/store';
+import { navigate } from '../lib/router';
+import { openSheet, online, haptic } from '../lib/ui';
+
+interface Props {
+  html: string;
+  m: GameManifest;
+  prog: GameProgress;
+  class?: string;
+  inline?: boolean;
+}
+
+export function Html({ html, m, prog, class: cls, inline }: Props) {
+  const ref = useRef<HTMLDivElement>(null);
+  const isOnline = online.value;
+
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    el.querySelectorAll<HTMLElement>('.variant').forEach((v) => {
+      const when = v.dataset.when ?? '';
+      v.hidden = !evalWhen(when, prog.activeMods);
+      const names = [...when.matchAll(/mod:([a-z0-9-]+)/g)].map((x) => m.mods.find((d) => d.id === x[1])?.name ?? x[1]);
+      v.dataset.label = names.length ? (when.startsWith('!') ? `Without ${names.join(', ')}` : names.join(' + ')) : 'Vanilla';
+    });
+    el.querySelectorAll<HTMLElement>('.skipnote').forEach((n) => {
+      n.hidden = prog.steps[n.dataset.of ?? '']?.status !== 'skipped';
+    });
+    el.querySelectorAll<HTMLElement>('.spoiler').forEach((s) => {
+      s.classList.toggle('revealed', prog.revealedSpoilers.includes(s.dataset.sp ?? ''));
+    });
+    el.querySelectorAll<HTMLElement>('a.video').forEach((a) => a.classList.toggle('offline', !isOnline));
+  }, [html, prog, isOnline]);
+
+  function onClick(e: MouseEvent) {
+    const t = e.target as HTMLElement;
+    const sp = t.closest<HTMLElement>('.spoiler');
+    if (sp && !sp.classList.contains('revealed')) {
+      e.preventDefault();
+      e.stopPropagation();
+      haptic();
+      revealSpoiler(m.id, sp.dataset.sp ?? '');
+      return;
+    }
+    const a = t.closest<HTMLAnchorElement>('a[data-ref]');
+    if (a) {
+      e.preventDefault();
+      e.stopPropagation();
+      const kind = a.dataset.ref;
+      const target = a.dataset.target ?? '';
+      if (kind === 'hb') {
+        const [topic, anchor] = target.split('#');
+        openSheet({ kind: 'hb', game: m.id, topic, anchor });
+      } else if (kind === 'db') {
+        const [db, entry] = target.split('/');
+        if (entry) openSheet({ kind: 'db', game: m.id, db, entry });
+        else navigate(`/g/${m.id}/db/${db}`);
+      } else if (kind === 'step') {
+        const s = m.steps[target];
+        if (s) navigate(`/g/${m.id}/p/${s.phase}/s/${s.id}`);
+      }
+      return;
+    }
+    const img = t.closest<HTMLImageElement>('img.zoomable');
+    if (img) {
+      e.stopPropagation();
+      openSheet({ kind: 'image', src: img.src, alt: img.alt });
+    }
+  }
+
+  const Tag = inline ? 'span' : 'div';
+  return <Tag ref={ref as never} class={`content ${cls ?? ''}`} onClick={onClick} dangerouslySetInnerHTML={{ __html: html }} />;
+}

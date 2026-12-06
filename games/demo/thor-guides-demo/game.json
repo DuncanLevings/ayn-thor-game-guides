@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "thor-guides-demo",
+  "title": "Demo Quest (feature tour)",
+  "series": "demo",
+  "platform": "demo",
+  "edition": "Fictional game used to demo and test every guide feature",
+  "demo": true,
+  "status": "in-progress",
+  "writtenThrough": "01-first-steps",
+  "goal": "full-100",
+  "thor": { "runsVia": "Imaginary emulator", "compat": "great", "notes": "Demo only.", "verified": false },
+  "difficulty": { "setting": "Nightmare", "notes": "All targets assume Nightmare." },
+  "permadeath": { "enabled": true, "policy": "zero-loss", "rewind": "Time Crystal" },
+  "theme": { "family": "default" },
+  "mods": [
+    {
+      "id": "rebalance-plus",
+      "name": "Rebalance Plus",
+      "version": "2.1",
+      "url": "https://example.com/rebalance-plus",
+      "summary": "Rebalances grinding and adds a bonus dungeon.",
+      "changes": ["rebalance", "new-content"],
+      "thorCompat": "unknown",
+      "achievements": "Still unlock"
+    }
+  ],
+  "phases": ["00-setup", "01-first-steps", "02-the-tower"],
+  "handbook": ["01-basics", "02-permadeath"],
+  "databases": [
+    {
+      "id": "items",
+      "title": "Items",
+      "file": "data/items.json",
+      "summaryFields": ["type", "effect"],
+      "searchFields": ["name", "effect"],
+      "fields": [
+        { "key": "type", "label": "Type", "kind": "enum" },
+        { "key": "effect", "label": "Effect", "kind": "text" },
+        { "key": "price", "label": "Price", "kind": "number" },
+        { "key": "foundIn", "label": "Found in", "kind": "list" }
+      ]
+    }
+  ],
+  "glossary": { "XP": "Experience points", "TC": "Time Crystal — rewinds a turn" }
+}

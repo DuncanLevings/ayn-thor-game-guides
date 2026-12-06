@@ -1,0 +1,77 @@
+// "How to use" — the app's own manual. Update this in the same change as any interaction or badge change.
+import { TopBar } from '../components/Chrome';
+import { Icon } from '../components/Icon';
+
+export function HelpView() {
+  return (
+    <div class="screen">
+      <TopBar title="How to use" back="/" />
+      <main class="page help">
+        <section>
+          <h2>The basics</h2>
+          <p>Each game has a <strong>Route</strong> (ordered steps to follow), a <strong>Handbook</strong> (how the game's mechanics work), <strong>Data</strong> (lookup databases), <strong>Progress</strong> and <strong>More</strong> (notes, search, game settings) in the bottom bar.</p>
+          <p>Tap <strong><Icon name="next" size={14} /> Next</strong> from anywhere to jump to your first unfinished step. Opening a game returns you to where you left off.</p>
+        </section>
+
+        <section>
+          <h2>Steps</h2>
+          <table class="help-table">
+            <tbody>
+              <tr><th>Tap the title</th><td>Expand / collapse the step</td></tr>
+              <tr><th>Tap the circle</th><td>Mark done (tap again to undo)</td></tr>
+              <tr><th>Swipe right</th><td>Mark done</td></tr>
+              <tr><th>Swipe left</th><td>Skip</td></tr>
+              <tr><th>Long-press, or <Icon name="more" size={14} /></th><td>Actions: done, skip, reset, add note, copy link</td></tr>
+            </tbody>
+          </table>
+          <p>Every action shows an <strong>Undo</strong> toast for a few seconds. Expanded steps also have Done / Skip / Reset buttons.</p>
+        </section>
+
+        <section>
+          <h2>Skipping</h2>
+          <p>Optional grinds can be skipped at any time. Later steps that depend on a skipped one show an <span class="impact-sample">amber note</span> explaining what's harder and what to do instead. Unskip from the step or from <strong>Progress → Skipped</strong>.</p>
+        </section>
+
+        <section>
+          <h2>Badges</h2>
+          <ul class="badge-legend">
+            <li><span class="badge b-priority">optional</span> / <span class="badge b-priority">recommended</span> Not needed for the main route; skippable.</li>
+            <li><span class="badge b-est">30m</span> Estimated play time.</li>
+            <li><span class="badge b-missable"><Icon name="warn" size={13} /> Missable</span> Lost forever if you pass the deadline shown.</li>
+            <li><span class="badge b-risk"><Icon name="skull" size={13} /> Risk</span> A character can permanently die here.</li>
+            <li><span class="badge b-verify">? Unverified</span> The guide isn't fully sure; details inside the step.</li>
+            <li><span class="badge b-mod"><Icon name="mod" size={13} /> Mod</span> Only applies with (or without) a mod.</li>
+            <li><span class="badge b-skipped">Skipped</span> You skipped this step.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Spoilers</h2>
+          <p>Phases ahead of your progress are locked and show only a neutral title. Tap one to reveal it on purpose. Hidden text inside steps looks <span class="spoiler">like this</span>. Tap it to reveal (it stays revealed). Handbook topics and data entries unlock as you reach them.</p>
+        </section>
+
+        <section>
+          <h2>Links and lookups</h2>
+          <p><span class="ref-sample">Underlined links</span> open handbook topics or data entries in a panel without leaving the step. Drag the panel's handle down, tap outside, or tap <Icon name="close" size={14} /> to close it. <strong>Read first</strong> chips link the mechanics a step relies on. Long-press a data entry to pin it to the top of the Data tab.</p>
+          <p>Video links (<Icon name="play" size={14} />) need internet and open in YouTube. Images open full screen. Pinch to zoom.</p>
+        </section>
+
+        <section>
+          <h2>Mods</h2>
+          <p>For games with mods, pick your active mods in <strong>More → Game settings</strong>. Steps, handbook sections and data change to match. Your progress is kept when you switch. The <Icon name="mod" size={14} /> chip in the top bar shows how many mods are active.</p>
+        </section>
+
+        <section>
+          <h2>Backups and offline use</h2>
+          <p>Everything works offline once loaded, and progress is saved on the device as you go. Use <strong>Settings → Backup → Export</strong> now and then. <strong>Import</strong> merges a backup in, keeping the newest status for each step.</p>
+          <p>When an update is available, a bar appears at the bottom. Tap <strong>Reload</strong> when convenient. It never reloads by itself.</p>
+        </section>
+
+        <section>
+          <h2>Getting it on the Thor's bottom screen</h2>
+          <p>Open the site in Chrome, then use <strong>⋮ → Add to Home screen / Install app</strong> so it runs full screen without the address bar. Then use your display-switcher app to put it on the bottom screen. <strong>Settings → Device info</strong> shows the screen size the app sees.</p>
+        </section>
+      </main>
+    </div>
+  );
+}

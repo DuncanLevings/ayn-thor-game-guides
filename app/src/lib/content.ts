@@ -1,0 +1,156 @@
+// Content loading (with in-memory cache) and derived game logic.
+import { useEffect, useState } from 'preact/hooks';
+import type {
+  Library, GameManifest, CompiledPhase, CompiledHandbook, CompiledDb, SearchDoc, StepMeta, PhaseMeta, DbEntry,
+} from '../content-types';
+import { evalWhen } from './when';
+import type { GameProgress } from './store';
+
+const cache = new Map<string, Promise<unknown>>();
+
+function load<T>(path: string): Promise<T> {
+  let p = cache.get(path) as Promise<T> | undefined;
+  if (!p) {
+    p = fetch(`content/${path}`).then((r) => {
+      if (!r.ok) throw new Error(`${r.status} loading ${path}`);
+      return r.json() as Promise<T>;
+    });
+    p.catch(() => cache.delete(path));
+    cache.set(path, p);
+  }
+  return p;
+}
+
+export const loadLibrary = () => load<Library>('library.json');
+export const loadManifest = (g: string) => load<GameManifest>(`${g}/manifest.json`);
+export const loadPhase = (g: string, p: string) => load<CompiledPhase>(`${g}/phases/${p}.json`);
+export const loadHandbook = (g: string, t: string) => load<CompiledHandbook>(`${g}/handbook/${t}.json`);
+export const loadDb = (g: string, d: string) => load<CompiledDb>(`${g}/data/${d}.json`);
+export const loadSearch = (g: string) => load<{ docs: SearchDoc[]; index: unknown }>(`${g}/search.json`);
+
+export interface Async<T> { data?: T; error?: Error; loading: boolean }
+
+export function useAsync<T>(fn: () => Promise<T>, deps: unknown[]): Async<T> {
+  const [state, setState] = useState<Async<T>>({ loading: true });
+  useEffect(() => {
+    let alive = true;
+    setState((s) => ({ data: s.data, loading: true }));
+    fn().then(
+      (data) => alive && setState({ data, loading: false }),
+      (error: Error) => alive && setState({ error, loading: false }),
+    );
+    return () => { alive = false; };
+  }, deps);
+  return state;
+}
+
+// ---------- derived logic
+
+export function phaseIndex(m: GameManifest, phaseId: string): number {
+  return m.phases.findIndex((p) => p.id === phaseId);
+}
+
+export function phaseVisible(p: PhaseMeta, mods: string[]): boolean {
+  return evalWhen(p.when, mods);
+}
+
+export function stepVisible(m: GameManifest, s: StepMeta, mods: string[]): boolean {
+  if (s.deprecated) return false;
+  const phase = m.phases.find((p) => p.id === s.phase);
+  return evalWhen(s.when, mods) && (!phase || evalWhen(phase.when, mods));
+}
+
+export function visibleSteps(m: GameManifest, p: PhaseMeta, mods: string[]): StepMeta[] {
+  if (!phaseVisible(p, mods)) return [];
+  return p.steps.map((id) => m.steps[id]).filter((s) => stepVisible(m, s, mods));
+}
+
+/** Highest phase index the player has reached (via explicit reveal or any step status). */
+export function maxReachedIndex(m: GameManifest, prog: GameProgress): number {
+  let max = 0;
+  m.phases.forEach((p, i) => {
+    if (prog.reachedPhases.includes(p.id) || p.steps.some((s) => prog.steps[s])) max = Math.max(max, i);
+  });
+  return max;
+}
+
+/** A phase is open (full title/content shown) if reached, or it's the next one. */
+export function phaseOpen(m: GameManifest, prog: GameProgress, phaseId: string): boolean {
+  return phaseIndex(m, phaseId) <= maxReachedIndex(m, prog) + 1;
+}
+
+/** firstSeen gating for handbook topics, db entries and search docs. */
+export function gateOpen(m: GameManifest, prog: GameProgress, firstSeen?: string): boolean {
+  if (!firstSeen) return true;
+  const i = phaseIndex(m, firstSeen);
+  return i < 0 || i <= maxReachedIndex(m, prog);
+}
+
+export function nextStep(m: GameManifest, prog: GameProgress): StepMeta | undefined {
+  for (const p of m.phases) {
+    for (const s of visibleSteps(m, p, prog.activeMods)) if (!prog.steps[s.id]) return s;
+  }
+  return undefined;
+}
+
+export function phaseStats(m: GameManifest, prog: GameProgress, p: PhaseMeta) {
+  const steps = visibleSteps(m, p, prog.activeMods);
+  let done = 0, skipped = 0, openMissables = 0;
+  for (const s of steps) {
+    const st = prog.steps[s.id]?.status;
+    if (st === 'done') done++;
+    else if (st === 'skipped') skipped++;
+    else if (s.missable) openMissables++;
+  }
+  return { total: steps.length, done, skipped, openMissables, complete: steps.length > 0 && done + skipped === steps.length };
+}
+
+export function gameStats(m: GameManifest, prog: GameProgress) {
+  let total = 0, done = 0, skipped = 0;
+  for (const p of m.phases) {
+    const s = phaseStats(m, prog, p);
+    total += s.total; done += s.done; skipped += s.skipped;
+  }
+  return { total, done, skipped, pct: total ? Math.round((done / total) * 100) : 0 };
+}
+
+/** Skipped steps whose `affects` includes this step. */
+export function skipImpacts(m: GameManifest, prog: GameProgress, stepId: string): StepMeta[] {
+  return Object.values(m.steps).filter(
+    (s) => prog.steps[s.id]?.status === 'skipped' && s.affects?.includes(stepId) && stepVisible(m, s, prog.activeMods),
+  );
+}
+
+export function unmetRequires(m: GameManifest, prog: GameProgress, s: StepMeta): StepMeta[] {
+  return (s.requires ?? []).map((id) => m.steps[id]).filter((r) => r && !prog.steps[r.id]);
+}
+
+export function coverageStats(m: GameManifest, prog: GameProgress) {
+  const calc = (items: GameManifest['coverage']['achievements']) => {
+    const vis = items.filter((i) => evalWhen(i.when, prog.activeMods));
+    const counted = vis.filter((i) => !i.excluded);
+    const got = counted.filter((i) => i.steps?.length && i.steps.every((s) => prog.steps[s]?.status === 'done'));
+    return { total: counted.length, got: got.length, excluded: vis.length - counted.length, items: vis };
+  };
+  return { achievements: calc(m.coverage.achievements), collectibles: calc(m.coverage.collectibles) };
+}
+
+/** Resolve a db entry with mod variants applied. */
+export function resolveEntry(e: DbEntry, mods: string[]): DbEntry {
+  if (!e.variants) return e;
+  let out = { ...e };
+  for (const [when, patch] of Object.entries(e.variants)) if (evalWhen(when, mods)) out = { ...out, ...patch };
+  return out;
+}
+
+export function parseEst(est?: string): number {
+  if (!est) return 0;
+  const m = /^(?:(\d+)h)?(?:(\d+)m)?$/.exec(est);
+  return m ? Number(m[1] ?? 0) * 60 + Number(m[2] ?? 0) : 0;
+}
+
+export function fmtMinutes(min: number): string {
+  if (!min) return '';
+  const h = Math.floor(min / 60), m = min % 60;
+  return h ? `${h}h${m ? ` ${m}m` : ''}` : `${m}m`;
+}

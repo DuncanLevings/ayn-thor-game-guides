@@ -1,0 +1,125 @@
+// A walkthrough step: check circle, title, badges. Tap to expand, long-press for actions,
+// swipe right = done, swipe left = skip. Every gesture also has a visible button.
+import { useEffect, useRef } from 'preact/hooks';
+import type { GameManifest, StepMeta } from '../content-types';
+import type { GameProgress } from '../lib/store';
+import { skipImpacts, unmetRequires } from '../lib/content';
+import { changeStepStatus, stepPath } from '../lib/actions';
+import { useGestures, SWIPE_THRESHOLD } from '../lib/gestures';
+import { openSheet } from '../lib/ui';
+import { Html } from './Html';
+import { Icon } from './Icon';
+import { Badges } from './Badges';
+
+interface Props {
+  m: GameManifest;
+  prog: GameProgress;
+  s: StepMeta;
+  titleHtml: string;
+  html: string;
+  expanded: boolean;
+  onToggle: () => void;
+  highlight?: boolean;
+}
+
+export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, highlight }: Props) {
+  const status = prog.steps[s.id]?.status;
+
+  // Auto-collapse when the step becomes done/skipped (not on mount, so done steps can still be reopened).
+  const prevStatus = useRef(status);
+  useEffect(() => {
+    if (status && status !== prevStatus.current && expanded) onToggle();
+    prevStatus.current = status;
+  }, [status]);
+
+  const openActions = () => openSheet({ kind: 'step', game: m.id, step: s.id, phase: s.phase });
+  const { dx, handlers } = useGestures({
+    onTap: onToggle,
+    onLongPress: openActions,
+    onSwipe: (dir) => changeStepStatus(m, s, dir === 'right' ? 'done' : 'skipped'),
+  });
+  const swipeClass = dx === 0 ? '' : `${dx > 0 ? 'done' : 'skip'}${Math.abs(dx) >= SWIPE_THRESHOLD ? '' : '-pre'}`;
+
+  return (
+    <article id={`step-${s.id}`} class={`step ${status ? `is-${status}` : ''} ${expanded ? 'is-open' : ''} ${highlight ? 'is-target' : ''}`}>
+      <div class={`swipe-bg ${swipeClass}`} aria-hidden="true">
+        <span><Icon name="check" /> Done</span>
+        <span>Skip <Icon name="skip" /></span>
+      </div>
+      <header class="step-head" style={dx ? { transform: `translateX(${dx}px)` } : undefined}>
+        <button
+          class="check" aria-pressed={status === 'done'}
+          aria-label={status === 'done' ? `Undo done: ${s.title}` : `Mark done: ${s.title}`}
+          onClick={() => changeStepStatus(m, s, status === 'done' ? null : 'done')}
+        >
+          {status === 'done' && <Icon name="check" />}
+          {status === 'skipped' && <Icon name="skip" size={18} />}
+        </button>
+        <div
+          class="step-title-area" role="button" tabIndex={0} aria-expanded={expanded} {...handlers}
+          onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onToggle(); } }}
+        >
+          <h3 class="step-title"><Html inline html={titleHtml} m={m} prog={prog} /></h3>
+          <Badges m={m} s={s} status={status} />
+        </div>
+        <button class="icon-btn step-more" aria-label="Step actions" onClick={openActions}>
+          <Icon name="more" />
+        </button>
+      </header>
+      {expanded && <StepBody m={m} prog={prog} s={s} html={html} status={status} />}
+    </article>
+  );
+}
+
+function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GameProgress; s: StepMeta; html: string; status?: string }) {
+  const impacts = skipImpacts(m, prog, s.id);
+  const missingReqs = unmetRequires(m, prog, s);
+  const showIfSkipped = s.ifSkipped && s.priority !== 'required';
+
+  return (
+    <div class="step-body">
+      {impacts.map((i) => (
+        <div class="impact" key={i.id}><strong>You skipped “{i.title}”.</strong> {i.ifSkipped}</div>
+      ))}
+      {missingReqs.length > 0 && (
+        <div class="callout callout-warn">
+          Do first: {missingReqs.map((r, i) => (
+            <span key={r.id}>{i > 0 && ', '}<a href={`#${stepPath(m, r)}`}>{r.title}</a></span>
+          ))}
+        </div>
+      )}
+      {s.missable && <div class="callout callout-missable"><strong>Missable:</strong> {s.missable}</div>}
+      {s.risk && <div class="callout callout-danger"><strong>Risk:</strong> {s.risk}</div>}
+      {s.verify && <div class="verify-note"><strong>Unverified:</strong> {s.verify}</div>}
+      {s.learn?.length ? <LearnChips m={m} learn={s.learn} /> : null}
+      <Html html={html} m={m} prog={prog} />
+      {(s.grants || showIfSkipped) && (
+        <dl class="step-meta">
+          {s.grants && <><dt>Gives</dt><dd>{s.grants}</dd></>}
+          {showIfSkipped && <><dt>If skipped</dt><dd>{s.ifSkipped}</dd></>}
+        </dl>
+      )}
+      <div class="step-actions">
+        {status !== 'done' && <button class="btn primary" onClick={() => changeStepStatus(m, s, 'done')}><Icon name="check" size={18} /> Done</button>}
+        {!status && <button class="btn" onClick={() => changeStepStatus(m, s, 'skipped')}><Icon name="skip" size={18} /> Skip</button>}
+        {status && <button class="btn" onClick={() => changeStepStatus(m, s, null)}><Icon name="reset" size={18} /> Reset</button>}
+      </div>
+    </div>
+  );
+}
+
+function LearnChips({ m, learn }: { m: GameManifest; learn: string[] }) {
+  return (
+    <div class="chips">
+      {learn.map((l) => {
+        const [topic, anchor] = l.replace(/^hb:/, '').split('#');
+        const title = m.handbook.find((h) => h.id === topic)?.title ?? topic;
+        return (
+          <button key={l} class="chip" onClick={() => openSheet({ kind: 'hb', game: m.id, topic, anchor })}>
+            <Icon name="book" size={15} /> Read first: {title}
+          </button>
+        );
+      })}
+    </div>
+  );
+}

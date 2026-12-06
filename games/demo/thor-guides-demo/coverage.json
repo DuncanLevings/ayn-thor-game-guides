@@ -1,0 +1,13 @@
+{
+  "achievements": [
+    { "id": "first-win", "name": "First Victory", "desc": "Win your first battle." },
+    { "id": "slime-hunter", "name": "Slime Hunter", "desc": "Defeat 100 slimes." },
+    { "id": "tower-top", "name": "Top of the Tower", "desc": "Clear the tower.", "steps": ["02-the-tower-boss"] },
+    { "id": "online-duel", "name": "Online Duelist", "excluded": "Online servers shut down (demo example of an exclusion)." },
+    { "id": "bonus-dungeon", "name": "Bonus Delver", "desc": "Clear the mod's bonus dungeon.", "when": "mod:rebalance-plus", "steps": ["01-first-steps-bonus-dungeon"] }
+  ],
+  "collectibles": [
+    { "id": "ally-mira", "group": "Recruitable allies", "name": "Mira" },
+    { "id": "sword-dawn", "group": "Legendary weapons", "name": "Dawn Blade" }
+  ]
+}

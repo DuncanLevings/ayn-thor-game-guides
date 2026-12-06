@@ -1,0 +1,194 @@
+// Compiled content format: what scripts/build-content.ts writes to app/public/content
+// and what the app reads at runtime. Shared by build scripts and app.
+
+export const STEP_KINDS = ['story', 'prep', 'grind', 'collect', 'boss', 'recruit', 'unlock', 'achievement', 'info'] as const;
+export const PRIORITIES = ['required', 'recommended', 'optional'] as const;
+export const COMPAT = ['unknown', 'great', 'good', 'playable', 'poor', 'broken'] as const;
+export const DEATH_RISK = ['low', 'medium', 'high'] as const;
+
+export type StepKind = (typeof STEP_KINDS)[number];
+export type Priority = (typeof PRIORITIES)[number];
+export type Compat = (typeof COMPAT)[number];
+export type DeathRisk = (typeof DEATH_RISK)[number];
+
+export interface ModDef {
+  id: string;
+  name: string;
+  version?: string;
+  url?: string;
+  summary?: string;
+  changes?: string[];
+  conflictsWith?: string[];
+  requires?: string[];
+  thorCompat?: Compat;
+  achievements?: string;
+}
+
+export interface ThemeRef {
+  family: string;
+  accent?: string;
+}
+
+export interface DbField {
+  key: string;
+  label: string;
+  kind: 'text' | 'number' | 'enum' | 'bool' | 'ref' | 'list';
+  ref?: string;
+}
+
+export interface DbDef {
+  id: string;
+  title: string;
+  file: string;
+  summaryFields?: string[];
+  searchFields?: string[];
+  fields: DbField[];
+}
+
+/** Lightweight per-step metadata kept in the manifest (for progress, skip propagation, Next). */
+export interface StepMeta {
+  id: string;
+  phase: string;
+  title: string;
+  kind: StepKind;
+  priority: Priority;
+  est?: string;
+  missable?: string;
+  grants?: string;
+  ifSkipped?: string;
+  affects?: string[];
+  requires?: string[];
+  learn?: string[];
+  achievement?: string[];
+  collects?: string[];
+  verify?: string;
+  when?: string;
+  risk?: string;
+  deprecated?: string;
+}
+
+export interface PhaseMeta {
+  id: string;
+  title: string;
+  spoilerTitle: string;
+  summary?: string;
+  est?: string;
+  recommendedLevel?: string;
+  deathRisk?: DeathRisk;
+  when?: string;
+  steps: string[];
+}
+
+export interface HandbookMeta {
+  id: string;
+  title: string;
+  summary?: string;
+  firstSeen?: string;
+  when?: string;
+}
+
+export interface CoverageItem {
+  id: string;
+  name: string;
+  desc?: string;
+  group?: string;
+  steps?: string[];
+  excluded?: string;
+  when?: string;
+}
+
+export interface GameManifest {
+  schemaVersion: 1;
+  id: string;
+  title: string;
+  series: string;
+  platform: string;
+  edition: string;
+  status: 'draft' | 'in-progress' | 'complete';
+  demo?: boolean;
+  writtenThrough: string | null;
+  goal: string;
+  thor?: { runsVia?: string; compat?: Compat; notes?: string; verified?: boolean };
+  difficulty?: { setting?: string; notes?: string };
+  permadeath?: { enabled: boolean; policy?: string; rewind?: string };
+  theme: ThemeRef;
+  mods: ModDef[];
+  glossary: Record<string, string>;
+  databases: DbDef[];
+  phases: PhaseMeta[];
+  handbook: HandbookMeta[];
+  steps: Record<string, StepMeta>;
+  coverage: { achievements: CoverageItem[]; collectibles: CoverageItem[] };
+  media: string[];
+  builtAt: string;
+}
+
+export type PhaseBlock =
+  | { type: 'html'; html: string }
+  | { type: 'step'; id: string; titleHtml: string; html: string };
+
+export interface CompiledPhase {
+  id: string;
+  introHtml: string;
+  blocks: PhaseBlock[];
+}
+
+export interface CompiledHandbook {
+  id: string;
+  html: string;
+  headings: { id: string; text: string }[];
+}
+
+export interface DbEntry {
+  id: string;
+  name: string;
+  firstSeen?: string;
+  when?: string;
+  tags?: string[];
+  notes?: string;
+  variants?: Record<string, Record<string, unknown>>;
+  [key: string]: unknown;
+}
+
+export interface CompiledDb {
+  id: string;
+  entries: DbEntry[];
+}
+
+export interface SearchDoc {
+  type: 'step' | 'hb' | 'db';
+  id: string; // step id | topic id | "<db>/<entry>"
+  title: string;
+  text: string;
+  context: string; // phase title / "Handbook" / db title
+  gate?: string; // phase id that must be reached
+  when?: string;
+}
+
+export interface LibraryEntry {
+  id: string;
+  title: string;
+  series: string;
+  platform: string;
+  status: GameManifest['status'];
+  demo?: boolean;
+  theme: ThemeRef;
+  stepCount: number;
+}
+
+export interface Library {
+  builtAt: string;
+  games: LibraryEntry[];
+}
+
+export interface ThemeFamily {
+  name: string;
+  accent: string;
+  accentAlt: string;
+  surface: string;
+  surfaceAlt: string;
+  headingFont?: string;
+  radius?: 'sharp' | 'soft';
+  ornament?: string; // inline SVG, < 4 KB
+  libraryTile?: string; // CSS gradient
+}

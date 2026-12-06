@@ -1,0 +1,303 @@
+# Content schema
+
+The single source of truth for what a game content pack looks like. The app's build step compiles packs into JSON; the validator enforces everything marked **MUST**.
+
+## Pack layout
+
+```
+games/<platform>/<slug>/
+  game.json          MUST  manifest (incl. mods, difficulty, permadeath, theme)
+  intake.md          MUST  owner's answers from the intake interview
+  sources.md         MUST  research sources + notes on conflicts
+  coverage.json      MUST  achievement/collectible checklist → step mapping
+  handbook/          MUST  "how to play" mechanics primer, one Markdown file per topic
+    01-basics.md
+    ...
+  phases/            MUST  ordered walkthrough, one Markdown file per phase
+    00-setup.md
+    01-<name>.md
+    ...
+  data/              OPT   databases (JSON), only those the steps/handbook actually need
+    <db-id>.json
+  media/             OPT   images (sparingly — see "Media")
+  research/          OPT   agent working notes; NOT shipped in the build
+  ids.lock.json      AUTO  published step IDs, written by `npm run content`. Commit it; never edit by hand
+```
+
+The validator fails if a step ID listed in `ids.lock.json` disappears. That's how ID permanence is enforced.
+
+## `game.json`
+
+```jsonc
+{
+  "schemaVersion": 1,
+  "id": "disgaea-5-complete",          // = folder slug, MUST be unique across all platforms
+  "title": "Disgaea 5 Complete",
+  "series": "disgaea",                  // used for theme family + library grouping
+  "platform": "pc",
+  "edition": "Steam, includes all DLC", // exact version the guide targets
+  "status": "draft",                    // draft | in-progress | complete
+  "writtenThrough": "05-chapter-4",     // last phase that is fully written
+  "goal": "full-100",                   // full-100 | completionist-lite | main-story
+  "demo": false,                        // optional; true only for the test-fixture pack (hideable in Settings)
+
+  "thor": {                             // how the game runs on the Ayn Thor
+    "runsVia": "Windows layer (GameHub / Winlator)",
+    "compat": "unknown",                // unknown | great | good | playable | poor | broken
+    "notes": "Community reports + recommended settings; details in 00-setup",
+    "verified": false                   // true only once the owner confirms on device
+  },
+
+  "difficulty": {
+    "setting": "Hardest available",     // what "max difficulty" means for THIS game
+    "notes": "No difficulty menu; use X/Y in-game levers. See handbook 'difficulty'."
+  },
+
+  "permadeath": {                       // omit entirely if the game has none
+    "enabled": false,
+    "policy": "zero-loss",              // zero-loss (reset/rewind on any death) | accept-losses
+    "rewind": "Name of in-game rewind mechanic, if any"
+  },
+
+  "theme": {
+    "family": "disgaea",                // MUST exist in app/src/themes/families/
+    "accent": "#c2185b"                 // OPTIONAL per-game tweak; validator checks contrast
+  },
+
+  "mods": [                             // omit or [] if the game has no mods worth supporting
+    {
+      "id": "overlord-v3",              // kebab-case, permanent
+      "name": "Overlord Edition",
+      "version": "3.x",
+      "url": "https://…",
+      "summary": "One-line description of what it changes.",
+      "changes": ["rebalance", "new-content"],   // rebalance | new-content | removes-content | qol | difficulty | visual
+      "conflictsWith": ["classic-enhanced"],
+      "requires": [],
+      "thorCompat": "unknown",          // same scale as thor.compat
+      "achievements": "Still unlock"    // effect on achievements, if known
+    }
+  ],
+
+  "phases": [ "00-setup", "01-prologue", "02-chapter-1" ],  // MUST match files in phases/
+  "handbook": [ "01-basics", "02-combat", "03-item-world" ], // MUST match files in handbook/
+
+  "databases": [
+    {
+      "id": "evilities",
+      "title": "Evilities",
+      "file": "data/evilities.json",
+      "summaryFields": ["type", "effect"],   // shown on list cards (max 2)
+      "searchFields": ["name", "effect"],
+      "fields": [
+        { "key": "type",      "label": "Type",       "kind": "enum" },
+        { "key": "effect",    "label": "Effect",     "kind": "text" },
+        { "key": "cost",      "label": "Cost",       "kind": "number" },
+        { "key": "learnedBy", "label": "Learned by", "kind": "ref", "ref": "classes" }
+      ]
+    }
+  ],
+  "glossary": { "HL": "Hell — the money currency" }
+}
+```
+
+Field kinds: `text` (Markdown allowed), `number`, `enum`, `bool`, `ref` (id or array of ids in another database), `list` (array of strings).
+
+## Mods & conditional content
+
+The owner selects **active mods per game** in the app (stored with their progress). Content declares which mod setups it applies to with a `when` expression.
+
+### `when` expressions
+
+| Expression | True when |
+|---|---|
+| `vanilla` | no mods active |
+| `mod:overlord-v3` | that mod is active |
+| `!mod:overlord-v3` | that mod is not active |
+| `a \| b` | either is true |
+| `a & b` | both are true |
+
+No `when` = always shown. `when` is allowed on: phase frontmatter, handbook frontmatter, steps, `:::variant` blocks, database entries, coverage items.
+
+### Rules
+
+- **Same outcome → same step ID.** If a mod only changes *how* you do something, keep one step and put the differences in `:::variant` blocks, so progress carries over when mods are toggled.
+- **Different outcome → separate step** with its own ID and a `when`.
+- Mod-only phases are allowed (`when` in frontmatter); they still appear in `game.json` `phases` in route order.
+- Database entries can override fields per mod (see Databases). Entries a mod removes get `when="!mod:x"`.
+- Coverage items a mod changes or removes get `when` too; the coverage % is computed for the active setup.
+- If a mod is a **total overhaul** (different story/route), raise it at the route checkpoint. It may deserve its own pack (`<slug>--<mod-id>`) rather than heavy conditionals.
+
+## Handbook (`handbook/NN-topic.md`)
+
+The "how to play this game well" primer: every mechanic and attribute the player needs to understand to play effectively, ordered from basics to advanced. Steps link into it instead of re-explaining mechanics.
+
+```markdown
+---
+id: item-world
+title: "Item World"
+summary: "How item levels, floors and innocents work, and why it's the core power loop."
+firstSeen: 03-chapter-2     # spoiler gating: hidden until this phase is reached. Omit = visible from the start
+when: vanilla | mod:overlord-v3
+---
+
+## What it is
+## Why it matters
+## How it works (numbers, formulas, caps)
+## Using it effectively
+## Common mistakes
+```
+
+- Topics are self-contained and short enough to read in 2–5 minutes. Split big systems into several topics.
+- `## ` headings become anchors: link with `[text](hb:item-world#how-it-works)`.
+- The first topic (`01-basics`) must cover controls, UI and core loop, plus how difficulty works in this game.
+- Mod differences go in `:::variant` blocks, as in steps.
+
+## Phase files (`phases/NN-name.md`)
+
+A phase = a chunk of play with one clear goal (a chapter, a post-game arc, a grind block). Aim for **20–90 minutes** of play so a commute can finish one.
+
+```markdown
+---
+id: 02-chapter-1
+title: "Chapter 1"
+spoilerTitle: "Chapter 1"          # shown while the phase is unreached
+summary: "Clear chapter 1, unlock the Item World, set up your first grind loop."
+est: 60m
+recommendedLevel: "15–20"          # calibrated for MAX difficulty
+deathRisk: high                    # permadeath games only: low | medium | high
+when: vanilla                      # optional mod condition
+---
+
+Short intro (1–3 sentences): what this phase achieves and why it's ordered here.
+
+:::step{#02-chapter-1-buy-gear kind=prep priority=required est=5m learn="hb:basics#equipment"}
+### Buy starter weapons for everyone
+1. Talk to the **Weapon Shop** in the Pocket Netherworld.
+2. Buy a bow for any archer-type unit and staves for healers.
+
+Done when: every deployable unit has a weapon equipped.
+:::
+```
+
+### Step directive
+
+Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = Markdown, starting with a `###` title. **If a step contains nested containers (`:::variant`), open the step with four colons `::::step` and close with `::::`.**
+
+| Attribute | Req | Meaning |
+|---|---|---|
+| `#id` | MUST | Unique within the pack. Format: `<phase-id>-<kebab-slug>`. **Permanent.** |
+| `kind` | MUST | `story` · `prep` · `grind` · `collect` · `boss` · `recruit` · `unlock` · `achievement` · `info` |
+| `priority` | MUST | `required` · `recommended` · `optional` |
+| `est` | SHOULD | Time estimate: `5m`, `1h30m`. Required for `grind`. |
+| `missable` | — | `missable="Lost after you clear chapter 3"`. MUST on anything permanently missable. |
+| `grants` | — | What you get. MUST on every `optional`/`recommended` grind. |
+| `ifSkipped` | — | Consequence of skipping. MUST on every skippable step that `affects` anything. |
+| `affects` | — | Comma-separated step IDs that show a skip warning if this step is skipped. |
+| `requires` | — | Comma-separated step IDs that must be done first (non-linear content). |
+| `learn` | — | Comma-separated `hb:` links shown as "Read first" chips. |
+| `achievement` | — | Comma-separated achievement IDs from `coverage.json`. |
+| `collects` | — | Comma-separated collectible IDs from `coverage.json`. |
+| `verify` | — | `verify="Unsure if it's 3 or 5 clears"`. Shows an "unverified" badge. |
+| `when` | — | Mod condition (see above). |
+| `risk` | — | Permadeath games: `risk="Unit X is targeted by the ambush on turn 3"`. Shows a danger badge. |
+| `deprecated` | — | See "Deprecating a step". |
+
+Rules:
+- Grinds MUST end with a `Done when:` line giving a **concrete, checkable** condition.
+- `required` steps can still be skipped by the owner, but the UI warns. Only mark `required` what 100% truly needs.
+- All numbers (recommended levels, grind targets, boss advice) assume **max difficulty** as defined in `game.json` `difficulty`.
+
+### Other directives
+
+| Syntax | Use |
+|---|---|
+| `:spoiler[text]` | Inline blurred span; tap to reveal. Boss names, recruits, plot. |
+| `::skipnote[text]{of=<step-id>}` | Shown only if `<step-id>` was skipped. |
+| `::callout[text]{type=tip\|warn\|missable\|danger}` | Highlighted box. `danger` is for permadeath and other irreversible risks. Use sparingly. |
+| `:::variant{when="mod:x"}` … `:::` | Mod-specific text inside a step or handbook topic. Needs a 4-colon parent. |
+| `::video{url="https://youtu.be/ID?t=95" title="…" creator="…" length="6m"}` | Video link (online only). See "Video". |
+| `![alt](media/file.webp "caption")` | Image. See "Media". |
+| `[label](db:<db-id>/<entry-id>)` or `(db:<db-id>)` | Link to a database entry, or to a whole database. |
+| `[label](step:<step-id>)` | Link to another step. |
+| `[label](hb:<topic-id>#<anchor>)` | Link to a handbook section. |
+
+### Permadeath games
+
+When `permadeath.enabled` is true:
+- Every phase sets `deathRisk`. The phase header shows it.
+- Steps that put a specific unit at real risk carry `risk=` with the threat and the counter (positioning, bait, what to kill first).
+- Recruitment chains that need a specific unit alive MUST list that in the recruit step (e.g. "X must be alive and deployed"), plus an `affects` link from the earlier step where that unit is at risk.
+- With policy `zero-loss`, boss/map steps say when to save to a separate slot and how to use the game's rewind mechanic.
+- The handbook MUST have a permadeath topic: how death works, rewind/reset options, and which characters' deaths lock out content.
+
+### Media
+
+Images only where words genuinely fail: a map position, a puzzle layout, a menu that's hard to describe. Budget-conscious, because everything ships to GitHub Pages and the device cache.
+
+- Prefer **hand-made SVG diagrams** (tiny, crisp at any size), then **WebP** screenshots.
+- Raster images: max **1000 px** wide, target **≤ 120 KB**, hard cap **250 KB**.
+- Pack budget: warn at **3 MB** total media, fail at **5 MB**.
+- **Originality**: only diagrams made for this project or screenshots taken by the owner. Never copy images from other sites.
+- Alt text MUST describe the image well enough to be useful without it.
+
+### Video
+
+For content where text is inherently vague: real-time bosses, precise timing or platforming, movement-heavy encounters.
+
+- **Text advice first.** The step must still contain the essential strategy in text; the video supplements it.
+- Link to a timestamp in a video made on the **same version/difficulty** where possible. Record it in `sources.md`.
+- Videos are opened in the YouTube app/browser, never embedded. The UI marks them as needing internet.
+- At most one or two per step; prefer short or timestamped clips over full playthroughs.
+
+### Deprecating a step
+
+Never delete a published step. Keep it with `deprecated="reason; see <new-id>"`. The app hides it but keeps its progress. Unpublished steps (beyond `writtenThrough`) may be changed freely.
+
+## Databases (`data/<db-id>.json`)
+
+```jsonc
+{
+  "id": "evilities",
+  "entries": [
+    {
+      "id": "example-evility",        // kebab-case, permanent
+      "name": "Example Evility",
+      "firstSeen": "02-chapter-1",    // hidden until that phase is reached. Omit = always visible
+      "when": "!mod:some-mod",        // optional mod condition
+      "tags": ["unique"],
+      "type": "Unique",
+      "effect": "Original paraphrased description…",
+      "notes": "Optional guide commentary (Markdown).",
+      "variants": {                   // optional per-mod field overrides
+        "mod:overlord-v3": { "effect": "Rebalanced: …" }
+      }
+    }
+  ]
+}
+```
+
+- Only build databases the walkthrough or handbook actually links to.
+- Entries render as **cards**, never wide tables.
+
+## `coverage.json`
+
+The 100% checklist. Every item MUST map to at least one step or be excluded with a reason.
+
+```jsonc
+{
+  "achievements": [
+    { "id": "first-blood", "name": "Display name", "desc": "Short paraphrase", "steps": ["02-chapter-1-boss"] },
+    { "id": "online-thing", "name": "…", "excluded": "Requires online servers that are shut down" }
+  ],
+  "collectibles": [
+    { "id": "char-x", "group": "Recruitable characters", "name": "…", "steps": ["…"], "when": "vanilla" }
+  ]
+}
+```
+
+The validator fails if an item has neither `steps` nor `excluded`, or if a step references an unknown coverage ID.
+
+## Progress data (app-owned, for reference)
+
+Stored per game, keyed by step ID: `{ status: "done" | "skipped", at }`, plus active mods, reached phases, last route, pinned items, notes and revealed spoilers. Export format is versioned. Content authors don't touch this. It's why IDs are permanent.
