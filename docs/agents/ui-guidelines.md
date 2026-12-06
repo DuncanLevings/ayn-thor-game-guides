@@ -30,7 +30,7 @@ Sources: [foldcade #43 hardware checklist](https://github.com/predmore/foldcade/
 - Firmware updates or custom ROMs can change the density. **Settings → Device info** shows the live `innerWidth`, `innerHeight`, `devicePixelRatio` and display mode. If it differs from the table, update this file.
 - Getting the guide onto the bottom screen is done with a display-switcher/launcher app (stock Android launches apps on the top screen). The app itself can't control this.
 
-- Operated **by thumb, by touch**. The controller belongs to the game. Never require a keyboard except for search/notes.
+- Operated **by thumb, by touch**, mostly the **right thumb**: put the primary action of a row on the right, secondary/rare actions on the left. The controller belongs to the game. Never require a keyboard except for search/notes.
 - Secondary targets: phone and desktop browser (for preview/editing). They must work but don't drive design.
 
 ## Hard requirements
@@ -85,7 +85,7 @@ The app explains itself, so that after months away the owner can relearn it with
 - **Bottom bar (thumb zone)**: `Route` · `Handbook` · `Data` · `Progress` · `More` (Notes, game settings and mods, help). Five items max, icon plus a short label.
 - A floating **"Next"** button jumps to the first incomplete step from anywhere in the game. On a completed phase it is hidden, because the phase's own "Continue to …" button does that job.
 - Phase view: sticky phase header with progress (`7/12`), open-missable count and (in permadeath games) the death-risk level.
-- Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done or skipped collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). The expanded body ends with a full-width **Done** button; **Skip**/**Reset** is a quiet text button beside it (still a full-height tap target), because Done is the action almost every time.
+- Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done or skipped collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). The expanded body ends with a wide **Done** button on the right; **Skip**/**Reset** is a quiet text button to its left (still a full-height tap target), because Done is the action almost every time.
 - **The current step has no spoilers.** When a step becomes the one you're on (auto-opened after finishing the previous one, or opened via Next/resume), all `:spoiler[]` text in its title and body is revealed and remembered. A future step opened from a link or search stays hidden. Skipped steps collapse with a "skipped" label.
 
 ## Visual language

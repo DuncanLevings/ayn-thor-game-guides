@@ -101,9 +101,9 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
         </dl>
       )}
       <div class="step-actions">
-        {status !== 'done' && <button class="btn primary" onClick={() => changeStepStatus(m, s, 'done')}><Icon name="check" size={18} /> Done</button>}
         {!status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, 'skipped')}>Skip</button>}
         {status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, null)}>Reset</button>}
+        {status !== 'done' && <button class="btn primary" onClick={() => changeStepStatus(m, s, 'done')}><Icon name="check" size={18} /> Done</button>}
       </div>
     </div>
   );
