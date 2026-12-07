@@ -22,6 +22,7 @@ Details that matter:
 
 - **Lift** picks up an adjacent ally, enemy or object; the command then becomes **Throw**. Each unit's throw range is the hand icon on its portrait.
 - Use it to get a fragile unit out of danger, carry a fast unit forward, reach a ledge or chest, or toss an enemy away from your healer.
+- **Towers**: have a unit lift an ally who is already holding someone, and you build a stack. The bottom unit moves the tower, and a **tower attack** hits with the whole stack. Every unit in the tower shares in the kill, which is why levelling guides use towers to train 9–10 units at once. Put your toughest unit at the bottom.
 
 ## Combos and team attacks
 

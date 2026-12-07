@@ -99,7 +99,7 @@ These corrections and additions supersede the matching lines above.
     - Dark Knight (Wrestler R2 + Lady Samurai R2 + Ninja R2)
     - Celestial Host (Ep 12; Magic Knight R2 + Healer R3)
     - Asagi (Fake) (post-game; real Asagi Lv 500)
-  - Lady Samurai/Pirate prerequisites conflict between the class page and the Unlockables page → **verify in game**.
+  - Lady Samurai/Pirate: the Unlockables page swaps their rows; the class pages and Draken70 settle it (phase-notes/015-growth-2.md, 2026-12-07).
   - Available at the start: Warrior, Valkyrie, Martial Artist, Fight Mistress, Magician, Witch, Cleric, Clergy, Maid, Prinny.
   - **Complete DLC classes**: Celestial Hostess, Kunoichi, Sorcerer. Unlocked at the DLC NPC.
   - Monster quests by episode, with what to turn in:

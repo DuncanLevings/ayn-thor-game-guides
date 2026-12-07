@@ -40,7 +40,19 @@ Every new class comes from a **Quest Shop** quest. Humanoid quests ask you to sh
 | Armor Knight | Impregnable Guard | Fighter Rank 3 and Brawler Rank 3 |
 | Magic Knight | Magical Warrior | Fighter Rank 3 and Mage Rank 3 |
 
-Later classes (Ninja, Lady Samurai, Professor, Wrestler, Pirate, Sage, Dark Knight) need these first. Monster classes come from episode quests that ask for an item or a kill; each phase lists them.
+The second chain builds on those:
+
+| Class | Quest | Needs |
+|---|---|---|
+| Ninja | Assassinations | Thief Rank 2 and Brawler Rank 3 |
+| Lady Samurai | Valuing Loyalty | Archer Rank 2 and Fighter Rank 3 |
+| Professor | Samples Wanted! | Maid Rank 2 and Gunner Rank 2 (one guide says 3) |
+| Wrestler | Star of the Ring! | Armor Knight Rank 2 and Fighter Rank 3 |
+| Pirate | Space Pirates | Maid Rank 3, Gunner Rank 2 and Archer Rank 2 (one guide says 3) |
+| Sage | Clandestine Child | Magic Knight Rank 4 and Professor Rank 2 |
+| Dark Knight | Black Knight | Wrestler, Lady Samurai and Ninja, each Rank 2 |
+
+Where guides disagree, aim for the higher rank: it satisfies both. Monster classes come from episode quests that ask for an item or a kill; each phase lists them.
 
 ## Subclasses
 
