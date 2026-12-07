@@ -26,7 +26,7 @@ Complete includes all DLC. Everything in this shop is free: each entry is simply
 
 1. Talk to the **Special Content Shop** NPC at the base and choose **Receive**.
 2. Claim **Girl Laharl**, **Metallia** and **Nisa**. Each joins at once.
-3. Claim **Gift of Hell**: **1,000,000 HL**. Spend it on the best weapons and armor the shops sell for your whole team.
+3. Claim **Gift of Hell** (**1,000,000 HL**) and the **Weapon Starter Set** (9 weapons, one of each type). Equip the starter weapons, then spend the HL on armor and better weapons for your whole team.
 4. Claim the eight **Scenario** entries. Each adds a Netherworld at the Dimension Guide; the guide schedules when to play them.
 5. Claim the nine **Prinny** entries too (Magical Prinny and the eight Helper Prinnys). They're optional units but cost nothing.
 6. Leave **Pleinair** for now: she needs three Dark Assembly bills first.
@@ -44,7 +44,7 @@ Done when: all three show as Received.
 
 ::::step{#001-episode-1-cd5e-shop kind=recruit priority=required est=10m when="mod:classic-enhanced" collects="cd5e-tyrant-valvatorez,cd5e-pure-flonne,cd5e-awakened-killia,cd5e-usalia-variant,cd5e-rozalin,cd5e-pricurry"}
 ### Recruit the six CD5E shop characters
-1. CD5E puts **Pure Flonne**, **Tyrant Valvatorez**, **Awakened Killia**, **Awakened Usalia**, the alternate **Rozalin** and **Pricurry** into the Special Content Shop's Prinny slots. They're free like everything else there. Claim **every character entry**: the first slot reads "Pure Flonne", but the others may still show their old **Helper Prinny** names.
+1. CD5E puts **Pure Flonne**, **Tyrant Valvatorez**, **Awakened Killia**, **Awakened Usalia**, the alternate **Rozalin** (listed as "Rozalin?") and **Pricurry** into the Special Content Shop, in place of six of the Prinnys. They're free like everything else there; claim all six.
 2. Right away, open each one's **Equip** screen and **remove the monster weapon** they arrive with. Leaving it on can softlock the game.
 
 ::callout[Do step 2 before your next battle.]{type=warn}

@@ -9,22 +9,23 @@ recommendedLevel: "5–12"
 
 Five maps in Spirit Interment. Geo Panels arrive, the Skill Shop and Innocent Shop open, and two monster classes unlock. Geo Master can be earned here.
 
-:::step{#002-episode-2-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends" verify="Two walkthroughs describe chests 2 and 3 differently; these are merged. To be confirmed while playing"}
+:::step{#002-episode-2-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
 1. In **Seraphina's room** (the top area with the couch and TV), on the table.
-2. By the **staircase** near the **Data** and **Memories** NPCs, below the **Innocent Shop**.
-3. In the **open area with the tables**, left of **Pleinair**.
+2. Beside **Pleinair** (the Strategy Assembly NPC).
+3. At the **foot of the stairs** that lead down from the **Innocent Shop**.
+
+Rotate the camera to check around the NPCs and the bottom of the stairs.
 
 Done when: all three are open.
 :::
 
-:::step{#002-episode-2-class-quests kind=unlock priority=recommended est=10m collects="class-imp,class-orc" verify="The Imp quest's text asks for a stolen item, but two guides say any item is accepted. To be confirmed while playing"}
+:::step{#002-episode-2-class-quests kind=unlock priority=recommended est=10m collects="class-imp,class-orc"}
 ### Unlock the Imp and Orc classes
 Both quests are new at the **Quest Shop**.
 
 1. Accept **"Orc Pride"** and hand in any item you don't need, such as a spare weapon. The Orc class unlocks.
-2. Accept **"Pranking Footsteps"** and try handing in any item the same way.
-3. If it isn't accepted, it needs a **stolen** item. Buy a **Stealing Hand** at the Item Shop if it's sold, then in battle use it from the **Item** menu on an enemy within 2 squares, standing behind it if you can. A Thief (from Episode 1's "Stealing Specialist") steals twice as reliably. Hand in what you steal.
+2. Accept **"Pranking Footsteps"** and hand in any other spare item. The quest text talks about stealing, but any item completes it.
 
 Done when: Imp and Orc can be created at the Recruiter.
 :::
@@ -74,19 +75,30 @@ Done when: 2-1 is cleared.
 Done when: 2-2 is cleared and :spoiler[Christo joins]. He can heal if you need a second healer.
 :::
 
-::::step{#002-episode-2-geo-master kind=achievement priority=required est=20m achievement="geo-master" learn="hb:03-geo-panels" verify="No source gives the exact panel for each symbol, only the method. Relay R09 asks. To be confirmed while playing"}
+::::step{#002-episode-2-geo-master kind=achievement priority=required est=20m achievement="geo-master" learn="hb:03-geo-panels"}
 ### Earn Geo Master on 2-3 Death Promenade
 Goal: wipe out **every Geo Panel on the map** with one chain of **5 or more**. 2-3 is the only map where it works, and you can retry it any time.
 
-The map is one path up, with a symbol on each landing: four **Movement +1** symbols (red, green, yellow, purple), a blue **Ally Boost +50%**, and a **Null** (EXP +50%) at the top.
+The map is one path of stairs. All the stair panels are one **cyan** colour; the six symbols start on the plain landings between them. From the bottom up:
 
+1. Red: Movement +1
+2. Green: Movement +1
+3. Blue: Ally Boost +50%
+4. Yellow: Movement +1
+5. Purple: Movement +1
+6. Null: EXP +50% (top)
+
+Steps:
 1. Save in your main slot, then start 2-3 with sturdy units.
-2. Fight your way up. On each landing, lift that landing's symbol and throw it onto the **coloured panels** further up the path, so every symbol ends up sitting on a coloured panel.
-3. Put the **Null** symbol from the top onto a coloured panel last. Its break is what removes the panels.
-4. Keep everyone **off** the coloured panels.
-5. Send a fresh unit out of the **Base Panel** and break the **first** (lowest) symbol. The chain should run through every symbol and end with the Null wiping the panels.
+2. Climb without breaking any symbol. Beat enemies in your way, but **keep at least one alive** so the map doesn't end early.
+3. As you climb, lift each symbol off its landing and set it on a nearby **cyan stair panel**, keeping the bottom-to-top order above.
+4. Put the **Null** on the uppermost cyan stairs, last, so it's the farthest symbol from the red one.
+5. Keep everyone off the cyan panels. Send a fresh unit out of the **Base Panel** and break the **red** symbol on the lowest stairs.
+6. Let the chain run to the end. Then finish off the remaining enemies.
 
-If the chain stops short or panels are left, finish the map, then replay it and rearrange the symbols.
+::video{url="https://www.youtube.com/watch?v=GXynCzfUL7A" title="Disgaea 5: 2-3 Geo puzzle" creator="Drake" length="3m"}
+
+If the chain stops short or panels are left, finish the map, then replay it and compare your placements with the video.
 
 Done when: "Geo Master" unlocks.
 ::::

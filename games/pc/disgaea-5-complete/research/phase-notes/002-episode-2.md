@@ -2,7 +2,7 @@
 
 Sources read in full today: the Gamer Guides Episode 2 walkthrough, Geo Effects, Netherworld Services, Imp, Orc, Thief, Archer, Gunner, Armor Knight and Magic Knight pages, and trophy guides 1 and 2 [S10]; the Ludo Episode 2 page and the Ludo trophy guide 2 [S16]; SteamPeaks achievement text. Game data from the decoded CD5E database [S35]: Quest.dat (quest texts), StringListDataBase.dat (Skill Shop menus, Evility messages), item.dat (Stealing Hand). Also stages.md Ep 2 and quests.md.
 
-Blocked: the Steam "Tips and Achievements" guide 1983449973 (429); PSNProfiles, PlayStationTrophies and TrueAchievements (403); the YouTube search came back empty. Relay request **R09** covers the Geo Master placement and the chest locations.
+Blocked: the Steam "Tips and Achievements" guide 1983449973 (429); PSNProfiles, PlayStationTrophies and TrueAchievements (403); the YouTube search came back empty. Relay request **R09** covered the Geo Master placement and the chest locations; the owner's Codex check [S39] settled both, so R09 is resolved.
 
 ## Base
 
@@ -12,12 +12,12 @@ Blocked: the Steam "Tips and Achievements" guide 1983449973 (429); PSNProfiles, 
 - **Base chests** (3, gone when the episode ends):
   - GG: the top area with the couch and TV; next to the staircase leading to the Data and Memories NPCs; the open area with the tables.
   - Ludo: on the table in Seraphina's room; left of Pleinair (the Strategy Assembly NPC); down the stairs from the Innocent Shop.
-  - Chest 1 agrees. Chests 2 and 3 are worded differently and may be the same spots. Merged in the step, flagged `verify`, and asked in R09.
+  - Draken70 (GameFAQs, via Codex [S39]) matches Ludo. The step uses those landmarks; no `verify`.
 
 ## Quests (game text, Quest.dat)
 
-- **Pranking Footsteps** (Imp Rep, Brownie): the quest text tells you to **steal an item**. GG's Imp page and GamePur say any item can be handed in. Conflict: the step tries a hand-in first, then stealing. `verify`.
-  - Stealing uses a **Stealing Hand** (item.dat: "Steals an item from the enemy. Range=2"). Thieves double the steal rate (GG Thief page). Whether the Item Shop sells it in Episode 2 isn't sourced.
+- **Pranking Footsteps** (Imp Rep, Brownie): the quest text tells you to **steal an item**. GG's Imp page, GamePur, Gamers Heroes and RenamonFOX [S39] say any item can be handed in. The step says so; no `verify`.
+  - Stealing uses a **Stealing Hand** (item.dat: "Steals an item from the enemy. Range=2"). Thieves double the steal rate (GG Thief page). Sold from Product Rank 0 for 30 HL (Draken70 [S39]); not needed for the quest.
 - **Orc Pride** (Orc Rep, Pigbootin): "just give us something". Hand in any item (GG Orc page agrees).
 - Data Shop chain (Thatcher): Let's See a Skill! → Watch Lotsa Skills! → See Various Skills! The thresholds (10/25/50% of the watched-skill list) come from quests.md [S11c]. The quest text says skills skipped by the "skip animations" option can still be watched by pressing a button, which suggests only watched animations count. Noted in the step as the quest's hint, not as a rule.
 - Skill Shop chain (Francesca): Let's Use Skills → Friends with Skills → Best Friend Skills! → Skilled Skills! → Let's Master Skills (levels 10/20/40/80/99 from quests.md), plus Enhancing Skills! (enhance level 3, then 6 and 9). Skill levels rise with use and lower the SP cost.
@@ -45,7 +45,7 @@ One Time Bonus items (Ludo): Star scroll, Cotton Bandana, Magician's Stick, Heal
 
 - Condition (SteamPeaks, GG): nullify all Geo Panels with a Geo Chain of 5 or more. Only possible on 2-3, any time (GG trophy guide).
 - Method (GG trophy guide; Ludo's trophy page has the same text): throw the symbols onto panels while climbing, put the Null symbol (top of the map) in place last, then bring a fresh unit out of the Base Panel and break the very first symbol. Ludo's Episode 2 page: put all the symbols together and destroy them.
-- Missing: the exact panel for each symbol. The step gives the method and the chain rules from the Geo Effects page, flagged `verify`, and R09 asks for the layout.
+- Layout (Codex [S39]: RenamonFOX 1.027, GG trophy guide, Drake's video): six symbols on plain landings, bottom to top red Move+1, green Move+1, blue Ally Boost +50%, yellow Move+1, purple Move+1, Null EXP +50%. All stair panels are one cyan colour. Move each onto nearby cyan stairs in order, Null last at the top, keep an enemy alive, break red from the Base Panel. Draken70's prose says seven symbols; its own table and the video show six. Video linked in the step.
 
 ## Achievements
 
