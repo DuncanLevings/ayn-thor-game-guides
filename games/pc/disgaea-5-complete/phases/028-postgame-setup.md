@@ -6,31 +6,106 @@ summary: "Pick the endgame team, re-tune the Cheat Shop and open the post-game g
 est: 60m
 ---
 
-The endgame team is 5 attackers and 5 supports; this phase fixes who they are.
+The story is over and the real game begins. This phase fixes who the endgame team is and switches on the post-game tools everything after it relies on. Read [Post-game and Carnage](hb:23-postgame) first for the big picture.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+:::step{#028-postgame-setup-team kind=info priority=required est=15m learn="hb:24-endgame-builds"}
+### Pick the endgame team: 5 attackers and 5 supports
+Every later phase builds these ten units. Attackers get every strongest-state target; supports need Lv 9999 and their role Evilities.
 
-- Pick the endgame team: 5 attackers and 5 supports (Celestial Host, Chimera, Professor, Maid, Christo) — info / required — learn hb:24-endgame-builds; the attacker picks are yours: the next steps list what each mod adds
+1. **Supports** (create any you don't have at the **Recruiter**): a **Celestial Host** (Angel Song), a **Chimera** (Evil Eye), a **Professor**, a **Maid** and **Christo**.
+2. **Attackers**: your choice of five. A good default:
+   - a **Sage**: your Land Decimator unit for the Item World and prisoner maps;
+   - **Killia**: strong single-target skills, and a counter build later;
+   - a **Magic Knight**: the best non-DLC single-target damage;
+   - two of **Metallia**, **Sicily** (the best tank), an **Armor Knight** or **Usalia**.
+3. Pick the units you've already trained most where you can: everyone restarts the climb to Lv 9999, but stronger units clear the early post-game faster.
+4. In the app, note your ten in this step's notes so later phases can say "the team".
 
-:::variant{when="mod:overlord-v3"}
-- Overlord roster choices: Majin and Android as attackers 4 and 5 (suggested); keep the Item World Sage and normal Usalia, who need Overloads and Land Decimator — info / recommended — when mod:overlord-v3; learn hb:24-endgame-builds; Majin is always in Revenge Mode (+30% stats, +50% power, 25% less damage) but can't Overload; Android: Firepower Mode or Nanite Shell, not One-Woman Army (works only alone); other options: Rutile (attacker who heals), Battle Suit (+40% stats, drains SP), Stella (her −25% aura hits allies too); Geese's new Soul Drain (enemies −12%) can replace Chimera as debuffer; Baal (255% aptitude) after the Baal fight; any vanilla pick still works
+Done when: you've chosen five attackers and five supports and all ten are on your roster.
 :::
 
+:::step{#028-postgame-setup-overlord-roster kind=info priority=recommended est=5m when="mod:overlord-v3" learn="hb:24-endgame-builds,hb:25-overlord-edition#other-imported-recruits"}
+### Overlord roster choices
+The mod's imported units can take attacker slots. Suggested: **Majin** and **Android** as attackers 4 and 5. Keep the **Sage** (Land Decimator) and normal **Usalia** if you planned on her.
 
-:::variant{when="mod:classic-enhanced"}
-- CD5E roster choices: keep Christo (Superlative Ally, heals, all-stat buff); Pure or normal Flonne as healer and buffer; pick attackers by their CD5E Evilities; the six added forms share their normal forms' stats, so none is needed — info / recommended — when mod:classic-enhanced; learn hb:24-endgame-builds
+- **Majin**: always in Revenge Mode (+30% stats, +50% power, 25% less damage taken), but can't Overload.
+- **Android**: use **Firepower Mode** or **Nanite Shell**. **One-Woman Army** only works when she fights alone.
+- Other options: **Rutile** (an attacker who heals), **Battle Suit** (+40% stats, drains SP), **Stella** (her −25% aura also hits your own units).
+- **Geese**'s new **Soul Drain** (enemies −12%) can replace the Chimera as debuffer.
+- **Baal** (255% aptitude) becomes an option after the Baal fight.
+
+Any vanilla pick still works. Done when: your five attackers are decided.
 :::
 
-- Buy the weapon-shop items that carry Blower, Burner and Freezer — collect / required — collects innocent-blower, innocent-burner, innocent-freezer; verify which items
-- Re-tune the Cheat Shop (EXP focus, Enemy Strength 20★ for grinding) — prep / required — learn hb:23-postgame
-- Open the Alchemy Shop and the Alchemy and Ability squads — unlock / recommended
-- Pass the Martial Training 4 bill (50,000 Mana) — unlock / recommended
+:::step{#028-postgame-setup-cd5e-roster kind=info priority=recommended est=5m when="mod:classic-enhanced" learn="hb:24-endgame-builds,hb:26-classic-enhanced"}
+### Classic Enhanced roster choices
+- Keep **Christo**: he still has **Superlative Ally**, heals and an all-stat buff.
+- Use **Flonne** (normal or Pure) as healer and buffer.
+- Pick attackers by their CD5E Evilities. The six added forms share their normal forms' stats, so none of them is needed.
 
-:::variant{when="mod:overlord-v3"}
-- Recruit Liezerota Dark (bill) — recruit / recommended — when mod:overlord-v3; collects ole-char-liezerota-dark
+Done when: your five attackers are decided.
 :::
 
+:::step{#028-postgame-setup-cheat-shop kind=prep priority=required est=5m learn="hb:13-cheat-shop,hb:23-postgame#what-opens"}
+### Re-tune the Cheat Shop for the post-game
+1. At the **Cheat Shop**, first page: the pool is now **550**. Set **EXP 350%** and **Mana 200%**, and put **HL**, **Weapon Mastery** and **Skill EXP** to **0%**. The post-game bills cost tens of thousands of Mana, so Mana matters as much as levels for now.
+2. Second page: turn **Auto-Heal at Base** and **Skip Revenge Effects** **on**. Leave **Back to Square One** off.
+3. Leave **Enemy Strength** alone for now. The post-game's normal setting is **20★**, but your team isn't ready for it: each phase sets its own stars as the team grows.
+
+Done when: EXP and Mana take the whole pool and both toggles are on.
+:::
+
+:::step{#028-postgame-setup-elemental-innocents kind=collect priority=required est=5m learn="hb:11-innocents" collects="innocent-blower,innocent-burner,innocent-freezer"}
+### Buy the three elemental unique Innocents
+Three unique Innocents only come on shop weapons. Buy the cheapest carrier of each at the **Equipment Shop** and keep it in storage; never sell or synthesize it away.
+
+1. **Freezer** (attacks become Ice): **Water Pistol**, 88 HL.
+2. **Blower** (attacks become Wind): **Windblade War Axe**, about 19,800 HL.
+3. **Burner** (attacks become Fire): **Flame Club**, about 220,000 HL. Buy a new one even if you bought one for the Dragon King quest: that one was handed in.
+
+Done when: all three weapons are in your storage.
+:::
+
+::::step{#028-postgame-setup-squads kind=unlock priority=recommended est=10m learn="hb:08-squads"}
+### Start the Alchemy and Ability squads
+1. At the **Squad Shop → Organize Squad**, put **five bench units** (anyone outside the ten) into the new **Alchemy Squad**. More members make the Alchemist work faster.
+2. Talk to the **Alchemist** (the new NPC in the base) and set up to three items to make. At squad level 1 the useful one is **Mr. Gency's Exit**; set it on all three if nothing else is needed. Items appear in your storage after a few battles.
+3. Put **three of your attackers** into the new **Ability Squad**. They learn Evilities by fighting battles while in it: **Double Bladed** after **50** and **Double Bladed Plus** after **225**. Deploy them in every battle.
+4. Level the Alchemy Squad with spare prisoners later: **Fillers** come at level 3, **Gold Bars** and **Diver** items at level 7.
 
 :::variant{when="mod:overlord-v3"}
-- Pass the recruit bills (10 Mana each) for Majin and Android (open after the story) and Stella and Rutile (open much earlier, flag 399); Battle Suit if open — recruit / required — when mod:overlord-v3; collects ole-class-majin, ole-class-battle-suit, ole-class-android, ole-char-stella, ole-char-rutile; Battle Suit's flag 17127 isn't mapped to a story point, so check again at Carnage and after Baal
+Overlord opens the Ability Squad from Episode 3 and asks for **75 battles** per stage; if you already have members in it, leave them there.
+:::
+
+Done when: both squads have members and the Alchemist is making something.
+::::
+
+:::step{#028-postgame-setup-mt4 kind=unlock priority=recommended est=5m learn="hb:12-dark-assembly#passing-bills"}
+### Pass Train Beyond at Martial Training!
+1. At the **Strategy Assembly**, select a unit holding **50,000 Mana** → **Train Beyond at Martial Training!**
+2. Its starting approval is low: bribe the opposing senators before voting. If it fails, choose **Give Up** and try again after another battle; don't reload for another vote.
+3. Don't fight the **Fourth Trial** yet: its Bears are about **Lv 300** before stars. The levelling phases use it.
+
+If Mana is short, save this step for later: the next phases build Mana, and phase 031 is the first to need the Fourth Trial.
+
+Done when: **Fourth Trial** is listed under Martial Training at the Dimension Guide.
+:::
+
+:::step{#028-postgame-setup-liezerota kind=recruit priority=recommended est=10m when="mod:overlord-v3" learn="hb:12-dark-assembly#forcing-a-bill,hb:25-overlord-edition" collects="ole-char-liezerota-dark"}
+### Recruit Liezerota Dark
+1. At the **Strategy Assembly**, select a unit holding **10,000 Mana** → **Recruit Liezerota Dark**. She joins at **Lv 120**.
+2. The senators start strongly against it. Bribe first; if the vote still fails, **force it by battle** ([how](hb:12-dark-assembly#forcing-a-bill)) or choose **Give Up** and try again after another battle.
+
+Done when: **Liezerota Dark** is on your roster. If Mana is short, save this step for later.
+:::
+
+:::step{#028-postgame-setup-overlord-recruits kind=recruit priority=required est=10m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits" collects="ole-class-majin,ole-class-battle-suit,ole-class-android,ole-char-stella,ole-char-rutile" verify="Battle Suit's bill waits on an internal progress flag that no source ties to a story point. To be confirmed while playing"}
+### Recruit the Overlord imports
+Each costs **10 Mana** and passes easily.
+
+1. At the **Strategy Assembly**, pass **Recruit Majin (Repeatable)** (joins at Lv 100) and **Recruit Android (Repeatable)** (Lv 100). Both open with the story clear. "Repeatable" means you can buy more copies; one each is enough.
+2. Pass **Recruit Stella** and **Recruit Rutile** (both Lv 10) if you haven't already: they've been open since early in the story.
+3. If **Recruit Battle Suit (Repeatable)** is on the list, pass it too (Lv 50). If it isn't, save this step for later and check after the Carnage area and after the Baal fight.
+
+Done when: Majin, Android, Stella, Rutile and Battle Suit are on your roster, or only Battle Suit is left and the step is saved for later.
 :::
