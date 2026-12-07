@@ -36,13 +36,13 @@ At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana) for th
 Done when: the bill has passed this episode.
 :::
 
-:::step{#009-episode-5-curry kind=unlock priority=recommended est=5m learn="hb:15-curry,hb:08-squads" when="!mod:classic-enhanced" verify="Whether buying another curry resets an aging homemade curry isn't sourced (relay R12). To be confirmed while playing"}
+:::step{#009-episode-5-curry kind=unlock priority=recommended est=5m learn="hb:15-curry,hb:08-squads" when="!mod:classic-enhanced"}
 ### Open the Curry Shop and start a curry aging
 1. At the **Squad Shop**, put one unit in the **Curry Connoisseurs** squad. A spare unit is fine.
 2. Buy a **Fairy Dust** at the Item Shop (40 HL).
 3. At the **Curry Shop**, ask to **create a curry** with the Fairy Dust as its main ingredient. Its effect: your team regenerates 3% of max HP and SP each turn.
 4. Don't eat it. It ages by one with every battle you finish, up to 100.
-5. Buy no other curry while it ages.
+5. Menu curries are fine while it ages; they don't interrupt it. Don't create a second homemade curry until you've eaten this one.
 
 Done when: a homemade curry is aging. Eating it at age 100 earns "Aren't You Tired of It...?"; a later phase covers it.
 :::

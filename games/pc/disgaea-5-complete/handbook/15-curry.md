@@ -33,12 +33,14 @@ Curry is a pre-battle buff. The Curry Shop opens at the start of Episode 5.
 - Another guide gives the two sub slots 4% each; the totals barely differ.
 - A homemade curry is eaten once. **Aging**: leave it uneaten and it ages by one for every battle you finish, up to **100**. Its buff then lasts that many battles. The waiting curry is the shop's "Today's Curry"; the shop's text quotes 1,000 HL to cook it.
 
-::callout[No source says whether buying a menu curry or making a new one resets the aging curry. Until it's confirmed, buy no other curry while one is aging.]{type=warn}
+- Buying a menu curry doesn't interrupt the aging curry, so you can still use menu curries for hard fights.
+
+::callout[Whether creating a second homemade curry replaces the aging one isn't confirmed. Don't make another until you've eaten it.]{type=warn}
 
 ## Using it effectively
 
 - Start a homemade curry as soon as the shop opens (a Fairy Dust main is cheap and useful) and let it age while you play. Eating it at 100 earns **"Aren't You Tired of It...?"**.
-- Menu curries are cheap one-battle boosts for hard fights. Skip them while a homemade curry is aging (see the warning above).
+- Menu curries are cheap one-battle boosts for hard fights, even while a homemade curry ages.
 - Late in the game, homemade curries built from strong healing items and many cheap extras are a big buff. The later phases cover that.
 
 :::variant{when="mod:classic-enhanced"}

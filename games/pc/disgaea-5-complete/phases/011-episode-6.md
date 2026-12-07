@@ -2,15 +2,125 @@
 id: 011-episode-6
 title: "Episode 6"
 spoilerTitle: "Episode 6"
-summary: "Chara World opens and another ally joins."
-est: 75m
+summary: "Chara World opens, two allies join, and two more monster classes unlock."
+est: 90m
 recommendedLevel: "25–35"
 ---
 
-Chara World is the aptitude and Evility-slot system.
+Four maps in Dragon Fang, then a one-on-one boss. **Chara World** opens: a board game inside one character that makes them permanently stronger. Two allies join, and the Sea Angel and Chimera classes unlock.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+:::step{#011-episode-6-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+### Open the three base chests
+1. On a lamp on the side of the corner near the **Curry Shop**.
+2. In the middle of the **fountain**.
+3. Above **Christo**: jump onto him to reach it.
 
-- Unlock the Sea Angel and Chimera classes — unlock / recommended — Chimera is a support role (Evil Eye); collects class-sea-angel, class-chimera
-- Clear Episode 6 and defeat the boss (Zeroken joins at 6-1) — boss / required — achievement bloodis-big-secret; collects char-zeroken
-- Reach the goal in Chara World once — achievement / recommended — achievement gooooooaaaaaallllll; learn hb:16-chara-world
+Done when: all three are open.
+:::
+
+:::step{#011-episode-6-assembly kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
+### Raise the shop rank again
+At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana) for this episode. Then check the shops for new gear.
+
+Done when: the bill has passed this episode.
+:::
+
+:::step{#011-episode-6-class-quests kind=unlock priority=recommended est=10m collects="class-sea-angel,class-chimera" verify="Which shop items count, and whether Chimera needs 3 or 4 weapons, aren't confirmed (relay R13). To be confirmed while playing"}
+### Unlock the Sea Angel and Chimera classes
+Both quests are new at the **Quest Shop**.
+
+1. **"Living Conditions"** (Sea Angel): hand in one healing item that heals a **percentage** of HP. Check the Item Shop: the item's description gives the heal as a %.
+2. **"Chimera Problems"** (Chimera): hand in **INT monster weapons**. One guide says 3, another 4; buy 4 to be safe. Look in the Weapon Shop's monster weapons for ones that raise INT.
+
+Done when: Sea Angel and Chimera can be created at the Recruiter.
+:::
+
+::::step{#011-episode-6-map-6-1 kind=story priority=required est=12m collects="char-zeroken"}
+### Clear 6-1 Isolation Camp
+:spoiler[Zeroken] joins your army as the map starts.
+
+:::threats
+- **Izuna** (Lv 25), the boss, with 7 Genin, a Chunin and 3 Lady Samurai (Exorcists or Diabolists; the guides differ), all Lv 25.
+- Izuna gains about 5% stats for each Bonus Gauge level and has an Overload.
+- **Genin** dodge half of all attacks from adjacent units.
+- **Exorcists** hit isolated units harder.
+:::
+
+:::plan
+1. Keep your team together so the Exorcists can't pick off a loner.
+2. Use spells, guns and bows on the Genin.
+3. Fight Izuna with single strong attacks rather than long combos, so the Bonus Gauge doesn't climb.
+:::
+
+Done when: 6-1 is cleared. Its One Time Bonus is an Assassin's Soul scroll.
+::::
+
+:::step{#011-episode-6-map-6-2 kind=story priority=required est=10m learn="hb:03-geo-panels"}
+### Clear 6-2 Demon Mansion
+6 Diabolists (Lady Samurai) and 5 Chunin, all Lv 25. Two **red No Entry** symbols block the yellow and the aqua panels. A **Null** symbol gives the red panels **Enemy Boost +50%**.
+
+1. Beat the three sword Diabolists near your Base Panel first.
+2. Destroy the **Enemy Boost +50%** symbol before any No Entry symbol: breaking a No Entry symbol spreads Enemy Boost +50% onto its panels while that symbol is still up.
+3. Then break the No Entry symbols one at a time and clear the rest.
+
+Done when: 6-2 is cleared. Its One Time Bonus is a Massager (Legendary).
+:::
+
+:::step{#011-episode-6-map-6-3 kind=story priority=required est=12m}
+### Clear 6-3 Relaxation Shrine
+About 12 Chunin and Genin (Lv 25–27), 2 Mythic Foxes (Lv 27) and 8 Warcats (Lv 20). The map is two halves joined by two bridges, with the same number of enemies on each side. On their first turn the Mythic Foxes Magichange with the Chunin next to them.
+
+1. Take your whole team to one side; don't split up.
+2. Use ranged attacks on the Chunin. The Warcats are weak.
+3. Clear that side, then cross over for the other.
+
+Done when: 6-3 is cleared. Its One Time Bonus is an Orb Scepter (Legendary).
+:::
+
+::::step{#011-episode-6-map-6-4 kind=story priority=required est=15m}
+### Clear 6-4 Sharp Fang Shrine
+:::threats
+- The **Lost Elite Officer** (Lv 28), the boss, with 7 Orc Captains and 4 Mischiefs (Lv 27) and 3 Fight Mistresses (Lv 28).
+- The **Fight Mistresses** dodge more the further they move, and counter often.
+- **Dragon Fang** neutrals (Izuna Lv 28, 2 Diabolists and 4 Chunin) attack you if you get close. They don't have to survive. When one of them falls, the others' Revenge gauges rise.
+- Unless a unit has **Jump 29** or more, only one path leads to the enemies.
+:::
+
+:::plan
+1. Hang back for a few turns: let the Lost Army and the Dragon Fang fight each other.
+2. Take the one path in; Movement +1 panels help.
+3. Use ranged attacks on the Fight Mistresses, then the Orc Captains, then the boss.
+:::
+
+Done when: 6-4 is cleared and :spoiler[Izuna] joins. Its One Time Bonus is a Magic Boost scroll. After the first clear, 6-4 has +50% EXP and HL symbols: a good levelling map later.
+::::
+
+:::step{#011-episode-6-chara-world kind=achievement priority=recommended est=20m learn="hb:16-chara-world" achievement="gooooooaaaaaallllll"}
+### Reach the goal in Chara World
+1. At the Quest Shop, accept **"Demon Lord Task"**.
+2. At the **Chara Worlder**, enter the world of a main attacker who's Lv 25 or higher, on **Demon** (100 Mana).
+3. Head for the **Goal**. Fight only enemies in your path; turns are limited.
+4. In the bonus room, take **Learn Evility** (or **Evility Slot +1** if the unit's slots are full).
+5. Turn in "Demon Lord Task". Demon Lord difficulty opens.
+
+Done when: you've reached the Goal once ("Gooooooaaaaaallllll!") and Demon Lord is unlocked.
+:::
+
+::::step{#011-episode-6-boss kind=boss priority=required est=15m achievement="bloodis-big-secret"}
+### Beat Bloodis at Prison of Sacrifice
+**Prep:** team around Lv 30, ranged attackers and a healer. Save in your main slot first.
+
+:::threats
+- **Bloodis** (Lv 35), alone. Within 3 panels of him, your units can only move one panel.
+- His **Dark Rosario** hits a cross in front of him and can Weaken.
+- His **Overload** doubles his stats for two turns.
+:::
+
+:::plan
+1. Attack from more than 3 panels away: spells, guns and bows.
+2. Spread out so Dark Rosario can't catch several units.
+3. Push hard to beat him before his Revenge Gauge fills. If he Overloads, back off and heal for two turns.
+:::
+
+Done when: Bloodis is beaten and Episode 6 ends ("Bloodis' Big Secret").
+::::

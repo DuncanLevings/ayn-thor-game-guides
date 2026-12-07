@@ -113,7 +113,7 @@ Also in this episode:
 | 6-2 | Demon Mansion | Diabolist Lv25 ×6, Chunin Lv25 ×5 | — | Reward: Massager (Legendary). |
 | 6-3 | Relaxation Shrine | Chunin Lv25–27 ×12, Mythic Fox Lv27 ×2, Warcat Lv20 ×8 | — | Reward: Orb Scepter (Legendary). |
 | 6-4 | Sharp Fang Shrine | Lost Elite Officer Lv28 (boss), Orc Captain Lv27 ×7, Mischief Lv27 ×4, Fight Mistress Lv28 ×3; Dragon Fang neutrals (Izuna Lv28, Diabolist ×2, Chunin ×4) | Lost Elite Officer | Izuna joins (B). Levelling spot after the first clear (+50% EXP/HL symbols). Reward: Magic Boost scroll. |
-| 6-5 | Prison of Sacrifice | Bloodis Lv35 alone | Bloodis | — |
+| (6-5) | Prison of Sacrifice | Bloodis Lv35 alone | Bloodis | Unnumbered in both guides (2026-12-07 check). |
 
 ## Episode 7 — Past Struggles 1 (area: Sandcano)
 

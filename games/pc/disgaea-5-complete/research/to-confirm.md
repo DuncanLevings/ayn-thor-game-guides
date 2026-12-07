@@ -19,10 +19,15 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress.
 - **Blocked**: none. Test: note item level and floor, clear a few floors, then compare Give Up, defeat and Gency on reloads of the same save.
 
-### 009-episode-5-curry
-- **Question**: Does buying a menu curry, or making a new homemade one, reset or replace a homemade curry that's aging?
-- **Tried**: Gamer Guides Episode 5 and Netherworld Services, two Steam curry threads, Siliconera, the game's Curry Shop strings ("Canceling your original curry order" exists, so a new order may replace it).
-- **Blocked**: none left to try. Relay R12 [S46] read RenamonFOX's Curry Shop section and the Disgaea Wiki Curry Shop page: eating a new curry overwrites the active one, but neither says what happens to an uneaten aging curry. Test: with a curry aging at a known age, buy and eat a menu curry, then check the aging curry's age.
+### 011-episode-6-class-quests
+- **Question**: Which Item Shop items heal a percentage of HP by Episode 6, which INT monster weapons the Weapon Shop sells, and does "Chimera Problems" need 3 or 4?
+- **Tried**: Gamer Guides Sea Angel, Chimera, Weapons (Rank 35+ only) and Item Rank Chart pages; Ludo Episode 6; Draken70's quest table via R04 (3 weapons) vs Gamer Guides (4).
+- **Blocked**: GameFAQs item lists, Disgaea Wiki consumables. Relay R13.
+
+### hb:15-curry (second homemade curry)
+- **Question**: Does creating a new homemade curry replace or reset one that's aging?
+- **Tried**: relay R12 [S46] and its follow-up [S47]: buying a menu curry doesn't interrupt the aging one; nothing covers a second homemade curry.
+- **Blocked**: none known. Test: with one aging at a known age, start creating another and see whether the shop warns or cancels ("Canceling your original curry order" is in the game's text). The route avoids it, so it isn't route-critical.
 
 ### hb:09-reincarnation (bonus points from stored levels)
 - **Question**: How many bonus points does each stored level give, and is there a cap in Disgaea 5?
@@ -30,6 +35,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ## Resolved
+
+### 009-episode-5-curry — 2026-12-07
+Buying a menu (stock) curry doesn't interrupt the homemade curry brewing; a guide recommends stock curry for single battles while it brews. Via the R12 curry follow-up [S47] (owner-supplied). Step reworded; `verify` removed.
 
 ### 009-episode-5-class-quests — 2026-12-07
 Fairy Dust: Item Shop, Product Rank 0, 40 HL; cures all ailments (Draken70 Consumables; Disgaea Wiki D5 Consumables). Via relay R12 [S46].

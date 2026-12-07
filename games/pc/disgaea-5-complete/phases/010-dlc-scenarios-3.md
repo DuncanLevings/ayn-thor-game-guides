@@ -57,7 +57,7 @@ Done when: the third map is cleared and Fuka, Desco and Emizel join.
 2. Give them armor and accessories from the shops.
 3. Pick the 10 to field in Episode 6.
 
-The Curry Shop now has **Sardine Curry** (Move +2) and **Sweets Curry** (Jump +10). While a homemade curry is aging, don't buy them yet ([Curry Shop](hb:15-curry)).
+The Curry Shop now has **Sardine Curry** (Move +2) and **Sweets Curry** (Jump +10). Buying them doesn't interrupt your aging homemade curry ([Curry Shop](hb:15-curry)).
 
 :::variant{when="mod:classic-enhanced"}
 CD5E has no curry, so the two curries never appear. The recruits join as normal.
