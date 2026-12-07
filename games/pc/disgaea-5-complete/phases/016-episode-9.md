@@ -145,9 +145,9 @@ Done when: 9-4 is cleared. Its One Time Bonus is a Staff of Logic (Legendary).
 
 :::threats
 - On the enemy's first turn, a **Lilim** and a **Red Blob** (Lv 50) Magichange onto the **Gunner**.
-- The enemy boss is **Lost Squad Female, a Lv 50 Gunner**. He gains the monsters' **Sexy Aura** and **Gel Body** Evilities when they Magichange.
-- 6 Lost Squad Members and 5 Sets (Lv 47) accompany him.
-- **Every** enemy has a fire skill, and the map's Netherworld Effect lowers your fire resistance again.
+- The enemy boss is **Lost Squad Female, a Lv 50 Gunner**, who gains the monsters' **Sexy Aura** and **Gel Body** Evilities when they Magichange.
+- 6 Lost Squad Members and 5 Sets (Lv 47) accompany the Gunner.
+- **Every** enemy has a fire skill, and **Fire Powder** lowers fire resistance by **50** for every unit again.
 :::
 
 :::plan

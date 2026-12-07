@@ -49,6 +49,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: [S57] dedicated Innocent guides, RenamonFOX farming notes, Wiki farm rules, existing rates.md/[S25] late-game reports, and the author mod notes [S6][S18]. No early pair rate. Search blocks are explicitly budgets (25m and 20m), not expected yields.
 - **Blocked**: none. Record elapsed time and the four parent values; save unfinished searches for later and continue the story.
 
+### hb:25-overlord-edition (imported-recruit unlock points)
+- **Question**: At which story point do the Overlord V3 recruit bills for **Stella and Rutile** (flag 399) and **Battle Suit** (flag 17127) appear at the Strategy Assembly?
+- **Tried**: the mod's `custom_wishes.txt` flags and author comments [S30], the changelog [S5][S6], gap-pass flag mapping. Majin/Android (1699, story clear) and Berserk Usalia (1199, after Toto Bunny Castle) are mapped; 399 and 17127 have no author comment and no story-flag table maps them.
+- **Blocked**: none. Under Overlord V3, check the Assembly's bill list after each episode and note when each bill first appears; until then the route recruits them in post-game setup.
+
 ## Resolved
 
 ### 016-episode-9-succubus — 2026-12-07
