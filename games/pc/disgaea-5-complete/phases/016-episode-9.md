@@ -12,5 +12,5 @@ recommendedLevel: "45–50"
 
 - Form the Innocent Aid and Skill Training squads — unlock / recommended
 - Use a team (Alliance) skill — achievement / required — achievement this-calls-for-teamwork
-- Unlock the Succubus class — unlock / recommended
+- Unlock the Succubus class — unlock / recommended — collects class-succubus
 - Clear Episode 9 at 6★ — story / required — achievement the-supreme-one

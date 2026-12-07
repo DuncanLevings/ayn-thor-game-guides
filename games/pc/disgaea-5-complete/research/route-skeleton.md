@@ -1,6 +1,6 @@
-# Route skeleton (Stage 3 proposal) — Disgaea 5 Complete
+# Route skeleton (Stage 3) — Disgaea 5 Complete
 
-Status: **approved by the owner** (2026-12-06), with a 5-attacker + 5-support team. It replaces the 52-phase draft. The phase stubs and `game.json` were regenerated from it: 114 phases (113 in vanilla, plus 1 Overlord-only), about 149 h before records. Exact IDs and order are in `game.json`.
+Status: **approved by the owner** (2026-12-06), with a 5-attacker + 5-support team. It replaces the 52-phase draft. The phase stubs and `game.json` were regenerated from it, with the mod phases and every coverage item mapped: vanilla 123 phases (about 163 h), Overlord 137 (about 181 h), CD5E 158 (about 211 h). Mod round counts are extrapolated from known data (see the mod sections). Exact IDs and order are in `game.json`.
 
 Times come from `rates.md` where a sourced rate exists. Story phases use the draft sizes (60–90 min per episode), because no source times an episode without the Lv 99 trick. Every estimate stays `verify` until the owner's own timings replace it.
 
@@ -25,7 +25,7 @@ These existing topics get new sections:
 - **24-endgame-builds**: the stat model (training pool, extract pool, Evility %, gear) and an Overlord V3 variant.
 - **09-reincarnation**: stored levels.
 
-## Phases (114, about 149 h before records)
+## Phases (vanilla core plan)
 
 The tables below are the plan by block; the generated order interleaves blocks D, E and F, so the numbers here are approximate.
 
@@ -109,23 +109,44 @@ The 4,700 Item Worlder floors (the floor-prize unique Innocents) come out of the
 - 10B HL ("One Percenter", "Making It Rain") and 10B damage ("Damage-oholic"). HL rate: 800k a battle [S23:A1] (weak).
 - Strongest-state check, then the 100% check.
 
-### K. Records — length unknown
+### K. Records — 1 check + 10 placeholder rounds (about 15 h), length unknown
 - One measuring phase: note the item-list, skill-list and Netherworld-index % and count how many entries one 60-minute session adds.
-- Then numbered rounds, interleaved with block F (Epic rarity and Carnage items come from the same Item World runs).
+- Then 10 placeholder rounds, interleaved with block F: Rank 40 Netherworlds and research weapons, the Netherworld index, the watched-skill list, Epic rarity (3), Carnage versions (2), Carnage joke and quest items, and a final shop sweep. Epic rarity and Carnage items come from the same Item World runs.
 - No source times any list, and one player estimates "500++ hours" for weapons alone [S25:A4]. The number of rounds is set after the measuring phase; until then, `verify`.
 
-### Overlord V3 only (`when: mod:overlord-v3`)
-- Recruit steps in their phases: Berserk Usalia (Ep 10), Liezerota Dark (post-game setup), Prinny Overlord (Carnage), Baal and the 4 Baal Bits (after Baal), Proto Darkdeath. Majin, Battle Suit, Android, Stella and Rutile get one "check the bill list" step per arc, because their unlock flags aren't documented.
-- **Stat route past 20M base** (endgame.md): 1 measuring phase, then rounds of reincarnation cycles plus Super Overlord flat panels toward about 70M base (199,999,999 displayed). The round count is set after measuring.
-- Variants: Land Decimator at 75% accuracy in the Item World plans. Fewer aptitude rounds (Chara World gives more per run). The Innocent Shop as an alternative to breeding Statisticians.
+### Per-setup totals (generated)
+| Setup | Phases shown | Time |
+|---|---|---|
+| Vanilla | 123 | about 163 h |
+| Overlord V3 | 137 | about 181 h |
+| CD5E | 158 | about 211 h |
 
-### CD5E only (`when: mod:classic-enhanced`)
-- 000: new save; unequip the 6 shop characters' monster weapons (softlock risk).
-- Curry steps, Overload bills and the 20-unit bill drop out. Evil God and Baal plans use 15 units.
-- Item World plans use Wormhole instead of Land Decimator. Enemies have 6× HP, so every Item World round is slower; no sourced rate.
-- Stat targets drop to 500k base and 2M extracts. Block D shrinks, and block F becomes the main stat source.
-- Eclipse Power: master Warrior, then buy it for 500k Mana.
-- Every CD5E time is `verify`.
+There are 177 phase files in all. A phase with `when` shows only under its setup. Records add 10 placeholder rounds (about 14 h) to every setup; the records check resets that count. Every coverage item (achievements, classes, characters, the 51 unique Innocents, records, endings) is named in a planned step for each setup it applies to.
+
+### Overlord V3 (`when: mod:overlord-v3`)
+**Steps inside shared phases**
+- Recruits in their phases: Berserk Usalia (Ep 10), Liezerota Dark (post-game setup), Prinny Overlord (Carnage), Baal and the 4 Baal Bits (after Baal), Proto Darkdeath.
+- Majin, Battle Suit, Android, Stella and Rutile: a bill-list check in post-game setup, again at Carnage and after Baal. Their unlock flags aren't documented.
+- Class Master: one step for the 3 added classes. That's 3 of about 48 classes, so about 15 min extra (extrapolated), which isn't worth a phase. Whether they count for the achievement stays `verify`.
+- Item World and prisoner-farm steps get a Land Decimator 75% variant. Statisticians get the Innocent Shop alternative.
+
+**Phases and how their counts were worked out** (all `verify` until timed):
+- **Stat route**: a measuring phase plus **4 stat rounds** (75m each). Vanilla fills the 10M training pool in about 1 h per batch of 5 [S23:C1]. Going on linearly to about 60M is about 5 h more. The flat-stat panels may make it shorter, and the measuring phase corrects the count. The rounds come before Carnage Baal, whose enemies reach 140M stats and 100B HP under the mod.
+- **Aptitude**: **4 rounds instead of 7**, so rounds 5–7 are hidden. The mod doubles the Super Overlord final pick (+5% → +10%) and quadruples the mid-run cap (5% → 20%), so about half the runs.
+- **Item World**: Land Decimator is capped at 75% accuracy, so about 1/0.75 ≈ 1.33× the vanilla time. That's **7 extra weapon rounds** (2, 2, 1, 1, 1 over the 5 attackers) and **5 extra Trapezohedron rounds**.
+
+### CD5E (`when: mod:classic-enhanced`)
+**Steps inside shared phases**
+- New save in setup; the 6 Special Content Shop recruits (Ep 1; shop condition and price `verify`); unequip their monster weapons.
+- Curry, Overload and 20-unit-bill steps are hidden. The DLC curry notes say the recruits still join. Evil God uses the 15-unit dispatch bills, and the bench is 5 units.
+- Eclipse Power: master Warrior, then buy it for 500k Mana (Class Master round 1).
+- **Support swap** (extrapolated): Christo's support role is his Overload, and CD5E removes playable Overloads. A Celestial Hostess with the new all-stat "Celestia's Gift" replaces him. Afternoon Tea becomes Stat Barrier, so the support build has a CD5E step. Which skill now gives the extra action stays `verify`.
+- Records: Caregiver is removed and some skills are gone, so the skill-list round is `verify`.
+
+**Phases and how their counts were worked out** (all `verify`; no CD5E rates exist):
+- **Stats**: base stats cap at 500k and extracts at 2M (1/20 and 1/5 of vanilla). So "Team stat cycle" and "Extracts to 10M" are hidden and replaced by **one "Stat caps (CD5E)" phase** (60m).
+- **Item World**: enemies have 6× HP and 2.5× DEF compared with vanilla, and Wormhole replaces the stronger Land Decimator. That's assumed to double clear time: **4 extra rounds per weapon (20)**, **14 extra Trapezohedron rounds** and **2 extra unique-Innocent rounds**. 2× is a midpoint: a team that already one-shots floors loses less, and one that doesn't loses more. The first timed CD5E weapon round corrects it.
+- Strongest state: buffs cap at +50%, so gear (item stat cap 5M) carries the stats.
 
 ## Where the big grinds sit
 - **Optional and skippable** (with `ifSkipped`/`affects`): growth blocks 1–3, Chara World 1, Innocent setup, Item World 2.

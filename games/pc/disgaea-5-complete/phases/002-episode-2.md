@@ -15,4 +15,4 @@ Geo Panels, the Skill Shop and two monster classes.
 - Take the watched-skill list quest chain (10% / 25% / 50%) — unlock / recommended
 - Unlock the Imp and Orc classes (quests) — unlock / recommended — collects class-imp, class-orc
 - Solve the Geo puzzle on 2-3 (Death Promenade) — achievement / required — achievement geo-master
-- Clear Episode 2 and defeat the boss — boss / required — achievement founding-an-army
+- Clear Episode 2 and defeat the boss (Christo joins at 2-2) — boss / required — achievement founding-an-army; collects char-christo

@@ -10,4 +10,4 @@ Breed on the Innocent Farm or duplicate on a Mystery Room Route; "a few hours" i
 
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
-- Statisticians to 900 on the 5 attackers — grind / recommended — Overlord: Innocent Shop training is an alternative
+- Statisticians to 900 on the 5 attackers — grind / recommended — Overlord: Innocent Shop training is an alternative; CD5E: Statisticians come only on treasure items, verify time

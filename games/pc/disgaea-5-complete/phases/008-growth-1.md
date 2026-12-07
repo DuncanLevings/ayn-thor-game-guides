@@ -13,4 +13,4 @@ Replaces the excluded Lv 99 trick: level on EXP panels at the story star setting
 
 - Optional: level on the EXP-panel maps (2-1, 2-5) at 3–5★ — grind / optional — grants/ifSkipped/affects; verify time (owner timing)
 - Reincarnate the core team once — prep / recommended — learn hb:09-reincarnation
-- Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight — unlock / recommended
+- Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight — unlock / recommended — collects class-thief, class-archer, class-gunner, class-armor-knight, class-magic-knight

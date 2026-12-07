@@ -11,5 +11,5 @@ Both have rule-twisting maps (Lonely panels, a neutral boss).
 
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
-- Clear Lover's Quarrel (Almaz, Sapphire) — recruit / recommended
-- Clear C. Tournament (Adell, Rozalin, Axel) — recruit / recommended
+- Clear Lover's Quarrel (Almaz, Sapphire) — recruit / recommended — collects dlc-almaz, dlc-sapphire
+- Clear C. Tournament (Adell, Rozalin, Axel) — recruit / recommended — collects dlc-adell, dlc-rozalin, dlc-axel

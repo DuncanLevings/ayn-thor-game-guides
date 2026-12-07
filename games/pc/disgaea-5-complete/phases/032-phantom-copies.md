@@ -12,4 +12,4 @@ recommendedLevel: "250–300"
 
 - Pass "Research a Mysterious Netherworld!" (2,500 Mana) — unlock / required
 - Clear the area and recruit :spoiler[Asagi] — boss / required — collects char-asagi
-- Take the :spoiler[Asagi] class quest — unlock / recommended — class-asagi-fake (needs that unit at Lv 500)
+- Take the :spoiler[Asagi] class quest (needs that unit at Lv 500) — unlock / recommended — collects class-asagi-fake

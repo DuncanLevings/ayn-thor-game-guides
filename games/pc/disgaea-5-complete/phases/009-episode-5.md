@@ -13,6 +13,6 @@ Curry and the item-list quest chain begin.
 
 - Open the Curry Shop and start a homemade curry aging — unlock / recommended — learn hb:15-curry; achievement aren-t-you-tired-of-it (later); when !mod:classic-enhanced
 - Take the item-list quest chain (5% / 15% / 25%) — unlock / recommended
-- Unlock the Fairy, Rabbit and Shroom classes — unlock / recommended
+- Unlock the Fairy, Rabbit and Shroom classes — unlock / recommended — collects class-fairy, class-rabbit, class-shroom
 - Clear Erynder Z's map (Mushroom King, 4-6) — recruit / recommended — collects overlord-mushroom-king-erynder-z
-- Clear Episode 5 at 4★ — story / required — achievement frozen-wasteland-fight
+- Clear Episode 5 at 4★ (Usalia joins) — story / required — achievement frozen-wasteland-fight; collects char-usalia

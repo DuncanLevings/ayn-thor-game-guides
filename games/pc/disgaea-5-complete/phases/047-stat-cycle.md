@@ -4,6 +4,7 @@ title: "Team stat cycle"
 spoilerTitle: "Team stat cycle"
 summary: "Every team member through Lv 9999 → reincarnate → 9999, filling the training pool."
 est: 90m
+when: "!mod:classic-enhanced"
 ---
 
 Attackers aim for the 10M training-pool cap; supports need one cycle for HP.

@@ -12,6 +12,6 @@ recommendedLevel: "35–50"
 
 - Pass the Martial Training bill (1,000 Mana) — unlock / required
 - Start Pleinair's three bills (100 / 1,000 / 10,000 Mana) as Mana allows — recruit / recommended — collects dlc-pleinair
-- Unlock the Bear class — unlock / recommended
+- Unlock the Bear class — unlock / recommended — collects class-bear
 - Grab the two Legendary chests via the purple warp — collect / recommended — verify
 - Clear Episode 8 and defeat the boss at 5★ — boss / required — achievement the-heart-of-an-innocent

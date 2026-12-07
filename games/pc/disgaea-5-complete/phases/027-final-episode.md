@@ -14,4 +14,4 @@ recommendedLevel: "120+"
 - Defeat the final boss — boss / required — achievement crisis-averted
 - Ending 5: with 50+ ally kills, pick "Take Time to Think" at 16-5 — collect / required — coverage ending-take-time-to-think
 - Normal ending: replay 16-5 and pick "Runaway" — collect / required — coverage ending-normal
-- Unlock the Dragon King class — unlock / recommended
+- Unlock the Dragon King class — unlock / recommended — collects class-dragon-king
