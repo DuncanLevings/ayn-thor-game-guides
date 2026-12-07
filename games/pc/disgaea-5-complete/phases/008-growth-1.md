@@ -45,14 +45,13 @@ These five quests have been at the **Quest Shop** since Episode 1. Each asks for
 Done when: all five classes can be created at the Recruiter.
 :::
 
-:::step{#008-growth-1-reincarnate kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="Permanent bonus stats for the reincarnated units" ifSkipped="Those units keep their levels; nothing else changes" verify="The bill's cost rules and the reincarnation screen's options aren't sourced (relay R11). To be confirmed while playing"}
-### Reincarnate two or three spare units
-Try reincarnation now on units you don't need in Episode 5, not on your main team.
+:::step{#008-growth-1-reincarnate kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="A first look at the reincarnation bill and screen, before it matters" ifSkipped="Nothing changes; you meet reincarnation in a later growth block instead" verify="The bill's cost rules and the reincarnation screen's options aren't sourced (relay R11). To be confirmed while playing"}
+### Try reincarnation on a spare unit
+This is **only to learn how reincarnation works**. At Lv 30 a unit has banked few levels, and a spare unit doesn't fight anyway, so the stat gain is minor. The main team reincarnates later, once levelling back up is fast.
 
 1. Save in your main slot.
-2. At the Strategy Assembly, propose the reincarnation bill for a spare unit that's well over Lv 30.
+2. At the Strategy Assembly, propose the reincarnation bill for a spare unit.
 3. On the reincarnation screen, spend its bonus points on its main stat.
-4. Level it back up on 2-1.
 
-Done when: two or three spare units have reincarnated.
+Done when: one spare unit has reincarnated and you've seen the bill and the reincarnation screen.
 :::
