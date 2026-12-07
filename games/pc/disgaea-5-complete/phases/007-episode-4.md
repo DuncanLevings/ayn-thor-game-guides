@@ -7,11 +7,132 @@ est: 75m
 recommendedLevel: "15–20"
 ---
 
-Nether Research opens, and 4-5 has a protect-the-NPC rule and an alternate ending.
+Five maps in Demunshroom. Nether Research opens, four monster classes unlock, and 4-5 has a protect-the-neutral rule with an alternate ending. Shop Product Rank rises to 3; pass "Better Items at the Store!" again.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+Netherworld Effect for the whole episode: **Mushroom Paradise**. Mushrooms sprout on the map at the end of each turn. They carry random ailments: pick them up and throw them at enemies. A Giant Mushroom buffs your own unit instead.
 
-- Start Nether Research with a spare unit — unlock / recommended — learn hb:17-nether-research
-- Unlock Slumber Cat, Winged Warrior, Flora Beast and Nether Noble — unlock / recommended — collects class-slumber-cat, class-winged-warrior, class-flora-beast, class-nether-noble
-- Ending 2 and "A Minor Set Back": let Usalia fall at 4-5, then redo the map — collect / required — coverage ending-usalia-defeated; achievement a-minor-set-back
-- Clear 4-5 with Usalia alive and defeat the boss — boss / required — achievement a-taste-of-curry-to-come
+:::step{#007-episode-4-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+### Open the three base chests
+1. Behind the **Equipment Shop**.
+2. Left of the **Memories** NPC, down a ramp.
+3. Left of **Christo**, down a ramp.
+
+Another guide describes them as: on top of the weapon shop tent; on the path between the open area below the Cheat Shop and the Memories/Data NPCs; on the path past the Nether Research Squad. Rotate the camera to check behind objects.
+
+Done when: all three are open.
+:::
+
+:::step{#007-episode-4-intruder kind=story priority=required est=3m}
+### Find the yellow Prinny
+1. From the **Nether Research Squad** NPC, take the small platform toward Christo and go down the stairs.
+2. Talk to the **yellow Prinny** there. A scene plays.
+3. Talk to the NPC the scene points you to, then pick 4-1 at the Dimension Guide.
+
+Done when: 4-1 is selectable at the Dimension Guide.
+:::
+
+:::step{#007-episode-4-research kind=unlock priority=recommended est=3m learn="hb:17-nether-research"}
+### Start Nether Research
+1. Talk to the **Nether Research Squad** NPC and choose **Research**.
+2. Pick the first Netherworld on the list and send a **generic unit you aren't fielding**. Story characters can't go.
+3. Keep one researcher out at all times from now on. Read each report when it completes and send them to the next Netherworld.
+
+Done when: one unit is out researching.
+:::
+
+:::step{#007-episode-4-assembly kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
+### Raise the shop rank again
+At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana). Then check the shops for new gear.
+
+Done when: the bill has passed this episode.
+:::
+
+:::step{#007-episode-4-class-quests kind=unlock priority=recommended est=15m collects="class-slumber-cat,class-winged-warrior,class-flora-beast,class-nether-noble" verify="Which shop rank sells a Sardine, an Angel Cake or a Gold Bar isn't sourced; GameFAQs item lists are blocked. To be confirmed while playing"}
+### Unlock four monster classes
+All four quests are new at the **Quest Shop**.
+
+1. **"Opening Up"** (Flora Beast): hand in **any three healing items** from the Item Shop.
+2. **"No Ordinary Bug!"** (Winged Warrior): defeat one **Archer**-class enemy. The Hunters on **4-4** are Archers; turn the quest in afterwards.
+3. **"Cute Animal, Meow"** (Slumber Cat): hand in a **Sardine**. Check the Item Shop.
+4. **"Rules of the Nobles"** (Nether Noble): hand in an **Angel Cake** or a **Gold Bar**. Check the Item Shop.
+
+If the Sardine, Angel Cake or Gold Bar isn't stocked, leave that quest open and check again after each "Better Items at the Store!".
+
+Done when: the four classes can be created at the Recruiter.
+:::
+
+:::step{#007-episode-4-map-4-1 kind=story priority=required est=8m}
+### Clear 4-1 Baptism of Spores
+12 Curry Thief Prinnies (Lv 15), one of them the boss. These don't explode when thrown. Their Prinny Barrage hits one target up to 3 squares away, and they support each other's attacks.
+
+1. Pull them toward your Base Panel a few at a time rather than walking into the group.
+2. Combo the boss down once its escorts are thinned out.
+
+Done when: 4-1 is cleared. Its One Time Bonus is a Paralysis Vaccine scroll.
+:::
+
+:::step{#007-episode-4-map-4-2 kind=story priority=required est=10m learn="hb:03-geo-panels"}
+### Clear 4-2 Rustling Bacteria
+7 Orc Captains, 2 Nemophilas, 2 Fight Artists and 3 Mischiefs (Lv 16). Three Orc Captains guard a blue **ATK +50%** symbol in front of your Base Panel.
+
+1. Beat the three Orc Captains by the symbol first.
+2. Throw the ATK +50% symbol onto panels your team will stand on, or break it if enemies would gain from it.
+3. Clear the rest.
+
+Done when: 4-2 is cleared. Its One Time Bonus is Binoculars (Legendary).
+:::
+
+:::step{#007-episode-4-map-4-3 kind=story priority=required est=10m learn="hb:03-geo-panels"}
+### Clear 4-3 Mischievous Hyphae
+2 Pixies (Lv 18) and 4 Red Blobs (Lv 16). A blue **Clone** symbol and a **Null Silence** symbol both sit on the red panels. Silence blocks skills.
+
+1. **Spells for the Red Blobs.** Physical attacks barely hurt them.
+2. Throw a unit up to the top of the map to break a symbol early, or fight through with normal attacks while Silenced.
+3. The Pixies stand off the red panels and cast debuffs and Amnesia. Rush them once the Blobs are thinned out.
+
+Done when: 4-3 is cleared. Its One Time Bonus is a Kung-Fu Muscle (Legendary).
+:::
+
+:::step{#007-episode-4-map-4-4 kind=story priority=required est=10m}
+### Clear 4-4 Slime Hell
+2 Fairies, 5 Hunters (Archers) and 3 Orc Captains (Lv 18). Gaps and ledges block some paths.
+
+1. Beat the **Fairies** and **Hunters** first; their ranged attacks pick off stragglers. Throw units onto the high ledges to reach them.
+2. This beats an Archer for **"No Ordinary Bug!"**.
+3. Then the Orc Captains.
+
+Done when: 4-4 is cleared. Its One Time Bonus is a Fairy Arch (Legendary).
+:::
+
+::::step{#007-episode-4-ending-2 kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-usalia-defeated"}
+### Get Ending 2 at 4-5 Dreaming Mushroom
+At 4-5, :spoiler[Usalia (the Cursed Berserker)] is a neutral that must survive. If she falls, an alternate ending plays, and then you redo the map.
+
+1. Save in your main slot.
+2. Start **4-5** and fight normally, but **keep at least one enemy alive**.
+3. Let the enemies (or your own attacks) defeat :spoiler[Usalia].
+
+::callout[This is a deliberate loss for the ending, not a retry for luck.]{type=tip}
+
+Done when: the ending plays and you're back before 4-5.
+::::
+
+::::step{#007-episode-4-boss kind=boss priority=required est=20m achievement="a-taste-of-curry-to-come"}
+### Clear 4-5 Dreaming Mushroom
+**Prep:** team around Lv 20, ice spells, a healer. Save in your main slot first.
+
+:::threats
+- 2 Minotaurs (Lv 20), 6 Mischiefs (Lv 17–19) and 10 Orc Captains (Lv 19). The Minotaurs have much more HP than the rest.
+- :spoiler[Usalia] (Lv 20) is a strong neutral who **must survive**. She hits hard, so don't stand next to her.
+- A gap near your Base Panel splits the map.
+:::
+
+:::plan
+1. Keep your team away from :spoiler[Usalia]; heal her if she gets low.
+2. Use **ice** attacks: they work well on the Minotaurs and Orc Captains.
+3. Throw one strong unit across the gap to start on the far group while the rest hold the near side.
+4. Minotaurs last, with combos.
+:::
+
+Done when: 4-5 is cleared and Episode 4 ends ("A Taste of Curry to Come"). The Curry Connoisseurs squad unlocks. Its One Time Bonus is a Cool Body scroll.
+::::

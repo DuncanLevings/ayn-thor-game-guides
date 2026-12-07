@@ -19,6 +19,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this.
 - **Blocked**: none. Settled so far: every 10th floor leads to Innocent Town, whose Guide Slumber Cat is the exit; the Gate Key must reach level 10.
 
+### 007-episode-4-class-quests
+- **Question**: At which Product Rank (if any) does the Item Shop sell a Sardine, an Angel Cake and a Gold Bar? If not sold early, where else can you get one?
+- **Tried**: Gamer Guides Slumber Cat and Nether Noble pages (item names only), the Gamer Guides Item Rank Chart (an image, 404), a web search.
+- **Blocked**: GameFAQs Draken70 item lists (403 to this agent; Codex could read them before).
+
 ## Resolved
 
 ### 004-episode-3-class-quests — 2026-12-06
