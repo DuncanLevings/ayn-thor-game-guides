@@ -7,15 +7,16 @@
 | Team | 5 attackers (every target below) + 5 supports (Celestial Host, Chimera, Professor, Maid, Christo: Lv 9999, one stat cycle, role Evilities) + a Lv 9999 bench for 20-unit fights. Owner decision 2026-12-06 | [S10][S22][S24] |
 | Character level | 9999 (achievement "Where the Levels End") | [S9] |
 | Base stats | 20M: training pool 10M + extract pool 10M (separate caps) | [S10][S12][S27] |
-| Total stats | about 40M endgame-ready [S10]; up to about 99M with +100% Evilities and maxed gear at 300% equipment aptitude [S27] | [S10][S27] |
+| Total stats | about 40M endgame-ready [S10]; the 99,999,999 display cap with 20M base + 3 accessories at about 2M + Evilities/squads (+100%), see the stat model below | [S10][S27] |
 | Aptitude | 300% max; reincarnation gives up to +25% | [S10] |
-| Common Evility slots | 12 from levelling plus Chara World slots (up to 5) plus the Evil God of Tyranny reward slot | [S10][S12] |
+| Common Evility slots | **20**: 5 at start + 7 from levelling (12 at Lv 9999) + 5 Chara World bonus-room rewards + 3 from Miss Evil [S29] | [S10][S12][S29] |
+| Unique Evility slots | The Evil God of Tyranny killing blow (one unit) and the "Equip Unique Evility" bill (10,000 Mana, once per unit) | [S11d][S19][S29] |
 | Item level | 500 normally; up to 9999 after the Carnage quest line raises the Item Assembly cap | [S10] |
-| Best item | Carnage Trapezohedron (all-stat), maxed Kill Bonus and Training Bonus, then duplicated | [S10] |
-| Innocents | Statistician 900, Manager 1,900, Broker 300, Mentor/Instructor 1,900, single-stat stacks 50,000 each | [S10] |
-| Classes | Every class with every tier at 5★ ("Class Master") | [S9] |
-| Damage | 10B in one battle ("Damage-oholic") | [S9] |
-| HL | 10B held ("One Percenter") | [S9] |
+| Best item | Carnage Trapezohedron (all-stat accessory, Rank 40 [S11]), maxed Kill Bonus and Training Bonus, then duplicated. Easiest to max; Carnage Hercules' Armor gives more HP plus move/jump [S22] | [S10][S22] |
+| Innocents | Statistician 900, Manager 1,900 (stacks cap at 300, so it takes several), Broker 300, Mentor/Instructor 1,900, single-stat stacks 50,000 each | [S10] |
+| Classes | "Class Master": every class tier unlocked. Five filled stars unlock the sixth tier; six filled stars are full mastery of a subclass [S29] | [S9][S29] |
+| Damage | Over 10B to one target in a single attack ("Damage-oholic") | [S9][S29] |
+| HL | More than 10B held ("One Percenter") | [S9][S29] |
 
 ## Overlord Edition V3 targets (`when: mod:overlord-v3`)
 
@@ -30,39 +31,48 @@ From the mod's own `mods/_loader/stat_caps.ini` and `character_world_tweaks.ini`
 | Current SP | 99,999,999 | 999,999,999 |
 | Extract / shard gains | 10M stats, 1B HP | unchanged (the setting is commented out) |
 | Item stats | 2,500,000 | 3,000,000 |
-| Item HP | 2,500,000 (per the ini comment) | 25,000,000,000 |
+| Item HP | about 500M hard cap (400M soft) [S22][S29]; the ini comment belongs to item_sp | 25,000,000,000 |
 | Enemy stats | 99,999,999 | 139,999,999 |
-| Enemy HP | 99,999,999 | 99,999,999,999 |
+| Enemy HP | no general 99,999,999 ceiling (Carnage Dark has about 3B HP) [S29] | 99,999,999,999 |
 | Innocent caps (Statistician 900 etc.), aptitude 300%, Evility stat boost | — | unchanged (commented out) |
 | Chara World | Super Overlord final pick +5% aptitude, mid-run cap 5% | +10%, mid-run cap 20%. Flat stat rewards raised (changelog: ×3) |
 
-**How stats are built (vanilla)** [S27] (Steam threads, 2018–2021, PC):
-- A displayed stat comes from: **base stats** (two pools) × Evility % + equipment.
-  - **Training pool**: level-up growth. Each level adds a share of the level-1 base. The level-1 base is raised by class-mastery stars (Prinny gives the most) and reincarnation bonus points from stored levels. Capped at 10M.
-  - **Extract/shard pool**: extracts (Metallia's Overload or prisoners). Capped at 10M, separately. CD5E's changelog lists the two caps separately too [S18].
-- Stat Evilities add up to +100%, and they multiply only the base stats, not equipment [S27].
-- Equipment adds on top: a maxed item (about 2–2.5M) multiplied by equipment aptitude (about 300%), weapon/armour skill 100 [S27].
-- Vanilla sequence players use [S27]: master every subclass → reincarnate → Lv 9999 in Elite Four (training pool 10M) → extracts 10M (base 20M) → +100% Evilities (about 40M) → maxed gear at 300% equipment aptitude (about +60M) → about 99M displayed cap. One player: 20M base alone, 45–61M with gear and Evilities.
+**How stats are built (revised 2026-12-06 after the Codex audit [S29])**
 
-**Additions (2026-12-06)**
-- **Eclipse Power is a third stat pool** [S28][S27]. It absorbs 1/100,000 of the base stats of each Item World boss, Mystery Room enemy and invader the unit kills. The absorbed total is stored separately from training and extract stats, and stays if the Evility is unequipped. Only the unit that landed the killing blow on Carnage Dark in Evil God of Tyranny gets it.
-  - Rate (derived): a 50M-stat boss gives +500; a 140M Overlord enemy gives +1,400. Adding 10M takes roughly 7,000–20,000 qualifying kills. Every source calls it very slow, so the route uses it passively during the Item World rounds, never as its own grind.
-  - Its cap is unknown. One forum claim (a Chara World clone raises it) is unread and unverified.
-  - The other AI's "5–15 h of Eclipse Power farming to 100M raw" doesn't fit this rate.
-- **Gear: a weapon plus 3 armor slots** (owner; one Steam player equips 3 maxed items [S28]). Each attacker wears 3 copies of the hard-capped Trapezohedron, duplicated in the grassy Mystery Room (said to be guaranteed past floor 10,000) [S22]. SpeedBump prefers Carnage Hercules' Armor for armor slots (more HP, move and jump) [S22], so that's the alternative. Whether the Trapezohedron fits an armor slot: verify.
-- **The Evility stat cap may be +200%.** The ini's commented (unmodded) value is , and the author isn't sure whether it means Evilities alone or Evilities plus buffs [S6]. [S27] players report +100%. If it's +200%, the Overlord target drops to about 47M base (199,999,999 = 3 × base + about 60M gear), and Overlord stat round 4 is skipped. The Overlord stat check tests it.
+Working model for the six combat stats. HP and SP follow separate rules.
 
-**The Overlord V3 late-game stat route**
-The mod raises the **training-pool** cap (`base_core_stats`) to 99,999,999 and the **displayed** cap to 199,999,999. Extracts stay at 10M, and items rise only to 3M. So:
-1. **Same as vanilla up to 20M base**: master all subclasses, reincarnate, Lv 9999, extracts 10M.
-2. **Mod-only: grow the training pool past 10M.** Two levers, both from the mod's own files:
-   - **More reincarnation cycles with stored levels**: a bigger level-1 base means more stats per level. Vanilla players stop at about 20k stored levels because the 10M cap makes more pointless [S27]. Under the mod, each extra cycle keeps paying until 99,999,999.
-   - **Chara World flat-stat panels** (small, medium and large). The mod's Chara World editor confirms they add a difficulty-scaled amount to one stat "through the normal stat-cap helper" [S6], so they count toward the raised cap. The mod multiplies these rewards (×6 in the ini; the changelog says ×3), so Super Overlord runs become a real stat source.
-3. **Evilities +100% and gear** as in vanilla. Items barely change (3M), so gear adds roughly the vanilla +60M.
-4. **Target**: displayed **199,999,999**. With +100% Evilities and about 60M from gear, that needs roughly **70M base**, i.e. a training pool of about 60M (derived; Evility and gear figures from [S27]). Base stats can go to 99,999,999, but past about 70M the displayed cap stops it mattering. HP has its own higher caps.
-5. **Enemies**: Carnage enemies go up to 140M stats and about 100B HP under the mod, so the extra power is needed.
+```text
+unboosted = level-up pool (cap 10M) + extract/shard/Chara World pool (cap 10M)
+          + Eclipse Power pool (cap 30M, gated) + equipment contribution
+displayed = min(display cap, unboosted × (1 + Evility/squad bonus + spell bonus))
+```
 
-**Not known (owner check early in the Overlord post-game)**: how much one extra reincarnation cycle or one Super Overlord Chara World run adds to the training pool. The phase will have a measuring step: note a base stat, do one reincarnation cycle and one Super Overlord run, note it again. The remaining time is then extrapolated. Until then the time estimate stays `verify`.
+- **Level-up pool**: growth from level-1 stats. Class-mastery stars and reincarnation bonus points (bought with stored levels) raise the level-1 stats, which have their own limit of 1,500 per stat [S29]. Reincarnation resets the level-up stats, so repeating cycles doesn't add up: relevelling the same level-1 stats gives about the same level-9999 result [S29].
+- **Extract/shard pool**: extracts (prisoners, Metallia's Overload). **Chara World flat-stat rewards count as extract stats and share the 10M cap** [S10] (Gamer Guides Chara World page, read 2026-12-06).
+- **Eclipse Power pool**: 1/100,000 of the base stats of each qualifying kill (Item World bosses, Mystery Room enemies, invaders) [S28]. The cap starts at 300,000 and rises in 300,000 steps through Chara World Unlimiters, up to 30M (HP 1B) [S29 via GameFAQs].
+- **Equipment** counts *inside* the percentage boosts [S29, which quotes a GameFAQs thread that corrects an earlier multiplier]. At 300% aptitude and mastery 100, an item gives about 5× its listed stats; same-rarity bonuses add a little more. This **conflicts with [S27]**, where one Steam poster says Evilities multiply base stats only. The audit's source is more explicit, so it's the working model, and an in-game check settles it.
+- **Percentage caps**: Evilities and squads together cap at **+100%** [S11 "Statistics"][S29]. Spell buffs have a separate +100% cap [S29 via Reddit], so in battle a unit can reach 3× its unboosted stat. The Overlord ini's commented `evility_stat_boost=200` most likely means the 200% total (2×), not +200%.
+
+**What reaches the cap (vanilla, 99,999,999)**
+- 10M level-up + 10M extracts + gear (weapon plus 3 accessories at about 2M each, ×5 ≈ 40M) ≈ 60M unboosted. ×2 with Evilities and squads ≈ 120M, which is over the cap.
+- **So the vanilla display cap needs neither hard-capped gear nor Eclipse Power** [S29]. Hard-capping items still raises HP (item HP soft cap about 400M, hard cap about 500M [S29][S22]) and stats past the cap that debuffs would remove.
+
+**Overlord V3 (199,999,999 display cap)**
+- The level-up and extract pools stay at 10M in practice:
+  - Reincarnation cycles don't stack (above).
+  - Chara World panels feed the extract pool, whose cap the mod leaves at 10M.
+  - The raised `base_core_stats` ceiling has no known way to be reached. **The earlier route (more cycles plus flat panels toward about 70M base) is withdrawn.**
+- Gear: 4 items at the configured 3M cap ×5 ≈ 60M. Whether 3M items are reachable is untested.
+- Unboosted ≈ 80M. ×2 (Evilities and squads) ≈ 160M. ×3 with spell buffs ≈ 240M, which reaches the cap.
+- **So 199,999,999 is reached in battle with spell buffs, without an extra grind.** Without spell buffs it needs about 20M more unboosted, and Eclipse Power is the only known source: about 14,000+ qualifying kills, plus Unlimiter gates. That's a ridiculous grind, so the route doesn't take it unless the owner chooses it.
+- Enemies: Carnage enemies can reach 140M stats and 100B HP under the mod (configured ceilings; actual encounters untested).
+
+**In-game checks (from the audit; on a spare save slot, recording each stat component)**
+1. Evility/squad bonuses stop at +100%, and a buff spell adds on top.
+2. Equip and unequip a known item with and without stat Evilities: is equipment boosted?
+3. With extracts capped, finish a Chara World run with flat panels: which component changes?
+4. Compare level-1 stats and level-9999 results over two reincarnations.
+5. Check the effective item maximum under Overlord (is 3M reachable?).
 
 **Other mod effects on these phases**
 - Land Decimator is capped at 75% accuracy under the mod (changelog), so the Item World plans need a variant.

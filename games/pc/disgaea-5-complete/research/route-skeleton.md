@@ -1,6 +1,6 @@
 # Route skeleton (Stage 3) — Disgaea 5 Complete
 
-Status: **approved by the owner** (2026-12-06), with a 5-attacker + 5-support team. It replaces the 52-phase draft. The phase stubs and `game.json` were regenerated from it, with the mod phases and every coverage item mapped: vanilla 126 phases (about 167 h), Overlord 139 (about 184 h), CD5E 161 (about 215 h). Mod round counts are extrapolated from known data (see the mod sections). Exact IDs and order are in `game.json`.
+Status: **approved by the owner** (2026-12-06), with a 5-attacker + 5-support team. It replaces the 52-phase draft. The phase stubs and `game.json` were regenerated from it, with the mod phases and every coverage item mapped: vanilla 126 phases (about 167 h), Overlord 135 (about 179 h), CD5E 161 (about 215 h). Mod round counts are extrapolated from known data (see the mod sections). Exact IDs and order are in `game.json`.
 
 Times come from `rates.md` where a sourced rate exists. Story phases use the draft sizes (60–90 min per episode), because no source times an episode without the Lv 99 trick. Every estimate stays `verify` until the owner's own timings replace it.
 
@@ -118,10 +118,10 @@ The 4,700 Item Worlder floors (the floor-prize unique Innocents) come out of the
 | Setup | Phases shown | Time |
 |---|---|---|
 | Vanilla | 126 | about 167 h |
-| Overlord V3 | 139 | about 184 h |
+| Overlord V3 | 135 | about 179 h |
 | CD5E | 161 | about 215 h |
 
-There are 180 phase files in all. Since the first mod pass: 3 Trapezohedron duplication rounds (3 copies per attacker, 1 per support; no sourced time), Overlord hides unique-Innocent round 2 (Item Kings drop them too), and Eclipse Power is a passive step in the Item World rounds (endgame.md → Additions). A phase with `when` shows only under its setup. Records add 10 placeholder rounds (about 14 h) to every setup; the records check resets that count. Every coverage item (achievements, classes, characters, the 51 unique Innocents, records, endings) is named in a planned step for each setup it applies to.
+There are 176 phase files in all. After the Codex audit [S29]: the Overlord stat rounds are withdrawn, stat-model checks are added (Lv 9999 phase and Overlord stat checks), Miss Evil and the Chara World bonus rooms give the 20 common Evility slots, and the attackers get the Equip Unique Evility bill. Since the first mod pass: 3 Trapezohedron duplication rounds (3 copies per attacker, 1 per support; no sourced time), Overlord hides unique-Innocent round 2 (Item Kings drop them too), and Eclipse Power is a passive step in the Item World rounds (endgame.md → Additions). A phase with `when` shows only under its setup. Records add 10 placeholder rounds (about 14 h) to every setup; the records check resets that count. Every coverage item (achievements, classes, characters, the 51 unique Innocents, records, endings) is named in a planned step for each setup it applies to.
 
 ### Overlord V3 (`when: mod:overlord-v3`)
 **Steps inside shared phases**
@@ -131,7 +131,7 @@ There are 180 phase files in all. Since the first mod pass: 3 Trapezohedron dupl
 - Item World and prisoner-farm steps get a Land Decimator 75% variant. Statisticians get the Innocent Shop alternative.
 
 **Phases and how their counts were worked out** (all `verify` until timed):
-- **Stat route**: a measuring phase plus **4 stat rounds** (75m each). The measuring phase also tests the Evility cap: if it is +200%, round 4 is skipped. Vanilla fills the 10M training pool in about 1 h per batch of 5 [S23:C1]. Going on linearly to about 60M is about 5 h more. The flat-stat panels may make it shorter, and the measuring phase corrects the count. The rounds come before Carnage Baal, whose enemies reach 140M stats and 100B HP under the mod.
+- **Stat route: withdrawn** (Codex audit [S29], 2026-12-06). Reincarnation cycles don't add up, and Chara World stats share the 10M extract cap, so there's no known way to fill the raised base cap. The 4 stat rounds are gone. An "Overlord stat checks" phase tests the stat model instead, and the cap is reached in battle with gear, Evilities, squads and spell buffs (endgame.md).
 - **Aptitude**: **4 rounds instead of 7**, so rounds 5–7 are hidden. The mod doubles the Super Overlord final pick (+5% → +10%) and quadruples the mid-run cap (5% → 20%), so about half the runs.
 - **Item World**: Land Decimator is capped at 75% accuracy, so about 1/0.75 ≈ 1.33× the vanilla time. That's **7 extra weapon rounds** (2, 2, 1, 1, 1 over the 5 attackers) and **5 extra Trapezohedron rounds**.
 

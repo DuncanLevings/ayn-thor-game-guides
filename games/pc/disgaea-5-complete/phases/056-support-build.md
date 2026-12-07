@@ -12,3 +12,4 @@ est: 75m
 - Learn Angel Song, Evil Eye, Softening Aura and Afternoon Tea on the supports — prep / required
 - CD5E support build: Afternoon Tea is now Stat Barrier and Multi-Attacker is gone; learn Celestia's Gift on the angels — prep / required — when mod:classic-enhanced; verify which skill replaces the extra action
 - Max the Elite Four and Alchemy squads — grind / recommended
+- Pass "Equip Unique Evility" (10,000 Mana) once for each attacker — unlock / required

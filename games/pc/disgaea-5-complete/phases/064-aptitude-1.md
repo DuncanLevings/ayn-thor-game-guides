@@ -11,3 +11,4 @@ About 2 h per attacker [S23]. Overlord doubles the final pick (+10%) and quadrup
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
 - Chara World Super Overlord runs on attacker 1 — grind / required — achievement i-love-board-game-night; Overlord: about 1 h per attacker, all 5 in rounds 1–4
+- Take the common Evility slot from each Chara World bonus room reached (5 in all) — collect / required — 20 common slots is the endgame target
