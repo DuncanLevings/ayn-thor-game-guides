@@ -15,16 +15,14 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: none. Only a run on the device can answer this.
 
 ### 005-item-world-intro-gate-key
-- **Question**: Are item levels gained in an Item World run kept after a Give Up or a team wipe, or after a Mr. Gency Exit? Where does re-entry start?
-- **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this.
-- **Blocked**: none. Settled so far: every 10th floor leads to Innocent Town, whose Guide Slumber Cat is the exit; the Gate Key must reach level 10.
-
-### 007-episode-4-class-quests
-- **Question**: At which Product Rank (if any) does the Item Shop sell a Sardine, an Angel Cake and a Gold Bar? If not sold early, where else can you get one?
-- **Tried**: Gamer Guides Slumber Cat and Nether Noble pages (item names only), the Gamer Guides Item Rank Chart (an image, 404), a web search.
-- **Blocked**: GameFAQs Draken70 item lists (403 to this agent; Codex could read them before).
+- **Question**: After several cleared floors, does Give Up keep the run's item levels? Where does re-entry start after a Give Up or a wipe? (Innocent Town and Mr. Gency Exit keep progress; a wipe rolls back to before the visit: settled [S42].)
+- **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress.
+- **Blocked**: none. Test: note item level and floor, clear a few floors, then compare Give Up, defeat and Gency on reloads of the same save.
 
 ## Resolved
+
+### 007-episode-4-class-quests — 2026-12-06
+Sardine, Angel Cake and Gold Bar have no shop Product Rank (Draken70 item lists; Disgaea Wiki: "AS5/AS7" are Alchemy Squad levels, post-game). Angel Cake: quest "1 HL Savings" (hold 100,000 HL, from Episode 3); Gold Bar: follow-up "A Little Effort" (hold 1,000,000 HL) (RenamonFOX; the quest records match in the Overlord and CD5E databases). Sardine: random Bonus List prize on 1-1 (a GameFAQs board report). Via Codex [S42].
 
 ### 004-episode-3-class-quests — 2026-12-06
 Unopened Soda: Item Shop, Product Rank 0, 40 HL (item rank 1 is a different field). ATK monster weapons from Product Rank 0: Paw Gloves 80 HL. Sources: Draken70 item lists (Consumables; Monster Weapons ATK) and the Disgaea Wiki D5 item and weapon tables, via Codex [S40].

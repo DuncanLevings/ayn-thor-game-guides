@@ -28,3 +28,6 @@ Blocked: the r/Disgaea D5 Item World wiki (reddit can't be fetched) and GameFAQs
 - Hunter Team: subdue ten Innocents (Draken70), matching GG.
 - Episode 3 chests: Draken70 matches Ludo.
 - Still not found anywhere: what a Give Up, wipe or Gency exit keeps. `verify` narrowed; stays in to-confirm.
+
+## Codex check (2026-12-06) [S42]
+- Innocent Town exit keeps levels and bonuses (Famitsu). Mr. Gency Exit keeps progress and re-entry resumes on that floor (Bagoum, reddit). A wipe rolls the item back to before the visit (reddit, D5-specific answer). Give Up after progress: not covered. Handbook 10 now lists these; `verify` narrowed to Give Up.

@@ -9,7 +9,7 @@ recommendedLevel: "12–18"
 
 The Item World is the game's main power source; this is the first short loop. The story's last Episode 3 map, 3-5, opens once the Gate Key is levelled.
 
-::::step{#005-item-world-intro-gate-key kind=unlock priority=required est=20m learn="hb:10-item-world" verify="No source says whether item levels from the current run survive a Give Up or a team wipe (checked by relay R10). To be confirmed while playing"}
+::::step{#005-item-world-intro-gate-key kind=unlock priority=required est=20m learn="hb:10-item-world" verify="What Give Up keeps after several cleared floors isn't sourced, so the step avoids it. To be confirmed while playing"}
 ### Level the Gate Key
 1. After clearing 3-4, talk to the **Dimension Guide** Prinny. A scene follows and the **Item Worlder** opens for business.
 2. Save in your main slot.

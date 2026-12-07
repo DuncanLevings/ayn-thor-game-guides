@@ -47,16 +47,16 @@ At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana). Then 
 Done when: the bill has passed this episode.
 :::
 
-:::step{#007-episode-4-class-quests kind=unlock priority=recommended est=15m collects="class-slumber-cat,class-winged-warrior,class-flora-beast,class-nether-noble" verify="Which shop rank sells a Sardine, an Angel Cake or a Gold Bar isn't sourced; GameFAQs item lists are blocked. To be confirmed while playing"}
+:::step{#007-episode-4-class-quests kind=unlock priority=recommended est=15m collects="class-slumber-cat,class-winged-warrior,class-flora-beast,class-nether-noble"}
 ### Unlock four monster classes
 All four quests are new at the **Quest Shop**.
 
 1. **"Opening Up"** (Flora Beast): hand in **any three healing items** from the Item Shop.
 2. **"No Ordinary Bug!"** (Winged Warrior): defeat one **Archer**-class enemy. The Hunters on **4-4** are Archers; turn the quest in afterwards.
-3. **"Cute Animal, Meow"** (Slumber Cat): hand in a **Sardine**. Check the Item Shop.
-4. **"Rules of the Nobles"** (Nether Noble): hand in an **Angel Cake** or a **Gold Bar**. Check the Item Shop.
-
-If the Sardine, Angel Cake or Gold Bar isn't stocked, leave that quest open and check again after each "Better Items at the Store!".
+3. **"Rules of the Nobles"** (Nether Noble): hand in an **Angel Cake** or a **Gold Bar**. Neither is sold in shops; get the cake from a money quest:
+   - Accept **"1 HL Savings"** at the Quest Shop (open since Episode 3). It only asks you to **hold 100,000 HL** at once; the DLC Gift of Hell covers it if you haven't spent it. Turn it in for a Legendary **Angel Cake**, and hand that in here.
+   - Its follow-up, **"A Little Effort"** (hold 1,000,000 HL), gives a **Gold Bar**. Keep that one for bribing senators.
+4. **"Cute Animal, Meow"** (Slumber Cat): hand in a **Sardine**. Shops don't sell it. Replay **1-1** and open the **Bonus List**: a Sardine sometimes shows up there. If it does, fill the Bonus Gauge to its level and clear the map. If not, clear it and check the next run's list.
 
 Done when: the four classes can be created at the Recruiter.
 :::

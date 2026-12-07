@@ -24,7 +24,13 @@ Every item has a world inside it. Going down its floors levels the item up and m
 - A **Mr. Gency Exit** (item) takes you out from any floor. Early on they're rare: Item World Mystery Room merchants sell them at random.
 - **Divers** (−5, −10, −20) skip that many floors at once, without the level-ups.
 
-::callout[What a run keeps when you leave mid-run or your team is wiped isn't confirmed yet. Until it is, end runs only from Innocent Town, and save in your main slot before each run.]{type=warn}
+What you keep when you leave:
+- **Innocent Town exit**: the item keeps every level and bonus earned on the way.
+- **Mr. Gency Exit**: keeps progress too, and your next visit to that item starts on the floor where you stopped.
+- **Team wiped out**: the item goes back to how it was before that visit. You lose the run.
+- **Give Up**: what it keeps after several cleared floors isn't confirmed. Don't use it to end a run you want to keep.
+
+::callout[Leave through Innocent Town or with a Mr. Gency Exit, and save in your main slot before each run.]{type=warn}
 
 ## Item Bosses
 

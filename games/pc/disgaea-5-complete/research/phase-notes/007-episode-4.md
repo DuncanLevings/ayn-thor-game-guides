@@ -29,3 +29,6 @@ Blocked / not found: the Gamer Guides Item Rank Chart is an image (404 on fetch)
 
 ## Nether Research
 - Game strings: choose Netherworld → researcher; researchers can't join battle; Research Status; report on completion; discoveries (new Netherworld, route/gate, Overlord, healing spring, deepest layers); abandon research; researchers return exhausted. GG: story characters can't be sent; battles advance research; each Netherworld has a level. Research Support Unit at 3 Netherworlds (GG Unlockables). Seasoned Rocket Rider: 100; index holds 99 (GG trophy 2).
+
+## Codex check (2026-12-06) [S42]
+- No shop sells Sardine, Angel Cake or Gold Bar early (AS5/AS7 = Alchemy Squad levels). Angel Cake from "1 HL Savings" (hold 100,000 HL; Gift of Hell covers it), Gold Bar from "A Little Effort" (hold 1,000,000 HL). Sardine: random on 1-1's Bonus List. Step rewritten; `verify` removed.
