@@ -14,6 +14,21 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
+### 002-episode-2-base-chests
+- **Question**: Where exactly are chests 2 and 3? Gamer Guides: by the staircase to the Data and Memories NPCs, and the open area with the tables. Ludo: left of Pleinair, and down the stairs from the Innocent Shop.
+- **Tried**: both walkthroughs (read in full).
+- **Blocked**: the GameFAQs Draken70 walkthrough (relay R09).
+
+### 002-episode-2-class-quests
+- **Question**: Does "Pranking Footsteps" (Imp) accept any item, or only a stolen one? Is a Stealing Hand sold in the Item Shop in Episode 2?
+- **Tried**: the quest text in the game data (asks you to steal an item), the Gamer Guides Imp page and GamePur (any item), item.dat (Stealing Hand, range 2), the Gamer Guides Thief page.
+- **Blocked**: none.
+
+### 002-episode-2-geo-master
+- **Question**: The exact placement for Geo Master on 2-3: each symbol's colour and landing, the panel colours, where each symbol must go, and which symbol to break first.
+- **Tried**: Gamer Guides Episode 2 and trophy guide 2, the Ludo Episode 2 page and trophy guide, SteamPeaks, a YouTube search (no results returned).
+- **Blocked**: the Steam guide 1983449973 (429), PSNProfiles, PlayStationTrophies and TrueAchievements (403). Relay R09.
+
 ## Resolved
 
 ### 000-setup-container — 2026-12-06
