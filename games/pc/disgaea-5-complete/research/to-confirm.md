@@ -14,17 +14,18 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
-### 004-episode-3-class-quests
-- **Question**: Where can you get an Unopened Soda in Episode 3 (Item Shop rank)? Is an ATK monster weapon sold before 3-4?
-- **Tried**: Gamer Guides Sludge, Undead and Episode 3 pages (requirement only), the quest texts in Quest.dat (don't name the item), item.dat (record layout not decoded far enough to read rank or price).
-- **Blocked**: GameFAQs Draken70 item list (403).
-
-### 004-episode-3-iron-fist
-- **Question**: Which Thor button punches at the base once the Life Support Unit is squad level 3?
-- **Tried**: StringListDataBase.dat (the action exists: "Perform the attack enabled by the Life Support Unit"; no button named), a trophy-guide snippet (Square).
-- **Blocked**: none found that name the PC/Xbox button.
+### 005-item-world-intro-gate-key
+- **Question**: Are item levels gained in an Item World run kept after a Give Up or a team wipe? Does the game offer a return to the base after each boss floor?
+- **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts).
+- **Blocked**: the r/Disgaea D5 Item World wiki (reddit), GameFAQs (403). Relay R10.
 
 ## Resolved
+
+### 004-episode-3-class-quests — 2026-12-06
+Unopened Soda: Item Shop, Product Rank 0, 40 HL (item rank 1 is a different field). ATK monster weapons from Product Rank 0: Paw Gloves 80 HL. Sources: Draken70 item lists (Consumables; Monster Weapons ATK) and the Disgaea Wiki D5 item and weapon tables, via Codex [S40].
+
+### 004-episode-3-iron-fist — 2026-12-06
+The base Punch (Life Support Unit level 3) is Square on PlayStation (Gamer Guides, PlayStationTrophies, RenamonFOX), so Xbox X: the left face button, printed Y on a stock Thor (Nintendo-style printing). Same NPC repeatedly is fine. Via Codex [S40]. The step tells the player to follow the game's prompt if they've remapped.
 
 ### 002-episode-2-base-chests — 2026-12-06
 On the table in Seraphina's room; beside Pleinair (the Strategy Assembly NPC); at the foot of the stairs from the Innocent Shop. Source: the Draken70 GameFAQs walkthrough, Episode 2 (Switch listing), via Codex [S39]; Ludo uses the same landmarks. Gamer Guides' landmarks weren't mapped one-to-one, so the step uses Draken70's and gives no compass directions.
