@@ -14,11 +14,19 @@ Your army mixes **unique characters** (story and DLC characters, each one of a k
 
 ## Tiers and class ranks
 
-- Each generic class has several **ranks** (tiers). Higher ranks have better base stats and a different look.
-- You can create a unit at any rank of a class you've unlocked. Higher ranks cost more HL.
+- Each generic class has six **ranks** (tiers). Higher ranks have better base stats and a different look.
+- A unit earns **class mastery** for its class by fighting, breaking objects and using support spells. At each threshold it moves up a rank on its own.
+- Once **any** unit reaches a rank, you can create new units of that class at that rank at the Recruiter. Higher ranks cost more HL.
 - Reaching higher ranks also raises a unit's base stats at its next [reincarnation](hb:09-reincarnation).
 
-::callout[What exactly unlocks Rank 2, 3 and higher of a class isn't confirmed yet. The Recruiter shows which ranks you can create.]{type=warn}
+Mastery needed for Rank 2 / Rank 3:
+
+- **64 / 256**: Fighter, Healer, Mage, Brawler, Maid, Prinny, Imp, Orc, Rabbit, Fairy, Sludge, Slumber Cat, Winged Warrior, Undead.
+- **96 / 384**: Thief, Archer, Gunner, Shroom, Flora Beast, Felynn, Sea Angel, Succubus, Chimera, Nether Noble, Bear.
+- **128 / 512**: Ninja, Lady Samurai, Armor Knight, Magic Knight, Professor, Wrestler, Celestial Host, Asagi, Kunoichi, Sorcerer, Dragon King, Nine-Tails, Twin Dragon, Horseman.
+- **256 / 1,024**: Pirate, Sage, Dark Knight.
+
+Higher ranks need much more; the later growth phases give those targets.
 
 ## Unlocking classes
 

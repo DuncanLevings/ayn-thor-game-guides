@@ -13,8 +13,8 @@ Blocked: Gamer Guides has no reincarnation page (404); Disgaea Wiki and GameFAQs
 ## Classes
 - Quest names from Quest.dat: Stealing Specialist (Thief), Hunter Intern (Archer), Seeking Partner (Gunner), Impregnable Guard (Armor Knight), Magical Warrior (Magic Knight); texts ask the player to show strength.
 - Rank requirements: GG class pages and Magic Game World agree (Thief Brawler R2; Archer Fighter R2 + Healer R2; Gunner Fighter R2 + Mage R2; Armor Knight Fighter R3 + Brawler R3; Magic Knight Fighter R3 + Mage R3).
-- What unlocks a rank: not found. String "You have not reached the required Mastery Level!" suggests class mastery. `verify`, R11.
+- What unlocks a rank: class mastery (proficiency) from fighting, breaking objects and support spells; thresholds per class group (R11 [S43]). Verify removed.
 
 ## Reincarnation
 - Sourced: bill 100 Mana (bills.md); level 1, skills kept, aptitude +25% over 5 reincarnations (systems.md [S10][S12]); level-1 stat limit 1,500, bonus points from stored levels (endgame.md [S29]); class ranks raise base stats at reincarnation (Steam thread); Chara World cost reset (GG).
-- Not found: cost formula, screen options. `verify`, R11. Step limited to spare units so the main team isn't put at risk.
+- Not found: cost formula, screen options, even after R11 [S43]. `verify` stays; the step tells the player to note them. Step limited to spare units so the main team isn't put at risk.

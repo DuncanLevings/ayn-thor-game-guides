@@ -29,12 +29,14 @@ CD5E removes EXP and HL from breaking Geo Symbols. The EXP +50% panel effect isn
 Done when: your 10 main units are **Lv 30** or higher.
 ::::
 
-:::step{#008-growth-1-classes kind=unlock priority=recommended est=20m learn="hb:05-classes" collects="class-thief,class-archer,class-gunner,class-armor-knight,class-magic-knight" verify="What unlocks a class's Rank 2 and Rank 3 isn't sourced (relay R11). To be confirmed while playing"}
+:::step{#008-growth-1-classes kind=unlock priority=recommended est=20m learn="hb:05-classes" collects="class-thief,class-archer,class-gunner,class-armor-knight,class-magic-knight"}
 ### Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight
 These five quests have been at the **Quest Shop** since Episode 1. Each asks for certain classes at a certain rank.
 
-1. Check the **Recruiter** for which ranks of Fighter, Healer, Mage and Brawler you can create.
-2. Level a unit of each until **Rank 2** is open, then **Rank 3** for Fighter, Mage and Brawler.
+A class's ranks open through **class mastery**: a unit of that class gains it by fighting, breaking objects and using support spells. Once any unit's mastery reaches the next rank, it moves up and that rank can be created at the Recruiter. For Fighter, Healer, Mage and Brawler, Rank 2 takes 64 mastery and Rank 3 takes 256.
+
+1. Field one unit each of Fighter, Healer, Mage and Brawler in your fights (the EXP-panel maps above work).
+2. Keep going until each reaches **Rank 2**, then **Rank 3** for Fighter, Mage and Brawler.
 3. Turn in each quest once its classes are ready:
    - **"Stealing Specialist"** (Thief): Brawler Rank 2.
    - **"Hunter Intern"** (Archer): Fighter Rank 2 and Healer Rank 2.
@@ -45,7 +47,7 @@ These five quests have been at the **Quest Shop** since Episode 1. Each asks for
 Done when: all five classes can be created at the Recruiter.
 :::
 
-:::step{#008-growth-1-reincarnate kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="A first look at the reincarnation bill and screen, before it matters" ifSkipped="Nothing changes; you meet reincarnation in a later growth block instead" verify="The bill's cost rules and the reincarnation screen's options aren't sourced (relay R11). To be confirmed while playing"}
+:::step{#008-growth-1-reincarnate kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="A first look at the reincarnation bill and screen, before it matters" ifSkipped="Nothing changes; you meet reincarnation in a later growth block instead" verify="No source covers the bill's cost rules or the reincarnation screen's options (relay R11 found nothing). Note them when you do this step. To be confirmed while playing"}
 ### Try reincarnation on a spare unit
 This is **only to learn how reincarnation works**. At Lv 30 a unit has banked few levels, and a spare unit doesn't fight anyway, so the stat gain is minor. The main team reincarnates later, once levelling back up is fast.
 

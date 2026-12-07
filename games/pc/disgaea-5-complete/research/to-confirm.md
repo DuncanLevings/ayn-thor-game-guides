@@ -19,17 +19,15 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress.
 - **Blocked**: none. Test: note item level and floor, clear a few floors, then compare Give Up, defeat and Gency on reloads of the same save.
 
-### 008-growth-1-classes
-- **Question**: What unlocks Rank 2 and Rank 3 of a generic class at the Recruiter?
-- **Tried**: Gamer Guides class pages (rank requirements only), Magic Game World, a Steam thread, the game's string table ("You have not reached the required Mastery Level!"), JobRank.dat (not decoded).
-- **Blocked**: Disgaea Wiki (402/verification), GameFAQs (403). Relay R11.
-
 ### 008-growth-1-reincarnate
 - **Question**: How is the reincarnation bill's Mana cost worked out, what exactly carries over, and what options does the reincarnation screen give (class or rank change, bonus points per level)?
 - **Tried**: Gamer Guides (no reincarnation page; 404), a Steam thread (class ranks raise base stats at reincarnation), local research (aptitude +25% over 5 reincarnations; level-1 stat limit 1,500).
-- **Blocked**: Disgaea Wiki, GameFAQs. Relay R11.
+- **Blocked**: none left to try. Relay R11 [S43] read the Disgaea Wiki (no Reincarnation article) and RenamonFOX: neither covers cost, carry-over or the screen; Draken70 was behind a security check. Test: before passing the bill on a spare unit, note the Mana cost, the screen's options and the points offered.
 
 ## Resolved
+
+### 008-growth-1-classes — 2026-12-07
+Ranks open through class mastery (class proficiency), earned by fighting, breaking objects and using support magic; a unit ranks up on its own, and once any unit reaches a rank it can be created at that rank. Thresholds for ranks 2–6 per class group from the Disgaea Wiki "Class Proficiency" D5 table; RenamonFOX agrees on how it works. Via relay R11 [S43].
 
 ### 007-episode-4-class-quests — 2026-12-06
 Sardine, Angel Cake and Gold Bar have no shop Product Rank (Draken70 item lists; Disgaea Wiki: "AS5/AS7" are Alchemy Squad levels, post-game). Angel Cake: quest "1 HL Savings" (hold 100,000 HL, from Episode 3); Gold Bar: follow-up "A Little Effort" (hold 1,000,000 HL) (RenamonFOX; the quest records match in the Overlord and CD5E databases). Sardine: random Bonus List prize on 1-1 (a GameFAQs board report). Via Codex [S42].
