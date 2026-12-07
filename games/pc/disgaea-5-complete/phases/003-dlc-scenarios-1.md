@@ -3,15 +3,93 @@ id: 003-dlc-scenarios-1
 title: "DLC scenarios I"
 spoilerTitle: "DLC scenarios I"
 summary: "Four guest scenarios while their enemies are still low level: 11 recruits."
-est: 75m
-recommendedLevel: "7–10"
+est: 90m
+recommendedLevel: "10–15"
 ---
 
-DLC enemies match the first map of the current story chapter, so they are cheapest now (about Lv 7).
+Scenario enemies scale to your story progress: after each episode, every scenario map resets to about the level of the current episode's first map, with bosses a few levels higher. Right after Episode 2 they're around Lv 10–15, so these four are cheap now and much harder later. Each scenario's characters join when you clear its third map.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+You claimed all eight scenarios at the Special Content Shop in Episode 1. Pick one at the **Dimension Guide**. Save in your main slot before each scenario.
 
-- Clear The Legend Begins (Laharl, Etna, Flonne, Sicily) — recruit / recommended — collects dlc-laharl, dlc-etna, dlc-flonne, dlc-sicily
-- Clear The Field Trip (Mao, Raspberyl, Salvatore) — recruit / recommended — collects dlc-mao, dlc-raspberyl, dlc-salvatore
-- Clear Time Traveling (Zetta, Pram, Petta) — recruit / recommended — collects dlc-zetta, dlc-pram, dlc-petta
-- Clear The Crazy Overlord (Priere) — recruit / recommended — collects dlc-priere
+::::step{#003-dlc-scenarios-1-legend-begins kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters" collects="dlc-laharl,dlc-etna,dlc-flonne,dlc-sicily"}
+### Clear The Legend Begins
+Three maps against Laharl's crew. Bring at least one strong spellcaster for map 3.
+
+:::threats
+- **Map 1, Disastrous Visit**: Laharl and Etna with 5 Prinnies. A thrown Prinny explodes and sets off other explosives nearby.
+- **Map 2, Hall of Nirvana**: Flonne plus a crowd of base-NPC lookalikes and five monsters. Flonne and two other enemies Magichange on turn 1.
+- **Map 3, Most Evil Throne**: Flonne starts in Revenge Mode and uses her Overload on turn 1, becoming Pure Flonne. The 2 Bears and 2 Zombies then Magichange onto her as giant fists. Sicily shields and heals her.
+:::
+
+:::plan
+1. Map 1: lift the Prinnies and throw them at Laharl and Etna. The chain explosions do the heavy damage. Finish the bosses with combos.
+2. Map 2: hit the Magichanged enemies first; they're the biggest damage. Then Flonne.
+3. Map 3: kill **Sicily first**, so nobody heals Flonne. Then focus Flonne with spells and combos, and keep your healer out of her reach.
+:::
+
+Done when: the third map is cleared and Laharl, Etna, Flonne and Sicily join.
+::::
+
+::::step{#003-dlc-scenarios-1-field-trip kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters" collects="dlc-mao,dlc-raspberyl,dlc-salvatore"}
+### Clear The Field Trip
+Three maps against Mao's academy.
+
+:::threats
+- **Map 1, Thirst For Blood**: Raspberyl with 4 Zombies, 3 Maids and a Prinny. You start surrounded at the Base Panel.
+- **Map 2, Nighttime Battle**: Mao and Salvatore, 12 Prinnies and 2 Wrestlers. The Wrestlers throw Prinnies at you, and they explode. Mao's Evility makes you take 20% more damage within 3 squares of him.
+- **Map 3, Realm of Evil**: all three bosses. Mao starts in Revenge Mode; the Rabbit and Fairy Magichange onto Mao, and the Orc, Imp and Succubus onto Salvatore. The map poisons your units every turn; the bosses are immune.
+:::
+
+:::plan
+1. Map 1: break out of the circle by focusing one side, then turn on the rest. Raspberyl last.
+2. Map 2: pick up the Prinnies before the Wrestlers do and throw them back for chain explosions. Fight Mao from more than 3 squares away where you can.
+3. Map 3: bring the healer and Espoir or poison cures. Kill the Magichange partners on turn 1 if you can reach them, then the bosses one at a time. Don't trade blows with Mao while his Revenge Mode lasts (3 turns).
+:::
+
+Done when: the third map is cleared and Mao, Raspberyl and Salvatore join.
+::::
+
+::::step{#003-dlc-scenarios-1-time-traveling kind=recruit priority=recommended est=20m learn="hb:20-dlc-characters" collects="dlc-zetta,dlc-pram,dlc-petta"}
+### Clear Time Traveling
+Three maps against Zetta's family. Every Petta counts as a boss.
+
+:::threats
+- **Map 1, Established Future**: a single Petta.
+- **Map 2, Dimension Rundown**: 4 Pettas surrounding your Base Panel.
+- **Map 3, Unknown Future**: Zetta (starts in Revenge Mode), Pram and 6 Pettas.
+:::
+
+:::plan
+1. Map 1: combo the Petta down.
+2. Map 2: deploy only a few units at first, focus one Petta at a time, and pull back to the Base Panel to swap out hurt units.
+3. Map 3: stay away from Zetta for his first 3 turns while his Revenge Mode runs out. Clear the Pettas first, then Pram, then Zetta.
+:::
+
+Done when: the third map is cleared and Zetta, Pram and Petta join.
+::::
+
+::::step{#003-dlc-scenarios-1-crazy-overlord kind=recruit priority=recommended est=20m learn="hb:20-dlc-characters" collects="dlc-priere"}
+### Clear The Crazy Overlord
+Two of the three maps are a one-on-one fight with Overlord Priere.
+
+:::threats
+- **Map 1, Dancing Demon**: 3 Sludges (resist physical attacks), 3 Flora Beasts and three others.
+- **Maps 2 and 3, Blazing Spirit and Fight Results**: Overlord Priere alone. She deals 40% more damage to any unit whose ATK is higher than hers.
+:::
+
+:::plan
+1. Map 1: spells on the Sludges, weapons on the rest.
+2. Maps 2 and 3: attack her with your mages and lower-ATK units; keep your strongest physical hitters for a single combo finish. Surround her so several units hit in one combo, then Execute once.
+:::
+
+Done when: the third map is cleared and Priere joins.
+::::
+
+:::step{#003-dlc-scenarios-1-equip kind=prep priority=recommended est=10m}
+### Equip the new recruits
+1. Each new guest arrives with their own customized weapon. Keep it on; it's strong for this point in the story.
+2. Give them armor and accessories from the shops.
+3. Pick the 10 to field in Episode 3. The new guests are mostly stronger than your generics.
+
+Done when: everyone you plan to deploy is equipped.
+:::

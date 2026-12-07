@@ -52,7 +52,7 @@ Done when: each main unit has its free Evility slots filled.
 
 :::step{#002-episode-2-map-2-1 kind=story priority=required est=8m learn="hb:03-geo-panels"}
 ### Clear 2-1 Companion Zone
-Talk to the Prinnies around the base until one mentions **Spirit Interment**, then go there through the **Dimensional Prinny**.
+Talk to the Prinnies around the base until one mentions **Spirit Interment**, then go there through the **Dimension Guide**.
 
 2 Imps and 2 Zombies (Lv 5). The enemies stand on panels boosted by an **Enemy Boost +50%** symbol.
 
