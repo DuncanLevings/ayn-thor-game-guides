@@ -11,4 +11,4 @@ Diver −10s between Item Gods; works at 0★.
 
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
-- Kill Item Gods on the carrier item until its unique Innocents are collected — grind / required — 2–3 h in total [S22]; coverage the innocent-* items; Overlord: Item Kings drop them too, so round 1 is enough (round 2 hidden)
+- Kill Item Gods on the item that will wear them: each kill unlocks a new unique Innocent on that item, 46 in all, and they can't be moved to another item — grind / required — 2–3 h in total [S22]; coverage the innocent-* items; Overlord: Item Kings drop them too, so round 1 is enough (round 2 hidden)

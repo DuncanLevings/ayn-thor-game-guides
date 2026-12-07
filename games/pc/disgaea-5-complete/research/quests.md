@@ -9,7 +9,7 @@ Source: Disgaea Wiki (Fandom), "List of Disgaea 5 Quests" [S11c], read 2026-12-0
 ## High stats (unlock Ep 3, then chained)
 - One chain per stat: ATK, DEF, INT, RES, HIT, SPD.
 - Each chain needs one unit at 200 → 20,000 → 2,000,000 → 20,000,000 of that stat.
-- Rewards are Evility Scrolls, "<X> Guy" → Extreme → Intense → Super, where X is Mean, Tough, Smart, Wise, Agile or Fast.
+- Rewards are Evility Scrolls, "<X> Guy" → Extreme → Intense → Super, where X is Mean (ATK), Dense (DEF), Smart (INT), Wise (RES), Agile (HIT) or Fast (SPD); Tough Guy is HP growth [S30 A15]. Pick growth Evilities by their description, not the family name.
 - The 20M tier fits the What's Next / Carnage phase.
 
 ## Weapon mastery (unlock Ep 4, then chained)
@@ -21,8 +21,7 @@ Source: Disgaea Wiki (Fandom), "List of Disgaea 5 Quests" [S11c], read 2026-12-0
 ## Records / completion
 - Combat Lecture (beat 1-1).
 - **Chara World difficulty chain**: Demon Lord Task (Ep 6; clear Demon) → Overlord Task (clear Demon Lord) → Super Overlord Task (clear Overlord).
-  - This resolves the [S10] conflict: Super Overlord needs only the Overlord clear, not Possessed By Heart or Carnage.
-  - [S10]'s trophy page says Super Overlord unlocks after Carnage; that's wrong unless Complete differs. **verify**
+  - **Unresolved**: the Overlord quest data adds a story-progress gate to each task (Overlord Task: flag 1699, the story clear; Super Overlord Task: flag 14018, not mapped) [S30 A07]. So the clear alone may not be enough. The route keeps Super Overlord after Carnage, which is safe either way. **verify** the earliest unlock.
   - C/MasterVG782 [S20] contradicts itself too: Super Overlord Task after Possessed By Heart (quest table) or after the Carnage area (walkthrough). C/Draken70 [S19]: it needs the earlier Chara World tasks *and* Carnage. Overlord Task opens only after the story [S20]. Route it after Carnage, where every source agrees it's open; the owner confirms in game.
 - Single-hit damage record: 100k → 1M → 10M → 100M (Ep 3 chain; rewards are attack items).
 - **Item list** fill: 5% → 15% → 25% (Ep 5 chain).
@@ -31,7 +30,7 @@ Source: Disgaea Wiki (Fandom), "List of Disgaea 5 Quests" [S11c], read 2026-12-0
 - HL held: 100k → 1M → 100M (Ep 3). The 100M reward is the Evility Scroll Life Insurance.
 - Prisoners captured: 10/25/50, after 3-2. The 50 reward is the **Megaphone**, used by the Sandcano farm in [S10].
 - Prisoners released: 10/20/50, after 3-2.
-- Netherworld Index: 15/25/50 worlds (Ep 4). The 50 reward is the **Raised Flag**.
+- Netherworld Index: 15/25/50 worlds (Ep 4). Rewards: 15 → **Raised Flag** (Secret Trainer), 25 → Balance Toy, 50 → Curry [S30 A05].
 
 ## Progression (Carnage key) — after the story
 - Bloodthirsty Den: beat MT Final Trial → Violent Challenger (Blood Parch extra stage).

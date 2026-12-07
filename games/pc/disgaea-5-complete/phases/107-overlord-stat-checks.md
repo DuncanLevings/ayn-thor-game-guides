@@ -13,4 +13,5 @@ The raised base-stat ceiling has no known way to be filled: reincarnation cycles
 
 - Finish a Super Overlord Chara World run with flat panels and note which stat component changed — info / required — endgame.md check 3
 - Check the item stat maximum: does a maxed item reach the configured 3M? — info / required — endgame.md check 5
-- With full gear, Evilities, squads and a buff spell, note the in-battle stat against the 199,999,999 cap — info / required
+- With full gear, Evilities, squads and a buff spell, note the in-battle stat against the 199,999,999 cap — info / required — the planned gear (3 hard-capped Trapezohedrons + a soft-capped weapon) works out to about 202M with +100% Evility/squad and +100% spell buffs
+- Growth-hook test on a spare save: level one attacker 1 → 9999 in a maxed Elite Four squad with Secret Trainer and Super + Ultimate growth for its main stat; with gear and boosts off, check whether the level-up part passes 10M — info / optional — the mod's Ultimate growth is +120%; about 21M is predicted if the raised cap applies; if it stops at 10M, the raised level-up cap isn't working

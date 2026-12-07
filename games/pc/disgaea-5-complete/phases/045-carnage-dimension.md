@@ -12,5 +12,5 @@ recommendedLevel: "2000+"
 
 - Pass "Fight New Enemies!" (50,000 Mana) and enter — unlock / required — achievement to-carnfinity-and-beyond
 - Clear the three battles — boss / required — collects char-goldion
-- Recruit the Prinny Overlord (bill) — recruit / recommended — when mod:overlord-v3; collects ole-char-prinny-overlord
+- Recruit the Prinny Overlord (bill, open once you beat him in Overture of Downfall) — recruit / recommended — when mod:overlord-v3; collects ole-char-prinny-overlord
 - Check the bill list again for the Overlord classes and characters — recruit / required — when mod:overlord-v3

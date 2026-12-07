@@ -1,6 +1,6 @@
 # Thor compatibility — Disgaea 5 Complete (Steam)
 
-Status: **research only, unverified on device.** No report of this game on the Ayn Thor, or on any Snapdragon 8 Gen 2 handheld, was found. Everything below is inferred from Wine/Proton reports (ProtonDB, Steam Deck) and general Android Windows-layer guidance. `thor.verified` stays `false`.
+Status: **research only, unverified on device.** The settings below are a test plan and symptom-based fixes, not confirmed requirements [S30 A16]; record the runtime, its version, the driver and the core count with any result. No report of this game on the Ayn Thor, or on any Snapdragon 8 Gen 2 handheld, was found. Everything below is inferred from Wine/Proton reports (ProtonDB, Steam Deck) and general Android Windows-layer guidance. `thor.verified` stays `false`.
 
 ## Runtime
 

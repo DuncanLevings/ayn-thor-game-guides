@@ -2,7 +2,7 @@
 
 > **Owner decision (2026-12-06):** the guide supports **vanilla, Overlord V3 and CD5E**. Overlord and CD5E are never combined. D5 Mod Kit and Unleashed are dropped (notes on them below are kept for reference only). Steam achievements still unlock under these mods (owner-confirmed).
 
-Owner wants the content to work with **none, one, two or all** of the four mods (intake). The guide does this with `when` conditions (one step ID when the outcome is the same, `:::variant` for how-to differences). But some combinations **can't be installed together**, because the mods replace or hook the same files. Those pairs get `conflictsWith` in `game.json`, so the app warns when they're toggled together.
+*Superseded by the owner decision above: three setups (vanilla, Overlord V3, CD5E). The compatibility notes below are kept for reference.* The guide does this with `when` conditions (one step ID when the outcome is the same, `:::variant` for how-to differences). But some combinations **can't be installed together**, because the mods replace or hook the same files. Those pairs get `conflictsWith` in `game.json`, so the app warns when they're toggled together.
 
 ## How each installs (the deciding factor)
 
@@ -22,7 +22,7 @@ Owner wants the content to work with **none, one, two or all** of the four mods 
 | **Mod Kit** | ✗ | ? | — | ✗ replaced exe likely fails the kit's game check |
 | **Unleashed** | ✗ | ✗ | ✗ | — |
 
-**Working assumption**: the valid setups are vanilla, each mod alone, and Overlord + Mod Kit. Content still supports any combination of conditions (the owner asked for that). `conflictsWith` marks the ✗ pairs so the app warns instead of blocking. **Owner test request**: on the PC, install Overlord + Mod Kit together and report whether both load. Also, does Unleashed's exe still accept the Overlord proxy?
+**Superseded**: the owner dropped Mod Kit and Unleashed (decision above), so no combination tests are needed. Overlord and CD5E are never combined; `conflictsWith` marks that pair.
 
 ## Changes by mod, mapped to systems and route
 
@@ -65,7 +65,7 @@ A post-game rebalance: fewer shortcuts, harder Item World, more distinct classes
 
 **Skills and Evilities**
 - **Land Decimator is gone** (replaced by Wormhole, nerfed to 80% base). Every vanilla Item World plan built on Land Decimator needs a CD5E variant.
-- Squad Attack 35% (was 100%). Stat buff/debuff magic re-scaled (max +50% / −50%; DEF/RES/SPD debuffs −35%). New all-stats magic "Celestia's Gift" for angels. Curses can reach 100% hit at +9.
+- Squad Attack 35% (was 100%). Stat buff/debuff magic re-scaled (max +50% / −50%; DEF/RES/SPD debuffs −35%). New all-stats magic, named **Celestia's Blessing** in the mod's `magic.dat` (the changelog calls it "Celestia's Gift"; 7% → 25% over three turns), learnable by more than the Celestial Hostess [S30 A13]. Christo keeps Superlative Ally, his heals and an all-stat buff (only Tactician is gone), so he stays a support. Professor's Medical Insertion becomes Chemical Reaction. Treasures, the Trapezohedron included, lose their vanilla stats. Eryngi Fluid and the stat/damage squads are gone. Curses can reach 100% hit at +9.
 - Multi-Attacker → Magic Syphon. Afternoon Tea → Stat Barrier. Ninja Art Darkness loses its hidden 10% instant kill.
 - Most Evilities now cost 1–3 slots. About 60 are removed (the list is in the changelog). Generic Evilities moved into Chara World tiers (Demon / Demon Lord / Overlord; **no Super Overlord Evilities any more**). Quests that rewarded removed Evilities give nothing for them now.
 - Eclipse Power becomes a unique Evility: master the Warrior subclass, then buy it for 500k Mana.
@@ -79,8 +79,10 @@ A post-game rebalance: fewer shortcuts, harder Item World, more distinct classes
 
 ### Overlord Edition V3 [S5][S6]
 - **New playable classes**: Majin (from D1C; custom unique Evility plus 3 learnable), Battle Suit (D4; new specials, 10 palettes), Android (D4; switchable unique Evilities). **Unique characters**: Stella and Rutile (D3/D4). Special attacks have no special animations (they auto-skip).
-- **Recruit bills** (Dark Assembly wishes) for: Berserk Usalia (after the Toto Bunny storyline), Liezerota Dark (after the main story), Prinny Overlord (any Carnage stage), Baal and 4 Baal Bits (after beating Baal), Proto Darkdeath (after beating it in the Item World), Battle Suit, Android, Stella, Rutile, Majin (progress-gated by internal flags; the config's comments give the plain-English conditions for the first set). The exact unlock point for Battle Suit/Android/Stella/Rutile/Majin needs an in-game check.
+- **Recruit bills** (Dark Assembly wishes) for: Berserk Usalia (after Toto Bunny Castle, Episode 11; flag 1199), Liezerota Dark (after the main story), Prinny Overlord (after beating him in the Carnage storyline, Overture of Downfall; flag 19117), Baal and 4 Baal Bits (after beating Baal), Proto Darkdeath (after beating it in the Item World), Battle Suit, Android, Stella, Rutile, Majin (progress-gated by internal flags; the config's comments give the plain-English conditions for the first set). The exact unlock point for Battle Suit/Android/Stella/Rutile/Majin needs an in-game check.
 - **Semi-unique and unique rebalance**: new unique Evilities for Logan, Geese, Hedler, Erynder Z, Izuna, Drumdawn, Brave; many unique character specials changed (3×3s and single-target nukes); Void Dark, Goldion, Killia Evility buffs; NISA scaling 1→10% per 10 hours.
+- **Changelog vs data** (the downloaded files, read by Codex [S30 A15]; the data wins until tested): Geese's Soul Drain 12% (changelog 15%); Izuna's native spells end at Omega Star (changelog: Tera); Killia's Bolster Spirit 30 (changelog 15); Chara World flat stats ×6 configured (changelog ×3); Unstable Power +20% losing 10% a turn (vanilla +50%); Power of Bowls 7% per unused slot; Ultimate growth Evilities +120% (vanilla +100%).
+- **Imported units** [S30 roster]: Majin, Android and Battle Suit are single unique characters, not class families. Recruit bills cost 10 Mana. Flags: Majin and Android 1699 (story clear), Stella and Rutile 399 (early), Battle Suit 17127 (unmapped). Majin keeps Revenge Mode up and can't Overload: a strong sustained attacker, but not the Item World unit. Android has switchable uniques (One-Woman Army only works solo). Stella's −25% aura hits allies too. Rutile is an easy flex attacker with heals.
 - **Generic changes**: Dragon King, Horseman, Bear, Shroom specials; Sage's Land Decimator capped at 75% accuracy (matters for Item World and prisoner-farm plans); Gun/Spear/Bow weapon skills; about 60 Evility cost/effect buffs.
 - **QoL/economy**:
   - The Skill Shop's Convert Evility can create scrolls for Mana.
@@ -89,7 +91,7 @@ A post-game rebalance: fewer shortcuts, harder Item World, more distinct classes
   - Subclasses can be switched from the class tab.
   - Facility hotkeys.
   - Premade curry reworked; custom curry ages past 100 days for HL.
-  - Chara World: more aptitude (Super Overlord final 5→10%, mid-run cap 20%), flat stats ×3, entry Mana cost stays at the first-run price.
+  - Chara World: more aptitude (Super Overlord final 5→10%, mid-run cap 20%), flat stats ×3 (changelog; the ini configures ×6 [S30]), entry Mana cost stays at the first-run price.
   - Item World level fish/spheres ×3; Item Kings can drop unique Innocents.
   - Ability Squad from Ep 3 needing 75 battles; Skill Squad buff; Giant Squad buff.
   - Equip shop sells Muscles/Orbs/Emblems; item shop sells EXP/Mana potions.

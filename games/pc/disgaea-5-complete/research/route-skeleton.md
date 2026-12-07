@@ -10,7 +10,7 @@ Times come from `rates.md` where a sourced rate exists. Story phases use the dra
    - **Supports** (Celestial Host, Chimera, Professor, Maid, Christo) get Lv 9999, one stat cycle for HP, and the class mastery and Evilities their role needs.
    - **A bench** of up to 10 more units reaches Lv 9999 for the 20-unit fights (Evil God, Baal, Carnage Baal).
 2. **Item targets.** The Trapezohedron hard cap and its duplication stay **required** (owner, 2026-12-06), even though the display cap is reachable without them [S29]: they give the most HP and stats to spare against debuffs.
-   - Each core unit's weapon goes to the soft cap: level 500 and Kill Bonus maxed.
+   - Each core unit's weapon goes to the soft cap: level 500, Kill Bonus 400, rarity 100.
    - One Carnage Trapezohedron goes to the hard cap: level 9999 and Kill Bonus 550. It is then duplicated [S10].
    - Hard-capping every item would add about 20 h per item, so it isn't planned.
 3. **CD5E shares the route** (assumed). CD5E needs a new save, so a CD5E run starts again from Episode 1. It uses the same phases with `:::variant` blocks, plus a few `when: mod:classic-enhanced` phases where its post-game differs. The app keys progress per game, so the owner exports and resets progress before starting a CD5E save.
@@ -54,7 +54,7 @@ Phase IDs move to three digits (`000-setup`) because the route passes 100 phases
 | 017 | Innocent setup | 60m | Early Statisticians/Managers. Optional |
 | 018 | Episode 10 | 75m | Felynn. Start the 50 ally kills (for endings) |
 | 019 | Episode 11 | 75m | MT2. **Ending 3** (lose 11-5 with 50+ ally kills, then redo it) |
-| 020 | Episode 12 | 75m | Celestial Host; colour bill (not missable) |
+| 020 | Episode 12 | 75m | Celestial Host; quest "My Own Color" (finish before the story ends) |
 | 021 | Episode 13 | 75m | Brave's map; Twin Dragon |
 | 022 | Item World 2 | 75m | Weapons to 50, invaders, hot springs. Optional |
 | 023 | Episode 14 | 75m | |
@@ -115,6 +115,8 @@ The 4,700 Item Worlder floors (the floor-prize unique Innocents) come out of the
 - No source times any list, and one player estimates "500++ hours" for weapons alone [S25:A4]. The number of rounds is set after the measuring phase; until then, `verify`.
 
 ### Per-setup totals (generated)
+
+These are **allocated phase time**, the sum of placeholder and extrapolated rounds, not a forecast of time to true 100% [S30 A11]. Open-ended work (records, random rooms) can run longer.
 | Setup | Phases shown | Time |
 |---|---|---|
 | Vanilla | 126 | about 167 h |
@@ -125,8 +127,8 @@ There are 176 phase files in all. After the Codex audit [S29]: the Overlord stat
 
 ### Overlord V3 (`when: mod:overlord-v3`)
 **Steps inside shared phases**
-- Recruits in their phases: Berserk Usalia (Ep 10), Liezerota Dark (post-game setup), Prinny Overlord (Carnage), Baal and the 4 Baal Bits (after Baal), Proto Darkdeath.
-- Majin, Battle Suit, Android, Stella and Rutile: a bill-list check in post-game setup, again at Carnage and after Baal. Their unlock flags aren't documented.
+- Recruits in their phases: Berserk Usalia (Ep 11, after Toto Bunny Castle), Liezerota Dark (post-game setup), Prinny Overlord (Carnage, after beating him in Overture of Downfall), Baal and the 4 Baal Bits (after Baal), Proto Darkdeath.
+- Majin, Android, Stella and Rutile: recruit bills (10 Mana) in post-game setup; Majin and Android open at the story clear, Stella and Rutile earlier (flag 399). Battle Suit's flag (17127) isn't mapped, so it's checked again at Carnage and after Baal [S30]. They are single unique characters, so the old "master their tiers for Class Master" step is now a check (most likely they don't count).
 - Class Master: one step for the 3 added classes. That's 3 of about 48 classes, so about 15 min extra (extrapolated), which isn't worth a phase. Whether they count for the achievement stays `verify`.
 - Item World and prisoner-farm steps get a Land Decimator 75% variant. Statisticians get the Innocent Shop alternative.
 
@@ -140,7 +142,8 @@ There are 176 phase files in all. After the Codex audit [S29]: the Overlord stat
 - New save in setup; the 6 Special Content Shop recruits (Ep 1; shop condition and price `verify`); unequip their monster weapons.
 - Curry, Overload and 20-unit-bill steps are hidden. The DLC curry notes say the recruits still join. Evil God uses the 15-unit dispatch bills, and the bench is 5 units.
 - Eclipse Power: master Warrior, then buy it for 500k Mana (Class Master round 1).
-- **Support swap** (extrapolated): Christo's support role is his Overload, and CD5E removes playable Overloads. A Celestial Hostess with the new all-stat "Celestia's Gift" replaces him. Afternoon Tea becomes Stat Barrier, so the support build has a CD5E step. Which skill now gives the extra action stays `verify`.
+- **Supports**: Christo **stays** (he keeps Superlative Ally, heals and an all-stat buff; only Tactician is gone) [S30 A13]. The all-stat spell Celestia's Blessing (changelog: Gift) goes on the casters that have it. Afternoon Tea → Stat Barrier, Multi-Attacker → Magic Syphon, Medical Insertion → Chemical Reaction; the stat and damage squads are off. Which skill now gives the extra action stays `verify`.
+- **Best item**: CD5E treasures, the Trapezohedron included, lose their vanilla stats, so the CD5E "best item" is checked before levelling. Eryngi Fluid is gone, so the Mushroom Soup route needs a check. **A full CD5E rebuild** (the audit's view) is deferred to the CD5E phase passes; until then the shared route and its CD5E counts are placeholders.
 - Records: Caregiver is removed and some skills are gone, so the skill-list round is `verify`.
 
 **Phases and how their counts were worked out** (all `verify`; no CD5E rates exist):
@@ -157,9 +160,9 @@ There are 176 phase files in all. After the Codex audit [S29]: the Overlord stat
 ## Missables
 Nothing in Disgaea 5 is permanently missable (two sources).
 - The Overlord recruit maps are cleared in the episode they open.
-- Endings are done at their maps (1-5, 4-5, 11-5, 15-5, 16-5); the maps are replayable.
+- Endings are done at their maps (1-5, 4-5, 11-5, 15-5, 16-5). A missed one can be redone after the story with the Cheat Shop's Back to Square One [S30].
 - The DLC scenarios aren't missable, but they're cheapest early, which is why they move to phases 003, 006 and 010.
-- The colour quest is really a bill, so it isn't missable.
+- "My Own Color" is a real quest whose completion entry can be lost in the post-game, so it's finished in Episode 12 [S30 A03].
 
 ## Thor and `00-setup`
 No direct Thor reports exist. Setup:

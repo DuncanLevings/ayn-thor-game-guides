@@ -16,8 +16,8 @@ All forum times are **player reports**: setups differ, and prep time is usually 
 | Base stats to about 10M (extracts) | Capture 20★ Carnage Asagi (Metallia with about 10M stats) or 20★ Carnage MT4 Bears, then interrogate and extract | 2 min per Asagi run (revised method) [S23:A10]. 20–30 min for 5 characters once set up [S23:D2]. About 1 h for 5 characters [S23:A10] | 30 min–1 h per batch of 5 | **sourced** (4 reports) |
 | Level-up stats to 10M (one batch) | Subclass mastery plus reincarnation, Carnage and squads ready | Under 1 h per batch (1 humanoid + 4 monsters) [S23:C1] | About 1 h per batch | **weak** (one report) |
 | Aptitude to 300% | 5 reincarnations, then Chara World Super Overlord with Action Boosters | About 2 h of Chara World per unit [S23:C1]. Evilities, specials and aptitudes for one unit: about 2 h [S23:D3] | About 2 h per unit | **sourced** (2 reports) |
-| Item to level 500 / soft cap | Land Decimator Sage + supports | Carnage item maxed: about 8 h; regular items about 3× that [S22]. Easy items (Carnage Hercules' Armor): "a few hours" once set up [S23:C1]. Carnage Trap HP: a little over 1 h after Lv 500 and Kill Bonus 400 [S23:A3] | 3–8 h per Carnage item | **sourced** (2 sources) |
-| Item hard cap (Kill Bonus 550, level 9999) | Level-cap bills after the Carnage quest line [S20] | About 2.5× the soft cap time [S22]. Axes may need floor 10,000+ [S22] | About 20 h per Carnage item | **sourced** (one guide) |
+| Item to soft cap (level 500, Kill Bonus 400, rarity 100) | Land Decimator Sage + supports | Carnage item maxed: about 8 h; regular items about 3× that [S22]. Easy items (Carnage Hercules' Armor): "a few hours" once set up [S23:C1]. Carnage Trap HP: a little over 1 h after Lv 500 and Kill Bonus 400 [S23:A3] | 3–8 h per Carnage item | **sourced** (2 sources) |
+| Item hard cap (level 9999, Kill Bonus 550, rarity 100) | Level-cap bills after the Carnage quest line [S20] | About 2.5× the soft cap time [S22]. Axes may need floor 10,000+ [S22] | About 20 h per Carnage item | **sourced** (one guide) |
 | Item God unique Innocents (all 46 on one item) | Diver −10s between Item Gods | About 2–3 h, after Kill Bonus farming has already found some [S22][S23:A3]. Works at 0★ [S22] | About 2–3 h per item | **sourced** (2 sources) |
 | 4,700 Item World floors (Item Worlder floor prizes) | Diver skipping | About 100 floors in 5 min by skipping to bosses [S23:A9]. About 1,500 floors in the course of maxing one item [S23:B1] | Mostly overlaps item maxing (3 items ≈ 4,500 floors) | **sourced** (rate from 1 report) |
 | Weapon mastery 100 × 10 types | Instructor 1,900 plus a counter build (Natural Sardine, Forced Counter, Always Counter) | 5–10 min per type [S23:A11]. "A few minutes" with Evilities and Innocents ready [S23:C1] | About 1–2 h per character for all 10 | **sourced** (2 reports) |
@@ -33,8 +33,8 @@ All forum times are **player reports**: setups differ, and prep time is usually 
 ## Notes
 - Cheat Shop multipliers go up to 1000% once Carnage opens [S11b]. That changes every post-Carnage rate, so rates must say which multiplier they assume.
 - Time estimates must state the assumed setup: Cheat Shop EXP %, Statisticians, Enemy Strength.
-- The PC version has no custom battle maps, so custom-map farming advice doesn't apply [S23:D4]. The Map Edit Shop still exists; it unlocks the Money Maps step [S19].
-- Money Maps: clear Carnage MT Final Trial once, with the Map Edit Shop unlocked [S19]. There are no yield figures.
+- The PC version has no custom battle maps, so custom-map farming advice doesn't apply [S23:D4]. The **Map Edit Shop and Money Maps are console-only**: the PC port removed the facility [S30 A02], so [S19]'s Money Maps step (a PS4 guide) doesn't apply.
+- HL on PC: selling high-rank Carnage loot and item-acquisition effects are the documented alternatives (one player report [S30]); no measured rate, so none is called "best".
 - Order that saves the most time (every source agrees): open Carnage first, then do all the per-unit grinds under 1000% multipliers.
 
 ## CD5E (mod) rate changes [S18]

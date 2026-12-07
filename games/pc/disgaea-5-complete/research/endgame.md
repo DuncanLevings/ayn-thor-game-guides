@@ -62,8 +62,10 @@ displayed = min(display cap, unboosted × (1 + Evility/squad bonus + spell bonus
   - Reincarnation cycles don't stack (above).
   - Chara World panels feed the extract pool, whose cap the mod leaves at 10M.
   - The raised `base_core_stats` ceiling has no known way to be reached. **The earlier route (more cycles plus flat panels toward about 70M base) is withdrawn.**
-- Gear: 4 items at the configured 3M cap ×5 ≈ 60M. Whether 3M items are reachable is untested.
-- Unboosted ≈ 80M. ×2 (Evilities and squads) ≈ 160M. ×3 with spell buffs ≈ 240M, which reaches the cap.
+- Gear: the 3M item cap is configured, but items may still top out near 2.5M, so the plan doesn't rely on 3M [S30]. The planned gear: 3 hard-capped Trapezohedrons (about 2.5M) + a soft-capped weapon (about 2M), ×5 ≈ 47.5M.
+- Unboosted ≈ 67.5M. ×3 with +100% Evility/squad and +100% spell buffs ≈ 202M, which reaches the cap [S30 route 3].
+- Other routes to the same cap [S30]: (1) one focused growth run (maxed Elite Four +100%, Secret Trainer +10%, Super +80% and Ultimate +120% growth for the main stat) predicts about 21M level-up stats, *if* the raised level-up cap works; soft-capped gear then suffices. (2) Double Bladed + Double Bladed Plus (5 common slots) counts a soft-capped subweapon in full. Route 1 gets a one-unit test phase (Overlord stat checks); the route keeps route 3 because the hard Trapezohedron is required anyway.
+- A +100% passive example under the mod: Violence +50% + Greedy Disposition +30% (10+ digits of HL) + a maxed Foot Soldier squad +20%.
 - **So 199,999,999 is reached in battle with spell buffs, without an extra grind.** Without spell buffs it needs about 20M more unboosted, and Eclipse Power is the only known source: about 14,000+ qualifying kills, plus Unlimiter gates. That's a ridiculous grind, so the route doesn't take it unless the owner chooses it.
 - Enemies: Carnage enemies can reach 140M stats and 100B HP under the mod (configured ceilings; actual encounters untested).
 
@@ -73,9 +75,10 @@ displayed = min(display cap, unboosted × (1 + Evility/squad bonus + spell bonus
 3. With extracts capped, finish a Chara World run with flat panels: which component changes?
 4. Compare level-1 stats and level-9999 results over two reincarnations.
 5. Check the effective item maximum under Overlord (is 3M reachable?).
+6. Growth-hook test: level one attacker with the growth preset; does the level-up component pass 10M?
 
 **Other mod effects on these phases**
-- Land Decimator is capped at 75% accuracy under the mod (changelog), so the Item World plans need a variant.
+- Land Decimator is capped at 75% accuracy under the mod (changelog), so the Item World plans need a variant. The 1.33× time factor in the route is an extrapolation, not a measurement [S30 A11].
 - Chara World gives more aptitude per run, so the 300% aptitude grind takes fewer runs.
 - Innocent Training (Innocent Shop, for HL) lets you buy Innocent stacks instead of breeding them. A single-stat stack from 0 to cap costs about 3B HL (ini). That may beat the Statistician breeding grind.
 

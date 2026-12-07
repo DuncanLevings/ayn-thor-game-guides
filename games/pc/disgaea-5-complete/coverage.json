@@ -1083,7 +1083,12 @@
     {
       "id": "records-netherworld-index",
       "group": "Records",
-      "name": "Netherworld index 100% (every Netherworld discovered)"
+      "name": "Netherworld index (the highest rank researched; no known finite 100% counter)"
+    },
+    {
+      "id": "quest-my-own-color",
+      "group": "Records",
+      "name": "Quest \"My Own Color\" (change colours 10 times; finish before the story ends)"
     },
     {
       "id": "ending-humiliating-loss",

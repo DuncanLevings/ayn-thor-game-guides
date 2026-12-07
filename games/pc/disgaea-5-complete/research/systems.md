@@ -6,7 +6,7 @@ This becomes the handbook outline. The owner is new to the series, so every syst
 
 16 episodes: Episodes 1–15 plus the Final Episode [S10][S11]. Enemy levels rise from about Lv 1 (Ep 1) to Lv 100–120 (Final Episode; final boss Liezerota Dark at about Lv 120 *(summary)*). Rough bands: Ep 2 Lv 5–10, Ep 3 Lv 10–15, Ep 4 Lv 15–20, Ep 5 Lv 20–25, Ep 6 Lv 20–35, Ep 7 Lv 30–35, Ep 8 Lv 35–50, Ep 9 Lv 45–50, Ep 10 Lv 30–55, Ep 11 Lv 45–60, Ep 12 Lv 58–65, Ep 13 Lv 57–70, Ep 14 Lv 70–75, Ep 15 Lv 90–100, Final Lv 100–120 [S10].
 
-Bad endings exist: some stages end the story badly if a neutral NPC dies (Ep 4 Dreaming Mushroom) *(summary, verify)*.
+Alternate endings exist (for example if the Ep 4 Dreaming Mushroom NPC dies); every one returns you to the game [S11f].
 
 ## Unlock timeline (vanilla)
 
@@ -34,9 +34,9 @@ Bad endings exist: some stages end the story badly if a neutral NPC dies (Ep 4 D
 1. **Basics & battle**: deployment (10 units, Base Panel), move/attack/lift/throw, Geo Panels/Symbols, combos (up to 20), team attacks, Bonus Gauge, MVP podium [S10].
 2. **Revenge & Overloads**: Revenge Gauge fills from damage taken and ally deaths. Revenge Mode gives 100% crit, 1-SP skills and 25% damage reduction for 3 turns. Each unique character has one Overload per battle [S10].
 3. **Character creation, classes & tiers**: Recruiter (HL), class ranks (★), quest-gated unlocks (table in `endgame.md` → classes), subclasses (sharing skills), monster vs humanoid, Magichange (monster becomes a weapon for 3 turns; the human gains the monster's first unique Evility) [S10].
-4. **Evilities**: unique vs common, slots (common slots 1–12 from levelling to 9999 [S12]; more from Chara World, up to 5), learning and transferring them through the Skill Shop and Chara World.
+4. **Evilities**: unique vs common, slots (20 common slots in all: 5 at start + 7 from levelling to 9999 + 5 Chara World bonus rooms + 3 from Miss Evil [S29]), learning and transferring them through the Skill Shop and Chara World.
 5. **Reincarnation & aptitudes**: resets level but keeps learned skills and adds bonus stats. Every 5 reincarnations add aptitude, up to 25% total. The aptitude target is 300% [S10][S12].
-6. **Item World**: random floors; Item Bosses every 10 floors (General +1, King +2, God +3 Training Bonus); Gate Key; Mr. Gency Exit; Item Assembly bills (stat caps from Training Bonus); Kill Bonus vs Training Bonus; Mystery Rooms (Item Worlder, Cheat Shop room, Curry room, Duplication, Fortune Teller, Hot Springs, Legendary Weapon, Treasure Heaven, ...) [S10].
+6. **Item World**: random floors; Item Bosses every 10 floors (General +1, King +2, God +3 Training Bonus); Gate Key; Mr. Gency Exit; Item Assembly bills (stat caps from Training Bonus); Kill Bonus (kill points, ×21 per kill at 20★ compared with 0★ [S30 A10]) vs Training Bonus; Mystery Rooms (Item Worlder, Cheat Shop room, Curry room, Duplication, Fortune Teller, Hot Springs, Legendary Weapon, Treasure Heaven, ...) [S10].
 7. **Innocents**: types and caps (single-stat soft cap 50,000; Statistician (EXP) 900; Manager (Mana) 300 soft / 1,900 hard; Broker (HL) 300; Mentor/Instructor 1,900), subduing doubles the value, Hunter Squad, Innocent Farm breeding, 51 unique Innocents (5 special, 46 from Item Gods) [S10].
 8. **Squads**: Capture, Interrogation, Life Support, Curry Connoisseurs, Boot Camp, Skill Training, Innocent Aid, Hunter, Alchemy, Ability, Elite Four and others, each with an unlock condition [S10].
 9. **Prisoners, interrogation & extracts**: capture or surrender, interrogate for Extracts/Shards (base stats count toward the about 10M base cap shared with Chara World) [S10].

@@ -10,4 +10,4 @@ est: 90m
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
 - Master the supports' classes and every remaining tier — grind / required — achievement class-master
-- Master the Majin, Battle Suit and Android tiers too — grind / required — when mod:overlord-v3; 3 of about 48 classes, so about 15 min extra (extrapolated); verify whether they count for Class Master
+- Check whether Majin, Battle Suit or Android show up in the subclass list; if they do, master them too — info / required — when mod:overlord-v3; the mod adds them as single unique characters, not class families, so most likely not; verify

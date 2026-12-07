@@ -10,17 +10,17 @@ Research notes, not shipped. Paraphrased facts only.
 
 The gate needs two complete sources per map:
 - **Maps and enemy levels**: A+B for Episodes 1–6, A+F for Episodes 7–16. **Met.** F lists class names; A lists tier names, and the counts and levels agree.
-- **Unlock points, joins and first-clear rewards**: A, plus B for Episodes 1–6, plus C for every episode. **Met.**
+- **Unlock points, joins and One Time Bonus items**: A, plus B for Episodes 1–6, plus C for every episode. **Met.**
 
 **Notation**
 - Enemies are written `Name LvX ×n`.
-- Every story map gives a **one-time first-clear reward** (B lists it; A doesn't).
+- Every story map has a **One Time Bonus** item (B lists it; A doesn't). It is **not** a first-clear reward: you get it by filling the Bonus Gauge to level 9 and then clearing the map, and it stays available until you earn it [S30 A01]. Where the route needs one of these items, the step says to fill the gauge.
 - After its first clear, a map's enemy set can change on later visits (B).
 - "Area" names come from the challenge- and Carnage-map lists. Where marked *(inferred)*, the area is matched by order, not stated.
 
 ## Episode 1 — Prelude to Vengeance (area: Blood Parch)
 
-| # | Map | Enemies (A; B agrees unless noted) | Boss / NPC | Unlocks, joins, first-clear reward (B) |
+| # | Map | Enemies (A; B agrees unless noted) | Boss / NPC | Unlocks, joins, One Time Bonus (full Bonus Gauge) (B) |
 |---|---|---|---|---|
 | 1-1 | Dried Up Wasteland | Fighter Lv1 ×2, Fury Fatalist Lv1 ×2 (tutorial) | — | Recruiter. Reward: Super Jump scroll. Later visits: Prinnies and cacti. |
 | 1-2 | Shriveled Vein | Logan Lv2, Fury Fatalist Lv1 ×2, Fighter Lv1 ×2 (B also lists boxes, barrels, cacti, a chest) | Logan (lift/throw tutorial) | Quest Shop opens. Reward: Brawny Muscle (Legendary). |
@@ -49,7 +49,7 @@ Innocent Shop and Skill Shop open; Imp and Orc class quests ("Pranking Footsteps
 Opens at the episode start:
 - Squad Shop, Strategy (Dark) Assembly, Interrogation Room, Capture Squad and Squad Attacks.
 - Cheat Shop, through the bill "Cheat and Have it Easy!".
-- Map Edit Shop, through the bill "Make an Original Map!".
+- ~~Map Edit Shop~~: **not in the PC version**. The PC port removed the Map Edit Shop and its NPC [S30 A02]; the console bill "Make an Original Map!" doesn't apply. The Netherworld Edit Shop is a different facility and stays.
 - Item World and its Gate Key.
 
 Also in this episode:
@@ -317,7 +317,7 @@ Sources: godzillahomer's Enemy Location Guide [S26:B1] (English map names and ro
 - 16-5: 50+ ally kills, then pick "Take Time to Think".
 - Normal ending (if you have 50+ ally kills, pick "Runaway").
 
-There's no achievement for endings. Whether they count toward the 100% "records" scope is **an owner question** (gate.md).
+There's no achievement for endings. They count toward the 100% "records" scope (owner, gate.md). To redo a missed ending after the story, the Cheat Shop's **Back to Square One** restores a story map's first-visit setup [S30].
 
 ## Status
 - **Ep 1–6**: two sources. They mostly agree; the conflicts are listed above.

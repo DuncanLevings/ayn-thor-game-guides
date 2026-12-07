@@ -20,7 +20,7 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
   - Records scope settled: true 100% (owner). Endings: methods known (stages.md). Lists: method → R08.
 - [x] **Every missable has a deadline from a reliable source, or is flagged `verify`.**
   - Nothing is permanently missable per two sources. The Overlord recruit quests stay until done [S19][S20].
-- [x] **Every grind the route needs is in `rates.md` with a sourced rate and time.**
+- [x] **Every grind the route needs is in `rates.md` with a rate and time** (sourced for vanilla core grinds; mod, records and Mana rates are estimates or `verify`, see below). The phase totals are allocated time, not completion forecasts [S30 A11].
   - Sourced from player reports [S22][S23]: Lv 9999, reincarnation, extracts, aptitude, item maxing, unique Innocents, weapon mastery, class mastery, platinum time.
   - **Accepted-gap candidates** (owner timing): Statisticians to 900, Mana per hour. CD5E has no rates at all, so every CD5E estimate stays `verify`.
 - [x] **Post-game is mapped to its end**: every unlock chain, every superboss, the strongest-state targets.
@@ -41,7 +41,7 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
 - [x] **New useful sites are in `docs/research/source-registry.md`**, including the ones that block agents (updated 2026-12-06).
 
 ## Owner answers (2026-12-06)
-1. **Records = true 100% of everything**: item list, watched-skill list and Netherworld index at 100%, plus all 6 endings. Added to coverage.json (groups "Records" and "Endings").
+1. **Records = true 100% of everything**: item list and watched-skill list at 100%, the Netherworld index as far as a counter exists (no finite 100% is known [S30]), plus all 6 endings. Added to coverage.json (groups "Records" and "Endings").
    - Item list 100% probably includes every Carnage item as a separate entry (one Steam player, weak). Method and time → **relay R08** Q4.
 2. **Lv 99 trick: exclude it if other sources call it an exploit.** What was checked:
    - Gamer Guides [S10] and ludo.guide [S16-AoV, which mirrors Gamer Guides] call it a "glitch".
@@ -50,7 +50,7 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
    - So no independent source calls it an exploit yet. Reddit (blocked for the agent) → **relay R08** Q3. **Decision waits on R08.** If any poster calls it a bug or exploit, it's excluded. The route then levels in MT1 at normal strength and MT4 instead (slower early levels; the post-game method is unchanged).
 3. **CD5E: exclude the two impossible achievements** (a). Done: coverage `when: !mod:classic-enhanced` on both, plus the Caregiver Innocent.
 4. **Overlord V3's raised caps** go into the endgame targets when that mod is on: `endgame.md` → Overlord Edition V3 targets.
-5. **Keep researching** the DLC maps, the Statisticians time and the All Out Attack! cost.
+5. **Keep researching** the DLC maps and the Statisticians time; check the All Out Attack! cost in game.
    - Web search, Gamer Guides, Fandom and a Japanese wiki attempt found no DLC map data.
    - Reddit is blocked for the agent.
    - → new relays **R08** (Reddit: Statisticians, bill cost, Lv 99, records) and **R07** (DLC maps; Japanese wikis allowed).
@@ -62,7 +62,7 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
 - **Records**: methods for all three lists → records.md. No source confirms a finished 100% of any list, so the records phases stay `verify` until the in-game counters show they can reach 100%.
 
 ## Still open (owner in-game checks, not research)
-- ~~All Out Attack! cost~~: owner set it to 50,000 Mana.
+- All Out Attack! cost: Overlord data says 1,000,000 [S30 A06]; vanilla sources conflict (50,000 vs 1,000,000). Check in game.
 - Overlord V3: the route past 10M was **withdrawn** after the Codex audit [S29]: reincarnation cycles don't stack and Chara World stats share the extract cap. The cap is reached in battle with gear, Evilities, squads and spell buffs (endgame.md). In-game checks: endgame.md checks 1–5.
 - The time to level through the story without the Lv 99 trick (no report).
 - Eclipse Power: its cap and which bosses count (GameFAQs threads, blocked for agents; check in game or by relay). Its effect is confirmed [S28].
