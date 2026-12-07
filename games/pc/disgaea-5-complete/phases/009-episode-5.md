@@ -7,7 +7,7 @@ est: 90m
 recommendedLevel: "20–28"
 ---
 
-Five maps in Icic-Hell, plus the Mushroom King's quest map back in Demunshroom. The Curry Shop opens, and four quests arrive: three monster classes and the next generic Overlord.
+Five maps in Icic-Hell, plus the Mushroom King's quest map back in Demunshroom. The Curry Shop opens, and five quests arrive: three monster classes, the next generic Overlord and the first item-collector quest.
 
 Netherworld Effect on 5-1 to 5-5: **Snow**. Everyone on the map has **Ice resistance −50%**, so ice attacks hit harder, yours and theirs.
 
@@ -31,7 +31,7 @@ Done when: :spoiler[Usalia] is in your army and 5-1 is selectable.
 
 :::step{#009-episode-5-assembly kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
 ### Raise the shop rank again
-At the Strategy Assembly, pass **"Better Items at the Store!"** for this episode. Then check the shops for new gear.
+At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana) for this episode. Then check the shops for new gear.
 
 Done when: the bill has passed this episode.
 :::
@@ -39,16 +39,17 @@ Done when: the bill has passed this episode.
 :::step{#009-episode-5-curry kind=unlock priority=recommended est=5m learn="hb:15-curry,hb:08-squads" when="!mod:classic-enhanced" verify="Whether buying another curry resets an aging homemade curry isn't sourced (relay R12). To be confirmed while playing"}
 ### Open the Curry Shop and start a curry aging
 1. At the **Squad Shop**, put one unit in the **Curry Connoisseurs** squad. A spare unit is fine.
-2. At the **Curry Shop**, ask to **create a curry**. Use spare healing items as ingredients.
-3. Don't eat it. It ages by one with every battle you finish, up to 100.
-4. Buy no other curry while it ages.
+2. Buy a **Fairy Dust** at the Item Shop (40 HL).
+3. At the **Curry Shop**, ask to **create a curry** with the Fairy Dust as its main ingredient. Its effect: your team regenerates 3% of max HP and SP each turn.
+4. Don't eat it. It ages by one with every battle you finish, up to 100.
+5. Buy no other curry while it ages.
 
 Done when: a homemade curry is aging. Eating it at age 100 earns "Aren't You Tired of It...?"; a later phase covers it.
 :::
 
 :::step{#009-episode-5-item-list kind=unlock priority=recommended est=3m}
 ### Take the item-collector quest
-**Item Collector Timmy**'s quests at the Quest Shop ask for a share of the **item list** (the Data NPC's record of every item you've owned): 5%, then 15%, then 25%. The later two give the **Bug King** and **Mogul** Innocents.
+**Item Collector Timmy**'s quests at the Quest Shop ask for a share of the **item list** (the Data NPC's record of every item you've owned), at any rarity: 5% (a Filler EX), then 15% (a Beetle), then 25% (a Folding Fan).
 
 1. Accept **"Let's Collect Items"**.
 2. Check the item list at the Data NPC. If it's at 5%, turn the quest in now; if not, it gets there as you pick up new items.
@@ -56,14 +57,14 @@ Done when: a homemade curry is aging. Eating it at age 100 earns "Aren't You Tir
 Done when: "Let's Collect Items" is turned in, or accepted and waiting. The next two show up in later phases.
 :::
 
-:::step{#009-episode-5-class-quests kind=unlock priority=recommended est=10m collects="class-fairy,class-rabbit" verify="Where to get a Fairy Dust isn't sourced (relay R12). To be confirmed while playing"}
+:::step{#009-episode-5-class-quests kind=unlock priority=recommended est=10m collects="class-fairy,class-rabbit"}
 ### Unlock the Fairy and Rabbit classes
 Both quests are new at the **Quest Shop**. Accept them now; the Shroom quest goes with the Mushroom King step.
 
 1. **"Serious Warrior"** (Rabbit): defeat **3 Imps**. The Mischiefs on **5-1** are Imps; turn the quest in after that map.
-2. **"Small Friend"** (Fairy): hand in a **Fairy Dust**. Check the Item Shop for one. If it isn't sold yet, keep the quest and hand one in when you find it.
+2. **"Small Friend"** (Fairy): hand in a **Fairy Dust**. The Item Shop sells it for 40 HL.
 
-Done when: Rabbit can be created at the Recruiter, and Fairy too once you have a Fairy Dust.
+Done when: Fairy and Rabbit can be created at the Recruiter.
 :::
 
 :::step{#009-episode-5-map-5-1 kind=story priority=required est=10m}
@@ -101,9 +102,9 @@ Done when: 5-3 is cleared. Its One Time Bonus is a Top Hat (Legendary).
 
 :::step{#009-episode-5-map-5-4 kind=story priority=required est=12m learn="hb:03-geo-panels"}
 ### Clear 5-4 Class-A Frozen Soil
-A Zealot and 2 Sets (Lv 23), 8 Ghouls and 4 Red Blobs (Lv 20). Two symbols are on the map: **DEF +50%** and **ATK +50%**, each over panels of one colour.
+A Zealot and 2 Sets (Lv 23), 8 Ghouls and 4 Red Blobs (Lv 20). A **Null** symbol gives the **yellow** panels **DEF +50%**; a **yellow** symbol gives the **blue** panels **ATK +50%**.
 
-1. Look at each symbol's effect, then throw them so the coloured panels give the boosts to your side, or break them if the enemy holds those panels.
+1. Lift the Null symbol and throw it onto the blue panels, then destroy the yellow symbol.
 2. Spells for the Red Blobs.
 3. To fill the Bonus Gauge, attack with combos and team attacks.
 
@@ -118,7 +119,7 @@ Done when: 5-4 is cleared. Its One Time Bonus is a Mana Potion II (Legendary).
 2. Go to the new map **4-6 Mushroom King** in Demunshroom.
 
 :::threats
-- **Erynder Z** (Lv 25), with 4 Matangos (Lv 18–20) and 2 Eryngis (Lv 18), all Shrooms.
+- **Erynder Z** (Lv 25, about 3,300 HP), with 6 Shrooms (Lv 18–20).
 - Mushroom Paradise: mushrooms sprout on the map at the end of each turn.
 :::
 

@@ -22,12 +22,7 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 ### 009-episode-5-curry
 - **Question**: Does buying a menu curry, or making a new homemade one, reset or replace a homemade curry that's aging?
 - **Tried**: Gamer Guides Episode 5 and Netherworld Services, two Steam curry threads, Siliconera, the game's Curry Shop strings ("Canceling your original curry order" exists, so a new order may replace it).
-- **Blocked**: GameFAQs (RenamonFOX "Curry Shop" section), Disgaea Wiki. Relay R12.
-
-### 009-episode-5-class-quests
-- **Question**: Where do you get a Fairy Dust by Episode 5 (shop rank, drop, chest)?
-- **Tried**: Gamer Guides Fairy page and Unlockables, Ludo Episode 5, Gamers Heroes quest list, Steam, the game's item and quest strings (no shop data decoded).
-- **Blocked**: GameFAQs item lists, Disgaea Wiki item list. Relay R12.
+- **Blocked**: none left to try. Relay R12 [S46] read RenamonFOX's Curry Shop section and the Disgaea Wiki Curry Shop page: eating a new curry overwrites the active one, but neither says what happens to an uneaten aging curry. Test: with a curry aging at a known age, buy and eat a menu curry, then check the aging curry's age.
 
 ### hb:09-reincarnation (bonus points from stored levels)
 - **Question**: How many bonus points does each stored level give, and is there a cap in Disgaea 5?
@@ -35,6 +30,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ## Resolved
+
+### 009-episode-5-class-quests — 2026-12-07
+Fairy Dust: Item Shop, Product Rank 0, 40 HL; cures all ailments (Draken70 Consumables; Disgaea Wiki D5 Consumables). Via relay R12 [S46].
 
 ### 008-growth-1-reincarnate — 2026-12-07
 Cost: 100 Mana doubling per earlier reincarnation (cap 999,999) plus a class-dependent quality price; quality bonus points −5 to 10; Genius keeps weapon mastery and skill levels in full; EXP and Mana lost; skills, spells, non-native Evilities, class mastery, Revenge Shard and Extract stats kept; aptitude +5% per reincarnation up to +25% (1% for generics changing class or rank); generics can change class, rank and species. Disgaea Wiki "Reincarnation (Term)", a Japanese D5 guide (shiyo.info), r/Disgaea, NeoGAF, via the R11 follow-up [S44]. The step now has the player note the quality prices on screen.

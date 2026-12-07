@@ -27,3 +27,9 @@ Blocked / not found: Fairy Dust source; curry menu effects and whether other cur
 
 ## Achievements
 - Frozen Wasteland Fight = clear Episode 5. Aren't You Tired of It...? started here (vanilla and Overlord only).
+
+## Relay R12 (2026-12-07) [S46]
+- Fairy Dust: Item Shop PR0, 40 HL → class-quest `verify` removed; also the curry step's main ingredient (3% HP/SP regen per turn).
+- Curry: whole team; menu curries one battle; new curry overwrites the active one; custom slots 10/5/3/1% (wiki; RenamonFOX 4/4); single-use; aged up to 100 battles. Reset of an aging curry: still unknown → curry step keeps `verify`.
+- 5-4: Null (DEF +50%) on yellow, yellow symbol (ATK +50%) on blue (Draken70); RenamonFOX: move Null onto blue, destroy yellow. Step now says so.
+- Item collector: 5% Filler EX, 15% Beetle, 25% Folding Fan. Five Ep 5 quests (both guides). Erynder Z boss ~3,300 HP, six Shrooms Lv 18–20.
