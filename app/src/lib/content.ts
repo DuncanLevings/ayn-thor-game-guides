@@ -1,7 +1,7 @@
 // Content loading (with in-memory cache) and derived game logic.
 import { useEffect, useState } from 'preact/hooks';
 import type {
-  Library, GameManifest, CompiledPhase, CompiledHandbook, CompiledDb, SearchDoc, StepMeta, PhaseMeta, DbEntry,
+  CoverageItem, Library, GameManifest, CompiledPhase, CompiledHandbook, CompiledDb, SearchDoc, StepMeta, PhaseMeta, DbEntry,
 } from '../content-types';
 import { evalWhen } from './when';
 import type { GameProgress } from './store';
@@ -138,7 +138,7 @@ export function coverageStats(m: GameManifest, prog: GameProgress) {
   const calc = (items: GameManifest['coverage']['achievements']) => {
     const vis = items.filter((i) => evalWhen(i.when, prog.activeMods));
     const counted = vis.filter((i) => !i.excluded);
-    const got = counted.filter((i) => i.steps?.length && i.steps.every((s) => prog.steps[s]?.status === 'done'));
+    const got = counted.filter((i) => coverageStatus(m, prog, i) === 'done');
     return { total: counted.length, got: got.length, excluded: vis.length - counted.length, items: vis };
   };
   return { achievements: calc(m.coverage.achievements), collectibles: calc(m.coverage.collectibles) };
@@ -162,4 +162,42 @@ export function fmtMinutes(min: number): string {
   if (!min) return '';
   const h = Math.floor(min / 60), m = min % 60;
   return h ? `${h}h${m ? ` ${m}m` : ''}` : `${m}m`;
+}
+
+
+/** Only current-mod tasks contribute to an outcome; deprecated and hidden tasks never block it. */
+export function coverageSteps(m: GameManifest, prog: GameProgress, item: CoverageItem): StepMeta[] {
+  return (item.steps ?? []).map((id) => m.steps[id]).filter((s): s is StepMeta => !!s && stepVisible(m, s, prog.activeMods));
+}
+
+export function coverageStatus(m: GameManifest, prog: GameProgress, item: CoverageItem): 'done' | 'later' | 'skipped' | 'unfinished' | 'excluded' {
+  if (item.excluded) return 'excluded';
+  const steps = coverageSteps(m, prog, item);
+  if (!steps.length) return 'unfinished';
+  if (steps.every((s) => prog.steps[s.id]?.status === 'done')) return 'done';
+  if (steps.some((s) => prog.steps[s.id]?.status === 'skipped')) return 'skipped';
+  if (steps.some((s) => prog.steps[s.id]?.status === 'later')) return 'later';
+  return 'unfinished';
+}
+
+export type ProgressFilter = 'attention' | 'missables' | 'later' | 'skipped' | 'unfinished' | 'completed';
+
+/** Task review never exposes locked phases or inactive-mod tasks. */
+export function progressTasks(m: GameManifest, prog: GameProgress): StepMeta[] {
+  return m.phases.flatMap((p) => phaseOpen(m, prog, p.id) ? visibleSteps(m, p, prog.activeMods) : []);
+}
+
+export function filterProgressTasks(tasks: StepMeta[], prog: GameProgress, filter: ProgressFilter): StepMeta[] {
+  return tasks.filter((s) => {
+    const status = prog.steps[s.id]?.status;
+    const missable = !!s.missable && status !== 'done';
+    switch (filter) {
+      case 'attention': return missable || status === 'later' || status === 'skipped';
+      case 'missables': return missable;
+      case 'later': return status === 'later';
+      case 'skipped': return status === 'skipped';
+      case 'unfinished': return status !== 'done';
+      case 'completed': return status === 'done';
+    }
+  });
 }

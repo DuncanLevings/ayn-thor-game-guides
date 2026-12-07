@@ -140,3 +140,8 @@ Every game has a theme. Games in the same series share a **theme family**, so al
 
 - Semantic HTML. Visible focus styles.
 - Test every screen at the largest font setting on `thor-browser` (538 × 412).
+
+
+## Progress dashboard
+
+Keep the phase list on Route. Progress leads with completed vs handled counts, then touch-sized attention filters for missables, later and skipped. A labelled native select switches the task review; collection groups are collapsed by default and offer unfinished/deferred/completed/all filters. Lists reveal ten more rows per Show more tap. Never equate skipping with earning a collection goal. Hide future names and inactive-mod tasks. Review links retain the player's route context; single-task Unskip/Resume uses the existing undo action.

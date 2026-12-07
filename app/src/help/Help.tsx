@@ -36,12 +36,19 @@ export function HelpView() {
 
         <section>
           <h2>Skipping</h2>
-          <p>Optional grinds can be skipped at any time. Later steps that depend on a skipped one show an <span class="impact-sample">amber note</span> explaining what's harder and what to do instead. Unskip from the step or from <strong>Progress → Skipped</strong>.</p>
+          <p>Optional grinds can be skipped at any time. Later steps that depend on a skipped one show an <span class="impact-sample">amber note</span> explaining what's harder and what to do instead. Unskip from the step or from <strong>Progress → Needs attention → Skipped</strong>.</p>
         </section>
 
         <section>
           <h2>Saving a step for later</h2>
-          <p>Some steps can't be finished yet, or you'd rather do them another time. <strong>Save for later</strong> (from the step's actions, or the <strong>Later</strong> button) moves you on without skipping it: the step stays unfinished, so its phase isn't complete, a missable one stays in <strong>Open missables</strong>, and steps that need it stay blocked. Find them all in <strong>Progress → Saved for later</strong>: tap one to jump to it in the route, then mark it done, skip it, or tap <strong>Resume</strong> to put it back on the route.</p>
+          <p>Some steps can't be finished yet, or you'd rather do them another time. <strong>Save for later</strong> (from the step's actions, or the <strong>Later</strong> button) moves you on without skipping it: the step stays unfinished, so its phase isn't complete, a missable one stays in <strong>Open missables</strong>, and steps that need it stay blocked. Find them all in <strong>Progress → Needs attention → Saved for later</strong>: tap one to jump to it in the route, then mark it done, skip it, or tap <strong>Resume</strong> to put it back on the route.</p>
+        </section>
+
+        <section>
+          <h2>Progress dashboard</h2>
+          <p><strong>Route</strong> is the ordered walkthrough. <strong>Progress</strong> helps you find what remains: open missables, saved-for-later tasks, skipped tasks and collection goals. Tap an attention count or use <strong>Show tasks</strong> to filter the review list. Unfinished includes skipped and saved-for-later tasks; Completed shows tasks marked done. Only reached phases and the next phase appear.</p>
+          <p><strong>Steps completed</strong> counts done steps. <strong>Route handled</strong> also counts skipped steps, but skips do not earn achievements or collectibles. Open a collection category to filter Unfinished, Deferred, Completed or All; Deferred means a linked task is skipped or saved for later. Categories use the guide's own groups, such as classes, recruits or endings.</p>
+          <p>Collection goals are inferred from the relevant tasks marked done, not read from your game save. Active mods change the totals without deleting progress. Future names stay hidden, and goals without written steps are counted together until the guide catches up. Use <strong>Show more</strong> to load another ten entries.</p>
         </section>
 
         <section>

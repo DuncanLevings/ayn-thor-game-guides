@@ -61,7 +61,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | `#/g/:game/db/:db` | Database list (cards, filter, search) |
 | `#/g/:game/db/:db/:entry` | Entry card |
 | `#/g/:game/search?q=` | Search (steps, handbook, databases; spoiler- and mod-aware) |
-| `#/g/:game/progress` | Progress: % per phase, coverage %, open missables, saved-for-later list, skipped list |
+| `#/g/:game/progress` | Completion dashboard: done vs handled totals, attention/task filters and grouped collection goals |
 | `#/g/:game/notes` | Personal notes |
 | `#/g/:game/settings` | Game settings: **active mods**, boss help override, offline media, reset progress |
 | `#/settings` | Global: font size, theme variant (normal/dim), haptics, **boss help level** (per-game override in game settings), export/import, storage status, **Device info**, preview presets |
@@ -112,3 +112,10 @@ interface GameProgress {
 - No backend, accounts, analytics or telemetry.
 - No per-game code paths. If a game needs something special, generalise it into the schema.
 - No runtime fetches outside the app's own origin (video links open externally, so they don't count).
+
+
+## Progress dashboard
+
+Route owns the phase list. Progress shows a compact completed-step total (done only), route-handled count (done plus skipped), collection outcome totals, attention counts and a filtered task review. Review filters: attention, open missables, saved for later, skipped, unfinished, completed. Skipped missables stay visible here so they can be reconsidered for100%; this does not change Next or phase settlement.
+
+Task lists respect phaseOpen and stepVisible. Achievements and each collectible group have expandable categories, local unfinished/deferred/completed/all filters and ten-row incremental rendering. Deferred means at least one relevant task is skipped or later. Coverage completion requires all current-mod, non-deprecated linked tasks done and at least one applicable task; inactive tasks do not block a goal. Unmapped goals never count as earned. Locked goal names stay hidden; unmapped names are replaced by an aggregate count. No new persistence schema or game-specific logic.
