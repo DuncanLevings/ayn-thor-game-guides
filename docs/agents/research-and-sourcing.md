@@ -25,6 +25,17 @@ If a search returns thin results, rephrase before concluding the information doe
 - **Rates, not guesses.** A grind's time estimate needs a sourced rate (`rates.md`). If none exists, say so and mark the estimate `verify`.
 - **Track gaps.** Anything you couldn't confirm goes in the research gate (`guide-authoring.md` → Research gate) as an open gap with the reason.
 
+## Source notes: read a page once, reuse it
+
+Re-reading the same page for every phase wastes time and fetches. Keep one notes file per source page in the pack's `research/source-notes/`, so a page is read **once, in full**, and every later phase reads the notes instead.
+
+1. **Check the notes before any fetch.** Open `research/source-notes/index.md` first. If the page has a notes file that covers the section you need, use it and don't fetch. Fetch only pages with no notes, or the sections a notes file marks as not read.
+2. **Read the whole page when you first fetch it**, not only the part the current phase needs. A long page is read a section at a time until it's done. If any part can't be read (blocked, cut off, behind a login), write a relay request for the missing part straight away (see Blocked sources) and mark it missing in the notes file; the relay response becomes that page's notes.
+3. **Record every fact, by section.** One file per page, named `<source-id>-<short-slug>.md` (e.g. `S12-item-world-overview.md`). It starts with the URL, page title, game version it covers, date read, and how much was read (full, or which sections are missing). Then one heading per section of the page, with every fact in it as a short line: names, numbers, locations, menu paths, conditions, strategies, levels. Keep a short verbatim quote only where the exact wording matters (to check a claim later). Note the page's own uncertainties and contradictions with other sources.
+4. **Keep the index current**: one line per notes file with the source ID, the page, and the topics, maps or phases it covers. Relay responses count as sources too: list them in the index with the questions they answered.
+5. **Extend, don't duplicate.** When a later visit reads a new section or a page has changed, add to its existing file and update the date.
+6. **Notes are research input only.** They hold third-party content, and the repo is public, so `source-notes/` is git-ignored. Never copy from them into committed files: paraphrase into the research files and content as usual, and cite the source in `sources.md`. They stay on the machine that wrote them; a fresh checkout starts with none.
+
 ## Blocked sources (flag, never work around)
 
 A source is **blocked** when you can't read it normally: an HTTP 402/403/429, a bot check (Cloudflare "verify you are human", CAPTCHA), a login or paywall, a fetch tool that refuses the host, or a permission prompt or safety check that denies the request.

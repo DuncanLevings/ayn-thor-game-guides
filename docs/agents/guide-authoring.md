@@ -79,6 +79,7 @@ Follow `research-and-sourcing.md`: start from `docs/research/source-registry.md`
 - `mods.md`: for each chosen mod, what it adds, removes or changes relative to vanilla, mapped to the systems and phases it affects.
 - `stages.md`: every story and optional map in order (chapter/episode, map name, enemy levels, what it unlocks, who joins, bosses, chests and one-off events), from **at least two complete walkthroughs** cross-checked. This is what makes "nothing missed" checkable.
 - `rates.md`: every grind the route will use, with its setup, a sourced rate (levels, currency or drops per run/hour) and the time to its done condition. Phase time estimates are computed from this file, never guessed.
+- `source-notes/`: one notes file per source page read, plus `index.md` (see `research-and-sourcing.md` → Source notes). Git-ignored. Check it before every fetch.
 - `relay/`: a relay request for every source that blocked you, and the responses (see `research-and-sourcing.md` → Blocked sources and `docs/research/relay-request-template.md`).
 - Fill `coverage.json` with the **full** achievement list for the platform and the collectible lists (including whatever the owner put in the 100% scope, such as encyclopedias). Steps can be empty for now.
 
@@ -130,6 +131,7 @@ Get explicit approval. Adjust and re-present if asked.
 
 1. Write the handbook topics that early phases need first (`01-basics` at least), then the rest alongside the phases that introduce them.
 2. **Before writing each phase, do a phase research pass**, and note it in `research/phase-notes/<phase-id>.md`:
+   - Start from `research/source-notes/`: read the notes for the phase's pages and fetch only what they don't cover, recording it there in full (`research-and-sourcing.md` → Source notes).
    - Re-read the phase's maps in `stages.md` and the matching parts of at least two complete sources, looking for anything the stub doesn't cover: chests, quests that open or close, one-off events, recruits, unlocks, achievements and records that can be earned here.
    - For every planned step, confirm the facts the self-sufficiency rule needs (`writing-style.md`): exact location or menu path, names, numbers, costs, done condition. Two sources for anything that changes what the player does (`research-and-sourcing.md` → Verification).
    - Check each active mod's changes against the phase.

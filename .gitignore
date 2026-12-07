@@ -7,3 +7,6 @@ app/public/content/
 
 # Relay responses quote third-party guides: research input only, never committed
 games/**/research/relay/*.response.md
+
+# Source notes record what third-party pages say: research input only, never committed
+games/**/research/source-notes/
