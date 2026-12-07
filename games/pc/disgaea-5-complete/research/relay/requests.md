@@ -20,6 +20,7 @@ These are sources the agent couldn't read. Each request is a ready-made prompt f
 | R14 | Episode 8 maps | R14-episode-8.prompt.md | Step 014-episode-8-legendary-chests (which ship holds the purple Warp, how chests open); 8-1 Effect, 8-2 symbols, Bloodis HP, Ep 8 quests | done (2026-12-07) [S52]: 8-1 Out of Bounds!, 8-2 symbols, purple panels = Null Warp, chests break when attacked, don't break 8-4 symbols, Bloodis 31,000 HP and Spirited Tempest. Which ship and Warp timing: not found |
 | R15 | Episode 9 | R15-episode-9.prompt.md | Steps 016-episode-9-succubus (Strange Feelers PR and price), 016-episode-9-teamwork (Combo Skill pairs and use), base chests, 9-2 throw spot, 9-5 Gunner | answered and folded in (2026-12-07) [S56]: PR4/18,000, chests, Team Attack and Gunner identity settled; no precise 9-2 throw square, Gunner HP or per-Combo unlock dates |
 | R16 | Item World routes/invaders, MT Second Trial, Episodes 14–15 | R16-episodes-13-15-item-world.prompt.md | Single-source or unsourced details in phases 022–025: route duration/effects, Give Up, invader and hot-springs details, MT2 first visit, Ep 14/15 chests, 14-5 party, Bloodis Lv 100, Ending 4 name. No step depends on them; confirms or corrects | open (2026-12-07) |
+| R17 | Counter achievements before the finale | R17-counter-achievements.prompt.md | Steps 026-final-prep-bonuses (finding unclaimed One Time Bonuses; verify), 026-final-prep-combo (what counts as a hit), 026-final-prep-counters (Revenge Mode count, skits) | open (2026-12-07) |
 
 R01–R08 are all answered and folded in (2026-12-06).
 

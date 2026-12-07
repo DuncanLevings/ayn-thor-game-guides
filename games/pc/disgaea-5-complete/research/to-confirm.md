@@ -34,6 +34,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the mod's `custom_wishes.txt` flags and author comments [S30], the changelog [S5][S6], gap-pass flag mapping. Majin/Android (1699, story clear) and Berserk Usalia (1199, after Toto Bunny Castle) are mapped; 399 and 17127 have no author comment and no story-flag table maps them.
 - **Blocked**: none. Under Overlord V3, check the Assembly's bill list after each episode and note when each bill first appears; until then the route recruits them in post-game setup.
 
+### 026-final-prep-bonuses (finding unclaimed One Time Bonuses)
+- **Question**: How can the player tell which story maps still hold their One Time Bonus? Does the Bonus List show the item at the top level while it is unclaimed? How many story maps have one?
+- **Tried**: Gamer Guides trophy roadmap and Trophy Guide 3 ("stays until you claim it", no tracking method, no total), stages.md [S30 A01], handbook 02, decoded game strings [S68] (nothing on this).
+- **Blocked**: GameFAQs (Draken70, RenamonFOX). Relay **R17**.
+
 ## Parked (2026-12-07)
 
 Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
