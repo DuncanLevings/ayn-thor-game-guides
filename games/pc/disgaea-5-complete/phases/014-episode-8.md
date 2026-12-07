@@ -127,13 +127,13 @@ Done when: 8-2 is cleared. Its One Time Bonus is an Earthen Bow (Legendary).
 Done when: 8-3 is cleared. Its One Time Bonus is a Singauta (Legendary).
 ::::
 
-:::step{#014-episode-8-legendary-chests kind=collect priority=recommended est=5m missable="The two green chests on 8-4 hold Legendary items on your first visit only; later visits give common items" verify="No source says which ship has the purple panels, whether a Warp moves a unit at once or at the end of the turn, or whether a unit can get back (relay R14 found nothing). To be confirmed while playing"}
+:::step{#014-episode-8-legendary-chests kind=collect priority=recommended est=5m missable="The two green chests on 8-4 hold Legendary items on your first visit only; later visits give common items" verify="The purple panel's position comes from one PS4 video, and no source shows how a unit gets back from the chest area. To be confirmed while playing"}
 ### Take the two Legendary chests on 8-4
 Do this during the 8-4 battle (next step).
 
-1. Before moving anyone, look over the map for the **purple** panels. A **Null** symbol makes them Warp panels, and they lead to a separate area with **two green chests**.
-2. Send one unit onto a purple panel.
-3. Attack each chest to break it open. The unit can stay there while the rest of the team finishes the map.
+1. Find the **purple** panel. A **Null** symbol makes it a Warp panel, and it leads to a separate area with **two green chests**. It should be at the pointed bow of the **last Blue Gelatin ship**, past the Lilith and Orc ships. Look over the map before moving anyone to confirm.
+2. Once your team reaches that ship, end a unit's move on the purple panel and leave it there. A Warp moves it at the **end of the turn**, not as it steps on.
+3. Next turn, attack each chest to break it open. The unit can stay there while the rest of the team finishes the map.
 
 Done when: both green chests are open and their two Legendary items are in your bag.
 :::
@@ -141,7 +141,7 @@ Done when: both green chests are open and their two Legendary items are in your 
 ::::step{#014-episode-8-map-8-4 kind=story priority=required est=15m learn="hb:03-geo-panels"}
 ### Clear 8-4 Main Deck – 4th Area
 :::threats
-- The map is a set of separate ships. The **Warp** panel at each ship's front sends a unit to another ship, usually one with two enemies waiting. Only **one unit per turn** can go to each ship.
+- The map is a set of separate ships. The **Warp** panel at each ship's front sends a unit to another ship at the end of the turn, usually one with two enemies waiting. Only **one unit per turn** can go to each ship.
 - 4 Head Orcs, 4 **Blue Gelatins** and 4 Liliths, all Lv 43. The first enemy ship holds 2 Orcs, the second 2 Gelatins.
 - Liliths are Succubi: Charm, and lower stats for male units next to them.
 - **Don't break any Geo Symbol on this map.** The Warp panels are the only way between ships, and losing them can leave the map unwinnable.

@@ -46,3 +46,6 @@ Blocked / not found: which ship holds 8-4's purple Warp, when a Warp moves a uni
 - Chests: RenamonFOX's Treasure Hunter Evility text ("breaks a treasure chest") → attack to open. Verify narrowed to ship / timing / return.
 - 8-5: Bloodis 31,000 HP, 1,200 ATK (RenamonFOX); Overload Spirited Tempest +100% for two turns, Fighting Aura (Draken70 tables). Tips: Afternoon Tea for a second action; weakest unit lifts and holds him after everyone has acted (RenamonFOX).
 - Quests: only "Are We Friends?" is new (both guides).
+
+## Owner research (2026-12-07) [S54]
+- Warp moves a unit at the end of the turn (PS4 video). The purple panel looks to be at the bow of the final Blue Gelatin ship, past the Lilith/Orc ships (visual, medium confidence) → step says so, `verify` kept for the position on Steam and the way back. Google AI's "use a matching purple panel to return" isn't shown by any source → not used.

@@ -40,7 +40,9 @@ Reincarnation sends a unit back to **level 1** in exchange for permanent growth.
 ## Bonus points
 
 - Spend them on the new level-1 stats. Each level-1 stat has its own limit of 1,500.
-- Quality gives the base points (table above). Levels from earlier lives add extra points. How many per level isn't firmly sourced: one guide reports a cap, another says Disgaea 5 removed it.
+- Quality gives the base points (table above). **Stored levels** (levels from earlier lives) add more, in steps rather than a fixed rate per level. Past 186,000 stored levels it takes 900 levels per extra point, falling to 50 per point beyond about 1.56 million.
+- As a guide: about 250,000 stored levels give **+272 points**, or 282 with Genius.
+- Disgaea 5 goes past the old +200 limit of earlier games. A Japanese wiki says there is an upper limit but doesn't give it.
 - **Class ranks** the unit has reached also raise its base stats when it next reincarnates, and these boosts add up.
 
 ## How it works

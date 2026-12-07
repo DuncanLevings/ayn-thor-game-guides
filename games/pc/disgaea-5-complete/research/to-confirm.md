@@ -16,25 +16,31 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ### 005-item-world-intro-gate-key
 - **Question**: After several cleared floors, does Give Up keep the run's item levels? Where does re-entry start after a Give Up or a wipe? (Innocent Town and Mr. Gency Exit keep progress; a wipe rolls back to before the visit: settled [S42].)
-- **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress.
+- **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress. Owner check 2026-12-07 [S54]: a Reddit thread says a Game Over returns you to the state at your last Item World entry, but it doesn't name Give Up.
 - **Blocked**: none. Test: note item level and floor, clear a few floors, then compare Give Up, defeat and Gency on reloads of the same save.
 
 ### hb:15-curry (second homemade curry)
 - **Question**: Does creating a new homemade curry replace or reset one that's aging?
-- **Tried**: relay R12 [S46] and its follow-up [S47]: buying a menu curry doesn't interrupt the aging one; nothing covers a second homemade curry.
+- **Tried**: relay R12 [S46] and its follow-up [S47]: buying a menu curry doesn't interrupt the aging one; nothing covers a second homemade curry. Owner check 2026-12-07 [S54]: two GameFAQs board threads support one aging batch at a time and a new batch aging while an eaten curry's buff lasts; neither covers replacing an uneaten aging batch or a reset to one day.
 - **Blocked**: none known. Test: with one aging at a known age, start creating another and see whether the shop warns or cancels ("Canceling your original curry order" is in the game's text). The route avoids it, so it isn't route-critical.
 
-### hb:09-reincarnation (bonus points from stored levels)
-- **Question**: How many bonus points does each stored level give, and is there a cap in Disgaea 5?
-- **Tried**: relay R11 and its follow-up [S43]: the Disgaea Wiki says D5 removed the old +200 cap; a NeoGAF guide reports 250,000 stored levels for 220 points. No source gives the curve.
+### hb:09-reincarnation (bonus-point cap)
+- **Question**: What is the upper limit on bonus points from stored levels in Disgaea 5? (The curve itself is settled: see Resolved.)
+- **Tried**: relay R11 and its follow-up [S43]; the Japanese D5 wiki [S53] says there is an upper limit but gives no value, and some of its table boundaries are inconsistent.
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ### 014-episode-8-legendary-chests
-- **Question**: On 8-4, which ship has the purple (Null Warp) panels, does a Warp move a unit at once or at the end of the turn, and can a unit in the chest area get back?
-- **Tried**: Gamer Guides Episode 8, Battle Basics and Geo Effects pages; relay R14 [S52] read Draken70, RenamonFOX and the Disgaea Wiki map page. Settled: purple panels come from a Null Warp symbol; chests open by being broken (attacked). Not in any source: the ship, the timing, the way back.
+- **Question**: On 8-4, is the purple (Null Warp) panel at the bow of the last Blue Gelatin ship, as one PS4 video shows, and how does a unit get back from the chest area?
+- **Tried**: Gamer Guides Episode 8, Battle Basics and Geo Effects pages; relay R14 [S52] read Draken70, RenamonFOX and the Disgaea Wiki map page. Settled: purple panels come from a Null Warp symbol; chests open by being broken (attacked). Not in any source: the ship, the timing, the way back. Owner check [S54]: a PS4 video shows the Warp at the turn boundary and the panel at the last Gelatin ship's bow (visual).
 - **Blocked**: none left. Test: look over the map before the first move and note which ship has the purple panels.
 
 ## Resolved
+
+### hb:09-reincarnation (bonus points from stored levels) — 2026-12-07
+Stored levels add points in steps, not at a fixed rate; past 186,000 stored levels the step shrinks from 900 levels per point to 50 per point beyond 1,556,050. About 250,000 stored levels give +272 (282 with Genius), which replaces the NeoGAF "250,000 gives 220". D5 exceeds the old +200 limit. Source: Japanese D5 wiki, reincarnation section [S53], owner-supplied.
+
+### 014-episode-8-legendary-chests (Warp timing) — 2026-12-07
+A Warp needs the unit to stay on the panel through a turn boundary; it doesn't move as it steps on. The purple panel appears to be at the bow of the final Blue Gelatin ship (medium confidence, visual). Source: PS4 gameplay video [S54]. Still open: the way back from the chest area, and a Steam check of the panel position.
 
 ### 011-episode-6-sea-angel — 2026-12-07
 Random quest "Still Challenging" (from Ep 1): defeat 2 Rabbits, reward Wannabe Curry, which counts as a %-heal item for Living Conditions (Draken70 random-quest table; RenamonFOX quest entries). Random quests regenerate after each clear, so it may not be on offer every visit. Via the R13 follow-up [S49] (owner-supplied).
