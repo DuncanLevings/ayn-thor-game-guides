@@ -25,3 +25,4 @@ Interview held 2026-12-06. Owner answers are recorded as given. Agent notes in *
 - **Prior experience:** **new to the series.** The handbook explains everything from scratch: Item World, Innocents, reincarnation, Geo Panels, Cheat Shop, Netherworld Investigation and the rest.
 - **Starting point:** new game.
 - **Extra spoiler notes:** none given (default progressive reveal).
+- **Mod visibility** (owner, 2026-12-07): hide every mod-specific instruction unless its matching mod is checked in Game settings. This includes inline notes, handbook sections and future phase introductions. Keep shared instructions visible without mentioning inactive mods.

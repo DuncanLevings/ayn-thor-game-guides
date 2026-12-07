@@ -10,4 +10,13 @@ Carnage item to soft cap: 3–8 h [S22]. Kill Bonus grows by kill points, and 20
 
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
-- Attacker 4's weapon level 0 → 150 — grind / required — Overlord: Land Decimator 75% variant; CD5E: Wormhole variant
+- Attacker 4's weapon level 0 → 150 — grind / required
+
+:::variant{when="mod:overlord-v3"}
+Overlord: Land Decimator 75% variant
+:::
+
+
+:::variant{when="mod:classic-enhanced"}
+CD5E: Wormhole variant
+:::

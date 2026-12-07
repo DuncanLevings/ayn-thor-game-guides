@@ -12,5 +12,9 @@ recommendedLevel: "45–60"
 
 - Pass the Martial Training 2 bill (5,000 Mana) — unlock / optional
 - Ending 3: with 50+ ally kills, lose at 11-5, then redo the map — collect / required — coverage ending-11-5
+
+:::variant{when="mod:overlord-v3"}
 - Recruit Berserk Usalia (bill, open once Toto Bunny Castle is cleared) — recruit / recommended — when mod:overlord-v3; collects ole-char-berserk-usalia; the mod gates it on flag 1199, verify the exact map
+:::
+
 - Clear Episode 11 and defeat the boss — boss / required — achievement disaster-averted

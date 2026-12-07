@@ -10,4 +10,7 @@ est: 90m
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
 - Master every subclass on the 5 attackers — grind / required — 20–45 min per unit [S23]
+
+:::variant{when="mod:classic-enhanced"}
 - Buy Eclipse Power (Warrior subclass mastered, 500,000 Mana) — prep / required — when mod:classic-enhanced
+:::

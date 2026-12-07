@@ -8,15 +8,19 @@ est: 60m
 
 Start two breeding pairs: **Statisticians** boost EXP and **Managers** boost Mana. This is early setup; the later Statistician rounds build toward 900. The hour is a session budget, not a guaranteed completion time. If the random search drags, save unfinished steps for later and continue Episode 10.
 
-:::step{#017-innocent-setup-stock kind=prep priority=optional est=5m learn="hb:11-innocents#subduing-and-combining,hb:10-item-world#floors-and-exits"}
+::::step{#017-innocent-setup-stock kind=prep priority=optional est=5m learn="hb:11-innocents#subduing-and-combining,hb:10-item-world#floors-and-exits"}
 ### Optional: Check your Innocents before hunting
 1. At the **Innocent Shop**, inspect the warehouse and the residents on your spare equipment and consumables. Keep any **Statistician** and **Manager**; record how many separate stacks of each you have.
 2. Keep two of each type separate for breeding. Only combine extra subdued stacks; combining your last two parents leaves only one parent.
 3. At the **Squad Shop**, put a ranged attacker in the **Hunter Team**, if unlocked. If it is missing, finish [subduing 10 Innocents](step:005-item-world-intro-hunter).
-4. Set **Enemy Strength to 3★** for the low-rank Item World runs below. Under CD5E, use **0★** if clears are slow. Save in your main slot before entering.
+4. Set **Enemy Strength to 3★** for the low-rank Item World runs below. Save in your main slot before entering.
+
+:::variant{when="mod:classic-enhanced"}
+Under CD5E, use **0★** for these low-rank Item World runs if clears are slow.
+:::
 
 Done when: you know which parents are missing and your hunter is ready.
-:::
+::::
 
 ::::step{#017-innocent-setup-statisticians kind=grind priority=optional est=25m learn="hb:11-innocents,hb:10-item-world#floors-and-exits" grants="Two Statistician parents for an EXP-boosting breeding line" ifSkipped="Start the Statistician breeding line in the later Statistician rounds; Episode 10 does not require it" affects="017-innocent-setup-farm" verify="No source times finding the first two Statisticians at this point; 25 minutes is a search budget, not a predicted rate. To be confirmed while playing"}
 ### Optional: Subdue two Statistician parents

@@ -11,4 +11,8 @@ About 2 h per attacker [S23]. Overlord doubles the final pick (+10%) and quadrup
 
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
-- Chara World Super Overlord runs on attacker 4 — grind / required; Overlord: about 1 h per attacker, all 5 in rounds 1–4
+- Chara World Super Overlord runs on attacker 4 — grind / required
+
+:::variant{when="mod:overlord-v3"}
+Overlord: about 1 h per attacker, all 5 in rounds 1–4
+:::

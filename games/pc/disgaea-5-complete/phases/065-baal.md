@@ -13,5 +13,12 @@ Four copies of the super boss. One hit can do about 20M damage.
 
 - Pass "Fight the Super Overlord!" (100 Mana) — unlock / required
 - Defeat :spoiler[Baal] (its Axel Gear carries Overclocker; also get Sword Rain and Grand Sword on the watched-skill list from the Item World Baal) — boss / required — collects innocent-overclocker
+
+:::variant{when="mod:overlord-v3"}
 - Recruit :spoiler[Baal] and the four Baal Bits (bills) — recruit / recommended — when mod:overlord-v3; collects ole-char-baal, ole-char-baal-bit-fire, ole-char-baal-bit-ice, ole-char-baal-bit-wind, ole-char-baal-bit-star
+:::
+
+
+:::variant{when="mod:overlord-v3"}
 - Check the bill list again for the Overlord classes and characters — recruit / required — when mod:overlord-v3
+:::

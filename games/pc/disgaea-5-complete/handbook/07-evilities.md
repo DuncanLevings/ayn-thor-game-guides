@@ -28,6 +28,7 @@ Evility **Secret Scrolls** (quest rewards and other sources) teach a specific Ev
 ## Key Evilities
 
 Early on, useful picks from the classes you'll have:
+- **Poison Vaccine** (available to everyone): immunity to poison while equipped, using **1 common slot**. This is separate from the similarly named Netherworld Effect.
 - **Poison Heal** (Imp): learn it before Episode 3, where poison seas appear.
 - **Advance Guard** (Armor Knight): close to essential for a tank.
 - **Elemental Rise** (Magic Knight): strong through the story.

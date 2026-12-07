@@ -16,7 +16,11 @@ Disgaea 5 has **six endings**. Five are "bad" endings you get by losing or makin
 
 ## Ally kills
 
-Three of the endings need **50 or more ally kills**: you have to have defeated your own units 50 times over the course of the game. Hitting your own units in battle until they fall counts. The guide starts this count during Episode 10 so it's done before the first map that needs it.
+Three of the endings need **50 or more ally kills**: you have to have defeated your own units 50 times over the course of the game. Hitting your own units in battle until they fall counts. The guide banks this count during Episode 10 so it is done before the first map that needs it.
+
+At the **Data Shop → Netherworld Records**, check **Allies Defeated**. Defeat your own units with another party member, then **win the battle** and revive them at the Hospital. Repeating 1-1 is a safe early route. Use ordinary attacks or damaging skills so the killing blow is yours. Enemy kills are a different record.
+
+Kills made inside a battle that ends in a bad ending can roll back to the pre-battle count. Bank the 50 on successful clears and save first; do not count on ending-battle deaths persisting.
 
 ## Where each ending is
 
@@ -29,4 +33,4 @@ Three of the endings need **50 or more ally kills**: you have to have defeated y
 
 Each one has its own step in the phase where it happens.
 
-If you miss one, the Cheat Shop's **Back to Square One** option (after the story) restores a story map's first-visit setup, so you can replay it for the ending.
+Collect each bad ending on the map's **first story visit**. Do not rely on **Back to Square One** to recover a missed ending; the walkthroughs conflict on whether it restores ending events.

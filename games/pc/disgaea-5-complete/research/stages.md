@@ -166,7 +166,7 @@ Felynn quest "I Wanna Fight!" (5 Fist weapons).
 | 10-1 | Tranquil Castle Wall | Reshep Lv51 ×2, Corpse Lv40 ×14, Ghoul Lv30 ×24 | — | |
 | 10-2 | Carrot Garden | Gray Cells Lv53 ×3, Corpse Lv45 ×11, Watcher Lv45 ×7 | — | |
 | 10-3 | Compassion Street | Rogue Lv53 ×3, Corpse Lv50 ×9 plus portal spawns | — | |
-| 10-4 | Cooperation Plaza | Corpse (Rabbit) Lv52 ×23 | — | Levelling spot (+50% EXP panels by the base) |
+| 10-4 | Cooperation Plaza | Rabbit Corpse Lv50 ×18, Lv52 ×4, Lv54 ×1 (Draken70; GG says all Lv52) | — | First visit: red ATK+50%, green DEF+50% symbol initially off panels; Group Activity. Revisit: five Corpse Lv50 on EXP+50% panels. |
 | 10-5 | Toto Castle Gate | Majorita Lv55, Between Maid Lv55, Reshep Lv50 ×2, Corpse Lv48 ×3 plus spawns | Majorita | Usalia gets an upgrade before this map |
 
 ## Episode 11 — Netherworld Extinction (area: Toto Bunny Castle)

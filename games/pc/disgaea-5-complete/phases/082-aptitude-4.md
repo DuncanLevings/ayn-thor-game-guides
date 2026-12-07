@@ -10,5 +10,10 @@ About 2 h per attacker [S23]. Overlord doubles the final pick (+10%) and quadrup
 
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
-- Chara World Super Overlord runs on attacker 3 — grind / required; Overlord: about 1 h per attacker, all 5 in rounds 1–4
+- Chara World Super Overlord runs on attacker 3 — grind / required
+
+:::variant{when="mod:overlord-v3"}
+Overlord: about 1 h per attacker, all 5 in rounds 1–4
+:::
+
 - Defeat Miss Evil in Super Overlord Chara World after passing "Challenge an Evil Person!" (50,000 Mana; the Overlord data says 10,000) for a common Evility slot (3 of 3) — boss / required — verify

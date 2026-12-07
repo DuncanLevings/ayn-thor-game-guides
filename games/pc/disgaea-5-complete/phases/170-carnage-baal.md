@@ -10,4 +10,8 @@ recommendedLevel: "9999"
 
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
-- Defeat Carnage :spoiler[Baal] — boss / recommended — verify: no documented clear; Overlord: enemies can reach 140M stats and 100B HP (configured ceilings)
+- Defeat Carnage :spoiler[Baal] — boss / recommended — verify: no documented clear
+
+:::variant{when="mod:overlord-v3"}
+Overlord: enemies can reach 140M stats and 100B HP (configured ceilings)
+:::
