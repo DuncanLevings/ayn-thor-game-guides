@@ -33,13 +33,14 @@ Done when: the bill has passed this episode.
 Done when: Chimera can be created at the Recruiter.
 :::
 
-:::step{#011-episode-6-sea-angel kind=unlock priority=recommended est=2m collects="class-sea-angel" verify="No source says where to get a percentage-healing food before the post-game Alchemy Squad. To be confirmed while playing"}
+:::step{#011-episode-6-sea-angel kind=unlock priority=recommended est=2m collects="class-sea-angel"}
 ### Unlock the Sea Angel class
-**"Living Conditions"** asks for one healing item that heals a **percentage** of HP: a food such as a Hamburger (20%), Ramen, Sukiyaki or Sushi, or a curry dish (Wannabe Curry and up, which also heal SP). The Item Shop doesn't sell any of them at this point.
+**"Living Conditions"** asks for one healing item that heals a **percentage** of HP: a food such as a Hamburger (20%), Ramen, Sukiyaki or Sushi, or a curry dish (Wannabe Curry and up, which also heal SP). The Item Shop doesn't sell any of them at this point, but a quest gives one.
 
 1. Accept **"Living Conditions"** at the Quest Shop.
-2. Check your item bag now: anything that says it heals a % of HP counts.
-3. If you have none, **save this step for later** and hand one in when a chest, Bonus List or Item World floor gives you one.
+2. Check your item bag: anything that says it heals a % of HP counts. If you have one, hand it in.
+3. If not, look for the random quest **"Still Challenging"**: defeat **2 Rabbits** for a **Wannabe Curry**. The Rabbit Corpses on 5-3 count. Hand the curry in.
+4. Random quests change after every map you clear. If "Still Challenging" isn't on offer, **save this step for later** and check the Quest Shop again after your next few maps.
 
 Done when: Sea Angel can be created at the Recruiter.
 :::

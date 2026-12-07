@@ -30,3 +30,4 @@ Blocked / not found: which percentage-heal items and INT monster weapons the sho
 - Combo Play, Oink!: deal 100,000 damage, reward Claymore Lance. Not a 100% item; route it once a unit can hit 100k (later phase).
 - Demon Lord Task: one Demon clear = reaching the Goal (RenamonFOX trophy text). Whether a clear before accepting counts isn't stated → the step accepts it first.
 - 6-4: Movement +1 on aqua panels (both symbols); revisits EXP +50% and HL +50% on aqua.
+- R13 follow-up [S49]: Still Challenging (random, from Ep 1) gives a Wannabe Curry for 2 Rabbits → Sea Angel step routed through it, `verify` removed. Rabbit Corpses on 5-3 are Rabbit-class (stages.md "Corpse (Rabbit)").
