@@ -14,22 +14,26 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
-### 002-episode-2-base-chests
-- **Question**: Where exactly are chests 2 and 3? Gamer Guides: by the staircase to the Data and Memories NPCs, and the open area with the tables. Ludo: left of Pleinair, and down the stairs from the Innocent Shop.
-- **Tried**: both walkthroughs (read in full).
-- **Blocked**: the GameFAQs Draken70 walkthrough (relay R09).
+### 004-episode-3-class-quests
+- **Question**: Where can you get an Unopened Soda in Episode 3 (Item Shop rank)? Is an ATK monster weapon sold before 3-4?
+- **Tried**: Gamer Guides Sludge, Undead and Episode 3 pages (requirement only), the quest texts in Quest.dat (don't name the item), item.dat (record layout not decoded far enough to read rank or price).
+- **Blocked**: GameFAQs Draken70 item list (403).
 
-### 002-episode-2-class-quests
-- **Question**: Does "Pranking Footsteps" (Imp) accept any item, or only a stolen one? Is a Stealing Hand sold in the Item Shop in Episode 2?
-- **Tried**: the quest text in the game data (asks you to steal an item), the Gamer Guides Imp page and GamePur (any item), item.dat (Stealing Hand, range 2), the Gamer Guides Thief page.
-- **Blocked**: none.
-
-### 002-episode-2-geo-master
-- **Question**: The exact placement for Geo Master on 2-3: each symbol's colour and landing, the panel colours, where each symbol must go, and which symbol to break first.
-- **Tried**: Gamer Guides Episode 2 and trophy guide 2, the Ludo Episode 2 page and trophy guide, SteamPeaks, a YouTube search (no results returned).
-- **Blocked**: the Steam guide 1983449973 (429), PSNProfiles, PlayStationTrophies and TrueAchievements (403). Relay R09.
+### 004-episode-3-iron-fist
+- **Question**: Which Thor button punches at the base once the Life Support Unit is squad level 3?
+- **Tried**: StringListDataBase.dat (the action exists: "Perform the attack enabled by the Life Support Unit"; no button named), a trophy-guide snippet (Square).
+- **Blocked**: none found that name the PC/Xbox button.
 
 ## Resolved
+
+### 002-episode-2-base-chests — 2026-12-06
+On the table in Seraphina's room; beside Pleinair (the Strategy Assembly NPC); at the foot of the stairs from the Innocent Shop. Source: the Draken70 GameFAQs walkthrough, Episode 2 (Switch listing), via Codex [S39]; Ludo uses the same landmarks. Gamer Guides' landmarks weren't mapped one-to-one, so the step uses Draken70's and gives no compass directions.
+
+### 002-episode-2-class-quests — 2026-12-06
+"Pranking Footsteps" accepts any item; no stealing is needed. Sources: RenamonFOX GameFAQs walkthrough, Gamers Heroes side-quest guide, Gamer Guides Imp page, via Codex [S39]. The quest record is byte-identical in the Overlord and CD5E Quest.dat. (The Stealing Hand is sold from Product Rank 0, 30 HL, range 2, but isn't needed.)
+
+### 002-episode-2-geo-master — 2026-12-06
+Six symbols, bottom to top: red Move +1, green Move +1, blue Ally Boost +50%, yellow Move +1, purple Move +1, Null EXP +50%. The stair panels are all cyan; the symbols start on plain landings. Move each onto nearby cyan stairs in the same order, Null last at the top, keep an enemy alive, then break the red one from the Base Panel. Sources: RenamonFOX section 1.027, Gamer Guides trophy guide, and Drake's video (inspected), via Codex [S39]. Resolves relay R09.
 
 ### 000-setup-container — 2026-12-06
 GameNative 1.4.1 labels, by tab: General → Wine Version and Exec Arguments; Emulation → FEXCore Version (the 64-bit emulator row follows the Wine build); Graphics → DX Wrapper; Controller → Use Steam Input; Advanced → Processor Affinity. Source: Codex check of GameNative's source code [S38].
@@ -47,10 +51,10 @@ Import Files replaces files of any type when Replace existing files is ticked; e
 Voice Language is in the Options list after Auto-Scroll Speed and before BGM Volume, with Japanese and English values. The game's string table (StringListDataBase.dat, decoded from the CD5E `database_0.dat`) and the executable's `VoiceLanguage` config key confirm it.
 
 ### 001-episode-1-dlc-units — 2026-12-06
-The Special Content Shop's **Receive** list is free (each entry shows Received or Not Received). It holds Girl Laharl, Nisa, Metallia, Magical Prinny, eight Helper Prinnys, the eight scenarios, Gift of Hell (1,000,000 HL) and Pleinair (after her three bills). Sources: DLC_ShopDataBase.dat and StringListDataBase.dat decoded from the CD5E `database_0.dat`, plus TV Tropes (the Complete edition's 1 million HL bag).
+The Special Content Shop's **Receive** list is free (each entry shows Received or Not Received). It holds Girl Laharl, Nisa, Metallia, Magical Prinny, eight Helper Prinnys, the eight scenarios, Gift of Hell (1,000,000 HL), the Weapon Starter Set (9 weapons) and Pleinair (after her three bills). Sources: SPC_Shop.dat (the Complete shop table), DLC_ShopDataBase.dat and StringListDataBase.dat decoded from the CD5E `database_0.dat`, plus TV Tropes (the Complete edition's 1 million HL bag).
 
 ### 001-episode-1-dlc-classes — 2026-12-06
 Kunoichi, Sorcerer and Celestial Hostess are claimed in the Special Content Shop ("can now be recruited"), then created at the Recruiter. Sources: DLC_ShopDataBase.dat, plus Gamer Guides class pages ("head to the DLC NPC").
 
 ### 001-episode-1-cd5e-shop — 2026-12-06
-The six CD5E characters are free and take the Prinny slots. Slot 1 is labelled Pure Flonne; the other slots keep their Helper Prinny labels, so claim every character entry. Sources: CD5E changelog ("replaced Prinnys") and the CD5E DLC_ShopDataBase.dat.
+The six CD5E characters are free and listed by name in the Special Content Shop (SPC_Shop.dat: Pure Flonne, Tyrant Valvatorez, "Rozalin?", Awakened Killia, Awakened Usalia, Pricurry), replacing six Prinnys; three Helper Prinnys remain. Sources: CD5E changelog ("replaced Prinnys") and the CD5E SPC_Shop.dat. (Corrected 2026-12-06: an earlier read of the older DLC_ShopDataBase.dat suggested Prinny labels.)

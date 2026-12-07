@@ -5,12 +5,36 @@ summary: "Bills, senators, bribes and forcing a bill through by battle."
 firstSeen: 004-episode-3
 ---
 
-<!-- Stage 3 stub: planned sections. -->
+The **Strategy Assembly** (the game's Dark Assembly) is where you propose **bills**: one-off upgrades and unlocks that the senators vote on. It opens at the start of Episode 3.
 
 ## What it is
 
+- A bill costs **Mana** to propose. Cheap ones cost 30–100; late-game ones cost thousands or more.
+- Bills unlock shops and maps, raise shop quality, recruit characters, reincarnate units and give one-battle boosts.
+- The senators vote. Each bill shows an **approval rate**, and senators range from low-class to super high-class (some are very high level).
+
 ## Passing bills
+
+1. Choose the bill to propose.
+2. Before the vote, walk around the chamber. Each senator shows whether they lean **In Favor Of** or against.
+3. Stand in front of a senator and press **A** to **bribe**: pick an item to give. A bribe can swing a senator's vote. Some senators can't be bribed.
+4. Start the vote.
 
 ## Forcing a bill
 
+If a bill fails, you get three choices:
+- **Give Up**: nothing happens; you can propose it again later.
+- **Pay Up**: pay HL to pass it anyway. Usually very expensive.
+- **Persuade By Force**: a battle against **every senator who voted no**. Beat them all and the bill passes. This earns "Netherworld Solutions". Check the no-voters' levels first: senators can be far above your team.
+
 ## Key bills
+
+| Bill | Cost (Mana) | Effect |
+|---|---|---|
+| Cheat and Have it Easy! | 100 | Opens the **Cheat Shop** (difficulty and multipliers). |
+| Better Items at the Store! | 30 | Shop Product Rank +1. Can't go above the current episode number, so pass it **once per episode**. |
+| Get Friendly with Pleinair! → Get Friendlier → Become Battle Buddies | 100 → 1,000 → 10,000 | Unlocks Pleinair in the Special Content Shop. |
+| Reincarnation | 100 | Reincarnates a unit (back to level 1 with permanent bonuses). |
+| Train at Martial Training! (and the later trials) | 1,000+ | Training maps for levelling, from Episode 8. |
+
+Later bills (post-game maps, dispatch limit, Item Assembly stat bills) come up in the phases that use them.
