@@ -226,6 +226,17 @@
     "028-postgame-setup-overlord-recruits",
     "028-postgame-setup-overlord-roster",
     "028-postgame-setup-squads",
-    "028-postgame-setup-team"
+    "028-postgame-setup-team",
+    "029-statisticians-1-multiply",
+    "029-statisticians-1-parents",
+    "029-statisticians-1-squads",
+    "030-statisticians-2-finish",
+    "030-statisticians-2-supports",
+    "031-levels-300-mt",
+    "031-levels-300-mt1",
+    "031-levels-300-mt2",
+    "031-levels-300-mt3",
+    "031-levels-300-mt4-bill",
+    "031-levels-300-mt4-clear"
   ]
 }

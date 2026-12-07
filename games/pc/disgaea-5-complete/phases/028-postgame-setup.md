@@ -86,7 +86,7 @@ Done when: both squads have members and the Alchemist is making something.
 2. Its starting approval is low: bribe the opposing senators before voting. If it fails, choose **Give Up** and try again after another battle; don't reload for another vote.
 3. Don't fight the **Fourth Trial** yet: its Bears are about **Lv 300** before stars. The levelling phases use it.
 
-If Mana is short, save this step for later: the next phases build Mana, and phase 031 is the first to need the Fourth Trial.
+If the bill isn't on the list (one source says it waits until the **Third Trial** is cleared) or Mana is short, save this step for later: [Levels to 300](step:031-levels-300-mt4-bill) clears the earlier trials and passes it then.
 
 Done when: **Fourth Trial** is listed under Martial Training at the Dimension Guide.
 :::

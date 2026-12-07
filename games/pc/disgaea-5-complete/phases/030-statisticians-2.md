@@ -2,21 +2,31 @@
 id: 030-statisticians-2
 title: "Statisticians, round 2"
 spoilerTitle: "Statisticians, round 2"
-summary: "Statistician stacks toward 900 for the team (round 2 of 2)."
+summary: "Statistician stacks toward 900 for the five supports (round 2 of 2)."
 est: 90m
 ---
 
-Breed on the Innocent Farm or duplicate on a Mystery Room Route; "a few hours" in total [S25].
+The same loop as round 1, now for the five supports. Finish any attacker still short first.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
-
-- Statisticians to 900 on the 5 supports — grind / recommended
+::::step{#030-statisticians-2-finish kind=grind priority=recommended est=20m learn="hb:11-innocents#breeding" grants="A 900 Statistician on every attacker" ifSkipped="That attacker levels more slowly in the next phases"}
+### Finish the attackers' Statisticians
+1. Check each attacker's equipped items at the **Innocent Shop**. Any without a **900** Statistician comes first.
+2. Run the [grow, subdue and combine loop](step:029-statisticians-1-multiply) for them.
 
 :::variant{when="mod:overlord-v3"}
-Overlord: Innocent Shop training is an alternative
+If HL allows, finish a short stack with the **Innocent Shop**'s training instead (subdued Innocents only).
 :::
 
+Done when: all five attackers wear a 900 Statistician.
+::::
 
-:::variant{when="mod:classic-enhanced"}
-CD5E: Statisticians come only on treasure items, verify time
-:::
+::::step{#030-statisticians-2-supports kind=grind priority=recommended est=65m learn="hb:11-innocents#breeding,hb:10-item-world" grants="900 Statistician on each support" ifSkipped="The supports level more slowly; they need Lv 9999 later, so expect longer levelling phases" affects="031-levels-300-mt" verify="No source times the loop; this block is a budget. To be confirmed while playing"}
+### Bring the five supports to 900
+1. Keep the farm running between battles: move newborns out, let a few unsubdued ones grow until they're starred.
+2. Multiply them with the Hunter Team on a low-rank carrier's **Innocent Route**, exactly as in [round 1](step:029-statisticians-1-multiply).
+3. Combine to **900** and move one stack onto an equipped item of each support: Celestial Host, Chimera, Professor, Maid and Christo (or your Overlord / CD5E picks).
+4. When every unit in the ten has its 900, the farm's job is done: you can level the **Innocent Aid Squad** to 8 and 9 now (newborns arrive subdued, and births come faster).
+5. When you later change a unit's equipment, move its Statistician to the new item first.
+
+Done when: all ten team units wear a **900** Statistician, or the block is over and the step is saved for later.
+::::
