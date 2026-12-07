@@ -12,6 +12,7 @@ The episode that opens most of the game's systems.
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
 - Form squads (Capture, Interrogation, Life Support) — prep / required — learn hb:08-squads
+- Hit allies 100 times once the Squad Shop opens (Love With an Iron Fist) — achievement / optional — achievement love-with-an-iron-fist; verify which action counts
 - Pass the Cheat Shop bill and set Enemy Strength to 3★ — unlock / required — learn hb:13-cheat-shop
 - Force a bill through by battle — achievement / recommended — achievement netherworld-solutions
 - Unlock the Sludge and Undead classes — unlock / recommended — collects class-sludge, class-undead

@@ -4,20 +4,143 @@ title: "Episode 1"
 spoilerTitle: "Episode 1"
 summary: "Tutorial episode: first battles, free DLC units, the Quest Shop, and the first ending."
 est: 60m
+recommendedLevel: "1–5"
 ---
 
-The tutorial maps, the first generic units and the first alternate ending.
+Five short tutorial maps. Grab the free guest units and the base chests, build a small starter team, and collect the first ending on the way.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+:::step{#001-episode-1-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+### Open the three base chests
+Every episode puts three chests around the base, holding HL or an item suited to your progress.
 
-- Claim the Special Content bonuses (HL and starter gear) — unlock / recommended — verify exact NPC and contents
-- Recruit Girl Laharl, Metallia and Nisa and unlock the Kunoichi, Sorcerer and Celestial Hostess classes at the DLC NPC — recruit / recommended — learn hb:20-dlc-characters; collects dlc-female-laharl, dlc-metallia, dlc-nisa, class-kunoichi, class-sorcerer, class-celestial-hostess; verify class conditions
-- Recruit the 6 CD5E Special Content Shop characters as they become available — recruit / required — when mod:classic-enhanced; collects cd5e-tyrant-valvatorez, cd5e-pure-flonne, cd5e-awakened-killia, cd5e-usalia-variant, cd5e-rozalin, cd5e-pricurry; verify shop condition and price
-- Unequip the monster weapons on the 6 CD5E shop characters — prep / required — when mod:classic-enhanced; softlock risk
-- Clear the opening tutorial maps — story / required
-- Create a starter squad at the Recruiter (healer, mage, brawler, fighter) — prep / required — collects class-warrior, class-valkyrie, class-martial-artist, class-fight-mistress, class-magician, class-witch, class-cleric, class-clergy, class-maid, class-prinny
-- Take the first class-unlock quests at the Quest Shop (after 1-2) — unlock / recommended
-- Ending 1: clear 1-5 except Red Magnus, then lose to him; redo the map — collect / required — coverage ending-humiliating-loss; learn hb:28-endings
-- Clear the rest of Episode 1 — story / required — achievement the-first-alliance; collects char-killia, char-seraphina, char-red-magnus
-- Do the base achievements early (1,000 jumps, hit allies 100 times) — achievement / optional — achievement plip-plip, love-with-an-iron-fist
-- Use an Overload in battle — achievement / required — achievement switching-to-overload; when !mod:classic-enhanced
+1. In front of the **Weapon Shop** and **Item Shop**.
+2. Between the **Data** and **Memories** NPCs.
+3. Behind the **Dimensional Prinny**, near the Item World NPC.
+
+Done when: all three are open.
+:::
+
+:::step{#001-episode-1-dlc-units kind=recruit priority=recommended est=5m learn="hb:20-dlc-characters" collects="dlc-female-laharl,dlc-metallia,dlc-nisa" verify="The shop's menu wording and any HL cost aren't confirmed for the PC version"}
+### Claim the guest units at the Special Content Shop
+Complete includes all DLC, and these three join straight away.
+
+1. Talk to the **Special Content Shop** NPC at the base.
+2. Take **Girl Laharl**, **Metallia** and **Nisa**. The Prinny variants are optional; take them if they're free.
+3. Equip each with the best weapon you have.
+
+Done when: Girl Laharl, Metallia and Nisa are in your roster.
+:::
+
+:::step{#001-episode-1-dlc-classes kind=unlock priority=recommended est=2m learn="hb:20-dlc-characters" collects="class-kunoichi,class-sorcerer,class-celestial-hostess" verify="One source puts these at the Recruiter from the start, another at the DLC NPC"}
+### Check the DLC classes are available
+1. After clearing 1-1, open the **Recruiter** and look through the class list for **Kunoichi**, **Sorcerer** and **Celestial Hostess**.
+2. If they're missing, check the Special Content Shop for an option that adds them.
+
+You don't need to create any of them yet.
+
+Done when: all three show up in the Recruiter's list.
+:::
+
+::::step{#001-episode-1-cd5e-shop kind=recruit priority=required est=10m when="mod:classic-enhanced" collects="cd5e-tyrant-valvatorez,cd5e-pure-flonne,cd5e-awakened-killia,cd5e-usalia-variant,cd5e-rozalin,cd5e-pricurry" verify="The mod doesn't state their price or unlock condition"}
+### Recruit the six CD5E shop characters
+1. At the **Special Content Shop**, recruit **Pure Flonne**, **Tyrant Valvatorez**, **Awakened Killia**, **Awakened Usalia**, the alternate **Rozalin** and **Pricurry**. If some aren't offered yet, check again after each episode.
+2. Right away, open each one's **Equip** screen and **remove the monster weapon** they arrive with. Leaving it on can softlock the game.
+
+::callout[Do step 2 before your next battle.]{type=warn}
+
+Done when: all six are recruited and none holds a monster weapon.
+::::
+
+:::step{#001-episode-1-map-1-1 kind=story priority=required est=5m learn="hb:01-basics,hb:02-battle"}
+### Clear 1-1 Dried Up Wasteland
+A tutorial against 2 Fighters and 2 Fury Fatalists (Lv 1). Killia starts at Lv 3.
+
+1. Watch the tutorial if this is your first Disgaea; it covers the Base Panel, attacks, combos and team attacks.
+2. Deploy everyone, and let the weaker units land the kills so they get EXP.
+
+Done when: 1-1 is cleared and the Recruiter has opened.
+:::
+
+:::step{#001-episode-1-starter-team kind=prep priority=required est=10m collects="class-warrior,class-valkyrie,class-martial-artist,class-fight-mistress,class-magician,class-witch,class-cleric,class-clergy,class-maid,class-prinny"}
+### Create a healer and a mage at the Recruiter
+The game requires at least one new unit here, and your first one is free.
+
+1. Talk to the **Recruiter**.
+2. Create a **Cleric** or **Clergy** (heals, and learns **Espoir** to cure ailments) and a **Magician** or **Witch** (elemental spells).
+3. When asked for a capability, pick the best you can afford. **Never pick Good-for-Nothing**: it takes 5 bonus points away.
+4. Equip both from the **Weapon Shop**: a staff for each.
+
+Done when: both are in the roster with weapons equipped.
+:::
+
+:::step{#001-episode-1-map-1-2 kind=story priority=required est=5m}
+### Clear 1-2 Shriveled Vein
+Logan (Lv 2) with 2 Fighters and 2 Fury Fatalists, who have bows and guns. The tutorial teaches Lift and Throw.
+
+1. Put **Seraphina** on the barrel just ahead of the Base Panel to shoot the Fighter on the ledge.
+2. Send the rest right to beat the second Fighter, then up to the Fury Fatalists.
+3. Finish with Logan.
+
+Done when: 1-2 is cleared and the Quest Shop has opened.
+:::
+
+:::step{#001-episode-1-quests kind=unlock priority=recommended est=3m}
+### Take the first class quests at the Quest Shop
+Quests are the only way to unlock new classes.
+
+1. Talk to the **Quest Shop** and accept **"Stealing Specialist"** (unlocks the **Thief** class) and every other class quest on offer.
+2. Read each quest's goal. They finish as you meet them while playing; the guide points them out when they're close.
+
+Done when: the class quests on offer are accepted.
+:::
+
+:::step{#001-episode-1-maps-1-3-1-4 kind=story priority=required est=10m}
+### Clear 1-3 and 1-4
+- **1-3 Arid Blood Zone**: 2 Imps, 4 Petite Orcs, 1 Healer (Lv 2). Beat the Orc and Imp near your Base Panel first, then clear the top left. The Imps know **Fire**; the Healer can only hit with her staff.
+- **1-4 Immovable Atrium**: 5 Petite Orcs, 2 Imps, 1 Lady Fighter with a bow (Lv 2–3). Enemies hit a little harder now; keep the healer behind the front line.
+
+Done when: both maps are cleared.
+:::
+
+::::step{#001-episode-1-ending-1 kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-humiliating-loss" achievement="a-minor-set-back"}
+### Get Ending 1 by losing at 1-5
+Losing this map plays an ending and earns "A Minor Set Back". Afterwards the game sends you back to retry the map, so nothing is lost.
+
+1. Save in your main slot.
+2. Start **1-5 Sterile Atrium** and deploy every unit.
+3. Fight the regular enemies, but **keep at least one alive**: defeating them all ends the battle as a win.
+4. Walk your units next to **:spoiler[Red Magnus]** (the big neutral) and end your turns until your whole team falls.
+
+::callout[This is a deliberate loss for the ending, not a retry for luck.]{type=tip}
+
+Done when: the ending credits finish and you're back before 1-5.
+::::
+
+::::step{#001-episode-1-map-1-5 kind=story priority=required est=10m achievement="the-first-alliance" collects="char-killia,char-seraphina,char-red-magnus"}
+### Clear 1-5 Sterile Atrium
+5 Petite Orcs, 2 Imps and 1 Fighter (Lv 4), plus :spoiler[Red Magnus] (Lv 5, neutral) in Revenge Mode with his Overload active. He attacks anyone who comes close, enemies included. The map is won when the regular enemies are gone; he doesn't need to die.
+
+1. Stay out of his reach the whole battle.
+2. Beat the Orc in front of you first, then pull the others down toward your Base Panel.
+3. Don't line your units up: the Fighter's **Blade Rush** hits several squares in a row.
+
+Done when: Episode 1 is cleared ("The First Alliance") and :spoiler[Red Magnus joins]. Give him an axe and a pair of **Glasses** to offset the axe's accuracy loss.
+::::
+
+:::step{#001-episode-1-overload kind=achievement priority=required est=2m when="!mod:classic-enhanced" achievement="switching-to-overload" learn="hb:04-revenge-overloads"}
+### Use an Overload once
+1. The first time **Killia** (or any story character) enters **Revenge Mode** in battle, open his **Special** list.
+2. Use his **Overload**. It's usable once per battle, only in Revenge Mode.
+
+If it doesn't happen in Episode 1, do it in the first battle where it does; this step can stay open.
+
+Done when: "Switching to Overload!" unlocks.
+:::
+
+:::step{#001-episode-1-jumps kind=achievement priority=optional est=10m achievement="plip-plip" grants="The Plip! Plip! achievement"}
+### Optional: Jump 1,000 times at the base
+1. At the base, press **B** (jump) 1,000 times. Jumping in place counts.
+2. Do it in short bursts between battles; there's no deadline.
+
+Done when: "Plip! Plip!" unlocks.
+:::

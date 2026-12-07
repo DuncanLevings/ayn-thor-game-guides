@@ -5,10 +5,40 @@ summary: "The DLC scenarios, how guests join, and the bonus-content NPC."
 firstSeen: 001-episode-1
 ---
 
-<!-- Stage 3 stub: planned sections. -->
+Disgaea 5 Complete includes every piece of the original game's DLC: guest characters from earlier Nippon Ichi games, three extra generic classes, and eight short bonus scenarios. All of it is available from the start of a new game.
 
 ## What it is
 
+- **Join at once**: Girl Laharl, Metallia, Nisa and five Prinny variants. They come from the base's **Special Content Shop**.
+- **Extra generic classes**: Kunoichi, Sorcerer and Celestial Hostess, created at the Recruiter like any other class.
+- **Eight bonus scenarios** of 3 maps each, picked at the **Dimensional Prinny**. Clearing all three maps of a scenario recruits its characters.
+- **Pleinair** joins through three Dark Assembly bills (100, 1,000 and 10,000 Mana) once the Assembly is open.
+
+:::variant{when="mod:classic-enhanced"}
+**CD5E** replaces the Prinny variants in the Special Content Shop with six alternate forms: Pure Flonne, Tyrant Valvatorez, Awakened Killia, Awakened Usalia, an alternate Rozalin and Pricurry. They arrive holding monster weapons; unequip those straight away, or the game can softlock. They share their normal forms' stats, so none is required for strength.
+:::
+
+Guests are full units: they level, reincarnate and go to Chara World like anyone else. They count toward the 100% character list.
+
 ## Scenarios
 
+| Scenario | Recruits |
+|---|---|
+| The Legend Begins | Laharl, Etna, Flonne, Sicily |
+| The Prinny Coach | Valvatorez, Fenrich, Artina |
+| I, Girl Theater | Fuka, Desco, Emizel |
+| The Field Trip | Mao, Raspberyl, Salvatore |
+| Lover's Quarrel | Almaz, Sapphire |
+| C. Tournament | Adell, Rozalin, Axel |
+| Time Traveling | Zetta, Pram, Petta |
+| The Crazy Overlord | Priere |
+
+The Prinny Coach also adds Sardine Curry (Move +2) and I, Girl Theater adds Sweets Curry (Jump +10) to the Curry Shop.
+
+Artina tip: she can't learn Evilities in her Sister Artina form. Learn them first, then switch forms with the 10-Mana bill.
+
 ## Join levels
+
+- Scenario enemies **scale with your story progress**. After each story episode, every scenario map resets to roughly the level of that episode's first map: bosses around Lv 3–4 in Episode 1, rising about 5 levels per episode.
+- So there's no reason to wait. Early scenarios are easy fights that hand you strong units, which is why the guide schedules them in three batches during the early episodes.
+- After the post-game opens, scenario maps jump to Carnage-era levels (bosses Lv 2,000+), so finish them before then.
