@@ -12,6 +12,7 @@ Many maps have coloured floor tiles (**Geo Panels**) and pyramid-shaped objects 
 - A **Geo Symbol** carries one effect, such as ATK +50%, Recovery 20%, Enemy Boost +50% or EXP +50%.
 - The effect applies to **every unit standing on panels of the colour the symbol sits on**, friend or foe.
 - A **Null** symbol has an effect too, but breaking it destroys panels instead of recolouring them.
+- Some effects are rules rather than numbers. **Lonely**: only one unit per side may stand on those panels. **No Ranged Attacks**: ranged attacks are banned on those panels.
 
 ## How it works
 
