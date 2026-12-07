@@ -128,6 +128,7 @@ There are 176 phase files in all. After the Codex audit [S29]: the Overlord stat
 ### Overlord V3 (`when: mod:overlord-v3`)
 **Steps inside shared phases**
 - Recruits in their phases: Berserk Usalia (Ep 11, after Toto Bunny Castle), Liezerota Dark (post-game setup), Prinny Overlord (Carnage, after beating him in Overture of Downfall), Baal and the 4 Baal Bits (after Baal), Proto Darkdeath.
+- **Roster choices** (owner, 2026-12-06: shown, not forced): post-game setup has an Overlord step suggesting Majin and Android as attackers 4 and 5, with Rutile, Battle Suit, Stella, Geese and Baal as listed options, and a CD5E step (keep Christo, Flonne as healer). Both are `recommended`, so any vanilla pick still works.
 - Majin, Android, Stella and Rutile: recruit bills (10 Mana) in post-game setup; Majin and Android open at the story clear, Stella and Rutile earlier (flag 399). Battle Suit's flag (17127) isn't mapped, so it's checked again at Carnage and after Baal [S30]. They are single unique characters, so the old "master their tiers for Class Master" step is now a check (most likely they don't count).
 - Class Master: one step for the 3 added classes. That's 3 of about 48 classes, so about 15 min extra (extrapolated), which isn't worth a phase. Whether they count for the achievement stays `verify`.
 - Item World and prisoner-farm steps get a Land Decimator 75% variant. Statisticians get the Innocent Shop alternative.
