@@ -39,7 +39,7 @@ Done when: Chimera can be created at the Recruiter.
 
 1. Accept **"Living Conditions"** at the Quest Shop.
 2. Check your item bag: anything that says it heals a % of HP counts. If you have one, hand it in.
-3. If not, look for the random quest **"Still Challenging"**: defeat **2 Rabbits** for a **Wannabe Curry**. The Rabbit Corpses on 5-3 count. Hand the curry in.
+3. If not, look for the random quest **"Still Challenging"**: defeat **2 Rabbits** for a **Wannabe Curry**. The two Corpses (a Rabbit class) on 5-3 count: replay it from the Dimension Guide. Hand the curry in.
 4. Random quests change after every map you clear. If "Still Challenging" isn't on offer, **save this step for later** and check the Quest Shop again after your next few maps.
 
 Done when: Sea Angel can be created at the Recruiter.
