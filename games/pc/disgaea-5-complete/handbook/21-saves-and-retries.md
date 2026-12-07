@@ -10,6 +10,7 @@ This guide plays by one rule: **progress lives only in the game's own saves**, a
 
 - Disgaea 5 has **99 save slots** (`Save_001` to `Save_099`) plus a system file. Steam Cloud syncs them, and GameNative uploads them when the game closes.
 - Save from the main menu at the base (**Y**). Use **one main slot** and overwrite it as you go.
+- The **Autosave** option (Options) saves when you return to the base. Leaving it on is fine; still save manually in your main slot.
 - Use a **second slot** only where a step tells you to: before the final boss, before a new mod run, before a big irreversible choice. The step names the slot.
 - There's no point saving mid-battle; battles restart from the map.
 

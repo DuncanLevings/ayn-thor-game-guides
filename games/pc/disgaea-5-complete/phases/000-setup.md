@@ -86,7 +86,8 @@ Done when: the new game starts with the mod's files in place.
 ### Set Japanese voices and the display
 1. On the title screen, open **Options**.
 2. Scroll to **Voice Language** (just below Auto-Scroll Speed, above BGM Volume) and set it to **Japanese**. Text stays English.
-3. Leave the display in the borderless window from the launch arguments. Don't switch between windowed and fullscreen in-game; switching can freeze the game under Wine.
+3. **Autosave** (further down the list) can stay on: it saves when you return to the base, which fits the save rules.
+4. Leave the display in the borderless window from the launch arguments. Don't switch between windowed and fullscreen in-game; switching can freeze the game under Wine.
 
 Done when: a character speaks in Japanese with English text on screen.
 :::
