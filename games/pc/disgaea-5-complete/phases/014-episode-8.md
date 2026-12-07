@@ -20,9 +20,9 @@ Done when: Enemy Strength shows 5★.
 
 :::step{#014-episode-8-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
-1. In the **hole** next to the **Memories** NPC.
+1. In the **hole** next to the **Memories** NPC. If it isn't there, check the **bookshelf** near Hedler.
 2. On top of one of the **columns** along the way to Seraphina's room.
-3. Behind the **wheel** next to the **Netherworld Edit Shop** NPC.
+3. Behind the **wheel** in front of the **Netherworld Edit Shop** NPC.
 
 If you've moved anything with the Netherworld Edit Shop, the chests don't appear. Restore the default layout there first; you can redo your edits afterwards.
 
@@ -84,6 +84,8 @@ Done when: Bear can be created at the Recruiter.
 ### Clear 8-1 Escort Fleet Messier
 2 Magic Knights (Lv 36), 4 Head Orcs and 4 Champinions (both Lv 35).
 
+This map's Netherworld Effect, **Out of Bounds!**, removes anyone thrown off the edge from the battle. Keep your units away from the edges, and feel free to throw an enemy overboard to remove it, though you get no EXP for it.
+
 1. Go for the **Magic Knights** first. They cast Fire, Ice and Wind spells and use elemental sword skills, and their Evility boosts all of it.
 2. The Head Orcs and Champinions are straightforward after that. Keep female units away from the Champinions: like the Matangos on 7-2, standing next to one costs them stats.
 
@@ -93,14 +95,16 @@ Done when: 8-1 is cleared. Its One Time Bonus is an Iron Mask (Legendary).
 ::::step{#014-episode-8-map-8-2 kind=story priority=required est=15m learn="hb:03-geo-panels"}
 ### Clear 8-2 Zodiac Airframe
 :::threats
-- 5 **Onyx Knights** (Lv 37) stand on **Recovery 20%** panels, healing about 450–500 HP a turn. They defend from turn 1, which lets them take hits aimed at the enemies near them.
+- 5 **Onyx Knights** (Lv 37) stand on the **blue** panels, where a **Null** symbol gives **Recovery 20%**: about 450–500 HP a turn. They defend from turn 1, which lets them take hits aimed at the enemies near them.
 - A Blue Mage (Lv 40), a Sniper (Lv 38) and 4 Gremlins (Lv 38).
+- The **green** panels give **ATK +50%** and **Attack Times +1** (red and blue symbols) to whoever stands on them.
 :::
 
 :::plan
-1. Throw a unit next to the **Recovery 20%** symbol (Logan or a Wrestler throws far), and break it or throw it away from the Knights' panels.
-2. Then beat the Knights, so they stop protecting the rest. Keep ranged units back, out of the Gremlins' reach.
-3. Finish the Blue Mage and the Sniper, then the Gremlins.
+1. Throw a unit next to the **Null** symbol on the blue panels (Logan or a Wrestler throws far) and break it. That wipes out the blue panels and their Recovery, and the chain damages the Knights.
+2. Use the green panels yourself when you can: an extra attack at +50% ATK.
+3. Then beat the Knights, so they stop protecting the rest. Keep ranged units back, out of the Gremlins' reach.
+4. Finish the Blue Mage and the Sniper, then the Gremlins.
 :::
 
 Done when: 8-2 is cleared. Its One Time Bonus is an Earthen Bow (Legendary).
@@ -123,13 +127,13 @@ Done when: 8-2 is cleared. Its One Time Bonus is an Earthen Bow (Legendary).
 Done when: 8-3 is cleared. Its One Time Bonus is a Singauta (Legendary).
 ::::
 
-:::step{#014-episode-8-legendary-chests kind=collect priority=recommended est=5m missable="The two green chests on 8-4 hold Legendary items on your first visit only; later visits give common items" verify="No source read says which ship holds the purple Warp panel, when a Warp panel moves a unit, or how a map chest is opened (relay R14). To be confirmed while playing"}
+:::step{#014-episode-8-legendary-chests kind=collect priority=recommended est=5m missable="The two green chests on 8-4 hold Legendary items on your first visit only; later visits give common items" verify="No source says which ship has the purple panels, whether a Warp moves a unit at once or at the end of the turn, or whether a unit can get back (relay R14 found nothing). To be confirmed while playing"}
 ### Take the two Legendary chests on 8-4
 Do this during the 8-4 battle (next step).
 
-1. Before moving anyone, look over the map: each ship has a Warp panel at its front, and one of them is **purple**.
-2. Send one unit onto the purple panel. It leads to a separate area with **two green chests**.
-3. Open both chests with that unit. It can stay there while the rest of the team finishes the map.
+1. Before moving anyone, look over the map for the **purple** panels. A **Null** symbol makes them Warp panels, and they lead to a separate area with **two green chests**.
+2. Send one unit onto a purple panel.
+3. Attack each chest to break it open. The unit can stay there while the rest of the team finishes the map.
 
 Done when: both green chests are open and their two Legendary items are in your bag.
 :::
@@ -140,12 +144,14 @@ Done when: both green chests are open and their two Legendary items are in your 
 - The map is a set of separate ships. The **Warp** panel at each ship's front sends a unit to another ship, usually one with two enemies waiting. Only **one unit per turn** can go to each ship.
 - 4 Head Orcs, 4 **Blue Gelatins** and 4 Liliths, all Lv 43. The first enemy ship holds 2 Orcs, the second 2 Gelatins.
 - Liliths are Succubi: Charm, and lower stats for male units next to them.
+- **Don't break any Geo Symbol on this map.** The Warp panels are the only way between ships, and losing them can leave the map unwinnable.
 :::
 
 :::plan
-1. Send a strong physical attacker to the Orc ship and an elemental spellcaster to the Gelatin ship, one each turn.
-2. Follow up with more units as the ships connect, and use the red **Ally Boost +50%** panels where you can.
-3. Take the Liliths and the last two Orcs, then walk the chains or warp to the last Gelatins.
+1. Build a **tower** on the red panel near your base: the whole stack warps as one unit, so the team travels together. Split it on arrival by throwing.
+2. Or send a strong physical attacker to the Orc ship and an elemental spellcaster to the Gelatin ship, one each turn.
+3. Follow up with more units as the ships connect, and use the red **Ally Boost +50%** panels where you can.
+4. Take the Liliths and the last two Orcs, then walk the chains or warp to the last Gelatins.
 :::
 
 Done when: 8-4 is cleared. Its One Time Bonus is a **Mana Lover** scroll, and :spoiler[Zeroken learns Underdog Bravery and the Overload Superluminal Wolf].
@@ -156,16 +162,17 @@ Done when: 8-4 is cleared. Its One Time Bonus is a **Mana Lover** scroll, and :s
 **Prep:** team around Lv 45–50, several ranged attackers (spells, guns, bows) and a healer. Save in your main slot first.
 
 :::threats
-- **Bloodis** (Lv 50), alone and probably above your level. Within 3 panels of him, your units can move only one panel.
+- **Bloodis** (Lv 50), alone, with about **31,000 HP** and 1,200 ATK. Within 3 panels of him, your units can move only one panel.
 - **Pressure**: at the start of each of his turns, your units' Revenge Gauges drop 10%.
-- **Destruction Shot** hits an X shape. His **Overload** still doubles his stats for two turns.
+- **Destruction Shot** hits an X shape. His Overload, **Spirited Tempest**, still doubles his stats for two turns.
 :::
 
 :::plan
 1. Spread out, with no two units on the same diagonal near him.
-2. Attack from more than 3 panels away, and push hard to beat him quickly.
-3. If he Overloads, back off and heal for two turns, then finish him.
-4. If the team wipes, load the save from before the map and bring more ranged damage.
+2. Attack from more than 3 panels away, and push hard to beat him quickly. A Maid's **Afternoon Tea**, if yours has it, gives your strongest attacker a second action.
+3. Once everyone else has acted, have your weakest unit **lift** Bloodis and hold him. Only the holder is then at risk on his turn.
+4. If he Overloads, back off and heal for two turns, then finish him.
+5. If the team wipes, load the save from before the map and bring more ranged damage.
 :::
 
 Done when: Bloodis is beaten and Episode 8 ends ("The Heart of an Innocent"). Its One Time Bonus is a Fire Body scroll.

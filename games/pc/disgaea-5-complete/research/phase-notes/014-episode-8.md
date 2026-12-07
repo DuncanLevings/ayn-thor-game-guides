@@ -37,3 +37,12 @@ Blocked / not found: which ship holds 8-4's purple Warp, when a Warp moves a uni
 ## Mods
 - Overlord: equip shop sells Muscles (changelog). Bear specials changed (mods.md), no effect on the unlock. Relationship bills +15 instead of +3 (senators), no effect on cost.
 - CD5E: Muscles get large stat buffs (changelog), so the three handed in are worth more; nothing else in this phase changes.
+
+## Relay R14 applied (2026-12-07) [S52]
+- Base chests (Draken70): bookshelf near Hedler; pillar before Seraphina's room; before the Netherworld Edit Shop. GG's first landmark (hole by Memories) differs → step gives GG's, then Draken70's as the fallback. Edit-layout warning confirmed.
+- 8-1 Effect **Out of Bounds!**: units thrown off the map leave the battle (Draken70, RenamonFOX). GG: no EXP for enemies removed this way → step.
+- 8-2 (Draken70 table): Null = Recovery 20% on blue panels; Red = ATK +50% and Blue = Attack Times +1, both on green. GG's text (blue = Recovery) agrees; GG's own table was the odd one. RenamonFOX's puzzle hint ("attack the blue symbol") isn't explained, so the plan breaks the Null to remove Recovery (handbook 03: a Null break destroys its panels). Revisits: EXP +50% on blue.
+- 8-4 (Draken70): purple panels = Null Warp symbol; the Purple Warp symbol sits on yellow. RenamonFOX: a tower on the red panel near the base moves the party together; breaking the symbols can make the map unwinnable → added as a threat.
+- Chests: RenamonFOX's Treasure Hunter Evility text ("breaks a treasure chest") → attack to open. Verify narrowed to ship / timing / return.
+- 8-5: Bloodis 31,000 HP, 1,200 ATK (RenamonFOX); Overload Spirited Tempest +100% for two turns, Fighting Aura (Draken70 tables). Tips: Afternoon Tea for a second action; weakest unit lifts and holds him after everyone has acted (RenamonFOX).
+- Quests: only "Are We Friends?" is new (both guides).

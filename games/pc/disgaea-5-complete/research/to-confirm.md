@@ -30,9 +30,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ### 014-episode-8-legendary-chests
-- **Question**: On 8-4 Main Deck – 4th Area, which ship holds the purple Warp panel, does a Warp move a unit at once or at the end of the turn, and how is a chest on a battle map opened (attack, command, lift)?
-- **Tried**: Gamer Guides Episode 8 page (verbatim: purple Warp leads to two green chests with Legendary items), its Battle Basics and Geo Effects pages (Warp: "every turn, randomly warps every unit on Panel"; nothing on chests), the Draken70 points already relayed in R04 (Legendary on the first visit only), web search.
-- **Blocked**: GameFAQs and the Disgaea Wiki. Relay **R14** asks. Test: look over the map before the first move and note which ship has the purple panel.
+- **Question**: On 8-4, which ship has the purple (Null Warp) panels, does a Warp move a unit at once or at the end of the turn, and can a unit in the chest area get back?
+- **Tried**: Gamer Guides Episode 8, Battle Basics and Geo Effects pages; relay R14 [S52] read Draken70, RenamonFOX and the Disgaea Wiki map page. Settled: purple panels come from a Null Warp symbol; chests open by being broken (attacked). Not in any source: the ship, the timing, the way back.
+- **Blocked**: none left. Test: look over the map before the first move and note which ship has the purple panels.
 
 ## Resolved
 
