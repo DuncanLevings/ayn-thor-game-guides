@@ -23,6 +23,7 @@ export function Badges({ m, s, status }: { m: GameManifest; s: StepMeta; status?
   return (
     <span class="badges">
       {status === 'skipped' && <span class="badge b-skipped">Skipped</span>}
+      {status === 'later' && <span class="badge b-later">Later</span>}
       <span class={`badge b-kind k-${s.kind}`}>{KIND_LABEL[s.kind]}</span>
       {s.priority !== 'required' && <span class="badge b-priority">{s.priority}</span>}
       {s.est && <span class="badge b-est">{s.est}</span>}

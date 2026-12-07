@@ -331,4 +331,4 @@ The validator fails if an item has neither `steps` nor `excluded`, or if a step 
 
 ## Progress data (app-owned, for reference)
 
-Stored per game, keyed by step ID: `{ status: "done" | "skipped", at }`, plus active mods, reached phases, last route, pinned items, notes, revealed spoilers and opened help tiers, and an optional per-game boss-help level. Export format is versioned. Content authors don't touch this. It's why IDs are permanent.
+Stored per game, keyed by step ID: `{ status: "done" | "skipped" | "later", at }`, plus active mods, reached phases, last route, pinned items, notes, revealed spoilers and opened help tiers, and an optional per-game boss-help level. Export format is versioned. Content authors don't touch this. It's why IDs are permanent.

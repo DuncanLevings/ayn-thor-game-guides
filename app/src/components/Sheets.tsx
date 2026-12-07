@@ -130,7 +130,8 @@ function StepActionsSheet({ game, step }: { game: string; step: string }) {
       <div class="action-list">
         {status !== 'done' && <button class="action" onClick={act(() => changeStepStatus(m, s, 'done'))}><Icon name="check" /> Mark done</button>}
         {status !== 'skipped' && <button class="action" onClick={act(() => changeStepStatus(m, s, 'skipped'))}><Icon name="skip" /> Skip</button>}
-        {status && <button class="action" onClick={act(() => changeStepStatus(m, s, null))}><Icon name="reset" /> Reset</button>}
+        {!status && <button class="action" onClick={act(() => changeStepStatus(m, s, 'later'))}><Icon name="clock" /> Save for later</button>}
+        {status && <button class="action" onClick={act(() => changeStepStatus(m, s, null))}><Icon name="reset" /> {status === 'later' ? 'Resume' : 'Reset'}</button>}
         <button class="action" onClick={act(() => {
           updateProgress(game, (p) => ({ ...p, notes: `${p.notes}${p.notes ? '\n' : ''}[${s.title}] ` }));
           navigate(`/g/${game}/notes`);

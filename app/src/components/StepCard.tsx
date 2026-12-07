@@ -19,7 +19,7 @@ interface Props {
   html: string;
   expanded: boolean;
   onToggle: () => void;
-  /** Called when the step becomes done/skipped (by any route: button, swipe, sheet), not on mount. */
+  /** Called when the step becomes done/skipped/later (by any route: button, swipe, sheet), not on mount. */
   onFinished: () => void;
   highlight?: boolean;
 }
@@ -55,6 +55,7 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
         >
           {status === 'done' && <Icon name="check" />}
           {status === 'skipped' && <Icon name="skip" size={18} />}
+          {status === 'later' && <Icon name="clock" size={18} />}
         </button>
         <div
           class="step-title-area" role="button" tabIndex={0} aria-expanded={expanded} {...handlers}
@@ -102,7 +103,8 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
       )}
       <div class="step-actions">
         {!status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, 'skipped')}>Skip</button>}
-        {status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, null)}>Reset</button>}
+        {!status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, 'later')}>Later</button>}
+        {status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, null)}>{status === 'later' ? 'Resume' : 'Reset'}</button>}
         {status !== 'done' && <button class="btn primary" onClick={() => changeStepStatus(m, s, 'done')}><Icon name="check" size={18} /> Done</button>}
       </div>
     </div>

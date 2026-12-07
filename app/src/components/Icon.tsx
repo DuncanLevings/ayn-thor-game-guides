@@ -26,6 +26,11 @@ const paths: Record<string, string> = {
   upload: 'M12 20V9M7 14l5-5 5 5M5 4h14',
   info: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 11v6M12 7h.01',
   mod: 'M9 3h6v4l-1 1h3a2 2 0 0 1 2 2v3h-2a2 2 0 1 0 0 4h2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3h2a2 2 0 1 0 0-4H3v-3a2 2 0 0 1 2-2h3l-1-1z',
+  monitor: 'M3 4h18v12H3zM8 20h8M12 16v4',
+  handheld: 'M4 6h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2zM8 9h8v6H8z',
+  gamepad: 'M6 8h12a4 4 0 0 1 4 4v1a3 3 0 0 1-5.4 1.8L15 13H9l-1.6 1.8A3 3 0 0 1 2 13v-1a4 4 0 0 1 4-4zM7 10.5v3M5.5 12h3M16 11h.01M18 13h.01',
+  phone: 'M7 2h10a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zM11 18h2',
+  clock: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2',
   reset: 'M4 12a8 8 0 1 0 2.3-5.7M4 4v4h4',
 };
 

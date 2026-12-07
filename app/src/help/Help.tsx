@@ -11,7 +11,7 @@ export function HelpView() {
           <h2>The basics</h2>
           <p>Each game has a <strong>Route</strong> (ordered steps to follow), a <strong>Handbook</strong> (how the game's mechanics work), <strong>Data</strong> (lookup databases), <strong>Progress</strong> and <strong>More</strong> (notes, search, game settings) in the bottom bar.</p>
           <p>Tap <strong><Icon name="next" size={14} /> Next</strong> from anywhere to jump to your first unfinished step. When you finish a phase, a <strong>Continue</strong> button at the bottom of it takes its place and leads to the next phase. Opening a game returns you to where you left off.</p>
-          <p>Library tiles show your progress for your mod setup. "Guide draft" or "Guide in progress" means the guide itself isn't fully written yet.</p>
+          <p>The library groups guides by platform (PC, Switch and so on). Library tiles show your progress for your mod setup. "Guide draft" or "Guide in progress" means the guide itself isn't fully written yet.</p>
         </section>
 
         <section>
@@ -22,10 +22,10 @@ export function HelpView() {
               <tr><th>Tap the circle</th><td>Mark done (tap again to undo)</td></tr>
               <tr><th>Swipe left</th><td>Mark done</td></tr>
               <tr><th>Swipe right</th><td>Skip</td></tr>
-              <tr><th>Long-press, or <Icon name="more" size={14} /></th><td>Actions: done, skip, reset, add note, copy link</td></tr>
+              <tr><th>Long-press, or <Icon name="more" size={14} /></th><td>Actions: done, skip, save for later, reset, add note, copy link</td></tr>
             </tbody>
           </table>
-          <p>Every action shows a small <strong>Undo</strong> pill at the bottom left for a few seconds. It never blocks anything and disappears as soon as you tap elsewhere. Expanded steps also end with a big <strong>Done</strong> button on the right, with a small <strong>Skip</strong> (or <strong>Reset</strong>) to its left. Marking a step done or skipped closes it and opens the next unfinished step, with its hidden text already revealed.</p>
+          <p>Every action shows a small <strong>Undo</strong> pill at the bottom left for a few seconds. It never blocks anything and disappears as soon as you tap elsewhere. Expanded steps also end with a big <strong>Done</strong> button on the right, with small <strong>Skip</strong> and <strong>Later</strong> buttons (or <strong>Reset</strong>) to its left. Marking a step done, skipped or saved for later closes it and opens the next unfinished step, with its hidden text already revealed.</p>
         </section>
 
         <section>
@@ -40,6 +40,11 @@ export function HelpView() {
         </section>
 
         <section>
+          <h2>Saving a step for later</h2>
+          <p>Some steps can't be finished yet, or you'd rather do them another time. <strong>Save for later</strong> (from the step's actions, or the <strong>Later</strong> button) moves you on without skipping it: the step stays unfinished, so its phase isn't complete, a missable one stays in <strong>Open missables</strong>, and steps that need it stay blocked. Find them all in <strong>Progress → Saved for later</strong>, and tap <strong>Resume</strong> to put one back on the route.</p>
+        </section>
+
+        <section>
           <h2>Badges</h2>
           <ul class="badge-legend">
             <li><span class="badge b-priority">optional</span> / <span class="badge b-priority">recommended</span> Not needed for the main route; skippable.</li>
@@ -49,6 +54,7 @@ export function HelpView() {
             <li><span class="badge b-verify"><Icon name="help" size={14} /></span> Unverified: the guide isn't fully sure. Details are inside the step.</li>
             <li><span class="badge b-mod"><Icon name="mod" size={13} /> Mod</span> Only applies with (or without) a mod.</li>
             <li><span class="badge b-skipped">Skipped</span> You skipped this step.</li>
+            <li><span class="badge b-later">Later</span> You saved this step for later. It still counts as unfinished.</li>
           </ul>
         </section>
 

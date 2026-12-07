@@ -1,9 +1,9 @@
-// Progress tab: overall %, per-phase progress, 100% coverage, open missables, skipped steps.
+// Progress tab: overall %, per-phase progress, 100% coverage, open missables, saved-for-later and skipped steps.
 import type { CoverageItem } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
 import { ProgressBar } from '../components/ProgressBar';
-import { gameStats, phaseStats, phaseOpen, phaseVisible, coverageStats, visibleSteps } from '../lib/content';
+import { gameStats, phaseStats, phaseOpen, phaseVisible, coverageStats, visibleSteps, isSettled } from '../lib/content';
 import { changeStepStatus, stepPath } from '../lib/actions';
 
 export function ProgressView({ m, prog }: GameViewProps) {
@@ -12,14 +12,15 @@ export function ProgressView({ m, prog }: GameViewProps) {
   const phases = m.phases.filter((p) => phaseVisible(p, prog.activeMods));
   const all = phases.flatMap((p) => (phaseOpen(m, prog, p.id) ? visibleSteps(m, p, prog.activeMods) : []));
   const skipped = all.filter((s) => prog.steps[s.id]?.status === 'skipped');
-  const missables = all.filter((s) => s.missable && !prog.steps[s.id]);
+  const later = all.filter((s) => prog.steps[s.id]?.status === 'later');
+  const missables = all.filter((s) => s.missable && !isSettled(prog, s.id));
 
   return (
     <GamePage m={m} prog={prog} title="Progress" fab>
       <section class="hero">
         <div class="big-number">{stats.pct}%</div>
         <ProgressBar pct={stats.pct} />
-        <p class="muted small">{stats.done} done · {stats.skipped} skipped · {stats.total - stats.done - stats.skipped} left</p>
+        <p class="muted small">{stats.done} done · {stats.skipped} skipped · {stats.total - stats.done - stats.skipped} left{stats.later ? ` (${stats.later} for later)` : ''}</p>
       </section>
 
       {missables.length > 0 && (
@@ -28,6 +29,20 @@ export function ProgressView({ m, prog }: GameViewProps) {
           <ul class="link-list">
             {missables.map((s) => (
               <li key={s.id}><a href={`#${stepPath(m, s)}`}><span class="ll-title">{s.title}</span><span class="ll-sub">{s.missable}</span></a></li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {later.length > 0 && (
+        <section>
+          <h2 class="section-title"><Icon name="clock" size={16} /> Saved for later ({later.length})</h2>
+          <ul class="link-list">
+            {later.map((s) => (
+              <li key={s.id} class="row-with-action">
+                <a href={`#${stepPath(m, s)}`}><span class="ll-title">{s.title}</span><span class="ll-sub">{m.phases.find((p) => p.id === s.phase)?.title}</span></a>
+                <button class="btn small" onClick={() => changeStepStatus(m, s, null)}>Resume</button>
+              </li>
             ))}
           </ul>
         </section>

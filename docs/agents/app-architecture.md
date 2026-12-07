@@ -50,7 +50,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 
 | Route | View |
 |---|---|
-| `#/` | Library: games grouped by series, themed tiles, "continue" on last played |
+| `#/` | Library: games grouped by platform (icon + label per section, demo last), themed tiles, "continue" on last played |
 | `#/g/:game` | Resume: last position, or the first incomplete step |
 | `#/g/:game/p/:phase` | Phase view (step list) |
 | `#/g/:game/p/:phase/s/:step` | Phase view scrolled to a step |
@@ -60,7 +60,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | `#/g/:game/db/:db` | Database list (cards, filter, search) |
 | `#/g/:game/db/:db/:entry` | Entry card |
 | `#/g/:game/search?q=` | Search (steps, handbook, databases; spoiler- and mod-aware) |
-| `#/g/:game/progress` | Progress: % per phase, coverage %, skipped list, open missables |
+| `#/g/:game/progress` | Progress: % per phase, coverage %, open missables, saved-for-later list, skipped list |
 | `#/g/:game/notes` | Personal notes |
 | `#/g/:game/settings` | Game settings: **active mods**, boss help override, offline media, reset progress |
 | `#/settings` | Global: font size, theme variant (normal/dim), haptics, **boss help level** (per-game override in game settings), export/import, storage status, **Device info**, preview presets |
@@ -77,7 +77,7 @@ interface GameProgress {
   progressSchemaVersion: 1;
   gameId: string;
   activeMods: string[];              // mod ids from game.json
-  steps: Record<string, { status: 'done' | 'skipped'; at: string }>;
+  steps: Record<string, { status: 'done' | 'skipped' | 'later'; at: string }>;
   revealedSpoilers: string[];
   reachedPhases: string[];           // drives progressive reveal
   pinned: string[];                  // db entries / handbook topics pinned for quick access
@@ -92,7 +92,8 @@ interface GameProgress {
 
 ## Behaviour that matters
 
-- **Resume**: opening a game lands on the first step that is neither done nor skipped (and is visible under the active mods) in the current phase.
+- **Resume**: opening a game lands on the first step with no status (and visible under the active mods) in the current phase.
+- **Save for later**: `later` parks a step the player can't or won't do yet. Resume, Next and auto-advance pass over it, like done and skipped. It still counts as unfinished: the phase isn't complete, a missable one stays in open missables, and steps that `requires` it stay blocked. Progress lists every later step with a Resume button (clears the status).
 - **Progressive reveal**: a phase is *reached* when any of its steps is done/skipped, or the user taps "Start this phase". Phases beyond the next unreached one show only `spoilerTitle`. Database entries and handbook topics whose `firstSeen` is unreached are hidden from lists and search.
 - **Mods**: changing active mods re-evaluates every `when`. Progress is never deleted. Steps hidden by the new mod set keep their status and reappear if the mod set changes back. A game with mods asks for the mod setup on first open, defaulting to vanilla.
 - **Skip propagation**: when a step with `affects` is skipped, each affected step shows a banner ("You skipped *<title>* — <ifSkipped>") plus any matching `::skipnote`. Un-skipping removes them.

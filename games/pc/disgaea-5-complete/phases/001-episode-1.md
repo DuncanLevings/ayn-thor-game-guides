@@ -29,7 +29,7 @@ Complete includes all DLC. Everything in this shop is free: each entry is simply
 3. Claim **Gift of Hell** (**1,000,000 HL**) and the **Weapon Starter Set** (9 weapons, one of each type). Equip the starter weapons, then spend the HL on armor and better weapons for your whole team.
 4. Claim the eight **Scenario** entries. Each adds a Netherworld at the Dimension Guide; the guide schedules when to play them.
 5. Claim the nine **Prinny** entries too (Magical Prinny and the eight Helper Prinnys). They're optional units but cost nothing.
-6. Leave **Pleinair** for now: she needs three Dark Assembly bills first.
+6. Leave **Pleinair** for now: she needs three Dark Assembly bills first. The route comes back to her in the Episode 8 phase, once Mana allows.
 
 Done when: everything except Pleinair shows as Received.
 :::

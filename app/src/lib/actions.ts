@@ -3,7 +3,7 @@ import type { GameManifest, StepMeta } from '../content-types';
 import { setStepStatus, getProgress, type StepState } from './store';
 import { haptic, showToast } from './ui';
 
-const LABEL = { done: 'Marked done', skipped: 'Skipped' } as const;
+const LABEL = { done: 'Marked done', skipped: 'Skipped', later: 'Saved for later' } as const;
 
 export function changeStepStatus(m: GameManifest, s: StepMeta, status: StepState['status'] | null) {
   const prev = getProgress(m.id).steps[s.id]?.status ?? null;

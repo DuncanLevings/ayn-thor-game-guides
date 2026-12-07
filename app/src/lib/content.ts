@@ -86,6 +86,12 @@ export function gateOpen(m: GameManifest, prog: GameProgress, firstSeen?: string
   return i < 0 || i <= maxReachedIndex(m, prog);
 }
 
+/** Done or skipped. A step saved for later is passed over by the route but isn't settled. */
+export function isSettled(prog: GameProgress, stepId: string): boolean {
+  const st = prog.steps[stepId]?.status;
+  return st === 'done' || st === 'skipped';
+}
+
 export function nextStep(m: GameManifest, prog: GameProgress): StepMeta | undefined {
   for (const p of m.phases) {
     for (const s of visibleSteps(m, p, prog.activeMods)) if (!prog.steps[s.id]) return s;
@@ -95,23 +101,26 @@ export function nextStep(m: GameManifest, prog: GameProgress): StepMeta | undefi
 
 export function phaseStats(m: GameManifest, prog: GameProgress, p: PhaseMeta) {
   const steps = visibleSteps(m, p, prog.activeMods);
-  let done = 0, skipped = 0, openMissables = 0;
+  let done = 0, skipped = 0, later = 0, openMissables = 0;
   for (const s of steps) {
     const st = prog.steps[s.id]?.status;
     if (st === 'done') done++;
     else if (st === 'skipped') skipped++;
-    else if (s.missable) openMissables++;
+    else {
+      if (st === 'later') later++;
+      if (s.missable) openMissables++;
+    }
   }
-  return { total: steps.length, done, skipped, openMissables, complete: steps.length > 0 && done + skipped === steps.length };
+  return { total: steps.length, done, skipped, later, openMissables, complete: steps.length > 0 && done + skipped === steps.length };
 }
 
 export function gameStats(m: GameManifest, prog: GameProgress) {
-  let total = 0, done = 0, skipped = 0;
+  let total = 0, done = 0, skipped = 0, later = 0;
   for (const p of m.phases) {
     const s = phaseStats(m, prog, p);
-    total += s.total; done += s.done; skipped += s.skipped;
+    total += s.total; done += s.done; skipped += s.skipped; later += s.later;
   }
-  return { total, done, skipped, pct: total ? Math.round((done / total) * 100) : 0 };
+  return { total, done, skipped, later, pct: total ? Math.round((done / total) * 100) : 0 };
 }
 
 /** Skipped steps whose `affects` includes this step. */
@@ -122,7 +131,7 @@ export function skipImpacts(m: GameManifest, prog: GameProgress, stepId: string)
 }
 
 export function unmetRequires(m: GameManifest, prog: GameProgress, s: StepMeta): StepMeta[] {
-  return (s.requires ?? []).map((id) => m.steps[id]).filter((r) => r && !prog.steps[r.id]);
+  return (s.requires ?? []).map((id) => m.steps[id]).filter((r) => r && !isSettled(prog, r.id));
 }
 
 export function coverageStats(m: GameManifest, prog: GameProgress) {

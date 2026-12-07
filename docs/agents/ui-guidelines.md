@@ -75,7 +75,7 @@ Rules:
 
 The app explains itself, so that after months away the owner can relearn it without reading the code.
 
-- **`#/help`** is reachable from Settings and from a `?` in the library header. It covers navigation, every gesture in the table above (with the visible alternative), badges and their meanings, skip behaviour, spoilers, mods, export/import, and installing/updating.
+- **`#/help`** is reachable from Settings and from a `?` in the library header. It covers navigation, every gesture in the table above (with the visible alternative), badges and their meanings, skip and save-for-later behaviour, spoilers, mods, export/import, and installing/updating.
 - **First run**: 3–4 short cards (swipeable, skippable) covering the essentials. "Show again" lives in Settings.
 - Help content lives in `app/src/help/` (`Help.tsx` manual, `Intro.tsx` first-run cards). **Any change to interactions or badges MUST update the help in the same change.** This is generic. Game-specific "how to play" lives in each pack's handbook.
 
@@ -86,7 +86,7 @@ The app explains itself, so that after months away the owner can relearn it with
 - **Bottom bar (thumb zone)**: `Route` · `Handbook` · `Data` · `Progress` · `More` (Notes, game settings and mods, help). Five items max, icon plus a short label.
 - A floating **"Next"** button jumps to the first incomplete step from anywhere in the game. On a completed phase it is hidden, because the phase's own "Continue to …" button does that job.
 - Phase view: sticky phase header with progress (`7/12`), open-missable count and (in permadeath games) the death-risk level.
-- Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done or skipped collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). The expanded body ends with a wide **Done** button on the right; **Skip**/**Reset** is a quiet text button to its left (still a full-height tap target), because Done is the action almost every time.
+- Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done, skipped or saved for later collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). The expanded body ends with a wide **Done** button on the right; **Skip** and **Later** (or **Reset**/**Resume**) are quiet text buttons to its left (still a full-height tap target), because Done is the action almost every time.
 - **The current step has no spoilers.** When a step becomes the one you're on (auto-opened after finishing the previous one, or opened via Next/resume), all `:spoiler[]` text in its title and body is revealed and remembered. A future step opened from a link or search stays hidden. Skipped steps collapse with a "skipped" label.
 
 ## Visual language

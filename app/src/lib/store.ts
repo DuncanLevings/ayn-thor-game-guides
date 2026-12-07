@@ -17,7 +17,8 @@ export interface Settings {
   lastGame?: string;
 }
 
-export interface StepState { status: 'done' | 'skipped'; at: string }
+/** done and skipped are settled. later is parked: the route moves past it, but it still counts as unfinished. */
+export interface StepState { status: 'done' | 'skipped' | 'later'; at: string }
 
 export interface GameProgress {
   progressSchemaVersion: number;
