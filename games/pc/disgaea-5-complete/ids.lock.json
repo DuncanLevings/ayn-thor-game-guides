@@ -125,6 +125,7 @@
     "016-episode-9-assembly",
     "016-episode-9-base-chests",
     "016-episode-9-boss",
+    "016-episode-9-combo",
     "016-episode-9-map-9-1",
     "016-episode-9-map-9-2",
     "016-episode-9-map-9-3",
@@ -132,6 +133,10 @@
     "016-episode-9-squads",
     "016-episode-9-strength",
     "016-episode-9-succubus",
-    "016-episode-9-teamwork"
+    "016-episode-9-teamwork",
+    "017-innocent-setup-farm",
+    "017-innocent-setup-managers",
+    "017-innocent-setup-statisticians",
+    "017-innocent-setup-stock"
   ]
 }

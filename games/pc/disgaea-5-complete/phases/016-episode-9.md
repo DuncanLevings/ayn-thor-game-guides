@@ -21,8 +21,8 @@ Done when: Enemy Strength shows 6★ (or 5★ if you skipped the levelling).
 :::step{#016-episode-9-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
 1. **Above the Item Shop**.
-2. In the **hole** next to the **Memories** NPC.
-3. By the **rockets** where **Christo** stands.
+2. Left of the **Memory Shop**, in the room below (the hole by Memories).
+3. Left of **Christo**, down the stairs by the rockets.
 
 If you've changed the base with the Netherworld Edit Shop, restore the default layout first, or the chests won't appear.
 
@@ -42,33 +42,42 @@ Both are new at the **Squad Shop**.
 
 1. **Organize Squad** → **Innocent Aid Squad**: put any unit in it. That opens the **Innocent Farm** at the **Innocent Shop**.
 2. **Skill Training Squad**: put your strongest skill user in as captain, and units who should learn its skills as members. Members can use the captain's skills, except Unique ones, and keep a skill once they've used it enough to reach skill level 1.
-3. At the Innocent Farm, place Innocents to grow. They can reach **double** their starting value there. One with a **yellow star** has stopped growing: swap it for another.
+3. At the Innocent Farm, place Innocents to grow. They can reach **double** their starting value there. A **yellow star** marks its current growth limit. Keep a breeding pair on the farm and swap out spare residents.
 
 Done when: both squads have members and the Innocent Farm is open.
 :::
 
-:::step{#016-episode-9-succubus kind=unlock priority=recommended est=5m collects="class-succubus" verify="No source read gives the Weapon Shop Product Rank or price of Strange Feelers (relay R15). To be confirmed while playing"}
+:::step{#016-episode-9-succubus kind=unlock priority=recommended est=5m collects="class-succubus"}
 ### Unlock the Succubus class
-**"Seductive Demon"** at the Quest Shop asks for **5 Strange Feelers**, an ATK monster weapon. It's a low-rank one: the 10th in the line that starts with Paw Gloves.
+**"Seductive Demon"** at the Quest Shop asks for **5 Strange Feelers**, an ATK monster weapon. Its **item rank is 10**, but the **shop Product Rank is 4**. The listed price is **18,000 HL each**; allow **90,000 HL** for five before shop discounts.
 
 1. Accept **"Seductive Demon"**.
-2. At the **Weapon Shop**, look through the monster weapons for **Strange Feelers** and buy five.
-3. If it isn't on sale yet, **save this step for later**, and check again after each "Better Items at the Store!" bill. Item World floors and enemies can also carry them.
-4. Hand in the five.
+2. At the **Weapon Shop**, open the ATK monster-weapon list and buy **5 Strange Feelers**. Product Rank 4 is enough; do not wait for Product Rank 10.
+3. Hand in the five at the Quest Shop.
 
 Done when: Succubus can be created at the Recruiter.
 :::
 
-:::step{#016-episode-9-teamwork kind=achievement priority=required est=5m learn="hb:02-battle#combos-and-team-attacks" achievement="this-calls-for-teamwork" verify="Which story-character pairs have a Combo Skill at the start of Episode 9 isn't in any source read (relay R15). To be confirmed while playing"}
-### Use a Combo Skill ("This Calls For Teamwork")
-From this episode, story characters can team up: the game announces "Killia and friends can now use Combo Skills". The achievement text says Team Attack, but a guide reports it needs a Combo Skill, so do both on 9-1.
+:::step{#016-episode-9-teamwork kind=achievement priority=required est=5m learn="hb:02-battle#combos-and-team-attacks" achievement="this-calls-for-teamwork"}
+### Earn "This Calls For Teamwork"
+Use a normal **Team Attack** on 9-1. If the achievement is already unlocked, mark this done.
 
-1. Stand **Killia** next to another story character: Seraphina, Usalia, Christo or Red Magnus.
-2. Open Killia's **Special** list. Combo Skills are marked with a **C**. Use one on an enemy in range.
-3. If none shows, try another partner next to him.
-4. Also land a normal **Team Attack**: attack an enemy with an ally standing next to the attacker, until the ally joins in.
+1. Put an ally next to the unit making the attack.
+2. Choose **Attack** on an enemy in range; check the Team Attack chance under its HP bar.
+3. **Execute**. If the ally does not join in, repeat on another attack until a Team Attack happens.
 
 Done when: "This Calls For Teamwork" unlocks.
+:::
+
+:::step{#016-episode-9-combo kind=info priority=recommended est=3m learn="hb:02-battle#combos-and-team-attacks" verify="The guides list Killia + Seraphina and the Episode 9 unlock, but do not date Cryo Heartbreaker's individual unlock. To be confirmed while playing"}
+### Try Killia and Seraphina's Combo Skill
+Story **Combo Skills** open in this episode. They are separate from normal Team Attacks.
+
+1. On 9-1, stand **Seraphina** next to **Killia**.
+2. Open Killia's **Special** list and look for **Cryo Heartbreaker**, marked **C**.
+3. Select an enemy in its targeting area, then **Execute**. If it is unavailable, save this optional step for later; it does not block the Teamwork achievement.
+
+Done when: Killia has used Cryo Heartbreaker with Seraphina.
 :::
 
 :::step{#016-episode-9-map-9-1 kind=story priority=required est=12m}
@@ -90,9 +99,9 @@ Done when: 9-1 is cleared. Its One Time Bonus is a Dangerous Medal (Legendary).
 :::
 
 :::plan
-1. Two Geo Symbols sit together on a separate section. Get a unit there with a throw of 7 or more (Logan works), then break both.
-2. The chain leaves every enemy on very low HP and earns the One Time Bonus.
-3. Mop up, staying off the DEF −50% panels where you can.
+1. Keep the team together near the Base Panel and defeat enemies as the Wrestlers throw them into reach. The boosted panels affect your units too, so avoid leaving a fragile unit exposed there.
+2. If you can target the **yellow DEF −50% symbol** with a **9-range attack**, destroy it to start the Geo chain. The **blue** symbol supplies **ATK +50%**; the **Null** symbol supplies **No Entry** on the blue panels.
+3. If you cannot reach the yellow symbol, clear the enemies normally. The One Time Bonus remains available on a later visit; you can return for it when your ranged attacks reach the symbol.
 :::
 
 Done when: 9-2 is cleared. Its One Time Bonus is a Speed Boost scroll.
@@ -101,7 +110,7 @@ Done when: 9-2 is cleared. Its One Time Bonus is a Speed Boost scroll.
 ::::step{#016-episode-9-map-9-3 kind=story priority=required est=15m}
 ### Clear 9-3 Senseless Lava Flow
 :::threats
-- This map's Netherworld Effect lowers **your** fire resistance by 50.
+- **Fire Powder** lowers fire resistance by **50** for every unit on the map.
 - 6 Holy Swordswomen (Lv 47) with bows pick you off from range. 5 Nekomata (Lv 47) at the top hit hardest. 4 Cait Sith (Lv 45) cast fire.
 :::
 
@@ -117,6 +126,7 @@ Done when: 9-3 is cleared. Its One Time Bonus is a Power Suit (Legendary).
 ::::step{#016-episode-9-map-9-4 kind=story priority=required est=12m}
 ### Clear 9-4 Salamander Ferocity
 :::threats
+- **Fire Powder** lowers fire resistance by **50** for every unit.
 - A narrow map. 2 Welterweights (Lv 49) throw the 2 Holy Swordswomen (Lv 49) into your area at the start.
 - 4 Destroyers (Lv 47) and 8 Gremlins (Lv 45). The Gremlins cast Fire and Resist Break.
 :::
@@ -135,7 +145,8 @@ Done when: 9-4 is cleared. Its One Time Bonus is a Staff of Logic (Legendary).
 
 :::threats
 - On the enemy's first turn, a **Lilim** and a **Red Blob** (Lv 50) Magichange onto the **Gunner**.
-- A Lost Squad Female (Lv 50) with a gun, 6 Lost Squad Members and 5 Sets (Lv 47).
+- The enemy boss is **Lost Squad Female, a Lv 50 Gunner**. He gains the monsters' **Sexy Aura** and **Gel Body** Evilities when they Magichange.
+- 6 Lost Squad Members and 5 Sets (Lv 47) accompany him.
 - **Every** enemy has a fire skill, and the map's Netherworld Effect lowers your fire resistance again.
 :::
 

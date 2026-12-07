@@ -15,7 +15,7 @@ Innocents are little residents that live inside items and boost them. A sword ho
 
 ## Types and caps
 
-- **Single-stat**: Dietician (HP), Master (SP), Gladiator (ATK), Sentry (DEF), Tutor (INT), Physician (RES), Marksman (HIT), Coach (SPD). Each stack holds up to 50,000; a character can carry several.
+- **Single-stat**: Dietician (HP), Master (SP), Gladiator (ATK), Sentry (DEF), Tutor (INT), Physician (RES), Marksman (HIT), Coach (SPD). Each stack holds up to 50,000 in the base game; a character can carry several.
 - **Dual-stat** (Muscleman, Nerd, Hard Worker and others): bred only, at the Innocent Farm.
 - **Extra gains**: Statistician (EXP, cap 900), Manager (Mana, 300 per stack, 1,900 per character), Broker (HL, 300), Mentor (skill EXP, 1,900), Instructor (weapon mastery, 1,900), Professional (critical damage, 100).
 - **Ailments and resistances**: inflict or resist each status, resist fire/wind/ice, resist a weapon type. Mostly capped at 100 (weapon resistance 20).
@@ -31,8 +31,13 @@ Innocents are little residents that live inside items and boost them. A sword ho
 The **Innocent Farm** opens once a unit joins the **Innocent Aid Squad** (Episode 9). It's reached through the Innocent Shop.
 
 - Innocents placed there grow to as much as **double** their starting value.
-- A **yellow star** next to one means it has stopped growing: take it out and put another in.
-- The farm also breeds new Innocents, including the dual-stat types. The Innocent setup phase covers breeding.
+- A **yellow star** marks the current growth limit. Replace spare residents that have stopped growing, but keep your breeding pair.
+- Breeding needs **at least two parents and one empty farm slot**. Keep a same-type pair for Statisticians or Managers; combining the last two parents stops that line until you find another.
+- Battles advance farm growth and birth checks; a birth is random, so one quick clear does not guarantee an offspring. Check the farm between story maps and move newborns out to leave room.
+- **Innocent Aid level 8** makes newborns subdued. Before that, subdue offspring in their carrier's Item World before combining or using their bonus.
+- Keep the parents on the farm. Combine extra subdued offspring into a working stack and move it onto equipment worn by the unit earning the EXP or Mana.
+- Each Statistician or Manager level adds **1%** to its corresponding gain. Statistician caps at **900 per character**; Manager stacks cap at **300 each**, with **1,900 per character** across stacks.
+- The farm can also breed the dual-stat types. [Innocent setup](step:017-innocent-setup-farm) starts the first breeding line; it does not require a capped stack.
 
 ## Unique Innocents
 

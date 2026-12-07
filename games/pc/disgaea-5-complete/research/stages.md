@@ -146,8 +146,8 @@ Also in this episode:
 
 - Innocent Aid Squad (Innocent Farm) and Skill Training Squad.
 - Succubus quest "Seductive Demon".
-- **Alliance (team) skills** become available ("This Calls For Teamwork").
-- Effect: fire resistance −50.
+- **Combo Skills** become available; **This Calls For Teamwork** instead requires a normal Team Attack [S56].
+- **Fire Powder**: fire resistance −50 on 9-3, 9-4 and 9-5 [S56]. No explicit Effect entry found for 9-1 or 9-2.
 
 | # | Map | Enemies | Boss | Notes |
 |---|---|---|---|---|
@@ -155,7 +155,7 @@ Also in this episode:
 | 9-2 | Dissolving Wasteland | Lightweight Lv47 ×3, Destroyer Lv45 ×6, Valkyrie Lv45 ×6 | — | Two-symbol chain gives the One-Time Bonus |
 | 9-3 | Senseless Lava Flow | Holy Swordswoman Lv47 ×6, Nekomata Lv47 ×5, Cait Sith Lv45 ×4 | — | |
 | 9-4 | Salamander Ferocity | Welterweight Lv49 ×2, Holy Swordswoman Lv49 ×2, Destroyer Lv47 ×4, Gremlin Lv45 ×8 | — | |
-| 9-5 | Scorching Heart | Lost Squad Female Lv50, Lilim Lv50, Red Blob Lv50, Lost Squad Member Lv47 ×6, Set Lv47 ×5, plus a Gunner (level not stated) | Gunner (Magichanged) | Red Magnus gets an upgrade before this map |
+| 9-5 | Scorching Heart | Lost Squad Female Lv50, Lilim Lv50, Red Blob Lv50, Lost Squad Member Lv47 ×6, Set Lv47 ×5 | Lost Squad Female (Gunner), Lv50; Magichanged | Red Magnus gets an upgrade before this map |
 
 ## Episode 10 — The Memorable Special Sweet Curry (area: Toto Bunny)
 

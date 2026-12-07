@@ -30,6 +30,8 @@ Details that matter:
 - **Team attack**: when a unit makes a normal attack, allies standing next to it may join in. The chance shows under the target's health bar. It goes up for units in the same squad or using the same weapon type.
 - Set-up trick: move an ally next to your attacker, queue the attack and watch the team-attack chance, then cancel the ally's move if you need them elsewhere.
 
+Story **Combo Skills** are a third mechanic, unlocked in Episode 9: place the required story partner next to the user, choose the C-marked move from **Special**, then Execute. For example, Killia's listed partner for **Cryo Heartbreaker** is Seraphina. This does not replace the normal Team Attack needed for **This Calls For Teamwork**.
+
 ## Bonus Gauge and MVP
 
 - Every map has a **Bonus Gauge** that rises as you deal damage and defeat enemies, especially inside combos. Its level decides the prizes (items, HL) listed in the menu's **Bonus List**, which you get at the end of the battle.

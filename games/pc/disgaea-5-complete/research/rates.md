@@ -43,3 +43,6 @@ All forum times are **player reports**: setups differ, and prep time is usually 
 - Base stat cap 500k (HP 50M); extracted stats cap 2M (HP 200M). Extract and level-up grinds stop much sooner.
 - Squad attack 35% (was 100%). Stat buffs capped at +50% in total.
 - No sourced CD5E rates exist. Under CD5E, every grind estimate is `verify` until the owner times it.
+
+## Early Innocent setup allocation (phase 017, 2026-12-07)
+No source [S57] supplies a first-pair acquisition rate for Episode 9/10. Keep the approved 60m session allocation: 5m stock check, 25m Statistician search, 20m Manager search, 10m farm setup. Neither search is a completion forecast. Both carry verify and can be saved for later; no story-level target depends on them. The later 900-stack rounds remain separate. CD5E timings are also unmeasured.
