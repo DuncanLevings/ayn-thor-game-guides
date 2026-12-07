@@ -161,7 +161,7 @@ There are 176 phase files in all. After the Codex audit [S29]: the Overlord stat
 ## Missables
 Nothing in Disgaea 5 is permanently missable (two sources).
 - The Overlord recruit maps are cleared in the episode they open.
-- Endings are done at their maps (1-5, 4-5, 11-5, 15-5, 16-5). A missed one can be redone after the story with the Cheat Shop's Back to Square One [S30].
+- Endings are done at their maps (1-5, 4-5, 11-5, 15-5, 16-5). Collect each on its first visit: MasterVG782 [S20] says Back to Square One does not bring endings back.
 - The DLC scenarios aren't missable, but they're cheapest early, which is why they move to phases 003, 006 and 010.
 - "My Own Color" is a real quest whose completion entry can be lost in the post-game, so it's finished in Episode 12 [S30 A03].
 

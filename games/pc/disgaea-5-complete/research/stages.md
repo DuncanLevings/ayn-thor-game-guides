@@ -317,7 +317,7 @@ Sources: godzillahomer's Enemy Location Guide [S26:B1] (English map names and ro
 - 16-5: 50+ ally kills, then pick "Take Time to Think".
 - Normal ending (if you have 50+ ally kills, pick "Runaway").
 
-There's no achievement for endings. They count toward the 100% "records" scope (owner, gate.md). To redo a missed ending after the story, the Cheat Shop's **Back to Square One** restores a story map's first-visit setup [S30].
+There's no achievement for endings. They count toward the 100% "records" scope (owner, gate.md). The Cheat Shop's **Back to Square One** restores a story map's first-visit setup [S30], but MasterVG782 [S20] says endings can only be collected on the first visit even with it, so the route collects each on time.
 
 ## Status
 - **Ep 1–6**: two sources. They mostly agree; the conflicts are listed above.
