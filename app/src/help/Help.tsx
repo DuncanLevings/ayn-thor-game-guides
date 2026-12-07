@@ -11,7 +11,7 @@ export function HelpView() {
           <h2>The basics</h2>
           <p>Each game has a <strong>Route</strong> (ordered steps to follow), a <strong>Handbook</strong> (how the game's mechanics work), <strong>Data</strong> (lookup databases), <strong>Progress</strong> and <strong>More</strong> (notes, search, game settings) in the bottom bar.</p>
           <p>Tap <strong><Icon name="next" size={14} /> Next</strong> from anywhere to jump to your first unfinished step. When you finish a phase, a <strong>Continue</strong> button at the bottom of it takes its place and leads to the next phase. Opening a game returns you to where you left off.</p>
-          <p>The library groups guides by platform (PC, Switch and so on). Library tiles show your progress for your mod setup. "Guide draft" or "Guide in progress" means the guide itself isn't fully written yet.</p>
+          <p>The library opens on a grid of platforms (PC, Switch and so on). Tap one to see its guides; <Icon name="back" size={14} /> returns to the grid. Guide tiles show your progress for your mod setup. "Guide draft" or "Guide in progress" means the guide itself isn't fully written yet.</p>
         </section>
 
         <section>
@@ -41,7 +41,7 @@ export function HelpView() {
 
         <section>
           <h2>Saving a step for later</h2>
-          <p>Some steps can't be finished yet, or you'd rather do them another time. <strong>Save for later</strong> (from the step's actions, or the <strong>Later</strong> button) moves you on without skipping it: the step stays unfinished, so its phase isn't complete, a missable one stays in <strong>Open missables</strong>, and steps that need it stay blocked. Find them all in <strong>Progress → Saved for later</strong>, and tap <strong>Resume</strong> to put one back on the route.</p>
+          <p>Some steps can't be finished yet, or you'd rather do them another time. <strong>Save for later</strong> (from the step's actions, or the <strong>Later</strong> button) moves you on without skipping it: the step stays unfinished, so its phase isn't complete, a missable one stays in <strong>Open missables</strong>, and steps that need it stay blocked. Find them all in <strong>Progress → Saved for later</strong>: tap one to jump to it in the route, then mark it done, skip it, or tap <strong>Resume</strong> to put it back on the route.</p>
         </section>
 
         <section>

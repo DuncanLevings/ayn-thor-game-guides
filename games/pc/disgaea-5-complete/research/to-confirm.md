@@ -19,12 +19,15 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress.
 - **Blocked**: none. Test: note item level and floor, clear a few floors, then compare Give Up, defeat and Gency on reloads of the same save.
 
-### 008-growth-1-reincarnate
-- **Question**: How is the reincarnation bill's Mana cost worked out, what exactly carries over, and what options does the reincarnation screen give (class or rank change, bonus points per level)?
-- **Tried**: Gamer Guides (no reincarnation page; 404), a Steam thread (class ranks raise base stats at reincarnation), local research (aptitude +25% over 5 reincarnations; level-1 stat limit 1,500).
-- **Blocked**: none left to try. Relay R11 [S43] read the Disgaea Wiki (no Reincarnation article) and RenamonFOX: neither covers cost, carry-over or the screen; Draken70 was behind a security check. Test: before passing the bill on a spare unit, note the Mana cost, the screen's options and the points offered.
+### hb:09-reincarnation (bonus points from stored levels)
+- **Question**: How many bonus points does each stored level give, and is there a cap in Disgaea 5?
+- **Tried**: relay R11 and its follow-up [S43]: the Disgaea Wiki says D5 removed the old +200 cap; a NeoGAF guide reports 250,000 stored levels for 220 points. No source gives the curve.
+- **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ## Resolved
+
+### 008-growth-1-reincarnate — 2026-12-07
+Cost: 100 Mana doubling per earlier reincarnation (cap 999,999) plus a class-dependent quality price; quality bonus points −5 to 10; Genius keeps weapon mastery and skill levels in full; EXP and Mana lost; skills, spells, non-native Evilities, class mastery, Revenge Shard and Extract stats kept; aptitude +5% per reincarnation up to +25% (1% for generics changing class or rank); generics can change class, rank and species. Disgaea Wiki "Reincarnation (Term)", a Japanese D5 guide (shiyo.info), r/Disgaea, NeoGAF, via the R11 follow-up [S44]. The step now has the player note the quality prices on screen.
 
 ### 008-growth-1-classes — 2026-12-07
 Ranks open through class mastery (class proficiency), earned by fighting, breaking objects and using support magic; a unit ranks up on its own, and once any unit reaches a rank it can be created at that rank. Thresholds for ranks 2–6 per class group from the Disgaea Wiki "Class Proficiency" D5 table; RenamonFOX agrees on how it works. Via relay R11 [S43].

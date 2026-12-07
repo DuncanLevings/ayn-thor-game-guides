@@ -135,7 +135,8 @@ p, li, dd { overflow-wrap: anywhere; }
 
 /* ---------- lists ---------- */
 .section-title { margin: 1.25rem 0 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); }
-.platform-title { display: flex; align-items: center; gap: 0.4rem; }
+.platform-tile { justify-content: center; align-items: center; text-align: center; background: var(--surface); }
+.platform-tile .icon { color: var(--accent); }
 .link-list, .card-list, .phase-list, .toggle-list, .cov-list { list-style: none; margin: 0; padding: 0; }
 .link-list li + li, .phase-list li + li, .card-list li + li { margin-top: 0.4rem; }
 .link-list a, .ll-button {

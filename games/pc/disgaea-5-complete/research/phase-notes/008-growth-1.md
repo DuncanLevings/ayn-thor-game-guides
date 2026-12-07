@@ -17,4 +17,4 @@ Blocked: Gamer Guides has no reincarnation page (404); Disgaea Wiki and GameFAQs
 
 ## Reincarnation
 - Sourced: bill 100 Mana (bills.md); level 1, skills kept, aptitude +25% over 5 reincarnations (systems.md [S10][S12]); level-1 stat limit 1,500, bonus points from stored levels (endgame.md [S29]); class ranks raise base stats at reincarnation (Steam thread); Chara World cost reset (GG).
-- Not found: cost formula, screen options, even after R11 [S43]. `verify` stays; the step tells the player to note them. Step limited to spare units so the main team isn't put at risk.
+- R11 follow-up [S44]: cost (100 doubling, plus quality), quality points, Genius keeps mastery and skill levels, carry-over list, aptitude +5% per reincarnation (old note "every 5" was wrong). Verify removed. Open (handbook only): points per stored level. Step limited to spare units so the main team isn't put at risk.

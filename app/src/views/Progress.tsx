@@ -39,9 +39,8 @@ export function ProgressView({ m, prog }: GameViewProps) {
           <h2 class="section-title"><Icon name="clock" size={16} /> Saved for later ({later.length})</h2>
           <ul class="link-list">
             {later.map((s) => (
-              <li key={s.id} class="row-with-action">
+              <li key={s.id}>
                 <a href={`#${stepPath(m, s)}`}><span class="ll-title">{s.title}</span><span class="ll-sub">{m.phases.find((p) => p.id === s.phase)?.title}</span></a>
-                <button class="btn small" onClick={() => changeStepStatus(m, s, null)}>Resume</button>
               </li>
             ))}
           </ul>

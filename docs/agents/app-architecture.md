@@ -50,7 +50,8 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 
 | Route | View |
 |---|---|
-| `#/` | Library: games grouped by platform (icon + label per section, demo last), themed tiles, "continue" on last played |
+| `#/` | Library: "continue" on last played, then a grid of platform tiles (icon, label, guide count; demo last) |
+| `#/platform/:platform` | One platform's themed game tiles |
 | `#/g/:game` | Resume: last position, or the first incomplete step |
 | `#/g/:game/p/:phase` | Phase view (step list) |
 | `#/g/:game/p/:phase/s/:step` | Phase view scrolled to a step |
@@ -93,7 +94,7 @@ interface GameProgress {
 ## Behaviour that matters
 
 - **Resume**: opening a game lands on the first step with no status (and visible under the active mods) in the current phase.
-- **Save for later**: `later` parks a step the player can't or won't do yet. Resume, Next and auto-advance pass over it, like done and skipped. It still counts as unfinished: the phase isn't complete, a missable one stays in open missables, and steps that `requires` it stay blocked. Progress lists every later step with a Resume button (clears the status).
+- **Save for later**: `later` parks a step the player can't or won't do yet. Resume, Next and auto-advance pass over it, like done and skipped. It still counts as unfinished: the phase isn't complete, a missable one stays in open missables, and steps that `requires` it stay blocked. Progress lists every later step as a link to its place in the route; Resume (clears the status) lives on the step itself.
 - **Progressive reveal**: a phase is *reached* when any of its steps is done/skipped, or the user taps "Start this phase". Phases beyond the next unreached one show only `spoilerTitle`. Database entries and handbook topics whose `firstSeen` is unreached are hidden from lists and search.
 - **Mods**: changing active mods re-evaluates every `when`. Progress is never deleted. Steps hidden by the new mod set keep their status and reappear if the mod set changes back. A game with mods asks for the mod setup on first open, defaulting to vanilla.
 - **Skip propagation**: when a step with `affects` is skipped, each affected step shows a banner ("You skipped *<title>* — <ifSkipped>") plus any matching `::skipnote`. Un-skipping removes them.
