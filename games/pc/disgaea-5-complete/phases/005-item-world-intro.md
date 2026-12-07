@@ -9,26 +9,26 @@ recommendedLevel: "12–18"
 
 The Item World is the game's main power source; this is the first short loop. The story's last Episode 3 map, 3-5, opens once the Gate Key is levelled.
 
-::::step{#005-item-world-intro-gate-key kind=unlock priority=required est=20m learn="hb:10-item-world" verify="Whether item levels gained in a run are kept after a Give Up or a team wipe isn't sourced (relay R10). To be confirmed while playing"}
+::::step{#005-item-world-intro-gate-key kind=unlock priority=required est=20m learn="hb:10-item-world" verify="No source says whether item levels from the current run survive a Give Up or a team wipe (checked by relay R10). To be confirmed while playing"}
 ### Level the Gate Key
-1. Talk to the **Dimension Guide** Prinny. A scene follows and the **Item Worlder** opens for business.
+1. After clearing 3-4, talk to the **Dimension Guide** Prinny. A scene follows and the **Item Worlder** opens for business.
 2. Save in your main slot.
 3. At the Item Worlder, choose **Go to Item World** and pick the **Gate Key**.
 4. Clear each floor by beating **every enemy**. Each clear levels the Gate Key. Don't use the **Skip Gate** panel: it skips the level-up.
-5. Floor 10 has an **Item General**. Beat it, then leave the Item World.
+5. Floor 10 has an **Item General**. Beat it and you arrive at **Innocent Town**. Talk to the **Guide Slumber Cat** there to leave.
 
 :::variant{when="mod:classic-enhanced"}
 Item World enemies are much tougher under CD5E. Take your strongest units and drop Enemy Strength to 0–3★ for this run if floors drag.
 :::
 
-Done when: map **3-5 Fiendish Dance Floor** is open (the Gate Key needs about level 10).
+Done when: the Gate Key is **level 10** and map **3-5 Fiendish Dance Floor** is open.
 ::::
 
 :::step{#005-item-world-intro-weapons kind=grind priority=recommended est=25m learn="hb:10-item-world" grants="Stronger weapons and the first Innocents" ifSkipped="3-5 and Episode 4 hit harder; nothing else changes" affects="005-item-world-intro-boss"}
 ### Take your main weapons to level 10
 Enemy Strength **3–5★**.
 
-1. For each main attacker's weapon: enter its Item World and clear floors 1–10, beating the Item General on floor 10.
+1. For each main attacker's weapon: enter its Item World and clear floors 1–10, beating the Item General on floor 10. Leave from Innocent Town.
 2. On the way, beat every **Innocent** you see (next step).
 3. If a floor goes badly, finish it carefully rather than pushing on: the next floors only get harder.
 

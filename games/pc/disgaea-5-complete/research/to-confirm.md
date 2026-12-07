@@ -15,9 +15,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: none. Only a run on the device can answer this.
 
 ### 005-item-world-intro-gate-key
-- **Question**: Are item levels gained in an Item World run kept after a Give Up or a team wipe? Does the game offer a return to the base after each boss floor?
-- **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts).
-- **Blocked**: the r/Disgaea D5 Item World wiki (reddit), GameFAQs (403). Relay R10.
+- **Question**: Are item levels gained in an Item World run kept after a Give Up or a team wipe, or after a Mr. Gency Exit? Where does re-entry start?
+- **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this.
+- **Blocked**: none. Settled so far: every 10th floor leads to Innocent Town, whose Guide Slumber Cat is the exit; the Gate Key must reach level 10.
 
 ## Resolved
 

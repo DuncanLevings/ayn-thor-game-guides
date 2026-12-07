@@ -20,3 +20,11 @@ Blocked: the r/Disgaea D5 Item World wiki (reddit can't be fetched) and GameFAQs
 
 ## Episode 3 base chests (cross-check for 004)
 - Ludo: behind the Netherworld Hospital; lower left of the Innocent Shop, down the stairs; between Seraphina's room and the plaza. GG: behind the Hospital NPC; a pillar on the way up to the top room; behind the hedge down the stairs near the Innocent Shop. Same three spots in different words; the 004 step uses GG's wording.
+
+## Relay R10 answer (2026-12-06) [S41]
+- Gate Key to item level 10 (RenamonFOX checklist). Item Worlder after 3-4 via the Dimension Prinny (both GameFAQs guides).
+- Every 10th floor → Innocent Town; the Guide Slumber Cat is the exit (Draken70). Step now leaves from there.
+- Mr. Gency Exits: only from Item World Mystery Room merchants, random; no early guaranteed supply.
+- Hunter Team: subdue ten Innocents (Draken70), matching GG.
+- Episode 3 chests: Draken70 matches Ludo.
+- Still not found anywhere: what a Give Up, wipe or Gency exit keeps. `verify` narrowed; stays in to-confirm.

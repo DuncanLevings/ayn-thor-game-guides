@@ -13,7 +13,7 @@ These are sources the agent couldn't read. Each request is a ready-made prompt f
 | R07 | DLC scenario maps and enemies | R07-dlc-scenario-maps.prompt.md | Map names, enemies, levels and hazards for the 8 DLC scenarios (no English source lists them; Japanese wikis may) | done (2026-12-06): all 24 maps (an English enemy guide + a Japanese playthrough), scaling rule, hazards |
 | R08 | Reddit checks | R08-reddit-checks.prompt.md | Statisticians-to-900 time, All Out Attack! cost (50k vs 1M), the Lv 99 EXP effect's classification, how to fill the item/skill/Netherworld lists to 100% | done (2026-12-06): Statisticians methods, Lv 99 (exploit wording found → excluded), records tips. All Out Attack! cost not found |
 | R09 | Geo Master puzzle (2-3) and Episode 2 base chests | R09-geo-master-ep2.prompt.md | Step 002-episode-2-geo-master placement; the Ep 2 chest locations (two guides describe them differently) | resolved (2026-12-06) via the owner's Codex check [S39]; no relay reply needed |
-| R10 | Item World rules | R10-item-world-ep3.prompt.md | Steps 005-item-world-intro-gate-key (what a run keeps when you leave or lose); Gate Key level; Hunter Team unlock (cross-check) | open (2026-12-06): reddit can't be fetched; GameFAQs 403 |
+| R10 | Item World rules | R10-item-world-ep3.prompt.md | Steps 005-item-world-intro-gate-key (what a run keeps when you leave or lose); Gate Key level; Hunter Team unlock (cross-check) | done (2026-12-06, via Codex): Gate Key level 10, Innocent Town exit, Hunter Team, Ep 3 chests confirmed. What a Give Up or wipe keeps: not found in any source (stays in to-confirm) |
 
 R01–R08 are all answered and folded in (2026-12-06).
 

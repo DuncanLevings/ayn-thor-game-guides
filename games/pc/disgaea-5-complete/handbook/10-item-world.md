@@ -20,10 +20,11 @@ Every item has a world inside it. Going down its floors levels the item up and m
 
 - **Clear the floor** by beating every enemy. That's what levels the item.
 - The **Skip Gate** panel sends you straight to the next floor without clearing it. You skip the level-up too.
-- A **Mr. Gency Exit** (item) takes you out of the Item World.
+- After every **10th floor** you reach **Innocent Town**. The **Guide Slumber Cat** there is the way out.
+- A **Mr. Gency Exit** (item) takes you out from any floor. Early on they're rare: Item World Mystery Room merchants sell them at random.
 - **Divers** (−5, −10, −20) skip that many floors at once, without the level-ups.
 
-::callout[What a run keeps when you leave mid-run or your team is wiped isn't confirmed yet. Until it is, end runs only right after a boss floor, and save in your main slot before each run.]{type=warn}
+::callout[What a run keeps when you leave mid-run or your team is wiped isn't confirmed yet. Until it is, end runs only from Innocent Town, and save in your main slot before each run.]{type=warn}
 
 ## Item Bosses
 
