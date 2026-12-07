@@ -19,10 +19,10 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress.
 - **Blocked**: none. Test: note item level and floor, clear a few floors, then compare Give Up, defeat and Gency on reloads of the same save.
 
-### 011-episode-6-class-quests
-- **Question**: Which Item Shop items heal a percentage of HP by Episode 6, which INT monster weapons the Weapon Shop sells, and does "Chimera Problems" need 3 or 4?
-- **Tried**: Gamer Guides Sea Angel, Chimera, Weapons (Rank 35+ only) and Item Rank Chart pages; Ludo Episode 6; Draken70's quest table via R04 (3 weapons) vs Gamer Guides (4).
-- **Blocked**: GameFAQs item lists, Disgaea Wiki consumables. Relay R13.
+### 011-episode-6-sea-angel
+- **Question**: Where can you get a percentage-healing food (Hamburger, Ramen, a curry dish) by Episode 6?
+- **Tried**: Gamer Guides Sea Angel page; relay R13 [S48]: Draken70's Food table (effects only, no shop data) and the Disgaea Wiki consumables list (only Alchemy Squad levels AS1–AS7, a post-game shop; several marked "-"); a web search. Nothing names an early source.
+- **Blocked**: none left to try for now. Test: check chests, Bonus Lists and Item World drops for a %-heal food; the step can be saved for later until one turns up.
 
 ### hb:15-curry (second homemade curry)
 - **Question**: Does creating a new homemade curry replace or reset one that's aging?
@@ -35,6 +35,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ## Resolved
+
+### 011-episode-6-class-quests — 2026-12-07
+Chimera Problems needs 3 INT monster weapons (Draken70 quest table and RenamonFOX agree; the Gamer Guides "4" is outvoted). Medal of Unworth: Weapon Shop, Product Rank 0, 80 HL. Via relay R13 [S48]. Sea Angel moved to its own step.
 
 ### 009-episode-5-curry — 2026-12-07
 Buying a menu (stock) curry doesn't interrupt the homemade curry brewing; a guide recommends stock curry for single battles while it brews. Via the R12 curry follow-up [S47] (owner-supplied). Step reworded; `verify` removed.

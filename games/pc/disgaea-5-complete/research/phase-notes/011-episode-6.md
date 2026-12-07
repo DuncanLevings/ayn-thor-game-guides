@@ -23,3 +23,10 @@ Blocked / not found: which percentage-heal items and INT monster weapons the sho
 ## Chara World (handbook 16)
 - GG Chara World pages: reel movement, turn limit, adjacency attacks, run lost on death, Event Panels, bonus room rewards, Dark Hearts, Miss Evil, Mana cost ×10 to 100k, reincarnation reset, shared 10M cap. Enemies ~Lv 24 on Demon (GG Ep 6).
 - Achievement "Gooooooaaaaaallllll!" = reach the goal (coverage.json).
+
+## Relay R13 (2026-12-07) [S48]
+- Chimera Problems: 3 INT monster weapons (both GameFAQs guides). Medal of Unworth PR0 80 HL → step rewritten, no `verify`.
+- Living Conditions: %-heal foods (Hamburger 20% … Sushi 80%; curry dishes heal HP and SP) exist, but no hub shop sells them (wiki AS levels = Alchemy Squad). Sea Angel split into its own step (new ID 011-episode-6-sea-angel; class-quests keeps its ID for Chimera), `verify`, can be saved for later.
+- Combo Play, Oink!: deal 100,000 damage, reward Claymore Lance. Not a 100% item; route it once a unit can hit 100k (later phase).
+- Demon Lord Task: one Demon clear = reaching the Goal (RenamonFOX trophy text). Whether a clear before accepting counts isn't stated → the step accepts it first.
+- 6-4: Movement +1 on aqua panels (both symbols); revisits EXP +50% and HL +50% on aqua.

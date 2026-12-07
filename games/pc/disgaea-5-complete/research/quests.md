@@ -87,3 +87,5 @@ Class objectives count even if the quest isn't accepted [S20], so these can be m
 
 ## DLC curry unlocks
 - Clearing all 3 Prinny Coach maps (Valvatorez scenario) adds Sardine Curry to the Curry Shop. Clearing all 3 I, Girl Theater maps (Fuka scenario) adds Sweets Curry [S21].
+
+- **Combo Play, Oink!** (#075, from Ep 6): deal 100,000 damage; reward Claymore Lance [S48]. Not in coverage; route it in the first phase where a unit can deal 100k in one attack.

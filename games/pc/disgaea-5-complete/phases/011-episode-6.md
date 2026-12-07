@@ -25,14 +25,23 @@ At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana) for th
 Done when: the bill has passed this episode.
 :::
 
-:::step{#011-episode-6-class-quests kind=unlock priority=recommended est=10m collects="class-sea-angel,class-chimera" verify="Which shop items count, and whether Chimera needs 3 or 4 weapons, aren't confirmed (relay R13). To be confirmed while playing"}
-### Unlock the Sea Angel and Chimera classes
-Both quests are new at the **Quest Shop**.
+:::step{#011-episode-6-class-quests kind=unlock priority=recommended est=5m collects="class-chimera"}
+### Unlock the Chimera class
+1. At the **Weapon Shop**, buy **3 Medals of Unworth** (INT monster weapons, 80 HL each).
+2. At the **Quest Shop**, accept **"Chimera Problems"** and hand them in.
 
-1. **"Living Conditions"** (Sea Angel): hand in one healing item that heals a **percentage** of HP. Check the Item Shop: the item's description gives the heal as a %.
-2. **"Chimera Problems"** (Chimera): hand in **INT monster weapons**. One guide says 3, another 4; buy 4 to be safe. Look in the Weapon Shop's monster weapons for ones that raise INT.
+Done when: Chimera can be created at the Recruiter.
+:::
 
-Done when: Sea Angel and Chimera can be created at the Recruiter.
+:::step{#011-episode-6-sea-angel kind=unlock priority=recommended est=2m collects="class-sea-angel" verify="No source says where to get a percentage-healing food before the post-game Alchemy Squad. To be confirmed while playing"}
+### Unlock the Sea Angel class
+**"Living Conditions"** asks for one healing item that heals a **percentage** of HP: a food such as a Hamburger (20%), Ramen, Sukiyaki or Sushi, or a curry dish (Wannabe Curry and up, which also heal SP). The Item Shop doesn't sell any of them at this point.
+
+1. Accept **"Living Conditions"** at the Quest Shop.
+2. Check your item bag now: anything that says it heals a % of HP counts.
+3. If you have none, **save this step for later** and hand one in when a chest, Bonus List or Item World floor gives you one.
+
+Done when: Sea Angel can be created at the Recruiter.
 :::
 
 ::::step{#011-episode-6-map-6-1 kind=story priority=required est=12m collects="char-zeroken"}
@@ -88,11 +97,11 @@ Done when: 6-3 is cleared. Its One Time Bonus is an Orb Scepter (Legendary).
 
 :::plan
 1. Hang back for a few turns: let the Lost Army and the Dragon Fang fight each other.
-2. Take the one path in; Movement +1 panels help.
+2. Take the one path in. The aqua panels give **Movement +1**.
 3. Use ranged attacks on the Fight Mistresses, then the Orc Captains, then the boss.
 :::
 
-Done when: 6-4 is cleared and :spoiler[Izuna] joins. Its One Time Bonus is a Magic Boost scroll. After the first clear, 6-4 has +50% EXP and HL symbols: a good levelling map later.
+Done when: 6-4 is cleared and :spoiler[Izuna] joins. Its One Time Bonus is a Magic Boost scroll. On later visits its aqua panels give **EXP +50%** and **HL +50%**: a good levelling map.
 ::::
 
 :::step{#011-episode-6-chara-world kind=achievement priority=recommended est=20m learn="hb:16-chara-world" achievement="gooooooaaaaaallllll"}
