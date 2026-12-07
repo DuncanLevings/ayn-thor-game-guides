@@ -7,10 +7,52 @@ est: 75m
 recommendedLevel: "20–40"
 ---
 
-Replaces the excluded Lv 99 trick: level on EXP panels at the story star setting.
+An optional levelling block before Episode 5. It levels on the early EXP-panel maps at your story star setting, instead of the excluded Lv 99 trick. Episode 5's maps start around Lv 20 before stars.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+::::step{#008-growth-1-exp-panels kind=grind priority=optional est=40m learn="hb:03-geo-panels,hb:13-cheat-shop" grants="Levels for the whole team, so Episodes 5–6 can run at 5★" ifSkipped="Play Episodes 5 and 6 at 3★ instead of 5★"}
+### Level on 2-1 and 2-5 at 3–5★
+Keep Enemy Strength at your story setting (3–5★).
 
-- Optional: level on the EXP-panel maps (2-1, 2-5) at 3–5★ — grind / optional — grants/ifSkipped/affects; verify time (owner timing)
-- Reincarnate the core team once — prep / recommended — learn hb:09-reincarnation
-- Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight — unlock / recommended — collects class-thief, class-archer, class-gunner, class-armor-knight, class-magic-knight
+**2-1 Companion Zone**: 2 Imps and 3 Zombies. A green **Enemy Boost +50%**, a yellow **Ally Boost +50%** and a **Null EXP +50%**.
+1. Break the Enemy Boost symbol first.
+2. Throw the EXP +50% symbol onto the panels where the enemies stand.
+3. Stack units into a **tower** (lift a unit onto another) with your toughest unit at the bottom, and use **tower attacks**.
+
+**2-5 Coffin of Spirits** (repeat visits): a Ghoul replaces the boss beside the 8 Zombies, and the old Enemy Level Up symbol becomes **EXP +50%**. Fight on its panels the same way.
+
+Alternate the two maps until the done condition.
+
+:::variant{when="mod:classic-enhanced"}
+CD5E removes EXP and HL from breaking Geo Symbols. The EXP +50% panel effect isn't confirmed either way; level the same way and watch the numbers.
+:::
+
+Done when: your 10 main units are **Lv 30** or higher.
+::::
+
+:::step{#008-growth-1-classes kind=unlock priority=recommended est=20m learn="hb:05-classes" collects="class-thief,class-archer,class-gunner,class-armor-knight,class-magic-knight" verify="What unlocks a class's Rank 2 and Rank 3 isn't sourced (relay R11). To be confirmed while playing"}
+### Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight
+These five quests have been at the **Quest Shop** since Episode 1. Each asks for certain classes at a certain rank.
+
+1. Check the **Recruiter** for which ranks of Fighter, Healer, Mage and Brawler you can create.
+2. Level a unit of each until **Rank 2** is open, then **Rank 3** for Fighter, Mage and Brawler.
+3. Turn in each quest once its classes are ready:
+   - **"Stealing Specialist"** (Thief): Brawler Rank 2.
+   - **"Hunter Intern"** (Archer): Fighter Rank 2 and Healer Rank 2.
+   - **"Seeking Partner"** (Gunner): Fighter Rank 2 and Mage Rank 2.
+   - **"Impregnable Guard"** (Armor Knight): Fighter Rank 3 and Brawler Rank 3.
+   - **"Magical Warrior"** (Magic Knight): Fighter Rank 3 and Mage Rank 3.
+
+Done when: all five classes can be created at the Recruiter.
+:::
+
+:::step{#008-growth-1-reincarnate kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="Permanent bonus stats for the reincarnated units" ifSkipped="Those units keep their levels; nothing else changes" verify="The bill's cost rules and the reincarnation screen's options aren't sourced (relay R11). To be confirmed while playing"}
+### Reincarnate two or three spare units
+Try reincarnation now on units you don't need in Episode 5, not on your main team.
+
+1. Save in your main slot.
+2. At the Strategy Assembly, propose the reincarnation bill for a spare unit that's well over Lv 30.
+3. On the reincarnation screen, spend its bonus points on its main stat.
+4. Level it back up on 2-1.
+
+Done when: two or three spare units have reincarnated.
+:::

@@ -19,6 +19,16 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress.
 - **Blocked**: none. Test: note item level and floor, clear a few floors, then compare Give Up, defeat and Gency on reloads of the same save.
 
+### 008-growth-1-classes
+- **Question**: What unlocks Rank 2 and Rank 3 of a generic class at the Recruiter?
+- **Tried**: Gamer Guides class pages (rank requirements only), Magic Game World, a Steam thread, the game's string table ("You have not reached the required Mastery Level!"), JobRank.dat (not decoded).
+- **Blocked**: Disgaea Wiki (402/verification), GameFAQs (403). Relay R11.
+
+### 008-growth-1-reincarnate
+- **Question**: How is the reincarnation bill's Mana cost worked out, what exactly carries over, and what options does the reincarnation screen give (class or rank change, bonus points per level)?
+- **Tried**: Gamer Guides (no reincarnation page; 404), a Steam thread (class ranks raise base stats at reincarnation), local research (aptitude +25% over 5 reincarnations; level-1 stat limit 1,500).
+- **Blocked**: Disgaea Wiki, GameFAQs. Relay R11.
+
 ## Resolved
 
 ### 007-episode-4-class-quests — 2026-12-06
