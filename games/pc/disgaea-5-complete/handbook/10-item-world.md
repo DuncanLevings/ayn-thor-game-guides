@@ -44,6 +44,25 @@ Every 10th floor has an Item Boss instead of a normal floor:
 
 The pattern repeats every 100 floors. Beating a boss also raises the item's stats.
 
+## Item routes
+
+At **Innocent Town** a Rabbit sets the item's **route**, which changes what turns up on the next floors:
+
+- **Normal Route**: no change.
+- **Item Enhance Route**: extra item levels as you clear floors.
+- **Innocent Enhance Route**: stronger Innocents. **Treasure Chest Route**: more chests. **Bonus Character Route**: more bonus characters.
+- **Mystery Room Route**: more [Mystery Rooms](hb:19-mystery-rooms).
+- **Invader Route**: invaders from another Netherworld become likely.
+
+Check the route each time you reach Innocent Town, and change it to suit your next floors.
+
+## Invaders
+
+Sometimes another Netherworld **invades** your floor: extra enemies appear at random spots on the map. On a normal route they tend to start after **floor 30**; the Invader Route brings them from floor 11. A Mystery Room Cheat Shop's **Lure Invaders** puts them on the next floor.
+
+- Invaders have **full stats**, while the floor's own enemies are weakened. Expect them to hit much harder than anything else on the floor.
+- Beat **every** invader and the game reports "Defeated all enemy Netherworld characters!". This repels the invasion, gives the item **Training Bonus**, and the first time earns "Netherworld War Victory!".
+
 ## Kill Bonus and Training Bonus
 
 - **Kill Bonus**: grows with every enemy you kill on the item's floors, more for stronger enemies. It raises the item's stats.
@@ -56,7 +75,7 @@ The pattern repeats every 100 floors. Beating a boss also raises the item's stat
 - Level the **weapons** your main attackers use first.
 - Keep Enemy Strength low (3–5★) for early runs; the floors get harder as the item levels.
 - **Subdue the Innocents** you meet on the floors ([Innocents](hb:11-innocents)): beating one doubles its bonus.
-- Mystery Rooms, Mr. Egg and invaders show up as you go deeper. The later phases cover them.
+- Mystery Rooms, Mr. Egg and invaders turn up as you go: see [Mystery Rooms](hb:19-mystery-rooms) and the sections above.
 
 :::variant{when="mod:classic-enhanced"}
 CD5E makes Item World enemies much tougher (6× HP and 2.5× DEF, RES and SPD compared with the base game), and Geo Symbols give no EXP or HL. Expect fewer floors per session.
