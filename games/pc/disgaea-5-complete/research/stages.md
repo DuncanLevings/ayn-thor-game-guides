@@ -192,7 +192,7 @@ Bill opens Martial Training Trial 2 (A: Trial 1 levels better).
 | 12-2 | Ghost Guardrail | Hitman Lv62, Zmeu Lv61 ×3, Orc Master Lv61 ×4, Spandule Lv61 ×3 | — | |
 | 12-3 | Scar of the Warriors | Rune Knight Lv62 ×2, Shooter Lv62 ×2, Succubus Lv62 ×2, Cath Palug Lv60–62 ×4, Tailring Lv60 ×3, Emerald Knight Lv58 ×4 | — | Long fight |
 | 12-4 | Brave Resistance | Lost Squad Member Lv63, Rune Knight Lv62 ×2, Emerald Knight Lv60 ×4, Zmeu Lv60 ×4, Spandule Lv60 ×4 | A Horseman (level not stated) | Leads straight into 12-5 |
-| 12-5 | Pride of a Rebel | Amphisbaena Lv65 (giant), Zmeu Lv65 ×2, Spandule Lv65 ×2, Orc Master Lv65 ×8 (F: Orc ×7, Imp ×2, Twin Dragon ×3 + giant) | — | First visit: you control only Killidia, who can act without limit (F). |
+| 12-5 | Pride of a Rebel | Amphisbaena Lv65 (giant), Zmeu Lv65 ×3, Spandule Lv65 ×2, Orc Master Lv65 ×7 (Draken70 + RenamonFOX; GG says 2 Zmeu/8 Orc) | — | First visit: you control only Killidia, who can act without limit (F). |
 
 ## Episode 13 — The Two Killias (area: Flowerful)
 

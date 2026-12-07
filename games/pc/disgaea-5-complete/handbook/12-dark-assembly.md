@@ -38,3 +38,10 @@ If a bill fails, you get three choices:
 | Train at Martial Training! (and the later trials) | 1,000+ | Training maps for levelling, from Episode 8. |
 
 Later bills (post-game maps, dispatch limit, Item Assembly stat bills) come up in the phases that use them.
+
+
+## Changing colors
+
+Pass **I Wanna Use Alternative Colors!** for **100 Mana**, then select a unit at the Assembly and choose **Change Colors** to confirm a preset. The preset changes themselves are free. The Quest Shop's **My Own Color** asks for **10 changes**; alternate two presets, then turn in the quest and check its completed entry before finishing the story.
+
+The quest unlocks **I Wanna Use More Precise Colors!** for **1,000 Mana**, enabling the more detailed color controls. A PC report describes the quest entry disappearing when that feature opens automatically in the post-game, so the route completes the quest during Episode 12.

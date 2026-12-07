@@ -51,6 +51,7 @@ The second chain builds on those:
 | Pirate | Space Pirates | Maid Rank 3, Gunner Rank 2 and Archer Rank 2 (one guide says 3) |
 | Sage | Clandestine Child | Magic Knight Rank 4 and Professor Rank 2 |
 | Dark Knight | Black Knight | Wrestler, Lady Samurai and Ninja, each Rank 2 |
+| Celestial Host | Celestial Messenger (Episode 12) | Magic Knight Rank 2 and Healer Rank 3 |
 
 Where guides disagree, aim for the higher rank: it satisfies both. Monster classes come from episode quests that ask for an item or a kill; each phase lists them.
 

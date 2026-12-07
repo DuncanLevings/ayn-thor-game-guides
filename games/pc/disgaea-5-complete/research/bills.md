@@ -32,7 +32,7 @@ Source: Disgaea Wiki (Fandom), "List of Disgaea 5 Bills" [S11d], read in full 20
 - **All Out Attack!**: after the story, 50,000. Dispatch limit is 20 for the next battle; used for Evil God, Damage-oholic and Baal. [S19] says 1,000,000 Mana instead. The owner first took 50,000 from a Google result, but the downloaded **Overlord `WishDataBase.dat` sets 1,000,000** [S30 A06]. Budget **1,000,000 under Overlord**; for vanilla the sources still conflict (wiki 50,000, [S19] 1,000,000), so **verify** the price in game. A different price in game gets corrected in the step.
 - **Dispatch limit +1 chain**, raising it to 11 → 15. Costs 1M → 2.5M → 5M → 7.5M → 9,999,999. The second needs Phantom Copies beaten. [S19] agrees on the costs (all 1% initial approval) and says the last one also needs the Carnage Dimension.
 - **Use Dual Magichange!**: after using Magichange 10 times.
-- Colour bills: I Wanna Use Alternative Colors! (100), and I Wanna Use More Precise Colors! (after the story, 1,000). They unlock the colour changes that the quest "My Own Color" counts; finish that quest before the story ends (`missables.md`).
+- Colour bills: I Wanna Use Alternative Colors! (100), and I Wanna Use More Precise Colors! (after My Own Color, 1,000; also available automatically after the story). They unlock the colour changes that the quest "My Own Color" counts; finish that quest before the story ends (`missables.md`).
 - One-battle boosts: Triple EXP! (5,000), Successful Praise! (×2 Mana), Charge Bonus Gauge!, Better Bonuses! (Bonus Rank +2), Friends For a Day!, Exceed the Limit! (unlimited Magichange, 50,000; Overlord data: 500,000 [S30]), Hog All EXP!, Welcome Party!
 
 ## Item Assembly bills (per item)

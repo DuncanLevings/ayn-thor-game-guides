@@ -48,7 +48,7 @@ This map's **Netherworld Effect** cuts your accuracy by 20% all the time. Summon
 
 :::plan
 1. Attack until the **Bonus Gauge** has at least one bar.
-2. Pick a unit and choose the Netherworld summon command ("Summon your Netherworld and fight the enemy's"). It uses one Bonus Gauge bar.
+2. Press **Y** for the battle menu → **Summon**. It uses one Bonus Gauge bar.
 3. Then go after the Snipers first, and attack the Coral Knights directly or with area attacks so their guard doesn't protect the others.
 :::
 

@@ -23,3 +23,6 @@ Sources read today [S10]: Gamer Guides Episode 7 walkthrough (two fetches, verba
 - GG's 7-3 symbol table is internally odd (Null = Recovery 20%), so the step names only the effects, not colours.
 - One Time Bonuses for Ep 7 maps: not in GG; left out (not a 100% item).
 - 6-6: GG lists Chunin ×3, stages.md A ×4 → step says 4 (two sources earlier); Exorcists first, Feint Chunin from range, Drumdawn twin attacks if stationary, Feather Token +20%. Quest #004 after #003 (R04 F1.84). Placed after the boss: one-time map that stays until cleared (stages.md), so not missable.
+
+## Episode12 follow-up (2026-12-07)
+[S63] explicitly places Summon in the global battle menu (PS Triangle / Xbox Y). Replaced the earlier inference that it was a selected unit command; handbook17 updated too. The one-bar cost and effect replacement remain confirmed.

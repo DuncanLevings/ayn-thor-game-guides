@@ -114,3 +114,6 @@ A post-game rebalance: fewer shortcuts, harder Item World, more distinct classes
 ## Achievements under mods
 
 No source says. Steam achievements are awarded through the Steam API from inside the game process, which none of these mods claim to disable, so they **probably still unlock**. **verify** per mod by unlocking one early achievement with each mod active.
+
+## Episode 11 bill check (2026-12-07)
+Overlord V3 **Recruit Berserk Usalia** costs **5,000 Mana** (WishDataBase row1049). The author config gives level60 and the post-Toto Bunny Castle condition. Do not apply the10-Mana price of the other imported-unit bills to this recruit. Both mods retain the Second Trial bill at5,000 Mana. Source: [S62].

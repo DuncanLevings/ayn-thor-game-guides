@@ -44,3 +44,12 @@ Story **Combo Skills** are a third mechanic, unlocked in Episode 9: place the re
 - Walking units in a straight line toward enemies with line attacks.
 - Leaving the healer at the edge of an enemy's reach. Throw them back instead.
 - Forgetting the Base Panel: a beaten-up unit can step back onto it and be replaced.
+
+
+## Explosions
+
+Prinnies with **Explosive Body** explode when thrown. A monster's Evility can transfer through Magichange, so an enemy holding a Prinny weapon may explode when thrown too. Bomb barrels can set off other nearby barrels: keep allies out of a clustered pile before attacking or triggering it.
+
+## Healing Undead
+
+Inspect an enemy's Evilities first. **Undead** reverses healing magic: a healing spell damages that unit instead of restoring HP. A unit's class name alone does not prove it has this effect. To use it, choose your healer's **Special → Heal** (or another healing spell), target the enemy and Execute. Keep the healer's action for your own party if someone needs urgent recovery.

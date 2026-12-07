@@ -4,6 +4,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Open
 
+### 019-episode-11-prep (difficulty calibration)
+- **Question**: Does the approved hybrid increase to 7★ keep Episode 11 comfortable after the optional First Trial levelling?
+- **Tried**: the three Episode 11 walkthroughs describe default-strength enemies; difficulty.md synthesizes the owner's 5–10★ story preference but no source tests this exact team/mod at 7★. Step retains 6★ if Episode 10 was difficult, or 5★ when levelling was skipped.
+- **Blocked**: none. Only play on the owner's team/setup can calibrate this target.
+
 ### 000-setup-overlord (device test only)
 - **Question**: Does Overlord V3's `dinput8.dll` hook load under GameNative on the Thor (proton arm64ec + FEXCore)?
 - **Tried**: the install route and DLL override are confirmed from GameNative 1.4.1's source [S38]. No report of this mod running under GameNative or Winlator was found.

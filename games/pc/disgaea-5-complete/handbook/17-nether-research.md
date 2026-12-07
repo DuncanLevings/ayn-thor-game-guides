@@ -29,7 +29,7 @@ Discovered Netherworlds go into the index. Some targets come from it:
 
 ## Your Netherworld in battle
 
-From Episode 7 the **Netherworld Edit Shop** lets you rebuild your pocket Netherworld and move its NPCs around. In battle, a unit can **summon your Netherworld** for one Bonus Gauge bar. It replaces the map's Netherworld Effect with yours, or with none if your Netherworld has no Effect, so it's a quick way to switch off a harmful one. The first summon earns "Netherworld in My Pocket".
+From Episode 7 the **Netherworld Edit Shop** lets you rebuild your pocket Netherworld and move its NPCs around. In battle, once the **Bonus Gauge reaches 1**, press **Y** to open the battle menu and choose **Summon**. This summons your Netherworld for **one Bonus Gauge bar**. It replaces the map's Netherworld Effect with yours, or with none if your Netherworld has no Effect, so it's a quick way to switch off a harmful one. The first summon earns "Netherworld in My Pocket".
 
 ## Citizens
 

@@ -36,3 +36,15 @@ Many maps have coloured floor tiles (**Geo Panels**) and pyramid-shaped objects 
 - Breaking a symbol on a panel of its own colour, which does nothing.
 - Leaving an Enemy Boost or level-up symbol in place "for later". A **Clone** symbol under enemies is the same trap: the copies keep coming until it breaks.
 - Forgetting that effects work for enemies as well: Recovery or Invincible panels under the enemy make the fight long.
+
+
+## Restricted panels
+
+**Silence** prevents spell use on its panels; normal weapon attacks still work. Bring a ranged weapon when a symbol must be attacked from inside a Silence area. **No Lifting** restricts Lift on the affected area; walk to clear ground or remove its symbol before depending on a throw.
+
+The symbol's colour and its panel colour are different things. A green Silence symbol may be standing on **blue** panels: removing that symbol changes the blue area. Move allies off the affected panels before triggering a colour chain.
+
+
+## Jump panels
+
+**Jumping Power +50%** increases a unit's Jump when it **starts its turn** on the affected panels. Moving onto yellow halfway through a turn is not enough: stop there, then use the boost next turn. The unit's ordinary Jump still matters; equipment such as shoes raises it before the panel multiplier.
