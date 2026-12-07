@@ -134,7 +134,9 @@ Get explicit approval. Adjust and re-present if asked.
    - For every planned step, confirm the facts the self-sufficiency rule needs (`writing-style.md`): exact location or menu path, names, numbers, costs, done condition. Two sources for anything that changes what the player does (`research-and-sourcing.md` → Verification).
    - Check each active mod's changes against the phase.
    - Anything new goes into the phase stub and the research files first. If it changes the route or another phase, tell the owner before writing.
+   - Before marking anything `verify`, try to settle it through more sources, the game's own files, mod files and the runtime's sources (`research-and-sourcing.md` → Settle it before flagging it). Flag only what's left.
    - Blocked sources: write a relay request and flag it to the owner. Write the phase only once they're resolved, or mark the affected steps `verify` and say so.
+   - Every remaining `verify` ends "To be confirmed while playing" and goes into `research/to-confirm.md`, so the owner can hand the list to another agent to settle.
 3. Write phases in order, **one or a few per session**. Update `writtenThrough` and set `status: "in-progress"`.
 4. Follow `writing-style.md` and `content-schema.md` exactly.
 5. Fill the `coverage.json` step mappings as you go.
@@ -155,7 +157,7 @@ Before setting `status: "complete"`:
 - [ ] Every missable has `missable=` and sits before its deadline
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
-- [ ] `verify` flags are listed in a summary for the owner
+- [ ] Every `verify` flag was researched first (game files, mod files and sources tried) and is listed in `research/to-confirm.md`
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content
 - [ ] No text recommends save states, load states or rewind; every retry says how to soft reset and which save to load; emulated games have the lockdown and clean-exit steps in `00-setup`
@@ -164,5 +166,6 @@ Before setting `status: "complete"`:
 ## Extending or correcting a guide later
 
 - Owner feedback from play ("step X was wrong") → fix the text, remove `verify` if now confirmed, keep the ID.
+- Another agent settles items in `research/to-confirm.md` → check its sources, update the steps, remove `verify`, and move the items to Resolved.
 - Owner confirms Thor performance → update `thor.compat` and `thor.verified`, then adjust `00-setup`.
 - New DLC/patch/mod → append phases or add steps with new IDs. Never renumber existing IDs.

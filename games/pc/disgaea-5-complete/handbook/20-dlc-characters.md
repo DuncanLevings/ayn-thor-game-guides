@@ -9,13 +9,16 @@ Disgaea 5 Complete includes every piece of the original game's DLC: guest charac
 
 ## What it is
 
-- **Join at once**: Girl Laharl, Metallia, Nisa and five Prinny variants. They come from the base's **Special Content Shop**.
-- **Extra generic classes**: Kunoichi, Sorcerer and Celestial Hostess, created at the Recruiter like any other class.
-- **Eight bonus scenarios** of 3 maps each, picked at the **Dimensional Prinny**. Clearing all three maps of a scenario recruits its characters.
-- **Pleinair** joins through three Dark Assembly bills (100, 1,000 and 10,000 Mana) once the Assembly is open.
+Everything comes from the base's **Special Content Shop**, under **Receive**. It's all free: each entry is just marked Received or Not Received.
+
+- **Join at once**: Girl Laharl, Metallia, Nisa, Magical Prinny and eight Helper Prinnys.
+- **Gift of Hell**: 1,000,000 HL, a big head start on gear.
+- **Extra generic classes**: claim Kunoichi, Sorcerer and Celestial Hostess, then create them at the Recruiter like any other class.
+- **Eight bonus scenarios** of 3 maps each. Claiming one adds its Netherworld at the **Dimension Guide**. Clearing all three maps of a scenario recruits its characters.
+- **Pleinair**: pass three Dark Assembly bills (100, 1,000 and 10,000 Mana) once the Assembly is open, then claim her in the shop.
 
 :::variant{when="mod:classic-enhanced"}
-**CD5E** replaces the Prinny variants in the Special Content Shop with six alternate forms: Pure Flonne, Tyrant Valvatorez, Awakened Killia, Awakened Usalia, an alternate Rozalin and Pricurry. They arrive holding monster weapons; unequip those straight away, or the game can softlock. They share their normal forms' stats, so none is required for strength.
+**CD5E** puts six alternate forms into the Special Content Shop's Prinny slots: Pure Flonne, Tyrant Valvatorez, Awakened Killia, Awakened Usalia, an alternate Rozalin and Pricurry. Some slots may still show a Helper Prinny name, so claim every character entry. They arrive holding monster weapons; unequip those straight away, or the game can softlock. They share their normal forms' stats, so none is required for strength.
 :::
 
 Guests are full units: they level, reincarnate and go to Chara World like anyone else. They count toward the 100% character list.

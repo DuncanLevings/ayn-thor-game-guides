@@ -39,3 +39,12 @@ Sources re-read: stages.md Ep 1 (A + B), Gamer Guides Episode 1 page [S10] and L
 ## Result
 
 Written. `verify`: Special Content Shop wording/cost, DLC classes location, CD5E shop. Route change: Iron Fist moves to Episode 3 (no owner decision needed; it's forced by the unlock).
+
+## Follow-up research, 2026-12-06 (resolving the verify flags)
+
+- Decoded the game database from the CD5E zip [S35]. The Special Content Shop list is a free claim list ("Receive special content that you can use right away"; entries are Received or Not Received). Entries: weapon starter set, 8 scenarios (each "adds a Netherworld at the Dimension Guide"), Girl Laharl, Nisa, Metallia, Pleinair ("Complete DLC Bonus"), Kunoichi, Sorcerer and Celestial Hostess ("can now be recruited"), 9 Prinny slots (vanilla: Magical Prinny plus 8 Helper Prinnys), and Gift of Hell (1,000,000 HL). TV Tropes [S37] also gives the 1M HL bag. Pleinair's bills finish with "You are now able to make Pleinair an ally at the Special Content Shop".
+- CD5E: slot 1 is relabelled Pure Flonne; the other Prinny slots keep their labels, so the guide says to claim every character entry.
+- The handbook said "five Prinny variants"; the data shows nine. Fixed.
+- Options order from the string table: Text speed, Auto-Scroll, Auto-Scroll Speed, **Voice Language**, BGM, SFX, Event, Voice Volume, Save Icon, **Autosave** (saves when returning to base), Network.
+- GameNative file access: PR 1992 [S36] adds Export Files and Import Files with folder shortcuts and Replace existing files; it can't copy folders. This is a single source, so those steps stay `verify` and are listed in `research/to-confirm.md`.
+- Blocked during this pass: Neoseeker DLC FAQ (403), Disgaea Fandom (402). Not needed after the data decode, so no relay was written.

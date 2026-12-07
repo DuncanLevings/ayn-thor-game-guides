@@ -19,7 +19,7 @@ GameNative runs Steam games on Android and has the only direct Thor reports for 
 Done when: Disgaea 5 Complete shows as installed in GameNative.
 :::
 
-:::step{#000-setup-container kind=prep priority=required est=10m verify="Setting names come from shared Thor configs on GameNative's compatibility list, not from the app's screens; check the labels on device"}
+:::step{#000-setup-container kind=prep priority=required est=10m verify="Setup guides confirm the Edit container tabs (General, Graphics, Environment, Advanced) and the Graphics driver label. The other labels come from the shared Thor configs, not the app's screens, so they may read differently. To be confirmed while playing"}
 ### Match the container to the working Thor setup
 Three Thor players rated the game 5/5 at about 60 FPS with these settings. GameNative may already apply them as a known config.
 
@@ -32,43 +32,43 @@ Three Thor players rated the game 5/5 at about 60 FPS with these settings. GameN
    - **Steam Input**: off. The game supports controllers natively.
    - **CPU cores**: leave all 8 selected.
    - **Launch arguments**: `-windowed -noborder`. Fullscreen got stuck for one Thor player; borderless avoids it.
-3. Optional: add the environment variable `DXVK_FRAME_RATE=60`. The game is capped at 60 FPS anyway; this just steadies frame pacing.
+3. Optional: on the **Environment** tab, add the variable `DXVK_FRAME_RATE=60`. The game is capped at 60 FPS anyway; this just steadies frame pacing.
 
 Done when: the settings match the list and are saved.
 :::
 
-:::step{#000-setup-skip-intro kind=prep priority=required est=10m verify="How to edit a file inside the GameNative container isn't documented; check the container menu for a file browser or Wine desktop"}
+:::step{#000-setup-skip-intro kind=prep priority=required est=10m verify="Only one source, the GameNative pull request that added Import/Export Files (merged September 2026), describes these menus. To be confirmed while playing"}
 ### Turn off the intro movie
 Two Thor players could only start the game with the intro movie off. Without it, the game can hang on a black screen after the logos.
 
 1. Launch the game once so it creates its settings folder. If it hangs on a black screen, close it from GameNative.
-2. Open the container's files (look for a file manager or Wine desktop option in the container menu).
-3. Go to `C:\users\<name>\AppData\Roaming\Nippon Ichi Software, Inc\Disgaea 5 Complete\<number>\` and open `config.ini`.
-4. Set `SkipMovie=1` and save the file.
+2. In the game's menu in GameNative, choose **Export Files**. Use the **AppData / Roaming** shortcut, open `Nippon Ichi Software, Inc\Disgaea 5 Complete\<number>\`, tick `config.ini` and export it. It lands in `Download/GameNative/<game name>/` on the Thor.
+3. Open that copy in any Android text editor, set `SkipMovie=1` and save.
+4. Choose **Import Files**, pick the edited `config.ini`, go back to the same folder through **AppData / Roaming**, tick **Replace existing files** and import.
 5. Launch again.
 
 Done when: the game reaches the title screen.
 :::
 
-:::step{#000-setup-overlord kind=prep priority=required est=20m when="mod:overlord-v3" verify="Installing loose mod files and a DLL override through GameNative is untested; check that the mod loads"}
+:::step{#000-setup-overlord kind=prep priority=required est=20m when="mod:overlord-v3" verify="No source documents a DLL override in GameNative. Import Files can't copy folders, so the plugins and mods folders depend on the per-game mod import. To be confirmed while playing"}
 ### Install Overlord Edition V3
 The mod loads through its own `dinput8.dll`, and Wine ignores that file unless told to use it.
 
 1. Use your own copy of the **Overlord Edition V3** zip (the old Steam guide link is gone).
 2. In GameNative, import the mod files into Disgaea 5 Complete's game folder (the per-game **Mods** import in 1.1.1+): `dinput8.dll`, `d5_runtime_core.dll`, the `plugins` folder and the `mods` folder, keeping the folder layout from the zip.
-3. In **Edit container**, add the environment variable `WINEDLLOVERRIDES=dinput8=n,b`.
+3. In **Edit container → Environment**, add the variable `WINEDLLOVERRIDES=dinput8=n,b`.
 4. Optional: to see the intro movie again, set `MovieType=1` in `config.ini`. The mod fixes the movie only in that mode. If the game hangs, put `SkipMovie=1` back.
 5. Launch and load into the base.
 
 Done when: an Overlord-only feature shows up, such as **Return to Stage Select** in the battle menu of the first map.
 :::
 
-:::step{#000-setup-cd5e kind=prep priority=required est=15m when="mod:classic-enhanced"}
+:::step{#000-setup-cd5e kind=prep priority=required est=15m when="mod:classic-enhanced" verify="Import Files comes from one source (GameNative pull request 1992). To be confirmed while playing"}
 ### Install Classic Disgaea 5 Enhanced and start fresh
 CD5E only works on a new save, and this guide keys progress per game, so clear the guide's progress too.
 
 1. In this guide: **Settings → Backup → Export**, then **More → Game settings → Reset progress for this game**. Then set **Classic Disgaea 5 Enhanced** as the active mod in **More → Game settings**.
-2. Copy the mod's `disgaea5.exe` over the game's, and its `database_0.dat` over `Data/Database/database_0.dat`, using the same file access as the movie fix.
+2. In GameNative, use **Import Files** with **Replace existing files** ticked: put the mod's `disgaea5.exe` in the **Game Directory**, and its `database_0.dat` in the game directory's `Data/Database` folder.
 3. Start a **new game**. Never load a vanilla or Overlord save with CD5E installed.
 
 To remove the mod later: delete the two files and verify the game files in Steam.
@@ -76,10 +76,10 @@ To remove the mod later: delete the two files and verify the game files in Steam
 Done when: the new game starts with the mod's files in place.
 :::
 
-:::step{#000-setup-options kind=prep priority=required est=5m verify="The voice option's position comes from one Steam thread"}
+:::step{#000-setup-options kind=prep priority=required est=5m}
 ### Set Japanese voices and the display
-1. On the title screen, open **Options** (or **Settings**).
-2. The first entry is the voice language: set it to **Japanese**. Text stays English.
+1. On the title screen, open **Options**.
+2. Scroll to **Voice Language** (just below Auto-Scroll Speed, above BGM Volume) and set it to **Japanese**. Text stays English.
 3. Leave the display in the borderless window from the launch arguments. Don't switch between windowed and fullscreen in-game; switching can freeze the game under Wine.
 
 Done when: a character speaks in Japanese with English text on screen.

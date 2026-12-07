@@ -78,7 +78,20 @@ For every game (and every mod the owner chose):
 ## Verification
 
 - A fact that changes what the player does (requirements, missable deadlines, unlock conditions, stat targets) needs **two independent sources**, or one official source.
-- If sources conflict, or you only have one weak source: write the most likely version, add `verify="<what's uncertain>"` to the step, and note the conflict in `sources.md`.
+- If sources conflict, or you only have one weak source: write the most likely version, add `verify="<what's uncertain>"` to the step, and note the conflict in `sources.md`. First work through "Settle it before flagging it" below.
+
+### Settle it before flagging it
+
+`verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. Before adding one, try every route that applies:
+1. **More sources.** Search further: other sites, other-version sources (marked as such), videos and their transcripts.
+2. **The game's own files.** Data tables, string lists, menus and config keys in the game's data or executable often settle names, menu order, costs and unlock text. Decode them if needed, and keep the decoded files out of the repo. Write original text; never copy data wholesale into a pack.
+3. **Mod files.** Each chosen mod's readme, changelog, configs and data tables.
+4. **Runtime or tool sources.** The emulator's or Windows layer's docs, source code, issues and pull requests.
+
+Record what you tried in the phase notes. Flag `verify` only when nothing settles the fact. Then:
+- End the `verify` text with **"To be confirmed while playing"**, after saying what's uncertain and what was tried.
+- Add the item to the pack's `research/to-confirm.md`: step ID, the open question, what was tried, and which sources were blocked. The owner may give this list to another agent (such as Codex) to settle before playing. When an item is settled (by that agent, a relay or the owner), update the step, remove `verify`, and move the item to the file's Resolved section with its source.
+- This applies to blocked sources too: write the relay request (Blocked sources above), flag the step, and list it in `to-confirm.md`.
 - Never fill gaps from memory alone for niche specifics (exact numbers, recruitment conditions). If you can't confirm it, flag it.
 - Efficiency claims ("fastest method") need a source or must be phrased as a recommendation.
 - **Classify every fastest method** against the exploit policy (AGENTS.md → Fixed decisions): is it a bug or exploit (a glitch, a patched or patch-worthy behaviour), or an intended system? Record the evidence for that call in the research notes. Intended systems are routed without asking; possible bugs go to the owner.

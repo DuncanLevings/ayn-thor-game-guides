@@ -20,30 +20,31 @@ Every episode puts three chests around the base, holding HL or an item suited to
 Done when: all three are open.
 :::
 
-:::step{#001-episode-1-dlc-units kind=recruit priority=recommended est=5m learn="hb:20-dlc-characters" collects="dlc-female-laharl,dlc-metallia,dlc-nisa" verify="The shop's menu wording and any HL cost aren't confirmed for the PC version"}
-### Claim the guest units at the Special Content Shop
-Complete includes all DLC, and these three join straight away.
+:::step{#001-episode-1-dlc-units kind=recruit priority=recommended est=5m learn="hb:20-dlc-characters" collects="dlc-female-laharl,dlc-metallia,dlc-nisa"}
+### Claim the guest units, HL and scenarios at the Special Content Shop
+Complete includes all DLC. Everything in this shop is free: each entry is simply marked Received or Not Received.
 
-1. Talk to the **Special Content Shop** NPC at the base.
-2. Take **Girl Laharl**, **Metallia** and **Nisa**. The Prinny variants are optional; take them if they're free.
-3. Equip each with the best weapon you have.
+1. Talk to the **Special Content Shop** NPC at the base and choose **Receive**.
+2. Claim **Girl Laharl**, **Metallia** and **Nisa**. Each joins at once.
+3. Claim **Gift of Hell**: **1,000,000 HL**. Spend it on the best weapons and armor the shops sell for your whole team.
+4. Claim the eight **Scenario** entries. Each adds a Netherworld at the Dimension Guide; the guide schedules when to play them.
+5. Claim the nine **Prinny** entries too (Magical Prinny and the eight Helper Prinnys). They're optional units but cost nothing.
+6. Leave **Pleinair** for now: she needs three Dark Assembly bills first.
 
-Done when: Girl Laharl, Metallia and Nisa are in your roster.
+Done when: everything except Pleinair shows as Received.
 :::
 
-:::step{#001-episode-1-dlc-classes kind=unlock priority=recommended est=2m learn="hb:20-dlc-characters" collects="class-kunoichi,class-sorcerer,class-celestial-hostess" verify="One source puts these at the Recruiter from the start, another at the DLC NPC"}
-### Check the DLC classes are available
-1. After clearing 1-1, open the **Recruiter** and look through the class list for **Kunoichi**, **Sorcerer** and **Celestial Hostess**.
-2. If they're missing, check the Special Content Shop for an option that adds them.
+:::step{#001-episode-1-dlc-classes kind=unlock priority=recommended est=2m learn="hb:20-dlc-characters" collects="class-kunoichi,class-sorcerer,class-celestial-hostess"}
+### Claim the three DLC classes
+1. In the same **Special Content Shop** list, claim **Kunoichi**, **Sorcerer** and **Celestial Hostess**. The game confirms each one "can now be recruited".
+2. They then appear at the **Recruiter** (which opens after 1-1). You don't need to create any of them yet.
 
-You don't need to create any of them yet.
-
-Done when: all three show up in the Recruiter's list.
+Done when: all three show as Received.
 :::
 
-::::step{#001-episode-1-cd5e-shop kind=recruit priority=required est=10m when="mod:classic-enhanced" collects="cd5e-tyrant-valvatorez,cd5e-pure-flonne,cd5e-awakened-killia,cd5e-usalia-variant,cd5e-rozalin,cd5e-pricurry" verify="The mod doesn't state their price or unlock condition"}
+::::step{#001-episode-1-cd5e-shop kind=recruit priority=required est=10m when="mod:classic-enhanced" collects="cd5e-tyrant-valvatorez,cd5e-pure-flonne,cd5e-awakened-killia,cd5e-usalia-variant,cd5e-rozalin,cd5e-pricurry"}
 ### Recruit the six CD5E shop characters
-1. At the **Special Content Shop**, recruit **Pure Flonne**, **Tyrant Valvatorez**, **Awakened Killia**, **Awakened Usalia**, the alternate **Rozalin** and **Pricurry**. If some aren't offered yet, check again after each episode.
+1. CD5E puts **Pure Flonne**, **Tyrant Valvatorez**, **Awakened Killia**, **Awakened Usalia**, the alternate **Rozalin** and **Pricurry** into the Special Content Shop's Prinny slots. They're free like everything else there. Claim **every character entry**: the first slot reads "Pure Flonne", but the others may still show their old **Helper Prinny** names.
 2. Right away, open each one's **Equip** screen and **remove the monster weapon** they arrive with. Leaving it on can softlock the game.
 
 ::callout[Do step 2 before your next battle.]{type=warn}
