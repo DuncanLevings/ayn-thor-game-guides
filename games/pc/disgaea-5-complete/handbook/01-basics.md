@@ -8,7 +8,7 @@ Disgaea 5 is a grid-based tactics RPG about absurd numbers: levels go to 9999 an
 
 ## Controls & UI
 
-The game shows a button prompt for every action, so learn the few that aren't obvious. The Thor uses Xbox-style face buttons; with Steam Input off, the game reads them as an Xbox pad.
+The game shows a button prompt for every action, so learn the few that aren't obvious. With Steam Input off, the game reads the Thor as an Xbox pad, and this guide uses the game's **Xbox button names**. By position: **A** is the bottom face button, **B** the right one, **X** the left one and **Y** the top one. A stock Thor prints Nintendo-style letters, so those are printed **B**, **A**, **Y** and **X**. If you've remapped buttons, go by the prompts the game shows.
 
 **At the base (Pocket Netherworld)**
 

@@ -13,8 +13,8 @@ Blocked: GameFAQs Draken70 item list and walkthrough (403 to the agent fetcher, 
 - Interrogation Room after 3-2 (stages.md). Capture explained on 3-3, Squad Attacks on 3-4 (stages.md).
 
 ## Quests
-- **Secret to Jiggling** (Sludge): Unopened Soda (GG Sludge page). The game text doesn't name the item. Where to buy one this early: not found. gap-pass.md notes Soda is a buyable food item, but no shop rank is sourced; item.dat's record layout (1,120 bytes per item) wasn't decoded far enough to read rank or price. `verify`, listed in to-confirm.
-- **Let's Dance** (Undead): any ATK monster weapon (GG Undead page). Jellyfish Stinger is 3-4's first-clear reward (stages.md source B) and a Wpn-Monster (item.dat category string).
+- **Secret to Jiggling** (Sludge): Unopened Soda (GG Sludge page). The game text doesn't name the item. Where to buy one this early: not found. gap-pass.md notes Soda is a buyable food item, but no shop rank is sourced; item.dat's record layout (1,120 bytes per item) wasn't decoded far enough to read rank or price. Settled by Codex [S40]: Item Shop, Product Rank 0, 40 HL. No `verify`.
+- **Let's Dance** (Undead): any ATK monster weapon (GG Undead page). Paw Gloves, Weapon Shop Product Rank 0, 80 HL (Codex [S40]). The Jellyfish Stinger on 3-4 is a One Time Bonus (Bonus Gauge at 9), not a guaranteed first-clear item, so the step doesn't rely on it.
 - **Throwing Overlord!** (Logan): 1-6, one-time map (stages.md, quests.md).
 
 ## Maps
@@ -23,7 +23,7 @@ Blocked: GameFAQs Draken70 item list and walkthrough (403 to the agent fetcher, 
 - 3-5 Fiendish Dance Floor: locked until the Gate Key reaches floor 10. Moved to phase 005 (route skeleton).
 
 ## Achievements
-- **Love With an Iron Fist**: Life Support Unit at squad level 3 enables a base attack (game string "Perform the attack enabled by the Life Support Unit", and "Punch"). The button isn't confirmed (a trophy snippet says Square → X on Xbox layout). `verify`.
+- **Love With an Iron Fist**: Life Support Unit at squad level 3 enables a base attack (game string "Perform the attack enabled by the Life Support Unit", and "Punch"). Square on PlayStation (Codex [S40], three guides) → Xbox X, the left face button, printed Y on a stock Thor. No `verify`. Handbook 01 now explains Xbox names vs the Thor's printed letters.
 - **Netherworld Solutions**: Persuade By Force after a failed bill (game strings, bills.md). Step tells the player to check the senators' levels first and wait if they're too high.
 
 ## Route changes

@@ -44,12 +44,14 @@ At the **Squad Shop**, choose **Organize Squad**:
 Done when: all three squads have members.
 :::
 
-:::step{#004-episode-3-class-quests kind=unlock priority=recommended est=10m collects="class-sludge,class-undead" verify="No source says where to buy an Unopened Soda this early; GameFAQs item lists are blocked. To be confirmed while playing"}
+:::step{#004-episode-3-class-quests kind=unlock priority=recommended est=10m collects="class-sludge,class-undead"}
 ### Unlock the Sludge and Undead classes
-Both quests are new at the **Quest Shop**.
+Both quests are new at the **Quest Shop**. The two items cost 120 HL together and are sold from the start.
 
-1. **"Secret to Jiggling"** (Sludge): hand in an **Unopened Soda**. Check the Item Shop for one. If it isn't stocked yet, leave the quest open and check again after each episode's "Better Items at the Store!".
-2. **"Let's Dance"** (Undead): hand in **any monster weapon that raises ATK**. If the Weapon Shop has none, use the **Jellyfish Stinger** from 3-4's first-clear reward.
+1. Buy an **Unopened Soda** at the Item Shop (40 HL). Don't use it: using it turns it into an Opened Soda.
+2. Buy **Paw Gloves** at the Weapon Shop (80 HL), from the **ATK** monster weapons (not the INT ones).
+3. Accept **"Secret to Jiggling"** and hand in the Soda. Sludge unlocks.
+4. Accept **"Let's Dance"** and hand in the Paw Gloves. Undead unlocks.
 
 Done when: Sludge and Undead can be created at the Recruiter.
 :::
@@ -63,7 +65,7 @@ Done when: Sludge and Undead can be created at the Recruiter.
 3. Lure the Alraunes out one or two at a time instead of walking into the group.
 4. Let Zeroken soak hits while you clean up.
 
-Done when: 3-1 is cleared. The first-clear reward is a Poison Vaccine scroll.
+Done when: 3-1 is cleared. Its [One Time Bonus](hb:02-battle) (clear with the Bonus Gauge at 9) is a Poison Vaccine scroll.
 :::
 
 :::step{#004-episode-3-map-3-2 kind=story priority=required est=10m}
@@ -74,7 +76,7 @@ A Fighter and a Lady Fighter (Lv 12) by your Base Panel, 8 Catsabers and 5 Misch
 2. Bring out a sturdy unit to lure the Catsabers off their rafts and out of the poison.
 3. Reach the Mischiefs across the water by raft, or by throwing units across.
 
-Done when: 3-2 is cleared and the Interrogation Room opens. The first-clear reward is a Bardiche (a Legendary spear; keep it).
+Done when: 3-2 is cleared and the Interrogation Room opens. Its One Time Bonus is a Bardiche (a Legendary spear; keep it).
 :::
 
 :::step{#004-episode-3-map-3-3 kind=story priority=required est=10m learn="hb:14-prisoners-extracts"}
@@ -87,7 +89,7 @@ Done when: 3-2 is cleared and the Interrogation Room opens. The first-clear rewa
 
 If an enemy surrenders at the end, the Cheat Shop gains a **No Surrender** toggle.
 
-Done when: 3-3 is cleared. The first-clear reward is a Longbow (Legendary).
+Done when: 3-3 is cleared. Its One Time Bonus is a Longbow (Legendary).
 :::
 
 :::step{#004-episode-3-map-3-4 kind=story priority=required est=12m learn="hb:03-geo-panels"}
@@ -100,7 +102,7 @@ Done when: 3-3 is cleared. The first-clear reward is a Longbow (Legendary).
 
 The game explains **Squad Attacks** here: a captain in Revenge Mode can use one, once per map.
 
-Done when: 3-4 is cleared. The first-clear reward is a **Jellyfish Stinger** (see the Undead step).
+Done when: 3-4 is cleared. Its One Time Bonus is a Jellyfish Stinger (Legendary).
 :::
 
 :::step{#004-episode-3-interrogate kind=prep priority=recommended est=5m learn="hb:14-prisoners-extracts"}
@@ -111,12 +113,13 @@ Done when: 3-4 is cleared. The first-clear reward is a **Jellyfish Stinger** (se
 Done when: the Life Support Unit is squad level 3.
 :::
 
-:::step{#004-episode-3-iron-fist kind=achievement priority=optional est=5m achievement="love-with-an-iron-fist" verify="The base punch is on the controller's attack button; which Thor button that is isn't confirmed (one source says Square, which is X on an Xbox layout). To be confirmed while playing"}
+:::step{#004-episode-3-iron-fist kind=achievement priority=optional est=5m achievement="love-with-an-iron-fist"}
 ### Earn Love With an Iron Fist
-With the Life Support Unit at squad level 3, units walking around the base can punch.
+With the Life Support Unit at squad level 3, your character can **Punch** at the base.
 
-1. Stand next to any base NPC or ally.
-2. Press the punch button (likely **X**) **100 times**. Count isn't shown; keep going until the achievement pops.
+1. Stand facing any base NPC or ally.
+2. Punch with **X**, the **left** face button (printed **Y** on a stock Thor). Do it **100 times**; the same NPC every time is fine. No counter is shown; keep going until the achievement pops.
+3. If you've remapped the controls, use whatever button the game shows for the Life Support Unit attack.
 
 Done when: "Love With an Iron Fist" unlocks.
 
