@@ -2,7 +2,7 @@
 id: 13-cheat-shop
 title: "Cheat Shop"
 summary: "Resource multipliers, Cheat Points and Enemy Strength (the difficulty dial)."
-firstSeen: 04-episode-3
+firstSeen: 004-episode-3
 ---
 
 <!-- Stage 3 stub: planned sections. -->

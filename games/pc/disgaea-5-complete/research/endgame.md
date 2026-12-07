@@ -4,6 +4,7 @@
 
 | Target | Value | Source |
 |---|---|---|
+| Team | 5 attackers (every target below) + 5 supports (Celestial Host, Chimera, Professor, Maid, Christo: Lv 9999, one stat cycle, role Evilities) + a Lv 9999 bench for 20-unit fights. Owner decision 2026-12-06 | [S10][S22][S24] |
 | Character level | 9999 (achievement "Where the Levels End") | [S9] |
 | Base stats | 20M: training pool 10M + extract pool 10M (separate caps) | [S10][S12][S27] |
 | Total stats | about 40M endgame-ready [S10]; up to about 99M with +100% Evilities and maxed gear at 300% equipment aptitude [S27] | [S10][S27] |

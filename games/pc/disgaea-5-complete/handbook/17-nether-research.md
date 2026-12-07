@@ -2,7 +2,7 @@
 id: 17-nether-research
 title: "Nether Research and your Netherworld"
 summary: "Discovering Netherworlds, the pocket Netherworld, and summoning it in battle."
-firstSeen: 06-episode-4
+firstSeen: 007-episode-4
 ---
 
 <!-- Stage 3 stub: planned sections. -->

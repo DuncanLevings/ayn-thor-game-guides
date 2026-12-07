@@ -1,0 +1,13 @@
+---
+id: 112-strongest-state
+title: "Strongest state"
+spoilerTitle: "Strongest state"
+summary: "Final targets for all 10 team members."
+est: 90m
+recommendedLevel: "9999"
+---
+
+
+<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+
+- Hit every final target on the 5 attackers and 5 supports — grind / required — Overlord: 199,999,999 displayed targets

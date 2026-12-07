@@ -2,7 +2,7 @@
 id: 03-geo-panels
 title: "Geo Panels"
 summary: "Coloured panels, Geo Symbols and chains: hazards and the biggest Bonus Gauge source."
-firstSeen: 02-episode-2
+firstSeen: 002-episode-2
 ---
 
 <!-- Stage 3 stub: planned sections. -->

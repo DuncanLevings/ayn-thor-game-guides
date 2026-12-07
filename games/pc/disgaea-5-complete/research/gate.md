@@ -67,9 +67,5 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
 - The time to level through the story without the Lv 99 trick (no report).
 
 ## Next steps
-1. Stage 3: the skeleton rework. Present it to the owner (checkpoint):
-   - Split the post-game grind phases.
-   - Add the records, endings and unique-Innocent phases.
-   - Place the DLC scenarios early.
-   - Replace the Lv 99 levelling steps.
-   - Add the CD5E track (new save; no curry, Overloads or Land Decimator) and the Overlord V3 endgame targets.
+1. ~~Stage 3 skeleton~~: approved 2026-12-06 (route-skeleton.md); stubs regenerated.
+2. Stage 4: write the handbook basics, then phases in order, each after its phase-notes research pass.
