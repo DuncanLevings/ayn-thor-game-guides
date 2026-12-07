@@ -9,7 +9,7 @@ Times come from `rates.md` where a sourced rate exists. Story phases use the dra
    - **Attackers** get every strongest-state target: Lv 9999, 20M base, 300% aptitude, every class mastered, a maxed weapon.
    - **Supports** (Celestial Host, Chimera, Professor, Maid, Christo) get Lv 9999, one stat cycle for HP, and the class mastery and Evilities their role needs.
    - **A bench** of up to 10 more units reaches Lv 9999 for the 20-unit fights (Evil God, Baal, Carnage Baal).
-2. **Item targets** (assumed; the owner can change them).
+2. **Item targets.** The Trapezohedron hard cap and its duplication stay **required** (owner, 2026-12-06), even though the display cap is reachable without them [S29]: they give the most HP and stats to spare against debuffs.
    - Each core unit's weapon goes to the soft cap: level 500 and Kill Bonus maxed.
    - One Carnage Trapezohedron goes to the hard cap: level 9999 and Kill Bonus 550. It is then duplicated [S10].
    - Hard-capping every item would add about 20 h per item, so it isn't planned.
