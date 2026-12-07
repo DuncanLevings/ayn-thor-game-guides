@@ -10,7 +10,8 @@
     "build": "npm run validate && npm run content && tsc -p app && vite build --config app/vite.config.ts",
     "preview": "vite preview --config app/vite.config.ts",
     "typecheck": "tsc -p app && tsc -p scripts",
-    "test:progress": "tsx --test tests/progress.test.ts"
+    "test:progress": "tsx --test tests/progress.test.ts",
+    "raw-map": "tsx scripts/raw-map.ts"
   },
   "dependencies": {
     "@preact/signals": "^2.11.4",

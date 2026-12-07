@@ -1,5 +1,7 @@
 # Relay request template (blocked sources → owner → ChatGPT)
 
+Relays are for **targeted questions** (facts spread across threads, searches on sites the agent can't open). **Whole pages** go to the owner as a paste list instead (`research-and-sourcing.md` → The source library): relay assistants refuse to reproduce copyrighted guides (GameFAQs FAQs) and condense long ones.
+
 When a source blocks the agent (`research-and-sourcing.md` → Blocked sources), the agent writes a **relay request**: a prompt the owner pastes into ChatGPT (or another assistant that can open the page). The assistant returns a **response file** in a fixed format that the agent can check and use.
 
 ## Files (per game pack)

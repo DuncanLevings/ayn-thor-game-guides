@@ -56,7 +56,7 @@ docs/research/
   source-registry.md       ← useful research sites; read before researching, add to it after
 templates/game-pack/       ← copy this to start a new game
 app/                       ← the shared Preact app (src/lib = logic and state, src/components, src/views, src/help)
-scripts/                   ← content compiler + validator (lib/pack.ts is the single compile path)
+scripts/                   ← content compiler + validator (lib/pack.ts is the single compile path), raw-map for research
 games/<platform>/<slug>/   ← one content pack per game
 ```
 
@@ -87,5 +87,5 @@ Game slug: lowercase kebab-case of the exact edition, e.g. `games/pc/disgaea-5-c
 10. Run the validator (`npm run validate`) before declaring content done.
 11. **Code is professional-grade but simple**: maintainable, reusable, readable, fast on the device. No over-engineering for unlikely edge cases. See `code-standards.md`.
 12. **Never recommend emulator save states, load states or rewind**, not even as an option or fallback. Retries are a soft reset plus loading an in-game save. See `guide-authoring.md` → Save discipline.
-13. **Research before design, and before every phase.** No route design until the research gate in `guide-authoring.md` passes; each phase gets its own research pass before it's written. Nothing in the 100% scope may be left to inference.
+13. **Research before design, and before every phase.** No route design until the research gate in `guide-authoring.md` passes; each phase gets its own research pass before it's written. Nothing in the 100% scope may be left to inference. Capture each source in full **once** into the pack's source library and work from it; don't re-fetch or re-check settled facts (`research-and-sourcing.md` → The source library).
 14. **Blocked sources are flagged, never worked around.** Write a relay request (a ready-made ChatGPT prompt, `docs/research/relay-request-template.md`) and flag it to the owner. See `research-and-sourcing.md` → Blocked sources.

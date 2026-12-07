@@ -6,7 +6,7 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 
 ## General (any game)
 
-- **GameFAQs** — https://gamefaqs.gamespot.com — long-form FAQs/walkthroughs per platform, often exhaustive for older games; per-platform pages list version differences — read for facts, never copy text; check which platform/version each FAQ covers; WebFetch gets 403 (try the in-app browser) (last used: disgaea-5-complete, 2026-12)
+- **GameFAQs** — https://gamefaqs.gamespot.com — capture by owner paste: agents get 403, and ChatGPT/Codex refuse to reproduce FAQs because of their copyright notices (disgaea-5-complete, 2026-12) — long-form FAQs/walkthroughs per platform, often exhaustive for older games; per-platform pages list version differences — read for facts, never copy text; check which platform/version each FAQ covers; WebFetch gets 403 (try the in-app browser) (last used: disgaea-5-complete, 2026-12)
 - **StrategyWiki** — https://strategywiki.org — structured walkthroughs, community-edited — completeness varies by game
 - **Fandom series wikis** — https://<series>.fandom.com — databases (classes, items, skills) — data accuracy varies; cross-check numbers; WebFetch gets HTTP 402, but the in-app browser reads them (tabbed tables need DOM extraction) (last used: disgaea-5-complete, 2026-12)
 - **PCGamingWiki** — https://www.pcgamingwiki.com — PC version specifics: fixes, settings, DLC, version differences — WebFetch gets 403; the in-app browser works (last used: disgaea-5-complete, 2026-12)

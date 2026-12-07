@@ -19,23 +19,40 @@ If a search returns thin results, rephrase before concluding the information doe
 ## Completeness: nothing missed
 
 - **Two complete sources minimum** for the story and post-game structure: two full walkthroughs (different authors, ideally one for the target version) read map by map and cross-checked into `stages.md`. A summary, a table of contents or a partly read page doesn't count.
-- **Read whole pages.** If a tool truncates or summarises a long page, read the rest (next page, a section at a time) before relying on it. Mark anything taken from a summary as such, and confirm it later.
+- **Read whole pages, once.** Capture each source in full into the source library (below). Mark anything taken from a summary as such.
 - **Per-system sweep.** For each system in `systems.md`, search it by name (`<game> <system> guide`) and read at least one dedicated source, not just the walkthrough's mention of it.
 - **Coverage sweep.** Every achievement and collectible needs a known method from a source, not an inference.
 - **Rates, not guesses.** A grind's time estimate needs a sourced rate (`rates.md`). If none exists, say so and mark the estimate `verify`.
 - **Track gaps.** Anything you couldn't confirm goes in the research gate (`guide-authoring.md` → Research gate) as an open gap with the reason.
 
-## Source notes: read a page once, reuse it
+## The source library: capture once, then work from it
 
-Re-reading the same page for every phase wastes time and fetches. Keep one notes file per source page in the pack's `research/source-notes/`, so a page is read **once, in full**, and every later phase reads the notes instead.
+Research is the most expensive part of a guide. Most of the waste comes from reading the same pages again for each phase, from summaries that drop details and force re-checks, and from asking relay assistants for whole guides they won't reproduce. So every pack keeps a **source library** in `research/source-notes/` (git-ignored, because it holds third-party content and the repo is public). It is built in Stage 2, and every later stage works from it.
 
-1. **Check the notes before any fetch.** Open `research/source-notes/index.md` first. If the page has a notes file that covers the section you need, use it and don't fetch. Fetch only pages with no notes, or the sections a notes file marks as not read.
-2. **Read the whole page when you first fetch it**, not only the part the current phase needs. A long page is read a section at a time until it's done. Fetch tools often return a condensed rendering: ask for every fact on the page (every table row, caption and list entry), not a summary, and keep fetching (next offset or page) until the whole page is covered. Say in the notes header when a file was built from a rendering rather than the raw text. If any part can't be read (blocked, cut off, behind a login), write a relay request for the missing part straight away (see Blocked sources) and mark it missing in the notes file; the relay response becomes that page's notes.
-3. **Record every fact, by section.** One file per page, named `<source-id>-<short-slug>.md` (e.g. `S12-item-world-overview.md`). It starts with the URL, page title, game version it covers, date read, and how much was read (full, or which sections are missing). Then one heading per section of the page, with every fact in it as a short line: names, numbers, locations, menu paths, conditions, strategies, levels. Keep a short verbatim quote only where the exact wording matters (to check a claim later). Note the page's own uncertainties and contradictions with other sources.
-4. **Keep the index current**: one line per notes file with the source ID, the page, and the topics, maps or phases it covers. Relay responses count as sources too: list them in the index with the questions they answered.
-5. **Extend, don't duplicate.** When a later visit reads a new section or a page has changed, add to its existing file and update the date.
-6. **Owner-pasted page text** goes in `source-notes/raw/`, one file per page (`<source-id>-<slug>-p<NN>.md`). When a relay assistant balks at a page (copyright notices, blocks), the owner can paste the page text there instead. Raw text is the best record, so it replaces fact notes for that page: keep a section map (`source-notes/raw-map.md`: each heading with its file and line) and read the matching section in full when a phase needs it. Search it with grep before any fetch. A paste that only says a page had nothing useful counts as read.
-7. **Notes are research input only.** They hold third-party content, and the repo is public, so `source-notes/` is git-ignored. Never copy from them into committed files: paraphrase into the research files and content as usual, and cite the source in `sources.md`. They stay on the machine that wrote them; a fresh checkout starts with none.
+### Build it in Stage 2, before any design
+
+1. **Pick the core sources first.** From the search (above) and `docs/research/source-registry.md`, list the sources the whole guide will lean on: two or three complete walkthroughs, the main wiki or database lists (maps, quests, items, classes, skills), the achievement guide, and a dedicated guide for each big system. List them in `research/source-notes/index.md` with an ID and a status (`to capture`, `notes`, `raw`, `blocked`).
+2. **Capture each one in full, once**, by the cheapest route that gives the whole text:
+   - **The owner pastes it** when the site blocks agents, or when relay assistants balk at it (GameFAQs FAQs carry copyright notices that ChatGPT and Codex refuse to reproduce). Create an empty file per page in `raw/`, named `<source-id>-<slug>-p<NN>.md` (`NN` is the site's page number; one file for a single-page guide), each with the page URL on its first line, and give the owner the list once. Raw text is the best record. Don't write a relay request for a whole guide.
+   - **Fetch it** when the site is readable. Fetch tools return a condensed rendering, not the raw text, so ask for every fact (every table row, caption and list entry) and continue until the whole page is covered. Write one notes file per page, `<source-id>-<slug>.md`: a header with URL, title, game version, date, and how much was read (say "extraction" when it was built from a rendering), then one heading per section of the page with every fact as a short line. Note the page's own contradictions.
+   - Capture **in parallel with background subagents** that write the files themselves and report one line per file. Page text never needs to pass through the main session's context. Give them one shared brief file (format, naming, what to do when blocked) instead of repeating it in every prompt.
+3. **Run `npm run raw-map -- games/<platform>/<slug>`** after any paste. It writes `raw-map.md`: every heading in the raw files with its file and line.
+4. **Then write the research files** (`stages.md`, `systems.md`, `missables.md`, …) from the library, citing source IDs.
+
+A capture is done once. Re-read a page only if the owner says it changed, or to add a section its notes mark as missing.
+
+### Work from the library, not the web
+
+- **Look up, don't fetch.** For any fact: grep `raw/` and the notes (use `raw-map.md` to find a section), then read that section in full. A web fetch during phase writing is only for a named gap the library doesn't cover, and its result goes into the library.
+- **Two sources come from the library.** The verification rule (two independent sources) is met by two library sources agreeing. It doesn't need new fetches.
+- **Settled stays settled.** Once a fact is in the research files with its sources, later phases use it without re-checking. Reopen it only when a source contradicts it or the owner reports it wrong.
+- **Record as you go.** Every fact a phase pass settles goes into the research file it belongs to (`stages.md`, `quests.md`, …) and that phase's notes, so the next phase starts with it.
+- **Batch the gaps.** Collect every gap a phase (or several) leaves into one relay request, or one paste list, instead of one at a time.
+- **Keep the main context small.** Delegate wide reading (an audit, a long section) to a subagent with a brief file. It returns findings with file:line evidence, not page text. Check each finding at the cited line before acting on it.
+
+### Notes are research input only
+
+Never copy from `source-notes/` (notes or raw text) into committed files. Paraphrase into the research files and content as usual, and cite the source in `sources.md`. The library stays on the machine that built it; a fresh checkout starts with none, so `index.md` says where each source came from.
 
 ## Blocked sources (flag, never work around)
 
@@ -43,10 +60,10 @@ A source is **blocked** when you can't read it normally: an HTTP 402/403/429, a 
 
 1. **Try another normal reading tool** of your session once (e.g. a browser instead of a fetch tool, one page at a time). That's fine.
 2. **Never work around a block**: no solving or bypassing bot checks or CAPTCHAs, no retrying a denied request through a different command, no scraping APIs to dodge a refusal, no cached or archived copies unless the owner OKs that site.
-3. **Write a relay request** in the pack's `research/relay/`, following `docs/research/relay-request-template.md`: a prompt the owner pastes into ChatGPT, which opens the page and returns a response file in a fixed, checkable format. Group blocked pages by topic (one request per topic). Log it in `research/relay/requests.md`.
+3. **Whole pages go to the owner as a paste list** (source library → Build it), not to a relay. **Targeted questions** (a fact spread across forum threads, a search on a site you can't open, a Japanese wiki) get a **relay request** in the pack's `research/relay/`, following `docs/research/relay-request-template.md`: a prompt the owner pastes into ChatGPT, which opens the page and returns a response file in a fixed, checkable format. Group blocked pages by topic (one request per topic). Log it in `research/relay/requests.md`.
 4. **Flag it to the owner in the same turn**: which pages are blocked, and **every prompt file you created or changed, listed by full repo path** (in the order to run them), plus `requests.md`. Downloads that ChatGPT can't open (e.g. a mod's readme inside a zip) are listed in `requests.md` as owner tasks: the owner pastes the file's text directly.
 5. **Treat a response as a relayed source, not gospel.** Use only facts that carry the source, section and a verbatim evidence quote; spot-check them. Facts without evidence, or AI summaries in general, are leads to confirm, never sources. The normal verification rules still apply.
-6. **Responses and pasted text are research input only**: paraphrase them into the research files, cite them in `sources.md` (e.g. "[S7] via relay R01, 2026-12-06"), and never commit them. `*.response.md` files are git-ignored.
+6. **Responses and pasted text are research input only** (relay responses stay in `relay/`; owner pastes go in `source-notes/raw/`): paraphrase them into the research files, cite them in `sources.md` (e.g. "[S7] via relay R01, 2026-12-06"), and never commit them. `*.response.md` files are git-ignored.
 7. Record the blocking behaviour in `docs/research/source-registry.md` so the next session writes the relay request straight away.
 
 Don't let a blocked source become a silent gap: either a relay response (or an owner paste) covers it, or the owner explicitly accepts the gap at the research gate.
@@ -95,7 +112,7 @@ For every game (and every mod the owner chose):
 ### Settle it before flagging it
 
 `verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. Before adding one, try every route that applies:
-1. **More sources.** Search further: other sites, other-version sources (marked as such), videos and their transcripts.
+1. **The library, then more sources.** Grep the source library first. Then search further: other sites, other-version sources (marked as such), videos and their transcripts.
 2. **The game's own files.** Data tables, string lists, menus and config keys in the game's data or executable often settle names, menu order, costs and unlock text. Decode them if needed, and keep the decoded files out of the repo. Write original text; never copy data wholesale into a pack.
 3. **Mod files.** Each chosen mod's readme, changelog, configs and data tables.
 4. **Runtime or tool sources.** The emulator's or Windows layer's docs, source code, issues and pull requests.
