@@ -19,6 +19,25 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
+### 016-episode-9-combo
+- **Question**: Is Killia's Cryo Heartbreaker immediately available with Seraphina at the Episode 9 opening?
+- **Tried**: [S56] reads Draken70's story Combo table plus its Episode 9 opening, RenamonFOX's trophy explanation and the prior game-string checks. GG supplies the Special/C-marker instruction. The table gives partners but no individual unlock dates. The Gamer Guides Killia Skills table was also checked: its Cryo Heartbreaker Unlock column is a dash, so it does not settle the date. Normal Team Attack is now independently settled and no longer waits on this check.
+- **Blocked**: none remaining. Try the adjacent pair on 9-1 and note the skill list; use Later if unavailable.
+
+### 017-innocent-setup-statisticians / 017-innocent-setup-managers (timing)
+- **Question**: How long do the first two separate subdued parents of each type take at this story point, for each mod setup?
+- **Tried**: [S57] dedicated Innocent guides, RenamonFOX farming notes, Wiki farm rules, existing rates.md/[S25] late-game reports, and the author mod notes [S6][S18]. No early pair rate. Search blocks are explicitly budgets (25m and 20m), not expected yields.
+- **Blocked**: none. Record elapsed time and the four parent values; save unfinished searches for later and continue the story.
+
+### hb:25-overlord-edition (imported-recruit unlock points)
+- **Question**: At which story point do the Overlord V3 recruit bills for **Stella and Rutile** (flag 399) and **Battle Suit** (flag 17127) appear at the Strategy Assembly?
+- **Tried**: the mod's `custom_wishes.txt` flags and author comments [S30], the changelog [S5][S6], gap-pass flag mapping. Majin/Android (1699, story clear) and Berserk Usalia (1199, after Toto Bunny Castle) are mapped; 399 and 17127 have no author comment and no story-flag table maps them.
+- **Blocked**: none. Under Overlord V3, check the Assembly's bill list after each episode and note when each bill first appears; until then the route recruits them in post-game setup.
+
+## Parked (2026-12-07)
+
+Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
+
 ### 005-item-world-intro-gate-key
 - **Question**: After several cleared floors, does Give Up keep the run's item levels? Where does re-entry start after a Give Up or a wipe? (Innocent Town and Mr. Gency Exit keep progress; a wipe rolls back to before the visit: settled [S42].)
 - **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress. Owner check 2026-12-07 [S54]: a Reddit thread says a Game Over returns you to the state at your last Item World entry, but it doesn't name Give Up.
@@ -38,21 +57,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Question**: On 8-4, is the purple (Null Warp) panel at the bow of the last Blue Gelatin ship, as one PS4 video shows, and how does a unit get back from the chest area?
 - **Tried**: Gamer Guides Episode 8, Battle Basics and Geo Effects pages; relay R14 [S52] read Draken70, RenamonFOX and the Disgaea Wiki map page. Settled: purple panels come from a Null Warp symbol; chests open by being broken (attacked). Not in any source: the ship, the timing, the way back. Owner check [S54]: a PS4 video shows the Warp at the turn boundary and the panel at the last Gelatin ship's bow (visual).
 - **Blocked**: none left. Test: look over the map before the first move and note which ship has the purple panels.
-
-### 016-episode-9-combo
-- **Question**: Is Killia's Cryo Heartbreaker immediately available with Seraphina at the Episode 9 opening?
-- **Tried**: [S56] reads Draken70's story Combo table plus its Episode 9 opening, RenamonFOX's trophy explanation and the prior game-string checks. GG supplies the Special/C-marker instruction. The table gives partners but no individual unlock dates. The Gamer Guides Killia Skills table was also checked: its Cryo Heartbreaker Unlock column is a dash, so it does not settle the date. Normal Team Attack is now independently settled and no longer waits on this check.
-- **Blocked**: none remaining. Try the adjacent pair on 9-1 and note the skill list; use Later if unavailable.
-
-### 017-innocent-setup-statisticians / 017-innocent-setup-managers (timing)
-- **Question**: How long do the first two separate subdued parents of each type take at this story point, for each mod setup?
-- **Tried**: [S57] dedicated Innocent guides, RenamonFOX farming notes, Wiki farm rules, existing rates.md/[S25] late-game reports, and the author mod notes [S6][S18]. No early pair rate. Search blocks are explicitly budgets (25m and 20m), not expected yields.
-- **Blocked**: none. Record elapsed time and the four parent values; save unfinished searches for later and continue the story.
-
-### hb:25-overlord-edition (imported-recruit unlock points)
-- **Question**: At which story point do the Overlord V3 recruit bills for **Stella and Rutile** (flag 399) and **Battle Suit** (flag 17127) appear at the Strategy Assembly?
-- **Tried**: the mod's `custom_wishes.txt` flags and author comments [S30], the changelog [S5][S6], gap-pass flag mapping. Majin/Android (1699, story clear) and Berserk Usalia (1199, after Toto Bunny Castle) are mapped; 399 and 17127 have no author comment and no story-flag table maps them.
-- **Blocked**: none. Under Overlord V3, check the Assembly's bill list after each episode and note when each bill first appears; until then the route recruits them in post-game setup.
 
 ## Resolved
 
