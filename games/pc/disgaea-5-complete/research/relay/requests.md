@@ -15,6 +15,7 @@ These are sources the agent couldn't read. Each request is a ready-made prompt f
 | R09 | Geo Master puzzle (2-3) and Episode 2 base chests | R09-geo-master-ep2.prompt.md | Step 002-episode-2-geo-master placement; the Ep 2 chest locations (two guides describe them differently) | resolved (2026-12-06) via the owner's Codex check [S39]; no relay reply needed |
 | R10 | Item World rules | R10-item-world-ep3.prompt.md | Steps 005-item-world-intro-gate-key (what a run keeps when you leave or lose); Gate Key level; Hunter Team unlock (cross-check) | done (2026-12-06, via Codex): Gate Key level 10, Innocent Town exit, Hunter Team, Ep 3 chests confirmed. What a Give Up or wipe keeps: not found in any source (stays in to-confirm) |
 | R11 | Reincarnation and class ranks | R11-reincarnation-class-ranks.prompt.md | Steps 008-growth-1-classes (what unlocks Rank 2/3), 008-growth-1-reincarnate (cost, options); handbook 05 and 09 callouts | answered 2026-12-07 [S43]: class ranks settled (class mastery thresholds); follow-up answered the same day [S44]: reincarnation cost, quality, carry-over settled; points per stored level still open |
+| R12 | Episode 5, Curry Shop, Fairy Dust | R12-episode-5.prompt.md | Steps 009-episode-5-class-quests (Fairy Dust source), 009-episode-5-curry (aging rules), 009-episode-5-map-5-4 (panel colours); handbook 15 | open (2026-12-07): GG and Ludo silent on these; GameFAQs and Disgaea Wiki refuse this agent |
 
 R01–R08 are all answered and folded in (2026-12-06).
 

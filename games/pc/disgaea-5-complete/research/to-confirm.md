@@ -19,6 +19,16 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Gamer Guides Item World pages, the Steam Mr. Gency Exit thread, the game's string table (Skip Gate, "Item leveled up", Give Up texts); relay R10 [S41] read the r/Disgaea D5 Item World wiki and both GameFAQs walkthroughs: all silent on this. Codex check [S42]: no source covers Give Up after progress.
 - **Blocked**: none. Test: note item level and floor, clear a few floors, then compare Give Up, defeat and Gency on reloads of the same save.
 
+### 009-episode-5-curry
+- **Question**: Does buying a menu curry, or making a new homemade one, reset or replace a homemade curry that's aging?
+- **Tried**: Gamer Guides Episode 5 and Netherworld Services, two Steam curry threads, Siliconera, the game's Curry Shop strings ("Canceling your original curry order" exists, so a new order may replace it).
+- **Blocked**: GameFAQs (RenamonFOX "Curry Shop" section), Disgaea Wiki. Relay R12.
+
+### 009-episode-5-class-quests
+- **Question**: Where do you get a Fairy Dust by Episode 5 (shop rank, drop, chest)?
+- **Tried**: Gamer Guides Fairy page and Unlockables, Ludo Episode 5, Gamers Heroes quest list, Steam, the game's item and quest strings (no shop data decoded).
+- **Blocked**: GameFAQs item lists, Disgaea Wiki item list. Relay R12.
+
 ### hb:09-reincarnation (bonus points from stored levels)
 - **Question**: How many bonus points does each stored level give, and is there a cap in Disgaea 5?
 - **Tried**: relay R11 and its follow-up [S43]: the Disgaea Wiki says D5 removed the old +200 cap; a NeoGAF guide reports 250,000 stored levels for 220 points. No source gives the curve.
