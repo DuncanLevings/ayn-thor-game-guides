@@ -6,8 +6,7 @@ Owner choice (intake): **hybrid**. A moderate enemy boost through the story, the
 
 - **No difficulty menu.** Difficulty comes from the **Cheat Shop Enemy Strength** slider, **0–20 stars**, unlocked by an Assembly bill in **Episode 3** [S11][S12]. Each star raises enemy levels (and EXP with them); one Steam source says it doesn't change enemy equipment [S12].
 - Calibration points:
-  - At 16 stars, stage 4-2 enemies become Lv 99 (a well-known early power-level spot) [S10][S12].
-  - At 1 star, Martial Training 1 enemies become Lv 99 [S10].
+  - At 16 stars, stage 4-2 enemies become Lv 99, and at 1 star, Martial Training 1 enemies become Lv 99 [S10][S12]. This is the "Lv 99 trick", which is **excluded** (gate.md). The route never picks a star setting just to land enemies on Lv 99.
   - At 20 stars from the start, "good luck beating the first level" (Steam, 2018) [S12].
 - **Post-game**: the Carnage Dimension opens Carnage versions of maps (Lv 1,500–2,000 bosses and up), and More Carnage Gear becomes a Cheat Shop option [S10][S11]. A recent search snippet says Enemy Strength runs 100–2,100 in Carnage mode. The Fandom D5 table read on 2026-12-06 shows only 0–20, so the Carnage scale is unconfirmed. *verify in game*
 - **Self-imposed hard levers in the Cheat Shop "Limit" tab** (EXP 0, No Cancel, No Surrender, Revenge 0, ...) [S11]. These handicap the player rather than raise the challenge. **Not proposed**: they conflict with the owner's 100%/strongest-state goal.
@@ -33,7 +32,7 @@ These star values are a **proposal synthesised from the sources**, not a sourced
 ## Effect on the route
 
 - Higher stars mean the route needs a growth checkpoint before each story boss (level and gear targets per episode), so prep steps scale with the episode's star setting.
-- Optional power-levelling (stage 4-2 at 16★, Martial Training) stays **skippable**. Skipping it means lowering the story star setting, and the downstream steps say so.
+- Optional power-levelling (Martial Training and EXP-panel maps at star settings that don't produce Lv 99 enemies) stays **skippable**. Skipping it means lowering the story star setting, and the downstream steps say so.
 
 ## Save-discipline notes (owner rules)
 

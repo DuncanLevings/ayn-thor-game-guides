@@ -20,5 +20,11 @@ Disgaea 5 has **no permadeath**: a defeated unit revives at the Hospital. It als
 
 ## Mods
 
-- **Classic Disgaea 5 Enhanced** removes Overloads. "Switching to Overload!" (use an Overload once) may become **impossible** under CD5E [S3]. **verify** before excluding it.
+- **Classic Disgaea 5 Enhanced** [S18] (the mod's changelog): no playable Overloads and no curry, so **"Switching to Overload!" and "Aren't You Tired Of It…?" are impossible** under CD5E. The **Caregiver** unique Innocent is removed. CD5E also needs a **new save**. These achievements could be earned in a vanilla run before the CD5E save starts (owner question, gate.md).
 - **Overlord Edition** adds classes (Majin, Battle Suit, Android) and characters. Whether "Class Master" then requires the modded classes too is unknown. **verify**
+
+## Stage 2 completion pass (2026-12-06)
+- **Endings** [S11f]: 6 endings, and every one returns you to the game (none is a hard stop). Three need **50+ ally kills** (story maps 11-5, 15-5, 16-5). Not missable: the 11-5 and 15-5 endings come from losing those maps, and the story maps can be replayed via the Pirate NPC [S10], *verify that replays count*. Whether endings are in the 100% scope is an owner question at the gate.
+- **Colour-scheme "quest"**: [S11d] shows colours are **bills** ("I Wanna Use Alternative Colors!", then "…More Precise Colors!" after the story), so nothing is missable. The one anecdotal comment [S12] is probably wrong → treat as not missable, verify.
+- **Generic Overlord maps** vanish once cleared, but clearing them recruits the Overlord, so they're not missable [S10]. Their quests stay listed until done [S19][S20], so nothing is episode-limited.
+- **Item World Mystery Room legendary weapon**: one per Item World (normal) and one per Carnage Item World [S10]. Not missable.

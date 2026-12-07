@@ -13,7 +13,8 @@ research/relay/
 
 - One request per **topic**, at most about 4 URLs and 10 questions. Smaller requests come back more complete.
 - IDs (`R01`, `R02`, …) are never reused.
-- The owner either saves the reply as `R01-<topic>.response.md`, or pastes it into chat and the agent saves it.
+- ChatGPT returns the reply as a downloadable `R01-<topic>.response.md` file (rule 6 of the prompt). The owner saves it next to its prompt, or pastes it into chat and the agent saves it.
+- **When reporting new or changed requests to the owner, list every prompt file by its full repo path** (e.g. `games/<platform>/<slug>/research/relay/R01-<topic>.prompt.md`), plus `requests.md`. The owner works through them in that order.
 
 ## Writing the prompt
 
@@ -30,7 +31,7 @@ You are helping another AI assistant research a game guide. It can't open the pa
 3. Every fact gets: the source ID, the section or heading where it appears, a short **verbatim** evidence quote from the page (at most 20 words), and a confidence level (`high` when the page states it plainly, `med` when you had to combine nearby sentences, `low` when it's implied).
 4. Keep sources separate. If two sources disagree, report both facts and list the disagreement under **Conflicts**.
 5. For each URL, report whether you could read it fully, partly or not at all.
-6. Reply with **one fenced code block** (```` ```markdown ````) containing the response file in the exact format below, and nothing outside it.
+6. Give your answer as a **downloadable Markdown file** named `R01-<topic>.response.md`, in the exact format below. Don't write the answer in the chat; just give the file. Only if you can't create files, reply with one fenced ```markdown block instead.
 
 ## Context
 - Game: <title, platform, edition, patch/DLC>

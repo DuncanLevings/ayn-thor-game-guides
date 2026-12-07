@@ -1,0 +1,30 @@
+# Records at 100% — Disgaea 5 Complete
+
+The owner's scope is **true 100%** (2026-12-06): the item list, the watched-skill list and the Netherworld index all at 100%, plus all 6 endings (stages.md → Endings). This file covers how each list fills. Sources: [S10], [S11c], [S22], [S25] (forum threads via relay R08).
+
+**Is 100% possible?** No source confirms a finished 100% of any of the three lists. One player says they "100%ed the game" without saying what that covered [S25:A3]. One estimate puts all weapons alone at "500++ hours" [S25:A4]. **Treat the records phases as the longest grind in the guide, and mark them `verify` until the owner's in-game counter shows the lists can reach 100%.**
+
+## Item list (Data Shop)
+- **Carnage items are separate entries**, so the list is about twice its normal size [S25:B5]. A Steam thread found many empty slots under Secret Gems, probably Carnage versions [S25:B5].
+- **Two Baal equipment items** have no normal/Carnage pair: they're Carnage already [S25:B5]. Their names aren't given (Axel Gear is one candidate; verify).
+- **Rarity matters**: the hard part of a full Data Shop is raising items to Epic rarity (100) [S25:B6]. Method: start from a Common item and use Divers to reach and kill Item World bosses until the rarity rises; item level doesn't matter. Boss Floor Forever plus Diver −10 is another option [S25:B4][S25:B6]. Rarity bands: Common 0–24, Rare 25–49, Legendary 50–99, Epic 100 [S22].
+- Check every shop, especially the Item World shops, for items marked "new" [S25:B4].
+- **Fun weapons** (Watermelon, Leek, … from the weapon-mastery-100 quests) have Carnage versions too, some from quest-board rewards. Not every source is known [S25:B9].
+- **Rank 40 weapons**: 9 different Rank 40 Netherworlds are needed for all research weapons [S25:A3]. Legendary Weapon Mystery Room R40s need weapon mastery 40 (normal) [S22 v1.60][S25:A3]. A Carnage one needs another Carnage R40 of that type owned now or before [S22][S25:A3]. Great Baal Horn doesn't count for Catastrophe [S25:A3].
+- Quest thresholds along the way: 5% / 15% / 25% (Ep 5 chain) [S11c].
+
+## Watched-skill list
+- Baal's **Sword Rain** and **Grand Sword** are easy to miss: Carnage Baal keeps using Grave Eternity. Fight the **non-Carnage Item World Baal** (secret room), whose lower SP makes him use the lower skills. One player did it in a Gold Bar at 0★. Baal may have to be beaten first before he shows up in the Item World [S25:B3].
+- Quest thresholds: 10% / 25% / 50% (Ep 2 chain) [S11c].
+- CD5E removes about 60 Evilities and some skills, so the list may not be fillable there. **verify** if CD5E is on.
+
+## Netherworld index
+- The active Netherworld list caps at **99**. Delete low-rank Netherworlds to keep discovering new ones [S25:B8][S25:A3].
+- Research the highest rank available and delete low-rank Netherworlds on the way up [S25:A3].
+- Defeating a research Overlord destroys its Stray Netherworld right away; research it to 100% first if you want its loot [S19].
+- Quest thresholds: 15 / 25 / 50 (Ep 4 chain) [S11c].
+
+## Route shape (for Stage 3)
+- Records phases come last, after the strongest-state targets, because Carnage items and R40s need a fully built team.
+- The Epic-rarity and Carnage-item grind is the long tail. It overlaps the unique-Innocent and item-maxing grinds (Item God kills raise rarity too).
+- The time estimate stays `verify`. No source times any of the three lists.

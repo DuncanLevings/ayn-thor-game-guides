@@ -173,7 +173,8 @@
     {
       "id": "aren-t-you-tired-of-it",
       "name": "Aren't You Tired of It...?",
-      "desc": "Eat a homemade curry aged through 100 battles."
+      "desc": "Eat a homemade curry aged through 100 battles.",
+      "when": "!mod:classic-enhanced"
     },
     {
       "id": "netherworld-night-live",
@@ -183,7 +184,8 @@
     {
       "id": "switching-to-overload",
       "name": "Switching to Overload!",
-      "desc": "Use an Overload for the first time."
+      "desc": "Use an Overload for the first time.",
+      "when": "!mod:classic-enhanced"
     },
     {
       "id": "this-calls-for-teamwork",
@@ -713,7 +715,13 @@
     {
       "id": "cd5e-usalia-variant",
       "group": "Classic D5 Enhanced characters",
-      "name": "Usalia (variant)",
+      "name": "Awakened Usalia",
+      "when": "mod:classic-enhanced"
+    },
+    {
+      "id": "cd5e-rozalin",
+      "group": "Classic D5 Enhanced characters",
+      "name": "Rozalin (CD5E shop version)",
       "when": "mod:classic-enhanced"
     },
     {
@@ -805,6 +813,307 @@
       "group": "Overlord Edition characters",
       "name": "Proto Darkdeath",
       "when": "mod:overlord-v3"
+    },
+    {
+      "id": "innocent-blower",
+      "group": "Unique Innocents",
+      "name": "Blower"
+    },
+    {
+      "id": "innocent-burner",
+      "group": "Unique Innocents",
+      "name": "Burner"
+    },
+    {
+      "id": "innocent-freezer",
+      "group": "Unique Innocents",
+      "name": "Freezer"
+    },
+    {
+      "id": "innocent-overclocker",
+      "group": "Unique Innocents",
+      "name": "Overclocker"
+    },
+    {
+      "id": "innocent-revenge-booster",
+      "group": "Unique Innocents",
+      "name": "Revenge Booster"
+    },
+    {
+      "id": "innocent-no-1-man",
+      "group": "Unique Innocents",
+      "name": "No.1 Man"
+    },
+    {
+      "id": "innocent-flyer",
+      "group": "Unique Innocents",
+      "name": "Flyer"
+    },
+    {
+      "id": "innocent-howler",
+      "group": "Unique Innocents",
+      "name": "Howler"
+    },
+    {
+      "id": "innocent-joke-slapper",
+      "group": "Unique Innocents",
+      "name": "Joke Slapper"
+    },
+    {
+      "id": "innocent-sun-bather",
+      "group": "Unique Innocents",
+      "name": "Sun Bather"
+    },
+    {
+      "id": "innocent-pacifier",
+      "group": "Unique Innocents",
+      "name": "Pacifier"
+    },
+    {
+      "id": "innocent-lover-therapist",
+      "group": "Unique Innocents",
+      "name": "Lover Therapist"
+    },
+    {
+      "id": "innocent-ambusher",
+      "group": "Unique Innocents",
+      "name": "Ambusher"
+    },
+    {
+      "id": "innocent-town-crier",
+      "group": "Unique Innocents",
+      "name": "Town Crier"
+    },
+    {
+      "id": "innocent-bug-king",
+      "group": "Unique Innocents",
+      "name": "Bug King"
+    },
+    {
+      "id": "innocent-slide-tackler",
+      "group": "Unique Innocents",
+      "name": "Slide Tackler"
+    },
+    {
+      "id": "innocent-watermelon-smasher",
+      "group": "Unique Innocents",
+      "name": "Watermelon Smasher"
+    },
+    {
+      "id": "innocent-incubator",
+      "group": "Unique Innocents",
+      "name": "Incubator"
+    },
+    {
+      "id": "innocent-tag-champion",
+      "group": "Unique Innocents",
+      "name": "Tag Champion"
+    },
+    {
+      "id": "innocent-watersport-athlete",
+      "group": "Unique Innocents",
+      "name": "Watersport Athlete"
+    },
+    {
+      "id": "innocent-hostage-negotiator",
+      "group": "Unique Innocents",
+      "name": "Hostage Negotiator"
+    },
+    {
+      "id": "innocent-balanced-dieter",
+      "group": "Unique Innocents",
+      "name": "Balanced Dieter"
+    },
+    {
+      "id": "innocent-mogul",
+      "group": "Unique Innocents",
+      "name": "Mogul"
+    },
+    {
+      "id": "innocent-berry-picker",
+      "group": "Unique Innocents",
+      "name": "Berry Picker"
+    },
+    {
+      "id": "innocent-sand-thrower",
+      "group": "Unique Innocents",
+      "name": "Sand Thrower"
+    },
+    {
+      "id": "innocent-blood-pumper",
+      "group": "Unique Innocents",
+      "name": "Blood Pumper"
+    },
+    {
+      "id": "innocent-mana-robber",
+      "group": "Unique Innocents",
+      "name": "Mana Robber"
+    },
+    {
+      "id": "innocent-rubber",
+      "group": "Unique Innocents",
+      "name": "Rubber"
+    },
+    {
+      "id": "innocent-habitual-licker",
+      "group": "Unique Innocents",
+      "name": "Habitual Licker"
+    },
+    {
+      "id": "innocent-personal-trainer",
+      "group": "Unique Innocents",
+      "name": "Personal Trainer"
+    },
+    {
+      "id": "innocent-45-degree-angler",
+      "group": "Unique Innocents",
+      "name": "45 Degree Angler"
+    },
+    {
+      "id": "innocent-secret-trainer",
+      "group": "Unique Innocents",
+      "name": "Secret Trainer"
+    },
+    {
+      "id": "innocent-homeopathic-healer",
+      "group": "Unique Innocents",
+      "name": "Homeopathic Healer"
+    },
+    {
+      "id": "innocent-boomerang-hunter",
+      "group": "Unique Innocents",
+      "name": "Boomerang Hunter"
+    },
+    {
+      "id": "innocent-juicer",
+      "group": "Unique Innocents",
+      "name": "Juicer"
+    },
+    {
+      "id": "innocent-sumo-wrestler",
+      "group": "Unique Innocents",
+      "name": "Sumo Wrestler"
+    },
+    {
+      "id": "innocent-indoor-fighter",
+      "group": "Unique Innocents",
+      "name": "Indoor Fighter"
+    },
+    {
+      "id": "innocent-secret-spice-chef",
+      "group": "Unique Innocents",
+      "name": "Secret Spice Chef"
+    },
+    {
+      "id": "innocent-rainbow-warrior",
+      "group": "Unique Innocents",
+      "name": "Rainbow Warrior"
+    },
+    {
+      "id": "innocent-gourmet-chef",
+      "group": "Unique Innocents",
+      "name": "Gourmet Chef"
+    },
+    {
+      "id": "innocent-caregiver",
+      "group": "Unique Innocents",
+      "name": "Caregiver",
+      "when": "!mod:classic-enhanced"
+    },
+    {
+      "id": "innocent-wuss",
+      "group": "Unique Innocents",
+      "name": "Wuss"
+    },
+    {
+      "id": "innocent-kinder-gardener",
+      "group": "Unique Innocents",
+      "name": "Kinder Gardener"
+    },
+    {
+      "id": "innocent-all-digger",
+      "group": "Unique Innocents",
+      "name": "All Digger"
+    },
+    {
+      "id": "innocent-chalkboard-scraper",
+      "group": "Unique Innocents",
+      "name": "Chalkboard Scraper"
+    },
+    {
+      "id": "innocent-combo-maker",
+      "group": "Unique Innocents",
+      "name": "Combo Maker"
+    },
+    {
+      "id": "innocent-utilitarian",
+      "group": "Unique Innocents",
+      "name": "Utilitarian"
+    },
+    {
+      "id": "innocent-sweet-tempter",
+      "group": "Unique Innocents",
+      "name": "Sweet Tempter"
+    },
+    {
+      "id": "innocent-spear-fisherman",
+      "group": "Unique Innocents",
+      "name": "Spear Fisherman"
+    },
+    {
+      "id": "innocent-cat-burglar",
+      "group": "Unique Innocents",
+      "name": "Cat Burglar"
+    },
+    {
+      "id": "innocent-punisher",
+      "group": "Unique Innocents",
+      "name": "Punisher"
+    },
+    {
+      "id": "records-item-list",
+      "group": "Records",
+      "name": "Item list 100% (every item, including Carnage items)"
+    },
+    {
+      "id": "records-skill-list",
+      "group": "Records",
+      "name": "Watched-skill list 100%"
+    },
+    {
+      "id": "records-netherworld-index",
+      "group": "Records",
+      "name": "Netherworld index 100% (every Netherworld discovered)"
+    },
+    {
+      "id": "ending-humiliating-loss",
+      "group": "Endings",
+      "name": "Ending: lose Sterile Atrium (1-5)"
+    },
+    {
+      "id": "ending-usalia-defeated",
+      "group": "Endings",
+      "name": "Ending: Usalia defeated in Dreaming Mushroom (4-5)"
+    },
+    {
+      "id": "ending-11-5",
+      "group": "Endings",
+      "name": "Ending: lose 11-5 with 50+ ally kills"
+    },
+    {
+      "id": "ending-15-5",
+      "group": "Endings",
+      "name": "Ending: lose 15-5 with 50+ ally kills"
+    },
+    {
+      "id": "ending-take-time-to-think",
+      "group": "Endings",
+      "name": "Ending: \"Take Time to Think\" at 16-5 with 50+ ally kills"
+    },
+    {
+      "id": "ending-normal",
+      "group": "Endings",
+      "name": "Normal ending"
     }
   ]
 }

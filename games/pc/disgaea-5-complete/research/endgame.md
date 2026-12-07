@@ -5,8 +5,8 @@
 | Target | Value | Source |
 |---|---|---|
 | Character level | 9999 (achievement "Where the Levels End") | [S9] |
-| Base stats (Extracts + Chara World, shared cap) | about 10M per stat | [S10][S12] |
-| Total stats, endgame-ready | about 40M (10M base, doubled by stat Evilities, plus gear) | [S10] |
+| Base stats | 20M: training pool 10M + extract pool 10M (separate caps) | [S10][S12][S27] |
+| Total stats | about 40M endgame-ready [S10]; up to about 99M with +100% Evilities and maxed gear at 300% equipment aptitude [S27] | [S10][S27] |
 | Aptitude | 300% max; reincarnation gives up to +25% | [S10] |
 | Common Evility slots | 12 from levelling plus Chara World slots (up to 5) plus the Evil God of Tyranny reward slot | [S10][S12] |
 | Item level | 500 normally; up to 9999 after the Carnage quest line raises the Item Assembly cap | [S10] |
@@ -15,6 +15,50 @@
 | Classes | Every class with every tier at 5★ ("Class Master") | [S9] |
 | Damage | 10B in one battle ("Damage-oholic") | [S9] |
 | HL | 10B held ("One Percenter") | [S9] |
+
+## Overlord Edition V3 targets (`when: mod:overlord-v3`)
+
+From the mod's own `mods/_loader/stat_caps.ini` and `character_world_tweaks.ini` [S6] (re-read 2026-12-06). The file itself warns that some caps are "best guesses at what the cap is for", so every row is **verify in game**. With the mod on, the endgame phases use these targets instead of the vanilla ones above.
+
+| Cap | Vanilla | Overlord V3 |
+|---|---|---|
+| Base stats (ATK, DEF, INT, RES, HIT, SPD) | 10,000,000 | **99,999,999** |
+| Base SP | 10,000,000 | 99,999,999 |
+| Base HP | 1,000,000,000 | unchanged |
+| Current (total) stats | 99,999,999 | **199,999,999** |
+| Current SP | 99,999,999 | 999,999,999 |
+| Extract / shard gains | 10M stats, 1B HP | unchanged (the setting is commented out) |
+| Item stats | 2,500,000 | 3,000,000 |
+| Item HP | 2,500,000 (per the ini comment) | 25,000,000,000 |
+| Enemy stats | 99,999,999 | 139,999,999 |
+| Enemy HP | 99,999,999 | 99,999,999,999 |
+| Innocent caps (Statistician 900 etc.), aptitude 300%, Evility stat boost | — | unchanged (commented out) |
+| Chara World | Super Overlord final pick +5% aptitude, mid-run cap 5% | +10%, mid-run cap 20%. Flat stat rewards raised (changelog: ×3) |
+
+**How stats are built (vanilla)** [S27] (Steam threads, 2018–2021, PC):
+- A displayed stat comes from: **base stats** (two pools) × Evility % + equipment.
+  - **Training pool**: level-up growth. Each level adds a share of the level-1 base. The level-1 base is raised by class-mastery stars (Prinny gives the most) and reincarnation bonus points from stored levels. Capped at 10M.
+  - **Extract/shard pool**: extracts (Metallia's Overload or prisoners). Capped at 10M, separately. CD5E's changelog lists the two caps separately too [S18].
+- Stat Evilities add up to +100%, and they multiply only the base stats, not equipment [S27].
+- Equipment adds on top: a maxed item (about 2–2.5M) multiplied by equipment aptitude (about 300%), weapon/armour skill 100 [S27].
+- Vanilla sequence players use [S27]: master every subclass → reincarnate → Lv 9999 in Elite Four (training pool 10M) → extracts 10M (base 20M) → +100% Evilities (about 40M) → maxed gear at 300% equipment aptitude (about +60M) → about 99M displayed cap. One player: 20M base alone, 45–61M with gear and Evilities.
+
+**The Overlord V3 late-game stat route**
+The mod raises the **training-pool** cap (`base_core_stats`) to 99,999,999 and the **displayed** cap to 199,999,999. Extracts stay at 10M, and items rise only to 3M. So:
+1. **Same as vanilla up to 20M base**: master all subclasses, reincarnate, Lv 9999, extracts 10M.
+2. **Mod-only: grow the training pool past 10M.** Two levers, both from the mod's own files:
+   - **More reincarnation cycles with stored levels**: a bigger level-1 base means more stats per level. Vanilla players stop at about 20k stored levels because the 10M cap makes more pointless [S27]. Under the mod, each extra cycle keeps paying until 99,999,999.
+   - **Chara World flat-stat panels** (small, medium and large). The mod's Chara World editor confirms they add a difficulty-scaled amount to one stat "through the normal stat-cap helper" [S6], so they count toward the raised cap. The mod multiplies these rewards (×6 in the ini; the changelog says ×3), so Super Overlord runs become a real stat source.
+3. **Evilities +100% and gear** as in vanilla. Items barely change (3M), so gear adds roughly the vanilla +60M.
+4. **Target**: displayed **199,999,999**. With +100% Evilities and about 60M from gear, that needs roughly **70M base**, i.e. a training pool of about 60M (derived; Evility and gear figures from [S27]). Base stats can go to 99,999,999, but past about 70M the displayed cap stops it mattering. HP has its own higher caps.
+5. **Enemies**: Carnage enemies go up to 140M stats and about 100B HP under the mod, so the extra power is needed.
+
+**Not known (owner check early in the Overlord post-game)**: how much one extra reincarnation cycle or one Super Overlord Chara World run adds to the training pool. The phase will have a measuring step: note a base stat, do one reincarnation cycle and one Super Overlord run, note it again. The remaining time is then extrapolated. Until then the time estimate stays `verify`.
+
+**Other mod effects on these phases**
+- Land Decimator is capped at 75% accuracy under the mod (changelog), so the Item World plans need a variant.
+- Chara World gives more aptitude per run, so the 300% aptitude grind takes fewer runs.
+- Innocent Training (Innocent Shop, for HL) lets you buy Innocent stacks instead of breeding them. A single-stat stack from 0 to cap costs about 3B HL (ini). That may beat the Statistician breeding grind.
 
 ## Post-game order (Gamer Guides) [S10]
 
@@ -31,7 +75,7 @@
 
 ## Efficient legitimate methods (owner: legitimate only)
 
-- **Levelling**: Martial Training 1 (Lv 99 at 1★) → MT4 (Lv 300 Bears on EXP+100%) → MT5 (Lucky Boards, EXP+100%); Cheat Shop EXP up; Statisticians at 900; Squad EXP bonuses [S10][S12].
+- **Levelling**: Martial Training 1–3 on their EXP panels (not at the Lv 99 star setting, which is excluded) → MT4 (Lv 300 Bears on EXP+100%) → MT5 (Lucky Boards, EXP+100%); Cheat Shop EXP up; Statisticians at 900; Squad EXP bonuses [S10][S12].
 - **Mana**: Manager Innocents, Cheat Shop Mana, MT2 second visit (Mana panels) [S10].
 - **HL**: Broker Innocents, Cheat Shop Money; *best legitimate HL farm to research*.
 - **Stats**: prisoner Extracts (Sandcano Challenge stage: 76 Hitmen at 1 HP; Carnage Phantom Copies; Carnage MT4), Chara World [S10].

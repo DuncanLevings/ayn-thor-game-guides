@@ -8,7 +8,7 @@ Owner wants the content to work with **none, one, two or all** of the four mods 
 
 | Mod | Install mechanism | Files touched | Source |
 |---|---|---|---|
-| **Classic Disgaea 5 Enhanced** (iHaku) v1.2, May 2019 | Replacement files from a Google Drive zip; the author describes changes as "hardcoded" | The thread doesn't list them; almost certainly `disgaea5.exe` and the `Database` data *verify* | [S3] |
+| **Classic Disgaea 5 Enhanced** (iHaku) v1.2, May 2019 | Copy two replacement files over the game's (zip, "installation instructions.txt"). Uninstall: delete them and verify the game files in Steam | `disgaea5.exe` and `Data/Database/database_0.dat` | [S18] |
 | **Overlord Edition** (Cryswar/Aryuto) V3, Aug 2026 | `dinput8.dll` proxy loader + `d5_runtime_core.dll` + `plugins/*.dll`; config in `mods/_loader/*.ini`; loose file overrides | Loose overrides of `Database_0` tables: `char`, `charPersonal`, `charhelp`, `Skill`, `magic`, `item`, `HABIT`, `Quest`, `WishDataBase`, `Curry`, `AttackMap`, `StringListDataBase`, `SugorokuMapSetting`, voice/sound; vanilla exe hooked at runtime (needs a recent exe build) | [S5][S6] |
 | **D5 Mod Kit** (eraser4521) v1.5.8 | Installer patches `disgaea5.exe` and adds `d5auto.dll`/`d5core.dll`; backs up originals; "Restore original game" button; warns about other installed kit/package mods | exe, database tables (via its editors), outfits/sprites/music | [S2] |
 | **Disgaea Unleashed** (ninakoru) | Copy over two whole files; no loader | `disgaea5.exe`, `Data/Database/Database_0.dat` | [S1][S4] |
@@ -26,13 +26,56 @@ Owner wants the content to work with **none, one, two or all** of the four mods 
 
 ## Changes by mod, mapped to systems and route
 
-### Classic Disgaea 5 Enhanced [S3][S1]
-- **Removes Overloads for everyone.** Affects the Revenge/Overload handbook topic, every boss plan that relies on an Overload, and possibly the "Switching to Overload!" achievement (may become impossible → excluded under this mod *verify*).
-- Rebalanced Evilities; stronger status ailments; generic classes made more distinct.
-- **Much stronger Item World enemies**; the author says the Item World scaling feature was not added; more grinding by design and fewer exploits; limits mechanics that let veterans skip post-game.
-- Treasure items and Hercules armour toned down (seen as overpowered).
-- New permanent units: Tyrant Valvatorez, Rozalin, Pure Flonne, awakened Killia, Usalia variant (Special Content characters; some skill restrictions), plus **Pricurry playable**. v1.1 fixed a softlock with the new characters.
-- Route impact: higher level targets in the Item World; boss plans without Overloads; extra recruit steps (`when: mod:classic-enhanced`).
+### Classic Disgaea 5 Enhanced [S18] (the mod's own changelog, v1.0 + 1.1 + 1.2)
+A post-game rebalance: fewer shortcuts, harder Item World, more distinct classes. The author says it's aimed at players who go deep into the post-game.
+
+**Setup rules**
+- **A new save file is required.** Many changes don't apply to old saves, and old saves can crash on Evilities. So a CD5E run is a fresh run from Episode 1.
+- The new Special Content Shop characters arrive holding monster weapons: **unequip them, or the game can softlock**.
+- Renames and translation fixes apply to the English text only.
+
+**100% impact (coverage.json updated)**
+- **Curry is disabled.** The Curry Shop NPC opens a different menu. **"Aren't You Tired Of It…?" can't be earned** → `when: !mod:classic-enhanced`.
+- **Overloads are removed from playable characters** (enemies keep theirs). **"Switching to Overload!" can't be earned** → `when: !mod:classic-enhanced`. The "I Wanna Learn …'s Overload!" bills are out of reach.
+- **The Caregiver unique Innocent is removed** (the author adds "hopefully") → `when: !mod:classic-enhanced`; *verify in game*.
+- **6 new Special Content Shop characters** replace the DLC Prinnys there: Pure Flonne, Tyrant Valvatorez, Rozalin (marked "?" by the author), Awakened Killia, Awakened Usalia, Pricurry. They're in coverage under `mod:classic-enhanced`. Their shop condition and price aren't stated → owner check.
+- Steam achievements still unlock under mods (owner). So both curry and Overload achievements could be earned in a short **vanilla** run before the CD5E save starts (owner question in gate.md).
+
+**Bills**
+- Out of reach: Overload bills, the 20-unit dispatch bill, Prinny Day and Asagi Day. The dispatch bills up to 15 stay.
+- "Condense Fragments of Power" and "Magic Extract" cost 0 Mana (they still need the vote).
+
+**Caps (route targets change)**
+| | Vanilla | CD5E |
+|---|---|---|
+| Base stat cap | 10M (HP 1B) | 500k (HP 50M) |
+| Extracted-stat cap | 10M (HP 1B) | 2M (HP 200M) |
+| Item base-stat cap | 100k (HP 20M) | 250k (HP 50M) |
+| Item max-stat cap | 2.5M (HP 500M) | 5M (HP 1B) |
+| Character stat limit | 100B HP / 100M others | unchanged |
+- The author says max stats still land near 99M with 300% aptitude and mastery 100, but you need better items. Martial Training and reincarnation stat grinds cap out quickly; **Item World becomes the main stat source**.
+- Stat boosts from all sources are capped at +50% in total. Elemental and weapon resistances are capped at 50 per character.
+
+**Item World**
+- Enemies (except bosses and Mystery Rooms) have 1.5× HP and 1.25× DEF/RES/SPD. In vanilla it's 0.25× and 0.5×, so that's 6× HP and 2.5× defences (v1.2 fixed an overshoot to 2× / 1.5×).
+- Every class and tier appears at every Item World level. Higher levels drop the lower tiers.
+- Geo-symbol EXP and HL are removed.
+- Innocents: weapons and armour roll almost only status / status-immunity Innocents; Professionals move to glasses, belts and orbs; treasures carry hybrid and "special" Innocents (Statisticians etc.) and no stats. Resistance Innocents cap at 50; status Innocents cap at 50 per type; status-immunity stacks to 100 but works only up to 50; Professional stacks cap at 25 (100 per character).
+- Item buffs: belts, glasses, boots and especially Muscles get big base-stat buffs. Rank 40+ fist/bow/gun buffed. Hercules armour and R40+ weapons are real gear again (no longer trap-like). Treasure items lose their stats. Axes no longer lower HIT. Orbs slightly nerfed.
+
+**Skills and Evilities**
+- **Land Decimator is gone** (replaced by Wormhole, nerfed to 80% base). Every vanilla Item World plan built on Land Decimator needs a CD5E variant.
+- Squad Attack 35% (was 100%). Stat buff/debuff magic re-scaled (max +50% / −50%; DEF/RES/SPD debuffs −35%). New all-stats magic "Celestia's Gift" for angels. Curses can reach 100% hit at +9.
+- Multi-Attacker → Magic Syphon. Afternoon Tea → Stat Barrier. Ninja Art Darkness loses its hidden 10% instant kill.
+- Most Evilities now cost 1–3 slots. About 60 are removed (the list is in the changelog). Generic Evilities moved into Chara World tiers (Demon / Demon Lord / Overlord; **no Super Overlord Evilities any more**). Quests that rewarded removed Evilities give nothing for them now.
+- Eclipse Power becomes a unique Evility: master the Warrior subclass, then buy it for 500k Mana.
+- Many characters get a new or swapped unique Evility (Fenrich, Asagi, Flonne, NISA, Raspberyl, Axel, Zetta, Petta, Rozalin, Majorita after reincarnating, and several generic classes). Christo, Usalia and Rozalin have **no Evilities until their story unlock point**.
+- Nekomata has 3 innate counters. Angels learn Galahad's Shield at 80; Usalia learns Berserk Stream at 250.
+- Squads: Flatty Squad, Asagi Fan Club, Foot Soldier Squad and Cyber Special Squad always have 0 slots. Giant Killer (renamed "The One") holds 1 member.
+
+**Fixes worth knowing**: Logan's quest unlocks the right map (v1.2).
+
+**Route impact**: a separate CD5E track from the start (new save). No Overload boss plans. No Land Decimator Item World plans. Lower stat targets. Different Evility builds. Curry steps are dropped. Every rate in rates.md is vanilla-only (CD5E notes at the end of that file).
 
 ### Overlord Edition V3 [S5][S6]
 - **New playable classes**: Majin (from D1C; custom unique Evility plus 3 learnable), Battle Suit (D4; new specials, 10 palettes), Android (D4; switchable unique Evilities). **Unique characters**: Stella and Rutile (D3/D4). Special attacks have no special animations (they auto-skip).
@@ -51,7 +94,7 @@ Owner wants the content to work with **none, one, two or all** of the four mods 
   - Ability Squad from Ep 3 needing 75 battles; Skill Squad buff; Giant Squad buff.
   - Equip shop sells Muscles/Orbs/Emblems; item shop sells EXP/Mana potions.
   - Assembly relationship bills +15 instead of +3.
-- **Caps**: base core stats 99,999,999 (vanilla 10,000,000); current core stats 199,999,999; enemy caps raised. This changes the "strongest state" targets.
+- **Caps**: base core stats 99,999,999 (vanilla 10,000,000); current core stats 199,999,999; enemy caps raised. This changes the "strongest state" targets. Full cap table and route impact: `endgame.md` → Overlord Edition V3 targets.
 - **Fixes**: the opening movie plays (`MovieType=1`); Pram's voice.
 - **Known V3 issues** (owner paste, reports): Killia's portrait can vanish in story dialogue (fixed for V4); Killia's colours 5/6 can crash in battle (avoid them); a scroll-creation button did nothing for one player (check the Evility isn't equipped and the exe is current); Hellfire Shot's 3×3 may have been reverted (the changelog says 3×3; treat as **verify**).
 - Route impact: big. Separate recruit steps, Item World and Chara World pacing (faster), Land Decimator plans need a variant, endgame stat targets raised.

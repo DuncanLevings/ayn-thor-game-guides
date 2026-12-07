@@ -8,7 +8,7 @@ You are helping another AI assistant research a game guide. It can't open the pa
 3. Every fact gets: the source ID, the section or heading where it appears, a short **verbatim** evidence quote from the page (at most 20 words), and a confidence level (`high` when the page states it plainly, `med` when you had to combine nearby sentences, `low` when it's implied).
 4. Keep sources separate. If two sources disagree, report both facts and list the disagreement under **Conflicts**.
 5. For each URL, report whether you could read it fully, partly or not at all.
-6. Reply with **one fenced code block** (```` ```markdown ````) containing the response file in the exact format below, and nothing outside it.
+6. Give your answer as a **downloadable Markdown file** named `R02-items-innocents.response.md`, in the exact format below. Don't write the answer in the chat; just give the file. Only if you can't create files, reply with one fenced ```markdown block instead.
 
 ## Context
 - Game: Disgaea 5 Complete, PC (Steam), latest build with all DLC included. Sources for the Switch/PS4 versions are fine; say so if a fact is marked as differing on PC.

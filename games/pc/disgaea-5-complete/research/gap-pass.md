@@ -16,7 +16,7 @@ Working notes; fold into systems/endgame/difficulty when the pass completes.
 - Opening the Carnage Dimension raises Cheat Shop multipliers to 1000% (from Fandom; verify against the 0–1000% table).
 
 ## Exploit-policy rulings (owner, 2026-12-06: both allowed)
-- **"Level 99 trick"**: the EXP formula gives enemies at Lv 99 outsized EXP (a level-curve quirk, reached with Cheat Shop stars). It's intended settings plus formula behaviour, not a bug; widely used. **Allowed** (verify the Lv 99 EXP jump with a primary source in the levelling pass).
+- **"Level 99 trick"**: the EXP formula gives enemies at Lv 99 outsized EXP (a level-curve quirk, reached with Cheat Shop stars). **Excluded (owner rule, 2026-12-06)**: the owner excludes it if any other source calls it an exploit. Reddit and Steam posters do [S25:A6][S25:B7], and one says it "was not originally intended" [S25:A7]. Others call it the intended EXP curve. The route never sets the stars to make enemies Lv 99.
 - **Prinny Instructor stacking**: Prinny Instructor (Valvatorez) stacks per squad member; with Prinny Hat (Fuka) one unit gets ×20–21 EXP from all sources. Intended Evilities, extreme result. **Allowed.**
 - Unopened Soda levelling (buy and use food items for 1/8 level each, to about Lv 150) is intended and slow; probably not worth routing.
 
