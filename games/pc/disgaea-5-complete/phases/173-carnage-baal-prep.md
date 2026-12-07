@@ -1,5 +1,5 @@
 ---
-id: 170-carnage-baal-prep
+id: 173-carnage-baal-prep
 title: "Carnage Baal: prep"
 spoilerTitle: "Hardest fight: prep"
 summary: "The rematch bill, then the bench to Lv 9999 for the hardest fight."

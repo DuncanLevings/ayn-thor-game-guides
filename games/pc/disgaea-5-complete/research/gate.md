@@ -65,6 +65,9 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
 - ~~All Out Attack! cost~~: owner set it to 50,000 Mana.
 - Overlord V3: the route past 10M is sourced (endgame.md: more reincarnation cycles plus Chara World flat panels, aiming for about 70M base). How much each cycle or run adds is measured in game.
 - The time to level through the story without the Lv 99 trick (no report).
+- Eclipse Power: its cap and which bosses count (GameFAQs threads, blocked for agents; check in game or by relay). Its effect is confirmed [S28].
+- Whether the Trapezohedron fits an armor slot (owner says yes) and the duplication time.
+- The Evility stat cap: +100% [S27] or +200% (Overlord ini) — the Overlord stat check tests it.
 
 ## Next steps
 1. ~~Stage 3 skeleton~~: approved 2026-12-06 (route-skeleton.md); stubs regenerated.

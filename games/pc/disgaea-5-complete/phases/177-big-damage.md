@@ -1,5 +1,5 @@
 ---
-id: 174-big-damage
+id: 177-big-damage
 title: "Big numbers: damage"
 spoilerTitle: "Big numbers: damage"
 summary: "10B damage in one battle."

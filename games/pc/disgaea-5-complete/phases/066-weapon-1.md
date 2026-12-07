@@ -11,3 +11,4 @@ Carnage item to soft cap: 3–8 h [S22].
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
 - Attacker 1's weapon level 0 → 150 — grind / required — Overlord: Land Decimator 75% variant; CD5E: Wormhole variant
+- Keep Eclipse Power equipped on its owner and let them land the final blow on Item World bosses, Mystery Room enemies and invaders: each gives 1/100,000 of its base stats, kept for good — info / recommended — passive, too slow to farm on its own [S28]

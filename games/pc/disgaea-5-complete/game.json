@@ -229,13 +229,16 @@
     "167-trapezohedron-14",
     "168-trapezohedron-14-cd5e",
     "169-records-10",
-    "170-carnage-baal-prep",
-    "171-carnage-baal",
-    "172-carnage-proto-darkdeath",
-    "173-big-hl",
-    "174-big-damage",
-    "175-strongest-state",
-    "176-completion-check"
+    "170-duplication-1",
+    "171-duplication-2",
+    "172-duplication-3",
+    "173-carnage-baal-prep",
+    "174-carnage-baal",
+    "175-carnage-proto-darkdeath",
+    "176-big-hl",
+    "177-big-damage",
+    "178-strongest-state",
+    "179-completion-check"
   ],
   "handbook": [
     "01-basics",

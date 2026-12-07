@@ -1,5 +1,5 @@
 ---
-id: 171-carnage-baal
+id: 174-carnage-baal
 title: "Carnage Baal"
 spoilerTitle: "Hardest fight"
 summary: "Song of Calamity: every enemy Lv 9999 with maxed stats."

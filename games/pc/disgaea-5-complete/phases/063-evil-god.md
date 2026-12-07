@@ -12,4 +12,4 @@ recommendedLevel: "verify"
 
 - Pass "All Out Attack!" (50,000 Mana) for 20 units — unlock / required — when !mod:classic-enhanced
 - Pass the dispatch-limit bills up to 15 units (the 20-unit bill is gone) — unlock / required — when mod:classic-enhanced; up to 9,999,999 Mana
-- Defeat Evil God of Tyranny (killing blow gives an extra unique Evility slot) — boss / required — achievement dimensional-devastation
+- Defeat Evil God of Tyranny, landing the killing blow with an attacker (extra unique Evility slot and Eclipse Power) — boss / required — achievement dimensional-devastation

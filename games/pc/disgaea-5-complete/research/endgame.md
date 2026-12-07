@@ -44,6 +44,14 @@ From the mod's own `mods/_loader/stat_caps.ini` and `character_world_tweaks.ini`
 - Equipment adds on top: a maxed item (about 2–2.5M) multiplied by equipment aptitude (about 300%), weapon/armour skill 100 [S27].
 - Vanilla sequence players use [S27]: master every subclass → reincarnate → Lv 9999 in Elite Four (training pool 10M) → extracts 10M (base 20M) → +100% Evilities (about 40M) → maxed gear at 300% equipment aptitude (about +60M) → about 99M displayed cap. One player: 20M base alone, 45–61M with gear and Evilities.
 
+**Additions (2026-12-06)**
+- **Eclipse Power is a third stat pool** [S28][S27]. It absorbs 1/100,000 of the base stats of each Item World boss, Mystery Room enemy and invader the unit kills. The absorbed total is stored separately from training and extract stats, and stays if the Evility is unequipped. Only the unit that landed the killing blow on Carnage Dark in Evil God of Tyranny gets it.
+  - Rate (derived): a 50M-stat boss gives +500; a 140M Overlord enemy gives +1,400. Adding 10M takes roughly 7,000–20,000 qualifying kills. Every source calls it very slow, so the route uses it passively during the Item World rounds, never as its own grind.
+  - Its cap is unknown. One forum claim (a Chara World clone raises it) is unread and unverified.
+  - The other AI's "5–15 h of Eclipse Power farming to 100M raw" doesn't fit this rate.
+- **Gear: a weapon plus 3 armor slots** (owner; one Steam player equips 3 maxed items [S28]). Each attacker wears 3 copies of the hard-capped Trapezohedron, duplicated in the grassy Mystery Room (said to be guaranteed past floor 10,000) [S22]. SpeedBump prefers Carnage Hercules' Armor for armor slots (more HP, move and jump) [S22], so that's the alternative. Whether the Trapezohedron fits an armor slot: verify.
+- **The Evility stat cap may be +200%.** The ini's commented (unmodded) value is , and the author isn't sure whether it means Evilities alone or Evilities plus buffs [S6]. [S27] players report +100%. If it's +200%, the Overlord target drops to about 47M base (199,999,999 = 3 × base + about 60M gear), and Overlord stat round 4 is skipped. The Overlord stat check tests it.
+
 **The Overlord V3 late-game stat route**
 The mod raises the **training-pool** cap (`base_core_stats`) to 99,999,999 and the **displayed** cap to 199,999,999. Extracts stay at 10M, and items rise only to 3M. So:
 1. **Same as vanilla up to 20M base**: master all subclasses, reincarnate, Lv 9999, extracts 10M.

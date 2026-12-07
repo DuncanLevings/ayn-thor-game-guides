@@ -1,5 +1,5 @@
 ---
-id: 176-completion-check
+id: 179-completion-check
 title: "100% check"
 spoilerTitle: "100% check"
 summary: "Check every achievement, collectible and record."

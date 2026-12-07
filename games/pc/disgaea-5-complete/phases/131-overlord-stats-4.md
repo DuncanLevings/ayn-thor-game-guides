@@ -11,4 +11,4 @@ Vanilla reaches the 10M pool in about 1 h per batch of 5 [S23]; going on linearl
 
 <!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
 
-- Reincarnation cycles with stored levels plus Super Overlord flat-stat panels on the 5 attackers — grind / required — verify
+- Reincarnation cycles with stored levels plus Super Overlord flat-stat panels on the 5 attackers — grind / required — verify; skip if the stat check found a +200% Evility cap

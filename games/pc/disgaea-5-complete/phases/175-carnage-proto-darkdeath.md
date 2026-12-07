@@ -1,5 +1,5 @@
 ---
-id: 172-carnage-proto-darkdeath
+id: 175-carnage-proto-darkdeath
 title: "Hardest Item World fight"
 spoilerTitle: "Hardest Item World fight"
 summary: "The Carnage version of the rare Item World boss."

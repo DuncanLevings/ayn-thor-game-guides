@@ -1,5 +1,5 @@
 ---
-id: 175-strongest-state
+id: 178-strongest-state
 title: "Strongest state"
 spoilerTitle: "Strongest state"
 summary: "Final targets for all 10 team members."
