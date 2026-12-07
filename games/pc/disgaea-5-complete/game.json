@@ -5,13 +5,13 @@
   "series": "disgaea",
   "platform": "pc",
   "edition": "Steam, includes all DLC",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "in-progress",
+  "writtenThrough": "000-setup",
   "goal": "full-100",
   "thor": {
-    "runsVia": "Windows layer: GameNative or GameHub (Steam), Winlator fallback",
+    "runsVia": "GameNative (Windows layer with Steam)",
     "compat": "unknown",
-    "notes": "Untested on Thor. Wine/Proton reports: limit to 2-4 CPU cores, skip intro movie if it fails, don't toggle display modes. Overlord Edition needs a dinput8=n,b DLL override. See 00-setup.",
+    "notes": "Thor reports on GameNative are mixed: 5/5 at about 60 FPS with the intro movie off, many black-screen failures. Settings in 000-setup.",
     "verified": false
   },
   "difficulty": {
