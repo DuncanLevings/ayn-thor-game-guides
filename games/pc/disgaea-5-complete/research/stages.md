@@ -127,7 +127,7 @@ Also in this episode:
 | 7-3 | Furious Heatwave | Acolyte Lv33, Rogue Lv33, Sniper Lv32 ×2, Warrior Lv31 ×5; Messenger Lv25 reinforcements (about 5 per turn) | — | |
 | 7-4 | Burning Quicksand | Dirty Bear Lv34 (giant), Grizzly Lv30 ×3, Dirty Bear Lv32 ×2, Onyx Knight Lv33 ×4, Set Lv32 ×2, Orc Captain Lv32 ×3 | — | |
 | 7-5 | Dying Flames | Bloodis Lv35, Dirty Bear Lv34 ×2, Set Lv34, Lady Warrior Lv33 ×3, Good Skull Lv33 ×3, Fight Artist Lv31 ×4 | Bloodis | |
-| 6-6 | The Dragon Overlord (quest map) | Drumdawn Lv35, Chunin Lv30 ×4, Mythic Fox Lv30 ×3, Exorcist Lv25 ×3 | Drumdawn | **One-time map.** Quest "The Dragon Overlord" (from Ep 7, after "Mushroom Challenge!"). **Drumdawn joins** (C). Steal the Feather Token with a Thief. |
+| 6-6 | The Dragon Overlord (quest map) | Drumdawn Lv35, Chunin Lv30 ×4 (GG: ×3), Mythic Fox Lv30 ×3, Exorcist Lv25 ×3 | Drumdawn | **One-time map.** Quest "The Dragon Overlord" (from Ep 7, after "Mushroom Challenge!"). **Drumdawn joins** (C). Steal the Feather Token with a Thief. |
 
 ## Episode 8 — Past Struggles 2 (area: Dark Testament)
 
