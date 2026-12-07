@@ -38,7 +38,7 @@ Between battles you walk around your base. Each NPC is a service. The first few:
 - **Hospital**: heals HP and SP and revives fallen units for HL (money). Spending enough unlocks free **Legendary** gear rewards, so always heal here.
 - **Weapon Shop** / **Item Shop**: gear and consumables. Stock improves with your **Product Rank** as the story goes on.
 - **Recruiter** (Episode 1): creates new units of any class and rank you've unlocked, for HL.
-- **Quest Shop** (Episode 1): quests. They're the **only** way to unlock new classes. Coloured quests stay listed; plain ones rotate.
+- **Quest Shop** (Episode 1): quests. They unlock the base game's generic classes. Coloured quests stay listed; plain ones rotate.
 - **Data** and **Memories**: your item list, skill list, story events and records.
 
 Later episodes add the Innocent and Skill Shops, squads, the Dark Assembly, the Item World, the Cheat Shop, Chara World and more. Each gets its own handbook topic when it unlocks.

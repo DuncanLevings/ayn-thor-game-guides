@@ -30,7 +30,7 @@ Higher ranks need much more; the later growth phases give those targets.
 
 ## Unlocking classes
 
-Every new class comes from a **Quest Shop** quest. Humanoid quests ask you to show strength: have the listed classes at the listed ranks, then turn the quest in.
+Base-game generic class unlocks come from **Quest Shop** quests. Humanoid quests ask you to show strength: have the listed classes at the listed ranks, then turn the quest in.
 
 | Class | Quest | Needs |
 |---|---|---|
@@ -62,3 +62,8 @@ A bill lets a unit pick a **subclass**. It then levels that class too, and learn
 ## Which classes to build
 
 The team plan is 5 attackers and 5 supports. The endgame builds topic ([Endgame builds](hb:24-endgame-builds)) names the classes; early on, field whatever is strongest and unlock classes as you go.
+
+
+:::variant{when="mod:overlord-v3"}
+Overlord V3 also imports named units through **Strategy Assembly recruitment bills**. Some are called classes in its changelog but are single recruits rather than six-rank generic families. See [added recruits and their roles](hb:25-overlord-edition#new-classes-and-characters).
+:::

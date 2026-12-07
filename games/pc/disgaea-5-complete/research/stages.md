@@ -205,7 +205,7 @@ Bill opens Martial Training Trial 2 (A: Trial 1 levels better).
 | 13-2 | Fairys Prank | Bandit Lv67 ×2, Sylph Lv67 ×2, Observer Lv67 ×2, Belladonna Lv65 ×2, Fairy Lv62 ×3, Watcher Lv62 ×2 | — | |
 | 13-3 | Road of Bewilderment | Dinasy Lv67 ×3, Grimalkin Lv57 ×9 plus 6 from a portal | — | |
 | 13-4 | Hill of Loneliness | Dinasy Lv69, Observer Lv68 ×2, Belladonna Lv68 ×5, Cath Palug Lv68 ×4, Ochre Jelly Lv62 ×4 | — | |
-| 13-5 | Beast Claw Tip | Bloodis Lv70, Observer Lv67 ×2, Bigfoot Lv65, Fungus Lv65 ×2, Cath Palug Lv65 ×3 | Bloodis | Killia fights in Overload form for 3 turns; use Avidya Holy Water on Bloodis ×3 |
+| 13-5 | Beast Claw Tip | Bloodis Lv70, Observer Lv67 ×2, Bigfoot Lv65, Fungus Lv65 ×2, Cath Palug Lv65 ×3 | Bloodis | First visit: Killia starts awakened and can act three times per turn; Avidya Holy Water is a damage plan, not a three-use victory trigger. Player Overload is awarded afterward. |
 | 12-6 / 13-6 | Prideful King (quest map, Fortress de Gaulle) | De Gaulle Overlord "Brave" Lv70, Scharfrichter Lv65 ×2, Shaytan Lv65, Reshep Lv65 ×2, Orc Master Lv65 ×3, Spandule Lv65 ×3 | Brave | **One-time map.** Quest "Prideful King" (from Ep 13, after "The Dragon Overlord"). **Brave joins** (C, two guides). The map number conflicts: see Conflicts. |
 
 ## Episode 14 — Seraphina's Secret (area: Gorgeous)

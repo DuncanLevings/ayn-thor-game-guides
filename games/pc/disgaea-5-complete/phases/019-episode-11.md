@@ -144,8 +144,10 @@ CD5E keeps the Ghasts' reversed healing, with a **40% defence bonus** rather tha
 Done when: Episode 11 is cleared and **Disaster Averted** unlocks. Its One Time Bonus is a **legendary Sophia's Mirror**. Heal and save at base.
 :::::
 
-:::step{#019-episode-11-berserk-usalia kind=recruit priority=recommended est=5m when="mod:overlord-v3" learn="hb:12-dark-assembly#passing-bills" collects="ole-char-berserk-usalia"}
+:::step{#019-episode-11-berserk-usalia kind=recruit priority=recommended est=5m when="mod:overlord-v3" learn="hb:12-dark-assembly#passing-bills,hb:25-overlord-edition#berserk-usalia" collects="ole-char-berserk-usalia"}
 ### Recruit Berserk Usalia after the castle
+**Role:** a separate attacker with innate **Magic Enhancement (+25% to all stats)**. She adds a combat option without replacing normal Usalia. Compare her equipped stats with your trained attackers before putting her in the active team; a new Lv60 recruit may still need training. See [her strengths and team fit](hb:25-overlord-edition#berserk-usalia).
+
 1. After clearing Episode 11, talk to the **Strategy Assembly** with a unit holding **5,000 Mana**.
 2. Propose **Recruit Berserk Usalia**, bribe opposing senators and pass the vote. If it fails, choose **Give Up** and try again after another map; do not reload to change the vote.
 3. Check your roster for **Berserk Usalia**, who joins at **Lv 60**. This is a separate recruit; keep normal Usalia in your trained team unless you choose to develop the new unit too.
