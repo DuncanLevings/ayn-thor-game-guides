@@ -4,27 +4,29 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Open
 
-### 000-setup-container
-- **Question**: The exact labels in GameNative's **Edit container** for the Wine/Proton version, emulator (FEXCore), DirectX wrapper (DXVK), Steam Input, CPU cores and launch arguments.
-- **Tried**: GameNative compatibility list (shared Thor configs), GameNative README, Joey's Retro Handhelds and RetroHandheldHQ setup guides. These confirm the General, Graphics, Environment and Advanced tabs and the Graphics driver label, but nothing else.
-- **Blocked**: none.
+### 000-setup-overlord (device test only)
+- **Question**: Does Overlord V3's `dinput8.dll` hook load under GameNative on the Thor (proton arm64ec + FEXCore)?
+- **Tried**: the install route and DLL override are confirmed from GameNative 1.4.1's source [S38]. No report of this mod running under GameNative or Winlator was found.
+- **Blocked**: none. Only a run on the device can answer this.
 
-### 000-setup-skip-intro
-- **Question**: Do **Export Files** and **Import Files** (with the AppData / Roaming shortcut and Replace existing files) appear in the game's menu as described? Is `config.ini` in `AppData\Roaming\Nippon Ichi Software, Inc\Disgaea 5 Complete\<number>\` inside the container?
-- **Tried**: GameNative pull request 1992 (merged September 2026; the only source for these menus), GameNative discussion 237, Digital Trends on GameNative 1.1.1, setup guides (no mention). The config path comes from a Steam thread for Windows.
-- **Blocked**: none.
-
-### 000-setup-overlord
-- **Question**: How do you install a mod that needs folders (`plugins`, `mods`) plus `dinput8.dll` in GameNative, and set the Wine DLL override `dinput8=n,b`? Does `WINEDLLOVERRIDES` on the Environment tab work?
-- **Tried**: Overlord V3 zip and changelog, GameNative pull request 1992 (Import Files can't copy folders; a comment prefers the older mod method), Digital Trends (per-game mod profiles), setup guides (no DLL override covered).
-- **Blocked**: none.
-
-### 000-setup-cd5e
-- **Question**: Can **Import Files** with Replace existing files overwrite `disgaea5.exe` in the Game Directory and `Data/Database/database_0.dat`?
-- **Tried**: GameNative pull request 1992 (the only source).
-- **Blocked**: none.
+### 000-setup-cd5e (device test only)
+- **Question**: Does CD5E's modified `disgaea5.exe` run under GameNative on the Thor?
+- **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
+- **Blocked**: none. Only a run on the device can answer this.
 
 ## Resolved
+
+### 000-setup-container — 2026-12-06
+GameNative 1.4.1 labels, by tab: General → Wine Version and Exec Arguments; Emulation → FEXCore Version (the 64-bit emulator row follows the Wine build); Graphics → DX Wrapper; Controller → Use Steam Input; Advanced → Processor Affinity. Source: Codex check of GameNative's source code [S38].
+
+### 000-setup-skip-intro — 2026-12-06
+Export Files and Import Files are in the game's GameNative menu, with an AppData / Roaming shortcut and Replace existing files (off by default). Sources: GameNative 1.4.1 source [S38]. The config path and the SkipMovie fix are also given in another Thor owner's GameNative report and NIS America's 2019 Steam announcement (both via [S38]).
+
+### 000-setup-overlord (install route) — 2026-12-06
+Manage Nexus Mods → Import → Import mod from device takes local zips and folders, with a placement preview, Custom placement and Apply mod. WINEDLLOVERRIDES goes on the Environment tab; GameNative's own docs describe this. Source: [S38]. Whether the hook runs is still open (above).
+
+### 000-setup-cd5e (install route) — 2026-12-06
+Import Files replaces files of any type when Replace existing files is ticked; each import goes to one folder. Source: [S38]. Whether the executable runs is still open (above).
 
 ### 000-setup-options — 2026-12-06
 Voice Language is in the Options list after Auto-Scroll Speed and before BGM Volume, with Japanese and English values. The game's string table (StringListDataBase.dat, decoded from the CD5E `database_0.dat`) and the executable's `VoiceLanguage` config key confirm it.
