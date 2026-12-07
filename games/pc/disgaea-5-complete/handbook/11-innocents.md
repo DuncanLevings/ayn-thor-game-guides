@@ -31,7 +31,7 @@ Innocents are little residents that live inside items and boost them. A sword ho
 The **Innocent Farm** opens once a unit joins the **Innocent Aid Squad** (Episode 9). It's reached through the Innocent Shop.
 
 - Innocents placed there grow to as much as **double** their starting value.
-- A **yellow star** marks the current growth limit. Replace spare residents that have stopped growing, but keep your breeding pair.
+- A **yellow star** marks the current growth limit: a starred Innocent can't grow any more in the farm. Combining a starred Innocent with an unstarred one gives an unstarred result, which can grow again. Replace spare residents that have stopped growing, but keep your breeding pair.
 - Breeding needs **at least two parents and one empty farm slot**. Keep a same-type pair for Statisticians or Managers; combining the last two parents stops that line until you find another.
 - Battles advance farm growth and birth checks; a birth is random, so one quick clear does not guarantee an offspring. Check the farm between story maps and move newborns out to leave room.
 - **Innocent Aid level 8** makes newborns subdued. Before that, subdue offspring in their carrier's Item World before combining or using their bonus.

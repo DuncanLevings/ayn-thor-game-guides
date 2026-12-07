@@ -52,21 +52,22 @@ Done when: each main attacker's weapon shows **item level 50** or more.
 :::
 
 :::plan
-1. When the invasion message appears, gather your team before attacking. Heal anyone the invaders can reach.
-2. Focus each invader with two or three attackers until it falls; don't chase them one unit at a time.
-3. Clear the floor's other enemies as usual.
-4. If no invaders came, set the Invader Route again at the next town. A Mystery Room **Cheat Shop** with **Lure Invaders** also works.
+1. Quick option: once the **Bonus Gauge** has a bar, press **Y → Summon**. Summoning your own Netherworld (1 bar) repels the invading Netherworld. Two guides say this alone earns the achievement; if it doesn't pop, beat the invaders as below.
+2. Otherwise, when the invasion message appears, gather your team before attacking. Heal anyone the invaders can reach.
+3. Focus each invader with two or three attackers until it falls; don't chase them one unit at a time.
+4. Clear the floor's other enemies as usual.
+5. If no invaders came, set the Invader Route again at the next town. A Mystery Room **Cheat Shop** with **Lure Invaders** also works.
 :::
 
-Done when: the game reports **"Defeated all enemy Netherworld characters!"** and "Netherworld War Victory!" unlocks. If you skip the weapon grind, save this for later: any later Item World run with the Invader Route can earn it.
+Done when: "Netherworld War Victory!" unlocks (after the Summon, or when the game reports **"Defeated all enemy Netherworld characters!"**). If you skip the weapon grind, save this for later: any later Item World run with the Invader Route can earn it.
 ::::
 
 :::step{#022-item-world-2-hot-springs kind=achievement priority=recommended est=5m learn="hb:19-mystery-rooms" achievement="the-water-feels-nice"}
 ### Use the hot springs
-The **Prinny Hot Springs** is a random [Mystery Room](hb:19-mystery-rooms#boosting-the-odds). Set the **Mystery Room Route** at each Innocent Town until it turns up. A unit with the **Explorer** Evility on the map also helps, if you have a Pirate that has learned it.
+The **Heaven & Hell Hot Springs** is a random [Mystery Room](hb:19-mystery-rooms#boosting-the-odds). Set the **Mystery Room Route** at each Innocent Town until it turns up. A unit with the **Explorer** Evility on the map also helps, if you have a Pirate that has learned it.
 
-1. When you arrive in the hot springs room, walk to the spring and inspect it.
-2. Accept whatever effect you get. It may restore or halve HP or SP; any of them counts. Heal afterwards if it halved your HP.
+1. When you arrive in the hot springs room, walk up to the **sign** by the spring, examine it and choose **Go In**.
+2. Accept whatever effect you get: full HP or SP for everyone, or everyone's HP or SP cut to half (roughly even odds). Any of them counts. Heal afterwards if it halved your HP.
 3. Take the exit to carry on with the run.
 
 Done when: "The Water Feels Nice" unlocks. If the room hasn't appeared by the time your weapons reach 50, **save this for later**: every later Item World run gives more chances.

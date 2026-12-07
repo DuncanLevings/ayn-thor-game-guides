@@ -70,7 +70,7 @@ Done when: **Celestial Messenger** is completed and Celestial Host appears at th
 :::step{#020-episode-12-jump kind=prep priority=recommended est=3m learn="hb:03-geo-panels#jump-panels"}
 ### Give two attackers at least 24 Jump
 1. Check the **Jump** stat on your durable lead attacker and your spellcaster. Aim for **24 or more on each** before entering 12-1.
-2. If needed, buy **Cross-Trainers** at the **Equipment Shop → Shoes**. Their base list price is **3,000 HL** and they add **4 Jump**; a unit with 20 Jump needs one pair. Use existing better shoes if you have them.
+2. If needed, buy **Cross-Trainers** at the **Equipment Shop → Shoes**. Their base list price is **3,000 HL** and they add **4 Jump** and **1 Move**; a unit with 20 Jump needs one pair. Use existing better shoes if you have them.
 3. Equip only as many pairs as needed, then recheck the actual Jump stat. Keep useful armour in the remaining slots.
 
 Done when: the two units have **Jump 24+** for the yellow-panel ledge route.

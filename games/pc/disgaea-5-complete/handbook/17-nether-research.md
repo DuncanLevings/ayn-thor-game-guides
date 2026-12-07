@@ -11,6 +11,7 @@ The **Nether Research Squad** NPC (from Episode 4) sends your spare units off to
 
 - Pick a Netherworld from the **Netherworld Index**, then pick a character to research it.
 - A researcher **can't fight** while away. Story characters can't be sent; use generic units.
+- You start with **4 expedition ships** (one researcher each). One more opens every two story episodes, up to **10** by the end of the story.
 - Research moves forward as you fight battles, in story maps or the Item World. Each Netherworld has a level; a researcher at or above it does better.
 - When it's done, read the **Research Report**: treasure, prisoners, and sometimes a route to a new Netherworld, an Overlord to fight, or a healing spring.
 - Researchers can come home exhausted. Send them again, or swap in someone else.

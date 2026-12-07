@@ -146,7 +146,7 @@ Also in this episode:
 
 - Innocent Aid Squad (Innocent Farm) and Skill Training Squad.
 - Succubus quest "Seductive Demon".
-- **Combo Skills** become available; **This Calls For Teamwork** instead requires a normal Team Attack [S56].
+- **Combo Skills** become available (all story pairs at the start of the episode); **This Calls For Teamwork** needs a Combo Skill, not a normal Team Attack [S73].
 - **Fire Powder**: fire resistance −50 on 9-3, 9-4 and 9-5 [S56]. No explicit Effect entry found for 9-1 or 9-2.
 
 | # | Map | Enemies | Boss | Notes |

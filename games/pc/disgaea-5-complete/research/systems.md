@@ -23,7 +23,7 @@ Alternate endings exist (for example if the Ep 4 Dreaming Mushroom NPC dies); ev
 | Ep 7 | Netherworld Edit Shop (pocket Netherworld, summon your Netherworld in battle) | [S10] |
 | Ep 8 | Martial Training Trial 1 (bill) | [S10] |
 | Ep 9 | Innocent Aid Squad (Innocent Farm, breeding), Skill Training Squad | [S10] |
-| Ep 9 | Team (Alliance) skills (achievement "This Calls For Teamwork" opens here) | [S9] |
+| Ep 9 | Story Combo Skills (achievement "This Calls For Teamwork" needs one) | [S9][S73] |
 | Ep 11 | Martial Training Trial 2 | [S10] |
 | Ep 12 | Magichange (mechanics introduced) | [S10] |
 | Ep 15 | Martial Training Trial 3 | [S10] |
@@ -32,7 +32,7 @@ Alternate endings exist (for example if the Ep 4 Dreaming Mushroom NPC dies); ev
 ## Systems (each → handbook topic)
 
 1. **Basics & battle**: deployment (10 units, Base Panel), move/attack/lift/throw, Geo Panels/Symbols, combos (up to 20), team attacks, Bonus Gauge, MVP podium [S10].
-2. **Revenge & Overloads**: Revenge Gauge fills from damage taken and ally deaths. Revenge Mode gives 100% crit, 1-SP skills and 25% damage reduction for 3 turns. Each unique character has one Overload per battle [S10].
+2. **Revenge & Overloads**: Revenge Gauge fills from damage taken and ally deaths. Revenge Mode gives 100% crit, 1-SP skills and 25% damage reduction for 3 turns ([S10]; RenamonFOX says 2 [S73]). Each unique character has one Overload per battle [S10].
 3. **Character creation, classes & tiers**: Recruiter (HL), class ranks (★), quest-gated unlocks (table in `endgame.md` → classes), subclasses (sharing skills), monster vs humanoid, Magichange (monster becomes a weapon for 3 turns; the human gains the monster's first unique Evility) [S10].
 4. **Evilities**: unique vs common, slots (20 common slots in all: 5 at start + 7 from levelling to 9999 + 5 Chara World bonus rooms + 3 from Miss Evil [S29]), learning and transferring them through the Skill Shop and Chara World.
 5. **Reincarnation & aptitudes**: resets level but keeps learned skills and adds bonus stats. Each reincarnation adds 5% aptitude, up to 25% total (1% for a generic changing class or rank) [S44]. The aptitude target is 300% [S10][S12].

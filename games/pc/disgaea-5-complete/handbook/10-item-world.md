@@ -11,7 +11,7 @@ Every item has a world inside it. Going down its floors levels the item up and m
 
 - Talk to the **Item Worlder** in the base and choose **Go to Item World**, then pick an item. It opens near the end of Episode 3, and the story needs one item levelled before you can go on.
 - Each floor is a random map. **Clearing a floor levels the item up.**
-- The world is endless; there's no last floor.
+- The world is endless; there's no last floor. Item **level** stops at **500**, though. After you beat Carnage Dark in the post-game, a **Raise Max Item Level** bill at the Item Assembly raises the cap, up to 9,999.
 - The enemies get stronger as the item's level rises, and with the Cheat Shop's Enemy Strength.
 - Shop items start at level 1 with no Innocents.
 - Stat Boost items can't be entered.
@@ -62,10 +62,11 @@ Sometimes another Netherworld **invades** your floor: extra enemies appear at ra
 
 - Invaders have **full stats**, while the floor's own enemies are weakened. Expect them to hit much harder than anything else on the floor.
 - Beat **every** invader and the game reports "Defeated all enemy Netherworld characters!". This repels the invasion, gives the item **Training Bonus**, and the first time earns "Netherworld War Victory!".
+- Faster way to repel it: **Summon** your own Netherworld (**Y → Summon**, 1 Bonus Gauge bar) while the invaders are on the floor. Two guides count this as repelling for the achievement; beating them all gives the Training Bonus.
 
 ## Kill Bonus and Training Bonus
 
-- **Kill Bonus**: grows with every enemy you kill on the item's floors, more for stronger enemies. It raises the item's stats.
+- **Kill Bonus**: grows with every enemy you kill on the item's floors, more for stronger enemies and much faster at high Enemy Strength. It raises the item's stats and caps at **400**.
 - **Training Bonus**: comes from Item Bosses, Mystery Room battles and wiping out invaders. It raises the item's **rarity**.
 - **Rarity** runs from 0 to 100 and raises the item's stats by that percentage: Common 0–24, Rare 25–49, Legendary 50–99, Epic 100 (Item World only).
 - A common plan: build Kill Bonus first, then Training Bonus. The later Item World phases set targets.

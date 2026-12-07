@@ -33,3 +33,6 @@ Blocked / not found: Fairy Dust source; curry menu effects and whether other cur
 - Curry: whole team; menu curries one battle; new curry overwrites the active one; custom slots 10/5/3/1% (wiki; RenamonFOX 4/4); single-use; aged up to 100 battles. Reset of an aging curry: still unknown → curry step keeps `verify`.
 - 5-4: Null (DEF +50%) on yellow, yellow symbol (ATK +50%) on blue (Draken70); RenamonFOX: move Null onto blue, destroy yellow. Step now says so.
 - Item collector: 5% Filler EX, 15% Beetle, 25% Folding Fan. Five Ep 5 quests (both guides). Erynder Z boss ~3,300 HP, six Shrooms Lv 18–20.
+
+## Audit fixes (2026-12-07) [S73]
+- 5-2: a unit standing on a purple portal stops its spawn; five entrances to the fort (MasterVG782).

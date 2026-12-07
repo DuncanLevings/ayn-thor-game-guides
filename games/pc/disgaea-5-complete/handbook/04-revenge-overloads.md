@@ -9,7 +9,7 @@ Disgaea 5's signature comeback mechanic: getting hurt makes a unit stronger for 
 ## What it is
 
 - Every unit has a **Revenge Gauge**, shown to the left of its portrait.
-- When the gauge fills, the unit enters **Revenge Mode** automatically, for **3 turns**.
+- When the gauge fills, the unit enters **Revenge Mode** automatically, for **3 turns** (one walkthrough says 2; count the turns on your first one).
 - Story characters and Overlords have an **Overload**: a unique skill they can use **only in Revenge Mode**, **once per battle**.
 
 ## How it works

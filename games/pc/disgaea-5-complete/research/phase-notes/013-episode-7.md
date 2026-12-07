@@ -26,3 +26,8 @@ Sources read today [S10]: Gamer Guides Episode 7 walkthrough (two fetches, verba
 
 ## Episode12 follow-up (2026-12-07)
 [S63] explicitly places Summon in the global battle menu (PS Triangle / Xbox Y). Replaced the earlier inference that it was a selected unit command; handbook17 updated too. The one-bar cost and effect replacement remain confirmed.
+
+## Audit fixes (2026-12-07) [S73]
+- OTBs (Draken70): 7-1 Dark Orb, 7-2 Bewitched Axe, 7-3 Target Lock, 7-4 Spirit Muscle, 7-5 Devil Ring. Secret Treasure OTBs for Colla-tail-ral: 1-5, 3-5, 7-5.
+- 7-3: one Messenger a turn for five turns (RenamonFOX, godzillahomer); RenamonFOX geo puzzle added.
+- 7-4: 2 Coral + 2 Onyx Knights; the Onyx Knights Magichange onto an Orc Captain and a Set (godzillahomer).

@@ -9,7 +9,7 @@ Evilities are passive abilities. Every unit has some, and picking them is one of
 
 ## What it is
 
-- **Unique Evility**: each class and each story character has one, built in. Examples: the Thief's Thief Skills doubles its steal rate; Christo's removes an accuracy penalty from some Orc Evilities.
+- **Unique Evility**: each class and each story character has one, built in. Examples: the Thief's Thief Skills doubles its steal rate; Christo's **Tactician** sets adjacent allies' accuracy to 100% and their evasion to 25%.
 - **Common Evilities**: extras you choose and equip. Each class unlocks more of them as its class rank rises (the class's Evility list shows the rank each needs).
 
 ## Learning and converting
@@ -28,7 +28,7 @@ Evility **Secret Scrolls** (quest rewards and other sources) teach a specific Ev
 ## Key Evilities
 
 Early on, useful picks from the classes you'll have:
-- **Poison Vaccine** (available to everyone): immunity to poison while equipped, using **1 common slot**. This is separate from the similarly named Netherworld Effect.
+- **Poison Vaccine** (available to everyone): immunity to poison while equipped, using **1 common slot**.
 - **Poison Heal** (Imp): learn it before Episode 3, where poison seas appear.
 - **Advance Guard** (Armor Knight): close to essential for a tank.
 - **Elemental Rise** (Magic Knight): strong through the story.

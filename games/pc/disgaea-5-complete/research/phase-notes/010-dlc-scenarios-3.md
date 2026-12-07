@@ -19,3 +19,7 @@ Sources: relay R07 [S26] (B1: godzillahomer's enemy location guide, rosters, Geo
 ## Rewards
 - Sardine Curry (Move +2) and Sweets Curry (Jump +10) (B2, A2, A3). CD5E has no curry [S18]; recruits unaffected.
 - Magichange topic (hb:22) is gated until 020, so not linked; the threats describe enemy Magichange directly.
+
+## Audit fixes (2026-12-07) [S73]
+- Prinny Coach map 2 escorts: 4 humanoids + 3 monsters (godzillahomer). Fenrich takes up to 3 attacks aimed at Valvatorez (R07). Map 3: Tepes Nightmare = Tyrant for 3 turns, controls defeated enemies (MagicalJaye).
+- Girl Theater map 2: Nine-Tails + Winged Warrior Twin Magichange onto Emizel (godzillahomer).

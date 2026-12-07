@@ -22,3 +22,6 @@ Sources: relay R07 [S26] (B1: godzillahomer's enemy location guide, map names an
 
 ## Mods
 - Overlord V3 and CD5E notes don't mention these maps.
+
+## Audit fixes (2026-12-07) [S73]
+- Lover's Quarrel map 2: Almaz is +40% ATK and −30% damage taken against Overlord-type units, i.e. the player's Overlords (MagicalJaye). Map 3: Sapphire ATK/DEF +50% below 50% HP → finish her in one turn.

@@ -20,7 +20,7 @@ Done when: Enemy Strength shows 5★.
 
 :::step{#014-episode-8-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
-1. In the **hole** next to the **Memories** NPC. If it isn't there, check the **bookshelf** near Hedler.
+1. On top of the **bookshelf** near Hedler. If it isn't there, check the **hole** next to the **Memories** NPC.
 2. On top of one of the **columns** along the way to Seraphina's room.
 3. Behind the **wheel** in front of the **Netherworld Edit Shop** NPC.
 
@@ -101,7 +101,7 @@ Done when: 8-1 is cleared. Its One Time Bonus is an Iron Mask (Legendary).
 :::
 
 :::plan
-1. Throw a unit next to the **Null** symbol on the blue panels (Logan or a Wrestler throws far) and break it. That wipes out the blue panels and their Recovery, and the chain damages the Knights.
+1. For a full Bonus Gauge, break the **blue** symbol first. Then throw a unit next to the **Null** symbol on the blue panels (Logan or a Wrestler throws far) and break it. That wipes out the blue panels and their Recovery, and the chain damages the Knights.
 2. Use the green panels yourself when you can: an extra attack at +50% ATK.
 3. Then beat the Knights, so they stop protecting the rest. Keep ranged units back, out of the Gremlins' reach.
 4. Finish the Blue Mage and the Sniper, then the Gremlins.
@@ -127,13 +127,13 @@ Done when: 8-2 is cleared. Its One Time Bonus is an Earthen Bow (Legendary).
 Done when: 8-3 is cleared. Its One Time Bonus is a Singauta (Legendary).
 ::::
 
-:::step{#014-episode-8-legendary-chests kind=collect priority=recommended est=5m missable="The two green chests on 8-4 hold Legendary items on your first visit only; later visits give common items" verify="The purple panel's position comes from one PS4 video, and no source shows how a unit gets back from the chest area. To be confirmed while playing"}
+:::step{#014-episode-8-legendary-chests kind=collect priority=recommended est=5m missable="The two green chests on 8-4 hold Legendary items on your first visit only; later visits give common items"}
 ### Take the two Legendary chests on 8-4
 Do this during the 8-4 battle (next step).
 
-1. Find the **purple** panel. A **Null** symbol makes it a Warp panel, and it leads to a separate area with **two green chests**. It should be at the pointed bow of the **last Blue Gelatin ship**, past the Lilith and Orc ships. Look over the map before moving anyone to confirm.
+1. Find the **purple** panel. A **Null** symbol makes it a Warp panel, and it leads to a separate area with **two green chests**. It's on the **last Blue Gelatin ship**, past the Lilith and Orc ships (at its pointed bow). Reach that ship by warp or along the chains.
 2. Once your team reaches that ship, end a unit's move on the purple panel and leave it there. A Warp moves it at the **end of the turn**, not as it steps on.
-3. Next turn, attack each chest to break it open. The unit can stay there while the rest of the team finishes the map.
+3. Next turn, attack each chest to break it open. The unit doesn't need to come back: it can stay there while the rest of the team finishes the map.
 
 Done when: both green chests are open and their two Legendary items are in your bag.
 :::
@@ -150,7 +150,7 @@ Done when: both green chests are open and their two Legendary items are in your 
 :::plan
 1. Build a **tower** on the red panel near your base: the whole stack warps as one unit, so the team travels together. Split it on arrival by throwing.
 2. Or send a strong physical attacker to the Orc ship and an elemental spellcaster to the Gelatin ship, one each turn.
-3. Follow up with more units as the ships connect, and use the red **Ally Boost +50%** panels where you can.
+3. Follow up with more units as the ships connect. (The red Ally Boost +50% symbol isn't on any panel, so there's no boost to use; the red panels are Warp panels.)
 4. Take the Liliths and the last two Orcs, then walk the chains or warp to the last Gelatins.
 :::
 

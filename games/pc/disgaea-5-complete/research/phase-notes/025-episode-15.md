@@ -21,3 +21,8 @@ Sources read today [S71]: Gamer Guides Episode 15 walkthrough (two fetches, verb
 ## Mods
 - CD5E: player Overloads removed (no impact; no player Overload in the plans). Enemy Overloads remain.
 - Overlord V3: no Episode 15 changes found.
+
+## Audit fixes (2026-12-07) [S73]
+- Third Trial bill: Fandom says it appears after Ep 15 and the Second Trial clear → fallback added.
+- 15-1 geo puzzle maxes the gauge (RenamonFOX). 15-4: ATK −50% symbol starts off the plain strip; throw symbols onto it (MasterVG782, RenamonFOX).
+- 15-5: Bloodis ~56,000 HP, bridge 3 tiles wide (RenamonFOX); Ending 4 = Successor Failure (Draken70, MasterVG782).

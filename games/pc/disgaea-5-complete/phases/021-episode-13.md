@@ -50,13 +50,16 @@ Done when: the quest is completed and Twin Dragon is available. If you lack a sp
 - At 0★: **Brave (Lv 70)** and eleven **Lv 65** allies: **2 Scharfrichters**, **1 Shaytan**, **2 Resheps**, **3 Orc Masters** and **3 Spandules**.
 - **Bombing Run** is active and causes damage at turn boundaries.
 - The two Horsemen can resist physical damage. Check each enemy's actual Evilities and resistance panel before choosing an attack.
+- The **Orc Masters'** Goddess of Orc can **charm** your units into attacking each other, and they grow stronger with every enemy on the map.
+- Brave's **Overload** makes him immune to all attacks for **3 turns**, though he can't move while it lasts. His Evility adds 5% stats per empty Evility slot (7 here).
 :::
 
 :::plan
-1. Clear the nearest escorts together. Keep the healer behind the frontline and use elemental spells where the physical damage preview is poor.
+1. Kill the **Orc Masters** first. Clear the nearest escorts together. Keep the healer behind the frontline and use elemental spells where the physical damage preview is poor.
 2. Once the **Bonus Gauge reaches 1**, press **Y → Summon** to replace Bombing Run with your Netherworld's effect, or none if no effect is equipped.
 3. Focus available attacks on one enemy at a time. Heal before ending a turn with an exposed unit; approach Brave with the team rather than sending a weak unit ahead alone.
-4. Win, then return to the **Quest Shop** and complete the quest. Check that **Brave** has joined and save.
+4. If Brave triggers his Overload, step out of his reach and fight the escorts until it wears off.
+5. Win, then return to the **Quest Shop** and complete the quest. Check that **Brave** has joined and save.
 :::
 
 Done when: Brave is on the roster and Prideful King is completed. The recruitment map disappears after completion and has **no One Time Bonus**. If the fight is too difficult, leave this step pending and return with the stronger story team.
@@ -67,7 +70,7 @@ Done when: Brave is on the roster and Prideful King is completed. The recruitmen
 At **0★**: **2 Fairies**, **4 Cath Palugs**, **4 Belladonnas (Lv 65)** and **5 Fungi (Lv 60)**. **Gale Force Winds** reduces wind resistance by **50%**; the enemies carry Windy Body.
 
 1. Enter **Flowerful → Field of Winds**. Prefer your effective physical attacks or Fire/Ice/Star spells over Wind; check the damage preview.
-2. Clear the nearest group without putting your healer within enemy spell range. Target a reachable **Belladonna** before it can support adjacent enemies.
+2. Clear the nearest group without putting your healer within enemy spell range. Hit the **Fungi** with **male** units: they take 30% less damage from female units. Target a reachable **Belladonna** before it can stand next to other enemies (it raises their elemental resistances).
 3. At **Bonus Gauge 1**, use **Y → Summon** to replace the harmful Netherworld Effect. Keep wounded units healed until it is removed.
 4. Advance together through the remaining groups. Cure an ailment before relying on the affected unit's next action.
 
@@ -116,7 +119,7 @@ Done when: 13-4 is cleared. Its One Time Bonus is a **Mega Heal scroll**.
 
 ::::threats
 - At 0★: :spoiler[Bloodis (Lv 70)], **2 Observers (Lv 67)**, **1 Bigfoot**, **2 Fungi** and **3 Cath Palugs (Lv 65)**.
-- The boss's **Heavy Armor** prevents lifting him and raises DEF. The Bigfoot Magichanges onto him at the start of the enemy turn, granting **Rage Charge**; repeated hits strengthen his attacks.
+- The boss's **Heavy Armor** prevents lifting him and raises DEF. The Bigfoot Magichanges onto him at the start of the enemy turn, granting **Rage Charge**; repeated hits strengthen his attacks. At a **full Revenge Gauge** his stats rise another **100%**.
 - Killia begins deployed in his awakened form and cannot return to the Base Panel. In the base game, this scenario gives him **three actions per turn**. It is not an instruction to activate an Overload from the menu.
 ::::
 

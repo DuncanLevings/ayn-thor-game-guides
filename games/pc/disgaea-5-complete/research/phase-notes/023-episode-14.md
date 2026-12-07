@@ -23,3 +23,6 @@ Blocked: GameFAQs (Draken70, RenamonFOX) refuses the web-fetch agent; not worked
 ## Mods
 - CD5E: player Overloads removed [S18]; changelog removes Seraphina's second (unlockable) unique Evility → variant drops both, uses Wind spells.
 - Overlord V3: Seraphina's Two-Handed Draw (single-target, reach 2) and Battle Orchestra (3×3) changed; Horseman specials changed (enemy skill changes, no step impact). True Brionac Gaze unchanged in the changelog.
+
+## Audit fixes (2026-12-07) [S73]
+- Protection Beam takes 50% of max HP (RenamonFOX). 14-3: a Throw-5 unit reaches the Null symbol (RenamonFOX).

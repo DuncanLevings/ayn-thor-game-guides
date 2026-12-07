@@ -9,7 +9,7 @@ The **Strategy Assembly** (the game's Dark Assembly) is where you propose **bill
 
 ## What it is
 
-- A bill costs **Mana** to propose. Cheap ones cost 30–100; late-game ones cost thousands or more.
+- A bill costs **Mana** to propose. Cheap ones cost 1–100; late-game ones cost thousands or more.
 - Bills unlock shops and maps, raise shop quality, recruit characters, reincarnate units and give one-battle boosts.
 - The senators vote. Each bill shows an **approval rate**, and senators range from low-class to super high-class (some are very high level).
 
@@ -32,7 +32,7 @@ If a bill fails, you get three choices:
 | Bill | Cost (Mana) | Effect |
 |---|---|---|
 | Cheat and Have it Easy! | 100 | Opens the **Cheat Shop** (difficulty and multipliers). |
-| Better Items at the Store! | 30 | Shop Product Rank +1. Can't go above the current episode number, so pass it **once per episode**. |
+| Better Items at the Store! | 30 | Product Rank rises by itself at the start of most episodes; this bill brings the next rise forward to now (and the next episode then doesn't add one). Once per episode. |
 | Get Friendly with Pleinair! → Get Friendlier → Become Battle Buddies | 100 → 1,000 → 10,000 | Each appears once the one before has passed. The last unlocks Pleinair in the Special Content Shop. |
 | Reincarnation | 100 | Reincarnates a unit (back to level 1 with permanent bonuses). |
 | Train at Martial Training! (and the later trials) | 1,000+ | Training maps for levelling, from Episode 8. |

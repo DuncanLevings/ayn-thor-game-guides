@@ -32,3 +32,7 @@ Blocked / not found: the Gamer Guides Item Rank Chart is an image (404 on fetch)
 
 ## Codex check (2026-12-06) [S42]
 - No shop sells Sardine, Angel Cake or Gold Bar early (AS5/AS7 = Alchemy Squad levels). Angel Cake from "1 HL Savings" (hold 100,000 HL; Gift of Hell covers it), Gold Bar from "A Little Effort" (hold 1,000,000 HL). Sardine: random on 1-1's Bonus List. Step rewritten; `verify` removed.
+
+## Audit fixes (2026-12-07) [S73]
+- Product Rank: Draken70 says passing Better Items brings next episode's rank forward and the episode start then adds none. Intro and assembly step reworded.
+- Looking For People (random, 2★): Taiyaki → 12,000 HL (Draken70 random quests); Taiyaki 1,000 HL at the Item Shop.

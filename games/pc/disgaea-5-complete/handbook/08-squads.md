@@ -21,9 +21,9 @@ Early ones:
 - **Capture Squad**: members can **capture** a weakened enemy in battle. Range 1 square, rising to 3 and then 9 as the squad levels.
 - **Interrogation Squad**: needed to interrogate prisoners; higher levels make interrogation stronger.
 - **Life Support Unit**: at squad level 3, units at the base can punch other characters, which counts for "Love With an Iron Fist".
-- **Relief Party**: allies on the Base Panel recover every turn.
+- **Relief Party**: allies on the Base Panel recover every turn. It unlocks once the Hospital has healed **2,000 HP** and revived **3 times** for you.
 - **Supply Depot**: use items from inside the Base Panel.
-- **Boot Camp Squad** / **Channeling Squad**: members get part of the EXP / Mana their captain earns in battle.
+- **Boot Camp Squad** / **Channeling Squad**: members get part of the EXP / Mana their captain earns in battle. Each is opened by a one-time Strategy Assembly bill (**Establish the Boot Camp Squad!** / **Establish the Channeling Squad!**, 50 Mana each), available from the start.
 - **Skill Training Squad** (Episode 9): members can use the captain's special skills, except Unique ones. A member keeps a skill for good once it has used it enough to reach skill level 1.
 - **Foot Soldier Squad**: raises its members' stats.
 

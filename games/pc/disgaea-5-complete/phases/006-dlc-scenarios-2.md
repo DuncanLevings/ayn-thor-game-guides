@@ -17,14 +17,15 @@ Three maps against Almaz and Sapphire. Bring strong spells and a healer.
 
 :::threats
 - **Map 1, Insane Gear**: Almaz and Sapphire with 4 Archers. Two Prinnies and a Catsaber are neutral; it doesn't matter if they fall.
-- **Map 2, Frozen Fissure**: Almaz and Sapphire with 3 Zombies and an Archer, on **Enemy Boost +100%** panels. Almaz cuts damage from Overlords (bosses) by 30%. A far-off neutral Prinny doesn't need saving.
+- **Map 2, Frozen Fissure**: Almaz and Sapphire with 3 Zombies and an Archer, on **Enemy Boost +100%** panels. Almaz gets **+40% ATK** and takes **30% less damage** against Overlord-type units: that means **your** Overlords (Killia, Usalia, Zetta and other story or DLC Overlords), not the enemy bosses. A far-off neutral Prinny doesn't need saving.
 - **Map 3, Tranquility Now**: Sapphire alone as the boss, standing on **Enemy Boost +150%**, with a Fighter, a Lady Fighter, a Novice Skull, a Red Mage and an Anubis. Almaz is neutral here.
+- Below **50% HP**, Sapphire's ATK and DEF rise by **50%**.
 :::
 
 :::plan
 1. Map 1: kill the Archers first; they add Support Attacks. Then the two bosses, Sapphire first.
-2. Map 2: find the Enemy Boost symbol and break it or throw it off the bosses' panels before you engage. Then focus one boss at a time.
-3. Map 3: same idea: break or move the Enemy Boost +150% symbol first. Clear the five escorts, then Sapphire. Leave Almaz alone.
+2. Map 2: find the Enemy Boost symbol and break it or throw it off the bosses' panels before you engage. Then focus one boss at a time. Fight Almaz with your non-Overlord units and keep your Overlords on Sapphire or the escorts.
+3. Map 3: same idea: break or move the Enemy Boost +150% symbol first. Clear the five escorts, then Sapphire. Line up enough damage to take her from full to zero **in one turn**, so her low-HP boost never kicks in. Leave Almaz alone.
 :::
 
 Done when: the third map is cleared and Almaz and Sapphire join.

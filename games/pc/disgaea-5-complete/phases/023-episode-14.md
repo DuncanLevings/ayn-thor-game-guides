@@ -45,7 +45,7 @@ Done when: 14-1 is cleared. Its One Time Bonus is an **Evil Edge** (Legendary).
 ### Clear 14-2 Inviolable Entrance
 :::threats
 - At 0★: **6 Minerva Lasses (Lv 72)**, **6 Bandits**, **2 Oniwaban**, **4 Battle Maidens** and **3 Mad Parsers** (Lv 70). A large map.
-- **Protection Beam**: at the end of the enemy turn, panels are marked; at the end of your turn, lasers hit anyone on a marked panel. Enemies killed by the lasers give no EXP.
+- **Protection Beam**: at the end of the enemy turn, panels are marked; at the end of your turn, lasers hit anyone on a marked panel for **half their max HP**. Enemies killed by the lasers give no EXP.
 - The Oniwaban are ninjas with a big evasion bonus against adjacent attackers.
 - Three single **Warp** panels in the centre drop units into enemy groups.
 :::
@@ -70,7 +70,7 @@ Done when: 14-2 is cleared. Its One Time Bonus is a **Burning Karate** (Legendar
 :::
 
 :::plan
-1. From near the Base Panel, check whether a spell reaches the **Null symbol**. If it does, destroy it: once No Lifting is gone, you can throw Prinnies to finish them quickly.
+1. No Lifting only stops lifting the unit standing on the panel. From the Base Panel, a thrower with **Throw range 5** (Logan or a Wrestler) can put a unit right next to the **Null symbol**; break it. Or check whether a spell reaches it from near the Base. Once No Lifting is gone, you can throw Prinnies to finish them quickly.
 2. Keep units out of straight lines with a Colonel Prinny, and don't bunch up next to Prinnies about to fall.
 3. If the symbol is out of reach, advance slowly and clear each group of Prinnies before moving on. The map is fairly linear.
 :::

@@ -31,3 +31,7 @@ Blocked: the r/Disgaea D5 Item World wiki (reddit can't be fetched) and GameFAQs
 
 ## Codex check (2026-12-06) [S42]
 - Innocent Town exit keeps levels and bonuses (Famitsu). Mr. Gency Exit keeps progress and re-entry resumes on that floor (Bagoum, reddit). A wipe rolls the item back to before the visit (reddit, D5-specific answer). Give Up after progress: not covered. Handbook 10 now lists these; `verify` narrowed to Give Up.
+
+## Audit fixes (2026-12-07) [S73]
+- 3-5 Minotaur is the Nether Noble rank name; the 'guides differ' line was a naming mismatch, now dropped.
+- Poison Vaccine prep reworded as the Skill Shop Evility.

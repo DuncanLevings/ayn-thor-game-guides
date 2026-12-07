@@ -19,12 +19,12 @@ Sometimes, after you clear or skip an Item World floor, you land in a **Mystery 
 
 Rooms you'll meet most and use:
 
-- **Prinny Hot Springs**: inspect the spring for a random effect. It can fully restore HP or SP, or cut HP or SP in half. No fight. Using it once earns "The Water Feels Nice".
+- **Heaven & Hell Hot Springs**: examine the **sign** and choose **Go In** for a random effect. It can fully restore HP or SP, or cut HP or SP in half (roughly even odds). No fight. Using it once earns "The Water Feels Nice".
 - **Cheat Shop**: one purchase. Options include **Lure Invaders** (invaders on the next floor), Boost Bonus Gauge, More or Fewer Enemies, Increase Innocents and Increase Treasure.
 - **Item Worlder**: a one-visit shop with Mr. Gency Exits and Divers.
-- **Fortune Teller**: changes the item's level: −5, +3 or +5. Talking to her again afterwards can start a fight.
+- **Fortune Teller**: changes the item's level: −5 (Bad Luck, the most common result), +3 or +5. Talk to her again several times (about six) and she fights you. Beating her **undoes a Bad Luck** result and adds Training Bonus; a good result is kept either way. Start the talk from behind her so the fight opens with her back to your Base Panel.
 - **Curry Shop**: sells curries that depend on the item's rank. Talking to her again can start a fight.
-- **Legendary Weapon**: gives a Rank 40 weapon of the current item's type if a party member has **weapon mastery 40+** in it (mastery 100 for the Carnage version).
+- **Legendary Weapon**: gives a Rank 40 weapon of the current item's type if a party member has **weapon mastery 40+** in it. Each one can be taken once. The Carnage version needs **mastery 100** and you must already own **another Carnage Rank 40** item.
 - **Treasure Heaven**: chests with Legendary items on high ledges. **Duplication**: an Item God on top of a tall tower, with a chance to copy the item. Both need a unit with the **maxed Life Support Squad's** triple jump; the post-game covers them.
 - **Mr. Egg**: turns up on non-boss floors; his own room lets you choose whether he keeps appearing for the next five or ten floors (leaving the menu without choosing loses the offer). Beating him drops a Bottlemail, a Lucky Board, or **Proto Darkdeath**, a very strong item boss.
 - **Battle rooms** (Born Fighter, Commuting Prinnies, Catsabers, Bottlemails, the Bank and others): talk to the room's NPC to start the fight. A Bank's banker gives HL the first time; pushing your luck can bring much stronger enemies, so leave after the first payout.

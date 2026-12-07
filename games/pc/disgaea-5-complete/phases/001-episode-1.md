@@ -59,7 +59,7 @@ A tutorial against 2 Fighters and 2 Fury Fatalists (Lv 1). Killia starts at Lv 3
 1. Watch the tutorial if this is your first Disgaea; it covers the Base Panel, attacks, combos and team attacks.
 2. Deploy everyone, and let the weaker units land the kills so they get EXP.
 
-Done when: 1-1 is cleared and the Recruiter has opened.
+Done when: 1-1 is cleared and the Recruiter has opened. Its [One Time Bonus](hb:02-battle) (clear with the Bonus Gauge at 9) is a **Super Jump** scroll; it waits on the map until you claim it, so it's fine to come back later.
 :::
 
 :::step{#001-episode-1-starter-team kind=prep priority=required est=10m collects="class-warrior,class-valkyrie,class-martial-artist,class-fight-mistress,class-magician,class-witch,class-cleric,class-clergy,class-maid,class-prinny"}
@@ -81,8 +81,9 @@ Logan (Lv 2) with 2 Fighters and 2 Fury Fatalists, who have bows and guns. The t
 1. Put **Seraphina** on the barrel just ahead of the Base Panel to shoot the Fighter on the ledge.
 2. Send the rest right to beat the second Fighter, then up to the Fury Fatalists.
 3. Finish with Logan.
+4. Break the **treasure chest** on this map (attack it). The quest **"Love Treasures"** later asks for a treasure chest, and this is the nearest one; replays of 1-2 have it again.
 
-Done when: 1-2 is cleared and the Quest Shop has opened.
+Done when: 1-2 is cleared and the Quest Shop has opened. Its One Time Bonus is a **Brawny Muscle** (Legendary).
 :::
 
 :::step{#001-episode-1-quests kind=unlock priority=recommended est=3m}
@@ -91,6 +92,7 @@ Quests are the only way to unlock new classes.
 
 1. Talk to the **Quest Shop** and accept **"Stealing Specialist"** (unlocks the **Thief** class) and every other class quest on offer.
 2. Read each quest's goal. They finish as you meet them while playing; the guide points them out when they're close.
+3. You can hold at most **10 quests** at once. If the list is full, abandon one you're not close to finishing; abandoned quests can be taken again later.
 
 Done when: the class quests on offer are accepted.
 :::
@@ -100,7 +102,7 @@ Done when: the class quests on offer are accepted.
 - **1-3 Arid Blood Zone**: 2 Imps, 4 Petite Orcs, 1 Healer (Lv 2). Beat the Orc and Imp near your Base Panel first, then clear the top left. The Imps know **Fire**; the Healer can only hit with her staff.
 - **1-4 Immovable Atrium**: 5 Petite Orcs, 2 Imps, 1 Lady Fighter with a bow (Lv 2–3). Enemies hit a little harder now; keep the healer behind the front line.
 
-Done when: both maps are cleared.
+Done when: both maps are cleared. One Time Bonuses: **Dress Gloves** on 1-3 and a **Wood Cutter's Axe** on 1-4 (both Legendary).
 :::
 
 ::::step{#001-episode-1-ending-1 kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-humiliating-loss" achievement="a-minor-set-back"}
@@ -110,7 +112,7 @@ Losing this map plays an ending and earns "A Minor Set Back". Afterwards the gam
 1. Save in your main slot.
 2. Start **1-5 Sterile Atrium** and deploy every unit.
 3. Fight the regular enemies, but **keep at least one alive**: defeating them all ends the battle as a win.
-4. Walk your units next to **:spoiler[Red Magnus]** (the big neutral) and end your turns until your whole team falls.
+4. Walk your units next to **:spoiler[Red Magnus]** (the big neutral) and end your turns until he has defeated your whole team. The Game Over plays the ending.
 
 ::callout[This is a deliberate loss for the ending, not a retry for luck.]{type=tip}
 
@@ -125,7 +127,7 @@ Done when: the ending credits finish and you're back before 1-5.
 2. Beat the Orc in front of you first, then pull the others down toward your Base Panel.
 3. Don't line your units up: the Fighter's **Blade Rush** hits several squares in a row.
 
-Done when: Episode 1 is cleared ("The First Alliance") and :spoiler[Red Magnus joins]. Give him an axe and a pair of **Glasses** to offset the axe's accuracy loss.
+Done when: Episode 1 is cleared ("The First Alliance") and :spoiler[Red Magnus joins]. Give him an axe and a pair of **Glasses** to offset the axe's accuracy loss. Its One Time Bonus is an **Imperial Seal** (Legendary), worth having: chain weak units' attacks into big combos to fill the gauge.
 ::::
 
 :::step{#001-episode-1-overload kind=achievement priority=required est=2m when="!mod:classic-enhanced" achievement="switching-to-overload" learn="hb:04-revenge-overloads"}

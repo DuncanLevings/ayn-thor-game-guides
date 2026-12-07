@@ -30,7 +30,7 @@ Done when: the bill has passed this episode.
 **"Colla-tail-ral"** at the Quest Shop asks for one **Secret Treasure**: the accessory type that includes the Imperial Seal, Dark Rosary, Devil Ring and Feather Token.
 
 1. Accept **"Colla-tail-ral"**.
-2. Check your bag and the item storage for any Secret Treasure. Item World floors, chests and Bonus Gauge rewards can all give one. If you have one, hand it in.
+2. Check your bag and the item storage for any Secret Treasure. Item World floors, chests and Bonus Gauge rewards can all give one. Several One Time Bonuses are this type: **1-5** (Imperial Seal), **3-5** (Dark Rosary) and **7-5** (Devil Ring). If you have one, hand it in; if you skipped 1-5's bonus, replay 1-5 with the gauge at 9 to get one.
 3. If you don't, **save this step for later**. Hand one in as soon as one turns up, for example on your next Item World trip. The Dragon Overlord step below has another source.
 
 Done when: Nine-Tails can be created at the Recruiter.
@@ -52,7 +52,7 @@ This map's **Netherworld Effect** cuts your accuracy by 20% all the time. Summon
 3. Then go after the Snipers first, and attack the Coral Knights directly or with area attacks so their guard doesn't protect the others.
 :::
 
-Done when: 7-1 is cleared and you've summoned your Netherworld ("Netherworld in My Pocket").
+Done when: 7-1 is cleared and you've summoned your Netherworld ("Netherworld in My Pocket"). Its One Time Bonus is a **Dark Orb** (Legendary).
 ::::
 
 :::step{#013-episode-7-map-7-2 kind=story priority=required est=10m}
@@ -63,7 +63,7 @@ Done when: 7-1 is cleared and you've summoned your Netherworld ("Netherworld in 
 2. Keep female units away from the **Matangos**: standing next to one costs them 20% of their stats.
 3. The Orc Captains reach up to 3 panels; fight them from further away, or take them one at a time.
 
-Done when: 7-2 is cleared.
+Done when: 7-2 is cleared. Its One Time Bonus is a **Bewitched Axe**.
 :::
 
 ::::step{#013-episode-7-map-7-3 kind=story priority=required est=15m learn="hb:03-geo-panels"}
@@ -71,7 +71,7 @@ Done when: 7-2 is cleared.
 :::threats
 - An Acolyte (Lv 33) heals and buffs the enemy; a Rogue (Lv 33) steals; 2 Snipers (Lv 32) and 5 Warriors (Lv 31).
 - Almost every enemy stands on panels giving **Enemy Boost +50%** and **Recovery 20%**. The Rogue doesn't.
-- The **Enemy Base Panel** sends out about five Lv 25 **Messengers** at the end of every turn. They cause status ailments.
+- The **Enemy Base Panel** sends out one Lv 25 **Messenger** at the end of each turn for the first five turns (5 in all). They cause status ailments.
 - The map's Netherworld Effect makes the enemy harder to hit.
 :::
 
@@ -79,26 +79,29 @@ Done when: 7-2 is cleared.
 1. Summon your Netherworld again once the Bonus Gauge has a bar.
 2. Throw your strongest units up the cliff with a throw chain (Logan works well).
 3. Destroy the Enemy Boost symbol, then the Acolyte, then the rest. Don't let the Messengers pile up: finish the map quickly.
+4. Optional geo puzzle that fills the whole Bonus Gauge: move the **red** symbol onto a green panel, move the **Null** symbol onto a green panel, then break the **green** symbol sitting on the red panels. (Breaking the red symbol instead is quicker but fills under 6 bars.)
 :::
 
-Done when: 7-3 is cleared.
+Done when: 7-3 is cleared. Its One Time Bonus is a **Target Lock** scroll.
 ::::
 
 ::::step{#013-episode-7-map-7-4 kind=story priority=required est=15m}
 ### Clear 7-4 Burning Quicksand
 :::threats
 - A **giant Dirty Bear** (Lv 34), giant for as long as it lives, with much higher stats and HP.
-- 4 **Onyx Knights** (Lv 33) guarding the others, as on 7-1. 2 Sets (Lv 32) with Evil Eye, 3 Orc Captains (Lv 32), 2 Dirty Bears (Lv 32) and 3 Grizzlies (Lv 30).
+- 2 **Coral Knights** and 2 **Onyx Knights** (Lv 33) guarding the others, as on 7-1. 2 Sets (Lv 32) with Evil Eye, 3 Orc Captains (Lv 32), 2 Dirty Bears (Lv 32) and 3 Grizzlies (Lv 30).
+- The two **Onyx Knights** Magichange into weapons for an Orc Captain and a Set.
 :::
 
 :::plan
 1. Beat the 3 Grizzlies near your base.
 2. Throw strong units up from the nearby hill (Logan or a Wrestler). A thrower who doesn't move can keep throwing.
-3. Next group: 2 Onyx Knights and 2 Dirty Bears. Then 2 Orc Captains and a Set.
+3. Next group: 2 Knights and 2 Dirty Bears. Then 2 Orc Captains and a Set.
 4. Last group: kill the 2 Knights first, then the Orc Captain and Set, then the giant Bear.
+5. Beat the Onyx Knights before their turn if you can reach them; once they Magichange, the Orc Captain and Set carrying them hit much harder.
 :::
 
-Done when: 7-4 is cleared.
+Done when: 7-4 is cleared. Its One Time Bonus is a **Spirit Muscle** (Legendary).
 ::::
 
 ::::step{#013-episode-7-boss kind=boss priority=required est=15m achievement="practice-makes"}
@@ -116,7 +119,7 @@ Done when: 7-4 is cleared.
 3. When it ends, beat him from range, as on Prison of Sacrifice.
 :::
 
-Done when: 7-5 is cleared and Episode 7 ends ("Practice Makes...?").
+Done when: 7-5 is cleared and Episode 7 ends ("Practice Makes...?"). Its One Time Bonus is a **Devil Ring** (Legendary).
 ::::
 
 ::::step{#013-episode-7-drumdawn kind=recruit priority=recommended est=15m collects="overlord-dragon-overlord-drumdawn"}

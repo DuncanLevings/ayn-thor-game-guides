@@ -40,18 +40,18 @@ The achievement text says "20 combos", but it needs **one combo of 20 hits**.
 1. At the **Recruiter**, create **8 Archers** at the lowest rank. At the **Weapon Shop**, give each the weakest bow.
 2. Revisit an early story map where your main attackers one-shot enemies, for example **1-1** through the Dimension Guide.
 3. Surround one enemy with the Archers. Queue an **Attack** from each Archer on that enemy, then queue your strongest attacker last to finish it. Execute once.
-4. If the achievement doesn't unlock, check the combo count shown during the attack, add another weak attacker to the chain and try again on the next enemy. If it still won't unlock, save this step for later.
+4. If the achievement doesn't unlock, check the combo count shown during the attack, add another weak attacker to the chain and try again on the next enemy. Guides disagree here: two say one 20-hit combo, one reads it as using **Combo Skills** (the story pair skills) 20 times. If the 20-hit chain doesn't unlock it, use a [Combo Skill](step:016-episode-9-combo) in every battle and count to 20; otherwise save this step for later.
 
 Done when: "Would You Like the Combo?" unlocks.
 ::::
 
-:::step{#026-final-prep-bonuses kind=achievement priority=required est=40m learn="hb:02-battle#bonus-gauge-and-mvp" achievement="bonus-master" verify="Which maps still have their One Time Bonus isn't confirmed: the step assumes the Bonus List shows it at the top level while it's unclaimed. To be confirmed while playing"}
+:::step{#026-final-prep-bonuses kind=achievement priority=required est=40m learn="hb:02-battle#bonus-gauge-and-mvp" achievement="bonus-master" verify="No source says how the Bonus List's top slot looks once a map's bonus is claimed, so the in-battle check in step 2 is unconfirmed. To be confirmed while playing"}
 ### Claim One Time Bonuses until you have 50
-Each story map's **One Time Bonus** waits until you clear that map with the Bonus Gauge at its top level (9). Earlier steps told you to leave some for this cleanup.
+Each story map's **One Time Bonus** waits until you clear that map with the Bonus Gauge at its top level (9); a missed one stays on offer for every replay until you claim it. Nearly every story map has one (about 80, plus the Martial Training trials), so 50 is well within reach. Earlier steps told you to leave some for this cleanup.
 
 1. Go back through the story map steps in the app: each names its One Time Bonus. Note the ones you left.
 2. Revisit those maps through the **Dimension Guide**. At the start of the battle, open the **Bonus List** and check that the top level still shows the map's bonus item.
-3. Fill the gauge to 9 with the 20-hit combo setup above, or a Geo chain where the map has one, then clear the map.
+3. Fill the gauge to 9 with the 20-hit combo setup above, or a Geo chain where the map has one, then clear the map. Short of gauge? **Filler** items (won from Item World Bonus Gauges) raise the gauge when used; spend them freely.
 4. Start with the early episodes: their enemies fall fastest.
 
 Done when: "Bonus Master" unlocks (50 One Time Bonuses).

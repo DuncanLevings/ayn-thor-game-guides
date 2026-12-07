@@ -21,3 +21,7 @@ Sources read today [S72]: Gamer Guides PSN trophy roadmap (verbatim, all six cou
 
 ## Blocked
 - GameFAQs (Draken70 / RenamonFOX trophy sections) refused. Relay **R17** for: combo hit definition, Revenge Mode count display, how to see unclaimed One Time Bonuses (and the story total), skit sources.
+
+## Audit fixes (2026-12-07) [S73]
+- Bonuses: an unclaimed OTB stays on every replay (RenamonFOX, MasterVG782); ~80 stages list one (Draken70); Fillers raise the gauge (RenamonFOX). `verify` narrowed to the Bonus List display.
+- Combo: kept the 20-hit reading; RenamonFOX reads it as Combo Skills → named as fallback.

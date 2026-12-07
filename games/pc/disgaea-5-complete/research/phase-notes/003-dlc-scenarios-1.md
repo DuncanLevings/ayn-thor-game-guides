@@ -22,3 +22,9 @@ Sources: relay R07 [S26] (B1: godzillahomer's enemy location guide, map names an
 
 ## Mods
 - Overlord V3 and CD5E notes don't mention these maps. CD5E's Pure Flonne etc. are separate shop units and don't affect the scenario.
+
+## Audit fixes (2026-12-07) [S73]
+- Legend Begins map 3: Sicily's Li'l Sis Aura cuts elemental damage taken by 75% (MagicalJaye); Flonne resists Fire/Wind/Water 50%, weak to sword/spear/axe (Draken70 DLC stats); Love Field 1% per ally unit, max 20%. Advice switched from spells to physical.
+- Map 2 roster from godzillahomer: three monsters + Armor Knight + Celestial Host; three Magichange pairs.
+- Field Trip map 3: + 5 Winged Warriors (godzillahomer).
+- Time Traveling map 3: Pram's Punishing Prophecy hits a random enemy at end of turn at any range; Overload evades everything for 2 turns; Petta +30% ATK to adjacent Overlords (MagicalJaye).

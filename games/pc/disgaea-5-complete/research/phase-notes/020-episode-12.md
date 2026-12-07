@@ -38,3 +38,5 @@
 - Restored local preview to vanilla and reset viewport override. No new gameplay claim marked verified by these browser checks: they validate the guide UI, not the actual game. No new unresolved mandatory mechanic or blocked-source relay. Existing difficulty calibration checks still apply.
 - Episode019 remains intact and uncommitted alongside020. Preview server stopped after verification. Next phase:021-episode-13.
 
+## Audit fixes (2026-12-07) [S73]
+- Cross-Trainers also add 1 Move (Draken70 shoe table).

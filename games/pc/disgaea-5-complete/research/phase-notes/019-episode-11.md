@@ -34,3 +34,6 @@
 - Each setup checked at538x468,538x412,620x540. clientWidth equals scrollWidth523/523/605, respectively; zero visible expanded step-body elements extend outside the viewport. Screenshot inspected at538x468. The viewport override was reset and local mod selection restored to vanilla afterward.
 - Only new verify: the exact7-star difficulty calibration, already logged in to-confirm.md. No new blocked-source relay. Preview server stopped after checking; changes are local. Next phase:020-episode-12.
 
+## Audit fixes (2026-12-07) [S73]
+- 11-3: No Lifting only applies to the unit on the panel (MasterVG782): throw from the Base Panel. RenamonFOX: turn-1 Prinny throw onto the bomb stack clears ~3.
+- Second Trial first visit: Thalia, Succubus, Pharbitis, Felynn ×2 each, Lv 150, Null Enemy Boost +50% (Draken70); warning added. OTB Royal Ring.

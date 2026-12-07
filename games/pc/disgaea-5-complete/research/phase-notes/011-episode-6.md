@@ -31,3 +31,10 @@ Blocked / not found: which percentage-heal items and INT monster weapons the sho
 - Demon Lord Task: one Demon clear = reaching the Goal (RenamonFOX trophy text). Whether a clear before accepting counts isn't stated → the step accepts it first.
 - 6-4: Movement +1 on aqua panels (both symbols); revisits EXP +50% and HL +50% on aqua.
 - R13 follow-up [S49]: Still Challenging (random, from Ep 1) gives a Wannabe Curry for 2 Rabbits → Sea Angel step routed through it, `verify` removed. Rabbit Corpses on 5-3 are Rabbit-class (stages.md "Corpse (Rabbit)").
+
+## Audit fixes (2026-12-07) [S73]
+- 6-1: Bushido = +50% vs a single target regardless of position (Draken70 class Evilities); 'keep together' advice removed. Izuna's Overload = heavy Star damage to the whole team (RenamonFOX). Lady Samurai are Exorcists (MasterVG782).
+- 6-2: Enemy Boost is behind the No Entry areas, so No Entry first (MasterVG782); RenamonFOX: break all three in one turn for the biggest bonus.
+- 6-4: boss has Immortal Body (MasterVG782) → spells; red symbol maxes the gauge (RenamonFOX). OTB map check: 6-4 Magic Boost confirmed; 6-5 Study Lover added (Draken70).
+- Sea Angel: Corpses on 5-3 are the Corpse Rabbit class (godzillahomer); whether they count for Still Challenging is unsourced → `verify` added, to-confirm entry.
+- Revisits of 6-1/6-2 add Lanterns (RenamonFOX).

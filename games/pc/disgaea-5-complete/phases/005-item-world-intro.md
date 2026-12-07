@@ -48,10 +48,10 @@ Done when: the Hunter Team squad is available and has a member.
 
 ::::step{#005-item-world-intro-boss kind=boss priority=required est=15m achievement="some-kind-of-gale"}
 ### Clear 3-5 Fiendish Dance Floor
-**Prep:** team around Lv 15–18, the Poison Vaccine Netherworld Effect if you have it. Save in your main slot first.
+**Prep:** team around Lv 15–18, **Poison Vaccine** (the Skill Shop Evility) equipped on the frontline if you have the Mana. Save in your main slot first.
 
 :::threats
-- The **Lost Army**: 6 Orc Captains, 4 Mischiefs, 4 Warcats (Lv 14) and 2 Nether Nobles (Lv 15). One guide lists 2 Minotaurs (Lv 15) instead of the Nether Nobles; they hit one target hard and have about twice an Orc Captain's HP.
+- The **Lost Army**: 6 Orc Captains, 4 Mischiefs, 4 Warcats (Lv 14) and 2 Minotaurs (Lv 15; Minotaur is a Nether Noble rank). They hit one target hard and have about twice an Orc Captain's HP.
 - **Hedler** (Lv 15) with Mothmen and Messengers (Lv 14) are on another side. You don't have to beat them.
 - Your Base Panel is on a small island reached by one lane, surrounded by **poison sea**. Mischiefs attack from range with Wind and Stone spells.
 :::

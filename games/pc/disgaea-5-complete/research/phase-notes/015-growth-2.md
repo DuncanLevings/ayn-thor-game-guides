@@ -33,3 +33,6 @@ Sources read today [S51]: Gamer Guides Martial Training page (whole page, two re
 - CD5E: Geo-symbol EXP removed (mods.md) → variant on the 2-1 step, as in 008. CD5E's author says MT and reincarnation stat grinds cap out quickly (mods.md), which doesn't change levelling.
 - Overlord: no change found for MT or the class quests.
 - No time source for any of these grinds (rates.md gap); estimates are allocations.
+
+## Audit fixes (2026-12-07) [S73]
+- First Trial One Time Bonus: Pravda Pendant (Draken70).

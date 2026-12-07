@@ -28,3 +28,9 @@ Blocked: GameFAQs Draken70 item list and walkthrough (403 to the agent fetcher, 
 
 ## Route changes
 - Phase est raised from 75m to 90m (four maps, five system steps, Logan).
+
+## Audit fixes (2026-12-07) [S73]
+- Poison Vaccine is a common Evility from the Skill Shop, 200 Mana, 1 slot (Draken70 Common Evilities); the earlier Netherworld Effect wording was wrong. 50 Mana under Overlord V3 (local mod data, see 018 notes).
+- Quests Capture Enemies! and Boost Pop open after 3-2 (RenamonFOX); 1 HL Savings from Ep 3; keep ~100,000 HL for it.
+- 3-4: Draken70/MasterVG782: the Null Enemy Boost sits under the 3 Nemophilas only. RenamonFOX geo puzzle: throw green onto blue, break it.
+- Force bill: I Need More War Funds! (10 Mana, 1% approval, "will surely be denied") is RenamonFOX's Netherworld Solutions method.

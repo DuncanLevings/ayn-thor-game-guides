@@ -30,6 +30,8 @@ The **Strategy Assembly** opens at the start of the episode. Bills cost Mana fro
 
 If a bill fails, choose **Give Up** and propose it again after bribing more senators. Don't force it yet; that's a later step.
 
+While you're here, accept **"Capture Enemies!"** (10 captures), **"Boost Pop"** (10 Netherworld citizens from interrogation) and **"1 HL Savings"** (hold 100,000 HL at once) at the Quest Shop. All three finish through the systems this episode opens; the Angel Cake from 1 HL Savings is needed in Episode 4, so don't let your HL drop far below 100,000 before you turn it in.
+
 Done when: the Cheat Shop is open and Enemy Strength is 3★.
 :::
 
@@ -60,12 +62,12 @@ Done when: Sludge and Undead can be created at the Recruiter.
 ### Clear 3-1 Poison Beach
 3 Mischiefs, 4 Alraunes, 5 Catsabers (Lv 10). Zeroken (Lv 10) is a neutral and isn't yours to protect. Most of the map is a **poison sea** that hurts anyone standing in it.
 
-1. Optional but useful: learn the **Poison Vaccine** Netherworld Effect (200 Mana) when the game introduces Netherworld Effects. In battle, using your Netherworld Effect costs 1 Bonus Gauge bar.
+1. Optional but useful: at the **Skill Shop**, have your frontline units learn the common Evility **Poison Vaccine** (200 Mana each, 50 under Overlord Edition; 1 Evility slot) and equip it. It blocks poison entirely.
 2. Beat the two Catsabers near the Base Panel first.
 3. Lure the Alraunes out one or two at a time instead of walking into the group.
 4. Let Zeroken soak hits while you clean up.
 
-Done when: 3-1 is cleared. Its [One Time Bonus](hb:02-battle) (clear with the Bonus Gauge at 9) is a Poison Vaccine scroll.
+Done when: 3-1 is cleared. Its [One Time Bonus](hb:02-battle) (clear with the Bonus Gauge at 9) is a Poison Vaccine scroll (it teaches the same Evility for free).
 :::
 
 :::step{#004-episode-3-map-3-2 kind=story priority=required est=10m}
@@ -94,11 +96,12 @@ Done when: 3-3 is cleared. Its One Time Bonus is a Longbow (Legendary).
 
 :::step{#004-episode-3-map-3-4 kind=story priority=required est=12m learn="hb:03-geo-panels"}
 ### Clear 3-4 Hazardous Highway 4
-3 Nemophilas, 4 Warriors, 4 Orc Captains, 4 Lady Warriors and an Acolyte (Lv 13). A **Null Enemy Boost +50%** covers the enemies' start; there's a green **ATK −50%** and a yellow **DEF +50%**. One bridge connects the two sides.
+3 Nemophilas, 4 Warriors, 4 Orc Captains, 4 Lady Warriors and an Acolyte (Lv 13). A **Null Enemy Boost +50%** sits under the **3 Nemophilas** in front of your Base Panel; the rest aren't boosted. There's a green **ATK −50%** and a yellow **DEF +50%**. One bridge connects the two sides.
 
-1. Stand your team on the **DEF +50%** panels and hold there.
-2. Lure the Warriors onto the **ATK −50%** panels before you fight them.
-3. Pull enemies across the bridge a few at a time; don't cross into the boosted group.
+1. Optional bonus chain: throw the green **ATK −50%** symbol onto a blue panel, then break it. Otherwise beat the Nemophilas first, since they're the boosted ones.
+2. Stand your team on the **DEF +50%** panels and hold there.
+3. Lure the Warriors onto the **ATK −50%** panels before you fight them, or throw them there and block the way back to the DEF panels.
+4. Pull enemies across the bridge a few at a time; don't cross into the boosted group.
 
 The game explains **Squad Attacks** here: a captain in Revenge Mode can use one, once per map.
 
@@ -138,6 +141,8 @@ Wait for a bill that fails a vote. A cheap one like "Better Items at the Store!"
 1. When the bill fails, check the levels of the no-voters (look before the vote, or on the result screen).
 2. If they're all around your team's level or lower, choose **Persuade By Force** and beat them all. The bill passes.
 3. If any are much higher, choose **Give Up**. Leave this step open and try again in a later episode.
+
+A cheap way to get a guaranteed failure: the bill **"I Need More War Funds!"** (10 Mana, 1% approval) is meant to fail, so it makes a cheap trigger once the no-voters are beatable.
 :::
 
 Done when: "Netherworld Solutions" unlocks.

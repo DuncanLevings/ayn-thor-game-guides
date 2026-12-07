@@ -48,3 +48,9 @@ Written. `verify`: Special Content Shop wording/cost, DLC classes location, CD5E
 - Options order from the string table: Text speed, Auto-Scroll, Auto-Scroll Speed, **Voice Language**, BGM, SFX, Event, Voice Volume, Save Icon, **Autosave** (saves when returning to base), Network.
 - GameNative file access: PR 1992 [S36] adds Export Files and Import Files with folder shortcuts and Replace existing files; it can't copy folders. This is a single source, so those steps stay `verify` and are listed in `research/to-confirm.md`.
 - Blocked during this pass: Neoseeker DLC FAQ (403), Disgaea Fandom (402). Not needed after the data decode, so no relay was written.
+
+## Audit fixes (2026-12-07) [S73]
+- One Time Bonuses from Draken70's stage list: 1-1 Super Jump scroll, 1-2 Brawny Muscle, 1-3 Dress Gloves, 1-4 Wood Cutter's Axe, 1-5 Imperial Seal (RenamonFOX: worth getting; chain weak units' attacks).
+- 1-2 has a treasure chest; RenamonFOX's Love Treasures quest (kill a treasure box) points to it.
+- Quest Shop: 10 quests at once, abandon allowed (Draken70 Quest Shop).
+- Ending 1: Draken70 says get defeated by the boss (Game Over); step wording tightened.

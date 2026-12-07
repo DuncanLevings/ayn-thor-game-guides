@@ -23,7 +23,7 @@ Chara World is a board game inside one character. A run makes that character per
 
 ### Event Panels
 
-- **Fixed**: Equipment Aptitude (blue raises a random weapon aptitude, red lowers one), Ability Up, Recover HP (half), Damage (10%), more or fewer turns, Return to Start, a warp, and the **Kitty Kay Shop**, which sells Chara World items.
+- **Fixed**: Equipment Aptitude (blue raises a random weapon aptitude, red lowers one), Ability Up, Recover HP (half), Damage (10%), more or fewer turns, Return to Start, a warp, and the **Kitty Cat Shop**, which sells Chara World items.
 - **"?" panels** call a character:
   - **Blue** (good): HL or chests, Mana, an item or scroll, a random Evility, or an instant kill on enemies.
   - **Red** (bad): HL or Mana stolen, or Move cut to 1 for a few turns.
@@ -44,7 +44,8 @@ Reach the Goal in time and you enter the bonus room. Pick one reward:
 ## Later difficulties
 
 - From Demon Lord, **Dark Hearts** (copies of the character) appear: each one beaten gives +1,000 to all stats and +1% to all aptitudes.
-- Super Overlord adds **Miss Evil**, who drops a Dowsing Rod (+2% aptitude).
+- Super Overlord adds **Miss Evil**, a rare encounter who drops a Dowsing Rod (+2% aptitude). Each of the **first three** times you beat her, the character gains **+1 common Evility slot**. Your first win also unlocks a bill that makes her appear on the next run.
+- A unit can reach **20 common Evility slots** in all: 7 from levels (50, 100, 300, 1,000, 2,000, 5,000, 9,999), 5 from Chara World, 3 from Miss Evil, on top of the slots every unit starts with.
 - Chara World stats share a 10 million cap with Extracts and Revenge Shards.
 
 ## Using it effectively

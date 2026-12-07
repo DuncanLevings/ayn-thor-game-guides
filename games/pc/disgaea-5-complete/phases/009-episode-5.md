@@ -83,7 +83,7 @@ Done when: 5-1 is cleared. Its One Time Bonus is a Braveheart scroll.
 2 Anubis (Lv 21), 6 Ghouls and 4 Red Blobs (Lv 20). Purple portals add one Zombie each at the end of a turn for four turns (8 in all). A green **Recovery 20%** symbol sits behind one Anubis.
 
 1. Take the Recovery 20% symbol early and throw it onto the red panels around your Base Panel, so your team heals each turn.
-2. Hold the entrances to your area and let the Zombies come to you.
+2. Hold the entrances to your area (five of them) and let the Zombies come to you. A unit standing on a purple portal stops it spawning, so park a sturdy unit on any portal near your fort.
 3. **Spells for the Red Blobs.** Physical attacks barely hurt them.
 
 Done when: 5-2 is cleared. Its One Time Bonus is a Dark Orb (Legendary).

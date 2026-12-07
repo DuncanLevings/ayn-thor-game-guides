@@ -19,14 +19,14 @@ Three maps against Valvatorez, Fenrich and, from map 2, Artina. Bring your stron
 
 :::threats
 - **Map 1, Hade's Return**: Valvatorez and Fenrich with 5 humanoids, and 9 Geo Symbols. Valvatorez stands on **Super Enemy Boost ×6**. An **Armor Knight** with DEF +200% blocks the path; it can't be lifted.
-- **Map 2, Seedling Factory**: all three bosses with 7 monsters. Valvatorez and Fenrich are on **Super Enemy Boost ×6**. An **Absolute Area** near your base can't be entered and makes enemies inside it invincible. Fenrich gets stronger near Valvatorez, takes up to **3 attacks** aimed at him, and can't be lifted. Three neutral Prinnies wander about.
-- **Map 3, The Final Trial**: all three bosses with 6 monsters. Valvatorez starts in Revenge Mode and turns into **Tyrant Valvatorez** on turn 1. The monsters Magichange onto the bosses: Sludge and Twin Dragon onto Valvatorez, Bear and Imp onto Fenrich, Sea Angel and Slumber Cat onto Artina.
+- **Map 2, Seedling Factory**: all three bosses with 7 escorts: 4 humanoids (Red Mage, Novice Skull, Fighter, Lady Fighter) and 3 monsters (Anubis, Nekomata, Eryngi). Valvatorez and Fenrich are on **Super Enemy Boost ×6**. An **Absolute Area** near your base can't be entered and makes enemies inside it invincible. Fenrich gets stronger near Valvatorez, takes up to **3 attacks** aimed at Valvatorez in his place, and can't be lifted. Three neutral Prinnies wander about.
+- **Map 3, The Final Trial**: all three bosses with 6 monsters. Valvatorez starts in Revenge Mode and uses his Overload on turn 1: he becomes **Tyrant Valvatorez** for 3 turns and takes control of every unit he defeats, yours included. The monsters Magichange onto the bosses: Sludge and Twin Dragon onto Valvatorez, Bear and Imp onto Fenrich, Sea Angel and Slumber Cat onto Artina.
 :::
 
 :::plan
 1. Map 1: knock the Armor Knight out of the way with **fist skills** (they push the target back) instead of trying to kill it. Work through the Geo Symbols until Valvatorez's ×6 panel is gone, then beat the humanoids and both bosses.
 2. Map 2: go around the Absolute Area; don't waste attacks on enemies inside it. Remove the ×6 boost first. Then use cheap hits to use up Fenrich's three guards on Valvatorez, or beat Fenrich first.
-3. Map 3: kill the six monsters on turn 1 if you can, before they Magichange. Then take the bosses one at a time, Valvatorez last.
+3. Map 3: kill the six monsters on turn 1 if you can, before they Magichange. Keep your weaker units out of Valvatorez's reach for the 3 Tyrant turns, so he can't turn them against you. Then take the bosses one at a time, Valvatorez last.
 :::
 
 Done when: the third map is cleared and Valvatorez, Fenrich and Artina join.
@@ -38,7 +38,7 @@ Three maps against Fuka, Desco and Emizel. Bring tough front-liners: two of them
 
 :::threats
 - **Map 1, Researching Love**: Desco (giant) and Emizel with 4 Prinnies and a Nine-Tails, mostly on **high cliffs**. **Desco's Overload** instantly kills units within 5 panels whose stats are lower than hers. **Emizel's spells** have a 20% chance to kill outright. The Nine-Tails Magichanges onto Emizel.
-- **Map 2, Love/Hate Whispers**: all three with 7 monsters. Desco Magichanges onto Fuka on turn 1. Fuka's panels give her **Heal 20%**, **Enemy Boost +50%** and **Ally Damage 50%**.
+- **Map 2, Love/Hate Whispers**: all three with 7 monsters. On turn 1 Desco Magichanges onto Fuka, and a Nine-Tails and a Winged Warrior **Twin Magichange** onto Emizel. Fuka's panels give her **Heal 20%**, **Enemy Boost +50%** and **Ally Damage 50%**.
 - **Map 3, Friend Connection**: all three with 6 monsters and 13 Geo Symbols. The bosses stand on **Super Enemy Boost ×6**. Emizel takes four monster Magichanges; Desco and a Felynn go onto Fuka.
 :::
 

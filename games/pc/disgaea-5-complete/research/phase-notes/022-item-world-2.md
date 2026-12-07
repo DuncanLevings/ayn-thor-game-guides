@@ -38,3 +38,7 @@ Blocked / refused: GameFAQs (Draken70 72523, Item Maximization 78308) returned 4
 ## Mods
 - CD5E: Item World enemies 6× HP, 2.5× defences vs vanilla (mods.md); bosses and Mystery Rooms excluded from the multiplier. Whether invaders get it isn't stated; the variant advises 0–3★.
 - Overlord V3: Item World level fish/spheres ×3 (mods.md) → faster levelling; nothing changes invaders or rooms.
+
+## Audit fixes (2026-12-07) [S73]
+- Invaders: RenamonFOX and the r/Disgaea trophy wiki say summoning your Netherworld (1 bar) repels the invasion; GG/MasterVG782 say beat them all. Both routes given.
+- Hot springs: room name Heaven & Hell Hot Springs (Draken70); examine the sign, Go In; odds 4/19 HP full, 5/19 SP full, 4/19 HP half, 6/19 SP half (RenamonFOX).

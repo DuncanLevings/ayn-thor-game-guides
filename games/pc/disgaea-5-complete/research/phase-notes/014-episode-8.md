@@ -49,3 +49,9 @@ Blocked / not found: which ship holds 8-4's purple Warp, when a Warp moves a uni
 
 ## Owner research (2026-12-07) [S54]
 - Warp moves a unit at the end of the turn (PS4 video). The purple panel looks to be at the bow of the final Blue Gelatin ship, past the Lilith/Orc ships (visual, medium confidence) → step says so, `verify` kept for the position on Steam and the way back. Google AI's "use a matching purple panel to return" isn't shown by any source → not used.
+
+## Audit fixes (2026-12-07) [S73]
+- 8-4: the red Ally Boost symbol isn't on any panel; red panels hold the Green Warp (Draken70 geo table). Advice removed.
+- 8-2: attacking the blue symbol first fills the gauge (RenamonFOX).
+- Legendary chests: MasterVG782 + RenamonFOX settle the purple warp on the last Gelatin ship; the unit needn't come back. `verify` removed.
+- Base chest 1: Draken70 puts it on the bookshelf near Hedler; made primary.

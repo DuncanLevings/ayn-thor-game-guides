@@ -17,3 +17,8 @@ Sources [S55]: Gamer Guides Episode 9 (whole page), Succubus, Unlockables, Nethe
 - 9-4 also has Fire Powder, confirmed by both GameFAQs guides. 9-3/9-4/9-5 affect all units; corrected that wording.
 - The Gunner is the level-50 enemy Lost Squad Female, not an extra unit; Draken70 renames him Leader. GG confirms he gains the Lilim/Blob Evilities [S58]. HP is still not sourced; omitted. RenamonFOX's all-level-47 description loses to GG + Draken70.
 - Preview and final validator results are recorded in the continuation checks file after verification.
+
+## Audit fixes (2026-12-07) [S73]
+- Teamwork corrected: the PC Steam achievement page (fetched 2026-12-07) and MasterVG782 say a Combo Skill; Draken70: story combos open at the start of Ep 9. Teamwork step now uses Cryo Heartbreaker; the combo step lists all story pairs (Draken70 Combo table), `verify` removed. coverage.json desc and handbook 02 updated.
+- 9-2: MasterVG782 route: a Throw-7 unit tosses a fighter to the two-symbol section; breaking both clears the panels (blue changes first).
+- 9-5 enemies have no Fire Body (MasterVG782 roster); intro and prep reworded.

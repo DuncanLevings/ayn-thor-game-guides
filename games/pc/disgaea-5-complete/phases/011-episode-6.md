@@ -33,13 +33,13 @@ Done when: the bill has passed this episode.
 Done when: Chimera can be created at the Recruiter.
 :::
 
-:::step{#011-episode-6-sea-angel kind=unlock priority=recommended est=2m collects="class-sea-angel"}
+:::step{#011-episode-6-sea-angel kind=unlock priority=recommended est=2m collects="class-sea-angel" verify="The two Corpses on 5-3 are listed as the Corpse Rabbit class, not plain Rabbits; no source says whether they count for Still Challenging. To be confirmed while playing"}
 ### Unlock the Sea Angel class
 **"Living Conditions"** asks for one healing item that heals a **percentage** of HP: a food such as a Hamburger (20%), Ramen, Sukiyaki or Sushi, or a curry dish (Wannabe Curry and up, which also heal SP). The Item Shop doesn't sell any of them at this point, but a quest gives one.
 
 1. Accept **"Living Conditions"** at the Quest Shop.
 2. Check your item bag: anything that says it heals a % of HP counts. If you have one, hand it in.
-3. If not, look for the random quest **"Still Challenging"**: defeat **2 Rabbits** for a **Wannabe Curry**. The two Corpses (a Rabbit class) on 5-3 count: replay it from the Dimension Guide. Hand the curry in.
+3. If not, look for the random quest **"Still Challenging"**: defeat **2 Rabbits** for a **Wannabe Curry**. Try the two **Corpses** on 5-3 (a Corpse Rabbit class): replay it from the Dimension Guide and check whether the quest counter moves. If it doesn't, beat any Rabbit-type enemies you meet on Item World floors. Hand the curry in.
 4. Random quests change after every map you clear. If "Still Challenging" isn't on offer, **save this step for later** and check the Quest Shop again after your next few maps.
 
 Done when: Sea Angel can be created at the Recruiter.
@@ -50,19 +50,20 @@ Done when: Sea Angel can be created at the Recruiter.
 :spoiler[Zeroken] joins your army as the map starts.
 
 :::threats
-- **Izuna** (Lv 25), the boss, with 7 Genin, a Chunin and 3 Lady Samurai (Exorcists or Diabolists; the guides differ), all Lv 25.
-- Izuna gains about 5% stats for each Bonus Gauge level and has an Overload.
+- **Izuna** (Lv 25), the boss, with 7 Genin, a Chunin and 3 Lady Samurai (Exorcists), all Lv 25.
+- Izuna gains about 5% stats for each Bonus Gauge level. In Revenge Mode her **Overload** deals heavy Star damage to your whole team.
 - **Genin** dodge half of all attacks from adjacent units.
-- **Exorcists** hit isolated units harder.
+- **Exorcists** (Bushido) deal +50% with any attack aimed at a single unit, wherever it stands.
 :::
 
 :::plan
-1. Keep your team together so the Exorcists can't pick off a loner.
+1. Beat the Exorcists early; standing together or apart makes no difference to Bushido.
 2. Use spells, guns and bows on the Genin.
 3. Fight Izuna with single strong attacks rather than long combos, so the Bonus Gauge doesn't climb.
+4. Don't feed her Revenge gauge with several weak hits. If she enters Revenge Mode, put units you want to protect back in the Base Panel, or lift them, before her turn.
 :::
 
-Done when: 6-1 is cleared. Its One Time Bonus is an Assassin's Soul scroll.
+Done when: 6-1 is cleared. Its One Time Bonus is an Assassin's Soul scroll. Replays add Lanterns to the roster.
 ::::
 
 :::step{#011-episode-6-map-6-2 kind=story priority=required est=10m learn="hb:03-geo-panels"}
@@ -70,10 +71,11 @@ Done when: 6-1 is cleared. Its One Time Bonus is an Assassin's Soul scroll.
 6 Diabolists (Lady Samurai) and 5 Chunin, all Lv 25. Two **red No Entry** symbols block the yellow and the aqua panels. A **Null** symbol gives the red panels **Enemy Boost +50%**.
 
 1. Beat the three sword Diabolists near your Base Panel first.
-2. Destroy the **Enemy Boost +50%** symbol before any No Entry symbol: breaking a No Entry symbol spreads Enemy Boost +50% onto its panels while that symbol is still up.
-3. Then break the No Entry symbols one at a time and clear the rest.
+2. The **Enemy Boost +50%** symbol sits behind the No Entry areas, so the **No Entry** symbols have to go first. Breaking one turns its pathway panels into Enemy Boost +50% panels while the Null symbol is still up, so stay off those panels.
+3. Best: line up units and break **both No Entry symbols and the Null symbol in the same turn** for the biggest Bonus Gauge gain. Otherwise break them one at a time, the Null as soon as you can reach it.
+4. Clear the rest.
 
-Done when: 6-2 is cleared. Its One Time Bonus is a Massager (Legendary).
+Done when: 6-2 is cleared. Its One Time Bonus is a Massager (Legendary). Replays add Lanterns.
 :::
 
 :::step{#011-episode-6-map-6-3 kind=story priority=required est=12m}
@@ -90,7 +92,7 @@ Done when: 6-3 is cleared. Its One Time Bonus is an Orb Scepter (Legendary).
 ::::step{#011-episode-6-map-6-4 kind=story priority=required est=15m}
 ### Clear 6-4 Sharp Fang Shrine
 :::threats
-- The **Lost Elite Officer** (Lv 28), the boss, with 7 Orc Captains and 4 Mischiefs (Lv 27) and 3 Fight Mistresses (Lv 28).
+- The **Lost Elite Officer** (Lv 28), the boss, a Horseman with **Immortal Body**: physical damage against him is halved. With 7 Orc Captains and 4 Mischiefs (Lv 27) and 3 Fight Mistresses (Lv 28).
 - The **Fight Mistresses** dodge more the further they move, and counter often.
 - **Dragon Fang** neutrals (Izuna Lv 28, 2 Diabolists and 4 Chunin) attack you if you get close. They don't have to survive. When one of them falls, the others' Revenge gauges rise.
 - Unless a unit has **Jump 29** or more, only one path leads to the enemies.
@@ -99,7 +101,8 @@ Done when: 6-3 is cleared. Its One Time Bonus is an Orb Scepter (Legendary).
 :::plan
 1. Hang back for a few turns: let the Lost Army and the Dragon Fang fight each other.
 2. Take the one path in. The aqua panels give **Movement +1**.
-3. Use ranged attacks on the Fight Mistresses, then the Orc Captains, then the boss.
+3. Use ranged attacks on the Fight Mistresses, then the Orc Captains, then the boss with **spells** (Wind is best).
+4. Break the **red** Geo symbol: it maxes the Bonus Gauge.
 :::
 
 Done when: 6-4 is cleared and :spoiler[Izuna] joins. Its One Time Bonus is a Magic Boost scroll. On later visits its aqua panels give **EXP +50%** and **HL +50%**: a good levelling map.
@@ -132,5 +135,5 @@ Done when: you've reached the Goal once ("Gooooooaaaaaallllll!") and Demon Lord 
 3. Push hard to beat him before his Revenge Gauge fills. If he Overloads, back off and heal for two turns.
 :::
 
-Done when: Bloodis is beaten and Episode 6 ends ("Bloodis' Big Secret").
+Done when: Bloodis is beaten and Episode 6 ends ("Bloodis' Big Secret"). Its One Time Bonus is a **Study Lover** scroll. If you miss it, it stays on the map until you claim it on a later visit.
 ::::

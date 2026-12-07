@@ -55,3 +55,7 @@ One Time Bonus items (Ludo): Star scroll, Cotton Bandana, Magician's Stick, Heal
 ## Mods
 
 - Overlord V3 and CD5E change nothing on these maps that the sources mention. CD5E removes Geo-symbol EXP and HL (mods.md), so on CD5E the EXP +50% symbols do nothing; the steps don't depend on them.
+
+## Audit fixes (2026-12-07) [S73]
+- Pranking Footsteps: RenamonFOX marks the any-item hand-in as a release bug (the quest wants a stolen item). Bug policy → step now buys a Stealing Hand (Item Shop, PR 0, 30 HL, range 2) and hands in a stolen item. Supersedes the line above.
+- One Time Bonuses (Draken70): 2-1 Star scroll, 2-2 Cotton Bandana, 2-3 Magician's Stick, 2-4 Heal scroll, 2-5 Versatile Billhook.

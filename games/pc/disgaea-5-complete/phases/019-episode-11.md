@@ -43,7 +43,7 @@ Done when: this episode's shop bill has passed.
 2. Bribe opposing senators before voting; the initial approval is only **14%**. If it fails, choose **Give Up** and return after another map. Leave this step for later if Mana is short.
 3. At the Dimension Guide, check **Martial Training → Second Trial**. Opening it does not require clearing it now.
 
-The Second Trial is another training map; skipping this unlock does not block the story. For more levels now, use the [First Trial loop](step:015-growth-2-mt1), keeping its Enemy Strength rule.
+The Second Trial is another training map; skipping this unlock does not block the story. **Don't enter it yet:** its first visit has 8 monsters at **Lv 150** (before stars) on an **Enemy Boost +50%** panel, far beyond the team now. Its One Time Bonus is a Royal Ring; the post-game route clears it. For more levels now, use the [First Trial loop](step:015-growth-2-mt1), keeping its Enemy Strength rule.
 
 Done when: **Second Trial** is listed at the Dimension Guide.
 :::
@@ -73,7 +73,7 @@ Done when: 11-2 is cleared. Its One Time Bonus is a **legendary Skogsra**.
 
 ::::step{#019-episode-11-map-11-3 kind=story priority=required est=10m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#explosions"}
 ### Clear 11-3 Bunny Hop Stairs
-**Prep:** heal and save. Bring a **gun or bow user** who can attack without spells, plus a durable unit to lead up the stairs.
+**Prep:** heal and save. Bring a **gun or bow user** who can attack without spells, a durable unit to lead up the stairs, and if you have them a thrower (Logan or a Wrestler) and a Prinny.
 
 :::threats
 - At 0★: **8 Between Maids (Lv 55)** and **4 Col. Prinnies (Lv 50)**.
@@ -82,10 +82,12 @@ Done when: 11-2 is cleared. Its One Time Bonus is a **legendary Skogsra**.
 :::
 
 :::plan
-1. Move your durable attacker **up the stairs**, with the ranged attacker behind. Do not depend on spells or Lift while on the restricted panels.
-2. Use normal ranged attacks to defeat enemies blocking the stairs. Keep your other units away from the central barrel pile; do not rush the whole group into it.
-3. When you can reach the **green Silence symbol**, move your units off blue panels, then destroy it with a ranged normal attack to start the Geo chain. Continue with spells and movement once the restrictions are gone.
-4. Let any enemy-triggered explosions finish before advancing into the middle. Clear the surviving Maids. If the party wipes, load the pre-battle save and approach with fewer exposed units.
+1. Shortcut: **No Lifting** only affects the unit standing on the panel. Put a thrower (Logan or a Wrestler) next to the Base Panel, bring a fighter out onto the Base Panel, lift it and throw it onto the stairs past the restricted area.
+2. Turn 1 option: throw a **Prinny** from the Base Panel up onto the stack of bomb barrels in the middle. Its explosion sets them off and takes out about 3 enemies.
+3. Otherwise, move your durable attacker **up the stairs**, with the ranged attacker behind. Do not depend on spells or Lift while on the restricted panels.
+4. Use normal ranged attacks to defeat enemies blocking the stairs. Keep your other units away from the central barrel pile; do not rush the whole group into it.
+5. When you can reach the **green Silence symbol**, move your units off blue panels, then destroy it with a ranged normal attack to start the Geo chain. Continue with spells and movement once the restrictions are gone.
+6. Let any enemy-triggered explosions finish before advancing into the middle. Clear the surviving Maids. If the party wipes, load the pre-battle save and approach with fewer exposed units.
 :::
 
 Done when: 11-3 is cleared. Its One Time Bonus is a **legendary Aura Belt**. Breaking the symbol alone does not guarantee Bonus Gauge 9.

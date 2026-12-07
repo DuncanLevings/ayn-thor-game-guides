@@ -13,18 +13,19 @@ You claimed all eight scenarios at the Special Content Shop in Episode 1. Pick o
 
 ::::step{#003-dlc-scenarios-1-legend-begins kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters" collects="dlc-laharl,dlc-etna,dlc-flonne,dlc-sicily"}
 ### Clear The Legend Begins
-Three maps against Laharl's crew. Bring at least one strong spellcaster for map 3.
+Three maps against Laharl's crew. Bring strong **physical** attackers (swords, spears, axes) for map 3.
 
 :::threats
 - **Map 1, Disastrous Visit**: Laharl and Etna with 5 Prinnies. A thrown Prinny explodes and sets off other explosives nearby.
-- **Map 2, Hall of Nirvana**: Flonne plus a crowd of base-NPC lookalikes and five monsters. Flonne and two other enemies Magichange on turn 1.
+- **Map 2, Hall of Nirvana**: Flonne plus a crowd of base-NPC lookalikes, three monsters (Sea Angel, Dragon King, Nether Noble) and two humanoids (an Armor Knight and a Celestial Host). On turn 1 three pairs Magichange: the Sea Angel onto Flonne, the Dragon King onto the Armor Knight, and the Nether Noble onto the Celestial Host.
 - **Map 3, Most Evil Throne**: Flonne starts in Revenge Mode and uses her Overload on turn 1, becoming Pure Flonne. The 2 Bears and 2 Zombies then Magichange onto her as giant fists. Sicily shields and heals her.
+- **Sicily**'s Evility cuts the **elemental** damage she takes by 75%. **Flonne** resists Fire, Wind and Water by 50%, and her Evility cuts the damage her side takes by 1% for each unit on her side (up to 20%).
 :::
 
 :::plan
 1. Map 1: lift the Prinnies and throw them at Laharl and Etna. The chain explosions do the heavy damage. Finish the bosses with combos.
-2. Map 2: hit the Magichanged enemies first; they're the biggest damage. Then Flonne.
-3. Map 3: kill **Sicily first**, so nobody heals Flonne. Then focus Flonne with spells and combos, and keep your healer out of her reach.
+2. Map 2: hit the three Magichanged pairs first; they're the biggest damage. Then Flonne.
+3. Map 3: kill **Sicily first** with **physical** attacks (spells barely hurt her), so nobody heals Flonne. Then focus Flonne with physical or Star attacks and combos; swords, spears and axes do extra. Keep your healer out of her reach.
 :::
 
 Done when: the third map is cleared and Laharl, Etna, Flonne and Sicily join.
@@ -37,7 +38,7 @@ Three maps against Mao's academy.
 :::threats
 - **Map 1, Thirst For Blood**: Raspberyl with 4 Zombies, 3 Maids and a Prinny. You start surrounded at the Base Panel.
 - **Map 2, Nighttime Battle**: Mao and Salvatore, 12 Prinnies and 2 Wrestlers. The Wrestlers throw Prinnies at you, and they explode. Mao's Evility makes you take 20% more damage within 3 squares of him.
-- **Map 3, Realm of Evil**: all three bosses. Mao starts in Revenge Mode; the Rabbit and Fairy Magichange onto Mao, and the Orc, Imp and Succubus onto Salvatore. The map poisons your units every turn; the bosses are immune.
+- **Map 3, Realm of Evil**: all three bosses plus **5 Winged Warriors** (Mothmen). Mao starts in Revenge Mode; the Rabbit and Fairy Magichange onto Mao, and the Orc, Imp and Succubus onto Salvatore. The map poisons your units every turn; the bosses are immune.
 :::
 
 :::plan
@@ -57,12 +58,14 @@ Three maps against Zetta's family. Every Petta counts as a boss.
 - **Map 1, Established Future**: a single Petta.
 - **Map 2, Dimension Rundown**: 4 Pettas surrounding your Base Panel.
 - **Map 3, Unknown Future**: Zetta (starts in Revenge Mode), Pram and 6 Pettas.
+- **Pram**'s Evility hits one of your units at random at the end of each turn, at any range. Her Overload makes her dodge every attack for 2 turns.
+- A **Petta** next to an Overlord unit (Zetta included) gives it +30% ATK.
 :::
 
 :::plan
 1. Map 1: combo the Petta down.
 2. Map 2: deploy only a few units at first, focus one Petta at a time, and pull back to the Base Panel to swap out hurt units.
-3. Map 3: stay away from Zetta for his first 3 turns while his Revenge Mode runs out. Clear the Pettas first, then Pram, then Zetta.
+3. Map 3: stay away from Zetta for his first 3 turns while his Revenge Mode runs out. Clear the Pettas first (start with any next to Zetta), then Pram, then Zetta. Keep everyone healed: Pram's end-of-turn hit can reach anyone. If she triggers her Overload, switch targets for 2 turns.
 :::
 
 Done when: the third map is cleared and Zetta, Pram and Petta join.

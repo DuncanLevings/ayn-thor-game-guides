@@ -47,6 +47,7 @@ Done when: **Horseman** can be created at the Recruiter.
 1. At the **Strategy Assembly**, select a unit holding **10,000 Mana** → **Train Even More at Martial Training!**
 2. Its starting approval is only **1%**: bribe the opposing senators before voting. If it fails, choose **Give Up** and try again after another map; don't reload for another vote.
 3. Don't fight the Third Trial yet. Its Shrooms are built to punish female units, and even its repeat visits field **Lv 200** enemies. The post-game levelling uses it.
+4. If the bill isn't on the list: one source says it only appears once the **Second Trial** is cleared too. Leave this step for later; the post-game route clears the Second Trial first.
 
 Done when: **Third Trial** is listed under Martial Training at the Dimension Guide, or you've saved this step for later because Mana is short.
 :::
@@ -64,6 +65,7 @@ Done when: **Third Trial** is listed under Martial Training at the Dimension Gui
 2. Fighting near the Base also keeps you out of the Immortal Fox's spell range. Let the Battle Maidens rush you.
 3. Watch for the Wrestler groups from the top portal and meet them together, not one unit at a time.
 4. Finish the Immortal Fox last, once nothing else can reach your casters.
+5. Optional geo puzzle that maxes the Bonus Gauge: throw the **teal** symbol onto a **purple** panel, then break it.
 :::
 
 Done when: 15-1 is cleared. Its One Time Bonus is a **Giga Star** scroll.
@@ -118,21 +120,21 @@ Done when: 15-3 is cleared. Its One Time Bonus is a **Seal of Betrayal** scroll.
 :::threats
 - At 0★: a **Humbaba** (Lv 98), **2 Orc Masters**, **3 Hitmen** (on a ship, shooting from the start), **Carmilla** and **3 Succubi** (Lv 94) who can cast Giga spells and Charm, and **4 Sapphire Knights** who Defend and take hits for others.
 - **Reinforcements** keep adding Succubi and Knights.
-- A yellow **ATK −50%** symbol near your Base Panel weakens anyone on its panels, your team included.
+- A yellow **ATK −50%** symbol sits near your Base Panel, off the panels. A purple strip of plain Geo Panels runs across the map; a **Null Enemy Weaken −50%** symbol is also on the map.
 :::
 
 :::plan
 1. At **Bonus Gauge 1**, press **Y → Summon** to stop the reinforcements.
 2. On turn one, kill **two Succubi** before the Knights can Defend in front of them.
 3. Hit the Hitmen on the ship with spells when they're in range.
-4. Leave the ATK −50% symbol where it is unless the enemies stand on its panels and you don't.
+4. Optional: throw the **Null (Enemy Weaken −50%)** symbol onto the purple strip to weaken enemies who cross it. The **ATK −50%** symbol on the strip weakens your units too, since you have to walk across it, so only add it if you can fight from off the strip. The Succubi fly, so the strip won't trap them.
 :::
 
 Done when: 15-4 is cleared. Its One Time Bonus is a **Dynastic Guandao** (Legendary spear: it can pay for [Promised Spear](step:025-episode-15-horseman)).
 ::::
 
 :::step{#025-episode-15-ending-4 kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-15-5" missable="Get the losing ending on the first story visit to 15-5, before clearing that map"}
-### Collect Ending 4 by losing at 15-5
+### Collect Ending 4 (Successor Failure) by losing at 15-5
 1. At the **Data Shop → Netherworld Records**, confirm **50+ Allies Defeated**. If it's short, finish [the ally-kill farming](step:018-episode-10-ally-kills) first.
 2. Save in your main slot, then enter **Outer Dark Demise → Bridge to Depths (15-5)**. This attempt is for the ending, so **don't defeat every enemy**.
 3. Deploy weak spare units, move them into enemy range and end turns without attacking or healing. Keep sending units out until you get **Game Over**.
@@ -147,10 +149,10 @@ Done when: the ending has played and you're back before 15-5 with the team ready
 **Prep:** finish the ending step first. Equip **Fire Body** (the 8-5 scroll) or other fire resistance on your frontline. Bring your strongest attackers and a healer. Heal and save.
 
 :::threats
-- At 0★: :spoiler[Bloodis (Lv 100)] and **6 Ifrits** (Dragon Kings, Lv 100).
+- At 0★: :spoiler[Bloodis (Lv 100, about 56,000 HP)] and **6 Ifrits** (Dragon Kings, Lv 100).
 - Every Ifrit skill is **Fire**. Their **Anti-Element** cuts the fire, ice and wind resistance of your units next to them by **30**.
 - The boss has **Heavy Armor** (can't be lifted) and **Fighting Aura**, the same kit as before, at a much higher level.
-- The map is **narrow**: little room to spread out.
+- The map is a bridge only **3 panels wide**: little room to spread out.
 :::
 
 ::::plan

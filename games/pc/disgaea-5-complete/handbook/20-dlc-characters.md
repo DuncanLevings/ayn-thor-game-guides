@@ -40,8 +40,10 @@ The Prinny Coach also adds Sardine Curry (Move +2) and I, Girl Theater adds Swee
 
 Artina tip: she can't learn Evilities in her Sister Artina form. Learn them first, then switch forms with the 10-Mana bill.
 
+Several guests' customized weapons have unique looks. Once a guest is recruited, those looks become options under **Change Item Looks** at the Item World Assembly. Clearing a scenario also adds its characters' save icons and some music tracks. The guests' starting equipment sells for 0 HL.
+
 ## Join levels
 
-- Scenario enemies **scale with your story progress**. After each story episode, every scenario map resets to roughly the level of that episode's first map: bosses around Lv 3–4 in Episode 1, rising about 5 levels per episode.
+- Scenario enemies **scale with your story progress**. After each story episode, every scenario map resets to roughly the level of that episode's first map. The climb is steep: bosses around Lv 3–4 in Episode 1, ordinary enemies about Lv 7 by Episode 2, and bosses Lv 32–40 by Episode 6.
 - So there's no reason to wait. Early scenarios are easy fights that hand you strong units, which is why the guide schedules them in three batches during the early episodes.
-- After the post-game opens, scenario maps jump to Carnage-era levels (bosses Lv 2,000+), so finish them before then.
+- The scaling carries on through the post-game. Guests recruited after the story join at **Lv 100**, rising to **Lv 1,600** (the cap) once all post-game content is done; by then the scenario's ordinary enemies are around Lv 1,600 and its bosses Lv 2,000+. Finish the scenarios early.

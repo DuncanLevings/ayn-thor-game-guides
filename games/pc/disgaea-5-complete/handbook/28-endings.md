@@ -25,7 +25,7 @@ Kills made inside a battle that ends in a bad ending can roll back to the pre-ba
 ## Where each ending is
 
 1. **Stage 1-5**: lose the battle.
-2. **Stage 4-5**: :spoiler[let a particular ally be defeated.]
+2. **Stage 4-5**: :spoiler[let Usalia fall, to the enemies or to your own attacks.]
 3. **Stage 11-5**: with 50+ ally kills, lose the battle.
 4. **Stage 15-5**: with 50+ ally kills, lose the battle.
 5. **Stage 16-5**: with 50+ ally kills, :spoiler[pick "Take Time to Think".]

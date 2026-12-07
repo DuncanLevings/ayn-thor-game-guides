@@ -19,11 +19,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
-### 016-episode-9-combo
-- **Question**: Is Killia's Cryo Heartbreaker immediately available with Seraphina at the Episode 9 opening?
-- **Tried**: [S56] reads Draken70's story Combo table plus its Episode 9 opening, RenamonFOX's trophy explanation and the prior game-string checks. GG supplies the Special/C-marker instruction. The table gives partners but no individual unlock dates. The Gamer Guides Killia Skills table was also checked: its Cryo Heartbreaker Unlock column is a dash, so it does not settle the date. Normal Team Attack is now independently settled and no longer waits on this check.
-- **Blocked**: none remaining. Try the adjacent pair on 9-1 and note the skill list; use Later if unavailable.
-
 ### 017-innocent-setup-statisticians / 017-innocent-setup-managers (timing)
 - **Question**: How long do the first two separate subdued parents of each type take at this story point, for each mod setup?
 - **Tried**: [S57] dedicated Innocent guides, RenamonFOX farming notes, Wiki farm rules, existing rates.md/[S25] late-game reports, and the author mod notes [S6][S18]. No early pair rate. Search blocks are explicitly budgets (25m and 20m), not expected yields.
@@ -34,10 +29,15 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the mod's `custom_wishes.txt` flags and author comments [S30], the changelog [S5][S6], gap-pass flag mapping. Majin/Android (1699, story clear) and Berserk Usalia (1199, after Toto Bunny Castle) are mapped; 399 and 17127 have no author comment and no story-flag table maps them.
 - **Blocked**: none. Under Overlord V3, check the Assembly's bill list after each episode and note when each bill first appears; until then the route recruits them in post-game setup.
 
-### 026-final-prep-bonuses (finding unclaimed One Time Bonuses)
-- **Question**: How can the player tell which story maps still hold their One Time Bonus? Does the Bonus List show the item at the top level while it is unclaimed? How many story maps have one?
-- **Tried**: Gamer Guides trophy roadmap and Trophy Guide 3 ("stays until you claim it", no tracking method, no total), stages.md [S30 A01], handbook 02, decoded game strings [S68] (nothing on this).
-- **Blocked**: GameFAQs (Draken70, RenamonFOX). Relay **R17**.
+### 011-episode-6-sea-angel (Corpses for Still Challenging)
+- **Question**: Do the two Corpses on 5-3 count as Rabbits for the random quest "Still Challenging" (defeat 2 Rabbits)?
+- **Tried**: Draken70 lists them as "Rabbit Corpse"; godzillahomer's roster gives their class as Corpse Rabbit, a separate class from the Rabbit (Pvt. Rabbit). No source says whether the quest counts them [S73].
+- **Blocked**: none. Test: accept the quest, replay 5-3 and watch the counter; the step gives an Item World fallback.
+
+### 026-final-prep-bonuses (Bonus List display)
+- **Question**: How does the Bonus List's top slot look once a map's One Time Bonus has been claimed?
+- **Tried**: settled the rest [S73]: an unclaimed bonus stays on offer for every replay (RenamonFOX 1-1 notes; MasterVG782 trophy guide), about 80 story maps have one (Draken70 stage list), Fillers raise the gauge. No source describes the claimed state.
+- **Blocked**: none. Test: open the Bonus List on a map whose bonus you already took and note what the top slot shows.
 
 ## Parked (2026-12-07)
 
@@ -58,17 +58,27 @@ Low priority: the owner parked these. They won't be chased by research or relay;
 - **Tried**: relay R11 and its follow-up [S43]; the Japanese D5 wiki [S53] says there is an upper limit but gives no value, and some of its table boundaries are inconsistent.
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
-### 014-episode-8-legendary-chests
-- **Question**: On 8-4, is the purple (Null Warp) panel at the bow of the last Blue Gelatin ship, as one PS4 video shows, and how does a unit get back from the chest area?
-- **Tried**: Gamer Guides Episode 8, Battle Basics and Geo Effects pages; relay R14 [S52] read Draken70, RenamonFOX and the Disgaea Wiki map page. Settled: purple panels come from a Null Warp symbol; chests open by being broken (attacked). Not in any source: the ship, the timing, the way back. Owner check [S54]: a PS4 video shows the Warp at the turn boundary and the panel at the last Gelatin ship's bow (visual).
-- **Blocked**: none left. Test: look over the map before the first move and note which ship has the purple panels.
-
 ## Resolved
+
+### 016-episode-9-teamwork (corrected) — 2026-12-07
+**Supersedes the earlier "Normal Team Attack" entry below.** The PC Steam achievement page (fetched 2026-12-07) and MasterVG782's trophy guide both say a Combo Skill; Draken70 says story Combo Skills open at the start of Episode 9 [S73]. The step now uses Killia + Seraphina's Cryo Heartbreaker.
+
+### 016-episode-9-combo — 2026-12-07
+Story Combo Skills all open at the start of Episode 9 (Draken70 Combo section); DLC pairs work from recruitment [S73]. `verify` removed; the step now lists the story pairs.
+
+### 014-episode-8-legendary-chests — 2026-12-07
+MasterVG782 [S73]: reach the last Gelatin ship (by warp or the chains) and take the purple warp to the two green chests; RenamonFOX agrees the purple warp leads to them. The unit needn't come back: it can wait there while the rest finish the map. `verify` removed.
+
+### 002-episode-2-class-quests (corrected) — 2026-12-07
+**Supersedes the entry further down.** RenamonFOX calls the any-item hand-in for "Pranking Footsteps" a release bug; the quest wants a stolen item [S73]. Under the no-bugs rule the step now steals one with a Stealing Hand (Item Shop, 30 HL, range 2).
+
+### 004-episode-3-map-3-1 (Poison Vaccine) — 2026-12-07
+Poison Vaccine is a common Evility learned at the Skill Shop (200 Mana, 1 slot; Draken70 Common Evilities), not a Netherworld Effect [S73]. Phases 004 and 005 corrected.
 
 ### 016-episode-9-succubus — 2026-12-07
 Strange Feelers: item rank 10, Weapon Shop Product Rank 4, list price 18,000 (90,000 for five before discounts). Draken70 Monster Weapons ATK and the Wiki Monster (Physical) table independently agree [S56]; step verify removed.
 
-### 016-episode-9-teamwork — 2026-12-07
+### 016-episode-9-teamwork — 2026-12-07 (superseded, see the corrected entry above)
 Normal Team Attack, confirmed by the achievement text and both GameFAQs trophy sections [S56]. Removed the Alliance/Team Attack workaround and verify from the achievement step. Skill-specific timing belongs to the separate optional Combo introduction above.
 
 ### hb:09-reincarnation (bonus points from stored levels) — 2026-12-07
@@ -107,7 +117,7 @@ The base Punch (Life Support Unit level 3) is Square on PlayStation (Gamer Guide
 ### 002-episode-2-base-chests — 2026-12-06
 On the table in Seraphina's room; beside Pleinair (the Strategy Assembly NPC); at the foot of the stairs from the Innocent Shop. Source: the Draken70 GameFAQs walkthrough, Episode 2 (Switch listing), via Codex [S39]; Ludo uses the same landmarks. Gamer Guides' landmarks weren't mapped one-to-one, so the step uses Draken70's and gives no compass directions.
 
-### 002-episode-2-class-quests — 2026-12-06
+### 002-episode-2-class-quests — 2026-12-06 (superseded, see the corrected entry above)
 "Pranking Footsteps" accepts any item; no stealing is needed. Sources: RenamonFOX GameFAQs walkthrough, Gamers Heroes side-quest guide, Gamer Guides Imp page, via Codex [S39]. The quest record is byte-identical in the Overlord and CD5E Quest.dat. (The Stealing Hand is sold from Product Rank 0, 30 HL, range 2, but isn't needed.)
 
 ### 002-episode-2-geo-master — 2026-12-06

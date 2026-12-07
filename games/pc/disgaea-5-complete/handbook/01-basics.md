@@ -35,7 +35,7 @@ Overlord Edition adds a **Return to Stage Select** option to the battle menu. It
 Between battles you walk around your base. Each NPC is a service. The first few:
 
 - **Dimensional Prinny**: the map list. Pick any unlocked battle; new ones are marked **New**.
-- **Hospital**: heals HP and SP and revives fallen units for HL (money). Spending enough unlocks free **Legendary** gear rewards, so always heal here.
+- **Hospital**: heals HP and SP and revives fallen units for HL (money). It keeps running totals of HP healed, SP healed and units revived; each milestone gives a free **Legendary** item (Muscles for HP, Orbs for SP, more for revives), so always heal here.
 - **Weapon Shop** / **Item Shop**: gear and consumables. Stock improves with your **Product Rank** as the story goes on.
 - **Recruiter** (Episode 1): creates new units of any class and rank you've unlocked, for HL.
 - **Quest Shop** (Episode 1): quests. They unlock the base game's generic classes. Coloured quests stay listed; plain ones rotate.
@@ -58,6 +58,6 @@ There's no difficulty menu. Difficulty is the **Enemy Strength** setting in the 
 
 - Enemy Strength runs **0 to 20 stars**. On the Cheat Shop's second page (switch pages with **LB / RB**), each star makes every enemy stronger.
 - Stronger enemies give more EXP, more HL and a bigger **Kill Bonus** on items (20 stars gives 21× the kill points of 0 stars). So the boost speeds growth as well as raising the challenge.
-- The Cheat Shop also sets multipliers for EXP, Mana, HL, weapon mastery and skill EXP. You pay for them with **Cheat Points**, so raising one lowers another.
+- The Cheat Shop also sets multipliers for EXP, Mana, HL, weapon mastery and skill EXP. You pay for them with **Cheat Points**, so raising one lowers another, and during the story each episode caps how high (and how low) they can go ([Cheat Shop](hb:13-cheat-shop#multipliers-and-cheat-points)).
 
 **This guide's settings** (owner-approved): 3–5★ for Episodes 3–7, 5–10★ for Episodes 8–15 (one star up per episode while clears stay comfortable), 10★ for the Final Episode, then 20★ with Carnage versions of maps in the post-game. Every recommended level in the guide assumes these settings. If a fight is a wall, lower the stars by one or two rather than grinding blind; the phase says when that's the intended fallback.

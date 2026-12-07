@@ -25,7 +25,8 @@ Done when: all three are open.
 Both quests are new at the **Quest Shop**.
 
 1. Accept **"Orc Pride"** and hand in any item you don't need, such as a spare weapon. The Orc class unlocks.
-2. Accept **"Pranking Footsteps"** and hand in any other spare item. The quest text talks about stealing, but any item completes it.
+2. Buy a **Stealing Hand** at the **Item Shop** (30 HL; range 2). In any battle, use it from **Items** on an enemy within 2 panels; story enemies carry equipment, so 2-1 works. Retry on another enemy if it misses.
+3. Accept **"Pranking Footsteps"** and hand in the **stolen** item. Some guides say any item works, but that was a release bug; don't rely on it.
 
 Done when: Imp and Orc can be created at the Recruiter.
 :::
@@ -61,7 +62,7 @@ Talk to the Prinnies around the base until one mentions **Spirit Interment**, th
 2. Optional: throw the **EXP +50%** symbol onto the panels your team stands on.
 3. Clear the enemies.
 
-Done when: 2-1 is cleared.
+Done when: 2-1 is cleared. Its One Time Bonus is a **Star** scroll.
 :::
 
 :::step{#002-episode-2-map-2-2 kind=story priority=required est=10m collects="char-christo"}
@@ -72,7 +73,7 @@ Done when: 2-1 is cleared.
 2. **Use spells on the Slimes.** They take half damage from non-elemental attacks and resist fists, swords, spears, bows and guns.
 3. Clear the rest normally.
 
-Done when: 2-2 is cleared and :spoiler[Christo joins]. He can heal if you need a second healer.
+Done when: 2-2 is cleared and :spoiler[Christo joins]. He can heal if you need a second healer. Its One Time Bonus is a **Cotton Bandana** (Legendary).
 :::
 
 ::::step{#002-episode-2-geo-master kind=achievement priority=required est=20m achievement="geo-master" learn="hb:03-geo-panels"}
@@ -111,7 +112,7 @@ Done when: "Geo Master" unlocks.
 2. Throw the blue **Ally Boost** symbol onto the panels your team is using.
 3. Spells for the Slimes, as on 2-2.
 
-Done when: 2-3 is cleared.
+Done when: 2-3 is cleared. Its One Time Bonus is a **Magician's Stick** (Legendary); the Geo Master chain fills the gauge well.
 :::
 
 :::step{#002-episode-2-map-2-4 kind=story priority=required est=10m learn="hb:03-geo-panels"}
@@ -124,7 +125,7 @@ Done when: 2-3 is cleared.
 4. Throw a unit next to the **DEF +50%** symbol and break it. The chain damages the remaining enemies and fills the Bonus Gauge.
 5. Clean up.
 
-Done when: 2-4 is cleared.
+Done when: 2-4 is cleared. Its One Time Bonus is a **Heal** scroll.
 :::
 
 ::::step{#002-episode-2-boss kind=boss priority=required est=15m achievement="founding-an-army"}
@@ -142,5 +143,5 @@ Done when: 2-4 is cleared.
 3. Finish the boss last, with a combo.
 :::
 
-Done when: Episode 2 is cleared ("Founding an Army").
+Done when: Episode 2 is cleared ("Founding an Army"). Its One Time Bonus is a **Versatile Billhook** (Legendary).
 ::::

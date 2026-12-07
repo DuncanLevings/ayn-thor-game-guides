@@ -24,3 +24,7 @@
 - Separately requested recruit-explanation check:019Berserkstep displays role+25%allstats, is absentwithOverlordoff; handbook25profile renderedat538x468 without overflow, screenshotinspected. Added ReadfirstOverlordEdition chip and confirmed it opens the profile's handbookdialog. Fulltopicdirectrouting also verified. Restored both mods unchecked and reset viewport. UI checks are not gameplay tests.
 - Existing broader25handbook systems/QoL/knownissues sections remain unwritten. Role profiles and detailedBerserkentry are complete for this request; future recruitment steps still need their phase research.
 - Next phase022Episode14. Episode021and recruit-explanation edits are local; Episodes019/020 were pushed in75129e9 before this continuation.
+
+## Audit fixes (2026-12-07) [S73]
+- Prideful King: Orc Masters' Goddess of Orc charms → kill first; Brave's Overload = immune 3 turns, can't move; Power of Bowls +5% per empty slot (MasterVG782).
+- 13-1: Fungi take 30% less from female units (MasterVG782). 13-5: Bloodis +100% stats at full Revenge (MasterVG782).

@@ -41,7 +41,7 @@ Done when: your 10 main units are **Lv 65** or higher.
 4. If the team wipes, load the save and do another hour on 2-1.
 :::
 
-Done when: the First Trial is cleared once.
+Done when: the First Trial is cleared once. Its One Time Bonus is a **Pravda Pendant** (Legendary).
 ::::
 
 :::step{#015-growth-2-mt1 kind=grind priority=optional est=30m learn="hb:02-battle#lift-and-throw" requires="015-growth-2-mt1-first-clear" grants="Fast levels for the whole team, so Episode 9 can run at 6★" ifSkipped="Play Episode 9 at 5★" affects="015-growth-2-reincarnate"}

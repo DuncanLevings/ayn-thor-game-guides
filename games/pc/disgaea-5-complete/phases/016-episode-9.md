@@ -7,7 +7,7 @@ est: 80m
 recommendedLevel: "50–60"
 ---
 
-Five maps in Scorching Flame. Every enemy here has **Fire Body** (+25 fire resistance), and the last maps throw fire at you, so leave fire spells at home and bring Ice and Wind. Two squads open, and story characters can now team up for **Combo Skills**.
+Five maps in Scorching Flame. Every enemy on 9-1 to 9-4 has **Fire Body** (+25 fire resistance), and the last maps throw fire at you, so bring Ice and Wind. Two squads open, and story characters can now team up for **Combo Skills**.
 
 :::step{#016-episode-9-strength kind=prep priority=recommended est=2m learn="hb:13-cheat-shop#enemy-strength"}
 ### Set Enemy Strength to 6★
@@ -59,25 +59,29 @@ Done when: Succubus can be created at the Recruiter.
 :::
 
 :::step{#016-episode-9-teamwork kind=achievement priority=required est=5m learn="hb:02-battle#combos-and-team-attacks" achievement="this-calls-for-teamwork"}
-### Earn "This Calls For Teamwork"
-Use a normal **Team Attack** on 9-1. If the achievement is already unlocked, mark this done.
+### Earn "This Calls For Teamwork" with a Combo Skill
+The achievement needs a **Combo Skill**, not a normal Team Attack. Story Combo Skills open at the start of this episode. If the achievement is already unlocked (a DLC pair's combo also counts), mark this done.
 
-1. Put an ally next to the unit making the attack.
-2. Choose **Attack** on an enemy in range; check the Team Attack chance under its HP bar.
-3. **Execute**. If the ally does not join in, repeat on another attack until a Team Attack happens.
+1. On 9-1, stand **Seraphina** next to **Killia**.
+2. Open Killia's **Special** list and pick **Cryo Heartbreaker** (marked **C**; 10 SP).
+3. Select an enemy in its targeting area, then **Execute**.
+4. If Seraphina isn't deployed, any listed pair works, for example **Red Magnus** next to Killia for **Flaming Spin Kick**.
 
 Done when: "This Calls For Teamwork" unlocks.
 :::
 
-:::step{#016-episode-9-combo kind=info priority=recommended est=3m learn="hb:02-battle#combos-and-team-attacks" verify="The guides list Killia + Seraphina and the Episode 9 unlock, but do not date Cryo Heartbreaker's individual unlock. To be confirmed while playing"}
-### Try Killia and Seraphina's Combo Skill
-Story **Combo Skills** open in this episode. They are separate from normal Team Attacks.
+:::step{#016-episode-9-combo kind=info priority=recommended est=3m learn="hb:02-battle#combos-and-team-attacks"}
+### Learn the story Combo Skill pairs
+Every story Combo Skill opens at the start of Episode 9; the user needs the listed partner adjacent. A combo uses the main stat of the user's equipped weapon.
 
-1. On 9-1, stand **Seraphina** next to **Killia**.
-2. Open Killia's **Special** list and look for **Cryo Heartbreaker**, marked **C**.
-3. Select an enemy in its targeting area, then **Execute**. If it is unavailable, save this optional step for later; it does not block the Teamwork achievement.
+- **Killia**: Cryo Heartbreaker (Seraphina), Flaming Spin Kick (Red Magnus), Supreme Curry (Usalia; a buff).
+- **Seraphina**: Heart Ensemble (Killia), Malicious Eye (Christo), Explosive Elegance (Usalia).
+- **Red Magnus**: Monkey Cannon (Seraphina), Cross Flame Gale (Zeroken).
+- **Christo**: Freezing Light (Killia), Curry Break (Usalia).
+- **Usalia**: Demon Star Breaker (Red Magnus), Extreme Kick (Zeroken).
+- **Zeroken**: Avidya Holy Waters (Killia).
 
-Done when: Killia has used Cryo Heartbreaker with Seraphina.
+Done when: Killia has used Cryo Heartbreaker with Seraphina (the Teamwork step above covers it).
 :::
 
 :::step{#016-episode-9-map-9-1 kind=story priority=required est=12m}
@@ -100,8 +104,9 @@ Done when: 9-1 is cleared. Its One Time Bonus is a Dangerous Medal (Legendary).
 
 :::plan
 1. Keep the team together near the Base Panel and defeat enemies as the Wrestlers throw them into reach. The boosted panels affect your units too, so avoid leaving a fragile unit exposed there.
-2. If you can target the **yellow DEF −50% symbol** with a **9-range attack**, destroy it to start the Geo chain. The **blue** symbol supplies **ATK +50%**; the **Null** symbol supplies **No Entry** on the blue panels.
-3. If you cannot reach the yellow symbol, clear the enemies normally. The One Time Bonus remains available on a later visit; you can return for it when your ranged attacks reach the symbol.
+2. Best route: a thrower with **Throw range 7** (Logan, or a Wrestler) tosses a strong unit onto the small section holding the **blue** and **yellow** symbols. Break both: the chain clears every red panel, leaves the enemies at low HP and earns the One Time Bonus. (When both are hit together, blue changes first.)
+3. Without a range-7 thrower: a **9-range attack** on the **yellow DEF −50% symbol** also starts the chain. The **Null** symbol supplies **No Entry** on the blue panels.
+4. If you can reach neither, clear the enemies normally. The One Time Bonus remains available on a later visit; you can return for it when your ranged attacks reach the symbol.
 :::
 
 Done when: 9-2 is cleared. Its One Time Bonus is a Speed Boost scroll.
@@ -141,7 +146,7 @@ Done when: 9-4 is cleared. Its One Time Bonus is a Staff of Logic (Legendary).
 
 ::::step{#016-episode-9-boss kind=boss priority=required est=15m achievement="the-supreme-one"}
 ### Clear 9-5 Scorching Heart
-**Prep:** team around Lv 55–60, the **Fire Body** Evility from 8-5's scroll on your front line if you have it, healers, and Ice or Wind attackers. Put **Red Magnus** in a squad with several members: his new Evility gives him +3% stats per squad member. Save in your main slot first.
+**Prep:** team around Lv 55–60, the **Fire Body** Evility from 8-5's scroll on your front line if you have it, healers, and Ice or Wind attackers. The enemies here don't have Fire Body, so your fire attacks work too. Put **Red Magnus** in a squad with several members: his new Evility gives him +3% stats per squad member. Save in your main slot first.
 
 :::threats
 - On the enemy's first turn, a **Lilim** and a **Red Blob** (Lv 50) Magichange onto the **Gunner**.
