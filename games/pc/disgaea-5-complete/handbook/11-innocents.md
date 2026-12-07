@@ -28,7 +28,11 @@ Innocents are little residents that live inside items and boost them. A sword ho
 
 ## Breeding
 
-The **Innocent Farm** (from the Innocent Aid squad, Episode 9) breeds new Innocents, including the dual-stat types. Phase steps cover it when it opens.
+The **Innocent Farm** opens once a unit joins the **Innocent Aid Squad** (Episode 9). It's reached through the Innocent Shop.
+
+- Innocents placed there grow to as much as **double** their starting value.
+- A **yellow star** next to one means it has stopped growing: take it out and put another in.
+- The farm also breeds new Innocents, including the dual-stat types. The Innocent setup phase covers breeding.
 
 ## Unique Innocents
 

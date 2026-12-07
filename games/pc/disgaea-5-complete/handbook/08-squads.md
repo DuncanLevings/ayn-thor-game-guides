@@ -24,7 +24,7 @@ Early ones:
 - **Relief Party**: allies on the Base Panel recover every turn.
 - **Supply Depot**: use items from inside the Base Panel.
 - **Boot Camp Squad** / **Channeling Squad**: members get part of the EXP / Mana their captain earns in battle.
-- **Skill Training Squad**: members can use the captain's special skills.
+- **Skill Training Squad** (Episode 9): members can use the captain's special skills, except Unique ones. A member keeps a skill for good once it has used it enough to reach skill level 1.
 - **Foot Soldier Squad**: raises its members' stats.
 
 Later: Nether Research (Episode 4), Curry Connoisseurs (Episode 5), Innocent Aid (Episode 9, Innocent Farm), Hunter Team, Alchemy Squad, Ability Squad and more. The phases introduce each one.

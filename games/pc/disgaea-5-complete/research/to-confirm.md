@@ -34,6 +34,16 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Gamer Guides Episode 8, Battle Basics and Geo Effects pages; relay R14 [S52] read Draken70, RenamonFOX and the Disgaea Wiki map page. Settled: purple panels come from a Null Warp symbol; chests open by being broken (attacked). Not in any source: the ship, the timing, the way back. Owner check [S54]: a PS4 video shows the Warp at the turn boundary and the panel at the last Gelatin ship's bow (visual).
 - **Blocked**: none left. Test: look over the map before the first move and note which ship has the purple panels.
 
+### 016-episode-9-succubus
+- **Question**: At which Weapon Shop Product Rank are Strange Feelers sold, and for how much?
+- **Tried**: Gamer Guides Succubus, Unlockables, Weapons (R35+ only) and Item Rank Chart (image) pages; web search; the decoded `item.dat` (Strange Feelers is the 10th ATK monster weapon after Paw Gloves; no price or shop-rank field found).
+- **Blocked**: GameFAQs (Draken70 item lists) and the Disgaea Wiki. Relay **R15**.
+
+### 016-episode-9-teamwork
+- **Question**: Which story-character pairs have a Combo Skill at the start of Episode 9, and does the achievement need a Combo Skill or a normal Team Attack?
+- **Tried**: Gamer Guides trophy guide (Alliance skill, two story characters adjacent, marked C), its Steam achievement page (Team Attack), Battle Basics, the game's string table ("Killia and friends can now use [Combo Skills]!"), `Skill.dat` strings.
+- **Blocked**: GameFAQs. Relay **R15**. The step does both, so the achievement unlocks either way.
+
 ## Resolved
 
 ### hb:09-reincarnation (bonus points from stored levels) — 2026-12-07
