@@ -44,6 +44,16 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Fandom squad list [S11i], Gamer Guides post-game prep [S74], MasterVG782 [S20], RenamonFOX, Reddit [S25]. The sources disagree on the multiplier and only one gives a rough time ("a few hours" for several stacks).
 - **Blocked**: none. Note one subdue before and after, and time a stack.
 
+### 034-levels-1000-mt (rate)
+- **Question**: How long do the Fourth Trial Bears take from Lv 300 to Lv 1,000 with 900 Statisticians and rising stars?
+- **Tried**: rates.md (one weak report, 1–3 h), Gamer Guides post-game prep [S74], Draken70 [S19]. No other timing.
+- **Blocked**: none. Time one session and note the star setting reached.
+
+### 036-challenge-stages-1-icic-hell (method)
+- **Question**: Which method clears Icic-Hell's challenge: Draken70's (knock the Prinny back with Hurricane Blow, destroy the Game Over symbol with a level 99 spell from the red ice blocks, kill him on a yellow block) or Gamer Guides' (stand beside him with three Accelerators and lift and throw him when he's next to the yellow block)?
+- **Tried**: both guides [S19][S10]; Fandom has no fight text. They describe the same map differently.
+- **Blocked**: none. Try the step's options in order and note which works.
+
 ## Parked (2026-12-07)
 
 Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
