@@ -39,6 +39,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: settled the rest [S73]: an unclaimed bonus stays on offer for every replay (RenamonFOX 1-1 notes; MasterVG782 trophy guide), about 80 story maps have one (Draken70 stage list), Fillers raise the gauge. No source describes the claimed state.
 - **Blocked**: none. Test: open the Bonus List on a map whose bonus you already took and note what the top slot shows.
 
+### 029-statisticians-1-multiply / 030-statisticians-2-supports (multiplier and rate)
+- **Question**: Does a level-5 Hunter Team member multiply a subdued Statistician ×4 (squad list) or ×8 (guides, on the Innocent Route)? How long does one 900 stack take?
+- **Tried**: Fandom squad list [S11i], Gamer Guides post-game prep [S74], MasterVG782 [S20], RenamonFOX, Reddit [S25]. The sources disagree on the multiplier and only one gives a rough time ("a few hours" for several stacks).
+- **Blocked**: none. Note one subdue before and after, and time a stack.
+
 ## Parked (2026-12-07)
 
 Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.

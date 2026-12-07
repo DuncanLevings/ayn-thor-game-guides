@@ -20,7 +20,7 @@ If HL allows, finish a short stack with the **Innocent Shop**'s training instead
 Done when: all five attackers wear a 900 Statistician.
 ::::
 
-::::step{#030-statisticians-2-supports kind=grind priority=recommended est=65m learn="hb:11-innocents#breeding,hb:10-item-world" grants="900 Statistician on each support" ifSkipped="The supports level more slowly; they need Lv 9999 later, so expect longer levelling phases" affects="031-levels-300-mt" verify="No source times the loop; this block is a budget. To be confirmed while playing"}
+::::step{#030-statisticians-2-supports kind=grind priority=recommended est=65m learn="hb:11-innocents#breeding,hb:10-item-world" grants="900 Statistician on each support" ifSkipped="The supports level more slowly; they need Lv 9999 later, so expect longer levelling phases" affects="031-levels-300-mt,034-levels-1000-mt" verify="No source times the loop; this block is a budget. To be confirmed while playing"}
 ### Bring the five supports to 900
 1. Keep the farm running between battles: move newborns out, let a few unsubdued ones grow until they're starred.
 2. Multiply them with the Hunter Team on a low-rank carrier's **Innocent Route**, exactly as in [round 1](step:029-statisticians-1-multiply).
