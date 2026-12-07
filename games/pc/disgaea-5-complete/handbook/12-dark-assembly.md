@@ -33,7 +33,7 @@ If a bill fails, you get three choices:
 |---|---|---|
 | Cheat and Have it Easy! | 100 | Opens the **Cheat Shop** (difficulty and multipliers). |
 | Better Items at the Store! | 30 | Shop Product Rank +1. Can't go above the current episode number, so pass it **once per episode**. |
-| Get Friendly with Pleinair! → Get Friendlier → Become Battle Buddies | 100 → 1,000 → 10,000 | Unlocks Pleinair in the Special Content Shop. |
+| Get Friendly with Pleinair! → Get Friendlier → Become Battle Buddies | 100 → 1,000 → 10,000 | Each appears once the one before has passed. The last unlocks Pleinair in the Special Content Shop. |
 | Reincarnation | 100 | Reincarnates a unit (back to level 1 with permanent bonuses). |
 | Train at Martial Training! (and the later trials) | 1,000+ | Training maps for levelling, from Episode 8. |
 

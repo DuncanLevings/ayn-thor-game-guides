@@ -29,6 +29,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: relay R11 and its follow-up [S43]: the Disgaea Wiki says D5 removed the old +200 cap; a NeoGAF guide reports 250,000 stored levels for 220 points. No source gives the curve.
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
+### 014-episode-8-legendary-chests
+- **Question**: On 8-4 Main Deck – 4th Area, which ship holds the purple Warp panel, does a Warp move a unit at once or at the end of the turn, and how is a chest on a battle map opened (attack, command, lift)?
+- **Tried**: Gamer Guides Episode 8 page (verbatim: purple Warp leads to two green chests with Legendary items), its Battle Basics and Geo Effects pages (Warp: "every turn, randomly warps every unit on Panel"; nothing on chests), the Draken70 points already relayed in R04 (Legendary on the first visit only), web search.
+- **Blocked**: GameFAQs and the Disgaea Wiki. Relay **R14** asks. Test: look over the map before the first move and note which ship has the purple panel.
+
 ## Resolved
 
 ### 011-episode-6-sea-angel — 2026-12-07

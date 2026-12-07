@@ -12,7 +12,7 @@ Many maps have coloured floor tiles (**Geo Panels**) and pyramid-shaped objects 
 - A **Geo Symbol** carries one effect, such as ATK +50%, Recovery 20%, Enemy Boost +50% or EXP +50%.
 - The effect applies to **every unit standing on panels of the colour the symbol sits on**, friend or foe.
 - A **Null** symbol has an effect too, but breaking it destroys panels instead of recolouring them.
-- Some effects are rules rather than numbers. **Lonely**: only one unit per side may stand on those panels. **No Ranged Attacks**: ranged attacks are banned on those panels.
+- Some effects are rules rather than numbers. **Lonely**: only one unit per side may stand on those panels. **No Ranged Attacks**: ranged attacks are banned on those panels. **Clone**: at the end of each turn, a copy of every unit on those panels appears on empty panels of the same colour. **Warp**: moves units standing on those panels somewhere else on the map.
 
 ## How it works
 
@@ -34,5 +34,5 @@ Many maps have coloured floor tiles (**Geo Panels**) and pyramid-shaped objects 
 
 - Breaking a symbol while your own units stand on the panels it will recolour: chain damage hits allies too.
 - Breaking a symbol on a panel of its own colour, which does nothing.
-- Leaving an Enemy Boost or level-up symbol in place "for later".
+- Leaving an Enemy Boost or level-up symbol in place "for later". A **Clone** symbol under enemies is the same trap: the copies keep coming until it breaks.
 - Forgetting that effects work for enemies as well: Recovery or Invincible panels under the enemy make the fight long.
