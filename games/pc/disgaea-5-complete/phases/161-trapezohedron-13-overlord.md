@@ -15,5 +15,5 @@ A buffer round for the Trapezohedron. The route added it because Overlord caps L
 2. If it's under **9999**, run the [floor loop](step:066-weapon-1-level) with Item Enhance Route until it gets there. Each time it reaches its cap, pass **Raise Max Item Level** (9,999,999 Item Points) at Item Assembly first.
 3. Bank progress through Innocent Town or a Gency Exit, and save in your main slot between runs.
 
-Done when: the Trapezohedron is at **item level 9999** or higher.
+Done when: the Trapezohedron is at **item level 9999**.
 :::
