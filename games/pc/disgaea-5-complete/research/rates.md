@@ -107,3 +107,5 @@ Phase061:90m CD5E pacing allocation toward45 applicableoptions, not a measured r
 Phase062:75m budget25m each Flowerful/Gorgeous/OuterDarkDemise. Sources establish default rosters/tactics, not matching chosen-star/mod clear rates. Verify retained; gear preparation may require later-item work.
 
 Phase063:90m = 10–15m bills + 65m Void Dark attempts. Sources give default boss numbers and a one-turn burst plan, not a timed clear for this team/mod.
+
+Phase064:85m = 10m unlock + 15m Miss Evil + 60m runs. 2 h per attacker to 300% is two player reports (R06 F5.7/F5.8); the 7-round (4 Overlord) queue is a time budget, not a run count.

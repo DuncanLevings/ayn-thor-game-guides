@@ -123,3 +123,6 @@ At the owner's requested threshold, account5-hour usage reports95%used/5%remaini
 
 ## Continuation (Claude) — push and phase 063
 Pushed through bb229a6. Phase 063 written: All-out Attack! (vanilla/Overlord), CD5E dispatch chain to 15, Void Dark lure-and-burst with direct finisher. Bill price conflict settled from local data: 1,000,000 Mana (CD5E prices it out). No blocker. Check: burst readiness/time at chosen stars and mod. Next 064.
+
+## Continuation (Claude) — phase 064
+Written Super Overlord unlock (gate settled: flag 14018 = Carnage access), Miss Evil per-attacker slots + 10,000-Mana bill (settled from data, stubs said 50,000), aptitude run loop as a queue across rounds. No blocker. Checks: Miss Evil spawn luck, per-unit time. Next 065.

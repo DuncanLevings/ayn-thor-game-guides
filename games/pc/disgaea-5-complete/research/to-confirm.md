@@ -279,3 +279,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Can the active team/mod burst Carnage Void Dark in one cycle (two with 20 units) at the chosen stars, and how long does it take?
 - **Tried**: D70 p03 roster/rewards, MVG p04 Evilities/lure/burst plan, GG final-battle notes, RF Tea/throw-back cycle; bill prices decoded from Overlord and CD5E WishDataBase (settled). No matching modded clear or timing.
 - **Blocked**: none. Record finisher stats, buffs, stars, mod, boss HP shown in prep, cycles used and elapsed time. If one burst falls short, return after more item work.
+
+### 064-aptitude-1-miss-evil / runs
+- **Question**: Runs until Miss Evil first appears; actual per-run aptitude gain and elapsed time per attacker to 300% on the active mod.
+- **Tried**: GG/RF/D70 Chara World rules, R06 F5.7/F5.8 (about 2 h per unit), mod notes; bill cost decoded (settled).
+- **Blocked**: none. Record starting aptitudes, runs, Rods used, Miss Evil runs, Mana spent and time.

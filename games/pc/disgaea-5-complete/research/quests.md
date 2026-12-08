@@ -21,8 +21,7 @@ Source: Disgaea Wiki (Fandom), "List of Disgaea 5 Quests" [S11c], read 2026-12-0
 ## Records / completion
 - Combat Lecture (beat 1-1).
 - **Chara World difficulty chain**: Demon Lord Task (Ep 6; clear Demon) → Overlord Task (clear Demon Lord) → Super Overlord Task (clear Overlord).
-  - **Unresolved**: the Overlord quest data adds a story-progress gate to each task (Overlord Task: flag 1699, the story clear; Super Overlord Task: flag 14018, not mapped) [S30 A07]. So the clear alone may not be enough. The route keeps Super Overlord after Carnage, which is safe either way. **verify** the earliest unlock.
-  - C/MasterVG782 [S20] contradicts itself too: Super Overlord Task after Possessed By Heart (quest table) or after the Carnage area (walkthrough). C/Draken70 [S19]: it needs the earlier Chara World tasks *and* Carnage. Overlord Task opens only after the story [S20]. Route it after Carnage, where every source agrees it's open; the owner confirms in game.
+  - **Settled 2026-12-07 (phase 064)**: Super Overlord Task's extra gate flag 14018 is `FLAG_FACILITY_SHURA_WORLD` ("Carnage Dimension ferryman usable") in the PC flag map [S76]. RF says it appears after Overture of Downfall; D70 says after the earlier tasks and the Carnage Dimension. So it needs an Overlord clear plus Carnage access. MVG's "after Possessed By Heart" is the outlier. Routed in 064, after both.
 - Single-hit damage record: 100k → 1M → 10M → 100M (Ep 3 chain; rewards are attack items).
 - **Item list** fill: 5% → 15% → 25% (Ep 5 chain).
 - **Watched-skill list** fill: 10% → 25% → 50% (Ep 2 chain).
