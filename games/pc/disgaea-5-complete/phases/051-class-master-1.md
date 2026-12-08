@@ -16,3 +16,5 @@ est: 90m
 :::
 
 - After full mastery, max Elite Four to level9, equip Raised Flag and growth gear, Genius reincarnate each attacker, then level to9999 for the required10M training-pool target. This completes the cap deferred from047; unchanged repeated lives never add their old stats. Record mod-specific growth uncertainties rather than inventing results.
+
+- CD5E: after mastery, finish the deferred048 growth target at500k per combat stat, using one prepared reincarnation/levelling life rather than additive cycles; do not use vanilla10M targets.

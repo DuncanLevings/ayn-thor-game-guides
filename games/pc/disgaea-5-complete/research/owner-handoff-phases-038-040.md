@@ -67,3 +67,6 @@ Written shared EXP1000 setup, first9999 board loop, normal-map fallback if Carna
 
 ## Continuation — phase047
 Written current-mastery growth checkpoint for five attackers/five supports. Next048 (CD5E). Research found the original10M promise preceded full mastery in051; corrected047's promise and added the required final cap run to051's plan. No target removed. Earlier046 cycles count where applicable; avoid duplicate unchanged lives. No source blocker. Timing and resulting current-mastery stats need observation; no invented HP floor. Later049/050 must respect the deferred full-mastery prerequisite. See route-skeleton correction.
+
+## Continuation — phase048
+Written CD5E core growth checkpoint and five-attacker2M extract target. Next049. Official local changelog read: detailed table500k growth/2M extract overrides its older2.5M prose; Licensed Caregiver retained at2slots, distinct from removed Caregiver Innocent. No LD/Overload/Tea dependency or linear vanilla-time extrapolation. Growth cap shortfalls explicitly finish after mastery051. No source blocker. Confirm actual capture/time/setup and extract-pool accounting where prior gains were not logged; no invented dedicated pool UI. HP200M is separate and not claimed by this six-stat block.

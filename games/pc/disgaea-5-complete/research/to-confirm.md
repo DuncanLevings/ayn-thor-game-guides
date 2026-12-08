@@ -214,3 +214,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Time and observed growth stats for current-mastery team members with the actual Elite Four level/mod?
 - **Tried**: RF/Wiki Elite Four, GG/MVG mastery-growth instructions, existing batch reports. Prepared full-mastery reports do not measure this earlier checkpoint.
 - **Blocked**: none. Record mastery, squad level, gear, class/quality, level1/9999 stats and elapsed time. Full10M cap run is explicitly deferred until mastery051.
+
+### 048-cd5e-stat-caps-growth / 048-cd5e-stat-caps-extracts
+- **Question**: Current-mastery growth, CD5E capture/farm times and reliable separation of earlier extracted-stat gains in the live UI?
+- **Tried**: official local1.2 changelog, existing mod/rate research, RF squads, GG/MVG growth/capture, Wiki extracted-stat pool. No exact mod timing or documented dedicated pool display. Detailed cap table resolves2M despite older2.5M prose; Licensed Caregiver retained at2slots.
+- **Blocked**: none. Keep fixed-level naked before/after stats and a ledger of actual consumable gains. Final missing500k growth target is carried to051 after mastery; do not guess a contribution from gear.
