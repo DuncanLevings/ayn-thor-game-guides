@@ -1,7 +1,7 @@
 # Owner handoff — continuing Disgaea 5 Complete
 
 ## Current state
-Written through **061-unique-innocents-4**. Next: **062-carnage-line-4**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
+Written through **062-carnage-line-4**. Next: **063-evil-god**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
 
 ## Original 038–040 checkpoint (2026-12-07)
 
@@ -114,3 +114,9 @@ Written CD5E continuation to36 applicable options. Next061-unique-innocents-4. S
 
 ## Continuation — phase061
 Written CD5E continuation to45 applicable options and final45-option audit/coverage mappings. Next062-carnage-line-4. Samecarrier/newboss method; no redundant farming aftercompletion. No new sourceblocker. Existing058livepool/timing confirmations retained; fourrounds do not assert a measured2xfactor. Fivefixed specials remain separate.
+
+## Continuation — phase062
+Written Flowerful/Gorgeous/OuterDarkDemise with three quest rewards and KingOfCarnage handoff. Next063. No source blocker. FatalSlash speed wording resolved from RF detailedentry+MVG: danger when player'sSPD is lower than Rabbit's; GG extraction inverted it. Active-mod readiness/25m-per-map remain play checks. No achievement credited before final063. User requests stopping after the current phase when5-hour usage falls below6%; check allowance after this commit before starting063.
+
+## Usage stop checkpoint
+At the owner's requested threshold, account5-hour usage reports95%used/5%remaining. Phase062 is finished and validates with0errors/23remaining coveragewarnings. Stop after its local commit; no063 work started. Nextresume063-evil-god. Initialpush remains through2a98dbd; subsequentcommits local only. Goal pauses at this explicit conditional owner stop.5-hour reset shown Dec8,1:29AM EST.

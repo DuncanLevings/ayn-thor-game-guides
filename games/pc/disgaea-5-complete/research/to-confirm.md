@@ -269,3 +269,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Live OverlordKing unlock frequency, CD5E applicable pool and carrier farming time?
 - **Tried**: full SpeedBump3.3, GG unique introduction/list, Wiki unique mechanics, RFAlchemy and mod-author notes. Method/count for vanilla settled; no exact mod runtime yield/time. Author Caregiver removal is qualified in the changelog.
 - **Blocked**: none. Record one carrier's actual options, boss floors/kills, King awards, mod and elapsedtime. ExpectedCD5E45 excludes Caregiver; do not assume the draft2xfactor is measured.
+
+### 062-carnage-line-4-flowerful / gorgeous / dark-demise
+- **Question**: Clear readiness/time at selected stars on the active team/mod?
+- **Tried**: D70 p03 complete rosters/transitions, MVG p04 full matching narrative, GG CarnageQuestLine3, RF finalquest rewards/FatalSlash. Default method agrees; no matching live-mod timing. RabbitSPD inversion resolved using detailedRF/MVG, not left uncertain.
+- **Blocked**: none. Record stars, stats/gear, protection, mod and elapsedtime; three25m allocations are budgets.

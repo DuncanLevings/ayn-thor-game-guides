@@ -103,3 +103,5 @@ Phase059:90m pacing allocation toward 46 vanilla / 24 CD5E; established vanilla2
 Phase060:90m CD5E pacing allocation toward36 applicableoptions, not a measured rate. Same058 livepool/timing verification. No extra kills if the carrier already has the complete applicable set.
 
 Phase061:90m CD5E pacing allocation toward45 applicableoptions, not a measured rate. Same058 livepool/timing verification. No extra kills if the carrier already has the complete applicable set.
+
+Phase062:75m budget25m each Flowerful/Gorgeous/OuterDarkDemise. Sources establish default rosters/tactics, not matching chosen-star/mod clear rates. Verify retained; gear preparation may require later-item work.
