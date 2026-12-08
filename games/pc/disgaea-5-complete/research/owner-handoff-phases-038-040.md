@@ -53,3 +53,6 @@ The mismatch starts before this continuation: phase 028 explicitly defers 20★ 
 
 ## Owner resolution and phase 043
 2026-12-07: owner approved mixed difficulty for efficiency while keeping challenge. Blanket post-game 20-star policy is superseded by addenda in intake/difficulty/handbook and updated manifest. Earlier low-star unlocks are authorized. Phase043 written: Violent Challenger/Beautiful Assassin, 4M HL each. Next044. No policy blocker remains. Timing/readiness at selected stars/mod needs play calibration; 40m/50m are budgets from the existing skeleton, not measured rates.
+
+## Continuation — phase 044
+Written Winner's Only and Where It All Began, both 4M-HL turn-ins and next-bill check. Next045. No new blocker. D70 vs MVG/GG disagree on the guarding Knights' tier name; use Armor Knight and inspect the unit, with the agreed focus-fire method. Timing/readiness remain unmeasured (30m each is a budget), including mods and chosen stars. Flexible difficulty applied.

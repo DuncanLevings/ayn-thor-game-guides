@@ -67,3 +67,5 @@ Phase 041: no matching timed expedition rate in RF/GG or existing notes. 75m all
 Phase 042: 60m allocation = 15m bill/setup plus 45m first clear/bonus/turn-in. No matching Mana or first-clear timing in RF/D70/GG; verify retained. Lv1500 is the approved route target, pending team calibration.
 
 Phase043: 90m budget split40m Challenger/50m Assassin. No matching measured first-clear rate in RF/D70/MVG/GG; verifies retained. Default rosters labelled0 stars; flexible challenge settings owner-approved.
+
+Phase044: 60m budget split30m Winner's Only/30m Where It All Began; no matching first-clear measurements in saved walkthroughs. Timing/readiness verifies retained for chosen stars and mods.

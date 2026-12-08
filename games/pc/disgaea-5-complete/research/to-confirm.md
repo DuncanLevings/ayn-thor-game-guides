@@ -194,3 +194,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Team readiness and time at selected stars/mod?
 - **Tried**: D70 p03, MVG p03, RF quests, GG Unlocking Carnage. Default rosters/tactics agree; no matching timed setup.
 - **Blocked**: none after owner flexible-difficulty clarification. Record stars, gear, team and elapsed time.
+
+### 044-special-battles-2-winners / 044-special-battles-2-harbinger
+- **Question**: Clear time and team readiness at chosen stars/mod?
+- **Tried**: D70 p03, MVG p03, GG Unlocking Carnage, RF quest entries and existing rate notes. Default method corroborated, no matching timed team setup.
+- **Blocked**: none. Record stars, gear, team, mod and elapsed time. Knights are called Diamond by D70 and Emerald by MVG/GG; generic Armor Knight wording avoids relying on the disputed tier.
