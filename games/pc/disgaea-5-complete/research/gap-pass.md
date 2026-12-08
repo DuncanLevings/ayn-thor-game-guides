@@ -32,5 +32,5 @@ Working notes; fold into systems/endgame/difficulty when the pass completes.
 - Chara World permanent aptitude caps per difficulty: Demon 10, Demon Lord 50, Overlord 100, Super Overlord 300 (absolute 300); flat stats ×6, end reward ×2.
 - Ability Squad unlocks after Episode 3 clear; rank thresholds 5,10,15,20,30,40,50,60,75 battles.
 - Giant Killer durations 3/6/99 turns.
-- Recruit wish flags: 399 (Stella, Rutile), 1199 (after Toto Bunny storyline), 1699 (Liezerota after main story; Android, Majin), 17127 (Battle Suit), 13502 (Baal), 19117 (Carnage), 19146 (Proto Darkdeath). Flag → story point mapping for 399 and 17127 is unknown; check in game.
+- Recruit wish flags: 399 (Stella, Rutile; Episode 3 clear), 1199 (after Toto Bunny storyline), 1699 (Liezerota after main story; Android, Majin), 17127 (Battle Suit; Dark Knight rank 1 unlocked), 13502 (Baal), 19117 (Carnage), 19146 (Proto Darkdeath). 399 and 17127 mapped by the PC flag database [S76], 2026-12-07.
 - Stella, Rutile and Majin can't use some Strategy Assembly wishes (deny-list).

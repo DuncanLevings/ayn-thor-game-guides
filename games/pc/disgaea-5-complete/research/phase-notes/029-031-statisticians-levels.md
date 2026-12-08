@@ -3,7 +3,7 @@
 Sources (library only): Gamer Guides Postgame Preparations [S74] (Statisticians: Hunter maxed ×8 claim, Innocent Route at floor 10 Innocent Town, Innocent Aid split); MasterVG782 [S20] p03 (same method; stop Innocent Aid at level 7; Rabbit NPC → Innocent Route; ×4, ×8 with maxed Hunter; Innocent Geo effect doubles again, up to ×16); Reddit lordvalvatorez91 [S25] (grow newborn to starred, subdue with Hunter member on Innocent Route for ×8; several 900 stacks within hours); RenamonFOX [RF] innocent farming (maxed Hunter doubles subdue power; ranged units); Fandom Squads [S11i] (Hunter L5 quadruple instead of double, 30,000 EXP to max; Innocent Aid L8 born subdued); Steam guide 1550979800 (900 per character total); rates.md. MT: GG Martial Training [S10], Draken70 [S19] p04 (rosters, OTBs, revisit geo), Fandom MT maps [S11f] (Fourth Trial bill after the Third Trial is cleared), bills.md, Overlord WishDataBase [S75] (bill costs/approval).
 
 ## 029/030
-- Multiplier conflict: Fandom ×4 (L5), GG/MasterVG782/Reddit ×8 on the Innocent Route. Step says "several times", verify notes both; done condition (900) is independent.
+- Multiplier resolved in follow-up [S78]: Fandom's ×4 includes the ordinary subdue ×2; Innocent Route doubles the total to ×8, consistent with GG, MasterVG782 and RenamonFOX sections 4.00/5.00. Step and handbook now state the full setup; verify remains for time per stack only.
 - Overlord Innocent Training (innocent_training.ini [S75]): subdued Innocents only; quadratic price curve; group budgets 5M (standard) to 75M (specialist) HL for 0→cap; Statistician's group ID not decoded → step says try one and compare.
 - CD5E: Statisticians on treasures (mods.md).
 - Phase 017 pair carried over if done.

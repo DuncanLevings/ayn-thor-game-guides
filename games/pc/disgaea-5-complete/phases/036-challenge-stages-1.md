@@ -35,14 +35,14 @@ Done when: the Slust is defeated and you've turned in Murder Trick for the **Ecl
 Done when: the map is cleared and you've turned in RIP, Friend for the **Romulus Spear** (Legendary).
 :::
 
-:::step{#036-challenge-stages-1-icic-hell kind=collect priority=recommended est=20m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#lift-and-throw" verify="The two guides describe different methods (knock-back plus a long-range spell, or lift-and-throw from beside the yellow block). To be confirmed while playing"}
+:::step{#036-challenge-stages-1-icic-hell kind=collect priority=recommended est=20m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#lift-and-throw"}
 ### Clear Icic-Hell's challenge (Freedom!)
 One **Prinny** (Lv 100) walks a fixed path through ice blocks toward a **Game Over** panel (yellow). He's **Invincible** and can't be lifted on the red panels; if he stands on the Game Over panel, you lose. The yellow ice blocks have no Invincible effect.
 
-1. Bring one unit with very high **Move** and **Jump**: shoes on every slot, ideally three **Accelerators** (Bonus Gauge rewards from Martial Training's later trials). A fist skill that knocks back (**Hurricane Blow**) and a **level 99 spell** help.
-2. Turn 1: move next to the Prinny. If you have Hurricane Blow, knock him back along his path to buy turns.
-3. Then either: climb onto the red ice blocks and destroy the **Null (Game Over)** symbol with your level 99 spell, and kill the Prinny once he stands on a yellow block; **or** wait beside him until he steps off the red panels next to the yellow block, then lift him and throw him away from it.
-4. If he reaches the Game Over panel, Give Up and retry with more Move.
+1. Bring a **humanoid** with high **Move** and **Jump**. RenamonFOX's direct route needs **7 Move and 72 Jump**; shoes raise both. Three **Accelerators** are one option, not a requirement. Avoid changing the Prinny's path with knockback for this method.
+2. On turns **1 and 2**, climb toward the end of his path and get within lifting distance of the space immediately before the yellow Game Over panel. End each turn so he advances.
+3. On your **turn 3**, after his second move, he is on the space without **No Lifting**. Check that panel's effects, **lift him**, then **throw him onto an empty space**. The Prinny explodes and the map ends. Do this before ending your turn: his third move reaches Game Over.
+4. If you cannot reach him in time, Give Up and retry with more Move or Jump. A level-99 spell and Hurricane Blow belong to a separate solution; this lift-and-throw route needs neither.
 
 Done when: the map is cleared and you've turned in Freedom! for the **Holy Axe Clover** (Legendary).
 :::

@@ -46,3 +46,9 @@ All forum times are **player reports**: setups differ, and prep time is usually 
 
 ## Early Innocent setup allocation (phase 017, 2026-12-07)
 No source [S57] supplies a first-pair acquisition rate for Episode 9/10. Keep the approved 60m session allocation: 5m stock check, 25m Statistician search, 20m Manager search, 10m farm setup. Neither search is a completion forecast. Both carry verify and can be saved for later; no story-level target depends on them. The later 900-stack rounds remain separate. CD5E timings are also unmeasured.
+
+## Follow-up rate check (2026-12-07)
+
+[S78] found no matching early-parent, single-900-stack or Fourth Trial 300→1000 measurement. The 1–3h entry above is a weak derived estimate from a different 1000→9600 report, not a measured rate for phase 034. A ten-minute MT4-or-MT5 report and a fifteen-minute Soda-method report have different or incomplete setups and cannot replace it. Keep session budgets and timing verifies; see `follow-up-checks-2026-12-07.md`.
+
+The multiplier is settled separately: maxed Hunter Team alone gives ×4 of the unsubdued value; Innocent Route makes it ×8. This does not establish a time per stack.

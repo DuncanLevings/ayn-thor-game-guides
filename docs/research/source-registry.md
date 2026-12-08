@@ -28,6 +28,7 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 
 <!-- Add a heading per series as it's researched, e.g.:
 ### Disgaea
+- **MoonlitDeath Disgaea-5-Notes flag database** — https://github.com/MoonlitDeath/Disgaea-5-Notes/wiki/Random-Notes — links a public PC Flags sheet with numeric IDs, internal names and Japanese descriptions; useful for identifying mod progression gates. Notes alone label some reverse engineering tentative: cross-check the actual sheet and mod configs. Web reader could not open the Google Sheet or Pastebin; normal in-app browser read both and exported the Flags sheet (last used: disgaea-5-complete, 2026-12).
 - **Disgaea Wiki (Fandom)** — https://disgaea.fandom.com — … — … (last used: disgaea-5-complete, 2026-12)
 -->
 

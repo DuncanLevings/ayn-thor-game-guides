@@ -26,6 +26,8 @@ Innocents are little residents that live inside items and boost them. A sword ho
 2. At the Innocent Shop, **combine** Innocents of the same type into one stack.
 3. Subdue **10 Innocents** to unlock the **Hunter Team** squad. Its members make Innocents appear more often, and at higher levels Innocents grow more when subdued.
 
+At **Hunter Team level 5**, a member's subdue gives **×4** the unsubdued value, including the normal ×2. On the **Innocent Route**, that becomes **×8**: an unsubdued Statistician 10 becomes 80, up to its cap. An **Innocent** Geo effect doubles it again. The squad's ×4 and the route's ×8 describe different setups.
+
 ## Breeding
 
 The **Innocent Farm** opens once a unit joins the **Innocent Aid Squad** (Episode 9). It's reached through the Innocent Shop.

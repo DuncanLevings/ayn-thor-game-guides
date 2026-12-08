@@ -99,13 +99,13 @@ Done when: **Fourth Trial** is listed under Martial Training at the Dimension Gu
 Done when: **Liezerota Dark** is on your roster. If Mana is short, save this step for later.
 :::
 
-:::step{#028-postgame-setup-overlord-recruits kind=recruit priority=required est=10m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits" collects="ole-class-majin,ole-class-battle-suit,ole-class-android,ole-char-stella,ole-char-rutile" verify="Battle Suit's bill waits on an internal progress flag that no source ties to a story point. To be confirmed while playing"}
+:::step{#028-postgame-setup-overlord-recruits kind=recruit priority=required est=10m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits" collects="ole-class-majin,ole-class-battle-suit,ole-class-android,ole-char-stella,ole-char-rutile"}
 ### Recruit the Overlord imports
 Each costs **10 Mana** and passes easily.
 
 1. At the **Strategy Assembly**, pass **Recruit Majin (Repeatable)** (joins at Lv 100) and **Recruit Android (Repeatable)** (Lv 100). Both open with the story clear. "Repeatable" means you can buy more copies; one each is enough.
-2. Pass **Recruit Stella** and **Recruit Rutile** (both Lv 10) if you haven't already: they've been open since early in the story.
-3. If **Recruit Battle Suit (Repeatable)** is on the list, pass it too (Lv 50). If it isn't, save this step for later and check after the Carnage area and after the Baal fight.
+2. Pass **Recruit Stella** and **Recruit Rutile** (both Lv 10) if you haven't already: both opened after **Episode 3**.
+3. Pass **Recruit Battle Suit (Repeatable)** (Lv 50). If it isn't listed, finish **Black Knight** at the Quest Shop to unlock Dark Knight rank 1: Wrestler, Lady Samurai and Ninja each need **Rank 2**. Follow the [class chain](step:015-growth-2-classes) if those prerequisites are unfinished, then return to the Assembly. No Carnage or Baal clear is needed.
 
-Done when: Majin, Android, Stella, Rutile and Battle Suit are on your roster, or only Battle Suit is left and the step is saved for later.
+Done when: Majin, Android, Stella, Rutile and Battle Suit are on your roster.
 :::

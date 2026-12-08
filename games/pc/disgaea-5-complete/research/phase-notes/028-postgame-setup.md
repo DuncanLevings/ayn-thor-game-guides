@@ -20,7 +20,7 @@ Sources (library only): Draken70 [S19] p02 (post-game unlock list), MasterVG782 
 
 ## Overlord V3 [S75]
 - WishDataBase: 1050 Recruit Liezerota Dark 10,000 Mana, approval −100; custom_wishes: char 170, Lv 120, flag 1699 (story clear).
-- 20500 Recruit Majin (Repeatable) 10, Lv 100, flag 1699; 20010 Recruit Android (Repeatable) 10, Lv 100, flag 1699; 20300 Recruit Stella 10, Lv 10, flag 399; 20310 Recruit Rutile 10, Lv 10, flag 399; 20000 Recruit Battle Suit (Repeatable) 10, Lv 50, flag 17127 (unmapped → verify). All +100 approval except Liezerota.
+- 20500 Recruit Majin (Repeatable) 10, Lv 100, flag 1699; 20010 Recruit Android (Repeatable) 10, Lv 100, flag 1699; 20300 Recruit Stella 10, Lv 10, flag 399; 20310 Recruit Rutile 10, Lv 10, flag 399; 20000 Recruit Battle Suit (Repeatable) 10, Lv 50, flag 17127. Follow-up [S76]: 399 means Episode 3 clear; 17127 means Dark Knight rank 1 unlocked (Black Knight quest). Verify removed; Carnage/Baal checks replaced with the actual class prerequisite. All +100 approval except Liezerota.
 - Ability Squad from Ep 3, 75 battles (mods.md).
 
 ## CD5E

@@ -6,6 +6,8 @@ Written and committed (not pushed): 027 Final Episode, 028 Post-game setup (+ ha
 No relay or paste needed for 027–037: the source library covered everything.
 
 ## New to-confirm items (all in research/to-confirm.md)
+Follow-up correction [S76–S78]: the multiplier is ×8 with maxed Hunter Team on Innocent Route; only its timing remains open. Icic-Hell's turn-3 lift-and-throw method is corroborated. Battle Suit requires Dark Knight rank 1 unlocked, and Stella/Rutile require Episode 3 clear. See `follow-up-checks-2026-12-07.md`; the original unresolved list below is historical.
+
 - 029/030: Hunter Team subdue multiplier ×4 (squad list) vs ×8 (guides); time per 900 stack.
 - 034: time from Lv 300 to Lv 1,000 on the Fourth Trial Bears.
 - 036 Icic-Hell challenge: the two guides give different methods.

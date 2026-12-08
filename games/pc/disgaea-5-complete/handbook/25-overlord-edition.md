@@ -25,11 +25,13 @@ These additions are **separate recruits**. Their names do not mean that your exi
 
 - **Majin:** a sustained attacker that maintains Revenge Mode but cannot use an Overload. Useful for regular fighting; do not build an Overload strategy around it.
 - **Android:** an attacker with switchable unique Evilities. Its **One-Woman Army** is a solo option, so do not evaluate that setup as though the full support team can stay deployed beside it.
-- **Battle Suit:** an imported combat unit with added Specials. Its special animations are skipped. Check its available attacks and equipment when recruited before assigning it a slot; its exact unlock flag is still awaiting an in-game timing check.
+- **Battle Suit:** an imported combat unit with added Specials. Its special animations are skipped. Its bill opens when **Dark Knight rank 1 is unlocked**, by completing **Black Knight**; it has no fixed episode-clear gate. Check its available attacks and equipment when recruited before assigning it a slot.
 - **Stella:** has a **−25% aura that also affects allies**. Positioning matters: keep friendly units outside it when using her to weaken enemies.
 - **Rutile:** a flexible attacker with healing options, useful when you want a damage dealer that can also help recover the party.
 
 Their detailed recruitment and build steps belong at their unlock points. These role summaries come from the previously decoded official mod data, not the characters' abilities in their original games.
+
+**Earliest bills:** Stella and Rutile open after **Episode 3**, at the start of Episode 4. Battle Suit opens with the Dark Knight unlock: Wrestler, Lady Samurai and Ninja each at **Rank 2**, then turn in **Black Knight** at the Quest Shop. The [class chain](step:015-growth-2-classes) covers those prerequisites. Each imported recruit bill costs **10 Mana**. Majin and Android still require the main-story clear. The [post-game collection step](step:028-postgame-setup-overlord-recruits) catches any recruits you left for later.
 
 
 ## Quality-of-life

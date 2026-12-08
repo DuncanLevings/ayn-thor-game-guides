@@ -19,44 +19,36 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
+## Parked (2026-12-07)
+
+Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
+
 ### 017-innocent-setup-statisticians / 017-innocent-setup-managers (timing)
 - **Question**: How long do the first two separate subdued parents of each type take at this story point, for each mod setup?
-- **Tried**: [S57] dedicated Innocent guides, RenamonFOX farming notes, Wiki farm rules, existing rates.md/[S25] late-game reports, and the author mod notes [S6][S18]. No early pair rate. Search blocks are explicitly budgets (25m and 20m), not expected yields.
-- **Blocked**: none. Record elapsed time and the four parent values; save unfinished searches for later and continue the story.
-
-### hb:25-overlord-edition, 028-postgame-setup-overlord-recruits (imported-recruit unlock points)
-- **Question**: At which story point do the Overlord V3 recruit bills for **Stella and Rutile** (flag 399) and **Battle Suit** (flag 17127) appear at the Strategy Assembly?
-- **Tried**: the mod's `custom_wishes.txt` flags and author comments [S30], the changelog [S5][S6], gap-pass flag mapping. Majin/Android (1699, story clear) and Berserk Usalia (1199, after Toto Bunny Castle) are mapped; 399 and 17127 have no author comment and no story-flag table maps them.
-- **Blocked**: none. Under Overlord V3, check the Assembly's bill list after each episode and note when each bill first appears; until then the route recruits them in post-game setup.
+- **Tried**: [S57] dedicated Innocent guides, RenamonFOX farming notes, Wiki farm rules, existing rates.md/[S25] late-game reports, and the author mod notes [S6][S18]. Follow-up research [S78] found no matching first-pair measurement for vanilla, Overlord V3 or CD5E. Search blocks are explicitly budgets (25m and 20m), not expected yields.
+- **Blocked**: none. Record elapsed time, the four parent values, active mod setup, Hunter Team squad level and carrier route; save unfinished searches for later and continue the story.
 
 ### 011-episode-6-sea-angel (Corpses for Still Challenging)
 - **Question**: Do the two Corpses on 5-3 count as Rabbits for the random quest "Still Challenging" (defeat 2 Rabbits)?
-- **Tried**: Draken70 lists them as "Rabbit Corpse"; godzillahomer's roster gives their class as Corpse Rabbit, a separate class from the Rabbit (Pvt. Rabbit). No source says whether the quest counts them [S73].
+- **Tried**: Draken70 lists them as "Rabbit Corpse"; godzillahomer's roster gives their class as Corpse Rabbit, a separate class from the Rabbit (Pvt. Rabbit) [S73]. Follow-up searches [S78] found no observed counter test or documented quest-target matching rule. MasterVG782's "Corpse (Rabbit)" roster label does not establish whether the quest counts them.
 - **Blocked**: none. Test: accept the quest, replay 5-3 and watch the counter; the step gives an Item World fallback.
 
 ### 026-final-prep-bonuses (Bonus List display)
 - **Question**: How does the Bonus List's top slot look once a map's One Time Bonus has been claimed?
-- **Tried**: settled the rest [S73]: an unclaimed bonus stays on offer for every replay (RenamonFOX 1-1 notes; MasterVG782 trophy guide), about 80 story maps have one (Draken70 stage list), Fillers raise the gauge. No source describes the claimed state.
+- **Tried**: settled the rest [S73]: an unclaimed bonus stays on offer for every replay (RenamonFOX 1-1 notes; MasterVG782 trophy guide), about 80 story maps have one (Draken70 stage list), Fillers raise the gauge. Follow-up English and Japanese searches [S78] found no description of the claimed state. A blank slot, replacement reward or check mark remains unconfirmed.
 - **Blocked**: none. Test: open the Bonus List on a map whose bonus you already took and note what the top slot shows.
 
-### 029-statisticians-1-multiply / 030-statisticians-2-supports (multiplier and rate)
-- **Question**: Does a level-5 Hunter Team member multiply a subdued Statistician ×4 (squad list) or ×8 (guides, on the Innocent Route)? How long does one 900 stack take?
-- **Tried**: Fandom squad list [S11i], Gamer Guides post-game prep [S74], MasterVG782 [S20], RenamonFOX, Reddit [S25]. The sources disagree on the multiplier and only one gives a rough time ("a few hours" for several stacks).
-- **Blocked**: none. Note one subdue before and after, and time a stack.
+### 029-statisticians-1-multiply / 030-statisticians-2-supports (rate only)
+- **Question**: How long does one 900 stack take with this setup, for each mod branch?
+- **Tried**: [S25] gives a few hours for several stacks, without enough initial conditions to derive one stack's rate. The follow-up searches [S78] add no matching measurement. The multiplier is resolved below: ×4 with the maxed squad alone, ×8 on Innocent Route.
+- **Blocked**: none. Time one stack, recording initial parents, squad level, route and mod setup.
 
 ### 034-levels-1000-mt (rate)
 - **Question**: How long do the Fourth Trial Bears take from Lv 300 to Lv 1,000 with 900 Statisticians and rising stars?
-- **Tried**: rates.md (one weak report, 1–3 h), Gamer Guides post-game prep [S74], Draken70 [S19]. No other timing.
-- **Blocked**: none. Time one session and note the star setting reached.
+- **Tried**: rates.md, Gamer Guides post-game prep [S74], Draken70 [S19], and follow-up timing searches [S78]. The existing 1–3 h estimate derives from a different Lv 1,000→9,600 report; it is not a measured Lv 300→1,000 rate. New MT4-or-MT5 and Soda-method reports have different or incomplete setups and cannot establish this timing.
+- **Blocked**: none. Time one session and record the active mod setup, Cheat Shop EXP allocation, star settings used and number of clears.
 
-### 036-challenge-stages-1-icic-hell (method)
-- **Question**: Which method clears Icic-Hell's challenge: Draken70's (knock the Prinny back with Hurricane Blow, destroy the Game Over symbol with a level 99 spell from the red ice blocks, kill him on a yellow block) or Gamer Guides' (stand beside him with three Accelerators and lift and throw him when he's next to the yellow block)?
-- **Tried**: both guides [S19][S10]; Fandom has no fight text. They describe the same map differently.
-- **Blocked**: none. Try the step's options in order and note which works.
-
-## Parked (2026-12-07)
-
-Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
+Follow-up pass (2026-12-07): targeted searches found no exact early-parent, quest-counter, claimed-slot or Fourth Trial timing evidence. See [the seven-check report](follow-up-checks-2026-12-07.md) for searches, rejected timing comparisons and sources. The parked checks above retain their gameplay notes for incidental confirmation; no blocked sources remain from this pass.
 
 ### 005-item-world-intro-gate-key
 - **Question**: After several cleared floors, does Give Up keep the run's item levels? Where does re-entry start after a Give Up or a wipe? (Innocent Town and Mr. Gency Exit keep progress; a wipe rolls back to before the visit: settled [S42].)
@@ -74,6 +66,15 @@ Low priority: the owner parked these. They won't be chased by research or relay;
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ## Resolved
+
+### hb:25-overlord-edition, 028-postgame-setup-overlord-recruits — 2026-12-07
+Overlord's own `custom_wishes.txt` gates plus the PC flag database [S76]: 399 = Episode 3 cleared, so Stella/Rutile open at the start of Episode 4. 17127 = Dark Knight rank 1 unlocked, so Battle Suit opens after completing Black Knight (Wrestler, Lady Samurai and Ninja each Rank 2). It has no fixed episode gate. Handbook and step corrected; verify removed, along with the unsupported Carnage/Baal checks.
+
+### 029-statisticians-1-multiply (multiplier only) — 2026-12-07
+The squad list's ×4 includes the normal ×2 subdue; Innocent Route doubles that to ×8. RenamonFOX sections 4.00/5.00, Gamer Guides [S74], Fandom [S11i] and [S78] agree once their setups are distinguished. Handbook and step clarified. Verify remains for timing only.
+
+### 036-challenge-stages-1-icic-hell — 2026-12-07
+Gamer Guides' lift-and-throw method is independently corroborated by RenamonFOX's Freedom! entry and Complete-version forum posts [S77]: after the second enemy turn, lift on player turn 3 from the space without No Lifting, then throw to explode the Prinny. The caster/knockback method is a separate solution, not a prerequisite. Step now uses one coherent lift-and-throw sequence; verify removed.
 
 ### 016-episode-9-teamwork (corrected) — 2026-12-07
 **Supersedes the earlier "Normal Team Attack" entry below.** The PC Steam achievement page (fetched 2026-12-07) and MasterVG782's trophy guide both say a Combo Skill; Draken70 says story Combo Skills open at the start of Episode 9 [S73]. The step now uses Killia + Seraphina's Cryo Heartbreaker.
