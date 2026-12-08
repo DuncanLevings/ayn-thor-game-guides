@@ -1,7 +1,7 @@
 # Owner handoff — continuing Disgaea 5 Complete
 
 ## Current state
-Written through **060-unique-innocents-3**. Next: **061-unique-innocents-4**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
+Written through **061-unique-innocents-4**. Next: **062-carnage-line-4**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
 
 ## Original 038–040 checkpoint (2026-12-07)
 
@@ -111,3 +111,6 @@ Written continuation target 46 vanilla / 24 CD5E plus applicable full-pool audit
 
 ## Continuation — phase060
 Written CD5E continuation to36 applicable options. Next061-unique-innocents-4. Samecarrier/newboss method; no redundant farming aftercompletion. No new sourceblocker. Existing058livepool/timing confirmations retained; fourrounds do not assert a measured2xfactor. Fivefixed specials remain separate.
+
+## Continuation — phase061
+Written CD5E continuation to45 applicable options and final45-option audit/coverage mappings. Next062-carnage-line-4. Samecarrier/newboss method; no redundant farming aftercompletion. No new sourceblocker. Existing058livepool/timing confirmations retained; fourrounds do not assert a measured2xfactor. Fivefixed specials remain separate.
