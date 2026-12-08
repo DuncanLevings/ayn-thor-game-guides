@@ -1,7 +1,7 @@
 # Owner handoff — continuing Disgaea 5 Complete
 
 ## Current state
-Written through **058-unique-innocents-1**. Next: **059-unique-innocents-2**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
+Written through **059-unique-innocents-2**. Next: **060-unique-innocents-3**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
 
 ## Original 038–040 checkpoint (2026-12-07)
 
@@ -105,3 +105,6 @@ Written Carnage stages9–12 with protection requirements for thrownPrinnies, qu
 
 ## Continuation — phase058
 Written eligible-carrier choice, BossFloorForever/Diver10/Gency loop, per-item records and Overlord full-pool audit. Next059. Checkpoints now explicit: vanilla23→46; CD5E12→24→36→expected45; Overlord46 with Kings also eligible. Milestones are pacing choices, not sourced rates. No partial-round credit for all46: full Overlord audit maps its pool; later vanilla/CD5E audits will map theirs. No source blocker. Confirm active-mod King yields/live pool(Caregiver removal), carrier eligibility and elapsedtime. No fixed90-minute promise, no duplicated-boss exit loop, no transfer between carriers.
+
+## Continuation — phase059
+Written continuation target 46 vanilla / 24 CD5E plus applicable full-pool audit/coverage mapping. Next060-unique-innocents-3. Same carrier and safe new-boss-floor method, no needless kills if already complete. No new source blocker; live mod pool and actual remaining time remain the consolidated058 check. Four CD5E rounds are pacing rather than a claimed measured2x rate.

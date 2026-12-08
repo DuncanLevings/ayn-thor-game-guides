@@ -49,7 +49,7 @@ The **Innocent Farm** opens once a unit joins the **Innocent Aid Squad** (Episod
 CD5E changes which Innocents roll where: weapons and armour get almost only status Innocents, Professionals move to glasses, belts and orbs, and treasures carry the Statisticians and other specials. Resistance and status Innocents cap at 50.
 :::
 
-### Unlock pool versus active effect
+## Unlock pool versus active effect
 
 Killing an Item God adds an option to that **item's** available Unique Innocent pool. Use **Item Assembly** to select or change the active effect; only one is active per item. An unlock is kept even if ordinary Innocent slots were full. Unique effects cannot be moved between items, and duplicate copies of an identical effect do not stack.
 
