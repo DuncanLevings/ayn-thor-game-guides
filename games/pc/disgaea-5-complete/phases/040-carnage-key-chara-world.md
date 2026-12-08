@@ -39,7 +39,7 @@ If a run fails, its gains are lost. Heal and make another attempt; do not reload
 Done when: **Overlord** difficulty is selectable.
 :::
 
-::::step{#040-carnage-key-chara-world-victory kind=grind priority=required est=45m verify="The Overlord-clear objective and board rules are corroborated; combat readiness for this team across mods is untested. To be confirmed while playing"}
+::::step{#040-carnage-key-chara-world-victory kind=grind priority=required est=45m}
 ### Clear Overlord and turn in Chara World Victory
 1. Confirm **Chara World Victory** is still accepted. At the **Chara Worlder**, choose your healed attacker and **Overlord** difficulty; pay the displayed Mana cost.
 2. Head for **Goal** before turns run out. Spend movement on progress, not optional chests or Dark Hearts. Avoid red damage/turn-loss panels when a safe route is available; heart panels restore half maximum HP.

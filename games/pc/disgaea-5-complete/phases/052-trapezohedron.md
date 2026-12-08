@@ -46,7 +46,7 @@ Item World enemies are tougher and Land Decimator is replaced. Use focused area/
 Done when: you reach the first available **Item God 2** encounter with Carnage Arcadia item level 80+ and theft supplies ready. If you passed the first hundred prematurely, keep the item and prepare for a later hundred-floor encounter; never reload to undo it.
 ::::
 
-::::step{#052-trapezohedron-steal kind=boss priority=required est=25m learn="hb:18-equipment#stealing" verify="The rank 39→40 theft condition is sourced; actual steal chance and boss readiness depend on stats and mod. To be confirmed while playing"}
+::::step{#052-trapezohedron-steal kind=boss priority=required est=25m learn="hb:18-equipment#stealing"}
 ### Steal the Carnage Trapezohedron before the kill
 **Prep:** trained stealer with **Thief Skills**, stocked Hands, healer, current damage gear and the saved Arcadia progress. The vanilla source reference is around **40M stats** for the stealer; this is not a CD5E requirement or a guaranteed steal chance.
 

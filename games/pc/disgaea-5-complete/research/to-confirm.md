@@ -2,14 +2,11 @@
 
 Facts research couldn't settle, each flagged `verify` in its step. The owner may give this list to another agent to settle before playing. See `docs/agents/research-and-sourcing.md` → Settle it before flagging it.
 
-> **Owner rule (2026-12-07):** time estimates are never flagged `verify` and aren't tracked here. Rates live in `rates.md` as budgets; only factual unknowns (mechanics, mod behaviour, readiness, device tests) belong in this file. Timing-only entries were removed.
+> **Owner rule (2026-12-07):** time estimates are never flagged `verify` and aren't tracked here. Rates live in `rates.md` as budgets; only factual unknowns (mechanics, mod behaviour, device tests) belong in this file. Timing-only entries were removed.
+>
+> **Owner rule (2026-12-07, second):** team readiness ("can your team clear this at your stars and mod") is never flagged `verify` either. Every fight already says what to do if it goes badly. Readiness-only entries were removed and mixed ones trimmed to their factual part.
 
 ## Open
-
-### 019-episode-11-prep (difficulty calibration)
-- **Question**: Does the approved hybrid increase to 7★ keep Episode 11 comfortable after the optional First Trial levelling?
-- **Tried**: the three Episode 11 walkthroughs describe default-strength enemies; difficulty.md synthesizes the owner's 5–10★ story preference but no source tests this exact team/mod at 7★. Step retains 6★ if Episode 10 was difficult, or 5★ when levelling was skipped.
-- **Blocked**: none. Only play on the owner's team/setup can calibrate this target.
 
 ### 000-setup-overlord (device test only)
 - **Question**: Does Overlord V3's `dinput8.dll` hook load under GameNative on the Thor (proton arm64ec + FEXCore)?
@@ -148,62 +145,32 @@ Kunoichi, Sorcerer and Celestial Hostess are claimed in the Special Content Shop
 ### 001-episode-1-cd5e-shop — 2026-12-06
 The six CD5E characters are free and listed by name in the Special Content Shop (SPC_Shop.dat: Pure Flonne, Tyrant Valvatorez, "Rozalin?", Awakened Killia, Awakened Usalia, Pricurry), replacing six Prinnys; three Helper Prinnys remain. Sources: CD5E changelog ("replaced Prinnys") and the CD5E SPC_Shop.dat. (Corrected 2026-12-06: an earlier read of the older DLC_ShopDataBase.dat suggested Prinny labels.)
 
-## Phase readiness and mod checks (2026-12-07)
+## Phase mod checks (2026-12-07)
 
-### 040-carnage-key-chara-world-unlock / 040-carnage-key-chara-world-victory
-- **Question**: First-chain board-clear times and Overlord combat readiness for the owner's trained attacker, by mod setup?
-- **Tried**: RF section 6.00 and task entries, D70 p03/p11, MVG p03/p05, all three GG Chara World pages, rates.md and mod notes. No matching first-clear timing or exact team calibration. Existing aptitude-grind timings describe a different task.
-- **Blocked**: none. Note entry costs, modes already unlocked, unit/gear/mod, failed runs and elapsed time. Super Overlord's disputed earliest unlock is not required for this key.
-
-### 042-carnage-key-final-trial-clear
-- **Question**: Actual first-clear readiness and elapsed time on the owner's team/mod, including 100000 Mana bill preparation?
-- **Tried**: RF Final Trial, D70 p03/p04/p16, GG Martial Training and existing rates. Mechanics agree; no matching timed setup.
-- **Blocked**: none. Record level, stats/gear, mod and attempts; 60m is a budget. To be confirmed while playing
-
-### 043-special-battles-1-challenger / 043-special-battles-1-assassin
-- **Question**: Team readiness and time at selected stars/mod?
-- **Tried**: D70 p03, MVG p03, RF quests, GG Unlocking Carnage. Default rosters/tactics agree; no matching timed setup.
-- **Blocked**: none after owner flexible-difficulty clarification. Record stars, gear, team and elapsed time.
-
-### 044-special-battles-2-winners / 044-special-battles-2-harbinger
-- **Question**: Clear time and team readiness at chosen stars/mod?
-- **Tried**: D70 p03, MVG p03, GG Unlocking Carnage, RF quest entries and existing rate notes. Default method corroborated, no matching timed team setup.
-- **Blocked**: none. Record stars, gear, team, mod and elapsed time. Knights are called Diamond by D70 and Emerald by MVG/GG; generic Armor Knight wording avoids relying on the disputed tier.
-
-### 045-carnage-dimension-laughter / god-return / overture
-- **Question**: Team readiness and first-clear time at selected stars/mod?
-- **Tried**: D70 p03 full arc, MVG p03, GG Carnage Area, bills/mod notes. Default mechanics agree; no matching timed mod setup.
-- **Blocked**: none. Record gear/stats, stars, mod, attempts and elapsed time; 90m is a budget.
-
-### 046-first-9999-level / 046-first-9999-stat-checks
-- **Question**: First board-kill readiness/time and observed equipment/buff/reincarnation stat components for the active team/mod?
-- **Tried**: RF10.16, Wiki MT5, GG What's Next/MT5, existing rates and endgame audit tests. Sources establish the method and broad reports but no exact team trial; mod hooks require observations.
-- **Blocked**: none. Log level1/9999 stats, class mastery, quality/bonus points, gear/aptitudes, Evilities/squad, buff setup, mod and elapsed time. Do not infer additive growth from uncontrolled changes.
+### 046-first-9999-stat-checks
+- **Question**: Observed equipment/buff/reincarnation stat components for the active mod?
+- **Tried**: RF10.16, Wiki MT5, GG What's Next/MT5, endgame audit tests. Sources give the method but no controlled results; mod hooks need observation.
+- **Blocked**: none. Log level-1/9999 stats, class mastery, quality/bonus points, gear/aptitudes, Evilities/squad, buff setup and mod. Do not infer additive growth from uncontrolled changes.
 
 ### 048-cd5e-stat-caps-growth / 048-cd5e-stat-caps-extracts
 - **Question**: Current-mastery growth, CD5E capture/farm times and reliable separation of earlier extracted-stat gains in the live UI?
 - **Tried**: official local1.2 changelog, existing mod/rate research, RF squads, GG/MVG growth/capture, Wiki extracted-stat pool. No exact mod timing or documented dedicated pool display. Detailed cap table resolves2M despite older2.5M prose; Licensed Caregiver retained at2slots.
 - **Blocked**: none. Keep fixed-level naked before/after stats and a ledger of actual consumable gains. Final missing500k growth target is carried to051 after mastery; do not guess a contribution from gear.
 
-### 049-carnage-line-1-blood-parch / spirit-interment / poisondise / demunshroom
-- **Question**: Which early stages can the current pre-mastery team clear, at what stars and elapsed time?
-- **Tried**: full D70 p03 rosters/chain transitions and GG Carnage Quest Line1 sections, existing growth/mod notes. Sources advise mastery/stat preparation; no matching current-team/mod trial.
-- **Blocked**: none. Defer unmanageable fights until mastery/gear, retaining all four required clears; record stars, stats/gear, mod and time.
-
 ### 051-class-master-1-master / 051-class-master-1-growth
 - **Question**: CD5E symbol class-proficiency result, Overlord imported subclass entries, exact full-team rate and observed growth components?
 - **Tried**: RF quest/Alchemy/boost/squad sections, GG/MVG mastery instructions, Wiki Workshop Intern, captured mod-author changes and existing reports. Author removes symbol EXP/HL but available notes do not separate class proficiency; no controlled exact-team mod test.
 - **Blocked**: none. Pilot one symbol with before/after meter, fall back to real enemy kills if no gain. Record actual subclass entries and growth setup/known pool components; do not invent a menu or additive growth.
 
-### 052-trapezohedron-search / arcadia / steal
-- **Question**: CD5E's efficient Arcadia access without EryngiFluid, and actual search/levelling/steal time by team/mod?
-- **Tried**: MVG p03, GG What's Next/MaximizingItemWorld, SpeedBump1.4, RF stealing/quest/item sections, D70 Hand prices and captured CD5E author changes. Sources establish vanillaSoup shortcut and rank39/level80 theft; no equally fast mod substitute or controlled timing.
-- **Blocked**: none. CD5E uses retainedCarnageEclair/loot exploration with explicit uncertainty; do not invent missingEvility or replacementgear stats. Record itemrank/floor/level, stars, stats, attemptedHands and elapsedtime.
+### 052-trapezohedron-search
+- **Question**: CD5E's efficient Carnage Arcadia access without Eryngi Fluid?
+- **Tried**: MVG p03, GG What's Next/Maximizing Item World, SpeedBump 1.4, RF stealing/quest/item sections, captured CD5E author changes. Sources establish the vanilla Soup shortcut and the rank 39/level 80 theft; no mod substitute.
+- **Blocked**: none. CD5E uses the retained Carnage Eclair and loot exploration. Record what route found an Arcadia.
 
-### 053-carnage-line-2-icic-hell / dragon-fang / sandcano / dark-testament
-- **Question**: Actual readiness/time at chosen stars/mod, and retained status protection/counter behavior?
-- **Tried**: D70 p03 rosters/chain, MVG p04 complete four-map sections, GG corresponding sections, Wiki CharmVaccine and captured mod changes. No controlled matching team report. MVG Bastet proximity prose conflicts with its ranged recommendation; exact trigger not asserted.
-- **Blocked**: none. Inspect effects, record stars/team/gear/mod and time; use documented ranged/ailment-management approach.
+### 053-carnage-line-2-dragon-fang / dark-testament
+- **Question**: Counter effects and status protection under the active mod?
+- **Tried**: D70 p03, MVG p04, GG sections, Wiki Charm Vaccine and captured mod changes. MVG Bastet proximity prose conflicts with its ranged recommendation; exact trigger not asserted.
+- **Blocked**: none. Inspect effects and note what protection the mod offers.
 
 ### 054-class-master-2-supports / imports
 - **Question**: Remaining support-role mastery time, and actual imported subclass entries under Overlord?
@@ -221,7 +188,7 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Blocked**: none. Test normalcompletedbattle without rerolls; record actual effects, costs, activepassives and missingofferings. Earlier “which replacement gives extraaction” is not a prerequisite of this ordinaryturnCD5Eplan.
 
 ### 057-carnage-line-3-scorching-flame / toto-bunny / castle / fortress
-- **Question**: Active-mod readiness/times; CD5E EvadeDanger acquisition tier and observed blast immunity?
+- **Question**: CD5E Evade Danger acquisition tier and observed blast immunity?
 - **Tried**: D70 p03 complete rosters/chain, MVG p04 and GG map sections, D70/RF detailedEvility entries, directlocalCD5Echangelog. EvadeDanger retained1slot but no tier; HeavyStance tier3/2slots/value10 confirmed. No controlled live-mod blast test.
 - **Blocked**: none. Record learnedtier, deployedprotection and observedimmunity; deferCastle until safe, retainrequiredclear. Timing75m budget excludes unmeasured acquisition.
 
@@ -230,18 +197,7 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Tried**: full SpeedBump3.3, GG unique introduction/list, Wiki unique mechanics, RFAlchemy and mod-author notes. Method/count for vanilla settled; no exact mod runtime yield/time. Author Caregiver removal is qualified in the changelog.
 - **Blocked**: none. Record one carrier's actual options, boss floors/kills, King awards, mod and elapsedtime. ExpectedCD5E45 excludes Caregiver; do not assume the draft2xfactor is measured.
 
-### 062-carnage-line-4-flowerful / gorgeous / dark-demise
-- **Question**: Clear readiness/time at selected stars on the active team/mod?
-- **Tried**: D70 p03 complete rosters/transitions, MVG p04 full matching narrative, GG CarnageQuestLine3, RF finalquest rewards/FatalSlash. Default method agrees; no matching live-mod timing. RabbitSPD inversion resolved using detailedRF/MVG, not left uncertain.
-- **Blocked**: none. Record stars, stats/gear, protection, mod and elapsedtime; three25m allocations are budgets.
-
-### 063-evil-god-void-dark
-- **Question**: Can the active team/mod burst Carnage Void Dark in one cycle (two with 20 units) at the chosen stars, and how long does it take?
-- **Tried**: D70 p03 roster/rewards, MVG p04 Evilities/lure/burst plan, GG final-battle notes, RF Tea/throw-back cycle; bill prices decoded from Overlord and CD5E WishDataBase (settled). No matching modded clear or timing.
-- **Blocked**: none. Record finisher stats, buffs, stars, mod, boss HP shown in prep, cycles used and elapsed time. If one burst falls short, return after more item work.
-
 ### 065-baal-call-of-hell
-- **Question**: Does the standard Comet Disaster/Murmur + Squad Attack burst clear at the chosen stars and mod, and how long does it take? Under CD5E, what is the actual entry damage, and can the team survive and clear without Overloads?
+- **Question**: Under CD5E, what is the actual entry damage, and can a team clear without Overloads, curry or a Foot Soldier Squad?
 - **Tried**: MVG p05, GG Celestial Hell, RF 1.351, wiki objective; bill prices decoded (settled). CD5E Evility values not decodable (no layout).
-- **Blocked**: none. Record entry damage, HP, attacker stats, Impact Charge stacks, stars, mod and result.
-
+- **Blocked**: none. Record entry damage, HP and result under CD5E.

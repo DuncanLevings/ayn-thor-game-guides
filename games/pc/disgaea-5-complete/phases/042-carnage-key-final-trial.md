@@ -20,7 +20,7 @@ Finish the fourth key quest. The first visit is a combat puzzle; later visits be
 Done when: **Dimension Guide → Martial Training → Final Trial** is available and Bloodthirsty Den is accepted.
 :::
 
-::::step{#042-carnage-key-final-trial-clear kind=boss priority=required est=45m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw" verify="The first-clear mechanics are corroborated; the Lv 1500 team target isn't tested on your team or mod. To be confirmed while playing"}
+::::step{#042-carnage-key-final-trial-clear kind=boss priority=required est=45m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw"}
 ### Clear Final Trial and collect the fourth key
 **Prep:** Enemy Strength **0★**, healed main attackers with current equipment, healer and caster, main-slot save from the unlock step. Bring **Bonus Gauge Fillers** already owned if you need help collecting the One Time Bonus; see [the bonus audit](step:026-final-prep-bonuses).
 

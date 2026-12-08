@@ -111,7 +111,7 @@ For every game (and every mod the owner chose):
 
 ### Settle it before flagging it
 
-`verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. **Time-based unknowns never qualify** (how long a grind, search or clear takes, drop or spawn luck, rates per session): leave the estimate as a budget and don't flag it or list it in `to-confirm.md`. Before adding one, try every route that applies:
+`verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. **Time-based unknowns never qualify** (how long a grind, search or clear takes, drop or spawn luck, rates per session): leave the estimate as a budget and don't flag it or list it in `to-confirm.md`. **Neither does team readiness** (owner rule, all games): "untested on your team, stars or mod" is true of every fight, so don't flag it. Give a readiness target and a fallback (lower the stars, defer, strengthen) in the step instead. Flag only a factual question about the fight itself, such as a mod changing its rules. Before adding one, try every route that applies:
 1. **The library, then more sources.** Grep the source library first. Then search further: other sites, other-version sources (marked as such), videos and their transcripts.
 2. **The game's own files.** Data tables, string lists, menus and config keys in the game's data or executable often settle names, menu order, costs and unlock text. Decode them if needed, and keep the decoded files out of the repo. Write original text; never copy data wholesale into a pack.
 3. **Mod files.** Each chosen mod's readme, changelog, configs and data tables.

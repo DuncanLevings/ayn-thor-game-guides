@@ -35,7 +35,7 @@ Classic Disgaea 5 Enhanced (CD5E) prices All-out Attack! out of reach, so the 20
 Done when: the dispatch limit is 15.
 :::
 
-::::step{#063-evil-god-void-dark kind=boss priority=required est=65m achievement=dimensional-devastation learn="hb:24-endgame-builds,hb:21-saves-and-retries#after-a-lost-battle" verify="Roster, rewards and the lure opening are sourced for default strength; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
+::::step{#063-evil-god-void-dark kind=boss priority=required est=65m achievement=dimensional-devastation learn="hb:24-endgame-builds,hb:21-saves-and-retries#after-a-lost-battle"}
 ### Defeat :spoiler[Carnage Void Dark] in Evil God of Tyranny
 **Prep:** accept **King of Carnage** at the Quest Shop, heal everyone and save in your main slot. Enter **Carnage Guide → Inner Dark Demise → Evil God of Tyranny**. Bring:
 

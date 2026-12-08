@@ -9,7 +9,7 @@ recommendedLevel: "9999 with the trained support build and effective gear"
 
 Finish [C. Dark Testament](step:053-carnage-line-2-dark-testament), then turn in each new quest before accepting the next. Use the [tested support build](step:056-support-build-test). All listed enemy levels are **9999 at default strength**. Start at 0 stars if needed; raise stars when current fights are comfortably below your team. No One Time Bonuses are present.
 
-::::step{#057-carnage-line-3-scorching-flame kind=boss priority=required est=15m verify="Default rosters and tactics are corroborated; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
+::::step{#057-carnage-line-3-scorching-flame kind=boss priority=required est=15m}
 ### Clear C. Scorching Flame
 **Prep:** accept **C. Scorching Flame**, heal and save. Bring main attackers, healer, ranged damage and **10 Fairy Dust** (Item Shop, 40 HL each). Enter **Carnage Guide → Scorching Flame → Carnage Stage**.
 
@@ -30,7 +30,7 @@ Finish [C. Dark Testament](step:053-carnage-line-2-dark-testament), then turn in
 Done when: C. Scorching Flame is turned in and C. Toto Bunny is accepted.
 ::::
 
-::::step{#057-carnage-line-3-toto-bunny kind=boss priority=required est=15m verify="Map threats and priorities are sourced; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
+::::step{#057-carnage-line-3-toto-bunny kind=boss priority=required est=15m}
 ### Clear C. Toto Bunny
 **Prep:** accept the follow-up, heal and save. Prefer fire-resistant frontline gear and keep ailment cures stocked. Enter **Carnage Guide → Toto Bunny → Carnage Stage**.
 
@@ -77,7 +77,7 @@ Done when: C. Toto Bunny is turned in and the Toto Bunny Castle quest is accepte
 Done when: the Castle quest is turned in and C. F. de Gaulle is accepted, with the successful active-mod protection setup recorded.
 ::::
 
-::::step{#057-carnage-line-3-fortress kind=boss priority=required est=20m verify="Default roster and target priorities are sourced; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
+::::step{#057-carnage-line-3-fortress kind=boss priority=required est=20m}
 ### Clear C. F. de Gaulle
 **Prep:** accept **C. F. de Gaulle**, heal and save. Bring ranged/elemental damage, ailment cures and your tested support rotation. Enter **Carnage Guide → Fortress de Gaulle → Carnage Stage**.
 

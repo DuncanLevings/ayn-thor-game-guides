@@ -8,7 +8,7 @@ est: 75m
 
 Keep the **50 ally kills** banked in Episode 10. At the last map, collect the losing ending **before** winning; the two visits have separate steps below.
 
-:::step{#019-episode-11-prep kind=prep priority=required est=2m learn="hb:13-cheat-shop#enemy-strength,hb:28-endings#ally-kills" verify="7★ follows the approved hybrid progression, but its Episode 11 difficulty has not been play-tested. To be confirmed while playing"}
+:::step{#019-episode-11-prep kind=prep priority=required est=2m learn="hb:13-cheat-shop#enemy-strength,hb:28-endings#ally-kills"}
 ### Prepare the team and check the ending counter
 1. At the **Cheat Shop**, raise **Enemy Strength to 7★**. Keep the team and equipment that cleared 10-5. If the previous episode was already a struggle, retain **6★** while improving gear.
 2. At the **Data Shop → Netherworld Records**, check **Allies Defeated: 50 or more**. If it is lower, complete the [ally-kill preparation](step:018-episode-10-ally-kills) before entering 11-5.

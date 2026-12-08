@@ -159,7 +159,7 @@ Before setting `status: "complete"`:
 - [ ] Every missable has `missable=` and sits before its deadline
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
-- [ ] Every `verify` flag was researched first (game files, mod files and sources tried) and is listed in `research/to-confirm.md`; none is about time alone
+- [ ] Every `verify` flag was researched first (game files, mod files and sources tried) and is listed in `research/to-confirm.md`; none is about time or team readiness alone
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content
 - [ ] No text recommends save states, load states or rewind; every retry says how to soft reset and which save to load; emulated games have the lockdown and clean-exit steps in `00-setup`
