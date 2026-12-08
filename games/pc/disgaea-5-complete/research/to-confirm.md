@@ -219,3 +219,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Current-mastery growth, CD5E capture/farm times and reliable separation of earlier extracted-stat gains in the live UI?
 - **Tried**: official local1.2 changelog, existing mod/rate research, RF squads, GG/MVG growth/capture, Wiki extracted-stat pool. No exact mod timing or documented dedicated pool display. Detailed cap table resolves2M despite older2.5M prose; Licensed Caregiver retained at2slots.
 - **Blocked**: none. Keep fixed-level naked before/after stats and a ledger of actual consumable gains. Final missing500k growth target is carried to051 after mastery; do not guess a contribution from gear.
+
+### 049-carnage-line-1-blood-parch / spirit-interment / poisondise / demunshroom
+- **Question**: Which early stages can the current pre-mastery team clear, at what stars and elapsed time?
+- **Tried**: full D70 p03 rosters/chain transitions and GG Carnage Quest Line1 sections, existing growth/mod notes. Sources advise mastery/stat preparation; no matching current-team/mod trial.
+- **Blocked**: none. Defer unmanageable fights until mastery/gear, retaining all four required clears; record stars, stats/gear, mod and time.

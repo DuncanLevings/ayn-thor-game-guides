@@ -77,3 +77,5 @@ Phase046:60m allocation =5m EXP setup,25m first cap,30m stat checks/two cycles. 
 Phase047:90m session budget =10m setup,45m attackers,35m supports. Current-mastery separate-unit cycles are not measured by the prepared full-mastery one-hour batch report. Existing046 cycles can count; no duplicate unchanged reincarnations required. Timing verifies retained.
 
 Phase048:60m budget20m growth checkpoint/40m capture-extract work. No measured CD5E setup supports a full-team completion forecast; lower caps do not justify dividing vanilla time linearly. Session may require continuation. Verifies retained.
+
+Phase049:75m budget split15/20/20/20 across first four Carnage stages. D70/GG give no matching measured rate. Default rosters only; prerequisites and active-mod readiness must be checked. Deferred attempts can span later preparation blocks.

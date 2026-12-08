@@ -70,3 +70,6 @@ Written current-mastery growth checkpoint for five attackers/five supports. Next
 
 ## Continuation — phase048
 Written CD5E core growth checkpoint and five-attacker2M extract target. Next049. Official local changelog read: detailed table500k growth/2M extract overrides its older2.5M prose; Licensed Caregiver retained at2slots, distinct from removed Caregiver Innocent. No LD/Overload/Tea dependency or linear vanilla-time extrapolation. Growth cap shortfalls explicitly finish after mastery051. No source blocker. Confirm actual capture/time/setup and extract-pool accounting where prior gains were not logged; no invented dedicated pool UI. HP200M is separate and not claimed by this six-stat block.
+
+## Continuation — phase049
+Written first four Carnage chain stages, explicit quest turn-ins and readiness/defer instructions. Next050. No source blocker. Numeric rosters are default references, not20-star data. Important prerequisite: full mastery/growth is not yet guaranteed; sources recommend it before pushing, so any unmanageable early stage stays Later until the planned preparation, rather than pretending9999 alone suffices. All four clears remain required. Timing75m and current-team readiness need play checks across mods. No One Time Bonuses on these four maps.
