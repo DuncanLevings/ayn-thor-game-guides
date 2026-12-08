@@ -1,0 +1,3 @@
+# Phase research pass — 092-item-mastery-2 (2026-12-07)
+
+Read GG trophies (Darkdeath random from Mr. Egg on non-boss floors, level follows item, ~Lv 400 in a Thimble, bill forces next appearance), S72, RF Item World notes (rare Mr. Egg drop, item bonus; low-level item if too strong), S41 itemworld (Egg Delivery results), D70 p08 Like a Boss, S11d bill. Decoded: Challenge a Crazy Opponent! row 113 = 10,000, approval +10 (Overlord and CD5E); Recruit Proto Darkdeath row 1057 = 500,000, approval −100 (Overlord). Unique-slot claim (S41) not used: endgame.md slots come from bill + Evil God. No blocker.
