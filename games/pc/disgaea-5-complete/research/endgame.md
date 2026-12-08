@@ -78,7 +78,7 @@ displayed = min(display cap, unboosted × (1 + Evility/squad bonus + spell bonus
 6. Growth-hook test: level one attacker with the growth preset; does the level-up component pass 10M?
 
 **Other mod effects on these phases**
-- Land Decimator is capped at 75% accuracy under the mod (changelog), so the Item World plans need a variant. The 1.33× time factor in the route is an extrapolation, not a measurement [S30 A11].
+- Land Decimator is capped at 75% accuracy under the mod (changelog). **Correction 2026-12-07 (phase 066):** the changelog presents this as a buff ("maybe a bit more even with comet disaster/murmur of rage builds"), and SpeedBump [S22] §4.3 says the vanilla cap is **50%**. So Overlord's Land Decimator is *more* accurate, and the 1.33× slowdown behind the Overlord catch-up rounds is unfounded. Those phases are written as "only if still short of target"; owner told.
 - Chara World gives more aptitude per run, so the 300% aptitude grind takes fewer runs.
 - Innocent Training (Innocent Shop, for HL) lets you buy Innocent stacks instead of breeding them. A single-stat stack from 0 to cap costs about 3B HL (ini). That may beat the Statistician breeding grind.
 

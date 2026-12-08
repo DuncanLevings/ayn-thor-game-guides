@@ -289,3 +289,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Does the standard Comet Disaster/Murmur + Squad Attack burst clear at the chosen stars and mod, and how long does it take? Under CD5E, what is the actual entry damage, and can the team survive and clear without Overloads?
 - **Tried**: MVG p05, GG Celestial Hell, RF 1.351, wiki objective; bill prices decoded (settled). CD5E Evility values not decodable (no layout).
 - **Blocked**: none. Record entry damage, HP, attacker stats, Impact Charge stacks, stars, mod and result.
+
+### 066-weapon-1-level (and later weapon/Trapezohedron level rounds)
+- **Question**: Real time per 150 item levels at the chosen stars, per mod (CD5E Wormhole especially).
+- **Tried**: SpeedBump per-floor levels and 3–8 h per Carnage item; GG routine. No per-round timing.
+- **Blocked**: none. Record floors cleared, stars, levels gained, time; the first CD5E round sets the real CD5E factor.

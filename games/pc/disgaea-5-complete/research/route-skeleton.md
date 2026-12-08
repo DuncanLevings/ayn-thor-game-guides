@@ -194,3 +194,5 @@ All stays `verified: false` until it's run on the device.
 
 ## Extract prerequisite order — 2026-12-07
 Move051 immediately before050 in the manifest. Full attacker mastery/post-mastery growth now precedes the efficient10M extract block, matching MVG/GG. Permanent IDs are unchanged. Since051 is not written yet, writtenThrough remains049 until its completion;050 is authored but beyond the contiguous published frontier. Once051 is complete, advance writtenThrough through050. Early049 may still be deferred to this preparation.
+
+**Correction 2026-12-07 (phase 066, Claude):** the Overlord weapon/Trapezohedron catch-up rounds (071, 072, 086, 087, 101, 110, 120, 126, 138, 141, 152, 161) assumed Overlord's 75% Land Decimator cap slows clears. Vanilla's cap is 50% [S22 §4.3] and the Overlord changelog calls 75% a buff, so no slowdown is expected. IDs stay; those phases are written as "finish anything still short, otherwise mark done". Owner flagged.

@@ -111,3 +111,5 @@ Phase063:90m = 10–15m bills + 65m Void Dark attempts. Sources give default bos
 Phase064:85m = 10m unlock + 15m Miss Evil + 60m runs. 2 h per attacker to 300% is two player reports (R06 F5.7/F5.8); the 7-round (4 Overlord) queue is a time budget, not a run count.
 
 Phase065:90m = 5m bill + 75m attempts + 10m Overlord bills. No timed clear in the library; budget only.
+
+Phase066:80m = 10m pick + 65m levels 0→150 + Eclipse habit. Share of 3–8 h per Carnage item [S22][S23:C1]. Overlord no slower (LD cap 75% vs vanilla 50%).
