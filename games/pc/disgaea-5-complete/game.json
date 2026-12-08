@@ -6,7 +6,7 @@
   "platform": "pc",
   "edition": "Steam, includes all DLC",
   "status": "in-progress",
-  "writtenThrough": "068-aptitude-2",
+  "writtenThrough": "069-weapon-3",
   "goal": "full-100",
   "thor": {
     "runsVia": "GameNative (Windows layer with Steam)",
