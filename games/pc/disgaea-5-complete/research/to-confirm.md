@@ -259,3 +259,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Actual mod rotation/replacementskill behavior and setup time, including CWofferings and Mana/prisoners?
 - **Tried**: GG/MVG supportrotation, RF skilllevels/passives, D70Explorer, bills and directlocalCD5Echangelog. Celestia learners/no-scroll/scaling and EvilEyecommon/tier2 are settled; no documented guaranteedextraaction replacement is used.
 - **Blocked**: none. Test normalcompletedbattle without rerolls; record actual effects, costs, activepassives and missingofferings. Earlier “which replacement gives extraaction” is not a prerequisite of this ordinaryturnCD5Eplan.
+
+### 057-carnage-line-3-scorching-flame / toto-bunny / castle / fortress
+- **Question**: Active-mod readiness/times; CD5E EvadeDanger acquisition tier and observed blast immunity?
+- **Tried**: D70 p03 complete rosters/chain, MVG p04 and GG map sections, D70/RF detailedEvility entries, directlocalCD5Echangelog. EvadeDanger retained1slot but no tier; HeavyStance tier3/2slots/value10 confirmed. No controlled live-mod blast test.
+- **Blocked**: none. Record learnedtier, deployedprotection and observedimmunity; deferCastle until safe, retainrequiredclear. Timing75m budget excludes unmeasured acquisition.

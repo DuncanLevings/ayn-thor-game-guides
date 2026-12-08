@@ -1,7 +1,7 @@
 # Owner handoff — continuing Disgaea 5 Complete
 
 ## Current state
-Written through **056-support-build**. Next: **057-carnage-line-3**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
+Written through **057-carnage-line-3**. Next: **058-unique-innocents-1**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
 
 ## Original 038–040 checkpoint (2026-12-07)
 
@@ -99,3 +99,6 @@ Written safe ally counter/ordinary-battle fallback, generic collector's human→
 
 ## Continuation — phase056
 Written teamUnique slots/directkill supportfinishers, passives/role skills, optionalAlchemy, CD5Eallstatcaster setup and actualrotationtest. Next057. LocalCD5Eauthor read settles Celestia learners(C.Host/Hostess,Flonne,Sicily,Artina,Christo), no scroll conversion and7→25%scaling. Also settles AngelSong25→10, EvilEye common2slots/CWtier2/value3 and ExplorerCWtier2. No assumedCD5Eextraaction replacement; test ordinaryturn buffs/heals. No source blocker. Confirm modded rotation behavior, CWoffering/Mana times and affordableSP; do not duplicate native passives or assume mastery automatically teaches activeTea.
+
+## Continuation — phase057
+Written Carnage stages9–12 with protection requirements for thrownPrinnies, questabbreviations and nextFlowerful handoff. Next058. No external source blocker. CD5E EvadeDanger acquisition tier remains unspecified in authornotes (cost1slot); Castle can stayLater until protected, without relying on disabledCurry. HeavyStance tier3/2slots/+10 confirmed directly; vanillaDarkKnight rank5/2500Mana, EvadeDangerThief rank4/1000Mana. Confirm actualmod immunity/readiness and firstclear time. Allfour maps remain required; none hasOneTimeBonus.

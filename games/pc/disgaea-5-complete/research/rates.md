@@ -93,3 +93,5 @@ Phase054:90m budget65m remaining supportfamilies/20m tieraudit/5m Overlordlist c
 Phase055:90m budget10setup/60collector/10rewards/10ownweapons.5–10m/type report assumes1900Instructor and a dedicated setup; newS79 confirms practical allymethod but gives no time. Allten+classchanges and modacquisition can require multiple sessions; verifies retained.
 
 Phase056:75m allocation20m slots/20m learning/10m CD5Ebuff/15m optionalAlchemy/10m test. No measuredfullsetup rate acrossmods; Overturefinishers, Mana and randomCWofferings may require multiple sessions. Verify retained.
+
+Phase057:75m battlebudget15Scorching/15TotoBunny/25Castle/20Fortress. No matching measuredfirstclear rate. EvadeDanger/HeavyStance acquisition and scrolls can need additional sessions; verifies retained acrossmods.
