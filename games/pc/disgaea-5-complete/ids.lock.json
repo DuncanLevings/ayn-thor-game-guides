@@ -406,6 +406,11 @@
     "103-weapon-3-cd5e-2-grind",
     "104-weapon-3-cd5e-3-grind",
     "105-weapon-3-cd5e-4-grind",
-    "106-aptitude-7-runs"
+    "106-aptitude-7-runs",
+    "107-overlord-stat-checks-buffs",
+    "107-overlord-stat-checks-chara",
+    "107-overlord-stat-checks-growth",
+    "107-overlord-stat-checks-item",
+    "107-overlord-stat-checks-save"
   ]
 }
