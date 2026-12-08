@@ -12,7 +12,7 @@ CD5E extra round 1 of 1 for the Trapezohedron. CD5E Item World enemies have 6× 
 :::step{#131-trapezohedron-5-cd5e-grind kind=grind priority=required est=80m learn="hb:10-item-world#kill-bonus-and-training-bonus"}
 ### Continue the CD5E grind (extra round 1 of 1)
 1. Check the Trapezohedron's **item level**.
-2. If it's under **1500**, run the [floor loop](step:066-weapon-1-level) with Item Enhance Route until it gets there.
+2. If it's under **1500**, run the [floor loop](step:066-weapon-1-level) with Item Enhance Route until it gets there. Each time it reaches its cap, pass **Raise Max Item Level** (9,999,999 Item Points) at Item Assembly first.
 3. Bank progress through Innocent Town or a Gency Exit, and save in your main slot between runs.
 
 Done when: the Trapezohedron is at **item level 1500** or higher. If it already was, spend the session levelling toward **2500**; that progress counts toward the next round.
