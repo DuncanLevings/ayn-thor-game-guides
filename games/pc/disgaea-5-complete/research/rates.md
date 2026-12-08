@@ -105,3 +105,5 @@ Phase060:90m CD5E pacing allocation toward36 applicableoptions, not a measured r
 Phase061:90m CD5E pacing allocation toward45 applicableoptions, not a measured rate. Same058 livepool/timing verification. No extra kills if the carrier already has the complete applicable set.
 
 Phase062:75m budget25m each Flowerful/Gorgeous/OuterDarkDemise. Sources establish default rosters/tactics, not matching chosen-star/mod clear rates. Verify retained; gear preparation may require later-item work.
+
+Phase063:90m = 10–15m bills + 65m Void Dark attempts. Sources give default boss numbers and a one-turn burst plan, not a timed clear for this team/mod.

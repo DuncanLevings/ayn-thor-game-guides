@@ -274,3 +274,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Clear readiness/time at selected stars on the active team/mod?
 - **Tried**: D70 p03 complete rosters/transitions, MVG p04 full matching narrative, GG CarnageQuestLine3, RF finalquest rewards/FatalSlash. Default method agrees; no matching live-mod timing. RabbitSPD inversion resolved using detailedRF/MVG, not left uncertain.
 - **Blocked**: none. Record stars, stats/gear, protection, mod and elapsedtime; three25m allocations are budgets.
+
+### 063-evil-god-void-dark
+- **Question**: Can the active team/mod burst Carnage Void Dark in one cycle (two with 20 units) at the chosen stars, and how long does it take?
+- **Tried**: D70 p03 roster/rewards, MVG p04 Evilities/lure/burst plan, GG final-battle notes, RF Tea/throw-back cycle; bill prices decoded from Overlord and CD5E WishDataBase (settled). No matching modded clear or timing.
+- **Blocked**: none. Record finisher stats, buffs, stars, mod, boss HP shown in prep, cycles used and elapsed time. If one burst falls short, return after more item work.

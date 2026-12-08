@@ -62,7 +62,7 @@ Status on 2026-12-06, after relays R01–R06 and the CD5E changelog were folded 
 - **Records**: methods for all three lists → records.md. No source confirms a finished 100% of any list, so the records phases stay `verify` until the in-game counters show they can reach 100%.
 
 ## Still open (owner in-game checks, not research)
-- All Out Attack! cost: Overlord data says 1,000,000 [S30 A06]; vanilla sources conflict (50,000 vs 1,000,000). Check in game.
+- All Out Attack! cost: settled 2026-12-07 at 1,000,000 from the Overlord and CD5E bill tables plus [S19] (bills.md); no in-game check needed.
 - Overlord V3: the route past 10M was **withdrawn** after the Codex audit [S29]: reincarnation cycles don't stack and Chara World stats share the extract cap. The cap is reached in battle with gear, Evilities, squads and spell buffs (endgame.md). In-game checks: endgame.md checks 1–5.
 - The time to level through the story without the Lv 99 trick (no report).
 - Eclipse Power: its cap and which bosses count (GameFAQs threads, blocked for agents; check in game or by relay). Its effect is confirmed [S28].
