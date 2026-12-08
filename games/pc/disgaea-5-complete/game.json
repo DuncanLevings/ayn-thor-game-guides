@@ -6,7 +6,7 @@
   "platform": "pc",
   "edition": "Steam, includes all DLC",
   "status": "in-progress",
-  "writtenThrough": "038-extracts-1",
+  "writtenThrough": "039-carnage-key-item-god",
   "goal": "full-100",
   "thor": {
     "runsVia": "GameNative (Windows layer with Steam)",

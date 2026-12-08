@@ -169,3 +169,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Time to 100 physical captures, then time and stat yield for three ordinary Sandcano farm clears, for each active mod setup?
 - **Tried**: RF squads, capture quests and 10.41; D70 quests and challenge roster; GG challenges/trophy notes; MasterVG782 trophy notes; Wiki squads/Innocents; existing rates and mod author notes. The matching yield report is about 25 Megaphone prisoners per clear, without a time or extracted-stat total.
 - **Blocked**: none. Record capture-skill successes separately from surrenders, squad levels, elapsed time, mod and extract values. Achievement routing uses physical captures, so surrender-credit disagreement does not block progress.
+
+### 039-carnage-key-item-god-floors (timing)
+- **Question**: How long is the first fresh low-rank floor-100 portal rush at 0★, by mod setup?
+- **Tried**: D70 Carnage instructions, MVG Carnage opening, RF Item World routing, GG Item World Overview and rates.md. A prepared Diver-skipping report is a different setup.
+- **Blocked**: none. Record starting item/floor/level, Divers used, mod and elapsed time. The 60m traversal allocation is a budget.

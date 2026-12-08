@@ -55,3 +55,6 @@ The multiplier is settled separately: maxed Hunter Team alone gives ×4 of the u
 
 ## Phase 038 allocation (2026-12-07)
 RF section 10.41 reports about 25 surrendered prisoners per ordinary Sandcano Sage/Megaphone clear; this is not a physical-capture rate or a stat yield. No matching capture-100 or three-clear timing exists in RF, D70, GG or the saved trophy guides. Keep 75m as a session budget (5m setup, 10m quest handling, 40m physical captures, 20m optional farm), with timing verifies. CD5E uses Capture skills/ordinary ranged attacks; Overlord Land Decimator has its 75% cap. No mod-specific measured rate is available.
+
+## Phase 039 allocation (2026-12-07)
+No matching first floor-100 portal-rush measurement in D70, MVG, RF or GG. The prepared Diver rate above cannot establish it. Keep 75m as 5m preparation, 60m traversal and 10m boss/turn-in; traversal carries verify, including unmeasured CD5E durability. Save at towns and resume the same item if the budget expires.
