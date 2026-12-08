@@ -411,6 +411,8 @@
     "107-overlord-stat-checks-chara",
     "107-overlord-stat-checks-growth",
     "107-overlord-stat-checks-item",
-    "107-overlord-stat-checks-save"
+    "107-overlord-stat-checks-save",
+    "108-weapon-13-level",
+    "108-weapon-13-pick"
   ]
 }
