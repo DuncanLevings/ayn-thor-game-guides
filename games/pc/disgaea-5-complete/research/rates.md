@@ -83,3 +83,5 @@ Phase049:75m budget split15/20/20/20 across first four Carnage stages. D70/GG gi
 Phase050:60m budget10m setup/50m farming. Existing20–60m prepared five-unit reports support the method, not an exact first-team/mod forecast. Compare actual extract stats/minute for usable Asagi/Bear setups; include interrogation. Mastery051 now comes first.
 
 Phase051:90m session budget10m supplies/50m mastery/30m final growth (CD5E Eclipse purchase extra5m plus unmeasured Mana farming). Prepared reports20–45m per unit mean full five-unit completion needs multiple sessions. Squad5MEXP setup and CD5E fallback have no matching measured rate; verifies retained.
+
+Phase052:90m search/prep20m+Arcadia45m+theft25m allocation. No guaranteedArcadia drop/time; no measuredCD5E replacementSoup route. All affected steps retainverify. Save and resume ordinary progress without rerolling items.

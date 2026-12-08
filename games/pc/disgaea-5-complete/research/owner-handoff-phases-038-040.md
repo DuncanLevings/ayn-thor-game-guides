@@ -79,3 +79,6 @@ Wrote10M extract farm with Sage/Megaphone, optional ready-Revenge Metallia and C
 
 ## Continuation — phase051 and frontier through050
 Written Geo Blast acquisition/scroll transfer, Alchemy Eclair/Gency loop, full five-attacker mastery, maxEliteFour post-mastery growth and CD5E EclipsePower purchase. Manifest already puts051 before050, so writtenThrough now advances through050. Next052. No source blocker. New checks: CD5E Geo-symbol class-proficiency pilot (ordinary EXP/HL removal does not settle it); any Overlord imported subclass entries; actual five-unit timing and observed growth-pool shortfalls. All have safe progress routes and flags. Rates20–45m per prepared unit imply multiple sessions;90m is a budget, not a full-team forecast.
+
+## Continuation — phase052
+Written CarnageSoup/Arcadia search, item80-before-floor100 condition, theft with stocked Hands and same-battle retries, and CD5E collection-versus-gear distinction. Equipment handbook filled. Next053. No blocked external source. Unknown: CD5E lacks EryngiFluid; saved library has no equally fast Soup substitute or measured alternative Arcadia search, so Eclair/high-rank loot search is explicitly flagged and never promised as fastest. No invented CD5E all-stat replacement. Acquisition timing/steal readiness remain setup-dependent. Future CD5E item phases must not assume vanillaTrapezohedron stats.

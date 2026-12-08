@@ -234,3 +234,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: CD5E symbol class-proficiency result, Overlord imported subclass entries, exact full-team rate and observed growth components?
 - **Tried**: RF quest/Alchemy/boost/squad sections, GG/MVG mastery instructions, Wiki Workshop Intern, captured mod-author changes and existing reports. Author removes symbol EXP/HL but available notes do not separate class proficiency; no controlled exact-team mod test.
 - **Blocked**: none. Pilot one symbol with before/after meter, fall back to real enemy kills if no gain. Record actual subclass entries and growth setup/known pool components; do not invent a menu or additive growth.
+
+### 052-trapezohedron-search / arcadia / steal
+- **Question**: CD5E's efficient Arcadia access without EryngiFluid, and actual search/levelling/steal time by team/mod?
+- **Tried**: MVG p03, GG What's Next/MaximizingItemWorld, SpeedBump1.4, RF stealing/quest/item sections, D70 Hand prices and captured CD5E author changes. Sources establish vanillaSoup shortcut and rank39/level80 theft; no equally fast mod substitute or controlled timing.
+- **Blocked**: none. CD5E uses retainedCarnageEclair/loot exploration with explicit uncertainty; do not invent missingEvility or replacementgear stats. Record itemrank/floor/level, stars, stats, attemptedHands and elapsedtime.
