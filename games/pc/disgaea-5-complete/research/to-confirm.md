@@ -28,6 +28,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: records.md (S25:B3 Item World Baal skills), S11c quest chain, CD5E changelog (about 60 Evilities and some skills removed). No source reports a finished list.
 - **Blocked**: none. Record the final percentage per mod.
 
+### 159-records-9-carnage-joke (Carnage joke-weapon sources)
+- **Question**: Where does each Carnage joke weapon come from (quest reward, Item World drop, shop)?
+- **Tried**: records.md (S25:B9: "some from quest-board rewards", not all known), S11c quests list (normal joke weapons only), web search 2026-12-07 (no Carnage list found).
+- **Blocked**: none. Note the source of each one found.
+
 ## Parked (2026-12-07)
 
 Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
