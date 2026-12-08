@@ -1,17 +1,33 @@
 ---
 id: 169-carnage-baal-prep
-title: "Carnage Baal: prep"
-spoilerTitle: "Hardest fight: prep"
+title: "Carnage Baal: preparation"
+spoilerTitle: "Super boss rematch: preparation"
 summary: "The rematch bill, then the bench to Lv 9999 for the hardest fight."
-est: 90m
+est: 80m
+recommendedLevel: "9999 main team with hard-capped gear"
 ---
 
+The [Call of Hell](step:065-baal-call-of-hell) win unlocked a rematch: the same four Baals and four Bits in the Carnage Dimension, every enemy **Lv 9999 with maxed stats** and wearing Epic gear. Leaving the Base Panel now costs about **2 billion HP**. Players who report clears used up to 20 units, so the bench comes up to Lv 9999 first.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+:::step{#169-carnage-baal-prep-bill kind=unlock priority=required est=5m learn="hb:12-dark-assembly#forcing-a-bill"}
+### Pass Fully Fight the Super Overlord!
+1. At the **Strategy Assembly**, propose **Fully Fight the Super Overlord!** (**100 Mana**). Bribe or force it if the senators resist.
+2. **Celestial Hell → Song of Calamity** appears in the Carnage Dimension.
 
-- Pass "Fully Fight the Super Overlord!" (100 Mana) — unlock / required
-- Bench (up to 10 more units) to Lv 9999 — grind / required
+Done when: Song of Calamity is selectable.
+:::
+
+::::step{#169-carnage-baal-prep-bench kind=grind priority=required est=75m learn="hb:09-reincarnation,hb:13-cheat-shop#multipliers-and-cheat-points"}
+### Bring the bench to Lv 9999
+**All-out Attack!** lets you dispatch 20 for one battle, so the fight can use ten more units than your main team. They're there to take Base Panel hits, carry Angel Song and Squad slots, and be revived bodies, not to deal damage.
+
+1. Pick **ten** bench units. Healers and units with **Angel Song** or support Evilities are the most useful.
+2. Level each to **9999** with the [board loop](step:046-first-9999-level). A unit reaches the cap in a clear or two once your EXP setup is in place.
+3. Give each the best spare gear you have. Leftover soft-capped weapons and spare Trapezohedrons are ideal.
 
 :::variant{when="mod:classic-enhanced"}
-CD5E: prepare **5** additional bench units rather than 10.
+CD5E's dispatch limit stops at 15, so prepare **five** bench units instead of ten.
 :::
+
+Done when: the bench units are all Lv 9999 and equipped.
+::::
