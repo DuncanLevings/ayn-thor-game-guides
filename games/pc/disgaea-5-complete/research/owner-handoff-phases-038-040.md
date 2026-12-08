@@ -76,3 +76,6 @@ Written first four Carnage chain stages, explicit quest turn-ins and readiness/d
 
 ## Continuation — phase050 authored;051 next
 Wrote10M extract farm with Sage/Megaphone, optional ready-Revenge Metallia and Capture3 Bear alternative, group item use and measured-method selection. Corrected manifest order to051→050 so mastery/growth precede full extract farming. IDs unchanged. writtenThrough intentionally stays049 until051 is written; then both become contiguous. No source blocker. Confirm actual five-unit timing and prior pool accounting; prepared reports20–60m are not a forecast for every mod/team. Next author051.
+
+## Continuation — phase051 and frontier through050
+Written Geo Blast acquisition/scroll transfer, Alchemy Eclair/Gency loop, full five-attacker mastery, maxEliteFour post-mastery growth and CD5E EclipsePower purchase. Manifest already puts051 before050, so writtenThrough now advances through050. Next052. No source blocker. New checks: CD5E Geo-symbol class-proficiency pilot (ordinary EXP/HL removal does not settle it); any Overlord imported subclass entries; actual five-unit timing and observed growth-pool shortfalls. All have safe progress routes and flags. Rates20–45m per prepared unit imply multiple sessions;90m is a budget, not a full-team forecast.

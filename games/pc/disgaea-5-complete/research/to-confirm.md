@@ -229,3 +229,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Fastest productive farm and five-unit completion time on the actual team/mod, including earlier shared-pool gains?
 - **Tried**: MVG p03, GG What's Next, RF10.40–10.42, Wiki extract notes, recorded optimized reports and mod notes. Prepared setups differ; no exact first-team measurement or dedicated UI pool display established.
 - **Blocked**: none. Compare productive Asagi/Bear clears including interrogation; record extract values and fixed-level naked deltas. Full mastery051 now precedes this block in the manifest.
+
+### 051-class-master-1-master / 051-class-master-1-growth
+- **Question**: CD5E symbol class-proficiency result, Overlord imported subclass entries, exact full-team rate and observed growth components?
+- **Tried**: RF quest/Alchemy/boost/squad sections, GG/MVG mastery instructions, Wiki Workshop Intern, captured mod-author changes and existing reports. Author removes symbol EXP/HL but available notes do not separate class proficiency; no controlled exact-team mod test.
+- **Blocked**: none. Pilot one symbol with before/after meter, fall back to real enemy kills if no gain. Record actual subclass entries and growth setup/known pool components; do not invent a menu or additive growth.

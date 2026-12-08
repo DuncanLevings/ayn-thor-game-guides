@@ -81,3 +81,5 @@ Phase048:60m budget20m growth checkpoint/40m capture-extract work. No measured C
 Phase049:75m budget split15/20/20/20 across first four Carnage stages. D70/GG give no matching measured rate. Default rosters only; prerequisites and active-mod readiness must be checked. Deferred attempts can span later preparation blocks.
 
 Phase050:60m budget10m setup/50m farming. Existing20–60m prepared five-unit reports support the method, not an exact first-team/mod forecast. Compare actual extract stats/minute for usable Asagi/Bear setups; include interrogation. Mastery051 now comes first.
+
+Phase051:90m session budget10m supplies/50m mastery/30m final growth (CD5E Eclipse purchase extra5m plus unmeasured Mana farming). Prepared reports20–45m per unit mean full five-unit completion needs multiple sessions. Squad5MEXP setup and CD5E fallback have no matching measured rate; verifies retained.

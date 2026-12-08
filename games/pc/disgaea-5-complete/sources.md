@@ -147,3 +147,5 @@ Existing library [S19] p03/p11, [S20] p03/p05, RenamonFOX section 6.00 and quest
 Phase045: existing D70/MVG/GG arc sections and local official Overlord V3 custom_wishes.txt/WishDataBase.dat [S6][S75]. Decoded wish1051 Mana100000 at record+0x30 using supplied wish_gui.py; recruit config character430,Lv2000,flag19117. No archive modification.
 
 Phase050 audit: MVG p03 mastery/extract/MT4 paragraphs, GG What's Next, RF10.40–10.42, Wiki extracts and existing S23 rates. Moved051 before050 to honor sourced preparation; no settled source refetched.
+
+Phase051 audit: RF My Technique/Alchemy/class-EXP boosts/EliteFour, GG What's Next, MVG p03 mastery paragraph and Wiki WorkshopIntern; mod-author notes for CD5E removals/EclipsePower. No source refetch; class-proficiency pilot explicitly distinguishes removed ordinary symbolEXP from unsettled proficiency behavior.
