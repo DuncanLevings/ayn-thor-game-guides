@@ -4,19 +4,41 @@ title: "Weapons, round 12"
 spoilerTitle: "Weapons, round 12"
 summary: "Attacker 3's weapon: Kill Bonus to 400 (soft cap: level 500, Kill Bonus 400, rarity 100)."
 est: 80m
+recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 ---
 
-Carnage item to soft cap: 3–8 h [S22]. Kill Bonus grows by kill points, and 20★ gives 21× the points per kill of 0★.
+Attacker 3's weapon is at item level 500. This round finishes the soft cap: **Kill Bonus 400** and **rarity 100**.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+::::step{#100-weapon-12-kill-bonus kind=grind priority=required est=50m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:19-mystery-rooms"}
+### Raise the Kill Bonus to 400
+Kill Bonus grows with every kill inside the item, and much faster at high **Enemy Strength**. It has no floor cap, so keep going past level 500.
 
-- Attacker 3's weapon Kill Bonus to 400 (soft cap: level 500, Kill Bonus 400, rarity 100) — grind / required
-
-:::variant{when="mod:overlord-v3"}
-Overlord: Land Decimator 75% variant
-:::
-
+1. Set **Enemy Strength** to the highest stars where the [floor loop](step:066-weapon-1-level) still clears a floor in one turn; aim for **20★**.
+2. Save, then enter attacker 3's weapon. **Clear every floor**: kills are the whole point, so never skip.
+3. At Innocent Town, switch to **Invader Route** or **Mystery Room Route**. Invaders and room battles are extra kills.
+4. In a Mystery Room **Cheat Shop**, buy **More Enemies** for **10 floors**.
+5. Check the **Kill Bonus** at each Innocent Town exit or after a Gency Exit.
 
 :::variant{when="mod:classic-enhanced"}
-CD5E: Wormhole variant
+Use the CD5E loop at the stars your team clears reliably. Kill Bonus still scales with stars, so lower stars mean more floors; the CD5E extra rounds cover the difference.
 :::
+
+Done when: attacker 3's weapon shows **Kill Bonus 400**.
+::::
+
+::::step{#100-weapon-12-rarity kind=grind priority=required est=25m learn="hb:10-item-world#item-bosses,hb:10-item-world#kill-bonus-and-training-bonus"}
+### Raise rarity to 100 with the Diver boss loop
+**Training Bonus** raises rarity and doesn't depend on stars. Rarity 100 (Epic) arrives long before Training Bonus itself tops out.
+
+1. At the **Cheat Shop**, set **Enemy Strength 0★** and turn **Boss Floor Forever** on. Stock **Diver −10s** from the Alchemist (a full Alchemy Squad makes up to 18; a battle of 108 turns refills them) and some **Mr. Gency Exits**.
+2. Enter the weapon. From a boss floor, use a **Diver −10**: with Boss Floor Forever on it lands on the next boss floor. Beat the boss (General +1, King +2, God +3 Training Bonus), then Diver again.
+3. Item Gods hit much harder than Generals and Kings. Heal at Innocent Town on God floors.
+4. Leave with a Gency Exit, or take the Skip Gate on a boss floor to reach Innocent Town. Check the **rarity**.
+5. Turn **Boss Floor Forever** off afterwards and restore your usual stars.
+
+:::variant{when="mod:overlord-v3"}
+Overlord Item Kings can also award unique Innocents; keep the options as they appear.
+:::
+
+Done when: attacker 3's weapon is **rarity 100**, so it's at the soft cap: level 500, Kill Bonus 400, rarity 100.
+::::
