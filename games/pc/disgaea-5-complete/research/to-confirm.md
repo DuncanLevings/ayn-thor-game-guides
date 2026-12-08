@@ -209,3 +209,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: First board-kill readiness/time and observed equipment/buff/reincarnation stat components for the active team/mod?
 - **Tried**: RF10.16, Wiki MT5, GG What's Next/MT5, existing rates and endgame audit tests. Sources establish the method and broad reports but no exact team trial; mod hooks require observations.
 - **Blocked**: none. Log level1/9999 stats, class mastery, quality/bonus points, gear/aptitudes, Evilities/squad, buff setup, mod and elapsed time. Do not infer additive growth from uncontrolled changes.
+
+### 047-stat-cycle-attackers / 047-stat-cycle-supports
+- **Question**: Time and observed growth stats for current-mastery team members with the actual Elite Four level/mod?
+- **Tried**: RF/Wiki Elite Four, GG/MVG mastery-growth instructions, existing batch reports. Prepared full-mastery reports do not measure this earlier checkpoint.
+- **Blocked**: none. Record mastery, squad level, gear, class/quality, level1/9999 stats and elapsed time. Full10M cap run is explicitly deferred until mastery051.

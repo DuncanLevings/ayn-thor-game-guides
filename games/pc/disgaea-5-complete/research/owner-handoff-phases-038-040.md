@@ -64,3 +64,6 @@ Written three-map Carnage unlock arc with each One Time Bonus, direct killing-bl
 
 ## Continuation — phase 046
 Written shared EXP1000 setup, first9999 board loop, normal-map fallback if Carnage damage is insufficient, and stat-model records/two cycles from the approved skeleton. Next047. No source blocker. The existing stat tests use continuing progression, not reloads of spare saves. New confirmations: damage threshold readiness and time for this first team/mod; observed equipment/buff/growth contributions. One-star Carnage Final Trial is distinct from the excluded normal MT1 level99 trick. No assumption that first9999 already grants10M stats. Missing modifier comparisons are recorded rather than forcing new unlock grinds.
+
+## Continuation — phase047
+Written current-mastery growth checkpoint for five attackers/five supports. Next048 (CD5E). Research found the original10M promise preceded full mastery in051; corrected047's promise and added the required final cap run to051's plan. No target removed. Earlier046 cycles count where applicable; avoid duplicate unchanged lives. No source blocker. Timing and resulting current-mastery stats need observation; no invented HP floor. Later049/050 must respect the deferred full-mastery prerequisite. See route-skeleton correction.

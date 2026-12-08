@@ -14,3 +14,5 @@ est: 90m
 :::variant{when="mod:classic-enhanced"}
 - Buy Eclipse Power (Warrior subclass mastered, 500,000 Mana) — prep / required — when mod:classic-enhanced
 :::
+
+- After full mastery, max Elite Four to level9, equip Raised Flag and growth gear, Genius reincarnate each attacker, then level to9999 for the required10M training-pool target. This completes the cap deferred from047; unchanged repeated lives never add their old stats. Record mod-specific growth uncertainties rather than inventing results.

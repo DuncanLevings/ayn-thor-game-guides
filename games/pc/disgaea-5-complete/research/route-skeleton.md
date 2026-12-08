@@ -188,3 +188,6 @@ All stays `verified: false` until it's run on the device.
 - Overlord per-cycle stat gain.
 - Records rate.
 - Super Overlord timing.
+
+## Prerequisite correction — 2026-12-07
+047 is an early current-mastery growth checkpoint, not the10M cap run. Full mastery is scheduled051; its plan now explicitly includes max Elite Four, Raised Flag and post-mastery reincarnation/9999 to complete the required10M training goal. No published IDs changed. When writing049/050, do not assume047 already supplied10M: keep initial fights/farming within demonstrated damage, and route full extract completion after the necessary mastery if the library requires it. This corrects the original prerequisite error without claiming repeated lives accumulate stats.
