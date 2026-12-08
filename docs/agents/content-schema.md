@@ -199,6 +199,7 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | `achievement` | — | Comma-separated achievement IDs from `coverage.json`. |
 | `collects` | — | Comma-separated collectible IDs from `coverage.json`. |
 | `verify` | — | `verify="Unsure if it's 3 or 5 clears"`. Shows an "unverified" badge and an "Unverified:" note at the top of the step. Never for time estimates or readiness alone. |
+| `verifyWhen` | — | `verifyWhen="mod:x"`: show the `verify` flag only under this condition (`when` syntax). Use it when the doubt is about one mod setup but the step is shared, so other setups don't see it. |
 | `when` | — | Mod condition (see above). |
 | `risk` | — | Permadeath games: `risk="Unit X is targeted by the ambush on turn 3"`. Shows a danger badge and a "Risk:" box at the top of the step, so don't repeat it in a `danger` callout. |
 | `deprecated` | — | See "Deprecating a step". |

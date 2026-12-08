@@ -8,7 +8,7 @@ est: 90m
 
 Choose a **generic collector**, such as a trained Sage, for the ten-category record: it can change to a monster class and back while keeping mastery through **Genius** reincarnation. A story/DLC unique cannot make that class change. Ninety minutes is a session budget; setup and unfinished types can span several sessions.
 
-::::step{#055-weapon-mastery-setup kind=prep priority=required est=10m learn="hb:07-evilities,hb:11-innocents" verify="The ally loop is documented, but CD5E Softening Aura's Chara World tier isn't in the author notes. Use the safe fallback if it isn't learned. To be confirmed while playing"}
+::::step{#055-weapon-mastery-setup kind=prep priority=required est=10m learn="hb:07-evilities,hb:11-innocents" verify="The ally loop is documented, but CD5E Softening Aura's Chara World tier isn't in the author notes. Use the safe fallback if it isn't learned. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Prepare two safe counter partners
 1. Choose the **generic collector** and a trained helper. Use [the mastery loop](step:051-class-master-1-master) to finish their **Martial Artist** and **Slumber Cat** prerequisites if needed.
 2. Outside CD5E, learn **Forced Counter** at the **Skill Shop** after Martial Artist rank 6 (**5,000 Mana**, **5 slots**) and **Softening Aura** from Slumber Cat (pay the displayed Mana price, **3 slots**). Equip **both on both units**. Softening Aura prevents allied damage; Forced Counter extends exchanges.
@@ -25,7 +25,7 @@ If either safety/passive is missing, do **ordinary enemy training** on a managea
 Done when: the mastery allocation and gear are set, and either both partners have the safe counter passives or the ordinary-battle fallback is selected.
 ::::
 
-::::step{#055-weapon-mastery-collector kind=grind priority=required est=60m learn="hb:09-reincarnation#cost-and-quality" verify="The loop is documented; actual mastery gains and safety on the active mod need a pilot. To be confirmed while playing"}
+::::step{#055-weapon-mastery-collector kind=grind priority=required est=60m learn="hb:09-reincarnation#cost-and-quality" verify="The loop is documented; actual mastery gains and safety on the active mod need a pilot. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Reach mastery 100 in all ten categories on one generic
 1. Equip the collector's first weak human weapon. Place it and the helper **adjacent**, each with a weapon that can counter at that range. Keep enemies undisturbed and a carry ready to finish the map.
 2. With **Forced Counter and Softening Aura on both**, order one normal attack against the ally. Execute one exchange, then check **both HP and mastery progress**. Continue only if allied damage is prevented and the intended meter increases. If the chain does not extend, check passives/range and use ordinary attacks rather than assuming twenty counters.

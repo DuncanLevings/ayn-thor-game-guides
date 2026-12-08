@@ -8,7 +8,7 @@ est: 90m
 
 **Carnage** is essential: the ordinary Arcadia from Final Trial does not produce a Carnage Trapezohedron. This phase has a random loot search, so 90m is a session budget. Bank progress and resume if the item has not appeared; do not reload a drop or failed steal.
 
-::::step{#052-trapezohedron-search kind=grind priority=required est=20m learn="hb:18-equipment,hb:10-item-world" verify="No guaranteed Carnage Arcadia drop is sourced, and CD5E has no sourced substitute for the Eryngi Fluid shortcut. To be confirmed while playing"}
+::::step{#052-trapezohedron-search kind=grind priority=required est=20m learn="hb:18-equipment,hb:10-item-world" verify="CD5E has no sourced substitute for the Eryngi Fluid shortcut. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Find a Carnage Arcadia to enter
 1. Prepare your strongest trained attacker as the stealer. With full **Thief** mastery, buy **Thief Skills** at the **Skill Shop** for the displayed Mana price and equip it in a spare Unique Evility slot. It improves steal chance; stats still matter. A trained Thief already has its native effect.
 2. At the **Item Shop**, buy **20 Bandit's Hands** (**10,000 HL each**, Product Rank 8; **200,000 HL total**). Carry stronger Hands already owned too, plus **Mr. Gency Exits**. Heal and save in your main slot.

@@ -62,6 +62,8 @@ export interface StepMeta {
   achievement?: string[];
   collects?: string[];
   verify?: string;
+  /** Show `verify` only under this condition (same syntax as `when`), for a doubt that applies to one mod setup. */
+  verifyWhen?: string;
   when?: string;
   risk?: string;
   deprecated?: string;

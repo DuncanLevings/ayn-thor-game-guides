@@ -17,7 +17,7 @@ Four copies of the series' super boss guard four orbiting Bits. You win by destr
 Done when: Call of Hell is selectable.
 :::
 
-::::step{#065-baal-call-of-hell kind=boss priority=required est=75m collects=innocent-overclocker learn="hb:04-revenge-overloads,hb:08-squads,hb:15-curry,hb:21-saves-and-retries#after-a-lost-battle" verify="The roster, rules and standard burst are sourced; CD5E has no sourced clear. To be confirmed while playing"}
+::::step{#065-baal-call-of-hell kind=boss priority=required est=75m collects=innocent-overclocker learn="hb:04-revenge-overloads,hb:08-squads,hb:15-curry,hb:21-saves-and-retries#after-a-lost-battle" verify="CD5E has no sourced clear: no Overloads, no curry and a 0-slot Foot Soldier Squad. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Clear Call of Hell
 **Prep:** this is a one-turn burst from the Base Panel. Set it up before entering:
 

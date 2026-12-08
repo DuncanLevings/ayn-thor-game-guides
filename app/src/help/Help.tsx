@@ -63,7 +63,7 @@ export function HelpView() {
             <li><span class="badge b-est">30m</span> Estimated play time.</li>
             <li><span class="badge b-missable"><Icon name="warn" size={14} /></span> Missable: lost forever after a deadline. Open the step to see when.</li>
             <li><span class="badge b-risk"><Icon name="skull" size={14} /></span> Death risk: a character can permanently die here.</li>
-            <li><span class="badge b-verify"><Icon name="help" size={14} /></span> Unverified: the guide isn't fully sure. Details are inside the step.</li>
+            <li><span class="badge b-verify"><Icon name="help" size={14} /></span> Unverified: the guide isn't fully sure. Details are inside the step. A doubt that only concerns one mod shows only while that mod is on.</li>
             <li><span class="badge b-mod"><Icon name="mod" size={13} /> Mod</span> Only applies with (or without) a mod.</li>
             <li><span class="badge b-skipped">Skipped</span> You skipped this step.</li>
             <li><span class="badge b-later">Later</span> You saved this step for later. It still counts as unfinished.</li>

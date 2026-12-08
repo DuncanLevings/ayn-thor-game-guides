@@ -1,6 +1,7 @@
 // Status badges shown under a step title. Colour + icon/text, never colour alone.
 import type { GameManifest, StepMeta } from '../content-types';
 import { Icon } from './Icon';
+import { activeVerify } from '../lib/content';
 
 const KIND_LABEL: Record<StepMeta['kind'], string> = {
   story: 'Story', prep: 'Prep', grind: 'Grind', collect: 'Collect', boss: 'Boss',
@@ -18,7 +19,7 @@ function IconBadge({ cls, icon, label }: { cls: string; icon: string; label: str
   return <span class={`badge ${cls}`} role="img" aria-label={label} title={label}><Icon name={icon} size={14} /></span>;
 }
 
-export function Badges({ m, s, status }: { m: GameManifest; s: StepMeta; status?: string }) {
+export function Badges({ m, s, status, mods }: { m: GameManifest; s: StepMeta; status?: string; mods: readonly string[] }) {
   const mod = modLabel(m, s.when);
   return (
     <span class="badges">
@@ -29,7 +30,7 @@ export function Badges({ m, s, status }: { m: GameManifest; s: StepMeta; status?
       {s.est && <span class="badge b-est">{s.est}</span>}
       {s.missable && <IconBadge cls="b-missable" icon="warn" label="Missable" />}
       {s.risk && <IconBadge cls="b-risk" icon="skull" label="Death risk" />}
-      {s.verify && <IconBadge cls="b-verify" icon="help" label="Unverified" />}
+      {activeVerify(s, mods) && <IconBadge cls="b-verify" icon="help" label="Unverified" />}
       {mod && <span class="badge b-mod"><Icon name="mod" size={13} /> {mod}</span>}
     </span>
   );

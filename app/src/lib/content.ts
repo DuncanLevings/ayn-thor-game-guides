@@ -54,6 +54,11 @@ export function phaseVisible(p: PhaseMeta, mods: string[]): boolean {
   return evalWhen(p.when, mods);
 }
 
+/** The step's `verify` note, if it applies under the active mods. */
+export function activeVerify(s: StepMeta, mods: readonly string[]): string | undefined {
+  return s.verify && evalWhen(s.verifyWhen, mods) ? s.verify : undefined;
+}
+
 export function stepVisible(m: GameManifest, s: StepMeta, mods: string[]): boolean {
   if (s.deprecated) return false;
   const phase = m.phases.find((p) => p.id === s.phase);

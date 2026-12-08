@@ -18,7 +18,7 @@ Keep your five attackers and five trained supports. Mastering a class unlocks le
 Done when: all five attackers have the Assembly slot, and each intended support has enough acquired slots for its planned Unique passives. Record which Overture finishers are complete.
 :::
 
-::::step{#056-support-build-passives kind=prep priority=required est=20m learn="hb:24-endgame-builds#support-evilities" verify="The setup is documented; live mod menus and Chara World offerings are unconfirmed. To be confirmed while playing"}
+::::step{#056-support-build-passives kind=prep priority=required est=20m learn="hb:24-endgame-builds#support-evilities" verify="The setup is documented; live mod menus and Chara World offerings are unconfirmed. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Learn and equip the support passives
 
 :::variant{when="!mod:classic-enhanced"}

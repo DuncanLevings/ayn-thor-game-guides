@@ -30,7 +30,7 @@ Finish the [first four quest stages](step:049-carnage-line-1-demunshroom) before
 Done when: C. Icic-Hell is turned in and C. Dragon Fang is accepted.
 ::::
 
-::::step{#053-carnage-line-2-dragon-fang kind=boss priority=required est=20m verify="Roster and ranged approach are sourced; the exact counter effects under the active mod are untested. To be confirmed while playing"}
+::::step{#053-carnage-line-2-dragon-fang kind=boss priority=required est=20m verify="Roster and ranged approach are sourced; the exact counter effects under the active mod are untested. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Clear C. Dragon Fang
 **Prep:** accept the follow-up, heal and save. Bring strong ranged skills, healer and ailment cures; keep Fairy Dust stocked. Enter **Carnage Guide → Dragon Fang → Carnage Stage**.
 
@@ -72,7 +72,7 @@ Done when: C. Dragon Fang is turned in and C. Sandcano is accepted.
 Done when: C. Sandcano is turned in and C. Dark Testament is accepted.
 ::::
 
-::::step{#053-carnage-line-2-dark-testament kind=boss priority=required est=20m verify="Default roster and Charm/counter precautions are sourced; whether the active mod still offers the protection is untested. To be confirmed while playing"}
+::::step{#053-carnage-line-2-dark-testament kind=boss priority=required est=20m verify="Default roster and Charm/counter precautions are sourced; whether the active mod still offers the protection is untested. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Clear C. Dark Testament
 **Prep:** accept the quest, heal and save. Outside CD5E, buy/equip **Charm Vaccine** on key units at the **Skill Shop** (**200 Mana**, **1 slot**) if not already protected. Under CD5E, use retained protection actually available; do not assume vanilla shop access. Bring an elemental caster, healer and **10 Fairy Dust**. Enter **Carnage Guide → Dark Testament → Carnage Stage**.
 

@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'preact/hooks';
 import type { GameManifest, StepMeta } from '../content-types';
 import type { GameProgress } from '../lib/store';
-import { skipImpacts, unmetRequires } from '../lib/content';
+import { activeVerify, skipImpacts, unmetRequires } from '../lib/content';
 import { changeStepStatus, stepPath } from '../lib/actions';
 import { useGestures, SWIPE_THRESHOLD } from '../lib/gestures';
 import { openSheet } from '../lib/ui';
@@ -62,7 +62,7 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
           onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onToggle(); } }}
         >
           <h3 class="step-title"><Html inline html={titleHtml} m={m} prog={prog} /></h3>
-          <Badges m={m} s={s} status={status} />
+          <Badges m={m} s={s} status={status} mods={prog.activeMods} />
         </div>
         <button class="icon-btn step-more" aria-label="Step actions" onClick={openActions}>
           <Icon name="more" />
@@ -76,6 +76,7 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
 function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GameProgress; s: StepMeta; html: string; status?: string }) {
   const impacts = skipImpacts(m, prog, s.id);
   const missingReqs = unmetRequires(m, prog, s);
+  const verify = activeVerify(s, prog.activeMods);
   const showIfSkipped = s.ifSkipped && s.priority !== 'required';
 
   return (
@@ -92,7 +93,7 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
       )}
       {s.missable && <div class="callout callout-missable"><strong>Missable:</strong> {s.missable}</div>}
       {s.risk && <div class="callout callout-danger"><strong>Risk:</strong> {s.risk}</div>}
-      {s.verify && <div class="verify-note"><strong>Unverified:</strong> {s.verify}</div>}
+      {verify && <div class="verify-note"><strong>Unverified:</strong> {verify}</div>}
       {s.learn?.length ? <LearnChips m={m} learn={s.learn} /> : null}
       <Html html={html} m={m} prog={prog} />
       {(s.grants || showIfSkipped) && (

@@ -51,7 +51,7 @@ Done when: C. Scorching Flame is turned in and C. Toto Bunny is accepted.
 Done when: C. Toto Bunny is turned in and the Toto Bunny Castle quest is accepted.
 ::::
 
-::::step{#057-carnage-line-3-castle kind=boss priority=required est=25m learn="hb:07-evilities" verify="Sources agree Evade Danger handles the Prinny blasts, but CD5E's acquisition tier and live immunity aren't tested. To be confirmed while playing"}
+::::step{#057-carnage-line-3-castle kind=boss priority=required est=25m learn="hb:07-evilities" verify="Sources agree Evade Danger handles the Prinny blasts, but CD5E's acquisition tier and live immunity aren't tested. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Clear C. Toto Bunny Castle with blast protection
 **Prep:** before entry, equip **Evade Danger** on **every unit you will deploy**. In vanilla/Overlord, learn it from **Thief rank 4** at the **Skill Shop** (**1,000 Mana, 2 slots**). A trained learner can make **Transfer Evility** scrolls in Demon Chara World for others. Put **Heavy Stance** on frontline units that must avoid lifting: **Dark Knight rank 5**, **2,500 Mana, 4 slots**. Heal and save, then enter **Carnage Guide → Toto Bunny Castle → Carnage Stage**. Keep unprotected units inside the base.
 
