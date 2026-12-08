@@ -99,3 +99,5 @@ Phase057:75m battlebudget15Scorching/15TotoBunny/25Castle/20Fortress. No matchin
 Phase058:90m session allocation10m setup/80m boss loop (Overlordaudit5m extra when needed). Vanilla23first/46final, CD5E12/24/36/expected45 and Overlord46 are routecheckpoints, not rates. Existing2–3h remainingpool report assumes preparedcarrier; modKings/livepool rates unmeasured.
 
 Phase059:90m pacing allocation toward 46 vanilla / 24 CD5E; established vanilla2–3h remaining-pool report is not a per-round or mod forecast. Same058 timing verification carries forward.
+
+Phase060:90m CD5E pacing allocation toward36 applicableoptions, not a measured rate. Same058 livepool/timing verification. No extra kills if the carrier already has the complete applicable set.
