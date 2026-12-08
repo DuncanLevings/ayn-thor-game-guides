@@ -37,6 +37,7 @@ Sources: [foldcade #43 hardware checklist](https://github.com/predmore/foldcade/
 
 1. **No horizontal scrolling. Ever.** Long words and URLs wrap. Tables become card lists.
 2. **Adjustable font size** (14–22 px, default 17). Content scales with it (`rem`). The **top bar, bottom nav and tap-target minimums are fixed px**, so larger text gives content more room instead of growing the chrome.
+   The shared font-size picker is available in global Settings → Display and in More → Game settings (after mod setup). It offers smaller/larger buttons, a live reading sample and Reset to 17px. Changes apply immediately to every guide and persist on the device; this is a global preference, not a per-game override.
 3. **Touch targets ≥ 48 × 48 CSS px**, at least 8 px apart.
 4. **AMOLED-first**: true black `#000` background, off-white text, a dim variant for night.
 5. **No unnecessary animation.** Instant state changes, at most 100 ms opacity transitions. Respect `prefers-reduced-motion`.

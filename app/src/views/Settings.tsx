@@ -3,8 +3,9 @@ import { useEffect, useState } from 'preact/hooks';
 import { TopBar } from '../components/Chrome';
 import { Icon } from '../components/Icon';
 import { HelpLevelPicker } from '../components/HelpLevelPicker';
+import { FontSizePicker } from '../components/FontSizePicker';
 import {
-  settings, updateSettings, FONT_SIZES, makeBackup, parseBackup, mergeBackup, storagePersisted, type Backup,
+  settings, updateSettings, makeBackup, parseBackup, mergeBackup, storagePersisted, type Backup,
 } from '../lib/store';
 import { openSheet, showToast } from '../lib/ui';
 
@@ -12,22 +13,13 @@ declare const __BUILD_TIME__: string;
 
 export function SettingsView() {
   const s = settings.value;
-  const fi = FONT_SIZES.indexOf(s.fontSize);
-  const setFont = (d: number) => updateSettings({ fontSize: FONT_SIZES[Math.max(0, Math.min(FONT_SIZES.length - 1, fi + d))] });
 
   return (
     <div class="screen">
       <TopBar title="Settings" back="/" />
       <main class="page">
         <h2 class="section-title">Display</h2>
-        <div class="setting-row">
-          <span>Text size</span>
-          <span class="stepper">
-            <button class="icon-btn" aria-label="Smaller text" disabled={fi <= 0} onClick={() => setFont(-1)}><Icon name="minus" /></button>
-            <output>{s.fontSize}px</output>
-            <button class="icon-btn" aria-label="Larger text" disabled={fi >= FONT_SIZES.length - 1} onClick={() => setFont(1)}><Icon name="plus" /></button>
-          </span>
-        </div>
+        <FontSizePicker />
         <Toggle label="Dim mode (night)" checked={s.variant === 'dim'} onChange={(v) => updateSettings({ variant: v ? 'dim' : 'normal' })} />
         <Toggle label="Haptic feedback" checked={s.haptics} onChange={(v) => updateSettings({ haptics: v })} />
         <Toggle label="Show demo guide" checked={s.showDemo} onChange={(v) => updateSettings({ showDemo: v })} />

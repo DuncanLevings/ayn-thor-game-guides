@@ -2,6 +2,7 @@
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
 import { HelpLevelPicker } from '../components/HelpLevelPicker';
+import { FontSizePicker } from '../components/FontSizePicker';
 import { updateProgress, resetGame, settings } from '../lib/store';
 import { navigate, route } from '../lib/router';
 import { openSheet, showToast, online } from '../lib/ui';
@@ -23,7 +24,7 @@ export function MoreView({ m, prog }: GameViewProps) {
   const items = [
     { href: `#/g/${m.id}/notes`, icon: 'note', label: 'Notes', sub: 'Your personal notes for this game' },
     { href: `#/g/${m.id}/search`, icon: 'search', label: 'Search', sub: 'Steps, handbook and data' },
-    { href: `#/g/${m.id}/settings`, icon: 'mod', label: 'Game settings', sub: m.mods.length ? 'Mods, boss help, offline media, reset' : 'Boss help, offline media, reset' },
+    { href: `#/g/${m.id}/settings`, icon: 'mod', label: 'Game settings', sub: m.mods.length ? 'Font size, mods, boss help, offline media, reset' : 'Font size, boss help, offline media, reset' },
     { href: '#/help', icon: 'help', label: 'How to use', sub: 'Gestures, badges and features' },
     { href: '#/settings', icon: 'gear', label: 'App settings', sub: 'Text size, theme, backup' },
     { href: '#/', icon: 'home', label: 'Library', sub: 'All games' },
@@ -61,6 +62,7 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
 
   return (
     <GamePage m={m} prog={prog} title="Game settings" back={`/g/${m.id}/more`}>
+      {!firstSetup && <FontSizePicker />}
       {m.mods.length > 0 && (
         <section>
           <h2 class="section-title">Mods</h2>

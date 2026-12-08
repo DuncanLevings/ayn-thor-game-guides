@@ -345,6 +345,9 @@ a.video.offline .video-meta::after { content: ' · needs internet'; color: var(-
 .setting-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--tap); padding: 0.25rem 0; border-bottom: 1px solid var(--border); }
 .stepper { display: inline-flex; align-items: center; gap: 0.25rem; }
 .stepper output { min-width: 3rem; text-align: center; }
+.font-size-row { flex-wrap: wrap; gap: 8px; }
+.font-size-row .stepper { flex: none; gap: 8px; }
+.font-size-preview { padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
 .switch { width: 1.4rem; height: 1.4rem; accent-color: var(--accent); }
 .toggle-row { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.6rem 0; border-bottom: 1px solid var(--border); cursor: pointer; }
 .toggle-row input { width: 1.4rem; height: 1.4rem; margin-top: 0.15rem; accent-color: var(--accent); flex: none; }
