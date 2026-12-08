@@ -371,6 +371,9 @@
     "078-aptitude-3-runs",
     "079-weapon-5-level",
     "079-weapon-5-pick",
-    "080-weapon-6-level"
+    "080-weapon-6-level",
+    "081-records-measure-baseline",
+    "081-records-measure-result",
+    "081-records-measure-session"
   ]
 }

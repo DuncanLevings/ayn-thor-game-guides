@@ -299,3 +299,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: How many room floors until the Legendary Weapon room and the Pie Master Bar appear?
 - **Tried**: S22 §1.2 room list (25 rooms), Explorer +20% each, D70 p05 rooms, GG/S41 trophy notes. Mastery requirement disputed (40 vs 100) but the collector has 100 in all types, so it doesn't matter.
 - **Blocked**: none. Record floors and time per room found.
+
+### 081-records-measure-session
+- **Question**: Real fill rate of the item list, watched-skill list and Netherworld index per session, and whether 100% is reachable.
+- **Tried**: records.md (S25 threads, S22, S11c quests); no source times any list or confirms 100%.
+- **Blocked**: none. This phase measures it; the owner's numbers set the records round count.
