@@ -184,3 +184,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Expedition time and battle count to Rank 35 and 100 discoveries on the owner's setup?
 - **Tried**: RF 8.30 and quests, GG services/Carnage/trophies, existing research rates and mod notes. Methods established, no matching rate.
 - **Blocked**: none. Record researcher levels, selected world ranks, mod, battle count and elapsed time. Continue expeditions alongside the route.
+
+### 042-carnage-key-final-trial-clear
+- **Question**: Actual first-clear readiness and elapsed time on the owner's team/mod, including 100000 Mana bill preparation?
+- **Tried**: RF Final Trial, D70 p03/p04/p16, GG Martial Training and existing rates. Mechanics agree; no matching timed setup.
+- **Blocked**: none. Record level, stats/gear, mod and attempts; 60m is a budget. To be confirmed while playing

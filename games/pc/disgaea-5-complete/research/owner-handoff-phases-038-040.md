@@ -39,3 +39,6 @@ Resolved disagreements do not need owner decisions: physical captures avoid surr
 
 ## Continuation — phase 041
 Initial commits pushed through 2a98dbd at the owner's request. Subsequent phase commits remain local. Phase 041 written: Rank 35 discovery key, Index reward chain, cumulative 100 discoveries and population 100. Next phase 042. No blocking research gap. New confirmation: expedition elapsed time/battle count to Rank 35 and 100 discoveries by mod/team; library establishes methods but no matching rate. Research can overlap later phases; 75m is a budget.
+
+## Continuation — phase 042
+Written Final Trial unlock, first clear, Arcadia collection and Bloodthirsty Den turn-in. Next 043. No source blocker. Confirmation needed: 1500+ team readiness, bill-Mana acquisition and 60m session allocation across mods; no exact measurement in saved sources. First-clear mechanics are settled.

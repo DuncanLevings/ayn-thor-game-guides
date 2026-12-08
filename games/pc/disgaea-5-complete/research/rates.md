@@ -63,3 +63,5 @@ No matching first floor-100 portal-rush measurement in D70, MVG, RF or GG. The p
 RF and GG board rules plus D70/MVG quest chains establish up to three required clears (Demon, Demon Lord, Overlord), fewer if lower modes are already unlocked. No measured first-chain or mod-specific board-clear rate is in the library. Retain 75m as 5m prep, 25m lower-mode task handling and 45m Overlord/turn-in; verify flags identify budgets and untested team calibration. The aptitude-farming rates above are not a first-clear measurement.
 
 Phase 041: no matching timed expedition rate in RF/GG or existing notes. 75m allocation = 45m key, 5m rewards, 15m discovery checks, 10m citizens; expeditions overlap subsequent battles and may need longer. Timing verifies retained.
+
+Phase 042: 60m allocation = 15m bill/setup plus 45m first clear/bonus/turn-in. No matching Mana or first-clear timing in RF/D70/GG; verify retained. Lv1500 is the approved route target, pending team calibration.
