@@ -21,7 +21,7 @@ The displayed cap is **99,999,999**. About **40M** in every stat is enough for t
 
 The five supports and what each brings:
 - **Celestial Host**: **Angel Song** (default Evility). Every support should carry it once the class is mastered.
-- **Chimera**: **Evil Eye** (default Evility), a strong debuff on nearby enemies.
+- **Chimera**: **Evil Eye** (default Evility), a stat reduction affecting enemy units on the map.
 - **Professor**: **Medical Insertion** doubles his support-spell effects; **Medical Care** (skill, Lv 50). Max **Magic Boost** at the Skill Shop.
 - **Maid**: **Afternoon Tea** (skill, Lv 30) gives an ally a second full turn. **Licensed Caregiver** (Maid rank 6) makes one item hit up to five units: use it for Extracts.
 - **Christo**: allies next to him hit with **100% accuracy**, plus heals and an all-stat buff.
@@ -54,4 +54,8 @@ Overlord Edition raises the displayed cap to **199,999,999** and the item cap to
 
 :::variant{when="mod:classic-enhanced"}
 Classic Enhanced caps base stats at **500,000** and extracts at **2,000,000**, buffs at +50%, and raises the item stat cap to 5M, so gear carries the stats. Afternoon Tea becomes **Stat Barrier**, Multi-Attacker becomes **Magic Syphon** and Medical Insertion becomes **Chemical Reaction**. Land Decimator is replaced by the weaker **Wormhole**.
+:::
+
+:::variant{when="mod:classic-enhanced"}
+For supports, **Angel Song** is reduced to10 in the author effect data. **Evil Eye** becomes a **2-common-slot Demon Lord Chara World** offering with reduction3; **Explorer** is also in that tier. **Celestia's Blessing** is learned by Celestial Host/Hostess, Flonne, Sicily, Artina and Christo; it cannot become a skill scroll. Its strength rises from7% to25% at+9. Plan ordinary-turn buffs/heals: Stat Barrier and Magic Syphon are not assumed to grant another action. The [support phase](step:056-support-build-cd5e-buff) gives the exact preparation.
 :::

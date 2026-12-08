@@ -151,3 +151,5 @@ Phase050 audit: MVG p03 mastery/extract/MT4 paragraphs, GG What's Next, RF10.40�
 Phase051 audit: RF My Technique/Alchemy/class-EXP boosts/EliteFour, GG What's Next, MVG p03 mastery paragraph and Wiki WorkshopIntern; mod-author notes for CD5E removals/EclipsePower. No source refetch; class-proficiency pilot explicitly distinguishes removed ordinary symbolEXP from unsettled proficiency behavior.
 
 - [S79] PC-compatible weapon mastery discussion, https://www.reddit.com/r/Disgaea/comments/1n1bd8f/whats_the_best_way_to_level_up_skills_and_weapons/ (August2025; visible main comments read2026-12-07, removed/collapsed replies not captured). OhGodShana describes both allies Forced Counter+Softening Aura, repeat normalMT5, Instructor1900 and mastery slider. Used for055. Captured once in local source library; no timing/mod test supplied.
+
+Phase056 direct[S18]archive check: CelestiaGift learners C.Host,C.Hostess,Flonne,Sicily,Artina,Christo, cannotmakescroll,7base+2/powerlevel→25at+9; AngelSong25→10; EvilEyeSlots2,Value5→3,CWrank2; ExplorerCWrank2. Sourceoriginalspelling normalized; no archive modified.

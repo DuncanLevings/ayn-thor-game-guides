@@ -254,3 +254,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Exact counter/meter behavior and time on active setup; CD5E SofteningAura acquisition tier?
 - **Tried**: RF counters/quests, D70 costs, Wiki quest/Innocent tables, R06 counter-rate report; new full-visible-main PC discussion[S79]; localCD5E authorchangelog. ForcedCounter tier2/2slots, SofteningAura1slot confirmed but no explicit tier. No matching mod timer.
 - **Blocked**: none. Pilot both allyHP and masterybar, use ordinary enemy attacks if safety/passives unavailable; record learnedtier, type, Instructorvalue, CheatShop and elapsedtime. GenericGenius transitions keep ten-category collection on one character.
+
+### 056-support-build-passives / alchemy / test
+- **Question**: Actual mod rotation/replacementskill behavior and setup time, including CWofferings and Mana/prisoners?
+- **Tried**: GG/MVG supportrotation, RF skilllevels/passives, D70Explorer, bills and directlocalCD5Echangelog. Celestia learners/no-scroll/scaling and EvilEyecommon/tier2 are settled; no documented guaranteedextraaction replacement is used.
+- **Blocked**: none. Test normalcompletedbattle without rerolls; record actual effects, costs, activepassives and missingofferings. Earlier “which replacement gives extraaction” is not a prerequisite of this ordinaryturnCD5Eplan.

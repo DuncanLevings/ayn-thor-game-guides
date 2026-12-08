@@ -1,4 +1,9 @@
-# Owner handoff — phases 038–040 (2026-12-07)
+# Owner handoff — continuing Disgaea 5 Complete
+
+## Current state
+Written through **056-support-build**. Next: **057-carnage-line-3**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
+
+## Original 038–040 checkpoint (2026-12-07)
 
 Written through **040-carnage-key-chara-world**, with a separate local commit for each phase. Existing follow-up corrections were committed separately before phase 038. Nothing pushed. Next phase: **041-carnage-key-research** (Rank 35 Netherworld discovery).
 
@@ -91,3 +96,6 @@ Written targeted support-role mastery, ClassMaster audit with Asagi500 quest fal
 
 ## Continuation — phase055
 Written safe ally counter/ordinary-battle fallback, generic collector's human→monster→intended-form Genius transitions for allten mastery categories, ten quest-chain rewards/seven uniqueInnocents, then each attacker's own weapon. Next056. New named gap researched: readable PC-specific discussion[S79] captured once confirms both allies ForcedCounter+SofteningAura; no reliance on ambiguous NaturalSardine/AlwaysCounter recipe. No source blocker. Confirm exact mod acquisition/chain/meter behavior and timings; CD5E SofteningAura tier remains unknown from author notes, with safe enemy-training fallback. No blind ally training without damage prevention.
+
+## Continuation — phase056
+Written teamUnique slots/directkill supportfinishers, passives/role skills, optionalAlchemy, CD5Eallstatcaster setup and actualrotationtest. Next057. LocalCD5Eauthor read settles Celestia learners(C.Host/Hostess,Flonne,Sicily,Artina,Christo), no scroll conversion and7→25%scaling. Also settles AngelSong25→10, EvilEye common2slots/CWtier2/value3 and ExplorerCWtier2. No assumedCD5Eextraaction replacement; test ordinaryturn buffs/heals. No source blocker. Confirm modded rotation behavior, CWoffering/Mana times and affordableSP; do not duplicate native passives or assume mastery automatically teaches activeTea.

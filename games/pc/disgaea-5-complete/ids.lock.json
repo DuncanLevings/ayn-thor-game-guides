@@ -317,6 +317,11 @@
     "055-weapon-mastery-attackers",
     "055-weapon-mastery-collector",
     "055-weapon-mastery-rewards",
-    "055-weapon-mastery-setup"
+    "055-weapon-mastery-setup",
+    "056-support-build-alchemy",
+    "056-support-build-cd5e-buff",
+    "056-support-build-passives",
+    "056-support-build-slots",
+    "056-support-build-test"
   ]
 }
