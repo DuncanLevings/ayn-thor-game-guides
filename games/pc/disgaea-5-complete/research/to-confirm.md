@@ -244,3 +244,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Actual readiness/time at chosen stars/mod, and retained status protection/counter behavior?
 - **Tried**: D70 p03 rosters/chain, MVG p04 complete four-map sections, GG corresponding sections, Wiki CharmVaccine and captured mod changes. No controlled matching team report. MVG Bastet proximity prose conflicts with its ranged recommendation; exact trigger not asserted.
 - **Blocked**: none. Inspect effects, record stars/team/gear/mod and time; use documented ranged/ailment-management approach.
+
+### 054-class-master-2-supports / imports
+- **Question**: Remaining support-role mastery time, and actual imported subclass entries under Overlord?
+- **Tried**: MVG ClassMaster trophy, GG support/achievement sections, author imported-recruit data, existing051 method and mod notes. No matching targeted timing or captured live subclass list. Imports remain the same carried check from051.
+- **Blocked**: none. Record actual selectable entries/ranks, current mastery and elapsed time; do not infer six-tier families from recruit names.

@@ -87,3 +87,5 @@ Phase051:90m session budget10m supplies/50m mastery/30m final growth (CD5E Eclip
 Phase052:90m search/prep20m+Arcadia45m+theft25m allocation. No guaranteedArcadia drop/time; no measuredCD5E replacementSoup route. All affected steps retainverify. Save and resume ordinary progress without rerolling items.
 
 Phase053:75m budget15/20/20/20 across four Carnage stages. No matching measured first-clear rate in D70/MVG/GG; active-mod readiness/protection verifies retained.
+
+Phase054:90m budget65m remaining supportfamilies/20m tieraudit/5m Overlordlist check. Existing20–45m fullclass-per-unit reports do not establish this partial-role workload; multiple sessions may be needed. Verify retained.

@@ -85,3 +85,6 @@ Written CarnageSoup/Arcadia search, item80-before-floor100 condition, theft with
 
 ## Continuation — phase053
 Written Carnage Icic-Hell/DragonFang/Sandcano/DarkTestament, ailment/counter priorities and sequential turn-ins. Next054. No source blocker. Confirm selected-star/mod readiness and time;75m is a budget. DragonFang Bastet source prose is inconsistent about proximity, so no exact counter trigger is asserted; use ranged avoidance and inspect effect. CD5E does not assume vanilla CharmVaccine shop availability or40M stats. No OneTimeBonuses in these maps.
+
+## Continuation — phase054
+Written targeted support-role mastery, ClassMaster audit with Asagi500 quest fallback, and Overlord actual-subclass-list check. Next055. ClassMaster may already award from051; no duplicate trophy-only grind. Six-star individual mastery and five-star final-tier unlock are distinguished. No source blocker. Timing and imported live subclass visibility remain play checks. CD5E does not assume mastery grants vanilla shop Evilities;056 owns learning/equipping/slot setup.
