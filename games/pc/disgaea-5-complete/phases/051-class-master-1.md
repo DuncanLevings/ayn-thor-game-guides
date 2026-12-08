@@ -13,9 +13,17 @@ This phase now comes **before Extracts to 10M**. Work in saved sessions: reports
 1. At the **Squad Shop**, staff the **Alchemy Squad** and strengthen it with fully interrogated surplus prisoners until its recipes include **Carnage Eclair**. Maxing it takes **90,000 squad EXP** and speeds later production; each prisoner at 0 SP gives triple its level in squad EXP.
 2. At the **Alchemist**, select **Carnage Eclair** for production. Complete ordinary battles while it is made, collect one, then change production to **Mr. Gency Exit** and build a supply. Keep the Eclair for Item World entry, not consumption.
 3. Give the first attacker **Geo Blast**. If it lacks the skill, take the rotating **My Technique** quest at the Quest Shop, hand in one spare gun (buy the cheapest at **Weapon Shop → Guns** if needed), then use the rewarded **Geo Blast Secret Scroll** on that attacker. Do not hand in your Megaphone. If the quest is not offered, complete a normal battle and check the rotated list again.
-4. To teach the other attackers without waiting for repeated quest offers, enter the first learner's **Demon Chara World**, reach Goal and choose **Skill Secret Scroll → Geo Blast**. Use each resulting scroll on the next trainee; repeat for those missing it. Budget the displayed entry Mana, which rises per run outside Overlord Edition.
-5. For vanilla/Overlord trainees, buy and equip **Workshop Intern** at the **Skill Shop** (**300 Mana**, **1 slot**, **+10% class proficiency**) if a stronger class-proficiency Evility is not already owned. Set a subclass needing mastery at the **Strategy Assembly → Change Subclass**.
+4. To teach the other attackers without waiting for repeated quest offers, enter the first learner's **Demon Chara World**, reach Goal and choose **Skill Secret Scroll → Geo Blast**. Use each resulting scroll on the next trainee; repeat for those missing it. Budget the displayed entry Mana.
+5. Set a subclass needing mastery at the **Strategy Assembly → Change Subclass**.
 6. Equip combat gear, carry at least one **Mr. Gency Exit**, heal and save. Set **Enemy Strength 20 stars** for the Eclair symbol method; this targets high-level objects, not the excluded level 99 enemy trick.
+
+:::variant{when="!mod:classic-enhanced"}
+Buy and equip **Workshop Intern** at the **Skill Shop** (**300 Mana**, **1 slot**, **+10% class proficiency**) on each trainee, unless a stronger class-proficiency Evility is already owned.
+:::
+
+:::variant{when="!mod:overlord-v3"}
+Chara World entry Mana rises with every run.
+:::
 
 :::variant{when="mod:classic-enhanced"}
 Lower class-proficiency boosts are removed. Skip the Workshop Intern purchase; use any retained boost actually owned. The pilot below decides whether Geo-symbol class gains remain usable under this patch.
@@ -54,11 +62,11 @@ Done when: all five attackers show full mastery for every unlocked subclass, wit
 5. Complete any deferred preliminary growth checks, then proceed to the 10M extract phase. Do not run identical extra lives expecting the old growth stats to accumulate.
 
 :::variant{when="!mod:classic-enhanced"}
-The practical target is **10M level-up contribution per combat stat** after full mastery and the prepared growth life. If the observed component falls short, record mastery, class/rank, growth bonuses and the shortfall for confirmation; do not conceal the difference inside equipment or extracts. Overlord's configured higher cap is not a reason for blind repeated cycles.
+The practical target is **10M level-up contribution per combat stat** after full mastery and the prepared growth life. If the observed component falls short, record mastery, class/rank, growth bonuses and the shortfall for confirmation; do not conceal the difference inside equipment or extracts.
 :::
 
 :::variant{when="mod:classic-enhanced"}
-Use **500k level-up contribution per combat stat**, completing the target carried from 048. Keep its separate **2M extract pool** out of the comparison. The vanilla 10M target does not apply.
+Use **500k level-up contribution per combat stat**, completing the target carried from 048. Keep its separate **2M extract pool** out of the comparison.
 :::
 
 Done when: each of the five fully mastered attackers has completed its prepared Genius→Lv9999 life, the relevant growth target is recorded or any observed shortfall is explicitly flagged, and normal combat gear is restored.

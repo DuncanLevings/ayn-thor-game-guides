@@ -71,7 +71,9 @@ Done when: C. Gorgeous is turned in and C. Dark Demise is accepted.
 6. Turn in **C. Dark Demise** for **Carnage Spirit Muscle**. Confirm **King of Carnage** is available at the Quest Shop, then save. The next phase prepares its deployment limits and final fight; do not mark Dimensional Devastation complete yet.
 :::
 
-With CD5E, inspect modified Evilities/resistances and use the ordinary-turn support plan; no Tea, Overload or Land Decimator is assumed. Effective gear is essential with its lower growth/extract caps.
+:::variant{when="mod:classic-enhanced"}
+Use the ordinary-turn support plan; no Tea, Overload or Land Decimator is assumed. Good gear matters more with the lower growth and extract caps.
+:::
 
 Done when: C. Dark Demise is turned in and King of Carnage is available, with current progress saved.
 ::::

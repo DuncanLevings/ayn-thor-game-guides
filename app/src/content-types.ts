@@ -14,6 +14,8 @@ export type DeathRisk = (typeof DEATH_RISK)[number];
 export interface ModDef {
   id: string;
   name: string;
+  /** Other names the content uses for this mod (e.g. an abbreviation); the validator checks they only appear under the mod. */
+  aliases?: string[];
   version?: string;
   url?: string;
   summary?: string;

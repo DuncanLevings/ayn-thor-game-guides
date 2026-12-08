@@ -6,7 +6,7 @@ summary: "Get the game running on the Thor, set options and mods, and learn the 
 est: 45m
 ---
 
-Everything that has to be right before the first battle: the runtime, the intro-movie fix, the active mod, voices and the save routine. The game runs on the top screen; keep this guide on the bottom screen.
+Everything that has to be right before the first battle: the runtime, the intro-movie fix, voices and the save routine. The game runs on the top screen; keep this guide on the bottom screen.
 
 :::step{#000-setup-install-game kind=prep priority=required est=20m}
 ### Install GameNative and Disgaea 5 Complete
@@ -75,7 +75,7 @@ CD5E only works on a new save, and this guide keys progress per game, so clear t
    - the mod's `database_0.dat` → **Game Directory → Data → Database**.
 
    Import them separately: one import puts every picked file in one folder.
-3. Start a **new game**. Never load a vanilla or Overlord save with CD5E installed.
+3. Start a **new game**. Never load a save from another setup with this mod installed.
 
 To remove the mod later: delete the two files and verify the game files in Steam.
 

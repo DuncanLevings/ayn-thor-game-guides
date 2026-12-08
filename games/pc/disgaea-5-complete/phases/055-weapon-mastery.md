@@ -11,10 +11,14 @@ Choose a **generic collector**, such as a trained Sage, for the ten-category rec
 ::::step{#055-weapon-mastery-setup kind=prep priority=required est=10m learn="hb:07-evilities,hb:11-innocents" verify="The ally loop is documented, but CD5E Softening Aura's Chara World tier isn't in the author notes. Use the safe fallback if it isn't learned. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Prepare two safe counter partners
 1. Choose the **generic collector** and a trained helper. Use [the mastery loop](step:051-class-master-1-master) to finish their **Martial Artist** and **Slumber Cat** prerequisites if needed.
-2. Outside CD5E, learn **Forced Counter** at the **Skill Shop** after Martial Artist rank 6 (**5,000 Mana**, **5 slots**) and **Softening Aura** from Slumber Cat (pay the displayed Mana price, **3 slots**). Equip **both on both units**. Softening Aura prevents allied damage; Forced Counter extends exchanges.
+2. Equip **Forced Counter** and **Softening Aura** on **both units** (how to learn them is below). Softening Aura prevents allied damage; Forced Counter extends exchanges.
 3. Move your highest **Instructor** stack onto gear the collector will keep wearing. **1900** is the documented cap/ideal; if short, use the available stack and continue its breeding through the established Innocent Farm method. Lower stacks make the report slower, not the mastery impossible.
 4. At the **Cheat Shop**, lower other shared sliders and set **Weapon Mastery 1000%**. Buy the cheapest weapon in each human category at the Weapon Shop; keep current defensive accessories/armor. Save the normal combat loadouts before replacing damage gear.
 5. Heal, save at base, then enter the **normal Martial Training → Final Trial** through the **Dimension Guide**, at **0 stars**, after its first clear. Keep the repeat Lucky Boards alive while training and bring a separate carry able to clear them afterward.
+
+:::variant{when="!mod:classic-enhanced"}
+Learn **Forced Counter** at the **Skill Shop** after Martial Artist rank 6 (**5,000 Mana**, **5 slots**) and **Softening Aura** from Slumber Cat (pay the displayed Mana price, **3 slots**).
+:::
 
 :::variant{when="mod:classic-enhanced"}
 **Forced Counter** is a **2-slot Demon Lord Chara World** offering; **Softening Aura** costs **1 slot**, but the captured author notes do not specify its tier. Use **Learn Evility** on normal completed board runs and check the actual available Demon/Demon Lord/Overlord offerings rather than assuming vanilla shop access. Transfer a learned common Evility through Chara World scrolls for the partner if helpful. Never reload an offering.
@@ -39,7 +43,7 @@ Done when: the mastery allocation and gear are set, and either both partners hav
 Use the safe ordinary-battle fallback whenever the two required ally passives are absent. Mastery-grade boosts also moved into Chara World; do not assume a vanilla quest scroll or shop purchase must still grant its original Evility. The actual mastery 100 targets and collected reward items remain the checks.
 :::
 
-Rate: **5–10 minutes per type** is a prepared-counter report with Instructor 1900 and additional setup. It is not a forecast for missing Innocents, new class forms or modded acquisition.
+Rate: **5–10 minutes per type** is a prepared-counter report with Instructor 1900 and additional setup. It is not a forecast for missing Innocents or new class forms.
 
 Done when: the same generic retains mastery 100 in all ten categories, is restored to its intended class and battle-ready, with the result saved.
 ::::

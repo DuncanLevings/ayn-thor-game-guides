@@ -7,7 +7,7 @@ est: 75m
 recommendedLevel: "9999 with mastery, growth and effective gear"
 ---
 
-Finish the [first four quest stages](step:049-carnage-line-1-demunshroom) before starting. Use your completed mastery/growth setup and, outside CD5E, the [extract pool](step:050-extracts-10m-farm). Start **0 stars** if readiness is uncertain; raise stars before the next fight when the previous one was comfortably below your team. Enemy levels below are **0-star references**, not maximum-strength predictions. None of these maps has a One Time Bonus.
+Finish the [first four quest stages](step:049-carnage-line-1-demunshroom) before starting. Use your completed mastery, growth and extract setup. Start **0 stars** if readiness is uncertain; raise stars before the next fight when the previous one was comfortably below your team. Enemy levels below are **0-star references**, not maximum-strength predictions. None of these maps has a One Time Bonus.
 
 ::::step{#053-carnage-line-2-icic-hell kind=boss priority=required est=15m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear C. Icic-Hell
@@ -65,7 +65,7 @@ Done when: C. Dragon Fang is turned in and C. Sandcano is accepted.
 1. Focus the **Orc near the base**, then nearby Fairies/Bears. Use fire or wind on Bears when their inspected resistances favour it.
 2. Use ranged skills against the **Martial Artist/Fight Mistress** rather than a counter duel. Keep the healer safe from long-range Gunners.
 3. Keep exposed units **above 25% HP** against Samurai. Focus the **regenerating Knight**, then the **Sage with Magic Conversion/Concentration** as the path opens.
-4. Clear remaining escorts and concentrate attacks on the Nine-Tails. Inspect its active Evilities/resistances if using a mod; keep healing between enemy turns.
+4. Clear remaining escorts and concentrate attacks on the Nine-Tails; keep healing between enemy turns.
 5. After a lost attempt, recover normally and improve the setup. Turn in **C. Sandcano**, accept **C. Dark Testament**, heal and save.
 :::
 
@@ -74,7 +74,15 @@ Done when: C. Sandcano is turned in and C. Dark Testament is accepted.
 
 ::::step{#053-carnage-line-2-dark-testament kind=boss priority=required est=20m verify="Default roster and Charm/counter precautions are sourced; whether the active mod still offers the protection is untested. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Clear C. Dark Testament
-**Prep:** accept the quest, heal and save. Outside CD5E, buy/equip **Charm Vaccine** on key units at the **Skill Shop** (**200 Mana**, **1 slot**) if not already protected. Under CD5E, use retained protection actually available; do not assume vanilla shop access. Bring an elemental caster, healer and **10 Fairy Dust**. Enter **Carnage Guide → Dark Testament → Carnage Stage**.
+**Prep:** accept the quest, heal and save. Put **Charm Vaccine** on key units if they aren't already protected (see below). Bring an elemental caster, healer and **10 Fairy Dust**. Enter **Carnage Guide → Dark Testament → Carnage Stage**.
+
+:::variant{when="!mod:classic-enhanced"}
+Charm Vaccine is at the **Skill Shop** (**200 Mana**, **1 slot**).
+:::
+
+:::variant{when="mod:classic-enhanced"}
+Use whatever Charm protection you actually have; the shop may not sell it.
+:::
 
 :::threats
 - **Lv9999 Horseman** boss; escorts around **Lv8915–9125** include **ten Succubi**, Cleric, two Professors, Martial Artist, Magic Knight, four Nether Nobles, three Imps and two Felynns.
@@ -90,7 +98,11 @@ Done when: C. Sandcano is turned in and C. Dark Testament is accepted.
 5. After a genuine loss, use [normal recovery](hb:21-saves-and-retries#after-a-lost-battle) and change protection, gear or stars. After victory, turn in **C. Dark Testament** and confirm **C. Scorching Flame** is available. Save.
 :::
 
-No step requires Land Decimator, an Overload or Afternoon Tea. CD5E's lower growth/extract targets make effective role gear especially important; do not use vanilla 40M as a mandatory mod target.
+No step requires Land Decimator, an Overload or Afternoon Tea.
+
+:::variant{when="mod:classic-enhanced"}
+Lower growth and extract caps make good role gear especially important; the 40M stat reference doesn't apply.
+:::
 
 Done when: C. Dark Testament is turned in and C. Scorching Flame is available.
 ::::

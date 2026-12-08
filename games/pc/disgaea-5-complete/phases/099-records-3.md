@@ -9,15 +9,19 @@ recommendedLevel: "9999 team; every recruited character on the roster"
 
 The **watched-skill list** counts every skill you've seen used in battle, by your units or by enemies. Most of it fills on its own over a full playthrough. This round turns in its three quests, then hunts the gaps: skills from units you rarely deploy, and two Baal skills that only one fight shows.
 
-:::step{#099-records-3-quests kind=collect priority=required est=10m collects="innocent-utilitarian,innocent-rainbow-warrior" learn="hb:27-records#the-three-lists"}
+::::step{#099-records-3-quests kind=collect priority=required est=10m collects="innocent-utilitarian,innocent-rainbow-warrior" learn="hb:27-records#the-three-lists"}
 ### Turn in the watched-skill quests
 1. At the **Data Shop**, check the watched-skill percentage.
 2. At the **Quest Shop**, turn in **Let's See a Skill!** (10%), **Watch Lotsa Skills!** (25%) and **See Various Skills!** (50%) as each one clears. Each new quest appears once the one before it is turned in.
-3. The rewards are joke weapons with unique Innocents: **Tri-Colored Mochi** (Utilitarian), **Umbrella** (Caregiver, removed under CD5E) and **Rainbow** (Rainbow Warrior). Keep all three in storage.
+3. The rewards are joke weapons with unique Innocents: **Tri-Colored Mochi** (Utilitarian), **Umbrella** (Caregiver) and **Rainbow** (Rainbow Warrior). Keep all three in storage.
 4. If you're still below 50%, the next step gets you there.
 
-Done when: all three quests are turned in and the three weapons are in storage.
+:::variant{when="mod:classic-enhanced"}
+This mod removes **Caregiver**, so the Umbrella comes without it.
 :::
+
+Done when: all three quests are turned in and the three weapons are in storage.
+::::
 
 :::step{#099-records-3-caregiver kind=collect priority=required est=1m when="!mod:classic-enhanced" collects=innocent-caregiver learn="hb:27-records#the-three-lists"}
 ### Check Caregiver
@@ -26,7 +30,7 @@ The **Umbrella** from **Watch Lotsa Skills!** carries **Caregiver** (magic damag
 Done when: an item with Caregiver is in your storage.
 :::
 
-::::step{#099-records-3-gaps kind=grind priority=required est=70m collects=records-skill-list learn="hb:27-records#watched-skill-list" verify="No source confirms the watched-skill list can reach 100%, and under CD5E the removed skills may leave it short. Record the final percentage. To be confirmed while playing"}
+::::step{#099-records-3-gaps kind=grind priority=required est=70m collects=records-skill-list learn="hb:27-records#watched-skill-list" verify="No source confirms the watched-skill list can reach 100%. Record the final percentage. To be confirmed while playing"}
 ### Fill the remaining skills
 A skill counts only once you **watch it used**. Turn skill animations on for this round, or press the button the quest hint mentions to view a skipped one.
 

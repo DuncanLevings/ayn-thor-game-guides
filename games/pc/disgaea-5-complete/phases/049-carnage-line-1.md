@@ -46,7 +46,7 @@ Done when: C. Blood Parch is turned in and C. Spirit Interment is accepted.
 1. Use **fire magic on Zombies** and **elemental spells on Sludges**. A strong healing spell can damage Undead through reversed healing; check the target is Undead before using it this way.
 2. Focus the protecting **Armor Knight**, then remove casters and the Saint when reachable. Keep deployment compact enough to heal without offering several units to one area attack.
 3. Leave the **Chimera** until the major threats are controlled. Heal and let temporary debuffs expire safely if needed before fighting the Bear.
-4. Concentrate strong skills and fire damage on the boss after inspecting its current resistances. If a mod changes them, use the most effective displayed element instead.
+4. Concentrate strong skills and fire damage on the boss after checking its displayed resistances; if fire isn't its weakness, use the most effective element shown.
 5. After a genuine loss, recover normally and defer for mastery/gear if needed. Once cleared, turn in **C. Spirit Interment**, accept **C. Poisondise**, heal and save.
 :::
 
@@ -92,7 +92,7 @@ Done when: C. Poisondise is turned in and C. Demunshroom is accepted.
 5. Turn in **C. Demunshroom**, check that **C. Icic-Hell** is available, and save. The next Carnage-chain block comes after the interleaved growth tasks.
 :::
 
-Under CD5E, use ordinary spells and skills; no Land Decimator, Overload or Afternoon Tea is required. Inspect modded resistances and Evilities instead of assuming every vanilla effect survives unchanged.
+No plan here needs Land Decimator, an Overload or Afternoon Tea.
 
 Done when: C. Demunshroom is turned in and C. Icic-Hell is available.
 ::::

@@ -50,7 +50,7 @@ Done when: Only Victors Wanted is turned in and its 4M-HL reward collected.
 6. Turn in **Harbinger** for **4,000,000 HL**. Check that all four special quests are completed: Violent Challenger, Beautiful Assassin, Only Victors Wanted and Harbinger. At the **Strategy Assembly**, confirm **Fight New Enemies!** is available; leave it for the next phase. Save.
 :::
 
-These plans use ordinary attacks, spells, throws and Summon. Under either mod, inspect enemy Evilities for changed effects; no Land Decimator, Overload or Afternoon Tea is required.
+These plans use ordinary attacks, spells, throws and Summon; no Land Decimator, Overload or Afternoon Tea is required.
 
 Done when: Harbinger is turned in and Fight New Enemies! is available (or already passed).
 ::::

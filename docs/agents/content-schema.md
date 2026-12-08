@@ -68,6 +68,7 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
     {
       "id": "overlord-v3",              // kebab-case, permanent
       "name": "Overlord Edition",
+      "aliases": ["Overlord V3"],      // other names the text uses; validator-enforced
       "version": "3.x",
       "url": "https://…",
       "summary": "One-line description of what it changes.",
@@ -126,6 +127,7 @@ No `when` = always shown. `when` is allowed on: phase frontmatter, handbook fron
 - Mod-only phases are allowed (`when` in frontmatter); they still appear in `game.json` `phases` in route order.
 - Database entries can override fields per mod (see Databases). Entries a mod removes get `when="!mod:x"`.
 - Coverage items a mod changes or removes get `when` too; the coverage % is computed for the active setup.
+- **A mod is never named where it can show without that mod** (owner rule, all games). Any text that names a specific mod, or describes what it changes, sits inside a `when` that requires that mod: a mod-only phase, step or handbook topic, a `:::variant{when="mod:x"}`, or `verifyWhen` for a `verify`. This covers titles, summaries, step attributes and shorthand such as "vanilla/X" or "outside X". Shared text describes the shared behaviour without naming mods; a `!mod:x` variant must not name x or any other mod either. List each mod's other names (abbreviations) in its `aliases`; the validator fails any name or alias found outside its mod's scope. It can't catch a mod named by a common game word, so check those by hand.
 - If a mod is a **total overhaul** (different story/route), raise it at the route checkpoint. It may deserve its own pack (`<slug>--<mod-id>`) rather than heavy conditionals.
 
 ## Handbook (`handbook/NN-topic.md`)

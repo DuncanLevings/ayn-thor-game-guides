@@ -12,7 +12,7 @@ Keep your five attackers and five trained supports. Mastering a class unlocks le
 ### Open the team's acquired Unique Evility slots
 1. At the **Strategy Assembly**, select each of the **five attackers** and pass **Equip Unique Evility** for **10,000 Mana** if not already passed on that unit. Repeat for supports needing acquired Unique passives. Record each unit separately; the bill is not a party-wide unlock.
 2. For a support whose active setup needs **Angel Song and Evil Eye as acquired Unique Evilities** besides its native one, also earn its direct killing-blow slot from [Overture of Downfall](step:045-carnage-dimension-overture). Repeat the map with your trained damage carry, weaken the Prinny Overlord, then have the intended support land the final blow. Keep it healed and finish normally; never use an explosion shortcut for this reward.
-3. Do not repeat the kill for a unit already credited; that boss gives each character only one slot. Count a native Angel Song/Evil Eye already active rather than buying a duplicate. Under CD5E, Evil Eye uses common slots, so acquiring it does not by itself require another Overture finisher.
+3. Do not repeat the kill for a unit already credited; that boss gives each character only one slot. Count a native Angel Song/Evil Eye already active rather than buying a duplicate.
 4. Heal and save between finishers. If a support cannot finish the boss safely, train/improve its gear using the existing loop before returning; do not claim a slot from another unit's kill.
 
 Done when: all five attackers have the Assembly slot, and each intended support has enough acquired slots for its planned Unique passives. Record which Overture finishers are complete.
@@ -24,8 +24,8 @@ Done when: all five attackers have the Assembly slot, and each intended support 
 :::variant{when="!mod:classic-enhanced"}
 1. For each support with the [role mastery](step:054-class-master-2-supports), open **Skill Shop → Learn Evility** and purchase the unlocked **Angel Song** (Celestial Host) and **Evil Eye** (Chimera) where not already native. Pay the displayed Mana cost, then equip them in the actual available Unique slots.
 2. Learn/equip **Softening Aura** from Slumber Cat on supports exposed to allied area attacks. It prevents allied damage. For Item World loadouts, also learn/equip **Explorer** from Pirate (**1,000 Mana**, **2 common slots**). Save the role loadout so temporary training passives do not replace it unnoticed.
-3. Keep the **Professor** available for **Magic Boost/Braveheart**. At **Strengthen Skill**, raise the useful buff while checking its displayed SP cost remains affordable. In vanilla/Overlord, the Professor's native **Medical Insertion** strengthens support magic.
-4. Keep a **Maid Lv30+** with **Afternoon Tea** for another ally action. This is an active class skill, not a Common Evility automatically learned through mastery on every support. Keep **Christo** for adjacency support and healing; in vanilla/Overlord his accuracy effect helps ordinary attacks.
+3. Keep the **Professor** available for **Magic Boost/Braveheart**. At **Strengthen Skill**, raise the useful buff while checking its displayed SP cost remains affordable. The Professor's native **Medical Insertion** strengthens support magic.
+4. Keep a **Maid Lv30+** with **Afternoon Tea** for another ally action. This is an active class skill, not a Common Evility automatically learned through mastery on every support. Keep **Christo** for adjacency support and healing; his accuracy effect helps ordinary attacks.
 5. If a trained second **Sage Lv50+** already owns **Multi Attack**, it can add another attack to farming rotations. It is an optional role swap, not a prerequisite that forces another class change here.
 :::
 
@@ -61,9 +61,20 @@ Done when: Alchemy is level 8, staffed and producing the selected supplies. If s
 ### Test the support rotation in an easy battle
 1. Save at base, then enter a **normal early story map**, such as **1-1**, with a trained damage carry and the supports. This is a function check, not a reason to increase difficulty.
 2. Place **Angel Song** supports adjacent to the attacker and keep **Evil Eye** units deployed. Keep the healer within actual skill range; protect fragile supports rather than spreading them across enemy ranges.
-3. Cast **Magic Boost/Braveheart** for the intended damage stat. In vanilla/Overlord, have the attacker act without spending all movement, use the Maid's **Afternoon Tea**, then confirm the attacker can act again. If using a second Sage, apply its actual Multi Attack skill before the attack sequence.
-4. Place **Christo adjacent** for his vanilla/Overlord accuracy support. Land Decimator still has its own **50% vanilla/75% Overlord** accuracy cap; adjacency does not make it guaranteed.
-5. Clear the map normally and restore the saved role loadouts, combat Cheat Shop allocation and supplies. Record any skill whose behavior differs under the active mod; never reload to erase an observation.
+3. Cast **Magic Boost/Braveheart** for the intended damage stat. If using a second Sage, apply its actual Multi Attack skill before the attack sequence.
+4. Clear the map normally and restore the saved role loadouts, combat Cheat Shop allocation and supplies.
+
+:::variant{when="!mod:classic-enhanced"}
+Have the attacker act without spending all movement, use the Maid's **Afternoon Tea**, then confirm the attacker can act again. Place **Christo adjacent** for his accuracy support.
+:::
+
+:::variant{when="!mod:overlord-v3"}
+Land Decimator still has its own **50%** accuracy cap; Christo's adjacency doesn't make it guaranteed.
+:::
+
+:::variant{when="mod:overlord-v3"}
+Land Decimator still has its own **75%** accuracy cap; Christo's adjacency doesn't make it guaranteed. Note any skill that behaves differently from the base game.
+:::
 
 :::variant{when="mod:classic-enhanced"}
 Test **Celestia's Blessing and healing on ordinary turns**. Use the retained passives actually equipped, without assuming Tea, Multi Attack, Tactician or Medical Insertion. **Flatty, Asagi Fan Club, Foot Soldier and Cyber Special** squads have no usable slots; choose functioning utility squads instead of a vanilla stat-stack plan.

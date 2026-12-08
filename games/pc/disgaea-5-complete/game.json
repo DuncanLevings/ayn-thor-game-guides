@@ -25,6 +25,7 @@
     {
       "id": "classic-enhanced",
       "name": "Classic Disgaea 5 Enhanced",
+      "aliases": ["CD5E"],
       "version": "1.2",
       "url": "https://steamcommunity.com/app/803600/discussions/0/1648792158828778141/",
       "summary": "Classic-style rebalance: no Overloads, harder Item World, extra permanent characters.",
@@ -43,6 +44,7 @@
     {
       "id": "overlord-v3",
       "name": "Overlord Edition",
+      "aliases": ["Overlord V3", "Overlord mod"],
       "version": "3",
       "url": "https://www.reddit.com/r/Disgaea/comments/1w99km7/disgaea_5_overlord_mod_v3_playable_majin_and_more/",
       "summary": "New classes and characters, special rebalance, raised caps and many quality-of-life changes.",

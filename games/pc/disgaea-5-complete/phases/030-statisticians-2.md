@@ -24,7 +24,7 @@ Done when: all five attackers wear a 900 Statistician.
 ### Bring the five supports to 900
 1. Keep the farm running between battles: move newborns out, let a few unsubdued ones grow until they're starred.
 2. Multiply them with the Hunter Team on a low-rank carrier's **Innocent Route**, exactly as in [round 1](step:029-statisticians-1-multiply).
-3. Combine to **900** and move one stack onto an equipped item of each support: Celestial Host, Chimera, Professor, Maid and Christo (or your Overlord / CD5E picks).
+3. Combine to **900** and move one stack onto an equipped item of each support: Celestial Host, Chimera, Professor, Maid and Christo.
 4. When every unit in the ten has its 900, the farm's job is done: you can level the **Innocent Aid Squad** to 8 and 9 now (newborns arrive subdued, and births come faster).
 5. When you later change a unit's equipment, move its Statistician to the new item first.
 

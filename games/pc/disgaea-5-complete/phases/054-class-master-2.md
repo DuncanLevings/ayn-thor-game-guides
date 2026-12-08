@@ -13,14 +13,14 @@ Full **six-star mastery** gives an individual unit its growth/learning benefits.
 1. List the **five supports** you plan to keep. For each, mark existing mastery in **Celestial Host**, **Chimera**, **Slumber Cat** and **Pirate**. These supply access to Angel Song, Evil Eye, Softening Aura and Explorer respectively; do not train an already-complete family again.
 2. Use [the prepared mastery loop](step:051-class-master-1-master): select the first missing subclass at the **Strategy Assembly**, enter the retained **Carnage Eclair**, destroy symbols with **Geo Blast**, confirm progress and leave with **Gency** before switching class.
 3. Continue each chosen family to **six filled stars**. Repeat for the other supports, banking progress at the base. Keep a trained carry available; do not reincarnate the whole support team during this task.
-4. If your intended group-item user still lacks **Maid** mastery needed for **Licensed Caregiver**, include that family as well. The [extract setup](step:050-extracts-10m-setup) gives its group-use purpose outside CD5E; CD5E retains the Evility but changes acquisition rules.
+4. If your intended group-item user still lacks **Maid** mastery needed for **Licensed Caregiver**, include that family as well.
 5. Record the unlocked role options in each support's notes. **Learning, equipping and making room for them is the separate Support Build phase**, not an automatic benefit of filling mastery stars. Keep the current functioning role setup until then.
 
 :::variant{when="mod:classic-enhanced"}
-Use the recorded **Geo-symbol proficiency pilot** from phase 051. If symbols gave no class progress, use actual enemy kills on a manageable Fourth/Final Trial setting and switch subclass after full mastery. Generic Evilities are redistributed into Chara World tiers, so do not assume the vanilla shop now sells every named passive. The upcoming CD5E Support Build supplies the appropriate alternatives.
+Licensed Caregiver is kept, but how it's learned changes. Use the recorded **Geo-symbol proficiency pilot** from phase 051. If symbols gave no class progress, use actual enemy kills on a manageable Fourth/Final Trial setting and switch subclass after full mastery. Generic Evilities are redistributed into Chara World tiers, so do not assume the vanilla shop now sells every named passive. The upcoming CD5E Support Build supplies the appropriate alternatives.
 :::
 
-Rate: the 20–45-minute reports cover a prepared unit mastering every subclass. They do not measure these specific remaining families, new scrolls/supplies or mod behavior.
+Rate: the 20–45-minute reports cover a prepared unit mastering every subclass. They do not measure these specific remaining families, or new scrolls and supplies.
 
 Done when: each support has full mastery in its listed role families, the group-item user's Maid prerequisite is satisfied where applicable, and current combat/support setups are restored. Save at base.
 ::::

@@ -12,7 +12,7 @@ est: 90m
 ### Find a Carnage Arcadia to enter
 1. Prepare your strongest trained attacker as the stealer. With full **Thief** mastery, buy **Thief Skills** at the **Skill Shop** for the displayed Mana price and equip it in a spare Unique Evility slot. It improves steal chance; stats still matter. A trained Thief already has its native effect.
 2. At the **Item Shop**, buy **20 Bandit's Hands** (**10,000 HL each**, Product Rank 8; **200,000 HL total**). Carry stronger Hands already owned too, plus **Mr. Gency Exits**. Heal and save in your main slot.
-3. For vanilla/Overlord, buy and equip **Eryngi Fluid** from the mastered Shroom class at the Skill Shop (**4 slots**, pay the displayed cost). Enter a **Carnage battle**, for example **Martial Training → Fourth Trial** through the Carnage Guide. Let its wearer take survivable, nonzero damage; heal between attacks. Adjust stars or defensive gear if every hit is zero, without exposing the unit to a lethal attack.
+3. Buy and equip **Eryngi Fluid** from the mastered Shroom class at the Skill Shop (**4 slots**, pay the displayed cost). Enter a **Carnage battle**, for example **Martial Training → Fourth Trial** through the Carnage Guide. Let its wearer take survivable, nonzero damage; heal between attacks. Adjust stars or defensive gear if every hit is zero, without exposing the unit to a lethal attack.
 4. Continue until the effect produces **Carnage Mushroom Soup**, finish the battle normally and bank it. At the **Item Worlder**, enter that Soup, initially at **0 stars**. Keep the Soup for its world rather than consuming it.
 5. On each floor, inspect enemy equipment for **Carnage Arcadia**. Before killing a wearer, move your stealer into Hand range, use **Item → Bandit's Hand**, and select **Arcadia**. Repeat attempts within the battle as needed, healing/protecting the stealer. Do not reload a failed attempt.
 6. When Arcadia is secured, leave with **Gency** or **Innocent Town**, heal and save. Keep any useful high-rank Carnage weapons found along the way; do not confuse a normal item with its Carnage equivalent.
@@ -48,7 +48,7 @@ Done when: you reach the first available **Item God 2** encounter with Carnage A
 
 ::::step{#052-trapezohedron-steal kind=boss priority=required est=25m learn="hb:18-equipment#stealing"}
 ### Steal the Carnage Trapezohedron before the kill
-**Prep:** trained stealer with **Thief Skills**, stocked Hands, healer, current damage gear and the saved Arcadia progress. The vanilla source reference is around **40M stats** for the stealer; this is not a CD5E requirement or a guaranteed steal chance.
+**Prep:** trained stealer with **Thief Skills**, stocked Hands, healer, current damage gear and the saved Arcadia progress. The sources' reference is around **40M stats** for the stealer, not a guaranteed steal chance.
 
 :::threats
 - The boss's stats/equipment depend on the item and current difficulty. High level alone does not ensure a successful theft.
@@ -60,7 +60,10 @@ Done when: you reach the first available **Item God 2** encounter with Carnage A
 2. Protect/heal the stealer and use any existing **HIT buff** or **SPD debuff** your units actually know to improve the attempt. Move within **five panels** for Bandit's Hand (or the range shown on another Hand).
 3. Choose **Item → Hand → Trapezohedron**. Repeat unsuccessful steals during the same battle while keeping the boss alive; do not reset for luck.
 4. After the item is stolen, defeat the boss and remaining enemies with concentrated skills. Leave through **Innocent Town** or **Gency**, then save the acquired item at base.
-5. Under CD5E, inspect the actual treasure stats before equipping it. Retain it for collection/item targets and keep stronger role equipment in use.
+:::
+
+:::variant{when="mod:classic-enhanced"}
+Inspect the Trapezohedron's actual stats before equipping it. Keep it for collection and item targets, and keep stronger role equipment in use.
 :::
 
 If the fight is genuinely lost, follow [lost-battle recovery](hb:21-saves-and-retries#after-a-lost-battle), improve the team/supplies and retry normally. A failed steal alone is not a lost battle.

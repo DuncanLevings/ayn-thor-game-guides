@@ -48,7 +48,7 @@ Done when: Violent Challenger is turned in and its 4M-HL reward collected.
 5. Turn in **Beautiful Assassin** for **4,000,000 HL**. Save in your main slot.
 :::
 
-With either mod, inspect enemy Evilities rather than assuming every vanilla effect is unchanged. Neither plan needs Land Decimator, an Overload or Afternoon Tea.
+Neither plan needs Land Decimator, an Overload or Afternoon Tea.
 
 Done when: Beautiful Assassin is turned in and its 4M-HL reward collected.
 ::::

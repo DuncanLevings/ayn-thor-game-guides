@@ -10,6 +10,7 @@ import {
   type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock,
 } from '../../app/src/content-types.ts';
 import { parseWhen, modsInWhen } from '../../app/src/lib/when.ts';
+import { modMentionChecker } from './mod-mentions.ts';
 import { parseMarkdown, renderNodes, renderInline, slugify, toString, HELP_TIERS, type RenderContext } from './markdown.ts';
 
 export const ROOT = path.resolve(import.meta.dirname, '../..');
@@ -101,6 +102,7 @@ export function compilePack(dir: string): CompiledPack {
     modIds.add(m.id);
     if (m.thorCompat && !COMPAT.includes(m.thorCompat)) errors.push(`${P('game.json')}: mod ${m.id} thorCompat invalid`);
   }
+  const modMentions = modMentionChecker(mods, errors);
   const allWhens: { when: string; where: string }[] = [];
   const checkWhen = (when: unknown, where: string) => {
     if (when === undefined || when === null || when === '') return undefined;
@@ -131,6 +133,9 @@ export function compilePack(dir: string): CompiledPack {
     if (g.permadeath?.enabled && !fm.deathRisk) errors.push(`${where}: permadeath game — deathRisk required`);
 
     const tree = parseMarkdown(body);
+    const fmWhen = fm.when ? [String(fm.when)] : [];
+    for (const k of ['title', 'spoilerTitle', 'summary', 'recommendedLevel']) modMentions.text(fm[k] as string | undefined, fmWhen, `${where} ${k}`);
+    modMentions.tree(tree, fmWhen, where);
     const ctx = newCtx(gameId, where, pid, errors);
     allRefs.push({ ctx, file: where });
     const intro: RootContent[] = [];
@@ -191,7 +196,7 @@ export function compilePack(dir: string): CompiledPack {
         est: a.est, missable: a.missable, grants: a.grants, ifSkipped: a.ifSkipped,
         affects: list(a.affects), requires: list(a.requires), learn: list(a.learn),
         achievement: list(a.achievement), collects: list(a.collects),
-        verify: a.verify, when: checkWhen(a.when, sw), risk: a.risk, deprecated: a.deprecated,
+        verify: a.verify, verifyWhen: checkWhen(a.verifyWhen, sw), when: checkWhen(a.when, sw), risk: a.risk, deprecated: a.deprecated,
       };
       if (s.kind === 'grind') {
         if (!s.est) errors.push(`${sw}: grind needs est=`);
@@ -239,6 +244,9 @@ export function compilePack(dir: string): CompiledPack {
     if (fm.id !== hid) errors.push(`${where}: frontmatter id "${fm.id}" must equal "${hid}"`);
     if (!fm.title) errors.push(`${where}: frontmatter title required`);
     const tree = parseMarkdown(body);
+    const hbWhen = fm.when ? [String(fm.when)] : [];
+    for (const k of ['title', 'summary']) modMentions.text(fm[k] as string | undefined, hbWhen, `${where} ${k}`);
+    modMentions.tree(tree, hbWhen, where);
     const ctx = newCtx(gameId, where, `hb-${hid}`, errors);
     allRefs.push({ ctx, file: where });
     const headings = tree.children

@@ -62,7 +62,7 @@ Done when: Sludge and Undead can be created at the Recruiter.
 ### Clear 3-1 Poison Beach
 3 Mischiefs, 4 Alraunes, 5 Catsabers (Lv 10). Zeroken (Lv 10) is a neutral and isn't yours to protect. Most of the map is a **poison sea** that hurts anyone standing in it.
 
-1. Optional but useful: at the **Skill Shop**, have your frontline units learn the common Evility **Poison Vaccine** (200 Mana each, 50 under Overlord Edition; 1 Evility slot) and equip it. It blocks poison entirely.
+1. Optional but useful: at the **Skill Shop**, have your frontline units learn the common Evility **Poison Vaccine** (1 Evility slot; pay the displayed Mana) and equip it. It blocks poison entirely.
 2. Beat the two Catsabers near the Base Panel first.
 3. Lure the Alraunes out one or two at a time instead of walking into the group.
 4. Let Zeroken soak hits while you clean up.

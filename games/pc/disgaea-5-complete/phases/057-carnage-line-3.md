@@ -53,7 +53,7 @@ Done when: C. Toto Bunny is turned in and the Toto Bunny Castle quest is accepte
 
 ::::step{#057-carnage-line-3-castle kind=boss priority=required est=25m learn="hb:07-evilities" verify="Sources agree Evade Danger handles the Prinny blasts, but CD5E's acquisition tier and live immunity aren't tested. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Clear C. Toto Bunny Castle with blast protection
-**Prep:** before entry, equip **Evade Danger** on **every unit you will deploy**. In vanilla/Overlord, learn it from **Thief rank 4** at the **Skill Shop** (**1,000 Mana, 2 slots**). A trained learner can make **Transfer Evility** scrolls in Demon Chara World for others. Put **Heavy Stance** on frontline units that must avoid lifting: **Dark Knight rank 5**, **2,500 Mana, 4 slots**. Heal and save, then enter **Carnage Guide → Toto Bunny Castle → Carnage Stage**. Keep unprotected units inside the base.
+**Prep:** before entry, equip **Evade Danger** on **every unit you will deploy**. A trained learner can make **Transfer Evility** scrolls in Demon Chara World for others. Put **Heavy Stance** on frontline units that must avoid lifting. Heal and save, then enter **Carnage Guide → Toto Bunny Castle → Carnage Stage**. Keep unprotected units inside the base.
 
 :::threats
 - **Chimera boss**, **eleven Wrestlers and eleven Prinnies**, five Sea Angels, two Maids, two Pirates and a Thief.
@@ -66,15 +66,19 @@ Done when: C. Toto Bunny is turned in and the Toto Bunny Castle quest is accepte
 2. Close on **Maids/Pirates** with protected attackers rather than exchanging distant fire indefinitely. Use **Heavy Stance** on units that must remain active near Wrestlers; remember that your allies also cannot lift those units.
 3. Use ranged attacks against high-platform **Wrestlers** and bring down the **Sea Angels** while keeping water-vulnerable supports away from their overlapping reach.
 4. Cure ailments before approaching the **Chimera**. Focus strong skills on it with protected supports supplying buffs/heals.
-5. If the protection does not function as expected under a mod, do not deploy additional vulnerable units. After a genuine loss, recover normally, record the effect and defer this required map until the observed protection/gear setup is safe.
+5. If the protection doesn't work as expected, don't deploy more vulnerable units. After a genuine loss, recover normally, record the effect and defer this required map until the observed protection/gear setup is safe.
 6. Turn in the Castle quest, accept **C. F. de Gaulle**, heal and save.
+:::
+
+:::variant{when="!mod:classic-enhanced"}
+Learn **Evade Danger** from **Thief rank 4** at the **Skill Shop** (**1,000 Mana, 2 slots**), and **Heavy Stance** from **Dark Knight rank 5** (**2,500 Mana, 4 slots**).
 :::
 
 :::variant{when="mod:classic-enhanced"}
 **Evade Danger uses 1 slot**, but the saved author notes do not specify its Chara World tier. Learn it through actual available offerings or transfer it from a unit that already knows it; keep this map Later until the planned deployed units are protected. **Heavy Stance is an Overlord Chara World option, 2 slots**, with its stat bonus reduced to 10. Do not use unavailable Curry or vanilla shop assumptions to bypass this setup.
 :::
 
-Done when: the Castle quest is turned in and C. F. de Gaulle is accepted, with the successful active-mod protection setup recorded.
+Done when: the Castle quest is turned in and C. F. de Gaulle is accepted, with the protection setup that worked noted.
 ::::
 
 ::::step{#057-carnage-line-3-fortress kind=boss priority=required est=20m}
@@ -95,7 +99,7 @@ Done when: the Castle quest is turned in and C. F. de Gaulle is accepted, with t
 5. After a lost fight, recover normally and adjust gear/protection/stars. On victory, turn in **C. F. de Gaulle**, confirm **C. Flowerful** is available, and save.
 :::
 
-Inspect actual modded Evilities rather than assuming every vanilla threat survives unchanged. These plans require no Land Decimator, Overload or Afternoon Tea; use the appropriate ordinary-turn CD5E support rotation.
+These plans need no Land Decimator, Overload or Afternoon Tea.
 
 Done when: C. F. de Gaulle is turned in and C. Flowerful is available.
 ::::
