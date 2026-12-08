@@ -6,7 +6,7 @@
   "platform": "pc",
   "edition": "Steam, includes all DLC",
   "status": "in-progress",
-  "writtenThrough": "145-weapon-5-cd5e-4",
+  "writtenThrough": "146-trapezohedron-8",
   "goal": "full-100",
   "thor": {
     "runsVia": "GameNative (Windows layer with Steam)",
