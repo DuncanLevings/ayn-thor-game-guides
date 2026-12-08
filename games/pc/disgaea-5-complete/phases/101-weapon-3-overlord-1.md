@@ -2,13 +2,21 @@
 id: 101-weapon-3-overlord-1
 title: "Weapons, attacker 3: Overlord extra 1"
 spoilerTitle: "Weapons, attacker 3: Overlord extra 1"
-summary: "Attacker 3's weapon: catch-up round 1 (Land Decimator misses)."
+summary: "Attacker 3's weapon: catch-up round 1 (only if still short)."
 est: 80m
 when: "mod:overlord-v3"
 ---
 
-Overlord caps Land Decimator at 75% accuracy, so about 1/0.75 = 1.33× the vanilla time: 7 extra rounds over the 5 weapons (extrapolated).
+A buffer round for attacker 3's weapon. The route added it because Overlord caps Land Decimator at 75% accuracy, but that cap is *higher* than the base game's 50%, so Overlord clears shouldn't be slower. Use it only if attacker 3's weapon is still short of its target; otherwise mark it done and move on.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+:::step{#101-weapon-3-overlord-1-grind kind=grind priority=required est=80m learn="hb:10-item-world#kill-bonus-and-training-bonus"}
+### Finish anything still short
+1. Check attacker 3's weapon: **item level**, **Kill Bonus** and **rarity**.
+2. Work on what's missing, in this order:
+   - **Levels**: the [floor loop](step:066-weapon-1-level) with Item Enhance Route.
+   - **Kill Bonus**: clear floors on high stars with extra enemies ([Kill Bonus method](step:070-weapon-4-kill-bonus)).
+   - **Rarity**: the Diver −10 boss loop at 0★ ([rarity method](step:070-weapon-4-rarity)).
+3. Bank progress through Innocent Town or a Gency Exit, and save in your main slot between runs.
 
-- Attacker 3's weapon: catch-up round 1 (Land Decimator misses) — grind / required — verify (extrapolated)
+Done when: attacker 3's weapon is at the soft cap: **item level 500, Kill Bonus 400, rarity 100**, or was already.
+:::
