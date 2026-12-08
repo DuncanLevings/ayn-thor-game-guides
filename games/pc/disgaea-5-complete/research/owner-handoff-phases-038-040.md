@@ -82,3 +82,6 @@ Written Geo Blast acquisition/scroll transfer, Alchemy Eclair/Gency loop, full f
 
 ## Continuation — phase052
 Written CarnageSoup/Arcadia search, item80-before-floor100 condition, theft with stocked Hands and same-battle retries, and CD5E collection-versus-gear distinction. Equipment handbook filled. Next053. No blocked external source. Unknown: CD5E lacks EryngiFluid; saved library has no equally fast Soup substitute or measured alternative Arcadia search, so Eclair/high-rank loot search is explicitly flagged and never promised as fastest. No invented CD5E all-stat replacement. Acquisition timing/steal readiness remain setup-dependent. Future CD5E item phases must not assume vanillaTrapezohedron stats.
+
+## Continuation — phase053
+Written Carnage Icic-Hell/DragonFang/Sandcano/DarkTestament, ailment/counter priorities and sequential turn-ins. Next054. No source blocker. Confirm selected-star/mod readiness and time;75m is a budget. DragonFang Bastet source prose is inconsistent about proximity, so no exact counter trigger is asserted; use ranged avoidance and inspect effect. CD5E does not assume vanilla CharmVaccine shop availability or40M stats. No OneTimeBonuses in these maps.

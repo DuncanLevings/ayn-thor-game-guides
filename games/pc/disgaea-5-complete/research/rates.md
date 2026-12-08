@@ -85,3 +85,5 @@ Phase050:60m budget10m setup/50m farming. Existing20–60m prepared five-unit re
 Phase051:90m session budget10m supplies/50m mastery/30m final growth (CD5E Eclipse purchase extra5m plus unmeasured Mana farming). Prepared reports20–45m per unit mean full five-unit completion needs multiple sessions. Squad5MEXP setup and CD5E fallback have no matching measured rate; verifies retained.
 
 Phase052:90m search/prep20m+Arcadia45m+theft25m allocation. No guaranteedArcadia drop/time; no measuredCD5E replacementSoup route. All affected steps retainverify. Save and resume ordinary progress without rerolling items.
+
+Phase053:75m budget15/20/20/20 across four Carnage stages. No matching measured first-clear rate in D70/MVG/GG; active-mod readiness/protection verifies retained.
