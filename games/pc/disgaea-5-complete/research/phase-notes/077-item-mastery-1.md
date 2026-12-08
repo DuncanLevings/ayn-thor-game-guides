@@ -1,0 +1,3 @@
+# Phase research pass — 077-item-mastery-1 (2026-12-07)
+
+Read S22 §1.2 (25 Mystery Rooms; Pie Master Bar: talk to Fight Mistress for a Pie, Witch ×6 starts fight, second Pie by theft; don't hit Mil), D70 p05 Legendary Weapon room (inside same-category item; mastery 100 per D70, 40 per S22 v1.60/GG — moot, collector has 100 everywhere; any controlled unit) and Pie Bar, S11e (Ambusher on Pie), GG trophy roadmap (Item Polisher = level 500, Epic via TB, Legend via Explorer + Mystery Room Route), S22 Explorer +20% (5 = guaranteed room). Item Polisher/Museum already earned by attacker 1's weapon (069/070). Verify: room search time. No blocker.

@@ -294,3 +294,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Real time per 150 item levels at the chosen stars, per mod (CD5E Wormhole especially).
 - **Tried**: SpeedBump per-floor levels and 3–8 h per Carnage item; GG routine. No per-round timing.
 - **Blocked**: none. Record floors cleared, stars, levels gained, time; the first CD5E round sets the real CD5E factor.
+
+### 077-item-mastery-1-legendary / pie
+- **Question**: How many room floors until the Legendary Weapon room and the Pie Master Bar appear?
+- **Tried**: S22 §1.2 room list (25 rooms), Explorer +20% each, D70 p05 rooms, GG/S41 trophy notes. Mastery requirement disputed (40 vs 100) but the collector has 100 in all types, so it doesn't matter.
+- **Blocked**: none. Record floors and time per room found.
