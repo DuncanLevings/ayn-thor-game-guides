@@ -20,7 +20,7 @@ export function EntryCard({ m, prog, def, entry }: { m: GameManifest; prog: Game
   return (
     <div class="entry-card">
       <h2 class="entry-name">{e.name}</h2>
-      {varied && <p class="entry-variant">Adjusted for {modLabel(m, varied)}</p>}
+      {varied && <p class="entry-variant">Adjusted for {modLabel(m, varied, prog.activeMods) ?? 'vanilla'}</p>}
       {e.tags?.length ? <div class="tags">{e.tags.map((t) => <span key={t} class="tag">{t}</span>)}</div> : null}
       <dl class="fields">
         {def.fields.map((f) => {

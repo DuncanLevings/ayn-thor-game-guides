@@ -8,10 +8,10 @@ const KIND_LABEL: Record<StepMeta['kind'], string> = {
   recruit: 'Recruit', unlock: 'Unlock', achievement: 'Achievement', info: 'Info',
 };
 
-export function modLabel(m: GameManifest, when?: string): string | null {
-  const names = [...(when ?? '').matchAll(/mod:([a-z0-9-]+)/g)].map((x) => m.mods.find((d) => d.id === x[1])?.name ?? x[1]);
-  if (!names.length) return null;
-  return (when?.startsWith('!') ? 'No ' : '') + names.join(' + ');
+/** Names of the active mods a `when` condition mentions. An inactive mod's name is never shown. */
+export function modLabel(m: GameManifest, when: string | undefined, mods: readonly string[]): string | null {
+  const names = m.mods.filter((d) => mods.includes(d.id) && (when ?? '').includes(`mod:${d.id}`)).map((d) => d.name);
+  return names.length ? names.join(' + ') : null;
 }
 
 /** Icon-only status badge. The meaning lives in the help legend and the accessible label. */
@@ -20,7 +20,7 @@ function IconBadge({ cls, icon, label }: { cls: string; icon: string; label: str
 }
 
 export function Badges({ m, s, status, mods }: { m: GameManifest; s: StepMeta; status?: string; mods: readonly string[] }) {
-  const mod = modLabel(m, s.when);
+  const mod = modLabel(m, s.when, mods);
   return (
     <span class="badges">
       {status === 'skipped' && <span class="badge b-skipped">Skipped</span>}

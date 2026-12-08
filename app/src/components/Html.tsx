@@ -3,6 +3,7 @@
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { GameManifest } from '../content-types';
 import { evalWhen } from '../lib/when';
+import { modLabel } from './Badges';
 import { revealSpoilers, settings, type GameProgress, type HelpLevel } from '../lib/store';
 import { navigate } from '../lib/router';
 import { openSheet, online, haptic } from '../lib/ui';
@@ -29,8 +30,9 @@ export function Html({ html, m, prog, class: cls, inline }: Props) {
     el.querySelectorAll<HTMLElement>('.variant').forEach((v) => {
       const when = v.dataset.when ?? '';
       v.hidden = !evalWhen(when, prog.activeMods);
-      const names = [...when.matchAll(/mod:([a-z0-9-]+)/g)].map((x) => m.mods.find((d) => d.id === x[1])?.name ?? x[1]);
-      v.dataset.label = names.length ? (when.startsWith('!') ? `Without ${names.join(', ')}` : names.join(' + ')) : 'Vanilla';
+      // Only active mods are named; a box that applies because a mod is off names your current setup instead.
+      const current = m.mods.filter((d) => prog.activeMods.includes(d.id)).map((d) => d.name).join(' + ');
+      v.dataset.label = modLabel(m, when, prog.activeMods) ?? (current || 'Vanilla');
     });
     el.querySelectorAll<HTMLElement>('.skipnote').forEach((n) => {
       n.hidden = prog.steps[n.dataset.of ?? '']?.status !== 'skipped';
