@@ -36,3 +36,6 @@ Existing parked checks, retained for incidental play confirmation:
 Future-phase research watch: Super Overlord Chara World's earliest unlock conflicts between sources. This does not affect phase 040, which needs Overlord only. Reconcile when writing its later phase, using the existing source library and flag database if necessary.
 
 Resolved disagreements do not need owner decisions: physical captures avoid surrender-credit uncertainty; low item level avoids relying on the disputed scope of Item God 2's level-80 spawn rule. No new accepted-gap checkpoint is required.
+
+## Continuation — phase 041
+Initial commits pushed through 2a98dbd at the owner's request. Subsequent phase commits remain local. Phase 041 written: Rank 35 discovery key, Index reward chain, cumulative 100 discoveries and population 100. Next phase 042. No blocking research gap. New confirmation: expedition elapsed time/battle count to Rank 35 and 100 discoveries by mod/team; library establishes methods but no matching rate. Research can overlap later phases; 75m is a budget.

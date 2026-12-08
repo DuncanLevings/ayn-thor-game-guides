@@ -1,0 +1,5 @@
+# Phase research pass — 041 (2026-12-07)
+
+Library only: RF section 8.30 (green/black/gold worlds), Master Researcher and Index quest entries; GG services, Carnage unlock and trophy entries; existing quests.md and handbook 17; Wiki Innocents reward rows. Read relevant sections in full. RF and GG independently establish discovery through battle-driven expeditions and Rank 35 key. GG trophy notes and MVG trophy section establish cumulative 100 discoveries, page-9 record and 99-list limit; existing handbook agrees. Index thresholds/rewards settled in quests.md from decoded data [S30 A05], independently corroborated by Wiki Innocents. Citizens need no interrogation (MVG trophies/GG).
+
+No documented mod change to these objectives. No Overloads, Land Decimator, curry meal or altered stat caps are needed. No guaranteed world-name sequence or per-battle rank increase is invented. Preserve gold worlds for future gear and free expendable list entries instead. No sourced discovery timing; 75m is a budget and research can overlap subsequent phases. No blocked source or relay. Record remaining timing gaps in the shared handoff.

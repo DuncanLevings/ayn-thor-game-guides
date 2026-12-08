@@ -179,3 +179,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: First-chain board-clear times and Overlord combat readiness for the owner's trained attacker, by mod setup?
 - **Tried**: RF section 6.00 and task entries, D70 p03/p11, MVG p03/p05, all three GG Chara World pages, rates.md and mod notes. No matching first-clear timing or exact team calibration. Existing aptitude-grind timings describe a different task.
 - **Blocked**: none. Note entry costs, modes already unlocked, unit/gear/mod, failed runs and elapsed time. Super Overlord's disputed earliest unlock is not required for this key.
+
+### 041-carnage-key-research-key / 041-carnage-key-research-hundred
+- **Question**: Expedition time and battle count to Rank 35 and 100 discoveries on the owner's setup?
+- **Tried**: RF 8.30 and quests, GG services/Carnage/trophies, existing research rates and mod notes. Methods established, no matching rate.
+- **Blocked**: none. Record researcher levels, selected world ranks, mod, battle count and elapsed time. Continue expeditions alongside the route.
