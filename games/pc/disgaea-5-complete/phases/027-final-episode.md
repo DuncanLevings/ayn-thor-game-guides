@@ -85,7 +85,7 @@ Done when: 16-2 is cleared. Its One Time Bonus is an **Iron Man Medal** (Legenda
 
 ::::step{#027-final-episode-map-16-3 kind=boss priority=required est=15m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw,hb:15-curry"}
 ### Clear 16-3 Destroyer's Beckon
-**Prep:** a healing (regenerating) curry helps on this long map. Bring a thrower (Wrestler, or a unit with high lift range) and one unit wearing as many **Shoes** as you can spare. Heal and save.
+**Prep:** a **Beef** menu curry (3% HP back each turn) helps on this long map; leave your homemade curry aging. Bring a thrower (Wrestler, or a unit with high lift range) and one unit wearing as many **Shoes** as you can spare. Heal and save.
 
 :::threats
 - At 0★: :spoiler[Majorita, back as a Corpse (Lv 110, about 31,000 HP)] and **14 Corpses** (Pirates, Twin Dragons, Sages and Dark Knights, Lv 108).
