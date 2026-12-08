@@ -264,3 +264,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Active-mod readiness/times; CD5E EvadeDanger acquisition tier and observed blast immunity?
 - **Tried**: D70 p03 complete rosters/chain, MVG p04 and GG map sections, D70/RF detailedEvility entries, directlocalCD5Echangelog. EvadeDanger retained1slot but no tier; HeavyStance tier3/2slots/value10 confirmed. No controlled live-mod blast test.
 - **Blocked**: none. Record learnedtier, deployedprotection and observedimmunity; deferCastle until safe, retainrequiredclear. Timing75m budget excludes unmeasured acquisition.
+
+### 058-unique-innocents-1-farm
+- **Question**: Live OverlordKing unlock frequency, CD5E applicable pool and carrier farming time?
+- **Tried**: full SpeedBump3.3, GG unique introduction/list, Wiki unique mechanics, RFAlchemy and mod-author notes. Method/count for vanilla settled; no exact mod runtime yield/time. Author Caregiver removal is qualified in the changelog.
+- **Blocked**: none. Record one carrier's actual options, boss floors/kills, King awards, mod and elapsedtime. ExpectedCD5E45 excludes Caregiver; do not assume the draft2xfactor is measured.

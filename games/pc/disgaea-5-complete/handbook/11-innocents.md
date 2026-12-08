@@ -48,3 +48,17 @@ The **Innocent Farm** opens once a unit joins the **Innocent Aid Squad** (Episod
 :::variant{when="mod:classic-enhanced"}
 CD5E changes which Innocents roll where: weapons and armour get almost only status Innocents, Professionals move to glasses, belts and orbs, and treasures carry the Statisticians and other specials. Resistance and status Innocents cap at 50.
 :::
+
+### Unlock pool versus active effect
+
+Killing an Item God adds an option to that **item's** available Unique Innocent pool. Use **Item Assembly** to select or change the active effect; only one is active per item. An unlock is kept even if ordinary Innocent slots were full. Unique effects cannot be moved between items, and duplicate copies of an identical effect do not stack.
+
+Choose a carrier you intend to keep. Axel Gear and rank 40 Nether Research weapons are documented exceptions to the normal Item God pool. The normal pool has 46 options; the five fixed-source specials belong to separate equipment. Boss-floor farming works at 0 stars. **Boss Floor Forever + Diver-10** supports travelling between new Item God encounters; repeating one already-defeated boss through exits is not the method.
+
+:::variant{when="mod:overlord-v3"}
+Item Kings can also award ordinary unique options. Check actual unlocks rather than assuming a fixed number of King kills or a guaranteed 90-minute completion.
+:::
+
+:::variant{when="mod:classic-enhanced"}
+Caregiver is removed according to the author's notes, leaving an expected 45 applicable ordinary options; confirm the actual live selection. Keep this separate from **Licensed Caregiver**, the retained common Evility used for group items. Choose a useful role item for the pool rather than assuming treasures retain their vanilla stats.
+:::

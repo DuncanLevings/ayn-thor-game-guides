@@ -95,3 +95,5 @@ Phase055:90m budget10setup/60collector/10rewards/10ownweapons.5–10m/type repor
 Phase056:75m allocation20m slots/20m learning/10m CD5Ebuff/15m optionalAlchemy/10m test. No measuredfullsetup rate acrossmods; Overturefinishers, Mana and randomCWofferings may require multiple sessions. Verify retained.
 
 Phase057:75m battlebudget15Scorching/15TotoBunny/25Castle/20Fortress. No matching measuredfirstclear rate. EvadeDanger/HeavyStance acquisition and scrolls can need additional sessions; verifies retained acrossmods.
+
+Phase058:90m session allocation10m setup/80m boss loop (Overlordaudit5m extra when needed). Vanilla23first/46final, CD5E12/24/36/expected45 and Overlord46 are routecheckpoints, not rates. Existing2–3h remainingpool report assumes preparedcarrier; modKings/livepool rates unmeasured.

@@ -1,7 +1,7 @@
 # Owner handoff — continuing Disgaea 5 Complete
 
 ## Current state
-Written through **057-carnage-line-3**. Next: **058-unique-innocents-1**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
+Written through **058-unique-innocents-1**. Next: **059-unique-innocents-2**. Each completed phase has a local commit; new commits after the requested push remain unpushed. Earlier checkpoints below are history, including the resolved difficulty conflict. Current policy is flexible difficulty for efficiency and challenge. Ongoing confirmations are indexed in **to-confirm.md**; new phase-specific findings are appended below.
 
 ## Original 038–040 checkpoint (2026-12-07)
 
@@ -102,3 +102,6 @@ Written teamUnique slots/directkill supportfinishers, passives/role skills, opti
 
 ## Continuation — phase057
 Written Carnage stages9–12 with protection requirements for thrownPrinnies, questabbreviations and nextFlowerful handoff. Next058. No external source blocker. CD5E EvadeDanger acquisition tier remains unspecified in authornotes (cost1slot); Castle can stayLater until protected, without relying on disabledCurry. HeavyStance tier3/2slots/+10 confirmed directly; vanillaDarkKnight rank5/2500Mana, EvadeDangerThief rank4/1000Mana. Confirm actualmod immunity/readiness and firstclear time. Allfour maps remain required; none hasOneTimeBonus.
+
+## Continuation — phase058
+Written eligible-carrier choice, BossFloorForever/Diver10/Gency loop, per-item records and Overlord full-pool audit. Next059. Checkpoints now explicit: vanilla23→46; CD5E12→24→36→expected45; Overlord46 with Kings also eligible. Milestones are pacing choices, not sourced rates. No partial-round credit for all46: full Overlord audit maps its pool; later vanilla/CD5E audits will map theirs. No source blocker. Confirm active-mod King yields/live pool(Caregiver removal), carrier eligibility and elapsedtime. No fixed90-minute promise, no duplicated-boss exit loop, no transfer between carriers.
