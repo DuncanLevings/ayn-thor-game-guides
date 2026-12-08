@@ -149,3 +149,5 @@ Phase045: existing D70/MVG/GG arc sections and local official Overlord V3 custom
 Phase050 audit: MVG p03 mastery/extract/MT4 paragraphs, GG What's Next, RF10.40–10.42, Wiki extracts and existing S23 rates. Moved051 before050 to honor sourced preparation; no settled source refetched.
 
 Phase051 audit: RF My Technique/Alchemy/class-EXP boosts/EliteFour, GG What's Next, MVG p03 mastery paragraph and Wiki WorkshopIntern; mod-author notes for CD5E removals/EclipsePower. No source refetch; class-proficiency pilot explicitly distinguishes removed ordinary symbolEXP from unsettled proficiency behavior.
+
+- [S79] PC-compatible weapon mastery discussion, https://www.reddit.com/r/Disgaea/comments/1n1bd8f/whats_the_best_way_to_level_up_skills_and_weapons/ (August2025; visible main comments read2026-12-07, removed/collapsed replies not captured). OhGodShana describes both allies Forced Counter+Softening Aura, repeat normalMT5, Instructor1900 and mastery slider. Used for055. Captured once in local source library; no timing/mod test supplied.

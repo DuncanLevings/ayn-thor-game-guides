@@ -249,3 +249,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Remaining support-role mastery time, and actual imported subclass entries under Overlord?
 - **Tried**: MVG ClassMaster trophy, GG support/achievement sections, author imported-recruit data, existing051 method and mod notes. No matching targeted timing or captured live subclass list. Imports remain the same carried check from051.
 - **Blocked**: none. Record actual selectable entries/ranks, current mastery and elapsed time; do not infer six-tier families from recruit names.
+
+### 055-weapon-mastery-setup / collector / attackers
+- **Question**: Exact counter/meter behavior and time on active setup; CD5E SofteningAura acquisition tier?
+- **Tried**: RF counters/quests, D70 costs, Wiki quest/Innocent tables, R06 counter-rate report; new full-visible-main PC discussion[S79]; localCD5E authorchangelog. ForcedCounter tier2/2slots, SofteningAura1slot confirmed but no explicit tier. No matching mod timer.
+- **Blocked**: none. Pilot both allyHP and masterybar, use ordinary enemy attacks if safety/passives unavailable; record learnedtier, type, Instructorvalue, CheatShop and elapsedtime. GenericGenius transitions keep ten-category collection on one character.
