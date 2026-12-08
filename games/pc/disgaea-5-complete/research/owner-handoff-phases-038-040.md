@@ -1,0 +1,38 @@
+# Owner handoff — phases 038–040 (2026-12-07)
+
+Written through **040-carnage-key-chara-world**, with a separate local commit for each phase. Existing follow-up corrections were committed separately before phase 038. Nothing pushed. Next phase: **041-carnage-key-research** (Rank 35 Netherworld discovery).
+
+## Completed
+
+- 038: capture quest chain, Bouquet/Megaphone and their unique Innocents, 100 physical captures for Capture Master, squad feeding and a short skippable extract batch. Corrected handbook CD5E extracted cap from 2.5M to 2M to match the captured author data.
+- 039: accept God of an Item first; take a fresh low-rank item to floor 100 while keeping item level below 80; kill the ordinary Item God and collect the 2.5M-HL quest reward. Beautiful Assassin is deferred to the planned special battles.
+- 040: explicit Demon → Demon Lord → Overlord prerequisite handling if phase 012 was skipped; clear Overlord and collect Chara World Victory's 2.5M HL. Only Victors Wanted is deferred to the planned special battles.
+
+All three phase passes used local research/source notes. No source fetch, blocked page, new relay request or route-order change was needed. Content compiler and validator pass after each phase; 74 remaining coverage warnings belong to the unfinished pack. Step directives map the new capture achievement and unique Innocents through the compiler.
+
+## Consolidated unknowns and blockers
+
+**No blocker to continuing with phase 041.** The new flags are timing/setup checks, not missing quest methods. Keep the exact record in `to-confirm.md`; do not re-research parked questions.
+
+New checks:
+- **038:** elapsed time for 100 physical Capture-skill captures; time and actual stat yield for three ordinary Sandcano clears. RF's approximately 25 Megaphone prisoners per clear is a surrender yield, not an achievement capture rate. Record squad levels and mod setup. The 75m allocation is a budget.
+- **039:** first floor-100 low-rank portal-rush time, with starting floor/item level and any Divers used. The prepared five-minute Diver report does not establish this first-trip time.
+- **040:** time for missing lower-mode tasks and the Overlord run, with attacker, gear, entry Mana, mod and failed attempts. Combat readiness is not tested on the owner's setup.
+
+Existing active checks:
+- **Thor:** actual Overlord DLL-hook loading and CD5E executable operation under GameNative remain device tests.
+- **019:** 7★ Episode 11 difficulty calibration with the owner's team.
+
+Existing parked checks, retained for incidental play confirmation:
+- **017:** first separate Statistician/Manager parents acquisition time.
+- **011:** whether 5-3 Corpse Rabbits increment Still Challenging.
+- **026:** appearance of an already-claimed One Time Bonus slot.
+- **029/030:** time per 900 Statistician stack (the ×8 route multiplier is resolved).
+- **034:** Fourth Trial Lv 300→1,000 time at the specified EXP setup.
+- **005:** Give Up's Item World banking/re-entry behavior; the route uses town/Gency exits.
+- **Curry:** what starting a second homemade batch does to an uneaten aging batch; the route avoids it.
+- **Reincarnation:** stored-level bonus-point upper cap remains unknown; the curve is settled.
+
+Future-phase research watch: Super Overlord Chara World's earliest unlock conflicts between sources. This does not affect phase 040, which needs Overlord only. Reconcile when writing its later phase, using the existing source library and flag database if necessary.
+
+Resolved disagreements do not need owner decisions: physical captures avoid surrender-credit uncertainty; low item level avoids relying on the disputed scope of Item God 2's level-80 spawn rule. No new accepted-gap checkpoint is required.

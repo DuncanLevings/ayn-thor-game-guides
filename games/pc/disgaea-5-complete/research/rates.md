@@ -58,3 +58,6 @@ RF section 10.41 reports about 25 surrendered prisoners per ordinary Sandcano Sa
 
 ## Phase 039 allocation (2026-12-07)
 No matching first floor-100 portal-rush measurement in D70, MVG, RF or GG. The prepared Diver rate above cannot establish it. Keep 75m as 5m preparation, 60m traversal and 10m boss/turn-in; traversal carries verify, including unmeasured CD5E durability. Save at towns and resume the same item if the budget expires.
+
+## Phase 040 allocation (2026-12-07)
+RF and GG board rules plus D70/MVG quest chains establish up to three required clears (Demon, Demon Lord, Overlord), fewer if lower modes are already unlocked. No measured first-chain or mod-specific board-clear rate is in the library. Retain 75m as 5m prep, 25m lower-mode task handling and 45m Overlord/turn-in; verify flags identify budgets and untested team calibration. The aptitude-farming rates above are not a first-clear measurement.

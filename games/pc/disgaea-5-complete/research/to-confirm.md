@@ -174,3 +174,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: How long is the first fresh low-rank floor-100 portal rush at 0★, by mod setup?
 - **Tried**: D70 Carnage instructions, MVG Carnage opening, RF Item World routing, GG Item World Overview and rates.md. A prepared Diver-skipping report is a different setup.
 - **Blocked**: none. Record starting item/floor/level, Divers used, mod and elapsed time. The 60m traversal allocation is a budget.
+
+### 040-carnage-key-chara-world-unlock / 040-carnage-key-chara-world-victory
+- **Question**: First-chain board-clear times and Overlord combat readiness for the owner's trained attacker, by mod setup?
+- **Tried**: RF section 6.00 and task entries, D70 p03/p11, MVG p03/p05, all three GG Chara World pages, rates.md and mod notes. No matching first-clear timing or exact team calibration. Existing aptitude-grind timings describe a different task.
+- **Blocked**: none. Note entry costs, modes already unlocked, unit/gear/mod, failed runs and elapsed time. Super Overlord's disputed earliest unlock is not required for this key.
