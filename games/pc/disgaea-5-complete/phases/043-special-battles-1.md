@@ -9,7 +9,7 @@ recommendedLevel: "1500+ at 0 stars; tune difficulty to team power"
 
 Start at **0 stars** if the recent unlocks were difficult. If your team comfortably outclasses the last fight, raise Enemy Strength one notch before the next encounter. All enemy levels below describe **0 stars only**. Keep first clears challenging without grinding just to force maximum difficulty. Each map disappears after its clear.
 
-::::step{#043-special-battles-1-challenger kind=boss priority=required est=40m learn="hb:07-evilities,hb:21-saves-and-retries" verify="Saved walkthroughs establish default enemies and tactics; the 40m allocation and Lv1500 team readiness are not measured across mods. To be confirmed while playing"}
+::::step{#043-special-battles-1-challenger kind=boss priority=required est=40m learn="hb:07-evilities,hb:21-saves-and-retries" verify="Default enemies and tactics are sourced; Lv 1500 team readiness isn't tested across mods. To be confirmed while playing"}
 ### Clear Violent Challenger
 **Prep:** turn in [Bloodthirsty Den](step:042-carnage-key-final-trial-clear), then accept **Violent Challenger** at the **Quest Shop**. Heal your strongest attackers and healer, equip ailment protection available to them, and save in your main slot. Enter **Dimension Guide → Blood Parch → Violent Challenger**. Start with Lv1500+ attackers and current combat gear at 0 stars.
 
@@ -30,7 +30,7 @@ Start at **0 stars** if the recent unlocks were difficult. If your team comforta
 Done when: Violent Challenger is turned in and its 4M-HL reward collected.
 ::::
 
-::::step{#043-special-battles-1-assassin kind=boss priority=required est=50m learn="hb:17-nether-research#your-netherworld-in-battle" verify="Saved guides corroborate the roster, Knight-first approach and Jump36 platform; timing and team readiness at selected stars/mod remain unmeasured. To be confirmed while playing"}
+::::step{#043-special-battles-1-assassin kind=boss priority=required est=50m learn="hb:17-nether-research#your-netherworld-in-battle" verify="Roster, Knight-first approach and Jump 36 platform are corroborated; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
 ### Clear Beautiful Assassin
 **Prep:** turn in [God of an Item](step:039-carnage-key-item-god-kill), then accept **Beautiful Assassin** at the Quest Shop. Heal, save in your main slot, and bring a strong caster, main attackers and healer. Prefer good water resistance; give a melee attacker **Jump36+** if using it for high platforms. Enter **Dimension Guide → Icic-Hell → Beautiful Assassin**.
 

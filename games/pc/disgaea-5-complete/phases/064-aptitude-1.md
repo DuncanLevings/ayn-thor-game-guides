@@ -21,7 +21,7 @@ If **Super Overlord** is already selectable at the **Chara Worlder**, skip to st
 Done when: Super Overlord shows as a difficulty at the Chara Worlder.
 :::
 
-::::step{#064-aptitude-1-miss-evil kind=boss priority=required est=15m learn="hb:16-chara-world#later-difficulties" verify="Miss Evil's first appearance is random; how many runs it takes is unmeasured. To be confirmed while playing"}
+::::step{#064-aptitude-1-miss-evil kind=boss priority=required est=15m learn="hb:16-chara-world#later-difficulties"}
 ### Beat Miss Evil and unlock her bill
 **Prep:** attacker 1 on Super Overlord, healed, with its best gear.
 
@@ -39,7 +39,7 @@ Done when: Super Overlord shows as a difficulty at the Chara Worlder.
 Done when: attacker 1 has beaten Miss Evil three times, so its three Miss Evil slots are open, and the Challenge an Evil Person! bill is available.
 ::::
 
-::::step{#064-aptitude-1-runs kind=grind priority=required est=60m achievement=i-love-board-game-night learn="hb:16-chara-world" verify="Per-run gains come from sources; about 2 h per unit is two player reports, not a measured rate for this team or mod. To be confirmed while playing"}
+::::step{#064-aptitude-1-runs kind=grind priority=required est=60m achievement=i-love-board-game-night learn="hb:16-chara-world"}
 ### Run Super Overlord until attacker 1 reaches 300%
 Each run gives at most **+5% to every aptitude mid-run** (gains above that are wasted), plus one **bonus-room pick** at the Goal. That pick can be **+5% to one aptitude** you choose. Your first Super Overlord Goal unlocks **I Love Board Game Night!**
 

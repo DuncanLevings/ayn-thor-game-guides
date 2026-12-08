@@ -26,7 +26,7 @@ Round 2 of the aptitude queue from [round 1](step:064-aptitude-1-runs): attacker
 Done when: every attacker the queue has reached has its three Miss Evil wins.
 ::::
 
-::::step{#068-aptitude-2-runs kind=grind priority=required est=75m learn="hb:16-chara-world" verify="About 2 h per unit is two player reports, not a measured rate for this team or mod. To be confirmed while playing"}
+::::step{#068-aptitude-2-runs kind=grind priority=required est=75m learn="hb:16-chara-world"}
 ### Continue the Super Overlord aptitude runs
 1. At the **Chara Worlder**, enter the current attacker's world on **Super Overlord**.
 2. Per run: beat the **Dark Heart** (+1% all), use a **Dowsing Rod** (+2% all), take blue aptitude panels up to the run's 5% cap, reach the **Goal**.

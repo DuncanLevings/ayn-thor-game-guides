@@ -198,7 +198,7 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | `learn` | — | Comma-separated `hb:` links shown as "Read first" chips. |
 | `achievement` | — | Comma-separated achievement IDs from `coverage.json`. |
 | `collects` | — | Comma-separated collectible IDs from `coverage.json`. |
-| `verify` | — | `verify="Unsure if it's 3 or 5 clears"`. Shows an "unverified" badge and an "Unverified:" note at the top of the step. |
+| `verify` | — | `verify="Unsure if it's 3 or 5 clears"`. Shows an "unverified" badge and an "Unverified:" note at the top of the step. Never for time estimates alone. |
 | `when` | — | Mod condition (see above). |
 | `risk` | — | Permadeath games: `risk="Unit X is targeted by the ambush on turn 3"`. Shows a danger badge and a "Risk:" box at the top of the step, so don't repeat it in a `danger` callout. |
 | `deprecated` | — | See "Deprecating a step". |

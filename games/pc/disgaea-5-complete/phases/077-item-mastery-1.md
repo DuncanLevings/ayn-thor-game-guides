@@ -28,7 +28,7 @@ Done when: both achievements show as unlocked.
 Done when: five Explorers are equipped and the search item is chosen.
 :::
 
-:::step{#077-item-mastery-1-legendary kind=collect priority=required est=40m achievement=a-legend-in-this-hand learn="hb:19-mystery-rooms#the-rooms" verify="Room odds are random; time to find the Legendary Weapon room is unmeasured. To be confirmed while playing"}
+:::step{#077-item-mastery-1-legendary kind=collect priority=required est=40m achievement=a-legend-in-this-hand learn="hb:19-mystery-rooms#the-rooms"}
 ### Take a weapon from the Legendary Weapon room
 1. Enter the search weapon. At the first **Innocent Town**, set **Mystery Room Route**.
 2. Clear or skip floors. A room opens after each one. Clearing levels the item; skipping searches faster.
@@ -39,7 +39,7 @@ Done when: five Explorers are equipped and the search item is chosen.
 Done when: a Legendary Weapon room weapon is in your inventory and A Legend in This Hand has unlocked.
 :::
 
-:::step{#077-item-mastery-1-pie kind=collect priority=required est=35m collects=innocent-ambusher learn="hb:19-mystery-rooms#the-rooms" verify="Room odds are random; time to find the Pie Master Bar is unmeasured. To be confirmed while playing"}
+:::step{#077-item-mastery-1-pie kind=collect priority=required est=35m collects=innocent-ambusher learn="hb:19-mystery-rooms#the-rooms"}
 ### Take a Pie from the Pie Master Bar
 The **Pie** is a joke fist weapon that carries the unique Innocent **Ambusher**: your attacks provoke no counters.
 

@@ -2,6 +2,8 @@
 
 Facts research couldn't settle, each flagged `verify` in its step. The owner may give this list to another agent to settle before playing. See `docs/agents/research-and-sourcing.md` → Settle it before flagging it.
 
+> **Owner rule (2026-12-07):** time estimates are never flagged `verify` and aren't tracked here. Rates live in `rates.md` as budgets; only factual unknowns (mechanics, mod behaviour, readiness, device tests) belong in this file. Timing-only entries were removed.
+
 ## Open
 
 ### 019-episode-11-prep (difficulty calibration)
@@ -23,11 +25,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
 
-### 017-innocent-setup-statisticians / 017-innocent-setup-managers (timing)
-- **Question**: How long do the first two separate subdued parents of each type take at this story point, for each mod setup?
-- **Tried**: [S57] dedicated Innocent guides, RenamonFOX farming notes, Wiki farm rules, existing rates.md/[S25] late-game reports, and the author mod notes [S6][S18]. Follow-up research [S78] found no matching first-pair measurement for vanilla, Overlord V3 or CD5E. Search blocks are explicitly budgets (25m and 20m), not expected yields.
-- **Blocked**: none. Record elapsed time, the four parent values, active mod setup, Hunter Team squad level and carrier route; save unfinished searches for later and continue the story.
-
 ### 011-episode-6-sea-angel (Corpses for Still Challenging)
 - **Question**: Do the two Corpses on 5-3 count as Rabbits for the random quest "Still Challenging" (defeat 2 Rabbits)?
 - **Tried**: Draken70 lists them as "Rabbit Corpse"; godzillahomer's roster gives their class as Corpse Rabbit, a separate class from the Rabbit (Pvt. Rabbit) [S73]. Follow-up searches [S78] found no observed counter test or documented quest-target matching rule. MasterVG782's "Corpse (Rabbit)" roster label does not establish whether the quest counts them.
@@ -37,18 +34,6 @@ Low priority: the owner parked these. They won't be chased by research or relay;
 - **Question**: How does the Bonus List's top slot look once a map's One Time Bonus has been claimed?
 - **Tried**: settled the rest [S73]: an unclaimed bonus stays on offer for every replay (RenamonFOX 1-1 notes; MasterVG782 trophy guide), about 80 story maps have one (Draken70 stage list), Fillers raise the gauge. Follow-up English and Japanese searches [S78] found no description of the claimed state. A blank slot, replacement reward or check mark remains unconfirmed.
 - **Blocked**: none. Test: open the Bonus List on a map whose bonus you already took and note what the top slot shows.
-
-### 029-statisticians-1-multiply / 030-statisticians-2-supports (rate only)
-- **Question**: How long does one 900 stack take with this setup, for each mod branch?
-- **Tried**: [S25] gives a few hours for several stacks, without enough initial conditions to derive one stack's rate. The follow-up searches [S78] add no matching measurement. The multiplier is resolved below: ×4 with the maxed squad alone, ×8 on Innocent Route.
-- **Blocked**: none. Time one stack, recording initial parents, squad level, route and mod setup.
-
-### 034-levels-1000-mt (rate)
-- **Question**: How long do the Fourth Trial Bears take from Lv 300 to Lv 1,000 with 900 Statisticians and rising stars?
-- **Tried**: rates.md, Gamer Guides post-game prep [S74], Draken70 [S19], and follow-up timing searches [S78]. The existing 1–3 h estimate derives from a different Lv 1,000→9,600 report; it is not a measured Lv 300→1,000 rate. New MT4-or-MT5 and Soda-method reports have different or incomplete setups and cannot establish this timing.
-- **Blocked**: none. Time one session and record the active mod setup, Cheat Shop EXP allocation, star settings used and number of clears.
-
-Follow-up pass (2026-12-07): targeted searches found no exact early-parent, quest-counter, claimed-slot or Fourth Trial timing evidence. See [the seven-check report](follow-up-checks-2026-12-07.md) for searches, rejected timing comparisons and sources. The parked checks above retain their gameplay notes for incidental confirmation; no blocked sources remain from this pass.
 
 ### 005-item-world-intro-gate-key
 - **Question**: After several cleared floors, does Give Up keep the run's item levels? Where does re-entry start after a Give Up or a wipe? (Innocent Town and Mr. Gency Exit keep progress; a wipe rolls back to before the visit: settled [S42].)
@@ -163,27 +148,12 @@ Kunoichi, Sorcerer and Celestial Hostess are claimed in the Special Content Shop
 ### 001-episode-1-cd5e-shop — 2026-12-06
 The six CD5E characters are free and listed by name in the Special Content Shop (SPC_Shop.dat: Pure Flonne, Tyrant Valvatorez, "Rozalin?", Awakened Killia, Awakened Usalia, Pricurry), replacing six Prinnys; three Helper Prinnys remain. Sources: CD5E changelog ("replaced Prinnys") and the CD5E SPC_Shop.dat. (Corrected 2026-12-06: an earlier read of the older DLC_ShopDataBase.dat suggested Prinny labels.)
 
-## Phase 038 timing checks (2026-12-07)
-
-### 038-extracts-1-hundred / 038-extracts-1-farm
-- **Question**: Time to 100 physical captures, then time and stat yield for three ordinary Sandcano farm clears, for each active mod setup?
-- **Tried**: RF squads, capture quests and 10.41; D70 quests and challenge roster; GG challenges/trophy notes; MasterVG782 trophy notes; Wiki squads/Innocents; existing rates and mod author notes. The matching yield report is about 25 Megaphone prisoners per clear, without a time or extracted-stat total.
-- **Blocked**: none. Record capture-skill successes separately from surrenders, squad levels, elapsed time, mod and extract values. Achievement routing uses physical captures, so surrender-credit disagreement does not block progress.
-
-### 039-carnage-key-item-god-floors (timing)
-- **Question**: How long is the first fresh low-rank floor-100 portal rush at 0★, by mod setup?
-- **Tried**: D70 Carnage instructions, MVG Carnage opening, RF Item World routing, GG Item World Overview and rates.md. A prepared Diver-skipping report is a different setup.
-- **Blocked**: none. Record starting item/floor/level, Divers used, mod and elapsed time. The 60m traversal allocation is a budget.
+## Phase readiness and mod checks (2026-12-07)
 
 ### 040-carnage-key-chara-world-unlock / 040-carnage-key-chara-world-victory
 - **Question**: First-chain board-clear times and Overlord combat readiness for the owner's trained attacker, by mod setup?
 - **Tried**: RF section 6.00 and task entries, D70 p03/p11, MVG p03/p05, all three GG Chara World pages, rates.md and mod notes. No matching first-clear timing or exact team calibration. Existing aptitude-grind timings describe a different task.
 - **Blocked**: none. Note entry costs, modes already unlocked, unit/gear/mod, failed runs and elapsed time. Super Overlord's disputed earliest unlock is not required for this key.
-
-### 041-carnage-key-research-key / 041-carnage-key-research-hundred
-- **Question**: Expedition time and battle count to Rank 35 and 100 discoveries on the owner's setup?
-- **Tried**: RF 8.30 and quests, GG services/Carnage/trophies, existing research rates and mod notes. Methods established, no matching rate.
-- **Blocked**: none. Record researcher levels, selected world ranks, mod, battle count and elapsed time. Continue expeditions alongside the route.
 
 ### 042-carnage-key-final-trial-clear
 - **Question**: Actual first-clear readiness and elapsed time on the owner's team/mod, including 100000 Mana bill preparation?
@@ -210,11 +180,6 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Tried**: RF10.16, Wiki MT5, GG What's Next/MT5, existing rates and endgame audit tests. Sources establish the method and broad reports but no exact team trial; mod hooks require observations.
 - **Blocked**: none. Log level1/9999 stats, class mastery, quality/bonus points, gear/aptitudes, Evilities/squad, buff setup, mod and elapsed time. Do not infer additive growth from uncontrolled changes.
 
-### 047-stat-cycle-attackers / 047-stat-cycle-supports
-- **Question**: Time and observed growth stats for current-mastery team members with the actual Elite Four level/mod?
-- **Tried**: RF/Wiki Elite Four, GG/MVG mastery-growth instructions, existing batch reports. Prepared full-mastery reports do not measure this earlier checkpoint.
-- **Blocked**: none. Record mastery, squad level, gear, class/quality, level1/9999 stats and elapsed time. Full10M cap run is explicitly deferred until mastery051.
-
 ### 048-cd5e-stat-caps-growth / 048-cd5e-stat-caps-extracts
 - **Question**: Current-mastery growth, CD5E capture/farm times and reliable separation of earlier extracted-stat gains in the live UI?
 - **Tried**: official local1.2 changelog, existing mod/rate research, RF squads, GG/MVG growth/capture, Wiki extracted-stat pool. No exact mod timing or documented dedicated pool display. Detailed cap table resolves2M despite older2.5M prose; Licensed Caregiver retained at2slots.
@@ -224,11 +189,6 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Which early stages can the current pre-mastery team clear, at what stars and elapsed time?
 - **Tried**: full D70 p03 rosters/chain transitions and GG Carnage Quest Line1 sections, existing growth/mod notes. Sources advise mastery/stat preparation; no matching current-team/mod trial.
 - **Blocked**: none. Defer unmanageable fights until mastery/gear, retaining all four required clears; record stars, stats/gear, mod and time.
-
-### 050-extracts-10m-farm
-- **Question**: Fastest productive farm and five-unit completion time on the actual team/mod, including earlier shared-pool gains?
-- **Tried**: MVG p03, GG What's Next, RF10.40–10.42, Wiki extract notes, recorded optimized reports and mod notes. Prepared setups differ; no exact first-team measurement or dedicated UI pool display established.
-- **Blocked**: none. Compare productive Asagi/Bear clears including interrogation; record extract values and fixed-level naked deltas. Full mastery051 now precedes this block in the manifest.
 
 ### 051-class-master-1-master / 051-class-master-1-growth
 - **Question**: CD5E symbol class-proficiency result, Overlord imported subclass entries, exact full-team rate and observed growth components?
@@ -280,27 +240,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Tried**: D70 p03 roster/rewards, MVG p04 Evilities/lure/burst plan, GG final-battle notes, RF Tea/throw-back cycle; bill prices decoded from Overlord and CD5E WishDataBase (settled). No matching modded clear or timing.
 - **Blocked**: none. Record finisher stats, buffs, stars, mod, boss HP shown in prep, cycles used and elapsed time. If one burst falls short, return after more item work.
 
-### 064-aptitude-1-miss-evil / runs
-- **Question**: Runs until Miss Evil first appears; actual per-run aptitude gain and elapsed time per attacker to 300% on the active mod.
-- **Tried**: GG/RF/D70 Chara World rules, R06 F5.7/F5.8 (about 2 h per unit), mod notes; bill cost decoded (settled).
-- **Blocked**: none. Record starting aptitudes, runs, Rods used, Miss Evil runs, Mana spent and time.
-
 ### 065-baal-call-of-hell
 - **Question**: Does the standard Comet Disaster/Murmur + Squad Attack burst clear at the chosen stars and mod, and how long does it take? Under CD5E, what is the actual entry damage, and can the team survive and clear without Overloads?
 - **Tried**: MVG p05, GG Celestial Hell, RF 1.351, wiki objective; bill prices decoded (settled). CD5E Evility values not decodable (no layout).
 - **Blocked**: none. Record entry damage, HP, attacker stats, Impact Charge stacks, stars, mod and result.
 
-### 066-weapon-1-level (and later weapon/Trapezohedron level rounds)
-- **Question**: Real time per 150 item levels at the chosen stars, per mod (CD5E Wormhole especially).
-- **Tried**: SpeedBump per-floor levels and 3–8 h per Carnage item; GG routine. No per-round timing.
-- **Blocked**: none. Record floors cleared, stars, levels gained, time; the first CD5E round sets the real CD5E factor.
-
-### 077-item-mastery-1-legendary / pie
-- **Question**: How many room floors until the Legendary Weapon room and the Pie Master Bar appear?
-- **Tried**: S22 §1.2 room list (25 rooms), Explorer +20% each, D70 p05 rooms, GG/S41 trophy notes. Mastery requirement disputed (40 vs 100) but the collector has 100 in all types, so it doesn't matter.
-- **Blocked**: none. Record floors and time per room found.
-
-### 081-records-measure-session
-- **Question**: Real fill rate of the item list, watched-skill list and Netherworld index per session, and whether 100% is reachable.
-- **Tried**: records.md (S25 threads, S22, S11c quests); no source times any list or confirms 100%.
-- **Blocked**: none. This phase measures it; the owner's numbers set the records round count.

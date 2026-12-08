@@ -24,7 +24,7 @@ Lower class-proficiency boosts are removed. Skip the Workshop Intern purchase; u
 Done when: the Eclair, Gency supply, Geo Blast and first unmastered subclass are ready.
 ::::
 
-::::step{#051-class-master-1-master kind=grind priority=required est=50m learn="hb:10-item-world#floors-and-exits" verify="Prepared vanilla reports give 20–45m per unit; five units, scroll/supply setup and the CD5E proficiency pilot are not measured by that rate. 50m is a session budget. To be confirmed while playing"}
+::::step{#051-class-master-1-master kind=grind priority=required est=50m learn="hb:10-item-world#floors-and-exits" verify="The method is sourced; the CD5E Geo-symbol class-proficiency pilot is untested. To be confirmed while playing"}
 ### Master every subclass on all five attackers
 1. At the **Item Worlder**, enter **Carnage Eclair** with the trainee's unmastered subclass selected. Find a **Geo Symbol**, move into Geo Blast range and destroy it with **Geo Blast**. Keep the rest of the team out of unnecessary combat with high-star enemies.
 2. Check the trainee's class-progress display. Continue destroying symbols until that subclass has **six filled stars/full mastery**. Reports often need one or two symbols, but the display decides completion; do not switch merely because rank 6 became available.
@@ -45,7 +45,7 @@ If a high-star run is lost, follow [lost-battle recovery](hb:21-saves-and-retrie
 Done when: all five attackers show full mastery for every unlocked subclass, with no known class family left locked or unchecked. Save at base.
 ::::
 
-::::step{#051-class-master-1-growth kind=grind priority=required est=30m learn="hb:09-reincarnation,hb:14-prisoners-extracts" verify="The prepared mastery/growth method is sourced, but exact time, component accounting and active-mod cap behavior need observation. 30m is a budget, not a guaranteed five-unit cap time. To be confirmed while playing"}
+::::step{#051-class-master-1-growth kind=grind priority=required est=30m learn="hb:09-reincarnation,hb:14-prisoners-extracts" verify="The mastery/growth method is sourced; active-mod cap behaviour and component accounting need observation. To be confirmed while playing"}
 ### Finish the post-mastery growth targets
 1. At the **Squad Shop**, max **Elite Four to level 9** before the final growth runs. It needs **5,000,000 total squad EXP**. Feed fully interrogated prisoners from the established Capture Skill 3 Bear route, at a strength you can reliably capture. At0SP each prisoner gives three times its level; keep checking the squad level. This setup may take more than one session.
 2. Keep one fully trained carry available. For each mastered attacker, earn the displayed **Genius Reincarnation** cost and reincarnate at the Assembly, retaining its intended final class/rank. Record its naked level 1 stats and point allocation.

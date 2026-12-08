@@ -18,7 +18,7 @@ Attacker 2's weapon starts here. Pick it the same way as attacker 1's, then run 
 Done when: attacker 2's weapon is chosen and recorded.
 :::
 
-::::step{#079-weapon-5-level kind=grind priority=required est=65m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes" verify="Item levels per floor are sourced; this round's time is a share of SpeedBump's 3–8 h per Carnage item, not a measured rate for this team, stars or mod. To be confirmed while playing"}
+::::step{#079-weapon-5-level kind=grind priority=required est=65m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes"}
 ### Level attacker 2's weapon from 0 to 150
 1. Save in your main slot. At the **Item Worlder**, enter attacker 2's recorded weapon; it resumes where you last left it.
 2. Run the [floor loop](step:066-weapon-1-level): Land Decimator from beside the Base Panel, Tea for a second cast, stragglers by hand. **Clear every floor**; Skip Gates and Divers give no levels.

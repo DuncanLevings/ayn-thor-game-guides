@@ -19,7 +19,7 @@ A reincarnation uses the class mastery you have **now**. It does not add the pre
 Done when: Elite Four's level is recorded, Raised Flag is available, EXP is configured and the carry remains battle-ready.
 :::
 
-::::step{#047-stat-cycle-attackers kind=grind priority=required est=45m learn="hb:09-reincarnation#how-it-works" verify="Sources require mastery before the 10M cap run; this earlier current-mastery checkpoint has no matching timed team report. 45m is a budget, and actual stats depend on mastery/growth setup. To be confirmed while playing"}
+::::step{#047-stat-cycle-attackers kind=grind priority=required est=45m learn="hb:09-reincarnation#how-it-works"}
 ### Train the five attackers with current mastery
 1. List the **five attackers** chosen in post-game setup. Start with those behind the current carry. Do not reincarnate all five at once.
 2. For each unit, check whether it has already completed a growth life since its last meaningful mastery gain. The carry's recorded [phase 046 cycles](step:046-first-9999-stat-checks) can satisfy that unit; do not repeat an unchanged life merely to tick this step.
@@ -36,7 +36,7 @@ Rate: the approximately one-hour prepared batch report assumes mastery and a dev
 Done when: all five attackers are Lv9999, each has a recorded current-mastery growth life or a qualifying phase 046 record, and their combat equipment is restored. The required10M training target remains for the post-mastery run in phase 051.
 ::::
 
-:::step{#047-stat-cycle-supports kind=grind priority=required est=35m learn="hb:24-endgame-builds#support-evilities" verify="No saved report measures these five support cycles with current mastery and squad level. 35m is a session budget, not a promised HP/stat result. To be confirmed while playing"}
+:::step{#047-stat-cycle-supports kind=grind priority=required est=35m learn="hb:24-endgame-builds#support-evilities"}
 ### Give the five supports one growth life each
 1. List your **five support units** and retain their assigned role skills/Evilities. Use **Genius** when reincarnating so learned skill/mastery levels are retained; keep one trained damage dealer available.
 2. One at a time, earn the displayed Mana and reincarnate a support that has not already had its current-mastery growth life. Keep its intended class/rank, equip the **Raised Flag secondary** and available EXP gear, then place it in **Elite Four**.

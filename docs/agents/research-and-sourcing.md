@@ -22,7 +22,7 @@ If a search returns thin results, rephrase before concluding the information doe
 - **Read whole pages, once.** Capture each source in full into the source library (below). Mark anything taken from a summary as such.
 - **Per-system sweep.** For each system in `systems.md`, search it by name (`<game> <system> guide`) and read at least one dedicated source, not just the walkthrough's mention of it.
 - **Coverage sweep.** Every achievement and collectible needs a known method from a source, not an inference.
-- **Rates, not guesses.** A grind's time estimate needs a sourced rate (`rates.md`). If none exists, say so and mark the estimate `verify`.
+- **Rates where they exist.** Base a grind's time estimate on a sourced rate (`rates.md`) when there is one; otherwise give a sensible budget and note in `rates.md` that it's a budget. **Never flag a time estimate `verify`** (owner rule, all games): times are rough guides, not facts to confirm.
 - **Track gaps.** Anything you couldn't confirm goes in the research gate (`guide-authoring.md` → Research gate) as an open gap with the reason.
 
 ## The source library: capture once, then work from it
@@ -111,7 +111,7 @@ For every game (and every mod the owner chose):
 
 ### Settle it before flagging it
 
-`verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. Before adding one, try every route that applies:
+`verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. **Time-based unknowns never qualify** (how long a grind, search or clear takes, drop or spawn luck, rates per session): leave the estimate as a budget and don't flag it or list it in `to-confirm.md`. Before adding one, try every route that applies:
 1. **The library, then more sources.** Grep the source library first. Then search further: other sites, other-version sources (marked as such), videos and their transcripts.
 2. **The game's own files.** Data tables, string lists, menus and config keys in the game's data or executable often settle names, menu order, costs and unlock text. Decode them if needed, and keep the decoded files out of the repo. Write original text; never copy data wholesale into a pack.
 3. **Mod files.** Each chosen mod's readme, changelog, configs and data tables.

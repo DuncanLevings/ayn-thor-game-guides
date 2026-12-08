@@ -20,7 +20,7 @@ This is a **quest kill**, not an item-maxing trip. Use a fresh, cheap item and k
 Done when: the quest is active and you have entered the fresh Thimble at 0★.
 :::
 
-::::step{#039-carnage-key-item-god-floors kind=grind priority=required est=60m learn="hb:02-battle#lift-and-throw,hb:10-item-world#item-routes" verify="The saved guides establish the floor-100 method but do not time this first low-rank portal rush. The 60m is a session budget, including unmeasured mod differences. To be confirmed while playing"}
+::::step{#039-carnage-key-item-god-floors kind=grind priority=required est=60m learn="hb:02-battle#lift-and-throw,hb:10-item-world#item-routes"}
 ### Reach floor 100 without levelling the item
 1. On each floor, locate the **Skip Gate**. Defeat its gatekeeper if occupied, then send the runner onto the gate. Throw the runner closer when a direct walk cannot reach it. Do not spend time clearing every enemy.
 2. At **Innocent Town**, keep a route that does not add item levels: **Normal** is sufficient. Avoid Item Enhance Route, level spheres and level fish. Keep the **item level below 80** so you seek an ordinary Item God rather than Item God 2.

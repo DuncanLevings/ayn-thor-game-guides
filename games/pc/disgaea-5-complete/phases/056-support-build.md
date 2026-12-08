@@ -18,7 +18,7 @@ Keep your five attackers and five trained supports. Mastering a class unlocks le
 Done when: all five attackers have the Assembly slot, and each intended support has enough acquired slots for its planned Unique passives. Record which Overture finishers are complete.
 :::
 
-::::step{#056-support-build-passives kind=prep priority=required est=20m learn="hb:24-endgame-builds#support-evilities" verify="The setup is documented, but Mana acquisition and live mod menus/CharaWorld offering times are unmeasured. 20m is a budget. To be confirmed while playing"}
+::::step{#056-support-build-passives kind=prep priority=required est=20m learn="hb:24-endgame-builds#support-evilities" verify="The setup is documented; live mod menus and Chara World offerings are unconfirmed. To be confirmed while playing"}
 ### Learn and equip the support passives
 
 :::variant{when="!mod:classic-enhanced"}
@@ -48,7 +48,7 @@ Done when: the five supports have their planned passives learned/equipped (inclu
 Done when: an eligible trained support has Celestia's Blessing available at an affordable power, and its current effect/SP cost is recorded.
 :::
 
-:::step{#056-support-build-alchemy kind=grind priority=recommended est=15m grants="Maxed Alchemy production for faster Gency and other supply replacement" ifSkipped="Alchemy supplies arrive more slowly; keep the squad staffed and allow extra normal battles before long Item World trips" verify="The 90,000 EXP cap and level 8 speed upgrade are sourced, but prisoner acquisition time is not measured on this team/mod. 15m is a budget. To be confirmed while playing"}
+:::step{#056-support-build-alchemy kind=grind priority=recommended est=15m grants="Maxed Alchemy production for faster Gency and other supply replacement" ifSkipped="Alchemy supplies arrive more slowly; keep the squad staffed and allow extra normal battles before long Item World trips"}
 ### Optional: Finish maxing Alchemy for supply production
 1. At the **Squad Shop**, check **Alchemy**. If already **level 8**, this is done. Keep **Elite Four level 9** from [the final growth setup](step:051-class-master-1-growth); do not regrind it here.
 2. Use surplus prisoners from the established Capture Skill 3 Bear route. At the **Interrogation Room**, reduce SP to 0, then spend them at **Strengthen Squad → Alchemy**. Each fully interrogated prisoner supplies three times its level in squad EXP; the squad needs **90,000 total**.

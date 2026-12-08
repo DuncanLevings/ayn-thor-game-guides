@@ -8,7 +8,7 @@ est: 90m
 
 Full **six-star mastery** gives an individual unit its growth/learning benefits. **Class Master** checks the unlocked class tiers, normally reached at **five of six stars**. The attackers' earlier full mastery may already have awarded it; check before doing duplicate work.
 
-::::step{#054-class-master-2-supports kind=grind priority=required est=65m learn="hb:05-classes#subclasses,hb:07-evilities" verify="Sources identify support class targets, but no matching five-support role-mastery rate is measured across mods. 65m is a session budget. To be confirmed while playing"}
+::::step{#054-class-master-2-supports kind=grind priority=required est=65m learn="hb:05-classes#subclasses,hb:07-evilities"}
 ### Master the supports' role subclasses
 1. List the **five supports** you plan to keep. For each, mark existing mastery in **Celestial Host**, **Chimera**, **Slumber Cat** and **Pirate**. These supply access to Angel Song, Evil Eye, Softening Aura and Explorer respectively; do not train an already-complete family again.
 2. Use [the prepared mastery loop](step:051-class-master-1-master): select the first missing subclass at the **Strategy Assembly**, enter the retained **Carnage Eclair**, destroy symbols with **Geo Blast**, confirm progress and leave with **Gency** before switching class.

@@ -24,7 +24,7 @@ Entry stays at **100 Mana per run**, so three successful runs need **300 Mana** 
 Done when: Chara World Victory is active, the attacker is healed, and you know its next entry cost and available difficulties.
 ::::
 
-:::step{#040-carnage-key-chara-world-unlock kind=grind priority=required est=25m verify="RF and Draken70 establish the task chain, but the library has no measured first-chain timing for this team/mod. The 25m is a prerequisite-run budget. To be confirmed while playing"}
+:::step{#040-carnage-key-chara-world-unlock kind=grind priority=required est=25m}
 ### Unlock Overlord difficulty through the two tasks
 If **Overlord** is already selectable at the Chara Worlder, this step is done.
 
@@ -39,7 +39,7 @@ If a run fails, its gains are lost. Heal and make another attempt; do not reload
 Done when: **Overlord** difficulty is selectable.
 :::
 
-::::step{#040-carnage-key-chara-world-victory kind=grind priority=required est=45m verify="The Overlord-clear objective and board rules are corroborated; no matching time or combat calibration exists for this trained team across mods. The 45m is a session budget. To be confirmed while playing"}
+::::step{#040-carnage-key-chara-world-victory kind=grind priority=required est=45m verify="The Overlord-clear objective and board rules are corroborated; combat readiness for this team across mods is untested. To be confirmed while playing"}
 ### Clear Overlord and turn in Chara World Victory
 1. Confirm **Chara World Victory** is still accepted. At the **Chara Worlder**, choose your healed attacker and **Overlord** difficulty; pay the displayed Mana cost.
 2. Head for **Goal** before turns run out. Spend movement on progress, not optional chests or Dark Hearts. Avoid red damage/turn-loss panels when a safe route is available; heart panels restore half maximum HP.

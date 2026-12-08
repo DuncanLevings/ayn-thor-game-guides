@@ -9,7 +9,7 @@ when: "!mod:overlord-v3"
 
 Continue the **same carrier** from [round 1](step:058-unique-innocents-1-farm). Vanilla finishes its ordinary pool here; CD5E uses this as its second pacing checkpoint. Overlord skips this phase because its full audit belongs to round 1.
 
-::::step{#059-unique-innocents-2-continue kind=grind priority=required est=85m learn="hb:11-innocents#unlock-pool-versus-active-effect" verify="The method is established in the saved sources, but this carrier's remaining unlocks and active-mod rate are not measured. This is a session budget, not a completion forecast. To be confirmed while playing"}
+::::step{#059-unique-innocents-2-continue kind=grind priority=required est=85m learn="hb:11-innocents#unlock-pool-versus-active-effect"}
 ### Continue to 46 vanilla / 24 CD5E
 1. At **Item Assembly**, inspect the carrier recorded in round 1. Check its actual available Unique Innocent names/count and resume only the missing portion. Unlocks on other items do not fill this item's pool.
 2. Restock **Diver-10** and **Mr. Gency Exits** through the staffed **Alchemy Squad**. Keep **Enemy Strength 0 stars** and **Boss Floor Forever on**. Heal and save before entering the same carrier.

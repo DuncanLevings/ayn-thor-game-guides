@@ -19,7 +19,7 @@ Each attacker's weapon goes to the **soft cap**: item level 500, Kill Bonus 400 
 Done when: attacker 1's weapon is chosen and recorded.
 :::
 
-::::step{#066-weapon-1-level kind=grind priority=required est=65m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes,hb:19-mystery-rooms" verify="Item levels per floor are sourced; the 65m to level 150 is a share of SpeedBump's 3–8 h total, not a measured rate for this team, stars or mod. To be confirmed while playing"}
+::::step{#066-weapon-1-level kind=grind priority=required est=65m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes,hb:19-mystery-rooms"}
 ### Level the weapon from 0 to 150
 **The floor loop** (every weapon and Trapezohedron round uses it):
 

@@ -19,7 +19,7 @@ Keep **one eligible carrier item** throughout these rounds. Unlocks belong to th
 Done when: the eligible carrier is identified, its starting pool is recorded, and Diver/Gency supplies and difficulty are ready.
 :::
 
-::::step{#058-unique-innocents-1-farm kind=grind priority=required est=80m learn="hb:10-item-world#item-bosses" verify="The46-option method and 0-star setting are sourced; 2–3h total is a prepared vanilla report, not an 80m guarantee. OverlordKing timing and CD5E's live pool/rate remain unmeasured. To be confirmed while playing"}
+::::step{#058-unique-innocents-1-farm kind=grind priority=required est=80m learn="hb:10-item-world#item-bosses" verify="The 46-option method and 0-star setting are sourced; Overlord King awards and CD5E's live pool are unconfirmed. To be confirmed while playing"}
 ### Add Item God unlocks to the chosen carrier
 1. Enter the recorded carrier at the **Item Worlder**. Advance to its next **hundred-floor Item God** encounter. From boss floors, use **Diver-10** repeatedly to advance through the intervening tens; inspect the floor number so you stop on the new Item God rather than skipping past it.
 2. Defeat that **Item God** with your trained damage carry, buffs and healing. Finish the encounter normally and check the new Unique Innocent notification/available list. Keep supports safe rather than assuming a repeated boss is harmless under every mod.

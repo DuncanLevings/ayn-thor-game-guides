@@ -38,7 +38,7 @@ Under CD5E, Statisticians spawn on **treasure** accessories, not weapons or armo
 Done when: two Statisticians sit on the farm with empty slots beside them.
 ::::
 
-::::step{#029-statisticians-1-multiply kind=grind priority=recommended est=45m learn="hb:11-innocents#breeding,hb:10-item-world" grants="900 Statistician on each attacker: nine times the EXP from every kill" ifSkipped="Levelling to 300 and beyond takes several times longer; the levelling phases still work" affects="031-levels-300-mt,034-levels-1000-mt" verify="No source times one 900 stack with this setup; the 45-minute block is a budget. To be confirmed while playing"}
+::::step{#029-statisticians-1-multiply kind=grind priority=recommended est=45m learn="hb:11-innocents#breeding,hb:10-item-world" grants="900 Statistician on each attacker: nine times the EXP from every kill" ifSkipped="Levelling to 300 and beyond takes several times longer; the levelling phases still work" affects="031-levels-300-mt,034-levels-1000-mt"}
 ### Grow, subdue and combine Statisticians to 900
 1. **Grow**: play normal battles (the levelling in the next phases counts). Each time you're back at base, open the **Innocent Farm**: move every newborn Statistician out to the warehouse, keeping the two parents and the empty slots. Put a few unsubdued newborns back in to grow; take them out once they show the **yellow star** (fully grown).
 2. **Carrier**: at the Innocent Shop, move up to **eight** grown, unsubdued Statisticians onto a cheap, low-rank item (a **Mint Gum** works).

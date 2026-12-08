@@ -20,7 +20,7 @@ The route now places **Class Master round 1 before this phase**. Finish its mast
 Done when: five baselines are recorded, Licensed Caregiver is equipped, and Capture/Interrogation plus the Sage farm setup are ready.
 :::
 
-::::step{#050-extracts-10m-farm kind=grind priority=required est=50m learn="hb:14-prisoners-extracts#interrogation-and-extracts" verify="Prepared vanilla reports give 20–60m for five units, but exact first-team/mod rates and prior pool contributions are not measured. 50m is a budget, not a guaranteed cap time. To be confirmed while playing"}
+::::step{#050-extracts-10m-farm kind=grind priority=required est=50m learn="hb:14-prisoners-extracts#interrogation-and-extracts"}
 ### Fill all five attackers' six-stat extract pools
 1. **Asagi loop:** enter **Carnage Guide → The Phantom Copies → Double Fake** at 0 stars. Cast **Land Decimator** from the Sage without moving first if using a stationary extra-attack setup already owned. Repeat casts, then use ordinary targeted skills to finish survivors and the boss. Megaphone can make defeated copies surrender; the boss cannot be captured.
 2. If **Metallia** is trained with strong INT and **already in Revenge Mode**, her **Overload** can capture nonboss enemies instead of relying on Megaphone surrenders. Do not wait idle for the gauge or sacrifice the team to force it; use the ordinary farm when it is not available.

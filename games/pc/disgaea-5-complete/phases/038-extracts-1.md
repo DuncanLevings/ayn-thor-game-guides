@@ -31,7 +31,7 @@ If captures fail, use your strongest unit in the Capture Squad and stay at 0★.
 Done when: all three capture quests are turned in and you own the Bouquet and Megaphone with their unique Innocents.
 :::
 
-:::step{#038-extracts-1-hundred kind=achievement priority=required est=40m achievement=capture-master verify="No matching time for 100 physical captures was found in the saved walkthroughs, trophy guides or rates; 40m is a session budget. To be confirmed while playing"}
+:::step{#038-extracts-1-hundred kind=achievement priority=required est=40m achievement=capture-master}
 ### Capture 100 enemies with Capture skills
 1. Repeat **Sandcano → Challenge Stage** at **0★**, using Capture skills as above. Count successful **physical captures** toward the remaining total; do not rely on end-of-battle surrender or Megaphone kills for this achievement.
 2. Between clears, visit the **Interrogation Room**. Interrogate prisoners until their **SP is 0**. At five attempts, clear another battle to refresh the attempts.
@@ -41,7 +41,7 @@ Done when: all three capture quests are turned in and you own the Bouquet and Me
 Done when: **Capture Master** is unlocked.
 :::
 
-::::step{#038-extracts-1-farm kind=grind priority=optional est=20m learn="hb:14-prisoners-extracts,hb:24-endgame-builds#damage-builds" grants="One batch of permanent extract stats for your main attacker; amount depends on the prisoners" ifSkipped="Continue to the Carnage keys with your existing stats; lower Item World difficulty or improve gear if needed, then use the stronger extract farm in phase 050" verify="RenamonFOX reports about 25 surrendered prisoners per Sage/Megaphone clear, but no matching early Sandcano stat yield or time is measured for these mod setups. The 20m is a budget. To be confirmed while playing"}
+::::step{#038-extracts-1-farm kind=grind priority=optional est=20m learn="hb:14-prisoners-extracts,hb:24-endgame-builds#damage-builds" grants="One batch of permanent extract stats for your main attacker; amount depends on the prisoners" ifSkipped="Continue to the Carnage keys with your existing stats; lower Item World difficulty or improve gear if needed, then use the stronger extract farm in phase 050"}
 ### Optional: Extract a batch from three Sandcano clears
 1. Equip your **Sage** with its strongest main weapon and the **Megaphone as its secondary weapon**. Keep **Enemy Strength 0★**; this is the ordinary challenge map, not its later Carnage version.
 2. Clear **Sandcano → Challenge Stage** **three times** using **Land Decimator** from the Base Panel. Repeat casts until the map is clear. Hostage Negotiator can turn kills into prisoners; it does not guarantee a prisoner from each kill. Heal between clears.

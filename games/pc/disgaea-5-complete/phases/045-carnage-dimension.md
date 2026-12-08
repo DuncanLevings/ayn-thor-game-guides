@@ -18,7 +18,7 @@ This named area precedes access to the full Carnage map set. Enemy stats jump sh
 Done when: the area is unlocked and you have entered Fearless Laughter. If To Carnfinity and Beyond has not awarded yet, finish the arc below and check again.
 :::
 
-::::step{#045-carnage-dimension-laughter kind=boss priority=required est=20m verify="Default enemies and stat-check warning agree in the saved guides; selected-star readiness and 20m timing are untested across mods. To be confirmed while playing"}
+::::step{#045-carnage-dimension-laughter kind=boss priority=required est=20m verify="Default enemies and the stat-check warning agree; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
 ### Clear Fearless Laughter
 **Prep:** healed attackers/healer, current gear, main-slot save from the entry step. Inspect equipped stats; the source baseline has ordinary enemy attack stats around **50–60k**, and the boss has roughly **80k DEF**. Check the **Legendary Insanity Eye** One Time Bonus before the final kill.
 
@@ -38,7 +38,7 @@ Done when: the area is unlocked and you have entered Fearless Laughter. If To Ca
 Done when: Fearless Laughter is cleared and its Legendary Insanity Eye collected.
 ::::
 
-::::step{#045-carnage-dimension-god-return kind=boss priority=required est=25m verify="Saved sources agree on enemies and Wrestler-first strategy; 25m and team readiness remain unmeasured for selected stars/mod. To be confirmed while playing"}
+::::step{#045-carnage-dimension-god-return kind=boss priority=required est=25m verify="Enemies and the Wrestler-first strategy agree; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
 ### Clear Fight God's Return
 **Prep:** heal and save at base, then enter **Attack of the Carnage Dimension → Fight God's Return**. Bring focused single-target damage, healer and ranged attacks. Check the **Legendary Golden Right** One Time Bonus before finishing.
 
@@ -59,7 +59,7 @@ Done when: Fearless Laughter is cleared and its Legendary Insanity Eye collected
 Done when: Fight God's Return is cleared and its Legendary Golden Right collected.
 ::::
 
-::::step{#045-carnage-dimension-overture kind=boss priority=required est=30m collects=char-goldion learn="hb:07-evilities" verify="The six-boss roster, direct-kill slot reward and unlocks agree across sources. Team calibration and 30m budget remain unmeasured at chosen stars/mod. To be confirmed while playing"}
+::::step{#045-carnage-dimension-overture kind=boss priority=required est=30m collects=char-goldion learn="hb:07-evilities" verify="The six-boss roster, direct-kill slot reward and unlocks agree; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
 ### Clear Overture of Downfall with a direct final blow
 **Prep:** heal and save, then enter **Attack of the Carnage Dimension → Overture of Downfall**. Choose which main attacker should receive the extra **Unique Evility slot** and keep it available for the final blow. Bring ailment protection and healing. Check the **Legendary Overlord Armor** One Time Bonus.
 

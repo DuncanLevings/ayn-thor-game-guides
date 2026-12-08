@@ -8,7 +8,7 @@ est: 75m
 
 Research advances while you fight other battles. Keep expeditions running during the remaining keys and later grinds; do not wait at the base for them. The 75m is a session allocation, not a measured discovery time.
 
-:::step{#041-carnage-key-research-key kind=grind priority=required est=45m learn="hb:17-nether-research" verify="Saved sources establish the discovery objective but give no matching time or guaranteed discovery sequence. To be confirmed while playing"}
+:::step{#041-carnage-key-research-key kind=grind priority=required est=45m learn="hb:17-nether-research"}
 ### Discover a Rank 35 or higher Netherworld
 1. At the **Quest Shop**, accept **Master Researcher** (reward **2,500,000 HL**). If already complete, check that **Harbinger** is unlocked instead.
 2. Talk to the **Nether Research Squad** NPC and choose **Research**. Send spare generic units to the highest-ranked worlds they can handle; match or exceed the displayed world level. Keep your main attackers at home.
@@ -31,7 +31,7 @@ Done when: Master Researcher is turned in and Harbinger is available or already 
 Done when: all three quests are turned in and their unique-Innocent weapons are collected.
 :::
 
-:::step{#041-carnage-key-research-hundred kind=achievement priority=required est=15m achievement=seasoned-rocket-rider verify="The saved trophy guides give the cumulative counter and 99-world capacity, but no time to 100 discoveries for this setup. The allocation is a budget. To be confirmed while playing"}
+:::step{#041-carnage-key-research-hundred kind=achievement priority=required est=15m achievement=seasoned-rocket-rider}
 ### Discover 100 Netherworlds across your expeditions
 1. Keep research running while clearing later route battles. Read reports and send spare researchers out again after each completed expedition.
 2. At the **Data Shop**, open **Netherworld Records**, **page 9**, and check the cumulative discovered-world count.

@@ -9,7 +9,7 @@ recommendedLevel: "9999 with the trained support build and effective gear"
 
 Finish [C. Dark Testament](step:053-carnage-line-2-dark-testament), then turn in each new quest before accepting the next. Use the [tested support build](step:056-support-build-test). All listed enemy levels are **9999 at default strength**. Start at 0 stars if needed; raise stars when current fights are comfortably below your team. No One Time Bonuses are present.
 
-::::step{#057-carnage-line-3-scorching-flame kind=boss priority=required est=15m verify="Default rosters/tactics are corroborated; chosen-star/mod readiness and 15m timing remain unmeasured. To be confirmed while playing"}
+::::step{#057-carnage-line-3-scorching-flame kind=boss priority=required est=15m verify="Default rosters and tactics are corroborated; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
 ### Clear C. Scorching Flame
 **Prep:** accept **C. Scorching Flame**, heal and save. Bring main attackers, healer, ranged damage and **10 Fairy Dust** (Item Shop, 40 HL each). Enter **Carnage Guide → Scorching Flame → Carnage Stage**.
 
@@ -30,7 +30,7 @@ Finish [C. Dark Testament](step:053-carnage-line-2-dark-testament), then turn in
 Done when: C. Scorching Flame is turned in and C. Toto Bunny is accepted.
 ::::
 
-::::step{#057-carnage-line-3-toto-bunny kind=boss priority=required est=15m verify="Map threats and priorities are sourced; active-mod readiness and 15m timing need calibration. To be confirmed while playing"}
+::::step{#057-carnage-line-3-toto-bunny kind=boss priority=required est=15m verify="Map threats and priorities are sourced; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
 ### Clear C. Toto Bunny
 **Prep:** accept the follow-up, heal and save. Prefer fire-resistant frontline gear and keep ailment cures stocked. Enter **Carnage Guide → Toto Bunny → Carnage Stage**.
 
@@ -51,7 +51,7 @@ Done when: C. Scorching Flame is turned in and C. Toto Bunny is accepted.
 Done when: C. Toto Bunny is turned in and the Toto Bunny Castle quest is accepted.
 ::::
 
-::::step{#057-carnage-line-3-castle kind=boss priority=required est=25m learn="hb:07-evilities" verify="Sources agree EvadeDanger handles the Prinny blasts, but CD5E's precise acquisition tier and live immunity/gear readiness are not tested. 25m is a battle budget, excluding unmeasured acquisition. To be confirmed while playing"}
+::::step{#057-carnage-line-3-castle kind=boss priority=required est=25m learn="hb:07-evilities" verify="Sources agree Evade Danger handles the Prinny blasts, but CD5E's acquisition tier and live immunity aren't tested. To be confirmed while playing"}
 ### Clear C. Toto Bunny Castle with blast protection
 **Prep:** before entry, equip **Evade Danger** on **every unit you will deploy**. In vanilla/Overlord, learn it from **Thief rank 4** at the **Skill Shop** (**1,000 Mana, 2 slots**). A trained learner can make **Transfer Evility** scrolls in Demon Chara World for others. Put **Heavy Stance** on frontline units that must avoid lifting: **Dark Knight rank 5**, **2,500 Mana, 4 slots**. Heal and save, then enter **Carnage Guide → Toto Bunny Castle → Carnage Stage**. Keep unprotected units inside the base.
 
@@ -77,7 +77,7 @@ Done when: C. Toto Bunny is turned in and the Toto Bunny Castle quest is accepte
 Done when: the Castle quest is turned in and C. F. de Gaulle is accepted, with the successful active-mod protection setup recorded.
 ::::
 
-::::step{#057-carnage-line-3-fortress kind=boss priority=required est=20m verify="Default roster/target priorities are sourced; selected-star/mod readiness and 20m timing remain unmeasured. To be confirmed while playing"}
+::::step{#057-carnage-line-3-fortress kind=boss priority=required est=20m verify="Default roster and target priorities are sourced; team readiness at your chosen stars and mod is untested. To be confirmed while playing"}
 ### Clear C. F. de Gaulle
 **Prep:** accept **C. F. de Gaulle**, heal and save. Bring ranged/elemental damage, ailment cures and your tested support rotation. Enter **Carnage Guide → Fortress de Gaulle → Carnage Stage**.
 

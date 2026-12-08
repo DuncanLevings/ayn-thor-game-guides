@@ -17,7 +17,7 @@ The three record lists are the longest grind in the guide, and no source times a
 Done when: all three starting values are noted.
 :::
 
-:::step{#081-records-measure-session kind=grind priority=required est=60m learn="hb:27-records#item-list-rarity-and-carnage-entries,hb:17-nether-research#researching-netherworlds" verify="No source times any records list; this session exists to measure it. To be confirmed while playing"}
+:::step{#081-records-measure-session kind=grind priority=required est=60m learn="hb:27-records#item-list-rarity-and-carnage-entries,hb:17-nether-research#researching-netherworlds"}
 ### Play one session of each method
 Spend about 20 minutes on each:
 

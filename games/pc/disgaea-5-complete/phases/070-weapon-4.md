@@ -11,7 +11,7 @@ Attacker 1's weapon is at item level 500. This round finishes the soft cap: **Ki
 
 SpeedBump counts about **3,180 kills** at 20★ for a full Kill Bonus, usually reached before floor 400.
 
-::::step{#070-weapon-4-kill-bonus kind=grind priority=required est=50m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:19-mystery-rooms" verify="The 400 cap and star scaling are sourced; kills per session at your stars and mod are unmeasured. To be confirmed while playing"}
+::::step{#070-weapon-4-kill-bonus kind=grind priority=required est=50m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:19-mystery-rooms"}
 ### Raise the Kill Bonus to 400
 Kill Bonus grows with every kill inside the item, and much faster at high **Enemy Strength**. It has no floor cap, so keep going past level 500.
 
@@ -28,7 +28,7 @@ Use the CD5E loop at the stars your team clears reliably. Kill Bonus still scale
 Done when: attacker 1's weapon shows **Kill Bonus 400**.
 ::::
 
-::::step{#070-weapon-4-rarity kind=grind priority=required est=25m learn="hb:10-item-world#item-bosses,hb:10-item-world#kill-bonus-and-training-bonus" verify="The Diver −10 boss loop and rarity behaviour are sourced; time to rarity 100 for this weapon is unmeasured. To be confirmed while playing"}
+::::step{#070-weapon-4-rarity kind=grind priority=required est=25m learn="hb:10-item-world#item-bosses,hb:10-item-world#kill-bonus-and-training-bonus"}
 ### Raise rarity to 100 with the Diver boss loop
 **Training Bonus** raises rarity and doesn't depend on stars. Rarity 100 (Epic) arrives long before Training Bonus itself tops out.
 
