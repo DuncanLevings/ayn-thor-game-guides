@@ -2,7 +2,7 @@
 id: 071-weapon-1-overlord-1
 title: "Weapons, attacker 1: Overlord extra 1"
 spoilerTitle: "Weapons, attacker 1: Overlord extra 1"
-summary: "Attacker 1's weapon: catch-up round 1 (Land Decimator misses)."
+summary: "Attacker 1's weapon: catch-up round 1 (only if still short)."
 est: 80m
 when: "mod:overlord-v3"
 ---
