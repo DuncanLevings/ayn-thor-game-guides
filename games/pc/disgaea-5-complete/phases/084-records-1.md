@@ -20,14 +20,15 @@ Nine **rank-40 gold Netherworlds** each hold one research weapon, and every one 
 5. Read the **Research Report** to collect the rank-40 weapon. The Netherworld shatters.
 6. Keep researching rank-39 black Netherworlds until all nine weapons are in storage:
 
+   - **Thiassi** (Fist): Thrymheim
    - **Glimmerblade** (Sword): Fighter's Garden
    - **Saturn's Edge** (Spear): Unhappy Garden
    - **Sleipnir** (Bow): Valaskjalf
    - **Amalgam Flame** (Gun): Fortress
    - **Gaea Impact** (Axe): Land of Creation
    - **Trisenses** (Staff): Singularity
-   - **Lucifer Dyne** (Monster (ATK)): Ice Hell Cocytus
-   - **Legendary Medal** (Monster (INT)): Legendary Land
+   - **Lucifer Dyne** (ATK monster weapon): Ice Hell Cocytus
+   - **Legendary Medal** (INT monster weapon): Legendary Land
 
 These weapons can't take other unique Innocents, so keep them for collection and Revenge Booster rather than as item-maxing targets.
 
