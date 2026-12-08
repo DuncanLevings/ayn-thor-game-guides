@@ -7,8 +7,13 @@ est: 85m
 when: "mod:classic-enhanced"
 ---
 
-CD5E: assumed 2× the vanilla time, 14 extra rounds (extrapolated).
+CD5E extra round 1 of 1 for the Trapezohedron. CD5E Item World enemies have 6× HP and 2.5× DEF/RES/SPD and Wormhole replaces Land Decimator, so the route assumes double the base-game time. Keep going on whatever is still short; if the Trapezohedron reaches its target early, put the rest of the session toward the next target.
 
-<!-- Stage 3 stub: planned steps (kind / priority / notes). Steps are written in Stage 4. -->
+:::step{#153-trapezohedron-10-cd5e-grind kind=grind priority=required est=80m learn="hb:10-item-world#kill-bonus-and-training-bonus"}
+### Continue the CD5E grind (extra round 1 of 1)
+1. Check the Trapezohedron's **item level**.
+2. If it's under **6500**, run the [floor loop](step:066-weapon-1-level) with Item Enhance Route until it gets there. Each time it reaches its cap, pass **Raise Max Item Level** (9,999,999 Item Points) at Item Assembly first.
+3. Bank progress through Innocent Town or a Gency Exit, and save in your main slot between runs.
 
-- Trapezohedron: CD5E extra round — grind / required — verify (extrapolated)
+Done when: the Trapezohedron is at **item level 6500** or higher. If it already was, spend the session levelling toward **7500**; that progress counts toward the next round.
+:::
