@@ -18,6 +18,16 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
+### 095-records-2-index (finite 100%?)
+- **Question**: Does the Netherworld index have a finite 100%, and how does the Data Shop show it?
+- **Tried**: records.md sources (S25 threads, S30 A17), GG Netherworld services, wiki quests. Only the 99 active cap and the 15/25/50 quests are sourced.
+- **Blocked**: none. Note the figure when it stops rising.
+
+### 099-records-3-gaps (watched-skill 100%)
+- **Question**: Can the watched-skill list reach 100%, and under CD5E how far short does it stop?
+- **Tried**: records.md (S25:B3 Item World Baal skills), S11c quest chain, CD5E changelog (about 60 Evilities and some skills removed). No source reports a finished list.
+- **Blocked**: none. Record the final percentage per mod.
+
 ## Parked (2026-12-07)
 
 Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
