@@ -26,3 +26,6 @@ Interview held 2026-12-06. Owner answers are recorded as given. Agent notes in *
 - **Starting point:** new game.
 - **Extra spoiler notes:** none given (default progressive reveal).
 - **Mod visibility** (owner, 2026-12-07): hide every mod-specific instruction unless its matching mod is checked in Game settings. This includes inline notes, handbook sections and future phase introductions. Keep shared instructions visible without mentioning inactive mods.
+
+## Owner difficulty clarification (2026-12-07)
+This supersedes earlier blanket 20-star post-game instructions. Use a mix depending on efficiency while keeping progression challenging. Low stars are allowed for initial unlocks and setup. Raise stars when the current team comfortably outclasses progression fights; use efficient farming settings rather than grinding solely to force every first clear to maximum. Retain maximum-strength endgame targets. Default-strength roster numbers describe 0 stars only; higher-star readiness needs calibration on the active team/mod.

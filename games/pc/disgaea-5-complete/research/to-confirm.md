@@ -189,3 +189,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Actual first-clear readiness and elapsed time on the owner's team/mod, including 100000 Mana bill preparation?
 - **Tried**: RF Final Trial, D70 p03/p04/p16, GG Martial Training and existing rates. Mechanics agree; no matching timed setup.
 - **Blocked**: none. Record level, stats/gear, mod and attempts; 60m is a budget. To be confirmed while playing
+
+### 043-special-battles-1-challenger / 043-special-battles-1-assassin
+- **Question**: Team readiness and time at selected stars/mod?
+- **Tried**: D70 p03, MVG p03, RF quests, GG Unlocking Carnage. Default rosters/tactics agree; no matching timed setup.
+- **Blocked**: none after owner flexible-difficulty clarification. Record stars, gear, team and elapsed time.

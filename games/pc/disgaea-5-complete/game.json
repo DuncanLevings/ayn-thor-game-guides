@@ -6,7 +6,7 @@
   "platform": "pc",
   "edition": "Steam, includes all DLC",
   "status": "in-progress",
-  "writtenThrough": "042-carnage-key-final-trial",
+  "writtenThrough": "043-special-battles-1",
   "goal": "full-100",
   "thor": {
     "runsVia": "GameNative (Windows layer with Steam)",
@@ -15,7 +15,7 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Cheat Shop Enemy Strength (0-20 stars), raised gradually through the story; 20 stars plus Carnage in post-game",
+    "setting": "Cheat Shop Enemy Strength (0-20 stars), raised gradually through the story; flexible stars for efficient, challenging progression; maximum-strength endgame targets",
     "notes": "Hybrid calibration per intake. Exact per-episode stars approved at the route checkpoint."
   },
   "theme": {

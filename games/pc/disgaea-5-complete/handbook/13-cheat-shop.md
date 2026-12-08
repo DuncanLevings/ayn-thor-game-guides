@@ -42,3 +42,6 @@ More options appear over the game, including:
 - **Back to Square One** (post-game): resets a story map to its first-visit setup.
 - **Auto-Heal at Base** and **Skip Revenge Effects** (post-game), and **More Carnage Gear** (Carnage Dimension).
 - A **Limit** tab of handicaps (EXP 0, No Cancel and others). This guide doesn't use them.
+
+## Owner difficulty clarification (2026-12-07)
+This supersedes earlier blanket 20-star post-game instructions. Use a mix depending on efficiency while keeping progression challenging. Low stars are allowed for initial unlocks and setup. Raise stars when the current team comfortably outclasses progression fights; use efficient farming settings rather than grinding solely to force every first clear to maximum. Retain maximum-strength endgame targets. Default-strength roster numbers describe 0 stars only; higher-star readiness needs calibration on the active team/mod.

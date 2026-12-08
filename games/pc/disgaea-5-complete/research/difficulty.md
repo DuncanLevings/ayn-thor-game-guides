@@ -44,3 +44,6 @@ These star values are a **proposal synthesised from the sources**, not a sourced
   - Reloading around one-shot Mystery Rooms (Item World Cheat Shop room, Mr. Egg, Curry room, Item Worlder) [S10]. Excluded. Take what the room gives.
 - Allowed in-game retries (no reload): repeat talks to the Fortune Teller, repeated Eryngi Fluid procs, re-running maps. These are normal play.
 - **Open question for Stage 3**: the game's own battle menu has Retry/Give Up (and Overlord adds Return to Stage Select [S6]). Proposal: use Retry/Give Up **only after a battle is clearly lost**, never to reroll a bad start or a missed attack. That matches "reload only after a lost battle".
+
+## Owner difficulty clarification (2026-12-07)
+This supersedes earlier blanket 20-star post-game instructions. Use a mix depending on efficiency while keeping progression challenging. Low stars are allowed for initial unlocks and setup. Raise stars when the current team comfortably outclasses progression fights; use efficient farming settings rather than grinding solely to force every first clear to maximum. Retain maximum-strength endgame targets. Default-strength roster numbers describe 0 stars only; higher-star readiness needs calibration on the active team/mod.
