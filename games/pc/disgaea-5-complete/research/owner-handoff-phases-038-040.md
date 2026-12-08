@@ -42,3 +42,8 @@ Initial commits pushed through 2a98dbd at the owner's request. Subsequent phase 
 
 ## Continuation — phase 042
 Written Final Trial unlock, first clear, Arcadia collection and Bloodthirsty Den turn-in. Next 043. No source blocker. Confirmation needed: 1500+ team readiness, bill-Mana acquisition and 60m session allocation across mods; no exact measurement in saved sources. First-clear mechanics are settled.
+
+## Material difficulty conflict found during phase 043
+Phase 043 research pass is recorded, but its combat instructions are not written or marked complete. Intake explicitly approves post-game 20★; the recently written 038/039/042 specify 0★, and the following stubs use default-strength Lv1500 readiness. This is a policy mismatch, not merely unmeasured timing. Do not treat the earlier “no blockers” notes as covering this newly discovered issue.
+
+Owner clarification requested: retain 20★ for initial unlock battles with additional preparation, or explicitly permit low-star initial unlocks before maximum endgame targets. No exception assumed. Default enemy rosters/tactics for 043 are cross-checked in phase notes; they must not be presented as 20★ data. If 20★ remains strict, revise earlier low-star instructions and research the missing preparation before continuing combat phases. No blocked external source or relay request.
