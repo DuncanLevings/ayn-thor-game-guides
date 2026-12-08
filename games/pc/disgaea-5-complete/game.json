@@ -6,7 +6,7 @@
   "platform": "pc",
   "edition": "Steam, includes all DLC",
   "status": "in-progress",
-  "writtenThrough": "044-special-battles-2",
+  "writtenThrough": "045-carnage-dimension",
   "goal": "full-100",
   "thor": {
     "runsVia": "GameNative (Windows layer with Steam)",

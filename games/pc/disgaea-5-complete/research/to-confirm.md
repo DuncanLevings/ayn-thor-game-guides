@@ -199,3 +199,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Clear time and team readiness at chosen stars/mod?
 - **Tried**: D70 p03, MVG p03, GG Unlocking Carnage, RF quest entries and existing rate notes. Default method corroborated, no matching timed team setup.
 - **Blocked**: none. Record stars, gear, team, mod and elapsed time. Knights are called Diamond by D70 and Emerald by MVG/GG; generic Armor Knight wording avoids relying on the disputed tier.
+
+### 045-carnage-dimension-laughter / god-return / overture
+- **Question**: Team readiness and first-clear time at selected stars/mod?
+- **Tried**: D70 p03 full arc, MVG p03, GG Carnage Area, bills/mod notes. Default mechanics agree; no matching timed mod setup.
+- **Blocked**: none. Record gear/stats, stars, mod, attempts and elapsed time; 90m is a budget.

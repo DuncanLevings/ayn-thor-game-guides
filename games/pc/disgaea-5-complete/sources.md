@@ -143,3 +143,5 @@ Existing library [S19] p03/p11, [S20] p03, RenamonFOX quest/routing sections and
 
 ## Phase 040 audit (2026-12-07)
 Existing library [S19] p03/p11, [S20] p03/p05, RenamonFOX section 6.00 and quest entries, [S10] three Chara World pages, and captured mod notes. Explicitly cover the skipped phase-012 prerequisite case. The Super Overlord earliest-unlock disagreement remains outside this key's requirements. Board times and team calibration stay flagged.
+
+Phase045: existing D70/MVG/GG arc sections and local official Overlord V3 custom_wishes.txt/WishDataBase.dat [S6][S75]. Decoded wish1051 Mana100000 at record+0x30 using supplied wish_gui.py; recruit config character430,Lv2000,flag19117. No archive modification.

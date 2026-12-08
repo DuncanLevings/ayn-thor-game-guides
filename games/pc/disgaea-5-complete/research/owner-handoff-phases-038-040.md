@@ -56,3 +56,8 @@ The mismatch starts before this continuation: phase 028 explicitly defers 20★ 
 
 ## Continuation — phase 044
 Written Winner's Only and Where It All Began, both 4M-HL turn-ins and next-bill check. Next045. No new blocker. D70 vs MVG/GG disagree on the guarding Knights' tier name; use Armor Knight and inspect the unit, with the agreed focus-fire method. Timing/readiness remain unmeasured (30m each is a budget), including mods and chosen stars. Flexible difficulty applied.
+
+## Continuation — phase 045
+Written three-map Carnage unlock arc with each One Time Bonus, direct killing-blow unique slot, Goldion recruitment, Carnage access and mod Prinny recruit. Next046. No blocking source gap. New play checks: readiness/timing at chosen stars/mod; Overlord recruit bill's displayed Mana cost (local author config confirms gate19117 and Lv2000, not cost). Source default final boss reference is about10M HP/300k ATK, so Lv2000 alone is not promised sufficient. No explosion shortcut that loses the finisher reward.
+
+045 follow-up before commit: recruit price resolved directly from official mod WishDataBase.dat using its wish_gui.py record layout: wish1051 costs100000 Mana. Price verify removed; no owner check needed for this settled fact.
