@@ -7,7 +7,7 @@ est: 85m
 recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 ---
 
-Hard-cap round 1 of 9 for the Trapezohedron: levels 500 → 1500. Each **Raise Max Item Level** bill lifts the item's cap by 500; pass it, level to the new cap, pass it again. Nineteen bills take it from 500 to **9999**, then the [final round](step:163-trapezohedron-14-kill-bonus) finishes Kill Bonus 550 and Training Bonus.
+Hard-cap round 1 of 9 for the Trapezohedron: levels 500 → 1500. Each **Raise Max Item Level** bill lifts the item's cap by 500; pass it, level to the new cap, pass it again. Nineteen bills take it from 500 to **9999**, then the final Trapezohedron round finishes Kill Bonus 550 and Training Bonus.
 
 :::step{#130-trapezohedron-5-points kind=prep priority=required est=15m learn="hb:10-item-world"}
 ### Stock Item Points
