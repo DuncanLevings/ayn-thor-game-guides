@@ -191,3 +191,6 @@ All stays `verified: false` until it's run on the device.
 
 ## Prerequisite correction — 2026-12-07
 047 is an early current-mastery growth checkpoint, not the10M cap run. Full mastery is scheduled051; its plan now explicitly includes max Elite Four, Raised Flag and post-mastery reincarnation/9999 to complete the required10M training goal. No published IDs changed. When writing049/050, do not assume047 already supplied10M: keep initial fights/farming within demonstrated damage, and route full extract completion after the necessary mastery if the library requires it. This corrects the original prerequisite error without claiming repeated lives accumulate stats.
+
+## Extract prerequisite order — 2026-12-07
+Move051 immediately before050 in the manifest. Full attacker mastery/post-mastery growth now precedes the efficient10M extract block, matching MVG/GG. Permanent IDs are unchanged. Since051 is not written yet, writtenThrough remains049 until its completion;050 is authored but beyond the contiguous published frontier. Once051 is complete, advance writtenThrough through050. Early049 may still be deferred to this preparation.

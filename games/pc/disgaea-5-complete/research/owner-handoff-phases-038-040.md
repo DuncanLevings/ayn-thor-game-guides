@@ -73,3 +73,6 @@ Written CD5E core growth checkpoint and five-attacker2M extract target. Next049.
 
 ## Continuation — phase049
 Written first four Carnage chain stages, explicit quest turn-ins and readiness/defer instructions. Next050. No source blocker. Numeric rosters are default references, not20-star data. Important prerequisite: full mastery/growth is not yet guaranteed; sources recommend it before pushing, so any unmanageable early stage stays Later until the planned preparation, rather than pretending9999 alone suffices. All four clears remain required. Timing75m and current-team readiness need play checks across mods. No One Time Bonuses on these four maps.
+
+## Continuation — phase050 authored;051 next
+Wrote10M extract farm with Sage/Megaphone, optional ready-Revenge Metallia and Capture3 Bear alternative, group item use and measured-method selection. Corrected manifest order to051→050 so mastery/growth precede full extract farming. IDs unchanged. writtenThrough intentionally stays049 until051 is written; then both become contiguous. No source blocker. Confirm actual five-unit timing and prior pool accounting; prepared reports20–60m are not a forecast for every mod/team. Next author051.

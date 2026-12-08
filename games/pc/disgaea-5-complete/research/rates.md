@@ -79,3 +79,5 @@ Phase047:90m session budget =10m setup,45m attackers,35m supports. Current-maste
 Phase048:60m budget20m growth checkpoint/40m capture-extract work. No measured CD5E setup supports a full-team completion forecast; lower caps do not justify dividing vanilla time linearly. Session may require continuation. Verifies retained.
 
 Phase049:75m budget split15/20/20/20 across first four Carnage stages. D70/GG give no matching measured rate. Default rosters only; prerequisites and active-mod readiness must be checked. Deferred attempts can span later preparation blocks.
+
+Phase050:60m budget10m setup/50m farming. Existing20–60m prepared five-unit reports support the method, not an exact first-team/mod forecast. Compare actual extract stats/minute for usable Asagi/Bear setups; include interrogation. Mastery051 now comes first.

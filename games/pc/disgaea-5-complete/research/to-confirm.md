@@ -224,3 +224,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Which early stages can the current pre-mastery team clear, at what stars and elapsed time?
 - **Tried**: full D70 p03 rosters/chain transitions and GG Carnage Quest Line1 sections, existing growth/mod notes. Sources advise mastery/stat preparation; no matching current-team/mod trial.
 - **Blocked**: none. Defer unmanageable fights until mastery/gear, retaining all four required clears; record stars, stats/gear, mod and time.
+
+### 050-extracts-10m-farm
+- **Question**: Fastest productive farm and five-unit completion time on the actual team/mod, including earlier shared-pool gains?
+- **Tried**: MVG p03, GG What's Next, RF10.40–10.42, Wiki extract notes, recorded optimized reports and mod notes. Prepared setups differ; no exact first-team measurement or dedicated UI pool display established.
+- **Blocked**: none. Compare productive Asagi/Bear clears including interrogation; record extract values and fixed-level naked deltas. Full mastery051 now precedes this block in the manifest.
