@@ -71,3 +71,5 @@ Phase043: 90m budget split40m Challenger/50m Assassin. No matching measured firs
 Phase044: 60m budget split30m Winner's Only/30m Where It All Began; no matching first-clear measurements in saved walkthroughs. Timing/readiness verifies retained for chosen stars and mods.
 
 Phase045:90m budget =10m bill,20m Fearless Laughter,25m Fight God's Return,30m Overture,5m Overlord recruitment. Saved sources establish method, not matching timed clears; verifies retained. Additional training/Mana acquisition is unmeasured.
+
+Phase046:60m allocation =5m EXP setup,25m first cap,30m stat checks/two cycles. Existing10–15m normalMT5 and prepared Carnage reports do not measure this complete first-team/mod session. Verifies retained; a budget may span multiple sessions.

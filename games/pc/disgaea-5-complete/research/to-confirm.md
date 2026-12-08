@@ -204,3 +204,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Team readiness and first-clear time at selected stars/mod?
 - **Tried**: D70 p03 full arc, MVG p03, GG Carnage Area, bills/mod notes. Default mechanics agree; no matching timed mod setup.
 - **Blocked**: none. Record gear/stats, stars, mod, attempts and elapsed time; 90m is a budget.
+
+### 046-first-9999-level / 046-first-9999-stat-checks
+- **Question**: First board-kill readiness/time and observed equipment/buff/reincarnation stat components for the active team/mod?
+- **Tried**: RF10.16, Wiki MT5, GG What's Next/MT5, existing rates and endgame audit tests. Sources establish the method and broad reports but no exact team trial; mod hooks require observations.
+- **Blocked**: none. Log level1/9999 stats, class mastery, quality/bonus points, gear/aptitudes, Evilities/squad, buff setup, mod and elapsed time. Do not infer additive growth from uncontrolled changes.
