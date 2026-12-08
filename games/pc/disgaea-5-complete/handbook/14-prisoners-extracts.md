@@ -18,6 +18,8 @@ Enemies you capture become **prisoners**. Prisoners can level your squads, join 
 
 - Weaken the enemy first, then use Capture from a Capture Squad member in range (1 square at first, more as the squad levels).
 - Stronger prisoners give more squad EXP and better extracts, so capture the toughest enemy you can.
+- Capture Squad level **4** adds a three-panel capture; level **7** adds a **3×3** capture. Use Capture skills for **Capture Master** (100 captures): sources disagree about surrender credit.
+- The **10/25/50** capture quest chain gives a Mana Potion, **Bouquet**, then **Megaphone**. Megaphone's **Hostage Negotiator** adds **30%** surrender chance to defeated enemies and works in the secondary weapon slot. These kill-based prisoners are useful for squads and extracts even when you are counting physical captures separately.
 
 ## Interrogation and extracts
 
@@ -34,5 +36,5 @@ Enemies you capture become **prisoners**. Prisoners can level your squads, join 
 Extracts add to a unit's **base stats**, which share one cap with Chara World stat boosts. Extracts are one of the two big sources of base stats in the endgame; the post-game phases set the targets.
 
 :::variant{when="mod:classic-enhanced"}
-CD5E lowers the caps to **500k base stats** and **2.5M from Elixirs**, so extracts top out much sooner.
+CD5E lowers the caps to **500k level-up stats** and **2M extracted stats**, so extracts top out much sooner.
 :::

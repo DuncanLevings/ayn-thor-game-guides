@@ -162,3 +162,10 @@ Kunoichi, Sorcerer and Celestial Hostess are claimed in the Special Content Shop
 
 ### 001-episode-1-cd5e-shop — 2026-12-06
 The six CD5E characters are free and listed by name in the Special Content Shop (SPC_Shop.dat: Pure Flonne, Tyrant Valvatorez, "Rozalin?", Awakened Killia, Awakened Usalia, Pricurry), replacing six Prinnys; three Helper Prinnys remain. Sources: CD5E changelog ("replaced Prinnys") and the CD5E SPC_Shop.dat. (Corrected 2026-12-06: an earlier read of the older DLC_ShopDataBase.dat suggested Prinny labels.)
+
+## Phase 038 timing checks (2026-12-07)
+
+### 038-extracts-1-hundred / 038-extracts-1-farm
+- **Question**: Time to 100 physical captures, then time and stat yield for three ordinary Sandcano farm clears, for each active mod setup?
+- **Tried**: RF squads, capture quests and 10.41; D70 quests and challenge roster; GG challenges/trophy notes; MasterVG782 trophy notes; Wiki squads/Innocents; existing rates and mod author notes. The matching yield report is about 25 Megaphone prisoners per clear, without a time or extracted-stat total.
+- **Blocked**: none. Record capture-skill successes separately from surrenders, squad levels, elapsed time, mod and extract values. Achievement routing uses physical captures, so surrender-credit disagreement does not block progress.

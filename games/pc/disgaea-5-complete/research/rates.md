@@ -52,3 +52,6 @@ No source [S57] supplies a first-pair acquisition rate for Episode 9/10. Keep th
 [S78] found no matching early-parent, single-900-stack or Fourth Trial 300→1000 measurement. The 1–3h entry above is a weak derived estimate from a different 1000→9600 report, not a measured rate for phase 034. A ten-minute MT4-or-MT5 report and a fifteen-minute Soda-method report have different or incomplete setups and cannot replace it. Keep session budgets and timing verifies; see `follow-up-checks-2026-12-07.md`.
 
 The multiplier is settled separately: maxed Hunter Team alone gives ×4 of the unsubdued value; Innocent Route makes it ×8. This does not establish a time per stack.
+
+## Phase 038 allocation (2026-12-07)
+RF section 10.41 reports about 25 surrendered prisoners per ordinary Sandcano Sage/Megaphone clear; this is not a physical-capture rate or a stat yield. No matching capture-100 or three-clear timing exists in RF, D70, GG or the saved trophy guides. Keep 75m as a session budget (5m setup, 10m quest handling, 40m physical captures, 20m optional farm), with timing verifies. CD5E uses Capture skills/ordinary ranged attacks; Overlord Land Decimator has its 75% cap. No mod-specific measured rate is available.
