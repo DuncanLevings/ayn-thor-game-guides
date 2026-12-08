@@ -126,3 +126,6 @@ Pushed through bb229a6. Phase 063 written: All-out Attack! (vanilla/Overlord), C
 
 ## Continuation (Claude) — phase 064
 Written Super Overlord unlock (gate settled: flag 14018 = Carnage access), Miss Evil per-attacker slots + 10,000-Mana bill (settled from data, stubs said 50,000), aptitude run loop as a queue across rounds. No blocker. Checks: Miss Evil spawn luck, per-unit time. Next 065.
+
+## Continuation (Claude) — phase 065
+Written Fight the Super Overlord! (100 Mana), Call of Hell burst (Comet Disaster via 1,000-Mana bill or Murmur, Foot Soldier Squad Attack on the Bits), Overlord Baal/Bit recruits (9,999,999 + 4x100,000, settled from data) and import check. CD5E has no standard method: test entry damage, defer until after Trapezohedron rounds if needed (flagged). Next 066.

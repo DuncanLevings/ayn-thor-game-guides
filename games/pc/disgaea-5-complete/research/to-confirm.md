@@ -284,3 +284,8 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Question**: Runs until Miss Evil first appears; actual per-run aptitude gain and elapsed time per attacker to 300% on the active mod.
 - **Tried**: GG/RF/D70 Chara World rules, R06 F5.7/F5.8 (about 2 h per unit), mod notes; bill cost decoded (settled).
 - **Blocked**: none. Record starting aptitudes, runs, Rods used, Miss Evil runs, Mana spent and time.
+
+### 065-baal-call-of-hell
+- **Question**: Does the standard Comet Disaster/Murmur + Squad Attack burst clear at the chosen stars and mod, and how long does it take? Under CD5E, what is the actual entry damage, and can the team survive and clear without Overloads?
+- **Tried**: MVG p05, GG Celestial Hell, RF 1.351, wiki objective; bill prices decoded (settled). CD5E Evility values not decodable (no layout).
+- **Blocked**: none. Record entry damage, HP, attacker stats, Impact Charge stacks, stars, mod and result.
