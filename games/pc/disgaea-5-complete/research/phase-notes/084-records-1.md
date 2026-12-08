@@ -1,0 +1,3 @@
+# Phase research pass — 084-records-1 (2026-12-07)
+
+Read S22 §1.4 (R40 research weapon list; defeat R40 Netherworld Overlord, collect from report; always Revenge Booster), S22 §4.5 (Revenge Booster only from R40 research Overlords), RF Black/Gold Netherworlds (rank-39 black completion may find rank-40 gold; new finds exclude gold already listed; Defeat Overlord after 100%, shatters), RF Nether Research Squad, R08 A3 (9 needed; research highest, delete low), S11h/S41 weapon tables (names, Revenge Booster). Collects innocent-revenge-booster. Overlord battle strength not sourced; at this stage the main team is far beyond rank 40, so no flag. No blocker.
