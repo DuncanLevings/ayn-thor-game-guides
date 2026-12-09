@@ -1,8 +1,10 @@
 ---
 id: 01-basics
 title: "Basics"
-summary: "Controls, UI, the core gameplay loop, and how difficulty works in this game."
+summary: "Controls, screens, how a chapter flows, and what Hard changes."
 ---
+
+<!-- Stage 3 stub: planned sections. -->
 
 ## Controls & UI
 

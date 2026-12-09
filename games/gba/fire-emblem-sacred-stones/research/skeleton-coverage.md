@@ -1,0 +1,250 @@
+# Skeleton coverage map — Fire Emblem: The Sacred Stones (vanilla)
+
+Generated at Stage 3 (2026-12-09). Maps every `coverage.json` item to its **planned** step IDs (first = primary, later = fallback). `coverage.json` gets the real `steps` as each phase is written in Stage 4; until then the validator warns that items are unmapped. Excluded items keep their reasons in `coverage.json`.
+
+## Time totals (budgets from rates.md)
+
+- Setup: 0h30
+- Eirika's route (E): 33h50 (optional grinds 7h00)
+- Ephraim's route (P): 22h00 (optional grinds 4h15)
+- Creature Campaign (CC): 34h15 (optional strongest-state rounds 20h00)
+- Total: 90h35; without optional phases 59h20
+
+## Achievements
+
+- `the-fall-of-renais` → `e01-prologue-ch1-prologue`
+- `escape` → `e01-prologue-ch1-seize-gate`
+- `the-protected` → `e02-ch2-clear`
+- `the-bandits-of-borgo` → `e03-ch3-seize`
+- `ancient-horrors` → `e04-ch4-rout`
+- `the-empires-reach` → `e05-ch5-clear`
+- `unbroken-heart` → `e06-ch5x-seize`
+- `victims-of-war` → `e07-ch6-clear`
+- `waterside-renvall` → `e08-ch7-seize`
+- `its-a-trap` → `e09-ch8-seize`
+- `distant-blade` → `e10-ch9a-rout`
+- `revolt-at-carcino` → `e11-ch10a-seize`
+- `creeping-darkness` → `e13-ch11a-rout`
+- `village-of-silence` → `e14-ch12a-rout`
+- `hamill-canyon` → `e16-ch13a-five-turn`
+- `queen-of-the-white-dunes` → `e17-ch14a-seize`
+- `scorched-sand` → `e19-ch15-rout`
+- `fort-rigwald` → `p01-ch9b-seize`
+- `turning-traitor` → `p02-ch10b-five-turn`
+- `phantom-ship` → `p03-ch11b-rout`
+- `landing-at-taizel` → `p04-ch12b-clear`
+- `fluorspars-oath` → `p06-ch13b-rout`
+- `father-and-son` → `p07-ch14b-seize`
+- `scorched-sand-ii` → `p09-ch15-rout`
+- `ruled-by-madness` → `e21-ch16-seize`
+- `river-of-regrets` → `e22-ch17-clear`
+- `two-faces-of-evil` → `e23-ch18-rout`
+- `last-hope` → `e24-ch19-clear`
+- `darkling-woods` → `e27-ch20-seize`
+- `sacred-stone` → `e28-final-lyon`
+- `to-slay-the-beast` → `e28-final-fomortiis`
+- `a-knights-oath` → `e09-ch8-seize`
+- `the-dutiful-son` → `e17-ch14a-seize`
+- `caveat-emperor` → `p07-ch14b-seize`
+- `the-sacred-stone` → `e28-final-fomortiis`
+- `the-great-garcia` → `e02-ch2-recruit-garcia`
+- `the-thief-from-renais` → `e03-ch3-recruit-colm`
+- `the-monk-watcher` → `e04-ch4-recruit-lute`
+- `the-wandering-swordsman` → `e05-ch5-recruit-joshua`
+- `the-orphan-of-grado` → `e10-ch9a-recruit-amelia`
+- `the-gang-of-frelia` → `e11-ch10a-recruit-gerik-tethys`
+- `princess-and-axe-of-rausten` → `e13-ch11a-recruit-dozla`
+- `princess-and-axe-of-rausten-ii` → `p03-ch11b-recruit-larachel`
+- `the-crimson-flash` → `e11-ch10a-recruit-marisa`
+- `pupil-of-saleh` → `e14-ch12a-recruit-ewan`
+- `aloof-lanceman` → `e16-ch13a-recruit-cormag`
+- `the-rich-merchant` → `e17-ch14a-recruit-rennac`
+- `the-orphan-of-grado-ii` → `p01-ch9b-recruit-amelia`
+- `aloof-lanceman-ii` → `p02-ch10b-recruit-cormag`
+- `lance-instructor` → `p02-ch10b-recruit-duessel`
+- `pupil-of-saleh-ii` → `p04-ch12b-recruit-ewan`
+- `the-crimson-flash-ii` → `p04-ch12b-recruit-marisa`
+- `the-rich-merchant-ii` → `p07-ch14b-recruit-rennac`
+- `graceful-syrene` → `e22-ch17-recruit-syrene`
+- `milas-favor` → `e28-final-fomortiis`
+- `valni-explorer-i` → `cc02-valni-1-caellach`
+- `valni-explorer-ii` → `cc02-valni-1-orson`
+- `valni-massacre` → `cc02-valni-1-riev`
+- `valni-explorer-iii` → `cc02-valni-1-ismaire`
+- `valni-conqueror` → `cc08-valni-3-selena`
+- `going-down` → `cc03-lagdou-1a-glen`
+- `into-the-depths` → `cc04-lagdou-1b-valter`
+- `lagdou-massacre` → `cc03-lagdou-1a-hayden`
+- `bowels-of-the-earth` → `cc04-lagdou-1b-fado`
+- `burrowed-deep` → `cc10-lagdou-3b-lyon`
+- `path-of-honor` → `e16-ch13a-promote-franz`
+- `path-of-loyalty` → `e19-ch15-promote-kyle`
+- `path-of-the-shield` → `e19-ch15-promote-gilliam`
+- `path-of-silence` → `e16-ch13a-promote-colm`
+- `path-of-death` → `e21-ch16-promote-joshua`
+- `path-of-the-arrow` → `e16-ch13a-promote-neimi`
+- `path-of-the-land` → `e21-ch16-promote-gerik`
+- `path-of-the-sword` → `e19-ch15-promote-marisa`
+- `path-of-gold` → `e19-ch15-promote-garcia`
+- `path-of-the-wind` → `e16-ch13a-promote-vanessa`
+- `path-of-the-axe` → `e21-ch16-promote-ross`
+- `path-of-the-sky` → `e21-ch16-promote-tana`
+- `path-of-arcana` → `e25-last-world-map-promote-larachel`, `cc11-catch-up-promotions`
+- `path-of-the-world` → `e19-ch15-promote-cormag`
+- `path-of-faith` → `e19-ch15-promote-moulder`
+- `path-of-anima` → `e21-ch16-promote-artur`
+- `path-of-beasts` → `e25-last-world-map-promote-ewan`, `cc11-catch-up-promotions`
+- `path-of-darkness` → `e21-ch16-promote-knoll`
+- `path-of-exaltation` → `e21-ch16-promote-natasha`
+- `path-of-might` → `p08-valni-2-promote-ross`
+- `path-of-the-moon` → `e21-ch16-lord-promotion`
+- `path-of-the-sun` → `e21-ch16-lord-promotion`
+- `bonds-of-trust` → `e18-valni-3-bonds-of-trust`, `cc11-catch-up-bonds`
+- `veteran` → `e25-last-world-map-veteran`
+- `sword-of-judgment` → `e25-last-world-map-s-excalibur`, `cc11-catch-up-s-ranks`
+- `slayer-of-tyr` → `e25-last-world-map-s-garm`, `cc11-catch-up-s-ranks`
+- `keeper-of-ymir` → `e25-last-world-map-s-audhulma`, `cc11-catch-up-s-ranks`
+- `rooster-of-yggdrasil` → `e25-last-world-map-s-vidofnir`, `cc11-catch-up-s-ranks`
+- `gnawer-of-the-tree` → `e25-last-world-map-s-nidhogg`, `cc11-catch-up-s-ranks`
+- `mother-of-the-sun` → `e25-last-world-map-s-latona`, `cc11-catch-up-s-ranks`
+- `light-of-creation` → `p14-last-world-map-s-ivaldi`, `cc11-catch-up-s-ranks`
+- `path-to-ragnarok` → `p14-last-world-map-s-gleipnir`, `cc11-catch-up-s-ranks`
+- `empire-emporium` → `p07-ch14b-secret-shop`
+- `orthodoxy-outlet` → `e24-ch19-secret-shop`
+- `assaulting-aias` → `e16-ch13a-five-turn`
+- `breaking-beran` → `p02-ch10b-five-turn`
+- `for-your-troubles-i` → `e05-ch5-villages`
+- `magvellian-gladiator-i` → `e05-ch5-arena`
+- `rng-superstar` → `e19-ch15-hidden-items`
+- `for-your-troubles-ii` → `e07-ch6-civilians`
+- `for-your-troubles-iii` → `e10-ch9a-villages`
+- `the-real-easy-mode` → `e21-ch16-myrrh-15`
+- `magvellian-gladiator-ii` → `e11-ch10a-arena`
+- `for-your-troubles-v` → `e22-ch17-civilians`
+- `rushing-riev` → `p13-ch19-five-turn`
+- `for-your-troubles-vi` → `e24-ch19-green-units`
+- `for-your-troubles-iv` → `p02-ch10b-cavaliers`
+- `desert-discounter` → `e17-ch14a-secret-shop`
+- `magvellian-gladiator-iii` → `p04-ch12b-arena`
+
+## Collectibles
+
+- `recruit-eirika` → `e01-prologue-ch1-prologue`
+- `recruit-seth` → `e01-prologue-ch1-prologue`
+- `recruit-franz` → `e01-prologue-ch1-seize-gate`
+- `recruit-gilliam` → `e01-prologue-ch1-seize-gate`
+- `recruit-vanessa` → `e01-prologue-ch1-after-ch1`
+- `recruit-moulder` → `e01-prologue-ch1-after-ch1`
+- `recruit-ross` → `e02-ch2-recruit-ross`
+- `recruit-garcia` → `e02-ch2-recruit-garcia`
+- `recruit-neimi` → `e03-ch3-recruit-neimi`
+- `recruit-colm` → `e03-ch3-recruit-colm`
+- `recruit-artur` → `e04-ch4-recruit-artur`
+- `recruit-lute` → `e04-ch4-recruit-lute`
+- `recruit-natasha` → `e05-ch5-recruit-natasha`
+- `recruit-joshua` → `e05-ch5-recruit-joshua`
+- `recruit-ephraim` → `e09-ch8-recruit-ephraim`
+- `recruit-forde` → `e09-ch8-recruit-ephraim`
+- `recruit-kyle` → `e09-ch8-recruit-ephraim`
+- `recruit-tana` → `e10-ch9a-recruit-tana`
+- `recruit-amelia` → `e10-ch9a-recruit-amelia`
+- `recruit-innes` → `e11-ch10a-recruit-innes`
+- `recruit-gerik` → `e11-ch10a-recruit-gerik-tethys`
+- `recruit-tethys` → `e11-ch10a-recruit-gerik-tethys`
+- `recruit-marisa` → `e11-ch10a-recruit-marisa`
+- `recruit-larachel` → `e13-ch11a-recruit-larachel`
+- `recruit-dozla` → `e13-ch11a-recruit-dozla`
+- `recruit-saleh` → `e14-ch12a-recruit-saleh`
+- `recruit-ewan` → `e14-ch12a-recruit-ewan`
+- `recruit-cormag` → `e16-ch13a-recruit-cormag`
+- `recruit-rennac` → `e17-ch14a-recruit-rennac`
+- `recruit-duessel` → `e19-ch15-recruit-others`
+- `recruit-knoll` → `e19-ch15-recruit-others`
+- `recruit-myrrh` → `e21-ch16-recruit-myrrh`
+- `recruit-syrene` → `e22-ch17-recruit-syrene`
+- `cc-recruit-caellach` → `cc02-valni-1-caellach`
+- `cc-recruit-orson` → `cc02-valni-1-orson`
+- `cc-recruit-riev` → `cc02-valni-1-riev`
+- `cc-recruit-ismaire` → `cc02-valni-1-ismaire`
+- `cc-recruit-selena` → `cc08-valni-3-selena`
+- `cc-recruit-glen` → `cc03-lagdou-1a-glen`
+- `cc-recruit-valter` → `cc04-lagdou-1b-valter`
+- `cc-recruit-hayden` → `cc03-lagdou-1a-hayden`
+- `cc-recruit-fado` → `cc04-lagdou-1b-fado`
+- `cc-recruit-lyon` → `cc10-lagdou-3b-lyon`
+- `track-01-the-valiant` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-02-main-theme` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-03-prologue` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-04-the-beginning` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-05-treasured-memories` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-06-grim-journey` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-07-ties-of-friendship` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-08-ray-of-hope` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-09-distant-roads` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-10-rise-above` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-11-follow-me` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-12-determination` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-13-truth-despair-and-hope` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-14-land-of-promise` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-15-binding-vow` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-16-grasp-at-victory` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-17-confront-the-past` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-18-shadows-approach` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-19-shadow-of-the-enemy` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-20-assault` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-21-from-the-darkness` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-22-twisted-shadows-a` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-23-twisted-shadows-b` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-24-envoy-from-the-dark` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-25-attack` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-26-defence` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-27-the-battle-must-be-won` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-28-powerful-foe` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-29-the-princes-despair` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-30-return-of-the-demon-king` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-31-sacred-strength` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-32-tethys` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-33-healing` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-34-curing` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-35-to-a-higher-place` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-36-advance` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-37-tension` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-38-raid` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-39-reunion` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-40-indignation` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-41-sorrow` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-42-laughter` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-43-legacy` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-44-lyon` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-45-lost-heart` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-46-lyon-organ-arrangement` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-47-the-final-battle` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-48-solve-the-riddle` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-49-lights-in-the-dark` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-50-comrades` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-51-victory` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-52-into-the-shadow-of-victory` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-53-main-theme-reprise` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-54-combat-preparation` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-55-shops` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-56-armouries` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-57-bonds` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-58-colosseum-entrance` (when !mod:sacred-stones-plus) → `e05-ch5-arena`
+- `track-59-in-the-colosseum` (when !mod:sacred-stones-plus) → `e05-ch5-arena`
+- `track-60-colosseum-victory` (when !mod:sacred-stones-plus) → `e05-ch5-arena`
+- `track-61-colosseum-defeat` (when !mod:sacred-stones-plus) → `e29-wrap-up-link-arena`
+- `track-62-victory-song-a` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-63-victory-song-b` (when !mod:sacred-stones-plus) → `e29-wrap-up-sound-room-check`, `p18-wrap-up-sound-room-check`, `cc28-strongest-check-sound-room-final`
+- `track-64-game-over` (when !mod:sacred-stones-plus) → `e02-ch2-sound-room-64-65`
+- `track-65-in-sorrows-shroud` (when !mod:sacred-stones-plus) → `e02-ch2-sound-room-64-65`
+- `track-66-records` (when !mod:sacred-stones-plus) → `e29-wrap-up-records`
+- `track-67-victory-and-the-future` (when !mod:sacred-stones-plus) → `e28-final-fomortiis`
+- `track-68-fly-with-the-breeze` (when !mod:sacred-stones-plus) → `e28-final-fomortiis`
+- `track-69-epilogue` (when !mod:sacred-stones-plus) → `e28-final-fomortiis`
+- `sound-room-unlocked` (when mod:sacred-stones-plus) → `00-setup-sound-room-unlocked`
+- `support-log-all` → excluded
+- `super-trainee-journeyman-3` → excluded
+- `super-trainee-recruit-3` → excluded
+- `super-trainee-pupil-3` → excluded
+
+Sound Room tracks mapped to `e29-wrap-up-sound-room-check` are the ones the story plays on its own; phase research records where each one first plays (S003 sound room page) so a missed track can be found, not to change the route.

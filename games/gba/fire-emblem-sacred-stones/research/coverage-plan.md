@@ -20,8 +20,9 @@ Written 2026-12-09. Maps every `coverage.json` item to a playthrough before Stag
 
 One run can't reach all 20: Berserker, Warrior, Hero, Ranger and Sniper share five units (Ross, Garcia, Gerik, Neimi; Innes is already a Sniper), so one of them is always short (S004's analysis, rechecked against the class list in `systems.md` SYS-17).
 
-- **E (19)**: Paladin, Great Knight, General, Rogue (Colm), Assassin, Swordmaster, Sniper (Neimi), Ranger (Gerik), Hero (Garcia), Warrior (Ross), Falcoknight, Wyvern Knight, Wyvern Lord (Cormag), Mage Knight, Sage, Bishop, Valkyrie, Druid and Summoner (Knoll and Ewan as a Shaman, one each).
+- **E (19)**: Paladin, Great Knight, General, Rogue (Colm), Assassin, Swordmaster, Sniper (Neimi), Ranger (Gerik), Hero (Garcia), Warrior (Ross as a Pirate), Falcoknight, Wyvern Knight, Wyvern Lord (Cormag), Mage Knight, Sage, Bishop, Valkyrie, Druid and Summoner (Knoll and Ewan as a Shaman, one each).
 - **P (1)**: **Berserker** (Ross → Pirate → Berserker with an Ocean Seal).
+- Stage 3 refinement (2026-12-09): Ross picks **Pirate** at level 10 in both saves. Pirate promotes to Warrior or Berserker (SYS-17), so E's Warrior and P's Berserker both come from Pirate Ross, and his level at the route split no longer matters.
 - S004 also promoted, saw the class, then soft reset to try the other branch. That is a non-death reset, which the intake forbids, so it is excluded (`gate.md` EXP-12); the E/P split above needs no reset.
 
 ### S-rank legendary weapons (8)
@@ -43,3 +44,7 @@ Each needs a different unit (END-05). Proposed by when the weapon arrives and wh
 - **Sound Room (69 tracks, unpatched)**: heard during E, P and CC. #61 Colosseum Defeat comes from the Link Arena's single-player Practice mode (SYS-49). Special cases for the gate: #64 Game Over and #65 In Sorrow's Shroud need a lord death and an ally death. The unlock is saved the moment the track plays and survives a reset (SYS-50), so under zero-loss the route can trigger each once on purpose at a safe moment and reset; that's an owner call (gate Q4). With the Plus patch the Sound Room is unlocked from the start (MOD-02): one item, ticked at setup.
 - **Support log**: excluded by owner decision (gate Q3); "Bonds of Trust" and the routed pairs stay in scope.
 - **Super trainees (3)**: need a **third file** started after both routes are cleared (SYS-41): excluded by owner decision (gate Q6).
+
+## Stage 3 step mapping
+
+Every item's planned step IDs (primary, then fallbacks) are in `skeleton-coverage.md`. Promotions are spread over E's phases e16, e19, e21 and e25; S ranks sit in e25 (E) and p14 (P), with `cc11-catch-up` as the fallback for anything missed.
