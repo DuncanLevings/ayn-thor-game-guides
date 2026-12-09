@@ -43,7 +43,19 @@ Later visits cover the higher floors and their chests. Early training clears do 
 
 Lagdou opens **after Chapter 19** and has **ten floors**. It is a later-game dungeon with much stronger enemies and longer climbs; the early Valni training plan does not require it.
 
-Its final floor has **ten Draco Zombies** whose attacks ignore Defence, so ordinary physical tanking is not a sufficient endgame plan. The later Lagdou phases cover the floors, treasure, preparation and fights when the team can tackle them.
+For the first five floors, an eight-unit team fits every map even where extra slots are available:
+
+| Floor | Route and treasure checks |
+|---|---|
+| **1** | Wight boss; guard the eastern stairs for reinforcement pairs on turns6–10. |
+| **2** | Cyclops boss; check generated groups and avoid exposing healers while clearing them. |
+| **3** | NW random chest, central random chest, NE3000G chest; boss Wight drops Blue Gem. Open chests before the rout. |
+| **4** | NE killer-weapon chest, SW specialist-weapon chest; Thieves on4/8/9; fast Gwyllgi boss. |
+| **5** | NW tome chest, central silver-weapon chest, SE staff chest; Thieves on2/4/8; Maelduin boss drops White Gem. |
+
+Random rewards are a bonus, not a reason to reset. Escort the Rogue and intercept thieves before they escape. Retreat after floor5 for the first story training visit; clearing it during the story does not recruit Glen.
+
+The final floor has **ten Draco Zombies** whose attacks ignore Defence, so ordinary physical tanking is insufficient. Later phases cover floors6–10 and the Creature Campaign recruits.
 
 ## Kill counts and recruits
 

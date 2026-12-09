@@ -8,17 +8,91 @@ recommendedLevel: "promoted 10–15"
 deathRisk: low
 ---
 
-Every item and promotion for the end has to be bought and used here.
+Stay on the world map after Chapter19. **Entering Chapter20 closes world-map shops and training until the ending.** Finish purchases and any desired Valni/Lagdou training first, then make a normal save in **slot1**. Keep the pre-route **slot2** intact.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4. -->
+The S-rank goals below can be checked after the next optional training phase. Each unit can have **only one S rank**; do not try to give Saleh animaS and staffS, or Moulder lightS and staffS. **Artur's lightS and Knoll's darkS** remain later goals.
 
-- Promote Ewan (Shaman) to Summoner — `e25-last-world-map-promote-ewan` · unlock / required · covers: path-of-beasts · needs e15 training or story levels; fallback P/CC
-- Promote L'Arachel to Mage Knight — `e25-last-world-map-promote-larachel` · unlock / required · covers: path-of-arcana
-- Open the status screen of a level 20 unit — `e25-last-world-map-veteran` · achievement / required · covers: veteran
-- Equip Audhulma on Eirika at sword S — `e25-last-world-map-s-audhulma` · achievement / recommended · covers: keeper-of-ymir · fallback cc11
-- Equip Excalibur on Saleh at anima S — `e25-last-world-map-s-excalibur` · achievement / recommended · covers: sword-of-judgment
-- Equip Garm on Garcia at axe S — `e25-last-world-map-s-garm` · achievement / recommended · covers: slayer-of-tyr
-- Equip Nidhogg on Neimi or Innes at bow S — `e25-last-world-map-s-nidhogg` · achievement / recommended · covers: gnawer-of-the-tree
-- Equip Vidofnir on Vanessa or Tana at lance S — `e25-last-world-map-s-vidofnir` · achievement / recommended · covers: rooster-of-yggdrasil
-- Equip Latona on the main healer at staff S — `e25-last-world-map-s-latona` · achievement / recommended · covers: mother-of-the-sun
-- Pick the 12-unit final team and stock it — `e25-last-world-map-final-team` · prep / required · END-11 benchmarks; MIS-44
+:::step{#e25-last-world-map-promote-ewan kind=unlock priority=required est=2m achievement="path-of-beasts"}
+### Promote Ewan to Summoner
+At **Shaman level10+**, give Ewan a **Guiding Ring** → **Items → Use → Summoner**, then inspect his status. The Chapter17 Mage's Ring can cover a missing reserve. If level/item is still short, leave this goal pending for the later route/post-game; do not consume a Ring reserved for another unfinished class.
+
+Done when: Ewan is a **Summoner**.
+:::
+
+:::step{#e25-last-world-map-promote-larachel kind=unlock priority=required est=2m achievement="path-of-arcana"}
+### Promote L'Arachel to Mage Knight
+At **Troubadour level10+**, give L'Arachel a **Guiding Ring** → **Use → Mage Knight**, then inspect her status. If training or funds were skipped, retain this goal for the later route/post-game and use the established healers in the finale.
+
+Done when: L'Arachel is a **Mage Knight**.
+:::
+
+:::step{#e25-last-world-map-veteran kind=achievement priority=required est=2m achievement="veteran"}
+### Inspect a level20 unit
+Find a unit whose current class shows **level20**, then press **R** on it to open status. A level20 unpromoted unit also qualifies; do not confuse a former level20 with its new promoted level1.
+
+If nobody is20 yet, leave this pending through the next training visit and inspect the first unit that reaches it. The finale does not require every unit to be20.
+
+Done when: a current level20 unit's status screen has been opened.
+:::
+
+:::step{#e25-last-world-map-s-audhulma kind=achievement priority=recommended est=2m achievement="keeper-of-ymir" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
+### Equip Audhulma at swordS
+Check **Eirika's sword rank** in status. At **S**, give her **Audhulma** → **Items → Equip** and confirm the equipped weapon. If a different promoted sword user already has swordS, use that unit instead.
+
+If stillA, train ordinary swords in the next optional visit or defer this goal to the post-game. Keep **Sieglinde** for Eirika's major monster fights; it has **30uses**, so it is not an unlimited training weapon.
+
+Done when: an eligible swordS unit has equipped Audhulma.
+:::
+
+:::step{#e25-last-world-map-s-excalibur kind=achievement priority=recommended est=2m achievement="sword-of-judgment"}
+### Equip Excalibur on an animaS caster
+At **Saleh's animaS**, give him **Excalibur → Equip**. Keep his staff rank belowS while training anima. If he is stillA, use **Thunder/Elfire** in the next visit or defer the goal; ordinary magic and Bishop Slayer remain available for the finale.
+
+Done when: an animaS caster has equipped Excalibur.
+:::
+
+:::step{#e25-last-world-map-s-garm kind=achievement priority=recommended est=2m achievement="slayer-of-tyr"}
+### Equip Garm on an axeS unit
+At **Garcia's axeS**, give him **Garm → Equip**. Use ordinary axes for further training; do not let swordS lock out his axeS goal. If he is stillA, finish it in the optional visit or carry Garm safely to the post-game.
+
+Done when: an axeS unit has equipped Garm.
+:::
+
+:::step{#e25-last-world-map-s-nidhogg kind=achievement priority=recommended est=2m achievement="gnawer-of-the-tree"}
+### Equip Nidhogg on Neimi or Innes
+Check **Neimi/Innes's bow rank**. Give **Nidhogg → Equip** to one who has **S bows**. If neither qualifies yet, use ordinary bows in the next visit or defer the goal; do not spend this rare bow's uses on training kills.
+
+Done when: a bowS unit has equipped Nidhogg.
+:::
+
+:::step{#e25-last-world-map-s-vidofnir kind=achievement priority=recommended est=2m achievement="rooster-of-yggdrasil"}
+### Equip Vidofnir on a lanceS unit
+At **Vanessa's lanceS**, give her **Vidofnir → Equip**. Tana, Cormag, Ephraim or Seth can fill this role if already lanceS. If nobody qualifies, train ordinary lances in the next visit or defer the goal; keep the **Fili Shield** on the flier facing bows.
+
+Done when: a lanceS unit has equipped Vidofnir.
+:::
+
+:::step{#e25-last-world-map-s-latona kind=achievement priority=recommended est=2m achievement="mother-of-the-sun"}
+### Make Latona usable at staffS
+Raise **Moulder's staff rank toS**, give him **Latona**, and check its usable staff entry in battle. Staves use **Staff → Latona**, not the weapon Equip command. Use it when several allies actually need its map-wide HP/status recovery; keep its **three uses** for the end battles instead of wasting one in training.
+
+If staffS is still short, use **Barrier** on safe allies in the next training visit. If Moulder already has anotherS, use Natasha or another promoted healer instead. Defer this goal if necessary and bring ordinary healing/Restore into the finale.
+
+Done when: a staffS healer carries usable Latona; use it for a real healing need when one arises.
+:::
+
+:::step{#e25-last-world-map-final-team kind=prep priority=required est=42m learn="hb:10-items-and-shops"}
+### Stock the final team before entering Chapter20
+1. Plan the **12-unit final roster**: **Eirika, Ephraim, Seth, Vanessa, Garcia, Neimi, Saleh, Natasha, Moulder, Myrrh, Tethys and Rennac**. Replace a weak optional trainee with an established combat unit. Keep a Rogue for final chests unless you carry two usable Chest Keys; the final selection occurs after Chapter20.
+2. For the lord/frontliner handling the next major enemy, prepare at least **39HP and11 attack speed** with its chosen weapon on unpatched Hard. Keep **Hoplon Guard** available. Use saved HP/Speed boosters or safe Valni training now if short.
+3. For units expected to attack the last boss, aim for **HP+Defence above51** and **23 attack speed** after weapon weight/bonuses. These are preparation targets, not a requirement that every support unit meets them. Use faster trained attackers if a preferred unit falls short.
+4. Buy from world-map vendors/armouries: enough **Heal/Mend for at least60 remaining uses**, **Restore20 uses**, **two ordinary weapons/tomes per attacker**, **Javelins/Hand Axes** for their users, and **Pure Water/Elixirs** for boss attackers. Stock two Physic staves from the Chapter19 purchase; ordinary Mend plus safe healer positioning is the fallback if those funds were skipped.
+5. Give **Sieglinde/Siegmund** to their lords and distribute usable S weapons. Both personal weapons have **30uses**; keep them for major monsters. Retain **Hammerne** for a nearly depleted crucial weapon/staff; it cannot repair Myrrh's Dragonstone. Keep the remaining Dragonstone uses for important finishing blows.
+6. Check all deferred promotions/ranks. Take the next optional Lagdou visit or easier Valni floors before entering Chapter20 if desired; then return here to check the S-rank goals and restock. Save the fully prepared army in **slot1**.
+
+:::variant{when="mod:sacred-stones-plus"}
+For **Sacred Stones Plus MIX**, use a conservative next-boss frontliner target of **41HP/13 attack speed**, then compare actual stats on the map. Keep spare HP/Speed boosters available; higher Defence cannot substitute for the HP target.
+:::
+
+Done when: the final roster is chosen, supplies/guards/legendary uses are checked, desired training is finished and slot1 is saved before Chapter20.
+:::

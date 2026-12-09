@@ -55,7 +55,7 @@ Original summary, written 2026-12-09. Caps, legendary weapons, the strongest rea
   [STG-14A-06, STG-14B-06, STG-15-05, STG-17-04, STG-19-05, S004]
 - END-05 **One S rank per unit.** Eight weapons therefore need **eight different units**. A unit can't reach S before promotion (SYS-12). [S003]
 - END-06 **Planning by WEXP.** From A (181) to S (251) is 70 WEXP: about 70 hits/misses with a 1-WEXP weapon, half that with kills. The story gives most of it to units used every map; the rest is grinding in Valni or skirmishes (`rates.md` RATE-06). Staff WEXP comes from staff use (Latona), so a healer gets S naturally by using staves often. [S003, derived]
-- END-07 **Sacred Twins**: Sieglinde (Eirika) and Siegmund (Ephraim), given at the end of Ch 16 (STG-16-05). Unbreakable, effective against monsters. [S001, S003]
+- END-07 **Personal Sacred Twins**: Sieglinde(Eirika) and Siegmund(Ephraim), Ch16 ending. **30uses each**, effective against monsters. Earlier "unbreakable" summary was wrong; corrected from S003 sword/lance tables during e25–e27 research. Preserve durability for major fights. [S003, STG-16-05]
 
 ## Strongest state (definition for the route)
 

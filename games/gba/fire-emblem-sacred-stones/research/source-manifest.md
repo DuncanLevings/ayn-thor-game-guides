@@ -133,6 +133,8 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 
 - Chapters17–19 pass (2026-12-09): reused S001 raw River_of_Regrets/Two_Faces_of_Evil/Last_Hope US Difficult and strategies, S003 p04/shop tables, S002 Update21, S004 Syrene, S014 ch17a/ch18a/ch19a event scripts/ch19a-eventinfo. Fresh private ch17a-eventinfo.h/ch18a-eventinfo.h for named recruitment/area-trigger gaps. Claims STG-17-05/STG-18-04/STG-19-07. Corrected Ch18 count, rejected unsupported Ch17 Physic purchase, no new blocked sources; phase-notes/e22-e24.md.
 
+- Finalprep/LagdouI/Ch20 pass (2026-12-09): S001 raw Lagdou floors1–5 and Darkling_Woods US Hard, S003 weapon/staff/monsterweapon tables and p04, S004 Srank. Fresh private S014 ch20a-eventinfo.h for fourarea triggers. Claims END-07 correction, STG-LAG-05/09, STG-20-05. Sieglinde/Siegmund30uses; Barrier4WEXP (17 is ordinaryEXP); no new sourceblock. See phase-notes/e25-e27.md.
+
 ### S017 — Triangle Attack, Hamill Canyon reference
 - Eirika Chapters15–16 / Valni IV pass (2026-12-09): reused S001 US Difficult rosters and raw Scorched_Sand/Ruled_by_Madness, S003 p04/p05/items/hidden treasure, S004 Myrrh/routing, S014 ch15a/ch16a event files. Fresh private tower7-eventinfo.h/tower8-eventinfo.h. Claims STG-VAL-08, STG-15-06, STG-16-06, X-13. New original media/e19-desert-loot.svg derives rectangles from already preserved event zones; no source artwork copied. Screenshot preview unavailable because local browser connection timed out; XML/grid reviewed. See phase-notes/e19-e21.md.
 
