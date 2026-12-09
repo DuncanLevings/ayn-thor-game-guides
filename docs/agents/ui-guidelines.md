@@ -134,7 +134,7 @@ These status treatments are **global and not themable**, so meaning stays consis
 | Grind | Shows `est`; `Done when:` highlighted |
 | Missable | Warning-colour badge, warning icon only; the deadline is in the step body |
 | Danger / permadeath risk | Red badge, skull icon only |
-| Unverified | Dashed outlined badge, `?` circle icon only; the `verify` text is in the step body |
+| Unverified | Dashed outlined badge, `?` circle icon only; the `verify` text sits in the step body in a collapsed dashed box, opened by tapping it (owner preference, 2026-12-09) |
 | Skip-impact banner | Amber left-border note at the top of the affected step |
 | Mod-specific content | Small mod tag on the step/variant (`OVERLORD`) |
 | Video | Play icon plus "needs internet" label when offline |

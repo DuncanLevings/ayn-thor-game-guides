@@ -47,6 +47,7 @@ export function HelpView() {
         <section>
           <h2>Saving a step for later</h2>
           <p>Some steps can't be finished yet, or you'd rather do them another time. <strong>Save for later</strong> (from the step's actions, or the <strong>Later</strong> button) moves you on without skipping it: the step stays unfinished, so its phase isn't complete, a missable one stays in <strong>Open missables</strong>, and steps that need it stay blocked. Find them all in <strong>Progress → Needs attention → Saved for later</strong>: tap one to jump to it in the route, then mark it done, skip it, or tap <strong>Resume</strong> to put it back on the route.</p>
+          <p>When the last open step of the route is done or skipped, a <strong>Guide complete</strong> card appears with a little confetti. Tap anywhere to close it. Steps saved for later still count as open, so finish or skip those first.</p>
         </section>
 
         <section>
@@ -63,7 +64,7 @@ export function HelpView() {
             <li><span class="badge b-est">30m</span> Estimated play time.</li>
             <li><span class="badge b-missable"><Icon name="warn" size={14} /></span> Missable: lost forever after a deadline. Open the step to see when.</li>
             <li><span class="badge b-risk"><Icon name="skull" size={14} /></span> Death risk: a character can permanently die here.</li>
-            <li><span class="badge b-verify"><Icon name="help" size={14} /></span> Unverified: the guide isn't fully sure. Details are inside the step. A doubt that only concerns one mod shows only while that mod is on.</li>
+            <li><span class="badge b-verify"><Icon name="help" size={14} /></span> Unverified: the guide isn't fully sure. Open the step and tap the dashed <em>Unverified</em> box to read what's uncertain. A doubt that only concerns one mod shows only while that mod is on.</li>
             <li><span class="badge b-mod"><Icon name="mod" size={13} /> Mod</span> Only applies with a mod you have on. Mods you have off are never named; a boxed note that only applies with a mod off is labelled with your current setup.</li>
             <li><span class="badge b-skipped">Skipped</span> You skipped this step.</li>
             <li><span class="badge b-later">Later</span> You saved this step for later. It still counts as unfinished.</li>

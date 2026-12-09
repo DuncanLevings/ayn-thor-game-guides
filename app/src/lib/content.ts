@@ -128,6 +128,12 @@ export function gameStats(m: GameManifest, prog: GameProgress) {
   return { total, done, skipped, later, pct: total ? Math.round((done / total) * 100) : 0 };
 }
 
+/** Every step on the route is done or skipped (steps saved for later still count as unfinished). */
+export function gameComplete(m: GameManifest, prog: GameProgress): boolean {
+  const g = gameStats(m, prog);
+  return g.total > 0 && g.done + g.skipped === g.total;
+}
+
 /** Skipped steps whose `affects` includes this step. */
 export function skipImpacts(m: GameManifest, prog: GameProgress, stepId: string): StepMeta[] {
   return Object.values(m.steps).filter(

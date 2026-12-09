@@ -93,7 +93,12 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
       )}
       {s.missable && <div class="callout callout-missable"><strong>Missable:</strong> {s.missable}</div>}
       {s.risk && <div class="callout callout-danger"><strong>Risk:</strong> {s.risk}</div>}
-      {verify && <div class="verify-note"><strong>Unverified:</strong> {verify}</div>}
+      {verify && (
+        <details class="verify-note">
+          <summary><Icon name="help" size={16} /> Unverified<span class="verify-hint">: tap for details</span></summary>
+          <p>{verify}</p>
+        </details>
+      )}
       {s.learn?.length ? <LearnChips m={m} learn={s.learn} /> : null}
       <Html html={html} m={m} prog={prog} />
       {(s.grants || showIfSkipped) && (

@@ -10,7 +10,7 @@ import { applyTheme } from './lib/theme';
 import { stepPath } from './lib/actions';
 import { autoCacheMedia } from './lib/media';
 import { SheetHost } from './components/Sheets';
-import { ToastHost, Loading, ErrorView } from './components/Chrome';
+import { ToastHost, Celebration, Loading, ErrorView } from './components/Chrome';
 import { Library } from './views/Library';
 import { SettingsView } from './views/Settings';
 import { HelpView } from './help/Help';
@@ -41,6 +41,7 @@ export function App() {
       {r.params.game ? <GameRoute id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} />}
       <SheetHost />
       <ToastHost />
+      <Celebration />
       <UpdateBar />
       {!s.seenIntro && <Intro />}
     </>

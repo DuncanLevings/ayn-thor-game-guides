@@ -6,8 +6,8 @@ import type { GameProgress } from '../lib/store';
 import { goBack, navigate, route } from '../lib/router';
 import { nextStep } from '../lib/content';
 import { stepPath } from '../lib/actions';
-import { useEffect } from 'preact/hooks';
-import { toast, dismissToast } from '../lib/ui';
+import { useEffect, useMemo } from 'preact/hooks';
+import { toast, dismissToast, celebration } from '../lib/ui';
 import { Icon } from './Icon';
 
 interface TopBarProps {
@@ -97,6 +97,35 @@ export function ToastHost() {
       {t.actionLabel && (
         <button onClick={() => { t.action?.(); dismissToast(); }}>{t.actionLabel}</button>
       )}
+    </div>
+  );
+}
+
+const CONFETTI_COLOURS = ['var(--accent)', 'var(--accent-alt)', 'var(--ok)', 'var(--warn)', 'var(--verify)', '#fff'];
+
+// Shown once when the last open step on the route is done or skipped. Tap anywhere to close.
+export function Celebration() {
+  const c = celebration.value;
+  const pieces = useMemo(() => Array.from({ length: 70 }, (_, i) => ({
+    left: `${Math.random() * 100}%`,
+    '--x': `${(Math.random() - 0.5) * 30}vw`,
+    '--r': `${Math.round((Math.random() - 0.5) * 1440)}deg`,
+    '--t': `${2.2 + Math.random() * 2}s`,
+    '--d': `${Math.random() * 1.2}s`,
+    background: CONFETTI_COLOURS[i % CONFETTI_COLOURS.length],
+  })), [c]);
+  if (!c) return null;
+  const close = () => (celebration.value = null);
+  return (
+    <div class="celebrate" role="dialog" aria-modal="true" aria-labelledby="celebrate-title" onClick={close}>
+      {pieces.map((style, i) => <span key={i} class="confetti" style={style} aria-hidden="true" />)}
+      <div class="celebrate-card">
+        <span class="trophy"><Icon name="trophy" size={56} /></span>
+        <h2 id="celebrate-title">Guide complete!</h2>
+        <p>You finished every step of <strong>{c.title}</strong>.</p>
+        <p class="muted">{c.done} done{c.skipped ? `, ${c.skipped} skipped` : ''}.</p>
+        <button class="btn primary" onClick={close} autoFocus>Nice!</button>
+      </div>
     </div>
   );
 }

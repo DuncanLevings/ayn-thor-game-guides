@@ -29,10 +29,13 @@ export const sheet = signal<Sheet | null>(null);
 export const openSheet = (s: Sheet) => (sheet.value = s);
 export const closeSheet = () => (sheet.value = null);
 
-export function haptic(ms = 12) {
+export function haptic(ms: number | number[] = 12) {
   if (!settings.value.haptics) return;
   try { navigator.vibrate?.(ms); } catch { /* unsupported */ }
 }
+
+/** Guide-complete celebration, shown once when the last open step is settled. */
+export const celebration = signal<{ game: string; title: string; done: number; skipped: number } | null>(null);
 
 export const online = signal(navigator.onLine);
 window.addEventListener('online', () => (online.value = true));
