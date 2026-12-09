@@ -16,7 +16,7 @@ export function HelpView() {
 
         <section>
           <h2>Font size</h2>
-          <p>Open <strong>Settings → Display</strong> from the library, or <strong>More → Game settings</strong> while reading a guide. Use <strong>Smaller text</strong> and <strong>Larger text</strong> to choose 14–28px. The sample and guide text resize immediately; navigation bars stay the same size. Your choice applies to all guides and is saved on this device. <strong>Reset to 20px</strong> restores the default.</p>
+          <p>Open <strong>Settings → Display</strong> from the library, or <strong>More → Game settings</strong> while reading a guide. Use <strong>Smaller text</strong> and <strong>Larger text</strong> to choose 14–28px. The sample and guide text resize immediately; navigation bars stay the same size. Your choice applies to all guides and is saved on this device. <strong>Reset to 17px</strong> restores the default.</p>
         </section>
 
         <section>

@@ -37,9 +37,9 @@ export interface GameProgress {
   mediaCachedFor?: string; // build time media was last pre-fetched for
 }
 
-/** Root font sizes offered in Settings (px). The 7" landscape screen has room for larger text. */
+/** Root font sizes offered in Settings (px). Larger steps suit the 7" screen at arm's length. */
 export const FONT_SIZES = [14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28];
-export const DEFAULT_FONT_SIZE = 20;
+export const DEFAULT_FONT_SIZE = 17;
 
 const defaultSettings: Settings = { fontSize: DEFAULT_FONT_SIZE, helpLevel: 'prep', variant: 'normal', haptics: true, showDemo: true, seenIntro: false };
 
