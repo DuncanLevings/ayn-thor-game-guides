@@ -9,8 +9,8 @@ export function HelpView() {
       <main class="page help">
         <section>
           <h2>The basics</h2>
-          <p>Each game has a <strong>Route</strong> (ordered steps to follow), a <strong>Handbook</strong> (how the game's mechanics work), <strong>Data</strong> (lookup databases), <strong>Progress</strong> and <strong>More</strong> (notes, search, game settings) in the bottom bar.</p>
-          <p>Tap <strong><Icon name="next" size={14} /> Next</strong> from anywhere to jump to your first unfinished step. When you finish a phase, a <strong>Continue</strong> button at the bottom of it takes its place and leads to the next phase. Opening a game returns you to where you left off.</p>
+          <p>Each game has a <strong>Route</strong> (ordered steps to follow), a <strong>Handbook</strong> (how the game's mechanics work), <strong>Data</strong> (lookup databases), <strong>Progress</strong> and <strong>More</strong> (notes, search, game settings). In landscape they sit in a rail down the left edge; on a portrait screen they're in the bottom bar.</p>
+          <p>Tap <strong><Icon name="next" size={14} /> Next</strong> (at the foot of the left rail in landscape) from anywhere to jump to your first unfinished step. When you finish a phase, a <strong>Continue</strong> button at the bottom of it takes its place and leads to the next phase. Opening a game returns you to where you left off.</p>
           <p>The library opens on a grid of platforms (PC, Switch and so on). Tap one to see its guides; <Icon name="back" size={14} /> returns to the grid. Guide tiles show your progress for your mod setup. "Guide draft" or "Guide in progress" means the guide itself isn't fully written yet.</p>
         </section>
 
@@ -30,7 +30,7 @@ export function HelpView() {
               <tr><th>Long-press, or <Icon name="more" size={14} /></th><td>Actions: done, skip, save for later, reset, add note, copy link</td></tr>
             </tbody>
           </table>
-          <p>Every action shows a small <strong>Undo</strong> pill at the bottom left for a few seconds. It never blocks anything and disappears as soon as you tap elsewhere. Expanded steps also end with a big <strong>Done</strong> button on the right, with small <strong>Skip</strong> and <strong>Later</strong> buttons (or <strong>Reset</strong>) to its left. Marking a step done, skipped or saved for later closes it and opens the next unfinished step, with its hidden text already revealed.</p>
+          <p>Every action shows a small <strong>Undo</strong> pill at the bottom left (next to the rail in landscape) for a few seconds. It never blocks anything and disappears as soon as you tap elsewhere. Expanded steps also end with a big <strong>Done</strong> button on the right, with small <strong>Skip</strong> and <strong>Later</strong> buttons (or <strong>Reset</strong>) to its left. Marking a step done, skipped or saved for later closes it and opens the next unfinished step, with its hidden text already revealed.</p>
         </section>
 
         <section>
@@ -77,7 +77,8 @@ export function HelpView() {
 
         <section>
           <h2>Links and lookups</h2>
-          <p><span class="ref-sample">Underlined links</span> open handbook topics or data entries in a panel without leaving the step. Drag the panel's handle down, tap outside, or tap <Icon name="close" size={14} /> to close it. <strong>Read first</strong> chips link the mechanics a step relies on. Long-press a data entry to pin it to the top of the Data tab.</p>
+          <p><span class="ref-sample">Underlined links</span> open handbook topics or data entries in a panel without leaving the step. In landscape the panel opens on the right, beside the step, so you can read both; tap another link to swap it, or <Icon name="close" size={14} /> to close it (it also closes when you leave the page). On a portrait screen it slides up from the bottom: drag its handle down, tap outside, or tap <Icon name="close" size={14} />. <strong>Read first</strong> chips link the mechanics a step relies on. Long-press a data entry to pin it to the top of the Data tab.</p>
+          <p>In landscape, <strong>Handbook</strong> and <strong>Data</strong> show the list on the left and the open topic or entry on the right. The list keeps its place and filter while you move between entries.</p>
           <p>Video links (<Icon name="play" size={14} />) need internet and open in YouTube. Images open full screen. Pinch to zoom.</p>
         </section>
 

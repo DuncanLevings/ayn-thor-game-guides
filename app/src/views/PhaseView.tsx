@@ -73,7 +73,8 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     requestAnimationFrame(() => {
       const el = document.getElementById(`step-${next.id}`);
       const top = el?.getBoundingClientRect().top ?? 0;
-      const headerBottom = document.querySelector('.phase-header')?.getBoundingClientRect().bottom ?? 0;
+      // The phase header row is hidden in the wide layout, so take whichever sticky bar reaches lower.
+      const headerBottom = Math.max(...['.topbar', '.phase-header'].map((q) => document.querySelector(q)?.getBoundingClientRect().bottom ?? 0));
       if (el && (top < headerBottom || top > innerHeight / 2)) el.scrollIntoView({ block: 'start' });
     });
   };
@@ -83,16 +84,21 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   // A finished phase shows its own "Continue" button, so the floating Next would be redundant.
   const showContinue = st.complete && !!nextPhase;
 
+  // Phase status: a sticky row under the top bar, or beside the title in the wide layout (saves a row).
+  const stats = (
+    <>
+      <strong>{st.done + st.skipped}/{st.total}</strong>
+      {phase.est && <span>{fmtMinutes(parseEst(phase.est))}</span>}
+      {phase.recommendedLevel && <span>Lv {phase.recommendedLevel}</span>}
+      {st.openMissables > 0 && <span class="warn-text"><Icon name="warn" size={14} /> {st.openMissables} missable</span>}
+      {phase.deathRisk && <span class={`risk-${phase.deathRisk}`}><Icon name="skull" size={14} /> {phase.deathRisk} risk</span>}
+    </>
+  );
+
   return (
-    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab={!showContinue}>
+    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab={!showContinue} meta={stats}>
       <div class="phase-header">
-        <div class="phase-header-row">
-          <strong>{st.done + st.skipped}/{st.total}</strong>
-          {phase.est && <span>{fmtMinutes(parseEst(phase.est))}</span>}
-          {phase.recommendedLevel && <span>Lv {phase.recommendedLevel}</span>}
-          {st.openMissables > 0 && <span class="warn-text"><Icon name="warn" size={14} /> {st.openMissables} missable</span>}
-          {phase.deathRisk && <span class={`risk-${phase.deathRisk}`}><Icon name="skull" size={14} /> {phase.deathRisk} risk</span>}
-        </div>
+        <div class="phase-header-row">{stats}</div>
       </div>
 
       {res.error && <ErrorView error={res.error} />}

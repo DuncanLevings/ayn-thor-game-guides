@@ -76,7 +76,11 @@ p, li, dd { overflow-wrap: anywhere; }
   position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 0.25rem;
   height: var(--bar-h); padding: 0 0.25rem; background: var(--bg); border-bottom: 1px solid var(--border);
 }
-.topbar-title { flex: 1; min-width: 0; margin: 0; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.topbar-heading { flex: 1; min-width: 0; display: flex; align-items: center; gap: 0.75rem; }
+.topbar-title { flex: 0 1 auto; min-width: 5em; margin: 0; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Phase status beside the title: wide layout only (fixed px, like the rest of the chrome). */
+.topbar-meta { display: none; flex: 0 1 auto; min-width: 0; overflow: hidden; align-items: center; gap: 0.75rem; font-size: 14px; color: var(--text-muted); white-space: nowrap; }
+.topbar-meta strong { color: var(--accent); }
 .topbar-actions { display: flex; align-items: center; gap: 0.25rem; }
 .topbar-spacer { width: 0.5rem; }
 
@@ -431,3 +435,45 @@ label.btn { position: relative; }
 .progress-goals .cov-text { min-width: 0; }
 
 .progress-explanation summary { display: flex; align-items: center; min-height: 48px; color: var(--text-muted); cursor: pointer; text-decoration: underline dotted; font-size: 0.85rem; }
+
+/* ---------- wide landscape (the target handheld) ----------
+   Keep the query in sync with `wide` in lib/ui.ts. Height is the scarce direction here, so the game
+   nav becomes a left rail with Next at its foot, the phase status joins the top bar, linked help opens
+   in a side panel beside the page, and Handbook/Data show list and detail side by side. */
+.link-list a.current, .entry-row.current { border-color: var(--accent); }
+.pane-hint { padding: 1rem 0; }
+.pane-title { margin: 0 0 0.25rem; }
+
+@media (orientation: landscape) and (min-width: 640px) {
+  :root { --rail-w: 76px; --side-w: min(46vw, 30rem); }
+
+  .game-screen { padding-left: var(--rail-w); }
+  .game-screen .page { padding-bottom: 2rem; }
+  .bottomnav {
+    inset: 0 auto 0 0; width: var(--rail-w); height: auto; display: flex; flex-direction: column;
+    padding-bottom: 80px; /* room for Next */ border-top: 0; border-right: 1px solid var(--border);
+  }
+  .bottomnav a { flex: 1 1 0; max-height: 72px; min-height: var(--tap); }
+  .fab {
+    left: 6px; right: auto; bottom: 8px; width: calc(var(--rail-w) - 12px); min-height: 64px; padding: 0;
+    flex-direction: column; justify-content: center; gap: 2px; border-radius: var(--radius); font-size: 13px;
+  }
+  .toast { left: calc(var(--rail-w) + 12px); bottom: 12px; }
+
+  .topbar-meta { display: flex; }
+  .phase-header { display: none; }
+  .step { scroll-margin-top: calc(var(--bar-h) + 0.5rem); }
+
+  .side-open .game-screen { padding-right: var(--side-w); }
+  .side-panel {
+    position: fixed; top: 0; right: 0; bottom: 0; z-index: 30; width: var(--side-w); display: flex; flex-direction: column;
+    background: var(--surface); border-left: 1px solid var(--border);
+  }
+  .side-panel-head { display: flex; justify-content: flex-end; min-height: var(--bar-h); align-items: center; border-bottom: 1px solid var(--border); }
+  .side-panel .sheet-pad { padding-top: 0.75rem; }
+
+  .game-screen .page-split { max-width: none; padding: 0; }
+  .two-pane { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); height: calc(100dvh - var(--bar-h)); }
+  .pane { overflow-y: auto; overscroll-behavior: contain; padding: 0.75rem 0.875rem 2rem; }
+  .pane-list { border-right: 1px solid var(--border); }
+}

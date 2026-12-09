@@ -1,4 +1,5 @@
-// App chrome: top bar, game bottom navigation, floating "Next" button, toast and update bar.
+// App chrome: top bar, game navigation (bottom bar, or left rail in wide landscape via CSS),
+// "Next" button (floating, or at the foot of the rail), toast and update bar.
 import type { ComponentChildren } from 'preact';
 import type { GameManifest } from '../content-types';
 import type { GameProgress } from '../lib/store';
@@ -13,15 +14,19 @@ interface TopBarProps {
   title: string;
   back?: string; // fallback route when there's no in-app history
   actions?: ComponentChildren;
+  meta?: ComponentChildren; // compact status beside the title; shown only in the wide layout
 }
 
-export function TopBar({ title, back, actions }: TopBarProps) {
+export function TopBar({ title, back, actions, meta }: TopBarProps) {
   return (
     <header class="topbar">
       {back !== undefined ? (
         <button class="icon-btn" aria-label="Back" onClick={() => goBack(back)}><Icon name="back" /></button>
       ) : <span class="topbar-spacer" />}
-      <h1 class="topbar-title">{title}</h1>
+      <div class="topbar-heading">
+        <h1 class="topbar-title">{title}</h1>
+        {meta && <div class="topbar-meta">{meta}</div>}
+      </div>
       <div class="topbar-actions">{actions}</div>
     </header>
   );

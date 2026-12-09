@@ -10,6 +10,7 @@ import { applyTheme } from './lib/theme';
 import { stepPath } from './lib/actions';
 import { autoCacheMedia } from './lib/media';
 import { SheetHost } from './components/Sheets';
+import { wide } from './lib/ui';
 import { ToastHost, Loading, ErrorView } from './components/Chrome';
 import { Library } from './views/Library';
 import { SettingsView } from './views/Settings';
@@ -95,11 +96,16 @@ function renderGameView(m: GameManifest, prog: GameProgress): VNode {
     }
     case 'route': return <RouteIndex {...props} />;
     case 'phase': return <PhaseView {...props} phaseId={params.phase} stepId={params.step} />;
+    // Wide layout: list routes and their detail routes share one two-pane view.
     case 'hbIndex': return <HandbookIndex {...props} />;
-    case 'hbTopic': return <HandbookTopic {...props} topic={params.topic} anchor={params.anchor} />;
+    case 'hbTopic': return wide.value
+      ? <HandbookIndex {...props} topic={params.topic} anchor={params.anchor} />
+      : <HandbookTopic {...props} topic={params.topic} anchor={params.anchor} />;
     case 'dbIndex': return <DbIndex {...props} />;
     case 'dbList': return <DbList {...props} db={params.db} />;
-    case 'dbEntry': return <DbEntryView {...props} db={params.db} entry={params.entry} />;
+    case 'dbEntry': return wide.value
+      ? <DbList {...props} db={params.db} entry={params.entry} />
+      : <DbEntryView {...props} db={params.db} entry={params.entry} />;
     case 'search': return <SearchView {...props} />;
     case 'progress': return <ProgressView {...props} />;
     case 'notes': return <NotesView {...props} />;
