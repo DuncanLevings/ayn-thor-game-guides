@@ -10,7 +10,7 @@ deathRisk: low
 
 Stay on the world map after Chapter 19. **Entering Chapter 20 closes world-map shops and training until the ending.** Finish purchases and any desired Valni/Lagdou training first, then make a normal save in **slot 1**. Keep the pre-route **slot 2** intact.
 
-The S-rank goals below can be checked after the next optional training phase. Each unit can have **only one S rank**; do not try to give Saleh animaS and staffS, or Moulder lightS and staffS. **Artur's lightS and Knoll's darkS** remain later goals.
+The S-rank goals below can be checked after the next optional training phase. Each unit can have **only one S rank**; do not try to give Saleh anima S and staff S, or Moulder light S and staff S. **Artur's light S and Knoll's dark S** remain later goals.
 
 :::step{#e25-last-world-map-promote-ewan kind=unlock priority=required est=2m achievement="path-of-beasts"}
 ### Promote Ewan to Summoner
@@ -36,49 +36,49 @@ Done when: a current level 20 unit's status screen has been opened.
 :::
 
 :::step{#e25-last-world-map-s-audhulma kind=achievement priority=recommended est=2m achievement="keeper-of-ymir" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
-### Equip Audhulma at swordS
-Check **Eirika's sword rank** in status. At **S**, give her **Audhulma** → **Items → Equip** and confirm the equipped weapon. If a different promoted sword user already has swordS, use that unit instead.
+### Equip Audhulma at sword S
+Check **Eirika's sword rank** in status. At **S**, give her **Audhulma** → **Items → Equip** and confirm the equipped weapon. If a different promoted sword user already has sword S, use that unit instead.
 
-If stillA, train ordinary swords in the next optional visit or defer this goal to the post-game. Keep **Sieglinde** for Eirika's major monster fights; it has **30 uses**, so it is not an unlimited training weapon.
+If still A, train ordinary swords in the next optional visit or defer this goal to the post-game. Keep **Sieglinde** for Eirika's major monster fights; it has **30 uses**, so it is not an unlimited training weapon.
 
-Done when: an eligible swordS unit has equipped Audhulma.
+Done when: an eligible sword S unit has equipped Audhulma.
 :::
 
 :::step{#e25-last-world-map-s-excalibur kind=achievement priority=recommended est=2m achievement="sword-of-judgment"}
-### Equip Excalibur on an animaS caster
-At **Saleh's animaS**, give him **Excalibur → Equip**. Keep his staff rank belowS while training anima. If he is stillA, use **Thunder/Elfire** in the next visit or defer the goal; ordinary magic and Bishop Slayer remain available for the finale.
+### Equip Excalibur on an anima S caster
+At **Saleh's anima S**, give him **Excalibur → Equip**. Keep his staff rank below S while training anima. If he is still A, use **Thunder/Elfire** in the next visit or defer the goal; ordinary magic and Bishop Slayer remain available for the finale.
 
-Done when: an animaS caster has equipped Excalibur.
+Done when: an anima S caster has equipped Excalibur.
 :::
 
 :::step{#e25-last-world-map-s-garm kind=achievement priority=recommended est=2m achievement="slayer-of-tyr"}
-### Equip Garm on an axeS unit
-At **Garcia's axeS**, give him **Garm → Equip**. Use ordinary axes for further training; do not let swordS lock out his axeS goal. If he is stillA, finish it in the optional visit or carry Garm safely to the post-game.
+### Equip Garm on an axe S unit
+At **Garcia's axe S**, give him **Garm → Equip**. Use ordinary axes for further training; do not let sword S lock out his axe S goal. If he is still A, finish it in the optional visit or carry Garm safely to the post-game.
 
-Done when: an axeS unit has equipped Garm.
+Done when: an axe S unit has equipped Garm.
 :::
 
 :::step{#e25-last-world-map-s-nidhogg kind=achievement priority=recommended est=2m achievement="gnawer-of-the-tree"}
 ### Equip Nidhogg on Neimi or Innes
 Check **Neimi/Innes's bow rank**. Give **Nidhogg → Equip** to one who has **S bows**. If neither qualifies yet, use ordinary bows in the next visit or defer the goal; do not spend this rare bow's uses on training kills.
 
-Done when: a bowS unit has equipped Nidhogg.
+Done when: a bow S unit has equipped Nidhogg.
 :::
 
 :::step{#e25-last-world-map-s-vidofnir kind=achievement priority=recommended est=2m achievement="rooster-of-yggdrasil"}
-### Equip Vidofnir on a lanceS unit
-At **Vanessa's lanceS**, give her **Vidofnir → Equip**. Tana, Cormag, Ephraim or Seth can fill this role if already lanceS. If nobody qualifies, train ordinary lances in the next visit or defer the goal; keep the **Fili Shield** on the flier facing bows.
+### Equip Vidofnir on a lance S unit
+At **Vanessa's lance S**, give her **Vidofnir → Equip**. Tana, Cormag, Ephraim or Seth can fill this role if already lance S. If nobody qualifies, train ordinary lances in the next visit or defer the goal; keep the **Fili Shield** on the flier facing bows.
 
-Done when: a lanceS unit has equipped Vidofnir.
+Done when: a lance S unit has equipped Vidofnir.
 :::
 
 :::step{#e25-last-world-map-s-latona kind=achievement priority=recommended est=2m achievement="mother-of-the-sun"}
-### Make Latona usable at staffS
-Raise **Moulder's staff rank toS**, give him **Latona**, and check its usable staff entry in battle. Staves use **Staff → Latona**, not the weapon Equip command. Use it when several allies actually need its map-wide HP/status recovery; keep its **three uses** for the end battles instead of wasting one in training.
+### Make Latona usable at staff S
+Raise **Moulder's staff rank to S**, give him **Latona**, and check its usable staff entry in battle. Staves use **Staff → Latona**, not the weapon Equip command. Use it when several allies actually need its map-wide HP/status recovery; keep its **three uses** for the end battles instead of wasting one in training.
 
-If staffS is still short, use **Barrier** on safe allies in the next training visit. If Moulder already has anotherS, use Natasha or another promoted healer instead. Defer this goal if necessary and bring ordinary healing/Restore into the finale.
+If staff S is still short, use **Barrier** on safe allies in the next training visit. If Moulder already has another S, use Natasha or another promoted healer instead. Defer this goal if necessary and bring ordinary healing/Restore into the finale.
 
-Done when: a staffS healer carries usable Latona; use it for a real healing need when one arises.
+Done when: a staff S healer carries usable Latona; use it for a real healing need when one arises.
 :::
 
 :::step{#e25-last-world-map-final-team kind=prep priority=required est=42m learn="hb:10-items-and-shops"}

@@ -14,7 +14,7 @@ Return to the **Chapter 8 pre-route copy in slot 2**. This is a separate army: t
 ### Load slot 2 and choose Ephraim's route
 1. At the title choose **Restart → slot 2**, confirming the pre-choice Chapter 8 file rather than slot 1's Epilogue. Decline any option that would replace slot 1.
 2. Play the Chapter 8 aftermath, receive **10,000 G**, then choose to **accompany Ephraim**. Open the world-map menu → **Save → slot 2**.
-3. Visit **Serafew** and refill ordinary weapons, **Heal/Mend**, **Restore(2,000 G)** and a **Torch staff(1,000 G)** for the coming maps. Keep at least one healer able to use Restore; if staff rank is short, keep two healers and plan to shelter sleeping units.
+3. Visit **Serafew** and refill ordinary weapons, **Heal/Mend**, **Restore (2,000 G)** and a **Torch staff (1,000 G)** for the coming maps. Keep at least one healer able to use Restore; if staff rank is short, keep two healers and plan to shelter sleeping units.
 4. If Ross receives his free trainee choice on the next battle entry, choose **Pirate**, preserving the planned Berserker branch for this file. Do not expect his Eirika-file promotion/items to carry over.
 5. Travel to **Fort Rigwald**. Deploy **Ephraim, Seth, Franz, Kyle, Forde, Vanessa, Colm, Artur, Lute, Moulder and Natasha**; replace a weak combat slot with your strongest Chapter 8 survivor. Carry Javelins/Hand Axes, magic, bows if substituting Neimi, Restore and healing. Save preparations in **slot 2**.
 
