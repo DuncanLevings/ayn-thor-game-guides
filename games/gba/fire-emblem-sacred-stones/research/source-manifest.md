@@ -76,7 +76,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 ### S007 — RetroAchievements site
 
 - URL: https://retroachievements.org/game/2482 (vanilla set), its hashes page, hub 25574
-- Capture status: blocked (403). Relay R02 answered in part on 2026-12-09 (`relay/R02-retroachievements.response.md`): 114 achievements, 1,000 points; only the European ROM hash is registered (MD5 8f0dad780f01ce002331693f4733f27e); first achievement entry only; hub page 2 unread. Full list requested as owner paste P10 (`source-notes/raw/S007-ra-game-2482.md`).
+- Capture status: blocked (403). Relay R02 answered in part on 2026-12-09 (`relay/R02-retroachievements.response.md`): 114 achievements, 1,000 points; only the European ROM hash is registered (MD5 8f0dad780f01ce002331693f4733f27e); first achievement entry only; hub page 2 unread. Full list pasted by the owner 2026-12-09 (P10, `source-notes/raw/S007-ra-game-2482.md`): all 114 achievements with descriptions and points, totalling 1,000, which matches the set summary. No separate subset; the Creature Campaign achievements are part of the base set. Paraphrased into `../coverage.json` (achievements, in page order; steps not mapped yet).
 - Use: checklist content only (owner rule, no RA integration).
 
 ### S008 — Sacred Stones Plus (romhacking.net hack 6494)

@@ -5,7 +5,7 @@ Sources the agent couldn't read. Each request is a ready-made prompt for ChatGPT
 | ID | Topic | Prompt file | Unblocks | Status |
 |---|---|---|---|---|
 | R01 | Sacred Stones Plus change list | R01-sacred-stones-plus.prompt.md | Mod definition and its effect on steps | answered 2026-12-09 (Codex read the readme in the owner's FE8.zip; agent re-read it directly). Version/date still unknown; folded into mods.md |
-| R02 | RetroAchievements sets (vanilla and hacks), full vanilla achievement list, supported hashes | R02-retroachievements.prompt.md | 100% coverage for every version | partly answered 2026-12-09: game page is retroachievements.org/game/2482, 114 achievements / 1,000 points, only the European ROM registered. Full list NOT given (relay stopped at 20 entries, citing its quotation limit); hub page 2 unread. Still open for the full list |
+| R02 | RetroAchievements sets (vanilla and hacks), full vanilla achievement list, supported hashes | R02-retroachievements.prompt.md | 100% coverage for every version | partly answered 2026-12-09: game page is retroachievements.org/game/2482, 114 achievements / 1,000 points, only the European ROM registered. Full list NOT given (relay stopped at 20 entries, citing its quotation limit); hub page 2 unread. Full list then came from owner paste P10; R02 closed |
 
 ## Owner paste list (whole pages the agent couldn't read)
 
@@ -22,7 +22,7 @@ Each file below already exists in `research/source-notes/raw/` with the page lin
 | P07 | https://serenesforest.net/the-sacred-stones/miscellaneous/super-trainees/ | S003-super-trainees.md | Trainee class paths | pasted 2026-12-09 |
 | P08 | https://serenesforest.net/the-sacred-stones/miscellaneous/world-map/ | S003-world-map.md | Skirmish and world map rules | pasted 2026-12-09 |
 | P09 | https://serenesforest.net/the-sacred-stones/miscellaneous/sound-room/ | S003-sound-room.md | Sound room unlocks (100% audit) | pasted 2026-12-09 |
-| P10 | https://retroachievements.org/game/2482 | S007-ra-game-2482.md | Full list of all 114 achievements (titles, descriptions, points) for coverage.json; R02 stopped at 20 | open |
+| P10 | https://retroachievements.org/game/2482 | S007-ra-game-2482.md | Full list of all 114 achievements (titles, descriptions, points) for coverage.json; R02 stopped at 20 | pasted 2026-12-09; complete (114, 1,000 points) |
 
 ## Owner tasks (files ChatGPT can't open, e.g. a readme inside a download)
 

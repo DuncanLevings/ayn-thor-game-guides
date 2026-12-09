@@ -1,4 +1,575 @@
 {
-  "achievements": [],
+  "achievements": [
+    {
+      "id": "the-fall-of-renais",
+      "name": "The Fall of Renais",
+      "desc": "Clear the Prologue; beat O'Neil."
+    },
+    {
+      "id": "escape",
+      "name": "Escape!",
+      "desc": "Clear Chapter 1; beat Breguet."
+    },
+    {
+      "id": "the-protected",
+      "name": "The Protected",
+      "desc": "Clear Chapter 2; beat Bone."
+    },
+    {
+      "id": "the-bandits-of-borgo",
+      "name": "The Bandits of Borgo",
+      "desc": "Clear Chapter 3; beat Bazba."
+    },
+    {
+      "id": "ancient-horrors",
+      "name": "Ancient Horrors",
+      "desc": "Clear Chapter 4; rout every enemy."
+    },
+    {
+      "id": "the-empires-reach",
+      "name": "The Empire's Reach",
+      "desc": "Clear Chapter 5; beat Saar."
+    },
+    {
+      "id": "unbroken-heart",
+      "name": "Unbroken Heart",
+      "desc": "Clear Chapter 5x; beat Zonta."
+    },
+    {
+      "id": "victims-of-war",
+      "name": "Victims of War",
+      "desc": "Clear Chapter 6; beat Novala."
+    },
+    {
+      "id": "waterside-renvall",
+      "name": "Waterside Renvall",
+      "desc": "Clear Chapter 7; beat Murray."
+    },
+    {
+      "id": "its-a-trap",
+      "name": "It's a Trap!",
+      "desc": "Clear Chapter 8; beat Tirado."
+    },
+    {
+      "id": "distant-blade",
+      "name": "Distant Blade",
+      "desc": "Clear Chapter 9 (Eirika's route); beat Binks."
+    },
+    {
+      "id": "revolt-at-carcino",
+      "name": "Revolt at Carcino",
+      "desc": "Clear Chapter 10 (Eirika's route); beat Pablo."
+    },
+    {
+      "id": "creeping-darkness",
+      "name": "Creeping Darkness",
+      "desc": "Clear Chapter 11 (Eirika's route); rout every enemy."
+    },
+    {
+      "id": "village-of-silence",
+      "name": "Village of Silence",
+      "desc": "Clear Chapter 12 (Eirika's route); rout every enemy."
+    },
+    {
+      "id": "hamill-canyon",
+      "name": "Hamill Canyon",
+      "desc": "Clear Chapter 13 (Eirika's route): beat Aias or hold out until the chapter ends."
+    },
+    {
+      "id": "queen-of-the-white-dunes",
+      "name": "Queen of the White Dunes",
+      "desc": "Clear Chapter 14 (Eirika's route); beat Carlyle."
+    },
+    {
+      "id": "scorched-sand",
+      "name": "Scorched Sand",
+      "desc": "Clear Chapter 15 (Eirika's route); rout every enemy."
+    },
+    {
+      "id": "fort-rigwald",
+      "name": "Fort Rigwald",
+      "desc": "Clear Chapter 9 (Ephraim's route); beat Gheb."
+    },
+    {
+      "id": "turning-traitor",
+      "name": "Turning Traitor",
+      "desc": "Clear Chapter 10 (Ephraim's route); beat Beran."
+    },
+    {
+      "id": "phantom-ship",
+      "name": "Phantom Ship",
+      "desc": "Clear Chapter 11 (Ephraim's route); rout every enemy."
+    },
+    {
+      "id": "landing-at-taizel",
+      "name": "Landing at Taizel",
+      "desc": "Clear Chapter 12 (Ephraim's route); beat the boss."
+    },
+    {
+      "id": "fluorspars-oath",
+      "name": "Fluorspar's Oath",
+      "desc": "Clear Chapter 13 (Ephraim's route); rout every enemy."
+    },
+    {
+      "id": "father-and-son",
+      "name": "Father and Son",
+      "desc": "Clear Chapter 14 (Ephraim's route); beat Vigarde."
+    },
+    {
+      "id": "scorched-sand-ii",
+      "name": "Scorched Sand II",
+      "desc": "Clear Chapter 15 (Ephraim's route); rout every enemy."
+    },
+    {
+      "id": "ruled-by-madness",
+      "name": "Ruled by Madness",
+      "desc": "Clear Chapter 16; beat Orson."
+    },
+    {
+      "id": "river-of-regrets",
+      "name": "River of Regrets",
+      "desc": "Clear Chapter 17; beat Lyon."
+    },
+    {
+      "id": "two-faces-of-evil",
+      "name": "Two Faces of Evil",
+      "desc": "Clear Chapter 18; rout every enemy."
+    },
+    {
+      "id": "last-hope",
+      "name": "Last Hope",
+      "desc": "Clear Chapter 19; beat Riev."
+    },
+    {
+      "id": "darkling-woods",
+      "name": "Darkling Woods",
+      "desc": "Clear Chapter 20; beat Morva."
+    },
+    {
+      "id": "sacred-stone",
+      "name": "Sacred Stone",
+      "desc": "Clear the first part of the Final Chapter by beating Lyon."
+    },
+    {
+      "id": "to-slay-the-beast",
+      "name": "To Slay the Beast",
+      "desc": "Clear both parts of the Final Chapter."
+    },
+    {
+      "id": "a-knights-oath",
+      "name": "A Knight's Oath",
+      "desc": "Clear Chapter 8 on Difficult (Hard) mode."
+    },
+    {
+      "id": "the-dutiful-son",
+      "name": "The Dutiful Son",
+      "desc": "Clear Chapter 14 (Eirika's route) on Difficult (Hard) mode, beating Carlyle."
+    },
+    {
+      "id": "caveat-emperor",
+      "name": "Caveat Emperor",
+      "desc": "Clear chapters 9–14 of Ephraim's route on Difficult (Hard) mode."
+    },
+    {
+      "id": "the-sacred-stone",
+      "name": "The Sacred Stone",
+      "desc": "Finish the game on Difficult (Hard) mode."
+    },
+    {
+      "id": "the-great-garcia",
+      "name": "The Great Garcia",
+      "desc": "Chapter 2: save Garcia and Ross and get both to join."
+    },
+    {
+      "id": "the-thief-from-renais",
+      "name": "The Thief from Renais",
+      "desc": "Get Colm to join in Chapter 3."
+    },
+    {
+      "id": "the-monk-watcher",
+      "name": "The Monk Watcher",
+      "desc": "Get Lute to join in Chapter 4."
+    },
+    {
+      "id": "the-wandering-swordsman",
+      "name": "The Wandering Swordsman",
+      "desc": "Get Joshua to join in Chapter 5."
+    },
+    {
+      "id": "the-orphan-of-grado",
+      "name": "The Orphan of Grado",
+      "desc": "Get Amelia to join in Chapter 9 (Eirika's route)."
+    },
+    {
+      "id": "the-gang-of-frelia",
+      "name": "The Gang of Frelia",
+      "desc": "Get Innes, Gerik and Tethys to join in Chapter 10 (Eirika's route)."
+    },
+    {
+      "id": "princess-and-axe-of-rausten",
+      "name": "Princess and Axe of Rausten",
+      "desc": "Get L'Arachel and Dozla to join in Chapter 11 (Eirika's route)."
+    },
+    {
+      "id": "princess-and-axe-of-rausten-ii",
+      "name": "Princess and Axe of Rausten II",
+      "desc": "Get L'Arachel and Dozla to join in Chapter 11 (Ephraim's route)."
+    },
+    {
+      "id": "the-crimson-flash",
+      "name": "The Crimson Flash",
+      "desc": "Get Marisa to join in Chapter 10 (Eirika's route)."
+    },
+    {
+      "id": "pupil-of-saleh",
+      "name": "Pupil of Saleh",
+      "desc": "Get Ewan to join in Chapter 12 (Eirika's route)."
+    },
+    {
+      "id": "aloof-lanceman",
+      "name": "Aloof Lanceman",
+      "desc": "Get Cormag to join in Chapter 13 (Eirika's route)."
+    },
+    {
+      "id": "the-rich-merchant",
+      "name": "The Rich Merchant",
+      "desc": "Get Rennac to join in Chapter 14 (Eirika's route)."
+    },
+    {
+      "id": "the-orphan-of-grado-ii",
+      "name": "The Orphan of Grado II",
+      "desc": "Get Amelia to join in Chapter 9 (Ephraim's route)."
+    },
+    {
+      "id": "aloof-lanceman-ii",
+      "name": "Aloof Lanceman II",
+      "desc": "Get Cormag to join in Chapter 10 (Ephraim's route)."
+    },
+    {
+      "id": "lance-instructor",
+      "name": "Lance Instructor",
+      "desc": "Get Duessel to join in Chapter 10 (Ephraim's route)."
+    },
+    {
+      "id": "pupil-of-saleh-ii",
+      "name": "Pupil of Saleh II",
+      "desc": "Get Ewan to join in Chapter 12 (Ephraim's route)."
+    },
+    {
+      "id": "the-crimson-flash-ii",
+      "name": "The Crimson Flash II",
+      "desc": "Get Marisa to join in Chapter 12 (Ephraim's route)."
+    },
+    {
+      "id": "the-rich-merchant-ii",
+      "name": "The Rich Merchant II",
+      "desc": "Get Rennac to join in Chapter 14 (Ephraim's route)."
+    },
+    {
+      "id": "graceful-syrene",
+      "name": "Graceful Syrene",
+      "desc": "Get Syrene to join in Chapter 17."
+    },
+    {
+      "id": "milas-favor",
+      "name": "Mila's Favor",
+      "desc": "Recruit every character and finish the game with nobody dying."
+    },
+    {
+      "id": "valni-explorer-i",
+      "name": "Valni Explorer I",
+      "desc": "Creature Campaign: unlock Caellach as a recruit."
+    },
+    {
+      "id": "valni-explorer-ii",
+      "name": "Valni Explorer II",
+      "desc": "Creature Campaign: unlock Orson as a recruit."
+    },
+    {
+      "id": "valni-massacre",
+      "name": "Valni Massacre",
+      "desc": "Creature Campaign: unlock Riev as a recruit."
+    },
+    {
+      "id": "valni-explorer-iii",
+      "name": "Valni Explorer III",
+      "desc": "Creature Campaign: clear Tower of Valni floor 8, which unlocks Ismaire."
+    },
+    {
+      "id": "valni-conqueror",
+      "name": "Valni Conqueror",
+      "desc": "Creature Campaign: clear Tower of Valni floor 8 three times, which unlocks Selena."
+    },
+    {
+      "id": "going-down",
+      "name": "Going Down",
+      "desc": "Creature Campaign: unlock Glen as a recruit."
+    },
+    {
+      "id": "into-the-depths",
+      "name": "Into the Depths",
+      "desc": "Creature Campaign: unlock Valter as a recruit."
+    },
+    {
+      "id": "lagdou-massacre",
+      "name": "Lagdou Massacre",
+      "desc": "Creature Campaign: unlock Hayden as a recruit."
+    },
+    {
+      "id": "bowels-of-the-earth",
+      "name": "Bowels of the Earth",
+      "desc": "Creature Campaign: clear Lagdou Ruins floor 10."
+    },
+    {
+      "id": "burrowed-deep",
+      "name": "Burrowed Deep",
+      "desc": "Creature Campaign: unlock Lyon as a recruit."
+    },
+    {
+      "id": "path-of-honor",
+      "name": "Path of Honor",
+      "desc": "Promote any unit into the Paladin class."
+    },
+    {
+      "id": "path-of-loyalty",
+      "name": "Path of Loyalty",
+      "desc": "Promote any unit into the Great Knight class."
+    },
+    {
+      "id": "path-of-the-shield",
+      "name": "Path of the Shield",
+      "desc": "Promote any unit into the General class."
+    },
+    {
+      "id": "path-of-silence",
+      "name": "Path of Silence",
+      "desc": "Promote any unit into the Rogue class."
+    },
+    {
+      "id": "path-of-death",
+      "name": "Path of Death",
+      "desc": "Promote any unit into the Assassin class."
+    },
+    {
+      "id": "path-of-the-arrow",
+      "name": "Path of the Arrow",
+      "desc": "Promote any unit into the Sniper class."
+    },
+    {
+      "id": "path-of-the-land",
+      "name": "Path of the Land",
+      "desc": "Promote any unit into the Ranger class."
+    },
+    {
+      "id": "path-of-the-sword",
+      "name": "Path of the Sword",
+      "desc": "Promote any unit into the Swordmaster class."
+    },
+    {
+      "id": "path-of-gold",
+      "name": "Path of Gold",
+      "desc": "Promote any unit into the Hero class."
+    },
+    {
+      "id": "path-of-the-wind",
+      "name": "Path of the Wind",
+      "desc": "Promote any unit into the FalcoKnight class."
+    },
+    {
+      "id": "path-of-the-axe",
+      "name": "Path of the Axe",
+      "desc": "Promote any unit into the Warrior class."
+    },
+    {
+      "id": "path-of-the-sky",
+      "name": "Path of the Sky",
+      "desc": "Promote any unit into the Wyvern Knight class."
+    },
+    {
+      "id": "path-of-arcana",
+      "name": "Path of Arcana",
+      "desc": "Promote any unit into the Mage Knight class."
+    },
+    {
+      "id": "path-of-the-world",
+      "name": "Path of the World",
+      "desc": "Promote any unit into the Wyvern Lord class."
+    },
+    {
+      "id": "path-of-faith",
+      "name": "Path of Faith",
+      "desc": "Promote any unit into the Bishop class."
+    },
+    {
+      "id": "path-of-anima",
+      "name": "Path of Anima",
+      "desc": "Promote any unit into the Sage class."
+    },
+    {
+      "id": "path-of-beasts",
+      "name": "Path of Beasts",
+      "desc": "Promote any unit into the Summoner class."
+    },
+    {
+      "id": "path-of-darkness",
+      "name": "Path of Darkness",
+      "desc": "Promote any unit into the Druid class."
+    },
+    {
+      "id": "path-of-exaltation",
+      "name": "Path of Exaltation",
+      "desc": "Promote any unit into the Valkyrie class."
+    },
+    {
+      "id": "path-of-might",
+      "name": "Path of Might",
+      "desc": "Promote any unit into the Berserker class."
+    },
+    {
+      "id": "path-of-the-moon",
+      "name": "Path of the Moon",
+      "desc": "Promote Eirika to Great Lord, then open her status screen."
+    },
+    {
+      "id": "path-of-the-sun",
+      "name": "Path of the Sun",
+      "desc": "Promote Ephraim to Great Lord, then open his status screen."
+    },
+    {
+      "id": "bonds-of-trust",
+      "name": "Bonds of Trust",
+      "desc": "Raise any pair of characters to an A support."
+    },
+    {
+      "id": "veteran",
+      "name": "Veteran",
+      "desc": "Get any unit to level 20, then open their status screen."
+    },
+    {
+      "id": "sword-of-judgment",
+      "name": "Sword of Judgment",
+      "desc": "Reach S rank in anima and equip Excalibur."
+    },
+    {
+      "id": "slayer-of-tyr",
+      "name": "Slayer of Tyr",
+      "desc": "Reach S rank in axe and equip Garm."
+    },
+    {
+      "id": "keeper-of-ymir",
+      "name": "Keeper of Ymir",
+      "desc": "Reach S rank in sword and equip Audhulma."
+    },
+    {
+      "id": "rooster-of-yggdrasil",
+      "name": "Rooster of Yggdrasil",
+      "desc": "Reach S rank in lance and equip Vidofnir."
+    },
+    {
+      "id": "gnawer-of-the-tree",
+      "name": "Gnawer of the Tree",
+      "desc": "Reach S rank in bow and equip Nidhogg."
+    },
+    {
+      "id": "mother-of-the-sun",
+      "name": "Mother of the Sun",
+      "desc": "Reach S rank in staff and equip Latona."
+    },
+    {
+      "id": "light-of-creation",
+      "name": "Light of Creation",
+      "desc": "Reach S rank in light and equip Ivaldi."
+    },
+    {
+      "id": "path-to-ragnarok",
+      "name": "Path to Ragnarok",
+      "desc": "Reach S rank in dark and equip Gleipnir."
+    },
+    {
+      "id": "empire-emporium",
+      "name": "Empire Emporium",
+      "desc": "Find the hidden shop in Grado's Keep during the story."
+    },
+    {
+      "id": "orthodoxy-outlet",
+      "name": "Orthodoxy Outlet",
+      "desc": "Find the hidden shop in Rausten Court during the story."
+    },
+    {
+      "id": "assaulting-aias",
+      "name": "Assaulting Aias",
+      "desc": "Clear Chapter 13 (Eirika's route, Hamill Canyon) within 5 turns."
+    },
+    {
+      "id": "breaking-beran",
+      "name": "Breaking Beran",
+      "desc": "Clear Chapter 10 (Ephraim's route, Turning Traitor) within 5 turns."
+    },
+    {
+      "id": "for-your-troubles-i",
+      "name": "For Your Troubles I",
+      "desc": "Receive the Guiding Ring at the end of Chapter 5."
+    },
+    {
+      "id": "magvellian-gladiator-i",
+      "name": "Magvellian Gladiator I",
+      "desc": "Win one arena fight in Chapter 5."
+    },
+    {
+      "id": "rng-superstar",
+      "name": "RNG Superstar",
+      "desc": "Chapter 15: find all 9 hidden desert items in a single session (no reset or reload in between)."
+    },
+    {
+      "id": "for-your-troubles-ii",
+      "name": "For Your Troubles II",
+      "desc": "Receive the Orion's Bolt at the end of Chapter 6."
+    },
+    {
+      "id": "for-your-troubles-iii",
+      "name": "For Your Troubles III",
+      "desc": "Receive the Angelic Robe at the end of Chapter 9 (Eirika's route)."
+    },
+    {
+      "id": "the-real-easy-mode",
+      "name": "The Real Easy Mode",
+      "desc": "Get Myrrh to level 15 or higher before Chapter 16 ends."
+    },
+    {
+      "id": "magvellian-gladiator-ii",
+      "name": "Magvellian Gladiator II",
+      "desc": "Win one arena fight in Chapter 10 (Eirika's route)."
+    },
+    {
+      "id": "for-your-troubles-v",
+      "name": "For Your Troubles V",
+      "desc": "Receive the Rescue at the end of Chapter 17."
+    },
+    {
+      "id": "rushing-riev",
+      "name": "Rushing Riev",
+      "desc": "Clear Chapter 19 (Last Hope) within 5 turns."
+    },
+    {
+      "id": "for-your-troubles-vi",
+      "name": "For Your Troubles VI",
+      "desc": "Receive the Light Brand at the end of Chapter 19."
+    },
+    {
+      "id": "for-your-troubles-iv",
+      "name": "For Your Troubles IV",
+      "desc": "Receive the Knight Crest at the end of Chapter 10 (Ephraim's route)."
+    },
+    {
+      "id": "desert-discounter",
+      "name": "Desert Discounter",
+      "desc": "Find the hidden shop in Jehanna Hall during the story."
+    },
+    {
+      "id": "magvellian-gladiator-iii",
+      "name": "Magvellian Gladiator III",
+      "desc": "Win one arena fight in Chapter 12 (Ephraim's route)."
+    }
+  ],
   "collectibles": []
 }

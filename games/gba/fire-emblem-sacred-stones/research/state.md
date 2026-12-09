@@ -16,7 +16,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - Sacred Stones Plus: ./mods.md (MOD-01 to MOD-07; owner chose MIX).
 - Open gaps and consequences:
   - Plus MIX: readme gives categories, not numbers; MIX enemy levels follow the Japanese difficulty bonuses, which S001 lists (Difficulty, version differences). Plus release version/date unknown (romhacking.net blocked). Plus effects on Valni/Lagdou unstated (MOD-06).
-  - Full RA achievement list: owner paste P10 (`source-notes/raw/S007-ra-game-2482.md`); coverage.json waits on it, S004 gives methods meanwhile.
+  - coverage.json: all 114 RetroAchievements achievements in (from owner paste P10), no steps mapped yet. Route-shaping ones to settle in Stage 2/3: three 5-turn clears (Eirika 13, Ephraim 10, Ch 19), chapter-end rewards that need villages visited or green units alive (Ch 5, 6, 9 Eirika, 10 Ephraim, 17, 19), all 9 Ch 15 hidden items in one session, Myrrh level 15 before Ch 16 ends, 20 promotion classes and 8 S-rank legendary weapons across the two playthroughs, three hidden shops, three arena wins. S004 gives methods. Collectibles (recruits, supports, sound room, etc.) not listed yet.
   - Hard enemy levels have one data source (S001; S003 chapter guides have no enemy lists, S002 played Eirika on Normal). Numbers are game data, so this is accepted as one official-grade source unless a conflict appears.
   - On-device checks for 00-setup: controller name, Hotkey Enable with Back, app switching (device-compat.md → Open).
 - Sources or private captures unavailable:
