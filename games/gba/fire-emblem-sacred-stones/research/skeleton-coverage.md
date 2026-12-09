@@ -5,10 +5,10 @@ Generated at Stage 3 (2026-12-09). Maps every `coverage.json` item to its **plan
 ## Time totals (budgets from rates.md)
 
 - Setup: 0h30
-- Eirika's route (E): 33h50 (optional grinds 7h00)
+- Eirika's route (E): 34h25 (optional grinds 7h00; includes added 35m Chapter13 timed-copy phase)
 - Ephraim's route (P): 22h00 (optional grinds 4h15)
 - Creature Campaign (CC): 34h15 (optional strongest-state rounds 20h00)
-- Total: 90h35; without optional phases 59h20
+- Total: 91h10; without optional phases 59h55
 
 ## Achievements
 
@@ -111,7 +111,7 @@ Generated at Stage 3 (2026-12-09). Maps every `coverage.json` item to its **plan
 - `path-to-ragnarok` → `p14-last-world-map-s-gleipnir`, `cc11-catch-up-s-ranks`
 - `empire-emporium` → `p07-ch14b-secret-shop`
 - `orthodoxy-outlet` → `e24-ch19-secret-shop`
-- `assaulting-aias` → `e16-ch13a-five-turn`
+- `assaulting-aias` → `e16b-ch13a-timed-aias` (Stage4: separate approved copied-save clear; main e16 retains turn9 loot)
 - `breaking-beran` → `p02-ch10b-five-turn`
 - `for-your-troubles-i` → `e05-ch5-villages`
 - `magvellian-gladiator-i` → `e05-ch5-arena`

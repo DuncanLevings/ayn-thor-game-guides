@@ -30,15 +30,19 @@ The game has three save slots and **one** Suspend save shared by all of them.
 
 ## Timed goals and the fallback copy
 
-Three achievements need a chapter cleared within 5 turns: Chapter 13 on Eirika's route, Chapter 10 on Ephraim's, and Chapter 19 on Ephraim's. The guide plans each so the 5-turn clear and everything else in the chapter happen in one go.
+Three achievements need a chapter cleared within 5 turns: Chapter 13 on Eirika's route, Chapter 10 on Ephraim's, and Chapter 19 on Ephraim's. The guide combines goals when they fit; **Eirika's Chapter 13 requires a separate copy** because its Body Ring carrier only arrives on **turn 9**.
 
-If a timed attempt fails, you may **not** reset to try again: a reset is only for a death. So, as an optional step before each of these chapters, copy the chapter's starting save to **slot 3**:
+If a timed attempt fails, you may **not** reset mid-map to reroll it: a reset is only for a death. For Chapter 13, make the **required** pre-chapter copy in **slot 3**, keep recruits and late loot on slot 1, then complete the five-turn goal on slot 3 in its separate phase. This file is only for the approved timed-goal replay; never use it to replace a normal outcome on the main file.
+
+For the other timed chapters, make the optional fallback copy before starting:
 
 1. If the 5-turn plan works, ignore slot 3.
 2. If it fails, finish the chapter normally on your main slot (keeping every recruit and reward), and continue the story.
 3. Later, load slot 3 and play that chapter again only for the 5-turn clear. Then stop using slot 3.
 
 This is the only use of a copied save other than starting Ephraim's run.
+
+After a successful timed replay, return to the main slot and continue its full-clear army. Keep an unsuccessful timed goal unchecked; finish its attempt normally and preserve the original timed starting file rather than overwriting it with the failed result. Slot 3 can be reused for a later timed chapter once its current goal is complete.
 
 ## The checklist
 

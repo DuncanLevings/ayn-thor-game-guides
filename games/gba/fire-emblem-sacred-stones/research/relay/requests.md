@@ -6,6 +6,7 @@ Sources the agent couldn't read. Each request is a ready-made prompt for ChatGPT
 |---|---|---|---|---|
 | R01 | Sacred Stones Plus change list | R01-sacred-stones-plus.prompt.md | Mod definition and its effect on steps | answered 2026-12-09 (Codex read the readme in the owner's FE8.zip; agent re-read it directly). Version/date still unknown; folded into mods.md |
 | R02 | RetroAchievements sets (vanilla and hacks), full vanilla achievement list, supported hashes | R02-retroachievements.prompt.md | 100% coverage for every version | partly answered 2026-12-09: game page is retroachievements.org/game/2482, 114 achievements / 1,000 points, only the European ROM registered. Full list NOT given (relay stopped at 20 entries, citing its quotation limit); hub page 2 unread. Full list then came from owner paste P10; R02 closed |
+| R03 | Earliest Eirika–Cormag talk (turn 5 or 6) | R03-cormag-earliest-turn.prompt.md | Optional corroboration only; route uses separate full and timed clears because the Body Ring arrives on turn 9 | open 2026-12-09; Reddit bef myl / em7hag / de7udo inaccessible to web reader; no workaround attempted |
 
 ## Owner paste list (whole pages the agent couldn't read)
 

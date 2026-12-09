@@ -39,6 +39,20 @@ Each weapon and staff has a number of uses; at 0 it breaks and vanishes. Basic w
 
 Later in the story the army receives a set of unique, very strong weapons. They're covered in the chapters that give them.
 
+## Magic swords
+
+Some swords change how they deal damage at range. **Wind Sword at two tiles** uses magical damage with **half the user's Strength** and cannot score a critical hit. At one tile it uses normal physical sword combat and can crit, including a Swordmaster's class bonus.
+
+This makes the Chapter 14 boss much safer to fight at **two tiles with high Resistance**, provided the unit survives both hits if doubled. Wind Sword is also **effective against fliers**: a Pegasus Knight is not a safe substitute for a high-Resistance foot mage.
+
+Read the forecast at the actual attack distance. A unit's adjacent damage against a magic sword does not tell you what it takes at two tiles.
+
+## Brave weapons
+
+A **Brave Sword/Lance/Axe/Bow** makes two strikes for each normal attack opportunity. If its user also doubles by Speed, that can become **four hits in one round**. The first pair happens before an ordinary defender's counter, so a unit that survives one hit may still die before acting.
+
+Check the whole exchange, not a single damage number, before baiting a Brave weapon. Use ranged attacks the equipped weapon cannot counter or a frontliner who survives every hit.
+
 ## Common mistakes
 
 - Using the Rapier on every enemy: it has few uses and can't be bought. Keep it for armoured and mounted enemies and bosses.

@@ -10,6 +10,8 @@ Two characters who have a support together gain **support points** every turn th
 
 When a level is ready, one of the two moves next to the other and a **Support** command appears in the action menu. Choosing it plays the conversation and raises the level. Points keep building between levels, but nothing happens until you choose Support.
 
+A pair can take **only one support conversation per map**. After taking C, it can build toward B on that map, but must reach another floor/map/visit before taking B. The same applies from B to A. Once the next conversation is ready, extra adjacency does not bank progress beyond that threshold until you take it.
+
 ## The five-level cap
 
 Each character can hold **at most five support levels** in total, across all partners: one A and one B, or five Cs, and so on. A level you take can't be undone. So the guide plans pairs before the first conversation, and doesn't take a Support you don't need.

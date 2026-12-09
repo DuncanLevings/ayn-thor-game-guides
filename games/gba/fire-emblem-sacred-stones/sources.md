@@ -15,8 +15,10 @@ Full source records (capture status, reviewed sections, evidence locations) are 
 - [S014] FE8 US decompilation — https://github.com/FireEmblemUniverse/fireemblem8u — used for: ROM hash, reset combo, controls, menus, options, Suspend behaviour (00-setup, handbook 01–03), chapter events, Chapter 8 pre-choice save and Copy order (e09, SYS-56)
 - [S015] Bulbapedia soft reset; TCRF FE8 prototype — used for: reset combo (supporting)
 - [S016] Almar's Guides, Sacred Stones controls — https://almarsguides.com/retro/walkthroughs/GBA/games/FireEmblemTheSacredStones/Misc/Controls/ — used for: conflict X-11 only
+- [S017] Triangle Attack, Hamill Canyon — https://fe8.triangleattack.com/chapters/hamill_canyon — used for: Chapter13 arrival diagram and turn9 loot cross-check; original extraction in source manifest, no third-party images shipped
 
 ## Conflicts & open questions
 - X-11 L button: S016 says it shows enemy range; S014 code says it jumps to the next unit. Used S014 (handbook 01-basics).
 - Plus Danger Radius button: not stated in S008b. Handbook 01 tells the player to look for it; no step depends on it.
 - Chapter-level conflicts X-01 to X-10: `research/stages.md` → Conflicts and resolutions.
+- S004's Tana recruitment advice cannot support a turn5 Eirika–Cormag talk. Earliest reachable talk turn remains optional relay R03; the route does not depend on it, because turn9 loot already requires a separate full clear and timed copy (STG-13A-06).

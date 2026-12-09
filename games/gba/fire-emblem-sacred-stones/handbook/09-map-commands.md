@@ -49,6 +49,8 @@ The **Torch item** increases the user's sight; the **Torch staff** lets a staff 
 
 **Pure Water** raises Resistance temporarily. It helps against magic and hostile staves, but is not immunity: check the resulting forecast and keep a rescue plan. Healing HP alone does not remove Sleep.
 
+**Berserk** makes the affected unit attack without your control, including attacking allies. Check hostile staff range before placing a powerful frontliner near fragile units. Use **Barrier/Pure Water** on a high-Resistance bait unit, keep other units outside staff range where possible, and carry usable **Restore**. If Berserk lands, cure it as soon as you can and keep allies outside the affected unit's attack reach while it remains active.
+
 ## Seeing enemy ranges
 
 Press **A** on an enemy to see where it can move (blue) and attack (red); A again on an enemy with both a weapon and a staff shows the staff's range. The vanilla game has no all-enemies view, so before you choose End, check every enemy that's close.

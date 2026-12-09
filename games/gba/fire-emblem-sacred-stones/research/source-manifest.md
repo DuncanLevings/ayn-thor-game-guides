@@ -66,7 +66,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Capture path: `source-notes/cap/ra-guide-fe8.md`
 - Capture completeness: complete page. It groups achievements by category and doesn't list every achievement's exact title, description and points; the official list is on retroachievements.org (S007).
 - Reviewed sections (2026-12-09): whole guide (methods, promotion plan, item locations, routing).
-- Known error: says Tana can recruit Cormag in 13A; the game's event data allows only Eirika (stages.md X-05).
+- Known error: says Tana can recruit Cormag in 13A; the game's event data allows only Eirika (stages.md X-05). Its purported simultaneous turn5 recruitment/clear method is therefore not verified for Eirika. Stage4 uses a separate timed copy because turn9 loot cannot fit that clear (STG-13A-06).
 
 ### S005 — StrategyWiki, Sacred Stones walkthrough
 
@@ -129,6 +129,16 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Chapters 6–8 pass (2026-12-09): reused S001 US Difficult tabs/items/strategy for these maps, S003 p01 and S002 Updates 08–11. Named save-split gap: fresh private `cap/decomp/savemenu.c`, `ch8-eventscript.h`, `ch8-wm.h`, `gamecontrol.c`; Copy source/destination order and normal save before route choice settled as SYS-56/STG-08-06. Supplementary reads/captures: `eventcall.c`, `bmunit.c`, `bmbattle.c`, `worldmap_basemenu.c`, `worldmap_main.c`, `worldmap_player_interface.c`, `worldmap_80C0834.c`, `worldmap_entry.c`, `worldmap_path.c` (general menu Save handler). No new blocked source or relay. See `phase-notes/e07-e09.md`.
 - Eirika Chapters 9–10 / Valni I pass (2026-12-09): reused S001 chapter pages and Valni main, S002 Updates 12–14, S003 p02/p05, map-mode shop table and staves. Fresh private S014 captures: `ch9a-eventinfo.h`, `ch10a-eventinfo.h`, `ch10a-eventscript.h`, `tower-eventscript.h`, `tower1-eventinfo.h`, `tower2-eventinfo.h`, `tower3-eventinfo.h`, `events_script_utils.c`, `eventinfo.h`, `Main_Code_Helpers.h`. Claims STG-09A-05, STG-10A-05, STG-VAL-05. S001 Valni floor1–3 pages inaccessible to web reader; auto-review rejected a normal HTTP fallback before execution. Optional owner paste files P11–P13 remain empty. Actionable gap settled independently from game scripts, not by retrying the blocked source. See `phase-notes/e10-e12.md`.
 - Eirika Chapters 11–12 / Valni II pass (2026-12-09): reused S001 Difficult rosters/reinforcements, S003 p02/p05, staves and map-mode shop table, S002 Updates 15–16. Fresh private S014 `ch11a-eventinfo.h`, `ch11a-eventscript.h`, `ch12a-eventinfo.h`, `ch12a-eventscript.h`, `tower4-eventinfo.h`, `tower5-eventinfo.h`. Claims STG-11A-05, STG-12A-05, STG-VAL-06. Exact chest/house landmarks, Hard-only ambush counts, floors4/5 and Flux supply. No new blocked source; see phase-notes/e13-e15.md.
+- Eirika Chapters13–14 / Valni III pass (2026-12-09): fresh private `ch13a-eventscript.h`, `ch14a-eventscript.h`, `tower6-eventinfo.h`, `bmreliance.c`, `bmio.c`; reused eventinfo files, S001 chapters, S003 p02/p05/terrain/items/shops/calculations/skills, S002 17–18. Claims STG-13A-06/07, STG-VAL-07, SYS-57. Support conversation limit independently confirmed by CanUnitSupportNow and ChapterChangeUnitCleanup. New 35m timed-copy phase stays within Q2's approved exception.
+
+### S017 — Triangle Attack, Hamill Canyon reference
+
+- URL: https://fe8.triangleattack.com/chapters/hamill_canyon
+- Author/source: Triangle Attack community reference; US chapter/map and Hard boss toggle, underlying game data (not independent game numbers from S001/S003).
+- Accessed: 2026-12-09 for named gap, earliest Eirika talk at Cormag's arrival terrain.
+- Capture: extraction only, `source-notes/S017-hamill-canyon.md`; no third-party image copied into the pack. Page text reviewed: objective, recruits, example Hard boss stats, all item/reinforcement lists. In-app browser inspected the full map and Appendix2 Cormag arrival image. Not a full guide review.
+- Findings: Cormag middle of three SW mountain-pocket arrivals before player turn5; Body Ring Brigand in Pablo's turn9 west wave. Map imagery alone cannot settle each adjacent tile's Mountain/Peak type. Does not prove a turn5 Eirika talk. STG-13A-06; optional R03.
+- Blocked supplementary discussions: reddit.com/r/fireemblem/comments/befmyl, em7hag, de7udo inaccessible to web reader; R03 ready-made targeted relay. Search snippets treated as leads only, not evidence. No alternate/cached retrieval attempted.
 
 ### S015 — Bulbapedia "Soft reset"; TCRF FE8 prototype debugging functions
 

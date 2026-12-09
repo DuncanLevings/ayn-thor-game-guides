@@ -40,7 +40,7 @@ Done when: floor 3 is cleared with its chest collected, and Amelia has reached t
 ### Optional: Raise Neimi and Colm to B support
 1. During a tower visit, take their **C support** if still pending: move them adjacent and choose the offered conversation.
 2. End turns with **Neimi and Colm on adjacent tiles**, both outside enemy ranges. They gain **3 points per adjacent turn**; from a fresh C to B needs **27 such turns**, less whatever they earned since their C conversation.
-3. Work these turns into the clear. If the last enemy cannot reach them and your frontliner is safe, wait the remaining turns; otherwise leave and continue the adjacency on another floor-1 visit.
+3. Work these turns into the clear. If the last enemy cannot reach them and your frontliner is safe, wait the remaining turns; otherwise leave and continue the adjacency on another floor-1 visit. A pair can take **only one conversation per map**: if you just took C on this floor, take the ready B on the next floor or visit.
 4. Take the **B conversation** as soon as offered. Do not give either unit more than two support levels with other partners; preserve room for their planned A.
 
 Budget: **15 minutes** of safe adjacency, not a reason to expose either unit to an attack.

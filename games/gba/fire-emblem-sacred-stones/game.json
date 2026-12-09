@@ -6,7 +6,7 @@
   "platform": "gba",
   "edition": "Game Boy Advance, North American (US) release, unpatched",
   "status": "in-progress",
-  "writtenThrough": "e15-valni-2",
+  "writtenThrough": "e18-valni-3",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core",
@@ -64,6 +64,7 @@
     "e14-ch12a",
     "e15-valni-2",
     "e16-ch13a",
+    "e16b-ch13a-timed",
     "e17-ch14a",
     "e18-valni-3",
     "e19-ch15",

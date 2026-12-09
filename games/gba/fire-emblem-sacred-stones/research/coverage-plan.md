@@ -35,7 +35,7 @@ Each needs a different unit (END-05). Proposed by when the weapon arrives and wh
 
 ### Five-turn clears (3)
 
-13A (E), 10B (P), Ch 19 (P). Each has route tension recorded in `stages.md` (STG-13A-05, STG-10B-05, STG-19-06).
+13A (E), 10B (P), Ch 19 (P). Each has route tension recorded in `stages.md` (STG-13A-05/06, STG-10B-05, STG-19-06). Stage4 correction: **13A uses two clears** under approved Q2. Main slot1 keeps Cormag and the turn9 Body Ring, then slot3's pre-chapter copy earns the ≤5-turn item in `e16b-ch13a-timed`. No Warp/Rescue staff is available yet. The other two timed chapters retain their fallback-copy plans pending their own research passes.
 
 ## Collectibles (117)
 
