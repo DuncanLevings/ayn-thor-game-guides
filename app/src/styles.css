@@ -438,14 +438,13 @@ label.btn { position: relative; }
 
 /* ---------- wide landscape (the target handheld) ----------
    Keep the query in sync with `wide` in lib/ui.ts. Height is the scarce direction here, so the game
-   nav becomes a left rail with Next at its foot, the phase status joins the top bar, linked help opens
-   in a side panel beside the page, and Handbook/Data show list and detail side by side. */
-.link-list a.current, .entry-row.current { border-color: var(--accent); }
+   nav becomes a left rail with Next at its foot, the phase status joins the top bar, and Data shows
+   list and entry side by side. Handbook topics and linked help keep the full-page / bottom-sheet style. */
+.entry-row.current { border-color: var(--accent); }
 .pane-hint { padding: 1rem 0; }
-.pane-title { margin: 0 0 0.25rem; }
 
 @media (orientation: landscape) and (min-width: 640px) {
-  :root { --rail-w: 76px; --side-w: min(46vw, 30rem); }
+  :root { --rail-w: 76px; }
 
   .game-screen { padding-left: var(--rail-w); }
   .game-screen .page { padding-bottom: 2rem; }
@@ -463,14 +462,6 @@ label.btn { position: relative; }
   .topbar-meta { display: flex; }
   .phase-header { display: none; }
   .step { scroll-margin-top: calc(var(--bar-h) + 0.5rem); }
-
-  .side-open .game-screen { padding-right: var(--side-w); }
-  .side-panel {
-    position: fixed; top: 0; right: 0; bottom: 0; z-index: 30; width: var(--side-w); display: flex; flex-direction: column;
-    background: var(--surface); border-left: 1px solid var(--border);
-  }
-  .side-panel-head { display: flex; justify-content: flex-end; min-height: var(--bar-h); align-items: center; border-bottom: 1px solid var(--border); }
-  .side-panel .sheet-pad { padding-top: 0.75rem; }
 
   .game-screen .page-split { max-width: none; padding: 0; }
   .two-pane { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); height: calc(100dvh - var(--bar-h)); }

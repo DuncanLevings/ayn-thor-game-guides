@@ -96,13 +96,11 @@ function renderGameView(m: GameManifest, prog: GameProgress): VNode {
     }
     case 'route': return <RouteIndex {...props} />;
     case 'phase': return <PhaseView {...props} phaseId={params.phase} stepId={params.step} />;
-    // Wide layout: list routes and their detail routes share one two-pane view.
     case 'hbIndex': return <HandbookIndex {...props} />;
-    case 'hbTopic': return wide.value
-      ? <HandbookIndex {...props} topic={params.topic} anchor={params.anchor} />
-      : <HandbookTopic {...props} topic={params.topic} anchor={params.anchor} />;
+    case 'hbTopic': return <HandbookTopic {...props} topic={params.topic} anchor={params.anchor} />;
     case 'dbIndex': return <DbIndex {...props} />;
     case 'dbList': return <DbList {...props} db={params.db} />;
+    // Wide layout: the Data list also serves entry routes, as one two-pane view.
     case 'dbEntry': return wide.value
       ? <DbList {...props} db={params.db} entry={params.entry} />
       : <DbEntryView {...props} db={params.db} entry={params.entry} />;

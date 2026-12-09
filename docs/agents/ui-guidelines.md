@@ -60,7 +60,7 @@ Sources: [foldcade #43 hardware checklist](https://github.com/predmore/foldcade/
 
 - **Settings → Device info** shows the live `innerWidth`, `innerHeight`, `devicePixelRatio` and display mode. Firmware updates can change the density; if it differs from the table, update this file.
 - Operated **by thumb, by touch**, holding the handheld in landscape. Thumbs rest near the bottom corners, so the **bottom edge and the right side** are the easiest reach and the top-centre is the hardest. Put the primary action of a row on the right, secondary/rare actions on the left. The controller belongs to the game. Never require a keyboard except for search/notes.
-- The screen is **wide and short**. Spend height carefully: fixed chrome goes on the sides where possible (left rail, side panel), the top bar stays thin, and don't stack banners. Long prose lines are hard to read at 833 px wide, so text content is capped at a comfortable reading width (about 75 characters) and centred.
+- The screen is **wide and short**. Spend height carefully: fixed chrome goes on the sides where possible (left rail), the top bar stays thin, and don't stack banners. Long prose lines are hard to read at 833 px wide, so text content is capped at a comfortable reading width (about 75 characters) and centred.
 - Secondary targets: phone and desktop browser (for preview/editing). They must work but don't drive design.
 
 ## Hard requirements
@@ -90,14 +90,14 @@ Show little at once and reveal on demand. Every gesture has a **visible alternat
 | Tap | Spoiler span | Reveal (remembered) |
 | Tap | "Show threats" / "Show full plan" in a boss step | Open that help tier (remembered). Plan's button only appears once threats is open |
 | Tap | Image | Full-screen viewer, pinch to zoom |
-| Tap | `learn` chip / `hb:` link | Handbook topic in the **side panel** (wide layout) or a **bottom sheet**, no page change, with "Open full topic" |
-| Tap | `db:` link | Entry card in the side panel or a bottom sheet |
+| Tap | `learn` chip / `hb:` link | Handbook topic in a **bottom sheet** (no page change), with "Open full topic" |
+| Tap | `db:` link | Entry card in a bottom sheet |
 | Swipe down | Bottom sheet | Dismiss |
 | Edge-swipe / back | Anywhere | System back = app back (history is real) |
 
 Rules:
 - **Every destructive or bulk action has an undo toast**: a compact pill at the bottom left (clear of the Next button) that lasts about 4 s, lets taps pass through it except on its button, and is dismissed by any tap elsewhere. It must never make the user wait. No confirmation dialogs for single-step actions.
-- **Bottom sheets over modals.** They keep context and are thumb-reachable. In the wide layout, handbook and data sheets become a non-modal **side panel** on the right that narrows the page, so the step that linked them stays readable. It closes with its close button or when the route changes. Step actions and confirmations stay bottom sheets.
+- **Bottom sheets over modals.** They keep context and are thumb-reachable. The owner tried a side panel for linked help in the wide layout (2026-12-09) and preferred the bottom sheet over the content; keep it.
 - **Progressive disclosure.** Collapsed by default: completed steps, skipped steps, long handbook sections, card details.
 - **Haptics** (`navigator.vibrate`, short) on long-press and swipe thresholds, with a setting to turn them off.
 - Swipe thresholds must not fight vertical scrolling: only trigger on clearly horizontal drags.
@@ -119,7 +119,8 @@ The app explains itself, so that after months away the owner can relearn it with
 - **Game nav**: `Route` · `Handbook` · `Data` · `Progress` · `More` (Notes, game settings and mods, help). Five items max, icon plus a short label. Wide layout: a **left rail** (76 px) down the left edge, chosen by the owner for the left thumb. Otherwise: a bottom bar.
 - **"Next"** jumps to the first incomplete step from anywhere in the game. Wide layout: a large button at the foot of the left rail. Otherwise: floating bottom-right. On a completed phase it is hidden, because the phase's own "Continue to …" button does that job.
 - Phase status (progress `7/12`, time, level, open-missable count, death risk in permadeath games): wide layout puts it in the top bar beside the title, saving a row; otherwise a sticky row under the top bar.
-- **Two-pane Handbook and Data** (wide layout): list on the left (1/3), topic or entry on the right (2/3); each pane scrolls on its own. One view serves both the list route and its detail route, so the list keeps its scroll and filter. Narrow screens keep separate list and detail pages.
+- **Two-pane Data** (wide layout): entry list on the left (1/3), entry on the right (2/3); each pane scrolls on its own. One view serves both the list route and the entry route, so the list keeps its scroll and filter. Narrow screens keep separate list and entry pages.
+- **Handbook topics open full page** in every layout. The owner found a two-pane Handbook too cramped (2026-12-09).
 - Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done, skipped or saved for later collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). The expanded body ends with a wide **Done** button on the right; **Skip** and **Later** (or **Reset**/**Resume**) are quiet text buttons to its left (still a full-height tap target), because Done is the action almost every time.
 - **The current step has no spoilers.** When a step becomes the one you're on (auto-opened after finishing the previous one, or opened via Next/resume), all `:spoiler[]` text in its title and body is revealed and remembered. A future step opened from a link or search stays hidden. Skipped steps collapse with a "skipped" label.
 

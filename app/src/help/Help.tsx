@@ -77,8 +77,8 @@ export function HelpView() {
 
         <section>
           <h2>Links and lookups</h2>
-          <p><span class="ref-sample">Underlined links</span> open handbook topics or data entries in a panel without leaving the step. In landscape the panel opens on the right, beside the step, so you can read both; tap another link to swap it, or <Icon name="close" size={14} /> to close it (it also closes when you leave the page). On a portrait screen it slides up from the bottom: drag its handle down, tap outside, or tap <Icon name="close" size={14} />. <strong>Read first</strong> chips link the mechanics a step relies on. Long-press a data entry to pin it to the top of the Data tab.</p>
-          <p>In landscape, <strong>Handbook</strong> and <strong>Data</strong> show the list on the left and the open topic or entry on the right. The list keeps its place and filter while you move between entries.</p>
+          <p><span class="ref-sample">Underlined links</span> open handbook topics or data entries in a panel without leaving the step. Drag the panel's handle down, tap outside, or tap <Icon name="close" size={14} /> to close it. <strong>Read first</strong> chips link the mechanics a step relies on. Long-press a data entry to pin it to the top of the Data tab.</p>
+          <p>In landscape, <strong>Data</strong> shows the list on the left and the open entry on the right. The list keeps its place and filter while you move between entries.</p>
           <p>Video links (<Icon name="play" size={14} />) need internet and open in YouTube. Images open full screen. Pinch to zoom.</p>
         </section>
 

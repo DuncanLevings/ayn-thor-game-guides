@@ -1,14 +1,12 @@
 // Bottom sheets: handbook topic, database entry, step actions, image viewer, confirm dialog.
 // Sheets keep context (no page change) and are dismissed by the close button, backdrop or swipe down.
-// In the wide layout, handbook and database entries open in a side panel instead, beside the page,
-// so the step that linked them stays readable.
 import { useEffect, useRef } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
-import { sheet, closeSheet, wide, type Sheet } from '../lib/ui';
+import { sheet, closeSheet, type Sheet } from '../lib/ui';
 import { progress, getProgress, updateProgress } from '../lib/store';
 import { loadManifest, loadHandbook, loadDb, useAsync } from '../lib/content';
 import { changeStepStatus, copyLink, stepPath } from '../lib/actions';
-import { navigate, route } from '../lib/router';
+import { navigate } from '../lib/router';
 import { Html } from './Html';
 import { EntryCard } from './EntryCard';
 import { Icon } from './Icon';
@@ -16,16 +14,6 @@ import { Loading } from './Chrome';
 
 export function SheetHost() {
   const s = sheet.value;
-  const side = !!s && wide.value && (s.kind === 'hb' || s.kind === 'db');
-  const path = route.value.path;
-  // The side panel narrows the page while open; it closes when you leave the page that opened it.
-  useEffect(() => {
-    document.body.classList.toggle('side-open', side);
-    return () => document.body.classList.remove('side-open');
-  }, [side]);
-  const openedOn = useRef(path);
-  useEffect(() => { if (s) openedOn.current = path; }, [s]);
-  useEffect(() => { if (side && path !== openedOn.current) closeSheet(); }, [path]);
   useEffect(() => {
     if (!s) return;
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && closeSheet();
@@ -34,14 +22,6 @@ export function SheetHost() {
   }, [s]);
   if (!s) return null;
   if (s.kind === 'image') return <ImageViewer src={s.src} alt={s.alt} />;
-  if (side) return (
-    <aside class="side-panel" aria-label={s.kind === 'hb' ? 'Handbook topic' : 'Data entry'}>
-      <div class="side-panel-head">
-        <button class="icon-btn" aria-label="Close" onClick={closeSheet}><Icon name="close" /></button>
-      </div>
-      <div class="sheet-body">{renderSheet(s)}</div>
-    </aside>
-  );
   return (
     <div class="sheet-backdrop" onClick={(e) => e.target === e.currentTarget && closeSheet()}>
       <SheetPanel>{renderSheet(s)}</SheetPanel>
