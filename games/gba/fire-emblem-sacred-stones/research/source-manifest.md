@@ -135,6 +135,8 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 
 - Finalprep/LagdouI/Ch20 pass (2026-12-09): S001 raw Lagdou floors1–5 and Darkling_Woods US Hard, S003 weapon/staff/monsterweapon tables and p04, S004 Srank. Fresh private S014 ch20a-eventinfo.h for fourarea triggers. Claims END-07 correction, STG-LAG-05/09, STG-20-05. Sieglinde/Siegmund30uses; Barrier4WEXP (17 is ordinaryEXP); no new sourceblock. See phase-notes/e25-e27.md.
 
+- Finale/wrap-up pass (2026-12-09): reused S001 Sacred_Stone parts1/2 US Hard/strategy and Link_Arena, S003 p04/soundroom69table/monsterweapons, S014 soundroom/gamecontrol. Fresh private ch21a/ch21xa-eventinfo/eventscript, ending_details.c/ending_credits.c, event.c/eventscr.c/eventscr2.c/eventscr3.c/events_wm.c and songs.h for named save/music gaps. Claims STG-F1-04/F2-03, END-11/SYS-50 refinements. MNC3 callsGotoChapterWithoutSave; SoundRoomglobalwritespreviouslysettled. No new blockedsource; phase-notes/e28-e29.md.
+
 ### S017 — Triangle Attack, Hamill Canyon reference
 - Eirika Chapters15–16 / Valni IV pass (2026-12-09): reused S001 US Difficult rosters and raw Scorched_Sand/Ruled_by_Madness, S003 p04/p05/items/hidden treasure, S004 Myrrh/routing, S014 ch15a/ch16a event files. Fresh private tower7-eventinfo.h/tower8-eventinfo.h. Claims STG-VAL-08, STG-15-06, STG-16-06, X-13. New original media/e19-desert-loot.svg derives rectangles from already preserved event zones; no source artwork copied. Screenshot preview unavailable because local browser connection timed out; XML/grid reviewed. See phase-notes/e19-e21.md.
 

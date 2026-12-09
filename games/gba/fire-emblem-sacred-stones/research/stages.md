@@ -225,7 +225,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-20-01 Objective: seize the lair gate. 18 deploy slots. **No world map access from here to the end** (S001 strategy). [S001, S003]
 - STG-20-02 Hard enemies: 50 + 107. Maelduin 4, Cyclops 4–6, Mogall 14, Gargoyle 15, Wight 3 ×22, Gorgon 6–7, Arch Mogall 5; bosses **Riev** (Bishop L17, Aura; moves if a unit enters range) and **Morva** (Manakete L18, Wretched Air, on the gate); R in four trigger-based sequences (Cyclopes, Deathgoyles, Mogalls, Maelduins, Elder Baels, Gwyllgis). [S001, S003]
 - STG-20-03 Drops: many weapons from Wights (Steel Sword, Axereaver, Lancereaver, Killing Edge, Steel Blade, Spear, Longbow), Swordslayer and Elixir (Maelduins), Elixir/Antitoxin (Cyclops), Antitoxin (Gargoyle). No chests. [S001, S003]
-- STG-20-04 Final-boss prep (S001 strategy): units meant to fight Fomortiis want about 51 HP+Def to survive his counter and 23 Speed to double him; Eirika, Ephraim, Seth and a promoted L'Arachel can reach him on turn 1. [S001]
+- STG-20-04 Final-boss preparation corrected in END-11: conservativeUSHardHP+Def56/HP+Res51/AS23, actualforecastsmandatory. S001 strategy's51physicalbulk alone did not bound Ravager's potential55Attack from weapon/stat tables. Eirika/Ephraim/Seth/promotedL'Arachel reachturn1. [S001,S003]
 
 ## Final Chapter part 1 — Sacred Stone (Black Temple)
 
@@ -284,6 +284,9 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 
 - STG-LAG-09 Firstfive pass: floor1 pairs easternstairs6–10; floor3 NW/centre random chests, NE3000G, BlueGem boss; floor4 NEkiller/SWspecialist chests, thieves4/8/9; floor5 NWtome/centresilver/SEstaff chests, thieves2/4/8, WhiteGemboss. S001 Items/Reinforcements read in full; no sourcewrittenstrategy exists, route is original safe-group synthesis. Moulder chosen staffS after earlierAtraining; Barrier4WEXP/use,18uses from freshA covers70.
 - STG-20-05 S014 ch20a-eventinfo newlycaptured confirms gate11,11 and4area triggers. S001/S014 supersede S003's conflation of trigger/global sequences: NE3Cyclopswaves, N/SfourDeathgoylewaves, centralMogalls; global5–6Gargoyles,16/18/20Maelduins,17/19/21Deathgoyles,20/22/24/26/28ElderBaels/HardGwyllgis. Morva rawAttack37–38 inclweaponStrbonus/might, ignoresDef; HP39/AS11 is conservativeUSprep, MIX41/13 thenactualchecks. Riev moves here. NoAura drop promised. [S001 US Hard, S003 monsterweapons, S014]
+
+- STG-F1-04 S014 ch21a-eventinfo: westMasterSeal2,18/eastRobe21,18; doors4,19/18,19; Wighttriggerrectangle10,5–12,6. EndingMNC3(0x16) usesGotoChapterWithoutSave (eventscr.c), so no normal inter-part save. Same12; retryentirefinalefromslot1. LyonEUSHard74–76HP,30Mag,15–17Spd,26–27Def,30Res. [S001,S014]
+- STG-F2-03 ConservativecountersurvivalboundsEND-11; turn1summononlystillallowsplayerphasecounters. Summonsarriveturn1notact; iftwo-turnkillunavailablewithdraw/clearsummons/Restore, avoid5sleepeligiblealliesclusterednear mobileboss. Letfullendingplay andsaveEpilogueslot1; retainChapter8slot2. [S001,S003,S014]
 
 ## Conflicts and resolutions
 
