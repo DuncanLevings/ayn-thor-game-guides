@@ -26,6 +26,8 @@ Thieves (:spoiler[Colm], later :spoiler[Rennac]) can **Steal** one item from an 
 
 A dancer (:spoiler[Tethys]) makes an ally that has already acted able to move again. It's the strongest support command in the game; it's covered with her recruitment.
 
+Move the dancer beside a grey unit and choose **Dance**, then select that ally. It becomes available again: attack, heal, rescue or move as normal. A second healer action or an extra bow shot is often worth more than another ordinary attacker. The dancer cannot attack, so every refresh must leave her outside enemy ranges when the turn ends.
+
 ## Visit, seize and talk
 
 - **Visit**: a unit standing on a red-roofed village's entrance visits it, often for an item or a recruit. Brown houses only give advice. Enemy **brigands destroy villages** they reach, and whatever was inside is lost, so the guide visits early.
@@ -36,6 +38,16 @@ A dancer (:spoiler[Tethys]) makes an ally that has already acted able to move ag
 ## Fog of war
 
 Some maps hide every enemy outside your units' sight. Thieves see further than other units, and a **Torch** item or staff lights an area. On fog maps the guide gives enemy positions in the step itself.
+
+The **Torch item** increases the user's sight; the **Torch staff** lets a staff user light a chosen area at range. Do not confuse their inventories when equipping for a fog chapter. Reveal the next area before moving fragile units into it, and allow for enemies still hidden beyond the visible edge.
+
+## Sleep and recovery
+
+**Sleep** prevents the affected unit from moving or attacking until the status expires. Its normal Defence does not make it safe to abandon: protect it from the whole enemy phase or use **Rescue** to carry it away.
+
+**Restore** cures an adjacent ally's status and requires **C staff rank**. Check the healer's rank before relying on it; the staff can sit unused in the inventory of a healer who lacks the rank. If Restore is unavailable, protect the sleeping unit until its status counter ends.
+
+**Pure Water** raises Resistance temporarily. It helps against magic and hostile staves, but is not immunity: check the resulting forecast and keep a rescue plan. Healing HP alone does not remove Sleep.
 
 ## Seeing enemy ranges
 

@@ -90,6 +90,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-09A-02 Hard enemies: 29 + 17. Mercenary 9 ×8, Soldier 8, Sniper 2, Myrmidon 9, Fighter 9, Archer 8–9 ×5, Shaman 8, Pirate 9 ×6; R turns 2–5 from northwest/northeast/southwest (Pirate, Mercenaries, Mages incl. Elfire, Archers, Soldiers, Fighters; two Fighters are Hard-only) and **Amelia on turn 5** (southwest). Boss Binks, Warrior L5, Steel Axe + Steel Bow, doesn't move. The Sniper is much stronger on Hard. [S001, S003]
 - STG-09A-03 Recruits: Tana (Pegasus Knight L4) automatic. **Amelia** (Recruit L1, enemy) — talk with Eirika or Franz; she leaves at the start of turn 12. If she leaves alive she returns in 13A. [S001, S003, S004]
 - STG-09A-04 Villages: west → Dragonshield; the other (east in S001, south in S003) → Rapier. **Both visited → Angelic Robe at the end** (RA "For Your Troubles III"). Drops: Ocean Seal (Pirate), Killing Edge (Myrmidon), Axereaver (Soldier), Elfire (Mage reinforcement). Steal Amelia's Speedwing if not recruiting. [S001, S003, S004; X-01]
+- STG-09A-05 X-01 resolved: S014 ch9a-eventinfo.h locates the villages at (1,11) (Dragonshield) and (11,15) (Rapier), below shops at (1,2)/(1,5). The Rapier village is both south and east of the western village; both descriptions are correct. Use "western below the shops" and "southern side of the harbour, farther east". [S014 village events, ch9a-eventscript.h]
 
 ### 10A — Revolt at Carcino (Teraz Plateau)
 
@@ -97,6 +98,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-10A-02 Hard enemies: 40 + 20. Archer 9–10, Soldier 10 ×8, Mercenary 10–11 ×7, Mage 9, Myrmidon 5–11 (incl. Marisa L5), Fighter 10, Brigand 10, Priest 11 (Sleep staff in Marisa's group); R: Brigand 10 ×2 each turn 2–5 (east); **after Marisa is recruited**: Pegasus Knights 10 ×7 (3 Hard-only), Falcoknight L1, Cavalier 10 ×3, Ranger L1. Boss Pablo, Sage L7, Divine, drops **Guiding Ring**, on the gate. Ballista near Innes. [S001, S003]
 - STG-10A-03 Recruits: **Innes** (Sniper L1, green) — talk with Tana or Eirika; **Gerik** (Mercenary L10) and **Tethys** (Dancer L1) — talk with Innes, or each other once one has joined. All three also join at the end if alive; Gerik leaves if Tethys dies here and vice versa. **Marisa** (Myrmidon L5, enemy) — talk with Gerik; she starts moving when you go south of the NPC fort. RA "The Gang of Frelia", "The Crimson Flash". [S001, S003, S004]
 - STG-10A-04 Drops/steals: Longbow (Archer), Door Key (Soldier), Lancereaver (Mercenary), Killer Axe or Hand Axe (Fighter), Torch (Priest), steal Red Gem (Myrmidon), steal Talisman (Pegasus reinforcement). **Arena** (RA "Magvellian Gladiator II"). [S001, S003, S004]
+- STG-10A-05 The Priest's drop is a **Torch staff**, not the Torch item (S001 item image and inventory; S002 Update-14). S014 ch10a-eventinfo.h confirms the recruit chain and southern trigger rows 19–30; its turn macro `TurnEventPlayer_(..., 2, 4)` means four turns starting on 2, **turns 2–5 inclusive** (Main_Code_Helpers.h). Marisa recruitment clears flag 13, permitting the next-turn reinforcement event. [S014 ch10a-eventscript.h EventScr_089F4724/4750]
 
 ### 11A — Creeping Darkness (Caer Pelyn ruins)
 
@@ -238,6 +240,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-VAL-02 Floor bosses (S003): 1 Entombed L1; 2 Maelduin L1 (Tomahawk); 3 Elder Bael L3; 4 Gwyllgi L4; 5 two Entombed L5 (Chest Keys); 6 Wight L6 (Brave Sword); 7 Deathgoyle L6; 8 Cyclops L7 (Battle Axe + random item). Floor chests: 3 → 3,000 G; 5 → two random items; 6 → three random items + 5,000 G; 8 → Blue Gem. Floor 7 is a five-tower map cleared tower by tower; floor 8 fires arrows down alternating side passages each turn. [S003]
 - STG-VAL-03 Creature Campaign recruits: Caellach (clear floor 3), Orson (clear floor 6), Riev (defeat 200+ enemies in one run, without retreating), Ismaire (clear floor 8 once), Selena (clear floor 8 three times). [S001 Valni and Creature Campaign pages, S003, S004]
 - STG-VAL-04 Hard modifier: Valni uses the Ch 4–14 band (+3 US / +5 Japanese effective levels). [S001 version differences]
+- STG-VAL-05 Early floors (2026-12-09): S014 tower1/2/3-eventinfo.h each ends on rout; floor 3 ChestMoney(3000,10,3) confirms the northern chest. Floor 2 eastern strip x17–19/y1–17 activates an AI change and clears flag 8, enabling the next player-phase reinforcement event. tower-eventscript.h and events_script_utils.c EventScr_FloorClearInTower confirm proceed/return flow; retreat ends a climb. Use S003 p05 for fixed boss classes/weapons; do not treat its listed stats as Hard thresholds. S001 floor subpages blocked, optional paste P11–P13; game scripts settle the actionable gap independently.
 
 ## Lagdou Ruins (Jehanna; world map)
 
@@ -267,7 +270,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 
 ## Conflicts and resolutions
 
-- **X-01** Ch 9A villages: S001 says west → Dragonshield, east → Rapier; S003 says west and south. Same items; position wording differs. Phase research reads the map before writing directions.
+- **X-01** Ch 9A villages: resolved by S014 tile events, STG-09A-05. The Rapier village is both south and east of the Dragonshield village.
 - **X-02** Ch 3 Pure Water steal: S001 Brigand; S003 "Fighter outside the throne room". The Hard roster has no Fighter in Ch 3 (S001), so S001 stands.
 - **X-03** Ch 16 braces: S001 "automatic"; S003 "if you don't class-change the lord". Resolved by S014: the event offers an immediate promotion; declining gives the brace.
 - **X-04** Ch 17 Rescue: S001 "recruit Syrene + all civilians"; S004 "all green units". Resolved by S014: Syrene alive + four civilians alive.

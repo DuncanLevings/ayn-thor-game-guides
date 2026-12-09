@@ -26,5 +26,15 @@ Each file below already exists in `research/source-notes/raw/` with the page lin
 
 ## Owner tasks (files ChatGPT can't open, e.g. a readme inside a download)
 
+### P11–P13 — early Valni floor detail (2026-12-09)
+
+Web reader could not access the three S001 floor pages. Automatic approval review rejected a normal HTTP fallback as contrary to the blocked-source rule; no fallback request was executed. Do not retry indirectly. Existing S003 p05 covers bosses/chest, but a detailed independent floor check is still useful before publishing e12. Paste in this order:
+
+1. P11: `games/gba/fire-emblem-sacred-stones/research/source-notes/raw/S001-valni-floor-1.md`
+2. P12: `games/gba/fire-emblem-sacred-stones/research/source-notes/raw/S001-valni-floor-2.md`
+3. P13: `games/gba/fire-emblem-sacred-stones/research/source-notes/raw/S001-valni-floor-3.md`
+
+All three files are awaiting paste. **No owner action required to continue:** independent game-code research subsequently settled the floor objectives, floor-2 trigger, floor-3 chest and exit rules (STG-VAL-05); S003 p05 supplies the fixed boss data. Keep these files only for optional corroboration of the inaccessible S001 pages. The source block remains recorded, but it no longer blocks e12.
+
 | # | File | Why | Status |
 |---|---|---|---|
