@@ -3,23 +3,24 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md
-- Current stage: Stage 2 (research & system map), batch 1 done
-- Last updated: 2026-12-08
+- Current stage: Stage 2 (research & system map), batch 1 done; relay and paste results folded in
+- Last updated: 2026-12-09
 - Completed: Stage 0 scaffold + Fire Emblem theme family (`fire-emblem`, shared by all four packs); versions survey (./versions.md); Stage 1 intake, owner-approved 2026-12-08 (../intake.md); Stage 2 batch 1: source discovery, private library captures, source manifest, device compatibility (./device-compat.md, claims DC-01 to DC-13).
-- Current task: Stage 2 batch 2, stages.md. Key intake facts: unpatched and Sacred Stones Plus both supported; Hard, zero-loss; death-only Resume/Restart Chapter; RA Hardcore in scope; both routes + full Creature Campaign; owner new to Fire Emblem.
+- Current task: Stage 2 batch 2, stages.md. Key intake facts: unpatched US and Sacred Stones Plus **MIX** both supported; Hard, zero-loss; death-only Resume/Restart Chapter; RetroAchievements as checklist content only (no login, no Hardcore); both routes + full Creature Campaign; owner new to Fire Emblem.
 - Relevant research files / claim IDs:
   - Versions survey and why this version was chosen: ./versions.md
   - Group: one of four Sacred Stones packs sharing `variant.of = fire-emblem-sacred-stones`; each has its own intake, research and route.
   - Base pack: its research is shared by the three hack packs. Keep claim IDs stable and note when a fact is likely to differ in a hack (research-and-sourcing.md → Version groups).
   - Sources and capture status: ./source-manifest.md (S001 Fire Emblem Wiki, S002 LP Archive, S003 Serenes Forest partial, S004 RA guide; S010–S015 runtime)
-  - Device, reset, lockdown, saving: ./device-compat.md. Settled: emulator RetroArch + mGBA (DC-01); game soft reset A + B + Start + Select or L + R + A + B from the decompilation (DC-04); Reset Content on R3, allowed under Hardcore (DC-05); always quit with Close Content (DC-11).
+  - Device, reset, lockdown, saving: ./device-compat.md. Settled: emulator RetroArch + mGBA (DC-01); game soft reset A + B + Start + Select or L + R + A + B from the decompilation (DC-04); Reset Content on R3 (DC-05); no RetroAchievements (DC-09); always quit with Close Content (DC-11).
+  - Sacred Stones Plus: ./mods.md (MOD-01 to MOD-07; owner chose MIX).
 - Open gaps and consequences:
-  - Sacred Stones Plus change list unverified (relay R01), so Plus research waits.
-  - Official RA achievement list and supported hashes (relay R02, Q5–Q6 added): coverage.json waits on it; S004 gives categories and methods meanwhile.
-  - Serenes Forest chapter guides and four misc pages blocked by rate limit: owner paste list P01–P09 in relay/requests.md. stages.md can start from S001 + S002; S003 is the cross-check for Hard enemy data on Eirika's route (S002 played that route on Normal).
+  - Plus MIX: readme gives categories, not numbers; MIX enemy levels follow the Japanese difficulty bonuses, which S001 lists (Difficulty, version differences). Plus release version/date unknown (romhacking.net blocked). Plus effects on Valni/Lagdou unstated (MOD-06).
+  - Full RA achievement list: owner paste P10 (`source-notes/raw/S007-ra-game-2482.md`); coverage.json waits on it, S004 gives methods meanwhile.
+  - Hard enemy levels have one data source (S001; S003 chapter guides have no enemy lists, S002 played Eirika on Normal). Numbers are game data, so this is accepted as one official-grade source unless a conflict appears.
   - On-device checks for 00-setup: controller name, Hotkey Enable with Back, app switching (device-compat.md → Open).
 - Sources or private captures unavailable:
-  - romhacking.net hack 6494 (403), retroachievements.org (403), strategywiki.org (403), gamefaqs (403), serenesforest.net chapter guides (rate limit 1015).
+  - romhacking.net hack 6494 (403), retroachievements.org (403, relay partial), strategywiki.org (403), gamefaqs (403), serenesforest.net (rate limit 1015; missing pages pasted by owner).
 - Next bounded investigation: batch 2, stages.md. Review S001 chapter pages (Difficult tab) and S002 parts map by map, Prologue → Final, both routes; then Tower of Valni, Lagdou Ruins, Caer Pelyn, skirmishes. Then batch 3: systems.md, missables.md (recruits, supports, Valni/Lagdou unlocks), difficulty.md, endgame.md, rates.md.
 - Search/time budget and stopping condition: batch 2 works from the library only (no new fetches except a named gap); stop after all 30 chapters plus post-game areas are in stages.md with conflicts noted.
 - Gate / owner checkpoint status: Stage 1 intake approved 2026-12-08; research gate not reached

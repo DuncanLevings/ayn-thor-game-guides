@@ -9,6 +9,7 @@ How to create (or extend) a game guide. Follow the stages in order. **Stages 1, 
 - **Progressive spoiler reveal.**
 - **Permadeath games: zero-loss.** Every death means a reset to the last in-game save, because a dead unit usually locks out recruits, supports or endings.
 - **Save discipline: in-game saves only.** No emulator save states or rewind, ever. See the next section; it applies to every game.
+- **Achievement sets are checklist content only (owner, 2026-12-09).** For emulated games, the RetroAchievements set (or a similar community set) is a *source* for the 100% checklist: its achievements go into `coverage.json` and map to steps the owner ticks off in the app. The owner never uses the integration: no RetroAchievements account or login, no Hardcore mode, no automatic unlocks or pop-ups, and the setup never depends on the ROM hash the set supports. Pick the ROM for the game and its mods, not for the set. Achievements whose conditions read emulator data still map to in-game actions.
 
 ## Save discipline (owner rule, every game)
 
@@ -32,7 +33,7 @@ The owner deliberately removes every shortcut that would undo a mistake outside 
 
 2. **The emulator's core reset** (RetroArch Quick Menu → Restart; the Restart item in Azahar/Dolphin and similar). It acts like a console power cycle and boots back to the title screen, so the owner reloads the last manual save, or picks *Restart Chapter* (Fire Emblem) to skip a mid-map suspend save.
 
-**Fire Emblem games (owner, 2026-12-08): one-button core reset is the primary reset.** The soft-reset combos are awkward to press by hand, so `00-setup` binds the emulator's core-reset hotkey (RetroArch: Reset Content) to one button the game never uses (L3 or R3 on GBA), optionally behind a Hotkey Enable button. The game's soft-reset combo stays documented as the fallback. Research the exact hotkey setting for that emulator, check that it works with RetroAchievements Hardcore if that is in scope, and check it against the collision rule below. Other series keep the default order above unless the owner extends this.
+**Fire Emblem games (owner, 2026-12-08): one-button core reset is the primary reset.** The soft-reset combos are awkward to press by hand, so `00-setup` binds the emulator's core-reset hotkey (RetroArch: Reset Content) to one button the game never uses (L3 or R3 on GBA), optionally behind a Hotkey Enable button. The game's soft-reset combo stays documented as the fallback. Research the exact hotkey setting for that emulator, and check it against the collision rule below. Other series keep the default order above unless the owner extends this.
 
 Steps and handbook text say exactly this: "soft reset (combo) and load the save from [step]", never "load a state" or "rewind".
 

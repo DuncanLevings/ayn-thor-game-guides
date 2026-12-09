@@ -48,9 +48,9 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Accessed: 2026-12-08
 - Capture status: partial. Captured (37 pages): characters (average stats, base stats, boss data, growth rates, introduction, recruitment, starting items, supports), classes (base stats, growth rates, introduction, maximum stats, promotion gains, terrain), general (chapter guide index, FAQ, introduction), inventory (all weapon types, items, monster weapons, staves), miscellaneous (calculations, chapter maps, hidden treasure, hints and secrets, item locations, random items in chests and from monsters, secret shops, shops for the main story and map mode).
 - Capture path: `source-notes/cap/sf/*.html` and `.txt`
-- Missing material: **blocked** after about 40 requests (Cloudflare error 1015, rate limited); the in-app browser fallback was refused. Missing: chapter guide Prologue–8, 9–14 Eirika, 9–14 Ephraim, 15–Final, Tower of Valni; miscellaneous skills, sound room, super trainees, world map; support script. Listed in `relay/requests.md` as owner paste tasks.
+- Missing material: blocked after about 40 requests (Cloudflare error 1015, rate limited); the in-app browser fallback was refused. The owner pasted the nine missing pages on 2026-12-09 (P01–P09): `source-notes/raw/S003-*.md`, indexed in `source-notes/raw-map.md`. Still missing: support script (not needed for the route). The chapter guide pages give objective, new units with items, boss, reinforcements, items and notes per chapter, but **no enemy lists or levels**; enemy levels on Hard come from S001 only (game data).
 - Reviewed sections: none yet
-- Next action: owner pastes the missing pages; then review
+- Next action: review alongside S001 and S002 into stages.md
 
 ### S004 — RetroAchievements guides wiki, Sacred Stones achievement guide
 
@@ -59,9 +59,9 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Accessed: 2026-12-08
 - Capture status: raw, complete (479 lines)
 - Capture path: `source-notes/cap/ra-guide-fe8.md`
-- Capture completeness: complete page. It groups achievements by category and doesn't list every achievement's exact title, description and points; the official list is on retroachievements.org (blocked, relay R02).
+- Capture completeness: complete page. It groups achievements by category and doesn't list every achievement's exact title, description and points; the official list is on retroachievements.org (S007).
 - Reviewed sections: General achievement information (lines 1–16)
-- Next action: full review into coverage.json once R02 gives the official list
+- Next action: full review into coverage.json, matched against the official list (paste P10)
 
 ### S005 — StrategyWiki, Sacred Stones walkthrough
 
@@ -75,19 +75,26 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 
 ### S007 — RetroAchievements site
 
-- URL: https://retroachievements.org/hub/25574 and the vanilla game page
-- Capture status: blocked (403). Relay R02.
+- URL: https://retroachievements.org/game/2482 (vanilla set), its hashes page, hub 25574
+- Capture status: blocked (403). Relay R02 answered in part on 2026-12-09 (`relay/R02-retroachievements.response.md`): 114 achievements, 1,000 points; only the European ROM hash is registered (MD5 8f0dad780f01ce002331693f4733f27e); first achievement entry only; hub page 2 unread. Full list requested as owner paste P10 (`source-notes/raw/S007-ra-game-2482.md`).
+- Use: checklist content only (owner rule, no RA integration).
 
 ### S008 — Sacred Stones Plus (romhacking.net hack 6494)
 
-- Capture status: blocked (403). Relay R01.
+- Capture status: blocked (403). Relay R01 answered 2026-12-09 from the readme in the owner's download.
+
+### S008b — Sacred Stones Plus readme (owner's download)
+
+- File: `C:/Users/Duncan Levings/Downloads/FE8.zip` → `FE8/readme.txt` (4,012 bytes) and the six UPS patches; file dates 2023-02-14 to 2023-02-16. Not copied into the repo.
+- Read directly 2026-12-09; matches the R01 relay.
+- Claims: mods.md MOD-01 to MOD-06
 
 ## Runtime and device sources
 
 ### S010 — RetroArch source code (libretro/RetroArch on GitHub)
 
 - Read with `gh api`, master branch (late Nov 2026) and tag v1.22.2 for `input/drivers/android_input.c`
-- Files: `config.def.h` (defaults), `intl/msg_hash_us.h` (menu names), `retroarch.c` (reset, load-state and load-files commands under Hardcore), `cheevos/cheevos.c` (Hardcore pauses), `input/drivers/android_input.c` (background flush)
+- Files: `config.def.h` (defaults), `intl/msg_hash_us.h` (menu names), `retroarch.c` (reset and load-state commands), `cheevos/cheevos.c` (Hardcore pauses), `input/drivers/android_input.c` (background flush)
 - Claims: DC-01, DC-03, DC-05 to DC-12
 
 ### S011 — libretro docs, RetroAchievements guide

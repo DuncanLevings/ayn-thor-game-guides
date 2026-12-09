@@ -11,7 +11,7 @@
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core",
     "compat": "great",
-    "notes": "GBA is light work for this chip; no device-specific reports found. RetroArch with RetroAchievements Hardcore, save lockdown and a one-button reset; details in 00-setup",
+    "notes": "GBA is light work for this chip; no device-specific reports found. RetroArch with save lockdown and a one-button reset (no RetroAchievements login); details in 00-setup",
     "verified": false
   },
   "difficulty": {
@@ -33,10 +33,11 @@
       "id": "sacred-stones-plus",
       "name": "Sacred Stones Plus",
       "url": "https://www.romhacking.net/hacks/6494/",
-      "summary": "Quality-of-life and bug-fix patch applied to the US ROM in place of the unpatched game; meant as an enhanced, not alternate, way to play.",
+      "summary": "Quality-of-life and bug-fix patch for the US ROM, used as its MIX patch: also fixes weak promoted enemies and restores the Japanese difficulty bonuses, so Hard is harder.",
       "changes": [
         "qol",
-        "bugfix"
+        "bugfix",
+        "difficulty"
       ],
       "deviceCompat": "unknown"
     }
