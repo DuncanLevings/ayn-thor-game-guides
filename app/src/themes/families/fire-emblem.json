@@ -1,0 +1,11 @@
+{
+  "name": "Fire Emblem",
+  "accent": "#e6c06a",
+  "accentAlt": "#8fb4ff",
+  "surface": "#0c1019",
+  "surfaceAlt": "#151c2b",
+  "headingFont": "Georgia, 'Palatino Linotype', 'Book Antiqua', serif",
+  "radius": "sharp",
+  "ornament": "<svg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M12 2l1.6 3.2L12 14l-1.6-8.8zM7 14h10v1.6H7zM11 15.6h2V21l-1 1.5-1-1.5z' fill='currentColor'/></svg>",
+  "libraryTile": "linear-gradient(135deg, #1d2f5c 0%, #0f1630 55%, #07090f 100%)"
+}

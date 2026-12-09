@@ -1,15 +1,20 @@
 # Intake — Fire Emblem: The Sacred Stones
 
-- **Edition / version / DLC:**
-- **Mods planned:** (none / list — agent presents the notable mods first)
-- **Already tested on the Odin 3 Portal?:** no (agent researches compatibility)
-- **Difficulty:** max (confirm what "max" means for this game)
-- **Permadeath policy:** n/a / zero-loss (default)
+Recorded 2026-12-08 (Stage 1). Versions survey is settled: see `research/versions.md`. This pack is the vanilla version; the three ROM hacks have their own packs and intakes.
+
+- **Edition / version / DLC:** Game Boy Advance, North American release, English, played from the unpatched US ROM ("Fire Emblem: The Sacred Stones (USA)"). No DLC. Stage 2 records the ROM checksum to check against.
+- **Mods planned:** **Sacred Stones Plus** (Mkol103, 2022; QoL and bug-fix patch on the US ROM) is undecided, so the guide **supports both** unpatched and Plus equally. Plus changes go in mod variants. Its change list is unverified until relay R01 is answered; Plus-specific research waits on it.
+- **Already tested on the Odin 3 Portal?:** no (agent researches compatibility in Stage 2)
+- **Difficulty:** **Hard mode** (the hardest vanilla setting; no Lunatic in vanilla). Owner rule on top: **no one dies** except deaths the story forces.
+- **Permadeath policy:** **zero-loss.** Any unit death means a soft reset and reload. Scripted story deaths don't count.
 - **Save discipline:** in-game saves only, no save states/rewind (fixed owner rule)
-  - Game-native undo/rewind mechanic (if any): use / don't use
-  - Native PC games: save-file restores to undo outcomes allowed? yes / no
-- **Grind types to de-prioritise:**
+  - Soft reset: A + B + Start + Select is the expected GBA combo; Stage 2 confirms it for this game and picks emulator hotkeys that don't collide with it.
+  - Game-native undo: **death-only.** After a death or a lost map: soft reset, then Resume (the game's turn-start or Suspend save) or Restart Chapter. **Never** reset or resume to reroll level-ups, crits, hits, drops or a bad turn.
+  - Native PC games: save-file restores: n/a (emulated)
+- **RetroAchievements:** **in scope, Hardcore mode.** Every achievement in the vanilla set (about 114, with a Creature Campaign subset) maps to a step or is excluded with a reason. The owner creates their own RA account. Hardcore also blocks save states and rewind, which backs up the save rule. Whether Sacred Stones Plus is accepted by the RA set is a Stage 2 question.
+- **100% scope:** **both story routes** on Hard, as two playthroughs (Eirika's route first, then Ephraim's), plus the **full post-game Creature Campaign**: Tower of Valni, Lagdou Ruins, every post-game recruit, and everything else the 100% audit finds.
+- **Grind types to de-prioritise:** none
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
-- **Prior experience:**
-- **Starting point:** new game / already at …
-- **Extra spoiler notes:**
+- **Prior experience:** **new to Fire Emblem.** The handbook explains everything from the basics (weapon triangle, hit and avoid, supports, promotion, rescue and so on).
+- **Starting point:** new game (fresh Hard file)
+- **Extra spoiler notes:** default progressive reveal

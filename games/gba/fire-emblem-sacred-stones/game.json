@@ -15,11 +15,11 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Hard mode (to confirm at intake)",
+    "setting": "Hard mode",
     "notes": ""
   },
   "theme": {
-    "family": "default"
+    "family": "fire-emblem"
   },
   "variant": {
     "of": "fire-emblem-sacred-stones",
