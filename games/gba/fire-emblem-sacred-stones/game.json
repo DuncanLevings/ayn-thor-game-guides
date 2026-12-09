@@ -9,9 +9,9 @@
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "GBA emulator (to research)",
-    "compat": "unknown",
-    "notes": "",
+    "runsVia": "RetroArch (Android) with the mGBA core",
+    "compat": "great",
+    "notes": "GBA is light work for this chip; no device-specific reports found. RetroArch with RetroAchievements Hardcore, save lockdown and a one-button reset; details in 00-setup",
     "verified": false
   },
   "difficulty": {

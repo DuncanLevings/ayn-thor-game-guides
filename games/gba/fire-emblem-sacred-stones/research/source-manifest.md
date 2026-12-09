@@ -1,30 +1,116 @@
 # Source manifest
 
+This is the shared base library for all four Sacred Stones packs (`research-and-sourcing.md` → Version groups). Hack packs cite these IDs and keep only their own sources.
+
 ## Private library
 
-- Location: source-notes/ (git-ignored)
-- Backup/restore: not configured
-- Availability: not checked
-
-Keep credentials and private access links out of this file. If captures are unavailable, record the limit and use existing original research summaries before re-fetching.
-
-## Sources
-
-Add one entry per stable source ID:
-
-### S001 — <title>
-
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
+- Location: `source-notes/` (git-ignored). Captures in `source-notes/cap/`: `few/` (Fire Emblem Wiki wikitext), `lp/` (LP Archive pages, `.html` plus stripped `.txt`), `sf/` (Serenes Forest pages, `.html` plus `.txt`), `ra-guide-fe8.md`.
+- Backup/restore: not configured. To rebuild, re-run the captures listed per source (curl with a 1 request/second limit for fireemblemwiki.org `action=raw` and lparchive.org; Serenes Forest rate-limits at roughly 40 quick requests, so go slower).
+- Availability: present on the owner's PC as of 2026-12-08.
 
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.
+
+## Game sources
+
+### S001 — Fire Emblem Wiki, Sacred Stones pages
+
+- URL: https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_The_Sacred_Stones (and linked pages)
+- Author / underlying source: community wiki; chapter data from the game (US and Japanese values noted separately)
+- Game edition: all versions; enemy data has separate Normal, **Difficult** and Difficult (Japan) tabs
+- Accessed: 2026-12-08
+- Capture status: raw (wikitext via `action=raw`) for all 30 story chapter pages (Prologue to Final part 2, both routes), Tower of Valni, Lagdou Ruins, Creature Campaign, Caer Pelyn, Skirmish, Monster, Arena, Secret shop, Difficulty, Support, Weapon level, the game's main page, version differences, availability chart, and the character, support, item, weapon and class lists
+- Capture path: `source-notes/cap/few/raw-*.wiki`
+- Capture completeness / missing material: wikitext only. Templates (e.g. per-character support lists) aren't expanded; the supports list page is a 2 KB stub pointing to character pages. Script subpages (`<Chapter>/Script`) not captured.
+- Reviewed sections: Difficulty → FE8 (difficulty modes); Escape! (structure check). Everything else: not reviewed.
+- Shared origins / independence: chapter enemy data is read from the game, as is S003's. The two agree by construction on raw data, so they count as one source for numbers and two for interpretation. Strategy sections are the wiki's own.
+- Original research files and claim IDs: device-compat.md (none yet); stages.md (planned)
+- Evidence locators: page title + section heading (`==Chapter data==`, `===Enemy data===` tab "Difficult", `==Strategy==`)
+- Next action: full map-by-map review into stages.md
+
+### S002 — Let's Play Archive, Fire Emblem: The Sacred Stones by Blastinus
+
+- URL: https://lparchive.org/Fire-Emblem-The-Sacred-Stones/
+- Author: Blastinus (Something Awful LP, archived)
+- Game edition: US. **Eirika route on Normal, then Ephraim route on Hard** (the author says so in Part 12 and Part 35). Skirmishes skipped during the story; Tower of Valni and Lagdou Ruins shown post-game.
+- Accessed: 2026-12-08
+- Capture status: raw, all 94 parts
+- Capture path: `source-notes/cap/lp/Update-NN.html` and `.txt`
+- Capture completeness: text complete; screenshots aren't captured (alt text is empty), so map layouts and stat screens shown only in images are missing.
+- Reviewed sections: none yet
+- Shared origins: independent playthrough
+- Next action: full map-by-map review, cross-checked with S001, into stages.md
+
+### S003 — Serenes Forest, The Sacred Stones section
+
+- URL: https://serenesforest.net/the-sacred-stones/
+- Author: Serenes Forest (data-mined reference site)
+- Game edition: US unless a page says otherwise
+- Accessed: 2026-12-08
+- Capture status: partial. Captured (37 pages): characters (average stats, base stats, boss data, growth rates, introduction, recruitment, starting items, supports), classes (base stats, growth rates, introduction, maximum stats, promotion gains, terrain), general (chapter guide index, FAQ, introduction), inventory (all weapon types, items, monster weapons, staves), miscellaneous (calculations, chapter maps, hidden treasure, hints and secrets, item locations, random items in chests and from monsters, secret shops, shops for the main story and map mode).
+- Capture path: `source-notes/cap/sf/*.html` and `.txt`
+- Missing material: **blocked** after about 40 requests (Cloudflare error 1015, rate limited); the in-app browser fallback was refused. Missing: chapter guide Prologue–8, 9–14 Eirika, 9–14 Ephraim, 15–Final, Tower of Valni; miscellaneous skills, sound room, super trainees, world map; support script. Listed in `relay/requests.md` as owner paste tasks.
+- Reviewed sections: none yet
+- Next action: owner pastes the missing pages; then review
+
+### S004 — RetroAchievements guides wiki, Sacred Stones achievement guide
+
+- URL: https://github.com/RetroAchievements/guides/wiki/Fire-Emblem:-The-Sacred-Stones-Guide (read from the wiki's git repository)
+- Game edition: US ROM as used by RetroAchievements
+- Accessed: 2026-12-08
+- Capture status: raw, complete (479 lines)
+- Capture path: `source-notes/cap/ra-guide-fe8.md`
+- Capture completeness: complete page. It groups achievements by category and doesn't list every achievement's exact title, description and points; the official list is on retroachievements.org (blocked, relay R02).
+- Reviewed sections: General achievement information (lines 1–16)
+- Next action: full review into coverage.json once R02 gives the official list
+
+### S005 — StrategyWiki, Sacred Stones walkthrough
+
+- URL: https://strategywiki.org/wiki/Fire_Emblem:_The_Sacred_Stones/Walkthrough
+- Capture status: blocked (HTTP 403 to curl and to the web reader, 2026-12-08). Not needed if S001 + S002 (+ S003 chapter guide) cover the map-by-map check.
+
+### S006 — GameFAQs Sacred Stones FAQs
+
+- URL: https://gamefaqs.gamespot.com/gba/921183-fire-emblem-the-sacred-stones/faqs
+- Capture status: blocked (HTTP 403). Not requested.
+
+### S007 — RetroAchievements site
+
+- URL: https://retroachievements.org/hub/25574 and the vanilla game page
+- Capture status: blocked (403). Relay R02.
+
+### S008 — Sacred Stones Plus (romhacking.net hack 6494)
+
+- Capture status: blocked (403). Relay R01.
+
+## Runtime and device sources
+
+### S010 — RetroArch source code (libretro/RetroArch on GitHub)
+
+- Read with `gh api`, master branch (late Nov 2026) and tag v1.22.2 for `input/drivers/android_input.c`
+- Files: `config.def.h` (defaults), `intl/msg_hash_us.h` (menu names), `retroarch.c` (reset, load-state and load-files commands under Hardcore), `cheevos/cheevos.c` (Hardcore pauses), `input/drivers/android_input.c` (background flush)
+- Claims: DC-01, DC-03, DC-05 to DC-12
+
+### S011 — libretro docs, RetroAchievements guide
+
+- URL: https://docs.libretro.com/guides/retroachievements/ (search snippet: Hardcore blocks save states, slow motion and cheats)
+- Claims: DC-01, DC-05
+
+### S012 — libretro/retroarch-joypad-autoconfig, Android Odin profiles
+
+- Files: `android/Odin_Controller.cfg`, `android/Odin_Handheld.cfg` (last change 2026-10-20)
+- Claims: DC-02
+
+### S013 — Forum reports (libretro forums, muOS community)
+
+- https://forums.libretro.com/t/mgba-core-settings-on-arm/11249 (Sacred Stones stutter on old ARM), https://forums.libretro.com/t/retroarch-keeps-crashing-on-pixel-6-android-13/38693 (background kills); anecdotal
+- Claims: DC-01, DC-12
+
+### S014 — FE8 US decompilation (FireEmblemUniverse/fireemblem8u)
+
+- File: `src/hardware.c` (`SoftResetIfKeyComboPressed`), `src/main.c`
+- Claims: DC-04. Also usable later for exact game rules (the game's own code).
+
+### S015 — Bulbapedia "Soft reset"; TCRF FE8 prototype debugging functions
+
+- https://bulbapedia.bulbagarden.net/wiki/Soft_reset, https://tcrf.net/Proto:Fire_Emblem:_The_Sacred_Stones/Debugging_Functions (search snippets)
+- Claims: DC-04 (supporting)

@@ -21,13 +21,15 @@ You are helping another AI assistant research a game guide. It can't open the pa
 | A | https://retroachievements.org/hub/25574 | RetroAchievements hub listing Sacred Stones hacks |
 | B | https://retroachievements.org/game/36943 | A Sacred Stones-related game page on RetroAchievements |
 
-From hub A, also open the game page of the unmodified Fire Emblem: The Sacred Stones if it is linked, and label it C.
+From hub A, also open the game page of the unmodified Fire Emblem: The Sacred Stones if it is linked, and label it C. If the hub doesn't link it, open https://retroachievements.org/achievement/63616 (an achievement of the unmodified game, label it D) and follow its link to the game page; label that page C.
 
 ## Questions
 1. From hub A: is there an entry for any of these hacks? "Sacred Stones Reforged", "The Princess's Lament", "The Sacred Trilogy Reskin and Rebalance" (or "Sacred Trilogy"), "Sacred Stones Plus". For each one found: exact title as listed, game page URL, achievement count, points, and player count.
 2. For the unmodified game (page C, or B if that is it): total achievements and points, the names of any subsets (for example Creature Campaign or a hard-mode subset) with their achievement counts, and the supported ROM hash or region.
 3. For each hack set found in Q1: the supported patch version or ROM hash, and whether any achievements require a specific difficulty mode.
 4. What is page B: its title, and whether it is the unmodified game, a subset or a hack.
+5. From page C: the **complete achievement list** of the unmodified game, every achievement in page order, one line each: exact title | description as shown | points | type label if shown (e.g. progression, win condition, missable). Include subset achievements (e.g. Creature Campaign) if they're on the page or on a linked subset page; say which subset each belongs to. Count them at the end. Titles, descriptions and points are short factual data, so list them in full; skip unlock percentages and comments.
+6. From page C or its linked hashes page: does the set list a supported hash for a patched ROM (for example "Sacred Stones Plus"), or only the unmodified US ROM? Quote the hash labels shown.
 
 ## Response format
 ```markdown
