@@ -2,14 +2,19 @@
 id: cc08-valni-3
 title: "Tower of Valni climb 3"
 spoilerTitle: "Post-game climb (Valni 3)"
-summary: "Full climb 3 of 3 for the Valni recruits."
+summary: "Full climb 3 of 3: Selena joins."
 est: 90m
 recommendedLevel: "promoted 10–20"
 deathRisk: medium
 ---
 
-Eight floors in one run; don't retreat, or the 200-kill count resets.
+The third Valni climb, played like [the first](step:cc02-valni-1-caellach). Save in **slot 2** on the world map right before entering.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4. -->
+:::step{#cc08-valni-3-selena kind=recruit priority=required est=90m achievement="valni-conqueror" collects="cc-recruit-selena" learn="hb:13-valni-and-lagdou"}
+### Clear floor 8 a third time (Selena)
+1. Climb floors 1–8 without returning. Keep levelling whoever on the final 12 isn't level 20 yet.
+2. Clearing floor 8 for the **third time since the ending** unlocks **Selena** (Mage Knight 11, with Bolting, Elfire and Recover). She joins at your next battle's preparations.
+3. Sell the **Blue Gem**, restock and **Save → slot 2**.
 
-- Clear floor 8 a third time (Selena) — `cc08-valni-3-selena` · recruit / required · covers: cc-recruit-selena, valni-conqueror
+Done when: Selena appears as a new ally.
+:::

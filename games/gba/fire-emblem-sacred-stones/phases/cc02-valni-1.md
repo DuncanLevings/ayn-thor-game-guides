@@ -68,7 +68,7 @@ Done when: Riev appears as a new ally.
 
 ## After the climb
 
-The new allies arrive already promoted, with their own gear:
+Ismaire (and Riev, if the count was reached on floor 8) joins at your **next battle's preparations screen**, not on the world map. The new allies arrive already promoted, with their own gear:
 
 | Ally | Class and level | Brings |
 |---|---|---|

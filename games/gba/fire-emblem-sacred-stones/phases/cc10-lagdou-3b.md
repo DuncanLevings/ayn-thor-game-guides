@@ -1,16 +1,26 @@
 ---
 id: cc10-lagdou-3b
 title: "Lagdou Ruins climb 3, floors 6–10"
-spoilerTitle: "Post-game climb (Lagdou 3)"
-summary: "Climb 3 of 3, second half."
+spoilerTitle: "Post-game climb (Lagdou 3, deep floors)"
+summary: "Climb 3 of 3, second half: Lyon joins."
 est: 75m
 recommendedLevel: "promoted 15–20"
 deathRisk: high
 ---
 
-Floor 10 is ten Draco Zombies that ignore Defence: pull them one at a time.
+Floors 6–10 as in [the first climb](step:cc04-lagdou-1b-fado). Floor 8: cross bridges in one move and never end a turn on one. Floor 10: pull the Draco Zombies one at a time.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4. -->
+:::step{#cc10-lagdou-3b-lyon kind=recruit priority=required est=65m achievement="burrowed-deep" collects="cc-recruit-lyon" learn="hb:11-monsters#draco-zombies"}
+### Clear floor 10 a third time (Lyon)
+1. Play floors 6–10 with the first climb's plans.
+2. Clearing floor 10 for the **third time since the ending** unlocks **Lyon** (Necromancer 14, with Naglfar, Physic and Repair). He joins at your next battle's preparations.
 
-- Clear floor 10 a third time (Lyon) — `cc10-lagdou-3b-lyon` · recruit / required · covers: cc-recruit-lyon, burrowed-deep
-- Sell the gems and buy boosters — `cc10-lagdou-3b-boosters` · prep / recommended
+Done when: Lyon appears as a new ally.
+:::
+
+:::step{#cc10-lagdou-3b-boosters kind=prep priority=recommended est=10m learn="hb:10-items-and-shops"}
+### Sell the gems and save
+Sell all gems (about **64,000 G**). Buy stat boosters only for units already **level 20 in a promoted class**. Restock and **Save → slot 2**.
+
+Done when: the gems are sold and slot 2 is saved.
+:::
