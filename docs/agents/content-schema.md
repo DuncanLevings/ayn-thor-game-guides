@@ -116,7 +116,7 @@ Field kinds: `text` (Markdown allowed), `number`, `enum`, `bool`, `ref` (id or a
 
 ## Versions vs mods
 
-Use a **mod** when the change keeps the same chapters, maps and cast, so a step can carry a variant line (quality-of-life patches, small rebalances). Use a **separate pack with `variant`** when the version replaces the content: a ROM hack or overhaul that changes the chapter list, cast or maps, or any version that is its own ROM and can't be combined with the others. Each version pack has its own ID, step IDs, progress and 100% scope; the app groups packs with the same `variant.of` into one library tile that opens a version picker. The validator checks that versions in a group share `ofTitle` and platform and have distinct labels. Version packs may reuse step-ID names from each other, since IDs only need to be unique within a pack.
+Use a **mod** when the change keeps the same chapters, maps and cast, so a step can carry a variant line (quality-of-life patches, small rebalances). Use a **separate pack with `variant`** when the version replaces the content: a ROM hack or overhaul that changes the chapter list, cast or maps, or any version that is its own ROM and can't be combined with the others. Each version pack has its own ID, step IDs, progress and 100% scope; the app groups packs with the same `variant.of` into one library tile that opens a version picker. The validator checks that versions in a group share `ofTitle` and platform and have distinct labels. Version packs may reuse step-ID names from each other, since IDs only need to be unique within a pack. Research is shared, not repeated: see `research-and-sourcing.md` → Version groups.
 
 ## Mods & conditional content
 

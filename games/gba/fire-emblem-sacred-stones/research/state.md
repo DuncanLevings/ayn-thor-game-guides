@@ -10,6 +10,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Relevant research files / claim IDs:
   - Versions survey and why this version was chosen: ./versions.md
   - Group: one of four Sacred Stones packs sharing `variant.of = fire-emblem-sacred-stones`; each has its own intake, research and route.
+  - Base pack: its research is shared by the three hack packs. Keep claim IDs stable and note when a fact is likely to differ in a hack (research-and-sourcing.md → Version groups).
 - Open gaps and consequences:
   - Sacred Stones Plus change list unverified (relay R01). RetroAchievements sets for all versions unknown (relay R02).
   - Theme family is `default` until a Fire Emblem family is added (Stage 0 step 3, shared by all four packs).

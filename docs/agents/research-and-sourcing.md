@@ -95,6 +95,16 @@ Many games exist on several platforms (e.g. Disgaea 5 on PC, Switch and PS4). So
 - When an other-version source disagrees with a target-version source, the target version wins. If it can't be resolved, use `verify=` and note it in `sources.md`.
 - In `sources.md`, tag each source with the version it covers (e.g. `[S3] (PS4)`).
 
+### Version groups: research once, record the differences
+
+Packs that share a `variant.of` (vanilla plus ROM hacks or overhauls of it) are mostly the same game. Don't research the common parts again for each pack:
+
+- **The base pack owns the shared research.** Usually the vanilla pack: its source library, systems, data, chapter and unit research. Its research passes the gate first, and it keeps stable claim IDs so other packs can cite them.
+- **Each other version records only its differences** in `research/delta.md`. List every system, chapter, unit, item and post-game area as *unchanged* (link the base pack's claim by path), *changed*, *new* or *removed*, with that version's own evidence for each change. Its other research files hold only version-specific findings.
+- **"Unchanged" needs evidence too.** The hack's own changelog, readme, thread or files must cover the area. "Not mentioned in the changelog" proves nothing. When the hack's documentation doesn't cover an area, check its files, or mark the area `verify` in `delta.md` and list what was tried.
+- **Its own library holds only the version's own sources** (the hack's thread, readme, patch notes and files). Base sources are read from the base pack's library, never captured again.
+- **Content stays per pack.** Each version writes its own steps, handbook and coverage with its own step IDs. It may adapt the base pack's original text wherever the delta map shows the content is unchanged.
+
 ## Video transcripts
 
 To extract information from a YouTube video, get its transcript:

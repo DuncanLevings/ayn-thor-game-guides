@@ -10,6 +10,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Relevant research files / claim IDs:
   - Versions survey and why this version was chosen: ../../fire-emblem-sacred-stones/research/versions.md
   - Group: one of four Sacred Stones packs sharing `variant.of = fire-emblem-sacred-stones`; each has its own intake, research and route.
+  - Shared research: the vanilla pack owns it. Record only differences in `delta.md` (research-and-sourcing.md → Version groups); start Stage 2 after the vanilla research gate passes.
 - Open gaps and consequences:
   - RetroAchievements set unknown (vanilla pack relay R02). Thread page 2 onward not reviewed.
   - Theme family is `default` until a Fire Emblem family is added (Stage 0 step 3, shared by all four packs).
