@@ -1220,26 +1220,29 @@
     {
       "id": "support-log-all",
       "group": "Supports",
-      "name": "Support log: all 249 conversations",
-      "desc": "Scope decided at the research gate"
+      "name": "Support log: every conversation",
+      "excluded": "Owner scope decision 2026-12-09: 249 conversations with a five-level cap per unit need many extra files. The route covers Bonds of Trust and the pairs it builds."
     },
     {
       "id": "super-trainee-journeyman-3",
       "group": "Super trainees",
       "name": "Journeyman (3)",
-      "desc": "Ross, on a file started after both routes are cleared"
+      "desc": "Ross, on a file started after both routes are cleared",
+      "excluded": "Owner scope decision 2026-12-09: needs a third playthrough started after both routes are cleared."
     },
     {
       "id": "super-trainee-recruit-3",
       "group": "Super trainees",
       "name": "Recruit (3)",
-      "desc": "Amelia, on a file started after both routes are cleared"
+      "desc": "Amelia, on a file started after both routes are cleared",
+      "excluded": "Owner scope decision 2026-12-09: needs a third playthrough started after both routes are cleared."
     },
     {
       "id": "super-trainee-pupil-3",
       "group": "Super trainees",
       "name": "Pupil (3)",
-      "desc": "Ewan, on a file started after both routes are cleared"
+      "desc": "Ewan, on a file started after both routes are cleared",
+      "excluded": "Owner scope decision 2026-12-09: needs a third playthrough started after both routes are cleared."
     }
   ]
 }

@@ -41,5 +41,5 @@ Each needs a different unit (END-05). Proposed by when the weapon arrives and wh
 - **Recruits (33)**: all in **E**; P recruits them again (no new collectible, it's "Mila's Favor" backup).
 - **Creature Campaign recruits (10)**: **CC** (3 Valni climbs and 3 Lagdou climbs, RATE-03).
 - **Sound Room (69 tracks, unpatched)**: heard during E, P and CC. #61 Colosseum Defeat comes from the Link Arena's single-player Practice mode (SYS-49). Special cases for the gate: #64 Game Over and #65 In Sorrow's Shroud need a lord death and an ally death. The unlock is saved the moment the track plays and survives a reset (SYS-50), so under zero-loss the route can trigger each once on purpose at a safe moment and reset; that's an owner call (gate Q4). With the Plus patch the Sound Room is unlocked from the start (MOD-02): one item, ticked at setup.
-- **Support log (1 item for now)**: scope at the gate (Q3).
-- **Super trainees (3)**: need a **third file** started after both routes are cleared (SYS-41): out of scope for two playthroughs unless the owner adds one (gate Q6).
+- **Support log**: excluded by owner decision (gate Q3); "Bonds of Trust" and the routed pairs stay in scope.
+- **Super trainees (3)**: need a **third file** started after both routes are cleared (SYS-41): excluded by owner decision (gate Q6).

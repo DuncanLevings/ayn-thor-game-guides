@@ -61,7 +61,7 @@ Original summary, written 2026-12-09. Caps, legendary weapons, the strongest rea
 
 - END-08 **Proposed done condition** for "strongest possible state" in this game (owner confirms at the gate): every permanent unit you field in the post-game is **promoted, level 20**, with every stat raised to its **class cap** using Creature Campaign secret-shop boosters, plus its best S rank. Swiftsole (Movement) is excluded because it can't be bought (SYS-44) and the only non-shop sources are a Ch 15 single item and random drops. The pack treats this as an **optional** grind with a skip that changes nothing downstream (it happens last). [SYS-44, AGENTS default goal]
 - END-09 **What's genuinely limiting.** Levels: Valni/Lagdou EXP. Stats: gold (boosters ~8,000 G each at full price, halved with the Silver Card). Each unit needs very different numbers of boosters; the route computes them per unit from averages, not exact values (random level-ups). [S003 items, SYS-36]
-- END-10 **Scope option.** "Strongest state" can be limited to the **final-battle team** (up to 12 units, STG-F1-01) instead of every unit. That is the owner's call (`gate.md`). [STG-F1-01]
+- END-10 **Scope option.** "Strongest state" can be limited to the **final-battle team** (up to 12 units, STG-F1-01) instead of every unit. **Owner decision 2026-12-09: the 12-unit final team is the strongest-state target; every other unit is a further optional grind** (`gate.md` Q5). [STG-F1-01]
 
 ## Final boss benchmark
 

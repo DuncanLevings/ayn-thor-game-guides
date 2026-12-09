@@ -1,6 +1,6 @@
 # Research gate — Fire Emblem: The Sacred Stones (vanilla base pack)
 
-Written 2026-12-09, end of Stage 2. **No Stage 3 route design until the owner approves this file.**
+Written 2026-12-09, end of Stage 2. **Approved by the owner 2026-12-09 with every recommended answer (Q1–Q6) and the gaps listed at the end.** Stage 3 may start.
 
 ## Checklist
 
@@ -37,7 +37,7 @@ Written 2026-12-09, end of Stage 2. **No Stage 3 route design until the owner ap
 
 ## Owner questions
 
-Each has a recommendation; the route follows it unless you say otherwise.
+Owner decision 2026-12-09: **all six as recommended.**
 
 - **Q1 (G-02). Ephraim's playthrough: new file, or a copy of the Eirika file saved at the route split?** The game offers several save slots. Copying the save made after Ch 8 to a second slot and choosing Ephraim's route there skips replaying the Prologue–Ch 8 (budget 5–7 h), and nothing before the split is unique to the second run. **Recommended: copy at the split.** The copy is an in-game save, not an emulator state.
 - **Q2 (G-07). A save-slot copy as a fallback for timed goals?** 10B wants a 5-turn clear, Cormag, Duessel and every NPC cavalier alive in the same clear; S004 played it twice from a backup. The route will plan all of it in one clear. **Recommended: allow a copied save only if Stage 3 finds a chapter's goals can't share one clear**; you'd play the timed clear on the copy, then the full clear on the main file.
