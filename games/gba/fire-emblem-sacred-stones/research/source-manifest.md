@@ -132,6 +132,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Eirika Chapters13–14 / Valni III pass (2026-12-09): fresh private `ch13a-eventscript.h`, `ch14a-eventscript.h`, `tower6-eventinfo.h`, `bmreliance.c`, `bmio.c`; reused eventinfo files, S001 chapters, S003 p02/p05/terrain/items/shops/calculations/skills, S002 17–18. Claims STG-13A-06/07, STG-VAL-07, SYS-57. Support conversation limit independently confirmed by CanUnitSupportNow and ChapterChangeUnitCleanup. New 35m timed-copy phase stays within Q2's approved exception.
 
 ### S017 — Triangle Attack, Hamill Canyon reference
+- Eirika Chapters15–16 / Valni IV pass (2026-12-09): reused S001 US Difficult rosters and raw Scorched_Sand/Ruled_by_Madness, S003 p04/p05/items/hidden treasure, S004 Myrrh/routing, S014 ch15a/ch16a event files. Fresh private tower7-eventinfo.h/tower8-eventinfo.h. Claims STG-VAL-08, STG-15-06, STG-16-06, X-13. New original media/e19-desert-loot.svg derives rectangles from already preserved event zones; no source artwork copied. Screenshot preview unavailable because local browser connection timed out; XML/grid reviewed. See phase-notes/e19-e21.md.
 
 - URL: https://fe8.triangleattack.com/chapters/hamill_canyon
 - Author/source: Triangle Attack community reference; US chapter/map and Hard boss toggle, underlying game data (not independent game numbers from S001/S003).

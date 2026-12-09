@@ -274,7 +274,13 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-CC-04 Super trainees: after **both routes are cleared**, Ross, Amelia and Ewan can take a second trainee class and then a third "super trainee" class on later files; they also appear in the second save's Creature Campaign. [S003 super trainees, S001]
 - STG-CC-05 Dragonstone, Sacred Twins and Hammerne can't be bought. [S001]
 
+- STG-VAL-08 Floors7/8 pass: S003 p05 five-tower progression and returning Gargoyle pairs after towers3/4/5; alternating outer arrow passages on8. S014 tower7/tower8-eventinfo and shared tower-eventscript retained privately; floor8 Blue Gem chest(11,8). Entry starts atfloor1, not a floor selector.
+- STG-15-06 Valter Pierce can ignore Defence. Raw maximum US Hard Spear Attack33 (Str21+Mt12), Speed19: a Hoplon Guard carrier with HP34 and attack speed16 survives one Pierce and avoids a double. MIX +3 effective levels merits a conservative preparation margin HP38/AS20, followed by actual-stat checks. Use saved boosters/safe training before entering; no readiness verify or reroll. Caellach's Guard/Valter's Shield are fixed drops if safe steals are unavailable. [S001 roster, S003 weapons/skills, MOD-06]
+- STG-16-06 Chests from S014: Tomahawk(3,12), NE Talisman(20,1), Knight Crest(20,3), 5000G(20,5). Reserve promoted enemy/reinforcement finishing kills for Myrrh15 before seize, use both passive guards, avoid unnecessary stone counters. Dragonstone50 uses, no repair/replacement. [S003 items, S004 Real Easy Mode, S014 ch16a-eventinfo]
+
 ## Conflicts and resolutions
+
+- **X-13** Ch15 Eirika northern/SW reinforcements: S003 p04 gives7/8, but S001 and S014 ch15a-eventinfo establish northern Shamans8–9 and SW squad8 (turn macro start8,duration2). Use8/9; no unresolved verify.
 
 - **X-01** Ch 9A villages: resolved by S014 tile events, STG-09A-05. The Rapier village is both south and east of the Dragonshield village.
 - **X-02** Ch 3 Pure Water steal: S001 Brigand; S003 "Fighter outside the throne room". The Hard roster has no Fighter in Ch 3 (S001), so S001 stands.

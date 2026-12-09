@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 552" role="img" aria-labelledby="title desc">
+  <title id="title">Chapter 15 hidden-item search zones</title>
+  <desc id="desc">Original 24-column by 22-row grid. Coordinates start at zero in the top left. Numbered coloured areas correspond to the nine item zones in the step's table. Numbers identify zones, not required standing tiles.</desc>
+  <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse" x="48" y="48"><path d="M20 0H0V20" fill="none" stroke="#7a8799" stroke-width="0.6"/></pattern></defs>
+  <rect width="576" height="552" rx="12" fill="#121c2a"/>
+  <g font-family="sans-serif" fill="#f4f7fb"><text x="288" y="25" font-size="19" text-anchor="middle">Chapter 15 · hidden-item zones</text></g>
+  <rect x="48" y="48" width="480" height="440" fill="#273648" stroke="#dae3ef"/>
+  <g fill="#e5ad54" fill-opacity="0.78" stroke="#ffe6b5" stroke-width="1.2">
+    <rect x="48" y="48" width="60" height="60"/>
+    <rect x="48" y="128" width="20" height="80"/>
+    <rect x="48" y="228" width="40" height="60"/>
+    <rect x="148" y="228" width="100" height="80"/>
+    <rect x="208" y="328" width="60" height="40"/>
+    <rect x="328" y="268" width="100" height="60"/>
+    <rect x="408" y="48" width="100" height="60"/>
+    <rect x="448" y="188" width="80" height="80"/>
+    <rect x="488" y="348" width="40" height="140"/>
+  </g>
+  <rect x="48" y="48" width="480" height="440" fill="url(#grid)"/>
+  <g font-family="sans-serif" font-size="18" font-weight="700" fill="#111b29" text-anchor="middle" dominant-baseline="central">
+    <text x="78" y="78">1</text><text x="58" y="158">2</text><text x="78" y="258">3</text>
+    <text x="198" y="258">4</text><text x="238" y="338">5</text><text x="378" y="298">6</text>
+    <text x="458" y="78">7</text><text x="478" y="218">8</text><text x="518" y="418">9</text>
+  </g>
+  <g font-family="sans-serif" font-size="12" fill="#e2eaf5" text-anchor="middle">
+    <text x="58" y="42">0</text><text x="138" y="42">4</text><text x="218" y="42">8</text><text x="298" y="42">12</text><text x="378" y="42">16</text><text x="458" y="42">20</text><text x="518" y="42">23</text>
+    <text x="36" y="62">0</text><text x="36" y="142">4</text><text x="36" y="222">8</text><text x="36" y="302">12</text><text x="36" y="382">16</text><text x="36" y="462">20</text><text x="36" y="482">21</text>
+    <text x="288" y="510" font-size="14">Left → right: columns · Top → bottom: rows</text>
+    <text x="288" y="533" font-size="13">Choose a reachable tile inside each zone, then Wait.</text>
+  </g>
+</svg>

@@ -70,7 +70,7 @@ Count: Eirika, Seth, Franz, Gilliam, Vanessa, Moulder, Ross, Garcia, Neimi, Colm
 
 ## Timed achievements (a missed one means replaying the chapter)
 
-- MIS-47 **5-turn clears**: 13A (kill Aias on turn 5 or earlier, and recruit Cormag on turn 5 when he arrives, STG-13A-05); 10B (STG-10B-05; S004 replayed it to also get Cormag, Duessel and the Knight Crest); Ch 19 (defeat Riev within 5 turns, STG-19-06). A chapter can be replayed only by restarting it before saving past it. [S004, stages.md]
+- MIS-47 **5-turn clears**: 13A (kill Aias by turn5 on the Q2 copied slot; main file recruits Cormag and waits for turn9 Body Ring, STG-13A-06/07); 10B (STG-10B-05; copied-file clear separates the timed goal from recruits/reward); Ch19 (defeat Riev within5 turns, STG-19-06; planned for Ephraim's run). Preserve the pre-chapter copy before the full main-file clear. Earliest Eirika–Cormag talk is optional R03, not a dependency. [S004 routing paragraph, S014, stages.md]
 - MIS-48 **Hard-mode clears**: Ch 8, Ch 14A, 9B–14B and the finale on Hard (RA). Satisfied automatically by playing on Hard. [coverage.json]
 
 ## Supports
