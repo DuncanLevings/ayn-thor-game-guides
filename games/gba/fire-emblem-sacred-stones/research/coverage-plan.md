@@ -35,7 +35,7 @@ Each needs a different unit (END-05). Proposed by when the weapon arrives and wh
 
 ### Five-turn clears (3)
 
-13A (E), 10B (P), Ch 19 (P). Each has route tension recorded in `stages.md` (STG-13A-05/06, STG-10B-05, STG-19-06). Stage4 correction: **13A uses two clears** under approved Q2. Main slot1 keeps Cormag and the turn9 Body Ring, then slot3's pre-chapter copy earns the ≤5-turn item in `e16b-ch13a-timed`. No Warp/Rescue staff is available yet. The other two timed chapters retain their fallback-copy plans pending their own research passes.
+13A(E),10B(P),Ch19(P). Stage4:13Arequirestwoclears(Q2):main1keepsCormag/turn9BodyRing,copy3earns≤5ine16b. 10Brequirestheprebattle2→3safeguard;main2securesrecruits/threeCavaliers/villages,thenp02-ch10b-timed-copyresolvestimedgoalonlyifnotnaturallyearned. No Warp/Rescue/Tethys assumed in10B. Ch19retainsfallbackpendingitsphasepass. Neverreplaceamainarmywiththetimed-onlycopy.
 
 ## Collectibles (117)
 

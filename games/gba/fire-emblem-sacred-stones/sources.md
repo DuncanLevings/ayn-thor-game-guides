@@ -18,6 +18,7 @@ Full source records (capture status, reviewed sections, evidence locations) are 
 - [S017] Triangle Attack, Hamill Canyon — https://fe8.triangleattack.com/chapters/hamill_canyon — used for: Chapter13 arrival diagram and turn9 loot cross-check; original extraction in source manifest, no third-party images shipped
 
 ## Conflicts & open questions
+- X-14 Cormag10B activation is playerturn4 from S014, superseding S003'safterturn4 wording. FortRigwaldHardtreasurehallwave4Cavaliers, not3; see research/stages.md.
 - X-13 Chapter15 reinforcement timing: S003 p04's7/8 superseded by S001 and S014's8/9; see research/stages.md.
 - X-11 L button: S016 says it shows enemy range; S014 code says it jumps to the next unit. Used S014 (handbook 01-basics).
 - Plus Danger Radius button: not stated in S008b. Handbook 01 tells the player to look for it; no step depends on it.

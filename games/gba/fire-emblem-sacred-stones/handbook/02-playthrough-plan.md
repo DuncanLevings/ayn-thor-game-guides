@@ -32,7 +32,7 @@ The game has three save slots and **one** Suspend save shared by all of them.
 
 Three achievements need a chapter cleared within 5 turns: Chapter 13 on Eirika's route, Chapter 10 on Ephraim's, and Chapter 19 on Ephraim's. The guide combines goals when they fit; **Eirika's Chapter 13 requires a separate copy** because its Body Ring carrier only arrives on **turn 9**.
 
-If a timed attempt fails, you may **not** reset mid-map to reroll it: a reset is only for a death. For Chapter 13, make the **required** pre-chapter copy in **slot 3**, keep recruits and late loot on slot 1, then complete the five-turn goal on slot 3 in its separate phase. This file is only for the approved timed-goal replay; never use it to replace a normal outcome on the main file.
+If a timed attempt fails, you may **not** reset mid-map to reroll it: a reset is only for a death. For Chapter13, make the **required** pre-chapter copy in **slot3**, keep recruits/late loot on slot1, then complete the five-turn goal on the copy. For Ephraim's Chapter10, preserve **slot2→slot3 before battle**; use the copy only if the full main clear did not also beat five turns. This is the approved timed-goal exception; never replace the main army with a timed-only outcome.
 
 For the other timed chapters, make the optional fallback copy before starting:
 

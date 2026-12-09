@@ -140,7 +140,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 ### 9B — Fort Rigwald
 
 - STG-09B-01 Objective: seize the throne. RA "Caveat Emperor" needs 9B–14B on Hard. [S001, S003, S007]
-- STG-09B-02 Hard enemies: 38 + 21. Priest 9–11 (Sleep), Mage 9, Archer 8–9, Knight 9–10, Cavalier 9, Soldier 9, Mercenary 9–10, Fighter 9, Shaman 9, Myrmidon 10, Amelia (Recruit L1); R (all trigger-based): Cavaliers 9 (3 Hard-only on entering the southeast area; 2 after opening the great door; 3 for three turns on entering the treasure hall), Shaman 9 (Hard only). Boss Gheb, Warrior L5, Iron Axe + Killer Axe drop, on the throne. No time pressure. [S001, S003]
+- STG-09B-02 Hard enemies38+21. SleepPriest9–11,Mage9,Archer8–9,Knight9–10,Cavalier9,Soldier9,Mercenary9–10,Fighter9,Shaman9,Myrmidon10,AmeliaRecruit1. Triggerreinforcements:3SEHardCavaliers,2Cavaliersperturn2turnsaftergreatdoor,**4Cavaliersperturn3turns**intreasurehall (earlier3waswrong),HardShamans2turns. GhebWarrior5,IronAxe/KillerAxedrop,throne;noturnpressure. [S001,S014]
 - STG-09B-03 Recruits: Tana (Pegasus Knight L4, no weapons) automatic from turn 1 — don't move her early. **Amelia** — talk with Ephraim or Franz; she moves once the great door opens. RA "The Orphan of Grado II". [S001, S003, S004]
 - STG-09B-04 Chests: left Restore, middle 2,500 G, right **Ocean Seal**. Drops: Killer Axe (Gheb), Chest Key (Mage), Door Keys (Soldier, Knight), Heavy Spear (Cavalier), Axereaver (Knight). Steal Red Gem (Archer). [S001, S003]
 
@@ -288,7 +288,13 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-F1-04 S014 ch21a-eventinfo: westMasterSeal2,18/eastRobe21,18; doors4,19/18,19; Wighttriggerrectangle10,5–12,6. EndingMNC3(0x16) usesGotoChapterWithoutSave (eventscr.c), so no normal inter-part save. Same12; retryentirefinalefromslot1. LyonEUSHard74–76HP,30Mag,15–17Spd,26–27Def,30Res. [S001,S014]
 - STG-F2-03 ConservativecountersurvivalboundsEND-11; turn1summononlystillallowsplayerphasecounters. Summonsarriveturn1notact; iftwo-turnkillunavailablewithdraw/clearsummons/Restore, avoid5sleepeligiblealliesclusterednear mobileboss. Letfullendingplay andsaveEpilogueslot1; retainChapter8slot2. [S001,S003,S014]
 
+- STG-09B-05 S014 ch9b-eventinfo:greatdoor12–13,17–18;throne22,7;Restore7,1/2500G18,1/OceanSeal23,1. Tanaalreadyblueunarmed,safeifleftstill;AmeliaEphraim/FranzTalkafterdoor. GhebUSHard47–48HP,19–20Str,6–7Spd,13–14Def,5–6Res,only1range. Range2killavoidsweaponchangeandpreservesKillerAxedrop. SerafewRestore2000/Torchstaff1000. [S001,S003,S014]
+- STG-10B-06 S014 playerturn4 changesCormagAI, notS003end4;3CavalierIDs89/8a/8b survivalchecks. Torchvillage9,2/HeroCrest4,12,shop8,14/9,14. Freshpreserved events_udefs.c gives Berangate18,13,Duessel11,13,Cormag21,18; no copied mapasset. Q2copy2→3 mandatorysafeguard, onlyusetimedcopyifmainclear>5turns. Maintakesallrecruits/reward/loot;newp02-ch10b-timed-copy coversBreakingBeran, thenreturnmain2. ExistingIDfive-turnretainedforfullclear. No assumptionofcombined5turnsuccess.
+- STG-11B-05 S014 ch11b confirmsbridges3/NPCship5,stairpairs4–6,Hardextra5Mogalls/westfliers. S001 count4extraMogalls+4Gargoyles+Deathgoylewest5. Boss38–39HP,14–15Str/Spd,13–14Def,5–6Res,ShortSpear. Sethrear/Duesselfront/Ephraimrecruitgroup;ordinaryfog/combinedrangechecks. [S001,S003,S014]
+
 ## Conflicts and resolutions
+
+- **X-14** Cormag10Bactivation: S003 saysafterturn4, S014 TurnEventPlayer4/CHAI and S001sayturn4. Routeusesplayerturn4andchecksrange. Settledfromscript,notverify.
 
 - **X-13** Ch15 Eirika northern/SW reinforcements: S003 p04 gives7/8, but S001 and S014 ch15a-eventinfo establish northern Shamans8–9 and SW squad8 (turn macro start8,duration2). Use8/9; no unresolved verify.
 

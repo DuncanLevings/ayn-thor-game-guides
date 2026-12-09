@@ -112,7 +112,7 @@ Generated at Stage 3 (2026-12-09). Maps every `coverage.json` item to its **plan
 - `empire-emporium` → `p07-ch14b-secret-shop`
 - `orthodoxy-outlet` → `e24-ch19-secret-shop`
 - `assaulting-aias` → `e16b-ch13a-timed-aias` (Stage4: separate approved copied-save clear; main e16 retains turn9 loot)
-- `breaking-beran` → `p02-ch10b-five-turn`
+- `breaking-beran` → `p02-ch10b-timed-copy` (Stage4 fallback, or natural mainclear≤5)
 - `for-your-troubles-i` → `e05-ch5-villages`
 - `magvellian-gladiator-i` → `e05-ch5-arena`
 - `rng-superstar` → `e19-ch15-hidden-items`
