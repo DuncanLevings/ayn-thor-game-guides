@@ -65,6 +65,12 @@ The tile a unit stands on can add avoid and Defence (the terrain window shows th
 
 Fliers get no terrain bonus at all. Bosses usually sit on a gate or throne, so their numbers on the forecast are higher than their stat screen suggests.
 
+## Great Shield
+
+**Generals** have **Great Shield**, which can cancel an incoming hit completely. Its chance depends on the attacking enemy's level. It is checked during the fight, so the normal damage forecast cannot promise a finishing blow against a General.
+
+Keep an unused healer or rescuer ready when attacking one. Plan for the attacker to survive if the target remains alive; do not send in a low-HP finisher on the assumption that the forecast damage must happen.
+
 ## Common mistakes
 
 - Ending the turn with a fragile unit inside an enemy's range because "it only has 20% to hit".

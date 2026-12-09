@@ -80,6 +80,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-08-03 Ephraim (L4), Forde, Kyle join on turn 2. [S001]
 - STG-08-04 Chests: lone east → Angelic Robe; west left → Silver Sword; west right → **Elysian Whip**. Knight drops a Door Key; steal a Lockpick from the Thief. [S001, S003]
 - STG-08-05 After the chapter ("A New Journey"): 10,000 G, then the **route choice** (Eirika or Ephraim). Tower of Valni floor 1 and skirmishes unlock. [S003, S001 Valni/Skirmish]
+- STG-08-06 **Pre-choice copy (settled 2026-12-09).** Save at the prompt immediately after the Chapter 8 map, return to title, Copy source slot 1 → destination slot 2, then Restart slot 1 for the interlude and Eirika choice. Ch8 ending changes chapter to 0x6; gamecontrol offers its post-chapter save (only 0x38 skips it). The subsequent interlude goes to 0x38 and calls the split menu. Copy writes on the destination selection. [S014 ch8-eventscript.h EventScr_Ch8_EndingScene/EventScr_SplitMenu, gamecontrol.c GameControl_CallPostChapterSaveMenu, savemenu.c ExecSaveMenuMiscOption; SYS-56]
 
 ## Eirika's route
 

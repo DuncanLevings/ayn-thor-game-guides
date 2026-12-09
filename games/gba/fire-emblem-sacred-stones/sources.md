@@ -12,7 +12,7 @@ Full source records (capture status, reviewed sections, evidence locations) are 
 - [S010] RetroArch source code, v1.22.2 — https://github.com/libretro/RetroArch — used for: 00-setup menu names, lockdown, reset, soft-patching
 - [S012] RetroArch joypad autoconfig, Odin profiles — https://github.com/libretro/retroarch-joypad-autoconfig — used for: 00-setup controller check
 - [S013] libretro forum reports — used for: app switching note (00-setup)
-- [S014] FE8 US decompilation — https://github.com/FireEmblemUniverse/fireemblem8u — used for: ROM hash, reset combo, controls, menus, options, Suspend behaviour (00-setup, handbook 01–03), chapter events
+- [S014] FE8 US decompilation — https://github.com/FireEmblemUniverse/fireemblem8u — used for: ROM hash, reset combo, controls, menus, options, Suspend behaviour (00-setup, handbook 01–03), chapter events, Chapter 8 pre-choice save and Copy order (e09, SYS-56)
 - [S015] Bulbapedia soft reset; TCRF FE8 prototype — used for: reset combo (supporting)
 - [S016] Almar's Guides, Sacred Stones controls — https://almarsguides.com/retro/walkthroughs/GBA/games/FireEmblemTheSacredStones/Misc/Controls/ — used for: conflict X-11 only
 

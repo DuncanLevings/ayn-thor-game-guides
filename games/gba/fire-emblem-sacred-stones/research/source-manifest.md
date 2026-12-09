@@ -126,6 +126,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Note: file names follow story numbering with a = Eirika, b = Ephraim (e.g. `ch15b` is Ch15EphraimEventData); some shared chapters keep both routes in the `a` file (Ch 19). Check the `ChapterEventGroup` name at the end of each `-eventinfo.h`.
 
 - Phase research 2026-12-09: README (US ROM SHA-1), `src/playerphase.c`, `src/bmmenu.c`, `src/menu_def.c`, `src/savemenu.c`, `src/uiconfig.c`, `src/bmsave.c`, `src/bmio.c`, `include/bmsave.h`, code search for suspend write points. Claims SYS-34, SYS-51 to SYS-53.
+- Chapters 6–8 pass (2026-12-09): reused S001 US Difficult tabs/items/strategy for these maps, S003 p01 and S002 Updates 08–11. Named save-split gap: fresh private `cap/decomp/savemenu.c`, `ch8-eventscript.h`, `ch8-wm.h`, `gamecontrol.c`; Copy source/destination order and normal save before route choice settled as SYS-56/STG-08-06. Supplementary reads/captures: `eventcall.c`, `bmunit.c`, `bmbattle.c`, `worldmap_basemenu.c`, `worldmap_main.c`, `worldmap_player_interface.c`, `worldmap_80C0834.c`, `worldmap_entry.c`, `worldmap_path.c` (general menu Save handler). No new blocked source or relay. See `phase-notes/e07-e09.md`.
 
 ### S015 — Bulbapedia "Soft reset"; TCRF FE8 prototype debugging functions
 
