@@ -571,5 +571,675 @@
       "desc": "Win one arena fight in Chapter 12 (Ephraim's route)."
     }
   ],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "recruit-eirika",
+      "group": "Recruits",
+      "name": "Eirika"
+    },
+    {
+      "id": "recruit-seth",
+      "group": "Recruits",
+      "name": "Seth"
+    },
+    {
+      "id": "recruit-franz",
+      "group": "Recruits",
+      "name": "Franz"
+    },
+    {
+      "id": "recruit-gilliam",
+      "group": "Recruits",
+      "name": "Gilliam"
+    },
+    {
+      "id": "recruit-vanessa",
+      "group": "Recruits",
+      "name": "Vanessa"
+    },
+    {
+      "id": "recruit-moulder",
+      "group": "Recruits",
+      "name": "Moulder"
+    },
+    {
+      "id": "recruit-ross",
+      "group": "Recruits",
+      "name": "Ross"
+    },
+    {
+      "id": "recruit-garcia",
+      "group": "Recruits",
+      "name": "Garcia"
+    },
+    {
+      "id": "recruit-neimi",
+      "group": "Recruits",
+      "name": "Neimi"
+    },
+    {
+      "id": "recruit-colm",
+      "group": "Recruits",
+      "name": "Colm"
+    },
+    {
+      "id": "recruit-artur",
+      "group": "Recruits",
+      "name": "Artur"
+    },
+    {
+      "id": "recruit-lute",
+      "group": "Recruits",
+      "name": "Lute"
+    },
+    {
+      "id": "recruit-natasha",
+      "group": "Recruits",
+      "name": "Natasha"
+    },
+    {
+      "id": "recruit-joshua",
+      "group": "Recruits",
+      "name": "Joshua"
+    },
+    {
+      "id": "recruit-ephraim",
+      "group": "Recruits",
+      "name": "Ephraim"
+    },
+    {
+      "id": "recruit-forde",
+      "group": "Recruits",
+      "name": "Forde"
+    },
+    {
+      "id": "recruit-kyle",
+      "group": "Recruits",
+      "name": "Kyle"
+    },
+    {
+      "id": "recruit-tana",
+      "group": "Recruits",
+      "name": "Tana"
+    },
+    {
+      "id": "recruit-amelia",
+      "group": "Recruits",
+      "name": "Amelia"
+    },
+    {
+      "id": "recruit-innes",
+      "group": "Recruits",
+      "name": "Innes"
+    },
+    {
+      "id": "recruit-gerik",
+      "group": "Recruits",
+      "name": "Gerik"
+    },
+    {
+      "id": "recruit-tethys",
+      "group": "Recruits",
+      "name": "Tethys"
+    },
+    {
+      "id": "recruit-marisa",
+      "group": "Recruits",
+      "name": "Marisa"
+    },
+    {
+      "id": "recruit-larachel",
+      "group": "Recruits",
+      "name": "L'Arachel"
+    },
+    {
+      "id": "recruit-dozla",
+      "group": "Recruits",
+      "name": "Dozla"
+    },
+    {
+      "id": "recruit-saleh",
+      "group": "Recruits",
+      "name": "Saleh"
+    },
+    {
+      "id": "recruit-ewan",
+      "group": "Recruits",
+      "name": "Ewan"
+    },
+    {
+      "id": "recruit-cormag",
+      "group": "Recruits",
+      "name": "Cormag"
+    },
+    {
+      "id": "recruit-rennac",
+      "group": "Recruits",
+      "name": "Rennac"
+    },
+    {
+      "id": "recruit-duessel",
+      "group": "Recruits",
+      "name": "Duessel"
+    },
+    {
+      "id": "recruit-knoll",
+      "group": "Recruits",
+      "name": "Knoll"
+    },
+    {
+      "id": "recruit-myrrh",
+      "group": "Recruits",
+      "name": "Myrrh"
+    },
+    {
+      "id": "recruit-syrene",
+      "group": "Recruits",
+      "name": "Syrene"
+    },
+    {
+      "id": "cc-recruit-caellach",
+      "group": "Creature Campaign recruits",
+      "name": "Caellach",
+      "desc": "Tower of Valni: clear floor 3"
+    },
+    {
+      "id": "cc-recruit-orson",
+      "group": "Creature Campaign recruits",
+      "name": "Orson",
+      "desc": "Tower of Valni: clear floor 6"
+    },
+    {
+      "id": "cc-recruit-riev",
+      "group": "Creature Campaign recruits",
+      "name": "Riev",
+      "desc": "Tower of Valni: defeat 200 enemies in one run"
+    },
+    {
+      "id": "cc-recruit-ismaire",
+      "group": "Creature Campaign recruits",
+      "name": "Ismaire",
+      "desc": "Tower of Valni: clear floor 8"
+    },
+    {
+      "id": "cc-recruit-selena",
+      "group": "Creature Campaign recruits",
+      "name": "Selena",
+      "desc": "Tower of Valni: clear floor 8 three times"
+    },
+    {
+      "id": "cc-recruit-glen",
+      "group": "Creature Campaign recruits",
+      "name": "Glen",
+      "desc": "Lagdou Ruins: clear floor 5"
+    },
+    {
+      "id": "cc-recruit-valter",
+      "group": "Creature Campaign recruits",
+      "name": "Valter",
+      "desc": "Lagdou Ruins: clear floor 7"
+    },
+    {
+      "id": "cc-recruit-hayden",
+      "group": "Creature Campaign recruits",
+      "name": "Hayden",
+      "desc": "Lagdou Ruins: defeat 200 enemies in one run"
+    },
+    {
+      "id": "cc-recruit-fado",
+      "group": "Creature Campaign recruits",
+      "name": "Fado",
+      "desc": "Lagdou Ruins: clear floor 10"
+    },
+    {
+      "id": "cc-recruit-lyon",
+      "group": "Creature Campaign recruits",
+      "name": "Lyon",
+      "desc": "Lagdou Ruins: clear floor 10 three times"
+    },
+    {
+      "id": "track-01-the-valiant",
+      "group": "Sound Room",
+      "name": "1. The Valiant",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-02-main-theme",
+      "group": "Sound Room",
+      "name": "2. Main Theme",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-03-prologue",
+      "group": "Sound Room",
+      "name": "3. Prologue",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-04-the-beginning",
+      "group": "Sound Room",
+      "name": "4. The Beginning",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-05-treasured-memories",
+      "group": "Sound Room",
+      "name": "5. Treasured Memories",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-06-grim-journey",
+      "group": "Sound Room",
+      "name": "6. Grim Journey",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-07-ties-of-friendship",
+      "group": "Sound Room",
+      "name": "7. Ties of Friendship",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-08-ray-of-hope",
+      "group": "Sound Room",
+      "name": "8. Ray of Hope",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-09-distant-roads",
+      "group": "Sound Room",
+      "name": "9. Distant Roads",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-10-rise-above",
+      "group": "Sound Room",
+      "name": "10. Rise Above",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-11-follow-me",
+      "group": "Sound Room",
+      "name": "11. Follow Me!",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-12-determination",
+      "group": "Sound Room",
+      "name": "12. Determination",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-13-truth-despair-and-hope",
+      "group": "Sound Room",
+      "name": "13. Truth, Despair and Hope",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-14-land-of-promise",
+      "group": "Sound Room",
+      "name": "14. Land of Promise",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-15-binding-vow",
+      "group": "Sound Room",
+      "name": "15. Binding Vow",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-16-grasp-at-victory",
+      "group": "Sound Room",
+      "name": "16. Grasp at Victory",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-17-confront-the-past",
+      "group": "Sound Room",
+      "name": "17. Confront the Past",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-18-shadows-approach",
+      "group": "Sound Room",
+      "name": "18. Shadows Approach",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-19-shadow-of-the-enemy",
+      "group": "Sound Room",
+      "name": "19. Shadow of the Enemy",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-20-assault",
+      "group": "Sound Room",
+      "name": "20. Assault",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-21-from-the-darkness",
+      "group": "Sound Room",
+      "name": "21. From the Darkness",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-22-twisted-shadows-a",
+      "group": "Sound Room",
+      "name": "22. Twisted Shadows A",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-23-twisted-shadows-b",
+      "group": "Sound Room",
+      "name": "23. Twisted Shadows B",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-24-envoy-from-the-dark",
+      "group": "Sound Room",
+      "name": "24. Envoy from the Dark",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-25-attack",
+      "group": "Sound Room",
+      "name": "25. Attack",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-26-defence",
+      "group": "Sound Room",
+      "name": "26. Defence",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-27-the-battle-must-be-won",
+      "group": "Sound Room",
+      "name": "27. The Battle Must Be Won",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-28-powerful-foe",
+      "group": "Sound Room",
+      "name": "28. Powerful Foe",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-29-the-princes-despair",
+      "group": "Sound Room",
+      "name": "29. The Prince’s Despair",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-30-return-of-the-demon-king",
+      "group": "Sound Room",
+      "name": "30. Return of the Demon King",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-31-sacred-strength",
+      "group": "Sound Room",
+      "name": "31. Sacred Strength",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-32-tethys",
+      "group": "Sound Room",
+      "name": "32. Tethys",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-33-healing",
+      "group": "Sound Room",
+      "name": "33. Healing",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-34-curing",
+      "group": "Sound Room",
+      "name": "34. Curing",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-35-to-a-higher-place",
+      "group": "Sound Room",
+      "name": "35. To a Higher Place",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-36-advance",
+      "group": "Sound Room",
+      "name": "36. Advance",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-37-tension",
+      "group": "Sound Room",
+      "name": "37. Tension",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-38-raid",
+      "group": "Sound Room",
+      "name": "38. Raid!",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-39-reunion",
+      "group": "Sound Room",
+      "name": "39. Reunion",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-40-indignation",
+      "group": "Sound Room",
+      "name": "40. Indignation",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-41-sorrow",
+      "group": "Sound Room",
+      "name": "41. Sorrow",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-42-laughter",
+      "group": "Sound Room",
+      "name": "42. Laughter",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-43-legacy",
+      "group": "Sound Room",
+      "name": "43. Legacy",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-44-lyon",
+      "group": "Sound Room",
+      "name": "44. Lyon",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-45-lost-heart",
+      "group": "Sound Room",
+      "name": "45. Lost Heart",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-46-lyon-organ-arrangement",
+      "group": "Sound Room",
+      "name": "46. Lyon (Organ Arrangement)",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-47-the-final-battle",
+      "group": "Sound Room",
+      "name": "47. The Final Battle",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-48-solve-the-riddle",
+      "group": "Sound Room",
+      "name": "48. Solve the Riddle",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-49-lights-in-the-dark",
+      "group": "Sound Room",
+      "name": "49. Lights in the Dark",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-50-comrades",
+      "group": "Sound Room",
+      "name": "50. Comrades",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-51-victory",
+      "group": "Sound Room",
+      "name": "51. Victory",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-52-into-the-shadow-of-victory",
+      "group": "Sound Room",
+      "name": "52. Into the Shadow of Victory",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-53-main-theme-reprise",
+      "group": "Sound Room",
+      "name": "53. Main Theme (Reprise)",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-54-combat-preparation",
+      "group": "Sound Room",
+      "name": "54. Combat Preparation",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-55-shops",
+      "group": "Sound Room",
+      "name": "55. Shops",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-56-armouries",
+      "group": "Sound Room",
+      "name": "56. Armouries",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-57-bonds",
+      "group": "Sound Room",
+      "name": "57. Bonds",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-58-colosseum-entrance",
+      "group": "Sound Room",
+      "name": "58. Colosseum Entrance",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-59-in-the-colosseum",
+      "group": "Sound Room",
+      "name": "59. In the Colosseum",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-60-colosseum-victory",
+      "group": "Sound Room",
+      "name": "60. Colosseum Victory",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-61-colosseum-defeat",
+      "group": "Sound Room",
+      "name": "61. Colosseum Defeat",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-62-victory-song-a",
+      "group": "Sound Room",
+      "name": "62. Victory Song A",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-63-victory-song-b",
+      "group": "Sound Room",
+      "name": "63. Victory Song B",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-64-game-over",
+      "group": "Sound Room",
+      "name": "64. Game Over",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-65-in-sorrows-shroud",
+      "group": "Sound Room",
+      "name": "65. In Sorrow’s Shroud",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-66-records",
+      "group": "Sound Room",
+      "name": "66. Records",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-67-victory-and-the-future",
+      "group": "Sound Room",
+      "name": "67. Victory and the Future",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-68-fly-with-the-breeze",
+      "group": "Sound Room",
+      "name": "68. Fly with the Breeze",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "track-69-epilogue",
+      "group": "Sound Room",
+      "name": "69. Epilogue",
+      "when": "!mod:sacred-stones-plus"
+    },
+    {
+      "id": "sound-room-unlocked",
+      "group": "Sound Room",
+      "name": "Sound Room (every track unlocked from the start)",
+      "when": "mod:sacred-stones-plus"
+    },
+    {
+      "id": "support-log-all",
+      "group": "Supports",
+      "name": "Support log: all 249 conversations",
+      "desc": "Scope decided at the research gate"
+    },
+    {
+      "id": "super-trainee-journeyman-3",
+      "group": "Super trainees",
+      "name": "Journeyman (3)",
+      "desc": "Ross, on a file started after both routes are cleared"
+    },
+    {
+      "id": "super-trainee-recruit-3",
+      "group": "Super trainees",
+      "name": "Recruit (3)",
+      "desc": "Amelia, on a file started after both routes are cleared"
+    },
+    {
+      "id": "super-trainee-pupil-3",
+      "group": "Super trainees",
+      "name": "Pupil (3)",
+      "desc": "Ewan, on a file started after both routes are cleared"
+    }
+  ]
 }

@@ -23,6 +23,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Capture completeness / missing material: wikitext only. Templates (e.g. per-character support lists) aren't expanded; the supports list page is a 2 KB stub pointing to character pages. Script subpages (`<Chapter>/Script`) not captured.
 - Reviewed sections (2026-12-09, batch 2): all 30 chapter pages map by map (infobox, chapter data, new units, item data, US Difficult and Japan Difficult enemy tabs, reinforcements, boss data, strategy); Tower of Valni, Lagdou Ruins, Caer Pelyn, Creature Campaign, Skirmish (FE8 section), Arena (FE8 notes), Difficulty (FE8), version differences (difficulty settings, chapter changes), Support (GBA mechanics), Weapon level (FE8 S-rank rule). Not yet reviewed: item, weapon, class and character lists, Monster, Secret shop (FE8 tables; S003 used instead), Availability chart.
 - Batch 3 reads (2026-12-09): Difficulty (FE8 section), Support (GBA thresholds, 5-level cap), List of supports (83 pairs, 249 conversations), List of classes (promotion branches), Arena, Skirmish, Creature Campaign, Lagdou Ruins. Used in systems.md, difficulty.md, missables.md, rates.md.
+- Batch 4 fetches (2026-12-09, named gaps): Link Arena (Practice mode, SYS-49, Sound Room #61); Random number generator (true hit, SYS-08); Lagdou Ruins/Floor 1–10 subpages (STG-LAG-04 gap, now STG-LAG-05 to 08). Raw wikitext in source-notes/cap/few.
 - Shared origins / independence: chapter enemy data is read from the game, as is S003's. The two agree by construction on raw data, so they count as one source for numbers and two for interpretation. Strategy sections are the wiki's own.
 - Original research files and claim IDs: stages.md (STG-*), difficulty.md (DIFF-*)
 - Evidence locators: page title + section heading (`==Chapter data==`, `===Enemy data===` tab "Difficult", `==Strategy==`)
@@ -119,6 +120,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 ### S014 — FE8 US decompilation (FireEmblemUniverse/fireemblem8u)
 
 - Files: `src/hardware.c` (`SoftResetIfKeyComboPressed`), `src/main.c`; **chapter event scripts** `src/events/ch{5,6,9a,10b,13a,14a,14b,15a,15b,16a,16b,17a,17b,18a,18b,19a,19b,20a,20b}-event{script,info}.h` (subset) and `include/constants/items.h`, fetched 2026-12-09 with `gh api` for named gaps (reward conditions, Ch 15 desert zones, chest and secret-shop tiles, Cormag's recruiters). Private copies: `source-notes/cap/decomp/`.
+- Batch 4 reads (2026-12-09, named gap: Sound Room tracks that need a death): `src/soundroom.c`, `src/bmsave-lib.c` (`UnlockSoundRoomSong` writes to SRAM at once), caller `src/soundwrapper.c` (search result). Claim SYS-50. Private copies in source-notes/cap/decomp.
 - Claims: DC-04; stages.md STG-14A-04/05, STG-14B-04/05, STG-15-03, STG-16-05, STG-17-04, STG-19-03/04/05, X-03, X-04, X-04b, X-05.
 - Note: file names follow story numbering with a = Eirika, b = Ephraim (e.g. `ch15b` is Ch15EphraimEventData); some shared chapters keep both routes in the `a` file (Ch 19). Check the `ChapterEventGroup` name at the end of each `-eventinfo.h`.
 

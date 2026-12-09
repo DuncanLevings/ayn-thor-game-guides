@@ -81,4 +81,4 @@ Count: Eirika, Seth, Franz, Gilliam, Vanessa, Moulder, Ross, Garcia, Neimi, Colm
 
 ## Route assignment (both playthroughs)
 
-The intake order is Eirika first, then Ephraim, then the Creature Campaign. Route-exclusive content and the proposed split are in `coverage.json` (`playthrough` field) and `gate.md`.
+The intake order is Eirika first, then Ephraim, then the Creature Campaign. Route-exclusive content and the proposed split are in `coverage-plan.md`; open choices in `gate.md`.

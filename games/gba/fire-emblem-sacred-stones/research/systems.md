@@ -16,7 +16,7 @@ Each system lists what it is, when it unlocks, its caps or numbers, and how to u
 - SYS-05 **Doubling.** Attack speed = Speed − max(0, weapon weight − Constitution). A unit strikes twice when its attack speed is at least **4 higher** than the opponent's. Heavy weapons on low-Con units cost doubling. [S003]
 - SYS-06 **Damage.** Physical: Strength + weapon might (× effectiveness) − enemy Defence (+ terrain). Magic: Magic + tome might − Resistance. A critical triples the damage. [S003]
 - SYS-07 **Hit and avoid.** Hit = weapon hit + 2×Skill + Luck/2 (+ triangle, support, S-rank bonus). Avoid = 2×attack speed + Luck (+ terrain, support). Displayed hit = hit − enemy avoid. Staves: hit 30 + 5×Magic + Skill against 5×Res + 2×distance. [S003]
-- SYS-08 **Displayed hit is honest-ish.** The game rolls two random numbers and averages them for hit chances, so high displayed hits land more often than shown and low ones less often. S003's formula page doesn't cover this; it's general GBA knowledge, **to settle in Handbook research** (S001 "Random number generator" page, not captured). Until then the Handbook says only "high hit rates are more reliable than they look". [gap SYS-08]
+- SYS-08 **True hit.** For attacks the game rolls **two** random numbers and averages them, so displayed hits above 50 land more often than shown and those below 50 less often; staves and crits use one number. Each level-up rolls one number per stat (HP, Str/Mag, Skl, Spd, Def, Res, Lck); a level-up that would raise nothing is re-rolled up to twice. The random sequence starts from the same three numbers at every power-on, which is why RN tricks begin with closing the game. [S001 Random number generator, fetched 2026-12-09 for this gap]
 - SYS-09 **Criticals.** Crit = weapon crit + Skill/2 (+ class bonus: Swordmaster, Berserker, super trainees +15; S rank +5) − enemy Luck. Killer weapons (Killing Edge, Killer Lance/Axe/Bow) add 30 crit. A crit triples damage, so a Hoplon Guard (crit immunity) is valuable on a frontliner. [S003 calculations, items, skills]
 - SYS-10 **Weapon triangle.** Sword beats axe, axe beats lance, lance beats sword: the winner gets +1 damage and +15 hit, the loser −1/−15. Magic: anima beats light, light beats dark, dark beats anima. **Reaver** weapons (Swordreaver, Swordslayer, Lancereaver, Axereaver) reverse the triangle and double the bonus. Light Brand at range counts as light magic, Runesword as dark, Wind Sword at range as anima. [S003]
 - SYS-11 **Effectiveness.** An effective weapon triples its might (the Sacred Twins and other legendary weapons double it instead). Bows and wind magic hit fliers; Rapier and Reginleif hit armour and cavalry; Wyrmslayer hits wyverns and dragons; Horseslayer hits cavalry; Armorslayer hits armour; Dragonstone and Sacred Twins hit monsters. Fili Shield cancels bow effectiveness on its holder. [S003 calculations and items]
@@ -70,6 +70,10 @@ Each system lists what it is, when it unlocks, its caps or numbers, and how to u
 - SYS-44 **Unlimited boosters (post-game).** In the Creature Campaign, the three secret shops sell every stat booster except Swiftsole, with the Member Card. This is how the strongest state (`endgame.md`) is reached. [S003 hints, STG-CC-02]
 - SYS-45 **Myrrh.** Manakete; attacks only with her Dragonstone (50 uses, not replaceable, not repairable). She's a powerful monster-slayer with large growths but every fight spends a use. Plan her uses: RA "The Real Easy Mode" wants her at L15 before Ch 16 ends (`missables.md`). [S003 items, FAQ, STG-16-03]
 
+- SYS-49 **Link Arena.** Extras mode for 2–4 linked players, but it also has a single-player **Practice** option: build up to five-unit teams from a save (no Manaketes, no Creature Campaign units) and fight CPU-controlled teams of your own. Practice is how Sound Room track 61 (Colosseum Defeat, win or lose in the Link Arena) is reached without a second console. [S001 Link Arena, fetched 2026-12-09; S003 sound room]
+
+- SYS-50 **Sound Room.** A track unlocks the first time it plays anywhere, and the unlock is written to the cartridge save at once, separate from the chapter saves; a soft reset afterwards keeps it. The Sound Room shows a completion percentage. [S014 soundwrapper.c → UnlockSoundRoomSong in bmsave-lib.c, read 2026-12-09; S003 sound room]
+
 ## Skills (class abilities)
 
 - SYS-46 Great Shield (General): blocks the next hit at (enemy level)% rate. Sure Strike (Sniper): guaranteed hit at (user level)%. Silencer (Assassin): on a crit, 50% to kill outright (halved vs bosses, zero vs the final boss). Pick (Rogue): open locks without keys. Pierce (Wyvern Knight): ignore Defence at (user level)%. Slayer (Bishop): effective against monsters. Summon (Summoner): place one controllable Phantom. Priority: Sure Strike = Silencer > Great Shield > Pierce. [S003 skills]
@@ -81,5 +85,5 @@ Each system lists what it is, when it unlocks, its caps or numbers, and how to u
 
 ## Open in this file
 
-- SYS-08 (hit-roll mechanics) and SYS-34 (vanilla enemy-range controls): Handbook research, not route-shaping.
+- SYS-34 (vanilla enemy-range controls): Handbook research, not route-shaping. (SYS-08 settled 2026-12-09.)
 - X-10 (Hard EXP reduction formula): budgets cover it.
