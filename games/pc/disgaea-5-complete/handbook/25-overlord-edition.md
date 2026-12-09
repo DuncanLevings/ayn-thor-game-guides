@@ -9,6 +9,12 @@ Overlord Edition V3 adds recruits and changes existing units. This topic appears
 
 ## What it changes
 
+- **Higher caps.** Base stats reach **99,999,999** (vanilla stops at 10M) and the displayed total **199,999,999**. Enemy caps rise too, up to about **140M** stats and **100B** HP. The [endgame targets](hb:24-endgame-builds#final-numbers) account for this.
+- **Unique characters rebalanced.** Logan, Geese, Hedler, Erynder Z, Izuna, Drumdawn and Brave get new unique Evilities; Void Dark, Goldion and Killia get stronger ones; many unique specials change shape (more 3×3 and single-target nukes). NISA's bonus grows from 1% to 10% per 10 hours played. A unit only picks up a **replaced** unique Evility after it reincarnates.
+- **Generic classes.** Dragon King, Horseman, Bear and Shroom specials change, as do several Gun, Spear and Bow weapon skills. About 60 Evilities get cheaper or stronger.
+- **Land Decimator** is capped at **75%** accuracy per enemy, up from about 50%.
+- **Where the files disagree:** the shipped data wins over the changelog. Geese's Soul Drain is **12%** (not 15%), Izuna's own spells stop at **Omega Star**, Killia's Bolster Spirit is **30**, and Unstable Power gives **+20%**, losing 10% a turn.
+
 ## New classes and characters
 
 These additions are **separate recruits**. Their names do not mean that your existing unit changes form or that the Recruiter gains a whole six-rank class family. Read the recruitment step for the bill and timing; unlock a unit for collection without assuming it should replace a trained team member immediately.
@@ -36,4 +42,25 @@ Their detailed recruitment and build steps belong at their unlock points. These 
 
 ## Quality-of-life
 
+- **Skill Shop**: Convert Evility can make an Evility scroll for Mana. The price is the Evility's Mana cost, shown before you confirm.
+- **Battle menu**: **Return to Stage Select**. Kill With Fire, Wind and Water now hit enemies only.
+- **Innocent Shop**: train Innocents for HL.
+- **Class tab**: switch subclasses straight from the character screen.
+- **Hotkeys** for most base facilities (keyboard; the keys are set in the loader's ini files).
+- **Curry**: menu curries reworked; a homemade curry can be aged past 100 battles, up to 999, by paying HL.
+- **Chara World**: more aptitude per run (the final pick on Super Overlord gives 10%, and up to 20% can be gained mid-run) and bigger flat-stat rewards. Entry Mana stays at the first-run price.
+- **Item World**: Level Fish and Level Spheres give three times as many levels, and Item Kings can drop unique Innocents.
+- **Squads**: the Ability Squad opens in Episode 3 (needs 75 battles); the Skill and Giant squads are stronger.
+- **Shops**: the equipment shop sells muscles, orbs and emblems; the item shop sells EXP and Mana potions.
+- **Dark Assembly**: relationship bills raise a senator's opinion by 15 instead of 3.
+
 ## Known issues
+
+Reported by players on V3; the author lists the first two as fixed for V4.
+
+- **Killia's portrait** can disappear from story dialogue.
+- **Killia's colours 5 and 6** can crash the game in battle. Use another colour.
+- **Scroll creation**: the button shown may not be the one that works. One player found it on **J**; also make sure the Evility isn't equipped.
+- **An old game executable** can break the mod's hooks: scroll creation, the Innocent Shop and the new Evilities. Keep the game updated through Steam.
+- **Enlarged skill ranges** with full animations on can miss targets in the extra area. Turn skill animations off for those skills.
+- **Hellfire Shot** may not hit 3×3 as the changelog says. Check the range before you rely on it.

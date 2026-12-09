@@ -24,3 +24,8 @@ Playable Overloads are removed. Sage's Land Decimator becomes **Wormhole**, Maid
 The Special Content Shop supplies **Pure Flonne, Tyrant Valvatorez, Rozalin?, Awakened Killia, Awakened Usalia and Pricurry**, replacing DLC Prinnys. The captured shop data establishes these as free Receive entries. Recruit for collection, then inspect skills and equipment before replacing a trained team member. Unequip their supplied monster weapons as directed by the setup guide.
 
 ## Known issues
+
+- **Start a new save.** Many changes don't apply to an existing save, and an old save can crash on Evilities.
+- **Unequip the new characters' monster weapons.** The six Special Content Shop characters arrive holding them, and leaving them equipped can softlock the game.
+- **Removing the mod**: delete its two files and use Steam's *Verify integrity of game files* to restore the originals. A save from this mod shouldn't then be loaded in another setup.
+- The renames and translation fixes apply to the English text only.

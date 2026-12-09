@@ -156,6 +156,7 @@ when: vanilla | mod:overlord-v3
 - `## ` headings become anchors: link with `[text](hb:item-world#how-it-works)`.
 - The first topic (`01-basics`) must cover controls, UI and core loop, plus how difficulty works in this game.
 - Mod differences go in `:::variant` blocks, as in steps.
+- Every `## ` section has content before the pack ships. Stage 3 stubs are headings only; the validator warns about each empty section, and a warning here means the player sees a blank part of the handbook.
 
 ## Phase files (`phases/NN-name.md`)
 

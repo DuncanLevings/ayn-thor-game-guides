@@ -252,6 +252,12 @@ export function compilePack(dir: string): CompiledPack {
     const headings = tree.children
       .filter((c): c is Heading => c.type === 'heading' && (c as Heading).depth === 2)
       .map((h) => ({ id: slugify(toString(h)), text: toString(h) }));
+    // A section with nothing under it (a leftover Stage 3 stub) shows the player an empty page.
+    tree.children.forEach((c, i) => {
+      if (c.type !== 'heading' || (c as Heading).depth !== 2) return;
+      const next = tree.children.slice(i + 1).find((n) => n.type !== 'html');
+      if (!next || (next.type === 'heading' && (next as Heading).depth <= 2)) warnings.push(`${where}: section "${toString(c)}" is empty`);
+    });
     handbook.push({
       id: hid, title: String(fm.title ?? hid), summary: fm.summary ? String(fm.summary) : undefined,
       firstSeen: fm.firstSeen ? String(fm.firstSeen) : undefined, when: checkWhen(fm.when, where),
