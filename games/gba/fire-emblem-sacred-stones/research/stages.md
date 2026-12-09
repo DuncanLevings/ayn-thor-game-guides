@@ -281,3 +281,5 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 ## S002 cross-check (per chapter)
 
 LP parts 1–27 play Eirika's route (Normal); parts 28–50 play Ephraim's route (**Hard**); 51–65 Valni and Lagdou; 66–94 supports. For every chapter, every recruit S001 lists appears in the matching part (Vanessa and Moulder appear in the Ch 2 parts). Named items the LP never mentions are mostly drops and keys shown only in its images (the capture has no images); no LP statement contradicts S001 or S003. Notable non-mentions: 10B's Knight Crest reward and 9A's Angelic Robe (the LP player may have missed them). The check script lives in the private scratch area; the result is summarised here.
+
+- X-12 Ch 5 loss condition: S002 says Natasha dying is a game over; S001 lists only Eirika. Used S001; moot under zero-loss (phase-notes/e04-e06.md).
