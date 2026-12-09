@@ -101,6 +101,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Read with `gh api`, master branch (late Nov 2026) and tag v1.22.2 for `input/drivers/android_input.c`
 - Files: `config.def.h` (defaults), `intl/msg_hash_us.h` (menu names), `retroarch.c` (reset and load-state commands), `cheevos/cheevos.c` (Hardcore pauses), `input/drivers/android_input.c` (background flush)
 - Claims: DC-01, DC-03, DC-05 to DC-12
+- Phase research 2026-12-09 (tag v1.22.2): `intl/msg_hash_us.h` (hotkey, saving, visibility and updater labels), `runloop.c` and `tasks/task_patch.c` (UPS soft-patch naming), `menu/menu_setting.c` (Start clears a bind); master `settings/settings_def_menu_quick_views.h`; libretro-super `dist/info/mgba_libretro.info`. Claims DC-14. Private copies only in the session scratchpad (not kept).
 
 ### S011 — libretro docs, RetroAchievements guide
 
@@ -124,7 +125,14 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Claims: DC-04; stages.md STG-14A-04/05, STG-14B-04/05, STG-15-03, STG-16-05, STG-17-04, STG-19-03/04/05, X-03, X-04, X-04b, X-05.
 - Note: file names follow story numbering with a = Eirika, b = Ephraim (e.g. `ch15b` is Ch15EphraimEventData); some shared chapters keep both routes in the `a` file (Ch 19). Check the `ChapterEventGroup` name at the end of each `-eventinfo.h`.
 
+- Phase research 2026-12-09: README (US ROM SHA-1), `src/playerphase.c`, `src/bmmenu.c`, `src/menu_def.c`, `src/savemenu.c`, `src/uiconfig.c`, `src/bmsave.c`, `src/bmio.c`, `include/bmsave.h`, code search for suspend write points. Claims SYS-34, SYS-51 to SYS-53.
+
 ### S015 — Bulbapedia "Soft reset"; TCRF FE8 prototype debugging functions
 
 - https://bulbapedia.bulbagarden.net/wiki/Soft_reset, https://tcrf.net/Proto:Fire_Emblem:_The_Sacred_Stones/Debugging_Functions (search snippets)
 - Claims: DC-04 (supporting)
+
+### S016 — Almar's Guides, Sacred Stones controls
+
+- URL: https://almarsguides.com/retro/walkthroughs/GBA/games/FireEmblemTheSacredStones/Misc/Controls/ (search snippet only, 2026-12-09)
+- Use: conflict X-11 only (its L-button claim is contradicted by S014).

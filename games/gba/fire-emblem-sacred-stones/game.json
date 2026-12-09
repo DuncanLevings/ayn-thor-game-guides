@@ -5,8 +5,8 @@
   "series": "fire-emblem",
   "platform": "gba",
   "edition": "Game Boy Advance, North American (US) release, unpatched",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "in-progress",
+  "writtenThrough": "00-setup",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core",

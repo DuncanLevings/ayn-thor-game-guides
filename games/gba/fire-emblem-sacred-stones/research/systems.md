@@ -51,7 +51,7 @@ Each system lists what it is, when it unlocks, its caps or numbers, and how to u
 - SYS-31 **Dance.** Tethys refreshes an ally who has already acted, letting it move again. Plan her into every hard map. [S001, S003]
 - SYS-32 **Visit, seize, talk.** Villages give items or recruits when a unit (usually any unit; some need a lord) enters and visits; a village destroyed by a bandit is lost. "Seize" ends seize-objective maps and needs a lord. Recruits are mostly talked into joining by a named unit (`missables.md`). [S001, S003]
 - SYS-33 **Fog of war.** Some chapters (Ch 6, 19, some skirmishes) hide enemies outside allies' sight. Torches and thieves see further. [S001, S003]
-- SYS-34 **Danger zone.** The vanilla game shows one enemy's range at a time (select it) or all enemies' ranges (a menu toggle, S001). **[MIX]** Plus adds a Danger Radius display. Exact vanilla controls: **settle in Handbook research** from S001 controls page (not captured). [MOD-02; gap SYS-34]
+- SYS-34 **Danger zone.** Vanilla shows one unit's range at a time: A on an enemy shows its movement and attack range (A again swaps to staff range for units with both). The all-enemy danger-zone code exists but its menu entry is unused in the US game (S014 `bmmenu.c` MapMenu_DangerZone_UnusedEffect, `menu_def.c` gMapMenuItems). **[MIX]** Plus adds a Danger Radius display (button not stated). Settled 2026-12-09; conflict X-11 (S016 says L shows enemy range; the code says L switches units). [S014, MOD-02, S016]
 
 ## Items, money and shops
 
@@ -74,6 +74,10 @@ Each system lists what it is, when it unlocks, its caps or numbers, and how to u
 
 - SYS-50 **Sound Room.** A track unlocks the first time it plays anywhere, and the unlock is written to the cartridge save at once, separate from the chapter saves; a soft reset afterwards keeps it. The Sound Room shows a completion percentage. [S014 soundwrapper.c → UnlockSoundRoomSong in bmsave-lib.c, read 2026-12-09; S003 sound room]
 
+- SYS-51 **Suspend and resets.** Three game slots plus one Suspend for the whole cartridge. The game rewrites the Suspend at each player-phase idle point, before each non-Wait action, at phase changes and during the enemy phase, and stores the RNG state with it, so **Resume** reloads that exact moment with the same rolls: it can't undo a death. After a death the reset is **Restart Chapter** (the chapter save). [S014 bmsave.h, bmsave.c, playerphase.c, bm.c, cp_decide.c, bmio.c]
+- SYS-52 **Menus.** Map menu: Unit, Status, Guide, Records, Options, Retreat, Suspend, End. Title menu: Resume, Restart, Copy, Erase, New Game, Extras (Sound Room, Support, Map and others). Controls: L next unit, R status screen, Start minimap, hold B fast cursor. [S014 menu_def.c, savemenu.c, playerphase.c]
+- SYS-53 **Options.** Animation (1, 2, OFF, Solo), Terrain, Unit (Panel/Burst/OFF), Combat (Strat/Detail/OFF), Subtitle Help, Autoend Turns, Unit Color, Autocursor, Text Speed (Slow/Norm/Fast/Max), Game Speed (Norm/Fast), Music, Sound Effects, Window Color. Reached from the map menu. **[MIX]** Plus changes the defaults (not listed). [S014 uiconfig.c, MOD-02]
+
 ## Skills (class abilities)
 
 - SYS-46 Great Shield (General): blocks the next hit at (enemy level)% rate. Sure Strike (Sniper): guaranteed hit at (user level)%. Silencer (Assassin): on a crit, 50% to kill outright (halved vs bosses, zero vs the final boss). Pick (Rogue): open locks without keys. Pierce (Wyvern Knight): ignore Defence at (user level)%. Slayer (Bishop): effective against monsters. Summon (Summoner): place one controllable Phantom. Priority: Sure Strike = Silencer > Great Shield > Pierce. [S003 skills]
@@ -85,5 +89,5 @@ Each system lists what it is, when it unlocks, its caps or numbers, and how to u
 
 ## Open in this file
 
-- SYS-34 (vanilla enemy-range controls): Handbook research, not route-shaping. (SYS-08 settled 2026-12-09.)
+- (SYS-34 and SYS-08 settled 2026-12-09.)
 - X-10 (Hard EXP reduction formula): budgets cover it.

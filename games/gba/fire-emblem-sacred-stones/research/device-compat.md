@@ -34,8 +34,8 @@ All names below come from RetroArch's US menu strings (S010). Menu paths are the
 
 - **DC-13** Plus (MIX patch, owner's choice) is a UPS patch applied to the US ROM; the patched ROM runs in the same core with the same setup. RetroArch can soft-patch a UPS file placed next to the ROM with the same name, or the owner patches the ROM once with a patcher; exact method to settle when writing 00-setup. RA compatibility no longer matters (DC-09).
 
+- **DC-14 (2026-12-09, phase research)** Settled from S010 v1.22.2: replay hotkeys (Play Replay, Record Replay, Halt Record/Replay, replay checkpoints and slots) and Show 'Replay Controls' are added to the lockdown, since a replay restores a saved state. Start on a bind entry clears its controller button. Quick Menu visibility labels confirmed (DC-08). UPS soft-patching works with the mGBA core when the patch has the ROM's base name (DC-13). Details: phase-notes/00-setup.md.
+
 ## Open
 
 - Odin 3 Portal controller name in RetroArch (DC-02), Hotkey Enable behaviour with Back (DC-05), app-switch behaviour (DC-12): checked by the owner on device.
-- UPS soft-patching in RetroArch for Plus (DC-13): read RetroArch's patch settings before writing 00-setup.
-- Exact Quick Menu visibility entry names (DC-08): read from the installed RetroArch version when writing 00-setup.

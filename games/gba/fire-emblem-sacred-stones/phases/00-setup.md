@@ -2,21 +2,112 @@
 id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "Get the game running on the Odin 3 Portal with save states locked out and a one-button reset."
-est: 30m
+summary: "RetroArch and mGBA on the Odin 3 Portal, save states locked out, reset on R3, and a clean way to quit."
+est: 35m
 deathRisk: low
 ---
 
-RetroArch with the mGBA core, every save-state and rewind shortcut removed, the reset on R3, and a clean way to quit. Do this once before the first file.
+Do this once before the first file. Afterwards no button or menu can save or load a state, R3 resets the game, and you know how to quit without losing a save. Menu names are from RetroArch 1.22.2; a newer version may move an item slightly.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4. -->
+:::step{#00-setup-rom-check kind=prep priority=required est=3m}
+### Check the ROM is the unpatched US release
+The whole guide (and the optional patch) is built on the North American ROM.
 
-- Check the ROM is the unpatched US release — `00-setup-rom-check` · prep / required · checksum from versions.md (DC-01)
-- Patch the US ROM (mod setup only) — `00-setup-patch-rom` · prep / required · when=mod:sacred-stones-plus; soft-patch or one-time patch (DC-13)
-- Install RetroArch and the mGBA core — `00-setup-install` · prep / required · DC-01, controller profile check DC-02
-- Lock out save states and rewind — `00-setup-save-lockdown` · prep / required · DC-06 to DC-08; menu combo stays None (DC-03)
-- Bind Reset Content to R3 — `00-setup-reset-button` · prep / required · DC-05; optional Hotkey Enable guard
-- Learn the reset and the clean exit — `00-setup-reset-and-exit` · prep / required · soft reset A+B+Start+Select (DC-04), Close Content (DC-11)
-- Set battery to Unrestricted and test app switching — `00-setup-app-switching` · prep / recommended · DC-12
-- Set the game options — `00-setup-settings` · prep / recommended · text speed, animations; defaults per setup checked in phase research (MOD-02)
-- Tick the Sound Room as unlocked — `00-setup-sound-room-unlocked` · collect / optional · covers: sound-room-unlocked · when=mod:sacred-stones-plus (MOD-02)
+1. On your PC, open **PowerShell** in the folder that holds the ROM.
+2. Run `Get-FileHash -Algorithm SHA1 "<rom file name>.gba"`.
+3. Compare the result with `C25B145E37456171ADA4B0D440BF88A19F4D509F`.
+4. If it differs, you have another release or an already patched file. Find the right one before going on; nothing else in this guide fits another version.
+
+Done when: the SHA-1 matches.
+:::
+
+::::step{#00-setup-install kind=prep priority=required est=5m}
+### Install RetroArch and the mGBA core
+1. On the Odin 3 Portal, open **retroarch.com** → **Download** → **Android**, and install the stable 64-bit (aarch64) build, 1.22.2 or newer.
+2. Copy the ROM to the device, for example into a `ROMs/GBA` folder in internal storage.
+3. Open RetroArch → **Main Menu** → **Online Updater** → **Core Downloader** → **Nintendo - Game Boy Advance (mGBA)**.
+4. Go back to **Main Menu** → **Load Content**, open your ROM folder and pick the ROM. If asked, choose the **mGBA** core.
+5. When the game boots, note the message at the bottom of the screen saying which controller was configured (for example "Odin Controller"). Write it down; it matters if a button ever stops working.
+6. Open the RetroArch menu with the Android **Back** button and choose **Close Content**.
+
+:::variant{when="mod:sacred-stones-plus"}
+Loading the plain ROM here is only a test. The next step makes the patched copy you'll actually play, with its own save file.
+:::
+
+Done when: the game reaches its title screen in the mGBA core, and you've closed it again.
+::::
+
+:::step{#00-setup-patch-rom kind=prep priority=required est=5m when="mod:sacred-stones-plus"}
+### Set up the Sacred Stones Plus MIX patch
+RetroArch applies a UPS patch automatically when it sits next to the ROM with the same name. The plain ROM stays untouched.
+
+1. From the Plus download (`FE8.zip`), take **`FE8 (MIX).ups`** from the `FE8` folder. Not the `Fixed` folder, and not the USA or JPN patch.
+2. In your ROM folder on the device, make a **copy** of the checked US ROM and rename the copy to **`FE8 (MIX).gba`**.
+3. Put `FE8 (MIX).ups` in the same folder.
+4. **Load Content** → `FE8 (MIX).gba`. A short on-screen message may confirm that the patch was applied.
+5. Play every run (Eirika, Ephraim, Creature Campaign) on this copy. Its save file is separate from the plain ROM's, so don't switch setups mid-guide.
+
+Done when: the patched copy boots to the title screen.
+:::
+
+:::step{#00-setup-save-lockdown kind=prep priority=required est=10m}
+### Lock out save states, rewind and replays
+Progress lives only in the game's own saves. This step removes every shortcut around them.
+
+1. Open the RetroArch menu (**Back**) → **Settings** → **Input** → **Hotkeys**.
+2. For each of these, highlight it and press **Start**. Start clears the controller button, so the entry shows no button afterwards:
+   - **Load State**, **Save State**, **Next Save State Slot**, **Previous Save State Slot**
+   - **Rewind**
+   - **Play Replay**, **Record Replay**, **Halt Record/Replay**, **Save Replay Checkpoint**, **Prev Replay Checkpoint**, **Next Replay Checkpoint**, **Next Replay Slot**, **Previous Replay Slot**
+3. In the same list, check that **Menu Toggle (Controller Combo)** and **Quit (Controller Combo)** are **None**. Never set either to Start + Select: that is part of the game's own reset combo.
+4. **Settings** → **Frame Throttle** → **Rewind**: **Rewind Support** off.
+5. **Settings** → **Saving**: **Auto Save State** off and **Auto Load State** off.
+6. **Settings** → **User Interface** → **Menu Item Visibility** → **Quick Menu**: turn off **Show 'Save States' Submenu**, **Show 'Save/Load State'**, **Show 'Undo Save/Load State'** and **Show 'Replay Controls'**.
+7. **Main Menu** → **Configuration File** → **Save Current Configuration**.
+
+Done when: Load Content → the game → Back opens a Quick Menu with no save-state, undo or replay entries, and no hotkey in the list from step 2 shows a button.
+:::
+
+:::step{#00-setup-reset-button kind=prep priority=required est=3m}
+### Bind Reset Content to R3
+This is your reset after a death: one press, straight back to the title screen.
+
+1. **Settings** → **Input** → **Hotkeys** → **Reset Content**.
+2. When it asks for input, press **R3** (click the right stick). GBA games never read the stick buttons.
+3. Leave **Hotkey Enable** empty. If you'd rather need two buttons for a reset, set Hotkey Enable to **L2**, but then every hotkey needs L2 held, and you must check that **Back** still opens the menu.
+4. **Main Menu** → **Configuration File** → **Save Current Configuration**.
+
+Done when: Reset Content shows R3.
+:::
+
+:::step{#00-setup-reset-and-exit kind=prep priority=required est=5m learn="hb:03-permadeath-and-resets#resetting-after-a-death"}
+### Learn the reset and the clean exit
+1. Load the game and wait for the title screen.
+2. Press **R3**. The game restarts from the boot logos. That's the reset you'll use.
+3. The game's own reset is the fallback: hold exactly **A + B + Start + Select** (or **L + R + A + B**) together, nothing else. Try it once from the title screen.
+4. To quit: **Back** → **Close Content**, then leave RetroArch from its **Main Menu** → **Quit**. Never swipe RetroArch away from Android's recent apps while a game is loaded; the last in-game save can be lost.
+5. After every in-game save, wait about 10 seconds before leaving RetroArch. RetroArch writes the game's save to storage every 10 seconds.
+
+Done when: you've reset once with R3, once with the button combo, and quit once through Close Content.
+:::
+
+:::step{#00-setup-app-switching kind=prep priority=recommended est=4m}
+### Keep RetroArch alive while you read the guide
+You'll switch between the game and this guide many times per session.
+
+1. Android **Settings** → **Apps** → **RetroArch** → **Battery** (on some versions **App battery usage**) → **Unrestricted**.
+2. Load the game, wait for the title screen, then switch to this guide through recent apps and back again.
+3. The game should be paused while you're away and continue from the same screen.
+4. If RetroArch reloads or the game restarts instead, from then on make an in-game save (or a Suspend in a chapter) before long reads, and tell the guide's maintainer what happened.
+
+Done when: you've switched away and back once and the game continued where it was.
+:::
+
+:::step{#00-setup-sound-room-unlocked kind=collect priority=optional est=1m collects="sound-room-unlocked" when="mod:sacred-stones-plus"}
+### Tick the Sound Room as complete
+The Plus patch unlocks every Sound Room track from the start, so there's nothing to collect track by track.
+
+1. From the title screen, open **Extras** → **Sound Room** once, to see it's unlocked.
+
+Done when: the Sound Room opens with its tracks listed.
+:::

@@ -1215,7 +1215,10 @@
       "id": "sound-room-unlocked",
       "group": "Sound Room",
       "name": "Sound Room (every track unlocked from the start)",
-      "when": "mod:sacred-stones-plus"
+      "when": "mod:sacred-stones-plus",
+      "steps": [
+        "00-setup-sound-room-unlocked"
+      ]
     },
     {
       "id": "support-log-all",
