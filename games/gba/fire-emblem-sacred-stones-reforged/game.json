@@ -4,7 +4,7 @@
   "title": "Fire Emblem: The Sacred Stones: Reforged",
   "series": "fire-emblem",
   "platform": "gba",
-  "edition": "Sacred Stones Reforged v1.0.4 patch on the US ROM (version to confirm at intake)",
+  "edition": "Sacred Stones Reforged v1.0.4 patch on the US ROM (patch file pending)",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
@@ -15,7 +15,7 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Lunatic (to confirm at intake)",
+    "setting": "Lunatic",
     "notes": ""
   },
   "theme": {

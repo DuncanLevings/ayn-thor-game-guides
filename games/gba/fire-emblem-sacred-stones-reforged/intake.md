@@ -1,15 +1,21 @@
 # Intake — Fire Emblem: The Sacred Stones: Reforged
 
-- **Edition / version / DLC:**
-- **Mods planned:** (none / list — agent presents the notable mods first)
-- **Already tested on the Odin 3 Portal?:** no (agent researches compatibility)
-- **Difficulty:** max (confirm what "max" means for this game)
-- **Permadeath policy:** n/a / zero-loss (default)
-- **Save discipline:** in-game saves only, no save states/rewind (fixed owner rule)
-  - Game-native undo/rewind mechanic (if any): use / don't use
-  - Native PC games: save-file restores to undo outcomes allowed? yes / no
-- **Grind types to de-prioritise:**
-- **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
-- **Prior experience:**
-- **Starting point:** new game / already at …
-- **Extra spoiler notes:**
+Recorded 2026-12-09 (Stage 1). Versions survey is settled in the base pack (`../fire-emblem-sacred-stones/research/versions.md`, row Reforged, source V1). Owner decisions that carry over from the vanilla intake are marked "as vanilla".
+
+- **Edition / version / DLC:** *Sacred Stones Reforged* (Struedelmuffin, released Nov 2024) applied as a UPS patch to the clean US ROM ("Fire Emblem: The Sacred Stones (USA)", SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`, the base pack's `00-setup-rom-check`). Target version **v1.0.4**, the latest in the FEU thread's changelog (V1). The thread's only download is a Dropbox file named `Sacred-Stones-Reforged-1.0.ups`; its version, base ROM and checksum are unstated. **Pending: the owner is downloading the patch** (plus any changelog or docs, or a newer build from the Reforged Discord) into Downloads. Stage 2 records the patch and patched-ROM checksums and confirms the in-game version.
+- **Mods planned:** none. Reforged is a whole-ROM hack; Sacred Stones Plus can't be stacked on it.
+- **Already tested on the Odin 3 Portal?:** no. Expected to run like vanilla (RetroArch + mGBA, base pack DC-01); Stage 2 checks the patched ROM boots there and whether Reforged's save handling differs.
+- **Difficulty:** **Lunatic** (owner, 2026-12-09), the hardest of Reforged's Normal / Hard / Lunatic. All targets and strategies are calibrated for Lunatic. Owner rule on top: **no one dies** except deaths the story forces (as vanilla).
+- **Iron Mode (enforced ironman option):** **undecided.** The owner wants to see what it does first. Stage 2 reads its exact behaviour from the patched ROM and the thread (whether it blocks Restart Chapter, Resume, soft reset or saving after a death) and presents it before the route is designed. Until then the guide assumes Iron Mode **off**.
+- **Permadeath policy:** **zero-loss** (as vanilla). Any unit death means a reset and reload. Scripted story deaths don't count. If the owner turns Iron Mode on, this section is revisited.
+- **Save discipline:** in-game saves only, no save states or rewind (fixed owner rule).
+  - Reset method: as vanilla. Primary reset is RetroArch's Reset Content on R3; the in-game soft reset is the fallback. Stage 2 checks that Reforged keeps the vanilla soft-reset combo (base pack DC-04).
+  - Game-native undo: **death-only** (as vanilla). After a death or a lost map, reset and Resume or Restart Chapter. Never reset to reroll level-ups, crits, hits, drops, fishing or a bad turn.
+  - Native PC games: save-file restores: n/a (emulated).
+- **RetroAchievements:** checklist content only (as vanilla). Whether Reforged has its own set is unknown (base pack relay R02); if none exists, coverage comes from the 100% audit alone.
+- **100% scope:** as vanilla: **both story routes** on Lunatic as two playthroughs (Eirika's first, then Ephraim's from a copy of the route-split save), plus the **full post-game Creature Campaign**. Includes everything Reforged adds: new recruits, the two added chapters, world-map districts (shops, fishing, the Rausten statue), secret events (e.g. "Save Glen" on Eirika's route), new supports, skills, classes and weapons, and anything else the 100% audit finds.
+- **Grind types to de-prioritise:** none (as vanilla).
+- **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md).
+- **Prior experience:** new to Fire Emblem before the vanilla guide; Reforged will be played after the vanilla run. The handbook explains Reforged's differences in full and reuses vanilla basics where the delta map shows they're unchanged.
+- **Starting point:** new game (fresh Lunatic file).
+- **Extra spoiler notes:** default progressive reveal.
