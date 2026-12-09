@@ -1,6 +1,6 @@
 # Intake — Fire Emblem: The Sacred Stones: Reforged
 
-Recorded 2026-12-09 (Stage 1). Versions survey is settled in the base pack (`../fire-emblem-sacred-stones/research/versions.md`, row Reforged, source V1). Owner decisions that carry over from the vanilla intake are marked "as vanilla".
+Recorded 2026-12-09 (Stage 1); **owner-approved 2026-12-09**. Versions survey is settled in the base pack (`../fire-emblem-sacred-stones/research/versions.md`, row Reforged, source V1). Owner decisions that carry over from the vanilla intake are marked "as vanilla".
 
 - **Edition / version / DLC:** *Sacred Stones Reforged* (Struedelmuffin, released Nov 2024) applied as a UPS patch to the clean US ROM ("Fire Emblem: The Sacred Stones (USA)", SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`, the base pack's `00-setup-rom-check`). Target version **v1.0.4**, the latest in the FEU thread's changelog (V1). The thread's only download is a Dropbox file named `Sacred-Stones-Reforged-1.0.ups`; its version, base ROM and checksum are unstated. **Pending: the owner is downloading the patch** (plus any changelog or docs, or a newer build from the Reforged Discord) into Downloads. Stage 2 records the patch and patched-ROM checksums and confirms the in-game version.
 - **Mods planned:** none. Reforged is a whole-ROM hack; Sacred Stones Plus can't be stacked on it.
