@@ -3,10 +3,10 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md
-- Current stage: Stage 2 (research & system map), batch 2 (stages.md) done
+- Current stage: Stage 2 (research & system map), batch 3 (systems, missables, difficulty, endgame, rates) done
 - Last updated: 2026-12-09
-- Completed: Stage 0 scaffold + Fire Emblem theme family (`fire-emblem`, shared by all four packs); versions survey (./versions.md); Stage 1 intake, owner-approved 2026-12-08 (../intake.md); Stage 2 batch 1: source discovery, private library captures, source manifest, device compatibility (./device-compat.md, claims DC-01 to DC-13). Stage 2 batch 2: ./stages.md, every map both routes + Valni, Lagdou, skirmishes, Creature Campaign (claims STG-*), conflicts X-01 to X-08 (X-03, X-04, X-04b, X-05 settled from the game's event scripts, S014).
-- Current task: Stage 2 batch 3: systems.md, missables.md, difficulty.md, endgame.md, rates.md; then coverage collectibles, exploit classification, gate.md.
+- Completed: Stage 0 scaffold + Fire Emblem theme family (`fire-emblem`, shared by all four packs); versions survey (./versions.md); Stage 1 intake, owner-approved 2026-12-08 (../intake.md); Stage 2 batch 1: source discovery, private library captures, source manifest, device compatibility (./device-compat.md, claims DC-01 to DC-13). Stage 2 batch 2: ./stages.md, every map both routes + Valni, Lagdou, skirmishes, Creature Campaign (claims STG-*), conflicts X-01 to X-08 (X-03, X-04, X-04b, X-05 settled from the game's event scripts, S014). Stage 2 batch 3: ./systems.md (SYS-01 to SYS-48), ./missables.md (MIS-01 to MIS-51), ./difficulty.md (DIFF-01 to DIFF-13), ./endgame.md (END-01 to END-12), ./rates.md (RATE-01 to RATE-13, budgets); conflicts X-09 (Lagdou after Ch 19, settled) and X-10 (Hard EXP, low impact).
+- Current task: Stage 2 batch 4: coverage.json collectibles and playthrough split, exploit classification, gate.md; then stop at the research gate.
 - Relevant research files / claim IDs:
   - Versions survey and why this version was chosen: ./versions.md
   - Group: one of four Sacred Stones packs sharing `variant.of = fire-emblem-sacred-stones`; each has its own intake, research and route.
@@ -21,7 +21,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - On-device checks for 00-setup: controller name, Hotkey Enable with Back, app switching (device-compat.md → Open).
 - Sources or private captures unavailable:
   - romhacking.net hack 6494 (403), retroachievements.org (403, relay partial), strategywiki.org (403), gamefaqs (403), serenesforest.net (rate limit 1015; missing pages pasted by owner).
-- Next bounded investigation: batch 3 from S001 list pages and S003 character/class pages; S014 event files only for named reward or recruit conditions.
+- Next bounded investigation: batch 4 works from the library and the batch 3 files; S014 event files only for named reward or recruit conditions.
 - Search/time budget and stopping condition: batch 2 works from the library only (no new fetches except a named gap); stop after all 30 chapters plus post-game areas are in stages.md with conflicts noted.
 - Gate / owner checkpoint status: Stage 1 intake approved 2026-12-08; research gate not reached
 

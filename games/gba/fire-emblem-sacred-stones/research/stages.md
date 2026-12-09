@@ -271,6 +271,8 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - **X-06** Ch 14 secret shop stock: S003's 14B table omits Barrier, Physic and Lockpick listed for 14A; its secret-shops page gives one combined table. Low impact; check S014 shop lists in phase research.
 - **X-07** Valni floor 7: S001 "complete Ch 15"; S003 lists floor 7 as available from "15+" (i.e. during Ch 15's world map). Both put floor 8 after Ch 15. Low impact.
 - **X-08** Final part 1: S003 lists a Runesword and gold from the stair Wight reinforcements; S001 doesn't. Those Wights only spawn if you wait on Lyon's stairs, which the route avoids.
+- **X-09** Lagdou Ruins unlock: S003 FAQ says after Ch 18; S001 (Lagdou page) says after Ch 19, and S002 part 24 first sees it on the world map after Ch 19 (opening of Ch 20 on Eirika's route). Settled: **after Ch 19**. STG-LAG-01 already says so.
+- **X-10** Hard EXP: S003's kill-EXP formula has no difficulty term; S001 (Difficulty → Difficult) says Hard reduces kill EXP, most for promoted units. Unresolved; low impact because the route plans levels with targets and budgets (systems.md SYS-13, rates.md RATE-08).
 
 ## S002 cross-check (per chapter)
 

@@ -22,6 +22,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Capture path: `source-notes/cap/few/raw-*.wiki`
 - Capture completeness / missing material: wikitext only. Templates (e.g. per-character support lists) aren't expanded; the supports list page is a 2 KB stub pointing to character pages. Script subpages (`<Chapter>/Script`) not captured.
 - Reviewed sections (2026-12-09, batch 2): all 30 chapter pages map by map (infobox, chapter data, new units, item data, US Difficult and Japan Difficult enemy tabs, reinforcements, boss data, strategy); Tower of Valni, Lagdou Ruins, Caer Pelyn, Creature Campaign, Skirmish (FE8 section), Arena (FE8 notes), Difficulty (FE8), version differences (difficulty settings, chapter changes), Support (GBA mechanics), Weapon level (FE8 S-rank rule). Not yet reviewed: item, weapon, class and character lists, Monster, Secret shop (FE8 tables; S003 used instead), Availability chart.
+- Batch 3 reads (2026-12-09): Difficulty (FE8 section), Support (GBA thresholds, 5-level cap), List of supports (83 pairs, 249 conversations), List of classes (promotion branches), Arena, Skirmish, Creature Campaign, Lagdou Ruins. Used in systems.md, difficulty.md, missables.md, rates.md.
 - Shared origins / independence: chapter enemy data is read from the game, as is S003's. The two agree by construction on raw data, so they count as one source for numbers and two for interpretation. Strategy sections are the wiki's own.
 - Original research files and claim IDs: stages.md (STG-*), difficulty.md (DIFF-*)
 - Evidence locators: page title + section heading (`==Chapter data==`, `===Enemy data===` tab "Difficult", `==Strategy==`)
@@ -37,6 +38,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Capture path: `source-notes/cap/lp/Update-NN.html` and `.txt`
 - Capture completeness: text complete; screenshots aren't captured (alt text is empty), so map layouts and stat screens shown only in images are missing.
 - Part map: 1–27 Eirika route (Normal) and extras; 28–50 Ephraim route (Hard); 51–65 Tower of Valni and Lagdou Ruins; 66–94 support conversations.
+- Batch 3 reads (2026-12-09): part 24 (Lagdou appears after Ch 19, X-09); part 53 (Riev unlocked at about floor 7 of a full Valni climb, RATE-01).
 - Reviewed sections (2026-12-09): per-chapter cross-check of every S001 recruit and named item against the matching parts (scripted name search, results in stages.md → S002 cross-check); Light Brand and brace mentions read in context. Not read in full: running commentary of each part; parts 51–94.
 - Shared origins: independent playthrough
 - Next action: read parts 51–65 for Valni/Lagdou floor notes if the Lagdou floor gap matters in Stage 4
@@ -51,6 +53,7 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Capture path: `source-notes/cap/sf/*.html` and `.txt`
 - Missing material: blocked after about 40 requests (Cloudflare error 1015, rate limited); the in-app browser fallback was refused. The owner pasted the nine missing pages on 2026-12-09 (P01–P09): `source-notes/raw/S003-*.md`, indexed in `source-notes/raw-map.md`. Still missing: support script (not needed for the route). The chapter guide pages give objective, new units with items, boss, reinforcements, items and notes per chapter, but **no enemy lists or levels**; enemy levels on Hard come from S001 only (game data).
 - Reviewed sections (2026-12-09): chapter guide P01–P05 in full (every map, Tower of Valni floors), secret shops, hidden treasure, hints and secrets, sound room, super trainees, world map, skills.
+- Batch 3 reads (2026-12-09): calculations (triangle, doubling, damage, hit, crit, rescue, steal, WEXP, EXP), maximum stats, items, secret shops (story and Creature Campaign stock), FAQ, supports (start/gain table, first rows). Used in systems.md, endgame.md, rates.md.
 - Next action: characters (recruitment, supports, growths) and classes pages for systems.md / missables.md / endgame.md
 
 ### S004 — RetroAchievements guides wiki, Sacred Stones achievement guide
