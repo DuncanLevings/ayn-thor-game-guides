@@ -10,7 +10,6 @@ import { applyTheme } from './lib/theme';
 import { stepPath } from './lib/actions';
 import { autoCacheMedia } from './lib/media';
 import { SheetHost } from './components/Sheets';
-import { wide } from './lib/ui';
 import { ToastHost, Loading, ErrorView } from './components/Chrome';
 import { Library } from './views/Library';
 import { SettingsView } from './views/Settings';
@@ -100,10 +99,7 @@ function renderGameView(m: GameManifest, prog: GameProgress): VNode {
     case 'hbTopic': return <HandbookTopic {...props} topic={params.topic} anchor={params.anchor} />;
     case 'dbIndex': return <DbIndex {...props} />;
     case 'dbList': return <DbList {...props} db={params.db} />;
-    // Wide layout: the Data list also serves entry routes, as one two-pane view.
-    case 'dbEntry': return wide.value
-      ? <DbList {...props} db={params.db} entry={params.entry} />
-      : <DbEntryView {...props} db={params.db} entry={params.entry} />;
+    case 'dbEntry': return <DbEntryView {...props} db={params.db} entry={params.entry} />;
     case 'search': return <SearchView {...props} />;
     case 'progress': return <ProgressView {...props} />;
     case 'notes': return <NotesView {...props} />;

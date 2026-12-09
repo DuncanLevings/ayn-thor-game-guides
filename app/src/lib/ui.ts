@@ -37,8 +37,3 @@ export function haptic(ms = 12) {
 export const online = signal(navigator.onLine);
 window.addEventListener('online', () => (online.value = true));
 window.addEventListener('offline', () => (online.value = false));
-
-/** Wide landscape layout (the target handheld): left nav rail, phase status in the top bar, two-pane Data. Keep the query in sync with the matching @media block in styles.css. */
-const wideQuery = matchMedia('(orientation: landscape) and (min-width: 640px)');
-export const wide = signal(wideQuery.matches);
-wideQuery.addEventListener('change', (e) => (wide.value = e.matches));

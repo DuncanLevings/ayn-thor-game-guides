@@ -437,11 +437,9 @@ label.btn { position: relative; }
 .progress-explanation summary { display: flex; align-items: center; min-height: 48px; color: var(--text-muted); cursor: pointer; text-decoration: underline dotted; font-size: 0.85rem; }
 
 /* ---------- wide landscape (the target handheld) ----------
-   Keep the query in sync with `wide` in lib/ui.ts. Height is the scarce direction here, so the game
-   nav becomes a left rail with Next at its foot, the phase status joins the top bar, and Data shows
-   list and entry side by side. Handbook topics and linked help keep the full-page / bottom-sheet style. */
-.entry-row.current { border-color: var(--accent); }
-.pane-hint { padding: 1rem 0; }
+   Height is the scarce direction here, so the game nav becomes a left rail with Next at its foot and
+   the phase status joins the top bar. Pages and bottom sheets are unchanged (the owner preferred them
+   to two-pane views and a side panel). */
 
 @media (orientation: landscape) and (min-width: 640px) {
   :root { --rail-w: 76px; }
@@ -462,9 +460,4 @@ label.btn { position: relative; }
   .topbar-meta { display: flex; }
   .phase-header { display: none; }
   .step { scroll-margin-top: calc(var(--bar-h) + 0.5rem); }
-
-  .game-screen .page-split { max-width: none; padding: 0; }
-  .two-pane { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); height: calc(100dvh - var(--bar-h)); }
-  .pane { overflow-y: auto; overscroll-behavior: contain; padding: 0.75rem 0.875rem 2rem; }
-  .pane-list { border-right: 1px solid var(--border); }
 }

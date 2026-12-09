@@ -1,9 +1,7 @@
 // Data tab: database index (with pinned items), filterable card list, and entry page.
-// Wide layout: the list view also serves entry routes, showing the entry beside the list, so the
-// filter and list scroll survive moving between entries.
 import { useState } from 'preact/hooks';
 import type { DbDef, DbEntry, GameManifest } from '../content-types';
-import { GamePage, TwoPane, type GameViewProps } from '../components/GamePage';
+import { GamePage, type GameViewProps } from '../components/GamePage';
 import { EntryCard, fieldText } from '../components/EntryCard';
 import { Icon } from '../components/Icon';
 import { Loading, ErrorView } from '../components/Chrome';
@@ -12,7 +10,7 @@ import { evalWhen } from '../lib/when';
 import { updateProgress, type GameProgress } from '../lib/store';
 import { useGestures } from '../lib/gestures';
 import { navigate } from '../lib/router';
-import { showToast, wide } from '../lib/ui';
+import { showToast } from '../lib/ui';
 
 const PAGE_SIZE = 60;
 
@@ -68,7 +66,7 @@ function PinnedList({ m, prog }: GameViewProps) {
   );
 }
 
-export function DbList({ m, prog, db, entry }: GameViewProps & { db: string; entry?: string }) {
+export function DbList({ m, prog, db }: GameViewProps & { db: string }) {
   const def = m.databases.find((d) => d.id === db);
   const res = useAsync(() => loadDb(m.id, db), [m.id, db]);
   const [q, setQ] = useState('');
@@ -82,44 +80,31 @@ export function DbList({ m, prog, db, entry }: GameViewProps & { db: string; ent
   const fields = def.searchFields ?? ['name'];
   const filtered = needle ? shown.filter((e) => fields.some((f) => fieldText(e, f).toLowerCase().includes(needle))) : shown;
 
-  const list = (
-    <>
+  return (
+    <GamePage m={m} prog={prog} title={def.title} back={`/g/${m.id}/db`} fab>
       <input class="filter" type="search" placeholder={`Filter ${def.title.toLowerCase()}…`} value={q} onInput={(e) => setQ((e.target as HTMLInputElement).value)} />
       {res.error && <ErrorView error={res.error} />}
       {!res.data ? !res.error && <Loading /> : (
         <>
           <ul class="card-list">
-            {filtered.slice(0, limit).map((e) => <EntryRow key={e.id} m={m} prog={prog} def={def} e={resolveEntry(e, prog.activeMods)} current={e.id === entry} />)}
+            {filtered.slice(0, limit).map((e) => <EntryRow key={e.id} m={m} prog={prog} def={def} e={resolveEntry(e, prog.activeMods)} />)}
           </ul>
           {filtered.length > limit && <button class="btn block" onClick={() => setLimit(limit + PAGE_SIZE)}>Show more ({filtered.length - limit})</button>}
           {hidden > 0 && <p class="muted small"><Icon name="lock" size={13} /> {hidden} more unlock as you progress.</p>}
         </>
       )}
-    </>
+    </GamePage>
   );
-
-  if (wide.value) {
-    return (
-      <GamePage m={m} prog={prog} title={def.title} back={`/g/${m.id}/db`} fab split>
-        <TwoPane
-          label={def.title}
-          list={list}
-          detail={entry ? <EntryDetail m={m} prog={prog} def={def} entries={res.data?.entries} entry={entry} /> : <p class="muted pane-hint">Tap an entry to see it here. Long-press to pin it.</p>}
-        />
-      </GamePage>
-    );
-  }
-  return <GamePage m={m} prog={prog} title={def.title} back={`/g/${m.id}/db`} fab>{list}</GamePage>;
 }
 
-function EntryRow({ m, prog, def, e, current }: GameViewProps & { def: DbDef; e: DbEntry; current?: boolean }) {
+function EntryRow({ m, prog, def, e }: GameViewProps & { def: DbDef; e: DbEntry }) {
   const key = `${def.id}/${e.id}`;
   const { handlers } = useGestures({
     onTap: () => navigate(`/g/${m.id}/db/${key}`),
     onLongPress: () => togglePin(m.id, key),
   });
   return (
-    <li class={current ? 'entry-row current' : 'entry-row'} aria-current={current ? 'page' : undefined} role="link" tabIndex={0} {...handlers} onKeyDown={(ev) => ev.key === 'Enter' && navigate(`/g/${m.id}/db/${key}`)}>
+    <li class="entry-row" role="link" tabIndex={0} {...handlers} onKeyDown={(ev) => ev.key === 'Enter' && navigate(`/g/${m.id}/db/${key}`)}>
       <span class="entry-row-name">{prog.pinned.includes(key) && <Icon name="pin" size={14} />} {e.name}</span>
       {(def.summaryFields ?? []).map((f) => {
         const text = fieldText(e, f).replace(/<[^>]+>/g, '');
@@ -132,25 +117,20 @@ function EntryRow({ m, prog, def, e, current }: GameViewProps & { def: DbDef; e:
 export function DbEntryView({ m, prog, db, entry }: GameViewProps & { db: string; entry: string }) {
   const def = m.databases.find((d) => d.id === db);
   const res = useAsync(() => loadDb(m.id, db), [m.id, db]);
+  const e = res.data?.entries.find((x) => x.id === entry);
+  const key = `${db}/${entry}`;
+  const locked = e && !gateOpen(m, prog, e.firstSeen);
+
   return (
     <GamePage m={m} prog={prog} title={def?.title ?? 'Data'} back={`/g/${m.id}/db/${db}`} fab>
-      {!res.data ? <Loading /> : !def ? <p>Entry not found.</p> : <EntryDetail m={m} prog={prog} def={def} entries={res.data.entries} entry={entry} />}
+      {!res.data ? <Loading /> : !def || !e ? <p>Entry not found.</p> : locked ? <p><Icon name="lock" size={15} /> This entry unlocks later.</p> : (
+        <>
+          <EntryCard m={m} prog={prog} def={def} entry={e} />
+          <button class="btn" onClick={() => togglePin(m.id, key)}>
+            <Icon name="pin" size={16} /> {prog.pinned.includes(key) ? 'Unpin' : 'Pin'}
+          </button>
+        </>
+      )}
     </GamePage>
-  );
-}
-
-function EntryDetail({ m, prog, def, entries, entry }: GameViewProps & { def: DbDef; entries?: DbEntry[]; entry: string }) {
-  if (!entries) return <Loading />;
-  const e = entries.find((x) => x.id === entry);
-  if (!e) return <p>Entry not found.</p>;
-  if (!gateOpen(m, prog, e.firstSeen)) return <p><Icon name="lock" size={15} /> This entry unlocks later.</p>;
-  const key = `${def.id}/${entry}`;
-  return (
-    <>
-      <EntryCard m={m} prog={prog} def={def} entry={e} />
-      <button class="btn" onClick={() => togglePin(m.id, key)}>
-        <Icon name="pin" size={16} /> {prog.pinned.includes(key) ? 'Unpin' : 'Pin'}
-      </button>
-    </>
   );
 }

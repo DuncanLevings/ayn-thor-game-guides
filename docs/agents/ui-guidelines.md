@@ -112,15 +112,14 @@ The app explains itself, so that after months away the owner can relearn it with
 
 ## Layout
 
-**Wide layout** = `(orientation: landscape) and (min-width: 640px)`, the target device. It's one media query in `styles.css` plus the `wide` signal in `lib/ui.ts`; keep them in sync. Narrower or portrait screens (phones) get the bottom-bar layout.
+**Wide layout** = `(orientation: landscape) and (min-width: 640px)`, the target device. It's one CSS media query in `styles.css`; no JS depends on it. Narrower or portrait screens (phones) get the bottom-bar layout.
 
 - Single column by default. Page content and bottom sheets are capped at a reading width (about 75 characters at the current font size) and centred.
 - **Top bar (52 px)**: back · game/phase title (truncated) · phase status (wide layout) · mods chip (if any active) · search.
 - **Game nav**: `Route` · `Handbook` · `Data` · `Progress` · `More` (Notes, game settings and mods, help). Five items max, icon plus a short label. Wide layout: a **left rail** (76 px) down the left edge, chosen by the owner for the left thumb. Otherwise: a bottom bar.
 - **"Next"** jumps to the first incomplete step from anywhere in the game. Wide layout: a large button at the foot of the left rail. Otherwise: floating bottom-right. On a completed phase it is hidden, because the phase's own "Continue to …" button does that job.
 - Phase status (progress `7/12`, time, level, open-missable count, death risk in permadeath games): wide layout puts it in the top bar beside the title, saving a row; otherwise a sticky row under the top bar.
-- **Two-pane Data** (wide layout): entry list on the left (1/3), entry on the right (2/3); each pane scrolls on its own. One view serves both the list route and the entry route, so the list keeps its scroll and filter. Narrow screens keep separate list and entry pages.
-- **Handbook topics open full page** in every layout. The owner found a two-pane Handbook too cramped (2026-12-09).
+- **Handbook topics and Data entries open full page** in every layout. The owner tried two-pane list/detail views and found them too cramped (2026-12-09); don't reintroduce them without asking.
 - Step cards: header row = check circle · title · badges. Body expands on tap. Marking a step done, skipped or saved for later collapses it and expands the next unfinished step in the phase (scrolling to it if it's off screen). The expanded body ends with a wide **Done** button on the right; **Skip** and **Later** (or **Reset**/**Resume**) are quiet text buttons to its left (still a full-height tap target), because Done is the action almost every time.
 - **The current step has no spoilers.** When a step becomes the one you're on (auto-opened after finishing the previous one, or opened via Next/resume), all `:spoiler[]` text in its title and body is revealed and remembered. A future step opened from a link or search stays hidden. Skipped steps collapse with a "skipped" label.
 
