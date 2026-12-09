@@ -48,10 +48,10 @@ Bishop **Slayer** and monster-effective weapons work against Gorgons. Their Resi
 
 ## Draco Zombies
 
-**Draco Zombies** use **Wretched Air**, a range1–2 attack that ignores Defence. Morva's named class is Manakete, but the same combat warning applies. High Defence does not make a low-HP unit safe.
+**Draco Zombies** use **Wretched Air**, a range 1–2 attack that ignores Defence. Morva's named class is Manakete, but the same combat warning applies. High Defence does not make a low-HP unit safe.
 
-Before accepting a hit, compare **full HP against raw enemy Attack** and ensure the enemy cannot double: your attack speed must be at least its attack speed minus3. Carry **Hoplon Guard** when critical danger remains. Check total damage from surrounding enemies too.
+Before accepting a hit, compare **full HP against raw enemy Attack** and ensure the enemy cannot double: your attack speed must be at least its attack speed minus 3. Carry **Hoplon Guard** when critical danger remains. Check total damage from surrounding enemies too.
 
 Use monster/dragon-effective weapons with accurate forecasts, then heal fully before another exchange. Baiting one enemy-phase attack and healing on the next player phase gives more control than refreshing a wounded attacker into repeated counters. Keep healers outside the dragon's range; Physic or Rescue can extract them after healing.
 
-The lords' **Sieglinde/Siegmund each have30uses**. Save them for dangerous monsters and the final battles instead of treating them as unlimited training weapons. Lagdou's last floor contains ten Draco Zombies; apply these checks to each one separately.
+The lords' **Sieglinde/Siegmund each have 30 uses**. Save them for dangerous monsters and the final battles instead of treating them as unlimited training weapons. Lagdou's last floor contains ten Draco Zombies; apply these checks to each one separately.

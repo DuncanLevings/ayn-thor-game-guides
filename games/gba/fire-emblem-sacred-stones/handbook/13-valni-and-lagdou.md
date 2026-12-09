@@ -31,7 +31,7 @@ For the first training visit:
 
 - **Floor 1:** Entombed boss. Use a strong unit to soften enemies and let trainees finish safe fights.
 - **Floor 2:** Maelduin with **Tomahawk**, reaching one or two tiles. Moving into the far eastern part triggers additional enemies; protect units trailing behind the frontline.
-- **Floor 3:** Elder Bael with **Sharp Claw**; use magic against its physical Defence. Open the **northern chest for 3,000 G before the rout ends**. Bring Colm with his Lockpick.
+- **Floor 3:** Elder Bael with **Sharp Claw**; use magic against its physical Defence. Open the **northern chest for 3, 000 G before the rout ends**. Bring Colm with his Lockpick.
 
 Later visits cover the higher floors and their chests. Early training clears do not recruit the post-game characters; those goals belong to the Creature Campaign.
 
@@ -47,15 +47,15 @@ For the first five floors, an eight-unit team fits every map even where extra sl
 
 | Floor | Route and treasure checks |
 |---|---|
-| **1** | Wight boss; guard the eastern stairs for reinforcement pairs on turns6–10. |
+| **1** | Wight boss; guard the eastern stairs for reinforcement pairs on turns 6–10. |
 | **2** | Cyclops boss; check generated groups and avoid exposing healers while clearing them. |
 | **3** | NW random chest, central random chest, NE3000G chest; boss Wight drops Blue Gem. Open chests before the rout. |
-| **4** | NE killer-weapon chest, SW specialist-weapon chest; Thieves on4/8/9; fast Gwyllgi boss. |
-| **5** | NW tome chest, central silver-weapon chest, SE staff chest; Thieves on2/4/8; Maelduin boss drops White Gem. |
+| **4** | NE killer-weapon chest, SW specialist-weapon chest; Thieves on 4/8/9; fast Gwyllgi boss. |
+| **5** | NW tome chest, central silver-weapon chest, SE staff chest; Thieves on 2/4/8; Maelduin boss drops White Gem. |
 
-Random rewards are a bonus, not a reason to reset. Escort the Rogue and intercept thieves before they escape. Retreat after floor5 for the first story training visit; clearing it during the story does not recruit Glen.
+Random rewards are a bonus, not a reason to reset. Escort the Rogue and intercept thieves before they escape. Retreat after floor 5 for the first story training visit; clearing it during the story does not recruit Glen.
 
-The final floor has **ten Draco Zombies** whose attacks ignore Defence, so ordinary physical tanking is insufficient. Later phases cover floors6–10 and the Creature Campaign recruits.
+The final floor has **ten Draco Zombies** whose attacks ignore Defence, so ordinary physical tanking is insufficient. Later phases cover floors 6–10 and the Creature Campaign recruits.
 
 ## Kill counts and recruits
 

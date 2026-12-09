@@ -323,3 +323,5 @@ LP parts 1–27 play Eirika's route (Normal); parts 28–50 play Ephraim's route
 
 - X-12 Ch 5 loss condition: S002 says Natasha dying is a game over; S001 lists only Eirika. Used S001; moot under zero-loss (phase-notes/e04-e06.md).
 - **X-15** Ch16 Ephraim second Thief: S001 says turn 17; S014 ch16b-eventinfo `TurnEventPlayer(0, EventScr_089FCDC0, 16)` says turn 16. Use 16. Low impact (late, east edge).
+- STG-20-06 Ch20B = Ch20A: same events, triggers, Seize(11,11) and byte-identical enemy tables (Riev and Morva included). Ephraim seizes. [S014, ROM]
+- STG-F1-05 Final Chapter B mirrors A left–right: chests unchanged (Master Seal west, Angelic Robe east); key Wights west (Door + Chest Key) and one east (Door Key); crossing the middle east brings Arch Mogalls from the upper west, the middle west Deathgoyles from the upper east, once each; stair Wights 10 waves; Lyon and part 2 unchanged. [S014, ROM]

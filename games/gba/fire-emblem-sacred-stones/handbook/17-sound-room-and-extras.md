@@ -18,14 +18,14 @@ Keep **Tana's Wyvern Knight animations Off**, even while other units use Solo an
 **Sacred Stones Plus** unlocks the Sound Room from the start. The unpatched per-track collection steps are hidden for this setup; normal story completion still matters for the other goals.
 :::
 
-Use these contexts to diagnose missing entries. The first route alone does not supply both route-exclusive map themes; keep the final100% check pending until Ephraim's route is played.
+Use these contexts to diagnose missing entries. The first route alone does not supply both route-exclusive map themes; keep the final 100% check pending until Ephraim's route is played.
 
 | Track numbers | Where to hear or recover them |
 |---|---|
 | **1–2** | Let the opening sequence and title music start. |
 | **3–7** | Prologue and story world-map changes; **6** needs Ephraim's separate route. |
 | **8** | Enter the completed file through **Extras → Map**. |
-| **9–14** | Player phases in early chapters, Eirika9–14,5x, Ephraim9–14,15–20 and the finale. **12** needs Ephraim's route. |
+| **9–14** | Player phases in early chapters, Eirika 9–14, 5x, Ephraim 9–14, 15–20 and the finale. **12** needs Ephraim's route. |
 | **15–16** | Let an allied NPC phase run; reduce an enemy army to its final few units and let the changed map theme begin. |
 | **17–24** | Player/enemy phases in Tower/Ruins, fog maps and the story chapter bands. Do not finish every floor before hearing its enemy phase. |
 | **25–26** | Watch an animated ordinary attack on your phase, then a safe enemy attack on its phase. |
@@ -36,7 +36,7 @@ Use these contexts to diagnose missing entries. The first route alone does not s
 | **47–53** | Final-battle map, Grado/story scenes, late world map, recruitment/victory scenes and the ending. Let scenes begin before advancing them. |
 | **54–56** | Open battle preparations, a vendor and an armoury. |
 | **57** | Open **Extras → Support Conversation** and play an available conversation. |
-| **58–60** | Enter an ordinary story arena, watch its combat and win once. These were routed earlier; Ephraim's Chapter12 offers another visit. |
+| **58–60** | Enter an ordinary story arena, watch its combat and win once. These were routed earlier; Ephraim's Chapter 12 offers another visit. |
 | **61** | Finish a **Link Arena → Practice** bout and let the result music start. |
 | **62–63** | Clear one dungeon floor, then finish all eight Valni floors or all ten Lagdou floors. |
 | **64–65** | The approved early music task intentionally triggers defeat/death and immediately reloads the intact in-game save. Do not keep a death in the campaign; see [the reset policy](hb:03-permadeath-and-resets#what-a-reset-is-never-for). |
@@ -57,10 +57,10 @@ Myrrh, dancers without usable weapons and Creature Campaign bonus units cannot j
 
 Open **Extras → Support Conversation**, select a pair and play a conversation already viewed in the campaign. This replays dialogue without consuming more campaign support levels. It also supplies the **Bonds** music context.
 
-The route requires its chosen support pairs and the Bonds of Trust goal, not all249 conversations. Campaign units have only five support levels each, so do not start unrelated conversations simply to fill the viewer.
+The route requires its chosen support pairs and the Bonds of Trust goal, not all 249 conversations. Campaign units have only five support levels each, so do not start unrelated conversations simply to fill the viewer.
 
 ## Records
 
 The ending and full dungeon clears show records/results with their own music. Let these screens start normally, then check **66 Records** in Sound Room. If it is still locked, finish a full Valni climb in the post-game and let the result sequence play.
 
-Preserve the **Epilogue in slot1** while using the old **slot2 Chapter8 copy** for Ephraim's route. Sound Room unlocks are shared, but armies, gear, levels and supports remain separate between campaign slots.
+Preserve the **Epilogue in slot 1** while using the old **slot 2 Chapter 8 copy** for Ephraim's route. Sound Room unlocks are shared, but armies, gear, levels and supports remain separate between campaign slots.
