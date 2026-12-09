@@ -14,7 +14,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Open gaps and consequences:
   - Sacred Stones Plus change list unverified (relay R01). RetroAchievements sets for all versions unknown (relay R02).
   - Sacred Stones Plus is in full scope (owner undecided), so its research depends on relay R01. Whether the RA set accepts a Plus-patched ROM is unknown.
-  - Still to settle in Stage 2: this game's soft-reset combo (expected A + B + Start + Select), emulator choice and lockdown, RA Hardcore setup on the Odin 3 Portal.
+  - Still to settle in Stage 2: this game's soft-reset combo (expected A + B + Start + Select; now the fallback), the owner's preferred one-button core reset (RetroArch Reset Content hotkey on L3/R3, see intake), emulator choice and lockdown, RA Hardcore setup on the Odin 3 Portal.
 - Sources or private captures unavailable:
   - romhacking.net hack 6494 (403), retroachievements.org hub 25574 (403).
 - Next bounded investigation:
