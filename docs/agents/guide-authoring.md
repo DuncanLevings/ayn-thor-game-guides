@@ -32,6 +32,8 @@ The owner deliberately removes every shortcut that would undo a mistake outside 
 
 2. **The emulator's core reset** (RetroArch Quick Menu → Restart; the Restart item in Azahar/Dolphin and similar). It acts like a console power cycle and boots back to the title screen, so the owner reloads the last manual save, or picks *Restart Chapter* (Fire Emblem) to skip a mid-map suspend save.
 
+**Fire Emblem games (owner, 2026-12-08): one-button core reset is the primary reset.** The soft-reset combos are awkward to press by hand, so `00-setup` binds the emulator's core-reset hotkey (RetroArch: Reset Content) to one button the game never uses (L3 or R3 on GBA), optionally behind a Hotkey Enable button. The game's soft-reset combo stays documented as the fallback. Research the exact hotkey setting for that emulator, check that it works with RetroAchievements Hardcore if that is in scope, and check it against the collision rule below. Other series keep the default order above unless the owner extends this.
+
 Steps and handbook text say exactly this: "soft reset (combo) and load the save from [step]", never "load a state" or "rewind".
 
 **Clean exits.** Android emulators (RetroArch especially, possibly others) may not flush buffered SRAM writes if the app is swiped away from Recents, so the save can be lost. Assume the owner always quits via the emulator's Close Content / Quit, and tell them to in `00-setup`.
