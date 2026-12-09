@@ -208,7 +208,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 ## Chapter 18 — Two Faces of Evil (Neleras Peak)
 
 - STG-18-01 Objective: defeat all enemies. [S001, S003]
-- STG-18-02 Hard enemies: 34 + 35. 24 Gorgon Eggs L1–4 (each egg destroyed gives 50 EXP; an egg at full HP hatches into a Gorgon 4–7 that can act that turn), Gorgons 5–15 (boss Gorgon L15, Demon Surge + Stone), Mogall 16, Gargoyle 16–17; R (Hard only, trigger-based): Baels 16, Gargoyles 17. Lava cracks damage units that end turns on them; fliers can't cross the abyss. Bring Restore for Stone. [S001, S003]
+- STG-18-02 Hard enemies:34 initial +11 area-triggered reinforcements; up to24 Gorgons can also replace the24 eggs, not independent additional spawns. Gorgon Eggs L1–4 give50EXP when destroyed before hatching; atfullHP hatch into Gorgons4–7 which can act immediately. Gorgons5–15 (bossL15,DemonSurge/Stone), Mogall16,Gargoyle16–17. Hard reinforcements:Baels16,Gargoyles17. Lava deals10HP; fliers cannot cross abyss. Restore curesStone. [S001 US Difficult, S003, S014]
 - STG-18-03 No chests, villages or rewards. Best single EXP source in the story (S001). [S001]
 
 ## Chapter 19 — Last Hope (Rausten Court)
@@ -277,6 +277,10 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-VAL-08 Floors7/8 pass: S003 p05 five-tower progression and returning Gargoyle pairs after towers3/4/5; alternating outer arrow passages on8. S014 tower7/tower8-eventinfo and shared tower-eventscript retained privately; floor8 Blue Gem chest(11,8). Entry starts atfloor1, not a floor selector.
 - STG-15-06 Valter Pierce can ignore Defence. Raw maximum US Hard Spear Attack33 (Str21+Mt12), Speed19: a Hoplon Guard carrier with HP34 and attack speed16 survives one Pierce and avoids a double. MIX +3 effective levels merits a conservative preparation margin HP38/AS20, followed by actual-stat checks. Use saved boosters/safe training before entering; no readiness verify or reroll. Caellach's Guard/Valter's Shield are fixed drops if safe steals are unavailable. [S001 roster, S003 weapons/skills, MOD-06]
 - STG-16-06 Chests from S014: Tomahawk(3,12), NE Talisman(20,1), Knight Crest(20,3), 5000G(20,5). Reserve promoted enemy/reinforcement finishing kills for Myrrh15 before seize, use both passive guards, avoid unnecessary stone counters. Dragonstone50 uses, no repair/replacement. [S003 items, S004 Real Easy Mode, S014 ch16a-eventinfo]
+
+- STG-17-05 Phase pass: S014 ch17a-eventinfo confirms three recruiters and vendor(1,20). S001 Hard strategy requires urgent Dance-assisted escort, multiple crossing guards; S014 ending checks Syrene and allfour civilians alive. Lyon USHard45–47HP,23–25Mag,11–13Spd,17–18Def,20–21Res; stationarygate, Fenrir/Nosferatu. No Physic promised by this vendor: S001 strategy conflicts with S003 inventory.
+- STG-18-04 Phase pass: S014 ch18a-eventinfo/script confirms four area-trigger groups and Hard-only loaders. S001 distinguishes11 new reinforcements from24 possible hatched replacements. Shadowshot/Stone requires siege-range/Restore checks; no all-eggs-unhatched achievement.
+- STG-19-07 Phase pass: twoRogues for6chests, goldfirsteast, convoySpeedwing toavoid enemySteal. S001 strategy warns thiefSpeed can exceedRennac. Secretshop26,7/westdoor3,15 fromS014. Sixgreen includesMansel;13defendedturns ends atturn14event. RievUSHard50–52HP,19–20Spd,16–17Def,19–20Res; stationaryAura. Ch20Aura is not marked drop, so if defenceendingmissesAura collect inPCh19 instead. [S001, S003, S014]
 
 ## Conflicts and resolutions
 

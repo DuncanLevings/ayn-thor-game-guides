@@ -38,7 +38,13 @@ Even within a monster class, the weapon matters. A Halberd threatens cavalry; a 
 
 ## Gorgons and Stone
 
-Late in the game some monsters can turn a unit to stone. This section is completed when they first appear.
+**Gorgons** use dark monster magic. **Demon Surge** attacks at ordinary ranged distance; **Shadowshot** reaches much farther, so inspect each inventory instead of judging safety by how close the monster looks.
+
+**Stone** causes petrification. A petrified unit cannot act and is exposed to exceptionally accurate attacks and increased critical danger. Use **Restore** immediately, then heal. Carrying a vulnerable unit out with **Rescue** is the fallback when the healer cannot reach it. Do not count on Stone missing or wearing off before another enemy attacks.
+
+**Gorgon Eggs** recover HP toward their maximum and hatch when full; the new Gorgon can act that turn. Destroying an unhatched egg awards **50 EXP**, regardless of the attacker. Watch current/max HP, give safe kills to units that need levels, and keep an escort available if an egg hatches. Eggs are not a reason to expose a trainee to Shadowshot.
+
+Bishop **Slayer** and monster-effective weapons work against Gorgons. Their Resistance can be high, so strong physical attacks often do more than ordinary magic. At Neleras Peak, flying units still cannot cross the abyss, and glowing lava cracks cost **10 HP** when a unit ends its turn on them.
 
 ## Draco Zombies
 
