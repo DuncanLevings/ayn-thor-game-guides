@@ -1,14 +1,14 @@
 ---
 id: 01-basics
 title: "Basics"
-summary: "Controls on the Thor, the base and its shops, the core loop, and how difficulty works (Enemy Strength stars)."
+summary: "Controls on the Odin 3 Portal, the base and its shops, the core loop, and how difficulty works (Enemy Strength stars)."
 ---
 
 Disgaea 5 is a grid-based tactics RPG about absurd numbers: levels go to 9999 and damage into the billions. The story is the tutorial. The real game is the post-game, where every system below stacks.
 
 ## Controls & UI
 
-The game shows a button prompt for every action, so learn the few that aren't obvious. With Steam Input off, the game reads the Thor as an Xbox pad, and this guide uses the game's **Xbox button names**. By position: **A** is the bottom face button, **B** the right one, **X** the left one and **Y** the top one. A stock Thor prints Nintendo-style letters, so those are printed **B**, **A**, **Y** and **X**. If you've remapped buttons, go by the prompts the game shows.
+The game shows a button prompt for every action, so learn the few that aren't obvious. With Steam Input off, the game reads the Odin 3 Portal as an Xbox pad, and this guide uses the game's **Xbox button names**. By position: **A** is the bottom face button, **B** the right one, **X** the left one and **Y** the top one. The Odin prints Nintendo-style letters, so those are printed **B**, **A**, **Y** and **X**. If you've remapped buttons, go by the prompts the game shows.
 
 **At the base (Pocket Netherworld)**
 

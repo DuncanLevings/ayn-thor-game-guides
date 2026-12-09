@@ -9,6 +9,7 @@
     "000-setup-overlord",
     "000-setup-save-rules",
     "000-setup-skip-intro",
+    "000-setup-switching",
     "001-episode-1-base-chests",
     "001-episode-1-cd5e-shop",
     "001-episode-1-dlc-classes",

@@ -9,13 +9,23 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 ## Open
 
 ### 000-setup-overlord (device test only)
-- **Question**: Does Overlord V3's `dinput8.dll` hook load under GameNative on the Thor (proton arm64ec + FEXCore)?
+- **Question**: Does Overlord V3's `dinput8.dll` hook load under GameNative on the Odin 3 Portal (proton-9.0-x86_64 + Box64, per device-compat.md)?
 - **Tried**: the install route and DLL override are confirmed from GameNative 1.4.1's source [S38]. No report of this mod running under GameNative or Winlator was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
 ### 000-setup-cd5e (device test only)
-- **Question**: Does CD5E's modified `disgaea5.exe` run under GameNative on the Thor?
+- **Question**: Does CD5E's modified `disgaea5.exe` run under GameNative on the Odin 3 Portal?
 - **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
+- **Blocked**: none. Only a run on the device can answer this.
+
+### 000-setup-container (device test only)
+- **Question**: Does the Portal report an Adreno 83x renderer (so GameNative applies its 8 Elite defaults), and does the game reach the title screen with proton-9.0-x86_64, Turnip Gen8 V30 and DXVK?
+- **Tried**: GameNative compatibility list [S84] (Odin 3 only; no Portal or 1.3/1.4 rows) and GameNative v1.4.2 source [S85].
+- **Blocked**: none. Only a run on the device can answer this.
+
+### 000-setup-switching (device test only)
+- **Question**: With Suspend Behavior set to Suspend and auto-resume, does the game resume cleanly (picture, sound, controller) after switching to the guide and back?
+- **Tried**: GameNative pause/resume code [S85]; no report of switching apps mid-game for this title on any device.
 - **Blocked**: none. Only a run on the device can answer this.
 
 ### 095-records-2-index (finite 100%?)

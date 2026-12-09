@@ -1,7 +1,7 @@
 ---
 id: 21-saves-and-retries
 title: "Saves, retries and quitting"
-summary: "In-game saves only, when Retry or Give Up is allowed, and the clean exit on the Thor."
+summary: "In-game saves only, when Retry or Give Up is allowed, and the clean exit in GameNative."
 ---
 
 This guide plays by one rule: **progress lives only in the game's own saves**, and a bad result is kept unless a battle is outright lost. It keeps the run honest and the guide's numbers meaningful.
@@ -43,4 +43,4 @@ Windows games on Android can lose the last save if the app is killed mid-write.
 1. Save at the base.
 2. Quit from the game's own menu (return to the title, then exit).
 3. Wait for GameNative to finish closing the game and syncing the cloud save before you leave the app.
-4. Never swipe GameNative away from Recents while the game is running.
+4. Switching to this guide through Recents is fine: GameNative pauses the game. Never **swipe GameNative away** from Recents while the game is running; that kills it before it saves and syncs.

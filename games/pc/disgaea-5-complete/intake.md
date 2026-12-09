@@ -9,7 +9,7 @@ Interview held 2026-12-06. Owner answers are recorded as given. Agent notes in *
   - **Overlord and CD5E are never used together** (owner: each changes the game a lot). `conflictsWith` is set both ways.
   - **Dropped:** D5 Mod Kit (the owner will likely never use it) and Disgaea Unleashed (older; Overlord is effectively its successor).
   - **Steam achievements still unlock with these mods** (owner-confirmed).
-- **Already tested on Thor?:** no (agent researches compatibility).
+- **Already tested on Thor?:** no (agent researches compatibility). Device changed to the Odin 3 Portal on 2026-12-08; not tested there yet either (research in research/device-compat.md).
 - **Difficulty:** the **hybrid** option. A moderate Cheat Shop enemy boost during the story so fights stay challenging, then the maximum multipliers and Carnage for post-game. The owner asked that the exact numbers and timing **follow what the researched guides recommend**. *Stage 2: `difficulty.md` sets the concrete Cheat Shop values per phase from sources.*
   - **Approved calibration (2026-12-06, Stage 3):** Cheat Shop Enemy Strength 3–5★ for Ep 3–7, 5–10★ for Ep 8–15 (one step up per episode while clears stay comfortable), 10★ for the Final Episode, 20★ plus Carnage versions in post-game.
 - **Permadeath policy:** n/a (Disgaea 5 has no permadeath).

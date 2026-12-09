@@ -121,7 +121,7 @@ Done when: the Life Support Unit is squad level 3.
 With the Life Support Unit at squad level 3, your character can **Punch** at the base.
 
 1. Stand facing any base NPC or ally.
-2. Punch with **X**, the **left** face button (printed **Y** on a stock Thor). Do it **100 times**; the same NPC every time is fine. No counter is shown; keep going until the achievement pops.
+2. Punch with **X**, the **left** face button (printed **Y** on the Odin). Do it **100 times**; the same NPC every time is fine. No counter is shown; keep going until the achievement pops.
 3. If you've remapped the controls, use whatever button the game shows for the Life Support Unit attack.
 
 Done when: "Love With an Iron Fist" unlocks.

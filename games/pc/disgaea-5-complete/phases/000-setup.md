@@ -2,34 +2,34 @@
 id: 000-setup
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "Get the game running on the Thor, set options and mods, and learn the save rules before starting."
+summary: "Get the game running on the Odin 3 Portal, set options and mods, and learn the save rules before starting."
 est: 45m
 ---
 
-Everything that has to be right before the first battle: the runtime, the intro-movie fix, voices and the save routine. The game runs on the top screen; keep this guide on the bottom screen.
+Everything that has to be right before the first battle: the runtime, the intro-movie fix, switching between the game and this guide, voices and the save routine.
 
 :::step{#000-setup-install-game kind=prep priority=required est=20m}
 ### Install GameNative and Disgaea 5 Complete
-GameNative runs Steam games on Android and has the only direct Thor reports for this game.
+GameNative runs Steam games on Android. It has the only Odin 3 reports for this game, and its current version picks the right graphics driver for this chip by itself.
 
-1. Install **GameNative** on the Thor from its GitHub releases page: **version 1.4.1 or newer**. The menu names in this guide come from 1.4.1; older builds can differ.
+1. Install **GameNative** from its GitHub releases page: **version 1.4.1 or newer**. The menu names in this guide come from 1.4.1; older builds can differ.
 2. Open it and sign in to **Steam**.
 3. Find **Disgaea 5 Complete** in your library and install it. It needs about **20 GB** of free storage.
 
 Done when: Disgaea 5 Complete shows as installed in GameNative.
 :::
 
-:::step{#000-setup-container kind=prep priority=required est=10m}
-### Match the container to the working Thor setup
-Three Thor players rated the game 5/5 at about 60 FPS with these settings. GameNative may already apply them as a known config.
+:::step{#000-setup-container kind=prep priority=required est=10m verify="These settings come from Odin 3 players' reports (5/5 at about 62 FPS); no one has reported on the Portal itself or on GameNative 1.3 or newer. If the graphics driver on a fresh container isn't Turnip Gen8 V30, GameNative didn't recognise the chip as 8 Elite class, so select it by hand. To be confirmed while playing"}
+### Match the container to the working Odin 3 setup
+Odin 3 players (same chip family) rated the game 5/5 at about 62 FPS with these settings. Older GameNative versions failed to open it on this chip; the Gen8 graphics driver is what changed that.
 
 1. In GameNative, open Disgaea 5 Complete's settings (**Edit container**).
 2. Check or set, tab by tab:
-   - **General → Wine Version**: proton-10.0-arm64ec (the newest arm64ec build offered).
-   - **General → Exec Arguments**: `-windowed -noborder`. Fullscreen got stuck for one Thor player; borderless avoids it.
-   - **Emulation → FEXCore Version**: the newest offered. The 64-bit emulator row follows the Wine build by itself: an arm64ec build uses FEXCore.
-   - **Graphics → Graphics driver**: Wrapper, with a **Turnip** driver selected.
-   - **Graphics → DX Wrapper**: DXVK.
+   - **General → Wine Version**: **proton-9.0-x86_64**. Every working Odin 3 report used it. If the game won't start with it, try the default arm64ec build instead.
+   - **General → Exec Arguments**: `-windowed -noborder`. Fullscreen got stuck for some players; borderless avoids it.
+   - **Emulation**: nothing to set. The 64-bit emulator row follows the Wine build by itself: an x86_64 build uses Box64.
+   - **Graphics → Graphics driver**: Wrapper, with **Turnip Gen8 V30** selected. GameNative picks it by default on this chip.
+   - **Graphics → DX Wrapper**: DXVK (2.4.1-gplasync, the default here).
    - **Controller → Use Steam Input**: off. The game supports controllers natively.
    - **Advanced → Processor Affinity**: leave all 8 cores ticked.
 3. Optional: on the **Environment** tab, add the variable `DXVK_FRAME_RATE=60`. The game is capped at 60 FPS anyway; this just steadies frame pacing.
@@ -37,12 +37,23 @@ Three Thor players rated the game 5/5 at about 60 FPS with these settings. GameN
 Done when: the settings match the list and are saved.
 :::
 
+:::step{#000-setup-switching kind=prep priority=required est=3m verify="GameNative's code pauses and resumes the game this way, but no one has reported switching apps mid-game with Disgaea 5. If the picture, sound or controller doesn't come back, switch to Suspend until Resume button and tap Resume. To be confirmed while playing"}
+### Set up switching to this guide
+You'll switch between the game and this guide through **recent apps**. GameNative pauses a game whenever you leave it. By default it then waits for you to tap **Resume**; set it to resume by itself instead.
+
+1. In **Edit container → General**, set **Suspend Behavior** to **Suspend and auto-resume**. Don't use **Never suspend**: the game would keep running and draining battery while you read.
+2. Save the container.
+3. Later, in the game: switch to this guide, then back. Disgaea is turn-based, so pausing mid-battle loses nothing.
+
+Done when: the setting is saved. After your first switch in the game, the game picks up where it was.
+:::
+
 :::step{#000-setup-skip-intro kind=prep priority=required est=10m}
 ### Turn off the intro movie
-Two Thor players could only start the game with the intro movie off. Without it, the game can hang on a black screen after the logos.
+Players on older Snapdragon 8 Gen 2 handhelds could only start the game with the intro movie off; without it, the game can hang on a black screen after the logos. The Odin 3 reports don't say whether the movie plays, so turn it off first.
 
 1. Launch the game once so it creates its settings folder. If it hangs on a black screen, close it from GameNative.
-2. In the game's menu in GameNative, choose **Export Files**. Use the **AppData / Roaming** shortcut, open `Nippon Ichi Software, Inc\Disgaea 5 Complete\<number>\`, tick `config.ini` and export it. It lands in `Download/GameNative/<game name>/` on the Thor.
+2. In the game's menu in GameNative, choose **Export Files**. Use the **AppData / Roaming** shortcut, open `Nippon Ichi Software, Inc\Disgaea 5 Complete\<number>\`, tick `config.ini` and export it. It lands in `Download/GameNative/<game name>/` on the device.
 3. Keep a copy of the original. Open the exported file in any Android text editor, change `SkipMovie=0` to `SkipMovie=1`, and save it under the same name.
 4. Choose **Import Files**, pick the edited `config.ini`, go back to the **same numbered folder** through **AppData / Roaming**, tick **Replace existing files** and import.
 5. Launch again.
@@ -50,11 +61,11 @@ Two Thor players could only start the game with the intro movie off. Without it,
 Done when: the game reaches the title screen.
 :::
 
-:::step{#000-setup-overlord kind=prep priority=required est=20m when="mod:overlord-v3" verify="The install steps are confirmed from GameNative's source, but no one has reported the mod's DLL hook running under GameNative on a Thor. To be confirmed while playing"}
+:::step{#000-setup-overlord kind=prep priority=required est=20m when="mod:overlord-v3" verify="The install steps are confirmed from GameNative's source, but no one has reported the mod's DLL hook running under GameNative on any handheld. To be confirmed while playing"}
 ### Install Overlord Edition V3
 The mod loads through its own `dinput8.dll`, and Wine ignores that file unless told to use it.
 
-1. Copy your **Overlord Edition V3** zip to the Thor (the old Steam guide link is gone).
+1. Copy your **Overlord Edition V3** zip to the device (the old Steam guide link is gone).
 2. In GameNative, open the game's menu: **Manage Nexus Mods → Import → Import mod from device → Choose archive**, and pick the zip. Despite the name, this takes local zips and folders.
 3. Set the target to **Game Directory** and check the placement preview. It must put `dinput8.dll` and `d5_runtime_core.dll` right next to `disgaea5.exe`, with the `plugins` and `mods` folders beside them and no extra wrapper folder. If it doesn't, use **Advanced placement → Custom**.
 4. Choose **Apply mod**. Enabling it without applying copies nothing.
@@ -65,7 +76,7 @@ The mod loads through its own `dinput8.dll`, and Wine ignores that file unless t
 Done when: an Overlord-only feature shows up, such as **Return to Stage Select** in the battle menu of the first map.
 :::
 
-:::step{#000-setup-cd5e kind=prep priority=required est=15m when="mod:classic-enhanced" verify="The file replacement is confirmed from GameNative's source, but no one has reported CD5E's executable running under GameNative on a Thor. To be confirmed while playing"}
+:::step{#000-setup-cd5e kind=prep priority=required est=15m when="mod:classic-enhanced" verify="The file replacement is confirmed from GameNative's source, but no one has reported CD5E's executable running under GameNative on any handheld. To be confirmed while playing"}
 ### Install Classic Disgaea 5 Enhanced and start fresh
 CD5E only works on a new save, and this guide keys progress per game, so clear the guide's progress too.
 
@@ -103,7 +114,7 @@ Read [Saves, retries and quitting](hb:21-saves-and-retries) once. In short:
 Done when: you've read the topic.
 :::
 
-:::step{#000-setup-cloud kind=prep priority=recommended est=2m grants="A copy of your saves if the Thor loses data"}
+:::step{#000-setup-cloud kind=prep priority=recommended est=2m grants="A copy of your saves if the device loses data"}
 ### Keep Steam Cloud on
 Steam Cloud is your data-safety backup, nothing more. It's never used to undo an outcome.
 
