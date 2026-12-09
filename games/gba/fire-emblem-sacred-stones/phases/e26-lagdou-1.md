@@ -10,7 +10,7 @@ deathRisk: high
 
 **Skippable.** Lagdou opens after Chapter 19. This story visit trains the final team; bonus recruits are post-game goals. Stop after floor 5, or earlier when the desired ranks are ready. Easier **Valni floors 1–3** are the fallback if the Ruins' enemies are unsafe.
 
-::::step{#e26-lagdou-1-wexp kind=grind priority=optional est=90m grants="Ordinary weapon/staff EXP toward six S ranks, levels and floor 3/5 gems" ifSkipped="Use ordinary weapons and established attackers in the finale; complete missing legendary-rank goals in post-game catch-up" learn="hb:13-valni-and-lagdou"}
+::::step{#e26-lagdou-1-wexp kind=grind priority=optional est=90m affects="e25-last-world-map-s-audhulma,e25-last-world-map-s-excalibur,e25-last-world-map-s-garm,e25-last-world-map-s-nidhogg,e25-last-world-map-s-vidofnir,e25-last-world-map-s-latona" grants="Ordinary weapon/staff EXP toward six S ranks, levels and floor 3/5 gems" ifSkipped="Use ordinary weapons and established attackers in the finale; complete missing legendary-rank goals in post-game catch-up" learn="hb:13-valni-and-lagdou"}
 ### Optional: Train the S-rank team through five floors
 Save on the world map in **slot 1**, then enter **Lagdou Ruins → floor 1**. Use **Eirika, Saleh, Garcia, Neimi, Vanessa, Moulder, Seth and Rennac**. Bring several ordinary weapons/tomes per attacker, **Barrier/Mend/Physic/Restore**, Elixirs, and inventory room. Rennac handles locks; Moulder trains staff S, leaving light S for Artur later.
 

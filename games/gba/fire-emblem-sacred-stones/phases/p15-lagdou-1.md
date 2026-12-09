@@ -10,7 +10,7 @@ deathRisk: high
 
 **Skippable.** Lagdou opens after Chapter 19. On this file the climb exists for two ranks: **Knoll's dark S** (Gleipnir) and **Artur's light S** (Ivaldi). Stop after floor 5, or sooner once both are S. Easier **Valni floors 1–3** are the fallback if Lagdou's enemies are too strong for this group.
 
-::::step{#p15-lagdou-1-wexp kind=grind priority=optional est=90m grants="Dark S for Knoll and light S for Artur, so both legendary tomes can be equipped before the finale; also levels and the floor 3 and 5 gems" ifSkipped="Gleipnir and Ivaldi stay pending; the Creature Campaign catch-up finishes them. The finale works with ordinary tomes." learn="hb:13-valni-and-lagdou"}
+::::step{#p15-lagdou-1-wexp kind=grind priority=optional est=90m affects="p14-last-world-map-s-gleipnir,p14-last-world-map-s-ivaldi" grants="Dark S for Knoll and light S for Artur, so both legendary tomes can be equipped before the finale; also levels and the floor 3 and 5 gems" ifSkipped="Gleipnir and Ivaldi stay pending; the Creature Campaign catch-up finishes them. The finale works with ordinary tomes." learn="hb:13-valni-and-lagdou"}
 ### Optional: Train Knoll and Artur through floors 1–5
 Save on the world map in **slot 2**, then enter **Lagdou Ruins → floor 1**. Bring **Knoll, Artur, Ephraim, Seth, Duessel, Cormag, Moulder** and **Rennac**. Give Knoll the **desert Eclipse** and two **Flux**; give Artur **Purge** (if you kept it) and two **Shine**. Bring **Mend, Physic, Restore, Barrier**, Elixirs and free inventory room.
 

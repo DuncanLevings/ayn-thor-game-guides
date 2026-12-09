@@ -28,7 +28,7 @@ If the Ring was spent elsewhere, keep his unpromoted rank below its A cap, retai
 Done when: Knoll is a Summoner. If the item is deferred, keep this checkbox pending until the promotion is completed.
 :::
 
-::::step{#p08-valni-2-wexp kind=grind priority=optional est=85m grants="A rank in Knoll's dark and Artur's light, plus a clear through Valni floor 6" ifSkipped="Build those ranks in later story/post-game fights; Gleipnir and Ivaldi stay pending until their owners reach S" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
+::::step{#p08-valni-2-wexp kind=grind priority=optional est=85m affects="p14-last-world-map-s-gleipnir,p14-last-world-map-s-ivaldi" grants="A rank in Knoll's dark and Artur's light, plus a clear through Valni floor 6" ifSkipped="Build those ranks in later story/post-game fights; Gleipnir and Ivaldi stay pending until their owners reach S" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Optional: Build dark and light ranks through six floors
 Buy **three Flux tomes (2,700 G)** at **Bethroen or Taizel's world-map vendor** and **three Lightning tomes (1,890 G)** at Bethroen if stock is low. Bring healing/Restore, ordinary weapons and inventory room. Enter **Valni floor 1** with **Knoll, Artur, Ross, Seth, Duessel, Moulder, Rennac and Tethys**.
 

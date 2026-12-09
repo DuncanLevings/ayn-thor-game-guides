@@ -23,7 +23,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - On-device checks for 00-setup: controller name, Hotkey Enable with Back, app switching (device-compat.md → Open).
 - Sources or private captures unavailable:
   - romhacking.net hack 6494 (403), retroachievements.org (403, relay partial), strategywiki.org (403), gamefaqs (403), serenesforest.net (rate limit 1015; missing pages pasted by owner).
-- Next work when resumed: Stage 5 review pass (guide-authoring.md checklist): boss layering, ifSkipped/affects, missables, spoilers, preview at every odin preset. Optional relays R03/R04 still open. Then set game.json status complete with the owner's OK.
+- Stage 5 review pass done 2026-12-09 (research/review.md). Next: set game.json status complete once the owner approves. Optional relay R03 still open (no step depends on it).
 - New at cc11–cc28: catch-up fallbacks, eight optional strongest-state rounds with a booster sheet and class caps (incl. Con) from the ROM, final check; handbook 16 and 18 written. phase-notes/cc11-cc28.md.
 - New at cc03–cc10: Lagdou floors 6–10 from game data (STG-LAG-10), floor 8 bridge timetable, Draco Zombie limits, repeat climbs; no verify/relay.
 - New at cc02: four recruit steps, Records-menu kill check, recruit classes/levels/gear decoded from the ROM. phase-notes/cc01-cc03.md.

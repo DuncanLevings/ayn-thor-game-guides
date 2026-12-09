@@ -19,7 +19,7 @@ The second half of the same climb.
 Done when: floor 10 is cleared.
 :::
 
-:::step{#cc19-strongest-4b-boosters kind=grind priority=optional est=15m grants="Permanent stats toward the class caps" ifSkipped="Nothing later depends on it" learn="hb:10-items-and-shops"}
+:::step{#cc19-strongest-4b-boosters kind=grind priority=optional est=15m affects="cc28-strongest-check-final-team" grants="Permanent stats toward the class caps" ifSkipped="Nothing later depends on it" learn="hb:10-items-and-shops"}
 ### Optional: Spend the gold on boosters
 
 Sell the gems, then keep buying down the [booster sheet](step:cc13-strongest-1b-boosters) in the same order (Speed, HP, Strength/Magic, Defence, Resistance, Skill, Luck, Constitution), only for units already at promoted level 20. Add units to the sheet as they reach 20. **Save → slot 2**.

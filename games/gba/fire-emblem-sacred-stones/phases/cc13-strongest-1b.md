@@ -19,7 +19,7 @@ The second half of the same climb.
 Done when: floor 10 is cleared.
 :::
 
-:::step{#cc13-strongest-1b-boosters kind=grind priority=optional est=15m grants="Permanent stats toward the class caps" ifSkipped="Nothing later depends on it" learn="hb:10-items-and-shops"}
+:::step{#cc13-strongest-1b-boosters kind=grind priority=optional est=15m affects="cc28-strongest-check-final-team" grants="Permanent stats toward the class caps" ifSkipped="Nothing later depends on it" learn="hb:10-items-and-shops"}
 ### Optional: Spend the gold on boosters
 
 Boosters raise a stat permanently, but never above the class cap. Buy them only for units already **level 20 in a promoted class** (Myrrh and Tethys: level 20); anyone else still has level-ups to come.
@@ -31,21 +31,43 @@ Boosters raise a stat permanently, but never above the class cap. Buy them only 
 5. Spend in this order: **Speed, HP, Strength/Magic, Defence, Resistance, Skill, Luck, Constitution**. Use each with **Items → Use** on its unit straight away.
 6. **Save → slot 2**.
 
-| Unit (class) | HP | Str/Mag | Skl | Spd | Lck | Def | Res | Con |
-|---|---|---|---|---|---|---|---|---|
-| Ephraim (Great Lord) | 60 | 27 | 26 | 24 | 30 | 23 | 23 | 25 |
-| Eirika (Great Lord) | 60 | 24 | 29 | 30 | 30 | 22 | 25 | 25 |
-| Seth (Paladin) | 60 | 25 | 26 | 24 | 30 | 25 | 25 | 25 |
-| Duessel (Great Knight) | 60 | 28 | 24 | 24 | 30 | 29 | 25 | 25 |
-| Cormag (Wyvern Lord) | 60 | 27 | 25 | 23 | 30 | 28 | 22 | 25 |
-| Myrrh (Manakete) | 60 | 20 | 20 | 20 | 30 | 20 | 20 | 20 |
-| Ross (Berserker) | 60 | 30 | 29 | 28 | 30 | 23 | 21 | 25 |
-| Knoll (Summoner) | 60 | 27 | 27 | 26 | 30 | 20 | 28 | 20 |
-| Artur, Moulder (Bishop) | 60 | 25 | 26 | 24 | 30 | 22 | 30 | 20 |
-| Tethys (Dancer) | 60 | 10 | 10 | 30 | 30 | 24 | 26 | 20 |
-| Rennac (Rogue) | 60 | 20 | 30 | 30 | 30 | 20 | 20 | 20 |
-| Syrene, Tana or Vanessa (Falcoknight) | 60 | 23 | 25 | 28 | 30 | 23 | 26 | 25 |
-| Tana or Vanessa (Wyvern Knight) | 60 | 24 | 27 | 29 | 30 | 23 | 23 | 25 |
+Caps for the final team and the likely substitutes. **HP caps at 60 and Luck at 30 for everyone**; Str means Magic for magic users. Falcoknight is Syrene, Tana or Vanessa; Wyvern Knight is Tana or Vanessa.
+
+**Attack caps**
+
+| Unit | Str | Skl | Spd |
+|---|---|---|---|
+| Ephraim | 27 | 26 | 24 |
+| Eirika | 24 | 29 | 30 |
+| Seth | 25 | 26 | 24 |
+| Duessel | 28 | 24 | 24 |
+| Cormag | 27 | 25 | 23 |
+| Myrrh | 20 | 20 | 20 |
+| Ross | 30 | 29 | 28 |
+| Knoll | 27 | 27 | 26 |
+| Artur, Moulder | 25 | 26 | 24 |
+| Tethys | 10 | 10 | 30 |
+| Rennac | 20 | 30 | 30 |
+| Falcoknight | 23 | 25 | 28 |
+| Wyvern Knight | 24 | 27 | 29 |
+
+**Defence caps**
+
+| Unit | Def | Res | Con |
+|---|---|---|---|
+| Ephraim | 23 | 23 | 25 |
+| Eirika | 22 | 25 | 25 |
+| Seth | 25 | 25 | 25 |
+| Duessel | 29 | 25 | 25 |
+| Cormag | 28 | 22 | 25 |
+| Myrrh | 20 | 20 | 20 |
+| Ross | 23 | 21 | 25 |
+| Knoll | 20 | 28 | 20 |
+| Artur, Moulder | 22 | 30 | 20 |
+| Tethys | 24 | 26 | 20 |
+| Rennac | 20 | 20 | 20 |
+| Falcoknight | 23 | 26 | 25 |
+| Wyvern Knight | 23 | 23 | 25 |
 
 Done when: the gold is spent down the booster sheet in that order and slot 2 is saved.
 :::
