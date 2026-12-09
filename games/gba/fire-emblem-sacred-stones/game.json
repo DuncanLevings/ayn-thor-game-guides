@@ -6,7 +6,7 @@
   "platform": "gba",
   "edition": "Game Boy Advance, North American (US) release, unpatched",
   "status": "in-progress",
-  "writtenThrough": "p11-ch17",
+  "writtenThrough": "p12-ch18",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core",
