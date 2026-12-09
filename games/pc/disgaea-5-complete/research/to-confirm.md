@@ -43,6 +43,16 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: Recovered 45 named Carnage reward sources from existing Draken70, MasterVG782 and RenamonFOX captures; full checklist and evidence strength in records-follow-up-2026-12-08.md. Several rows are single-source; TV Broke labels its reward only TV, and Meat Shank has a reward-label disagreement.
 - **Blocked**: none. Remaining: corroboration, TV reward version, complete item-list comparison and mod quest-table checks. Route now lists all 45 named rewards plus the TV lead as a bottom-screen list, instead of recommending unsourced random drops/shops.
 
+### 060-unique-innocents-3-continue / 061-unique-innocents-4-continue (CD5E unique pool)
+- **Question**: Under CD5E, which unique Innocents remain in the boss-unlock pool, and does the count match the expected 45 (46 less Caregiver)?
+- **Tried**: same evidence as 058 (SpeedBump 3.3, GG unique list, wiki mechanics, CD5E author changelog). The changelog removes Caregiver "hopefully"; no source lists the live CD5E pool.
+- **Blocked**: none. Record the carrier's actual unlock options under CD5E and any name missing from the 46.
+
+### 165-records-10-count (item list 100%)
+- **Question**: Can the item list reach 100%, and is round 9's Carnage joke-weapon quest list complete?
+- **Tried**: records.md sources, the 2026-12-08 records follow-up (45 named Carnage quest rewards from three guides). No source reports a finished list or compares the rewards against the game's item data.
+- **Blocked**: none. Record the final percentage and every entry still empty.
+
 ## Parked (2026-12-07)
 
 Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.

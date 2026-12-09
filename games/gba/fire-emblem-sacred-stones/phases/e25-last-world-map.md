@@ -81,7 +81,7 @@ If staff S is still short, use **Barrier** on safe allies in the next training v
 Done when: a staff S healer carries usable Latona; use it for a real healing need when one arises.
 :::
 
-:::step{#e25-last-world-map-final-team kind=prep priority=required est=42m learn="hb:10-items-and-shops"}
+::::step{#e25-last-world-map-final-team kind=prep priority=required est=42m learn="hb:10-items-and-shops"}
 ### Stock the final team before entering Chapter 20
 1. Plan the **12-unit final roster**: **Eirika, Ephraim, Seth, Vanessa, Garcia, Neimi, Saleh, Natasha, Moulder, Myrrh, Tethys and Rennac**. Replace a weak optional trainee with an established combat unit. Keep a Rogue for final chests unless you carry two usable Chest Keys; the final selection occurs after Chapter 20.
 2. For the lord/frontliner handling the next major enemy, prepare at least **39 HP and 11 attack speed** with its chosen weapon on unpatched Hard. Keep **Hoplon Guard** available. Use saved HP/Speed boosters or safe Valni training now if short.
@@ -95,4 +95,4 @@ For **Sacred Stones Plus MIX**, use a conservative next-boss frontliner target o
 :::
 
 Done when: the final roster is chosen, supplies/guards/legendary uses are checked, desired training is finished and slot 1 is saved before Chapter 20.
-:::
+::::

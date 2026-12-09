@@ -146,6 +146,7 @@ export function compilePack(dir: string): CompiledPack {
     const fmWhen = fm.when ? [String(fm.when)] : [];
     for (const k of ['title', 'spoilerTitle', 'summary', 'recommendedLevel']) modMentions.text(fm[k] as string | undefined, fmWhen, `${where} ${k}`);
     modMentions.tree(tree, fmWhen, where);
+    strayFences(tree, where, errors);
     const ctx = newCtx(gameId, where, pid, errors);
     allRefs.push({ ctx, file: where });
     const intro: RootContent[] = [];
@@ -257,6 +258,7 @@ export function compilePack(dir: string): CompiledPack {
     const hbWhen = fm.when ? [String(fm.when)] : [];
     for (const k of ['title', 'summary']) modMentions.text(fm[k] as string | undefined, hbWhen, `${where} ${k}`);
     modMentions.tree(tree, hbWhen, where);
+    strayFences(tree, where, errors);
     const ctx = newCtx(gameId, where, `hb-${hid}`, errors);
     allRefs.push({ ctx, file: where });
     const headings = tree.children
@@ -443,6 +445,14 @@ function addStep(items: CoverageItem[], id: string, step: string) {
 const SPOILER_RE = /<span class="spoiler"[^>]*>[\s\S]*?<\/span>/g;
 
 /** Plain text from HTML. Spoiler contents are replaced so they never leak into titles or the search index. */
+/** A `:::` line that reaches the page as text means a directive closed early (e.g. a 3-colon step holding a `:::variant`). */
+function strayFences(node: any, where: string, errors: string[]): void {
+  if (node.type === 'text' && /^:{3,}\s*$/m.test(node.value)) {
+    errors.push(`${where}: a "${node.value.match(/^:{3,}/m)[0]}" fence shows as text; a step holding a :::variant/:::threats/:::plan needs a 4-colon fence`);
+  }
+  for (const c of node.children ?? []) strayFences(c, where, errors);
+}
+
 function stripHtml(html: string): string {
   return html.replace(SPOILER_RE, ' ••• ').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
 }

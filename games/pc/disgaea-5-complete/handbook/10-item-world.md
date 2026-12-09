@@ -23,6 +23,7 @@ Every item has a world inside it. Going down its floors levels the item up and m
 - After every **10th floor** you reach **Innocent Town**. The **Guide Slumber Cat** there is the way out.
 - A **Mr. Gency Exit** (item) takes you out from any floor. Early on they're rare: Item World Mystery Room merchants sell them at random.
 - **Divers** (−5, −10, −20) skip that many floors at once, without the level-ups.
+- **Level Fish** and **Level Spheres** sometimes appear on a floor: lift a Level Fish, or destroy a Level Sphere, for extra item levels. Mr. Egg can also deliver a Level Fish.
 
 What you keep when you leave:
 - **Innocent Town exit**: the item keeps every level and bonus earned on the way.

@@ -9,7 +9,7 @@ recommendedLevel: "75+"
 
 A longer Item World block before Episode 14. The weapon levelling is optional; the two achievements come along with it, using the **routes** Innocent Town offers.
 
-:::step{#022-item-world-2-prep kind=prep priority=recommended est=5m learn="hb:10-item-world#item-routes,hb:13-cheat-shop#enemy-strength"}
+::::step{#022-item-world-2-prep kind=prep priority=recommended est=5m learn="hb:10-item-world#item-routes,hb:13-cheat-shop#enemy-strength"}
 ### Set up for the Item World
 1. At the **Cheat Shop**, set **Enemy Strength to 5★** for these runs. Drop to **3★** if floors take more than a few turns each.
 2. Carry a **Mr. Gency Exit** if you have one, so you can leave between towns without losing progress. Mystery Room merchants sell them; buy one when you see it.
@@ -20,7 +20,7 @@ CD5E Item World enemies have far more HP and defence. Use **0–3★** here.
 :::
 
 Done when: Enemy Strength is set and the game is saved.
-:::
+::::
 
 ::::step{#022-item-world-2-weapons kind=grind priority=optional est=3h learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes" grants="Main weapons at item level 50, with the Kill Bonus and Innocents picked up on the way" ifSkipped="Episodes 14–16 hit harder with your current weapons; the post-game Item World phases level them anyway"}
 ### Optional: Level the main weapons to 50

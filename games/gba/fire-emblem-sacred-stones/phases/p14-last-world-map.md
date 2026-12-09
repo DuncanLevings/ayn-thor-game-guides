@@ -44,7 +44,7 @@ Done when: Knoll has dark S and Gleipnir is equipped.
 Done when: Artur (or L'Arachel) has light S and Ivaldi is equipped.
 :::
 
-:::step{#p14-last-world-map-final-team kind=prep priority=required est=35m learn="hb:10-items-and-shops"}
+::::step{#p14-last-world-map-final-team kind=prep priority=required est=35m learn="hb:10-items-and-shops"}
 ### Pick the final 12 and stock them
 1. Plan the **12-unit final team**: **Ephraim, Eirika, Seth, Duessel, Cormag, Myrrh, Ross, Knoll, Artur, Moulder, Tethys** and **Rennac**. Both lords must survive to the end. Swap in **Syrene, Tana or Vanessa** for anyone under-levelled. Keep Rennac unless you carry **two Chest Keys** for the last map's chests.
 2. **Morva** (next map's boss) ignores Defence. The unit that fights him needs at least **39 HP and 11 attack speed** with its chosen weapon on unpatched Hard. Use saved HP or Speed boosters now if it's short.
@@ -58,4 +58,4 @@ For **Sacred Stones Plus MIX**, prepare the Morva fighter to at least **41 HP an
 :::
 
 Done when: the 12 are chosen and stocked, the S-rank steps are checked and slot 2 holds the prepared army.
-:::
+::::

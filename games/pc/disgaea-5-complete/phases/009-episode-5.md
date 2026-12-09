@@ -36,7 +36,7 @@ At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana) for th
 Done when: the bill has passed this episode.
 :::
 
-:::step{#009-episode-5-curry kind=unlock priority=recommended est=5m learn="hb:15-curry,hb:08-squads" when="!mod:classic-enhanced"}
+:::step{#009-episode-5-curry kind=unlock priority=recommended est=5m ifSkipped="'Aren't You Tired of It...?' needs a curry aged 100 battles; start one later and it needs another 100 battles before the Carnage Baal prep" affects="169-carnage-baal-prep-old-curry" learn="hb:15-curry,hb:08-squads" when="!mod:classic-enhanced"}
 ### Open the Curry Shop and start a curry aging
 1. At the **Squad Shop**, put one unit in the **Curry Connoisseurs** squad. A spare unit is fine.
 2. Buy a **Fairy Dust** at the Item Shop (40 HL).

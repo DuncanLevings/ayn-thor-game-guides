@@ -21,7 +21,7 @@ Done when: Song of Calamity is selectable.
 ### Eat the homemade curry you started in Episode 5
 The Carnage Baal plan needs a new homemade curry, and the shop holds one at a time, so the one you've been [aging since Episode 5](step:009-episode-5-curry) gets eaten now. It has long since reached 100.
 
-1. At the **Curry Shop**, check that **Today's Curry** shows age **100**. If it's lower, finish battles until it reaches 100.
+1. At the **Curry Shop**, check that **Today's Curry** shows age **100**. If it's lower, finish battles until it reaches 100. If you never started one, create one now (a Fairy Dust main is enough) and come back after 100 battles; the item rounds will get you there.
 2. Eat it. Its effect now lasts 100 battles.
 
 Done when: the curry is eaten at age 100 and "Aren't You Tired of It...?" has unlocked.

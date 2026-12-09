@@ -30,7 +30,7 @@ Done when: :spoiler[Proto Darkdeath] is defeated and Unlosing Ranger Status has 
 
 :::step{#092-item-mastery-2-recruit kind=recruit priority=recommended est=10m when="mod:overlord-v3" collects=ole-char-proto-darkdeath grants=":spoiler[Proto Darkdeath] as a playable unit" learn="hb:25-overlord-edition#other-imported-recruits,hb:12-dark-assembly#forcing-a-bill"}
 ### Recruit :spoiler[Proto Darkdeath]
-1. At the **Strategy Assembly**, propose **Recruit Proto Darkdeath** (**500,000 Mana**).
+1. At the **Strategy Assembly**, propose **Recruit :spoiler[Proto Darkdeath]** (**500,000 Mana**).
 2. The senators start strongly against it. Bribe, then force by battle if it fails.
 
 Done when: :spoiler[Proto Darkdeath] is on your roster.

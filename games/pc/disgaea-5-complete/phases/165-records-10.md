@@ -18,7 +18,7 @@ The last item-list round. Shops mark stock you've never owned as **"new"**, whic
 Done when: no base shop shows a **new** item.
 :::
 
-:::step{#165-records-10-count kind=grind priority=required est=55m collects=records-item-list learn="hb:27-records#item-list-rarity-and-carnage-entries" verify="No source confirms the item list can reach 100%, and some Carnage joke-weapon sources are unknown. Record the final percentage and any entries still empty. To be confirmed while playing"}
+:::step{#165-records-10-count kind=grind priority=required est=55m collects=records-item-list learn="hb:27-records#item-list-rarity-and-carnage-entries" verify="No source confirms the item list can reach 100%; the Carnage joke-weapon quest list in round 9 is not proven complete. Record the final percentage and any entries still empty. To be confirmed while playing"}
 ### Close the last gaps
 1. At the **Data Shop**, go through the item list category by category and note every entry that isn't complete.
 2. For each one: if it's missing entirely, find it (shop, [Carnage loop](step:148-records-7-carnage), [quest rewards](step:159-records-9-quest-items)); if it's below Epic, run the boss loop.
