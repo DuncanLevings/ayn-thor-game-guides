@@ -8,6 +8,23 @@
     "00-setup-reset-button",
     "00-setup-rom-check",
     "00-setup-save-lockdown",
-    "00-setup-sound-room-unlocked"
+    "00-setup-sound-room-unlocked",
+    "e01-prologue-ch1-after-ch1",
+    "e01-prologue-ch1-new-file",
+    "e01-prologue-ch1-options",
+    "e01-prologue-ch1-prologue",
+    "e01-prologue-ch1-seize-gate",
+    "e02-ch2-armory",
+    "e02-ch2-clear",
+    "e02-ch2-recruit-garcia",
+    "e02-ch2-recruit-ross",
+    "e02-ch2-ross-plan",
+    "e02-ch2-sound-room-64-65",
+    "e02-ch2-villages",
+    "e03-ch3-chests",
+    "e03-ch3-recruit-colm",
+    "e03-ch3-recruit-neimi",
+    "e03-ch3-seize",
+    "e03-ch3-thief-risk"
   ]
 }
