@@ -18,7 +18,7 @@ The **Silver Card** arrives later in the Chapter 15 desert. A shopper carrying i
 
 The **Member Card** comes with **Rennac** in Chapter 14. A unit must carry it and stand on a hidden shop's exact tile to get the **Secret Shop** command; a card in the convoy does not count.
 
-On Eirika's route, **Jehanna Hall's shop** is in the north-west at map tile **(4,4)**: fifth column from the left edge, fifth row from the top, counting the outer boundary tiles. It sells strong weapons, **Barrier, Physic, Lockpick** and all six ordinary promotion items at **10,000 G** each. Finish shopping before seizing. Later route phases identify the other secret shops and the post-game booster stock.
+On Eirika's route, **Jehanna Hall's shop** is in the north-west: the right-hand tile of the two-tile nook at the top of the narrow strip of open ground west of the throne room. It sells strong weapons, **Barrier, Physic, Lockpick** and all six ordinary promotion items at **10,000 G** each. Finish shopping before seizing. Later route phases identify the other secret shops and the post-game booster stock.
 
 Reserve promotion items by unit and class. A **Pirate uses an Ocean Seal for either branch**, while a Fighter uses a Hero Crest. If you cannot afford every planned item, keep the missing class goal and defer that promotion instead of spending a different unit's item.
 
