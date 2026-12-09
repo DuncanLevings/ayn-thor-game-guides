@@ -1,15 +1,21 @@
 ---
 id: cc14-strongest-2a
 title: "Optional: Strongest state, round 2 (floors 1–5)"
-spoilerTitle: "Post-game round 2"
+spoilerTitle: "Post-game training 2"
 summary: "Round 2 of 8: a Lagdou climb for gold and levels for the 12-unit final team."
 est: 75m
 recommendedLevel: "promoted 15–20"
 deathRisk: high
 ---
 
-Skippable; nothing later depends on it.
+Round 2 of 8, **optional**. Play it exactly like [round 1](step:cc12-strongest-1a-climb). Skip it if the [booster sheet](step:cc13-strongest-1b-boosters) is already empty.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4. -->
+:::step{#cc14-strongest-2a-climb kind=grind priority=optional est=75m grants="EXP toward level 20 for the final team, plus the floor 3 and 5 gems" ifSkipped="Nothing later depends on it; the final team simply stays further from its caps" learn="hb:13-valni-and-lagdou"}
+### Optional: Clear Lagdou floors 1–5 with the final team
+1. **Save → slot 2** on the world map, then enter **Lagdou Ruins**.
+2. Deploy the final 12 first, but give the **safe finishing blows to whoever isn't level 20 yet**. A unit already at promoted level 20 can't gain levels any more: let it hold the line and weaken targets instead.
+3. Play floors 1–5 as in [the first Lagdou climb](step:cc03-lagdou-1a-hayden): guard floor 1's eastern stairs to turn 10, open the floor 3, 4 and 5 chests, kill the Thieves.
+4. After floor 5, choose **go on**. If anyone dies: **R3** (or **A + B + Start + Select**) → slot 2, and replay the climb.
 
-- Optional: Clear Lagdou floors 1–5 with the final team — `cc14-strongest-2a-climb` · grind / optional · grants: EXP, gems; done when: floor 5 cleared; if skipped: nothing downstream
+Done when: floor 5 is cleared and the climb continues to floor 6.
+:::

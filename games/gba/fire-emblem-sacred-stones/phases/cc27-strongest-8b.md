@@ -1,16 +1,28 @@
 ---
 id: cc27-strongest-8b
 title: "Optional: Strongest state, round 8 (floors 6–10)"
-spoilerTitle: "Post-game round 8"
+spoilerTitle: "Post-game training 8 (deep floors)"
 summary: "Round 8 of 8, second half, then spend the gold on boosters."
 est: 75m
 recommendedLevel: "promoted 15–20"
 deathRisk: high
 ---
 
-Skippable; nothing later depends on it.
+The second half of the same climb.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4. -->
+:::step{#cc27-strongest-8b-climb kind=grind priority=optional est=60m grants="EXP for the final team and gems worth about 64,000 G" ifSkipped="Nothing later depends on it" learn="hb:11-monsters#draco-zombies"}
+### Optional: Clear Lagdou floors 6–10 with the final team
+1. Play floors 6–10 as in [the first Lagdou climb](step:cc04-lagdou-1b-fado). Floor 8: cross bridges in one move and never end a turn on one. Floor 10: pull the Draco Zombies one at a time with a full-HP unit whose HP beats the zombie's Strength plus 10.
+2. Keep feeding finishing blows to units below level 20.
+3. Clearing floor 10 returns you to the world map.
 
-- Optional: Clear Lagdou floors 6–10 with the final team — `cc27-strongest-8b-climb` · grind / optional · grants: EXP, about 64,000 G per climb; done when: floor 10 cleared
-- Optional: Buy boosters from the booster list — `cc27-strongest-8b-boosters` · grind / optional · grants: stats toward caps; done when: gold spent per the list (RATE-14)
+Done when: floor 10 is cleared.
+:::
+
+:::step{#cc27-strongest-8b-boosters kind=grind priority=optional est=15m grants="Permanent stats toward the class caps" ifSkipped="Nothing later depends on it" learn="hb:10-items-and-shops"}
+### Optional: Spend the gold on boosters
+
+Sell the gems, then keep buying down the [booster sheet](step:cc13-strongest-1b-boosters) in the same order (Speed, HP, Strength/Magic, Defence, Resistance, Skill, Luck, Constitution), only for units already at promoted level 20. Add units to the sheet as they reach 20. **Save → slot 2**.
+
+Done when: the gold is spent down the booster sheet and slot 2 is saved.
+:::
