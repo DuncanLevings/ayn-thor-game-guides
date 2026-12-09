@@ -4,6 +4,12 @@
 
 Before researching, read **`docs/research/source-registry.md`**: the shared list of sites that proved useful in earlier sessions (general, by series, Thor compatibility). When you finish, **add any new useful site** to it (what it's good for, caveats, the game and date). Update entries you found unreliable.
 
+## Scope and session budget
+
+Keep full 100% coverage as the goal. Before a research batch, name the coverage items or open questions it will address and set a practical search or time budget. Search broadly during source discovery; later searches target named gaps. If the budget runs out, record the unresolved question, sources checked and the next useful investigation in `state.md`. A budget never turns an unsupported claim into a settled fact or passes a research gate.
+
+Use a cheaper model at low reasoning for bounded extraction and formatting when model selection is available. Use stronger reasoning for conflicting evidence, route decisions and consequential audits. Parallel readers still consume usage: give each a distinct source or question, a bounded brief and a small report. Avoid overlapping assignments.
+
 ## Search strategy: cast a wide net
 
 Game info is published under many names, and a single phrasing misses a lot. For each game (and each major system, boss or post-game goal), search with several variants:
@@ -19,7 +25,7 @@ If a search returns thin results, rephrase before concluding the information doe
 ## Completeness: nothing missed
 
 - **Two complete sources minimum** for the story and post-game structure: two full walkthroughs (different authors, ideally one for the target version) read map by map and cross-checked into `stages.md`. A summary, a table of contents or a partly read page doesn't count.
-- **Read whole pages, once.** Capture each source in full into the source library (below). Mark anything taken from a summary as such.
+- **Preserve sources once; track what was read.** Keep full core-source captures privately when tools and permissions allow. A saved page is not a reviewed page: record capture completeness and reviewed sections separately. The two complete walkthroughs still need full map-by-map review; supplementary sources need detailed review of the relevant sections. Mark anything taken from a summary as such.
 - **Per-system sweep.** For each system in `systems.md`, search it by name (`<game> <system> guide`) and read at least one dedicated source, not just the walkthrough's mention of it.
 - **Coverage sweep.** Every achievement and collectible needs a known method from a source, not an inference.
 - **Rates where they exist.** Base a grind's time estimate on a sourced rate (`rates.md`) when there is one; otherwise give a sensible budget and note in `rates.md` that it's a budget. **Never flag a time estimate `verify`** (owner rule, all games): times are rough guides, not facts to confirm.
@@ -31,28 +37,32 @@ Research is the most expensive part of a guide. Most of the waste comes from rea
 
 ### Build it in Stage 2, before any design
 
-1. **Pick the core sources first.** From the search (above) and `docs/research/source-registry.md`, list the sources the whole guide will lean on: two or three complete walkthroughs, the main wiki or database lists (maps, quests, items, classes, skills), the achievement guide, and a dedicated guide for each big system. List them in `research/source-notes/index.md` with an ID and a status (`to capture`, `notes`, `raw`, `blocked`).
-2. **Capture each one in full, once**, by the cheapest route that gives the whole text:
-   - **The owner pastes it** when the site blocks agents, or when relay assistants balk at it (GameFAQs FAQs carry copyright notices that ChatGPT and Codex refuse to reproduce). Create an empty file per page in `raw/`, named `<source-id>-<slug>-p<NN>.md` (`NN` is the site's page number; one file for a single-page guide), each with the page URL on its first line, and give the owner the list once. Raw text is the best record. Don't write a relay request for a whole guide.
-   - **Fetch it** when the site is readable. Fetch tools return a condensed rendering, not the raw text, so ask for every fact (every table row, caption and list entry) and continue until the whole page is covered. Write one notes file per page, `<source-id>-<slug>.md`: a header with URL, title, game version, date, and how much was read (say "extraction" when it was built from a rendering), then one heading per section of the page with every fact as a short line. Note the page's own contradictions.
-   - Capture **in parallel with background subagents** that write the files themselves and report one line per file. Page text never needs to pass through the main session's context. Give them one shared brief file (format, naming, what to do when blocked) instead of repeating it in every prompt.
-3. **Run `npm run raw-map -- games/<platform>/<slug>`** after any paste. It writes `raw-map.md`: every heading in the raw files with its file and line.
-4. **Then write the research files** (`stages.md`, `systems.md`, `missables.md`, …) from the library, citing source IDs.
+1. **Pick the core sources first.** From source discovery and the registry, list the walkthroughs, reference lists, achievement guide and dedicated system guides the pack needs. Keep the source IDs stable.
+2. **Maintain a committed `research/source-manifest.md`.** For each source, record its URL, title/author, version, access date, capture status (`raw`, `extraction`, `partial`, `blocked` or `not captured`), reviewed sections, missing sections, local capture path, and the original research files that use it. Record known shared origins: a wiki and a guide copying the same FAQ are not independent evidence. Include private-library restore instructions or its location without credentials or private access links.
+3. **Preserve each core source once**, using a normal permitted reading or capture tool:
+   - When the owner supplies text, keep it in `source-notes/raw/<source-id>-<slug>-p<NN>.md`, with the page URL on the first line. Give the owner one paste list for blocked whole pages; don't request a whole guide through a relay.
+   - When a tool supports saving a permitted full capture directly to a local file, save it without echoing its text into chat. Keep third-party captures private.
+   - A rendered fetch, excerpt or model extraction is not a guaranteed full capture. Record exactly what it covers; don't claim completeness from a summary. If only extraction is available, preserve detailed relevant facts, conditions, exceptions, contradictions and source locators. Don't generate an exhaustive paraphrase of unrelated sections just to label the page captured.
+   - Full captures preserve source material; original research files preserve the evidence needed by the guide. Neither a capture nor a short summary proves full coverage. Missing material stays visible in the manifest and research gate.
+4. **Use parallel readers selectively.** Assign distinct sources or questions with one shared brief for naming, format, scope and blocked-source handling. Readers write their findings to files and return source IDs, evidence locations and gaps. Avoid relaying whole page text through the main session.
+5. **Run `npm run raw-map -- games/<platform>/<slug>`** after any paste. It writes `raw-map.md`: every heading in the raw files with its file and line.
+6. **Write original research files** (`stages.md`, `systems.md`, `missables.md`, …) from the library. For consequential claims, include a stable claim ID, source IDs and precise headings, page numbers, comment links or timestamps. Preserve quantities, conditions, exceptions and disagreements; link back to detailed evidence instead of repeatedly copying it into phase notes.
 
-A capture is done once. Re-read a page only if the owner says it changed, or to add a section its notes mark as missing.
+Re-fetch a source only for a named missing section, changed version, contradiction, owner correction or freshness requirement. Record the reason and update the manifest. A full capture should not require repeated model-written transcriptions.
 
 ### Work from the library, not the web
 
 - **Look up, don't fetch.** For any fact: grep `raw/` and the notes (use `raw-map.md` to find a section), then read that section in full. A web fetch during phase writing is only for a named gap the library doesn't cover, and its result goes into the library.
 - **Two sources come from the library.** The verification rule (two independent sources) is met by two library sources agreeing. It doesn't need new fetches.
-- **Settled stays settled.** Once a fact is in the research files with its sources, later phases use it without re-checking. Reopen it only when a source contradicts it or the owner reports it wrong.
-- **Record as you go.** Every fact a phase pass settles goes into the research file it belongs to (`stages.md`, `quests.md`, …) and that phase's notes, so the next phase starts with it.
+- **Settled stays settled.** Once a fact is in the research files with its sources and applicable version, later phases use it without re-checking. Reopen it for contradictory evidence, an owner correction, a relevant patch/mod change, or a freshness requirement for changing runtime or compatibility guidance.
+- **Record as you go.** Put each settled fact in the research file it belongs to (`stages.md`, `quests.md`, …). Phase notes link to its claim ID or section and record phase-specific decisions and gaps; don't duplicate the full evidence.
 - **Batch the gaps.** Collect every gap a phase (or several) leaves into one relay request, or one paste list, instead of one at a time.
-- **Keep the main context small.** Delegate wide reading (an audit, a long section) to a subagent with a brief file. It returns findings with file:line evidence, not page text. Check each finding at the cited line before acting on it.
+- **Keep the main context small.** Read `state.md` and the source manifest first, search local files, then open relevant sections. Use a bounded subagent for wide reading only when it helps. It returns findings with file:line evidence, not page text. Check consequential findings at the cited evidence before acting; a relay summary alone is not independent verification.
+- **Checkpoint each batch.** Update affected files incrementally and refresh `state.md` with progress, unresolved claim IDs and next steps. Report changes and gaps in chat instead of reproducing saved notes.
 
 ### Notes are research input only
 
-Never copy from `source-notes/` (notes or raw text) into committed files. Paraphrase into the research files and content as usual, and cite the source in `sources.md`. The library stays on the machine that built it; a fresh checkout starts with none, so `index.md` says where each source came from.
+Never copy third-party wording from `source-notes/` into committed files. Write original research summaries and guide content, and cite sources in `sources.md`. Raw captures and extracted third-party text stay git-ignored. The source manifest, session state and original research summaries are committed so a fresh checkout can resume without rediscovering sources. Store the private library in an owner-managed backup or document how to restore it in the manifest. If it is unavailable, record that limit and use existing original evidence summaries; re-fetch only what the current task needs.
 
 ## Blocked sources (flag, never work around)
 
@@ -106,18 +116,18 @@ For every game (and every mod the owner chose):
 
 ## Verification
 
-- A fact that changes what the player does (requirements, missable deadlines, unlock conditions, stat targets) needs **two independent sources**, or one official source.
+- A fact that changes what the player does (requirements, missable deadlines, unlock conditions, stat targets) needs **two independent sources**, or one official source. Different URLs or authors aren't enough if they repeat the same underlying source. Record shared origins and version limits in the manifest.
 - If sources conflict, or you only have one weak source: write the most likely version, add `verify="<what's uncertain>"` to the step, and note the conflict in `sources.md`. First work through "Settle it before flagging it" below.
 
 ### Settle it before flagging it
 
-`verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. **Time-based unknowns never qualify** (how long a grind, search or clear takes, drop or spawn luck, rates per session): leave the estimate as a budget and don't flag it or list it in `to-confirm.md`. **Neither does readiness** (owner rule, all games): "untested with your party, settings or mod" is true of every fight, so don't flag it. Give a readiness target and a fallback (lower the difficulty, defer, get stronger) in the step instead. Flag only a factual question about the fight itself, such as a mod changing its rules. Before adding one, try every route that applies:
+`verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. **Time-based unknowns never qualify** (how long a grind, search or clear takes, drop or spawn luck, rates per session): leave the estimate as a budget and don't flag it or list it in `to-confirm.md`. **Neither does readiness** (owner rule, all games): "untested with your party, settings or mod" is true of every fight, so don't flag it. Give a readiness target and a fallback (lower the difficulty, defer, get stronger) in the step instead. Flag only a factual question about the fight itself, such as a mod changing its rules. Before adding one, investigate the relevant routes below within the batch's stated budget. Prioritize missables, irreversible choices and route-blocking facts. Record untried routes and a proposed follow-up when the budget is exhausted; don't imply every route was checked:
 1. **The library, then more sources.** Grep the source library first. Then search further: other sites, other-version sources (marked as such), videos and their transcripts.
 2. **The game's own files.** Data tables, string lists, menus and config keys in the game's data or executable often settle names, menu order, costs and unlock text. Decode them if needed, and keep the decoded files out of the repo. Write original text; never copy data wholesale into a pack.
 3. **Mod files.** Each chosen mod's readme, changelog, configs and data tables.
 4. **Runtime or tool sources.** The emulator's or Windows layer's docs, source code, issues and pull requests.
 
-Record what you tried in the phase notes. Flag `verify` only when nothing settles the fact. Then:
+Record what you tried in the phase notes. Flag `verify` when the investigation leaves the fact unresolved, with its limits stated. An open consequential gap still follows the research gate rules. Then:
 - End the `verify` text with **"To be confirmed while playing"**, after saying what's uncertain and what was tried.
 - Add the item to the pack's `research/to-confirm.md`: step ID, the open question, what was tried, and which sources were blocked. The owner may give this list to another agent (such as Codex) to settle before playing. When an item is settled (by that agent, a relay or the owner), update the step, remove `verify`, and move the item to the file's Resolved section with its source.
 - This applies to blocked sources too: write the relay request (Blocked sources above), flag the step, and list it in `to-confirm.md`.
@@ -139,7 +149,7 @@ Record what you tried in the phase notes. Flag `verify` only when nothing settle
 - Innocent cap value: S1 says X, S3 says Y. Used X; step 07-…-innocents flagged verify.
 ```
 
-Steps don't cite inline, because it clutters a tiny screen. `sources.md` is the audit trail.
+Steps don't cite inline, because it clutters a tiny screen. `sources.md` lists references; original research files carry claim-level evidence locations. Link consequential claims to step IDs or phase IDs so an audit can trace a recommendation without rereading an entire guide.
 
 ## Copyright & originality
 

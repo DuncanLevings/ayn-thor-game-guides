@@ -73,12 +73,16 @@ Game slug: lowercase kebab-case of the exact edition, e.g. `games/pc/disgaea-5-c
 | Add a theme family | `ui-guidelines.md` → Themes |
 | Build or change the app or scripts | `code-standards.md`, `app-architecture.md`, `ui-guidelines.md`, `content-schema.md` |
 
+## Resuming research
+
+Read the pack's `research/state.md` and `research/source-manifest.md` first, then only the research files relevant to the current task. For existing packs without these files, create them from existing notes and source records without repeating research. Search local evidence before browsing. Update affected files incrementally; keep the chat report to changes, gaps and next steps.
+
 ## Hard rules
 
 1. **Step IDs are permanent.** Progress is keyed on them. Never rename or reuse a published ID; deprecate instead.
 2. **Content packs contain data only.** No JS/TS/HTML in `games/`. If a game needs a feature, add it to the app generically.
 3. **Never copy text or images** from FAQs, wikis, transcripts or guides. Research, then write original instructions. Record sources.
-4. **Never invent facts.** If you're uncertain, first try to settle it: more sources, the game's own files, mod files. Only then mark the step `verify`, say what is uncertain and what you tried, end with "To be confirmed while playing", and list it in `research/to-confirm.md`. **Time estimates and readiness are never `verify`**: times are budgets, and whether the player's party or build is strong enough for a fight under their settings is what the step's fallback is for. See `research-and-sourcing.md` → Settle it before flagging it.
+4. **Never invent facts.** If you're uncertain, investigate relevant sources within a stated research budget: existing evidence, more sources, the game's own files, mod files. If it remains unresolved, mark the step `verify`, say what is uncertain, what you tried and what remains unchecked, end with "To be confirmed while playing", and list it in `research/to-confirm.md`. **Time estimates and readiness are never `verify`**: times are budgets, and whether the player's party or build is strong enough for a fight under their settings is what the step's fallback is for. See `research-and-sourcing.md` → Settle it before flagging it.
 5. **Every optional grind needs** what it grants, a concrete done condition, and what happens if it's skipped.
 6. **100% coverage is checked, not assumed**: every achievement/collectible maps to a step or is excluded with a reason, for each supported mod setup.
 7. **Bottom-screen first**: no horizontal scrolling, no wide tables, ever. Design baseline is the measured bottom-screen viewport, 538×468 CSS px (DPR 2.30625), and it must still work at 538×412 (browser tab).
@@ -87,6 +91,6 @@ Game slug: lowercase kebab-case of the exact edition, e.g. `games/pc/disgaea-5-c
 10. Run the validator (`npm run validate`) before declaring content done.
 11. **Code is professional-grade but simple**: maintainable, reusable, readable, fast on the device. No over-engineering for unlikely edge cases. See `code-standards.md`.
 12. **Never recommend emulator save states, load states or rewind**, not even as an option or fallback. Retries are a soft reset plus loading an in-game save. See `guide-authoring.md` → Save discipline.
-13. **Research before design, and before every phase.** No route design until the research gate in `guide-authoring.md` passes; each phase gets its own research pass before it's written. Nothing in the 100% scope may be left to inference. Capture each source in full **once** into the pack's source library and work from it; don't re-fetch or re-check settled facts (`research-and-sourcing.md` → The source library).
+13. **Research before design, and before every phase.** No route design until the research gate in `guide-authoring.md` passes; each phase gets its own research pass before it's written. Nothing in the 100% scope may be left to inference. Preserve core sources **once** in the pack's private source library, record coverage and evidence locations in a committed source manifest, and work from existing evidence; don't re-fetch or re-check settled facts (`research-and-sourcing.md` → The source library).
 14. **Blocked sources are flagged, never worked around.** Write a relay request (a ready-made ChatGPT prompt, `docs/research/relay-request-template.md`) and flag it to the owner. See `research-and-sourcing.md` → Blocked sources.
 15. **Never name a mod where it shows without that mod.** Mod-specific text goes in a `:::variant{when="mod:x"}`, a mod-only step/phase/topic, or `verifyWhen`. The validator enforces mod names and `aliases`. See `content-schema.md` → Rules.

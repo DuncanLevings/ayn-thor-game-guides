@@ -67,9 +67,9 @@ Don't proceed until the answers are in `intake.md`.
 
 ## Stage 2 — Research & system map ⛔ research gate
 
-Research is the foundation. A route or step built on thin research gets rewritten later, and a step ID is permanent once published. So **no design work (Stage 3) starts until the research gate below passes.** The interview comes first only because it decides the scope (mods, difficulty, what counts as 100%). Everything inside that scope is researched completely here.
+Research is the foundation. A route or step built on thin research gets rewritten later, and a step ID is permanent once published. So **no design work (Stage 3) starts until the research gate below passes.** The interview comes first only because it decides the scope (mods, difficulty, what counts as 100%). Map the whole scope and establish the evidence required by the research gate here. Full coverage is checked against coverage items and reviewed source sections; a large capture alone doesn't establish it.
 
-Follow `research-and-sourcing.md`. **Build the source library first** (`research-and-sourcing.md` → The source library): pick the core sources, capture each in full once (owner paste list for blocked or copyright-noticed sites, parallel subagents for readable ones), run `npm run raw-map`, and only then write the research files below from it. Start from `docs/research/source-registry.md`, and add any new useful sites to it when done. When a source blocks you, follow its **Blocked sources** rule: flag it to the owner and log it in `research/relay/requests.md`; never work around the block. Produce, in `research/` (not shipped):
+Follow `research-and-sourcing.md`. **Build the source library and manifest first** (`research-and-sourcing.md` → The source library): pick core sources, preserve permitted captures privately, track reviewed and missing sections, run `npm run raw-map` after pastes, and write original evidence summaries. Use bounded, distinct parallel assignments where useful; full captures don't need model-written transcriptions. Start from `docs/research/source-registry.md`, and add any new useful sites to it when done. When a source blocks you, follow its **Blocked sources** rule: flag it to the owner and log it in `research/relay/requests.md`; never work around the block. Produce, in `research/` (not shipped):
 
 - `thor-compat.md`: how the game (and each chosen mod) runs on the Ayn Thor, or failing that on same-chip handhelds. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. For emulated games it also covers the **save lockdown** (exact settings to unbind/hide save states and rewind), a hotkey layout that avoids the reset combos, the game's soft-reset combo, and the clean-exit path. This feeds `game.json` `thor` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
 - `systems.md`: every system that matters for 100% and for playing well: how it unlocks and when it becomes efficient. This becomes the **handbook outline**.
@@ -78,8 +78,10 @@ Follow `research-and-sourcing.md`. **Build the source library first** (`research
 - `endgame.md`: what "strongest possible state" concretely means (stat caps, gear targets, key unlocks) and the known efficient routes to it.
 - `mods.md`: for each chosen mod, what it adds, removes or changes relative to vanilla, mapped to the systems and phases it affects.
 - `stages.md`: every story and optional map in order (chapter/episode, map name, enemy levels, what it unlocks, who joins, bosses, chests and one-off events), from **at least two complete walkthroughs** cross-checked. This is what makes "nothing missed" checkable.
-- `rates.md`: every grind the route will use, with its setup, a sourced rate (levels, currency or drops per run/hour) and the time to its done condition. Phase time estimates are computed from this file, never guessed.
-- `source-notes/`: the source library: `index.md` (every core source, its ID and status), one notes file per fetched page, `raw/` for owner-pasted pages and `raw-map.md`. Git-ignored.
+- `rates.md`: every grind the route will use, its setup and done condition, and a sourced rate when available. Otherwise record an explicitly labelled planning budget and its assumptions. Derive phase estimates from this file and preserve the distinction between measured rates and budgets.
+- `source-manifest.md`: committed source IDs, metadata, capture/review status, precise evidence locations and private-library restore instructions.
+- `state.md`: a short committed handoff: scope/version, current stage, completed work, open claim IDs, relevant files and next bounded tasks. Link to evidence rather than repeating it.
+- `source-notes/`: the private source library: captures, detailed extraction notes, `raw/` for owner-pasted pages and `raw-map.md`. Git-ignored; the committed manifest is its portable index.
 - `relay/`: a relay request for every source that blocked you, and the responses (see `research-and-sourcing.md` → Blocked sources and `docs/research/relay-request-template.md`).
 - Fill `coverage.json` with the **full** achievement list for the platform and the collectible lists (including whatever the owner put in the 100% scope, such as encyclopedias). Steps can be empty for now.
 
@@ -87,13 +89,13 @@ Follow `research-and-sourcing.md`. **Build the source library first** (`research
 
 Write `research/gate.md` with this checklist, each item ticked or listed as an open gap with the reason. Present it to the owner, with the open relay requests, and get approval before Stage 3. An open gap is acceptable only if the owner accepts it.
 
-- [ ] Every core source is captured in full in the source library (notes or raw text), or blocked and on the owner's paste list
+- [ ] Every core source is listed in the committed manifest with capture status, reviewed sections and missing material; the required walkthroughs are fully reviewed, and remaining coverage gaps are explicit
 - [ ] Every story chapter and map is in `stages.md` with enemy levels and unlocks, from two sources that agree (or the conflict is noted)
 - [ ] Every system in the 100% scope is in `systems.md` with its unlock point, caps and efficient use
 - [ ] Every recruitable character and unlockable class/job has a known condition and timing
 - [ ] Every coverage item (achievements, collectibles, records) has a known method and the phase it fits in
 - [ ] Every missable has a deadline from a reliable source (or is flagged `verify` with what's uncertain)
-- [ ] Every grind the route needs is in `rates.md` with a sourced rate and time
+- [ ] Every grind the route needs is in `rates.md` with a sourced rate and derived time, or an explicitly labelled planning budget and assumptions
 - [ ] Post-game is mapped to its end: every unlock chain, every superboss, the strongest-state targets
 - [ ] Each chosen mod's changes come from its own changelog or files, mapped to systems and phases
 - [ ] Every fastest method is classified against the exploit policy (bug/exploit vs intended system); only genuinely unclear cases (e.g. a possible bug) go to the owner
@@ -132,14 +134,14 @@ Get explicit approval. Adjust and re-present if asked.
 
 1. Write the handbook topics that early phases need first (`01-basics` at least), then the rest alongside the phases that introduce them.
 2. **Before writing each phase, do a phase research pass**, and note it in `research/phase-notes/<phase-id>.md`:
-   - Work from the source library, not the web (`research-and-sourcing.md` → Work from the library): start with `stages.md` and the earlier phase notes, then grep `raw/` and the notes for the phase's maps and read those sections in full in at least two complete sources, looking for anything the stub doesn't cover: chests, quests that open or close, one-off events, recruits, unlocks, achievements and records that can be earned here.
-   - For every planned step, confirm the facts the self-sufficiency rule needs (`writing-style.md`): exact location or menu path, names, numbers, costs, done condition. Two sources for anything that changes what the player does (`research-and-sourcing.md` → Verification).
+   - Work from the source library, not the web (`research-and-sourcing.md` → Work from the library): start with `state.md`, the source manifest, `stages.md` and relevant earlier phase notes. Audit the stub against existing claim evidence for chests, quests that open or close, one-off events, recruits, unlocks, achievements and records. Reuse the Stage 2 cross-checks; search `raw/` and notes and read source sections only for named missing or conflicting evidence.
+   - For every planned step, check that existing evidence covers the facts the self-sufficiency rule needs (`writing-style.md`): exact location or menu path, names, numbers, costs, done condition. Two sources for anything that changes what the player does (`research-and-sourcing.md` → Verification).
    - Check each active mod's changes against the phase.
    - Anything new goes into the phase stub and the research files first. If it changes the route or another phase, tell the owner before writing.
-   - Before marking anything `verify`, try to settle it through more sources, the game's own files, mod files and the runtime's sources (`research-and-sourcing.md` → Settle it before flagging it). Flag only what's left.
+   - Before marking anything `verify`, investigate the relevant evidence routes within the batch's stated budget (`research-and-sourcing.md` → Settle it before flagging it). Record what was checked, what remains untried and the next useful follow-up. Keep consequential gaps visible at the research gate.
    - Facts already settled in the research files aren't re-checked. Gaps the library can't fill are batched into one relay request or paste list for the phase (or several phases), flagged to the owner; write the phase once they're resolved, or mark the affected steps `verify` and say so.
    - Every remaining `verify` ends "To be confirmed while playing" and goes into `research/to-confirm.md`, so the owner can hand the list to another agent to settle.
-3. Write phases in order, **one or a few per session**. Update `writtenThrough` and set `status: "in-progress"`.
+3. Write phases in order, **one or a few per session**. Update `writtenThrough`, set `status: "in-progress"`, and refresh `research/state.md`. Phase notes link to existing claim evidence and record new decisions or gaps; don't repeat the full research.
 4. Follow `writing-style.md` and `content-schema.md` exactly.
 5. Fill the `coverage.json` step mappings as you go.
 6. Add database entries only when something links to them.
@@ -159,7 +161,7 @@ Before setting `status: "complete"`:
 - [ ] Every missable has `missable=` and sits before its deadline
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
-- [ ] Every `verify` flag was researched first (game files, mod files and sources tried) and is listed in `research/to-confirm.md`; none is about time or readiness alone
+- [ ] Every `verify` flag records the investigation and its limits, is listed in `research/to-confirm.md`, and follows the research gate rules; none is about time or readiness alone
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content
 - [ ] No text recommends save states, load states or rewind; every retry says how to soft reset and which save to load; emulated games have the lockdown and clean-exit steps in `00-setup`
