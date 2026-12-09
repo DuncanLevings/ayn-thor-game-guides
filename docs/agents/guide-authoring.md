@@ -36,7 +36,7 @@ Steps and handbook text say exactly this: "soft reset (combo) and load the save 
 
 **Clean exits.** Android emulators (RetroArch especially, possibly others) may not flush buffered SRAM writes if the app is swiped away from Recents, so the save can be lost. Assume the owner always quits via the emulator's Close Content / Quit, and tell them to in `00-setup`.
 
-**Hotkeys must not collide with the reset combos.** No emulator hotkey or menu-toggle combo may use Start + Select, L + R + Start + Select, or any other soft-reset combo above (or the current game's own reset combo). Research a combo or dedicated button that's free for that emulator on the Thor.
+**Hotkeys must not collide with the reset combos.** No emulator hotkey or menu-toggle combo may use Start + Select, L + R + Start + Select, or any other soft-reset combo above (or the current game's own reset combo). Research a combo or dedicated button that's free for that emulator on the Odin 3 Portal.
 
 **`00-setup` for every emulated game** includes a lockdown step: unbind every save-state, load-state, slot and rewind hotkey; turn rewind and auto save/load state off; hide those entries from the emulator's menus where it allows (e.g. menu-visibility settings). It also includes a step to learn the game's reset method and the clean-exit routine. Research the exact settings for that emulator; don't guess menu paths.
 
@@ -53,8 +53,8 @@ Steps and handbook text say exactly this: "soft reset (combo) and load the save 
 Ask the owner (batch the questions, offer defaults) and record answers in `intake.md`:
 
 - **Exact version/edition**, DLC owned, patches, region/language.
-- **Mods**: does the game have a mod scene? List the notable mods with a one-line summary each and their known Thor compatibility, then ask which the owner plans to use. The guide supports *those* (the owner toggles them in the app); don't research every mod in existence.
-- **How it runs on the Thor**: don't ask the owner to know this. Research it in Stage 2 and present the findings. Ask only whether they've already tested it.
+- **Mods**: does the game have a mod scene? List the notable mods with a one-line summary each and their known device compatibility, then ask which the owner plans to use. The guide supports *those* (the owner toggles them in the app); don't research every mod in existence.
+- **How it runs on the Odin 3 Portal**: don't ask the owner to know this. Research it in Stage 2 and present the findings. Ask only whether they've already tested it.
 - **Difficulty**: confirm max. If the game has no difficulty menu, propose what "max" means (in-game levers, self-imposed rules) based on research.
 - **Permadeath** (if the game has it): confirm the zero-loss policy.
 - **Save discipline grey areas** (see Save discipline): game-native undo/rewind mechanics, and for native PC games, save-file restores.
@@ -71,7 +71,7 @@ Research is the foundation. A route or step built on thin research gets rewritte
 
 Follow `research-and-sourcing.md`. **Build the source library and manifest first** (`research-and-sourcing.md` → The source library): pick core sources, preserve permitted captures privately, track reviewed and missing sections, run `npm run raw-map` after pastes, and write original evidence summaries. Use bounded, distinct parallel assignments where useful; full captures don't need model-written transcriptions. Start from `docs/research/source-registry.md`, and add any new useful sites to it when done. When a source blocks you, follow its **Blocked sources** rule: flag it to the owner and log it in `research/relay/requests.md`; never work around the block. Produce, in `research/` (not shipped):
 
-- `thor-compat.md`: how the game (and each chosen mod) runs on the Ayn Thor, or failing that on same-chip handhelds. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. For emulated games it also covers the **save lockdown** (exact settings to unbind/hide save states and rewind), a hotkey layout that avoids the reset combos, the game's soft-reset combo, and the clean-exit path. This feeds `game.json` `thor` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
+- `device-compat.md`: how the game (and each chosen mod) runs on the Odin 3 Portal, or failing that on same-chip handhelds, including whether it survives switching to the guide and back. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. For emulated games it also covers the **save lockdown** (exact settings to unbind/hide save states and rewind), a hotkey layout that avoids the reset combos, the game's soft-reset combo, and the clean-exit path. This feeds `game.json` `device` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
 - `systems.md`: every system that matters for 100% and for playing well: how it unlocks and when it becomes efficient. This becomes the **handbook outline**.
 - `difficulty.md`: what max difficulty means here and how it shifts the route (higher level targets, mandatory prep, harder bosses).
 - `missables.md`: everything permanently missable and its deadline. For permadeath games, also every character whose death locks content.
@@ -99,7 +99,7 @@ Write `research/gate.md` with this checklist, each item ticked or listed as an o
 - [ ] Post-game is mapped to its end: every unlock chain, every superboss, the strongest-state targets
 - [ ] Each chosen mod's changes come from its own changelog or files, mapped to systems and phases
 - [ ] Every fastest method is classified against the exploit policy (bug/exploit vs intended system); only genuinely unclear cases (e.g. a possible bug) go to the owner
-- [ ] Thor compatibility research is done (or the lack of reports is stated) and `00-setup` is planned
+- [ ] Device compatibility research is done (or the lack of reports is stated) and `00-setup` is planned
 - [ ] Every relay request is answered and folded in, or the owner has accepted the gap
 - [ ] New useful sites are in `docs/research/source-registry.md`, including which ones block agents
 
@@ -115,7 +115,7 @@ Present to the owner:
 - Where the big grinds sit and which are optional
 - Where missables (and, for permadeath games, high-risk maps) are handled
 - How the chosen mods change the route
-- Thor compatibility findings and the planned `00-setup`
+- Device compatibility findings and the planned `00-setup`
 - Any coverage items you intend to exclude, and why
 
 Get explicit approval. Adjust and re-present if asked.
@@ -165,11 +165,11 @@ Before setting `status: "complete"`:
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content
 - [ ] No text recommends save states, load states or rewind; every retry says how to soft reset and which save to load; emulated games have the lockdown and clean-exit steps in `00-setup`
-- [ ] Previewed at every Thor preset in the app's preview mode; nothing scrolls horizontally
+- [ ] Previewed at every `odin*` preset in the app's preview mode; nothing scrolls horizontally
 
 ## Extending or correcting a guide later
 
 - Owner feedback from play ("step X was wrong") → fix the text, remove `verify` if now confirmed, keep the ID.
 - Another agent settles items in `research/to-confirm.md` → check its sources, update the steps, remove `verify`, and move the items to Resolved.
-- Owner confirms Thor performance → update `thor.compat` and `thor.verified`, then adjust `00-setup`.
+- Owner confirms performance on the device → update `device.compat` and `device.verified`, then adjust `00-setup`.
 - New DLC/patch/mod → append phases or add steps with new IDs. Never renumber existing IDs.

@@ -75,7 +75,7 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
                   <span>
                     <span class="ll-title">{mod.name}{mod.version && <span class="muted"> v{mod.version}</span>}</span>
                     {mod.summary && <span class="ll-sub">{mod.summary}</span>}
-                    <span class="ll-sub">Thor: {COMPAT_LABEL[mod.thorCompat ?? 'unknown']}{mod.achievements ? ` · Achievements: ${mod.achievements}` : ''}</span>
+                    <span class="ll-sub">Odin 3 Portal: {COMPAT_LABEL[mod.deviceCompat ?? 'unknown']}{mod.achievements ? ` · Achievements: ${mod.achievements}` : ''}</span>
                   </span>
                 </label>
               </li>
@@ -106,7 +106,7 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
         <dl class="fields">
           <div class="field"><dt>Edition</dt><dd>{m.edition}</dd></div>
           {m.difficulty?.setting && <div class="field"><dt>Difficulty</dt><dd>{m.difficulty.setting}</dd></div>}
-          {m.thor && <div class="field"><dt>On Thor</dt><dd>{COMPAT_LABEL[m.thor.compat ?? 'unknown']}{m.thor.runsVia ? ` · ${m.thor.runsVia}` : ''}{m.thor.verified ? '' : ' (unverified)'}</dd></div>}
+          {m.device && <div class="field"><dt>On Odin 3 Portal</dt><dd>{COMPAT_LABEL[m.device.compat ?? 'unknown']}{m.device.runsVia ? ` · ${m.device.runsVia}` : ''}{m.device.verified ? '' : ' (unverified)'}</dd></div>}
           {m.permadeath?.enabled && <div class="field"><dt>Permadeath</dt><dd>Policy: {m.permadeath.policy ?? 'zero-loss'}{m.permadeath.rewind ? ` · Rewind: ${m.permadeath.rewind}` : ''}</dd></div>}
           <div class="field"><dt>Status</dt><dd>{m.status}{m.writtenThrough ? ` · written through ${m.phases.find((p) => p.id === m.writtenThrough)?.spoilerTitle}` : ''}</dd></div>
         </dl>

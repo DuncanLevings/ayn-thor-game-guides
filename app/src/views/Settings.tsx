@@ -46,7 +46,7 @@ export function SettingsView() {
         <DeviceInfo />
 
         <h2 class="section-title">Tools</h2>
-        <a class="btn" href="?preview=thor">Thor preview mode (desktop)</a>
+        <a class="btn" href="?preview=odin">Device preview mode (desktop)</a>
         <p class="muted small">Build {new Date(__BUILD_TIME__).toLocaleString()}</p>
       </main>
     </div>
@@ -78,7 +78,7 @@ function DeviceInfo() {
       <div class="field"><dt>Viewport</dt><dd>{info.w} × {info.h} CSS px</dd></div>
       <div class="field"><dt>Pixel ratio</dt><dd>{info.dpr} ({Math.round(info.w * info.dpr)} × {Math.round(info.h * info.dpr)} px)</dd></div>
       <div class="field"><dt>Display mode</dt><dd>{info.mode}</dd></div>
-      <div class="field"><dt>Expected (Thor)</dt><dd>538 × 468 @ 2.30625, fullscreen</dd></div>
+      <div class="field"><dt>Expected (Odin 3 Portal)</dt><dd>Not measured yet. Provisional: 833 × 468 @ 2.30625, fullscreen</dd></div>
     </dl>
   );
 }

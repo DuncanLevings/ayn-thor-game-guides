@@ -18,10 +18,13 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **Nexus Mods** — https://www.nexusmods.com — mod pages, changelogs and compatibility notes — WebFetch gets 403
 - **YouTube transcripts** — https://www.youtube-transcript.io — fallback for reading video transcripts
 
-## Ayn Thor / Android handheld compatibility
+## Android handheld compatibility (Odin 3 Portal; Ayn Thor deprecated)
+
+- **Odin 3 Portal Android density search (2026-12-08)** — https://handheldsarena.com/devices/ayn-technologies/odin-3-portal/ lists physical panel density (314.7 PPI), not Android logical density. Searches for the exact model with `densityDpi`, `ro.sf.lcd_density`, `wm density`, `Physical density`, DPI and smallest width found no confirmed stock Android density value. https://www.joeysretrohandhelds.com/guides/ayn-odin-3-portal-setup-guide/ did not expose a density value in readable text either. Gap remains: obtain stock-device `adb shell wm density` output, recording firmware and any override. Android's command implementation prints initial density and an override if present: https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/services/core/java/com/android/server/wm/WindowManagerShellCommand.java . Do not substitute panel PPI or another Odin model's density.
 
 - **Retro Game Corps dual-screen guide** — https://retrogamecorps.com/2025/10/27/dual-screen-android-handheld-guide/ — emulator setup for dual screens on the Thor
-- **foldcade Thor hardware checklist** — https://github.com/predmore/foldcade/issues/43 — measured display data (adb) for the Thor
+- **Odin 3 Portal launch specs** — https://notebookcheck.net/Ayn-launches-7-inch-gaming-handheld-with-a-120Hz-OLED-display-and-9000mAh-battery-for-399.1430125.0.html — 7" 1920×1080 120 Hz OLED; no Android density reported anywhere yet (last used: device switch, 2026-12)
+- **foldcade Thor hardware checklist** — https://github.com/predmore/foldcade/issues/43 — measured display data (adb) for the Thor (deprecated target)
 - **r/SBCGaming, r/EmulationOnAndroid, r/AYN** — https://www.reddit.com/r/SBCGaming — performance reports, settings — anecdotal; prefer multiple reports
 
 ## By series

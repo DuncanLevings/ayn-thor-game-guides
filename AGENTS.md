@@ -4,9 +4,8 @@ Read this first. It is the entry point for any AI agent (Codex, Claude Code, etc
 
 ## What this project is
 
-A personal, offline-first **game guide web app** for the **Ayn Thor Max** (dual-screen Android handheld).
-The game runs on the top screen; the guide runs on the **bottom screen** (3.92" AMOLED, 1240×1080 at 369 dpi ≈ 538×468 CSS px, touch only).
-For single-screen games the guide simply stays on the bottom screen permanently.
+A personal, offline-first **game guide web app** for the **AYN Odin 3 Portal** (Max, 16 GB / 1 TB): a single-screen Android handheld with a 7" 1920×1080 OLED touchscreen, held in landscape.
+The game and the guide share that one screen. The player **switches between them** with Android's recent-apps switch, so the guide is opened many times per session for a few seconds at a time. It must reopen exactly where it was and show the current step at a glance. The CSS viewport is provisional until measured on the device (`ui-guidelines.md` → Target device).
 
 The guides are **not** generic wikis. Each game has:
 
@@ -48,9 +47,9 @@ docs/agents/               ← rules for agents (read the one matching your task
   guide-authoring.md       ← workflow for creating/extending a game guide
   content-schema.md        ← THE content format (manifest, mods, handbook, phases, steps, databases, media)
   writing-style.md         ← how to write steps, handbook topics, boss strategies
-  research-and-sourcing.md ← research, Thor compatibility, transcripts, verification, copyright
+  research-and-sourcing.md ← research, device compatibility, transcripts, verification, copyright
   app-architecture.md      ← shared app spec (stack, storage, routing, caching, build)
-  ui-guidelines.md         ← bottom-screen UI, gestures, in-app help, themes
+  ui-guidelines.md         ← handheld UI, app switching, gestures, in-app help, themes
   code-standards.md        ← code quality rules for app/ and scripts/
 docs/research/
   source-registry.md       ← useful research sites; read before researching, add to it after
@@ -85,7 +84,7 @@ Read the pack's `research/state.md` and `research/source-manifest.md` first, the
 4. **Never invent facts.** If you're uncertain, investigate relevant sources within a stated research budget: existing evidence, more sources, the game's own files, mod files. If it remains unresolved, mark the step `verify`, say what is uncertain, what you tried and what remains unchecked, end with "To be confirmed while playing", and list it in `research/to-confirm.md`. **Time estimates and readiness are never `verify`**: times are budgets, and whether the player's party or build is strong enough for a fight under their settings is what the step's fallback is for. See `research-and-sourcing.md` → Settle it before flagging it.
 5. **Every optional grind needs** what it grants, a concrete done condition, and what happens if it's skipped.
 6. **100% coverage is checked, not assumed**: every achievement/collectible maps to a step or is excluded with a reason, for each supported mod setup.
-7. **Bottom-screen first**: no horizontal scrolling, no wide tables, ever. Design baseline is the measured bottom-screen viewport, 538×468 CSS px (DPR 2.30625), and it must still work at 538×412 (browser tab).
+7. **Handheld screen first**: no horizontal scrolling, ever. The screen is wide and short (landscape 16:9), so vertical space is what's scarce. Baseline and floor presets are in `ui-guidelines.md` → Target device; everything must work at the floor preset with the largest font.
 8. **Ask the owner** at the checkpoints in `guide-authoring.md` (intake, research gate, route skeleton).
 9. **Any change to app interactions or badges updates the in-app help** (`app/src/help/`) in the same change.
 10. Run the validator (`npm run validate`) before declaring content done.

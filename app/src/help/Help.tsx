@@ -93,8 +93,10 @@ export function HelpView() {
         </section>
 
         <section>
-          <h2>Getting it on the Thor's bottom screen</h2>
-          <p>Open the site in Chrome, then use <strong>⋮ → Add to Home screen / Install app</strong> so it runs full screen without the address bar. Then use your display-switcher app to put it on the bottom screen. <strong>Settings → Device info</strong> shows the screen size the app sees.</p>
+          <h2>Using it alongside a game</h2>
+          <p>Open the site in Chrome, then use <strong>⋮ → Add to Home screen / Install app</strong> so it runs full screen without the address bar.</p>
+          <p>While playing, switch to the guide with Android's <strong>recent apps</strong>, then switch back to the game. The guide stays exactly where you left it, and everything you mark is saved the moment you leave. If Android closes it in the background, tap <strong>Continue</strong> on the library to return to the last page you had open. <strong>Next</strong> always jumps to your current step.</p>
+          <p><strong>Settings → Device info</strong> shows the screen size the app sees.</p>
         </section>
       </main>
     </div>

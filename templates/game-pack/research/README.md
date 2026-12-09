@@ -5,7 +5,7 @@ Start each session with state.md and source-manifest.md, then search relevant ex
 Committed:
 - state.md: brief scope/version, progress, open questions and next bounded tasks.
 - source-manifest.md: source IDs, metadata, capture/review status, missing sections and private-library restore instructions.
-- Original research: thor-compat.md, systems.md, difficulty.md, missables.md, endgame.md, mods.md, stages.md, rates.md, gate.md.
+- Original research: device-compat.md, systems.md, difficulty.md, missables.md, endgame.md, mods.md, stages.md, rates.md, gate.md.
 - phase-notes/<phase-id>.md: coverage audit, decisions and gaps, linking to existing claim evidence.
 - relay/requests.md and R##-<topic>.prompt.md: targeted questions and request tracking.
 

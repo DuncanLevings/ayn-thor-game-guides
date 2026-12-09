@@ -1,4 +1,4 @@
-/* Thor Game Guides — single stylesheet.
+/* Game Guides — single stylesheet.
    Themable tokens (set by lib/theme.ts): --accent --accent-alt --surface --surface-alt --heading-font --radius.
    Status colours are global and NOT themable (docs/agents/ui-guidelines.md). */
 
@@ -25,6 +25,7 @@
   --tap: 48px;
   --bar-h: 52px;
   --nav-h: 58px;
+  --read-w: 42rem;
 
   color-scheme: dark;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -68,7 +69,8 @@ p, li, dd { overflow-wrap: anywhere; }
 
 /* ---------- layout ---------- */
 .screen { min-height: 100dvh; display: flex; flex-direction: column; }
-.page { flex: 1; padding: 0.75rem 0.875rem calc(var(--nav-h) + 4.5rem); max-width: 100%; }
+/* Reading width cap (~75 characters, scales with the font setting) so prose stays readable on the wide landscape screen. */
+.page { flex: 1; width: 100%; max-width: var(--read-w); margin-inline: auto; padding: 0.75rem 0.875rem calc(var(--nav-h) + 4.5rem); }
 
 .topbar {
   position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 0.25rem;
@@ -354,9 +356,9 @@ a.video.offline .video-meta::after { content: ' · needs internet'; color: var(-
 label.btn { position: relative; }
 
 /* ---------- sheets & overlays ---------- */
-.sheet-backdrop { position: fixed; inset: 0; z-index: 50; display: flex; align-items: flex-end; background: rgb(0 0 0 / 0.65); }
+.sheet-backdrop { position: fixed; inset: 0; z-index: 50; display: flex; align-items: flex-end; justify-content: center; background: rgb(0 0 0 / 0.65); }
 .sheet {
-  width: 100%; max-height: 88dvh; display: flex; flex-direction: column;
+  width: 100%; max-width: var(--read-w); max-height: 88dvh; display: flex; flex-direction: column;
   background: var(--surface); border-top: 1px solid var(--border); border-radius: var(--radius) var(--radius) 0 0;
 }
 .sheet-handle { display: flex; align-items: center; justify-content: center; position: relative; min-height: 2.75rem; touch-action: none; cursor: grab; }
@@ -413,7 +415,6 @@ label.btn { position: relative; }
 .preview { min-height: 100dvh; padding: 0.75rem; }
 .preview-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 1rem; }
 .preview-device { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
-.preview-top { display: grid; place-items: center; border-radius: 10px; background: linear-gradient(135deg, #222, #111); color: #555; font-size: 0.85rem; }
 .preview-device iframe { border: 6px solid #333; border-radius: 10px; background: #000; }
 
 

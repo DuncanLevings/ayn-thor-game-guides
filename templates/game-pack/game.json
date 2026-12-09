@@ -8,7 +8,7 @@
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
-  "thor": {
+  "device": {
     "runsVia": "REPLACE runtime / emulator",
     "compat": "unknown",
     "notes": "",

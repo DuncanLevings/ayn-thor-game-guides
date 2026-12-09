@@ -85,7 +85,7 @@ export function compilePack(dir: string): CompiledPack {
   for (const k of ['id', 'title', 'series', 'platform', 'edition', 'status', 'goal']) if (!g[k]) errors.push(`${P('game.json')}: missing "${k}"`);
   if (g.id && g.id !== slug) errors.push(`${P('game.json')}: id "${g.id}" must equal folder name "${slug}"`);
   if (g.platform && g.platform !== platform) errors.push(`${P('game.json')}: platform "${g.platform}" must equal folder "${platform}"`);
-  if (g.thor?.compat && !COMPAT.includes(g.thor.compat)) errors.push(`${P('game.json')}: thor.compat invalid`);
+  for (const k of ['device', 'thor']) if (g[k]?.compat && !COMPAT.includes(g[k].compat)) errors.push(`${P('game.json')}: ${k}.compat invalid`);
   if (!g.theme?.family) errors.push(`${P('game.json')}: theme.family required`);
   else if (!fs.existsSync(path.join(THEMES_DIR, `${g.theme.family}.json`))) errors.push(`${P('game.json')}: theme family "${g.theme.family}" not found in app/src/themes/families/`);
   else {
@@ -100,7 +100,7 @@ export function compilePack(dir: string): CompiledPack {
     if (!m.id || !ID_RE.test(m.id)) errors.push(`${P('game.json')}: mod id "${m.id}" invalid`);
     if (modIds.has(m.id)) errors.push(`${P('game.json')}: duplicate mod "${m.id}"`);
     modIds.add(m.id);
-    if (m.thorCompat && !COMPAT.includes(m.thorCompat)) errors.push(`${P('game.json')}: mod ${m.id} thorCompat invalid`);
+    for (const k of ['deviceCompat', 'thorCompat']) if (m[k] && !COMPAT.includes(m[k])) errors.push(`${P('game.json')}: mod ${m.id} ${k} invalid`);
   }
   const modMentions = modMentionChecker(mods, errors);
   const allWhens: { when: string; where: string }[] = [];
@@ -411,7 +411,7 @@ export function compilePack(dir: string): CompiledPack {
     schemaVersion: 1,
     id: gameId, title: g.title, series: g.series, platform, edition: g.edition,
     status: g.status, demo: g.demo || undefined, writtenThrough: g.writtenThrough ?? null, goal: g.goal,
-    thor: g.thor, difficulty: g.difficulty, permadeath: g.permadeath,
+    device: g.device, thor: g.thor, difficulty: g.difficulty, permadeath: g.permadeath,
     theme: g.theme ?? { family: 'default' }, mods, glossary: g.glossary ?? {},
     databases: g.databases ?? [], phases, handbook, steps, coverage, media,
     builtAt: new Date().toISOString(),

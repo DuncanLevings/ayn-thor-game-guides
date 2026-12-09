@@ -21,7 +21,7 @@ export default defineConfig({
       manifest: {
         name: 'Thor Game Guides',
         short_name: 'Guides',
-        description: 'Offline step-by-step game guides for the Ayn Thor bottom screen.',
+        description: 'Offline step-by-step game guides for the AYN Odin 3 Portal.',
         display: 'fullscreen',
         display_override: ['fullscreen', 'standalone'],
         orientation: 'any',

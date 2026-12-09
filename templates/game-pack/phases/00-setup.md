@@ -2,7 +2,7 @@
 id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "Get the game running well on the Thor and set options before starting."
+summary: "Get the game running well on the Odin 3 Portal and set options before starting."
 est: 15m
 ---
 

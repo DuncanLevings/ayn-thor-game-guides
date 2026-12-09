@@ -12,7 +12,7 @@ The shared app that renders every content pack. It lives in `app/`. This doc is 
 - Hand-written CSS with custom properties (theme tokens). No CSS framework, no runtime CSS-in-JS.
 - Hosting: **GitHub Pages** via a GitHub Actions workflow on push to `main`. Vite `base` is set to the repo path.
 
-Keep runtime dependencies minimal. Each one must justify its cost in battery and RAM on the Thor.
+Keep runtime dependencies minimal. Each one must justify its cost in battery and RAM on the handheld.
 
 ## Build pipeline
 
@@ -105,7 +105,7 @@ interface GameProgress {
 
 ## Desktop preview mode
 
-`?preview=thor` (or a Settings toggle on desktop) renders the app inside a frame sized to the Thor bottom screen, at the measured CSS size and DPR, with the presets from `ui-guidelines.md`: `thor` 538×468 @ DPR 2.30625 (default), `thor-browser` 538×412, `thor-lineage` 620×540 @ DPR 2. Optionally show a mock top screen (833×468) above it for realism. All UI testing happens here before the device arrives.
+`?preview=odin` (or a Settings link on desktop) renders the app inside a frame sized to the target screen, with the presets from `ui-guidelines.md`: `odin` 833×468 (default, provisional), `odin-dense` 731×411, `odin-browser` 731×355 (floor). The deprecated `thor`, `thor-browser` and `thor-lineage` presets stay available, labelled deprecated. All UI testing happens here before the device arrives; replace the provisional sizes once measured.
 
 ## Non-goals
 

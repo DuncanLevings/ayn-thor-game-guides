@@ -22,6 +22,8 @@ export interface ModDef {
   changes?: string[];
   conflictsWith?: string[];
   requires?: string[];
+  deviceCompat?: Compat;
+  /** @deprecated Ayn Thor; kept for existing data, not shown. */
   thorCompat?: Compat;
   achievements?: string;
 }
@@ -112,7 +114,9 @@ export interface GameManifest {
   demo?: boolean;
   writtenThrough: string | null;
   goal: string;
-  thor?: { runsVia?: string; compat?: Compat; notes?: string; verified?: boolean };
+  device?: DeviceCompat;
+  /** @deprecated Ayn Thor; kept for existing data, not shown. */
+  thor?: DeviceCompat;
   difficulty?: { setting?: string; notes?: string };
   permadeath?: { enabled: boolean; policy?: string; rewind?: string };
   theme: ThemeRef;
@@ -195,3 +199,6 @@ export interface ThemeFamily {
   ornament?: string; // inline SVG, < 4 KB
   libraryTile?: string; // CSS gradient
 }
+
+/** How a game runs on a handheld: `GameManifest.device` (current target) or the deprecated `thor`. */
+export interface DeviceCompat { runsVia?: string; compat?: Compat; notes?: string; verified?: boolean }

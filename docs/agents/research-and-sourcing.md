@@ -2,7 +2,7 @@
 
 ## Start here: the source registry
 
-Before researching, read **`docs/research/source-registry.md`**: the shared list of sites that proved useful in earlier sessions (general, by series, Thor compatibility). When you finish, **add any new useful site** to it (what it's good for, caveats, the game and date). Update entries you found unreliable.
+Before researching, read **`docs/research/source-registry.md`**: the shared list of sites that proved useful in earlier sessions (general, by series, device compatibility). When you finish, **add any new useful site** to it (what it's good for, caveats, the game and date). Update entries you found unreliable.
 
 ## Scope and session budget
 
@@ -104,14 +104,17 @@ To extract information from a YouTube video, get its transcript:
 
 Transcripts are research input like any other source: paraphrase, never copy.
 
-## Thor compatibility research
+## Device compatibility research
+
+The target is the **AYN Odin 3 Portal** (Qualcomm Dragonwing Q8, reported as Snapdragon 8 Elite class). The Ayn Thor is deprecated as a target; Thor findings already recorded stay as evidence for the same runtime, not for this device.
 
 For every game (and every mod the owner chose):
-- Search for reports on the **Ayn Thor** first, then on handhelds with the same chip and runtime: other Snapdragon 8 Gen 2 Android handhelds such as the Ayn Odin 2 family and the Retroid Pocket 5/Mini. Use similar emulator/Windows-layer setups too.
+- Search for reports on the **Odin 3 Portal** and the **Odin 3** (same chip family) first, then on other Snapdragon 8 Elite Android handhelds and phones. Older Snapdragon 8 Gen 2 reports (Ayn Thor, Odin 2 family, Retroid Pocket 5/Mini) are a weaker proxy: a game that works there usually works here, but GPU-driver issues differ between Adreno generations, so say which chip a report came from. Use similar emulator/Windows-layer setups too.
 - Good sources: community compatibility spreadsheets and databases for Android handhelds, Reddit (r/SBCGaming, r/EmulationOnAndroid, r/AYN), YouTube performance tests, emulator/Windows-layer compatibility lists.
-- Record: runtime and version, key settings, expected performance, known issues and workarounds, and dual-screen behaviour (does the game/emulator use the bottom screen?).
+- Record: runtime and version, key settings, expected performance, known issues and workarounds.
+- **App switching**: the owner switches to the guide through Android's recent apps mid-game. Record whether the runtime survives being backgrounded (keeps running or pauses cleanly, doesn't crash, lose audio, drop the controller or reload), and any setting that helps (e.g. a "keep running in background" option). If switching is unsafe, `00-setup` says so and tells the player to pause or save first.
+- **Dual-screen systems** (DS/3DS, Wii U): research the single-screen layout to use (side by side, stacked, swap hotkey), since both screens share the one display.
 - For emulated games, also research the **save lockdown** (`guide-authoring.md` → Save discipline): the exact settings to unbind, disable and hide save states, load states, slots and rewind in that emulator version; a menu/hotkey combo that doesn't collide with the soft-reset combos; the emulator's core Restart path; the game's own soft-reset combo; and whether the emulator loses SRAM writes if killed rather than quit.
-- Single-screen games leave the bottom screen free for the guide. Note if the emulator wants the bottom screen (e.g. DS/3DS), because then the guide needs swapping in and out.
 - It's always `verify` until the owner confirms it on device.
 
 ## Verification

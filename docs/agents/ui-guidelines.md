@@ -1,10 +1,41 @@
-# UI guidelines — Thor bottom screen
+# UI guidelines — Odin 3 Portal (single screen, app switching)
 
 ## Target device
 
+**AYN Odin 3 Portal (Max, 16 GB / 1 TB): 7" OLED, 1920 × 1080 physical px (landscape), 120 Hz, touch, ≈ 314 ppi. One screen shared with the game.**
+
+Panel facts from launch coverage ([Notebookcheck](https://notebookcheck.net/Ayn-launches-7-inch-gaming-handheld-with-a-120Hz-OLED-display-and-9000mAh-battery-for-399.1430125.0.html), [Droix](https://droix.net/blogs/?p=416996), [RetroCatalog](https://retrocatalog.com/retro-handhelds/ayn-odin-3-portal); one outlier lists 6"). Chip: Qualcomm Dragonwing Q8 (Snapdragon 8 Elite class).
+
+### Viewport (provisional until measured)
+
+No source reports the Android density (`wm density`) the stock firmware uses, so the CSS viewport isn't known. The presets bracket the likely values:
+
+| Preset | CSS viewport | Basis |
+|---|---|---|
+| `odin` (default, **design baseline**) | 833 × 468 | Assumes AYN's 369 dpi, which the Thor's 1920×1080 top screen uses (DPR 2.30625). Installed PWA, fullscreen |
+| `odin-dense` | 731 × 411 | 420 dpi (DPR 2.625), a common Android default for 1080p |
+| `odin-browser` (**floor**) | 731 × 355 | 420 dpi in a Chrome tab with the address bar, the worst case |
+
+- Everything must work at **731 × 355 with the largest in-app font setting**.
+- **On arrival, open Settings → Device info on the device**, record the live viewport, DPR and display mode here, replace the provisional rows, and update the presets in `app/src/Preview.tsx`.
+- Android/Chrome text-scaling settings also enlarge text. Layouts must reflow, never clip.
+
+### How it's used: switching between game and guide
+
+The game runs full screen. The player switches to the guide with Android's recent-apps switch (or a quick-switch gesture/button), reads, maybe marks a step, then switches back. Design for **many short visits**:
+
+- **Reopen exactly where it was**: same route, scroll position and expanded step. Never reload or reset state when the app becomes visible again. If Android killed the app, cold start shows the library, whose **Continue** card is one tap from the game's last route (`lastRoute`).
+- **The current step is visible without scrolling or tapping** on reopen whenever possible. Next must always be one tap away.
+- Save on hide (`visibilitychange`), as the store already does, so nothing is lost if the app is killed in the background.
+- No "are you still there" state, timers or animations on resume. Showing the app must be instant.
+
+### Deprecated: Ayn Thor Max bottom screen
+
+Kept for reference and in the preview (`thor*` presets), but no longer a design target. Don't design for it or test against it unless the owner reinstates it.
+
 **Ayn Thor Max bottom screen: 3.92" AMOLED, 1240 × 1080 physical px (landscape), 60 Hz, touch.**
 
-### Measured values (community, via adb on device)
+#### Measured values (community, via adb on device)
 
 | | Stock firmware (Android 13, `Thor_V1.0.0.377`) | LineageOS 24 (Android 17) |
 |---|---|---|
@@ -17,20 +48,19 @@
 
 Sources: [foldcade #43 hardware checklist](https://github.com/predmore/foldcade/issues/43) (adb `dumpsys display` / `wm density` output, Oct & Dec 2026), corroborated by [better-dual-screen-assistant AGENTS.md](https://github.com/stormpanda/better-dual-screen-assistant/blob/main/AGENTS.md) (`displayId = 4`, 1240×1080, 369 dpi). For reference, the top screen on stock is 1920×1080 at the same 369 dpi ≈ 833 × 468 CSS px.
 
-### Design targets
+#### Deprecated presets
 
 | Preset | CSS viewport | When |
 |---|---|---|
-| `thor` (default, **design baseline**) | 538 × 468 | Installed PWA, stock firmware |
-| `thor-browser` | 538 × ~412 | Opened in a Chrome tab (address bar visible), the worst case |
+| `thor` | 538 × 468 | Installed PWA, stock firmware |
+| `thor-browser` | 538 × ~412 | Chrome tab (address bar visible) |
 | `thor-lineage` | 620 × 540 | Custom ROM at 320 dpi |
 
-- Everything must work at **538 × 412 with the largest in-app font setting**.
-- Android/Chrome text-scaling settings also enlarge text. Layouts must reflow, never clip.
-- Firmware updates or custom ROMs can change the density. **Settings → Device info** shows the live `innerWidth`, `innerHeight`, `devicePixelRatio` and display mode. If it differs from the table, update this file.
-- Getting the guide onto the bottom screen is done with a display-switcher/launcher app (stock Android launches apps on the top screen). The app itself can't control this.
+### Input and holding
 
-- Operated **by thumb, by touch**, mostly the **right thumb**: put the primary action of a row on the right, secondary/rare actions on the left. The controller belongs to the game. Never require a keyboard except for search/notes.
+- **Settings → Device info** shows the live `innerWidth`, `innerHeight`, `devicePixelRatio` and display mode. Firmware updates can change the density; if it differs from the table, update this file.
+- Operated **by thumb, by touch**, holding the handheld in landscape. Thumbs rest near the bottom corners, so the **bottom edge and the right side** are the easiest reach and the top-centre is the hardest. Put the primary action of a row on the right, secondary/rare actions on the left. The controller belongs to the game. Never require a keyboard except for search/notes.
+- The screen is **wide and short**. Spend height carefully: keep fixed chrome (top bar, bottom nav) thin, and don't stack banners. Long prose lines are hard to read at 833 px wide, so text content is capped at a comfortable reading width (about 75 characters) and centred.
 - Secondary targets: phone and desktop browser (for preview/editing). They must work but don't drive design.
 
 ## Hard requirements
@@ -42,10 +72,10 @@ Sources: [foldcade #43 hardware checklist](https://github.com/predmore/foldcade/
 4. **AMOLED-first**: true black `#000` background, off-white text, a dim variant for night.
 5. **No unnecessary animation.** Instant state changes, at most 100 ms opacity transitions. Respect `prefers-reduced-motion`.
 6. **Low resource use**: no background timers or polling, no blur filters, virtualised long lists.
-7. **Fast cold start**: library interactive in under 1 s on device.
+7. **Fast cold start, instant resume**: library interactive in under 1 s on device; switching back to the app shows the previous screen immediately, unchanged.
 8. **Installed PWA in `fullscreen`/`standalone` display mode**, so no browser bars eat the small screen.
 
-## Interaction patterns (small-screen UX)
+## Interaction patterns (handheld UX)
 
 Show little at once and reveal on demand. Every gesture has a **visible alternative** (a ⋯ button or menu item) so nothing is hidden behind a gesture you've forgotten.
 
@@ -82,7 +112,7 @@ The app explains itself, so that after months away the owner can relearn it with
 
 ## Layout
 
-- Single column, content width = viewport.
+- Single column. Page content and bottom sheets are capped at a reading width (about 75 characters at the current font size) and centred; the top bar and bottom nav span the full width.
 - **Top bar (~44 px)**: back · game/phase title (truncated) · mods chip (if any active, e.g. `Mods: 1`) · search.
 - **Bottom bar (thumb zone)**: `Route` · `Handbook` · `Data` · `Progress` · `More` (Notes, game settings and mods, help). Five items max, icon plus a short label.
 - A floating **"Next"** button jumps to the first incomplete step from anywhere in the game. On a completed phase it is hidden, because the phase's own "Continue to …" button does that job.
@@ -140,7 +170,7 @@ Every game has a theme. Games in the same series share a **theme family**, so al
 ## Accessibility & robustness
 
 - Semantic HTML. Visible focus styles.
-- Test every screen at the largest font setting on `thor-browser` (538 × 412).
+- Test every screen at the largest font setting on `odin-browser` (731 × 355), and check the baseline `odin` (833 × 468).
 
 
 ## Progress dashboard

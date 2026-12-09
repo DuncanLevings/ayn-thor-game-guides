@@ -2,7 +2,7 @@
 
 - **Edition / version / DLC:**
 - **Mods planned:** (none / list — agent presents the notable mods first)
-- **Already tested on Thor?:** no (agent researches compatibility)
+- **Already tested on the Odin 3 Portal?:** no (agent researches compatibility)
 - **Difficulty:** max (confirm what "max" means for this game)
 - **Permadeath policy:** n/a / zero-loss (default)
 - **Save discipline:** in-game saves only, no save states/rewind (fixed owner rule)

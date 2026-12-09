@@ -9,7 +9,8 @@
   "status": "in-progress",
   "writtenThrough": "01-first-steps",
   "goal": "full-100",
-  "thor": { "runsVia": "Imaginary emulator", "compat": "great", "notes": "Demo only.", "verified": false },
+  "device": { "runsVia": "Imaginary emulator", "compat": "great", "notes": "Demo only.", "verified": false },
+  "thor": { "runsVia": "Imaginary emulator", "compat": "good", "notes": "Demo only; deprecated field.", "verified": false },
   "difficulty": { "setting": "Nightmare", "notes": "All targets assume Nightmare." },
   "permadeath": { "enabled": true, "policy": "zero-loss", "rewind": "Time Crystal" },
   "theme": { "family": "default" },
@@ -21,6 +22,7 @@
       "url": "https://example.com/rebalance-plus",
       "summary": "Rebalances grinding and adds a bonus dungeon.",
       "changes": ["rebalance", "new-content"],
+      "deviceCompat": "playable",
       "thorCompat": "unknown",
       "achievements": "Still unlock"
     }

@@ -41,12 +41,14 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
   "goal": "full-100",                   // full-100 | completionist-lite | main-story
   "demo": false,                        // optional; true only for the test-fixture pack (hideable in Settings)
 
-  "thor": {                             // how the game runs on the Ayn Thor
+  "device": {                           // how the game runs on the target device, the AYN Odin 3 Portal
     "runsVia": "Windows layer (GameHub / Winlator)",
     "compat": "unknown",                // unknown | great | good | playable | poor | broken
     "notes": "Community reports + recommended settings; details in 00-setup",
     "verified": false                   // true only once the owner confirms on device
   },
+  // "thor": { … }                      // DEPRECATED: same shape, for the Ayn Thor. Still validated, not shown.
+                                        // Keep existing data; don't add it to new packs.
 
   "difficulty": {
     "setting": "Hardest available",     // what "max difficulty" means for THIS game
@@ -75,7 +77,7 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
       "changes": ["rebalance", "new-content"],   // rebalance | new-content | removes-content | qol | difficulty | visual
       "conflictsWith": ["classic-enhanced"],
       "requires": [],
-      "thorCompat": "unknown",          // same scale as thor.compat
+      "deviceCompat": "unknown",        // same scale as device.compat (thorCompat: deprecated)
       "achievements": "Still unlock"    // effect on achievements, if known
     }
   ],

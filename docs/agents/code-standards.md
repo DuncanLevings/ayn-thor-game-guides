@@ -26,7 +26,7 @@ Applies to everything in `app/` and `scripts/`. Goal: a codebase a human can pic
 - **Styling**: one stylesheet using CSS custom properties. Themable values come only from theme tokens. No inline styles except dynamic values (e.g. a swipe offset).
 - **Accessibility**: real `<button>`s for actions, `aria-label` on icon-only buttons, visible focus.
 
-## Performance (the Thor is a battery-powered handheld)
+## Performance (the Odin 3 Portal is a battery-powered handheld)
 
 - Do work at **build time** where possible (Markdown → HTML, search index).
 - Lazy-load per game and per phase; never load all content at once.
