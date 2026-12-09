@@ -18,7 +18,7 @@ The **Data Shop** in your base keeps three records: the **item list**, the **wat
 - An entry fills properly only when you've owned the item at each **rarity band**: Common 0–24, Rare 25–49, Legendary 50–99, **Epic 100**. Epic is the hard part.
 - The fastest way to Epic is the **Diver −10 boss loop** with Boss Floor Forever: Item Bosses add Training Bonus, and rarity rises with it. Item level doesn't matter, so a cheap Common item works.
 - **Carnage items are separate entries**, so the list is about twice its normal size. Two Baal items are Carnage-only.
-- Joke weapons from the weapon-mastery quests have Carnage versions too, and not every source is known.
+- Carnage joke weapons have named repeatable quest rewards: use the [quest checklist](step:159-records-9-carnage-joke). Some sources and the complete inventory still need confirmation; random Item World drops or shop stock are not established substitutes.
 - Rank-40 entries need nine rank-40 Netherworlds for the research weapons, plus the Legendary Weapon room's weapon for each type.
 - Shops mark unseen stock **"new"**. Check every shop, including Item World shops, before the final count.
 
@@ -28,11 +28,11 @@ The **Data Shop** in your base keeps three records: the **item list**, the **wat
 - Baal's **Sword Rain** and **Grand Sword** are easy to miss: Carnage Baal only uses Grave Eternity. The ordinary Baal that appears in Item World secret rooms has less SP and uses the lower skills.
 
 :::variant{when="mod:classic-enhanced"}
-CD5E removes about 60 Evilities and some skills, and the Caregiver Innocent. The list may not reach 100% under CD5E; the records phases track what the counter shows.
+CD5E removes playable Overloads but retains enemy Overloads. Removed Evilities do not give a missing watched-skill count. The reachable percentage remains unconfirmed; record missing entries as well as the percentage.
 :::
 
 ## Netherworld index and the 99 cap
 
 - The active Netherworld list holds **99**. Delete low-rank Netherworlds to keep discovering new ones.
 - Research the highest rank available. Beating a research Overlord destroys its Stray Netherworld at once, so research it to 100% first if you want its loot.
-- No source knows a finite 100% for the index; note what the screen shows.
+- No source establishes a finite index denominator or a terminal Data Shop display. The active-world cap, discovered-world count and each world's research % are separate quantities. A session without growth does not prove completion.

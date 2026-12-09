@@ -20,18 +20,18 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ### 095-records-2-index (finite 100%?)
 - **Question**: Does the Netherworld index have a finite 100%, and how does the Data Shop show it?
-- **Tried**: records.md sources (S25 threads, S30 A17), GG Netherworld services, wiki quests. Only the 99 active cap and the 15/25/50 quests are sourced.
-- **Blocked**: none. Note the figure when it stops rising.
+- **Tried**: Library plus English/Japanese follow-up (2026-12-08), [S81] active-index discussion, and local RenamonFOX trophy entry. The latter conflicts with the 99 cap by claiming 100 simultaneous worlds. No denominator or terminal display established; individual-world research % is separate.
+- **Blocked**: none. Record the exact Data Shop label and value. A stalled expedition batch is not proof of completion.
 
 ### 099-records-3-gaps (watched-skill 100%)
 - **Question**: Can the watched-skill list reach 100%, and under CD5E how far short does it stop?
-- **Tried**: records.md (S25:B3 Item World Baal skills), S11c quest chain, CD5E changelog (about 60 Evilities and some skills removed). No source reports a finished list.
-- **Blocked**: none. Record the final percentage per mod.
+- **Tried**: Library plus English/Japanese follow-up (2026-12-08), [S82] Baal-room discussion, and the actual CD5E 1.2 author changelog [S18]. Playable Overloads removed, enemy Overloads retained; removed Evilities cannot supply a missing-animation count. No completed counter found.
+- **Blocked**: none. Record missing entries as well as percentage for each setup. Denominator/reachable-animation comparison and live counter remain unchecked.
 
 ### 159-records-9-carnage-joke (Carnage joke-weapon sources)
 - **Question**: Where does each Carnage joke weapon come from (quest reward, Item World drop, shop)?
-- **Tried**: records.md (S25:B9: "some from quest-board rewards", not all known), S11c quests list (normal joke weapons only), web search 2026-12-07 (no Carnage list found).
-- **Blocked**: none. Note the source of each one found.
+- **Tried**: Recovered 45 named Carnage reward sources from existing Draken70, MasterVG782 and RenamonFOX captures; full checklist and evidence strength in records-follow-up-2026-12-08.md. Several rows are single-source; TV Broke labels its reward only TV, and Meat Shank has a reward-label disagreement.
+- **Blocked**: none. Remaining: corroboration, TV reward version, complete item-list comparison and mod quest-table checks. Route now lists all 45 named rewards plus the TV lead as a bottom-screen list, instead of recommending unsourced random drops/shops.
 
 ## Parked (2026-12-07)
 

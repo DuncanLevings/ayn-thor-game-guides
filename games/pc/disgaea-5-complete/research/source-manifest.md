@@ -1,0 +1,323 @@
+# Source manifest — Disgaea 5 Complete
+
+Bootstrapped 2026-12-08 from the existing source register and private library; no repeat research or retrospective claim of full review. The prior pack had no manifest. Exact source URLs, platform/version and historical access notes below are carried from sources.md. Historical capture/review claims have not all been audited. A source summary or a filename does not certify a complete capture or full review.
+
+## Restore and use
+
+Private library: research/source-notes/ beside this file (git-ignored). This checkout currently has it. Restore it from an owner-managed copy to this same path; no backup location was supplied. Raw owner pastes are under raw/; raw-map.md locates headings. If unavailable, use original committed research notes and retrieve only named gaps. Relay responses are also private under relay/*.response.md.
+
+## Current reviewed evidence — records follow-up
+
+- [S19] Draken70 FAQ 72523, PS4 hosted under PC: https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=12. Local raw/S19-draken70-p12.md, Carnage Quests, and p13/p14 item lists. Status: owner-paste capture, relevant sections reviewed 2026-12-08; full-guide review not asserted by this pass. Used in records-follow-up-2026-12-08.md and phase159. Carnage reward rows mostly lack independent corroboration.
+- [S20] MasterVG782 FAQ 72590, PS4 hosted under PC: https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72590?page=6. Local raw/S20-mastervg782-p06.md. Status: owner-paste capture, repeatable quest sections reviewed 2026-12-08; other sections not re-reviewed. Used in records-follow-up-2026-12-08.md. Several matches with S19/RF, shared origins not established.
+- [S73] RenamonFOX FAQ 72496: https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72496. Local raw/RF-renamonfox.md. Status: owner-paste capture, relevant difficulty-5–10 quests and Seasoned Rocket Rider reviewed 2026-12-08. Full walkthrough not re-reviewed. Contradictory 100-simultaneous-worlds trophy interpretation retained as conflict, not adopted. Used in records-follow-up-2026-12-08.md.
+- [S18] CD5E 1.2 author's local ZIP, C:/Users/Duncan Levings/Downloads/Classic Disgaea 5 Enhanced 1.2.zip. Status: local original archive; Mod files/Important Info read first + Changelog.txt, removed mechanics/Overloads/Skill Changes reviewed 2026-12-08. Quest tables and executable counter logic unchecked in this pass. Used in records-follow-up-2026-12-08.md. Official for mod changes; no declared watched-list denominator.
+- [S81] PS4 GameFAQs forum https://gamefaqs.gamespot.com/boards/835980-disgaea-5-alliance-of-vengeance/73826919. Status: extraction, posts1–8 reviewed 2026-12-08; no full capture. Local S81-S82-records-follow-up.md. No catalogue percentage evidence.
+- [S83] r/Disgaea 8ffww7 (20-star Carnage Baal write-up). Status: owner paste, full post read 2026-12-08; raw at source-notes/raw/S83-reddit-carnage-baal-20star.md.
+- [S82] Complete Switch GameFAQs forum https://gamefaqs.gamespot.com/boards/204217-disgaea-5-complete/76583894. Status: partial web search extraction, relevant posts4–7 read 2026-12-08; remaining discussion unchecked. Local S81-S82-records-follow-up.md. Independent discussion corroborates Baal-room lead, not completion.
+- [S25] Local S25-reddit-threads.md plus existing relay findings in records.md; relevant claims searched/read, no re-fetch. Capture is an extraction; not every earlier A/B claim is represented in that file. Existing relay references remain in records.md. No completed counter supplied.
+- [S10][S11c] Local S10-gg-netherworld-services.md and S11c-fandom-quests.md plus existing original records/phase notes consulted. Extraction; no re-fetch. Quest thresholds/record count do not settle catalogue denominator.
+
+## Existing source register (historical notes, not re-audited)
+
+- [S1] Disgaea Modding Knowledge (Sean13128), GitHub — https://github.com/Sean13128/Disgaea-Modding-Knowledge — used for: mod catalog; Unleashed and CD5E write-ups (community-reported)
+- [S2] D5 Mod Kit (eraser4521), GitHub — https://github.com/eraser4521/D5ModKit — used for: Mod Kit install method, defaults, version 1.5.8
+- [S3] "[Mod] Classic Disgaea 5 Enhanced" (iHaku), Steam thread — https://steamcommunity.com/app/803600/discussions/0/1648792158828778141/ — used for: CD5E changes, v1.2, known issues
+- [S4] Disgaea Unleashed Mod guide (ninakoru), Steam — https://steamcommunity.com/sharedfiles/filedetails/?id=2926099213 — not readable (429 / reportedly removed); facts via S1
+- [S5] Overlord Mod V3 post (Cryswar/Aryuto), Reddit — https://www.reddit.com/r/Disgaea/comments/1w99km7/disgaea_5_overlord_mod_v3_playable_majin_and_more/ — blocked for agent tools; the owner pasted a supplementary summary of the post and comments (2026-12-06)
+- [S6] Disgaea 5 Overlord Edition v3 zip (owner's download, 2026-12-06): changelog, `mods/_loader/*.ini` configs, file list — used for: V3 features, install mechanism (dinput8 proxy), recruit bills, caps
+- [S7] PCGamingWiki: Disgaea 5 Complete (PC) — https://www.pcgamingwiki.com/wiki/Disgaea_5_Complete — used for: save/config paths, Steam Cloud, D3D11, controller, audio languages, requirements
+- [S8] ProtonDB: Disgaea 5 Complete (PC/Deck) — https://www.protondb.com/app/803600 — used for: Wine issues and tweaks (core limit, movie skip, esync, display mode)
+- [S9] Steam achievements (PC): https://steamcommunity.com/stats/803600/achievements, https://steampeaks.com/app/803600/disgaea-5-complete/achievements; roadmap https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/steam-achievements/roadmap (PS4 trophy text) — used for: coverage.json, achievement conditions
+- [S10] (PS4) Gamer Guides Disgaea 5 guide (J. Garripoli, updated 2021) — https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide — used for: episodes, unlock timeline, classes, squads, Item World, Innocents, Chara World, post-game order, Martial Training, Celestial Hell. Several pages were only partly read (marked "summary" in research notes).
+- [S11] Disgaea Wiki (Fandom): Cheat Shop — https://disgaea.fandom.com/wiki/Cheat_Shop — used for: D5 Cheat Shop options, Cheat Points, Enemy Strength 0–20
+- [S12] Steam community threads (PC): Endgame difficulty https://steamcommunity.com/app/803600/discussions/0/1748980761794461308/ ; Advice for a beginner https://steamcommunity.com/app/803600/discussions/0/3275815819067088379/ ; Missable achievements https://steamcommunity.com/app/803600/discussions/0/5966762350815795253/ ; Question about DLC https://steamcommunity.com/app/803600/discussions/0/1733216893879441591/ ; Information board guide (removed from public view) https://steamcommunity.com/sharedfiles/filedetails/?id=1612230088 — used for: difficulty advice, caps, missables, DLC basics
+- [S13] (Switch/PC) GameFAQs DLC Character Guide (MagicalJaye) https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72610 and Neoseeker DLC guide https://www.neoseeker.com/disgaea-5/faqs/1635988-dlc.html — blocked (403); only search snippets used (DLC scenario list)
+- [S14] Android Windows-layer overviews: https://droix.net/blogs/gamenative-vs-gamehub-vs-winlator/ ; https://pocket-gaming.org/2026/06/15/the-definitive-guide-to-android-turnip-drivers-hardware-compatibility-2026/ ; https://www.xda-developers.com/tried-playing-pc-games-only-thing-worked-was-community-rebuild-controversial-app/ — used for: runtime choice on Snapdragon 8 Gen 2
+- [S11b] Disgaea Wiki (Fandom): Disgaea 5 Power Leveling — https://disgaea.fandom.com/wiki/Disgaea_5_Power_Leveling — used for: levelling spots, Lv 99 trick, sub-class levelling
+- [S11c] Disgaea Wiki (Fandom): List of Disgaea 5 Quests — https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Quests — used for: research/quests.md (one-time quests; common quests not listed)
+- [S11d] Disgaea Wiki (Fandom): List of Disgaea 5 Bills — https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Bills — used for: research/bills.md
+- [S11e] Disgaea Wiki (Fandom): List of Disgaea 5 Innocents — https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Innocents — used for: research/innocents.md (unique Innocent fixed sources)
+- [S11f] Disgaea Wiki (Fandom): List of Disgaea 5 Maps and every Ep 7–16 map page, Call of Hell, Song of Calamity, List of Disgaea 5 Endings — https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Maps — used for: stages.md source F, endings, Carnage Baal unlock. Read in the browser one page at a time (WebFetch gets 402).
+- [S15] ResetEra "LTTP: Disgaea 5" — https://www.resetera.com/threads/lttp-disgaea-5.2232/ — used for: anecdotal time to 9999 (weak)
+- [S16] (Switch) ludo.guide Disgaea 5 Complete walkthrough, Episodes 1–6 only (teroqim, 2026) — https://www.ludo.guide/guide/disgaea-5-complete/walkthrough — used for: stages.md source B (Ep 1–6 enemies, Bonus Rank, first-clear rewards, alternate endings, quest bosses on story maps). Names no sources.
+- [S17] (PC listing) GameFAQs walkthroughs: blocked for the agent (403 / Cloudflare). Read through relays; see S19 and S20.
+- [S18] Classic Disgaea 5 Enhanced 1.2 zip (owner's download, 2026-12-06): "Important Info read first + Changelog.txt" (v1.0, 1.1, 1.2 notes) and "installation instructions.txt". Used for: research/mods.md CD5E section, coverage `when` conditions, rates.md CD5E notes. Read by the agent in full; not committed.
+- [S19] (PS4 guide on the PC listing) GameFAQs "Guide and Walkthrough" by Draken70, v1.6, 2015-12-23 — https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523 — **via relay R04, 2026-12-06** (all 30 pages, ChatGPT; the owner cleared the site's browser check). Used for: unlock timeline, joins, Overlord recruit quests, class-quest availability, bills and costs, post-game route, levelling spots.
+- [S20] (PS4 guide on the PC listing) GameFAQs "Guide and Walkthrough" by MasterVG782, 2015-12-21 — https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72590 — **via relay R05, 2026-12-06** (all 16 pages). Used for: quest types, recruit conditions, the Chara World task chain, disappearing maps.
+- [S21] (PS4) DLC Character Guide by MagicalJaye: GameFAQs v2.23 (2020) https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72610 **via relay R05**; Neoseeker v2.21 https://www.neoseeker.com/disgaea-5/faqs/1635988-dlc.html **via relay R01** (2026-12-06). Used for: DLC scenarios, who each recruits, level scaling, Artina form note, DLC curry unlocks. Replaces the snippet-only S13.
+- [S22] (PS4) Item Maximization Guide by SpeedBumpXBL: GameFAQs v1.60 (2020) https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/78308 ; Neoseeker v1.40 https://www.neoseeker.com/disgaea-5/faqs/3080337-item-maximization.html — **via relay R02, 2026-12-06**. Used for: item caps, unique-Innocent count (46 from Item Gods), item-max times; the item-max sequence is for the Stage 4 item phase.
+- [S23] Forum threads **via relay R06, 2026-12-06** (IDs as in the response): GameFAQs PS4 board A1 /72646621, A2 /73767046, A3 /73877763, A4 /72698475, A6 /72804834, A7 /72785700, A9 /75547537, A10 /72705739, A11 /73833132 (all under https://gamefaqs.gamespot.com/boards/835980-disgaea-5-alliance-of-vengeance/); GameFAQs Switch board B1 /74057010, B2 /77088090 (under /boards/204217-disgaea-5-complete/); Reddit C1 https://www.reddit.com/r/Disgaea/comments/1jz9fr5/ , C2 https://www.reddit.com/r/Disgaea/comments/dzvaxm/ ; Steam PC D1 /1733217528129714085/, D2 /800065634641667103/, D3 /3454730619131561002/, D4 /1733216893872318377/, D5 /2791563692140128632/ (under https://steamcommunity.com/app/803600/discussions/0/). Used for: rates.md (player-reported times).
+- [S24] (PS4) GameFAQs board thread "only loc baal?" /72772258 and Q&A "How can i unlock Land Of Carnage?" — **via relay R03, 2026-12-06**. Used for: Carnage Baal prerequisite (beat normal Baal first; agrees with S10 and S11f) and strength claims (weak). Also the GameFAQs D5 guide index (12 guides).
+- [S25] Forum threads **via relay R08, 2026-12-06**: Reddit r/Disgaea A1 /comments/myfzo3/, A2 /comments/p6xka6/, A3 /comments/10s2cib/, A4 /comments/1gxl9us/, A5 /comments/1n4d0u1/, A6 /comments/gos5ai/, A7 /comments/1bnb16f/ (under https://www.reddit.com/r/Disgaea); Steam PC B1 /1733217429055812022/, B2 /4036979713113785193/, B3 /4515506358401738230/, B4 /4633736682039942186/, B5 /1733216893889766140/, B6 /3120423877858796078/, B7 /3417685728360209611/, B8 /3768982992508438076/, B9 /1795152172940192664/, B10 /1748980761810845301/, B11 /1733216893889516976/ (under https://steamcommunity.com/app/803600/discussions/0/). Used for: Statisticians methods, the Lv 99 classification, records (research/records.md).
+- [S26] DLC scenario maps **via relay R07, 2026-12-06**: B1 godzillahomer, "Enemy Location Guide" (Switch, v1.5) https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/76374 (English map names and rosters); A1–A8 the Japanese PS4 playthrough blog 西へ東へ (2015), https://west-east.blog.jp/archives/2721155.html (Laharl), …2721149 (Valvatorez), …2721148 (Fuka), …2721121 (Mao), …2721120 (Almaz), …2721099 (Adell), …2721081 (Zetta), …2721082 (Priere) (tactics, observed levels); plus S21's scaling section. Used for: stages.md → DLC scenarios.
+- [S27] (PC) Steam threads on how stats are built, 2018–2021: https://steamcommunity.com/app/803600/discussions/0/1639793203771834407/ , …/3114782327992923791/ , …/2666626316170184906/ , …/1733217528129528132/ (read in full, 2026-12-06). Used for: base-stat pools (training 10M + extracts 10M), Evility +100% multiplies base only, the vanilla max-stat sequence; basis for the Overlord V3 stat route in endgame.md. The …/3114782327992923791/ thread also says Eclipse Power is "beyond slow" (re-read 2026-12-06).
+- [S29] Codex audit relay, 2026-12-06 (owner-supplied review of endgame.md; Codex read the pages): Steam https://steamcommunity.com/app/803600/discussions/0/3417685728360209611/?ctp=2 (Evility and squad bonuses share the +100% cap), Reddit https://www.reddit.com/r/Disgaea/comments/1qbfgp4/ (spell buffs have a separate cap) and https://www.reddit.com/r/Disgaea/comments/1ccmjon (reincarnation resets level-up stats; level-1 stats limited to 1,500), GameFAQs boards 75786216 (equipment inside the boosts, about 5× at 300% aptitude and mastery 100; item HP about 500M hard cap) and 81065165 (Eclipse Power cap 300k rising to 30M through Chara World Unlimiters), Stack Exchange 309941 (20 common Evility slots), Gamer Guides Carnage quest line 3 and Chara World, Fandom Statistics, Item Duplication and D5 Accessories. Agent re-checks (2026-12-06): Gamer Guides Chara World (flat stats share the extract cap), Fandom Statistics (+100% Evility cap), Fandom accessories (Trapezohedron is an accessory). Reddit, GameFAQs and Stack Exchange block agents, so those facts rest on the relay.
+- [S30] Codex full research review, 2026-12-06 (owner-supplied; findings A01–A18, a roster review of the mod units and Overlord cap routes). Codex decoded the owner's downloaded Overlord V3 and CD5E files (WishDataBase.dat, Quest.dat, Skill.dat, magic.dat, char.dat, custom_wishes.txt, stat_caps.ini) and read: Gamer Guides story walkthrough (One Time Bonus), PlayStationTrophies Bonus Master, Siliconera and RPG Site (PC missing the Map Edit Shop), Steam thread 2479690531130050555 (My Own Color), Fandom Cheat Shop, D5 Quests, D5 Innocents, D5 Endings and D5 Bills pages, Steam guide 1550979800 (Innocents), GameFAQs boards and Reddit threads on item caps, Kill Bonus and growth stacking. Agent re-checks: none yet (GameFAQs and Reddit block agents); the mod-data findings rest on the relay. Labels like [S30 A03] point to the finding.
+- [S31] GameNative compatibility list, Disgaea 5 Complete (https://gamenative.app/compatibility, read 2026-12-06): AYN Thor (Adreno 740) reports, mixed (5/5 at 57–60 FPS and many failures); configs of three 5/5 Thor reports read in full. Plus the GameNative README (https://github.com/utkarshdalal/GameNative): Steam login, cloud saves, auto-applied known configs.
+- [S32] Steam store page, Disgaea 5 Complete (https://store.steampowered.com/app/803600/): Japanese full audio listed. Steam thread 1733216893875040586 (answer marked as solution): the voice option is the first entry in the in-game settings.
+- [S33] Steam thread on the black intro movie (https://steamcommunity.com/app/803600/discussions/4/1768133742953494693): `config.ini` under `%APPDATA%Nippon Ichi Software, IncDisgaea 5 Complete<id>`; `SkipMovie=1`, or `MovieType=1`/`2`.
+- [S34] Digital Trends on GameNative v1.1.1 (https://www.digitaltrends.com/gaming/gamenative-just-made-it-dangerously-easy-to-fill-your-android-phone-with-pc-game-mods/): per-game mod profiles and importing individual mod files. GameNative GitHub discussion #237: no documented file access to game folders. Gamer Guides Battle Basics and Netherworld Services pages (D5 base services, battle commands) and Ludo.guide D5 Complete Basics (base controls) were read for the handbook.
+- [S35] Game data decoded from the CD5E 1.2 `database_0.dat` (owner's download; the NISPACK archive decodes with a byte XOR, nibble swap and second XOR; decoded copies kept out of the repo), plus string tables in its `disgaea5.exe`. Read 2026-12-06: DLC_ShopDataBase.dat (Special Content Shop entries, Received/Not Received, Gift of Hell 1,000,000 HL, class claims), StringListDataBase.dat (Options order, Pleinair bill messages), char.dat (CD5E character names), exe config keys (VoiceLanguage, SkipMovie). Only the DLC slot-1 label and characters differ from vanilla per the CD5E changelog [S18].
+- [S36] GameNative pull request 1992, Import Files and Export Files (https://github.com/utkarshdalal/GameNative/pull/1992, merged September 2026), plus the Joey's Retro Handhelds and RetroHandheldHQ GameNative setup guides (container tabs, Graphics driver). Read 2026-12-06.
+- [S37] TV Tropes, Disgaea 5 (Complete bonuses: 1 million HL bag). Gamer Guides DLC class pages for Kunoichi, Sorcerer and Celestial Hostess (claimed at the DLC NPC). Read 2026-12-06.
+- [S38] Codex GameNative setup check, 2026-12-06 (owner-supplied handoff): GameNative v1.4.1 source code (GeneralTab, EmulationTab, GraphicsTab, ControllerTab, AdvancedTab, EnvironmentTab, Import/Export Files dialogs, local mod importer, strings.xml, README_openal.md on WINEDLLOVERRIDES), plus an AYN Thor GameNative report on the SkipMovie fix and NIS America's 2019 Steam announcement (config path). Agent re-checks: none; the GameNative labels rest on the handoff. Not tested on the owner's Thor.
+- [S28] Disgaea Wiki (Fandom), "List of Disgaea 5 Evilities", Eclipse Power row (read 2026-12-06): absorbs 1/100,000 of the base stats (incl. HP and SP) of every Item Boss, Mystery Room enemy and invading Netherworld member the unit defeats; total shown on the Status screen; can't be made a scroll; 1 slot; from the killing blow on Carnage Dark in Evil God of Tyranny. Plus Steam threads https://steamcommunity.com/app/803600/discussions/0/3280321473015198736/ (absorbed stats are stored separately from natural and extract stats) and …/3909619368702802477/ (grinding it is "utter tedium"; endgame units equip 3 maxed items besides the weapon). GameFAQs threads on Eclipse Power (cap, which bosses count) were seen only as search snippets, not read: GameFAQs blocks agents.
+- [S39] Codex Episode 2 check, 2026-12-06 (owner-supplied handoff): Draken70 GameFAQs walkthrough 72523 (Switch listing, Episode 2; item list page 15: Stealing Hand Rank 0, 30 HL, range 2); RenamonFOX GameFAQs walkthrough 72496 (quest list; Death Promenade section 1.027); Gamers Heroes side-quest guide; Gamer Guides Imp page and trophy guide 1; Drake's 2-3 Geo puzzle video https://www.youtube.com/watch?v=GXynCzfUL7A (about 3 minutes, inspected by Codex). Agent re-checks: none. Not tested on the owner's Thor.
+- [S40] Codex Episode 3 check, 2026-12-06 (owner-supplied handoff): Draken70 GameFAQs item lists (PS4 FAQ 72523 pages 14–15: Monster Weapons ATK, Consumables); Disgaea Wiki "List of Disgaea 5 Items" and "List of Disgaea 5 Weapons" (via search results); Gamer Guides Sludge and Undead pages and trophy instructions; PlayStationTrophies guide; RenamonFOX GameFAQs 72496 (Life Support Unit); the Steam achievement guide 1983449973; Joey's Retro Handhelds Ayn Thor review and an r/AynThor mapping thread (Nintendo-style printing, Xbox mode by position). Agent re-checks: none. Not tested on the owner's Thor.
+- [S41] Item World rules **via relay R10, 2026-12-06** (answered by the owner's Codex): A r/Disgaea wiki "Disgaea 5 Item World" (full); B Draken70 GameFAQs 72523 split pages 0, 4, 5, 15, 16, 17 (Episode 3 chests, Innocent Town and its Guide Slumber Cat, Mystery Rooms, Hunter Team: subdue ten Innocents); C RenamonFOX GameFAQs 72496 (Item Worlder after Hazardous Highway 4; "Level up Gate Key to level 10"; Item Worlder room sells Mr. Gency Exits at random). Not found in any: what a Give Up, wipe or Mr. Gency Exit keeps. Used for: phase 005, handbook 10.
+- [S42] Codex check of Item World exits and Episode 4 items, 2026-12-06 (owner-supplied handoff): Bagoum, "Disgaea 5: Too Many Mechanics, and a Too Long Review" (Gency re-entry on the same floor); r/Disgaea threads eqheep (Gency, no item penalty) and 1afww72 (D5: defeat rolls back to before the visit); Famitsu 2014-12 (Innocent Town exit applies levels and bonuses); KosGames Flonne grinding guide (Give Up used to reroll the entry floor); RenamonFOX GameFAQs 72496 (1 HL Savings, A Little Effort, Rules of the Nobles, Alchemy); Draken70 item lists; Disgaea Wiki D5 item table; GameFAQs board 72642190 (Sardine on 1-1's Bonus List); quest records in the Overlord V3 and CD5E databases. Agent re-checks: none. Not tested on the owner's Thor.
+- [S43] Class ranks and reincarnation **via relay R11, 2026-12-07** (answered by the owner's Codex): Disgaea Wiki "Class Proficiency" (D5 growth chart: mastery per rank by class group); RenamonFOX GameFAQs 72496 (Mastering Classes: Class Exp from fighting, breaking objects, support magic; tiers unlock for creation). The Wiki's Reincarnation and Class Mastery URLs have no text (the real article is at Reincarnation (Term), see [S44]); Draken70 (72523) was behind a security check. Not found anywhere: reincarnation cost, carry-over, bonus points. The wiki prints 2,024 for the third group's Rank 4 (likely a typo); only Ranks 2–3 are used so far.
+- [S44] Reincarnation **via the R11 follow-up, 2026-12-07** (answered by the owner's Codex): Disgaea Wiki "Reincarnation (Term)" https://disgaea.fandom.com/wiki/Reincarnation_(Term) (D5 rules: cost doubling, quality points, carry-over, aptitude); shiyo.info D5 guide https://disgaea5.shiyo.info/point.html (Japanese: class mastery kept, class and species change, save Mana for Genius); r/Disgaea thread 1ccmjon (1,500 base-stat limit for bonus points); NeoGAF D5 Complete OT (stored-level cap claim, Genius 99%: both conflict with the wiki, not used). Draken70 still blocked. Used for: handbook 09, step 008-growth-1-reincarnate.
+- [S45] Curry Shop community sources, read 2026-12-07: Steam threads https://steamcommunity.com/app/803600/discussions/0/1733216893889903283 and https://steamcommunity.com/app/803600/discussions/0/3111397019621174780 (homemade curry recipes, one player's stat shares by slot), Siliconera "Cook curry" article (2015; some curries poison). Used for: handbook 15. Player claims marked as such.
+- [S46] Episode 5 **via relay R12, 2026-12-07** (answered by the owner's Codex): RenamonFOX GameFAQs 72496 (Chapter 5 quest list, Curry Shop 13.00, item-collector quests, Mushroom Challenge! with boss HP); Draken70 GameFAQs 72523 pages 1, 12, 16, 17 (Ep 5 chests, 5-4 Geo table, Green Quests #003/#022/#023/#028/#079–081, Fairy Dust row, bill costs); Disgaea Wiki "Curry Shop" (menu curries, custom-curry slots and shares, duration, overwrite) and "List of Disgaea 5 Consumables" (Fairy Dust). Conflicts: sub-ingredient shares (wiki 5%/3% vs RenamonFOX 4%/4%); Erynder Z spelled "Erinda Z" in one table. Not found: whether a new curry resets an aging one.
+- [S47] Curry follow-up to R12, 2026-12-07 (owner-supplied, from the owner's Codex): a guide's "Starting Off? (Continued...)" section, just before its Episode 5 chapter (source E in that reply; the reply gives no URL): buying a stock curry doesn't interrupt the custom curry brewing in the pot. Creating a second homemade curry not covered.
+- [S48] Episode 6 **via relay R13, 2026-12-07** (answered by the owner's Codex): Draken70 GameFAQs 72523 (Food consumables, Monster Weapons INT with PR and prices, Green Quests #031/#033/#048/#075, Chara World panels, 6-2 and 6-4 Geo tables incl. revisits); RenamonFOX 72496 (Chapter 6 quest list, Chimera Problems x3, Demon Lord Task, Gooooooaaaaaallllll!); Disgaea Wiki "List of Disgaea 5 Consumables" (HP% foods: AS = Alchemy Squad levels). Not found: an early shop source for %-heal foods, Netherworld Effects on Ep 6 maps, Bloodis's HP.
+- [S49] R13 follow-up, 2026-12-07 (owner-supplied, from the owner's Codex): Draken70 GameFAQs 72523 page 12 (Random Quests, Episode 1: Still Challenging, 2 Rabbits → Wannabe Curry; random quests regenerate after each stage) and RenamonFOX 72496 (Still Challenging; Outdoors Scare Me lists Wannabe Curry as a %-heal item). Used for: step 011-episode-6-sea-angel.
+- [S50] Gamer Guides Episode 8 pages, read 2026-12-07 [S10]: https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/episode-8 (verbatim, two reads), Bear class page, Armor page (Muscles by rank), Martial Training page (partly), Battle Basics and Geo Effects (Warp, Clone). Plus `WishDataBase.dat` decoded from the CD5E `database_0.dat`: Pleinair bill costs 100 / 1,000 / 10,000, each needing the one before, the first with no other condition. Plus the Overlord V3 changelog line "The equip shop now includes Muscles, Orbs, and Emblems" [S6], which implies the vanilla shop does not.
+- [S51] Gamer Guides pages read 2026-12-07 [S10]: Martial Training (whole page) https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/extra-maps/martial-training ; class pages /guide/classes/humanoid/ninja, lady-samurai, professor, pirate, wrestler, sage, dark-knight ; Unlockables https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/extras/unlockables/unlockables (its Lady Samurai and Pirate rows are swapped).
+- [S52] Episode 8 **via relay R14, 2026-12-07** (answered by the owner's Codex): Draken70 GameFAQs 72523 (Episode 8 pages: base chests, 8-1 Out of Bounds!, 8-2 and 8-4 Geo tables, Bloodis Evility and Overload Spirited Tempest, Strategy Assembly); RenamonFOX 72496 (Chapter 8: 8-4 tower on the red panel, breaking symbols can make 8-4 unwinnable, Bloodis 31,000 HP / 1,200 ATK, Afternoon Tea and holding the boss; Treasure Hunter Evility: "breaks a treasure chest"); Disgaea Wiki Main Deck-4th Area (no route data).
+- [S53] Japanese D5 wiki (wikinavi), 育成基礎知識 (reincarnation section), owner-supplied 2026-12-07 — http://wikinavi.net/disgaea5/index.php?%E8%82%B2%E6%88%90%E5%9F%BA%E7%A4%8E%E7%9F%A5%E8%AD%98 — used for: reincarnation bonus points from stored levels (threshold table; +272 at 250,000; an unstated upper limit). Some table boundaries are inconsistent.
+- [S54] Owner research, 2026-12-07: Keith Ballard 8-4 gameplay (PS4) https://www.youtube.com/watch?v=ir5w8q5tVbk (Warp at the turn boundary; purple panel at the last Blue Gelatin ship's bow, visual, medium confidence); GameFAQs boards 835980/73680218 and 204217/76341451 (curry aging); Reddit r/Disgaea 3qnqjt "Leaving in Item World" (Game Over returns to the last entry).
+- [S55] Gamer Guides pages read 2026-12-07 [S10]: Episode 9 walkthrough (whole page, two reads) https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/episode-9 ; Succubus class page; Unlockables; Netherworld Services (Innocent Farm); Battle Basics; Trophy Guide (2) ("This Calls For Teamwork" needs an Alliance skill); Steam achievement page. Plus decoded `item.dat` (ATK monster weapon order) and the string table (Combo Skills message).
+- [S56] Episode 9 **via relay R15 and direct Codex checks, 2026-12-07**: Draken70 GameFAQs 72523, displayed pages 2/12/15/17 (https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=1 ; ?page=11 ; ?page=14 ; ?page=16): Episode 9 chests, Strange Feelers IR10/PR4/18,000, story Combo partner table, Gunner identity, Fire Powder on 9-4/9-5 and normal Team Attack trophy. RenamonFOX https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72496: Chapter 9, item list and trophy notes. Disgaea Wiki https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Weapons: expanded Monster (Physical) table independently agrees on rank/shop/price. Original R15 response kept locally and git-ignored.
+- [S57] Innocent setup phase pass, read 2026-12-07: Gamer Guides Innocents https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/extras/item-world/innocents (full content: carriers, subduing, combining, caps); Netherworld Services https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/basics/gameplay/netherworld-services (service sections: farm and growth). Roadie's Steam PC guide, What are Innocents? and Important Innocents, https://steamcommunity.com/sharedfiles/filedetails/?id=1550979800 (moving red/yellow residents, low-rank carriers, gain percentages and caps). RenamonFOX 72496, 4.20 Innocent Farming, 5.00 Hunter Team/Innocent Aid, 10.32: hunters, squad unlocks and newborns subdued at level 8. Disgaea Wiki https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Innocents (Innocent Farm and Extra Gains) and https://disgaea.fandom.com/wiki/Squads_(Disgaea_5) (Innocent Aid/Hunter rows), read in browser: two parents plus an empty slot, growth/birth checks and level-8 upgrade. Mod branches checked against the already researched author changelogs [S6][S18] in research/mods.md.
+- [S58] Follow-up to R15, Gamer Guides Episode 9 [S55], reread 2026-12-07: Scorching Heart explicitly identifies Lost Squad Female as the Gunner and says Magichange grants the monsters' Evilities. Killia Skills https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/characters/playable/killia independently confirms the Cryo Heartbreaker partner, but its unlock cell is a dash. Its 9-2 picture https://www.gamerguides.com/assets/media/17/111/124289-1450137600.jpg was viewed in browser; it lacks an unambiguous textual origin-square description, so no exact throwing instruction was inferred.
+- [S59] Episode 10 phase pass, read 2026-12-07: Draken70 Episode 10 and Ending 3, https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=1 ; Common Evilities, https://gamefaqs.gamespot.com/ps4/835980-disgaea-5-alliance-of-vengeance/faqs/72523?page=7 ; Fists, https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=12 . RenamonFOX Chapter 10, quest I Wanna Fight!, Data Shop and ending notes, https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72496 . Gamer Guides full Episode 10 content, https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/episode-10 ; MasterVG782 Endings, https://gamefaqs.gamespot.com/switch/204217-disgaea-5-complete/faqs/72590?single=1 (same author as Gamer Guides, not independent). Wiki expanded Fist and Generic Evilities tables, https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Weapons and https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Evilities . Equipment/Evility pages read with normal browser fallback where web extraction failed. Used for Felynn, chests, stage rosters/effects/bonuses, poison protection, boss plan and first-visit ending deadline.
+- [S60] Episode 10 record/mod checks, 2026-12-07: GameFAQs D5 board, Land of Carnage help/strategy?, PainAmplifier post17, https://gamefaqs.gamespot.com/boards/835980-disgaea-5-alliance-of-vengeance/73428723?page=1 (actual Netherworld Records containing enemy and ally counts); StringListDataBase.dat read directly from the already decoded CD5E archive [S35] (Netherworld Records, Enemy Kill Count, Allies Defeated labels). Existing Overlord V3 Skill.dat [S30] and CD5E Skill.dat [S18] read with the documented 23-u32 record layout: Poison Vaccine ID4000 one slot, Mana50/200; Precious People ID71 value20/5. No game or mod files were changed.
+- [S61] Episode11 pass, 2026-12-07: Draken70 Episode11 and Ending3, https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=1 ; bill table https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=16 ; RenamonFOX Chapter11 and 90.00 checklist, https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72496 ; Gamer Guides complete Episode11 content, https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/episode-11 ; GameSkinny Regrettable End subsection, https://www.gameskinny.com/tips/disgaea-5-endings-guide-every-conclusion-from-humilating-loss-to-true/ . Used for five maps, chests, bill availability/cost, ending order, encounter tactics and bonuses. Draken70 class tables page21/page26 were read through one normal browser fallback after web extraction failed.
+- [S62] Episode11 mod checks, 2026-12-07: existing Overlord V3 custom_wishes.txt row1049, author comment beat Toto Bunny Castle, character90/level60/flag1199; WishDataBase.dat row1049 Recruit Berserk Usalia costs5,000; row402 Train More at Martial Training costs5,000 in Overlord and CD5E. Skill.dat in both archives confirms reversed healing on Undead (defence50/40), retained Explosive Body and Seal of Betrayal, Queen of Coffins10/5. Same locally downloaded official mod files as [S18][S30]; no files in the mod archives were changed.
+- [S63] Episode12 pass, 2026-12-07: full Episode12 sections in Draken70 https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=1 and RenamonFOX https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72496 ; full Gamer Guides Episode12 https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/episode-12 ; Celestial Host requirements/innate Evility https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/classes/humanoid/celestial-host . Draken70 page16 bills, page15 Shoes/Consumables, page17 fallback; Wiki expanded Accessories Shoes table https://disgaea.fandom.com/wiki/List_of_Disgaea_5_Accessories . Used for class unlock, chests, jump equipment, five maps, Summon menu, linked battles, roster correction and bonuses. Page15/page17 and Wiki read normally in browser when extraction failed.
+- [S64] Color quest/mod checks, 2026-12-07: reread Steam PC thread https://steamcommunity.com/app/803600/discussions/0/2479690531130050555/ (My Own Color completion entry report and first-bill unlock); RenamonFOX quest3.01 (ten changes and reward). Official local Overlord Quest.dat ID187 goal10; Overlord/CD5E WishDataBase.dat Alternative Colors100/Change Colors0/More Precise Colors1,000; Skill.dat Angel Song25/10 and char.dat class1170 innate1170 retained, Twin Heads stationary second attack, Immortal Body50. Same downloaded sources as [S18][S30]. No archive files changed.
+- [S65] Episode13 pass, 2026-12-07: complete episode sections in Draken70 https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=1 and RenamonFOX https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72496 (also quest3.06/3.07); full Gamer Guides https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/episode-13 . Draken70 Hospital Rewards page17 https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72523?page=17 read through one ordinary browser fallback. Used for class item/prize, chests, recruit, all five maps/effects/bonuses and scenario actions.
+- [S66] Official local mod tables, 2026-12-07: already downloaded Overlord and CD5E magic.dat ID10013 Avidya Holy Water ordinary unique/SP72; ID3000 Tyrant Revelio family4. CD5E official changelog removes player Overloads [S18]. Overlord char.dat character90 Berserk Usalia innate161; Skill.dat161 Magic Enhancement allstats25. Used for Episode13 ordinary-skill fallback and Berserk Usalia role explanation. No game files changed.
+- [S67] Gamer Guides Item World pages, read 2026-12-07 [S10]: Overview https://gamerguides.com/disgaea-5-alliance-of-vengeance/guide/extras/item-world/overview ; Mystery Rooms https://gamerguides.com/disgaea-5-alliance-of-vengeance/guide/extras/item-world/mystery-rooms (tail via the fetch tool's summary) ; Maximizing https://gamerguides.com/disgaea-5-alliance-of-vengeance/guide/extras/item-world/maximizing-the-item-world ; PSN trophy roadmap https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/psn-trophies/roadmap ; Trophy Guides 1–3 ; Steam achievement pages for Netherworld War Victory! and The Water Feels Nice. Used for invaders, routes, Mystery Rooms and both achievements (phase 022, handbook 10 and 19).
+- [S68] English strings decoded from the CD5E `database_0.dat` and `disgaea5.exe` (official mod download, as [S18]), 2026-12-07: Item World route names, "Route Administrator", invasion result messages, Explorer and Bring It On! Evility texts, Prinny Hot Springs room name. Used for phase 022 and handbook 10/19. No game files changed.
+- [S69] Gamer Guides Episode 14 walkthrough, read 2026-12-07 [S10]: https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/episode-14 (whole page, one fetch). Used for base chests, all five rosters, tactics, the laser effect, Seraphina's new Overload and Evility (phase 023). Effect name "Protection Beam" and the Overload text from [S68].
+- [S70] Gamer Guides Martial Training page, reread 2026-12-07 [S10]: https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/extra-maps/martial-training (two fetches, Third Trial onward verbatim). With R04 F9.11–F9.12 for the Second Trial repeat visits. Used for phase 024 (why it stays in the First Trial).
+- [S71] Gamer Guides Episode 15 walkthrough, read 2026-12-07 [S10]: https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/episode-15 (two fetches, verbatim). Used for chests, the five rosters, map effects, symbols and tactics (phase 025). Vaccine Evility texts from [S68]. GameSkinny endings page refused (403); the 15-5 ending condition comes from handbook 28 / stages.md.
+- [S73] Audit of phases 001–026 and the handbook against the owner-pasted full guide texts, 2026-12-07 (raw pastes kept locally in `research/source-notes/raw/`, git-ignored; map in `raw-map.md`): Draken70 [S19] all pages; MasterVG782 [S20] all pages; RenamonFOX GameFAQs walkthrough 72496 https://gamefaqs.gamespot.com/pc/210402-disgaea-5-complete/faqs/72496 (full text, owner paste `RF-renamonfox.md`); godzillahomer enemy locations [S26]; MagicalJaye DLC guide [S21]; SpeedBump item maximization [S22]. Plus the Steam achievement page https://steamcommunity.com/stats/803600/achievements fetched 2026-12-07 (This Calls For Teamwork: a Combo Skill). Used for: One Time Bonuses (1-1 to 2-5, 6-5, 7-1 to 7-5, First Trial), Poison Vaccine source, Pranking Footsteps, 10-quest cap, geo puzzles and throw routes, boss threats, DLC map threats, Cheat Shop caps and toggles, Mystery Room details, handbook additions.
+- [S72] Gamer Guides PSN trophy roadmap https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/psn-trophies/roadmap and Trophy Guides 1–3, read 2026-12-07 [S10]. Used for the six counter achievements (phase 026).
+- [S74] Gamer Guides Final Episode, Postgame Unlocks and Postgame Preparations pages, read 2026-12-07 [S10]: https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/final-episode ; https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/story/postgame-unlocks ; https://www.gamerguides.com/disgaea-5-alliance-of-vengeance/guide/walkthrough/postgame (notes file `S73-gg-final-episode-postgame.md`, captured before the ID was taken). With Draken70 [S19], MasterVG782 [S20] and RenamonFOX from [S73]. Used for phase 027 (chests, rosters, Void Dark's Overload order, Dark Bits, both endings) and the post-game phases.
+- [S75] Overlord V3 mod data decoded locally from the owner's `Disgaea 5 Overlord Edition v3.zip` (same download as [S30][S62]), 2026-12-07: `mods/Overlord/Database/Database_0/WishDataBase.dat` (bill names, Mana costs, approval values, flag gates; parsed with the record layout in the mod's own `wish_gui.py`) and `mods/_loader/custom_wishes.txt` (recruit character, level, flag). No files changed. Used for phase 028 (Liezerota Dark, the imported recruits) and post-game bill costs.
+- [S76] MoonlitDeath, PC flag database: https://docs.google.com/spreadsheets/d/1tJrGJwsdsu7sq7tvMkZyMvoUvnsX-lU99bMJX-k8EIw/edit and its flag-name list https://pastebin.com/raw/esRX3ipW, linked from https://github.com/MoonlitDeath/Disgaea-5-Notes/wiki/Random-Notes . Read 2026-12-07 in the browser; Flags sheet exported in full (1,319 records, including Japanese descriptions) to the local source library; Debug Flags not used. 399 = FLAG_SCENARIO_03_CLEAR; 17127 = FLAG_CHARAMAKE_BATTLE_MASTER_1 (Japanese description: Dark Knight rank 1 can be created). Cross-checked against the author's local custom_wishes.txt [S75] and the Episode 4 quest gates in Overlord Quest.dat. Black Knight requirements independently agree in Draken70's quest table and Gamer Guides Unlockables. Used for handbook 25 and phase 028. Web reader could not access the sheet/paste; the normal browser fallback read both, so no unresolved block.
+- [S77] GameFAQs Complete (Switch) discussion, Challenge stage: ICIC hell, https://gamefaqs.gamespot.com/boards/204217-disgaea-5-complete/75471577 . Full discussion read 2026-12-07. Posts 5 and 7 corroborate throwing the Prinny after its second move, from the space without No Lifting; post 10 describes a different knockback/symbol-throw solution. With RenamonFOX's Freedom! entry (local raw library) and Gamer Guides [S10], resolves phase 036's method verify. These are intended movement, Geo and Prinny-explosion systems, not a glitch.
+- [S78] Targeted seven-check follow-up, 2026-12-07, documented in research/follow-up-checks-2026-12-07.md. New pages read: r/Disgaea, So I guess I am dumb, https://www.reddit.com/r/Disgaea/comments/1ad7kuz/so_i_guess_i_am_dumb/ (full discussion; bobucles explains ×2 subdue ×2 route ×2 squad); GameFAQs Help with getting to max level, https://gamefaqs.gamespot.com/boards/835980-disgaea-5-alliance-of-vengeance/80672971 (full discussion; its fifteen-minute figure is a Soda method with 850–1000% EXP, not Fourth Trial); r/Disgaea Game Flow in Disgaea, https://www.reddit.com/r/Disgaea/comments/ctyavd (search excerpt only; ten-minute MT4-or-MT5 claim lacks starting level/setup, not adopted as a rate). Together with local [S11i][S25][S73][S74], settles the multiplier interpretation but supplies no exact grind timing, Rabbit Corpse quest counter test or claimed Bonus List UI state.
+- [S79] PC-compatible weapon mastery discussion, https://www.reddit.com/r/Disgaea/comments/1n1bd8f/whats_the_best_way_to_level_up_skills_and_weapons/ (August2025; visible main comments read2026-12-07, removed/collapsed replies not captured). OhGodShana describes both allies Forced Counter+Softening Aura, repeat normalMT5, Instructor1900 and mastery slider. Used for055. Captured once in local source library; no timing/mod test supplied.
+- [S81] (PS4) GameFAQs, “netherworld research- netherworld index too full”, https://gamefaqs.gamespot.com/boards/835980-disgaea-5-alliance-of-vengeance/73826919 — read 2026-12-08, posts 1–8. Active-index management and gold-world duplicates; no terminal percentage. See research/records-follow-up-2026-12-08.md.
+- [S82] (Complete, Switch board) GameFAQs, “Is it worth maxing my aptitudes?”, https://gamefaqs.gamespot.com/boards/204217-disgaea-5-complete/76583894 — relevant posts 4–7 read 2026-12-08 through web search extraction. Baal/Proto Darkdeath Mystery Room and prior Baal-clear requirement; no completed watched-skill percentage. Extraction only.
+
+## Private library inventory (capture completeness unaudited)
+
+The inventory records presence only. See file preambles for historical reviewed sections; explicitly reviewed current sections are listed above. Original committed evidence lives in records.md, mods.md, quests.md, phase-notes/ and other research notes.
+
+- `source-notes/GS-gameskinny-endings.md`
+- `source-notes/index.md`
+- `source-notes/R18-reading-progress.md`
+- `source-notes/raw/README.md`
+- `source-notes/raw/RF-renamonfox.md`
+- `source-notes/raw/S12-steam-guide-1550979800.md`
+- `source-notes/raw/S12-steam-guide-1612230088.md`
+- `source-notes/raw/S12-steam-thread-1733216893879441591-p2.md`
+- `source-notes/raw/S12-steam-thread-3275815819067088379-p2-3.md`
+- `source-notes/raw/S12-steam-thread-3417685728360209611-p2.md`
+- `source-notes/raw/S16-ludo-episode-6.md`
+- `source-notes/raw/S19-draken70-p00.md`
+- `source-notes/raw/S19-draken70-p01.md`
+- `source-notes/raw/S19-draken70-p02.md`
+- `source-notes/raw/S19-draken70-p03.md`
+- `source-notes/raw/S19-draken70-p04.md`
+- `source-notes/raw/S19-draken70-p05.md`
+- `source-notes/raw/S19-draken70-p06.md`
+- `source-notes/raw/S19-draken70-p07.md`
+- `source-notes/raw/S19-draken70-p08.md`
+- `source-notes/raw/S19-draken70-p09.md`
+- `source-notes/raw/S19-draken70-p10.md`
+- `source-notes/raw/S19-draken70-p11.md`
+- `source-notes/raw/S19-draken70-p12.md`
+- `source-notes/raw/S19-draken70-p13.md`
+- `source-notes/raw/S19-draken70-p14.md`
+- `source-notes/raw/S19-draken70-p15.md`
+- `source-notes/raw/S19-draken70-p16.md`
+- `source-notes/raw/S19-draken70-p17.md`
+- `source-notes/raw/S19-draken70-p18.md`
+- `source-notes/raw/S19-draken70-p19.md`
+- `source-notes/raw/S19-draken70-p20.md`
+- `source-notes/raw/S19-draken70-p21.md`
+- `source-notes/raw/S19-draken70-p22.md`
+- `source-notes/raw/S19-draken70-p23.md`
+- `source-notes/raw/S19-draken70-p24.md`
+- `source-notes/raw/S19-draken70-p25.md`
+- `source-notes/raw/S19-draken70-p26.md`
+- `source-notes/raw/S19-draken70-p27.md`
+- `source-notes/raw/S19-draken70-p28.md`
+- `source-notes/raw/S19-draken70-p29.md`
+- `source-notes/raw/S20-mastervg782-p00.md`
+- `source-notes/raw/S20-mastervg782-p01.md`
+- `source-notes/raw/S20-mastervg782-p02.md`
+- `source-notes/raw/S20-mastervg782-p03.md`
+- `source-notes/raw/S20-mastervg782-p04.md`
+- `source-notes/raw/S20-mastervg782-p05.md`
+- `source-notes/raw/S20-mastervg782-p06.md`
+- `source-notes/raw/S20-mastervg782-p07.md`
+- `source-notes/raw/S20-mastervg782-p08.md`
+- `source-notes/raw/S20-mastervg782-p09.md`
+- `source-notes/raw/S20-mastervg782-p10.md`
+- `source-notes/raw/S20-mastervg782-p11.md`
+- `source-notes/raw/S20-mastervg782-p12.md`
+- `source-notes/raw/S20-mastervg782-p13.md`
+- `source-notes/raw/S20-mastervg782-p14.md`
+- `source-notes/raw/S20-mastervg782-p15.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p00.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p01.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p02.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p03.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p04.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p05.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p06.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p07.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p08.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p09.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p10.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p11.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p12.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p13.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p14.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p15.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p16.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p17.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p18.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p19.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p20.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p21.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p22.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p23.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p24.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p25.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p26.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p27.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p28.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p29.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p30.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p31.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p32.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p33.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p34.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p35.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p36.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p37.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p38.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p39.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p40.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p41.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p42.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p43.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p44.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p45.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p46.md`
+- `source-notes/raw/S21-magicaljaye-dlc-p47.md`
+- `source-notes/raw/S21-neoseeker-dlc-guide.md`
+- `source-notes/raw/S22-neoseeker-item-maximization.md`
+- `source-notes/raw/S22-speedbump-item-maximization.md`
+- `source-notes/raw/S26-godzillahomer-enemy-locations.md`
+- `source-notes/raw/S7-pcgamingwiki.md`
+- `source-notes/raw/S80-steam-carnage-baal-20star-p02.md`
+- `source-notes/raw/S83-reddit-carnage-baal-20star.md`
+- `source-notes/raw-map.md`
+- `source-notes/S10-gg-celestial-hell.md`
+- `source-notes/S10-gg-challenge-stages.md`
+- `source-notes/S10-gg-chara-world.md`
+- `source-notes/S10-gg-episode-01.md`
+- `source-notes/S10-gg-episode-02.md`
+- `source-notes/S10-gg-episode-03.md`
+- `source-notes/S10-gg-episode-04.md`
+- `source-notes/S10-gg-episode-05.md`
+- `source-notes/S10-gg-episode-06.md`
+- `source-notes/S10-gg-episode-07.md`
+- `source-notes/S10-gg-episode-08.md`
+- `source-notes/S10-gg-episode-09.md`
+- `source-notes/S10-gg-episode-10.md`
+- `source-notes/S10-gg-episode-11.md`
+- `source-notes/S10-gg-episode-12.md`
+- `source-notes/S10-gg-episode-13.md`
+- `source-notes/S10-gg-episode-14.md`
+- `source-notes/S10-gg-episode-15.md`
+- `source-notes/S10-gg-martial-training.md`
+- `source-notes/S10-gg-maximizing-item-world.md`
+- `source-notes/S10-gg-netherworld-services.md`
+- `source-notes/S10-gg-overlord-recruitment.md`
+- `source-notes/S10-gg-pg-carnage-area.md`
+- `source-notes/S10-gg-pg-carnage-quest-line.md`
+- `source-notes/S10-gg-pg-cursed-witch.md`
+- `source-notes/S10-gg-pg-phantom-copies.md`
+- `source-notes/S10-gg-pg-possessed-by-heart.md`
+- `source-notes/S10-gg-pg-unlocking-carnage.md`
+- `source-notes/S10-gg-pg-whats-next.md`
+- `source-notes/S10-gg-trophies-extras.md`
+- `source-notes/S10-gg-unique-innocents.md`
+- `source-notes/S10-gg-unlockables.md`
+- `source-notes/S11-fandom-cheat-shop.md`
+- `source-notes/S11b-fandom-power-leveling.md`
+- `source-notes/S11c-fandom-quests.md`
+- `source-notes/S11d-fandom-bills.md`
+- `source-notes/S11e-fandom-innocents.md`
+- `source-notes/S11f-fandom-endings.md`
+- `source-notes/S11f-fandom-maps-attack-of-the-carnage-dimension.md`
+- `source-notes/S11f-fandom-maps-blood-parch.md`
+- `source-notes/S11f-fandom-maps-carnage-stages.md`
+- `source-notes/S11f-fandom-maps-celestial-hell.md`
+- `source-notes/S11f-fandom-maps-challenge-stages.md`
+- `source-notes/S11f-fandom-maps-cursed-witch.md`
+- `source-notes/S11f-fandom-maps-dark-testament.md`
+- `source-notes/S11f-fandom-maps-demunshroom.md`
+- `source-notes/S11f-fandom-maps-dragon-fang.md`
+- `source-notes/S11f-fandom-maps-flowerful.md`
+- `source-notes/S11f-fandom-maps-fortress-de-gaulle.md`
+- `source-notes/S11f-fandom-maps-gorgeous.md`
+- `source-notes/S11f-fandom-maps-icic-hell.md`
+- `source-notes/S11f-fandom-maps-inner-dark-demise.md`
+- `source-notes/S11f-fandom-maps-martial-training.md`
+- `source-notes/S11f-fandom-maps-outer-dark-demise.md`
+- `source-notes/S11f-fandom-maps-phantom-copies.md`
+- `source-notes/S11f-fandom-maps-poisondise.md`
+- `source-notes/S11f-fandom-maps-possessed-by-heart.md`
+- `source-notes/S11f-fandom-maps-sandcano.md`
+- `source-notes/S11f-fandom-maps-scorching-flame.md`
+- `source-notes/S11f-fandom-maps-spirit-internment.md`
+- `source-notes/S11f-fandom-maps-toto-bunny-castle.md`
+- `source-notes/S11f-fandom-maps-toto-bunny.md`
+- `source-notes/S11g-fandom-evilities.md`
+- `source-notes/S11h-fandom-equipment.md`
+- `source-notes/S11i-fandom-squads.md`
+- `source-notes/S12-steam-threads.md`
+- `source-notes/S16-ludo-walkthrough.md`
+- `source-notes/S25-reddit-threads.md`
+- `source-notes/S41-reddit-wiki-d5-characlass.md`
+- `source-notes/S41-reddit-wiki-d5-charaworld.md`
+- `source-notes/S41-reddit-wiki-d5-equipment.md`
+- `source-notes/S41-reddit-wiki-d5-evilities.md`
+- `source-notes/S41-reddit-wiki-d5-extractshards.md`
+- `source-notes/S41-reddit-wiki-d5-faqs.md`
+- `source-notes/S41-reddit-wiki-d5-geoeffects.md`
+- `source-notes/S41-reddit-wiki-d5-index.md`
+- `source-notes/S41-reddit-wiki-d5-innocents.md`
+- `source-notes/S41-reddit-wiki-d5-itemworld.md`
+- `source-notes/S41-reddit-wiki-d5-squads.md`
+- `source-notes/S41-reddit-wiki-d5-statuseffects.md`
+- `source-notes/S41-reddit-wiki-d5-trophies.md`
+- `source-notes/S41-reddit-wiki-d5-weapons-legendary-fun.md`
+- `source-notes/S41-reddit-wiki-d5-weapons-ranks-stats.md`
+- `source-notes/S41-reddit-wiki-d5-weapons.md`
+- `source-notes/S44-fandom-reincarnation.md`
+- `source-notes/S5-reddit-overlord-v3.md`
+- `source-notes/S67-gg-item-world.md`
+- `source-notes/S72-gg-trophy-roadmap.md`
+- `source-notes/S73-gg-final-episode-postgame.md`
+- `source-notes/S76-flags-scope.md`
+- `source-notes/S76-pc-flags.csv`
+- `source-notes/S77-icic-hell-discussion.md`
+- `source-notes/S78-follow-up-threads.md`
+- `source-notes/S79-ally-mastery-loop.md`
+- `source-notes/S80-steam-carnage-baal.md`
+- `source-notes/S81-S82-records-follow-up.md`
+- `source-notes/S9-gg-steam-achievements-roadmap.md`

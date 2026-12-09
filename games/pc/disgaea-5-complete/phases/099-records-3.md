@@ -30,7 +30,7 @@ The **Umbrella** from **Watch Lotsa Skills!** carries **Caregiver** (magic damag
 Done when: an item with Caregiver is in your storage.
 :::
 
-::::step{#099-records-3-gaps kind=grind priority=required est=70m collects=records-skill-list learn="hb:27-records#watched-skill-list" verify="No source confirms the watched-skill list can reach 100%. Record the final percentage. To be confirmed while playing"}
+::::step{#099-records-3-gaps kind=grind priority=required est=70m collects=records-skill-list learn="hb:27-records#watched-skill-list" verify="Library and English/Japanese follow-up found no completed counter or verified reachable maximum. Record the percentage and missing entries; one pass without an increase does not prove completion. To be confirmed while playing"}
 ### Fill the remaining skills
 A skill counts only once you **watch it used**. Turn skill animations on for this round, or press the button the quest hint mentions to view a skipped one.
 
@@ -40,8 +40,8 @@ A skill counts only once you **watch it used**. Turn skill animations on for thi
 4. Check the Data Shop list after each batch and work down the gaps.
 
 :::variant{when="mod:classic-enhanced"}
-CD5E removes about 60 Evilities, some skills and all playable Overloads, so the list may stop short of 100%. Fill everything still reachable, then record the final percentage.
+CD5E removes playable Overloads but retains enemy Overloads. Removed Evilities do not establish how many watched-skill entries are missing. Its reachable percentage remains unknown; fill the available entries and record the percentage and missing names.
 :::
 
-Done when: the watched-skill list shows 100%, or it hasn't moved after a pass through every unit and the Item World Baal. Record the final percentage.
+Done when: the watched-skill list shows 100%. If gaps remain after the roster and Item World Baal pass, record the percentage and missing entries, pause this round and leave the step unchecked. A stalled counter does not establish the reachable maximum.
 ::::

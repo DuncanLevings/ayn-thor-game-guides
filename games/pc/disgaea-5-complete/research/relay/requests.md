@@ -32,4 +32,4 @@ R01–R08 are all answered and folded in (2026-12-06).
 | # | File | Why | Status |
 |---|---|---|---|
 | T1 | CD5E "Important Info read first + Changelog" (inside the CD5E download; the Google Drive link is in the Steam thread) | CD5E's full change list and known issues | done (2026-12-06): the owner downloaded the zip; the agent read the changelog [S18] |
-| T2 | Paste: `research/source-notes/raw/S81-reddit-carnage-baal-20star.md` (r/Disgaea 2018, queazy's 20★ Carnage Baal method) and `research/source-notes/raw/S80-steam-carnage-baal-20star-p02.md` (Steam thread replies 16–20) | Phase 170 Carnage Baal strategy; the mirror failed and the thread's last 5 replies weren't read | open (2026-12-07) |
+| T2 | Paste: `research/source-notes/raw/S83-reddit-carnage-baal-20star.md` (r/Disgaea 2018, queazy's 20★ Carnage Baal method) and `research/source-notes/raw/S80-steam-carnage-baal-20star-p02.md` (Steam thread replies 16–20) | Phase 170 Carnage Baal strategy; the mirror failed and the thread's last 5 replies weren't read | done (2026-12-08): owner pasted both; Reddit paste renamed S81→S83 (S81 was taken by a GameFAQs thread); phase 170 rewritten from it, verify dropped |

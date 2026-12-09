@@ -1,0 +1,23 @@
+# Research state — Disgaea 5 Complete
+
+Updated 2026-12-08. Bootstrapped from existing research notes and sources.md because this pack had no state/manifest files. Existing route approval is recorded in research/README.md and route-skeleton.md (2026-12-06); this follow-up does not reopen route design.
+
+## Latest batch: records questions
+
+See records-follow-up-2026-12-08.md for claim-level evidence and limits.
+
+- 095-records-2-index: finite denominator and terminal Data Shop display unresolved. Active capacity, lifetime discoveries and individual-world research % must be distinguished. Conflicting RenamonFOX trophy wording logged. Changed no-growth completion into a session checkpoint.
+- 099-records-3-gaps: vanilla and mod ceilings unresolved. CD5E retains enemy Overloads; removed Evilities do not count missing watched animations. Changed stalled-counter completion into a pause with missing-entry notes.
+- 159-records-9-carnage-joke: recovered 45 named Carnage quest reward sources from existing library. Route now lists all 45 named rewards plus the TV lead (bottom-screen list, no table). Single-source rows, TV version, Meat Shank label disagreement, full inventory and mod comparisons remain open. Removed unsourced random drop/shop search as a claimed method.
+
+## Carnage Baal (T2 pasted 2026-12-08)
+
+- 170-carnage-baal-fight rewritten from [S83] (Reddit 20-star clear write-up) and [S80] p02 (Steam replies 16–20): Elixir/Thimble curry recipe, two squad leaders with 20 members and 225+ prisoners, Rage/Impact Charge by base trips, single-colour floor keeping ATK+50/DEF-50 symbols and destroying Enemy Boost, Christo's Overload, Wind Baal/Bit, 20-hit Archer combo, two Squad Attacks in one turn. Verify removed: method sourced by a full clear write-up plus corroborating posts.
+
+## Resume without repeating research
+
+Read source-manifest.md, then the follow-up and to-confirm.md. Use the private captures at the listed sections. Next useful evidence is unmodified quest/reward data and actual Data Shop counters, including denominator/reachability comparison per setup; additional broad searches are unlikely to improve the existing negative findings. No live game/save inspected. No blocked sources this batch and no relay needed.
+
+## Validation
+
+npm run validate passed: 0 errors, 0 warnings (497 game steps). git diff --check passed. All three factual verify flags remain. Other previously parked questions stay parked.
