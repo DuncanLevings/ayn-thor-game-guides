@@ -26,4 +26,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 
 ### R-S02 — Reforged UPS patch (owner download)
 
-- Capture status: **pending** (owner task T1). Record file name, size, SHA-1 of the UPS, the clean US ROM and the patched ROM. Kept outside the repo.
+- File: `C:/Users/Duncan Levings/Downloads/Sacred Stones Reforged (1.0.4).ups` (owner download, 2026-12-09), 17,552,506 bytes, SHA-1 `f2d6710223e5970a4c114884ea5ed08807fbeee1`. Not copied into the repo.
+- Base ROM: the UPS header's input checksum matches the clean US ROM (16,777,216 bytes, SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`), so the patch targets the US release.
+- Patched copy: `C:/Users/Duncan Levings/Downloads/reforged-work/FE8-Reforged-1.0.4.gba`, 33,409,172 bytes (expanded past 16 MiB, not padded to 32 MiB), SHA-1 `d39c61e2b197df109218d0868e096303d2dccefb`; UPS output checksum verified. Header game code unchanged (BE8E). Applied with a throwaway Node UPS applier in the session scratchpad (not kept). Never copied into the repo.
+- In-game version string: not checked yet.

@@ -3,10 +3,10 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode undecided)
-- Current stage: **Stage 1 intake approved 2026-12-09.** Stage 2 waits for the patch file (T1).
+- Current stage: **Stage 1 intake approved 2026-12-09.** Stage 2 next; patch in hand and applied (source-manifest R-S02).
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); intake questions answered (../intake.md); FEU thread first post and newest post read (V1, notes below).
-- Current task: Stage 2 start. Blocked on the patch file (owner downloading it; owner task T1 in ./relay/requests.md).
+- Current task: Stage 2 start (next bounded tasks below, from task 1's version check).
 
 ## What V1 says (first post + newest post only, 2026-12-09)
 
@@ -33,7 +33,7 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 ## Next bounded tasks (patch in hand)
 
-1. When T1 arrives: patch, checksum, boot-check the version string; record the patch as source R-S01 with checksums.
+1. Patch applied and checksums recorded (R-S02, 2026-12-09). Still to do: read the in-game version string, boot-check in mGBA.
 2. Iron Mode: read its behaviour (thread search + ROM/code) and present it to the owner (intake item still open).
 3. Read thread pages 2–26 for changelog details, Lunatic notes, Iron Mode, bugs/softlocks (especially late Valni/Lagdou), emulator reports; check the Discord for a changelog/spoiler doc (relay if blocked).
 4. Start `delta.md`: table locator pass, then class/unit/item diff against vanilla, then chapter list (two added chapters).
@@ -41,7 +41,6 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Search/time budget and stopping condition: task 3 about 30 minutes of thread reading; stop at the end of the thread.
 - Open gaps and consequences:
-  - Patch file not yet in hand (owner task T1). Blocks all ROM work.
   - Iron Mode behaviour unknown; owner decides after Stage 2 finding.
   - Whether a newer build than v1.0.4 exists (Discord only).
 - Sources or private captures unavailable: none blocked yet. Base pack blocks (romhacking.net, retroachievements.org) apply to any Reforged pages there.

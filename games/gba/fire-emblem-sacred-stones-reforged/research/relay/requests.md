@@ -9,4 +9,4 @@ Sources the agent couldn't read. Each request is a ready-made prompt for ChatGPT
 
 | # | File | Why | Status |
 |---|---|---|---|
-| T1 | Sacred Stones Reforged UPS patch (FEU thread Dropbox file `Sacred-Stones-Reforged-1.0.ups`, or a newer build from the Reforged Discord) plus any changelog/docs, saved to Downloads | Every ROM read (stats, maps, skills, Iron Mode) needs the patched ROM | Owner downloading (2026-12-09) |
+| T1 | Sacred Stones Reforged UPS patch (FEU thread Dropbox file `Sacred-Stones-Reforged-1.0.ups`, or a newer build from the Reforged Discord) plus any changelog/docs, saved to Downloads | Every ROM read (stats, maps, skills, Iron Mode) needs the patched ROM | Done 2026-12-09: `Sacred Stones Reforged (1.0.4).ups` in Downloads (source-manifest R-S02) |
