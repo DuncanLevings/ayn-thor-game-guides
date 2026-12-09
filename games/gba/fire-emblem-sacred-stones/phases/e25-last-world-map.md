@@ -8,38 +8,38 @@ recommendedLevel: "promoted 10–15"
 deathRisk: low
 ---
 
-Stay on the world map after Chapter19. **Entering Chapter20 closes world-map shops and training until the ending.** Finish purchases and any desired Valni/Lagdou training first, then make a normal save in **slot1**. Keep the pre-route **slot2** intact.
+Stay on the world map after Chapter 19. **Entering Chapter 20 closes world-map shops and training until the ending.** Finish purchases and any desired Valni/Lagdou training first, then make a normal save in **slot 1**. Keep the pre-route **slot 2** intact.
 
 The S-rank goals below can be checked after the next optional training phase. Each unit can have **only one S rank**; do not try to give Saleh animaS and staffS, or Moulder lightS and staffS. **Artur's lightS and Knoll's darkS** remain later goals.
 
 :::step{#e25-last-world-map-promote-ewan kind=unlock priority=required est=2m achievement="path-of-beasts"}
 ### Promote Ewan to Summoner
-At **Shaman level10+**, give Ewan a **Guiding Ring** → **Items → Use → Summoner**, then inspect his status. The Chapter17 Mage's Ring can cover a missing reserve. If level/item is still short, leave this goal pending for the later route/post-game; do not consume a Ring reserved for another unfinished class.
+At **Shaman level 10+**, give Ewan a **Guiding Ring** → **Items → Use → Summoner**, then inspect his status. The Chapter 17 Mage's Ring can cover a missing reserve. If level/item is still short, leave this goal pending for the later route/post-game; do not consume a Ring reserved for another unfinished class.
 
 Done when: Ewan is a **Summoner**.
 :::
 
 :::step{#e25-last-world-map-promote-larachel kind=unlock priority=required est=2m achievement="path-of-arcana"}
 ### Promote L'Arachel to Mage Knight
-At **Troubadour level10+**, give L'Arachel a **Guiding Ring** → **Use → Mage Knight**, then inspect her status. If training or funds were skipped, retain this goal for the later route/post-game and use the established healers in the finale.
+At **Troubadour level 10+**, give L'Arachel a **Guiding Ring** → **Use → Mage Knight**, then inspect her status. If training or funds were skipped, retain this goal for the later route/post-game and use the established healers in the finale.
 
 Done when: L'Arachel is a **Mage Knight**.
 :::
 
 :::step{#e25-last-world-map-veteran kind=achievement priority=required est=2m achievement="veteran"}
-### Inspect a level20 unit
-Find a unit whose current class shows **level20**, then press **R** on it to open status. A level20 unpromoted unit also qualifies; do not confuse a former level20 with its new promoted level1.
+### Inspect a level 20 unit
+Find a unit whose current class shows **level 20**, then press **R** on it to open status. A level 20 unpromoted unit also qualifies; do not confuse a former level 20 with its new promoted level 1.
 
-If nobody is20 yet, leave this pending through the next training visit and inspect the first unit that reaches it. The finale does not require every unit to be20.
+If nobody is 20 yet, leave this pending through the next training visit and inspect the first unit that reaches it. The finale does not require every unit to be 20.
 
-Done when: a current level20 unit's status screen has been opened.
+Done when: a current level 20 unit's status screen has been opened.
 :::
 
 :::step{#e25-last-world-map-s-audhulma kind=achievement priority=recommended est=2m achievement="keeper-of-ymir" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Equip Audhulma at swordS
 Check **Eirika's sword rank** in status. At **S**, give her **Audhulma** → **Items → Equip** and confirm the equipped weapon. If a different promoted sword user already has swordS, use that unit instead.
 
-If stillA, train ordinary swords in the next optional visit or defer this goal to the post-game. Keep **Sieglinde** for Eirika's major monster fights; it has **30uses**, so it is not an unlimited training weapon.
+If stillA, train ordinary swords in the next optional visit or defer this goal to the post-game. Keep **Sieglinde** for Eirika's major monster fights; it has **30 uses**, so it is not an unlimited training weapon.
 
 Done when: an eligible swordS unit has equipped Audhulma.
 :::
@@ -82,17 +82,17 @@ Done when: a staffS healer carries usable Latona; use it for a real healing need
 :::
 
 :::step{#e25-last-world-map-final-team kind=prep priority=required est=42m learn="hb:10-items-and-shops"}
-### Stock the final team before entering Chapter20
-1. Plan the **12-unit final roster**: **Eirika, Ephraim, Seth, Vanessa, Garcia, Neimi, Saleh, Natasha, Moulder, Myrrh, Tethys and Rennac**. Replace a weak optional trainee with an established combat unit. Keep a Rogue for final chests unless you carry two usable Chest Keys; the final selection occurs after Chapter20.
-2. For the lord/frontliner handling the next major enemy, prepare at least **39HP and11 attack speed** with its chosen weapon on unpatched Hard. Keep **Hoplon Guard** available. Use saved HP/Speed boosters or safe Valni training now if short.
-3. For units expected to attack the last boss, aim for **HP+Defence at least56**, **HP+Resistance at least51**, and **23 attack speed** after weapon weight/bonuses on unpatched Hard. Check actual forecasts in the fight, especially with difficulty changes. These targets apply to boss attackers; use a healthier/faster attacker if a preferred unit falls short.
-4. Buy from world-map vendors/armouries: enough **Heal/Mend for at least60 remaining uses**, **Restore20 uses**, **two ordinary weapons/tomes per attacker**, **Javelins/Hand Axes** for their users, and **Pure Water/Elixirs** for boss attackers. Stock two Physic staves from the Chapter19 purchase; ordinary Mend plus safe healer positioning is the fallback if those funds were skipped.
-5. Give **Sieglinde/Siegmund** to their lords and distribute usable S weapons. Both personal weapons have **30uses**; keep them for major monsters. Retain **Hammerne** for a nearly depleted crucial weapon/staff; it cannot repair Myrrh's Dragonstone. Keep the remaining Dragonstone uses for important finishing blows.
-6. Check all deferred promotions/ranks. Take the next optional Lagdou visit or easier Valni floors before entering Chapter20 if desired; then return here to check the S-rank goals and restock. Save the fully prepared army in **slot1**.
+### Stock the final team before entering Chapter 20
+1. Plan the **12-unit final roster**: **Eirika, Ephraim, Seth, Vanessa, Garcia, Neimi, Saleh, Natasha, Moulder, Myrrh, Tethys and Rennac**. Replace a weak optional trainee with an established combat unit. Keep a Rogue for final chests unless you carry two usable Chest Keys; the final selection occurs after Chapter 20.
+2. For the lord/frontliner handling the next major enemy, prepare at least **39 HP and 11 attack speed** with its chosen weapon on unpatched Hard. Keep **Hoplon Guard** available. Use saved HP/Speed boosters or safe Valni training now if short.
+3. For units expected to attack the last boss, aim for **HP+Defence at least 56**, **HP+Resistance at least 51**, and **23 attack speed** after weapon weight/bonuses on unpatched Hard. Check actual forecasts in the fight, especially with difficulty changes. These targets apply to boss attackers; use a healthier/faster attacker if a preferred unit falls short.
+4. Buy from world-map vendors/armouries: enough **Heal/Mend for at least 60 remaining uses**, **Restore 20 uses**, **two ordinary weapons/tomes per attacker**, **Javelins/Hand Axes** for their users, and **Pure Water/Elixirs** for boss attackers. Stock two Physic staves from the Chapter 19 purchase; ordinary Mend plus safe healer positioning is the fallback if those funds were skipped.
+5. Give **Sieglinde/Siegmund** to their lords and distribute usable S weapons. Both personal weapons have **30 uses**; keep them for major monsters. Retain **Hammerne** for a nearly depleted crucial weapon/staff; it cannot repair Myrrh's Dragonstone. Keep the remaining Dragonstone uses for important finishing blows.
+6. Check all deferred promotions/ranks. Take the next optional Lagdou visit or easier Valni floors before entering Chapter 20 if desired; then return here to check the S-rank goals and restock. Save the fully prepared army in **slot 1**.
 
 :::variant{when="mod:sacred-stones-plus"}
-For **Sacred Stones Plus MIX**, use a conservative next-boss frontliner target of **41HP/13 attack speed**, then compare actual stats on the map. Keep spare HP/Speed boosters available; higher Defence cannot substitute for the HP target.
+For **Sacred Stones Plus MIX**, use a conservative next-boss frontliner target of **41 HP/13 attack speed**, then compare actual stats on the map. Keep spare HP/Speed boosters available; higher Defence cannot substitute for the HP target.
 :::
 
-Done when: the final roster is chosen, supplies/guards/legendary uses are checked, desired training is finished and slot1 is saved before Chapter20.
+Done when: the final roster is chosen, supplies/guards/legendary uses are checked, desired training is finished and slot 1 is saved before Chapter 20.
 :::

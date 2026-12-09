@@ -46,7 +46,7 @@ Done when: both villages were visited and the Robe was awarded.
 
 ::::step{#e10-ch9a-recruit-amelia kind=recruit priority=required est=15m collects="recruit-amelia" achievement="the-orphan-of-grado" missable="Amelia leaves at the start of turn 12; killing her removes the Chapter 13 second chance" risk="Amelia attacks units in reach and can die to a counter; keep armed attackers out of her range until Franz or Eirika talks"}
 ### Recruit Amelia on turns 5–11
-**Amelia** arrives in the **south-west on turn 5**, with three Soldiers. **Franz or Eirika** must stand next to her and choose **Talk**. Use Franz for the movement range.
+**Amelia** arrives in the **south-west on turn 5**, with one Soldier. **Franz or Eirika** must stand next to her and choose **Talk**. Use Franz for the movement range.
 
 :::threats
 - Amelia leaves as **turn 12 starts**, so the last recruitment chance here is your turn 11.
@@ -56,7 +56,7 @@ Done when: both villages were visited and the Robe was awarded.
 
 :::plan
 1. Start moving Franz toward the south-west while Seth handles the western village. Keep Eirika moving with the main army as a backup talker.
-2. On turn 5, find Amelia and check her individual range. Lure the accompanying Soldiers with a healthy unit **outside Amelia's range**, then defeat them.
+2. On turn 5, find Amelia and check her individual range. Lure the accompanying Soldier with a healthy unit **outside Amelia's range**, then defeat it.
 3. When the path is clear, move Franz beside Amelia → **Talk**. If she must approach first, offer a healthy **unarmed** unit and keep other enemies away; do not offer an armed unit that will kill her.
 4. Move the newly blue Amelia out of attack ranges. Rescue her if she has no safe move left; do not train her in the middle of the reinforcement groups.
 5. Keep her **Speedwing** in the convoy for the later stat plan. If she escaped alive, continue and use the Chapter 13 recruitment step; do not reset merely for missing the deadline. If she died, use the zero-loss restart now.
