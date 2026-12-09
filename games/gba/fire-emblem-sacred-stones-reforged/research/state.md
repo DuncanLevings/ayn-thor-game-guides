@@ -2,48 +2,44 @@
 
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
-- Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode undecided)
-- Current stage: **Stage 1 intake approved 2026-12-09.** Stage 2 next; patch in hand and applied (source-manifest R-S02).
+- Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode pending the owner)
+- Current stage: **Stage 2, batch 1 done** (2026-12-09). Waiting on owner answers (Iron Mode, final-release timing, T2) before batch 2.
 - Last updated: 2026-12-09
-- Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); intake questions answered (../intake.md); FEU thread first post and newest post read (V1, notes below).
-- Current task: Stage 2 start (next bounded tasks below, from task 1's version check).
+- Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
-## What V1 says (first post + newest post only, 2026-12-09)
+## Findings for the owner (batch 1)
 
-- Latest changelog entry v1.0.4 (Lucan/Alice supports, fixes, balance); entries undated. Newest post (July 2026) only points to the Reforged Discord. Thread has about 500 posts; pages 2–26 unread.
-- Download: Dropbox `Sacred-Stones-Reforged-1.0.ups`; no base ROM or checksum stated.
-- Features named: condition-based skill stacking (not RNG), free-roam world-map districts with shops and fishing (800 G), Rausten statue Halo Band (10,000 G), two added chapters, new classes/skills/reaver weapons, new and moved recruits (e.g. Lute in Ch 4, Mina optional), "Save Glen" secret event (Eirika route), Riev joins in the Creature Campaign, new CGs and animations. Boss skills go to the player on Lunatic. Iron Mode = "enforced Iron Man rules", details unstated.
-- Not stated: difficulty details, Valni/Lagdou changes, emulator notes, known bugs. No spoiler doc or stat sheet published.
+- **Iron Mode** (R-S01 #289, #316, implementer and author): it keeps vanilla rules except that you **can't reset to undo a death**. While an Iron Mode file has a suspend, no new save file can be started, and the only ways to clear the suspend are finishing the map or erasing the file. The owner who tried it couldn't make a second save at the route split. So Iron Mode conflicts with zero-loss and with the base pack's route-split save copy (two routes from one file). Recommendation: **off**. Exact behaviour of Restart Chapter under Iron Mode is still unread in the ROM; not needed if off.
+- **Final release pending**: the author aims to finish the final updates by the end of 2026, mostly post-game (#479, #508). Main story expected to stay largely the same. A post-game written on 1.0.4 may need changes.
+- **Author's guide document** is only in the Reforged Discord (owner task T2).
+- **Lunatic changes the route**: Tower of Valni opens only late in the game (#432); marked enemies give a rare skill to their killer (ROM help text), a new missable class of collectible.
+- **No weapon durability** (staves excepted). Big simplification of base economy claims.
 
 ## Reuse plan for the base pack
 
 Rule (research-and-sourcing.md → Version groups): the base pack owns shared research; this pack records every area as unchanged / changed / new / removed in `delta.md`, each with Reforged's own evidence. "Not in the changelog" is not evidence. Adapted text is allowed only where delta.md marks content unchanged.
 
 **Carries over as-is (cite base claim IDs, no re-research):**
-- Device and emulator setup: RetroArch + mGBA, lockdown, Reset Content on R3, Close Content exit, UPS soft-patching naming (base DC-01 to DC-14). Re-check only that the patched ROM boots and that Reforged keeps the vanilla soft-reset combo and save/Suspend/Copy code (DC-04, SYS-51, SYS-56).
-- Engine mechanics that hacks rarely touch, *pending a spot check of the code*: hit/true hit, damage, doubling, support rules, rescue, weapon EXP (SYS-08, SYS-57 etc.). Skill-system hacks often hook battle calc, so each formula claim is marked "unchanged" only after checking Reforged's documentation or the patched ROM's code at the vanilla routine addresses.
-- Method: the fireemblem8u decomp (base S014) as the map of vanilla code and data layouts, and the base pack's read-only ROM decoders (scratchpad Python, never kept in the repo): 20-byte UnitDefinition entries, class table entries of 0x54 bytes (bases at 0x0B–0x12, caps 0x13–0x19), item table, chapter data and event-info tables, map change layers, shop lists.
-- Coverage scaffolding: the base pack's coverage-plan approach (E / P / CC playthrough split, route-split save copy, Q1–Q6 decisions) as the starting template, re-confirmed at the research gate.
+- Device and emulator setup: RetroArch + mGBA, lockdown, Reset Content on R3, Close Content exit, UPS soft-patching naming (base DC-01 to DC-14). Re-check only that the patched ROM (33.4 MB, RF-04) boots and saves, and that Reforged keeps the vanilla soft-reset combo and Suspend/Copy/Restart behaviour (ExModularSave, RF-01).
+- Engine mechanics *pending a code check*: the skill system hooks battle calc (RF-01), so each formula claim is "unchanged" only after checking the patched ROM's routines against the decomp.
+- Method: the fireemblem8u decomp (base S014) and read-only scratch decoders. Table addresses are in RF-02 (character table unmoved; class, item, chapter data and text tables repointed). Entry layouts match vanilla so far.
+- Coverage scaffolding: the base pack's E / P / CC playthrough split and Q1–Q6 decisions as the template, re-confirmed at the gate (Q1's save copy needs Iron Mode off).
 
-**Re-read from the patched ROM (never assumed from vanilla):** class bases, growths and caps; playable unit bases, growths, levels and gear; item stats and uses; every chapter's maps, enemy units (Lunatic tables), reinforcements, events, chests, villages, shops and secret shops; recruit conditions; skills (assignment and effects); promotion options; Valni and Lagdou floors and Creature Campaign recruits; supports. New content (added chapters, districts, fishing, statue, new units/classes) is mapped fresh.
+**Re-read from the patched ROM (never assumed):** class and unit data, items, every chapter (maps, Lunatic enemies, reinforcements, events, chests, villages, shops), recruit conditions, skills and Lunatic skill carriers, promotions, supports, districts and fishing, Valni (Lunatic timing), Lagdou, Creature Campaign.
 
-**Method changes for a hack:** Reforged is likely built with FEBuilderGBA / the skill system, which repoints tables. Locate each table through the pointers the vanilla code loads (decomp addresses of the literal pools), not the vanilla table offsets. Check for expanded tables (more classes, items, chapters) and for Lunatic data stored apart from Hard. Vanilla text-reading helpers apply if the text table is repointed but uncompressed format is unchanged; check before relying on them.
+**Files:** clean ROM and patch in Downloads; patched copy `Downloads/reforged-work/FE8-Reforged-1.0.4.gba`. Never copied into the repo.
 
-**Files:** patch the US ROM copy outside the repo (e.g. `C:/Users/Duncan Levings/Downloads/reforged-work/`). Never copy the ROM, the patch or the patched ROM into the repo. Record checksums of the clean ROM, the UPS and the patched ROM in source-manifest.md.
+## Next bounded tasks (batch 2, about 2 hours of ROM work)
 
-## Next bounded tasks (patch in hand)
+1. Huffman name decoder (vanilla tree, RF-03) so names decode; then dump classes, units, items into private notes and summarise differences in delta.md.
+2. Resolve the chapter/event pointer table (RF-02), list every chapter in order with its name; then stages.md skeleton (Lunatic enemy tables per chapter).
+3. Skill system: skill table and per-unit/class skill assignment; Lunatic skill carriers per chapter.
+4. Save/Suspend/Restart and soft-reset code check (RF-01, DC-04); Iron Mode check only if the owner wants it.
+5. Device-compat delta (boot and save on RetroArch mGBA, from existing base evidence plus RF-04).
+6. RetroAchievements: no Reforged set seen (a user hoping for one, #441); confirm via the base pack's R02 route.
 
-1. Patch applied and checksums recorded (R-S02, 2026-12-09). Still to do: read the in-game version string, boot-check in mGBA.
-2. Iron Mode: read its behaviour (thread search + ROM/code) and present it to the owner (intake item still open).
-3. Read thread pages 2–26 for changelog details, Lunatic notes, Iron Mode, bugs/softlocks (especially late Valni/Lagdou), emulator reports; check the Discord for a changelog/spoiler doc (relay if blocked).
-4. Start `delta.md`: table locator pass, then class/unit/item diff against vanilla, then chapter list (two added chapters).
-5. RetroAchievements set for Reforged (base relay R02 hub, blocked).
-
-- Search/time budget and stopping condition: task 3 about 30 minutes of thread reading; stop at the end of the thread.
-- Open gaps and consequences:
-  - Iron Mode behaviour unknown; owner decides after Stage 2 finding.
-  - Whether a newer build than v1.0.4 exists (Discord only).
-- Sources or private captures unavailable: none blocked yet. Base pack blocks (romhacking.net, retroachievements.org) apply to any Reforged pages there.
-- Gate / owner checkpoint status: Stage 1 intake approved by the owner 2026-12-09 (Iron Mode decision deferred to a Stage 2 finding).
+- Open gaps and consequences: Iron Mode decision (owner); whether to wait for the final release; T2 guide doc; the map/event pointer table; bugs RF-B1 to RF-B6 to check in the ROM or flag.
+- Sources or private captures unavailable: Reforged Discord (login; owner task T2). Base pack blocks (romhacking.net, retroachievements.org) apply.
+- Gate / owner checkpoint status: Stage 1 intake approved 2026-12-09. Research gate not started.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.

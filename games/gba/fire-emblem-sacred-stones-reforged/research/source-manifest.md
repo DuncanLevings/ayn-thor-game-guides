@@ -18,15 +18,15 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Author: Struedelmuffin (hack author); replies by players
 - Game edition, platform and patch: GBA, UPS on the US ROM (base ROM not stated), v1.0.4 per changelog
 - Accessed: 2026-12-09
-- Capture status: not captured (first post and newest post read via web reader)
-- Capture completeness / missing material: about 500 posts; pages 2–26 unread
-- Reviewed sections: first post (features, changelog 1.0.1–1.0.4, download link), post #492
-- Original research files and claim IDs: state.md (summary); delta.md to come
-- Next action: capture the thread privately and read it for Iron Mode, Lunatic, bugs and emulator reports
+- Capture status: **raw**, complete: Discourse raw export of all posts #1–#511 (2026-12-09), `source-notes/cap/feu/raw-28486-p1..p6.md`, joined in `all.md`. Restore: `curl https://feuniverse.us/raw/28486?page=N` for N = 1.., 1.5 s apart. Images not captured.
+- Reviewed sections: first post in full (features, changelogs 1.0.1–1.0.4, credits/patch list); keyword sweeps of all replies (Iron Mode, bugs/crashes/softlocks, emulators, durability, Valni/Lagdou/Creature Campaign, versions, RetroAchievements) with the matching posts read in full. Not read: general discussion and feedback posts outside those sweeps.
+- Original research files and claim IDs: delta.md (RF-01…, RF-B1…), state.md
+- Next action: read remaining replies only for named gaps
 
 ### R-S02 — Reforged UPS patch (owner download)
 
 - File: `C:/Users/Duncan Levings/Downloads/Sacred Stones Reforged (1.0.4).ups` (owner download, 2026-12-09), 17,552,506 bytes, SHA-1 `f2d6710223e5970a4c114884ea5ed08807fbeee1`. Not copied into the repo.
 - Base ROM: the UPS header's input checksum matches the clean US ROM (16,777,216 bytes, SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`), so the patch targets the US release.
 - Patched copy: `C:/Users/Duncan Levings/Downloads/reforged-work/FE8-Reforged-1.0.4.gba`, 33,409,172 bytes (expanded past 16 MiB, not padded to 32 MiB), SHA-1 `d39c61e2b197df109218d0868e096303d2dccefb`; UPS output checksum verified. Header game code unchanged (BE8E). Applied with a throwaway Node UPS applier in the session scratchpad (not kept). Never copied into the repo.
-- In-game version string: not checked yet.
+- In-game version string: none in the ROM text (RF-03); version per file name and thread link label.
+- Tables and text read in place for delta.md (RF-02, RF-03); scratch decoders in the session scratchpad, not kept.
