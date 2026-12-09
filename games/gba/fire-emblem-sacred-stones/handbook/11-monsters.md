@@ -16,7 +16,17 @@ From Chapter 4 on, some maps are full of monsters instead of soldiers. The first
 | **Bonewalker** (skeleton) | Swords, lances or bows | Fights like a soldier with that weapon |
 | **Mogall** (floating eye) | Evil Eye, dark magic, range 1–2 | Flies over terrain; checked against **Resistance**, not Defence |
 
-Stronger forms (Wights, Arch Mogalls, Gargoyles, dogs, and more) appear later; each chapter's step names them.
+By Chapters 11–12, several stronger forms matter:
+
+| Monster | What to watch |
+|---|---|
+| **Wight** | A promoted Bonewalker: stronger, faster and much harder to tank than a zombie. Inspect its sword, lance or bow. |
+| **Gargoyle / Deathgoyle** | Flying lance users; Deathgoyle is the stronger form. Bows are effective, and their flight bypasses ground chokepoints. |
+| **Mauthe Doog / Gwyllgi** | Fast dogs with long movement; Gwyllgi is promoted. Their Speed can double slow units and their movement reaches exposed healers. |
+| **Bael / Elder Bael** | Armoured spiders. Magic often works better than ordinary physical attacks; inspect the claw for poison or stronger damage. |
+| **Tarvos / Maelduin** | Mobile axe users; Maelduin is promoted and can carry bows. Read the equipped weapon before choosing your attack range. |
+
+Even within a monster class, the weapon matters. A Halberd threatens cavalry; a bow threatens fliers; a ranged weapon can counter a mage who expected a free hit.
 
 ## What beats monsters
 

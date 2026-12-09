@@ -69,7 +69,7 @@ Done when: Amelia is blue and safe. If she escaped alive, leave this step unchec
 ### Collect the Ocean Seal and other marked drops
 Inspect inventories while clearing the map:
 
-1. Defeat the **southern Pirate** carrying the marked **Ocean Seal**. Store it for Colm's later promotion; Ross's Eirika-run Warrior branch uses a Hero Crest instead.
+1. Defeat the **southern Pirate** carrying the marked **Ocean Seal**. Store this one for Colm's later promotion. Pirate Ross also needs an Ocean Seal for either later branch; his seal comes later.
 2. Defeat the **western Myrmidon** for the **Killing Edge**.
 3. Defeat the **southern Soldier** for the **Axereaver** (a lance that beats axes).
 4. On **turn 5**, defeat the **Elfire Mage reinforcing near the south-east/boss side** for **Elfire**. Let a healthy physical attacker take the first fight rather than exposing a weak unit to the full group.

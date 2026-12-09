@@ -106,6 +106,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-11A-02 Hard enemies: 41 + 13. Revenant 10, Bonewalker 2–10 ×23, Entombed 4, Mogall 9, Gargoyle 10, Mauthe Doog 9–10, Deathgoyle 2, boss Wight L8 (Steel Sword, moves if you enter range); R: Revenant 10 ×3 turns 4–5 (Hard only), Bonewalkers turn 8 (Hard only), turn 9, turn 12 (Hard only). S001 calls it much harder on Hard. [S001, S003]
 - STG-11A-03 Recruits: **L'Arachel** (Troubadour L3, green) — talk with Eirika; **Dozla** (Berserker L1) — talk with L'Arachel; both also join at the end if alive. Monsters attack them early; L'Arachel is fragile. RA "Princess and Axe of Rausten". [S001, S003, S004]
 - STG-11A-04 Chests: east → Secret Book; centre/south → Short Spear; west → Restore. Bonewalkers drop 3 Chest Keys; steal Door Keys from Bonewalkers. [S001, S003]
+- STG-11A-05 Precise chests: Restore (3,8), Short Spear (12,11), Secret Book (17,5); doors (4,11), (17,13)/(18,13). Hard reinforcement details: 3 Revenants each on turns 4/5 NW; 3 Bonewalkers turn 8 NE; one turn 9 SW; 3 turn 12 SW. S003 lists the Normal-only subset; use S001 Difficult and S014 Hard loader events. [S014 ch11a-eventinfo/script.h; S001 Reinforcements]
 
 ### 12A — Village of Silence (Caer Pelyn)
 
@@ -113,6 +114,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-12A-02 Hard enemies: 38 + 15. Gargoyle 9–10, Bael 9–10, Mauthe Doog 8–10, Mogall 9, Bonewalker 7, Revenant 10, Tarvos 9, Entombed 4; boss Maelduin L9 (Halberd, Steel Bow drop); R (trigger: reaching row 16 / the northeast): Mauthe Doog 9 ×3, Gargoyles 9–10 ×12 (Horseslayer drop). [S001, S003]
 - STG-12A-03 Recruits: Saleh (Sage L1) automatic; **Ewan** (Pupil L1) — visit the southern house; also joins at the end if Saleh or Tethys is alive (S004 unsure that counts for the achievement, so visit). RA "Pupil of Saleh". [S001, S003, S004]
 - STG-12A-04 Village (north) → Barrier. Vendor (Caer Pelyn): Restore, Elixir, Pure Water among others. [S001, S003]
+- STG-12A-05 Ewan house (5,12), Barrier house (6,10), vendor (17,6): describe Barrier as the house just NE of Ewan's, rather than NE corner of the whole map. First Hard ambush: 3 Mauthe Doogs near start + 4 SW Gargoyles + 3 SE Gargoyles; NE trigger: 5 NW Gargoyles. S003's lower counts are its normal roster. [S001 Difficult reinforcements; S014 ch12a-eventinfo/script.h]
 
 ### 13A — Hamill Canyon (Jehanna border)
 
@@ -241,6 +243,7 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-VAL-03 Creature Campaign recruits: Caellach (clear floor 3), Orson (clear floor 6), Riev (defeat 200+ enemies in one run, without retreating), Ismaire (clear floor 8 once), Selena (clear floor 8 three times). [S001 Valni and Creature Campaign pages, S003, S004]
 - STG-VAL-04 Hard modifier: Valni uses the Ch 4–14 band (+3 US / +5 Japanese effective levels). [S001 version differences]
 - STG-VAL-05 Early floors (2026-12-09): S014 tower1/2/3-eventinfo.h each ends on rout; floor 3 ChestMoney(3000,10,3) confirms the northern chest. Floor 2 eastern strip x17–19/y1–17 activates an AI change and clears flag 8, enabling the next player-phase reinforcement event. tower-eventscript.h and events_script_utils.c EventScr_FloorClearInTower confirm proceed/return flow; retreat ends a climb. Use S003 p05 for fixed boss classes/weapons; do not treat its listed stats as Hard thresholds. S001 floor subpages blocked, optional paste P11–P13; game scripts settle the actionable gap independently.
+- STG-VAL-06 Floors 4–5: S014 tower4 has rout and no turn/area reinforcement events; tower5 has two random-list chests at (6,9)/(14,14) and reinforcements from turn 2 for duration 5 (2–6). S003 p05 supplies Gwyllgi/Hellfang boss F4, two Entombed/Fetid Claw with Chest Keys F5, and the NW/SE staircase spawn locations. Ewan's Shaman needs Flux; S003 map-mode shop table sells it at Port Kiris/Bethroen for 900 G. [S014 tower4/5-eventinfo.h; S003 p05, map-mode shops]
 
 ## Lagdou Ruins (Jehanna; world map)
 
