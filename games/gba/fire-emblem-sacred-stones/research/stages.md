@@ -296,6 +296,9 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-13B-05 S014village4,18Barrier/17,13Talisman;events_udefsSelenaREDAends10,12. Gerik/Tethysblue1. USHard39–40HP,14–15Mag,17–18Spd,11–12Def,18–19Res;Bolting3–10/5uses,Elfire1–2. PureWater/Barrierbaitmusttakesurvivablepositivedamage;allotherunitsinrangestillpotentialtargets. Guardvillageswhile5shotsdeplete;noflightshortcutassumed. [S001,S003animatomes,S014]
 - STG-VAL-09 Pfirstvisitusespreviouslysettled1–5flooractions, PirateRoss10plusfloor5concretetarget. Ch12RingforArturBishopat10/lightSintent;benchlevelsoptional. OceanSealreservedRossBerserkerinP08. No reretrievalofblockedfloorURLs.
 
+- STG-14B-07 Phasepass:S014ch14b-scriptconfirms4treasuryShamanpairwavesHard and1six-casterthronewave;S001VigardeUSHard53–55HP,21–23Str,11–12Spd,20–21Def,12–13Res,Spear/GreatShield. FreeRennacLArachel/9980Ephbackup;twosupportedapproacheswithRestore. ChestRingreservedKnollSummonerafterclear. ShopPhysic3750/Barrier2250withoutP'sSilverCardyet;buyspareslaterafterdesertdiscount. Knolljoinsend14B,onechapterbeforeE's15arrival.
+- STG-VAL-10 Psecondvisit:RossPirate10+OceanSeal→Berserkerrequired;KnollShaman10+Ch14Ring→Summonerrecommendedbeforetraining. Optionalfloor1–6groupaimsKnolldarkA/ArturlightA,repeatlowerfloorsifshort. Flux900Bethroen/Taizelmapvendor,Lightning630Bethroen. Reusedfloor6BraveWight/fourchestcoordinatesSTG-VAL-07;no newfetchforsettledfloors.
+
 ## Conflicts and resolutions
 
 - **X-14** Cormag10Bactivation: S003 saysafterturn4, S014 TurnEventPlayer4/CHAI and S001sayturn4. Routeusesplayerturn4andchecksrange. Settledfromscript,notverify.

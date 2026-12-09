@@ -43,7 +43,7 @@ Done when: all tracks attached to this step are unlocked. Until the second-route
 1. Confirm **slot1 is the Eirika Epilogue** and **slot2 is the Chapter8 pre-choice copy**. Keep slot3 available for later timed-goal copies; it is not the post-game army.
 2. Record deferred class promotions, S-rank legendary goals, support goals, the missing **Aura** if Chapter19 ended by defence, and any missing Sound Room numbers. Keep each unfinished checkbox pending.
 3. The next run supplies **Ephraim's Chapters9–14**, their recruits/rewards/arena/shops, alternative promotion branches and the timed Chapter10/19 goals. Its army begins with Chapter8 gear/levels; the Eirika team's later items do not transfer.
-4. Leave **slot1** untouched and proceed to the next phase's **slot2 → Ephraim route** instructions. The Creature Campaign later returns to slot1's stronger completed army.
+4. Leave **slot1** untouched and proceed to the next phase's **slot2 → Ephraim route** instructions. The Creature Campaign later continues **slot2 after Ephraim's ending**, as planned; slot1 remains the completed Eirika backup.
 
 Done when: the two save roles and remaining goals are recorded and slot1 remains preserved.
 :::

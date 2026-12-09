@@ -141,8 +141,12 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 
 - Ephraim12/ValniI/13 pass (2026-12-09): S001 privateLanding_at_Taizel/Fluorspar_s_Oath US Hard/strategy, S003p03/anima/staves and priorValni1–5evidence. FreshS014ch12b/ch13b-eventinfo/eventscript,reusedevents_udefs. ClaimsSTG-12B-05/13B-05/VAL-09. S001Landing_at_Taizel livepagecouldnotreopenforoptionalArenaimageinspection; no alternate retrieval. R04optionalcorroboration,existingtextunblocksphase. Seephase-notes/p04-p06.md.
 
-### S017 — Triangle Attack, Hamill Canyon reference
 - Eirika Chapters15–16 / Valni IV pass (2026-12-09): reused S001 US Difficult rosters and raw Scorched_Sand/Ruled_by_Madness, S003 p04/p05/items/hidden treasure, S004 Myrrh/routing, S014 ch15a/ch16a event files. Fresh private tower7-eventinfo.h/tower8-eventinfo.h. Claims STG-VAL-08, STG-15-06, STG-16-06, X-13. New original media/e19-desert-loot.svg derives rectangles from already preserved event zones; no source artwork copied. Screenshot preview unavailable because local browser connection timed out; XML/grid reviewed. See phase-notes/e19-e21.md.
+
+- Ephraim14/ValniII pass (2026-12-09): S001 Father_and_Son US Hard/strategy, S003p03/mapshops, existingS014ch14b-eventinfo; freshprivatech14b-eventscript confirms Hard4treasurypairs/1thronesquad. ClaimsSTG-14B-07/VAL-10. P09desertpasspreparedfrompreservedS001/S003/S014withoutnewfetch, notwritten. OwnerstopafterP08; phase-notes/p07-p09.md. CorrectedE28/E29postgamehandofftoapprovedslot2.
+
+### S017 — Triangle Attack, Hamill Canyon reference
+
 
 - URL: https://fe8.triangleattack.com/chapters/hamill_canyon
 - Author/source: Triangle Attack community reference; US chapter/map and Hard boss toggle, underlying game data (not independent game numbers from S001/S003).

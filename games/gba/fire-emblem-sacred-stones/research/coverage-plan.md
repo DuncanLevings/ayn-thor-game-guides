@@ -8,7 +8,7 @@ Written 2026-12-09. Maps every `coverage.json` item to a playthrough before Stag
 |---|---|---|
 | **E** | Eirika's route, Hard, new file, Prologue → Final | First run (intake). |
 | **P** | Ephraim's route, Hard | Second run. Gate Q1: new file from the Prologue, or a copy of E's save made at the route split (after Ch 8). |
-| **CC** | Creature Campaign | Post-game on P's Epilogue save (proposed: it's played last, so the team is freshest and P's route-only leftovers are there). Any Epilogue save works. |
+| **CC** | Creature Campaign | Continue P's Epilogue in slot2, as the approved Stage3 route specifies. Slot1's completed Eirika file remains a backup. Either Epilogue works mechanically, but this route's roster/training follows slot2. |
 
 ## Achievements (114)
 
@@ -30,7 +30,7 @@ One run can't reach all 20: Berserker, Warrior, Hero, Ranger and Sniper share fi
 Each needs a different unit (END-05). Proposed by when the weapon arrives and who uses that type every map:
 
 - **E (6)**: Audhulma (Eirika), Excalibur (Lute or Saleh), Garm (Garcia or Ross), Nidhogg (Neimi or Innes), Vidofnir (Tana or Vanessa), Latona (the main healer).
-- **P (2)**: **Gleipnir** (Knoll joins at the end of 14B on this route, four chapters earlier than on Eirika's, so his dark rank has more time) and **Ivaldi** (a light user: Artur or a promoted L'Arachel).
+- **P (2)**: **Gleipnir** (Knoll joins after14B, one chapter earlier than his Chapter15Eirika arrival, so the next training visit can start his dark rank) and **Ivaldi** (Artur or a promoted L'Arachel). Earlier "four chapters earlier" wording was incorrect.
 - **CC**: any of the eight still missing, grinding WEXP in Valni (RATE-06).
 
 ### Five-turn clears (3)

@@ -96,7 +96,7 @@ Done when: all three ending tracks are unlocked. If an ending was skipped before
 ### Preserve the Epilogue in slot1
 At the clear-save prompt, save the completed **Eirika file to slot1**. Do not overwrite slot2 or start a new game over slot1. Let the ending finish, then check **Extras → Map → slot1** is available for the Creature Campaign.
 
-Keep this file as the later post-game army. The next route begins from the old **Chapter8 pre-choice copy in slot2**, whose levels/items return to their Chapter8 state.
+Keep this completed file as a backup and for its finished goals. The next route begins from the old **Chapter8 pre-choice copy in slot2**, whose levels/items return to their Chapter8 state. The planned Creature Campaign uses **slot2 after Ephraim's ending**.
 
 Done when: slot1 is a usable Epilogue/Map file and slot2 still holds the pre-route copy.
 :::
