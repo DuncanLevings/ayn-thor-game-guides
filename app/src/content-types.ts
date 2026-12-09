@@ -28,6 +28,16 @@ export interface ModDef {
   achievements?: string;
 }
 
+/** One version of a game that has several guides (vanilla, ROM hacks). Packs sharing `of`
+ *  show as a single library tile that opens a version picker. */
+export interface VariantRef {
+  of: string;      // group id, kebab-case, shared by every version
+  ofTitle: string; // the group tile's title, identical across versions
+  label: string;   // this version's name in the picker
+  summary?: string;
+  order?: number;  // picker order (lower first), then by label
+}
+
 export interface ThemeRef {
   family: string;
   accent?: string;
@@ -120,6 +130,7 @@ export interface GameManifest {
   difficulty?: { setting?: string; notes?: string };
   permadeath?: { enabled: boolean; policy?: string; rewind?: string };
   theme: ThemeRef;
+  variant?: VariantRef;
   mods: ModDef[];
   glossary: Record<string, string>;
   databases: DbDef[];
@@ -181,6 +192,7 @@ export interface LibraryEntry {
   status: GameManifest['status'];
   demo?: boolean;
   theme: ThemeRef;
+  variant?: VariantRef;
 }
 
 export interface Library {

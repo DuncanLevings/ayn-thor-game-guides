@@ -86,6 +86,16 @@ export function compilePack(dir: string): CompiledPack {
   if (g.id && g.id !== slug) errors.push(`${P('game.json')}: id "${g.id}" must equal folder name "${slug}"`);
   if (g.platform && g.platform !== platform) errors.push(`${P('game.json')}: platform "${g.platform}" must equal folder "${platform}"`);
   for (const k of ['device', 'thor']) if (g[k]?.compat && !COMPAT.includes(g[k].compat)) errors.push(`${P('game.json')}: ${k}.compat invalid`);
+  if (g.variant !== undefined) {
+    const v = g.variant;
+    if (!v || typeof v !== 'object') errors.push(`${P('game.json')}: variant must be an object`);
+    else {
+      if (!v.of || !ID_RE.test(v.of)) errors.push(`${P('game.json')}: variant.of "${v.of}" must be a kebab-case id`);
+      for (const k of ['ofTitle', 'label']) if (!v[k] || typeof v[k] !== 'string') errors.push(`${P('game.json')}: variant.${k} required`);
+      if (v.summary !== undefined && typeof v.summary !== 'string') errors.push(`${P('game.json')}: variant.summary must be text`);
+      if (v.order !== undefined && typeof v.order !== 'number') errors.push(`${P('game.json')}: variant.order must be a number`);
+    }
+  }
   if (!g.theme?.family) errors.push(`${P('game.json')}: theme.family required`);
   else if (!fs.existsSync(path.join(THEMES_DIR, `${g.theme.family}.json`))) errors.push(`${P('game.json')}: theme family "${g.theme.family}" not found in app/src/themes/families/`);
   else {
@@ -418,7 +428,7 @@ export function compilePack(dir: string): CompiledPack {
     id: gameId, title: g.title, series: g.series, platform, edition: g.edition,
     status: g.status, demo: g.demo || undefined, writtenThrough: g.writtenThrough ?? null, goal: g.goal,
     device: g.device, thor: g.thor, difficulty: g.difficulty, permadeath: g.permadeath,
-    theme: g.theme ?? { family: 'default' }, mods, glossary: g.glossary ?? {},
+    theme: g.theme ?? { family: 'default' }, variant: g.variant, mods, glossary: g.glossary ?? {},
     databases: g.databases ?? [], phases, handbook, steps, coverage, media,
     builtAt: new Date().toISOString(),
   };

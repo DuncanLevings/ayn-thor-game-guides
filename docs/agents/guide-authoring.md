@@ -52,7 +52,7 @@ Steps and handbook text say exactly this: "soft reset (combo) and load the save 
 
 Ask the owner (batch the questions, offer defaults) and record answers in `intake.md`:
 
-- **Exact version/edition**, DLC owned, patches, region/language.
+- **Exact version/edition**, DLC owned, patches, region/language. If the game has versions that can't be combined (regional ROMs, ROM hacks and overhauls), list them with a summary and reception, and ask which get guides. Each becomes its own pack under one `variant.of` group (`content-schema.md` → Versions vs mods).
 - **Mods**: does the game have a mod scene? List the notable mods with a one-line summary each and their known device compatibility, then ask which the owner plans to use. The guide supports *those* (the owner toggles them in the app); don't research every mod in existence.
 - **How it runs on the Odin 3 Portal**: don't ask the owner to know this. Research it in Stage 2 and present the findings. Ask only whether they've already tested it.
 - **Difficulty**: confirm max. If the game has no difficulty menu, propose what "max" means (in-game levers, self-imposed rules) based on research.

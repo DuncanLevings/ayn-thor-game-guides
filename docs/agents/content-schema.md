@@ -66,6 +66,14 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
     "accent": "#c2185b"                 // OPTIONAL per-game tweak; validator checks contrast
   },
 
+  "variant": {                          // OPTIONAL: only when this pack is one version of a game with several guides
+    "of": "fe8-sacred-stones",          // group id shared by every version (kebab-case)
+    "ofTitle": "Fire Emblem: The Sacred Stones", // the shared library tile's title, identical in every version
+    "label": "Vanilla",                 // this version's name in the picker, unique in the group
+    "summary": "The original game.",    // optional one-liner shown in the picker
+    "order": 0                          // optional picker order (lower first), then by label
+  },
+
   "mods": [                             // omit or [] if the game has no mods worth supporting
     {
       "id": "overlord-v3",              // kebab-case, permanent
@@ -105,6 +113,10 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
 ```
 
 Field kinds: `text` (Markdown allowed), `number`, `enum`, `bool`, `ref` (id or array of ids in another database), `list` (array of strings).
+
+## Versions vs mods
+
+Use a **mod** when the change keeps the same chapters, maps and cast, so a step can carry a variant line (quality-of-life patches, small rebalances). Use a **separate pack with `variant`** when the version replaces the content: a ROM hack or overhaul that changes the chapter list, cast or maps, or any version that is its own ROM and can't be combined with the others. Each version pack has its own ID, step IDs, progress and 100% scope; the app groups packs with the same `variant.of` into one library tile that opens a version picker. The validator checks that versions in a group share `ofTitle` and platform and have distinct labels. Version packs may reuse step-ID names from each other, since IDs only need to be unique within a pack.
 
 ## Mods & conditional content
 

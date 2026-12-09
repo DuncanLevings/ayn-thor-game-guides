@@ -38,7 +38,7 @@ export function App() {
 
   return (
     <>
-      {r.params.game ? <GameRoute id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} />}
+      {r.params.game ? <GameRoute id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} group={r.params.group} />}
       <SheetHost />
       <ToastHost />
       <Celebration />
@@ -53,11 +53,12 @@ function Redirect({ to }: { to: string }) {
   return null;
 }
 
-function TopLevel({ name, platform }: { name: string; platform?: string }) {
+function TopLevel({ name, platform, group }: { name: string; platform?: string; group?: string }) {
   useEffect(() => applyTheme(), []);
   if (name === 'settings') return <SettingsView />;
   if (name === 'help') return <HelpView />;
   if (name === 'platform' && platform) return <Library platform={platform} />;
+  if (name === 'versions' && platform && group) return <Library platform={platform} group={group} />;
   if (name !== 'library') return <Redirect to="/" />;
   return <Library />;
 }

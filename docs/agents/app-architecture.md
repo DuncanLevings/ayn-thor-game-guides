@@ -24,7 +24,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
                                             ├─ data/<db-id>.json
                                             ├─ media/*                    (copied, size-checked)
                                             └─ search-index.json          (pre-built Fuse index)
-                                          app/public/content/library.json (all games: id, title, series, platform, status, theme)
+                                          app/public/content/library.json (all games: id, title, series, platform, status, theme, variant)
 ```
 
 - Markdown → HTML happens at build time. The device never parses Markdown.
@@ -51,7 +51,8 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | Route | View |
 |---|---|
 | `#/` | Library: "continue" on last played, then a grid of platform tiles (icon, label, guide count; demo last) |
-| `#/platform/:platform` | One platform's themed game tiles |
+| `#/platform/:platform` | One platform's themed game tiles; versions of one game (`variant.of`) share a tile |
+| `#/platform/:platform/v/:group` | Version picker: one tile per version (label, summary, guide status, progress) |
 | `#/g/:game` | Resume: last position, or the first incomplete step |
 | `#/g/:game/p/:phase` | Phase view (step list) |
 | `#/g/:game/p/:phase/s/:step` | Phase view scrolled to a step |
