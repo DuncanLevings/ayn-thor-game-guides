@@ -9,7 +9,7 @@ Sources the agent couldn't read. Each request is a ready-made prompt for ChatGPT
 
 ## Owner paste list (whole pages the agent couldn't read)
 
-Open each page in your browser, select all, copy, and paste it into a new file `research/source-notes/raw/<file name>` with the page URL on the first line. One file per page.
+Each file below already exists in `research/source-notes/raw/` with the page link on its first line. Open the file, open the link in your browser, select all, copy, paste the whole page under the `AWAITING PASTE` line and save.
 
 | # | Page | File name | Why | Status |
 |---|---|---|---|---|
