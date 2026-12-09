@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-sacred-stones",
+  "title": "Fire Emblem: The Sacred Stones",
+  "series": "fire-emblem",
+  "platform": "gba",
+  "edition": "Game Boy Advance, North American (US) release, unpatched",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "GBA emulator (to research)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hard mode (to confirm at intake)",
+    "notes": ""
+  },
+  "theme": {
+    "family": "default"
+  },
+  "variant": {
+    "of": "fire-emblem-sacred-stones",
+    "ofTitle": "Fire Emblem: The Sacred Stones",
+    "label": "Vanilla",
+    "summary": "The original game.",
+    "order": 0
+  },
+  "mods": [
+    {
+      "id": "sacred-stones-plus",
+      "name": "Sacred Stones Plus",
+      "url": "https://www.romhacking.net/hacks/6494/",
+      "summary": "Quality-of-life and bug-fix patch applied to the US ROM in place of the unpatched game; meant as an enhanced, not alternate, way to play.",
+      "changes": [
+        "qol",
+        "bugfix"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-sacred-stones-princesss-lament",
+  "title": "Fire Emblem: The Sacred Stones: The Princess's Lament",
+  "series": "fire-emblem",
+  "platform": "gba",
+  "edition": "The Princess's Lament v1.2 patch on the US ROM (version to confirm at intake)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "GBA emulator (to research)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Single difficulty, hard-mode bonuses removed by design (to confirm at intake)",
+    "notes": ""
+  },
+  "theme": {
+    "family": "default"
+  },
+  "variant": {
+    "of": "fire-emblem-sacred-stones",
+    "ofTitle": "Fire Emblem: The Sacred Stones",
+    "label": "The Princess's Lament",
+    "summary": "Story rewrite: both twins played, about 27 new characters, 4 new chapters.",
+    "order": 2
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

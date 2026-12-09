@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-sacred-stones-sacred-trilogy",
+  "title": "Fire Emblem: The Sacred Stones: Sacred Trilogy",
+  "series": "fire-emblem",
+  "platform": "gba",
+  "edition": "The Sacred Trilogy Reskin and Rebalance, latest patch on the US ROM (version to confirm at intake)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "GBA emulator (to research)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hardest of its six difficulty options (to confirm at intake)",
+    "notes": ""
+  },
+  "theme": {
+    "family": "default"
+  },
+  "variant": {
+    "of": "fire-emblem-sacred-stones",
+    "ofTitle": "Fire Emblem: The Sacred Stones",
+    "label": "Sacred Trilogy",
+    "summary": "Close to vanilla: same story, with classes from all three GBA games, skills and a third promotion option.",
+    "order": 3
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}
