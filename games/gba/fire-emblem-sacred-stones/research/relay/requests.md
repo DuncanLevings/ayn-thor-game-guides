@@ -39,3 +39,6 @@ All three files are awaiting paste. **No owner action required to continue:** in
 
 | # | File | Why | Status |
 |---|---|---|---|
+
+### R04 — optional Taizel arena landmark (2026-12-09)
+Web reader could not reopen S001 Landing_at_Taizel for a map inspection. No retry or alternate retrieval of that source. Existing private text settles the arena and chapter mechanics; the route uses the unique Arena terrain label, so no owner action is required to continue. Optional prompt: games/gba/fire-emblem-sacred-stones/research/relay/R04-taizel-arena.prompt.md; status: pending optional corroboration.

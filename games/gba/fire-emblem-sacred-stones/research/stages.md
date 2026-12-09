@@ -292,6 +292,10 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-10B-06 S014 playerturn4 changesCormagAI, notS003end4;3CavalierIDs89/8a/8b survivalchecks. Torchvillage9,2/HeroCrest4,12,shop8,14/9,14. Freshpreserved events_udefs.c gives Berangate18,13,Duessel11,13,Cormag21,18; no copied mapasset. Q2copy2→3 mandatorysafeguard, onlyusetimedcopyifmainclear>5turns. Maintakesallrecruits/reward/loot;newp02-ch10b-timed-copy coversBreakingBeran, thenreturnmain2. ExistingIDfive-turnretainedforfullclear. No assumptionofcombined5turnsuccess.
 - STG-11B-05 S014 ch11b confirmsbridges3/NPCship5,stairpairs4–6,Hardextra5Mogalls/westfliers. S001 count4extraMogalls+4Gargoyles+Deathgoylewest5. Boss38–39HP,14–15Str/Spd,13–14Def,5–6Res,ShortSpear. Sethrear/Duesselfront/Ephraimrecruitgroup;ordinaryfog/combinedrangechecks. [S001,S003,S014]
 
+- STG-12B-05 S014ch12b village5,5 recruitsEwan; house6,9ordinary, vendor4,1. UnitplacementMarisa13,3; unarmedbaitandEwanTalk. BossUSHard60–62HP,15–17Str,9–10Spd,15–16Def,10–11Res,HandAxe/Swordslayer. KeepHandAxeequippedvia2rangekills forSwordslayerdrop. Hardships3–4/WestBaels4–6/EastBaels5–7/Bonewalkers8–10. S001arenamapreopenblocked;R04optionalcorroboration,uniqueArenaterrainlabelused,noinventedcoordinate. [S001privateraw,S003p03,S014]
+- STG-13B-05 S014village4,18Barrier/17,13Talisman;events_udefsSelenaREDAends10,12. Gerik/Tethysblue1. USHard39–40HP,14–15Mag,17–18Spd,11–12Def,18–19Res;Bolting3–10/5uses,Elfire1–2. PureWater/Barrierbaitmusttakesurvivablepositivedamage;allotherunitsinrangestillpotentialtargets. Guardvillageswhile5shotsdeplete;noflightshortcutassumed. [S001,S003animatomes,S014]
+- STG-VAL-09 Pfirstvisitusespreviouslysettled1–5flooractions, PirateRoss10plusfloor5concretetarget. Ch12RingforArturBishopat10/lightSintent;benchlevelsoptional. OceanSealreservedRossBerserkerinP08. No reretrievalofblockedfloorURLs.
+
 ## Conflicts and resolutions
 
 - **X-14** Cormag10Bactivation: S003 saysafterturn4, S014 TurnEventPlayer4/CHAI and S001sayturn4. Routeusesplayerturn4andchecksrange. Settledfromscript,notverify.

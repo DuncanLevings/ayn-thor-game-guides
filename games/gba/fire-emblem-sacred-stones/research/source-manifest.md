@@ -139,6 +139,8 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 
 - Ephraim9–11 pass (2026-12-09): S001 Fort_Rigwald/Turning_Traitor/Phantom_Ship US Hard/strategy, S003 p03/mapshop table, existingS014ch10b. Freshprivate ch9b/ch11b-eventinfo/eventscript; **events_udefs.c preservedonce(1782778bytes)** for preciseBeran/Duessel/Cormagplacements andfutureunitwaypoints. ClaimsSTG-09B-05/10B-06/11B-05,X-14. No newblockedsource/verify; phase-notes/p01-p03.md.
 
+- Ephraim12/ValniI/13 pass (2026-12-09): S001 privateLanding_at_Taizel/Fluorspar_s_Oath US Hard/strategy, S003p03/anima/staves and priorValni1–5evidence. FreshS014ch12b/ch13b-eventinfo/eventscript,reusedevents_udefs. ClaimsSTG-12B-05/13B-05/VAL-09. S001Landing_at_Taizel livepagecouldnotreopenforoptionalArenaimageinspection; no alternate retrieval. R04optionalcorroboration,existingtextunblocksphase. Seephase-notes/p04-p06.md.
+
 ### S017 — Triangle Attack, Hamill Canyon reference
 - Eirika Chapters15–16 / Valni IV pass (2026-12-09): reused S001 US Difficult rosters and raw Scorched_Sand/Ruled_by_Madness, S003 p04/p05/items/hidden treasure, S004 Myrrh/routing, S014 ch15a/ch16a event files. Fresh private tower7-eventinfo.h/tower8-eventinfo.h. Claims STG-VAL-08, STG-15-06, STG-16-06, X-13. New original media/e19-desert-loot.svg derives rectangles from already preserved event zones; no source artwork copied. Screenshot preview unavailable because local browser connection timed out; XML/grid reviewed. See phase-notes/e19-e21.md.
 
