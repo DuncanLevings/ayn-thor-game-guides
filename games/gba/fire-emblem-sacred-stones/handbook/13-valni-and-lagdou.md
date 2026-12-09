@@ -71,4 +71,4 @@ Use **Tethys's Dance** to give a trainee another safe attack or a healer another
 
 Amelia and Ross stop gaining levels in their first trainee class at **10**. Enter a new battle to trigger their free class choice, then continue training in the new class. This route chooses **Cavalier for Amelia** and **Pirate for Ross**. Ordinary promotions and their scarce items are assigned separately later.
 
-Every training phase has a concrete target and a planning budget. If you skip one, keep underlevelled units out of dangerous fights and use the established team until the next training visit. Do not grind the whole roster simply because the tower is repeatable.
+Every training phase has a concrete target. If you skip one, keep underlevelled units out of dangerous fights and use the established team until the next training visit. Do not grind the whole roster simply because the tower is repeatable.

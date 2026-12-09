@@ -19,7 +19,7 @@ Save from the world-map menu in **slot 1** before entering. Any death means **R3
 3. Clear floors **1–3** with the first-visit method: Seth weakens, trainees take safe kills, Tethys refreshes and Moulder heals. Open the floor-3 **3,000 G** chest before the last kill. If Ewan reaches Pupil 10, take the Shaman choice from the next step at the next battle.
 4. Continue through **floors 4 and 5** using the help below. Open both floor-5 chests before finishing the rout, then return to the world map rather than attempting unopened higher floors.
 5. Check levels. Repeat an **easy floor-1 clear** for candidates still short of **10**; leave after each clear so you can resupply. Give finishing hits to the missing candidates instead of letting Seth take every kill.
-6. Stop at the done condition or the **65-minute planning budget**. If short when the budget ends, continue with the trained main team and finish the missing levels through safe story fights or another short floor-1 visit before the relevant promotion.
+6. Stop at the done condition. If someone is still short after a second floor-1 visit, continue with the trained main team and finish the missing levels through safe story fights or another short floor-1 visit before the relevant promotion.
 
 :::threats
 - **Floor 4: Gwyllgi with Hellfang.** It is a fast promoted dog, unlike the slow zombies; check for its double and keep it away from Ewan and Tethys.

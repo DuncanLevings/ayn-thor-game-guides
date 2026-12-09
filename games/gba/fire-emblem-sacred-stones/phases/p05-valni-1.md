@@ -26,7 +26,7 @@ Save on the world map in **slot 2**, then enter **Tower of Valni → floor 1**. 
 4. **Floor 1:** soften the Entombed and nearby enemies. **Floor 2:** keep a rear guard when moving into the eastern trigger area, and handle the Maelduin with safe magic/physical forecasts.
 5. **Floor 3:** escort Colm to its northern **3,000 G chest** before the rout; defeat the Elder Bael with safe magic. **Floor 4:** guard against the fast Gwyllgi. **Floor 5:** open both random-item chests and collect marked drops before defeating the last enemy.
 6. At **Artur Monk 10+**, use the **Chapter 12 Guiding Ring → Bishop** in preparations, then check his class. His Slayer helps against monsters; keep **light** as his intended S rank, not staves. If short of level/item, defer it and use the established frontliners.
-7. After floor 5, **Retreat** rather than climbing farther. If Ross is still below Pirate 10, repeat **floor 1 finishing kills → Retreat → re-enter** until he reaches 10. Budget **75 minutes** for the visit; do not grind the whole roster after the stated target is reached.
+7. After floor 5, **Retreat** rather than climbing farther. If Ross is still below Pirate 10, repeat **floor 1 finishing kills → Retreat → re-enter** until he reaches 10. Do not grind the whole roster after the stated target is reached.
 8. Save the trained army in **slot 2** and restock ordinary weapons/healing. On a death, **R3** (or **A + B + Start + Select**) → slot 2 → **Restart Chapter**; use a safer guard or retreat to easier floors after the retry begins. Do not reset to reroll drops.
 :::
 

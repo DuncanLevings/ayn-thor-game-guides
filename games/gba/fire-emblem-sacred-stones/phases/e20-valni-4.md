@@ -19,7 +19,7 @@ Save on the world map in **slot 1** before entering. On a death, **R3 → Restar
 3. Use **Eirika swords, Saleh anima, Garcia axes, Neimi bows, Vanessa lances and Moulder staves**. Give those units the safe attacks/heals rather than feeding all combat to Seth. Preserve legendary weapon uses; ordinary iron weapons and basic tomes work for rank training.
 4. Clear floors **1–6** with the earlier methods and open their chests before the final kills. Continue into floors **7–8** using the help below, then take the return to the world map after the full clear.
 5. Check the six planned weapon types on status screens. For any still below **A**, repeat safe early-floor fights. Moulder can cast **Barrier on a healthy ally** each turn while an isolated remaining enemy cannot reach the group: this gives staff EXP without deliberately injuring anyone.
-6. Stop at **A or higher in each planned type**; Eirika cannot earn S while unpromoted. **Budget: 60 minutes** for this part, extending only if you choose more rank work. If the climb takes the whole budget, defer missing ranks to later training rather than forcing unsafe fights.
+6. Stop at **A or higher in each planned type**; Eirika cannot earn S while unpromoted. If a rank is still short after floor 8, defer it to later training rather than forcing unsafe fights.
 
 :::threats
 - Floor 7 connects **five separate towers**; new connecting platforms open as the current tower is cleared. Gargoyle pairs return from earlier towers as you progress, so the rear can become threatened again.
@@ -34,7 +34,7 @@ Save on the world map in **slot 1** before entering. On a death, **R3 → Restar
 4. Open the **northern Blue Gem chest** with Rennac before the final kill, take the boss's marked reward and finish the full clear. Early story clears are training; the bonus recruit climbs are scheduled in the post-game.
 :::
 
-Done when: floor 8 is cleared with its chest collected, and the six planned weapon types are **A or higher**. Leave this step unchecked if you stop at the budget with ranks still short.
+Done when: floor 8 is cleared with its chest collected, and the six planned weapon types are **A or higher**. Leave this step unchecked if you stop with ranks still short.
 ::::
 
 :::step{#e20-valni-4-train kind=grind priority=optional est=30m grants="Joshua, Gerik, Pirate Ross, Tana, Natasha, Artur and Knoll reach level 10+ for their ordinary promotions" ifSkipped="Defer each underlevelled unit's promotion and train with safe story kills/staff actions or later early-floor visits"}
@@ -42,7 +42,7 @@ Done when: floor 8 is cleared with its chest collected, and the six planned weap
 1. Check **Joshua, Gerik, Ross, Tana, Natasha, Artur and Knoll**. Each needs **ordinary class level 10+**; Ross's first trainee level 10 is not enough—he must be a level-10 **Pirate**.
 2. For those below 10, enter Valni floor 1 with **Seth, a healer, Tethys and up to five candidates**. Keep a lock-opener only if you intend to continue to chest floors. Rotate the remaining candidates into a later visit.
 3. Weaken slow monsters, give safe finishing hits to the candidates and heal real damage with Natasha when she is the trainee healer. Use **Dance** for another safe trainee action. Keep Knoll and the unpromoted fliers out of enemy-phase pressure.
-4. Leave after a floor-1 clear, check levels and repeat only for units still short. **Budget: 30 minutes**, depending on starting levels; stop once all seven qualify. Refill equipment and save in **slot 1** before Chapter 16.
+4. Leave after a floor-1 clear, check levels and repeat only for units still short. Stop once all seven qualify. Refill equipment and save in **slot 1** before Chapter 16.
 
 ::skipnote[If you skipped the full tower/rank visit, this level training can still use floor 1 directly. Missing A/S ranks do not prevent ordinary promotion; keep those rank goals for later.]{of=e20-valni-4-wexp}
 

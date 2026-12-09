@@ -21,7 +21,7 @@ The **Tower of Valni** also opens now, initially with only floor 1. More floors 
 
 A monster icon on a node is a separate battle. Bands appear after story chapters and visits to Valni or Lagdou. A band blocks travel through its node until cleared; **entering and choosing Retreat also clears that band**, so you need not fight every roadblock.
 
-To train, inspect the generated map and enemies in preparations, pick the units you want to build and enter. Use the same enemy-range checks and zero-loss reset policy as a story chapter. Fog can occur, so bring Colm and a Torch when needed. A single skirmish has a **10–15 minute planning budget**, with no fixed EXP yield.
+To train, inspect the generated map and enemies in preparations, pick the units you want to build and enter. Use the same enemy-range checks and zero-loss reset policy as a story chapter. Fog can occur, so bring Colm and a Torch when needed. A skirmish has no fixed EXP yield.
 
 Strength depends on location: **Za'ha Woods** is the gentlest starting point, while later areas have tougher monsters. Check the actual enemies rather than assuming every random band matches your team's level.
 

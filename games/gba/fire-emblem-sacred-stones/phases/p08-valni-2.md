@@ -47,7 +47,7 @@ Buy **three Flux tomes (2,700 G)** at **Bethroen or Taizel's world-map vendor** 
 3. Use Tethys to refresh a safe caster finish or the healer. Never refresh a wounded caster into another possible counter merely for weapon EXP; heal or Rescue first.
 4. Clear floors 1–5 with the preceding visit's guard/loot plan. Rennac opens the floor 3 northern 3,000 G chest and both floor 5 random chests before the final enemy dies.
 5. **Floor 6:** keep the group together against the **Wight with Brave Sword**. Check its possible double strikes before baiting. Open the **south-west chest**, the **two chests at the top centre** and the **5,000 G chest in the north-east** before the rout.
-6. Check status ranks after the floor. Stop when **Knoll dark A and Artur light A** are ready and floor 6 is cleared. If short, repeat safe early-floor attacks/finishing kills instead of forcing higher floors; do not use Gleipnir/Ivaldi durability for training. Budget **85 minutes** for this optional visit.
+6. Check status ranks after the floor. Stop when **Knoll dark A and Artur light A** are ready and floor 6 is cleared. If short, repeat safe early-floor attacks/finishing kills instead of forcing higher floors; do not use Gleipnir/Ivaldi durability for training.
 7. **Retreat after 6**, return to the world map, restock and save **slot 2**. On a death, **R3** (or **A + B + Start + Select**) → slot 2 → **Restart Chapter**; keep the new casters farther behind the guard on the retry. Do not reset to reroll drops.
 :::
 

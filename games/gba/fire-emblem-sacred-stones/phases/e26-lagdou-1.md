@@ -31,7 +31,7 @@ Save on the world map in **slot 1**, then enter **Lagdou Ruins → floor 1**. Us
 4. **Floor 4:** open the **north-east killer-weapon chest** and **south-west specialist-weapon chest**; intercept the three Thieves before they escape. Check the Gwyllgi boss's attack speed before baiting it.
 5. **Floor 5:** escort Rennac through the **north-west tome chest, central silver-weapon chest and south-east staff chest**. Stop Thieves from escaping with rewards; retain the **White Gem from the Maelduin boss**. Bonus recruit Glen is not available during this story visit.
 6. When one isolated enemy cannot reach the group, let Moulder cast **Barrier** on a safe ally each turn. It grants **4 staff weapon EXP/use**; from a fresh A rank, 18 uses cover the 70 weapon EXP gap. Keep ordinary healing and Restore stock for Chapter 20. Do not deliberately injure allies to create healing targets.
-7. Check ranks after each floor. Stop when the six desired types show S, or after floor 5; choose **Retreat** rather than continuing to 6. For a shortfall, repeat safer Valni floors with the same weapon types, or defer the S goal to post-game. **Budget 90 minutes**, not a promise that all six finish in one climb.
+7. Check ranks after each floor. Stop when the six desired types show S, or after floor 5; choose **Retreat** rather than continuing to 6. For a shortfall, repeat safer Valni floors with the same weapon types, or defer the S goal to post-game. All six may not finish in one climb.
 8. Return to the world map, sell gems, restock and check the preceding S-weapon steps. Save in **slot 1**. On a death, **R3** (or **A + B + Start + Select**) → slot 1 → **Restart Chapter**; use a safer formation or retreat once play resumes. Do not reset to reroll dungeon drops.
 :::
 

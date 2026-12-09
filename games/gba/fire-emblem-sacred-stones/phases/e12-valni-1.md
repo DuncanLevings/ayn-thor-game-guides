@@ -18,7 +18,7 @@ On the world map, **Save → slot 1** before entering. Any death means **R3 → 
 2. Bring iron weapons/tomes, Heal uses, Vulneraries and **Colm's Lockpick**. Seth covers the enemy phase; the weaker units take safe finishing hits. Use Tethys to refresh a trainee or healer, then keep her out of range.
 3. Rout each floor, choosing to **proceed to the next floor** after floors 1 and 2. On floor 3, open the **northern chest** with Colm for **3,000 G before the last kill**, then finish the rout and return to the world map. After Chapter 10, only floors **1–3** are open.
 4. If Amelia is below **trainee level 10**, repeat floor 1: weaken a slow monster with Seth or Ross, finish with Amelia only when she survives any counter, heal, then leave after clearing. Enter another battle once she reaches 10 and choose **Cavalier** for her free promotion. For Ross's free promotion choose **Pirate**.
-5. Stop when the done condition is met; the rate depends on starting levels and generated enemies. **Budget: 50 minutes**, with another floor-1 visit if needed, rather than a guaranteed levels-per-run rate. If the budget runs long, leave Amelia benched and finish her training later.
+5. Stop when the done condition is met; the rate depends on starting levels and generated enemies. Take another floor-1 visit if needed. If Amelia is still short after that, leave her benched and finish her training later.
 
 :::threats
 - Floor 1's boss is an **Entombed**. Slow does not mean harmless: keep trainees out of its enemy-phase reach.
@@ -43,7 +43,7 @@ Done when: floor 3 is cleared with its chest collected, and Amelia has reached t
 3. Work these turns into the clear. If the last enemy cannot reach them and your frontliner is safe, wait the remaining turns; otherwise leave and continue the adjacency on another floor-1 visit. A pair can take **only one conversation per map**: if you just took C on this floor, take the ready B on the next floor or visit.
 4. Take the **B conversation** as soon as offered. Do not give either unit more than two support levels with other partners; preserve room for their planned A.
 
-Budget: **15 minutes** of safe adjacency, not a reason to expose either unit to an attack.
+Only build it with safe adjacency; it's not a reason to expose either unit to an attack.
 
 Done when: Neimi and Colm's status screens show **B support** with each other.
 :::

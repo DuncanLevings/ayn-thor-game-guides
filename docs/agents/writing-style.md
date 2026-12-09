@@ -11,7 +11,7 @@ Test every step against these questions. If any answer is "you'd have to look it
 1. **Where?** The exact location, map, menu path or NPC, including how to get there if it's not obvious.
 2. **What exactly?** Item, unit and skill names; quantities; which options to pick.
 3. **How?** The actual actions in order: setup, controls or menu inputs where they're non-obvious, the team or gear to use.
-4. **How much / how long?** Numbers: levels, counts, costs, rates, time estimates.
+4. **How much / how long?** Numbers: levels, counts, costs, rates. The time estimate goes in the step's `est` attribute only; the app shows it, so never repeat it as a "budget" in the step text.
 5. **Done when?** A concrete condition you can check in-game.
 6. **What if it goes wrong?** For hard or risky steps, the likely failure and the fix.
 

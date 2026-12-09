@@ -32,7 +32,7 @@ Save on the world map in **slot 2**, then enter **Lagdou Ruins → floor 1**. Br
 5. **Floor 3:** walk Rennac to the **north-west chest**, the **central chest** and the **north-east 3,000 G chest** before the last kill. Keep the boss's **Blue Gem**.
 6. **Floor 4:** open the **north-east chest** and the **south-west chest**, and catch the three Thieves before they escape. Check the dog boss's attack speed before baiting it.
 7. **Floor 5:** open the **north-west**, **central** and **south-east** chests, stop the Thieves, and keep the boss's **White Gem**.
-8. Check both ranks after each floor. Stop when **both are S** or after floor 5; choose **Retreat** rather than continuing to floor 6. **Budget 90 minutes**. If a rank is still short, repeat safer Valni floors or leave it for the Creature Campaign.
+8. Check both ranks after each floor. Stop when **both are S** or after floor 5; choose **Retreat** rather than continuing to floor 6. If a rank is still short, repeat safer Valni floors or leave it for the Creature Campaign.
 9. Back on the world map, sell the gems, equip [Gleipnir](step:p14-last-world-map-s-gleipnir) and [Ivaldi](step:p14-last-world-map-s-ivaldi) if ready, restock and save in **slot 2**. If anyone dies: **R3** (or **A + B + Start + Select**) → slot 2 → **Restart Chapter**, then retry with a tighter formation. Don't reset to change dungeon drops.
 :::
 

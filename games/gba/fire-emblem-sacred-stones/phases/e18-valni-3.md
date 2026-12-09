@@ -19,7 +19,7 @@ Any death means **R3 → Restart → slot 1** to the last in-game save (fallback
 3. Continue to **floor 6**. Open its **south-west chest**, the **two north-central chests**, and the **north-east 5,000 G chest** with Colm before the rout ends. The three other contents vary; accept the rolled loot.
 4. Finish floor 6 and return to the world map. Check all six candidates: **Gilliam, Kyle, Marisa, Garcia, Cormag and Moulder** need **ordinary class level 10+** for their upcoming promotions.
 5. If Garcia/Cormag or another candidate is short, rotate it into an **early-floor visit** in place of an already-ready trainee. Keep Seth, healing and any lock-opener needed for the floors you intend to clear. Repeating floor 1 is enough for missing levels; there is no need for a second full six-floor climb.
-6. Use the **70-minute budget** as a planning allowance, not a promised level yield. Stop at the target; if you leave early, defer missing promotions until eligible and do not deploy weak units into dangerous fights just to catch up.
+6. Stop at the target; if you leave early, defer missing promotions until eligible and do not deploy weak units into dangerous fights just to catch up.
 
 :::threats
 - Floor 5 still reinforces from both staircases on **turns 2–6**.
@@ -46,7 +46,7 @@ Done when: floor 6 is cleared with all four chests collected and **Gilliam, Kyle
 
 ::skipnote[If you skipped the six-floor training, build the support on a short floor-1 visit with the established team. The A-support checklist goal remains; no six-floor clear is required for it.]{of=e18-valni-3-train}
 
-Budget: **20 minutes** for safe adjacency and conversation, depending on the current rank. If their support slots were already spent elsewhere, leave the goal for the other route or post-game catch-up rather than resetting completed chapters.
+If their support slots were already spent elsewhere, leave the goal for the other route or post-game catch-up rather than resetting completed chapters.
 
 Done when: Neimi and Colm have **A support** and the main file is saved in slot 1.
 :::
