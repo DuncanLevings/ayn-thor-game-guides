@@ -2,6 +2,10 @@
 
 Updated 2026-12-08. Bootstrapped from existing research notes and sources.md because this pack had no state/manifest files. Existing route approval is recorded in research/README.md and route-skeleton.md (2026-12-06); this follow-up does not reopen route design.
 
+## Status
+
+Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 27 verify flags stay open for play-time confirmation (to-confirm.md).
+
 ## Latest batch: device change to the Odin 3 Portal (2026-12-08)
 
 See device-compat.md. Odin 3 GameNative reports [S84] and GameNative v1.4.2 source [S85] retargeted 000-setup: proton-9.0-x86_64 + Turnip Gen8 V30 container (verify: no Portal or 1.3+ reports), new step 000-setup-switching (Suspend and auto-resume; verify: no report of resuming this game), intro movie still skipped, button notes moved to the Odin (Nintendo-style ABXY [S86]). Handbook 01/21 and 004 button note updated. game.json gained `device`; `thor` kept as deprecated. No blocked sources, no relay needed. Next: owner tests on device; resolve the two new to-confirm entries.
