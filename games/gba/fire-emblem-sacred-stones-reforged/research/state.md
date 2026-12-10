@@ -20,7 +20,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e05-ch5** written (Sacred Scroll needs all four villages: ending-scene read); no verify.
 - 2026-12-10: - 2026-12-10: e06-ch5x written (plan, chests, skill-zonta, clear). chapters.md Ch 5x boss corrected to Zonta; Ch 5 Sacred Scroll condition recorded.
 - 2026-12-10: - 2026-12-10: **e07-ch5xx** written (plan, Body Ring before Valter, defeat Valter); no verify. e06-ch5x plan and clear rewritten around the cracked-wall shortcut (wall HP 20).
-- Next: the phase after e07-ch5xx in game.json order.
+- 2026-12-10: - 2026-12-10: **e08-serafew** written (recruits, Steel Blade, Balmthorn, shop); handbook 14 written; no verify.
+- Next: the phase after e08-serafew in game.json order.
 
 ## Findings for the owner (batch 1)
 

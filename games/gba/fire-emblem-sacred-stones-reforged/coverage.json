@@ -212,13 +212,19 @@
       "id": "recruit-mina",
       "group": "Recruits",
       "name": "Mina",
-      "desc": "Serafew district, Eirika"
+      "desc": "Serafew district, Eirika",
+      "steps": [
+        "e08-serafew-recruits"
+      ]
     },
     {
       "id": "recruit-zenald",
       "group": "Recruits",
       "name": "Zenald",
-      "desc": "Serafew district, Eirika"
+      "desc": "Serafew district, Eirika",
+      "steps": [
+        "e08-serafew-recruits"
+      ]
     },
     {
       "id": "recruit-lucan",
@@ -461,7 +467,10 @@
       "id": "district-balmthorn",
       "group": "District items",
       "name": "Balmthorn",
-      "desc": "Serafew vendor, one only"
+      "desc": "Serafew vendor, one only",
+      "steps": [
+        "e08-serafew-balmthorn"
+      ]
     },
     {
       "id": "district-halo-band",
