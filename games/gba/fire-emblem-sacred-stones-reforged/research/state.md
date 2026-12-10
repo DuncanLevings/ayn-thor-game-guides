@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 17 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Research gate check next.
+- Current stage: **Stage 2, batch 17 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Research gate checked: not passed yet (gate.md). Batch 18 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -33,16 +33,18 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 ## Batch 17 results (2026-12-09)
 
-chapters.md now covers the Creature Campaign and post-game (RF-67 to RF-69, RF-B14, RF-B15): same ten recruits with item changes; skirmish groups identical to vanilla except for table rolls; Rausten Court's secret shop sells every booster including Swiftsoles, and its vendor unlimited Master Seals. Private: source-notes/rom/skirmish-groups.txt, frelia-melkaen.txt, worldmap-shops.txt. Not settled: Valni/Lagdou opening on Lunatic (RF-C2, RF-19).
+chapters.md now covers the Creature Campaign and post-game (RF-67 to RF-69, RF-B14, RF-B5): same ten recruits with item changes; skirmish groups identical to vanilla except for table rolls; Rausten Court's secret shop sells every booster including Swiftsoles, and its vendor unlimited Master Seals. Private: source-notes/rom/skirmish-groups.txt, frelia-melkaen.txt, worldmap-shops.txt. Not settled: Valni/Lagdou opening on Lunatic (RF-C2, RF-19).
 
-## Next bounded tasks (research gate)
+## Next bounded tasks (batch 18, from gate.md)
 
-1. Check the research gate in guide-authoring.md against this pack: list what passes, what fails and what's left for play confirmation; report to the owner.
-2. Leftovers to fold into the gate list: Valni/Lagdou Lunatic opening (RF-C2), Valni 8 chest script and hero pick, Phantom Ship change layer, district opening visits, skill-drop kill side (RF-45), RF-C5 placeholders.
+1. Cross-check R-S03 Loot and Shops tabs against chapters.md for the Prologue–Ch 5xx and Ch 11 onward; log conflicts (current ROM wins).
+2. Fill coverage.json from the base pack's E/P/CC template adjusted for Reforged (recruits, supports, Lunatic skill drops, Kinship, district items, Halo Band, post-game recruits, dungeon clears and gem drops).
+3. Write rates.md for the Reforged grinds (Lunatic EXP, arena limit, late Valni, fishing, boosters, generated-monster floors), measured rates or labelled budgets.
+4. Re-present gate.md to the owner with the remaining gaps for acceptance.
 
 ## Batch 16 results (2026-12-09)
 
-chapters.md now covers Lagdou Ruins 1–10 (RF-65, RF-66, RF-B13). Placement matches vanilla except floors 2, 9 and 10; the new floor-10 boss Skulvacht drops a Gold Gem, and inspecting his weapon crashes 1.0.4. Dungeon chests are randomized per the author. Private: source-notes/rom/lagdou-floors.txt. Not done: Lagdou Lunatic unlock timing; where table row 27 (Dullahan) is used.
+chapters.md now covers Lagdou Ruins 1–10 (RF-65, RF-66, RF-B1). Placement matches vanilla except floors 2, 9 and 10; the new floor-10 boss Skulvacht drops a Gold Gem, and inspecting his weapon crashes 1.0.4. Dungeon chests are randomized per the author. Private: source-notes/rom/lagdou-floors.txt. Not done: Lagdou Lunatic unlock timing; where table row 27 (Dullahan) is used.
 
 ## Batch 15 results (2026-12-09)
 

@@ -408,7 +408,7 @@ Read 2026-12-09. R-S02: chapter dumps `2e`–`37`, chapter-data objectives and b
 | 10 | 5 × row 24 (Dracozombies), Lv 20 | **New boss: Skulvacht** (Great Drake Lv 20, **Ruintongue**: Mt 15, 100 hit, range up to 3) at the top centre; **drops a Gold Gem** (worth 20,000 G). Four more Dracozombies flank the top and bottom. |
 
 - **Chests:** Reforged 1.0.1 says Valni and Lagdou chests are randomized; the chest reader still sees Lagdou 3's 3,000 G entry, so its contents may vary. Check in play.
-- **Crash (RF-B13):** opening the item description of Skulvacht's weapon crashes the game on 1.0.4 (FEU report, Aug 2025; the author confirmed it as a known issue caused by monster-weapon changes, to be fixed next update). Don't inspect his items; the same may apply to other new monster weapons.
+- **Crash (RF-B1):** opening the item description of Skulvacht's weapon crashes the game on 1.0.4 (FEU report, Aug 2025; the author confirmed it as a known issue caused by monster-weapon changes, to be fixed next update). Don't inspect his items; the same may apply to other new monster weapons.
 - When Lagdou opens on Lunatic is still unposted (RF-19).
 
 ## Batch 17 evidence and limits
@@ -426,5 +426,5 @@ Read 2026-12-09. R-S02: post-game recruit table (vanilla `PrepScreenProc_AddPost
   - **Rausten Court vendor** sells **Master Seals** (unlimited) with Heal, Mend, Recover, Fortify, Restore, Vulnerary, Elixir; armory sells the four Silver weapons.
   - **Grado Keep secret shop:** Light Brand, Crest Lance, Garish Axe, Stormbow, the three reavers, Mystic Bow, and staves (Physic, Silence, Sleep, Berserk, Unlock, Haste, Provoke), Rune, Limpet, Lockpick. **Jehanna Hall secret shop:** effective weapons (Zanbato, Armorslayer, Horseslayer, Heavy Spear, Halberd, Hammer, Mageseeker, Longbow) and the same staves and tools. Neither sells boosters now (vanilla did).
   - Jehanna Hall armory: the four Killer weapons; Caer Pelyn and Taizel armories: Arcane Edge, Hex Lance, Runed Axe (+ Mystic Bow at Taizel); story-route armories are trimmed to one weapon per type (Ide Slim weapons, Serafew Iron, Port Kiris and Bethroen Steel). Narube River vendor: Heal, Mend, Recover, Vulnerary, Elixir.
-- **Post-game bugs:** Melkaen Coast can show large stat debuffs on your units (RF-B14); the epilogue turn-count screen can freeze on some emulators (RF-B15). See delta.md.
+- **Post-game bugs:** Melkaen Coast can show large stat debuffs on your units (RF-B14); the epilogue turn-count screen can freeze on some emulators (RF-B5). See delta.md.
 - **Not settled:** when Valni and Lagdou open on Lunatic (RF-C2, RF-19); the planned post-game update may change all of this (RF-16).
