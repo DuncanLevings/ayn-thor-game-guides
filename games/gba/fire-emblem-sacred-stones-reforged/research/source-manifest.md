@@ -30,3 +30,22 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Patched copy: `C:/Users/Duncan Levings/Downloads/reforged-work/FE8-Reforged-1.0.4.gba`, 33,409,172 bytes (expanded past 16 MiB, not padded to 32 MiB), SHA-1 `d39c61e2b197df109218d0868e096303d2dccefb`; UPS output checksum verified. Header game code unchanged (BE8E). Applied with a throwaway Node UPS applier in the session scratchpad (not kept). Never copied into the repo.
 - In-game version string: none in the ROM text (RF-03); version per file name and thread link label.
 - Tables and text read in place for delta.md (RF-02, RF-03); scratch decoders in the session scratchpad, not kept.
+- Second download (owner, from the Reforged Discord, 2026-12-09): `Sacred Stones Reforged (1.0.4) (1).ups`, byte-identical (same SHA-1). So the Discord's latest build is also v1.0.4 as of 2026-12-09.
+
+### R-S03 — "A Guide to looting Magvel" (community Google Sheet)
+
+- URL: published sheet supplied by the owner (docs.google.com, pubhtml id 2PACX-1vRnv51…; tabs Notes gid 258477282, Loot of Magvel gid 817118498, Shops of Magvel gid 1529335938)
+- Author: Morgana (phantasmorgana on the Reforged Discord), a player, not the hack author
+- Game edition and patch: Reforged **1.0.2**, played on **Lunatic**; main campaign loot and shops plus Creature Campaign shops. Excludes Valni and Lagdou, and drops from optional recruits left as enemies
+- Accessed: 2026-12-09
+- Capture status: **raw**, all three tabs as CSV: `source-notes/cap/sheet/{notes,loot,shops}.csv` plus `pubhtml.html`. Restore: `https://docs.google.com/spreadsheets/d/e/<id>/pub?gid=<gid>&single=true&output=csv`
+- Coordinates are tiles counted from the top-left corner (0,0); use only to cross-check ROM data, never in guide text (owner rule: landmarks)
+- Independence: one player's record; numbers come from play, so it is independent of the ROM reads. Pre-dates 1.0.3/1.0.4 chest and shop changes (e.g. Ch 14 Mystic Bow → Talisman, Ch 20 10,000 G), so 1.0.4 values come from the ROM
+- Reviewed sections: Notes tab; first chapters of both tabs skimmed for format
+- Next action: cross-check every chapter's loot and shops against the ROM in batch 2
+
+### R-S04 — "Sacred Stones Reforged Skilldex + Unit Stats" (community Google Sheet)
+
+- File: `C:/Users/Duncan Levings/Downloads/Sacred Stones Reforged Skilldex + Unit Stats - NOTES.csv` (413 bytes): only the NOTES tab. Not copied into the repo.
+- Content: notes that base stats exclude Hard Mode bonuses, how promotion weapon ranks are listed, and that the maker is not the hack author and new-character data is in progress
+- Capture status: partial (notes tab only). Next action: owner supplies the sheet's link or every tab (owner task T2)

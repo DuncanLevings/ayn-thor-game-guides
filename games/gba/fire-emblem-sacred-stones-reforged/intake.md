@@ -6,8 +6,8 @@ Recorded 2026-12-09 (Stage 1); **owner-approved 2026-12-09**. Versions survey is
 - **Mods planned:** none. Reforged is a whole-ROM hack; Sacred Stones Plus can't be stacked on it.
 - **Already tested on the Odin 3 Portal?:** no. Expected to run like vanilla (RetroArch + mGBA, base pack DC-01); Stage 2 checks the patched ROM boots there and whether Reforged's save handling differs.
 - **Difficulty:** **Lunatic** (owner, 2026-12-09), the hardest of Reforged's Normal / Hard / Lunatic. All targets and strategies are calibrated for Lunatic. Owner rule on top: **no one dies** except deaths the story forces (as vanilla).
-- **Iron Mode (enforced ironman option):** **undecided.** The owner wants to see what it does first. Stage 2 reads its exact behaviour from the patched ROM and the thread (whether it blocks Restart Chapter, Resume, soft reset or saving after a death) and presents it before the route is designed. Until then the guide assumes Iron Mode **off**.
-- **Permadeath policy:** **zero-loss** (as vanilla). Any unit death means a reset and reload. Scripted story deaths don't count. If the owner turns Iron Mode on, this section is revisited.
+- **Iron Mode (enforced ironman option):** **Off** (owner, 2026-12-09, after the Stage 2 finding in `research/state.md`: Iron Mode forbids resetting to undo a death and blocks a new save file while a suspend exists, which conflicts with zero-loss and the route-split save copy).
+- **Permadeath policy:** **zero-loss** (as vanilla). Any unit death means a reset and reload. Scripted story deaths don't count.
 - **Save discipline:** in-game saves only, no save states or rewind (fixed owner rule).
   - Reset method: as vanilla. Primary reset is RetroArch's Reset Content on R3; the in-game soft reset is the fallback. Stage 2 checks that Reforged keeps the vanilla soft-reset combo (base pack DC-04).
   - Game-native undo: **death-only** (as vanilla). After a death or a lost map, reset and Resume or Restart Chapter. Never reset to reroll level-ups, crits, hits, drops, fishing or a bad turn.

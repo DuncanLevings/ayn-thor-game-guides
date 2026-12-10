@@ -2,14 +2,14 @@
 
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
-- Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode pending the owner)
-- Current stage: **Stage 2, batch 1 done** (2026-12-09). Waiting on owner answers (Iron Mode, final-release timing, T2) before batch 2.
+- Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
+- Current stage: **Stage 2, batch 1 done** (2026-12-09). Owner chose Iron Mode **off** (2026-12-09). Batch 2 next; work on 1.0.4 (the Discord's latest UPS is byte-identical, R-S02).
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
 ## Findings for the owner (batch 1)
 
-- **Iron Mode** (R-S01 #289, #316, implementer and author): it keeps vanilla rules except that you **can't reset to undo a death**. While an Iron Mode file has a suspend, no new save file can be started, and the only ways to clear the suspend are finishing the map or erasing the file. The owner who tried it couldn't make a second save at the route split. So Iron Mode conflicts with zero-loss and with the base pack's route-split save copy (two routes from one file). Recommendation: **off**. Exact behaviour of Restart Chapter under Iron Mode is still unread in the ROM; not needed if off.
+- **Iron Mode** (R-S01 #289, #316, implementer and author): it keeps vanilla rules except that you **can't reset to undo a death**. While an Iron Mode file has a suspend, no new save file can be started, and the only ways to clear the suspend are finishing the map or erasing the file. The owner who tried it couldn't make a second save at the route split. So Iron Mode conflicts with zero-loss and with the base pack's route-split save copy (two routes from one file). Recommendation: **off**; owner chose off (2026-12-09). Exact behaviour of Restart Chapter under Iron Mode is still unread in the ROM; not needed if off.
 - **Final release pending**: the author aims to finish the final updates by the end of 2026, mostly post-game (#479, #508). Main story expected to stay largely the same. A post-game written on 1.0.4 may need changes.
 - **Author's guide document** is only in the Reforged Discord (owner task T2).
 - **Lunatic changes the route**: Tower of Valni opens only late in the game (#432); marked enemies give a rare skill to their killer (ROM help text), a new missable class of collectible.
@@ -31,6 +31,7 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 ## Next bounded tasks (batch 2, about 2 hours of ROM work)
 
+0. Community sheets: R-S03 loot/shops (1.0.2, Lunatic) is the second source for chests, villages, drops and shops; cross-check each chapter against the ROM.
 1. Huffman name decoder (vanilla tree, RF-03) so names decode; then dump classes, units, items into private notes and summarise differences in delta.md.
 2. Resolve the chapter/event pointer table (RF-02), list every chapter in order with its name; then stages.md skeleton (Lunatic enemy tables per chapter).
 3. Skill system: skill table and per-unit/class skill assignment; Lunatic skill carriers per chapter.
@@ -38,7 +39,7 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 5. Device-compat delta (boot and save on RetroArch mGBA, from existing base evidence plus RF-04).
 6. RetroAchievements: no Reforged set seen (a user hoping for one, #441); confirm via the base pack's R02 route.
 
-- Open gaps and consequences: Iron Mode decision (owner); whether to wait for the final release; T2 guide doc; the map/event pointer table; bugs RF-B1 to RF-B6 to check in the ROM or flag.
+- Open gaps and consequences: final release pending (post-game may change; continue on 1.0.4 and re-check the post-game when it ships); T2 still wants the Skilldex + Unit Stats sheet (only its NOTES tab is in hand, R-S04); the map/event pointer table; bugs RF-B1 to RF-B6 to check in the ROM or flag.
 - Sources or private captures unavailable: Reforged Discord (login; owner task T2). Base pack blocks (romhacking.net, retroachievements.org) apply.
 - Gate / owner checkpoint status: Stage 1 intake approved 2026-12-09. Research gate not started.
 
