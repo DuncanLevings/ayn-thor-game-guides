@@ -4,6 +4,132 @@ Every area of the base pack (`../../fire-emblem-sacred-stones/research/`) is lis
 
 Sources: L-S01 (FEU thread, private capture `source-notes/cap/feu/`, post numbers given), L-S02 (patched ROM read in place, offsets are file offsets; the author's `Recruitment and Gaiden Guide.pdf`, cited as "PDF"). Claim IDs `LM-*`, bugs `LM-B*`.
 
+## Batch 4 (2026-12-10)
+
+Tools: `itemdiff.js`, class diff (inline), `units.js`, `giftctx.js`, plus `thumb.js` and `cond.js`. Private outputs: `source-notes/rom/items-diff.txt`, `classes-diff.txt`, `units.md`, `supports.txt`, `reinforcements.txt`.
+
+### LM-24 Items (settles part of LM-13)
+
+119 item entries differ from vanilla (full list private). What matters for the route:
+
+- **Prices**: stat boosters still 8,000 G each, so a full set of nine from the Ch 28 secret shop is 72,000 G. **Master Seal is 1,000 G** (vanilla 20,000), so promotion is cheap wherever a secret shop sells it (Ch 19, 20, 25). Fell Seal (was Ocean Seal) 5,000 G. Promotion crests 10,000 G.
+- **Weapon changes**: slim weapons lose crit and gain a bonus effect; every bow gets +2 Mt (Iron 8, Steel 11, Silver 15, Killer 11) and better hit; Javelin and Hand Axe are weaker (Mt 4/5, heavier); light tomes are lighter and longer-lasting (Lightning Wt 2, Shine Wt 4, Divine Wt 7, Aura Mt 14 Wt 10); Luna hits 75%; Eclipse 75%; Fenrir Mt 18; Fimbulvetr Mt 15; Restore reaches 1–3 range; Rescue has 5 uses, Warp 3; Light Brand is now an E-rank 1–2 range sword (Mt 3); Wind Sword is C rank; the monster weapons (Shadowkiller, Bright Lance, Fiendcleaver, Beacon Bow) are D rank with 15 uses and sell for 100.
+- **New items**: Crimson Javelin (Seth's personal lance, Wt 25), Corrupt Knight (S-rank light), Fauchard, Nocturne (2–3 range dark), Compact Axe (E-rank, cheap), Flame Spear (C lance, 1–2), Dark Bow, Bolt Axe (C axe, 1–2), Arbalest (C bow, 2–4), Demon's Arrow (S bow, 1–4), Moonlight Waltz (Tethys), Bloom Festal (D staff, 1–2), Dark Pearl, and gold items worth 500 and 1,000 G. Effects encoded in the bonus/effectiveness fields (slim weapons, Nocturne, Fauchard, Demon's Arrow, Dark Pearl) are not decoded yet; the in-game item descriptions will name them (handbook step to read them).
+
+### LM-25 Classes and promotions (settles part of LM-13)
+
+111 class entries differ (full list private).
+
+- **Promotions**: Soldier now promotes (Halberdier or Paladin); Knight/Cavalier branches unchanged. Amelia is a **Recruit**. Reaching **General** (needed for the secret character) means taking Knight at her trainee promotion and General at the next. That is the vanilla trainee path; Lament's trainee promotion table has not been re-read (open, batch 5).
+- **Class skills** (author, L-S03 #5, #6): no skill system; vanilla skills were moved around and a few added, and every class description in game says what its class does. Knights (and Generals) use bows and ignore most terrain movement penalties. The handbook should tell the player to read class descriptions.
+- **Enemy growths**: every generic class's growth row is about +15 per stat over vanilla, which is why enemies hit harder at the same level (LP: a Ch 1 soldier has 16 Mt vs 11 in vanilla Hard, L-S03 #4).
+- **Lord** base Lck +1 and Great Lord caps raised; Assassin Mov 7 and higher caps; Dancer Mov 6 and can use a weapon rank; Great Knight Mov 7; new classes: Halberdier, Wrangler, Holy Rider, Mage Rider, Malig Knight, Psychopomp, Wyvern Knight (D), Dark Rider.
+
+### LM-26 Playable units (settles LM-08's open data)
+
+Join-time bases (class + personal), personal growths and starting weapon ranks for every player-side entry (enemy and cutscene-only entries removed):
+
+| Unit | Class | Lv | HP/Str/Skl/Spd/Def/Res/Lck/Con | Growths HP/Str/Skl/Spd/Def/Res/Lck (total) | Weapons | vs vanilla |
+|---|---|---|---|---|---|---|
+| Eirika | Lord | 1 | 18/5/10/10/4/6/5/7 | 75/50/60/65/30/40/60 (380) | Sword E | bases changed; growths 350→380 |
+| Seth | Paladin | 1 | 30/14/10/9/11/8/13/11 | 90/50/45/45/40/30/25 (325) | Sword A, Lance A | bases changed;  |
+| Gilliam | Knight | 4 | 27/12/10/4/11/3/4/14 | 90/55/45/30/55/20/30 (325) | Lance C, Bow E | bases changed; growths 305→325 |
+| Franz | Cavalier | 2 | 21/8/6/8/7/2/3/9 | 80/40/40/45/25/20/40 (290) | Sword D | class Cavalier→Cavalier; bases changed; growths 295→290 |
+| Moulder | Priest | 4 | 23/4/6/10/5/5/1/9 | 80/40/45/50/30/25/20 (290) | Staff D | bases changed; growths 270→290 |
+| Vanessa | Pegasus Kn. | 1 | 17/5/10/12/6/5/6/5 | 50/35/55/60/20/30/50 (300) | Lance D | bases changed;  |
+| Ross | Journeyman | 1 | 15/5/2/4/3/0/8/8 | 70/50/35/40/25/20/40 (280) | Axe E | bases changed; growths 270→280 |
+| Neimi | Archer | 1 | 18/7/12/9/3/2/4/7 | 50/45/75/80/15/25/50 (340) | Bow D | bases changed; growths 310→340 |
+| Colm | Thief | 2 | 18/4/4/12/3/1/8/6 | 75/40/40/65/25/20/45 (310) | Sword E | bases changed;  |
+| Garcia | Fighter | 6 | 28/11/10/9/6/1/7/14 | 80/65/60/20/35/15/60 (335) | Axe C | bases changed; growths 285→335 |
+| Innes | Sniper | 1 | 31/16/15/17/10/9/14/9 | 75/40/40/45/20/25/45 (290) | Bow A | bases changed;  |
+| Lute | Mage | 1 | 17/9/8/8/3/5/8/4 | 45/70/30/35/15/40/65 (300) | Anima C | bases changed; growths 285→300 |
+| Natasha | Cleric | 1 | 18/2/4/8/0/6/10/5 | 35/65/20/60/10/35/80 (305) | Staff C | bases changed; growths 305→305 |
+| Cormag | Wyvern Rider | 9 | 30/12/9/11/10/2/4/11 | 85/45/40/45/25/15/35 (290) | Lance C | bases changed; growths 300→290 |
+| Ephraim | Lord | 4 | 23/8/9/11/7/2/8/9 | 80/55/55/45/35/25/50 (345) | Lance D | bases changed;  |
+| Forde | Cavalier | 5 | 25/8/10/9/8/8/7/9 | 85/45/50/55/20/45/35 (335) | Lance C | class Cavalier→Cavalier; bases changed; growths 300→335 |
+| Kyle | Cavalier | 6 | 26/9/7/8/9/1/6/10 | 90/50/40/45/30/15/20 (290) | Lance C | class Cavalier→Cavalier; bases changed; growths 285→290 |
+| Amelia | Recruit | 1 | 16/4/3/4/2/3/6/6 | 70/40/45/50/35/20/50 (310) | Lance E | growths 270→310 |
+| Artur | Holy Rider | 2 | 18/8/6/8/3/6/2/6 | 55/50/50/45/15/60/25 (300) | Light E | class Monk→Holy Rider; bases changed; growths 290→300 |
+| Gerik | Mercenary | 10 | 32/14/13/13/10/4/8/13 | 90/45/40/30/35/25/30 (295) | Sword C | unchanged |
+| Tethys | Dancer | 1 | 18/4/6/15/5/4/10/6 | 85/30/35/70/30/75/80 (405) | Dark D | bases changed; growths 355→405 |
+| Marisa | Myrmidon | 7 | 29/9/13/13/12/9/9/8 | 90/30/55/50/45/35/50 (355) | Sword D | bases changed; growths 310→355 |
+| Saleh | Sage | 2 | 32/16/18/15/8/13/11/9 | 50/30/25/40/30/35/40 (250) | Staff C, Anima A, Light B | bases changed;  |
+| Ewan | Pupil | 4 | 17/6/3/5/1/5/5/5 | 50/45/40/40/15/40/50 (280) | Anima E | bases changed; growths 275→280 |
+| L'Arachel | Troubadour | 5 | 19/8/8/11/5/8/13/5 | 45/70/70/75/15/50/65 (390) | Staff C | bases changed; growths 315→390 |
+| Dozla | Berserker | 1 | 43/18/11/17/8/5/4/16 | 85/50/35/50/20/15/30 (285) | Axe B | bases changed; growths 295→285 |
+| Rennac | Rogue | 1 | 28/13/18/18/11/17/5/11 | 65/25/45/60/25/30/25 (275) | Sword B | bases changed;  |
+| Duessel | Great Knight | 8 | 41/17/14/12/17/9/8/15 | 85/55/40/30/45/30/20 (305) | Sword D, Lance C, Axe A | bases changed;  |
+| Myrrh | Manakete | 1 | 18/3/3/3/2/7/10/5 | 130/90/85/65/150/30/30 (580) |  | bases changed;  |
+| Knoll | Malig Knight | 1 | 31/15/12/15/10/13/0/10 | 70/50/35/40/20/45/2 (262) | Dark C | class Shaman→Malig Knight; bases changed; growths 270→262 |
+| Joshua | Myrmidon | 5 | 24/8/13/14/5/2/7/8 | 80/35/55/55/20/20/30 (295) | Sword C | unchanged |
+| Syrene | Falcoknight | 1 | 27/13/14/17/8/10/12/8 | 70/40/50/60/20/50/30 (320) | Sword B, Lance C | bases changed;  |
+| Tana | Pegasus Kn. | 5 | 20/9/9/12/6/7/8/6 | 65/45/40/55/20/25/60 (310) | Lance D | bases changed; growths 320→310 |
+| Margaret | Ranger | 1 | 26/9/10/9/6/3/4/9 | 110/80/105/85/55/50/40 (525) | Sword C, Bow D | new / repurposed slot |
+| Ramón | Soldier | 7 | 29/9/15/9/9/9/9/9 | 70/40/99/40/17/77/40 (383) | Lance B | new / repurposed slot |
+| Glen | Wyvern Lord | 12 | 38/16/17/17/14/6/9/12 | 85/30/50/50/35/40/20 (310) | Lance C, Axe S | bases changed; growths 320→310 |
+| Albertus | Cavalier | 9 | 32/11/13/8/12/4/4/11 | 85/50/55/45/20/10/15 (280) | Axe C | new / repurposed slot |
+| Drau | Halberdier | 13 | 49/19/21/17/17/7/8/14 | 70/25/35/25/15/10/25 (205) | Lance S | new / repurposed slot |
+| Lorell | Wrangler | 2 | 41/19/13/14/12/7/9/13 | 90/40/35/55/20/30/45 (315) | Axe C, Bow A | new / repurposed slot |
+| Avery | Hero | 3 | 34/17/19/18/11/6/8/12 | 65/45/55/45/20/25/35 (290) | Sword B, Axe A | new / repurposed slot |
+| Fado | General | 12 | 46/23/21/17/20/12/8/18 | 85/65/50/45/45/25/15 (330) | Sword A, Lance D, Axe D, Bow A | bases changed; growths 305→330 |
+| Ismaire | Swordmaster | 4 | 35/15/20/21/9/6/12/8 | 75/35/60/55/20/25/30 (300) | Sword S | bases changed; growths 295→300 |
+| Salvador | Bishop | 1 | 27/13/12/15/9/11/7/8 | 60/50/45/50/20/25/40 (290) | Staff E, Light A | new / repurposed slot |
+| Harold | Brigand | 4 | 26/10/8/9/7/5/3/13 | 60/40/50/45/35/45/25 (300) | Axe D | new / repurposed slot |
+| Elaine | Fighter | 4 | 26/8/7/12/5/4/4/13 | 75/45/40/60/20/30/40 (310) | Axe C | new / repurposed slot |
+| Harriett | Archer | 3 | 27/10/9/7/5/3/5/8 | 60/70/55/40/20/15/40 (300) | Bow C | new / repurposed slot |
+| Aristobulus | Priest | 12 | 25/13/15/12/5/14/7/6 | 50/35/25/30/10/40/25 (215) | Staff A | new / repurposed slot |
+| Melville | Bael | 1 | 30/15/9/5/6/1/0/12 | 100/80/55/35/40/10/125 (445) |  | new / repurposed slot |
+| Afrira | Revenant | 3 | 33/7/10/15/7/1/5/9 | 70/50/30/75/20/10/30 (285) |  | new / repurposed slot |
+| Qastimon | Mogall | 6 | 24/11/12/10/4/12/10/7 | 30/55/60/50/10/50/0 (255) |  | new / repurposed slot |
+| Novala | Shaman | 5 | 26/9/10/12/5/7/4/8 | 70/35/45/60/25/20/15 (270) | Dark D | new / repurposed slot |
+| Na'amah | Shaman | 13 | 26/16/13/9/6/6/6/8 | 60/85/20/40/20/55/25 (305) | Dark B | new / repurposed slot |
+| D'Erica | Knight | 3 | 30/6/14/4/12/0/17/18 | 100/40/25/70/80/5/25 (345) | Axe D | new / repurposed slot |
+| Susana | Pegasus Kn. | 6 | 30/13/11/9/10/5/3/10 | 75/60/60/35/25/25/20 (300) | Lance D | new / repurposed slot |
+| Klimt | Valkyrie | 5 | 24/16/14/10/5/7/3/5 | 40/45/35/25/10/25/20 (200) | Staff A, Light D | new / repurposed slot |
+| Dara | Psychopomp | 14 | 25/23/21/16/5/11/4/6 | 10/25/20/15/0/15/5 (90) | Axe C | new / repurposed slot |
+| Mia | Mage Rider | 6 | 23/10/9/11/5/8/5/6 | 55/45/35/55/15/35/50 (290) | Anima C | new / repurposed slot |
+| Valent | Mage | 8 | 24/10/7/10/7/7/10/7 | 80/45/40/45/35/40/50 (335) | Anima C | new / repurposed slot |
+| Liselotte | Thief | 8 | 26/14/10/11/4/1/10/9 | 90/70/35/45/15/5/45 (305) | Sword A | new / repurposed slot |
+| Secret character | Soldier | 16 | 34/15/13/11/7/4/12/8 | 60/20/30/35/15/15/25 (200) | Lance C | new / repurposed slot |
+
+Notes: values are as stored in the character table (Myrrh 580 and Margaret 525 growth totals included). Bastion (Gwyllgi, 0 growths) is the Ch 18 summoned dog (LM-B2), not a recruit.
+
+### LM-27 Recruit and reward conditions traced (settles LM-18's open items)
+
+- **Secret character, Gheb condition (flag 0xA1)**: Gheb's death quote event checks whether **Amelia** is the unit that defeated him; if so she gets a scene. The Ch 10 (Fort Rigwald) ending then branches on that: if Amelia lived and did it, the soldier who gave her the spear thanks her and flag 0xA1 is set; otherwise a different line plays and the flag stays clear. So **Amelia must land the killing blow on Gheb in Ch 10**. (Minor: the death event sets flag 0x17 and the ending reads 0x18; the paired text makes the meaning clear, exact flag hand-off not traced.)
+- **Salvador or Klimt**: a dialogue at the end of Ch 11 (Revolt at Carcino) where Eirika is asked which of the two joins. Not a talk, not a kill.
+- **Member Card**: carried by Rennac in Ch 20 (vanilla behaviour). Recruiting him with Ephraim's paid talk brings it. Earlier secret shops (Ch 19) need a card the route will not have yet.
+- **Ch 28 Elaine/Harriett talk** (+3 Lck each) needs them at **A support** (L-S01 #4588 list). Their pair is the fastest-building support in the game (LM-28).
+- **Scripted gifts in openings and endings** (chsum missed these; now in chapters.md):
+  - Castle Frelia: 10,000 G, plus 5,000 G if Gilliam is alive.
+  - Prologue: Rapier to Eirika.
+  - Ch 5: Master Seal if **all four villages** are visited (flags 8–B).
+  - Ch 6: Master Seal if the Renais citizen survives.
+  - Ch 6x: Red Gem if **all four prisoners** are rescued (flags 12–15).
+  - Ch 9: Angelic Robe if **both villages** are saved (LP agrees, L-S03).
+  - Ch 12: Master Seal (Duessel), Flame Spear (Cormag).
+  - Ch 15: Moonlight Waltz (Tethys, if alive).
+  - Ch 19: Audhulma and Excalibur (Joshua if alive, else Eirika).
+  - Ch 20: Gleipnir, Garm. Ch 21x: Dark Pearl (Na'amah, if Aristobulus alive). Ch 22: Siegmund, Sieglinde.
+  - Ch 23: Nidhogg, Vidofnir, Rescue staff.
+  - Ch 25: Ivaldi, Latona, and a **Swiftsole if at least six allied (green) units survive** (CHECK_NPCS ≥ 6).
+  - Ch 27: 5,000 G.
+
+### LM-28 Supports
+
+Support data for every unit is read (`source-notes/rom/supports.txt`: partner, starting points, points per turn adjacent). Vanilla support pairs and conversations are unchanged (author, L-S01 #1, #4307). New pairs exist for the new cast and many have no written conversation (a placeholder text shows instead, L-S01 #4344). Author's list of **written new supports** (seven, L-S01 #1): Dozla–Ramón, Qastimon–Na'amah, Qastimon–Afrira, Elaine–Harriett, Ramón–Elaine, Ismaire–Fado, Amelia–secret character. (LM-22 said "eight"; corrected to seven.)
+
+Open: whether the per-unit support cap (vanilla five conversations) changed. Tried: diffed the vanilla support code region 0x28000–0x28C00 (24 halfwords differ; one is the moved support-table pointer, one changes a comparison from "== 1" to "≤ 3" in a routine not identified). The thread question about the cap (L-S01 #166) got no answer. Remaining: identify that routine. The route treats five as the cap until confirmed.
+
+### LM-29 Serenes LP cross-check, Prologue to Ch 9 (L-S03)
+
+Agrees with the ROM reads: Hard keeps Normal/Hard only; the Prologue has an optional boss to the south with a reward; knights use bows; Ch 1 adds an archer and a wyvern; Ch 3 chests include the monster weapons; Ch 4's turn 2–3 undead waves; Ch 5's boss carries a battle axe; Ch 6 has an optional village objective; Ch 6x has prisoners to rescue for a reward and reinforcements every turn after a point (ROM: two waves from T4 and T14 onward); Ch 9 saving both houses gives an Angelic Robe. The LP's ironman run reports nothing that contradicts the per-chapter data. It adds design context only: the author says Ch 6x's reinforcements were deliberately increased (L-S03 #16) and that a 1–2 range critting boss in Ch 6x was a bug later fixed.
+
+### LM-10 / LM-16 status
+
+- Arena, Tower, Ruins: not available to the player (author, L-S01 #6112); no arena location event in any chapter. Settled.
+- Sound Room: not in the intake's 100% scope; not checked. Recorded as out of scope.
+
 ## Batch 3 (2026-12-10)
 
 Tools: `source-notes/tools/stattalks.js`, `talkscan.js`, `chsum.js`, `thumb.js` (Thumb disassembler from the Reforged pack). Private outputs `source-notes/rom/stat-talks.txt`, `chapter-summary.txt`. Per-chapter objectives, bosses and loot are in chapters.md → Per-chapter data.
@@ -79,7 +205,7 @@ Recommendations (the route follows these; the skipped side gets a one-line note,
 
 1. **Salvador over Klimt.** Far better growths and Speed for a magic attacker with A Light; Klimt's Valkyrie bases are low and the army already has several healers (Moulder, Natasha, L'Arachel, Aristobulus, Saleh). Nothing exclusive is lost: both get the same Ch 15 talk (+3 Lck with Saleh), and Ismaire's chain has three other helpers (Moulder, Natasha, Saleh).
 2. **Lorell over Avery.** Mounted (Mov 7) with A bows plus axes gives 1–2 range and Canto for the last eight maps, and the bulkiest bases of the pair. Avery is the faster fighter (Spd 18, Skl 19) and a fine alternative; their exclusive content is symmetric (one Ch 26 talk each, +1 Def). Both cost 8,000 G. The author called Lorell the more distinctive character (L-S01 #138).
-3. **Secret character over Drau.** It is the hack's hidden recruit, it has one of the eight support conversations the author actually wrote (with Amelia, L-S01 #1), and its chain (Amelia recruited in Ch 10 and kills Gheb, promoted to General by Ch 23, the Ch 23 talk, Drau defeated) is exactly the kind of thing a guide is for. Drau is the much stronger unit, so the cost is combat power plus Drau's Ch 27 talk with Fado (+1 Str/Mag each). Under 1.17 Drau joins automatically if he survives Ch 23, so the route has to **defeat** him there.
+3. **Secret character over Drau.** It is the hack's hidden recruit, it has one of the seven new support conversations the author actually wrote (with Amelia, L-S01 #1), and its chain (Amelia recruited in Ch 10 and kills Gheb, promoted to General by Ch 23, the Ch 23 talk, Drau defeated) is exactly the kind of thing a guide is for. Drau is the much stronger unit, so the cost is combat power plus Drau's Ch 27 talk with Fado (+1 Str/Mag each). Under 1.17 Drau joins automatically if he survives Ch 23, so the route has to **defeat** him there.
 
 ### LM-23 Loot findings that shape the route
 
