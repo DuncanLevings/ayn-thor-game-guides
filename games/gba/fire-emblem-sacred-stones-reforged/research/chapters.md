@@ -209,7 +209,7 @@ Read 2026-12-09. R-S02: chapter dumps `3d`, `3e`, `0c`, `0d`, `19`, `1a`, their 
 ## Ephraim Ch 12 — Landing at Taizel (0x19)
 
 - Map 21×31: a walled port town in the north (vendor and arena at the north-west, a village west-centre, an inn centre-west); docks and two ships in the south. Bonus **+4**.
-- **Caellach** (Hero Lv 12, Tomahawk, Silver Axe, **holds a Hoplon Guard**) in the north-east; a Lunatic carrier (Ambition, RF-25).
+- **Caellach** (Hero Lv 12, Tomahawk, Silver Axe, **holds a Hoplon Guard**) in the north-east; **not a skill carrier here** (his Ambition marker is in Scorched Sand, 0x0F/0x1C; marked-skill-transfer.md, corrected 2026-12-10).
 - **Marisa** (red Myrmidon Lv 12, Shamshir) in the north-centre; **Ewan talks to her**.
 - A **Commander** (Berserker Lv 8) on the south-east ship **drops a Dragon Axe**. A **Light Sage** (Lv 3) in the north-east **drops a Null Brace** (more Res, less Spd). Held (steal): a Shaman's **Blue Gem**, a Mercenary's **Master Seal**.
 - 37 opening enemies: Pirates, Archers, Monks (Flash), Mages (Elfire), Shamans (Miasma, Luna), a Chevalier with a Swordreaver.

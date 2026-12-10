@@ -49,7 +49,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **p02-ch10** written (north + Torch + Goddess Icon + Secret Book Fleet, Duessel and Cormag talks, Mercenaries for the Angelic Robe + village/shops, turn-6 cavalry, Beran last for Hawkeye); no verify.
 - 2026-12-10: **p03-bethroen** written (Alice 5,000 G, village Dragonshield + free Horseslayer, shops, optional fishing for Res/Str-Mag fish, save slot 2); no verify.
 - 2026-12-10: **p04-ch11** written (fog; fliers, phantom ship crew, Neimi on the grate square for Scylla + Talisman steal, L'Arachel/Dozla talks, turn-5 Deathgoyle Master Seal, rout); talk lists re-read with 16-byte entries (p01 Franz restored); no verify.
-- Next: the phase after p04-ch11 in game.json order.
+- 2026-12-10: **p05-ch12** written (Saleh joins, Gargoyles + SE ship Dragon Axe, Ewan village + two steals, arena/vendor, Ewan→Marisa, Light Sage Null Brace + Caellach); Caellach not a carrier here (chapters.md fixed); no verify.
+- Next: the phase after p05-ch12 in game.json order.
 
 ## Findings for the owner (batch 1)
 
