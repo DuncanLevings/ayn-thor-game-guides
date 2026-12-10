@@ -42,7 +42,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e26-rausten** written (Halo Band shrine with 10,000 G in hand / script takes 1,000, village + houses, optional Old Sword reforge, Master Seals); no verify.
 - 2026-12-10: **e27-valni** written (save + copy to slot 3, Suspend/exit test, optional climb with floor notes and a promoted-level-10 stop); no verify.
 - 2026-12-10: **e28-ch21** written (east woods, Caellach + Fado/Dainsleif, Selena + Valter, SW corner, Riev Soulbound + Morva Soulstone, seize); band reinforcements settled from decomp (start on entry, alternate turns); 1 verify (Summoner trigger rect swapped).
-- Next: the phase after e28-ch21 in game.json order.
+- 2026-12-10: **e29-ch22** written (two corner chests, hall waves one at a time, corner Dracozombies for Energy Ring + Dragonshield, Lyon from the side stairs avoiding the ten-turn centre-stairs trigger); no verify.
+- Next: the phase after e29-ch22 in game.json order.
 
 ## Findings for the owner (batch 1)
 

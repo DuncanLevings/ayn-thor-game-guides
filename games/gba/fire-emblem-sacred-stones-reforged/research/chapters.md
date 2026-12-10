@@ -355,7 +355,7 @@ Read 2026-12-09. R-S02: chapter dumps `14`, `21`, `15`, `22`, `16`, `23`, their 
   - Two more Dracozombies appear in the west and east halls on turn 1 (Lunatic; a Lv 0 placeholder loads with each, RF-C5).
   - Wights drop keys: Door Keys (Blight Lance, Runesword holders) and Chest Keys (Silver Lance, Silver Blade holders).
 - Army: 38 Wights in all groups, 16 Gorgons, 6 Dracozombies, Arch Mogalls, Deathgoyles, Elder Baels, Gwyllgis, Maelduins.
-- Reinforcements every turn: a trio at the top centre (listed under a "Great Lord" class name; check in play), a group of five in the west and four in the east; each stops once a unit enters the area in front of Lyon or that side's half (RF-36).
+- Reinforcements, released by areas (corrected 2026-12-10, e29 notes): stopping on the centre stairs in front of Lyon brings three Great Lords (class 3, as in vanilla) at the top centre every turn for ten turns; stopping in the west hall brings five Arch Mogalls at the east edge once; stopping in the east hall brings four Deathgoyles at the west edge once.
 - **Chests:** south-east **Angelic Robe**; south-west **Fortify** (Eirika) or **Restore** (Ephraim) (vanilla Master Seal).
 
 ## Final — Sacred Stone, part 2 (0x16 Eirika, 0x23 Ephraim)
