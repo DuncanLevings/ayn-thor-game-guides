@@ -21,7 +21,8 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Capture status: **raw**, complete: Discourse raw export of all 351 posts (#1 to #356 by number, last post 2026-10-14), `source-notes/cap/feu/raw-18764-p1..p4.md`, joined in `all.md`; topic JSON `t18764.json`. Restore: `curl https://feuniverse.us/raw/18764?page=N` for N = 1.., 1.5 s apart. Images not captured.
 - Reviewed sections: first post in full (features, download, bugs and notes, supports list, patch list); every author release post 1.1 to 1.17 located (only #13, #234, #271 read in full); keyword sweep for version, difficulty, hard mode, postgame, Creature Campaign, tower/ruins, arena; posts #13, #20, #42, #59, #138, #202, #330 to #356 read in full.
 - Findings used at intake (state.md): latest version 1.17; Easy mode removed (patch list), Normal and Hard remain, author tested on Hard (#42), no hard-mode bonuses by design (#20); no route split, both twins played; Tower of Valni and Lagdou Ruins removed (#13, #138), arena and skirmishes disabled (#336 to #338, patch list); supports mostly unwritten (OP list, #335); Dropbox link alive (2026-12-10: 302 to a 3,187,119-byte `The Princess's Lament.zip`; #352 reports the file looked mislabelled).
-- Next action: read the 1.1 to 1.15 release posts in full for the change history; read bug reports for named gaps in Stage 2.
+- Batch 1 (2026-12-10): every author release post 1.1–1.17 extracted in full to private `source-notes/release-notes-raw.md` and used for LM-B1 to LM-B8. #352–#356 read.
+- Next action: read bug reports only for named gaps.
 
 ### L-S02 — Lament v1.17 UPS patch and author guide (Dropbox download)
 
@@ -29,4 +30,9 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Contents (extracted to `C:/Users/Duncan Levings/Downloads/lament-work/`): `The Princess Lament v1.17.ups` (5,507,978 bytes, SHA-1 `3cb1dea5076582b308922c8cda785e604a06cfcd`, dated 2023-07-27) and `Recruitment and Gaiden Guide.pdf` (110,453 bytes, dated 2022-12-27, so written for an early version; check against 1.17).
 - Base ROM: the UPS input checksum matches the clean US ROM (16,777,216 bytes, SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`).
 - Patched copy: `C:/Users/Duncan Levings/Downloads/lament-work/FE8-Lament-1.17.gba`, 24,379,604 bytes, SHA-1 `fce9a2b6f79db543995e8f5dcef456ec64a9eee8`; UPS output checksum verified. Header game code unchanged (BE8E). Applied with the Reforged pack's `source-notes/tools/ups.js`. Never copied into the repo.
-- Reviewed sections: none yet (Stage 2).
+- Reviewed sections (batch 1, 2026-12-10): PDF read in full (4 pages: recruitment by chapter, gaiden unlocks, secret character), summarised in delta LM-09. ROM: table literals (LM-02), chapter titles 0x00–0x5F, chapter flow from ending scripts (LM-07), character table diff vs vanilla (LM-08), soft-reset routine and code-block diff (LM-04). Private tools `source-notes/tools/{fe8,chread,flow,locate,ups}.js`.
+
+### L-S03 — Serenes Forest screenshot LP (Shaky Jones), relay R01
+
+- URL: https://forums.serenesforest.net/index.php?/topic/98016-rubens-ridiculous-romhack-rebalance-rant-fe-the-princesss-lament-lp/ (linked by the author, L-S01 #223)
+- Status: **blocked** (403 to the agent, 2026-12-10). Relay R01 written. Candidate second walkthrough for the gate.
