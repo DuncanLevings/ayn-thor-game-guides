@@ -68,12 +68,18 @@
     {
       "id": "recruit-neimi",
       "group": "Recruits",
-      "name": "Neimi"
+      "name": "Neimi",
+      "steps": [
+        "e03-ch3-recruit-neimi-colm"
+      ]
     },
     {
       "id": "recruit-colm",
       "group": "Recruits",
-      "name": "Colm"
+      "name": "Colm",
+      "steps": [
+        "e03-ch3-recruit-neimi-colm"
+      ]
     },
     {
       "id": "recruit-artur",

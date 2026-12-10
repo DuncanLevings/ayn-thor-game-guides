@@ -15,7 +15,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - Handbook topics still stubs: 02 and 05–18. Write each before or with the phase that first links it (06-skills with e02, 13-monsters with e04, 14 with e08).
 - 2026-12-10: **e01-prologue-ch1** written; verify: e01-prologue-ch1-save-check (RF-B12).
 - 2026-12-10: **e02-ch2** written, handbook 06-skills written; verify: e02-ch2-skill-bone (drop hand-over, RF-45).
-- Next: the phase after e02-ch2 in game.json order.
+- 2026-12-10: **e03-ch3** written; no verify.
+- Next: the phase after e03-ch3 in game.json order.
 
 ## Findings for the owner (batch 1)
 
