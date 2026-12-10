@@ -20,12 +20,12 @@ Written 2026-12-10 (Stage 2 batch 5). Lists every item `coverage.json` will hold
 
 - Ch 5 Master Seal (all villages), Ch 6 Master Seal (citizen lives), Ch 6x Red Gem (all prisoners), Ch 9 Angelic Robe (both villages), Ch 21x Dark Pearl (Aristobulus lives), Ch 25 Swiftsole (six allies live), Castle Frelia's extra 5,000 G (Gilliam lives). LM-27.
 
-## Written supports (8), gate question Q2
+## Written supports (8), gate Q2 accepted 2026-12-10
 
 - The eight new conversations the author wrote (LM-28): Dozla–Ramón, Qastimon–Na'amah, Qastimon–Afrira, Elaine–Harriett, Ramón–Elaine, Ismaire–Fado, Amelia–secret character, Novala–Melville. Proposed: each to the level the route can reach (A where the pair can, else the highest), within the vanilla per-unit limit (LM-31).
-- Vanilla support log: excluded as in the vanilla guide, pending gate Q2.
+- Plus pairs other content needs: Elaine–Harriett A (Ch 28 talk). Vanilla support log: excluded as in the vanilla guide (owner, 2026-12-10).
 
-## Sound Room (80 tracks), gate question Q3
+## Sound Room (80 tracks), gate Q3 accepted 2026-12-10
 
 - 69 vanilla tracks plus 11 new (LM-34). Checked at the end of the run. Tracks 64 (Game Over) and 65 (In Sorrow's Shroud) only play on a death: as vanilla gate Q4, trigger each once on purpose right after a chapter save, then reset (the unlock survives a reset, SYS-50). Track 61 via Link Arena Practice as vanilla (SYS-49). Vanilla tracks whose only source was the removed Tower, Ruins, arena or Creature Campaign are excluded once the final check shows them missing (play check, LM-34).
 
@@ -37,4 +37,4 @@ Written 2026-12-10 (Stage 2 batch 5). Lists every item `coverage.json` will hold
 
 - RetroAchievements: no Lament set (relay O1).
 - Post-game: none (LM-33).
-- Super trainees: need a cleared file and a new game; excluded as in vanilla (gate Q4).
+- Super trainees: need a cleared file and a new game; excluded as in vanilla (gate Q4, owner 2026-12-10).
