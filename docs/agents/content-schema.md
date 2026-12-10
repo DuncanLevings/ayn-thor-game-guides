@@ -220,7 +220,7 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | `verifyWhen` | — | `verifyWhen="mod:x"`: show the `verify` flag only under this condition (`when` syntax). Use it when the doubt is about one mod setup but the step is shared, so other setups don't see it. |
 | `when` | — | Mod condition (see above). |
 | `risk` | — | Permadeath games: `risk="Unit X is targeted by the ambush on turn 3"`. Shows a danger badge and a "Risk:" box at the top of the step, so don't repeat it in a `danger` callout. |
-| `at` | — | When in the area's play the step happens: `at="Turns 1–5"`, `at="Turns 6–8, alongside the seize"`, `at="On arrival"`. Shown under the title. Use it on every step inside an area that isn't the whole area. |
+| `at` | — | When in the area's play the step happens: `at="Turns 1–5"`, `at="Turns 6–8, alongside the seize"`, `at="On arrival"`. Shown under the title. Use it on every step inside an area that isn't the whole area. The app flags an area's last step itself, so don't start `at` with "Last" (the app drops a leading "Last" there; a bare `at="Last"` shows no time line). |
 | `deprecated` | — | See "Deprecating a step". |
 
 Rules:

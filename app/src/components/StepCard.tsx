@@ -28,8 +28,16 @@ interface Props {
   endsArea?: string;
 }
 
+/** On an area's last step the flag already says "last", so a leading "Last" in its `at` is dropped. */
+function atText(at: string | undefined, endsArea?: string): string | undefined {
+  if (!at || !endsArea) return at;
+  const rest = at.replace(/^last\b[\s:,;]*/i, '');
+  return rest ? rest[0].toUpperCase() + rest.slice(1) : undefined;
+}
+
 export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFinished, highlight, current, endsArea }: Props) {
   const status = prog.steps[s.id]?.status;
+  const at = atText(s.at, endsArea);
 
   const prevStatus = useRef(status);
   useEffect(() => {
@@ -67,7 +75,7 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
         >
           <h3 class="step-title"><Html inline html={titleHtml} m={m} prog={prog} /></h3>
           {endsArea && <p class="step-ends"><Icon name="pin" size={13} /> Last step in {endsArea}</p>}
-          {s.at && <p class="step-at"><Icon name="clock" size={13} /> {s.at}</p>}
+          {at && <p class="step-at"><Icon name="clock" size={13} /> {at}</p>}
           <Badges m={m} s={s} status={status} mods={prog.activeMods} />
         </div>
         <button class="icon-btn step-more" aria-label="Step actions" onClick={openActions}>
