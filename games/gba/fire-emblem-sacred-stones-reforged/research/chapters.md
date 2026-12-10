@@ -189,7 +189,7 @@ Read 2026-12-09. R-S02: chapter dumps `3d`, `3e`, `0c`, `0d`, `19`, `1a`, their 
 - Monsters at Lv 9–10: Baels (Sharp and Poison Claws), Tarvos (Silver Axe, Steel Axe), Gargoyles, an Entombed, Mogalls and others.
 - **Maelduin** (Lv 10, Devil Axe, Poison Bow) at the gate; no drop now (vanilla dropped a Steel Bow).
 - A **Terror** Wight (Lv 8) in the north-east **drops a Dragonspear**. Vanilla's Horseslayer-dropping Gargoyle is gone.
-- A revenant-type unit named **Fado** loads near the gate in the opening (story change; check its role in play).
+- A revenant-type unit named **Fado** loads near the gate in the opening scene; the script removes it (and the scene copy of Ewan) before play (e16 phase notes).
 - Area reinforcements (RF-36; each group once): entering the northern half (columns 8–19, rows 0–9) brings four Gargoyle-led monsters from the north-west corner (+1 on Lunatic); entering the middle band (rows 10–15) or the north-west block brings groups from the south corners (+2 on Lunatic).
 - West-centre village tiles: one gives a **Rune**, the other is **Ewan** (Pupil, Fire, Energy Ring, Vulnerary), who joins on visiting. Vanilla's Barrier gift is gone.
 - **Vendor:** Elfire, Divine, Miasma, Restore, **Master Seal**, Vulnerary, Elixir, Antitoxin.
