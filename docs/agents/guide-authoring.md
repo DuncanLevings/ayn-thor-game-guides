@@ -145,7 +145,7 @@ Get explicit approval. Adjust and re-present if asked.
    - Facts already settled in the research files aren't re-checked. Gaps the library can't fill are batched into one relay request or paste list for the phase (or several phases), flagged to the owner; write the phase once they're resolved, or mark the affected steps `verify` and say so.
    - Every remaining `verify` ends "To be confirmed while playing" and goes into `research/to-confirm.md`, so the owner can hand the list to another agent to settle.
 3. Write phases in order, **one or a few per session**. Update `writtenThrough`, set `status: "in-progress"`, and refresh `research/state.md`. Phase notes link to existing claim evidence and record new decisions or gaps; don't repeat the full research.
-4. Follow `writing-style.md` and `content-schema.md` exactly. Steps go in **play order** inside `::area` bands, each step with an `at=` (`writing-style.md` → Play order and areas). Split by stretches of play, not by topic.
+4. Follow `writing-style.md` and `content-schema.md` exactly. Steps go in **play order** inside `::area` bands, each step with an `at=` (omit the bands only when the steps have no logical place in the game, such as device setup) (`writing-style.md` → Play order and areas). Split by stretches of play, not by topic.
 5. Fill the `coverage.json` step mappings as you go.
 6. Add database entries only when something links to them.
 7. Add a `::video` only for real-time or precision content where text can't carry the strategy alone. Add images only where the media rules allow.
@@ -162,7 +162,7 @@ Before setting `status: "complete"`:
 - [ ] Every boss has prep / `:::threats` / `:::plan`, and no layer leaks the next one (prep never says what the boss does)
 - [ ] Every skippable step that affects others has `ifSkipped` and `affects`
 - [ ] Every missable has `missable=` and sits before its deadline
-- [ ] Every phase's steps sit in `::area` bands in play order, each area has `ends=`, each step inside one has `at=`, and no step ends an area while a later step in it still has work
+- [ ] Every phase's steps sit in `::area` bands in play order (phases with no logical in-game place, such as device setup, may omit areas), each area has `ends=`, each step inside one has `at=`, and no step ends an area while a later step in it still has work
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
 - [ ] Version packs and overhaul mods: the version differences topic covers every *changed*, *new* and *removed* row of `delta.md` (or `mods.md`), with spoilers hidden
