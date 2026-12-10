@@ -46,7 +46,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e30-final** written (copy to slot 3, twin weapons effective vs monsters, Demon King with Nightmare/Latona plan, turn-5 Dracozombies); no verify.
 - 2026-12-10: **e31-wrap-up** written (ending + freeze fallback from slot 3, Sound Room check); Eirika's route complete; no verify.
 - 2026-12-10: **p01-ch9** written (slot 2 start + Ephraim choice, western hall, Amelia via Ephraim, Tana + three chests + corridor waves, Gheb + seize); Ephraim run saves to slot 2; no verify.
-- Next: the phase after p01-ch9 in game.json order.
+- 2026-12-10: **p02-ch10** written (north + Torch + Goddess Icon + Secret Book Fleet, Duessel and Cormag talks, Mercenaries for the Angelic Robe + village/shops, turn-6 cavalry, Beran last for Hawkeye); no verify.
+- Next: the phase after p02-ch10 in game.json order.
 
 ## Findings for the owner (batch 1)
 
