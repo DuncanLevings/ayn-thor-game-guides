@@ -44,12 +44,18 @@
     {
       "id": "talk-11-neimi-innes",
       "group": "Stat-raising talks",
-      "name": "Ch 11: Neimi and Innes"
+      "name": "Ch 11: Neimi and Innes",
+      "steps": [
+        "l13-ch11-talks"
+      ]
     },
     {
       "id": "talk-11-colm-gerik",
       "group": "Stat-raising talks",
-      "name": "Ch 11: Colm and Gerik"
+      "name": "Ch 11: Colm and Gerik",
+      "steps": [
+        "l13-ch11-talks"
+      ]
     },
     {
       "id": "talk-13-novala-harold",
@@ -485,22 +491,34 @@
     {
       "id": "recruit-innes",
       "group": "Recruits",
-      "name": "Innes"
+      "name": "Innes",
+      "steps": [
+        "l13-ch11-recruits"
+      ]
     },
     {
       "id": "recruit-gerik",
       "group": "Recruits",
-      "name": "Gerik"
+      "name": "Gerik",
+      "steps": [
+        "l13-ch11-recruits"
+      ]
     },
     {
       "id": "recruit-tethys",
       "group": "Recruits",
-      "name": "Tethys"
+      "name": "Tethys",
+      "steps": [
+        "l13-ch11-recruits"
+      ]
     },
     {
       "id": "recruit-marisa",
       "group": "Recruits",
-      "name": "Marisa"
+      "name": "Marisa",
+      "steps": [
+        "l13-ch11-marisa"
+      ]
     },
     {
       "id": "recruit-larachel",
