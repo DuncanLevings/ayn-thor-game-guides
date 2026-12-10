@@ -52,7 +52,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **p05-ch12** written (Saleh joins, Gargoyles + SE ship Dragon Axe, Ewan village + two steals, arena/vendor, Ewan→Marisa, Light Sage Null Brace + Caellach); Caellach not a carrier here (chapters.md fixed); no verify.
 - 2026-12-10: **p06-ch13** written (centre + Energy Ring, Gerik/Tethys join, west + SW village Rune + two Speedwing steals + Blue Gem, Selena Stormcall + east Talisman village, rout); no verify.
 - 2026-12-10: **p07-ch14** written (two corner groups, south hall, Rennac talk, wings + three steals + secret shop, chest room (door trigger) + corner chests, Vigarde Master Seal + two steals + seize); door-trigger waves read; no verify.
-- Next: the phase after p07-ch14 in game.json order.
+- 2026-12-10: **p08-ch15** written (SW start; west side village + three patches + Speedwing + Energy Ring + turn-8 group; centre group + three patches; north-east Commander Brave Sword + White Gem + Limpet + Talisman; south + ruins Master Seal + Berserk; Caellach Ambition at the centre fort); no verify.
+- Next: the phase after p08-ch15 in game.json order.
 
 ## Findings for the owner (batch 1)
 
