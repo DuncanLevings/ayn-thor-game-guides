@@ -26,7 +26,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: e01–e10 converted to play order inside area bands (no new facts). New stretch steps: e04-ch4-river, e05-ch5-town, e06-ch5x-wall, e06-ch5x-hall, e09-ch6-start, e09-ch6-centre, e10-ch7-centre. The Elixir moved from e09-ch6-loot to e09-ch6-start; the Talisman and Pure Water moved from e10-ch7-drops to e10-ch7-centre. 00-setup has no area (not a place in the game).
 - 2026-12-10: **e11-ch8** written in play order (prep, east hall, Ephraim rejoin + turn 5 cavalry, NE 3,000 G, west side + NW room (Angelic Robe, Hammer, Zanbato), central-hall wave (Speedwing), Tirado Cleave → Ephraim, seize, save + copy 1→2, choose Eirika); no verify.
 - 2026-12-10: **e12-ch9** written in play order (Tana/prep, north road + Sniper Dragonshield, both villages → Angelic Robe, Amelia turns 5–11, south road + Talisman steal, Binks rout); no verify.
-- Next: the phase after e12-ch9 in game.json order.
+- 2026-12-10: **e13-port-kiris** written (hire Lucan 5,000 G, inn Elixir + shops, optional fishing to 5,000 G, leave + save); out-of-bounds armory excluded; no verify.
+- Next: the phase after e13-port-kiris in game.json order.
 
 ## Findings for the owner (batch 1)
 
