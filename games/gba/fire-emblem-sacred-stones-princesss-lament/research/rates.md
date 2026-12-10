@@ -21,4 +21,4 @@ Original summary, written 2026-12-10 (Stage 2 batch 5). Version pack: the base p
 
 ## Story timing (budget)
 
-- LR-09 **Story chapters on Hard.** Budget **40–70 min** per map for a first-time player following the guide, **80–100 min** for maps with turn limits, many recruit talks or heavy reinforcements (Ch 6x, 10, 14, 17, 21, 21x, 23, 25, 26). One playthrough, 34 maps: **about 28–38 h**.
+- LR-09 **Story chapters on Hard.** Budget **40–70 min** per map for a first-time player following the guide, **80–100 min** for maps with turn limits, many recruit talks or heavy reinforcements (Ch 6x, 10, 14, 17, 21, 21x, 23, 25, 26). One playthrough, 34 maps: **about 28–38 h** by these ranges; the Stage 3 skeleton budgets 39 h (60–90 min per phase, Prologue + Ch 1 and Ch 29 grouped).
