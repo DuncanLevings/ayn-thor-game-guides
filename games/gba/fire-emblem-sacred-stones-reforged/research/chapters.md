@@ -157,3 +157,71 @@ These are Stage 2 research notes, not a route skeleton or finished strategies. D
 - **Turns 3–8**, player phase: Vagabond + Mercenary **each turn** from the **southern forts/headland** (14,15 / 17,15). **Turn 6**: five Cavaliers and a Troubadour with Physic/Mend enter from the **north edge behind the starting army** (17–19,0); Lunatic adds **two more Cavaliers**.
 - **Villages:** north **Torch**, south-west **Master Seal**. **South-west armory:** Black Fang, Steel Blade, Hex Lance, Silver Lance, Hand Axe, Runed Axe, Short Bow. **Vendor:** Mend, Unlock, Vulnerary, Antitoxin.
 - Chapter-ending script **0x17E1538** runs on **turn 11 player phase** or the earlier objective flag (shared event flag 3, so once). Its **Angelic Robe** reward requires **all three green Mercenaries alive** (IDs 0x89–0x8B). They do not become additional playable recruits. Preserve them even after Duessel joins.
+
+## Batch 11 evidence and limits
+
+Read 2026-12-09. R-S02: chapter dumps `3d`, `3e`, `0c`, `0d`, `19`, `1a`, their maps, talk lists and clean-ROM comparisons. The Ch 11 chapters are the ROM's own titled entries **0x3D Creeping Darkness** (Eirika) and **0x3E Phantom Ship** (Ephraim); the clean ROM uses the same IDs and titles. Generic enemy levels stay close to vanilla in these chapters (averages within about one level either way); the difficulty rise comes from the Lunatic bonus (+4 here, RF-46), Lunatic-only groups and stronger weapons. Held items are not drops unless called drops.
+
+## Eirika Ch 11 — Creeping Darkness (0x3D)
+
+- Map 22×18: a ruined fortress in the centre and east (a west room with a chest, a centre hall with a chest, a north-east pillared room with a chest), stairs and doors between them; open fields on the west and south edges. Bonus **+4**.
+- 41 monsters at Lv 8–10: Bonewalkers (some with Longbow, Poison Bow, Poison Sword or a **Hex Lance**), Revenants, Mogalls, Gargoyles, Mauthe Doogs, an Entombed in the west room, a **Wight** (Lv 5, Steel Sword, holds a Talisman) at the south-west corner.
+- **Deathgoyle** (Lv 8, promoted) in the south-east group **drops a Master Seal**.
+- **Drops:** a Bonewalker by the north-east room (Chest Key); a Bonewalker in the south-east group (Chest Key); turn 9, a Bonewalker at the south-west corner (Chest Key).
+- **Lunatic only:** turn 8, three Bonewalkers at the north-east corner; turn 12, three at the south-west corner (Toxin Lance, Javelin, bow).
+- Green **L'Arachel** and **Dozla** start in the south-centre; **Eirika talks to L'Arachel**, then **L'Arachel talks to Dozla**.
+- **Chests:** west room **Restore**; centre hall **Master Seal** (vanilla Short Spear); north-east room **Secret Book**.
+- The end scene loads Glen, Valter and wyverns (not fought).
+
+## Ephraim Ch 11 — Phantom Ship (0x3E)
+
+- Map 21×19 of open sea: the party's ship on the west side; the phantom ship appears mid-map on turn 2 (its units load on sea squares, so the map changes by event; the static layer shows only the west ship). Bonus **+4**.
+- Opening: 10 fliers (Mogalls, Gargoyles, one with a **Hex Lance**) around the ships.
+- **Turn 2:** the phantom ship's crew, 21 monsters (Revenants, Bonewalkers with bows, lances and swords, two **Entombed**, a **Wight** holding a Talisman).
+- Turn 3: two Mogalls at each west corner. Turn 4: two Gargoyles at the north-east corner and two Mogalls at the south-east corner. Turns 4–6: two Bonewalkers on the phantom ship.
+- **Turn 5:** a **Deathgoyle** (Lv 5, **drops a Master Seal**; vanilla dropped a Short Spear) with two Gargoyles from the west edge; **Lunatic only:** two more Gargoyles there and a Mogall at the north and south edges. Green **L'Arachel** and **Dozla** arrive at the east edge; **Ephraim talks to L'Arachel**, then **L'Arachel talks to Dozla**.
+- **Scylla:** Neimi on the one-square trigger on the phantom ship (RF-C3) loads her.
+
+## Eirika Ch 12 — Village of Silence (0x0C)
+
+- Map 20×30, a peak maze: the gate in the top-centre; a vendor in the north-east; two village tiles in the west-centre; a winding valley down to open ground in the south-west. Bonus **+4**.
+- Monsters at Lv 9–10: Baels (Sharp and Poison Claws), Tarvos (Silver Axe, Steel Axe), Gargoyles, an Entombed, Mogalls and others.
+- **Maelduin** (Lv 10, Devil Axe, Poison Bow) at the gate; no drop now (vanilla dropped a Steel Bow).
+- A **Terror** Wight (Lv 8) in the north-east **drops a Dragonspear**. Vanilla's Horseslayer-dropping Gargoyle is gone.
+- A revenant-type unit named **Fado** loads near the gate in the opening (story change; check its role in play).
+- Area reinforcements (RF-36; each group once): entering the northern half (columns 8–19, rows 0–9) brings four Gargoyle-led monsters from the north-west corner (+1 on Lunatic); entering the middle band (rows 10–15) or the north-west block brings groups from the south corners (+2 on Lunatic).
+- West-centre village tiles: one gives a **Rune**, the other is **Ewan** (Pupil, Fire, Energy Ring, Vulnerary), who joins on visiting. Vanilla's Barrier gift is gone.
+- **Vendor:** Elfire, Divine, Miasma, Restore, **Master Seal**, Vulnerary, Elixir, Antitoxin.
+
+## Eirika Ch 13 — Hamill Canyon (0x0D)
+
+- Map 25×16: canyon floor with peaks along the north-west and south-west; forts scattered, mostly in the east and north. Bonus **+4**.
+- 20 opening enemies at Lv 10–13 (Archers with Silver Bow, Longbow and a Poison Bow holding a **Red Gem**; Veterans, a Ranger, Paladin and **Justicar** (holds a Talisman); Priests with Sleep/Haste and Physic/Pure Water; a Cavalier).
+- **Aias** (Great Knight Lv 10, Short Spear, Silver Blade, Runed Axe) and **Caellach** (Hero Lv 9) start on the east side; Aias **drops a Plate Shield** (more Def, less Spd; vanilla Knight Crest). Both are Lunatic carriers (RF-25). On Lunatic they also return from the north-west on turn 12 or when the objective flag is set (RF-43).
+- **Amelia** (red Recruit Lv 4) appears only if not recruited earlier (flag 0x86, vanilla); **Eirika or Franz** talks.
+- **Turn 3:** **Cormag** (Wyvern Rider Lv 9) with two Wyvern Riders from the south-west; **Eirika talks to Cormag**. His Master Seal is flagged as a drop but stays with him if recruited. The opening scene differs if Glen was saved (RF-42).
+- **Turn 2:** a Mercenary (Zanbato) and Fighter in the north-west (vanilla Zanbato drop removed). **Turns 5–9:** Cavaliers from the north-east and south-east corners.
+- **Turn 6:** a second **Pablo** (Light Sage Lv 9, Divine, holds a **Blue Gem**) with nine Remnants from the west edge (one Brigand holds a Body Ring; a Warrior holds a Swordreaver). **Lunatic only:** two Cavaliers with them; six Javelin Soldiers in the south-west at the start.
+- **Groth:** Dozla talks to Groth after Groth's flag event (RF-20). 
+- **5,000 G** gift and Mansel with Rausten knights (green) at the north edge in the ending event (turn 12, or earlier by the objective; once).
+
+## Ephraim Ch 12 — Landing at Taizel (0x19)
+
+- Map 21×31: a walled port town in the north (vendor and arena at the north-west, a village west-centre, an inn centre-west); docks and two ships in the south. Bonus **+4**.
+- **Caellach** (Hero Lv 12, Tomahawk, Silver Axe, **holds a Hoplon Guard**) in the north-east; a Lunatic carrier (Ambition, RF-25).
+- **Marisa** (red Myrmidon Lv 12, Shamshir) in the north-centre; **Ewan talks to her**.
+- A **Commander** (Berserker Lv 8) on the south-east ship **drops a Dragon Axe**. A **Light Sage** (Lv 3) in the north-east **drops a Null Brace** (more Res, less Spd). Held (steal): a Shaman's **Blue Gem**, a Mercenary's **Master Seal**.
+- 37 opening enemies: Pirates, Archers, Monks (Flash), Mages (Elfire), Shamans (Miasma, Luna), a Chevalier with a Swordreaver.
+- **Turn 2 (once, RF-43):** monster groups including a Cyclops (Swordreaver) and an Entombed at the north edge. **Lunatic only:** small groups on turns 3–10.
+- Green **Saleh** and **Ewan** at the west edge; the west-centre village also holds **Ewan** (Pupil, Fire, **Dragonshield**, Vulnerary) as a visit recruit.
+- **Vendor:** Elfire, Divine, Miasma, Restore, **Master Seal**, Vulnerary, Elixir, Antitoxin.
+
+## Ephraim Ch 13 — Fluorspar's Oath (0x1A)
+
+- Map 22×22: a river delta with many channels and bridges; villages in the east-centre and south-west; peaks in the north-east and south-east corners; sea at the south-west. Bonus **+4**.
+- **Selena** (Mage Knight Lv 11, Bolting, Elfire) in the east-centre; a Lunatic carrier (Stormcall).
+- Enemies at Lv 11–13, fewer than vanilla (40 vs 48): Cavaliers, Paladin, Justicar, Ranger, Knight (Killer Lance), Shamans (Miasma, Luna), a Mercenary (Zanbato), a Fighter (Hammer), a Mage holding a **Speedwing**.
+- **Drop:** a Troubadour in the centre **drops an Energy Ring**. Vanilla's Dragonspear, Halberd and Zanbato drops are gone.
+- Reinforcements: turns 3–6 Pegasus Knights from the south edge; turns 7–8 a Pirate at the south-west corner.
+- **Gerik** and **Tethys** join as blue units at the east edge by event; talks Ephraim ↔ Gerik, Gerik ↔ Marisa, Tethys ↔ Ewan exist (supports or recruit lines; check in play).
+- Villages: south-west **Rune**, east-centre **Talisman** (vanilla Barrier gone).

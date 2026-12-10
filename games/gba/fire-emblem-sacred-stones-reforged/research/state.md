@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 10 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 11 next.
+- Current stage: **Stage 2, batch 11 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 12 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,15 +31,15 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
-## Batch 9 results (2026-12-09)
+## Batch 11 results (2026-12-09)
 
-Details in delta.md RF-46 to RF-49 and the new chapters.md.
+chapters.md now covers Ch 11 to Ch 13 on both routes (RF-55, RF-56): Creeping Darkness (0x3D), Phantom Ship (0x3E), Village of Silence, Hamill Canyon, Landing at Taizel, Fluorspar's Oath. Main finds: more Master Seals (Creeping Darkness chest and Deathgoyle, Phantom Ship Deathgoyle, two vendors), new accessory drops (Plate Shield from Aias, Null Brace at Taizel), Ewan via village on both routes. Not done: Phantom Ship's event map layer, district opening visits.
 
-1. **Chapter reads started** (chapters.md): Prologue to Ch 5xx, with map landmarks, enemies, drops, loot, shops, recruits, reinforcement triggers and changes from vanilla.
-2. **Lunatic bonus levels (RF-46):** +2 early, rising to +8 in the finale, +10 in Lagdou 10; generic enemies and bosses only.
-3. **Maps decoded (RF-47):** all 85 maps rendered privately as terrain grids for landmark descriptions.
-4. **Darkling Woods (RF-48):** saving Glen swaps an enemy Glen (Mortal Axe drop) for Fado (Dainsleif drop).
-5. Not done: district opening visits (world-map events; RF-34 table reading stands, confirm in play).
+## Next bounded tasks (batch 12)
+
+1. chapters.md: Ch 14 to Ch 16 on both routes (Queen of White Dunes / Father and Son, Scorched Sand and its Ephraim counterpart, both Beyond Escape chapters 0x52 and 0x53), same fields; keep RF-41 (Lucan, Alice) and RF-42 (Glen) branches.
+2. Decode the Phantom Ship change layer if cheap.
+3. District opening world-map visits, if budget remains.
 
 ## Batch 10 results (2026-12-09)
 
@@ -51,11 +51,15 @@ Details in chapters.md and delta.md RF-50–RF-54. Private additional evidence: 
 4. **Beran correction:** his marker is embedded in the called turn-1 enemy-phase scene (RF-54). RF-C4's no-drop conclusion is superseded; include the Hawkeye opportunity. Each route has **9 marked carriers**, with kill-side transfer still unread (RF-45).
 5. **Not done:** district opening world-map visits; house-visit EXP helper not traced (R-S03 records 10 EXP at the noted houses). No new device tests or route design.
 
-## Next bounded tasks (batch 11)
+## Batch 9 results (2026-12-09)
 
-1. Extend chapters.md through Ch 11–13 on both routes, first locating the actual Ch 11 event destinations rather than trusting the summary's stale/placeholder names. Same evidence fields and loot/shop cross-check as batch 10.
-2. Add reinforcement trigger landmarks and finite-wave counts for those chapters. Preserve Glen/Marisa and other earlier-flag branches; reuse RF-41/RF-42/RF-51/RF-54 rather than re-checking settled facts.
-3. District opening world-map visits, if budget remains; exact opening still not established beyond RF-34's access table. House-EXP helper only if needed for a consequential claim.
+Details in delta.md RF-46 to RF-49 and the new chapters.md.
+
+1. **Chapter reads started** (chapters.md): Prologue to Ch 5xx, with map landmarks, enemies, drops, loot, shops, recruits, reinforcement triggers and changes from vanilla.
+2. **Lunatic bonus levels (RF-46):** +2 early, rising to +8 in the finale, +10 in Lagdou 10; generic enemies and bosses only.
+3. **Maps decoded (RF-47):** all 85 maps rendered privately as terrain grids for landmark descriptions.
+4. **Darkling Woods (RF-48):** saving Glen swaps an enemy Glen (Mortal Axe drop) for Fado (Dainsleif drop).
+5. Not done: district opening visits (world-map events; RF-34 table reading stands, confirm in play).
 
 ## Batch 8 results (2026-12-09)
 
