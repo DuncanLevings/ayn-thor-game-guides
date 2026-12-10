@@ -306,7 +306,7 @@ p, li, dd { overflow-wrap: anywhere; }
 /* An area's last step: a plain-text flag under its title, and an end marker after it. */
 .step-ends {
   display: flex; align-items: center; gap: 0.3rem; margin: -0.1rem 0 0.2rem;
-  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: color-mix(in srgb, var(--text) 50%, var(--text-muted));
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: color-mix(in srgb, var(--text) 25%, var(--text-muted));
 }
 .step-ends .icon { color: var(--text-muted); }
 .step.is-done:not(.is-open) .step-ends, .step.is-skipped:not(.is-open) .step-ends { display: none; }
