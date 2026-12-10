@@ -397,57 +397,90 @@
     {
       "id": "recruit-syrene",
       "group": "Recruits",
-      "name": "Syrene"
+      "name": "Syrene",
+      "steps": [
+        "l12-ch10-recruits"
+      ]
     },
     {
       "id": "recruit-margaret",
       "group": "Recruits",
-      "name": "Margaret"
+      "name": "Margaret",
+      "steps": [
+        "l12-ch10-recruits"
+      ]
     },
     {
       "id": "recruit-aristobulus",
       "group": "Recruits",
-      "name": "Aristobulus"
+      "name": "Aristobulus",
+      "steps": [
+        "l12-ch10-recruits"
+      ]
     },
     {
       "id": "recruit-albertus",
       "group": "Recruits",
-      "name": "Albertus"
+      "name": "Albertus",
+      "steps": [
+        "l12-ch10-recruits"
+      ]
     },
     {
       "id": "recruit-liselotte",
       "group": "Recruits",
-      "name": "Liselotte"
+      "name": "Liselotte",
+      "steps": [
+        "l12-ch10-recruits"
+      ]
     },
     {
       "id": "recruit-valent",
       "group": "Recruits",
-      "name": "Valent"
+      "name": "Valent",
+      "steps": [
+        "l12-ch10-recruits"
+      ]
     },
     {
       "id": "recruit-susana",
       "group": "Recruits",
-      "name": "Susana"
+      "name": "Susana",
+      "steps": [
+        "l12-ch10-recruits"
+      ]
     },
     {
       "id": "recruit-mia",
       "group": "Recruits",
-      "name": "Mia"
+      "name": "Mia",
+      "steps": [
+        "l12-ch10-mia-ramon"
+      ]
     },
     {
       "id": "recruit-ramon",
       "group": "Recruits",
-      "name": "Ramón"
+      "name": "Ramón",
+      "steps": [
+        "l12-ch10-mia-ramon"
+      ]
     },
     {
       "id": "recruit-amelia",
       "group": "Recruits",
-      "name": "Amelia"
+      "name": "Amelia",
+      "steps": [
+        "l12-ch10-amelia"
+      ]
     },
     {
       "id": "recruit-derica",
       "group": "Recruits",
-      "name": "D'Erica"
+      "name": "D'Erica",
+      "steps": [
+        "l12-ch10-recruits"
+      ]
     },
     {
       "id": "recruit-innes",
