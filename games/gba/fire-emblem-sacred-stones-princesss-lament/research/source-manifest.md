@@ -35,4 +35,6 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 ### L-S03 — Serenes Forest screenshot LP (Shaky Jones), relay R01
 
 - URL: https://forums.serenesforest.net/index.php?/topic/98016-rubens-ridiculous-romhack-rebalance-rant-fe-the-princesss-lament-lp/ (linked by the author, L-S01 #223)
-- Status: **blocked** (403 to the agent, 2026-12-10). Relay R01 written. Candidate second walkthrough for the gate.
+- Status: **readable in the built-in browser** (curl gets 403; the browser pane loads it normally, 2026-12-10). Relay R01 withdrawn.
+- Coverage: 2 pages, 36 posts, March 3 to 17, 2023 (one 2025 reply); ironman run on an early 1.1x version; **stops around Ch 9**. Mostly screenshots (about 1,400 images); text is commentary. Not captured yet.
+- Use: partial second source for the Prologue to Ch 9 only (unit base changes, early-chapter maps). Capture those pages into `source-notes/raw/` when batch 2 reaches the early chapters.

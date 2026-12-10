@@ -11,7 +11,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 ## Open gaps and consequences
 
 - **Owner decision at the gate: exclusive recruits.** Salvador or Klimt (Ch 11), Lorell or Avery (Ch 21x), Drau or the secret character (Ch 23 needs Drau dead). One run can't get all of them (LM-09).
-- Second walkthrough source: relay R01 (Serenes LP, 403). Without it, the two-source gate item rests on ROM reads plus the PDF and thread.
+- **No complete second walkthrough exists** (searches 2026-12-10: web, YouTube, FEU). The Serenes LP (L-S03, readable in the built-in browser) stops at Ch 9. The two-source gate item will rest on ROM reads + the author PDF + the thread, with the LP for Prologue–Ch 9; the owner must accept that at the gate.
 - Post-game existence (LM-07), save/suspend code (LM-04), stat-talk list (LM-12), supports in code (LM-11), arena (LM-10), Sound Room (LM-16), unit stats/classes and item diff: open.
 - RetroAchievements: owner task O1 (expected none).
 - In-game chapter numbers are inferred (chapters.md); confirm from title cards.
