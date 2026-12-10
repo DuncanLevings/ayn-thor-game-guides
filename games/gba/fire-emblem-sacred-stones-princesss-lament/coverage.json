@@ -116,12 +116,18 @@
     {
       "id": "talk-19-artur-natasha",
       "group": "Stat-raising talks",
-      "name": "Ch 19: Artur and Natasha"
+      "name": "Ch 19: Artur and Natasha",
+      "steps": [
+        "l21-ch19-talks"
+      ]
     },
     {
       "id": "talk-19-gilliam-tana",
       "group": "Stat-raising talks",
-      "name": "Ch 19: Gilliam and Tana"
+      "name": "Ch 19: Gilliam and Tana",
+      "steps": [
+        "l21-ch19-talks"
+      ]
     },
     {
       "id": "talk-20-ephraim-rennac",

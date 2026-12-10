@@ -301,7 +301,7 @@ Recommendations (the route follows these; the skipped side gets a one-line note,
 
 - **Member Card:** an enemy in Ch 20 Father and Son drops it. Secret shops appear in Ch 19, Ch 20, Ch 25 and **Ch 28 Darkling Woods**; the Ch 28 one sells all nine stat boosters (Angelic Robe, Energy Ring, Secret Book, Speedwing, Goddess Icon, Dragonshield, Talisman, Body Ring, Swiftsole), the main strongest-state lever before the finale. The Ch 19 secret shop comes before the card drop, so it is only usable with a card from an earlier source (open: whether one exists). Prices: open.
 - **Ch 21x chests:** three hold **1 gold** (decoys); the real ones are Reginleif, Shadowshot and a Dragonshield.
-- **Ch 19 Queen of White Dunes** chests hold the sacred tomes and staff (Set's Litany, Thor's Ire, Ninis's Grace, Filla's Might) plus Hammerne and a Master Seal.
+- **Ch 19 Queen of White Dunes** chests hold four dances for Tethys (Set's Litany +Spd, Thor's Ire +Skl, Ninis's Grace +Def, Filla's Might +Str; item type 12, 10 uses, each a one-turn ally buff) plus Hammerne and a Master Seal. Corrected 2026-12-10 (l21 pass): an earlier note called them tomes and a staff.
 - Gold chests: Ch 10 2,500 G, Ch 20 10,000 G, Ch 22 5,000 G, Ch 25 5,000 G (budget for the 8,000 G Lorell fee and the 9,980 G Rennac option).
 - No arena or world-map shops were found in the chapter events; arena status remains open (LM-10).
 
