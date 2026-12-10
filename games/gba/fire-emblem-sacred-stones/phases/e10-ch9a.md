@@ -12,7 +12,9 @@ At **Port Kiris**, save both villages and recruit **:spoiler[Amelia]** before fi
 
 Use **slot 1** for Eirika's preparation save. Keep the pre-choice copy in **slot 2** intact. On any death, **R3 → Restart → slot 1 → Restart Chapter** (fallback **A + B + Start + Select**).
 
-:::step{#e10-ch9a-recruit-tana kind=recruit priority=required est=5m collects="recruit-tana" risk="Tana is vulnerable to bows; give her a light lance and keep her outside every archer's range" affects="e11-ch10a-recruit-innes"}
+::area[Preparations]{ends="the battle starts"}
+
+:::step{#e10-ch9a-recruit-tana at="Preparations" kind=recruit priority=required est=5m collects="recruit-tana" risk="Tana is vulnerable to bows; give her a light lance and keep her outside every archer's range" affects="e11-ch10a-recruit-innes"}
 ### Equip Tana and deploy Franz
 **Tana** joins automatically and must deploy. Her **Heavy Spear** is useful against armour but slows her badly; give her an **Iron Lance** for ordinary fights.
 
@@ -23,7 +25,9 @@ Use **slot 1** for Eirika's preparation save. Keep the pre-choice copy in **slot
 Done when: Tana is blue, equipped and deployed, with Franz ready to recruit.
 :::
 
-::::step{#e10-ch9a-villages kind=collect priority=required est=15m achievement="for-your-troubles-iii" missable="Pirates destroy villages; visit both before the last enemy falls to receive the Angelic Robe"}
+::area[Port Kiris]{ends="the last enemy falls"}
+
+::::step{#e10-ch9a-villages at="From turn 1, ahead of the pirates" kind=collect priority=required est=15m achievement="for-your-troubles-iii" missable="Pirates destroy villages; visit both before the last enemy falls to receive the Angelic Robe"}
 ### Visit both villages before the pirates
 The **western village below the shops** gives a **Dragonshield**. The other village is **farther east, on the southern side of the harbour**, and gives a **Rapier**. Visit both for an **Angelic Robe** after victory; tick this step when the Robe arrives.
 
@@ -44,7 +48,7 @@ The **western village below the shops** gives a **Dragonshield**. The other vill
 Done when: both villages were visited and the Robe was awarded.
 ::::
 
-::::step{#e10-ch9a-recruit-amelia kind=recruit priority=required est=15m collects="recruit-amelia" achievement="the-orphan-of-grado" missable="Amelia leaves at the start of turn 12; killing her removes the Chapter 13 second chance" risk="Amelia attacks units in reach and can die to a counter; keep armed attackers out of her range until Franz or Eirika talks"}
+::::step{#e10-ch9a-recruit-amelia at="Turns 5–11, south-west" kind=recruit priority=required est=15m collects="recruit-amelia" achievement="the-orphan-of-grado" missable="Amelia leaves at the start of turn 12; killing her removes the Chapter 13 second chance" risk="Amelia attacks units in reach and can die to a counter; keep armed attackers out of her range until Franz or Eirika talks"}
 ### Recruit Amelia on turns 5–11
 **Amelia** arrives in the **south-west on turn 5**, with one Soldier. **Franz or Eirika** must stand next to her and choose **Talk**. Use Franz for the movement range.
 
@@ -65,7 +69,7 @@ Done when: both villages were visited and the Robe was awarded.
 Done when: Amelia is blue and safe. If she escaped alive, leave this step unchecked for the Chapter 13 second chance.
 ::::
 
-:::step{#e10-ch9a-drops kind=collect priority=recommended est=10m missable="These items are lost when the map ends; the Ocean Seal's Pirate must not escape your attention"}
+:::step{#e10-ch9a-drops at="While clearing; the Elfire Mage from turn 5" kind=collect priority=recommended est=10m missable="These items are lost when the map ends; the Ocean Seal's Pirate must not escape your attention"}
 ### Collect the Ocean Seal and other marked drops
 Inspect inventories while clearing the map:
 
@@ -77,7 +81,7 @@ Inspect inventories while clearing the map:
 Done when: the Ocean Seal, Killing Edge, Axereaver and Elfire are collected.
 :::
 
-::::step{#e10-ch9a-rout kind=boss priority=required est=30m achievement="distant-blade"}
+::::step{#e10-ch9a-rout at="Last, after the villages and Amelia" kind=boss priority=required est=30m achievement="distant-blade"}
 ### Defeat Binks and rout the remaining enemies
 Bring **Seth**, a healer, **Joshua with a sword**, and a lance user able to equip the **Axereaver**. Resolve the villages and Amelia before the final enemy dies. Your retry point is the Chapter 9 preparation save in slot 1.
 

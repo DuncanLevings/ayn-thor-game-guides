@@ -14,7 +14,9 @@ Orson **leaves for good** after this chapter, with whatever he's holding. Forde 
 
 Your save from Chapter 5 is in slot 1. A death here means **R3**, then **Restart Chapter** on slot 1.
 
-::::step{#e06-ch5x-orson-items kind=collect priority=required est=3m missable="Orson leaves after Chapter 5x, taking his inventory with him"}
+::area[Chapter 5x map]{ends="Ephraim seizes the throne"}
+
+::::step{#e06-ch5x-orson-items at="Turn 1, before anyone moves" kind=collect priority=required est=3m missable="Orson leaves after Chapter 5x, taking his inventory with him"}
 ### Move Orson's items to Ephraim's men
 On turn 1, before anyone moves:
 
@@ -31,7 +33,7 @@ With no weapons, Orson becomes **bait**: enemies love attacking a unit that can'
 Done when: Orson holds no weapons, the Silver Sword is with Ephraim, Forde or Kyle, and Forde has the Steel Lance.
 ::::
 
-::::step{#e06-ch5x-chests kind=collect priority=recommended est=8m missable="Lost when Chapter 5x ends"}
+::::step{#e06-ch5x-chests at="On the way north, in the west" kind=collect priority=recommended est=8m missable="Lost when Chapter 5x ends"}
 ### Open both chests
 Two chests sit in the **west** part of the castle: the left one holds an **Elixir**, the right one a **Killer Lance** (lance with +30 critical rate).
 
@@ -41,7 +43,7 @@ Two chests sit in the **west** part of the castle: the left one holds an **Elixi
 Done when: both chests are open.
 ::::
 
-::::step{#e06-ch5x-seize kind=boss priority=required est=35m achievement="unbroken-heart"}
+::::step{#e06-ch5x-seize at="Turn 1 to the seize" kind=boss priority=required est=35m achievement="unbroken-heart"}
 ### Defeat Zonta and seize the throne
 Give the kills to **Ephraim** first, then Forde and Kyle; they all return later and need levels. Orson's EXP is wasted.
 

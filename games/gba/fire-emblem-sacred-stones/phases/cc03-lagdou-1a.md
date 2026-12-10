@@ -16,7 +16,9 @@ There's **no save between floors**. A death means **R3** (or **A + B + Start + S
 **Sacred Stones Plus MIX** gives Lagdou's monsters a larger Hard bonus. Check the real enemy stats on floor 1 before committing to the full climb with this team.
 :::
 
-:::step{#cc03-lagdou-1a-prep kind=prep priority=required est=10m learn="hb:13-valni-and-lagdou"}
+::area[World map]{ends="you enter the ruins"}
+
+:::step{#cc03-lagdou-1a-prep at="Before the climb" kind=prep priority=required est=10m learn="hb:13-valni-and-lagdou"}
 ### Prepare the Lagdou team and save
 1. Fill every deployment slot the floor offers (8 to 10). Core: **Ephraim, Seth, Duessel, Cormag, Ross, Knoll, Artur, Moulder** and **Rennac**. Add **Orson, Caellach** or **Riev** from the Valni climb if they're stronger than a core unit.
 2. Give every attacker two ordinary weapons plus a ranged option, Moulder **Fortify, Physic, Restore** and **Barrier**, and spread **Elixirs**. Keep **Hoplon Guard** and the **Fili Shield** on the front line.
@@ -26,7 +28,9 @@ There's **no save between floors**. A death means **R3** (or **A + B + Start + S
 Done when: the team is equipped and slot 2 holds the save right before Lagdou.
 :::
 
-::::step{#cc03-lagdou-1a-hayden kind=recruit priority=required est=60m achievement="lagdou-massacre" collects="cc-recruit-hayden"}
+::area[Lagdou Ruins]{ends="you go on to floor 6"}
+
+::::step{#cc03-lagdou-1a-hayden at="Floors 1–5" kind=recruit priority=required est=60m achievement="lagdou-massacre" collects="cc-recruit-hayden"}
 ### Clear floors 1–5, killing everything (Hayden)
 Hayden joins once **one climb** defeats **200 enemies**. Lagdou's floors 1–5 hold about 200 between them, so killing **every enemy**, Thieves and reinforcements included, normally reaches it by floor 5. The map menu's **Records** command shows the climb's running count.
 
@@ -49,7 +53,7 @@ Hayden joins once **one climb** defeats **200 enemies**. Lagdou's floors 1–5 h
 Done when: Hayden appears as a new ally at a preparations screen.
 ::::
 
-:::step{#cc03-lagdou-1a-glen kind=recruit priority=required est=5m achievement="going-down" collects="cc-recruit-glen"}
+:::step{#cc03-lagdou-1a-glen at="When floor 5 is cleared" kind=recruit priority=required est=5m achievement="going-down" collects="cc-recruit-glen"}
 ### Glen joins after floor 5
 **Glen** is unlocked the moment floor 5 is cleared. He joins at the next battle preparations screen: floor 6's, or your next battle's if you returned to the world map.
 

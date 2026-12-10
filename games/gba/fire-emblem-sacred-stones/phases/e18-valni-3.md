@@ -12,7 +12,9 @@ Six Valni floors are open. Train the next promotion group only as much as needed
 
 Any death means **R3 → Restart → slot 1** to the last in-game save (fallback **A + B + Start + Select**). Retreat while everyone is alive if a generated floor or dwindling supplies makes continuing unsafe.
 
-::::step{#e18-valni-3-train kind=grind priority=optional est=70m grants="Gilliam, Kyle, Marisa, Garcia, Cormag and Moulder reach ordinary level 10+; floor-6 chest loot and 5,000 G" ifSkipped="Defer each promotion until its unit reaches 10 through safe story actions or another early-floor visit; keep underlevelled candidates benched" affects="e18-valni-3-bonds-of-trust" learn="hb:05-weapons#brave-weapons" risk="The floor-6 Brave Sword can hit twice before a counter; keep trainees away and check the entire exchange on your frontliner"}
+::area[Tower of Valni]{ends="you head into the desert"}
+
+::::step{#e18-valni-3-train at="Floors 1–6, then early-floor repeats" kind=grind priority=optional est=70m grants="Gilliam, Kyle, Marisa, Garcia, Cormag and Moulder reach ordinary level 10+; floor-6 chest loot and 5,000 G" ifSkipped="Defer each promotion until its unit reaches 10 through safe story actions or another early-floor visit; keep underlevelled candidates benched" affects="e18-valni-3-bonds-of-trust" learn="hb:05-weapons#brave-weapons" risk="The floor-6 Brave Sword can hit twice before a counter; keep trainees away and check the entire exchange on your frontliner"}
 ### Optional: Clear floor 6 and ready six promotions
 1. Refill healing and iron weapons/tomes before **Tower of Valni**. For the first visit, deploy **Seth, Moulder, Colm, Neimi, Tethys, Gilliam, Kyle and Marisa**. Colm opens chests without keys; Neimi and Colm can build support as you go.
 2. Clear **floors 1–5** using the earlier training method. Give safe finishing kills to candidates below **10** and let Moulder heal real damage. Open the floor-3 fixed chest and both floor-5 random chests before their final kills.
@@ -37,7 +39,7 @@ Any death means **R3 → Restart → slot 1** to the last in-game save (fallback
 Done when: floor 6 is cleared with all four chests collected and **Gilliam, Kyle, Marisa, Garcia, Cormag and Moulder are level 10+** in their ordinary classes.
 ::::
 
-:::step{#e18-valni-3-bonds-of-trust kind=achievement priority=recommended est=20m achievement="bonds-of-trust" learn="hb:08-supports#how-supports-build"}
+:::step{#e18-valni-3-bonds-of-trust at="During the same visits" kind=achievement priority=recommended est=20m achievement="bonds-of-trust" learn="hb:08-supports#how-supports-build"}
 ### Raise Neimi and Colm to A support
 1. Deploy **Neimi and Colm** together in a safe Valni visit. End turns on **adjacent tiles**, with the rest of the army covering them. If either has already spent more than two support levels on other partners, do not take further conversations with those partners; their five-level cap must leave room for this A.
 2. From a fresh **B**, they need **27 adjacent turns** at **3 points per turn** for A. From C, take the ready B first, then build the remaining 80 points. Points can build after a conversation, but a pair can take **only one support conversation per map**.

@@ -12,7 +12,9 @@ All eight Valni floors are now open, but **every visit starts on floor 1**. This
 
 Save on the world map in **slot 1** before entering. On a death, **R3 → Restart → slot 1** to the last in-game save; fallback **A + B + Start + Select**. Retreat while everyone lives if the team or supplies cannot safely finish a generated floor.
 
-::::step{#e20-valni-4-wexp kind=grind priority=optional est=60m grants="One full Valni clear; A rank for planned sword, anima, axe, bow, lance and staff users" ifSkipped="Build the missing ranks in later story fights, the last world-map training window or post-game catch-up; do not spend a legendary weapon just to force this visit" affects="e20-valni-4-train" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
+::area[Tower of Valni]{ends="you head to Renais Castle"}
+
+::::step{#e20-valni-4-wexp at="One full climb, floors 1–8" kind=grind priority=optional est=60m grants="One full Valni clear; A rank for planned sword, anima, axe, bow, lance and staff users" ifSkipped="Build the missing ranks in later story fights, the last world-map training window or post-game catch-up; do not spend a legendary weapon just to force this visit" affects="e20-valni-4-train" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Optional: Clear eight floors and build A ranks
 1. Refill ordinary weapons, tomes and healing. If Moulder's staff rank is short of A, buy **Barrier** from the **Jehanna Hall world-map vendor**; it needs C staves. Put the **Silver Card on the shopper** to halve its 2,250 G price.
 2. Enter **Tower of Valni** with **Eirika, Saleh, Garcia, Neimi, Vanessa, Moulder, Seth and Rennac**. Use the class-ready team; substitute a stronger unit if a deferred promotion leaves one too weak. Rennac opens chests without keys.
@@ -37,7 +39,7 @@ Save on the world map in **slot 1** before entering. On a death, **R3 → Restar
 Done when: floor 8 is cleared with its chest collected, and the six planned weapon types are **A or higher**. Leave this step unchecked if you stop with ranks still short.
 ::::
 
-:::step{#e20-valni-4-train kind=grind priority=optional est=30m grants="Joshua, Gerik, Pirate Ross, Tana, Natasha, Artur and Knoll reach level 10+ for their ordinary promotions" ifSkipped="Defer each underlevelled unit's promotion and train with safe story kills/staff actions or later early-floor visits"}
+:::step{#e20-valni-4-train at="Then early-floor visits" kind=grind priority=optional est=30m grants="Joshua, Gerik, Pirate Ross, Tana, Natasha, Artur and Knoll reach level 10+ for their ordinary promotions" ifSkipped="Defer each underlevelled unit's promotion and train with safe story kills/staff actions or later early-floor visits"}
 ### Optional: Ready the last seven promotion candidates
 1. Check **Joshua, Gerik, Ross, Tana, Natasha, Artur and Knoll**. Each needs **ordinary class level 10+**; Ross's first trainee level 10 is not enough—he must be a level-10 **Pirate**.
 2. For those below 10, enter Valni floor 1 with **Seth, a healer, Tethys and up to five candidates**. Keep a lock-opener only if you intend to continue to chest floors. Rotate the remaining candidates into a later visit.

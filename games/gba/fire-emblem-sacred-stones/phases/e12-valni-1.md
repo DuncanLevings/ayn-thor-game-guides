@@ -12,7 +12,9 @@ This is the last world-map stop before **Chapters 11 and 12**, which run consecu
 
 On the world map, **Save → slot 1** before entering. Any death means **R3 → Restart → slot 1**, then restart the tower visit from that in-game save (fallback **A + B + Start + Select**). Do not choose Resume expecting a different outcome from the same suspended fight.
 
-::::step{#e12-valni-1-train kind=grind priority=optional est=50m grants="Amelia reaches trainee level 10; safe EXP for Ross and the current bench; 3,000 G from the floor-3 chest" ifSkipped="Leave Amelia on the bench in Chapter 11; use Seth, Gerik and Innes for difficult fights and train her in a later tower visit" affects="e12-valni-1-shop" learn="hb:13-valni-and-lagdou#using-climbs-to-train" risk="Amelia cannot take normal enemy-phase pressure; feed her safe kills with a rescue carrier available"}
+::area[Tower of Valni]{ends="you leave the tower"}
+
+::::step{#e12-valni-1-train at="Floors 1–3, then floor 1 repeats" kind=grind priority=optional est=50m grants="Amelia reaches trainee level 10; safe EXP for Ross and the current bench; 3,000 G from the floor-3 chest" ifSkipped="Leave Amelia on the bench in Chapter 11; use Seth, Gerik and Innes for difficult fights and train her in a later tower visit" affects="e12-valni-1-shop" learn="hb:13-valni-and-lagdou#using-climbs-to-train" risk="Amelia cannot take normal enemy-phase pressure; feed her safe kills with a rescue carrier available"}
 ### Optional: Clear floors 1–3 and train Amelia to 10
 1. Move to **Tower of Valni** on the world map and enter. Deploy eight: **Seth, Moulder, Amelia, Ross, Lute, Colm, Neimi and Tethys**. If Amelia escaped Chapter 9, substitute a bench unit; recruit her in Chapter 13 instead of trying to train her now.
 2. Bring iron weapons/tomes, Heal uses, Vulneraries and **Colm's Lockpick**. Seth covers the enemy phase; the weaker units take safe finishing hits. Use Tethys to refresh a trainee or healer, then keep her out of range.
@@ -36,7 +38,7 @@ On the world map, **Save → slot 1** before entering. Any death means **R3 → 
 Done when: floor 3 is cleared with its chest collected, and Amelia has reached trainee level 10 (or was unavailable after escaping Chapter 9). Promote her at the next battle before using her as a Cavalier.
 ::::
 
-:::step{#e12-valni-1-supports kind=grind priority=optional est=15m grants="Neimi–Colm reaches B support for stronger bonuses and progress toward the planned A support" ifSkipped="Keep their current support and build the remaining adjacent turns during later story maps or Valni visits" affects="e12-valni-1-shop" learn="hb:08-supports#how-supports-build"}
+:::step{#e12-valni-1-supports at="During the same floors" kind=grind priority=optional est=15m grants="Neimi–Colm reaches B support for stronger bonuses and progress toward the planned A support" ifSkipped="Keep their current support and build the remaining adjacent turns during later story maps or Valni visits" affects="e12-valni-1-shop" learn="hb:08-supports#how-supports-build"}
 ### Optional: Raise Neimi and Colm to B support
 1. During a tower visit, take their **C support** if still pending: move them adjacent and choose the offered conversation.
 2. End turns with **Neimi and Colm on adjacent tiles**, both outside enemy ranges. They gain **3 points per adjacent turn**; from a fresh C to B needs **27 such turns**, less whatever they earned since their C conversation.
@@ -48,7 +50,9 @@ Only build it with safe adjacency; it's not a reason to expose either unit to an
 Done when: Neimi and Colm's status screens show **B support** with each other.
 :::
 
-:::step{#e12-valni-1-shop kind=prep priority=recommended est=10m learn="hb:10-items-and-shops#shops-and-vendors"}
+::area[World map]{ends="you enter Caer Pelyn"}
+
+:::step{#e12-valni-1-shop at="Last, in Serafew" kind=prep priority=recommended est=10m learn="hb:10-items-and-shops#shops-and-vendors"}
 ### Restock for two chapters before leaving
 1. Return to **Serafew** on the world map. Sell Innes's **White Gem** if more funds are needed (**10,000 G**).
 2. Buy a **Heal staff** (600 G) and spare **Fire** (560 G) / **Lightning** (630 G) if their active users lack **30 total uses** of the relevant item. Give the main physical attackers at least **30 total uses** of their ordinary weapon type.

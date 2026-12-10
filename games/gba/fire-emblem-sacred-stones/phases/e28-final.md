@@ -18,7 +18,9 @@ Before entering, confirm the **33 story recruits** are all alive in the army:
 
 If a recruit was missed earlier, that file cannot claim the all-recruits ending; keep that goal pending for the second route. Never count a permanent death as acceptable progress.
 
-:::step{#e28-final-chests kind=collect priority=recommended est=10m missable="Collect both chests before defeating Lyon"}
+::area[Black Temple, part 1]{ends="Lyon falls"}
+
+:::step{#e28-final-chests at="Before Lyon" kind=collect priority=recommended est=10m missable="Collect both chests before defeating Lyon"}
 ### Open the two final treasure chests
 1. Clear the southern approach enemies, then escort **Rennac** to the **western door** → the **Master Seal** chest in the small room behind it.
 2. Cross behind your cleared frontline to the **eastern door** → the **Angelic Robe** chest in the room behind it. If using keys instead, give a safe unit the keys and open each door/chest; nearby Wights also drop keys.
@@ -27,7 +29,7 @@ If a recruit was missed earlier, that file cannot claim the all-recruits ending;
 Done when: both chests are empty and both rewards are retained or deliberately used.
 :::
 
-::::step{#e28-final-lyon kind=boss priority=required est=35m achievement="sacred-stone"}
+::::step{#e28-final-lyon at="Last in part 1" kind=boss priority=required est=35m achievement="sacred-stone"}
 ### Defeat Lyon without triggering the stair waves
 Bring **Sieglinde/Siegmund**, usable S weapons, ordinary weapons, **Mend/Physic/Restore**, Pure Water/Barrier, Elixirs and the two passive guards. Preserve enough durability/healing for another fight immediately afterward. Retry point: **slot 1 at the start of this final chapter**.
 
@@ -55,7 +57,9 @@ For missing battle music, use **Solo** animations for the lords' boss attacks. I
 Done when: Lyon is defeated, all 12 units are alive and equipped for part 2.
 ::::
 
-::::step{#e28-final-fomortiis kind=boss priority=required est=22m achievement="to-slay-the-beast,the-sacred-stone,milas-favor"}
+::area[Black Temple, part 2]{ends="the final boss falls"}
+
+::::step{#e28-final-fomortiis at="The whole battle" kind=boss priority=required est=22m achievement="to-slay-the-beast,the-sacred-stone,milas-favor"}
 ### Defeat Fomortiis with the intact final team
 Use the same 12. Keep the lords' personal weapons, other usable monster-effective weapons, healing, Restore and **Tethys** ready. Aim for **HP+Defence≥56,HP+Resistance≥51 and 23 attack speed** on unpatched Hard boss attackers, then obey the actual survival forecasts. Support units can stay back.
 
@@ -85,14 +89,16 @@ The ending plays Sound Room **67 Victory and the Future, 68 Fly with the Breeze,
 Done when: the final boss is defeated on Hard with no permanent losses, the ending has played, and the all 33 -recruits goal is credited only if that full roster survived.
 ::::
 
-:::step{#e28-final-ending-music kind=collect priority=recommended est=3m when="!mod:sacred-stones-plus" collects="track-67-victory-and-the-future,track-68-fly-with-the-breeze,track-69-epilogue"}
+::area[After the ending]{ends="you return to the title screen"}
+
+:::step{#e28-final-ending-music at="During the ending and credits" kind=collect priority=recommended est=3m when="!mod:sacred-stones-plus" collects="track-67-victory-and-the-future,track-68-fly-with-the-breeze,track-69-epilogue"}
 ### Let the three ending themes play
 After the final boss, let the ending and credits run normally. Hear **67 Victory and the Future**, **68 Fly with the Breeze** and **69 Epilogue** begin before skipping onward. Check their entries later in **Extras → Sound Room**.
 
 Done when: all three ending tracks are unlocked. If an ending was skipped before a track began, leave that entry pending for the second route's ending.
 :::
 
-:::step{#e28-final-epilogue-save kind=prep priority=required est=5m}
+:::step{#e28-final-epilogue-save at="At the clear-save prompt" kind=prep priority=required est=5m}
 ### Preserve the Epilogue in slot 1
 At the clear-save prompt, save the completed **Eirika file to slot 1**. Do not overwrite slot 2 or start a new game over slot 1. Let the ending finish, then check **Extras → Map → slot 1** is available for the Creature Campaign.
 

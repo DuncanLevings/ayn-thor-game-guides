@@ -10,7 +10,9 @@ deathRisk: high
 
 The second half of the same climb.
 
-:::step{#cc13-strongest-1b-climb kind=grind priority=optional est=60m grants="EXP for the final team and gems worth about 64,000 G" ifSkipped="Nothing later depends on it" learn="hb:11-monsters#draco-zombies"}
+::area[Lagdou Ruins]{ends="you leave the ruins"}
+
+:::step{#cc13-strongest-1b-climb at="Floors 6–10" kind=grind priority=optional est=60m grants="EXP for the final team and gems worth about 64,000 G" ifSkipped="Nothing later depends on it" learn="hb:11-monsters#draco-zombies"}
 ### Optional: Clear Lagdou floors 6–10 with the final team
 1. Play floors 6–10 as in [the first Lagdou climb](step:cc04-lagdou-1b-fado). Floor 8: cross bridges in one move and never end a turn on one. Floor 10: pull the Draco Zombies one at a time with a full-HP unit whose HP beats the zombie's Strength plus 10.
 2. Keep feeding finishing blows to units below level 20.
@@ -19,7 +21,9 @@ The second half of the same climb.
 Done when: floor 10 is cleared.
 :::
 
-:::step{#cc13-strongest-1b-boosters kind=grind priority=optional est=15m affects="cc28-strongest-check-final-team" grants="Permanent stats toward the class caps" ifSkipped="Nothing later depends on it" learn="hb:10-items-and-shops"}
+::area[World map]{ends="you start the next round"}
+
+:::step{#cc13-strongest-1b-boosters at="After the climb" kind=grind priority=optional est=15m affects="cc28-strongest-check-final-team" grants="Permanent stats toward the class caps" ifSkipped="Nothing later depends on it" learn="hb:10-items-and-shops"}
 ### Optional: Spend the gold on boosters
 
 Boosters raise a stat permanently, but never above the class cap. Buy them only for units already **level 20 in a promoted class** (Myrrh and Tethys: level 20); anyone else still has level-ups to come.

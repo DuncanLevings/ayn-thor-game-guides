@@ -20,7 +20,9 @@ The **Creature Campaign** is the post-game: Ephraim's army back on the world map
 
 A new character appears at the next preparations screen after you earn them.
 
-:::step{#cc01-start-open kind=story priority=required est=5m}
+::area[World map]{ends="you enter the Tower of Valni"}
+
+:::step{#cc01-start-open at="On arrival" kind=story priority=required est=5m}
 ### Open slot 2 in the Creature Campaign
 1. At the title screen choose **Extras → Map**, then pick **slot 2** (Ephraim's Epilogue). You arrive on the world map with the whole army.
 2. Three **monster skirmishes** appear on world-map paths. A skirmish blocks movement along its path until you fight it, so leave them for now unless one stands between you and a shop.
@@ -29,7 +31,7 @@ A new character appears at the next preparations screen after you earn them.
 Done when: the Creature Campaign is open on slot 2 and saved there.
 :::
 
-:::step{#cc01-start-shops kind=prep priority=recommended est=25m learn="hb:10-items-and-shops#secret-shops-and-the-member-card"}
+:::step{#cc01-start-shops at="Next, at the secret shops" kind=prep priority=recommended est=25m learn="hb:10-items-and-shops#secret-shops-and-the-member-card"}
 ### Shop at the three secret shops
 1. Give **Rennac** both the **Member Card** (lets him into secret shops) and the **Silver Card** (half price for whoever carries it). On the world map, secret shops now appear in the menus at **Grado Keep**, **Jehanna Hall** and **Rausten Court**; choose Rennac as the shopper.
 2. What each sells, at Silver Card prices: stat boosters **4,000 G**, promotion items **5,000 G**.
@@ -48,7 +50,7 @@ Done when: the Creature Campaign is open on slot 2 and saved there.
 Done when: all three secret shops have been visited, the purchases above are made and slot 2 is saved.
 :::
 
-:::step{#cc01-start-team kind=prep priority=recommended est=15m learn="hb:13-valni-and-lagdou"}
+:::step{#cc01-start-team at="Last, before entering Valni" kind=prep priority=recommended est=15m learn="hb:13-valni-and-lagdou"}
 ### Set the Valni climb team
 The first climb goes from floor 1 to 8 in one run, with **8 units** per floor. It aims at Caellach, Orson and Ismaire, and at **200 defeated enemies** for Riev.
 

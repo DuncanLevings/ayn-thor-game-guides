@@ -12,7 +12,9 @@ Same tower, same floors, newly generated monsters. Climb all eight floors in one
 
 Use this climb to level the units on your final 12 who aren't level 20 yet, and the new recruits you want to keep. Give them the safe finishing blows.
 
-:::step{#cc05-valni-2-clear kind=grind priority=required est=90m grants="Valni full clear 2 of 3 toward Selena; levels and gold" ifSkipped="Selena can't join until Valni has been fully cleared three times after the ending" learn="hb:13-valni-and-lagdou"}
+::area[Tower of Valni]{ends="you leave the tower"}
+
+:::step{#cc05-valni-2-clear at="Floors 1–8" kind=grind priority=required est=90m grants="Valni full clear 2 of 3 toward Selena; levels and gold" ifSkipped="Selena can't join until Valni has been fully cleared three times after the ending" learn="hb:13-valni-and-lagdou"}
 ### Clear floor 8 a second time
 1. Climb floors 1–8 without returning, using the floor plans from the first climb.
 2. If **Riev** didn't join last time, kill every enemy here too: he joins once a single climb passes **200**.

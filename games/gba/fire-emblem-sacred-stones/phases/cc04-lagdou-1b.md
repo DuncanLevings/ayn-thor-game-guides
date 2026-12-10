@@ -12,7 +12,9 @@ This continues the same climb from floor 6. There's still **no save between floo
 
 Floor 10 is **ten Draco Zombies**. Their **Wretched Air** ignores Defence, reaches 1–2 tiles and, on Hard, can hit for up to **about 44 damage**; some are faster than your slower units. They only start moving once one of your units is inside their range, so you can take them **one at a time**.
 
-::::step{#cc04-lagdou-1b-valter kind=recruit priority=required est=30m achievement="into-the-depths" collects="cc-recruit-valter"}
+::area[Lagdou Ruins]{ends="you leave the ruins"}
+
+::::step{#cc04-lagdou-1b-valter at="Floors 6–7" kind=recruit priority=required est=30m achievement="into-the-depths" collects="cc-recruit-valter"}
 ### Clear floors 6–7 (Valter)
 :::threats
 - **Floor 6:** two monsters come down the **northern stairs on every turn from 4 to 10**. A **Cyclops** and a **Wight** carry Door Keys for the door on the east side.
@@ -29,7 +31,7 @@ Floor 10 is **ten Draco Zombies**. Their **Wretched Air** ignores Defence, reach
 Done when: floor 7 is cleared and Valter appears as a new ally.
 ::::
 
-::::step{#cc04-lagdou-1b-fado kind=recruit priority=required est=40m achievement="bowels-of-the-earth" collects="cc-recruit-fado"}
+::::step{#cc04-lagdou-1b-fado at="Floors 8–10" kind=recruit priority=required est=40m achievement="bowels-of-the-earth" collects="cc-recruit-fado"}
 ### Clear floors 8–10 (Fado)
 :::threats
 - **Floor 8** is separate platforms over a void. **Bridges appear and disappear on a fixed schedule**, each on its own timetable, at the start of your turns.
@@ -51,7 +53,9 @@ Done when: floor 7 is cleared and Valter appears as a new ally.
 Done when: floor 10 is cleared, the climb has returned to the world map and Fado is unlocked.
 ::::
 
-:::step{#cc04-lagdou-1b-boosters kind=prep priority=recommended est=10m learn="hb:10-items-and-shops"}
+::area[World map]{ends="you start the next climb"}
+
+:::step{#cc04-lagdou-1b-boosters at="After the climb" kind=prep priority=recommended est=10m learn="hb:10-items-and-shops"}
 ### Sell the gems and save
 1. At any vendor, sell the **Blue, White, Black** and **Gold Gems** and the chest gem: about **64,000 G** in all.
 2. Buy stat boosters only for units already **level 20 in a promoted class**: they can't gain stats any more, so boosters can't be wasted on them. Everyone else waits for the strongest-state rounds.

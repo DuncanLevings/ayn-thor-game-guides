@@ -12,7 +12,9 @@ Five Valni floors are open after Chapter 12. Use this optional visit to prepare 
 
 Save from the world-map menu in **slot 1** before entering. Any death means **R3 → Restart → slot 1**, returning to the last in-game save rather than replaying the same Suspend (fallback **A + B + Start + Select**).
 
-::::step{#e15-valni-2-train kind=grind priority=optional est=65m grants="Ewan reaches Pupil 10; Franz, Neimi, Vanessa and Colm reach level 10+; floor-5 chest loot" ifSkipped="Keep Ewan benched and defer his Shaman/Summoner plan; any candidate below 10 must earn safe story EXP or train on easier floors before promoting" affects="e15-valni-2-ewan-shaman" learn="hb:13-valni-and-lagdou#using-climbs-to-train" risk="Ewan and Tethys cannot take the fast dogs' enemy phase; hold them behind a healthy frontline and keep a carrier ready"}
+::area[Tower of Valni]{ends="you head to Chapter 13"}
+
+::::step{#e15-valni-2-train at="Floors 1–5, then floor-1 repeats" kind=grind priority=optional est=65m grants="Ewan reaches Pupil 10; Franz, Neimi, Vanessa and Colm reach level 10+; floor-5 chest loot" ifSkipped="Keep Ewan benched and defer his Shaman/Summoner plan; any candidate below 10 must earn safe story EXP or train on easier floors before promoting" affects="e15-valni-2-ewan-shaman" learn="hb:13-valni-and-lagdou#using-climbs-to-train" risk="Ewan and Tethys cannot take the fast dogs' enemy phase; hold them behind a healthy frontline and keep a carrier ready"}
 ### Optional: Clear five floors and reach promotion levels
 1. Before entering, visit the **Port Kiris world-map Vendor** and buy **Flux (900 G)** for Ewan's future Shaman class. Keep his **Fire** for the Pupil training. Refill healing and ordinary weapons to at least **30 total uses** per active unit.
 2. Enter **Tower of Valni**, deploying eight: **Seth, Moulder, Tethys, Ewan, Franz, Neimi, Vanessa and Colm**. Colm needs his **Lockpick**. Replace an already-ready candidate with another bench unit only if the remaining targets can still be completed.
@@ -38,7 +40,7 @@ Save from the world-map menu in **slot 1** before entering. Any death means **R3
 Done when: floor 5 is cleared with both chests opened, Ewan has reached **Pupil 10** or already become a **Shaman**, and Franz, Neimi, Vanessa and Colm are **level 10+** in their ordinary classes.
 ::::
 
-:::step{#e15-valni-2-ewan-shaman kind=unlock priority=recommended est=10m learn="hb:07-promotion#trainees"}
+:::step{#e15-valni-2-ewan-shaman at="At the first battle after Ewan reaches Pupil 10" kind=unlock priority=recommended est=10m learn="hb:07-promotion#trainees"}
 ### Choose Shaman for Ewan's free promotion
 1. Once **Ewan reaches Pupil level 10**, enter the next battle with him. His automatic promotion appears; choose **Shaman**, not Mage. No promotion item is needed for this first change.
 2. Equip the **Flux** bought from the Port Kiris world-map vendor. He can now use **dark magic**, so **Fire** is no longer his combat tome. Trade Fire to an anima user or put it in the convoy.

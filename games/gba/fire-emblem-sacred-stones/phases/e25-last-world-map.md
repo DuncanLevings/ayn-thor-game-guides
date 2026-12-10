@@ -12,21 +12,23 @@ Stay on the world map after Chapter 19. **Entering Chapter 20 closes world-map s
 
 The S-rank goals below can be checked after the next optional training phase. Each unit can have **only one S rank**; do not try to give Saleh anima S and staff S, or Moulder light S and staff S. **Artur's light S and Knoll's dark S** remain later goals.
 
-:::step{#e25-last-world-map-promote-ewan kind=unlock priority=required est=2m achievement="path-of-beasts"}
+::area[World map]{ends="you enter Chapter 20"}
+
+:::step{#e25-last-world-map-promote-ewan at="In any preparations or the world-map Items menu" kind=unlock priority=required est=2m achievement="path-of-beasts"}
 ### Promote Ewan to Summoner
 At **Shaman level 10+**, give Ewan a **Guiding Ring** → **Items → Use → Summoner**, then inspect his status. The Chapter 17 Mage's Ring can cover a missing reserve. If level/item is still short, leave this goal pending for the later route/post-game; do not consume a Ring reserved for another unfinished class.
 
 Done when: Ewan is a **Summoner**.
 :::
 
-:::step{#e25-last-world-map-promote-larachel kind=unlock priority=required est=2m achievement="path-of-arcana"}
+:::step{#e25-last-world-map-promote-larachel at="Same visit" kind=unlock priority=required est=2m achievement="path-of-arcana"}
 ### Promote L'Arachel to Mage Knight
 At **Troubadour level 10+**, give L'Arachel a **Guiding Ring** → **Use → Mage Knight**, then inspect her status. If training or funds were skipped, retain this goal for the later route/post-game and use the established healers in the finale.
 
 Done when: L'Arachel is a **Mage Knight**.
 :::
 
-:::step{#e25-last-world-map-veteran kind=achievement priority=required est=2m achievement="veteran"}
+:::step{#e25-last-world-map-veteran at="Whenever a unit shows level 20" kind=achievement priority=required est=2m achievement="veteran"}
 ### Inspect a level 20 unit
 Find a unit whose current class shows **level 20**, then press **R** on it to open status. A level 20 unpromoted unit also qualifies; do not confuse a former level 20 with its new promoted level 1.
 
@@ -35,7 +37,7 @@ If nobody is 20 yet, leave this pending through the next training visit and insp
 Done when: a current level 20 unit's status screen has been opened.
 :::
 
-:::step{#e25-last-world-map-s-audhulma kind=achievement priority=recommended est=2m achievement="keeper-of-ymir" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
+:::step{#e25-last-world-map-s-audhulma at="After the training, once S is reached" kind=achievement priority=recommended est=2m achievement="keeper-of-ymir" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Equip Audhulma at sword S
 Check **Eirika's sword rank** in status. At **S**, give her **Audhulma** → **Items → Equip** and confirm the equipped weapon. If a different promoted sword user already has sword S, use that unit instead.
 
@@ -44,35 +46,35 @@ If still A, train ordinary swords in the next optional visit or defer this goal 
 Done when: an eligible sword S unit has equipped Audhulma.
 :::
 
-:::step{#e25-last-world-map-s-excalibur kind=achievement priority=recommended est=2m achievement="sword-of-judgment"}
+:::step{#e25-last-world-map-s-excalibur at="After the training, once S is reached" kind=achievement priority=recommended est=2m achievement="sword-of-judgment"}
 ### Equip Excalibur on an anima S caster
 At **Saleh's anima S**, give him **Excalibur → Equip**. Keep his staff rank below S while training anima. If he is still A, use **Thunder/Elfire** in the next visit or defer the goal; ordinary magic and Bishop Slayer remain available for the finale.
 
 Done when: an anima S caster has equipped Excalibur.
 :::
 
-:::step{#e25-last-world-map-s-garm kind=achievement priority=recommended est=2m achievement="slayer-of-tyr"}
+:::step{#e25-last-world-map-s-garm at="After the training, once S is reached" kind=achievement priority=recommended est=2m achievement="slayer-of-tyr"}
 ### Equip Garm on an axe S unit
 At **Garcia's axe S**, give him **Garm → Equip**. Use ordinary axes for further training; do not let sword S lock out his axe S goal. If he is still A, finish it in the optional visit or carry Garm safely to the post-game.
 
 Done when: an axe S unit has equipped Garm.
 :::
 
-:::step{#e25-last-world-map-s-nidhogg kind=achievement priority=recommended est=2m achievement="gnawer-of-the-tree"}
+:::step{#e25-last-world-map-s-nidhogg at="After the training, once S is reached" kind=achievement priority=recommended est=2m achievement="gnawer-of-the-tree"}
 ### Equip Nidhogg on Neimi or Innes
 Check **Neimi/Innes's bow rank**. Give **Nidhogg → Equip** to one who has **S bows**. If neither qualifies yet, use ordinary bows in the next visit or defer the goal; do not spend this rare bow's uses on training kills.
 
 Done when: a bow S unit has equipped Nidhogg.
 :::
 
-:::step{#e25-last-world-map-s-vidofnir kind=achievement priority=recommended est=2m achievement="rooster-of-yggdrasil"}
+:::step{#e25-last-world-map-s-vidofnir at="After the training, once S is reached" kind=achievement priority=recommended est=2m achievement="rooster-of-yggdrasil"}
 ### Equip Vidofnir on a lance S unit
 At **Vanessa's lance S**, give her **Vidofnir → Equip**. Tana, Cormag, Ephraim or Seth can fill this role if already lance S. If nobody qualifies, train ordinary lances in the next visit or defer the goal; keep the **Fili Shield** on the flier facing bows.
 
 Done when: a lance S unit has equipped Vidofnir.
 :::
 
-:::step{#e25-last-world-map-s-latona kind=achievement priority=recommended est=2m achievement="mother-of-the-sun"}
+:::step{#e25-last-world-map-s-latona at="After the training, once S is reached" kind=achievement priority=recommended est=2m achievement="mother-of-the-sun"}
 ### Make Latona usable at staff S
 Raise **Moulder's staff rank to S**, give him **Latona**, and check its usable staff entry in battle. Staves use **Staff → Latona**, not the weapon Equip command. Use it when several allies actually need its map-wide HP/status recovery; keep its **three uses** for the end battles instead of wasting one in training.
 
@@ -81,7 +83,7 @@ If staff S is still short, use **Barrier** on safe allies in the next training v
 Done when: a staff S healer carries usable Latona; use it for a real healing need when one arises.
 :::
 
-::::step{#e25-last-world-map-final-team kind=prep priority=required est=42m learn="hb:10-items-and-shops"}
+::::step{#e25-last-world-map-final-team at="Last, before entering Chapter 20" kind=prep priority=required est=42m learn="hb:10-items-and-shops"}
 ### Stock the final team before entering Chapter 20
 1. Plan the **12-unit final roster**: **Eirika, Ephraim, Seth, Vanessa, Garcia, Neimi, Saleh, Natasha, Moulder, Myrrh, Tethys and Rennac**. Replace a weak optional trainee with an established combat unit. Keep a Rogue for final chests unless you carry two usable Chest Keys; the final selection occurs after Chapter 20.
 2. For the lord/frontliner handling the next major enemy, prepare at least **39 HP and 11 attack speed** with its chosen weapon on unpatched Hard. Keep **Hoplon Guard** available. Use saved HP/Speed boosters or safe Valni training now if short.

@@ -10,7 +10,9 @@ deathRisk: medium
 
 **Skippable.** All five floors are open after Chapter 12. This visit gives **Pirate Ross** his level 10 promotion eligibility and prepares Artur for light-magic duties. It does not require training every recruit.
 
-::::step{#p05-valni-1-train kind=grind priority=optional est=75m grants="Pirate Ross level 10+ and one clear through Valni floor 5; safe levels for selected reserves" ifSkipped="Keep Ross benched against dangerous enemies, promote him once story kills reach Pirate 10, and use Seth/Duessel for the next map; Artur's Ring can wait until eligible" learn="hb:13-valni-and-lagdou"}
+::area[Tower of Valni]{ends="you leave the tower"}
+
+::::step{#p05-valni-1-train at="Floors 1–5" kind=grind priority=optional est=75m grants="Pirate Ross level 10+ and one clear through Valni floor 5; safe levels for selected reserves" ifSkipped="Keep Ross benched against dangerous enemies, promote him once story kills reach Pirate 10, and use Seth/Duessel for the next map; Artur's Ring can wait until eligible" learn="hb:13-valni-and-lagdou"}
 ### Optional: Train Ross through five Valni floors
 Save on the world map in **slot 2**, then enter **Tower of Valni → floor 1**. Bring **Ross, Artur, Amelia, Ewan, Seth, Duessel, Moulder and Colm**. Give Ross accurate axes, Artur Lightning, Ewan Fire, Colm a usable **Lockpick**, and Moulder fresh healing. If four trainees make a floor unsafe, replace the weakest bench unit with a stronger guard.
 

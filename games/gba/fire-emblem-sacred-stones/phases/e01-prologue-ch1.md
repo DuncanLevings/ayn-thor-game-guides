@@ -10,7 +10,9 @@ deathRisk: low
 
 Start the Hard file and clear the two opening maps. Seth carries the early fights; Eirika, Franz and Gilliam take the kills they can survive. If anyone dies: **R3**, then **Restart Chapter** on slot 1 ([Permadeath and resets](hb:03-permadeath-and-resets#resetting-after-a-death)).
 
-:::step{#e01-prologue-ch1-new-file kind=prep priority=required est=3m learn="hb:02-playthrough-plan#save-slots"}
+::area[Title screen]{ends="the Prologue starts"}
+
+:::step{#e01-prologue-ch1-new-file at="Title screen" kind=prep priority=required est=3m learn="hb:02-playthrough-plan#save-slots"}
 ### Start a new file on Difficult in slot 1
 1. Load the game and press Start at the title screen.
 2. Choose **New Game**, then **slot 1**.
@@ -20,7 +22,9 @@ Start the Hard file and clear the two opening maps. Seth carries the early fight
 Done when: the Prologue map appears with Eirika and Seth.
 :::
 
-::::step{#e01-prologue-ch1-options kind=prep priority=recommended est=3m}
+::area[Prologue map]{ends="O'Neill falls"}
+
+::::step{#e01-prologue-ch1-options at="Turn 1, before you move" kind=prep priority=recommended est=3m}
 ### Set the game options
 Open the map menu (A on an empty tile) → **Options**, and set:
 
@@ -42,7 +46,7 @@ The patch changes some defaults, so check each row anyway. **L** toggles battle 
 Done when: the options match the table.
 ::::
 
-::::step{#e01-prologue-ch1-prologue kind=boss priority=required est=10m achievement="the-fall-of-renais" collects="recruit-eirika,recruit-seth" learn="hb:01-basics#controls-ui,hb:04-combat"}
+::::step{#e01-prologue-ch1-prologue at="Turn 1 to the end of the map" kind=boss priority=required est=10m achievement="the-fall-of-renais" collects="recruit-eirika,recruit-seth" learn="hb:01-basics#controls-ui,hb:04-combat"}
 ### Prologue: defeat O'Neill
 Seth gives Eirika the **Rapier** before the battle. Three Fighters with Iron Axes; the two ordinary Fighters come at you from turn 1, and **O'Neill** only moves once both are dead. Win by defeating him.
 
@@ -67,7 +71,9 @@ After the win, the game asks where to save: choose **slot 1**.
 Done when: O'Neill is defeated and the file is saved in slot 1.
 ::::
 
-::::step{#e01-prologue-ch1-seize-gate kind=boss priority=required est=20m achievement="escape" collects="recruit-franz,recruit-gilliam"}
+::area[Chapter 1 map]{ends="Eirika seizes the gate"}
+
+::::step{#e01-prologue-ch1-seize-gate at="Turn 1 to the seize" kind=boss priority=required est=20m achievement="escape" collects="recruit-franz,recruit-gilliam"}
 ### Chapter 1: defeat Breguet and seize the gate
 Eirika must **Seize** the castle gate in the north, where the boss **Breguet** (Knight, Iron Lance) stands. He never moves. **Franz** (Cavalier) and **Gilliam** (Knight) arrive on turn 2 in the northeast and join automatically.
 
@@ -93,7 +99,9 @@ Give the kills to Eirika, Franz and Gilliam when the forecast shows they'll kill
 Done when: Eirika has seized the gate with no losses.
 ::::
 
-:::step{#e01-prologue-ch1-after-ch1 kind=recruit priority=required est=2m collects="recruit-vanessa,recruit-moulder"}
+::area[After Chapter 1]{ends="Chapter 2 starts"}
+
+:::step{#e01-prologue-ch1-after-ch1 at="After the seize" kind=recruit priority=required est=2m collects="recruit-vanessa,recruit-moulder"}
 ### Collect Vanessa, Moulder and the 5,000 G
 After the seize, the story adds **Vanessa** (Pegasus Knight) and **Moulder** (Priest, heals with staves) to the army and gives **5,000 gold**. Nothing to do but watch.
 

@@ -10,7 +10,9 @@ deathRisk: medium
 
 **Ross's class goal is required; the dungeon grind is skippable.** Knoll has just joined after Chapter 14, so this is his first planned dark-magic training window. Save the main army in **slot 2**.
 
-:::step{#p08-valni-2-promote-ross kind=unlock priority=required est=3m achievement="path-of-might"}
+::area[World map]{ends="you enter the tower"}
+
+:::step{#p08-valni-2-promote-ross at="Before the climb" kind=unlock priority=required est=3m achievement="path-of-might"}
 ### Promote Pirate Ross to Berserker
 At **Pirate level 10+**, give Ross the **Ocean Seal from Chapter 9's chest** → **Items → Use → Berserker**, then inspect his class. A Hero Crest does not substitute for a Pirate's item.
 
@@ -19,7 +21,7 @@ If the optional training was skipped and he is still below 10, leave this class 
 Done when: Ross is a **Berserker**.
 :::
 
-:::step{#p08-valni-2-promote-knoll kind=unlock priority=recommended est=2m learn="hb:14-class-skills#skill-list"}
+:::step{#p08-valni-2-promote-knoll at="Before the climb" kind=unlock priority=recommended est=2m learn="hb:14-class-skills#skill-list"}
 ### Promote Knoll before training his dark rank
 Give **level 10 Shaman Knoll** the **Guiding Ring from Grado Keep's southern chest** → **Use → Summoner**. Check his status and leave **dark magic** as his intended S rank; do not let staff S claim his only S slot later.
 
@@ -28,7 +30,9 @@ If the Ring was spent elsewhere, keep his unpromoted rank below its A cap, retai
 Done when: Knoll is a Summoner. If the item is deferred, keep this checkbox pending until the promotion is completed.
 :::
 
-::::step{#p08-valni-2-wexp kind=grind priority=optional est=85m affects="p14-last-world-map-s-gleipnir,p14-last-world-map-s-ivaldi" grants="A rank in Knoll's dark and Artur's light, plus a clear through Valni floor 6" ifSkipped="Build those ranks in later story/post-game fights; Gleipnir and Ivaldi stay pending until their owners reach S" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
+::area[Tower of Valni]{ends="you leave the tower"}
+
+::::step{#p08-valni-2-wexp at="Floors 1–6" kind=grind priority=optional est=85m affects="p14-last-world-map-s-gleipnir,p14-last-world-map-s-ivaldi" grants="A rank in Knoll's dark and Artur's light, plus a clear through Valni floor 6" ifSkipped="Build those ranks in later story/post-game fights; Gleipnir and Ivaldi stay pending until their owners reach S" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Optional: Build dark and light ranks through six floors
 Buy **three Flux tomes (2,700 G)** at **Bethroen or Taizel's world-map vendor** and **three Lightning tomes (1,890 G)** at Bethroen if stock is low. Bring healing/Restore, ordinary weapons and inventory room. Enter **Valni floor 1** with **Knoll, Artur, Ross, Seth, Duessel, Moulder, Rennac and Tethys**.
 

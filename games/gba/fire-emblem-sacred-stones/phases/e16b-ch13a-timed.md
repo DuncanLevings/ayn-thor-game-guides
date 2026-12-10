@@ -10,7 +10,9 @@ deathRisk: high
 
 The main **slot-1 file** has already kept Cormag and the turn-9 loot. Use the preserved **slot-3 pre-Chapter 13 copy** only for **Assaulting Aias**. This is the approved copied-save exception; keep slot 2 untouched.
 
-:::step{#e16b-ch13a-timed-load kind=prep priority=required est=5m}
+::area[Title screen and preparations]{ends="the battle starts"}
+
+:::step{#e16b-ch13a-timed-load at="From the title screen to preparations" kind=prep priority=required est=5m}
 ### Load the Chapter 13 copy in slot 3
 1. After saving the full clear in slot 1, return to title with **R3**, or **A + B + Start + Select**.
 2. Choose **Restart → slot 3**, confirming any prompt about suspended data. Check that this is the **Chapter 13 starting copy**, with the four promotions already made.
@@ -19,7 +21,9 @@ The main **slot-1 file** has already kept Cormag and the turn-9 loot. Use the pr
 Done when: slot 3 is active at Chapter 13 preparations and the boss team is equipped.
 :::
 
-::::step{#e16b-ch13a-timed-aias kind=boss priority=required est=25m achievement="assaulting-aias"}
+::area[Hamill Canyon, timed copy]{ends="Aias falls"}
+
+::::step{#e16b-ch13a-timed-aias at="Turns 1–5" kind=boss priority=required est=25m achievement="assaulting-aias"}
 ### Defeat Aias by the end of turn 5
 Bring full-health **Seth and Franz**, **Saleh**, **Moulder**, **Tethys** and the bow/foot attackers to the eastern route. The copy's purpose is the timed clear; the recruits and late items are already retained on slot 1.
 
@@ -45,7 +49,9 @@ Bring full-health **Seth and Franz**, **Saleh**, **Moulder**, **Tethys** and the
 Done when: the slot-3 copy has cleared Hamill Canyon in **5 turns or fewer** with no allied losses.
 ::::
 
-:::step{#e16b-ch13a-timed-return kind=prep priority=required est=5m}
+::area[Back to the main file]{ends="Chapter 14 starts"}
+
+:::step{#e16b-ch13a-timed-return at="After the copied chapter ends" kind=prep priority=required est=5m}
 ### Return to the full-clear Eirika file
 1. After the copied chapter ends, save its result only to **slot 3** if the timed goal succeeded. Keep **slot 1** unchanged.
 2. Return to title with **R3** or **A + B + Start + Select**, then **Restart → slot 1**. Confirm that Cormag and the full chapter's items are retained there.

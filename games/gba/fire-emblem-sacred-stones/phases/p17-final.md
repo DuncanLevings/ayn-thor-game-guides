@@ -12,7 +12,9 @@ Pick the final **12 units** before entering **Black Temple**: the team from the 
 
 This map is Eirika's final map **flipped left to right**. The chests, the key-carrying Wights and the two flying reinforcement waves swap sides; Lyon, the stairs below him and the final boss are unchanged.
 
-:::step{#p17-final-chests kind=collect priority=recommended est=10m missable="Open both chests before defeating Lyon"}
+::area[Final map, part 1]{ends="Lyon falls"}
+
+:::step{#p17-final-chests at="Before Lyon" kind=collect priority=recommended est=10m missable="Open both chests before defeating Lyon"}
 ### Open the two final chests
 1. Clear the southern approach, then take **Rennac** through the **western door** to the **Master Seal** chest in the small room behind it.
 2. Cross behind your cleared front line to the **eastern door** and open the **Angelic Robe** chest behind it. Using keys instead? On this route the **western Wights** carry a Door Key and a Chest Key, and one **eastern Wight** carries another Door Key.
@@ -21,7 +23,7 @@ This map is Eirika's final map **flipped left to right**. The chests, the key-ca
 Done when: both chests are empty and both items are kept or used.
 :::
 
-::::step{#p17-final-lyon kind=boss priority=required est=35m}
+::::step{#p17-final-lyon at="Last: Lyon" kind=boss priority=required est=35m}
 ### Defeat Lyon without waking the stair waves
 Bring **Siegmund/Sieglinde**, the equipped S-rank tomes, ordinary weapons, **Mend/Physic/Restore**, Pure Water or Barrier, Elixirs, **Hoplon Guard** and the **Fili Shield**. Keep enough durability and healing for a second fight straight after. Retry point: **slot 2 at the start of this chapter**.
 
@@ -50,7 +52,9 @@ On the unpatched game, set **Solo** animations for the lords' boss attacks so th
 Done when: Lyon is defeated and all 12 are alive and equipped for part 2.
 ::::
 
-::::step{#p17-final-fomortiis kind=boss priority=required est=25m}
+::area[Final map, part 2]{ends="the final boss falls"}
+
+::::step{#p17-final-fomortiis at="Straight after part 1" kind=boss priority=required est=25m}
 ### Defeat Fomortiis with the same 12
 Keep the lords' personal weapons, Gleipnir and Ivaldi if equipped, other monster-effective weapons, healing, Restore and **Tethys** ready. Boss attackers should meet **HP + Defence at least 56, HP + Resistance at least 51 and 23 attack speed** on unpatched Hard; then trust the real forecast. Support units stay back.
 
@@ -76,7 +80,9 @@ Keep the lords' personal weapons, Gleipnir and Ivaldi if equipped, other monster
 Done when: Fomortiis is defeated with no losses and the ending has played.
 ::::
 
-:::step{#p17-final-epilogue-save kind=prep priority=required est=5m}
+::area[After the ending]{ends="you open the post-game"}
+
+:::step{#p17-final-epilogue-save at="At the save prompt after the ending" kind=prep priority=required est=5m}
 ### Save the Epilogue in slot 2
 At the save prompt after the ending, save to **slot 2**. Don't overwrite **slot 1** (Eirika's Epilogue). Back at the title, open **Extras → Map** and check that **slot 2** is listed: that's the way into the **Creature Campaign** (the post-game world map).
 

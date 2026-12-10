@@ -18,7 +18,20 @@ Valni's monsters are generated fresh on every floor at the Hard bonus for Chapte
 **Sacred Stones Plus MIX** gives Valni's monsters a larger Hard bonus. Check the real enemy stats on floor 1 before committing to the full eight-floor run with this team.
 :::
 
-:::step{#cc02-valni-1-caellach kind=recruit priority=required est=25m achievement="valni-explorer-i" collects="cc-recruit-caellach"}
+::area[Tower of Valni]{ends="you leave the tower"}
+
+:::step{#cc02-valni-1-riev at="Throughout the climb; check the count on floor 8" kind=recruit priority=required est=5m achievement="valni-massacre" collects="cc-recruit-riev"}
+### Reach 200 defeated enemies in this climb (Riev)
+Riev joins once **one climb** defeats **200 or more enemies**. The game checks the count each time you go up a floor and when the climb ends, so the floor steps below do it if you **kill every enemy on every floor**, reinforcements and returning Gargoyles included. One recorded playthrough passed 200 around floor 7.
+
+1. Once floors 1–7 have all been cleared on this file, the map menu inside Valni gets a **Records** command; it shows this climb's figures next to your best. Use it on floor 8 to check the count.
+2. Kill everything on floor 8 before the boss falls.
+3. Riev joins at the next preparations screen. If this climb ends under 200, he comes in the next Valni climb instead: play it the same way.
+
+Done when: Riev appears as a new ally.
+:::
+
+:::step{#cc02-valni-1-caellach at="Floors 1–3" kind=recruit priority=required est=25m achievement="valni-explorer-i" collects="cc-recruit-caellach"}
 ### Clear floors 1–3 (Caellach)
 1. **Floor 1:** clear everything, including the **Entombed** boss. Kill every enemy: each one counts toward the 200.
 2. **Floor 2:** the **Maelduin** boss has a **Tomahawk** (range 1–2). Walking into the **far eastern strip** wakes an extra group, so clear the rest first and keep the rear covered.
@@ -28,7 +41,7 @@ Valni's monsters are generated fresh on every floor at the Hard bonus for Chapte
 Done when: floor 3 is cleared and Caellach appears as a new ally.
 :::
 
-:::step{#cc02-valni-1-orson kind=recruit priority=required est=25m achievement="valni-explorer-ii" collects="cc-recruit-orson"}
+:::step{#cc02-valni-1-orson at="Floors 4–6" kind=recruit priority=required est=25m achievement="valni-explorer-ii" collects="cc-recruit-orson"}
 ### Clear floors 4–6 (Orson)
 1. **Floor 4:** the **Gwyllgi** boss is fast and can double slow units; bait it with someone quick and sturdy.
 2. **Floor 5:** reinforcements come from the **north-west and south-east stairs on turns 2–6**: hold a guard at each and let them come to you. The two **Entombed** bosses carry **Chest Keys**; Rennac opens both **random-item chests** before the last kill.
@@ -38,7 +51,7 @@ Done when: floor 3 is cleared and Caellach appears as a new ally.
 Done when: floor 6 is cleared with its chests opened and Orson appears as a new ally.
 :::
 
-::::step{#cc02-valni-1-ismaire kind=recruit priority=required est=30m achievement="valni-explorer-iii" collects="cc-recruit-ismaire"}
+::::step{#cc02-valni-1-ismaire at="Floors 7–8" kind=recruit priority=required est=30m achievement="valni-explorer-iii" collects="cc-recruit-ismaire"}
 ### Clear floors 7–8 (Ismaire)
 :::threats
 - **Floor 7** is five separate towers joined by platforms that open as you clear each one. **Gargoyle pairs come back** from earlier towers: from tower 1 after tower 3, from tower 2 after tower 4, and from tower 3 after tower 5.
@@ -54,17 +67,6 @@ Done when: floor 6 is cleared with its chests opened and Orson appears as a new 
 
 Done when: floor 8 is cleared and Ismaire appears as a new ally.
 ::::
-
-:::step{#cc02-valni-1-riev kind=recruit priority=required est=5m achievement="valni-massacre" collects="cc-recruit-riev"}
-### Reach 200 defeated enemies in this climb (Riev)
-Riev joins once **one climb** defeats **200 or more enemies**. The game checks the count each time you go up a floor and when the climb ends, so the climb above does it if you **kill every enemy on every floor**, reinforcements and returning Gargoyles included. One recorded playthrough passed 200 around floor 7.
-
-1. Once floors 1–7 have all been cleared on this file, the map menu inside Valni gets a **Records** command; it shows this climb's figures next to your best. Use it on floor 8 to check the count.
-2. Kill everything on floor 8 before the boss falls.
-3. Riev joins at the next preparations screen. If this climb ends under 200, he comes in the next Valni climb instead: play it the same way.
-
-Done when: Riev appears as a new ally.
-:::
 
 ## After the climb
 

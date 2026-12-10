@@ -10,7 +10,9 @@ deathRisk: high
 
 Return to the **Chapter 8 pre-route copy in slot 2**. This is a separate army: the completed Eirika file and its gear remain in slot 1. Finish Ephraim's Chapters 9–14 on **Hard** for the route goal; do not lower difficulty.
 
-:::step{#p01-ch9b-choose-ephraim kind=story priority=required est=10m learn="hb:02-playthrough-plan#save-slots"}
+::area[Route choice and preparations]{ends="the battle starts"}
+
+:::step{#p01-ch9b-choose-ephraim at="Chapter 8 aftermath, world map and preparations" kind=story priority=required est=10m learn="hb:02-playthrough-plan#save-slots"}
 ### Load slot 2 and choose Ephraim's route
 1. At the title choose **Restart → slot 2**, confirming the pre-choice Chapter 8 file rather than slot 1's Epilogue. Decline any option that would replace slot 1.
 2. Play the Chapter 8 aftermath, receive **10,000 G**, then choose to **accompany Ephraim**. Open the world-map menu → **Save → slot 2**.
@@ -21,7 +23,9 @@ Return to the **Chapter 8 pre-route copy in slot 2**. This is a separate army: t
 Done when: slot 2 follows Ephraim on Hard and the army is supplied at Fort Rigwald, with slot 1 untouched.
 :::
 
-:::step{#p01-ch9b-tana kind=info priority=required est=5m risk="Tana starts unarmed; moving her before clearing nearby enemies exposes her"}
+::area[Chapter 9 map]{ends="Ephraim seizes the throne"}
+
+:::step{#p01-ch9b-tana at="Turn 1 on, until an escort reaches her" kind=info priority=required est=5m risk="Tana starts unarmed; moving her before clearing nearby enemies exposes her"}
 ### Keep Tana still until an escort reaches her
 **Tana is already blue**, but starts in her cell without weapons. Leave her on her initial tile while your main force clears the approach. You do not need to open her cell to make her join.
 
@@ -30,7 +34,7 @@ Once an escort reaches safe adjacent ground, **Trade an Iron Lance/Javelin and V
 Done when: Tana has a usable lance and can leave safely, or remains safely in her starting cell until the clear.
 :::
 
-::::step{#p01-ch9b-recruit-amelia kind=recruit priority=required est=15m achievement="the-orphan-of-grado-ii" risk="Do not kill Amelia when she advances with the other enemies"}
+::::step{#p01-ch9b-recruit-amelia at="After the southern hall, at the great door" kind=recruit priority=required est=15m achievement="the-orphan-of-grado-ii" risk="Do not kill Amelia when she advances with the other enemies"}
 ### Recruit Amelia after opening the great door
 Keep **Ephraim or Franz** near the main advance, with a spare rescue carrier. Have a healer cover the doorway group.
 
@@ -50,7 +54,7 @@ Keep **Ephraim or Franz** near the main advance, with a spare rescue carrier. Ha
 Done when: Amelia is blue, alive and safely behind the army.
 ::::
 
-:::step{#p01-ch9b-chests kind=collect priority=required est=15m missable="Open all three chests before seizing"}
+:::step{#p01-ch9b-chests at="While clearing the northern corridor" kind=collect priority=required est=15m missable="Open all three chests before seizing"}
 ### Collect Restore, 2,500 G and the Ocean Seal
 1. Escort **Colm** through the **northern treasure corridor**. Entering it triggers Hard-mode Cavalry for three turns: guard both its southern and eastern approaches before sending him alone.
 2. The three chests sit along the corridor's top row: **Restore** on the left, **2,500 G** further right and the **Ocean Seal** at the eastern end. Open all three. Clear the corridor and its northern door before moving between chests.
@@ -60,7 +64,7 @@ Done when: Amelia is blue, alive and safely behind the army.
 Done when: all three chests are empty and Ross's Ocean Seal is retained.
 :::
 
-::::step{#p01-ch9b-seize kind=boss priority=required est=25m achievement="fort-rigwald"}
+::::step{#p01-ch9b-seize at="Last: Gheb, then the seize" kind=boss priority=required est=25m achievement="fort-rigwald"}
 ### Defeat Gheb with ranged attacks and seize
 Bring accurate **Fire/Lightning**, Javelins/Hand Axes, healing and Restore. Finish Tana/Amelia and the chests before seizing. Retry point: **slot 2 Chapter 9 preparations**.
 
