@@ -4,7 +4,7 @@
   "title": "Fire Emblem: The Sacred Stones: The Princess's Lament",
   "series": "fire-emblem",
   "platform": "gba",
-  "edition": "The Princess's Lament v1.2 patch on the US ROM (version to confirm at intake)",
+  "edition": "The Princess's Lament v1.17 UPS patch on the US ROM",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
@@ -15,8 +15,8 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Single difficulty, hard-mode bonuses removed by design (to confirm at intake)",
-    "notes": ""
+    "setting": "Hard (Easy removed; Normal and Hard remain; no hard-mode bonus levels by design)",
+    "notes": "The author balanced and tested on Hard."
   },
   "theme": {
     "family": "fire-emblem"

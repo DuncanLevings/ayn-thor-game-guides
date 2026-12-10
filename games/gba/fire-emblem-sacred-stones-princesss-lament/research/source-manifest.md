@@ -10,21 +10,23 @@ Keep credentials and private access links out of this file. If captures are unav
 
 ## Sources
 
-Add one entry per stable source ID:
+Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sacred-stones/research/source-manifest.md and versions.md. Never capture them again here. Lament IDs use the prefix L-.
 
-### S001 — <title>
+### L-S01 — The Princess's Lament FEU thread (base V2)
 
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
+- URL: https://feuniverse.us/t/fe8-the-princesss-lament-a-sacred-stones-rebalance-rewrite-overhaul-expansion-extravaganza/18764
+- Author: SaintRubenio (hack author); replies by players
+- Game edition, platform and patch: GBA, patch over the US ROM (OP), versions 1.1 to 1.17 posted in the thread; 1.17 (2023-07-27, post #271) is the last release post
+- Accessed: 2026-12-10
+- Capture status: **raw**, complete: Discourse raw export of all 351 posts (#1 to #356 by number, last post 2026-10-14), `source-notes/cap/feu/raw-18764-p1..p4.md`, joined in `all.md`; topic JSON `t18764.json`. Restore: `curl https://feuniverse.us/raw/18764?page=N` for N = 1.., 1.5 s apart. Images not captured.
+- Reviewed sections: first post in full (features, download, bugs and notes, supports list, patch list); every author release post 1.1 to 1.17 located (only #13, #234, #271 read in full); keyword sweep for version, difficulty, hard mode, postgame, Creature Campaign, tower/ruins, arena; posts #13, #20, #42, #59, #138, #202, #330 to #356 read in full.
+- Findings used at intake (state.md): latest version 1.17; Easy mode removed (patch list), Normal and Hard remain, author tested on Hard (#42), no hard-mode bonuses by design (#20); no route split, both twins played; Tower of Valni and Lagdou Ruins removed (#13, #138), arena and skirmishes disabled (#336 to #338, patch list); supports mostly unwritten (OP list, #335); Dropbox link alive (2026-12-10: 302 to a 3,187,119-byte `The Princess's Lament.zip`; #352 reports the file looked mislabelled).
+- Next action: read the 1.1 to 1.15 release posts in full for the change history; read bug reports for named gaps in Stage 2.
 
-A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.
+### L-S02 — Lament v1.17 UPS patch and author guide (Dropbox download)
+
+- Source: the author's Dropbox link in L-S01 #1, downloaded 2026-12-10 with owner approval: `C:/Users/Duncan Levings/Downloads/The Princess's Lament.zip`, 3,187,119 bytes, SHA-1 `94d70b510363fa46ce51532c52ed4750f4d7c7e1`. Not copied into the repo.
+- Contents (extracted to `C:/Users/Duncan Levings/Downloads/lament-work/`): `The Princess Lament v1.17.ups` (5,507,978 bytes, SHA-1 `3cb1dea5076582b308922c8cda785e604a06cfcd`, dated 2023-07-27) and `Recruitment and Gaiden Guide.pdf` (110,453 bytes, dated 2022-12-27, so written for an early version; check against 1.17).
+- Base ROM: the UPS input checksum matches the clean US ROM (16,777,216 bytes, SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`).
+- Patched copy: `C:/Users/Duncan Levings/Downloads/lament-work/FE8-Lament-1.17.gba`, 24,379,604 bytes, SHA-1 `fce9a2b6f79db543995e8f5dcef456ec64a9eee8`; UPS output checksum verified. Header game code unchanged (BE8E). Applied with the Reforged pack's `source-notes/tools/ups.js`. Never copied into the repo.
+- Reviewed sections: none yet (Stage 2).
