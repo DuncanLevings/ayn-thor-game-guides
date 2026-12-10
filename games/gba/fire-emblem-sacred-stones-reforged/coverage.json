@@ -52,12 +52,18 @@
     {
       "id": "recruit-ross",
       "group": "Recruits",
-      "name": "Ross"
+      "name": "Ross",
+      "steps": [
+        "e02-ch2-recruit-ross-garcia"
+      ]
     },
     {
       "id": "recruit-garcia",
       "group": "Recruits",
-      "name": "Garcia"
+      "name": "Garcia",
+      "steps": [
+        "e02-ch2-recruit-ross-garcia"
+      ]
     },
     {
       "id": "recruit-neimi",
@@ -280,7 +286,10 @@
       "id": "skill-drop-e-bone",
       "group": "Lunatic skill drops (Eirika route)",
       "name": "Bone (Wrath)",
-      "desc": "Defeat the marked enemy to take its skill"
+      "desc": "Defeat the marked enemy to take its skill",
+      "steps": [
+        "e02-ch2-skill-bone"
+      ]
     },
     {
       "id": "skill-drop-e-zonta",
@@ -334,7 +343,10 @@
       "id": "skill-drop-p-bone",
       "group": "Lunatic skill drops (Ephraim route)",
       "name": "Bone (Wrath)",
-      "desc": "Defeat the marked enemy to take its skill"
+      "desc": "Defeat the marked enemy to take its skill",
+      "steps": [
+        "e02-ch2-skill-bone"
+      ]
     },
     {
       "id": "skill-drop-p-zonta",
