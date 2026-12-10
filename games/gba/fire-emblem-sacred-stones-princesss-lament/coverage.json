@@ -132,22 +132,34 @@
     {
       "id": "talk-20-ephraim-rennac",
       "group": "Stat-raising talks",
-      "name": "Ch 20: Ephraim and Rennac"
+      "name": "Ch 20: Ephraim and Rennac",
+      "steps": [
+        "l22-ch20-rennac"
+      ]
     },
     {
       "id": "talk-20-ephraim-fado",
       "group": "Stat-raising talks",
-      "name": "Ch 20: Ephraim and Fado"
+      "name": "Ch 20: Ephraim and Fado",
+      "steps": [
+        "l22-ch20-talks"
+      ]
     },
     {
       "id": "talk-20-fado-franz",
       "group": "Stat-raising talks",
-      "name": "Ch 20: Fado and Franz"
+      "name": "Ch 20: Fado and Franz",
+      "steps": [
+        "l22-ch20-talks"
+      ]
     },
     {
       "id": "talk-20-valent-liselotte",
       "group": "Stat-raising talks",
-      "name": "Ch 20: Valent and Liselotte"
+      "name": "Ch 20: Valent and Liselotte",
+      "steps": [
+        "l22-ch20-talks"
+      ]
     },
     {
       "id": "talk-21-ephraim-forde",
@@ -638,12 +650,18 @@
     {
       "id": "recruit-rennac",
       "group": "Recruits",
-      "name": "Rennac"
+      "name": "Rennac",
+      "steps": [
+        "l22-ch20-rennac"
+      ]
     },
     {
       "id": "recruit-fado",
       "group": "Recruits",
-      "name": "Fado"
+      "name": "Fado",
+      "steps": [
+        "l22-ch20-recruits"
+      ]
     },
     {
       "id": "recruit-ismaire",
