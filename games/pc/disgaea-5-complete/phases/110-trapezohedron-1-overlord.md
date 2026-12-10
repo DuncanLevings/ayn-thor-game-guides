@@ -9,7 +9,9 @@ when: "mod:overlord-v3"
 
 A buffer round for the Trapezohedron. The route added it because Overlord caps Land Decimator at 75% accuracy, but that cap is *higher* than the base game's 50%, so Overlord clears shouldn't be slower. Use it only if the Trapezohedron is still short of its target; otherwise mark it done and move on.
 
-:::step{#110-trapezohedron-1-overlord-grind kind=grind priority=required est=80m learn="hb:10-item-world#kill-bonus-and-training-bonus"}
+::area[Item World: the Trapezohedron]{ends="you end this round"}
+
+:::step{#110-trapezohedron-1-overlord-grind at="Throughout the round" kind=grind priority=required est=80m learn="hb:10-item-world#kill-bonus-and-training-bonus"}
 ### Finish anything still short
 1. Check the Trapezohedron's **item level**.
 2. If it's under **150**, run the [floor loop](step:066-weapon-1-level) with Item Enhance Route until it gets there.

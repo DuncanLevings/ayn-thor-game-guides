@@ -9,7 +9,9 @@ recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 
 The Trapezohedron starts here, levels 0 → 150, on the same [floor loop](step:066-weapon-1-level): each round is one session, and the target below is what ends it.
 
-::::step{#109-trapezohedron-1-setup kind=prep priority=required est=10m learn="hb:18-equipment,hb:10-item-world#kill-bonus-and-training-bonus"}
+::area[Pocket Netherworld]{ends="you enter the Trapezohedron"}
+
+::::step{#109-trapezohedron-1-setup at="First, before entering" kind=prep priority=required est=10m learn="hb:18-equipment,hb:10-item-world#kill-bonus-and-training-bonus"}
 ### Set up the Trapezohedron run
 The **Carnage Trapezohedron** you stole in [the Arcadia](step:052-trapezohedron-steal) is the route's best accessory: it raises every stat and is the easiest item to max. One copy goes all the way to the hard cap, then gets duplicated so every attacker wears three and each support one.
 
@@ -24,7 +26,9 @@ CD5E strips the Trapezohedron of its base-game stats. Before levelling, compare 
 Done when: the Trapezohedron's starting numbers are noted and the stars are set.
 ::::
 
-::::step{#109-trapezohedron-1-level kind=grind priority=required est=75m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes"}
+::area[Item World: the Trapezohedron]{ends="it reaches level 150"}
+
+::::step{#109-trapezohedron-1-level at="Throughout the round" kind=grind priority=required est=75m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes"}
 ### Level the Trapezohedron from 0 to 150
 1. Save in your main slot. At the **Item Worlder**, enter the **Carnage Trapezohedron**; it resumes where you last left it.
 2. Run the [floor loop](step:066-weapon-1-level): Land Decimator from beside the Base Panel, Tea for a second cast, stragglers by hand. **Clear every floor**; Skip Gates and Divers give no levels.

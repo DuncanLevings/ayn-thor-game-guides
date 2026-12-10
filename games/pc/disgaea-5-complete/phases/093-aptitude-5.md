@@ -10,7 +10,9 @@ recommendedLevel: "9999 attacker with its best gear"
 
 Round 5 of the aptitude queue from [round 1](step:064-aptitude-1-runs): attackers 1 to 5 in order, each to **300%** in all eight aptitudes. Pick up with whichever attacker you stopped on.
 
-::::step{#093-aptitude-5-runs kind=grind priority=required est=85m learn="hb:16-chara-world"}
+::area[Chara World runs]{ends="you end this round"}
+
+::::step{#093-aptitude-5-runs at="Throughout the round" kind=grind priority=required est=85m learn="hb:16-chara-world"}
 ### Continue the Super Overlord aptitude runs
 1. At the **Chara Worlder**, enter the current attacker's world on **Super Overlord**.
 2. Per run: beat the **Dark Heart** (+1% all), use a **Dowsing Rod** (+2% all), take blue aptitude panels up to the run's 5% cap, reach the **Goal**.

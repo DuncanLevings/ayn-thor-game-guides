@@ -9,7 +9,9 @@ recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 
 The Trapezohedron, levels 150 → 300. Same item, same [floor loop](step:066-weapon-1-level): each round is one session, and the target below is what ends it.
 
-::::step{#113-trapezohedron-2-level kind=grind priority=required est=75m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes"}
+::area[Item World: the Trapezohedron]{ends="it reaches level 300"}
+
+::::step{#113-trapezohedron-2-level at="Throughout the round" kind=grind priority=required est=75m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes"}
 ### Level the Trapezohedron from 150 to 300
 1. Save in your main slot. At the **Item Worlder**, enter the **Carnage Trapezohedron**; it resumes where you last left it.
 2. Run the [floor loop](step:066-weapon-1-level): Land Decimator from beside the Base Panel, Tea for a second cast, stragglers by hand. **Clear every floor**; Skip Gates and Divers give no levels.

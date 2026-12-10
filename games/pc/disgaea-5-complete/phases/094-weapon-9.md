@@ -9,7 +9,9 @@ recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 
 Attacker 3's weapon starts here. Pick it the same way as attacker 1's, then run the same [floor loop](step:066-weapon-1-level).
 
-:::step{#094-weapon-9-pick kind=prep priority=required est=10m learn="hb:18-equipment"}
+::area[Pocket Netherworld]{ends="you enter the weapon"}
+
+:::step{#094-weapon-9-pick at="First, before entering" kind=prep priority=required est=10m learn="hb:18-equipment"}
 ### Choose attacker 3's weapon
 1. Pick the **Carnage** weapon attacker 3 will keep, in its [mastered weapon type](step:055-weapon-mastery-attackers). Prefer one from a Carnage Item God (extra Move and Jump); avoid axes, whose HIT and SPD penalties grow with Training Bonus.
 2. Check its item level, Kill Bonus and rarity. If it's already past 150, skip to the matching later round.
@@ -18,7 +20,9 @@ Attacker 3's weapon starts here. Pick it the same way as attacker 1's, then run 
 Done when: attacker 3's weapon is chosen and recorded.
 :::
 
-::::step{#094-weapon-9-level kind=grind priority=required est=65m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes"}
+::area[Item World: attacker 3's weapon]{ends="the weapon reaches level 150"}
+
+::::step{#094-weapon-9-level at="Throughout the round" kind=grind priority=required est=65m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes"}
 ### Level attacker 3's weapon from 0 to 150
 1. Save in your main slot. At the **Item Worlder**, enter attacker 3's recorded weapon; it resumes where you last left it.
 2. Run the [floor loop](step:066-weapon-1-level): Land Decimator from beside the Base Panel, Tea for a second cast, stragglers by hand. **Clear every floor**; Skip Gates and Divers give no levels.

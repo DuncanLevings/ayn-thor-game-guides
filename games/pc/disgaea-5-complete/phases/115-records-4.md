@@ -9,7 +9,9 @@ recommendedLevel: "9999 Item World team"
 
 The item list fills properly only when you've owned each item at **Epic rarity (100)**. This is the first of three Epic rounds; each is one session of the same loop. Your pace from the [measuring round](step:081-records-measure-result) tells you how many sessions the whole list really needs, so treat the round count as a placeholder.
 
-:::step{#115-records-4-quests kind=collect priority=required est=5m collects="innocent-bug-king,innocent-mogul" learn="hb:27-records#the-three-lists"}
+::area[Pocket Netherworld]{ends="you head into the Item World"}
+
+:::step{#115-records-4-quests at="First, at the Quest Shop" kind=collect priority=required est=5m collects="innocent-bug-king,innocent-mogul" learn="hb:27-records#the-three-lists"}
 ### Turn in the item-list quests
 1. At the **Data Shop**, check the item list percentage.
 2. At the **Quest Shop**, turn in **Let's Collect Items** (5%), **Fun Collections** (15%) and **Road to Completion** (25%) as each one clears.
@@ -19,7 +21,9 @@ The item list fills properly only when you've owned each item at **Epic rarity (
 Done when: every item-list quest you qualify for is turned in, and the Beetle and Folding Fan are in storage (now or after a later round).
 :::
 
-:::step{#115-records-4-epic kind=grind priority=required est=80m learn="hb:27-records#item-list-rarity-and-carnage-entries,hb:10-item-world#item-bosses"}
+::area[Item World: Epic rarity runs]{ends="you end this round"}
+
+:::step{#115-records-4-epic at="Throughout the round" kind=grind priority=required est=80m learn="hb:27-records#item-list-rarity-and-carnage-entries,hb:10-item-world#item-bosses"}
 ### Raise items to Epic
 1. At the **Data Shop**, open the item list and note which entries aren't complete. Start with the cheapest: low-rank shop gear.
 2. Buy a **Common** copy of one, the lowest rank first. Low-rank items have weak Item World enemies, so 0★ floors are quick.

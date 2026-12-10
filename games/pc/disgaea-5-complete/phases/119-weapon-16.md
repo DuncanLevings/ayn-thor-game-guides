@@ -9,7 +9,9 @@ recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 
 Attacker 4's weapon is at item level 500. This round finishes the soft cap: **Kill Bonus 400** and **rarity 100**.
 
-::::step{#119-weapon-16-kill-bonus kind=grind priority=required est=50m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:19-mystery-rooms"}
+::area[Item World: attacker 4's weapon]{ends="the weapon reaches Kill Bonus 400 and rarity 100"}
+
+::::step{#119-weapon-16-kill-bonus at="First, at high stars" kind=grind priority=required est=50m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:19-mystery-rooms"}
 ### Raise the Kill Bonus to 400
 Kill Bonus grows with every kill inside the item, and much faster at high **Enemy Strength**. It has no floor cap, so keep going past level 500.
 
@@ -26,7 +28,7 @@ Use the CD5E loop at the stars your team clears reliably. Kill Bonus still scale
 Done when: attacker 4's weapon shows **Kill Bonus 400**.
 ::::
 
-::::step{#119-weapon-16-rarity kind=grind priority=required est=25m learn="hb:10-item-world#item-bosses,hb:10-item-world#kill-bonus-and-training-bonus"}
+::::step{#119-weapon-16-rarity at="Then, at 0★ with Boss Floor Forever" kind=grind priority=required est=25m learn="hb:10-item-world#item-bosses,hb:10-item-world#kill-bonus-and-training-bonus"}
 ### Raise rarity to 100 with the Diver boss loop
 **Training Bonus** raises rarity and doesn't depend on stars. Rarity 100 (Epic) arrives long before Training Bonus itself tops out.
 

@@ -14,7 +14,7 @@ The **watched-skill list** counts every skill you've seen used in battle, by you
 1. At the **Data Shop**, check the watched-skill percentage.
 2. At the **Quest Shop**, turn in **Let's See a Skill!** (10%), **Watch Lotsa Skills!** (25%) and **See Various Skills!** (50%) as each one clears. Each new quest appears once the one before it is turned in.
 3. The rewards are joke weapons with unique Innocents: **Tri-Colored Mochi** (Utilitarian), **Umbrella** (Caregiver) and **Rainbow** (Rainbow Warrior). Keep all three in storage.
-4. If you're still below 50%, the next step gets you there.
+4. If you're still below 50%, turn in the rest as the [gap hunt](step:099-records-3-gaps) passes each threshold.
 
 :::variant{when="mod:classic-enhanced"}
 This mod removes **Caregiver**, so the Umbrella comes without it.

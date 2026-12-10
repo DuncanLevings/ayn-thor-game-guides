@@ -9,7 +9,9 @@ recommendedLevel: "9999 team"
 
 Very rarely, beating **Mr. Egg** in the Item World releases a powerful item boss instead of the usual Bottlemail or Lucky Board. Beating it unlocks **Unlosing Ranger Status** and adds Training Bonus to the item. The first encounter is pure luck; after that a bill can force it. Hunt it inside whichever weapon you're levelling so the floors aren't wasted.
 
-::::step{#092-item-mastery-2-darkdeath kind=boss priority=required est=80m achievement=unlosing-ranger-status learn="hb:19-mystery-rooms#the-rooms,hb:10-item-world"}
+::area[Item World: Mr. Egg hunt]{ends="you leave the item"}
+
+::::step{#092-item-mastery-2-darkdeath at="Throughout the run" kind=boss priority=required est=80m achievement=unlosing-ranger-status learn="hb:19-mystery-rooms#the-rooms,hb:10-item-world"}
 ### Defeat :spoiler[Proto Darkdeath]
 **Prep:** your Item World team in the weapon you're levelling, healed, with Mr. Gency Exits. Save in your main slot. The boss scales with the floor's enemy level: in a deep Carnage item it's far stronger than in a low-rank one. If yours is too deep for comfort, use a cheap rank-1 item such as a **Thimble** instead, where it sits around Lv 400.
 
@@ -28,7 +30,9 @@ Very rarely, beating **Mr. Egg** in the Item World releases a powerful item boss
 Done when: :spoiler[Proto Darkdeath] is defeated and Unlosing Ranger Status has unlocked. Leave through Innocent Town or a Gency Exit and save.
 ::::
 
-:::step{#092-item-mastery-2-recruit kind=recruit priority=recommended est=10m when="mod:overlord-v3" collects=ole-char-proto-darkdeath grants=":spoiler[Proto Darkdeath] as a playable unit" learn="hb:25-overlord-edition#other-imported-recruits,hb:12-dark-assembly#forcing-a-bill"}
+::area[Pocket Netherworld]{ends="you leave the base"}
+
+:::step{#092-item-mastery-2-recruit at="After the win" kind=recruit priority=recommended est=10m when="mod:overlord-v3" collects=ole-char-proto-darkdeath grants=":spoiler[Proto Darkdeath] as a playable unit" learn="hb:25-overlord-edition#other-imported-recruits,hb:12-dark-assembly#forcing-a-bill"}
 ### Recruit :spoiler[Proto Darkdeath]
 1. At the **Strategy Assembly**, propose **Recruit :spoiler[Proto Darkdeath]** (**500,000 Mana**).
 2. The senators start strongly against it. Bribe, then force by battle if it fails.

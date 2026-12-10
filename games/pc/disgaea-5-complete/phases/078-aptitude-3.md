@@ -9,7 +9,9 @@ recommendedLevel: "9999 attacker with its best gear"
 
 Round 3 of the aptitude queue from [round 1](step:064-aptitude-1-runs): attackers 1 to 5 in order, each to **300%** in all eight aptitudes. Pick up with whichever attacker you stopped on.
 
-::::step{#078-aptitude-3-miss-evil kind=boss priority=required est=10m learn="hb:16-chara-world#later-difficulties"}
+::area[Chara World runs]{ends="you end this round"}
+
+::::step{#078-aptitude-3-miss-evil at="First runs for each new attacker" kind=boss priority=required est=10m learn="hb:16-chara-world#later-difficulties"}
 ### Miss Evil's three slots for the current attacker
 **Prep:** the queue's current attacker on Super Overlord, healed, with its best gear and 10,000 Mana per bill.
 
@@ -26,7 +28,7 @@ Round 3 of the aptitude queue from [round 1](step:064-aptitude-1-runs): attacker
 Done when: every attacker the queue has reached has its three Miss Evil wins.
 ::::
 
-::::step{#078-aptitude-3-runs kind=grind priority=required est=75m learn="hb:16-chara-world"}
+::::step{#078-aptitude-3-runs at="Throughout the round" kind=grind priority=required est=75m learn="hb:16-chara-world"}
 ### Continue the Super Overlord aptitude runs
 1. At the **Chara Worlder**, enter the current attacker's world on **Super Overlord**.
 2. Per run: beat the **Dark Heart** (+1% all), use a **Dowsing Rod** (+2% all), take blue aptitude panels up to the run's 5% cap, reach the **Goal**.
