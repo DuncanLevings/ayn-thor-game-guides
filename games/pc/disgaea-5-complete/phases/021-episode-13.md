@@ -8,7 +8,9 @@ est: 85m
 
 Flowerful tests wind resistance and status recovery. Keep Killia equipped and trained: he is deployed automatically in the final battle.
 
-:::step{#021-episode-13-prep kind=prep priority=required est=3m learn="hb:13-cheat-shop#enemy-strength"}
+::area[At the base]{ends="you leave for the maps"}
+
+:::step{#021-episode-13-prep at="First" kind=prep priority=required est=3m learn="hb:13-cheat-shop#enemy-strength"}
 ### Prepare for Flowerful
 1. Keep **Enemy Strength at 7★**, or the lower setting you needed in Episode 12. Keep your trained attackers and healer together.
 2. At the **Hospital**, heal HP and SP. At the **Item Shop**, restock **5 Fairy Dust** for status recovery and your available HP/SP restoratives.
@@ -20,7 +22,7 @@ Flowerful tests wind resistance and status recovery. Keep Killia equipped and tr
 Done when: the party is healed, Killia is equipped and your story setting is restored.
 :::
 
-:::step{#021-episode-13-chests kind=collect priority=recommended est=3m missable="Open these base chests before Episode 13 ends"}
+:::step{#021-episode-13-chests at="Same visit" kind=collect priority=recommended est=3m missable="Open these base chests before Episode 13 ends"}
 ### Open the three Episode 13 base chests
 1. Open the chest **left of the Item Worlder**.
 2. Go **up the stairs near the Skill Shop** and jump onto the **lamp** for its chest.
@@ -29,7 +31,7 @@ Done when: the party is healed, Killia is equipped and your story setting is res
 Done when: all three Episode 13 base chests are open.
 :::
 
-:::step{#021-episode-13-twin-dragon kind=unlock priority=recommended est=5m collects="class-twin-dragon" learn="hb:05-classes#unlocking-classes"}
+:::step{#021-episode-13-twin-dragon at="Last at the base" kind=unlock priority=recommended est=5m collects="class-twin-dragon" learn="hb:05-classes#unlocking-classes"}
 ### Unlock Twin Dragon with a spare orb
 1. At the **Quest Shop**, accept **Treasure & Dragons**. It consumes **one Rare or Legendary orb**; character levels and class ranks are irrelevant.
 2. Check your inventory and storage for an orb of that rarity. Use a spare, not your caster's best equipped SP item. Unequip the donation first and move any Innocents you want to keep to another item.
@@ -42,7 +44,9 @@ Twin Dragon is a monster attacker whose **Twin Heads** allows another attack whe
 Done when: the quest is completed and Twin Dragon is available. If you lack a spare qualifying orb, continue the story and return to this step later.
 :::
 
-::::step{#021-episode-13-brave kind=boss priority=recommended est=12m collects="overlord-prideful-king" learn="hb:17-nether-research#your-netherworld-in-battle"}
+::area[Prideful King map]{ends="you clear the Prideful King map"}
+
+::::step{#021-episode-13-brave at="Accept the quest, then the whole map" kind=boss priority=recommended est=12m collects="overlord-prideful-king" learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Recruit the Prideful King
 **Prep:** at the **Quest Shop**, accept **Prideful King**. If it is missing, finish the earlier **The Dragon Overlord** recruitment quest, then check again. Heal and save, then enter **Fortress de Gaulle → Prideful King**. This quest map is in the previous episode's area, not Flowerful.
 
@@ -65,7 +69,9 @@ Done when: the quest is completed and Twin Dragon is available. If you lack a sp
 Done when: Brave is on the roster and Prideful King is completed. The recruitment map disappears after completion and has **no One Time Bonus**. If the fight is too difficult, leave this step pending and return with the stronger story team.
 ::::
 
-:::step{#021-episode-13-map-13-1 kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::area[13-1 Field of Winds]{ends="you clear 13-1"}
+
+:::step{#021-episode-13-map-13-1 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear 13-1 Field of Winds
 At **0★**: **2 Fairies**, **4 Cath Palugs**, **4 Belladonnas (Lv 65)** and **5 Fungi (Lv 60)**. **Gale Force Winds** reduces wind resistance by **50%**; the enemies carry Windy Body.
 
@@ -77,7 +83,9 @@ At **0★**: **2 Fairies**, **4 Cath Palugs**, **4 Belladonnas (Lv 65)** and **5
 Done when: 13-1 is cleared. Its One Time Bonus is **legendary Electric Pulse**; missing the bonus leaves it for later cleanup.
 :::
 
-:::step{#021-episode-13-map-13-2 kind=story priority=required est=10m learn="hb:03-geo-panels"}
+::area[13-2 Fairy's Prank]{ends="you clear 13-2"}
+
+:::step{#021-episode-13-map-13-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
 ### Clear 13-2 Fairy's Prank
 At **0★**: **2 Bandits**, **2 Sylphs**, **2 Observers (Lv 67)**, **2 Belladonnas (Lv 65)**, **3 Fairies** and **2 Watchers (Lv 62)**. There is no Gale Force Winds, but **green panels have Wind Element −50%** and **red panels have Silence**.
 
@@ -89,7 +97,9 @@ At **0★**: **2 Bandits**, **2 Sylphs**, **2 Observers (Lv 67)**, **2 Belladonn
 Done when: 13-2 is cleared. Its One Time Bonus is **legendary Flower Wreath**.
 :::
 
-:::step{#021-episode-13-map-13-3 kind=story priority=required est=10m}
+::area[13-3 Road of Bewilderment]{ends="you clear 13-3"}
+
+:::step{#021-episode-13-map-13-3 at="Whole map" kind=story priority=required est=10m}
 ### Clear 13-3 Road of Bewilderment
 At **0★**: **3 Dinasy (Lv 67)** and **9 Grimalkin (Lv 57)**. The enemy portal can add **one Grimalkin each turn, up to six**. Gale Force Winds is absent.
 
@@ -101,7 +111,9 @@ At **0★**: **3 Dinasy (Lv 67)** and **9 Grimalkin (Lv 57)**. The enemy portal 
 Done when: 13-3 is cleared. Its One Time Bonus is a **legendary Lunar Orb**, another qualifying orb for Treasure & Dragons if you earn it and do not need it equipped.
 :::
 
-:::step{#021-episode-13-map-13-4 kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::area[13-4 Hill of Loneliness]{ends="you clear 13-4"}
+
+:::step{#021-episode-13-map-13-4 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear 13-4 Hill of Loneliness
 At **0★**: **1 Dinasy (Lv 69)**, **2 Observers**, **5 Belladonnas**, **4 Cath Palugs (Lv 68)** and **4 Ochre Jellies (Lv 62)**. Gale Force Winds returns, reducing wind resistance by **50%**.
 
@@ -113,7 +125,9 @@ At **0★**: **1 Dinasy (Lv 69)**, **2 Observers**, **5 Belladonnas**, **4 Cath 
 Done when: 13-4 is cleared. Its One Time Bonus is a **Mega Heal scroll**.
 :::
 
-:::::step{#021-episode-13-map-13-5 kind=boss priority=required est=15m achievement="one-is-better-than-two" learn="hb:22-magichange"}
+::area[13-5 Beast Claw Tip]{ends="you clear 13-5"}
+
+:::::step{#021-episode-13-map-13-5 at="Whole map" kind=boss priority=required est=15m achievement="one-is-better-than-two" learn="hb:22-magichange"}
 ### Clear 13-5 Beast Claw Tip
 **Prep:** heal everyone, restore Killia's SP and save at base. Keep his strongest suitable equipment on him and bring a healer plus your trained attackers. Enter **Flowerful → Beast Claw Tip**; the scene grants Killia **Avidya Holy Water** before the fight.
 
@@ -138,7 +152,9 @@ CD5E removes playable Overloads, but retains **Avidya Holy Water** as an ordinar
 Done when: Episode 13 is cleared and **One Is Better Than Two** unlocks. Its One Time Bonus is a **legendary Pravda Pendant**.
 :::::
 
-::::step{#021-episode-13-finish kind=prep priority=required est=2m}
+::area[Base after 13-5]{ends="you start Episode 14"}
+
+::::step{#021-episode-13-finish at="Back at the base" kind=prep priority=required est=2m}
 ### Save after Episode 13
 Return to base, heal and save in your main slot. Keep any unfinished class or recruitment quest unchecked so you can return to it.
 

@@ -9,7 +9,9 @@ recommendedLevel: "75+"
 
 No new classes or systems open in this episode. Bring **Wind** spells for the last map, and keep **Seraphina** and **Killia** trained: Seraphina gains a new Overload and Evility before 14-5.
 
-:::step{#023-episode-14-prep kind=prep priority=required est=3m learn="hb:13-cheat-shop#enemy-strength,hb:12-dark-assembly#passing-bills"}
+::area[At the base]{ends="you leave for 14-1"}
+
+:::step{#023-episode-14-prep at="First" kind=prep priority=required est=3m learn="hb:13-cheat-shop#enemy-strength,hb:12-dark-assembly#passing-bills"}
 ### Prepare for Gorgeous
 1. Keep **Enemy Strength at 7★**, or the lower setting you needed in Episode 13. If you ran the Item World block, set it back from the Item World setting.
 2. At the **Strategy Assembly**, pass **Better Items at the Store!** (30 Mana). Compare the new gear with what the team wears.
@@ -20,7 +22,7 @@ No new classes or systems open in this episode. Bring **Wind** spells for the la
 Done when: the story setting is restored, the bill has passed and the game is saved.
 :::
 
-:::step{#023-episode-14-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+:::step{#023-episode-14-chests at="Same visit" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three Episode 14 base chests
 1. In **Seraphina's room**, jump on top of the **speaker** for the first chest.
 2. Go to the **hole near the Memories NPC**: **two** chests are there this time.
@@ -30,7 +32,9 @@ If you've changed the base with the Netherworld Edit Shop, restore the default l
 Done when: all three are open.
 :::
 
-:::step{#023-episode-14-map-14-1 kind=story priority=required est=10m}
+::area[14-1 Flattering Beauty]{ends="you clear 14-1"}
+
+:::step{#023-episode-14-map-14-1 at="Whole map" kind=story priority=required est=10m}
 ### Clear 14-1 Flattering Beauty
 At **0★**: a **Heavyweight** and **2 Middleweights (Lv 71)**, all Wrestlers, and **7 Gladiators (Lv 70)**. The Gladiators carry axes, and **Power Axe** gives them 10% more power.
 
@@ -41,7 +45,9 @@ At **0★**: a **Heavyweight** and **2 Middleweights (Lv 71)**, all Wrestlers, a
 Done when: 14-1 is cleared. Its One Time Bonus is an **Evil Edge** (Legendary).
 :::
 
-::::step{#023-episode-14-map-14-2 kind=story priority=required est=12m learn="hb:17-nether-research#your-netherworld-in-battle,hb:03-geo-panels"}
+::area[14-2 Inviolable Entrance]{ends="you clear 14-2"}
+
+::::step{#023-episode-14-map-14-2 at="Whole map" kind=story priority=required est=12m learn="hb:17-nether-research#your-netherworld-in-battle,hb:03-geo-panels"}
 ### Clear 14-2 Inviolable Entrance
 :::threats
 - At 0★: **6 Minerva Lasses (Lv 72)**, **6 Bandits**, **2 Oniwaban**, **4 Battle Maidens** and **3 Mad Parsers** (Lv 70). A large map.
@@ -61,7 +67,9 @@ Done when: 14-1 is cleared. Its One Time Bonus is an **Evil Edge** (Legendary).
 Done when: 14-2 is cleared. Its One Time Bonus is a **Burning Karate** (Legendary).
 ::::
 
-::::step{#023-episode-14-map-14-3 kind=story priority=required est=10m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#explosions"}
+::area[14-3 Sinful Fortress]{ends="you clear 14-3"}
+
+::::step{#023-episode-14-map-14-3 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#explosions"}
 ### Clear 14-3 Sinful Fortress
 :::threats
 - At 0★: **11 General Prinnies** and **13 Colonel Prinnies**, all **Lv 72** with **Explosive Body**.
@@ -78,7 +86,9 @@ Done when: 14-2 is cleared. Its One Time Bonus is a **Burning Karate** (Legendar
 Done when: 14-3 is cleared. Its One Time Bonus is a **Hyper Guy** scroll.
 ::::
 
-::::step{#023-episode-14-map-14-4 kind=story priority=required est=12m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::area[14-4 Cross Guardian]{ends="you clear 14-4"}
+
+::::step{#023-episode-14-map-14-4 at="Whole map" kind=story priority=required est=12m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear 14-4 Cross Guardian
 :::threats
 - At 0★: a **Bow Master**, **2 Minerva Lasses**, **4 Gladiators** and **2 Hitmen** (Lv 74), plus **6 Middleweights** (Wrestlers, Lv 72).
@@ -95,7 +105,9 @@ Done when: 14-3 is cleared. Its One Time Bonus is a **Hyper Guy** scroll.
 Done when: 14-4 is cleared. Its One Time Bonus is a **Souther Staff** (Legendary).
 ::::
 
-:::::step{#023-episode-14-boss kind=boss priority=required est=15m learn="hb:04-revenge-overloads,hb:02-battle#lift-and-throw" achievement="you-re-gorgeous"}
+::area[14-5 Hall of the King]{ends="you clear 14-5"}
+
+:::::step{#023-episode-14-boss at="Whole map" kind=boss priority=required est=15m learn="hb:04-revenge-overloads,hb:02-battle#lift-and-throw" achievement="you-re-gorgeous"}
 ### Clear 14-5 Hall of the King
 **Prep:** heal and save in your main slot. Bring your best **Wind** spellcasters, a healer, and a strong thrower. Deploy **Seraphina** and **Killia**.
 

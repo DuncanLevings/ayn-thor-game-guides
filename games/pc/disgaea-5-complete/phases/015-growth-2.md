@@ -11,7 +11,9 @@ An optional levelling block before Episode 9, now that **Martial Training** is o
 
 ::callout[Never set Enemy Strength to **1★** for Martial Training: that's the excluded Lv 99 trick. Every other setting is fine.]{type=warn}
 
-::::step{#015-growth-2-pre-level kind=grind priority=optional est=20m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#enemy-strength" grants="About 15 levels for the team, enough to take on Martial Training's First Trial" ifSkipped="The First Trial's first clear gets much harder; skip it too and play Episode 9 at 5★" affects="015-growth-2-mt1-first-clear,015-growth-2-mt1"}
+::area[2-1 Companion Zone]{ends="you stop levelling on 2-1"}
+
+::::step{#015-growth-2-pre-level at="Until Lv 65" kind=grind priority=optional est=20m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#enemy-strength" grants="About 15 levels for the team, enough to take on Martial Training's First Trial" ifSkipped="The First Trial's first clear gets much harder; skip it too and play Episode 9 at 5★" affects="015-growth-2-mt1-first-clear,015-growth-2-mt1"}
 ### Optional: Level on 2-1 at high Enemy Strength
 The 2-1 setup from [Growth block 1](step:008-growth-1-exp-panels), with the stars turned up. At the top of the slider its enemies reach about Lv 65.
 
@@ -26,7 +28,9 @@ CD5E removes the EXP from breaking Geo Symbols; the EXP +50% panel still applies
 Done when: your 10 main units are **Lv 65** or higher.
 ::::
 
-::::step{#015-growth-2-mt1-first-clear kind=story priority=optional est=15m learn="hb:03-geo-panels" grants="Opens the First Trial's farming setup (an EXP bonus panel under the enemies)" ifSkipped="No Martial Training farming until the post-game; level on 2-1 instead" affects="015-growth-2-mt1"}
+::area[Martial Training First Trial]{ends="you stop farming"}
+
+::::step{#015-growth-2-mt1-first-clear at="First visit" kind=story priority=optional est=15m learn="hb:03-geo-panels" grants="Opens the First Trial's farming setup (an EXP bonus panel under the enemies)" ifSkipped="No Martial Training farming until the post-game; level on 2-1 instead" affects="015-growth-2-mt1"}
 ### Optional: Clear the First Trial once
 **Prep:** Enemy Strength **0★** (never 1★). Team at Lv 65 or more, with your strongest spellcaster carrying a **cross-shaped Ice spell**. At the **Dimension Guide**, pick the **Martial Training** area → **First Trial**. Save in your main slot first.
 
@@ -44,7 +48,7 @@ Done when: your 10 main units are **Lv 65** or higher.
 Done when: the First Trial is cleared once. Its One Time Bonus is a **Pravda Pendant** (Legendary).
 ::::
 
-:::step{#015-growth-2-mt1 kind=grind priority=optional est=30m learn="hb:02-battle#lift-and-throw" requires="015-growth-2-mt1-first-clear" grants="Fast levels for the whole team, so Episode 9 can run at 6★" ifSkipped="Play Episode 9 at 5★" affects="015-growth-2-reincarnate"}
+:::step{#015-growth-2-mt1 at="Repeat visits, until Lv 80" kind=grind priority=optional est=30m learn="hb:02-battle#lift-and-throw" requires="015-growth-2-mt1-first-clear" grants="Fast levels for the whole team, so Episode 9 can run at 6★" ifSkipped="Play Episode 9 at 5★" affects="015-growth-2-reincarnate"}
 ### Optional: Level in the First Trial to Lv 80
 After the first clear, the three Humbabas stand on an **EXP bonus panel** on every visit.
 
@@ -55,7 +59,7 @@ After the first clear, the three Humbabas stand on an **EXP bonus panel** on eve
 Done when: your 10 main units are **Lv 80** or higher.
 :::
 
-:::step{#015-growth-2-classes kind=unlock priority=recommended est=15m learn="hb:05-classes#unlocking-classes" collects="class-ninja,class-professor,class-lady-samurai,class-pirate,class-wrestler,class-sage,class-dark-knight"}
+:::step{#015-growth-2-classes at="Alongside all the levelling, from 2-1 on" kind=unlock priority=recommended est=15m learn="hb:05-classes#unlocking-classes" collects="class-ninja,class-professor,class-lady-samurai,class-pirate,class-wrestler,class-sage,class-dark-knight"}
 ### Unlock the second class chain
 Seven Quest Shop quests, all asking for classes at certain ranks. Field one unit of each class you need in the levelling fights above; class mastery comes from fighting, so ranks climb as they go.
 
@@ -77,7 +81,7 @@ Sage and Dark Knight need classes this step creates, so they take longest. If th
 Done when: all seven classes can be created at the Recruiter.
 :::
 
-:::step{#015-growth-2-reincarnate kind=prep priority=optional est=10m learn="hb:09-reincarnation" grants="+5% aptitude for each unique character reincarnated, kept for the rest of the game" ifSkipped="No loss now; the post-game reincarnation cycles do the same later"}
+:::step{#015-growth-2-reincarnate at="Once units pass Lv 80" kind=prep priority=optional est=10m learn="hb:09-reincarnation" grants="+5% aptitude for each unique character reincarnated, kept for the rest of the game" ifSkipped="No loss now; the post-game reincarnation cycles do the same later"}
 ### Optional: Reincarnate unique characters at Lv 80+
 Each reincarnation adds 5% aptitude to a unique character for good, and the First Trial tower makes the climb back fast.
 

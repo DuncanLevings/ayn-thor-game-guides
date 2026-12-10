@@ -9,7 +9,9 @@ recommendedLevel: "90–100"
 
 Enemies jump to about **Lv 90** before stars. At the last map, collect the losing ending **before** winning; the two visits have separate steps below.
 
-:::step{#025-episode-15-prep kind=prep priority=required est=3m learn="hb:13-cheat-shop#enemy-strength,hb:12-dark-assembly#passing-bills"}
+::area[At the base]{ends="you leave for 15-1"}
+
+:::step{#025-episode-15-prep at="First" kind=prep priority=required est=3m learn="hb:13-cheat-shop#enemy-strength,hb:12-dark-assembly#passing-bills"}
 ### Prepare for Outer Dark Demise
 1. Keep **Enemy Strength at 7★**, or the lower setting you needed in Episode 14. If you've just left Martial Training, set it back from the levelling setting.
 2. At the **Strategy Assembly**, pass **Better Items at the Store!** (30 Mana). Compare the new gear with what the team wears.
@@ -20,7 +22,7 @@ Enemies jump to about **Lv 90** before stars. At the last map, collect the losin
 Done when: the story setting is set, the bill has passed and the game is saved.
 :::
 
-:::step{#025-episode-15-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+:::step{#025-episode-15-chests at="Same visit" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three Episode 15 base chests
 1. **Between the Equipment Shop and the Item Shop**.
 2. On top of one of the **pillars leading to Seraphina's room**.
@@ -31,7 +33,7 @@ If you've changed the base with the Netherworld Edit Shop, restore the default l
 Done when: all three are open.
 :::
 
-:::step{#025-episode-15-horseman kind=unlock priority=recommended est=3m learn="hb:05-classes#unlocking-classes" collects="class-horseman"}
+:::step{#025-episode-15-horseman at="Before 15-1, or after 15-4 if no spear is spare" kind=unlock priority=recommended est=3m learn="hb:05-classes#unlocking-classes" collects="class-horseman"}
 ### Unlock the Horseman class
 1. At the **Quest Shop**, accept **Promised Spear**. It takes **one Legendary (or better) spear**.
 2. Pick a spare one: the **Bardiche** from 3-2, the **Spirit Pike** from 10-4, or the **Dynastic Guandao** from 15-4 later this episode. Unequip it and move any Innocents you want to keep to another item first.
@@ -42,7 +44,7 @@ If no spare Legendary spear is in your storage yet, **save this step for later**
 Done when: **Horseman** can be created at the Recruiter.
 :::
 
-:::step{#025-episode-15-mt3 kind=unlock priority=optional est=5m learn="hb:12-dark-assembly#passing-bills"}
+:::step{#025-episode-15-mt3 at="Last at the base" kind=unlock priority=optional est=5m learn="hb:12-dark-assembly#passing-bills"}
 ### Optional: Open Martial Training's Third Trial
 1. At the **Strategy Assembly**, select a unit holding **10,000 Mana** → **Train Even More at Martial Training!**
 2. Its starting approval is only **1%**: bribe the opposing senators before voting. If it fails, choose **Give Up** and try again after another map; don't reload for another vote.
@@ -52,7 +54,9 @@ Done when: **Horseman** can be created at the Recruiter.
 Done when: **Third Trial** is listed under Martial Training at the Dimension Guide, or you've saved this step for later because Mana is short.
 :::
 
-::::step{#025-episode-15-map-15-1 kind=story priority=required est=12m learn="hb:03-geo-panels"}
+::area[15-1 Reserve Squad]{ends="you clear 15-1"}
+
+::::step{#025-episode-15-map-15-1 at="Whole map" kind=story priority=required est=12m learn="hb:03-geo-panels"}
 ### Clear 15-1 Reserve Squad
 :::threats
 - At 0★: an **Immortal Fox**, **3 Sapphire Knights** and **8 Battle Maidens**, all **Lv 90**.
@@ -71,7 +75,9 @@ Done when: **Third Trial** is listed under Martial Training at the Dimension Gui
 Done when: 15-1 is cleared. Its One Time Bonus is a **Giga Star** scroll.
 ::::
 
-::::step{#025-episode-15-map-15-2 kind=boss priority=required est=15m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::area[15-2 Dist. A: Main Army]{ends="you clear 15-2"}
+
+::::step{#025-episode-15-map-15-2 at="Whole map" kind=boss priority=required est=15m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear 15-2 Dist. A: Main Army
 **Prep:** heal and save. Bring ranged and elemental attackers.
 
@@ -92,7 +98,9 @@ Done when: 15-1 is cleared. Its One Time Bonus is a **Giga Star** scroll.
 Done when: 15-2 is cleared. Its One Time Bonus is a **Shinatsuhiko's Gun** (Legendary).
 ::::
 
-::::step{#025-episode-15-map-15-3 kind=boss priority=required est=15m learn="hb:07-evilities,hb:02-battle#healing-undead,hb:22-magichange"}
+::area[15-3 Dist. B: Expansion]{ends="you clear 15-3"}
+
+::::step{#025-episode-15-map-15-3 at="Whole map" kind=boss priority=required est=15m learn="hb:07-evilities,hb:02-battle#healing-undead,hb:22-magichange"}
 ### Clear 15-3 Dist. B: Expansion
 **Prep:** at the **Skill Shop**, learn **Poison Vaccine** and **Weaken Vaccine** and equip both on your frontline. Heal and save.
 
@@ -113,7 +121,9 @@ Done when: 15-2 is cleared. Its One Time Bonus is a **Shinatsuhiko's Gun** (Lege
 Done when: 15-3 is cleared. Its One Time Bonus is a **Seal of Betrayal** scroll.
 ::::
 
-::::step{#025-episode-15-map-15-4 kind=story priority=required est=12m learn="hb:07-evilities,hb:03-geo-panels"}
+::area[15-4 Dist. C: Battle Port]{ends="you clear 15-4"}
+
+::::step{#025-episode-15-map-15-4 at="Whole map" kind=story priority=required est=12m learn="hb:07-evilities,hb:03-geo-panels"}
 ### Clear 15-4 Dist. C: Battle Port
 **Prep:** equip **Charm Vaccine** on your frontline (learn it at the **Skill Shop** if needed). Heal and save.
 
@@ -133,7 +143,9 @@ Done when: 15-3 is cleared. Its One Time Bonus is a **Seal of Betrayal** scroll.
 Done when: 15-4 is cleared. Its One Time Bonus is a **Dynastic Guandao** (Legendary spear: it can pay for [Promised Spear](step:025-episode-15-horseman)).
 ::::
 
-:::step{#025-episode-15-ending-4 kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-15-5" missable="Get the losing ending on the first story visit to 15-5, before clearing that map"}
+::area[15-5 Bridge to Depths]{ends="you clear 15-5"}
+
+:::step{#025-episode-15-ending-4 at="First attempt: lose on purpose" kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-15-5" missable="Get the losing ending on the first story visit to 15-5, before clearing that map"}
 ### Collect Ending 4 (Successor Failure) by losing at 15-5
 1. At the **Data Shop → Netherworld Records**, confirm **50+ Allies Defeated**. If it's short, finish [the ally-kill farming](step:018-episode-10-ally-kills) first.
 2. Save in your main slot, then enter **Outer Dark Demise → Bridge to Depths (15-5)**. This attempt is for the ending, so **don't defeat every enemy**.
@@ -144,7 +156,7 @@ Done when: 15-4 is cleared. Its One Time Bonus is a **Dynastic Guandao** (Legend
 Done when: the ending has played and you're back before 15-5 with the team ready to win it.
 :::
 
-:::::step{#025-episode-15-boss kind=boss priority=required est=15m learn="hb:04-revenge-overloads,hb:07-evilities" achievement="the-ultimate-skill" requires="025-episode-15-ending-4"}
+:::::step{#025-episode-15-boss at="Second attempt, after the ending" kind=boss priority=required est=15m learn="hb:04-revenge-overloads,hb:07-evilities" achievement="the-ultimate-skill" requires="025-episode-15-ending-4"}
 ### Win 15-5 Bridge to Depths
 **Prep:** finish the ending step first. Equip **Fire Body** (the 8-5 scroll) or other fire resistance on your frontline. Bring your strongest attackers and a healer. Heal and save.
 

@@ -9,7 +9,9 @@ recommendedLevel: "50–60"
 
 Five maps in Scorching Flame. Every enemy on 9-1 to 9-4 has **Fire Body** (+25 fire resistance), and the last maps throw fire at you, so bring Ice and Wind. Two squads open, and story characters can now team up for **Combo Skills**.
 
-:::step{#016-episode-9-strength kind=prep priority=recommended est=2m learn="hb:13-cheat-shop#enemy-strength"}
+::area[At the base]{ends="you leave for 9-1"}
+
+:::step{#016-episode-9-strength at="First, at the Cheat Shop" kind=prep priority=recommended est=2m learn="hb:13-cheat-shop#enemy-strength"}
 ### Set Enemy Strength to 6★
 At the **Cheat Shop**, page 2 (**RB**), raise **Enemy Strength** to **6★**. Episode 9's maps start at Lv 45–50 before stars.
 
@@ -18,7 +20,7 @@ At the **Cheat Shop**, page 2 (**RB**), raise **Enemy Strength** to **6★**. Ep
 Done when: Enemy Strength shows 6★ (or 5★ if you skipped the levelling).
 :::
 
-:::step{#016-episode-9-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+:::step{#016-episode-9-base-chests at="Same visit" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
 1. **Above the Item Shop**.
 2. Left of the **Memory Shop**, in the room below (the hole by Memories).
@@ -29,14 +31,14 @@ If you've changed the base with the Netherworld Edit Shop, restore the default l
 Done when: all three are open.
 :::
 
-:::step{#016-episode-9-assembly kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
+:::step{#016-episode-9-assembly at="Same visit" kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
 ### Raise the shop rank again
 At the Strategy Assembly, pass **"Better Items at the Store!"** for this episode. Then check the shops for new gear.
 
 Done when: the bill has passed this episode.
 :::
 
-:::step{#016-episode-9-squads kind=unlock priority=recommended est=5m learn="hb:08-squads,hb:11-innocents#breeding"}
+:::step{#016-episode-9-squads at="Same visit" kind=unlock priority=recommended est=5m learn="hb:08-squads,hb:11-innocents#breeding"}
 ### Form the Innocent Aid and Skill Training squads
 Both are new at the **Squad Shop**.
 
@@ -47,7 +49,7 @@ Both are new at the **Squad Shop**.
 Done when: both squads have members and the Innocent Farm is open.
 :::
 
-:::step{#016-episode-9-succubus kind=unlock priority=recommended est=5m collects="class-succubus"}
+:::step{#016-episode-9-succubus at="Last, before 9-1" kind=unlock priority=recommended est=5m collects="class-succubus"}
 ### Unlock the Succubus class
 **"Seductive Demon"** at the Quest Shop asks for **5 Strange Feelers**, an ATK monster weapon. Its **item rank is 10**, but the **shop Product Rank is 4**. The listed price is **18,000 HL each**; allow **90,000 HL** for five before shop discounts.
 
@@ -58,7 +60,9 @@ Done when: both squads have members and the Innocent Farm is open.
 Done when: Succubus can be created at the Recruiter.
 :::
 
-:::step{#016-episode-9-teamwork kind=achievement priority=required est=5m learn="hb:02-battle#combos-and-team-attacks" achievement="this-calls-for-teamwork"}
+::area[9-1 Land of Rush]{ends="you clear 9-1"}
+
+:::step{#016-episode-9-teamwork at="Early on 9-1, once Seraphina is next to Killia" kind=achievement priority=required est=5m learn="hb:02-battle#combos-and-team-attacks" achievement="this-calls-for-teamwork"}
 ### Earn "This Calls For Teamwork" with a Combo Skill
 The achievement needs a **Combo Skill**, not a normal Team Attack. Story Combo Skills open at the start of this episode. If the achievement is already unlocked (a DLC pair's combo also counts), mark this done.
 
@@ -70,7 +74,7 @@ The achievement needs a **Combo Skill**, not a normal Team Attack. Story Combo S
 Done when: "This Calls For Teamwork" unlocks.
 :::
 
-:::step{#016-episode-9-combo kind=info priority=recommended est=3m learn="hb:02-battle#combos-and-team-attacks"}
+:::step{#016-episode-9-combo at="After the first Combo Skill" kind=info priority=recommended est=3m learn="hb:02-battle#combos-and-team-attacks"}
 ### Learn the story Combo Skill pairs
 Every story Combo Skill opens at the start of Episode 9; the user needs the listed partner adjacent. A combo uses the main stat of the user's equipped weapon.
 
@@ -84,7 +88,7 @@ Every story Combo Skill opens at the start of Episode 9; the user needs the list
 Done when: Killia has used Cryo Heartbreaker with Seraphina (the Teamwork step above covers it).
 :::
 
-:::step{#016-episode-9-map-9-1 kind=story priority=required est=12m}
+:::step{#016-episode-9-map-9-1 at="Through to the clear" kind=story priority=required est=12m}
 ### Clear 9-1 Land of Rush
 4 Lightweights (Lv 46), 5 Champs of Fighters and 3 Thunder Fists (Lv 45). The Lightweights are Wrestlers, the best throwers in the game.
 
@@ -95,7 +99,9 @@ Done when: Killia has used Cryo Heartbreaker with Seraphina (the Teamwork step a
 Done when: 9-1 is cleared. Its One Time Bonus is a Dangerous Medal (Legendary).
 :::
 
-::::step{#016-episode-9-map-9-2 kind=story priority=required est=12m learn="hb:03-geo-panels"}
+::area[9-2 Dissolving Wasteland]{ends="you clear 9-2"}
+
+::::step{#016-episode-9-map-9-2 at="Whole map" kind=story priority=required est=12m learn="hb:03-geo-panels"}
 ### Clear 9-2 Dissolving Wasteland
 :::threats
 - 3 Lightweights (Lv 47), 6 Destroyers and 6 Valkyries (Lv 45).
@@ -112,7 +118,9 @@ Done when: 9-1 is cleared. Its One Time Bonus is a Dangerous Medal (Legendary).
 Done when: 9-2 is cleared. Its One Time Bonus is a Speed Boost scroll.
 ::::
 
-::::step{#016-episode-9-map-9-3 kind=story priority=required est=15m}
+::area[9-3 Senseless Lava Flow]{ends="you clear 9-3"}
+
+::::step{#016-episode-9-map-9-3 at="Whole map" kind=story priority=required est=15m}
 ### Clear 9-3 Senseless Lava Flow
 :::threats
 - **Fire Powder** lowers fire resistance by **50** for every unit on the map.
@@ -128,7 +136,9 @@ Done when: 9-2 is cleared. Its One Time Bonus is a Speed Boost scroll.
 Done when: 9-3 is cleared. Its One Time Bonus is a Power Suit (Legendary).
 ::::
 
-::::step{#016-episode-9-map-9-4 kind=story priority=required est=12m}
+::area[9-4 Salamander Ferocity]{ends="you clear 9-4"}
+
+::::step{#016-episode-9-map-9-4 at="Whole map" kind=story priority=required est=12m}
 ### Clear 9-4 Salamander Ferocity
 :::threats
 - **Fire Powder** lowers fire resistance by **50** for every unit.
@@ -144,7 +154,9 @@ Done when: 9-3 is cleared. Its One Time Bonus is a Power Suit (Legendary).
 Done when: 9-4 is cleared. Its One Time Bonus is a Staff of Logic (Legendary).
 ::::
 
-::::step{#016-episode-9-boss kind=boss priority=required est=15m achievement="the-supreme-one"}
+::area[9-5 Scorching Heart]{ends="you clear 9-5"}
+
+::::step{#016-episode-9-boss at="Whole map" kind=boss priority=required est=15m achievement="the-supreme-one"}
 ### Clear 9-5 Scorching Heart
 **Prep:** team around Lv 55–60, the **Fire Body** Evility from 8-5's scroll on your front line if you have it, healers, and Ice or Wind attackers. The enemies here don't have Fire Body, so your fire attacks work too. Put **Red Magnus** in a squad with several members: his new Evility gives him +3% stats per squad member. Save in your main slot first.
 

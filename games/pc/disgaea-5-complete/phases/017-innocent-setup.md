@@ -8,7 +8,9 @@ est: 60m
 
 Start two breeding pairs: **Statisticians** boost EXP and **Managers** boost Mana. This is early setup; the later Statistician rounds build toward 900. The hour is a session budget, not a guaranteed completion time. If the random search drags, save unfinished steps for later and continue Episode 10.
 
-::::step{#017-innocent-setup-stock kind=prep priority=optional est=5m learn="hb:11-innocents#subduing-and-combining,hb:10-item-world#floors-and-exits"}
+::area[At the Innocent Shop]{ends="you enter the Item World"}
+
+::::step{#017-innocent-setup-stock at="First" kind=prep priority=optional est=5m learn="hb:11-innocents#subduing-and-combining,hb:10-item-world#floors-and-exits"}
 ### Optional: Check your Innocents before hunting
 1. At the **Innocent Shop**, inspect the warehouse and the residents on your spare equipment and consumables. Keep any **Statistician** and **Manager**; record how many separate stacks of each you have.
 2. Keep two of each type separate for breeding. Only combine extra subdued stacks; combining your last two parents leaves only one parent.
@@ -22,7 +24,9 @@ Under CD5E, use **0★** for these low-rank Item World runs if clears are slow.
 Done when: you know which parents are missing and your hunter is ready.
 ::::
 
-::::step{#017-innocent-setup-statisticians kind=grind priority=optional est=25m learn="hb:11-innocents,hb:10-item-world#floors-and-exits" grants="Two Statistician parents for an EXP-boosting breeding line" ifSkipped="Start the Statistician breeding line in the later Statistician rounds; Episode 10 does not require it" affects="017-innocent-setup-farm"}
+::area[Item World hunts]{ends="both pairs are subdued"}
+
+::::step{#017-innocent-setup-statisticians at="First hunt block" kind=grind priority=optional est=25m learn="hb:11-innocents,hb:10-item-world#floors-and-exits" grants="Two Statistician parents for an EXP-boosting breeding line" ifSkipped="Start the Statistician breeding line in the later Statistician rounds; Episode 10 does not require it" affects="017-innocent-setup-farm"}
 ### Optional: Subdue two Statistician parents
 1. Check battle rewards and spare loot for items listing **Statistician**. If none is listed, take a fresh low-rank item through a ten-floor Item World block, collect reward items and open chests, then inspect that loot at the Innocent Shop. Base-shop purchases have no random Innocents.
 2. At the **Innocent Shop**, move an unsubdued Statistician onto a fresh **Mint Gum** or another low-rank item. Keep the second parent separate.
@@ -39,7 +43,7 @@ Rate: random; stop searching after this 25-minute block if the pair is incomplet
 Done when: you own **2 separate subdued Statisticians**, at any value.
 ::::
 
-::::step{#017-innocent-setup-managers kind=grind priority=optional est=20m learn="hb:11-innocents" grants="Two Manager parents for a Mana-boosting breeding line" ifSkipped="Earn Mana at the normal rate until you collect Managers during later Item World runs" affects="017-innocent-setup-farm"}
+::::step{#017-innocent-setup-managers at="Second hunt block" kind=grind priority=optional est=20m learn="hb:11-innocents" grants="Two Manager parents for a Mana-boosting breeding line" ifSkipped="Earn Mana at the normal rate until you collect Managers during later Item World runs" affects="017-innocent-setup-farm"}
 ### Optional: Subdue two Manager parents
 1. Inspect your reward items and spare loot for **Manager**. If none is listed, search the rewards and chests from a fresh ten-floor Item World block, as in the Statistician step.
 2. Move each unsubdued Manager to a fresh low-rank carrier at the **Innocent Shop**, then follow the [Statistician hunting loop](step:017-innocent-setup-statisticians), defeating it with your hunter and leaving safely.
@@ -54,7 +58,9 @@ Rate: random; stop after this 20-minute search block if necessary and save the u
 Done when: you own **2 separate subdued Managers**, at any value.
 ::::
 
-:::step{#017-innocent-setup-farm kind=prep priority=optional est=10m learn="hb:11-innocents#breeding" grants="A breeding pair growing while you clear the next story maps" ifSkipped="Revisit the farm in the later Statistician rounds; no story map depends on its growth"}
+::area[Back at the base]{ends="you start Episode 10"}
+
+:::step{#017-innocent-setup-farm at="After the hunts" kind=prep priority=optional est=10m learn="hb:11-innocents#breeding" grants="A breeding pair growing while you clear the next story maps" ifSkipped="Revisit the farm in the later Statistician rounds; no story map depends on its growth"}
 ### Optional: Leave a breeding pair on the farm
 1. At the **Squad Shop**, keep a member in **Innocent Aid Squad**. At the **Innocent Shop**, open **Innocent Farm**.
 2. Place **two Statisticians** in the farm and leave **at least one empty slot** for offspring. If only the Manager pair is ready, start with those instead. Store the other pair in the warehouse until there is room for it and an offspring slot.

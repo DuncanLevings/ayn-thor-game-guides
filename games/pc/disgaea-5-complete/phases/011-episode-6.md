@@ -9,7 +9,9 @@ recommendedLevel: "25–35"
 
 Four maps in Dragon Fang, then a one-on-one boss. **Chara World** opens: a board game inside one character that makes them permanently stronger. Two allies join, and the Sea Angel and Chimera classes unlock.
 
-:::step{#011-episode-6-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+::area[At the base]{ends="you leave for 6-1"}
+
+:::step{#011-episode-6-base-chests at="On arrival" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
 1. On a lamp on the side of the corner near the **Curry Shop**.
 2. In the middle of the **fountain**.
@@ -18,14 +20,14 @@ Four maps in Dragon Fang, then a one-on-one boss. **Chara World** opens: a board
 Done when: all three are open.
 :::
 
-:::step{#011-episode-6-assembly kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
+:::step{#011-episode-6-assembly at="Same visit" kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
 ### Raise the shop rank again
 At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana) for this episode. Then check the shops for new gear.
 
 Done when: the bill has passed this episode.
 :::
 
-:::step{#011-episode-6-class-quests kind=unlock priority=recommended est=5m collects="class-chimera"}
+:::step{#011-episode-6-class-quests at="Same visit" kind=unlock priority=recommended est=5m collects="class-chimera"}
 ### Unlock the Chimera class
 1. At the **Weapon Shop**, buy **3 Medals of Unworth** (INT monster weapons, 80 HL each).
 2. At the **Quest Shop**, accept **"Chimera Problems"** and hand them in.
@@ -33,7 +35,7 @@ Done when: the bill has passed this episode.
 Done when: Chimera can be created at the Recruiter.
 :::
 
-:::step{#011-episode-6-sea-angel kind=unlock priority=recommended est=2m collects="class-sea-angel" verify="The two Corpses on 5-3 are listed as the Corpse Rabbit class, not plain Rabbits; no source says whether they count for Still Challenging. To be confirmed while playing"}
+:::step{#011-episode-6-sea-angel at="Last; may wait for a random quest" kind=unlock priority=recommended est=2m collects="class-sea-angel" verify="The two Corpses on 5-3 are listed as the Corpse Rabbit class, not plain Rabbits; no source says whether they count for Still Challenging. To be confirmed while playing"}
 ### Unlock the Sea Angel class
 **"Living Conditions"** asks for one healing item that heals a **percentage** of HP: a food such as a Hamburger (20%), Ramen, Sukiyaki or Sushi, or a curry dish (Wannabe Curry and up, which also heal SP). The Item Shop doesn't sell any of them at this point, but a quest gives one.
 
@@ -45,7 +47,9 @@ Done when: Chimera can be created at the Recruiter.
 Done when: Sea Angel can be created at the Recruiter.
 :::
 
-::::step{#011-episode-6-map-6-1 kind=story priority=required est=12m collects="char-zeroken"}
+::area[6-1 Isolation Camp]{ends="you clear 6-1"}
+
+::::step{#011-episode-6-map-6-1 at="Whole map" kind=story priority=required est=12m collects="char-zeroken"}
 ### Clear 6-1 Isolation Camp
 :spoiler[Zeroken] joins your army as the map starts.
 
@@ -66,7 +70,9 @@ Done when: Sea Angel can be created at the Recruiter.
 Done when: 6-1 is cleared. Its One Time Bonus is an Assassin's Soul scroll. Replays add Lanterns to the roster.
 ::::
 
-:::step{#011-episode-6-map-6-2 kind=story priority=required est=10m learn="hb:03-geo-panels"}
+::area[6-2 Demon Mansion]{ends="you clear 6-2"}
+
+:::step{#011-episode-6-map-6-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
 ### Clear 6-2 Demon Mansion
 6 Diabolists (Lady Samurai) and 5 Chunin, all Lv 25. Two **red No Entry** symbols block the yellow and the aqua panels. A **Null** symbol gives the red panels **Enemy Boost +50%**.
 
@@ -78,7 +84,9 @@ Done when: 6-1 is cleared. Its One Time Bonus is an Assassin's Soul scroll. Repl
 Done when: 6-2 is cleared. Its One Time Bonus is a Massager (Legendary). Replays add Lanterns.
 :::
 
-:::step{#011-episode-6-map-6-3 kind=story priority=required est=12m}
+::area[6-3 Relaxation Shrine]{ends="you clear 6-3"}
+
+:::step{#011-episode-6-map-6-3 at="Whole map" kind=story priority=required est=12m}
 ### Clear 6-3 Relaxation Shrine
 About 12 Chunin and Genin (Lv 25–27), 2 Mythic Foxes (Lv 27) and 8 Warcats (Lv 20). The map is two halves joined by two bridges, with the same number of enemies on each side. On their first turn the Mythic Foxes Magichange with the Chunin next to them.
 
@@ -89,7 +97,9 @@ About 12 Chunin and Genin (Lv 25–27), 2 Mythic Foxes (Lv 27) and 8 Warcats (Lv
 Done when: 6-3 is cleared. Its One Time Bonus is an Orb Scepter (Legendary).
 :::
 
-::::step{#011-episode-6-map-6-4 kind=story priority=required est=15m}
+::area[6-4 Sharp Fang Shrine]{ends="you clear 6-4"}
+
+::::step{#011-episode-6-map-6-4 at="Whole map" kind=story priority=required est=15m}
 ### Clear 6-4 Sharp Fang Shrine
 :::threats
 - The **Lost Elite Officer** (Lv 28), the boss, a Horseman with **Immortal Body**: physical damage against him is halved. With 7 Orc Captains and 4 Mischiefs (Lv 27) and 3 Fight Mistresses (Lv 28).
@@ -108,7 +118,9 @@ Done when: 6-3 is cleared. Its One Time Bonus is an Orb Scepter (Legendary).
 Done when: 6-4 is cleared and :spoiler[Izuna] joins. Its One Time Bonus is a Magic Boost scroll. On later visits its aqua panels give **EXP +50%** and **HL +50%**: a good levelling map.
 ::::
 
-:::step{#011-episode-6-chara-world kind=achievement priority=recommended est=20m learn="hb:16-chara-world" achievement="gooooooaaaaaallllll"}
+::area[Chara World]{ends="you leave Chara World"}
+
+:::step{#011-episode-6-chara-world at="One Demon run" kind=achievement priority=recommended est=20m learn="hb:16-chara-world" achievement="gooooooaaaaaallllll"}
 ### Reach the goal in Chara World
 1. At the Quest Shop, accept **"Demon Lord Task"**.
 2. At the **Chara Worlder**, enter the world of a main attacker who's Lv 25 or higher, on **Demon** (100 Mana).
@@ -119,7 +131,9 @@ Done when: 6-4 is cleared and :spoiler[Izuna] joins. Its One Time Bonus is a Mag
 Done when: you've reached the Goal once ("Gooooooaaaaaallllll!") and Demon Lord is unlocked.
 :::
 
-::::step{#011-episode-6-boss kind=boss priority=required est=15m achievement="bloodis-big-secret"}
+::area[Prison of Sacrifice]{ends="Bloodis falls"}
+
+::::step{#011-episode-6-boss at="Whole map" kind=boss priority=required est=15m achievement="bloodis-big-secret"}
 ### Beat Bloodis at Prison of Sacrifice
 **Prep:** team around Lv 30, ranged attackers and a healer. Save in your main slot first.
 

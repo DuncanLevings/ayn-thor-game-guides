@@ -8,7 +8,9 @@ est: 75m
 
 Prepare the ending counter before Episode 11, then clear Toto Bunny's five maps. The optional Innocent searches can wait; no farm result is required here.
 
-:::step{#018-episode-10-prep kind=prep priority=required est=2m learn="hb:13-cheat-shop#enemy-strength"}
+::area[At the base]{ends="you leave for the 1-1 runs"}
+
+:::step{#018-episode-10-prep at="First" kind=prep priority=required est=2m learn="hb:13-cheat-shop#enemy-strength"}
 ### Restore the story settings
 1. At the **Cheat Shop**, set **Enemy Strength to 6★** after the Item World runs. Keep the team and equipment that cleared 9-5.
 2. Heal everyone at the **Netherworld Hospital**, then save in your main slot.
@@ -18,7 +20,7 @@ Prepare the ending counter before Episode 11, then clear Toto Bunny's five maps.
 Done when: your story strength is restored, the team is healed and the game is saved.
 :::
 
-:::step{#018-episode-10-chests kind=collect priority=recommended est=3m}
+:::step{#018-episode-10-chests at="Same visit" kind=collect priority=recommended est=3m}
 ### Open the three Episode 10 base chests
 1. Jump onto the **railing above the Equipment and Item Shops** and open the chest.
 2. Check **left of the Quest Shop**, between its stairs and the wall.
@@ -27,7 +29,7 @@ Done when: your story strength is restored, the team is healed and the game is s
 Done when: all three Episode 10 base chests are open.
 :::
 
-:::step{#018-episode-10-felynn kind=unlock priority=recommended est=3m learn="hb:05-classes#unlocking-classes" collects="class-felynn"}
+:::step{#018-episode-10-felynn at="Same visit" kind=unlock priority=recommended est=3m learn="hb:05-classes#unlocking-classes" collects="class-felynn"}
 ### Unlock Felynn with five fist weapons
 1. At the **Quest Shop**, accept **I Wanna Fight!**
 2. At the **Weapon Shop**, buy **5 Thimbles** from the **Fist** category: base list price **80 HL each**, **400 HL total** before shop modifiers. Spare unequipped fist weapons also count; keep your main team's equipment.
@@ -36,7 +38,7 @@ Done when: all three Episode 10 base chests are open.
 Done when: **Felynn** appears in the Recruiter's available classes. Creating one now is optional.
 :::
 
-::::step{#018-episode-10-poison kind=prep priority=recommended est=4m learn="hb:07-evilities"}
+::::step{#018-episode-10-poison at="Last, before the maps" kind=prep priority=recommended est=4m learn="hb:07-evilities"}
 ### Equip Poison Vaccine on your frontline
 1. At the **Skill Shop**, select each frontline attacker and healer → **Learn Evility** → **Poison Vaccine**. Skip anyone who already knows it.
 2. Open that unit's **Evilities** menu and equip it in **1 common slot**. Learning it alone does not activate it. If necessary, remove a less useful common Evility for this episode.
@@ -57,7 +59,9 @@ Overlord V3 lowers Poison Vaccine to **50 Mana per unit**; it still needs **1 co
 Done when: your exposed units have Poison Vaccine equipped, or you have kept unprotected units out of the frontline.
 ::::
 
-:::step{#018-episode-10-ally-kills kind=collect priority=required est=15m learn="hb:28-endings#ally-kills"}
+::area[1-1 ally-kill runs]{ends="Allies Defeated reaches 50"}
+
+:::step{#018-episode-10-ally-kills at="Repeat clears" kind=collect priority=required est=15m learn="hb:28-endings#ally-kills"}
 ### Bank 50 ally kills for the later endings
 1. At the **Data Shop → Netherworld Records**, find **Allies Defeated** and note the current count. If it is already **50 or more**, no farming is needed.
 2. At the **Dimension Guide**, revisit **1-1 Dried Up Wasteland**. Deploy one strong attacker and spare, low-HP **non-Prinny** allies. Keep at least one enemy alive while you work.
@@ -70,7 +74,9 @@ Do not reload after these planned ally defeats: you need to keep the counter. If
 Done when: the Data Shop shows **50+ Allies Defeated** and that progress is saved, before Episode 11's ending battle.
 :::
 
-:::step{#018-episode-10-map-10-1 kind=story priority=required est=8m learn="hb:02-battle"}
+::area[10-1 Tranquil Castle Wall]{ends="you clear 10-1"}
+
+:::step{#018-episode-10-map-10-1 at="Whole map" kind=story priority=required est=8m learn="hb:02-battle"}
 ### Clear 10-1 Tranquil Castle Wall
 At default strength: **24 Ghouls (Lv 30)**, **14 Corpses (Lv 40)** and **2 Resheps (Lv 51)**. Your 6★ enemies will be higher; inspect their actual stats.
 
@@ -81,7 +87,9 @@ At default strength: **24 Ghouls (Lv 30)**, **14 Corpses (Lv 40)** and **2 Reshe
 Done when: 10-1 is cleared. The One Time Bonus is a **Workshop Intern scroll**; claim it now if the Bonus Gauge reaches 9, otherwise leave it for the bonus cleanup.
 :::
 
-:::step{#018-episode-10-map-10-2 kind=story priority=required est=8m}
+::area[10-2 Carrot Garden]{ends="you clear 10-2"}
+
+:::step{#018-episode-10-map-10-2 at="Whole map" kind=story priority=required est=8m}
 ### Clear 10-2 Carrot Garden
 At default strength: **3 Gray Cells (Lv 53)**, **11 Corpses** and **7 Watchers (Lv 45)**.
 
@@ -92,7 +100,9 @@ At default strength: **3 Gray Cells (Lv 53)**, **11 Corpses** and **7 Watchers (
 Done when: 10-2 is cleared. Its One Time Bonus is a **Mega Star scroll**.
 :::
 
-:::step{#018-episode-10-map-10-3 kind=story priority=required est=10m}
+::area[10-3 Compassion Street]{ends="you clear 10-3"}
+
+:::step{#018-episode-10-map-10-3 at="Whole map" kind=story priority=required est=10m}
 ### Clear 10-3 Compassion Street
 At default strength: **3 Rogues (Lv 53)** and **9 Corpses (Lv 50)**, with **two more Corpses spawning each turn**. **Group Activity** boosts the stats of the unit with the most influence; inspect boosted units before committing an attack.
 
@@ -103,7 +113,9 @@ At default strength: **3 Rogues (Lv 53)** and **9 Corpses (Lv 50)**, with **two 
 Done when: 10-3 is cleared. Its One Time Bonus is a **legendary Mysterious Blade**.
 :::
 
-:::step{#018-episode-10-map-10-4 kind=story priority=required est=9m learn="hb:03-geo-panels"}
+::area[10-4 Cooperation Plaza]{ends="you clear 10-4"}
+
+:::step{#018-episode-10-map-10-4 at="Whole map" kind=story priority=required est=9m learn="hb:03-geo-panels"}
 ### Clear 10-4 Cooperation Plaza
 **23 Rabbit Corpses**: at default strength, **18 Lv 50**, **4 Lv 52** and **1 Lv 54**. They cannot be captured. **Group Activity** is active here too.
 
@@ -115,7 +127,9 @@ Done when: 10-3 is cleared. Its One Time Bonus is a **legendary Mysterious Blade
 Done when: 10-4 is cleared. Its One Time Bonus is a **legendary Spirit Pike**. The EXP +50% setup is on the revisit, not this first battle.
 :::
 
-:::::step{#018-episode-10-boss kind=boss priority=required est=13m learn="hb:04-revenge-overloads,hb:02-battle#lift-and-throw" achievement="toto-bunny-s-daughter"}
+::area[10-5 Toto Castle Gate]{ends="you clear 10-5"}
+
+:::::step{#018-episode-10-boss at="Whole map" kind=boss priority=required est=13m learn="hb:04-revenge-overloads,hb:02-battle#lift-and-throw" achievement="toto-bunny-s-daughter"}
 ### Clear 10-5 Toto Castle Gate
 **Prep:** heal at the Hospital and save in your main slot. Bring your strongest attackers, a healer and a **humanoid thrower**; use **Logan or a Wrestler** if trained. Equip Usalia for physical damage if she has kept pace with your team.
 

@@ -9,7 +9,9 @@ recommendedLevel: "120+"
 
 Enemies start at about **Lv 100–110** before stars, and the final boss is **Lv 120**. You win the last map twice: first for the fifth ending, then for the normal ending. The two wins have separate steps below.
 
-:::step{#027-final-episode-prep kind=prep priority=required est=5m learn="hb:13-cheat-shop#enemy-strength,hb:12-dark-assembly#passing-bills"}
+::area[At the base]{ends="you leave for 16-1"}
+
+:::step{#027-final-episode-prep at="First" kind=prep priority=required est=5m learn="hb:13-cheat-shop#enemy-strength,hb:12-dark-assembly#passing-bills"}
 ### Prepare for Inner Dark Demise
 1. At the **Cheat Shop**, set **Enemy Strength to 10★**, the guide's Final Episode setting. If a map below turns into a wall, drop to **7★** for that map instead of grinding blind.
 2. On the Cheat Shop's first page, the multiplier floor is now **0%**: you can move every point out of HL and skill EXP into **EXP** if you want faster levels.
@@ -21,7 +23,7 @@ Enemies start at about **Lv 100–110** before stars, and the final boss is **Lv
 Done when: the stars are set, the bill has passed and the game is saved.
 :::
 
-:::step{#027-final-episode-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+:::step{#027-final-episode-chests at="Same visit" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three Final Episode base chests
 1. In **Seraphina's room**.
 2. **Next to the Curry Shop**.
@@ -32,7 +34,7 @@ If you've changed the base with the Netherworld Edit Shop, restore the default l
 Done when: all three are open.
 :::
 
-:::step{#027-final-episode-dragon-king kind=unlock priority=recommended est=5m learn="hb:05-classes#unlocking-classes" collects="class-dragon-king"}
+:::step{#027-final-episode-dragon-king at="Last at the base" kind=unlock priority=recommended est=5m learn="hb:05-classes#unlocking-classes" collects="class-dragon-king"}
 ### Unlock the Dragon King class
 1. At the **Quest Shop**, accept **Hard Boiled Heart**. It takes **one fire-element weapon**: any weapon carrying a **Burner** Innocent counts.
 2. The cheapest is the **Flame Club** from the **Equipment Shop**. Buy one and don't put any Innocents you want on it.
@@ -41,7 +43,9 @@ Done when: all three are open.
 Done when: **Dragon King** can be created at the Recruiter. It's the last monster class.
 :::
 
-::::step{#027-final-episode-map-16-1 kind=story priority=required est=12m learn="hb:22-magichange"}
+::area[16-1 Floor of Darkness]{ends="you clear 16-1"}
+
+::::step{#027-final-episode-map-16-1 at="Whole map" kind=story priority=required est=12m learn="hb:22-magichange"}
 ### Clear 16-1 Floor of Darkness
 :::threats
 - At 0★: a **Horus** (Chimera), **4 Abyss Blades** (Dark Knights) and **a Shaytan** (Dragon King), all Lv 105, plus **3 Sorceresses** (Sages) and **2 more Shaytans** at Lv 100.
@@ -61,7 +65,9 @@ Done when: **Dragon King** can be created at the Recruiter. It's the last monste
 Done when: 16-1 is cleared. Its One Time Bonus is a **Crossy Bow** (Legendary).
 ::::
 
-::::step{#027-final-episode-map-16-2 kind=story priority=required est=15m learn="hb:07-evilities"}
+::area[16-2 Heartbreaking Slope]{ends="you clear 16-2"}
+
+::::step{#027-final-episode-map-16-2 at="Whole map" kind=story priority=required est=15m learn="hb:07-evilities"}
 ### Clear 16-2 Heartbreaking Slope
 **Prep:** bring at least three ranged or spell attackers, ideally elemental.
 
@@ -83,7 +89,9 @@ Done when: 16-1 is cleared. Its One Time Bonus is a **Crossy Bow** (Legendary).
 Done when: 16-2 is cleared. Its One Time Bonus is an **Iron Man Medal** (Legendary).
 ::::
 
-::::step{#027-final-episode-map-16-3 kind=boss priority=required est=15m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw,hb:15-curry"}
+::area[16-3 Destroyer's Beckon]{ends="you clear 16-3"}
+
+::::step{#027-final-episode-map-16-3 at="Whole map" kind=boss priority=required est=15m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw,hb:15-curry"}
 ### Clear 16-3 Destroyer's Beckon
 **Prep:** a **Beef** menu curry (3% HP back each turn) helps on this long map; leave your homemade curry aging. Bring a thrower (Wrestler, or a unit with high lift range) and one unit wearing as many **Shoes** as you can spare. Heal and save.
 
@@ -104,7 +112,9 @@ Done when: 16-2 is cleared. Its One Time Bonus is an **Iron Man Medal** (Legenda
 Done when: 16-3 is cleared. Its One Time Bonus is a **Mana Scarcity** scroll.
 ::::
 
-::::step{#027-final-episode-map-16-4 kind=boss priority=required est=15m learn="hb:04-revenge-overloads,hb:22-magichange"}
+::area[16-4 Farthest End of Fate]{ends="you clear 16-4"}
+
+::::step{#027-final-episode-map-16-4 at="Whole map" kind=boss priority=required est=15m learn="hb:04-revenge-overloads,hb:22-magichange"}
 ### Clear 16-4 Farthest End of Fate
 **Prep:** bring elemental attackers and spells, not only plain physical hits. Heal and save.
 
@@ -130,7 +140,9 @@ Done when: 16-3 is cleared. Its One Time Bonus is a **Mana Scarcity** scroll.
 Done when: 16-4 is cleared. Its One Time Bonus is a **Hero Suit** (Legendary).
 ::::
 
-:::::step{#027-final-episode-ending-5 kind=boss priority=required est=20m learn="hb:28-endings,hb:04-revenge-overloads" collects="ending-take-time-to-think" missable="The fifth ending is only offered on the first win of 16-5, and only with 50+ ally kills"}
+::area[16-5]{ends="the normal ending plays"}
+
+:::::step{#027-final-episode-ending-5 at="First win: the fifth ending" kind=boss priority=required est=20m learn="hb:28-endings,hb:04-revenge-overloads" collects="ending-take-time-to-think" missable="The fifth ending is only offered on the first win of 16-5, and only with 50+ ally kills"}
 ### Win 16-5 and take the fifth ending
 **Prep:** at the **Data Shop → Netherworld Records**, confirm **Allies Defeated** is **50 or more**. If it's short, finish [the ally-kill farming](step:018-episode-10-ally-kills) first: without it the win goes straight to the normal ending. Teach your casters **Star** spells (the **Giga Star** scroll from 15-1, or the Skill Shop). Bring two healers. Heal and save in your main slot.
 
@@ -155,7 +167,7 @@ Done when: 16-4 is cleared. Its One Time Bonus is a **Hero Suit** (Legendary).
 Done when: the fifth ending has played and you're back at the base before 16-5.
 :::::
 
-:::::step{#027-final-episode-boss kind=boss priority=required est=15m learn="hb:28-endings,hb:02-battle#bonus-gauge-and-mvp" achievement="crisis-averted" collects="ending-normal" requires="027-final-episode-ending-5" missable="The One Time Bonus (MC Mastery) is only on this first real clear; the replay has Lv 3,000 enemies"}
+:::::step{#027-final-episode-boss at="Second win: the normal ending" kind=boss priority=required est=15m learn="hb:28-endings,hb:02-battle#bonus-gauge-and-mvp" achievement="crisis-averted" collects="ending-normal" requires="027-final-episode-ending-5" missable="The One Time Bonus (MC Mastery) is only on this first real clear; the replay has Lv 3,000 enemies"}
 ### Win 16-5 again for the normal ending
 **Prep:** the same team and setup as the first win. Heal and save. This clear is the one that counts, so also aim for the **One Time Bonus**: fill the Bonus Gauge to level 9 before the last kill (combos, kills, and **Filler** items if you have them).
 

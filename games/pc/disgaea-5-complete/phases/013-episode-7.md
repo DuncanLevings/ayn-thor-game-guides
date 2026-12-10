@@ -9,7 +9,9 @@ recommendedLevel: "30–35"
 
 Five maps in Sandcano, ending with a rematch against Bloodis. The **Netherworld Edit Shop** opens, and with it the option to summon your own Netherworld in battle. Two quests arrive: the third Overlord recruitment map, and the Nine-Tails class.
 
-:::step{#013-episode-7-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+::area[At the base]{ends="you leave for 7-1"}
+
+:::step{#013-episode-7-base-chests at="On arrival" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
 1. On the **stairs** right next to the Interrogation Room.
 2. Beside the **Data** and **Memories** NPCs.
@@ -18,14 +20,14 @@ Five maps in Sandcano, ending with a rematch against Bloodis. The **Netherworld 
 Done when: all three are open.
 :::
 
-:::step{#013-episode-7-assembly kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
+:::step{#013-episode-7-assembly at="Same visit" kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
 ### Raise the shop rank again
 At the Strategy Assembly, pass **"Better Items at the Store!"** for this episode. Then check the shops for new gear.
 
 Done when: the bill has passed this episode.
 :::
 
-:::step{#013-episode-7-nine-tails kind=unlock priority=recommended est=3m collects="class-nine-tails"}
+:::step{#013-episode-7-nine-tails at="Last; may wait for a Secret Treasure" kind=unlock priority=recommended est=3m collects="class-nine-tails"}
 ### Unlock the Nine-Tails class
 **"Colla-tail-ral"** at the Quest Shop asks for one **Secret Treasure**: the accessory type that includes the Imperial Seal, Dark Rosary, Devil Ring and Feather Token.
 
@@ -36,7 +38,9 @@ Done when: the bill has passed this episode.
 Done when: Nine-Tails can be created at the Recruiter.
 :::
 
-::::step{#013-episode-7-map-7-1 kind=story priority=required est=12m learn="hb:17-nether-research" achievement="netherworld-in-my-pocket"}
+::area[7-1 Bloody Quicksand]{ends="you clear 7-1"}
+
+::::step{#013-episode-7-map-7-1 at="Whole map" kind=story priority=required est=12m learn="hb:17-nether-research" achievement="netherworld-in-my-pocket"}
 ### Clear 7-1 Bloody Quicksand and summon your Netherworld
 This map's **Netherworld Effect** cuts your accuracy by 20% all the time. Summoning your own Netherworld replaces it: with your own Effect if you've set one, or with none at all. Either way the penalty goes.
 
@@ -55,7 +59,9 @@ This map's **Netherworld Effect** cuts your accuracy by 20% all the time. Summon
 Done when: 7-1 is cleared and you've summoned your Netherworld ("Netherworld in My Pocket"). Its One Time Bonus is a **Dark Orb** (Legendary).
 ::::
 
-:::step{#013-episode-7-map-7-2 kind=story priority=required est=10m}
+::area[7-2 Flaming Balance Beam]{ends="you clear 7-2"}
+
+:::step{#013-episode-7-map-7-2 at="Whole map" kind=story priority=required est=10m}
 ### Clear 7-2 Flaming Balance Beam
 5 Matangos, 3 Mischiefs and 4 Orc Captains, all Lv 30, along a narrow bridge.
 
@@ -66,7 +72,9 @@ Done when: 7-1 is cleared and you've summoned your Netherworld ("Netherworld in 
 Done when: 7-2 is cleared. Its One Time Bonus is a **Bewitched Axe**.
 :::
 
-::::step{#013-episode-7-map-7-3 kind=story priority=required est=15m learn="hb:03-geo-panels"}
+::area[7-3 Furious Heatwave]{ends="you clear 7-3"}
+
+::::step{#013-episode-7-map-7-3 at="Whole map" kind=story priority=required est=15m learn="hb:03-geo-panels"}
 ### Clear 7-3 Furious Heatwave
 :::threats
 - An Acolyte (Lv 33) heals and buffs the enemy; a Rogue (Lv 33) steals; 2 Snipers (Lv 32) and 5 Warriors (Lv 31).
@@ -85,7 +93,9 @@ Done when: 7-2 is cleared. Its One Time Bonus is a **Bewitched Axe**.
 Done when: 7-3 is cleared. Its One Time Bonus is a **Target Lock** scroll.
 ::::
 
-::::step{#013-episode-7-map-7-4 kind=story priority=required est=15m}
+::area[7-4 Burning Quicksand]{ends="you clear 7-4"}
+
+::::step{#013-episode-7-map-7-4 at="Whole map" kind=story priority=required est=15m}
 ### Clear 7-4 Burning Quicksand
 :::threats
 - A **giant Dirty Bear** (Lv 34), giant for as long as it lives, with much higher stats and HP.
@@ -104,7 +114,9 @@ Done when: 7-3 is cleared. Its One Time Bonus is a **Target Lock** scroll.
 Done when: 7-4 is cleared. Its One Time Bonus is a **Spirit Muscle** (Legendary).
 ::::
 
-::::step{#013-episode-7-boss kind=boss priority=required est=15m achievement="practice-makes"}
+::area[7-5 Dying Flames]{ends="you clear 7-5"}
+
+::::step{#013-episode-7-boss at="Whole map" kind=boss priority=required est=15m achievement="practice-makes"}
 ### Clear 7-5 Dying Flames
 **Prep:** team around Lv 33–35, ranged attackers and a healer. Save in your main slot first.
 
@@ -122,7 +134,9 @@ Done when: 7-4 is cleared. Its One Time Bonus is a **Spirit Muscle** (Legendary)
 Done when: 7-5 is cleared and Episode 7 ends ("Practice Makes...?"). Its One Time Bonus is a **Devil Ring** (Legendary).
 ::::
 
-::::step{#013-episode-7-drumdawn kind=recruit priority=recommended est=15m collects="overlord-dragon-overlord-drumdawn"}
+::area[6-6 The Dragon Overlord]{ends="you clear 6-6"}
+
+::::step{#013-episode-7-drumdawn at="Accept the quest, then the whole map" kind=recruit priority=recommended est=15m collects="overlord-dragon-overlord-drumdawn"}
 ### Clear The Dragon Overlord (6-6)
 At the Quest Shop, accept **"The Dragon Overlord"** (it follows "Mushroom Challenge!"), then pick the map in Dragon Fang. It's one-time only and stays until you clear it.
 

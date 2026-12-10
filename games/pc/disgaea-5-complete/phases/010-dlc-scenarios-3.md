@@ -13,7 +13,9 @@ Both put bosses on **Super Enemy Boost ×6** panels ([Geo Panels](hb:03-geo-pane
 
 Pick each at the **Dimension Guide**. Save in your main slot before each scenario.
 
-::::step{#010-dlc-scenarios-3-prinny-coach kind=recruit priority=recommended est=40m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-valvatorez,dlc-fenrich,dlc-artina"}
+::area[The Prinny Coach]{ends="you clear its third map"}
+
+::::step{#010-dlc-scenarios-3-prinny-coach at="All three maps" kind=recruit priority=recommended est=40m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-valvatorez,dlc-fenrich,dlc-artina"}
 ### Clear The Prinny Coach
 Three maps against Valvatorez, Fenrich and, from map 2, Artina. Bring your strongest attackers, a healer and a Brawler (or anyone with fist skills).
 
@@ -32,7 +34,9 @@ Three maps against Valvatorez, Fenrich and, from map 2, Artina. Bring your stron
 Done when: the third map is cleared and Valvatorez, Fenrich and Artina join.
 ::::
 
-::::step{#010-dlc-scenarios-3-girl-theater kind=recruit priority=recommended est=40m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-fuka,dlc-desco,dlc-emizel"}
+::area[I, Girl Theater]{ends="you clear its third map"}
+
+::::step{#010-dlc-scenarios-3-girl-theater at="All three maps" kind=recruit priority=recommended est=40m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-fuka,dlc-desco,dlc-emizel"}
 ### Clear I, Girl Theater
 Three maps against Fuka, Desco and Emizel. Bring tough front-liners: two of them can kill weaker units outright.
 
@@ -51,7 +55,9 @@ Three maps against Fuka, Desco and Emizel. Bring tough front-liners: two of them
 Done when: the third map is cleared and Fuka, Desco and Emizel join.
 ::::
 
-::::step{#010-dlc-scenarios-3-equip kind=prep priority=recommended est=5m}
+::area[Base after the scenarios]{ends="you start Episode 6"}
+
+::::step{#010-dlc-scenarios-3-equip at="Back at the base" kind=prep priority=recommended est=5m}
 ### Equip the new recruits
 1. Each guest arrives with their own customized weapon. Keep it on.
 2. Give them armor and accessories from the shops.

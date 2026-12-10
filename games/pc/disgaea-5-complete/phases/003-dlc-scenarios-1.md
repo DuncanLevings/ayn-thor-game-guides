@@ -11,7 +11,9 @@ Scenario enemies scale to your story progress: after each episode, every scenari
 
 You claimed all eight scenarios at the Special Content Shop in Episode 1. Pick one at the **Dimension Guide**. Save in your main slot before each scenario.
 
-::::step{#003-dlc-scenarios-1-legend-begins kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters" collects="dlc-laharl,dlc-etna,dlc-flonne,dlc-sicily"}
+::area[The Legend Begins]{ends="you clear its third map"}
+
+::::step{#003-dlc-scenarios-1-legend-begins at="All three maps" kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters" collects="dlc-laharl,dlc-etna,dlc-flonne,dlc-sicily"}
 ### Clear The Legend Begins
 Three maps against Laharl's crew. Bring strong **physical** attackers (swords, spears, axes) for map 3.
 
@@ -31,7 +33,9 @@ Three maps against Laharl's crew. Bring strong **physical** attackers (swords, s
 Done when: the third map is cleared and Laharl, Etna, Flonne and Sicily join.
 ::::
 
-::::step{#003-dlc-scenarios-1-field-trip kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters" collects="dlc-mao,dlc-raspberyl,dlc-salvatore"}
+::area[The Field Trip]{ends="you clear its third map"}
+
+::::step{#003-dlc-scenarios-1-field-trip at="All three maps" kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters" collects="dlc-mao,dlc-raspberyl,dlc-salvatore"}
 ### Clear The Field Trip
 Three maps against Mao's academy.
 
@@ -50,7 +54,9 @@ Three maps against Mao's academy.
 Done when: the third map is cleared and Mao, Raspberyl and Salvatore join.
 ::::
 
-::::step{#003-dlc-scenarios-1-time-traveling kind=recruit priority=recommended est=20m learn="hb:20-dlc-characters" collects="dlc-zetta,dlc-pram,dlc-petta"}
+::area[Time Traveling]{ends="you clear its third map"}
+
+::::step{#003-dlc-scenarios-1-time-traveling at="All three maps" kind=recruit priority=recommended est=20m learn="hb:20-dlc-characters" collects="dlc-zetta,dlc-pram,dlc-petta"}
 ### Clear Time Traveling
 Three maps against Zetta's family. Every Petta counts as a boss.
 
@@ -71,7 +77,9 @@ Three maps against Zetta's family. Every Petta counts as a boss.
 Done when: the third map is cleared and Zetta, Pram and Petta join.
 ::::
 
-::::step{#003-dlc-scenarios-1-crazy-overlord kind=recruit priority=recommended est=20m learn="hb:20-dlc-characters" collects="dlc-priere"}
+::area[The Crazy Overlord]{ends="you clear its third map"}
+
+::::step{#003-dlc-scenarios-1-crazy-overlord at="All three maps" kind=recruit priority=recommended est=20m learn="hb:20-dlc-characters" collects="dlc-priere"}
 ### Clear The Crazy Overlord
 Two of the three maps are a one-on-one fight with Overlord Priere.
 
@@ -88,7 +96,9 @@ Two of the three maps are a one-on-one fight with Overlord Priere.
 Done when: the third map is cleared and Priere joins.
 ::::
 
-:::step{#003-dlc-scenarios-1-equip kind=prep priority=recommended est=10m}
+::area[Base after the scenarios]{ends="you start Episode 3"}
+
+:::step{#003-dlc-scenarios-1-equip at="Back at the base" kind=prep priority=recommended est=10m}
 ### Equip the new recruits
 1. Each new guest arrives with their own customized weapon. Keep it on; it's strong for this point in the story.
 2. Give them armor and accessories from the shops.

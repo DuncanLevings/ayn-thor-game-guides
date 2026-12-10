@@ -9,7 +9,9 @@ recommendedLevel: "20–40"
 
 An optional levelling block before Episode 5. It levels on the early EXP-panel maps at your story star setting, instead of the excluded Lv 99 trick. Episode 5's maps start around Lv 20 before stars.
 
-::::step{#008-growth-1-exp-panels kind=grind priority=optional est=40m learn="hb:03-geo-panels,hb:13-cheat-shop" grants="Levels for the whole team, so Episodes 5–6 can run at 5★" ifSkipped="Play Episodes 5 and 6 at 3★ instead of 5★"}
+::area[2-1 and 2-5 levelling]{ends="you stop levelling"}
+
+::::step{#008-growth-1-exp-panels at="Throughout the block" kind=grind priority=optional est=40m learn="hb:03-geo-panels,hb:13-cheat-shop" grants="Levels for the whole team, so Episodes 5–6 can run at 5★" ifSkipped="Play Episodes 5 and 6 at 3★ instead of 5★"}
 ### Level on 2-1 and 2-5 at 3–5★
 Keep Enemy Strength at your story setting (3–5★).
 
@@ -29,7 +31,7 @@ CD5E removes EXP and HL from breaking Geo Symbols. The EXP +50% panel effect isn
 Done when: your 10 main units are **Lv 30** or higher.
 ::::
 
-:::step{#008-growth-1-classes kind=unlock priority=recommended est=20m learn="hb:05-classes" collects="class-thief,class-archer,class-gunner,class-armor-knight,class-magic-knight"}
+:::step{#008-growth-1-classes at="Alongside the levelling" kind=unlock priority=recommended est=20m learn="hb:05-classes" collects="class-thief,class-archer,class-gunner,class-armor-knight,class-magic-knight"}
 ### Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight
 These five quests have been at the **Quest Shop** since Episode 1. Each asks for certain classes at a certain rank.
 
@@ -47,7 +49,9 @@ A class's ranks open through **class mastery**: a unit of that class gains it by
 Done when: all five classes can be created at the Recruiter.
 :::
 
-:::step{#008-growth-1-reincarnate kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="A first look at the reincarnation bill and screen, before it matters" ifSkipped="Nothing changes; you meet reincarnation in a later growth block instead"}
+::area[Base after levelling]{ends="you start Episode 5"}
+
+:::step{#008-growth-1-reincarnate at="After the levelling" kind=prep priority=optional est=15m learn="hb:09-reincarnation" grants="A first look at the reincarnation bill and screen, before it matters" ifSkipped="Nothing changes; you meet reincarnation in a later growth block instead"}
 ### Try reincarnation on a spare unit
 This is **only to learn how reincarnation works**. At Lv 30 a unit has banked few levels, and a spare unit doesn't fight anyway, so the stat gain is minor. The main team reincarnates later, once levelling back up is fast.
 

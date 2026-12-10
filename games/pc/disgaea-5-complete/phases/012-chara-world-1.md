@@ -11,7 +11,9 @@ Short **Demon**-difficulty runs for the units you'll keep fielding. At this poin
 
 Runs get expensive fast. Each unit's entry cost starts at 100 Mana and goes up ten times per run (1,000, then 10,000), so one or two runs per unit is the sweet spot for now. [Reincarnating](hb:09-reincarnation) a unit later resets its cost to 100.
 
-::::step{#012-chara-world-1-runs kind=grind priority=optional est=60m learn="hb:16-chara-world,hb:07-evilities" grants="An extra Evility or Evility slot, and small permanent stats, for each core unit" ifSkipped="Your units have fewer Evilities for Episodes 7–8; the later Chara World rounds cover the bonus room instead"}
+::area[Chara World runs]{ends="you stop running Chara World"}
+
+::::step{#012-chara-world-1-runs at="One unit at a time" kind=grind priority=optional est=60m learn="hb:16-chara-world,hb:07-evilities" grants="An extra Evility or Evility slot, and small permanent stats, for each core unit" ifSkipped="Your units have fewer Evilities for Episodes 7–8; the later Chara World rounds cover the bonus room instead"}
 ### Do one Demon run for each core unit
 For each of your 10 main units, in the order you field them most:
 

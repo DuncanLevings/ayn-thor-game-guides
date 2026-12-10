@@ -9,7 +9,9 @@ recommendedLevel: "100–120"
 
 The last stop before the Final Episode. Nothing here locks once the story ends, but it's the easiest point to tidy up: every story map is open, and the final maps are a big step up.
 
-:::step{#026-final-prep-sweep kind=info priority=required est=15m learn="hb:05-classes#unlocking-classes"}
+::area[At the base]{ends="you leave for the map replays"}
+
+:::step{#026-final-prep-sweep at="First" kind=info priority=required est=15m learn="hb:05-classes#unlocking-classes"}
 ### Sweep your saved-for-later tasks
 1. In the app, open **Progress → Saved for later**. Work through each task that's ready now: class quests, the Twin Dragon orb, the Horseman spear, Pleinair's bills, recruit bills.
 2. At the **Quest Shop**, check the four Overlord recruit quests are complete: **Throwing Overlord!** (Logan), **Mushroom Challenge!** (Erynder Z), **The Dragon Overlord** (Drumdawn) and **Prideful King** (Brave). Any still open stays listed; clear it now.
@@ -19,7 +21,7 @@ The last stop before the Final Episode. Nothing here locks once the story ends, 
 Done when: every saved-for-later task is either done or genuinely not possible yet, and My Own Color shows as completed.
 :::
 
-:::step{#026-final-prep-counters kind=achievement priority=required est=10m learn="hb:02-battle#bonus-gauge-and-mvp,hb:04-revenge-overloads" achievement="we-have-a-winner,take-a-chill-pill,demon-quest,netherworld-night-live"}
+:::step{#026-final-prep-counters at="Same visit" kind=achievement priority=required est=10m learn="hb:02-battle#bonus-gauge-and-mvp,hb:04-revenge-overloads" achievement="we-have-a-winner,take-a-chill-pill,demon-quest,netherworld-night-live"}
 ### Check four counter achievements
 Most of these unlock on their own during the story. Check which are still missing:
 
@@ -33,7 +35,9 @@ For any still locked: check the base for **!** characters after every battle fro
 Done when: all four achievements are unlocked, or the missing ones are saved for later.
 :::
 
-::::step{#026-final-prep-combo kind=achievement priority=required est=15m learn="hb:02-battle#combos-and-team-attacks" achievement="would-you-like-the-combo"}
+::area[Story map replays]{ends="you stop replaying"}
+
+::::step{#026-final-prep-combo at="First replay, on an early map" kind=achievement priority=required est=15m learn="hb:02-battle#combos-and-team-attacks" achievement="would-you-like-the-combo"}
 ### Land a 20-hit combo
 The achievement text says "20 combos", but it needs **one combo of 20 hits**.
 
@@ -45,7 +49,7 @@ The achievement text says "20 combos", but it needs **one combo of 20 hits**.
 Done when: "Would You Like the Combo?" unlocks.
 ::::
 
-:::step{#026-final-prep-bonuses kind=achievement priority=required est=40m learn="hb:02-battle#bonus-gauge-and-mvp" achievement="bonus-master" verify="No source says how the Bonus List's top slot looks once a map's bonus is claimed, so the in-battle check in step 2 is unconfirmed. To be confirmed while playing"}
+:::step{#026-final-prep-bonuses at="Map by map, early episodes first" kind=achievement priority=required est=40m learn="hb:02-battle#bonus-gauge-and-mvp" achievement="bonus-master" verify="No source says how the Bonus List's top slot looks once a map's bonus is claimed, so the in-battle check in step 2 is unconfirmed. To be confirmed while playing"}
 ### Claim One Time Bonuses until you have 50
 Each story map's **One Time Bonus** waits until you clear that map with the Bonus Gauge at its top level (9); a missed one stays on offer for every replay until you claim it. Nearly every story map has one (about 80, plus the Martial Training trials), so 50 is well within reach. Earlier steps told you to leave some for this cleanup.
 
@@ -57,7 +61,9 @@ Each story map's **One Time Bonus** waits until you clear that map with the Bonu
 Done when: "Bonus Master" unlocks (50 One Time Bonuses).
 :::
 
-:::step{#026-final-prep-level kind=grind priority=optional est=60m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#enemy-strength" grants="About 20 levels for the team, ready for the final boss at the story setting" ifSkipped="Play the Final Episode at 5★"}
+::area[Martial Training First Trial]{ends="you stop levelling"}
+
+:::step{#026-final-prep-level at="Until Lv 120" kind=grind priority=optional est=60m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#enemy-strength" grants="About 20 levels for the team, ready for the final boss at the story setting" ifSkipped="Play the Final Episode at 5★"}
 ### Optional: Level in the First Trial to Lv 120
 The final boss is about **Lv 120** before stars.
 
@@ -68,7 +74,9 @@ The final boss is about **Lv 120** before stars.
 Done when: your 10 main units are **Lv 120** or higher.
 :::
 
-:::step{#026-final-prep-gear kind=prep priority=required est=10m learn="hb:18-equipment"}
+::area[Back at the base]{ends="the Final Episode starts"}
+
+:::step{#026-final-prep-gear at="Last, before the Final Episode" kind=prep priority=required est=10m learn="hb:18-equipment"}
 ### Gear check and a separate save
 1. Compare every main unit's equipment with the best in the shops and your storage. Fill empty slots.
 2. Heal everyone at the **Hospital**.

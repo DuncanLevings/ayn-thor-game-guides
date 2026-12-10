@@ -9,7 +9,9 @@ recommendedLevel: "1–5"
 
 Five short tutorial maps. Grab the free guest units and the base chests, build a small starter team, and collect the first ending on the way.
 
-:::step{#001-episode-1-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+::area[At the base]{ends="you start 1-1"}
+
+:::step{#001-episode-1-base-chests at="On arrival" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
 Every episode puts three chests around the base, holding HL or an item suited to your progress.
 
@@ -20,7 +22,7 @@ Every episode puts three chests around the base, holding HL or an item suited to
 Done when: all three are open.
 :::
 
-:::step{#001-episode-1-dlc-units kind=recruit priority=recommended est=5m learn="hb:20-dlc-characters" collects="dlc-female-laharl,dlc-metallia,dlc-nisa"}
+:::step{#001-episode-1-dlc-units at="First visit, before 1-1" kind=recruit priority=recommended est=5m learn="hb:20-dlc-characters" collects="dlc-female-laharl,dlc-metallia,dlc-nisa"}
 ### Claim the guest units, HL and scenarios at the Special Content Shop
 Complete includes all DLC. Everything in this shop is free: each entry is simply marked Received or Not Received.
 
@@ -34,7 +36,7 @@ Complete includes all DLC. Everything in this shop is free: each entry is simply
 Done when: everything except Pleinair shows as Received.
 :::
 
-:::step{#001-episode-1-dlc-classes kind=unlock priority=recommended est=2m learn="hb:20-dlc-characters" collects="class-kunoichi,class-sorcerer,class-celestial-hostess"}
+:::step{#001-episode-1-dlc-classes at="Same shop visit" kind=unlock priority=recommended est=2m learn="hb:20-dlc-characters" collects="class-kunoichi,class-sorcerer,class-celestial-hostess"}
 ### Claim the three DLC classes
 1. In the same **Special Content Shop** list, claim **Kunoichi**, **Sorcerer** and **Celestial Hostess**. The game confirms each one "can now be recruited".
 2. They then appear at the **Recruiter** (which opens after 1-1). You don't need to create any of them yet.
@@ -42,7 +44,7 @@ Done when: everything except Pleinair shows as Received.
 Done when: all three show as Received.
 :::
 
-::::step{#001-episode-1-cd5e-shop kind=recruit priority=required est=10m when="mod:classic-enhanced" collects="cd5e-tyrant-valvatorez,cd5e-pure-flonne,cd5e-awakened-killia,cd5e-usalia-variant,cd5e-rozalin,cd5e-pricurry"}
+::::step{#001-episode-1-cd5e-shop at="Same shop visit, before any battle" kind=recruit priority=required est=10m when="mod:classic-enhanced" collects="cd5e-tyrant-valvatorez,cd5e-pure-flonne,cd5e-awakened-killia,cd5e-usalia-variant,cd5e-rozalin,cd5e-pricurry"}
 ### Recruit the six CD5E shop characters
 1. CD5E puts **Pure Flonne**, **Tyrant Valvatorez**, **Awakened Killia**, **Awakened Usalia**, the alternate **Rozalin** (listed as "Rozalin?") and **Pricurry** into the Special Content Shop, in place of six of the Prinnys. They're free like everything else there; claim all six.
 2. Right away, open each one's **Equip** screen and **remove the monster weapon** they arrive with. Leaving it on can softlock the game.
@@ -52,7 +54,9 @@ Done when: all three show as Received.
 Done when: all six are recruited and none holds a monster weapon.
 ::::
 
-:::step{#001-episode-1-map-1-1 kind=story priority=required est=5m learn="hb:01-basics,hb:02-battle"}
+::area[1-1 Dried Up Wasteland]{ends="you clear 1-1"}
+
+:::step{#001-episode-1-map-1-1 at="Whole map" kind=story priority=required est=5m learn="hb:01-basics,hb:02-battle"}
 ### Clear 1-1 Dried Up Wasteland
 A tutorial against 2 Fighters and 2 Fury Fatalists (Lv 1). Killia starts at Lv 3.
 
@@ -62,7 +66,9 @@ A tutorial against 2 Fighters and 2 Fury Fatalists (Lv 1). Killia starts at Lv 3
 Done when: 1-1 is cleared and the Recruiter has opened. Its [One Time Bonus](hb:02-battle) (clear with the Bonus Gauge at 9) is a **Super Jump** scroll; it waits on the map until you claim it, so it's fine to come back later.
 :::
 
-:::step{#001-episode-1-starter-team kind=prep priority=required est=10m collects="class-warrior,class-valkyrie,class-martial-artist,class-fight-mistress,class-magician,class-witch,class-cleric,class-clergy,class-maid,class-prinny"}
+::area[Base after 1-1]{ends="you start 1-2"}
+
+:::step{#001-episode-1-starter-team at="Once the Recruiter opens" kind=prep priority=required est=10m collects="class-warrior,class-valkyrie,class-martial-artist,class-fight-mistress,class-magician,class-witch,class-cleric,class-clergy,class-maid,class-prinny"}
 ### Create a healer and a mage at the Recruiter
 The game requires at least one new unit here, and your first one is free.
 
@@ -74,19 +80,23 @@ The game requires at least one new unit here, and your first one is free.
 Done when: both are in the roster with weapons equipped.
 :::
 
-:::step{#001-episode-1-map-1-2 kind=story priority=required est=5m}
+::area[1-2 Shriveled Vein]{ends="you clear 1-2"}
+
+:::step{#001-episode-1-map-1-2 at="Whole map" kind=story priority=required est=5m}
 ### Clear 1-2 Shriveled Vein
 Logan (Lv 2) with 2 Fighters and 2 Fury Fatalists, who have bows and guns. The tutorial teaches Lift and Throw.
 
 1. Put **Seraphina** on the barrel just ahead of the Base Panel to shoot the Fighter on the ledge.
 2. Send the rest right to beat the second Fighter, then up to the Fury Fatalists.
-3. Finish with Logan.
-4. Break the **treasure chest** on this map (attack it). The quest **"Love Treasures"** later asks for a treasure chest, and this is the nearest one; replays of 1-2 have it again.
+3. Break the **treasure chest** on this map (attack it) while Logan still stands. The quest **"Love Treasures"** later asks for a treasure chest, and this is the nearest one; replays of 1-2 have it again.
+4. Finish with Logan.
 
 Done when: 1-2 is cleared and the Quest Shop has opened. Its One Time Bonus is a **Brawny Muscle** (Legendary).
 :::
 
-:::step{#001-episode-1-quests kind=unlock priority=recommended est=3m}
+::area[Base after 1-2]{ends="you start 1-3"}
+
+:::step{#001-episode-1-quests at="Once the Quest Shop opens" kind=unlock priority=recommended est=3m}
 ### Take the first class quests at the Quest Shop
 Quests are the only way to unlock new classes.
 
@@ -97,7 +107,9 @@ Quests are the only way to unlock new classes.
 Done when: the class quests on offer are accepted.
 :::
 
-:::step{#001-episode-1-maps-1-3-1-4 kind=story priority=required est=10m}
+::area[1-3 and 1-4]{ends="you clear 1-4"}
+
+:::step{#001-episode-1-maps-1-3-1-4 at="Both maps, in order" kind=story priority=required est=10m}
 ### Clear 1-3 and 1-4
 - **1-3 Arid Blood Zone**: 2 Imps, 4 Petite Orcs, 1 Healer (Lv 2). Beat the Orc and Imp near your Base Panel first, then clear the top left. The Imps know **Fire**; the Healer can only hit with her staff.
 - **1-4 Immovable Atrium**: 5 Petite Orcs, 2 Imps, 1 Lady Fighter with a bow (Lv 2–3). Enemies hit a little harder now; keep the healer behind the front line.
@@ -105,7 +117,9 @@ Done when: the class quests on offer are accepted.
 Done when: both maps are cleared. One Time Bonuses: **Dress Gloves** on 1-3 and a **Wood Cutter's Axe** on 1-4 (both Legendary).
 :::
 
-::::step{#001-episode-1-ending-1 kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-humiliating-loss" achievement="a-minor-set-back"}
+::area[1-5 Sterile Atrium]{ends="you clear 1-5"}
+
+::::step{#001-episode-1-ending-1 at="First attempt: lose on purpose" kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-humiliating-loss" achievement="a-minor-set-back"}
 ### Get Ending 1 by losing at 1-5
 Losing this map plays an ending and earns "A Minor Set Back". Afterwards the game sends you back to retry the map, so nothing is lost.
 
@@ -119,7 +133,7 @@ Losing this map plays an ending and earns "A Minor Set Back". Afterwards the gam
 Done when: the ending credits finish and you're back before 1-5.
 ::::
 
-::::step{#001-episode-1-map-1-5 kind=story priority=required est=10m achievement="the-first-alliance" collects="char-killia,char-seraphina,char-red-magnus"}
+::::step{#001-episode-1-map-1-5 at="Second attempt, after the ending" kind=story priority=required est=10m achievement="the-first-alliance" collects="char-killia,char-seraphina,char-red-magnus"}
 ### Clear 1-5 Sterile Atrium
 5 Petite Orcs, 2 Imps and 1 Fighter (Lv 4), plus :spoiler[Red Magnus] (Lv 5, neutral) in Revenge Mode with his Overload active. He attacks anyone who comes close, enemies included. The map is won when the regular enemies are gone; he doesn't need to die.
 
@@ -130,7 +144,9 @@ Done when: the ending credits finish and you're back before 1-5.
 Done when: Episode 1 is cleared ("The First Alliance") and :spoiler[Red Magnus joins]. Give him an axe and a pair of **Glasses** to offset the axe's accuracy loss. Its One Time Bonus is an **Imperial Seal** (Legendary), worth having: chain weak units' attacks into big combos to fill the gauge.
 ::::
 
-:::step{#001-episode-1-overload kind=achievement priority=required est=2m when="!mod:classic-enhanced" achievement="switching-to-overload" learn="hb:04-revenge-overloads"}
+::area[Base after 1-5]{ends="you start Episode 2"}
+
+:::step{#001-episode-1-overload at="First battle where a story character enters Revenge Mode" kind=achievement priority=required est=2m when="!mod:classic-enhanced" achievement="switching-to-overload" learn="hb:04-revenge-overloads"}
 ### Use an Overload once
 1. The first time **Killia** (or any story character) enters **Revenge Mode** in battle, open his **Special** list.
 2. Use his **Overload**. It's usable once per battle, only in Revenge Mode.
@@ -140,7 +156,7 @@ If it doesn't happen in Episode 1, do it in the first battle where it does; this
 Done when: "Switching to Overload!" unlocks.
 :::
 
-:::step{#001-episode-1-jumps kind=achievement priority=optional est=10m achievement="plip-plip" grants="The Plip! Plip! achievement"}
+:::step{#001-episode-1-jumps at="Any time at the base, in short bursts" kind=achievement priority=optional est=10m achievement="plip-plip" grants="The Plip! Plip! achievement"}
 ### Optional: Jump 1,000 times at the base
 1. At the base, press **B** (jump) 1,000 times. Jumping in place counts.
 2. Do it in short bursts between battles; there's no deadline.

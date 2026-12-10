@@ -61,6 +61,37 @@ Players on older Snapdragon 8 Gen 2 handhelds could only start the game with the
 Done when: the game reaches the title screen.
 :::
 
+:::step{#000-setup-options kind=prep priority=required est=5m}
+### Set Japanese voices and the display
+1. On the title screen, open **Options**.
+2. Scroll to **Voice Language** (just below Auto-Scroll Speed, above BGM Volume) and set it to **Japanese**. Text stays English.
+3. **Autosave** (further down the list) can stay on: it saves when you return to the base, which fits the save rules.
+4. Leave the display in the borderless window from the launch arguments. Don't switch between windowed and fullscreen in-game; switching can freeze the game under Wine.
+
+Done when: a character speaks in Japanese with English text on screen.
+:::
+
+:::step{#000-setup-save-rules kind=info priority=required est=5m learn="hb:21-saves-and-retries"}
+### Learn the save and retry rules
+Read [Saves, retries and quitting](hb:21-saves-and-retries) once. In short:
+
+1. Save at the base in **one main slot**; a step names any second slot.
+2. Give Up or reload **only after a battle is lost**, never to reroll luck.
+3. Quit from the game's menu and let GameNative finish syncing before leaving it.
+
+Done when: you've read the topic.
+:::
+
+:::step{#000-setup-cloud kind=prep priority=recommended est=2m grants="A copy of your saves if the device loses data"}
+### Keep Steam Cloud on
+Steam Cloud is your data-safety backup, nothing more. It's never used to undo an outcome.
+
+1. In GameNative, make sure cloud saves are enabled for Disgaea 5 Complete (on by default).
+2. After your first save, quit cleanly and check that GameNative reports the sync.
+
+Done when: the first save has synced.
+:::
+
 :::step{#000-setup-overlord kind=prep priority=required est=20m when="mod:overlord-v3" verify="The install steps are confirmed from GameNative's source, but no one has reported the mod's DLL hook running under GameNative on any handheld. To be confirmed while playing"}
 ### Install Overlord Edition V3
 The mod loads through its own `dinput8.dll`, and Wine ignores that file unless told to use it.
@@ -91,35 +122,4 @@ CD5E only works on a new save, and this guide keys progress per game, so clear t
 To remove the mod later: delete the two files and verify the game files in Steam.
 
 Done when: the new game starts with the mod's files in place.
-:::
-
-:::step{#000-setup-options kind=prep priority=required est=5m}
-### Set Japanese voices and the display
-1. On the title screen, open **Options**.
-2. Scroll to **Voice Language** (just below Auto-Scroll Speed, above BGM Volume) and set it to **Japanese**. Text stays English.
-3. **Autosave** (further down the list) can stay on: it saves when you return to the base, which fits the save rules.
-4. Leave the display in the borderless window from the launch arguments. Don't switch between windowed and fullscreen in-game; switching can freeze the game under Wine.
-
-Done when: a character speaks in Japanese with English text on screen.
-:::
-
-:::step{#000-setup-save-rules kind=info priority=required est=5m learn="hb:21-saves-and-retries"}
-### Learn the save and retry rules
-Read [Saves, retries and quitting](hb:21-saves-and-retries) once. In short:
-
-1. Save at the base in **one main slot**; a step names any second slot.
-2. Give Up or reload **only after a battle is lost**, never to reroll luck.
-3. Quit from the game's menu and let GameNative finish syncing before leaving it.
-
-Done when: you've read the topic.
-:::
-
-:::step{#000-setup-cloud kind=prep priority=recommended est=2m grants="A copy of your saves if the device loses data"}
-### Keep Steam Cloud on
-Steam Cloud is your data-safety backup, nothing more. It's never used to undo an outcome.
-
-1. In GameNative, make sure cloud saves are enabled for Disgaea 5 Complete (on by default).
-2. After your first save, quit cleanly and check that GameNative reports the sync.
-
-Done when: the first save has synced.
 :::

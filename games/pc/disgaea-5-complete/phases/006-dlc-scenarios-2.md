@@ -11,7 +11,9 @@ Two more scenarios while their enemies are still low level. They now scale to Ep
 
 Pick each at the **Dimension Guide**. Save in your main slot before each scenario.
 
-::::step{#006-dlc-scenarios-2-lovers-quarrel kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-almaz,dlc-sapphire"}
+::area[Lover's Quarrel]{ends="you clear its third map"}
+
+::::step{#006-dlc-scenarios-2-lovers-quarrel at="All three maps" kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-almaz,dlc-sapphire"}
 ### Clear Lover's Quarrel
 Three maps against Almaz and Sapphire. Bring strong spells and a healer.
 
@@ -31,7 +33,9 @@ Three maps against Almaz and Sapphire. Bring strong spells and a healer.
 Done when: the third map is cleared and Almaz and Sapphire join.
 ::::
 
-::::step{#006-dlc-scenarios-2-c-tournament kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-adell,dlc-rozalin,dlc-axel"}
+::area[C. Tournament]{ends="you clear its third map"}
+
+::::step{#006-dlc-scenarios-2-c-tournament at="All three maps" kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-adell,dlc-rozalin,dlc-axel"}
 ### Clear C. Tournament
 Three maps with Adell watching as a neutral each time.
 
@@ -50,7 +54,9 @@ Three maps with Adell watching as a neutral each time.
 Done when: the third map is cleared and Adell, Rozalin and Axel join.
 ::::
 
-:::step{#006-dlc-scenarios-2-equip kind=prep priority=recommended est=5m}
+::area[Base after the scenarios]{ends="you start Episode 4"}
+
+:::step{#006-dlc-scenarios-2-equip at="Back at the base" kind=prep priority=recommended est=5m}
 ### Equip the new recruits
 1. Each guest arrives with their own customized weapon. Keep it on; it's strong for this point in the story.
 2. Give them armor and accessories from the shops.

@@ -9,7 +9,9 @@ recommendedLevel: "12–18"
 
 The Item World is the game's main power source; this is the first short loop. The story's last Episode 3 map, 3-5, opens once the Gate Key is levelled.
 
-::::step{#005-item-world-intro-gate-key kind=unlock priority=required est=20m learn="hb:10-item-world" verify="What Give Up keeps after several cleared floors isn't sourced, so the step avoids it. To be confirmed while playing"}
+::area[Gate Key Item World]{ends="the Gate Key reaches level 10"}
+
+::::step{#005-item-world-intro-gate-key at="Floors 1–10" kind=unlock priority=required est=20m learn="hb:10-item-world" verify="What Give Up keeps after several cleared floors isn't sourced, so the step avoids it. To be confirmed while playing"}
 ### Level the Gate Key
 1. After clearing 3-4, talk to the **Dimension Guide** Prinny. A scene follows and the **Item Worlder** opens for business.
 2. Save in your main slot.
@@ -24,7 +26,9 @@ Item World enemies are much tougher under CD5E. Take your strongest units and dr
 Done when: the Gate Key is **level 10** and map **3-5 Fiendish Dance Floor** is open.
 ::::
 
-:::step{#005-item-world-intro-weapons kind=grind priority=recommended est=25m learn="hb:10-item-world" grants="Stronger weapons and the first Innocents" ifSkipped="3-5 and Episode 4 hit harder; nothing else changes" affects="005-item-world-intro-boss"}
+::area[Weapon Item Worlds]{ends="you stop running weapons"}
+
+:::step{#005-item-world-intro-weapons at="One weapon at a time, floors 1–10" kind=grind priority=recommended est=25m learn="hb:10-item-world" grants="Stronger weapons and the first Innocents" ifSkipped="3-5 and Episode 4 hit harder; nothing else changes" affects="005-item-world-intro-boss"}
 ### Take your main weapons to level 10
 Enemy Strength **3–5★**.
 
@@ -35,7 +39,7 @@ Enemy Strength **3–5★**.
 Done when: each main attacker's weapon has cleared floor 10.
 :::
 
-:::step{#005-item-world-intro-hunter kind=unlock priority=recommended est=5m learn="hb:11-innocents"}
+:::step{#005-item-world-intro-hunter at="Throughout the runs" kind=unlock priority=recommended est=5m learn="hb:11-innocents"}
 ### Subdue 10 Innocents (Hunter Team)
 Innocents stand around on Item World floors as neutrals.
 
@@ -46,7 +50,9 @@ Innocents stand around on Item World floors as neutrals.
 Done when: the Hunter Team squad is available and has a member.
 :::
 
-::::step{#005-item-world-intro-boss kind=boss priority=required est=15m achievement="some-kind-of-gale"}
+::area[3-5 Fiendish Dance Floor]{ends="you clear 3-5"}
+
+::::step{#005-item-world-intro-boss at="Whole map" kind=boss priority=required est=15m achievement="some-kind-of-gale"}
 ### Clear 3-5 Fiendish Dance Floor
 **Prep:** team around Lv 15–18, **Poison Vaccine** (the Skill Shop Evility) equipped on the frontline if you have the Mana. Save in your main slot first.
 

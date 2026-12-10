@@ -8,7 +8,9 @@ est: 90m
 
 A **Statistician** adds 1% EXP per level, up to **900** per unit: nine times more EXP from every kill. Every levelling phase after this one assumes it, so it comes first. Sources put the whole job at "a few hours" with a plan; this round covers the five attackers and the next round the supports. Read [Innocents](hb:11-innocents#breeding) first.
 
-::::step{#029-statisticians-1-squads kind=prep priority=recommended est=20m learn="hb:08-squads,hb:14-prisoners-extracts,hb:11-innocents#subduing-and-combining"}
+::area[At the base]{ends="the breeding loop starts"}
+
+::::step{#029-statisticians-1-squads at="First" kind=prep priority=recommended est=20m learn="hb:08-squads,hb:14-prisoners-extracts,hb:11-innocents#subduing-and-combining"}
 ### Set up the Hunter Team and Innocent Aid
 The trick: let newborn Statisticians grow on the farm **unsubdued**, then subdue them with a **Hunter Team** member, which multiplies their value several times.
 
@@ -24,7 +26,7 @@ Overlord's **Innocent Shop** can also train a **subdued** Innocent for HL. Price
 Done when: the Hunter Team has members (ideally at level 5) and Innocent Aid is at level 7 or below.
 ::::
 
-::::step{#029-statisticians-1-parents kind=grind priority=recommended est=20m learn="hb:11-innocents,hb:10-item-world#floors-and-exits" grants="A Statistician breeding pair on the farm" ifSkipped="Without a pair there's nothing to multiply; level without Statisticians and expect the next phases to take longer" affects="029-statisticians-1-multiply,031-levels-300-mt"}
+::::step{#029-statisticians-1-parents at="Before the loop" kind=grind priority=recommended est=20m learn="hb:11-innocents,hb:10-item-world#floors-and-exits" grants="A Statistician breeding pair on the farm" ifSkipped="Without a pair there's nothing to multiply; level without Statisticians and expect the next phases to take longer" affects="029-statisticians-1-multiply,031-levels-300-mt"}
 ### Put a Statistician breeding pair on the farm
 1. At the **Innocent Shop**, check the warehouse and the farm. If you kept the pair from [Innocent setup](step:017-innocent-setup-farm), you're done: skip to step 4.
 2. Otherwise look through your equipment and storage for any item listing **Statistician** (Legendary loot from the post-game maps and Item World rewards carry random ones). Move each to the warehouse.
@@ -38,7 +40,9 @@ Under CD5E, Statisticians spawn on **treasure** accessories, not weapons or armo
 Done when: two Statisticians sit on the farm with empty slots beside them.
 ::::
 
-::::step{#029-statisticians-1-multiply kind=grind priority=recommended est=45m learn="hb:11-innocents#breeding,hb:10-item-world" grants="900 Statistician on each attacker: nine times the EXP from every kill" ifSkipped="Levelling to 300 and beyond takes several times longer; the levelling phases still work" affects="031-levels-300-mt,034-levels-1000-mt"}
+::area[Farm and Item World loop]{ends="you stop the loop"}
+
+::::step{#029-statisticians-1-multiply at="Every return to the base" kind=grind priority=recommended est=45m learn="hb:11-innocents#breeding,hb:10-item-world" grants="900 Statistician on each attacker: nine times the EXP from every kill" ifSkipped="Levelling to 300 and beyond takes several times longer; the levelling phases still work" affects="031-levels-300-mt,034-levels-1000-mt"}
 ### Grow, subdue and combine Statisticians to 900
 1. **Grow**: play normal battles (the levelling in the next phases counts). Each time you're back at base, open the **Innocent Farm**: move every newborn Statistician out to the warehouse, keeping the two parents and the empty slots. Put a few unsubdued newborns back in to grow; take them out once they show the **yellow star** (fully grown).
 2. **Carrier**: at the Innocent Shop, move up to **eight** grown, unsubdued Statisticians onto a cheap, low-rank item (a **Mint Gum** works).

@@ -8,7 +8,9 @@ est: 75m
 
 Finish the color quest now, then clear the five story maps. **12-4 and 12-5 run back to back** on the first visit; make the final base save before 12-4.
 
-:::step{#020-episode-12-prep kind=prep priority=required est=3m learn="hb:13-cheat-shop#enemy-strength"}
+::area[At the base]{ends="you leave for 12-1"}
+
+:::step{#020-episode-12-prep at="First" kind=prep priority=required est=3m learn="hb:13-cheat-shop#enemy-strength"}
 ### Keep the story settings and prepare supplies
 1. At the **Cheat Shop**, keep **Enemy Strength at 7★**, or retain the lower setting you needed in Episode 11. Keep the trained team that won 11-5.
 2. At the **Hospital**, heal everyone. At the **Item Shop**, carry **5 Fairy Dust** for status recovery; check the item description before buying. Keep your best available HP and SP restoratives too.
@@ -20,7 +22,7 @@ Finish the color quest now, then clear the five story maps. **12-4 and 12-5 run 
 Done when: the team is healed, supplies are stocked and your story setting is restored.
 :::
 
-:::step{#020-episode-12-chests kind=collect priority=recommended est=3m missable="Open these base chests before Episode 12 ends"}
+:::step{#020-episode-12-chests at="Same visit" kind=collect priority=recommended est=3m missable="Open these base chests before Episode 12 ends"}
 ### Open the three Episode 12 base chests
 1. Jump onto the **bookshelf right of the Quest Shop** and open its chest.
 2. Open the chest **left of the Skill Shop**, toward the Item Shop.
@@ -29,7 +31,7 @@ Done when: the team is healed, supplies are stocked and your story setting is re
 Done when: all three Episode 12 base chests are open.
 :::
 
-::::step{#020-episode-12-my-own-color kind=collect priority=required est=8m learn="hb:12-dark-assembly#changing-colors" collects="quest-my-own-color" missable="Finish before clearing the main story; a PC report says the quest's completion-list entry can disappear in the post-game"}
+::::step{#020-episode-12-my-own-color at="Same visit" kind=collect priority=required est=8m learn="hb:12-dark-assembly#changing-colors" collects="quest-my-own-color" missable="Finish before clearing the main story; a PC report says the quest's completion-list entry can disappear in the post-game"}
 ### Complete My Own Color and check its record
 1. At the **Strategy Assembly**, use a unit with **100 Mana** to pass **I Wanna Use Alternative Colors!** Bribe opposing senators before voting. If it fails, choose **Give Up** and retry after another map; do not reload for a new vote.
 2. At the **Quest Shop**, accept **My Own Color**. If your active list is full, abandon a repeatable quest to make room. If My Own Color is already in the completed list, this step is finished.
@@ -44,7 +46,7 @@ Use the generic unit for these changes. Overlord V3 has a reported crash with **
 Done when: **My Own Color** is recorded as completed at the Quest Shop.
 ::::
 
-::::step{#020-episode-12-celestial-host kind=unlock priority=recommended est=8m learn="hb:05-classes#unlocking-classes,hb:05-classes#subclasses" collects="class-celestial-host"}
+::::step{#020-episode-12-celestial-host at="Same visit" kind=unlock priority=recommended est=8m learn="hb:05-classes#unlocking-classes,hb:05-classes#subclasses" collects="class-celestial-host"}
 ### Unlock Celestial Host
 1. At the **Quest Shop**, accept **Celestial Messenger**. It needs **Magic Knight Rank 2** and **Healer Rank 3**; these are class mastery ranks, not character levels.
 2. If the targets are already checked, turn the quest in. Otherwise, at the **Strategy Assembly → Set a Sub Class**, give one trained attacker **Magic Knight** and another trained unit **Healer**. Use them to defeat enemies during story clears or the [First Trial loop](step:015-growth-2-mt1) until the quest's two targets are checked.
@@ -67,7 +69,7 @@ CD5E retains innate Angel Song but lowers its adjacent-ally bonus to **10%**.
 Done when: **Celestial Messenger** is completed and Celestial Host appears at the Recruiter. Leave this step for later if the class ranks are still missing; the story does not require it.
 ::::
 
-:::step{#020-episode-12-jump kind=prep priority=recommended est=3m learn="hb:03-geo-panels#jump-panels"}
+:::step{#020-episode-12-jump at="Last, before 12-1" kind=prep priority=recommended est=3m learn="hb:03-geo-panels#jump-panels"}
 ### Give two attackers at least 24 Jump
 1. Check the **Jump** stat on your durable lead attacker and your spellcaster. Aim for **24 or more on each** before entering 12-1.
 2. If needed, buy **Cross-Trainers** at the **Equipment Shop → Shoes**. Their base list price is **3,000 HL** and they add **4 Jump** and **1 Move**; a unit with 20 Jump needs one pair. Use existing better shoes if you have them.
@@ -76,7 +78,9 @@ Done when: **Celestial Messenger** is completed and Celestial Host appears at th
 Done when: the two units have **Jump 24+** for the yellow-panel ledge route.
 :::
 
-:::step{#020-episode-12-map-12-1 kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle,hb:03-geo-panels#jump-panels"}
+::area[12-1 Burnt Out Spirit]{ends="you clear 12-1"}
+
+:::step{#020-episode-12-map-12-1 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle,hb:03-geo-panels#jump-panels"}
 ### Clear 12-1 Burnt Out Spirit
 At **0★**: **2 Hydras**, **5 Spandules** and **4 Orc Masters**, all **Lv 60**. **Bombing Run** damages units at turn boundaries.
 
@@ -89,7 +93,9 @@ At **0★**: **2 Hydras**, **5 Spandules** and **4 Orc Masters**, all **Lv 60**.
 Done when: 12-1 is cleared. Its One Time Bonus is **legendary Opera Glasses**, awarded at Bonus Gauge 9; otherwise leave it for bonus cleanup.
 :::
 
-:::step{#020-episode-12-map-12-2 kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::area[12-2 Ghost Guardrail]{ends="you clear 12-2"}
+
+:::step{#020-episode-12-map-12-2 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear 12-2 Ghost Guardrail
 At **0★**: a **Hitman (Lv 62)**, **3 Zmeus**, **4 Orc Masters** and **3 Spandules (Lv 61)**, plus **6 Lost Army Boxes**. Bombing Run is active again.
 
@@ -101,7 +107,9 @@ At **0★**: a **Hitman (Lv 62)**, **3 Zmeus**, **4 Orc Masters** and **3 Spandu
 Done when: 12-2 is cleared. Its One Time Bonus is a **legendary Ace Muscle**.
 :::
 
-:::step{#020-episode-12-map-12-3 kind=story priority=required est=12m}
+::area[12-3 Scar of the Warriors]{ends="you clear 12-3"}
+
+:::step{#020-episode-12-map-12-3 at="Whole map" kind=story priority=required est=12m}
 ### Clear 12-3 Scar of the Warriors
 At **0★**: **2 Rune Knights**, **2 Shooters** and **2 Succubi (Lv 62)**; **4 Cath Palugs (2 Lv 62, 2 Lv 60)**, **3 Tailrings (Lv 60)** and **4 Emerald Knights (Lv 58)**. There is **no Bombing Run** here.
 
@@ -113,7 +121,9 @@ At **0★**: **2 Rune Knights**, **2 Shooters** and **2 Succubi (Lv 62)**; **4 C
 Done when: 12-3 is cleared. Its One Time Bonus is **legendary Scale Mail**. Return to base to heal and save before the next linked pair.
 :::
 
-::::step{#020-episode-12-map-12-4 kind=boss priority=required est=12m learn="hb:22-magichange"}
+::area[12-4 and 12-5]{ends="you clear 12-5"}
+
+::::step{#020-episode-12-map-12-4 at="First of the linked pair" kind=boss priority=required est=12m learn="hb:22-magichange"}
 ### Clear 12-4 Brave Resistance
 **Prep:** at base, heal the team, restore SP and save in your main slot. Bring a strong **elemental spellcaster** with several attack spells. Enter **Fortress de Gaulle → Brave Resistance** only when ready for two consecutive maps.
 
@@ -133,7 +143,7 @@ Done when: 12-3 is cleared. Its One Time Bonus is **legendary Scale Mail**. Retu
 Done when: 12-4 is cleared and the next battle begins. Its One Time Bonus is a **Windy Body scroll**.
 ::::
 
-::::step{#020-episode-12-map-12-5 kind=story priority=required est=4m achievement="among-the-flowers"}
+::::step{#020-episode-12-map-12-5 at="Straight after 12-4" kind=story priority=required est=4m achievement="among-the-flowers"}
 ### Clear 12-5 Pride of a Rebel
 This begins immediately after 12-4 on your first visit. You control the scenario's :spoiler[Tyrant Overlord Killidia], rather than deploying your normal team.
 

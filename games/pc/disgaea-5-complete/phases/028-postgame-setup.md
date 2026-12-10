@@ -8,7 +8,9 @@ est: 60m
 
 The story is over and the real game begins. This phase fixes who the endgame team is and switches on the post-game tools everything after it relies on. Read [Post-game and Carnage](hb:23-postgame) first for the big picture.
 
-:::step{#028-postgame-setup-team kind=info priority=required est=15m learn="hb:24-endgame-builds"}
+::area[At the base]{ends="the post-game levelling starts"}
+
+:::step{#028-postgame-setup-team at="First" kind=info priority=required est=15m learn="hb:24-endgame-builds"}
 ### Pick the endgame team: 5 attackers and 5 supports
 Every later phase builds these ten units. Attackers get every strongest-state target; supports need Lv 9999 and their role Evilities.
 
@@ -24,7 +26,7 @@ Every later phase builds these ten units. Attackers get every strongest-state ta
 Done when: you've chosen five attackers and five supports and all ten are on your roster.
 :::
 
-:::step{#028-postgame-setup-overlord-roster kind=info priority=recommended est=5m when="mod:overlord-v3" learn="hb:24-endgame-builds,hb:25-overlord-edition#other-imported-recruits"}
+:::step{#028-postgame-setup-overlord-roster at="With the team choice" kind=info priority=recommended est=5m when="mod:overlord-v3" learn="hb:24-endgame-builds,hb:25-overlord-edition#other-imported-recruits"}
 ### Overlord roster choices
 The mod's imported units can take attacker slots. Suggested: **Majin** and **Android** as attackers 4 and 5. Keep the **Sage** (Land Decimator) and normal **Usalia** if you planned on her.
 
@@ -37,7 +39,7 @@ The mod's imported units can take attacker slots. Suggested: **Majin** and **And
 Any vanilla pick still works. Done when: your five attackers are decided.
 :::
 
-:::step{#028-postgame-setup-cd5e-roster kind=info priority=recommended est=5m when="mod:classic-enhanced" learn="hb:24-endgame-builds,hb:26-classic-enhanced"}
+:::step{#028-postgame-setup-cd5e-roster at="With the team choice" kind=info priority=recommended est=5m when="mod:classic-enhanced" learn="hb:24-endgame-builds,hb:26-classic-enhanced"}
 ### Classic Enhanced roster choices
 - Keep **Christo**: he still has **Superlative Ally**, heals and an all-stat buff.
 - Use **Flonne** (normal or Pure) as healer and buffer.
@@ -46,7 +48,7 @@ Any vanilla pick still works. Done when: your five attackers are decided.
 Done when: your five attackers are decided.
 :::
 
-:::step{#028-postgame-setup-cheat-shop kind=prep priority=required est=5m learn="hb:13-cheat-shop,hb:23-postgame#what-opens"}
+:::step{#028-postgame-setup-cheat-shop at="Same visit" kind=prep priority=required est=5m learn="hb:13-cheat-shop,hb:23-postgame#what-opens"}
 ### Re-tune the Cheat Shop for the post-game
 1. At the **Cheat Shop**, first page: the pool is now **550**. Set **EXP 350%** and **Mana 200%**, and put **HL**, **Weapon Mastery** and **Skill EXP** to **0%**. The post-game bills cost tens of thousands of Mana, so Mana matters as much as levels for now.
 2. Second page: turn **Auto-Heal at Base** and **Skip Revenge Effects** **on**. Leave **Back to Square One** off.
@@ -55,7 +57,7 @@ Done when: your five attackers are decided.
 Done when: EXP and Mana take the whole pool and both toggles are on.
 :::
 
-:::step{#028-postgame-setup-elemental-innocents kind=collect priority=required est=5m learn="hb:11-innocents" collects="innocent-blower,innocent-burner,innocent-freezer"}
+:::step{#028-postgame-setup-elemental-innocents at="Same visit" kind=collect priority=required est=5m learn="hb:11-innocents" collects="innocent-blower,innocent-burner,innocent-freezer"}
 ### Buy the three elemental unique Innocents
 Three unique Innocents only come on shop weapons. Buy the cheapest carrier of each at the **Equipment Shop** and keep it in storage; never sell or synthesize it away.
 
@@ -66,7 +68,7 @@ Three unique Innocents only come on shop weapons. Buy the cheapest carrier of ea
 Done when: all three weapons are in your storage.
 :::
 
-::::step{#028-postgame-setup-squads kind=unlock priority=recommended est=10m learn="hb:08-squads"}
+::::step{#028-postgame-setup-squads at="Same visit" kind=unlock priority=recommended est=10m learn="hb:08-squads"}
 ### Start the Alchemy and Ability squads
 1. At the **Squad Shop → Organize Squad**, put **five bench units** (anyone outside the ten) into the new **Alchemy Squad**. More members make the Alchemist work faster.
 2. Talk to the **Alchemist** (the new NPC in the base) and set up to three items to make. At squad level 1 the useful one is **Mr. Gency's Exit**; set it on all three if nothing else is needed. Items appear in your storage after a few battles.
@@ -80,7 +82,7 @@ Overlord opens the Ability Squad from Episode 3 and asks for **75 battles** per 
 Done when: both squads have members and the Alchemist is making something.
 ::::
 
-:::step{#028-postgame-setup-mt4 kind=unlock priority=recommended est=5m learn="hb:12-dark-assembly#passing-bills"}
+:::step{#028-postgame-setup-mt4 at="Same visit" kind=unlock priority=recommended est=5m learn="hb:12-dark-assembly#passing-bills"}
 ### Pass Train Beyond at Martial Training!
 1. At the **Strategy Assembly**, select a unit holding **50,000 Mana** → **Train Beyond at Martial Training!**
 2. Its starting approval is low: bribe the opposing senators before voting. If it fails, choose **Give Up** and try again after another battle; don't reload for another vote.
@@ -91,7 +93,7 @@ If the bill isn't on the list (one source says it waits until the **Third Trial*
 Done when: **Fourth Trial** is listed under Martial Training at the Dimension Guide.
 :::
 
-:::step{#028-postgame-setup-liezerota kind=recruit priority=recommended est=10m when="mod:overlord-v3" learn="hb:12-dark-assembly#forcing-a-bill,hb:25-overlord-edition" collects="ole-char-liezerota-dark"}
+:::step{#028-postgame-setup-liezerota at="Same visit" kind=recruit priority=recommended est=10m when="mod:overlord-v3" learn="hb:12-dark-assembly#forcing-a-bill,hb:25-overlord-edition" collects="ole-char-liezerota-dark"}
 ### Recruit Liezerota Dark
 1. At the **Strategy Assembly**, select a unit holding **10,000 Mana** → **Recruit Liezerota Dark**. She joins at **Lv 120**.
 2. The senators start strongly against it. Bribe first; if the vote still fails, **force it by battle** ([how](hb:12-dark-assembly#forcing-a-bill)) or choose **Give Up** and try again after another battle.
@@ -99,7 +101,7 @@ Done when: **Fourth Trial** is listed under Martial Training at the Dimension Gu
 Done when: **Liezerota Dark** is on your roster. If Mana is short, save this step for later.
 :::
 
-:::step{#028-postgame-setup-overlord-recruits kind=recruit priority=required est=10m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits" collects="ole-class-majin,ole-class-battle-suit,ole-class-android,ole-char-stella,ole-char-rutile"}
+:::step{#028-postgame-setup-overlord-recruits at="Same visit" kind=recruit priority=required est=10m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits" collects="ole-class-majin,ole-class-battle-suit,ole-class-android,ole-char-stella,ole-char-rutile"}
 ### Recruit the Overlord imports
 Each costs **10 Mana** and passes easily.
 

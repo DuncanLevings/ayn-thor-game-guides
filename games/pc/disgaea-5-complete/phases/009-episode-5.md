@@ -11,7 +11,9 @@ Five maps in Icic-Hell, plus the Mushroom King's quest map back in Demunshroom. 
 
 Netherworld Effect on 5-1 to 5-5: **Snow**. Everyone on the map has **Ice resistance −50%**, so ice attacks hit harder, yours and theirs.
 
-:::step{#009-episode-5-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+::area[At the base]{ends="you leave for 5-1"}
+
+:::step{#009-episode-5-base-chests at="On arrival" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
 1. In front of the **Squad Shop**, on top of a lamp post.
 2. Near the **Interrogation Room** NPC, hidden behind the stairs.
@@ -22,21 +24,14 @@ Rotate the camera to check behind objects.
 Done when: all three are open.
 :::
 
-:::step{#009-episode-5-usalia kind=story priority=required est=3m collects="char-usalia"}
-### Talk to the Dimension Guide
-Talk to the **Dimension Guide**. A scene plays and :spoiler[Usalia] joins your army.
-
-Done when: :spoiler[Usalia] is in your army and 5-1 is selectable.
-:::
-
-:::step{#009-episode-5-assembly kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
+:::step{#009-episode-5-assembly at="Same visit" kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
 ### Raise the shop rank again
 At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana) for this episode. Then check the shops for new gear.
 
 Done when: the bill has passed this episode.
 :::
 
-:::step{#009-episode-5-curry kind=unlock priority=recommended est=5m ifSkipped="'Aren't You Tired of It...?' needs a curry aged 100 battles; start one later and it needs another 100 battles before the Carnage Baal prep" affects="169-carnage-baal-prep-old-curry" learn="hb:15-curry,hb:08-squads" when="!mod:classic-enhanced"}
+:::step{#009-episode-5-curry at="Same visit" kind=unlock priority=recommended est=5m ifSkipped="'Aren't You Tired of It...?' needs a curry aged 100 battles; start one later and it needs another 100 battles before the Carnage Baal prep" affects="169-carnage-baal-prep-old-curry" learn="hb:15-curry,hb:08-squads" when="!mod:classic-enhanced"}
 ### Open the Curry Shop and start a curry aging
 1. At the **Squad Shop**, put one unit in the **Curry Connoisseurs** squad. A spare unit is fine.
 2. Buy a **Fairy Dust** at the Item Shop (40 HL).
@@ -47,7 +42,7 @@ Done when: the bill has passed this episode.
 Done when: a homemade curry is aging. Eating it at age 100 earns "Aren't You Tired of It...?"; a later phase covers it.
 :::
 
-:::step{#009-episode-5-item-list kind=unlock priority=recommended est=3m}
+:::step{#009-episode-5-item-list at="Same visit" kind=unlock priority=recommended est=3m}
 ### Take the item-collector quest
 **Item Collector Timmy**'s quests at the Quest Shop ask for a share of the **item list** (the Data NPC's record of every item you've owned), at any rarity: 5% (a Filler EX), then 15% (a Beetle), then 25% (a Folding Fan).
 
@@ -57,7 +52,7 @@ Done when: a homemade curry is aging. Eating it at age 100 earns "Aren't You Tir
 Done when: "Let's Collect Items" is turned in, or accepted and waiting. The next two show up in later phases.
 :::
 
-:::step{#009-episode-5-class-quests kind=unlock priority=recommended est=10m collects="class-fairy,class-rabbit"}
+:::step{#009-episode-5-class-quests at="Before 5-1; the Imp kills come on 5-1" kind=unlock priority=recommended est=10m collects="class-fairy,class-rabbit"}
 ### Unlock the Fairy and Rabbit classes
 Both quests are new at the **Quest Shop**. Accept them now; the Shroom quest goes with the Mushroom King step.
 
@@ -67,7 +62,16 @@ Both quests are new at the **Quest Shop**. Accept them now; the Shroom quest goe
 Done when: Fairy and Rabbit can be created at the Recruiter.
 :::
 
-:::step{#009-episode-5-map-5-1 kind=story priority=required est=10m}
+:::step{#009-episode-5-usalia at="Last, before 5-1" kind=story priority=required est=3m collects="char-usalia"}
+### Talk to the Dimension Guide
+Talk to the **Dimension Guide**. A scene plays and :spoiler[Usalia] joins your army.
+
+Done when: :spoiler[Usalia] is in your army and 5-1 is selectable.
+:::
+
+::area[5-1 Freezing Tundra]{ends="you clear 5-1"}
+
+:::step{#009-episode-5-map-5-1 at="Whole map" kind=story priority=required est=10m}
 ### Clear 5-1 Freezing Tundra
 2 Gunners, 5 Mischiefs (Imps), 3 Good Skulls and 3 Lady Warriors, all Lv 20. On the enemy's first turn two Mischiefs Magichange into weapons for the Gunners. The three Skulls stand on a high platform.
 
@@ -78,7 +82,9 @@ Done when: Fairy and Rabbit can be created at the Recruiter.
 Done when: 5-1 is cleared. Its One Time Bonus is a Braveheart scroll.
 :::
 
-:::step{#009-episode-5-map-5-2 kind=story priority=required est=10m learn="hb:03-geo-panels"}
+::area[5-2 Cold-Blooded Dew]{ends="you clear 5-2"}
+
+:::step{#009-episode-5-map-5-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
 ### Clear 5-2 Cold-Blooded Dew
 2 Anubis (Lv 21), 6 Ghouls and 4 Red Blobs (Lv 20). Purple portals add one Zombie each at the end of a turn for four turns (8 in all). A green **Recovery 20%** symbol sits behind one Anubis.
 
@@ -89,7 +95,9 @@ Done when: 5-1 is cleared. Its One Time Bonus is a Braveheart scroll.
 Done when: 5-2 is cleared. Its One Time Bonus is a Dark Orb (Legendary).
 :::
 
-:::step{#009-episode-5-map-5-3 kind=story priority=required est=12m}
+::area[5-3 Winter General]{ends="you clear 5-3"}
+
+:::step{#009-episode-5-map-5-3 at="Whole map" kind=story priority=required est=12m}
 ### Clear 5-3 Winter General
 An Au Pair and 5 Maids (Lv 23), 5 Ghouls and 2 Rabbit Corpses (Lv 22), and 3 Snowmen (Lv 20). Many of them stand on high ground. Coloured ice blocks are scattered around the map.
 
@@ -100,7 +108,9 @@ An Au Pair and 5 Maids (Lv 23), 5 Ghouls and 2 Rabbit Corpses (Lv 22), and 3 Sno
 Done when: 5-3 is cleared. Its One Time Bonus is a Top Hat (Legendary).
 :::
 
-:::step{#009-episode-5-map-5-4 kind=story priority=required est=12m learn="hb:03-geo-panels"}
+::area[5-4 Class-A Frozen Soil]{ends="you clear 5-4"}
+
+:::step{#009-episode-5-map-5-4 at="Whole map" kind=story priority=required est=12m learn="hb:03-geo-panels"}
 ### Clear 5-4 Class-A Frozen Soil
 A Zealot and 2 Sets (Lv 23), 8 Ghouls and 4 Red Blobs (Lv 20). A **Null** symbol gives the **yellow** panels **DEF +50%**; a **yellow** symbol gives the **blue** panels **ATK +50%**.
 
@@ -111,7 +121,9 @@ A Zealot and 2 Sets (Lv 23), 8 Ghouls and 4 Red Blobs (Lv 20). A **Null** symbol
 Done when: 5-4 is cleared. Its One Time Bonus is a Mana Potion II (Legendary).
 :::
 
-::::step{#009-episode-5-mushroom-king kind=recruit priority=recommended est=15m collects="overlord-mushroom-king-erynder-z,class-shroom"}
+::area[4-6 Mushroom King]{ends="you clear 4-6"}
+
+::::step{#009-episode-5-mushroom-king at="Accept the quests, then the whole map" kind=recruit priority=recommended est=15m collects="overlord-mushroom-king-erynder-z,class-shroom"}
 ### Recruit the Mushroom King on 4-6
 **Prep:** team around Lv 25. You need **"Throwing Overlord!"** (Logan) turned in.
 
@@ -133,7 +145,9 @@ Done when: 5-4 is cleared. Its One Time Bonus is a Mana Potion II (Legendary).
 Done when: Erynder Z has joined and Shroom can be created at the Recruiter.
 ::::
 
-::::step{#009-episode-5-boss kind=boss priority=required est=20m achievement="frozen-wasteland-fight"}
+::area[5-5 Queen of Sweet Snow]{ends="you clear 5-5"}
+
+::::step{#009-episode-5-boss at="Whole map" kind=boss priority=required est=20m achievement="frozen-wasteland-fight"}
 ### Clear 5-5 Queen of Sweet Snow
 **Prep:** team around Lv 25, a healer. Save in your main slot first.
 

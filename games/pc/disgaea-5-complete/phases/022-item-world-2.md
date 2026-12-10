@@ -9,7 +9,9 @@ recommendedLevel: "75+"
 
 A longer Item World block before Episode 14. The weapon levelling is optional; the two achievements come along with it, using the **routes** Innocent Town offers.
 
-::::step{#022-item-world-2-prep kind=prep priority=recommended est=5m learn="hb:10-item-world#item-routes,hb:13-cheat-shop#enemy-strength"}
+::area[At the base]{ends="you enter the Item World"}
+
+::::step{#022-item-world-2-prep at="Before the first run" kind=prep priority=recommended est=5m learn="hb:10-item-world#item-routes,hb:13-cheat-shop#enemy-strength"}
 ### Set up for the Item World
 1. At the **Cheat Shop**, set **Enemy Strength to 5★** for these runs. Drop to **3★** if floors take more than a few turns each.
 2. Carry a **Mr. Gency Exit** if you have one, so you can leave between towns without losing progress. Mystery Room merchants sell them; buy one when you see it.
@@ -22,7 +24,9 @@ CD5E Item World enemies have far more HP and defence. Use **0–3★** here.
 Done when: Enemy Strength is set and the game is saved.
 ::::
 
-::::step{#022-item-world-2-weapons kind=grind priority=optional est=3h learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes" grants="Main weapons at item level 50, with the Kill Bonus and Innocents picked up on the way" ifSkipped="Episodes 14–16 hit harder with your current weapons; the post-game Item World phases level them anyway"}
+::area[Weapon Item Worlds]{ends="you stop levelling weapons"}
+
+::::step{#022-item-world-2-weapons at="Throughout the block" kind=grind priority=optional est=3h learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes" grants="Main weapons at item level 50, with the Kill Bonus and Innocents picked up on the way" ifSkipped="Episodes 14–16 hit harder with your current weapons; the post-game Item World phases level them anyway"}
 ### Optional: Level the main weapons to 50
 Work through the weapons your main attackers carry, one at a time.
 
@@ -42,7 +46,7 @@ Overlord V3 triples the Item World's level fish and level spheres: break them wh
 Done when: each main attacker's weapon shows **item level 50** or more.
 ::::
 
-::::step{#022-item-world-2-invaders kind=achievement priority=recommended est=20m learn="hb:10-item-world#invaders" achievement="netherworld-war-victory"}
+::::step{#022-item-world-2-invaders at="From floor 11, after the first town's Invader Route" kind=achievement priority=recommended est=20m learn="hb:10-item-world#invaders" achievement="netherworld-war-victory"}
 ### Repel an invasion
 **Prep:** at an Innocent Town, set the **Invader Route**. Invaders then become likely from floor 11. On a normal route they tend to start after floor 30.
 
@@ -62,7 +66,7 @@ Done when: each main attacker's weapon shows **item level 50** or more.
 Done when: "Netherworld War Victory!" unlocks (after the Summon, or when the game reports **"Defeated all enemy Netherworld characters!"**). If you skip the weapon grind, save this for later: any later Item World run with the Invader Route can earn it.
 ::::
 
-:::step{#022-item-world-2-hot-springs kind=achievement priority=recommended est=5m learn="hb:19-mystery-rooms" achievement="the-water-feels-nice"}
+:::step{#022-item-world-2-hot-springs at="Mystery Room Route towns, once the invasion is done" kind=achievement priority=recommended est=5m learn="hb:19-mystery-rooms" achievement="the-water-feels-nice"}
 ### Use the hot springs
 The **Heaven & Hell Hot Springs** is a random [Mystery Room](hb:19-mystery-rooms#boosting-the-odds). Set the **Mystery Room Route** at each Innocent Town until it turns up. A unit with the **Explorer** Evility on the map also helps, if you have a Pirate that has learned it.
 

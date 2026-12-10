@@ -9,7 +9,9 @@ recommendedLevel: "35–50"
 
 Five maps in Dark Testament, ending with another fight against Bloodis. The bill for **Martial Training** opens, the levelling area the next phase uses. This is also where the route comes back to **Pleinair**, and the Bear class quest arrives.
 
-:::step{#014-episode-8-strength kind=prep priority=recommended est=2m learn="hb:13-cheat-shop#enemy-strength"}
+::area[At the base]{ends="you leave for 8-1"}
+
+:::step{#014-episode-8-strength at="First, at the Cheat Shop" kind=prep priority=recommended est=2m learn="hb:13-cheat-shop#enemy-strength"}
 ### Set Enemy Strength to 5★
 At the **Cheat Shop**, page 2 (**RB**), set **Enemy Strength** to **5★** if it isn't there already. Episode 8's maps start at Lv 35 before stars, and the boss is Lv 50.
 
@@ -18,7 +20,7 @@ If 8-1 takes more than a couple of retries, drop to 3–4★ for this episode an
 Done when: Enemy Strength shows 5★.
 :::
 
-:::step{#014-episode-8-base-chests kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
+:::step{#014-episode-8-base-chests at="Same visit" kind=collect priority=recommended est=3m missable="Each episode's 3 base chests disappear when the episode ends"}
 ### Open the three base chests
 1. On top of the **bookshelf** near Hedler. If it isn't there, check the **hole** next to the **Memories** NPC.
 2. On top of one of the **columns** along the way to Seraphina's room.
@@ -29,14 +31,14 @@ If you've moved anything with the Netherworld Edit Shop, the chests don't appear
 Done when: all three are open.
 :::
 
-:::step{#014-episode-8-assembly kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
+:::step{#014-episode-8-assembly at="Same visit" kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
 ### Raise the shop rank again
 At the Strategy Assembly, pass **"Better Items at the Store!"** for this episode. Then check the shops for new gear.
 
 Done when: the bill has passed this episode.
 :::
 
-:::step{#014-episode-8-martial-training kind=unlock priority=required est=3m learn="hb:12-dark-assembly#passing-bills"}
+:::step{#014-episode-8-martial-training at="Same visit" kind=unlock priority=required est=3m learn="hb:12-dark-assembly#passing-bills"}
 ### Open Martial Training
 1. At the Strategy Assembly, propose **"Train at Martial Training!"** (1,000 Mana) with a unit who has the Mana. Its approval starts around 35%.
 2. Before the vote, bribe senators leaning against it with spare items (**A** in front of one).
@@ -47,7 +49,7 @@ Don't go in yet. Its **First Trial** enemies are Lv 81 or more before stars. The
 Done when: the bill has passed and Martial Training's First Trial is listed.
 :::
 
-:::step{#014-episode-8-pleinair kind=recruit priority=recommended est=6m learn="hb:12-dark-assembly#passing-bills,hb:20-dlc-characters" collects="dlc-pleinair"}
+:::step{#014-episode-8-pleinair at="After the Martial Training bill" kind=recruit priority=recommended est=6m learn="hb:12-dark-assembly#passing-bills,hb:20-dlc-characters" collects="dlc-pleinair"}
 ### Pass Pleinair's three bills
 Three bills in a row, each shown once the one before has passed. Bills cost the **proposer's own Mana**, so pick the unit with the most for each.
 
@@ -61,7 +63,7 @@ If a vote fails, Give Up and try again later: the senators who vote no can be fa
 Done when: Pleinair shows as Received and is in your army.
 :::
 
-::::step{#014-episode-8-bear kind=unlock priority=recommended est=15m learn="hb:02-battle#bonus-gauge-and-mvp" collects="class-bear"}
+::::step{#014-episode-8-bear at="Last, before 8-1; replays only if short" kind=unlock priority=recommended est=15m learn="hb:02-battle#bonus-gauge-and-mvp" collects="class-bear"}
 ### Unlock the Bear class
 **"Are We Friends?"** at the Quest Shop asks for **3 Muscles**: the accessory type that includes the Brawny, Kung-Fu, Spirit, Fight and Ace Muscle. Any three count.
 
@@ -80,7 +82,9 @@ Overlord Edition's equip shop sells Muscles. Buy three Brawny Muscles there and 
 Done when: Bear can be created at the Recruiter.
 ::::
 
-:::step{#014-episode-8-map-8-1 kind=story priority=required est=10m}
+::area[8-1 Escort Fleet Messier]{ends="you clear 8-1"}
+
+:::step{#014-episode-8-map-8-1 at="Whole map" kind=story priority=required est=10m}
 ### Clear 8-1 Escort Fleet Messier
 2 Magic Knights (Lv 36), 4 Head Orcs and 4 Champinions (both Lv 35).
 
@@ -92,7 +96,9 @@ This map's Netherworld Effect, **Out of Bounds!**, removes anyone thrown off the
 Done when: 8-1 is cleared. Its One Time Bonus is an Iron Mask (Legendary).
 :::
 
-::::step{#014-episode-8-map-8-2 kind=story priority=required est=15m learn="hb:03-geo-panels"}
+::area[8-2 Zodiac Airframe]{ends="you clear 8-2"}
+
+::::step{#014-episode-8-map-8-2 at="Whole map" kind=story priority=required est=15m learn="hb:03-geo-panels"}
 ### Clear 8-2 Zodiac Airframe
 :::threats
 - 5 **Onyx Knights** (Lv 37) stand on the **blue** panels, where a **Null** symbol gives **Recovery 20%**: about 450–500 HP a turn. They defend from turn 1, which lets them take hits aimed at the enemies near them.
@@ -110,7 +116,9 @@ Done when: 8-1 is cleared. Its One Time Bonus is an Iron Mask (Legendary).
 Done when: 8-2 is cleared. Its One Time Bonus is an Earthen Bow (Legendary).
 ::::
 
-::::step{#014-episode-8-map-8-3 kind=story priority=required est=15m learn="hb:03-geo-panels"}
+::area[8-3 Vauban Sphere]{ends="you clear 8-3"}
+
+::::step{#014-episode-8-map-8-3 at="Whole map" kind=story priority=required est=15m learn="hb:03-geo-panels"}
 ### Clear 8-3 Vauban Sphere
 :::threats
 - 2 Lilim and 2 Empusa (Succubi, Lv 40) stand on **Clone** panels. At the end of every turn, a copy of each appears on the empty panels in the middle.
@@ -127,7 +135,9 @@ Done when: 8-2 is cleared. Its One Time Bonus is an Earthen Bow (Legendary).
 Done when: 8-3 is cleared. Its One Time Bonus is a Singauta (Legendary).
 ::::
 
-:::step{#014-episode-8-legendary-chests kind=collect priority=recommended est=5m missable="The two green chests on 8-4 hold Legendary items on your first visit only; later visits give common items"}
+::area[8-4 Main Deck – 4th Area]{ends="you clear 8-4"}
+
+:::step{#014-episode-8-legendary-chests at="Once your team reaches the last Gelatin ship" kind=collect priority=recommended est=5m missable="The two green chests on 8-4 hold Legendary items on your first visit only; later visits give common items"}
 ### Take the two Legendary chests on 8-4
 Do this during the 8-4 battle (next step).
 
@@ -138,7 +148,7 @@ Do this during the 8-4 battle (next step).
 Done when: both green chests are open and their two Legendary items are in your bag.
 :::
 
-::::step{#014-episode-8-map-8-4 kind=story priority=required est=15m learn="hb:03-geo-panels"}
+::::step{#014-episode-8-map-8-4 at="Whole map" kind=story priority=required est=15m learn="hb:03-geo-panels"}
 ### Clear 8-4 Main Deck – 4th Area
 :::threats
 - The map is a set of separate ships. The **Warp** panel at each ship's front sends a unit to another ship at the end of the turn, usually one with two enemies waiting. Only **one unit per turn** can go to each ship.
@@ -157,7 +167,9 @@ Done when: both green chests are open and their two Legendary items are in your 
 Done when: 8-4 is cleared. Its One Time Bonus is a **Mana Lover** scroll, and :spoiler[Zeroken learns Underdog Bravery and the Overload Superluminal Wolf].
 ::::
 
-::::step{#014-episode-8-boss kind=boss priority=required est=15m achievement="the-heart-of-an-innocent"}
+::area[8-5 DT Core Field]{ends="you clear 8-5"}
+
+::::step{#014-episode-8-boss at="Whole map" kind=boss priority=required est=15m achievement="the-heart-of-an-innocent"}
 ### Clear 8-5 DT Core Field
 **Prep:** team around Lv 45–50, several ranged attackers (spells, guns, bows) and a healer. Save in your main slot first.
 

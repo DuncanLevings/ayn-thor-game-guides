@@ -8,7 +8,9 @@ est: 75m
 
 Keep the **50 ally kills** banked in Episode 10. At the last map, collect the losing ending **before** winning; the two visits have separate steps below.
 
-:::step{#019-episode-11-prep kind=prep priority=required est=2m learn="hb:13-cheat-shop#enemy-strength,hb:28-endings#ally-kills"}
+::area[At the base]{ends="you leave for 11-1"}
+
+:::step{#019-episode-11-prep at="First" kind=prep priority=required est=2m learn="hb:13-cheat-shop#enemy-strength,hb:28-endings#ally-kills"}
 ### Prepare the team and check the ending counter
 1. At the **Cheat Shop**, raise **Enemy Strength to 7★**. Keep the team and equipment that cleared 10-5. If the previous episode was already a struggle, retain **6★** while improving gear.
 2. At the **Data Shop → Netherworld Records**, check **Allies Defeated: 50 or more**. If it is lower, complete the [ally-kill preparation](step:018-episode-10-ally-kills) before entering 11-5.
@@ -19,7 +21,7 @@ Keep the **50 ally kills** banked in Episode 10. At the last map, collect the lo
 Done when: the team is healed, the game is saved and the ally-kill counter is at least 50.
 :::
 
-:::step{#019-episode-11-chests kind=collect priority=recommended est=3m missable="Open these base chests before Episode 11 ends"}
+:::step{#019-episode-11-chests at="Same visit" kind=collect priority=recommended est=3m missable="Open these base chests before Episode 11 ends"}
 ### Open the three Episode 11 base chests
 1. Open the chest **on the dresser behind the Hospital NPC**.
 2. Jump onto the **lamp in front of the Item Shop** for the second chest.
@@ -28,7 +30,7 @@ Done when: the team is healed, the game is saved and the ally-kill counter is at
 Done when: all three Episode 11 base chests are open.
 :::
 
-:::step{#019-episode-11-shop kind=prep priority=recommended est=2m learn="hb:12-dark-assembly#passing-bills"}
+:::step{#019-episode-11-shop at="Same visit" kind=prep priority=recommended est=2m learn="hb:12-dark-assembly#passing-bills"}
 ### Raise the shop rank for this episode
 1. At the **Strategy Assembly**, select a unit with **30 Mana** and propose **Better Items at the Store!**
 2. Bribe opposing senators with spare items, then vote. If it fails, choose **Give Up** and try again after a story map; do not reload for another vote.
@@ -37,7 +39,7 @@ Done when: all three Episode 11 base chests are open.
 Done when: this episode's shop bill has passed.
 :::
 
-:::step{#019-episode-11-martial-training kind=unlock priority=optional est=4m learn="hb:12-dark-assembly#passing-bills"}
+:::step{#019-episode-11-martial-training at="Last, before 11-1" kind=unlock priority=optional est=4m learn="hb:12-dark-assembly#passing-bills"}
 ### Optional: Open Martial Training's Second Trial
 1. At the **Strategy Assembly**, select a unit holding **5,000 Mana** → **Train More at Martial Training!** If the original training area is still closed, complete [its first bill](step:014-episode-8-martial-training) first.
 2. Bribe opposing senators before voting; the initial approval is only **14%**. If it fails, choose **Give Up** and return after another map. Leave this step for later if Mana is short.
@@ -48,7 +50,9 @@ The Second Trial is another training map; skipping this unlock does not block th
 Done when: **Second Trial** is listed at the Dimension Guide.
 :::
 
-:::step{#019-episode-11-map-11-1 kind=story priority=required est=7m learn="hb:22-magichange"}
+::area[11-1 Tolerance Hall]{ends="you clear 11-1"}
+
+:::step{#019-episode-11-map-11-1 at="Whole map" kind=story priority=required est=7m learn="hb:22-magichange"}
 ### Clear 11-1 Tolerance Hall
 At **0★**: **6 Maids**, **4 Au Pairs**, **2 Between Maids**, **2 Resheps** and **2 Champinions**, all **Lv 55**. Inspect the actual stats at your story setting.
 
@@ -59,7 +63,9 @@ At **0★**: **6 Maids**, **4 Au Pairs**, **2 Between Maids**, **2 Resheps** and
 Done when: 11-1 is cleared. Its One Time Bonus is a **legendary Witch's Hat**; claim it at Bonus Gauge 9 if possible, otherwise leave it for bonus cleanup.
 :::
 
-:::step{#019-episode-11-map-11-2 kind=story priority=required est=8m}
+::area[11-2 Kind Circuit]{ends="you clear 11-2"}
+
+:::step{#019-episode-11-map-11-2 at="Whole map" kind=story priority=required est=8m}
 ### Clear 11-2 Kind Circuit
 At **0★**: **2 Middleweights**, **2 Rabbit Corpses**, **4 Maids** and **2 Au Pairs**, all **Lv 55**. The upper ledge needs **Jump 60** to climb directly; this route waits for enemies to descend.
 
@@ -71,7 +77,9 @@ At **0★**: **2 Middleweights**, **2 Rabbit Corpses**, **4 Maids** and **2 Au P
 Done when: 11-2 is cleared. Its One Time Bonus is a **legendary Skogsra**.
 :::
 
-::::step{#019-episode-11-map-11-3 kind=story priority=required est=10m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#explosions"}
+::area[11-3 Bunny Hop Stairs]{ends="you clear 11-3"}
+
+::::step{#019-episode-11-map-11-3 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#explosions"}
 ### Clear 11-3 Bunny Hop Stairs
 **Prep:** heal and save. Bring a **gun or bow user** who can attack without spells, a durable unit to lead up the stairs, and if you have them a thrower (Logan or a Wrestler) and a Prinny.
 
@@ -93,7 +101,9 @@ Done when: 11-2 is cleared. Its One Time Bonus is a **legendary Skogsra**.
 Done when: 11-3 is cleared. Its One Time Bonus is a **legendary Aura Belt**. Breaking the symbol alone does not guarantee Bonus Gauge 9.
 ::::
 
-::::step{#019-episode-11-map-11-4 kind=boss priority=required est=10m}
+::area[11-4 Royal Bedroom Foyer]{ends="you clear 11-4"}
+
+::::step{#019-episode-11-map-11-4 at="Whole map" kind=boss priority=required est=10m}
 ### Clear 11-4 Royal Bedroom Foyer
 **Prep:** heal and save. Bring your main attackers and healer; check that each has enough SP for another full map.
 
@@ -111,7 +121,9 @@ Done when: 11-3 is cleared. Its One Time Bonus is a **legendary Aura Belt**. Bre
 Done when: 11-4 is cleared. Its One Time Bonus is a **Tough Guy scroll**. Follow the next step before winning 11-5.
 ::::
 
-:::step{#019-episode-11-ending-3 kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-11-5" missable="Get the losing ending on the first story visit to 11-5, before clearing that map"}
+::area[11-5 Overlord's Throne]{ends="you clear 11-5"}
+
+:::step{#019-episode-11-ending-3 at="First attempt: lose on purpose" kind=collect priority=required est=10m learn="hb:28-endings" collects="ending-11-5" missable="Get the losing ending on the first story visit to 11-5, before clearing that map"}
 ### Collect Ending 3 by losing at 11-5
 1. At the **Data Shop → Netherworld Records**, confirm **50+ Allies Defeated**. If needed, finish [the saved-clear farming loop](step:018-episode-10-ally-kills) now.
 2. Save in your main slot, then enter **Toto Bunny Castle → Overlord's Throne (11-5)**. This attempt is for the ending, so **do not defeat every enemy**.
@@ -122,7 +134,7 @@ Done when: 11-4 is cleared. Its One Time Bonus is a **Tough Guy scroll**. Follow
 Done when: you have watched **Regrettable End** and returned before 11-5, with the team ready to attempt it normally.
 :::
 
-:::::step{#019-episode-11-boss kind=boss priority=required est=14m learn="hb:02-battle#healing-undead,hb:04-revenge-overloads" achievement="disaster-averted" requires="019-episode-11-ending-3"}
+:::::step{#019-episode-11-boss at="Second attempt, after the ending" kind=boss priority=required est=14m learn="hb:02-battle#healing-undead,hb:04-revenge-overloads" achievement="disaster-averted" requires="019-episode-11-ending-3"}
 ### Win 11-5 Overlord's Throne
 **Prep:** finish the ending step first, then heal and save at base. Bring your strongest attackers, a healer with **Heal** or a stronger healing spell, and the Poison Vaccine setup from Episode 10.
 
@@ -146,7 +158,9 @@ CD5E keeps the Ghasts' reversed healing, with a **40% defence bonus** rather tha
 Done when: Episode 11 is cleared and **Disaster Averted** unlocks. Its One Time Bonus is a **legendary Sophia's Mirror**. Heal and save at base.
 :::::
 
-:::step{#019-episode-11-berserk-usalia kind=recruit priority=recommended est=5m when="mod:overlord-v3" learn="hb:12-dark-assembly#passing-bills,hb:25-overlord-edition#berserk-usalia" collects="ole-char-berserk-usalia"}
+::area[Base after the castle]{ends="you start Episode 12"}
+
+:::step{#019-episode-11-berserk-usalia at="After the Episode 11 clear" kind=recruit priority=recommended est=5m when="mod:overlord-v3" learn="hb:12-dark-assembly#passing-bills,hb:25-overlord-edition#berserk-usalia" collects="ole-char-berserk-usalia"}
 ### Recruit Berserk Usalia after the castle
 **Role:** a separate attacker with innate **Magic Enhancement (+25% to all stats)**. She adds a combat option without replacing normal Usalia. Compare her equipped stats with your trained attackers before putting her in the active team; a new Lv60 recruit may still need training. See [her strengths and team fit](hb:25-overlord-edition#berserk-usalia).
 
