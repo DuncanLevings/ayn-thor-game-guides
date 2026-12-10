@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 1 done** (2026-12-09). Owner chose Iron Mode **off** (2026-12-09). Batch 2 next; work on 1.0.4 (the Discord's latest UPS is byte-identical, R-S02).
+- Current stage: **Stage 2, batch 2 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4 (the Discord's latest UPS is byte-identical, R-S02). Batch 3 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -29,18 +29,20 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 **Files:** clean ROM and patch in Downloads; patched copy `Downloads/reforged-work/FE8-Reforged-1.0.4.gba`. Never copied into the repo.
 
-## Next bounded tasks (batch 2, about 2 hours of ROM work)
+## Next bounded tasks (batch 3, about 2 hours of ROM work)
 
-0. Community sheets: R-S03 loot/shops (1.0.2, Lunatic) is the second source for chests, villages, drops and shops; cross-check each chapter against the ROM.
-1. Huffman name decoder (vanilla tree, RF-03) so names decode; then dump classes, units, items into private notes and summarise differences in delta.md.
-2. Resolve the chapter/event pointer table (RF-02), list every chapter in order with its name; then stages.md skeleton (Lunatic enemy tables per chapter).
-3. Skill system: skill table and per-unit/class skill assignment; Lunatic skill carriers per chapter.
-4. Save/Suspend/Restart and soft-reset code check (RF-01, DC-04); Iron Mode check only if the owner wants it.
-5. Device-compat delta (boot and save on RetroArch mGBA, from existing base evidence plus RF-04).
-6. RetroAchievements: no Reforged set seen (a user hoping for one, #441); confirm via the base pack's R02 route.
+Batch 2 done 2026-12-09: name decoder; class, unit and item dumps; chapter list with new chapters; soft reset unchanged; skill description table; Skilldex sheet captured (delta.md RF-05 to RF-11, RF-C1).
 
-- Open gaps and consequences: final release pending (post-game may change; continue on 1.0.4 and re-check the post-game when it ships); T2 still wants the Skilldex + Unit Stats sheet (only its NOTES tab is in hand, R-S04); the map/event pointer table; bugs RF-B1 to RF-B6 to check in the ROM or flag.
-- Sources or private captures unavailable: Reforged Discord (login; owner task T2). Base pack blocks (romhacking.net, retroachievements.org) apply.
+1. Skill assignment: per-unit and per-class skill lists and promotion skills in the Skill System tables (start from the code that reads the description table at 0xB2B3A8); then the Lunatic skill carriers (marked enemies) per chapter.
+2. Lunatic: how levels and units differ from Hard (unit-load hooks, difficulty flag); the late Valni unlock condition on Lunatic (R-S01 #432).
+3. Event pointer table (vanilla 0x8B363C, now split): per-chapter unit tables, turn/area events, chests, villages, shops; the untitled chapter entries (districts?); then a stages.md skeleton.
+4. Supports conflict RF-C1 from the support code; class promotion branches.
+5. Save/Suspend/Restart and Copy (SYS-51, SYS-56) under ExModularSave; device-compat delta (RF-04).
+6. Cross-check R-S03 loot/shops chapter by chapter once the event tables decode.
+7. RetroAchievements: no Reforged set seen (#441); confirm via the base pack's R02 route.
+
+- Open gaps and consequences: final release pending (post-game may change; continue on 1.0.4 and re-check the post-game when it ships); supports conflict RF-C1; the map/event pointer table; bugs RF-B1 to RF-B6 to check in the ROM or flag.
+- Sources or private captures unavailable: Reforged Discord (login); owner supplied R-S03 and R-S04 from it. Base pack blocks (romhacking.net, retroachievements.org) apply.
 - Gate / owner checkpoint status: Stage 1 intake approved 2026-12-09. Research gate not started.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.

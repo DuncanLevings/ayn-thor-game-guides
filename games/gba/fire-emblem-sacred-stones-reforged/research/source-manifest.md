@@ -48,4 +48,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 
 - File: `C:/Users/Duncan Levings/Downloads/Sacred Stones Reforged Skilldex + Unit Stats - NOTES.csv` (413 bytes): only the NOTES tab. Not copied into the repo.
 - Content: notes that base stats exclude Hard Mode bonuses, how promotion weapon ranks are listed, and that the maker is not the hack author and new-character data is in progress
-- Capture status: partial (notes tab only). Next action: owner supplies the sheet's link or every tab (owner task T2)
+- Capture status: **raw**, all six tabs (owner download 2026-12-09): NOTES, Frequently Asked Questions, New Unit Supports + Affinities, Promoted Class Stat Caps, Skilldex, Unit Stats + Promo Gains. Private copies `source-notes/cap/skilldex/*.csv`.
+- Version: not stated. Unit rows predate 1.0.3 (RF-07); Skilldex wording predates 1.0.4 (RF-11). Maker is a player, not the author. Independent of the ROM reads (hand-compiled).
+- Reviewed sections: all six tabs read in full (2026-12-09)
+- Claims: RF-06, RF-07, RF-11, RF-C1
