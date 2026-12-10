@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 9 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 10 next.
+- Current stage: **Stage 2, batch 10 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 11 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -41,11 +41,21 @@ Details in delta.md RF-46 to RF-49 and the new chapters.md.
 4. **Darkling Woods (RF-48):** saving Glen swaps an enemy Glen (Mortal Axe drop) for Fado (Dainsleif drop).
 5. Not done: district opening visits (world-map events; RF-34 table reading stands, confirm in play).
 
-## Next bounded tasks (batch 10)
+## Batch 10 results (2026-12-09)
 
-1. chapters.md: Ch 6 to Ch 8 and the route split (Waterside Renvall, It's a Trap!, Eirika Ch 9–10 and Ephraim Ch 9–10), same fields as batch 9.
-2. For each chapter read, add reinforcement trigger landmarks from the private dump and the map grid.
-3. Districts' opening visit (world-map events), if budget remains.
+Details in chapters.md and delta.md RF-50–RF-54. Private additional evidence: source-notes/rom/batch10-events.txt.
+
+1. **Chapter notes extended:** Ch 6–8, the route split and Ch 9–10 on both routes; maps, enemy levels, drops vs held loot, chests/villages, shops, recruits and reinforcement landmarks. R-S03's older loot/shop sheet cross-checked; current ROM wins on conflicts.
+2. **Trigger/counter details:** Ch 8's Speedwing Shaman is area-triggered; Carcino's fliers/mounted groups follow Gerik recruiting Marisa; Rigwald has finite waves (RF-51), not unlimited reinforcements.
+3. **Rewards:** Ch 6 Master Seal needs all three civilians; Distant Blade Angelic Robe needs both villages visited; Turning Traitor Angelic Robe needs all three green Mercenaries alive (RF-52). Split branch gives 10,000 G; the shared event group's 5,000 G gift belongs to early Frelia (RF-53).
+4. **Beran correction:** his marker is embedded in the called turn-1 enemy-phase scene (RF-54). RF-C4's no-drop conclusion is superseded; include the Hawkeye opportunity. Each route has **9 marked carriers**, with kill-side transfer still unread (RF-45).
+5. **Not done:** district opening world-map visits; house-visit EXP helper not traced (R-S03 records 10 EXP at the noted houses). No new device tests or route design.
+
+## Next bounded tasks (batch 11)
+
+1. Extend chapters.md through Ch 11–13 on both routes, first locating the actual Ch 11 event destinations rather than trusting the summary's stale/placeholder names. Same evidence fields and loot/shop cross-check as batch 10.
+2. Add reinforcement trigger landmarks and finite-wave counts for those chapters. Preserve Glen/Marisa and other earlier-flag branches; reuse RF-41/RF-42/RF-51/RF-54 rather than re-checking settled facts.
+3. District opening world-map visits, if budget remains; exact opening still not established beyond RF-34's access table. House-EXP helper only if needed for a consequential claim.
 
 ## Batch 8 results (2026-12-09)
 

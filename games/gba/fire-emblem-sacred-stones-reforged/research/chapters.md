@@ -78,3 +78,82 @@ Conventions:
 - Opening enemies: **Bram** (Warrior Lv 1, promoted, Steel Axe, **drops a Body Ring**) in the north-east with a Soldier; ten more Soldiers, Cavaliers, Fighters, a Pegasus Knight, a Monk and an Archer. A Fighter in the south-centre drops an **Elixir**.
 - Turn 5: **Valter** (Dracoknight Lv 7, Killer Lance) with two Wyvern Riders from the west edge. Turn 7: two more Wyvern Riders. Turn 8: a General (Silver Lance), Warrior (Silver Axe) and Druid (Sariel tome) at Lv 10 from the south-west.
 - Saving Glen means defeating Valter instead of escaping (RF-20); consequences in RF-42 and RF-48.
+
+## Batch 10 evidence and limits
+
+Read 2026-12-09. R-S02: chapter dumps `07`, `08`, `09`, `38`, `0a`, `0b`, `17`, `18`, corresponding maps and clean-ROM comparisons. Additional event reads are preserved privately in `source-notes/rom/batch10-events.txt` (entry flags, talk targets, counters, reward conditions and route choice). R-S03's Loot and Shops tabs were cross-checked from Ch 6 through both Ch 10s, including the route-split row. That sheet covers 1.0.2; current ROM values take precedence. Held items below are **not drops** unless explicitly called drops; recruitment brings a recruit's inventory, and other held valuables need a separate stealing action. Spawn positions do not always equal the unit's final square after its entry movement.
+
+These are Stage 2 research notes, not a route skeleton or finished strategies. District opening world-map visits remain outside this batch; RF-34 remains the access-table evidence.
+
+## Ch 6 — Victims of War (0x07)
+
+- Map **29×20**, fog range **3**: wooded plain in the west, a fort just east of centre, a village near the south edge, and a mountain/peak barrier around the eastern civilians. Bonus **+3**.
+- Opening combat roster: **24 red units** and three green civilians (excluding the opening Eirika/Seth scene). **Novala**, Shaman Lv 10, uses **Miasma** instead of vanilla Flux and carries the Lunatic **Natural Cover** marker (RF-25). The **Bael** in the north-east is now Lv **10**, up from vanilla Lv 1. Most soldiers are Lv 7–8 before bonus levels; threats include a Halberd Fighter, Horseslayer Knight and mobile cavalry in the north.
+- **Drops:** north-side Troubadour's **Elixir**. The Horseslayer Knight south-east of the central fort holds a **Red Gem**, not a drop. Vanilla's Iron Blade and Halberd drops are removed.
+- **Lunatic turn 5**, player phase: one Chevalier and two Cavaliers enter on the **west edge**, spread north and south of the central approach (0,9 / 0,11 / 0,13). Vanilla Difficult used turn 4 and three Cavaliers.
+- South village: **Antitoxin**. Clear reward: **Master Seal**, replacing Orion's Bolt, **only if all three civilians survive**. Reward script 0x13C09F8 checks all three alive before giving it. No recruit or shop event.
+- The civilian/monster area scripts also contain movement events near the mountain passage (24–27,8 and adjacent rows); these are not additional unit-load waves. Do not infer another reinforcement from their presence.
+
+## Ch 7 — Waterside Renvall (0x08)
+
+- Map **20×22**: castle gate on the north island, two causeway bridges immediately south of it, a river crossing in the lower half, houses in the west and south-east. Bonus **+4**; no fog.
+- **Murray**, now a **Chevalier Lv 13** (vanilla Cavalier Lv 12), has **Steel Axe, Silver Bow, Master Seal** and drops the **Master Seal** (vanilla Knight Crest). Two Archers enter with his gate group; generic enemies are largely Lv 8–9.
+- **Other drops:** west-side Mage's **Pure Water**; central Mage's **Talisman**. A Fighter on the **north-east bank** (17,6) holds an **Energy Ring**, **not a drop**. Vanilla's Energy Ring was held by the central Mage; Reforged moved it and made that Mage's replacement Talisman droppable.
+- No reinforcement loads, chests, villages or shops. The turn-1 enemy-phase event is Murray's speech, not a wave. Two house visits exist (1,15 and 17,21); no item gift was found in their scripts by the chapter reader. R-S03 records 10 EXP each; this batch did not trace the house-EXP helper.
+
+## Ch 8 — It's a Trap! (0x09)
+
+- Map **24×24**, castle interior: throne at the north-centre, two chests in the north-west room, one in the north-east room, entrance halls in the south, and water dividing the west hall. Bonus **+4**.
+- **Tirado**, General Lv 1, carries **Silver Lance and Hand Axe** and the Lunatic **Cleave** marker (RF-25). A promoted **Rebel Lv 1** Commander in the north-west drops **Zanbato**. The main opening roster is 27 enemies plus **five Lunatic-only** enemies: Fighter, two Thunder Mages, Shaman and Mercenary. The opening's other Tirado/Soldier list is a scene, not an extra combat group.
+- **Drops:** north-east Fighter's **Chest Key**; east Knight's **Door Key**; east Soldier's **Draught**; Commander’s **Zanbato**. **Chests:** north-west **Angelic Robe**, **Hammer**; north-east **3,000 G**. Vanilla had Angelic Robe, Elysian Whip and Silver Sword.
+- **Turn 2**, player phase: **Ephraim, Forde and Kyle** enter from the **south-west**. Their earlier trained versions are used; dump load levels are not instructions to reset their stats. The opening Orson load is a scene, not a recruit.
+- **Turn 5**, player phase: two Cavaliers and a Chevalier enter from the **same south-west passage** (0,21–23).
+- **Area wave, once:** stopping in the **upper central halls below/around the throne room** (columns **5–15**, rows **0–10**) clears flag 0x0C; next player phase loads two Thunder Mages at the **north wall**, one on either side of the throne approach (5,0 / 15,0), and a **Luna Shaman carrying a droppable Speedwing** below the central wall (10,13). Evidence: area script **0x9F3234**, wave **0x9F3250**; opening sets the gate. This is not a fixed-turn wave.
+
+## Route split — A New Journey / Castle Frelia (0x38)
+
+- The event group is shared with the early Frelia visit. Its raw reader output merges both branches: **do not total its 10,000 G and 5,000 G gifts** or treat its Caellach/Selena scene loads as a playable battle.
+- The post-Ch 8 branch at **0x1D8A604** gives **10,000 G**, then reaches the Eirika/Ephraim selection (text **0xC14**, call **0x0864CD**). The **5,000 G** gift at **0x9FF3E4** belongs to the earlier Vanessa/Moulder introduction branch. R-S03 independently records **10,000 G at the route split**.
+- Both choices remain present. Use the established **Iron Mode off** Copy/Restart findings (RF-27) for the eventual two-route save plan; this batch did not run a device test or establish a new save-menu timing claim. Eirika's branch retains surviving Kyle and Forde, with separate dialogue branches for one or both alive; it is not a forced loss of those units.
+- On Lunatic the Tower still remains closed here (RF-14); do not carry over vanilla's post-Ch 8 Tower access.
+
+## Eirika Ch 9 — Distant Blade (0x0A)
+
+- Map **28×24**, a coastal town and harbour: shops in the north-west, one village midway down the west coast, another by the south-east docks, with Binks on the southern dock. Bonus **+4**.
+- **Binks**, Berserker Lv 5, has **Devil Axe, Hand Axe, Wild Fetters** and drops **Wild Fetters**. A **Sniper Lv 2** in the north-west drops a **Dragonshield**; a Mercenary near Binks (17,21) holds a **Talisman**, not a drop. Opening combat list: 23 enemies plus six Lunatic-only Archers/Pirates. Cutscene Fado and Grado generals are not combat recruits/enemies here.
+- **Tana** joins for this route (Pegasus Knight Lv 4). **Amelia** arrives red on **turn 5** with a Veteran and two Soldiers at the **south-west entrance** (2,23): Recruit Lv 1, **Harpoon and Speedwing**. **Eirika or Franz** recruits her. The turn-12 script withdraws Amelia and her escort before the chapter-ending sequence: recruit before that departure, rather than assuming unlimited time.
+- **Villages:** west coast **Speedwing** (vanilla Dragonshield); south-east harbour **Haste** (vanilla Rapier). **Rennac's Angelic Robe** is an end-event reward conditional on **both village visit flags 8 and 9** (checks at 0x17E0C24 / 0x17E0C30), not an unconditional chapter-clear gift.
+- Reinforcements, player phase: **turn 2**, Poison Axe Pirate on the **north-west coast** (5,0); **turns 3–4**, Mercenary + Mage from that north-west approach (7,0 / 4,0); **turn 4**, another Soldier + Mercenary there. **Lunatic turns 5–6**, Pirate + Fighter from the same approach. On the **south dock edge** (14,23 / 17,23): two Archers **turn 3**, two Fighters **turn 4**, two Mages **turn 5**. Amelia's turn-5 group is separate. Ranges with entry flag 0 run on each listed turn.
+- **North-west vendor:** Mend, Unlock, Vulnerary, Antitoxin. **Armory:** Black Fang, Steel Blade, Silver Sword, Hex Lance, Hand Axe, Runed Axe, Short Bow. The 1.0.2 sheet also lists Thunder/Shine/Luna in the vendor, absent from the 1.0.4 chapter shop list; do not use the older list here.
+
+## Eirika Ch 10 — Revolt at Carcino (0x0B)
+
+- Map **20×31**: narrow mountain approach from the north-west, gate in the north-east beyond a double door, arena and houses along the upper road, a fortified refuge west of centre, and a broad southern basin. Bonus **+4**.
+- **Pablo**, now **Light Sage Lv 7**, has **Divine** and drops an **Energy Ring**; Lunatic carrier **Soul Shackle** (RF-25). Opening combat enemies: 34 plus six Lunatic-only. The latter include a promoted **Rebel Lv 1** (13,13) holding a **Red Gem**, replacing vanilla's Mercenary. Another Red Gem is held by a Myrmidon near the northern gate (15,3). A Soldier on the road below the doors (11,10) drops a **Door Key**.
+- Green **Innes** (Sniper Lv 1, Silver Bow, White Gem, Elixir), **Gerik** (Mercenary Lv 10, Steel Blade, Vulnerary, **Master Seal**) and **Tethys** (Dancer Lv 5, **Fa's Lullaby, Ninis's Grace, Body Ring**) begin in the **western refuge**. Recruitment talks: **Eirika or Tana → Innes**; **Innes or Tethys → Gerik**; **Innes or Gerik → Tethys**. **Gerik → Marisa** recruits the red Myrmidon Lv 12 in the **southern basin**, with Shamshir and Vulnerary. Talk targets and allegiance changes read directly from scripts.
+- **Turns 2–5**, player phase: two Brigands **each turn** from the **east edge**, one by the upper mountain road and one beside the refuge's southern approach (19,9 / 19,18).
+- **After Gerik recruits Marisa**, flag 0x0D clears; on the **next player phase**, once, a **five-flier** group enters from the **south-west edge** (four Pegasus Knights and a Falcoknight; one Pegasus Knight holds a **Talisman**, not a drop), and a **Paladin, Cavalier, Chevalier and Ranger** enter from the **south-east**. **Lunatic adds three Pegasus Knights on the north-west edge** (0,6–8). Thus all three groups use the talk trigger on Lunatic; the sheet's flier “turn 9” is play-specific timing, not a fixed arrival. Evidence: talk **0x9F4724**, wave **0x9F4750**.
+- Three northern houses and an arena; no chest or item-giving village event in the reader output. House EXP helper was not traced in this batch. Arena's Lunatic five-use limit is RF-14.
+
+## Ephraim Ch 9 — Fort Rigwald (0x17)
+
+- Map **25×21**, fort interior: outside approach at the north-west, broad western hall, four-tile door block in the south-centre, upper corridor with three chest rooms, throne in the north-east. Bonus **+4**.
+- **Gheb**, Warrior Lv 5, has **Killer Axe, Steel Bow, Wild Fetters**, dropping **Wild Fetters**. A **Sniper Lv 1** in the lower western hall (7,17) drops **Dragonshield**. Other drops: **Chest Key** from the north-corridor Mage, **Door Key** from the southern Veteran, **Door Key** from Tana's guard. Held valuables: **Red Gem** on the Longbow Archer (15,12), **Goddess Icon** on the north-west Myrmidon (7,4).
+- **Amelia** is Recruit Lv 1 with **Harpoon, Speedwing, Vulnerary**, red near the upper corridor (12,8); **Ephraim or Franz** recruits her. Earlier Amelia/Soldier and Tana/guard loads in the opening are staging lists, not duplicate recruits. **Tana** is blue and imprisoned in the upper part of the fort (16,4); the opening's inventory-free load must not be read as a droppable reward.
+- **Chests along the north wall:** west **Dragonshield**, middle **3,000 G**, east **Haste**. Vanilla: Restore, 2,500 G, Ocean Seal. R-S03's middle **Horseslayer** is an older-version mismatch; current chest event is gold, not an item.
+- **Finite area/door waves**, beginning at the next player phase after release; counters decrement after each wave and re-arm its event only while nonzero (RF-51):
+  - Stop in the **western hall above the southern road** (columns **3–7**, rows **10–16**): **one Lunatic-only** group of three mounted units from the **south-east road** (24,20); counter 0 set to 1.
+  - Stop on the **south-centre road/door approach** (columns **7–17**, rows **17–20**): **one Shaman** from the **south-west stairs** (3,20), **two consecutive player phases**, Lunatic only; counter 1 set to 2.
+  - Open any tile in the **large southern door block** (12–13,17–18), which sets flag **0x11**: **two Cavaliers** from the **north corridor entrance** (14–15,0), **two consecutive player phases**; counter 2 set to 2.
+  - Enter the **upper corridor beneath the chest rooms** (columns **6–24**, rows **3–4**): **four mounted units** from the **east edge** (three around 24,15–17, one at 24,4), **three consecutive player phases on Lunatic** (one on other settings); counter 3 set to 3 on Lunatic.
+- No map shop or item-giving village. This batch traced the counters, not the enemy AI's movement decisions.
+
+## Ephraim Ch 10 — Turning Traitor (0x18)
+
+- Map **23×20**, coastal crossings: northern village on the west side of the starting road, two bridges across the central water, south-west village and shops, forts in the south-east, gate on the eastern headland. Bonus **+4**.
+- **Beran**, Ranger Lv 7, **Killer Bow and Longbow**, becomes the active gate boss in the **turn-1 enemy-phase scene**, replacing Selena. The intermediate Valter/Selena loads are scene actors. **Beran is marked as a Lunatic skill carrier here** (RF-54 corrects RF-C4): the active scene embeds a marker on character **0x5B** at **0x17E45C4**. R-S04 lists **Hawkeye**; as with the other carriers, the actual transfer's kill-side code remains unread. Selena's separate Stormcall carrier event is in Fluorspar's Oath, not this chapter.
+- Green **Duessel** (Great Knight Lv 8, Silver Axe, Javelin, Vulnerary) and **three Mercenaries** begin around the southern bridge. **Ephraim → Duessel** recruits him; **Duessel or Tana → Cormag** recruits the red Wyvern Rider Lv 9 with **Steel Lance, Halberd, Master Seal**, accompanied by two Wyvern Riders. Cormag's group is loaded by the opening script, not a vanilla turn-3 arrival. The earlier Cormag Lv 4 and Duessel Lv 5 lists are scene actors.
+- **Drops:** **Secret Book** from the Fleet on the **north-west sea edge** (0,3). Cormag's Master Seal is flagged droppable, but recruitment retains it without killing him. Held valuables: **Goddess Icon** on the northern Archer (7,3), **Red Gem** on the Pirate at the south coast (11,19). Opening threats include Ballista Fleets, Luna Shaman and Halberd Chevalier. Lunatic adds four Pirates/Fighter, including a **Burglar Axe** Pirate on the south coast (15,19).
+- **Turns 3–8**, player phase: Vagabond + Mercenary **each turn** from the **southern forts/headland** (14,15 / 17,15). **Turn 6**: five Cavaliers and a Troubadour with Physic/Mend enter from the **north edge behind the starting army** (17–19,0); Lunatic adds **two more Cavaliers**.
+- **Villages:** north **Torch**, south-west **Master Seal**. **South-west armory:** Black Fang, Steel Blade, Hex Lance, Silver Lance, Hand Axe, Runed Axe, Short Bow. **Vendor:** Mend, Unlock, Vulnerary, Antitoxin.
+- Chapter-ending script **0x17E1538** runs on **turn 11 player phase** or the earlier objective flag (shared event flag 3, so once). Its **Angelic Robe** reward requires **all three green Mercenaries alive** (IDs 0x89–0x8B). They do not become additional playable recruits. Preserve them even after Duessel joins.
