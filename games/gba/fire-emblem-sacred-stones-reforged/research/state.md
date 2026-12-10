@@ -62,7 +62,9 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **p15-valni** written (e27 adapted: slot 2 live, copy 2 → 3); no verify.
 - 2026-12-10: **p16-ch21** written (e28 adapted: Glen + Mortal Axe instead of Fado, Riev gives no Soulbound on this route, Summoner verify shared); 1 verify (shared).
 - 2026-12-10: **p17-ch22** written (e29 adapted: hall waves swapped, Restore chest); no verify.
-- Next: the phase after p17-ch22 in game.json order.
+- 2026-12-10: **p18-final** written (e30 adapted: copy slot 2 → 3); no verify.
+- 2026-12-10: **p19-wrap-up** written (save the clear in slot 2, freeze fallback from slot 3). **Ephraim's route is complete.**
+- Next: the phase after p19-wrap-up in game.json order.
 
 ## Findings for the owner (batch 1)
 
