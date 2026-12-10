@@ -4,6 +4,26 @@ Every area of the base pack (`../../fire-emblem-sacred-stones/research/`) is lis
 
 Sources: L-S01 (FEU thread, private capture `source-notes/cap/feu/`, post numbers given), L-S02 (patched ROM read in place, offsets are file offsets; the author's `Recruitment and Gaiden Guide.pdf`, cited as "PDF"). Claim IDs `LM-*`, bugs `LM-B*`.
 
+## Batch 2 (2026-12-10)
+
+Tools: `source-notes/tools/chread.js` (now lists every talk pair), `cond.js` (condition listing of opening/ending scripts and their calls), `fe8.js` with NarrowFont names (LM-03). Private dumps `source-notes/rom/ch-<id>.txt` for all 35 story chapter IDs.
+
+- **LM-17 In-game chapter numbers settled (supersedes the inference in batch 1).** Chapter data byte +0x80 holds the number shown in game (×2, +1 for an "x" chapter), as vanilla. Lament's values give exactly the numbering in chapters.md: Ch 5x shares 5's slot value as vanilla; Night Break 6x (0x0D), Price of Betrayal 21x (0x2B); Ghosts of Grado 26, A Knight's Pride 27, Sacred Stone 29 (parts 0x3A/0x3B). Player reports that use vanilla numbers (e.g. "Ch 13" for Fluorspar's Oath) are converted below.
+- **LM-18 Recruit conditions checked in the scripts.** Every talk recruit in the PDF (LM-09) is in the chapter's talk list with the stated speakers: Harold (Neimi/Colm), Harriett (Ephraim), Elaine (Harriett), Novala (Natasha, Ch 6), Amelia (Ephraim/Franz), Ramón (Mia), L'Arachel (Ephraim/Syrene), Dozla (L'Arachel), Cormag (Duessel), Afrira and Na'amah (Aristobulus), Rennac (L'Arachel/Ephraim), Ismaire (Joshua, then Moulder/Natasha/Saleh/Klimt, then Joshua), Dara (Saleh), Drau (Tana/Innes/Syrene), the secret character (Amelia → a Soldier). Ending-script conditions read with cond.js:
+  - **Ch 5x:** both talk flags (Ephraim→Harriett, Harriett→Elaine) **and** both alive, otherwise both leave.
+  - **Ch 6 → 6x:** Natasha→Novala talk flag and Natasha alive sends the game to Night Break; otherwise straight to Ch 7.
+  - **Ch 10:** Ramón alive, or Mia alive (branches at the end); Mia joins as a blue unit on turn 4; Ramón is a green NPC until then.
+  - **Ch 14:** Na'amah, Qastimon and Afrira all alive (and Aristobulus checked) at the end.
+  - **Ch 17:** Saleh alive sets the Dara branch.
+  - **Ch 21 → 21x:** Margaret and Na'amah both alive sends the game to The Price of Betrayal; otherwise straight to Ch 22. Glen and Dara arrive as green units on turn 3.
+  - **Ch 21x:** **Margaret or Na'amah** talks to Lorell or Avery (the PDF's "talk to Avery" means talk as one of these two); the ending checks which of Lorell/Avery is alive.
+  - **Ch 23 secret character:** the unit loads only if **Drau is not alive**, Drau's flag 0x1F is unset, **Amelia is alive**, the Amelia→Soldier talk flag (0x23) is set, permanent flag 0xA1 is set (the Ch 10 Gheb condition per the PDF; flag writer not yet traced), and **Amelia's class is General** (0x0B). If Drau is alive at the end, he is made a player unit instead (1.17 change). **Drau and the secret character are mutually exclusive in code.**
+  - **Ch 20:** Fado arrives green on turn 5. **Ch 6x:** Novala and Melville start blue.
+- **LM-19 Post-game recruits removed.** The vanilla post-game recruit table at 0xD801C (pointers to the Valni/Lagdou recruit groups) is **all zeros** in Lament. With the tower and ruins removed (#13, #138) and world-map skirmishes disabled (patch list), no post-game content is known. Not traced: whether loading a cleared save opens a post-game world map at all (vanilla sets the post-game flag from the save menu, S014 `savemenu.c`, and the world-map code reads it; Lament's "Skip World Map Fix (Disable Skirmishes & World Map)" patch touches that path). Route plan: the guide ends at the ending, with one check step after it.
+- **LM-20 Enemy difficulty bonus unchanged.** Chapter data byte +0x14 (vanilla's per-mode level adjustments) is identical to vanilla for every story chapter (new chapters use 0x34 or 0x44 like their neighbours). So Hard mode keeps vanilla's enemy level bonus (base pack's difficulty research applies). The author's "no hard-mode bonuses" (#20) refers to **recruitable enemies** not getting bonus stats, not to generic enemies. LM-05 is read in that sense.
+- **LM-B2 corrected.** The summoned dog ("???", Gwyllgi Lv 18, green, Hellfang) is in **Ch 18 Fluorspar's Oath** (0x1A), vanilla Ephraim's Ch 13, which is the number the reports used. Creeping Darkness (Ch 13) has no dog.
+- **Talk pairs beyond recruits** (likely the stat-raising "Kaga" talks, LM-12) are listed in each dump: e.g. Ch 1 Seth/Franz and Eirika/Franz, Ch 6 Seth/Garcia, Ch 8 Ross/Garcia, Ch 9 Franz/Forde, Ch 14 Ramón/L'Arachel, Ch 18 D'Erica/Susana, Ch 20 Fado/Franz and Valent/Liselotte, Ch 21 nine pairs, Ch 26 Knoll/Glen, Lorell/Marisa, Avery/Neimi, Ch 27 Drau/Fado. Which ones raise stats, and by how much, needs the talk scripts (stat-change commands) read: **open**.
+
 ## Batch 1 (2026-12-10)
 
 ### Build and method
@@ -76,7 +96,7 @@ The author's PDF (dated 2022-12-27, so written for 1.0/1.1) lists every new or c
 ### Known bugs (for the route and 00-setup)
 
 - **LM-B1 Early turn end.** Waiting with some units can end the player phase; author's workaround: **Autoend Turns off** (#1, #92). Owner adopted it (intake).
-- **LM-B2 Ch 13 softlock if the summoned dog (Bastion/"???") dies** before its scripted exit (#276, 2023; #356, Oct 2026, after 1.17, so unfixed). Route must protect it. Exact chapter ID to confirm (Ch 13 = Creeping Darkness in the flow).
+- **LM-B2 Softlock if the summoned dog ("???") dies** before its scripted exit (#276, 2023; #356, Oct 2026, after 1.17, so unfixed). Route must protect it. **Ch 18 Fluorspar's Oath** (batch 2 correction above; the reports used vanilla numbering).
 - **LM-B3 Prep-screen unit list glitches after the armies merge** (Ch 21+), cosmetic (#1).
 - **LM-B4 Brief screen glitch if Harriett or Elaine die**, cosmetic (#1); irrelevant under zero-loss.
 - **LM-B5 Malig Knight EXP scaling** may be off (unconfirmed, #1).

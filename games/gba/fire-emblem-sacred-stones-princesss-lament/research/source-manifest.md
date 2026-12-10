@@ -31,6 +31,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Base ROM: the UPS input checksum matches the clean US ROM (16,777,216 bytes, SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`).
 - Patched copy: `C:/Users/Duncan Levings/Downloads/lament-work/FE8-Lament-1.17.gba`, 24,379,604 bytes, SHA-1 `fce9a2b6f79db543995e8f5dcef456ec64a9eee8`; UPS output checksum verified. Header game code unchanged (BE8E). Applied with the Reforged pack's `source-notes/tools/ups.js`. Never copied into the repo.
 - Reviewed sections (batch 1, 2026-12-10): PDF read in full (4 pages: recruitment by chapter, gaiden unlocks, secret character), summarised in delta LM-09. ROM: table literals (LM-02), chapter titles 0x00–0x5F, chapter flow from ending scripts (LM-07), character table diff vs vanilla (LM-08), soft-reset routine and code-block diff (LM-04). Private tools `source-notes/tools/{fe8,chread,flow,locate,ups}.js`.
+- Batch 2 (2026-12-10): chapter dumps for all 35 story chapter IDs (`source-notes/rom/ch-*.txt`, chread.js with talk lists and NarrowFont names); ending/opening condition listings with `tools/cond.js` for 0x05, 0x07, 0x0B, 0x0D, 0x0F, 0x11, 0x12, 0x17, 0x3C, 0x3E; chapter data +0x14 and +0x70–0x93 for all story chapters vs vanilla; post-game recruit table 0xD801C. Base decomp (S014) `gamecontrol.c`, `savemenu.c` used for the post-game entry path. Claims LM-17 to LM-20.
 
 ### L-S03 — Serenes Forest screenshot LP (Shaky Jones), relay R01
 
