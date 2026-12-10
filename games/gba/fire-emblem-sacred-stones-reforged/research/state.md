@@ -23,6 +23,7 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: - 2026-12-10: **e08-serafew** written (recruits, Steel Blade, Balmthorn, shop); handbook 14 written; no verify.
 - 2026-12-10: - 2026-12-10: **e09-ch6** written (prep, civilians, loot incl. Red Gem steal, Novala skill to Gilliam, clear); no verify.
 - 2026-12-10: - 2026-12-10: **e10-ch7** written (prep, drops incl. Energy Ring steal, Murray + seize); RF-77 (no throne/gate healing) fixed in e03/e06; no verify.
+- 2026-12-10: e01–e10 converted to play order inside area bands (no new facts). New stretch steps: e04-ch4-river, e05-ch5-town, e06-ch5x-wall, e06-ch5x-hall, e09-ch6-start, e09-ch6-centre, e10-ch7-centre. The Elixir moved from e09-ch6-loot to e09-ch6-start; the Talisman and Pure Water moved from e10-ch7-drops to e10-ch7-centre. 00-setup has no area (not a place in the game).
 - Next: the phase after e10-ch7 in game.json order.
 
 ## Findings for the owner (batch 1)

@@ -33,10 +33,24 @@ Walking round the castle's outer halls to the throne is about 47 tiles. There's 
 
 A carried unit can't be attacked. Carrying halves the carrier's Skill and Speed, so end the turn out of reach of anything that could double the carrier.
 
-**Checkpoints:** the wall down by the end of turn 2; Ephraim at the foot of the stairs by the end of turn 5; Zonta dead and the throne seized by turn 8, leaving turns 9 and 10 as spares.
+**Checkpoints**, one step each below: the wall down by the end of turn 2; Ephraim in the throne room by the end of turn 6; Zonta dead and the throne seized by turn 8, leaving turns 9 and 10 as spares.
 
 Done when: you've read the route and know where the cracked wall is.
 :::
+
+::::step{#e06-ch5x-wall at="Turns 1–2" kind=story priority=required est=15m}
+### Clear the start and break the wall
+1. **Turn 1:** kill the Archer and the two Soldiers in your starting area. **Forde** and **Orson** move next to the cracked wall and start hitting it (**Attack** → the wall).
+2. **Turn 2:** finish the wall. Kill the **Shaman** waiting behind it, from 2 tiles with Forde's **Iron Bow** or with Ephraim.
+
+:::threats
+- Soldiers hit Ephraim for about 6, Fighters about 8, Fire and Flux about 8.
+- Mages and Shamans hit your knights' low Resistance hard. Kill them before ending a turn in their reach.
+- A carrier with halved Speed can be doubled. End every carry turn out of reach.
+:::
+
+Done when: the wall is down by the end of turn 2 and the starting area is clear.
+::::
 
 :::step{#e06-ch5x-chests at="Turns 1–4, only if ahead of plan" kind=collect priority=optional est=10m grants="Energy Ring (+1 Strength or Magic) and a Javelin" ifSkipped="One less stat booster; the Javelin is easy to buy later"}
 ### Optional: Open the two chests off the west side
@@ -50,6 +64,20 @@ The room is away from the shortcut. Only send **Kyle** if you're ahead of the pl
 
 Done when: both chests are open, or you've decided to skip them for the clear.
 :::
+
+::::step{#e06-ch5x-hall at="Turns 3–6" kind=story priority=required est=20m}
+### Take the long hall and the stairs
+1. **Turns 3–5:** east along the long hall to the stairs, killing the Fighters as they come. Ephraim's **Reginleif** is strong against armour and cavalry: let him take the Knights. Use the carry chain from the plan step whenever Ephraim would fall behind.
+2. **Turns 5–6:** kill the **Knight** at the top of the stairs, then the Soldiers and the Monk inside the throne room. Decide before turn 5 who kills that Knight: one blocker there costs a whole turn.
+3. Before you go for Zonta, trade Orson's **Vulnerary** to Forde or Kyle if it's unused.
+
+:::threats
+- 31 enemies in all, but only what blocks the route matters; the rest can chase you. Fighters patrol the long hall.
+- The stairs **Knight** is the main delay. Mages and Shamans in the throne room hit hard against Resistance.
+:::
+
+Done when: Ephraim stands in the throne room by the end of turn 6, with Forde close enough to reach Zonta.
+::::
 
 ::::step{#e06-ch5x-skill-zonta at="Turn 7 or 8, before the seize" kind=collect priority=recommended est=10m collects="skill-drop-e-zonta,skill-drop-p-zonta" learn="hb:06-skills#lunatic-skill-drops" ifSkipped="Someone else (or nobody) gets Precision. Nothing later depends on who holds it"}
 ### Give Zonta's Precision to Forde
@@ -69,28 +97,18 @@ Done when: both chests are open, or you've decided to skip them for the clear.
 Done when: Zonta is defeated, ideally by Forde on either phase, and Precision shows on his skill list.
 ::::
 
-::::step{#e06-ch5x-clear at="Turns 1–10" kind=boss priority=required est=1h collects="secret-ch5xx" missable="Chapter 5xx opens only if the seize happens on turn 10 or earlier"}
+::::step{#e06-ch5x-clear at="Turn 7 or 8, after Zonta" kind=boss priority=required est=10m collects="secret-ch5xx" missable="Chapter 5xx opens only if the seize happens on turn 10 or earlier"}
 ### Seize the throne by turn 10
-Follow the plan step. Fight only what blocks the route; the rest can chase you.
+With Zonta dead (previous step), move **Ephraim** onto the throne and choose **Seize**.
 
 :::threats
-- 31 enemies: Soldiers, Knights, Archers, Mages, Shamans, a Monk, Cavaliers, a Chevalier with a Steel Axe, Fighters and a Mercenary. Soldiers hit Ephraim for about 6, Fighters about 8, Fire and Flux about 8.
-- Two Soldiers and an Archer stand in your starting area. A Shaman waits just behind the cracked wall; Fighters patrol the long hall.
-- A **Knight** holds the top of the stairs into the throne room. One blocker there costs a whole turn: decide in advance who kills it.
-- Mages and Shamans hit your knights' low Resistance hard. Kill them before ending a turn in their reach.
-- A carrier with halved Speed can be doubled. End carry turns out of reach.
+- Anything left in the throne room can still attack Ephraim on the enemy phase before he reaches the throne. Check the danger zone with **Select** before ending a turn next to it.
 :::
 
 :::plan
-1. Turn 1: kill the Archer and Soldiers in the starting area. Forde and Orson reach the cracked wall and start hitting it.
-2. Turn 2: finish the wall. Kill the Shaman behind it, from 2 tiles with Forde's Iron Bow or with Ephraim.
-3. Turns 3–5: east along the long hall to the stairs, killing the Fighters as they come. Ephraim's **Reginleif** is strong against armour and cavalry: let him take the Knights.
-4. Turns 5–6: kill the Knight at the top of the stairs, then the Soldiers and the Monk inside the throne room.
-5. Turn 7 or 8: Zonta (previous step), then Ephraim moves onto the throne and chooses **Seize**.
-6. If turn 10 ends without the seize, keep playing and finish the chapter anyway. Don't reset: Chapter 5xx is then skipped, and the guide marks its steps skipped.
+1. If Zonta falls on turn 7, Ephraim seizes on turn 8 at the latest. Turns 9 and 10 are spares.
+2. If turn 10 ends without the seize, keep playing and finish the chapter anyway. Don't reset: Chapter 5xx is then skipped, and the guide marks its steps skipped.
 :::
-
-Before the seize, trade Orson's **Vulnerary** to Forde or Kyle if it's unused.
 
 Save in **slot 1** when asked.
 
