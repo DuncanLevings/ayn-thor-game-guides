@@ -107,7 +107,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     setExpanded((prev) => new Set(prev).add(s.id));
     requestAnimationFrame(() => document.getElementById(`step-${s.id}`)?.scrollIntoView({ block: 'start' }));
   };
-  const renderBlock = (b: PhaseBlock, i: number) => {
+  const renderBlock = (b: PhaseBlock, i: number, endsArea?: { id: string; title: string }) => {
     if (b.type === 'html') return <Html key={i} html={b.html} m={m} prog={prog} />;
     if (b.type === 'area' || !visibleIds.has(b.id)) return null;
     return (
@@ -115,6 +115,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
         key={b.id} m={m} prog={prog} s={m.steps[b.id]} titleHtml={b.titleHtml} html={b.html}
         expanded={expanded.has(b.id)} onToggle={() => toggle(b.id)} onFinished={() => advanceFrom(b.id)}
         highlight={b.id === stepId} current={b.id === currentId}
+        endsArea={endsArea?.id === b.id ? endsArea.title : undefined}
       />
     );
   };
@@ -149,10 +150,10 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
           {groups.map((g, gi) => (g.area
             ? (
               <AreaBand key={g.area.id} g={g} open={areaOpen(g)} currentId={currentId} onToggle={() => toggleArea(g)} onJump={jumpTo}>
-                {g.blocks.map(renderBlock)}
+                {g.blocks.map((b, i) => renderBlock(b, i, g.steps.length ? { id: g.steps[g.steps.length - 1].id, title: g.area!.title } : undefined))}
               </AreaBand>
             )
-            : <div key={`loose-${gi}`}>{g.blocks.map(renderBlock)}</div>
+            : <div key={`loose-${gi}`}>{g.blocks.map((b, i) => renderBlock(b, i))}</div>
           ))}
           {showContinue && nextPhase && (
             <button class="btn primary block next-phase" onClick={() => { markPhaseReached(m.id, nextPhase.id); navigate(`/g/${m.id}/p/${nextPhase.id}`); }}>

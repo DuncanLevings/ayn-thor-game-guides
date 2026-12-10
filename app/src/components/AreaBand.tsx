@@ -78,7 +78,10 @@ export function AreaBand({ g, open, currentId, onToggle, onJump, children }: Pro
         : g.state === 'ahead' && <p class="area-before-line">{before}: {pending.map((s) => s.title).join(' · ')}</p>
       )}
       {/* Folded steps stay mounted (just hidden) so finishing an area's last step still opens the next one. */}
-      <div class="area-steps" hidden={!open}>{children}</div>
+      <div class="area-steps" hidden={!open}>
+        {children}
+        <p class="area-end">End of {area.title}{area.ends && <> · {area.ends}</>}</p>
+      </div>
     </section>
   );
 }

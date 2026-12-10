@@ -303,6 +303,18 @@ p, li, dd { overflow-wrap: anywhere; }
 
 .step-title-area { flex: 1; min-width: 0; padding: 0.7rem 0.25rem 0.6rem 0.4rem; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .step-title { margin: 0 0 0.3rem; font-size: 1rem; }
+/* An area's last step: a plain-text flag under its title, and an end marker after it. */
+.step-ends {
+  display: flex; align-items: center; gap: 0.3rem; margin: -0.1rem 0 0.2rem;
+  font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text);
+}
+.step-ends .icon { color: var(--text-muted); }
+.step.is-done:not(.is-open) .step-ends, .step.is-skipped:not(.is-open) .step-ends { display: none; }
+.area-end {
+  display: flex; align-items: center; gap: 0.6rem; margin: 0.6rem 0 0.2rem;
+  font-size: 0.8rem; color: var(--text-muted);
+}
+.area-end::before, .area-end::after { content: ""; flex: 1 1 1rem; border-top: 1px dashed var(--border); }
 .step-at { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin: -0.15rem 0 0.3rem; font-size: 0.8rem; color: var(--text-muted); }
 .step-more { margin: 0.25rem 0.1rem 0 0; color: var(--text-muted); }
 
