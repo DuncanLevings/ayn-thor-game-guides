@@ -38,7 +38,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e22-ch17** written in play order (Myrrh; lower castle + Master Seal steal + Recover without tripping the wave; wave set off in the SW hall + Null Brace; chest column before turn 11; NW rooms; Orson Duskblade + seize); no verify.
 - 2026-12-10: **e23-ch18** written (Speedwing vendor, west bank, Syrene via Innes, Brave Axe Commander, Fimbulvetr Commander + stop the Warrior pairs, Lyon Sariel); Juna Fruit found unconditional, greens step dropped; no verify.
 - 2026-12-10: **e24-ch19** written (centre eggs, east + SE, north + Talisman steal, big Gorgon (char 0x56) for Dark Binding, rout); no verify.
-- Next: the phase after e24-ch19 in game.json order.
+- 2026-12-10: **e25-ch20** written (Memento deploy, hold the throne + two steals, west chests + two steals, east chests + secret shop + Wyrmslayer, survive or Riev); fog confirmed; no verify.
+- Next: the phase after e25-ch20 in game.json order.
 
 ## Findings for the owner (batch 1)
 
