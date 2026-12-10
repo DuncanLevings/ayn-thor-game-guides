@@ -110,7 +110,7 @@ Write `research/gate.md` with this checklist, each item ticked or listed as an o
 
 Write `phases` and `handbook` in `game.json`, plus a stub for each:
 - **Phase stubs**: frontmatter, a 2–4 line summary, and a bullet list of planned step titles with `kind`/`priority`.
-- **Handbook stubs**: frontmatter and the planned `##` sections.
+- **Handbook stubs**: frontmatter and the planned `##` sections. Version packs and overhaul mods include the version differences topic (`content-schema.md` → Handbook).
 
 Present to the owner:
 - The handbook topic list
@@ -164,6 +164,7 @@ Before setting `status: "complete"`:
 - [ ] Every missable has `missable=` and sits before its deadline
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
+- [ ] Version packs and overhaul mods: the version differences topic covers every *changed*, *new* and *removed* row of `delta.md` (or `mods.md`), with spoilers hidden
 - [ ] Every `verify` flag records the investigation and its limits, is listed in `research/to-confirm.md`, and follows the research gate rules; none is about time or readiness alone
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content

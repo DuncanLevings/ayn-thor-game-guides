@@ -168,6 +168,7 @@ when: vanilla | mod:overlord-v3
 - `## ` headings become anchors: link with `[text](hb:item-world#how-it-works)`.
 - The first topic (`01-basics`) must cover controls, UI and core loop, plus how difficulty works in this game.
 - Mod differences go in `:::variant` blocks, as in steps.
+- **Version differences topic (owner rule, 2026-12-09).** Every pack whose `variant.of` names another pack (ROM hacks, overhauls, other editions) has a topic `02-<label>-changes` right after `01-basics`, titled "What <label> changes". So does every overhaul **mod** that changes systems, units, maps or balance (not a pure quality-of-life patch): a mod-only topic with `when: mod:<id>`. It covers, in detail, everything the version or mod adds, changes or removes compared with the base game, grouped by area (difficulty and options, combat rules, skills, weapons and items, units and classes, supports, chapters and story, world map and side content, post-game, quality-of-life, removed features), with numbers. Build it from `research/delta.md` (or `mods.md`), and link each area to the topic that teaches it in full. Content the player hasn't reached (new recruits and where they join, secret events, late chapters, post-game) goes inside `:spoiler[]`.
 - Every `## ` section has content before the pack ships. Stage 3 stubs are headings only; the validator warns about each empty section, and a warning here means the player sees a blank part of the handbook.
 
 ## Phase files (`phases/NN-name.md`)

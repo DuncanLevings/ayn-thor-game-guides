@@ -104,7 +104,7 @@ Packs that share a `variant.of` (vanilla plus ROM hacks or overhauls of it) are 
 - **Each other version records only its differences** in `research/delta.md`. List every system, chapter, unit, item and post-game area as *unchanged* (link the base pack's claim by path), *changed*, *new* or *removed*, with that version's own evidence for each change. Its other research files hold only version-specific findings.
 - **"Unchanged" needs evidence too.** The hack's own changelog, readme, thread or files must cover the area. "Not mentioned in the changelog" proves nothing. When the hack's documentation doesn't cover an area, check its files, or mark the area `verify` in `delta.md` and list what was tried.
 - **Its own library holds only the version's own sources** (the hack's thread, readme, patch notes and files). Base sources are read from the base pack's library, never captured again.
-- **Content stays per pack.** Each version writes its own steps, handbook and coverage with its own step IDs. It may adapt the base pack's original text wherever the delta map shows the content is unchanged.
+- **Content stays per pack.** Each version writes its own steps, handbook and coverage with its own step IDs. It may adapt the base pack's original text wherever the delta map shows the content is unchanged. The delta map also feeds the pack's version differences handbook topic (`content-schema.md` → Handbook), so record each change with its numbers.
 
 ## Video transcripts
 

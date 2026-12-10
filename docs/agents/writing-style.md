@@ -78,6 +78,7 @@ Optional grinds title-prefix with `Optional:`.
 The handbook teaches; steps instruct. A handbook topic explains a mechanic thoroughly enough that the player can make good decisions without the guide. It covers what it is, why it matters, how it works (with numbers), how to use it well, and common mistakes.
 
 - Write for someone who has never played the series unless `intake.md` says otherwise.
+- **Version differences topic** (version packs and overhaul mods): write it for a player who knows the base game. Say what changed and what it means in play ("weapons never break, so there's no reason to save a Silver Lance for bosses"), not just the new number. Give old and new values side by side where both matter, and link to the topic that teaches the system in full.
 - Explain attributes and stats by what they *do* in practice ("each point of X adds ~Y% damage to Z skills"), not just their names.
 - Steps reference topics with `learn="hb:..."` or inline `[text](hb:...)`. They don't re-explain them.
 

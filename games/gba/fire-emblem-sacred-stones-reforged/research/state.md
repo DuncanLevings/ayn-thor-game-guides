@@ -29,6 +29,8 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 **Files:** clean ROM and patch in Downloads; patched copy `Downloads/reforged-work/FE8-Reforged-1.0.4.gba`. Never copied into the repo.
 
+- Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
+
 ## Next bounded tasks (batch 3, about 2 hours of ROM work)
 
 Batch 2 done 2026-12-09: name decoder; class, unit and item dumps; chapter list with new chapters; soft reset unchanged; skill description table; Skilldex sheet captured (delta.md RF-05 to RF-11, RF-C1).
