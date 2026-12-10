@@ -164,42 +164,66 @@
     {
       "id": "talk-21-ephraim-forde",
       "group": "Stat-raising talks",
-      "name": "Ch 21: Ephraim and Forde"
+      "name": "Ch 21: Ephraim and Forde",
+      "steps": [
+        "l23-ch21-talks"
+      ]
     },
     {
       "id": "talk-21-ephraim-kyle",
       "group": "Stat-raising talks",
-      "name": "Ch 21: Ephraim and Kyle"
+      "name": "Ch 21: Ephraim and Kyle",
+      "steps": [
+        "l23-ch21-talks"
+      ]
     },
     {
       "id": "talk-21-ephraim-innes",
       "group": "Stat-raising talks",
-      "name": "Ch 21: Ephraim and Innes"
+      "name": "Ch 21: Ephraim and Innes",
+      "steps": [
+        "l23-ch21-talks"
+      ]
     },
     {
       "id": "talk-21-glen-cormag",
       "group": "Stat-raising talks",
-      "name": "Ch 21: Glen and Cormag"
+      "name": "Ch 21: Glen and Cormag",
+      "steps": [
+        "l23-ch21-talks"
+      ]
     },
     {
       "id": "talk-21-syrene-moulder",
       "group": "Stat-raising talks",
-      "name": "Ch 21: Syrene and Moulder"
+      "name": "Ch 21: Syrene and Moulder",
+      "steps": [
+        "l23-ch21-talks"
+      ]
     },
     {
       "id": "talk-21-duessel-glen",
       "group": "Stat-raising talks",
-      "name": "Ch 21: Duessel and Glen"
+      "name": "Ch 21: Duessel and Glen",
+      "steps": [
+        "l23-ch21-talks"
+      ]
     },
     {
       "id": "talk-21-saleh-dara",
       "group": "Stat-raising talks",
-      "name": "Ch 21: Saleh and Dara"
+      "name": "Ch 21: Saleh and Dara",
+      "steps": [
+        "l23-ch21-talks"
+      ]
     },
     {
       "id": "talk-21-syrene-vanessa",
       "group": "Stat-raising talks",
-      "name": "Ch 21: Syrene and Vanessa"
+      "name": "Ch 21: Syrene and Vanessa",
+      "steps": [
+        "l23-ch21-talks"
+      ]
     },
     {
       "id": "talk-21x-margaret-aristobulus",
@@ -666,22 +690,34 @@
     {
       "id": "recruit-ismaire",
       "group": "Recruits",
-      "name": "Ismaire"
+      "name": "Ismaire",
+      "steps": [
+        "l23-ch21-recruits"
+      ]
     },
     {
       "id": "recruit-dara",
       "group": "Recruits",
-      "name": "Dara"
+      "name": "Dara",
+      "steps": [
+        "l23-ch21-recruits"
+      ]
     },
     {
       "id": "recruit-glen",
       "group": "Recruits",
-      "name": "Glen"
+      "name": "Glen",
+      "steps": [
+        "l23-ch21-recruits"
+      ]
     },
     {
       "id": "recruit-knoll",
       "group": "Recruits",
-      "name": "Knoll"
+      "name": "Knoll",
+      "steps": [
+        "l23-ch21-recruits"
+      ]
     },
     {
       "id": "recruit-lorell",
@@ -720,7 +756,10 @@
     {
       "id": "chapter-21x",
       "group": "Side chapters",
-      "name": "Ch 21x The Price of Betrayal"
+      "name": "Ch 21x The Price of Betrayal",
+      "steps": [
+        "l23-ch21-unlock-21x"
+      ]
     },
     {
       "id": "reward-ch5-master-seal",
