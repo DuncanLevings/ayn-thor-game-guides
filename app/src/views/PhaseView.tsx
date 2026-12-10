@@ -26,18 +26,8 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   const currentArea = groups.find((g) => g.state === 'current')?.area?.id;
   useEffect(() => setAreaOverride(new Map()), [currentArea, phaseId]);
 
-  // Next is hidden while the step it jumps to is already on screen; it comes back once you scroll away.
-  const next = nextStep(m, prog);
-  const nextHere = next?.phase === phaseId ? next.id : undefined;
-  const [nextOnScreen, setNextOnScreen] = useState(false);
-  useEffect(() => {
-    setNextOnScreen(false);
-    const el = nextHere ? document.getElementById(`step-${nextHere}`) : null;
-    if (!el) return;
-    const io = new IntersectionObserver(([e]) => setNextOnScreen(e.isIntersecting), { rootMargin: '-52px 0px 0px 0px' });
-    io.observe(el);
-    return () => io.disconnect();
-  }, [nextHere, res.data]);
+  // Next is hidden on the phase that holds the current step: you're already there.
+  const nextHere = nextStep(m, prog)?.phase === phaseId;
 
   // The step you're now on has nothing left to spoil: reveal every spoiler in its title and body.
   const revealStep = (id: string) => {
@@ -53,7 +43,9 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     if (!res.data || !focusId) return;
     setExpanded((prev) => new Set(prev).add(focusId));
     if (focusId === currentId) revealStep(focusId);
-    if (stepId) requestAnimationFrame(() => document.getElementById(`step-${focusId}`)?.scrollIntoView({ block: 'start' }));
+    // Starting a phase (its first step, nothing in it settled yet) stays at the top, so the intro is read first.
+    const atStart = focusId === visible[0]?.id && !visible.some((s) => prog.steps[s.id]);
+    if (stepId && !atStart) requestAnimationFrame(() => document.getElementById(`step-${focusId}`)?.scrollIntoView({ block: 'start' }));
   }, [res.data, phaseId, stepId]);
 
   if (!phase || !phaseVisible(phase, prog.activeMods)) {
@@ -136,7 +128,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   );
 
   return (
-    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab={!showContinue && !nextOnScreen} meta={stats}>
+    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab={!showContinue && !nextHere} meta={stats}>
       <div class="phase-header">
         <div class="phase-header-row">{stats}</div>
       </div>

@@ -11,7 +11,14 @@ export const routePath = signal(readHash());
 /** Depth counter so "back" knows whether there is in-app history to go back to. */
 let depth = Number(sessionStorage.getItem('navDepth') ?? '0') || 0;
 
+/** Set by navigate(): a new page starts at the top. Back and forward keep the browser's own scroll handling. */
+let freshPage = false;
+
 window.addEventListener('hashchange', () => {
+  // Scrolled before the re-render (which is a microtask away), so the old page never paints at the top first.
+  // Views that open at an anchor or a step scroll there themselves once they've rendered.
+  if (freshPage) window.scrollTo(0, 0);
+  freshPage = false;
   routePath.value = readHash();
 });
 
@@ -22,6 +29,7 @@ export function navigate(path: string, opts: { replace?: boolean } = {}) {
     routePath.value = path;
   } else if (location.hash !== target) {
     depth++;
+    freshPage = true;
     try { sessionStorage.setItem('navDepth', String(depth)); } catch { /* ignore */ }
     location.hash = path;
   }
