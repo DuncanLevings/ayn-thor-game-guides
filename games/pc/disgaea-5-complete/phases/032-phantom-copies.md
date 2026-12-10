@@ -9,7 +9,9 @@ recommendedLevel: "250–300"
 
 The first post-game area is a single long battle against a hundred copies of one character. It's also a good prisoner map later, and its Carnage version is one of the best stat farms in the game.
 
-:::step{#032-phantom-copies-bill kind=unlock priority=required est=5m learn="hb:12-dark-assembly#passing-bills"}
+::area[At the base]{ends="you leave the base"}
+
+:::step{#032-phantom-copies-bill at="On arrival" kind=unlock priority=required est=5m learn="hb:12-dark-assembly#passing-bills"}
 ### Pass Research a Mysterious Netherworld!
 1. At the **Strategy Assembly**, select a unit holding **2,500 Mana** → **Research a Mysterious Netherworld!** (some guides call it "Research a Strange Netherworld").
 2. Bribe opposing senators if the vote looks close. If it fails, choose **Give Up** and try again after another battle.
@@ -17,7 +19,9 @@ The first post-game area is a single long battle against a hundred copies of one
 Done when: **The Phantom Copies** is listed at the Dimension Guide.
 :::
 
-::::step{#032-phantom-copies-double-fake kind=boss priority=required est=40m learn="hb:24-endgame-builds#damage-builds,hb:07-evilities" collects="char-asagi"}
+::area[The Phantom Copies]{ends="Double Fake is cleared"}
+
+::::step{#032-phantom-copies-double-fake at="The whole battle" kind=boss priority=required est=40m learn="hb:24-endgame-builds#damage-builds,hb:07-evilities" collects="char-asagi"}
 ### Clear Double Fake
 **Prep:** team at **Lv 250–300**. Enemy Strength **0★**. If your Sage has **Land Decimator** (Sage Lv 150), bring her with the supports around the Base Panel. Bring healers and spread-out ranged damage. Heal and save. This is a long battle.
 
@@ -43,7 +47,9 @@ Classic Enhanced has no Land Decimator; its **Wormhole** is weaker. Plan on clea
 Done when: Double Fake is cleared and :spoiler[Asagi] has joined. Its One Time Bonus is a **Magical Mini Craft** scroll. The Cheat Shop pool rises by **100**: put it into EXP.
 ::::
 
-:::step{#032-phantom-copies-asagi-class kind=unlock priority=recommended est=10m learn="hb:05-classes#unlocking-classes" collects="class-asagi-fake"}
+::area[Back at the base]{ends="you turn in the class quest"}
+
+:::step{#032-phantom-copies-asagi-class at="After the clear" kind=unlock priority=recommended est=10m learn="hb:05-classes#unlocking-classes" collects="class-asagi-fake"}
 ### Unlock the :spoiler[Asagi] class
 1. At the **Quest Shop**, accept :spoiler[**Asagi's Future**]. It needs the recruited :spoiler[Asagi] at **Lv 500** or higher.
 2. Level her on the [Fourth Trial's Bears](step:031-levels-300-mt) until she's Lv 500. Save the step for later if you'd rather do it alongside the next levelling phase.

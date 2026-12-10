@@ -9,7 +9,9 @@ when: "mod:classic-enhanced"
 
 CD5E targets **500,000 level-up stats** and **2,000,000 extracted stats** per combat stat. These are separate pools, not a reason to reincarnate repeatedly without improving class mastery. Gear supplies much of the later power. The 60m is a budget; full completion may take several sessions.
 
-:::step{#048-cd5e-stat-caps-growth kind=grind priority=required est=20m learn="hb:09-reincarnation,hb:26-classic-enhanced"}
+::area[Final Trial training]{ends="the core team is Lv 9999"}
+
+:::step{#048-cd5e-stat-caps-growth at="Throughout the session" kind=grind priority=required est=20m learn="hb:09-reincarnation,hb:26-classic-enhanced"}
 ### Train the core team without repeating unchanged lives
 1. Keep the **Lv9999 carry** from [the previous training phase](step:046-first-9999-level) available. List the five attackers and five supports you are keeping; do not reincarnate everyone together.
 2. For each unit still behind, use the established **Final Trial progression** to reach **9999**. If it has gained substantial class mastery since its last reincarnation, first earn the displayed **Genius Reincarnation** cost, reincarnate into its intended class/rank, then train back up. A completed phase 046 growth record can count; do not repeat an unchanged life solely for this checkbox.
@@ -20,7 +22,9 @@ CD5E targets **500,000 level-up stats** and **2,000,000 extracted stats** per co
 Done when: all ten core units are Lv9999, the five attackers' current baseline/setup is recorded, and any missing 500k growth target is explicitly carried to 051.
 :::
 
-:::step{#048-cd5e-stat-caps-extracts kind=grind priority=required est=40m learn="hb:14-prisoners-extracts" verify="The author table sets 2M extracted stats, but no CD5E pool display is established. Record gains with naked before/after stats. To be confirmed while playing"}
+::area[Fourth Trial captures]{ends="every attacker's extract pool is full"}
+
+:::step{#048-cd5e-stat-caps-extracts at="Throughout, interrogating between battles" kind=grind priority=required est=40m learn="hb:14-prisoners-extracts" verify="The author table sets 2M extracted stats, but no CD5E pool display is established. Record gains with naked before/after stats. To be confirmed while playing"}
 ### Fill the five attackers' extracted-stat pools to 2M
 1. At the **Squad Shop**, put your strongest attacker into the **Capture Squad**. Use **Capture Skill 3** when the squad reaches level 7 (3×3 area). Keep an **Interrogation Squad** member assigned; level 2 permits all-prisoner interrogation.
 2. Visit **Carnage Guide → Martial Training → Fourth Trial**, starting at **0 stars**. The repeat layout is nine Bears in a 3×3 formation after the normal Fourth Trial clear. Inspect their stats before committing weak units.

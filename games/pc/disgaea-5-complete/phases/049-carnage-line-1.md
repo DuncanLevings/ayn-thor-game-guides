@@ -11,7 +11,9 @@ Start these new quest maps at **0 stars** through the **Carnage Guide**, not the
 
 **Readiness:** Lv9999 alone does not establish enough power. If the first fight is beyond the team, mark it **Later** and continue the planned mastery/equipment work, then return. The sources recommend mastery and extract preparation before pushing the Carnage chain. Do not assume the preliminary growth checkpoint already supplied the final training cap. These four clears remain required.
 
-::::step{#049-carnage-line-1-blood-parch kind=boss priority=required est=15m}
+::area[Carnage quest maps]{ends="C. Demunshroom is turned in"}
+
+::::step{#049-carnage-line-1-blood-parch at="First: Blood Parch" kind=boss priority=required est=15m}
 ### Clear C. Blood Parch
 **Prep:** finish the [Carnage unlock](step:045-carnage-dimension-overture), accept **C. Blood Parch** at the **Quest Shop**, heal and save in your main slot. Bring main attackers, healer and elemental ranged damage. Enter **Carnage Guide → Blood Parch → Carnage Stage** at 0 stars.
 
@@ -32,7 +34,7 @@ Start these new quest maps at **0 stars** through the **Carnage Guide**, not the
 Done when: C. Blood Parch is turned in and C. Spirit Interment is accepted.
 ::::
 
-::::step{#049-carnage-line-1-spirit-interment kind=boss priority=required est=20m}
+::::step{#049-carnage-line-1-spirit-interment at="Second: Spirit Interment" kind=boss priority=required est=20m}
 ### Clear C. Spirit Interment
 **Prep:** accept the quest after Blood Parch, heal and save. Bring fire/elemental spells, a strong healer and available poison protection. Enter **Carnage Guide → Spirit Interment → Carnage Stage**.
 
@@ -53,7 +55,7 @@ Done when: C. Blood Parch is turned in and C. Spirit Interment is accepted.
 Done when: C. Spirit Interment is turned in and C. Poisondise is accepted.
 ::::
 
-::::step{#049-carnage-line-1-poisondise kind=boss priority=required est=20m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::::step{#049-carnage-line-1-poisondise at="Third: Poisondise" kind=boss priority=required est=20m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear C. Poisondise
 **Prep:** accept **C. Poisondise**, heal and save. Equip available poison/charm protection on key units and bring **10 Fairy Dust** from the **Item Shop** (40 HL each) or equivalent curing spells. Enter **Carnage Guide → Poisondise → Carnage Stage**.
 
@@ -74,7 +76,7 @@ Done when: C. Spirit Interment is turned in and C. Poisondise is accepted.
 Done when: C. Poisondise is turned in and C. Demunshroom is accepted.
 ::::
 
-::::step{#049-carnage-line-1-demunshroom kind=boss priority=required est=20m}
+::::step{#049-carnage-line-1-demunshroom at="Fourth: Demunshroom" kind=boss priority=required est=20m}
 ### Clear C. Demunshroom
 **Prep:** accept **C. Demunshroom**, heal and save. Bring long-range elemental spells and **10 Fairy Dust** from the **Item Shop** (40 HL each) for ailments. Enter **Carnage Guide → Demunshroom → Carnage Stage**.
 

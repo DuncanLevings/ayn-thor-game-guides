@@ -9,7 +9,9 @@ when: "!mod:overlord-v3"
 
 Continue the **same carrier** from [round 1](step:058-unique-innocents-1-farm), up to this round's checkpoint below.
 
-::::step{#059-unique-innocents-2-continue kind=grind priority=required est=85m learn="hb:11-innocents#unlock-pool-versus-active-effect"}
+::area[The carrier's Item World]{ends="you reach the round's checkpoint"}
+
+::::step{#059-unique-innocents-2-continue at="Throughout the session" kind=grind priority=required est=85m learn="hb:11-innocents#unlock-pool-versus-active-effect"}
 ### Continue the carrier's unlocks
 1. At **Item Assembly**, inspect the carrier recorded in round 1. Check its actual available Unique Innocent names/count and resume only the missing portion. Unlocks on other items do not fill this item's pool.
 2. Restock **Diver-10** and **Mr. Gency Exits** through the staffed **Alchemy Squad**. Keep **Enemy Strength 0 stars** and **Boss Floor Forever on**. Heal and save before entering the same carrier.
@@ -30,7 +32,9 @@ Rate: the **2–3-hour prepared remaining-pool report** does not establish this 
 Done when: the carrier reaches this round's checkpoint, and progress is banked with Gency/town and an in-game save. All remaining applicable options stay required even if another session is needed.
 ::::
 
-:::step{#059-unique-innocents-2-audit kind=collect priority=required est=5m when="vanilla" collects="innocent-no-1-man,innocent-flyer,innocent-howler,innocent-joke-slapper,innocent-sun-bather,innocent-pacifier,innocent-lover-therapist,innocent-ambusher,innocent-town-crier,innocent-bug-king,innocent-slide-tackler,innocent-watermelon-smasher,innocent-incubator,innocent-tag-champion,innocent-watersport-athlete,innocent-hostage-negotiator,innocent-balanced-dieter,innocent-mogul,innocent-berry-picker,innocent-sand-thrower,innocent-blood-pumper,innocent-mana-robber,innocent-rubber,innocent-habitual-licker,innocent-personal-trainer,innocent-45-degree-angler,innocent-secret-trainer,innocent-homeopathic-healer,innocent-boomerang-hunter,innocent-juicer,innocent-sumo-wrestler,innocent-indoor-fighter,innocent-secret-spice-chef,innocent-rainbow-warrior,innocent-gourmet-chef,innocent-caregiver,innocent-wuss,innocent-kinder-gardener,innocent-all-digger,innocent-chalkboard-scraper,innocent-combo-maker,innocent-utilitarian,innocent-sweet-tempter,innocent-spear-fisherman,innocent-cat-burglar,innocent-punisher"}
+::area[Back at the base]{ends="you leave the base"}
+
+:::step{#059-unique-innocents-2-audit at="After the checkpoint" kind=collect priority=required est=5m when="vanilla" collects="innocent-no-1-man,innocent-flyer,innocent-howler,innocent-joke-slapper,innocent-sun-bather,innocent-pacifier,innocent-lover-therapist,innocent-ambusher,innocent-town-crier,innocent-bug-king,innocent-slide-tackler,innocent-watermelon-smasher,innocent-incubator,innocent-tag-champion,innocent-watersport-athlete,innocent-hostage-negotiator,innocent-balanced-dieter,innocent-mogul,innocent-berry-picker,innocent-sand-thrower,innocent-blood-pumper,innocent-mana-robber,innocent-rubber,innocent-habitual-licker,innocent-personal-trainer,innocent-45-degree-angler,innocent-secret-trainer,innocent-homeopathic-healer,innocent-boomerang-hunter,innocent-juicer,innocent-sumo-wrestler,innocent-indoor-fighter,innocent-secret-spice-chef,innocent-rainbow-warrior,innocent-gourmet-chef,innocent-caregiver,innocent-wuss,innocent-kinder-gardener,innocent-all-digger,innocent-chalkboard-scraper,innocent-combo-maker,innocent-utilitarian,innocent-sweet-tempter,innocent-spear-fisherman,innocent-cat-burglar,innocent-punisher"}
 ### Audit the carrier's full applicable pool
 1. At **Item Assembly**, inspect the recorded carrier's available Unique Innocent selection. Confirm all **46 ordinary Item God options**. Check the option names as well as the count; separate quest weapons do not supply missing choices on this carrier.
 2. Record the completed list and keep the prototype for later item work/copies. Select the intended active effect, noting that only one is active per item and duplicate identical effects do not stack.

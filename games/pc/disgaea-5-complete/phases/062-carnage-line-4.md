@@ -9,7 +9,9 @@ recommendedLevel: "9999 with trained supports and effective late-game gear"
 
 Finish [C. F. de Gaulle](step:057-carnage-line-3-fortress) first. All enemies below are **Lv 9999 at default strength**; stats matter more than level here. Use the [tested support rotation](step:056-support-build-test), start 0 stars if needed, and raise stars only while the fights stay challenging and efficient. Turn in each quest to open the next; none of these maps has a One Time Bonus.
 
-::::step{#062-carnage-line-4-flowerful kind=boss priority=required est=25m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::area[Carnage quest maps]{ends="C. Dark Demise is turned in"}
+
+::::step{#062-carnage-line-4-flowerful at="First: Flowerful" kind=boss priority=required est=25m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear C. Flowerful
 **Prep:** accept **C. Flowerful**, heal and save in your main slot. Bring wind-resistant gear, ailment/charm protection available in the active setup, healer and **10 Fairy Dust** (Item Shop, 40 HL each). Enter **Carnage Guide → Flowerful → Carnage Stage**.
 
@@ -31,7 +33,7 @@ Finish [C. F. de Gaulle](step:057-carnage-line-3-fortress) first. All enemies be
 Done when: C. Flowerful is turned in and C. Gorgeous is accepted.
 ::::
 
-::::step{#062-carnage-line-4-gorgeous kind=boss priority=required est=25m}
+::::step{#062-carnage-line-4-gorgeous at="Second: Gorgeous" kind=boss priority=required est=25m}
 ### Clear C. Gorgeous
 **Prep:** accept **C. Gorgeous**, heal and save. Bring strong opening area/ranged damage, healer, water resistance and ailment cures. Enter **Carnage Guide → Gorgeous → Carnage Stage** with actual role gear rather than training loadouts.
 
@@ -52,7 +54,7 @@ Done when: C. Flowerful is turned in and C. Gorgeous is accepted.
 Done when: C. Gorgeous is turned in and C. Dark Demise is accepted.
 ::::
 
-::::step{#062-carnage-line-4-dark-demise kind=boss priority=required est=25m}
+::::step{#062-carnage-line-4-dark-demise at="Third: Outer Dark Demise" kind=boss priority=required est=25m}
 ### Clear C. Dark Demise in Outer Dark Demise
 **Prep:** accept **C. Dark Demise**, heal and save. Bring ranged skills, elemental magic, healer and charm/ailment protection with curing supplies. Enter **Carnage Guide → Outer Dark Demise → Carnage Stage**. This is the fifteenth quest stage, not the final Inner Dark Demise battle.
 

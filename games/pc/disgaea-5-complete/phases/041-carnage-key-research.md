@@ -8,7 +8,9 @@ est: 75m
 
 Research advances while you fight other battles. Keep expeditions running during the remaining keys and later grinds; do not wait at the base for them. The 75m is a session allocation, not a measured discovery time.
 
-:::step{#041-carnage-key-research-key kind=grind priority=required est=45m learn="hb:17-nether-research"}
+::area[At the base, between battles]{ends="you move on to the next phase"}
+
+:::step{#041-carnage-key-research-key at="First, alongside other battles" kind=grind priority=required est=45m learn="hb:17-nether-research"}
 ### Discover a Rank 35 or higher Netherworld
 1. At the **Quest Shop**, accept **Master Researcher** (reward **2,500,000 HL**). If already complete, check that **Harbinger** is unlocked instead.
 2. Talk to the **Nether Research Squad** NPC and choose **Research**. Send spare generic units to the highest-ranked worlds they can handle; match or exceed the displayed world level. Keep your main attackers at home.
@@ -21,7 +23,7 @@ If expeditions struggle, recall the researchers and train those generic units be
 Done when: Master Researcher is turned in and Harbinger is available or already completed.
 :::
 
-:::step{#041-carnage-key-research-rewards kind=collect priority=required est=5m collects="innocent-secret-trainer,innocent-balanced-dieter,innocent-secret-spice-chef"}
+:::step{#041-carnage-key-research-rewards at="At 15, 25 and 50 discovered worlds" kind=collect priority=required est=5m collects="innocent-secret-trainer,innocent-balanced-dieter,innocent-secret-spice-chef"}
 ### Collect the three Netherworld Index rewards
 1. At the **Quest Shop**, take **Examine Netherworld** and turn it in at **15 discovered worlds** for **Raised Flag**.
 2. Take its follow-up **Continue Research** and turn it in at **25** for **Balance Toy**.
@@ -31,17 +33,7 @@ Done when: Master Researcher is turned in and Harbinger is available or already 
 Done when: all three quests are turned in and their unique-Innocent weapons are collected.
 :::
 
-:::step{#041-carnage-key-research-hundred kind=achievement priority=required est=15m achievement=seasoned-rocket-rider}
-### Discover 100 Netherworlds across your expeditions
-1. Keep research running while clearing later route battles. Read reports and send spare researchers out again after each completed expedition.
-2. At the **Data Shop**, open **Netherworld Records**, **page 9**, and check the cumulative discovered-world count.
-3. The research list holds only **99 worlds**. Before it fills, use its **Give Up** option on finished, expendable worlds to free space. Keep your useful high-rank discovery routes and any gold Rank 40 worlds for later equipment collection. This research-list command is not battle Give Up.
-4. Continue discoveries until **Seasoned Rocket Rider** unlocks. The cumulative record, not the number currently listed, is the target.
-
-Done when: Seasoned Rocket Rider is unlocked. Leave this step for later if expeditions have not reached 100 yet.
-:::
-
-:::step{#041-carnage-key-research-citizens kind=achievement priority=required est=10m achievement=greater-netherworld learn="hb:14-prisoners-extracts"}
+:::step{#041-carnage-key-research-citizens at="Any time at the base" kind=achievement priority=required est=10m achievement=greater-netherworld learn="hb:14-prisoners-extracts"}
 ### Make 100 prisoners into citizens
 1. Visit the **Interrogation Room** and choose **Make Citizen** for prisoners. This does not require reducing their SP first.
 2. Use surplus prisoners from research or the [Sandcano capture route](step:038-extracts-1-rewards). Repeat that map if you need more; surrender prisoners are suitable citizens too.
@@ -49,4 +41,14 @@ Done when: Seasoned Rocket Rider is unlocked. Leave this step for later if exped
 4. Save in your main in-game slot.
 
 Done when: Greater Netherworld is unlocked, confirming population 100.
+:::
+
+:::step{#041-carnage-key-research-hundred at="Throughout, alongside later battles" kind=achievement priority=required est=15m achievement=seasoned-rocket-rider}
+### Discover 100 Netherworlds across your expeditions
+1. Keep research running while clearing later route battles. Read reports and send spare researchers out again after each completed expedition.
+2. At the **Data Shop**, open **Netherworld Records**, **page 9**, and check the cumulative discovered-world count.
+3. The research list holds only **99 worlds**. Before it fills, use its **Give Up** option on finished, expendable worlds to free space. Keep your useful high-rank discovery routes and any gold Rank 40 worlds for later equipment collection. This research-list command is not battle Give Up.
+4. Continue discoveries until **Seasoned Rocket Rider** unlocks. The cumulative record, not the number currently listed, is the target.
+
+Done when: Seasoned Rocket Rider is unlocked. Leave this step for later if expeditions have not reached 100 yet.
 :::

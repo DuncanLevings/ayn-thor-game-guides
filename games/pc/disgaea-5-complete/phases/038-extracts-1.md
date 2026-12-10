@@ -10,7 +10,9 @@ recommendedLevel: "1000; Enemy Strength 0★"
 
 Use **Sandcano → Challenge Stage**, already cleared in [phase 036](step:036-challenge-stages-1-sandcano). Its 76 Hitmen have **1 HP**. Capture them for the achievement before switching to kills with a Megaphone for surplus prisoners. The 75m is a session budget; save unfinished captures for another session.
 
-:::step{#038-extracts-1-setup kind=prep priority=required est=5m learn="hb:14-prisoners-extracts,hb:08-squads"}
+::area[At the base]{ends="you head to Sandcano"}
+
+:::step{#038-extracts-1-setup at="On arrival" kind=prep priority=required est=5m learn="hb:14-prisoners-extracts,hb:08-squads"}
 ### Assign a strong capturer and an interrogator
 1. Set **Cheat Shop → Enemy Strength** to **0★**. Heal at the **Hospital**, then save in your main in-game slot.
 2. At the **Squad Shop**, put your strongest attacker in the **Capture Squad** and a spare strong unit in the **Interrogation Squad**. Keep your attacker's best combat gear equipped.
@@ -19,7 +21,9 @@ Use **Sandcano → Challenge Stage**, already cleared in [phase 036](step:036-ch
 Done when: both squads have a member and your capturer has a Capture skill available.
 :::
 
-:::step{#038-extracts-1-rewards kind=collect priority=required est=10m collects="innocent-lover-therapist,innocent-hostage-negotiator"}
+::area[Sandcano challenge runs]{ends="you stop farming"}
+
+:::step{#038-extracts-1-rewards at="First clears, up to 50 captures" kind=collect priority=required est=10m collects="innocent-lover-therapist,innocent-hostage-negotiator"}
 ### Collect the Bouquet and Megaphone
 1. At the **Quest Shop**, accept **Capture Enemies!** if unfinished. It needs **10** captures. If it is already done, take its next unfinished follow-up.
 2. Enter **Dimension Guide → Sandcano → Challenge Stage**. Keep the capturer at the Base Panel and use **Capture** on Hitmen in range. They already have 1 HP; do not weaken them with an attack. Use your widest Capture skill on groups. Finish survivors with ordinary attacks when none are in capture range.
@@ -31,7 +35,7 @@ If captures fail, use your strongest unit in the Capture Squad and stay at 0★.
 Done when: all three capture quests are turned in and you own the Bouquet and Megaphone with their unique Innocents.
 :::
 
-:::step{#038-extracts-1-hundred kind=achievement priority=required est=40m achievement=capture-master}
+:::step{#038-extracts-1-hundred at="Repeat clears, to 100 captures" kind=achievement priority=required est=40m achievement=capture-master}
 ### Capture 100 enemies with Capture skills
 1. Repeat **Sandcano → Challenge Stage** at **0★**, using Capture skills as above. Count successful **physical captures** toward the remaining total; do not rely on end-of-battle surrender or Megaphone kills for this achievement.
 2. Between clears, visit the **Interrogation Room**. Interrogate prisoners until their **SP is 0**. At five attempts, clear another battle to refresh the attempts.
@@ -41,7 +45,7 @@ Done when: all three capture quests are turned in and you own the Bouquet and Me
 Done when: **Capture Master** is unlocked.
 :::
 
-::::step{#038-extracts-1-farm kind=grind priority=optional est=20m learn="hb:14-prisoners-extracts,hb:24-endgame-builds#damage-builds" grants="One batch of permanent extract stats for your main attacker; amount depends on the prisoners" ifSkipped="Continue to the Carnage keys with your existing stats; lower Item World difficulty or improve gear if needed, then use the stronger extract farm in phase 050"}
+::::step{#038-extracts-1-farm at="Last, after Capture Master" kind=grind priority=optional est=20m learn="hb:14-prisoners-extracts,hb:24-endgame-builds#damage-builds" grants="One batch of permanent extract stats for your main attacker; amount depends on the prisoners" ifSkipped="Continue to the Carnage keys with your existing stats; lower Item World difficulty or improve gear if needed, then use the stronger extract farm in phase 050"}
 ### Optional: Extract a batch from three Sandcano clears
 1. Equip your **Sage** with its strongest main weapon and the **Megaphone as its secondary weapon**. Keep **Enemy Strength 0★**; this is the ordinary challenge map, not its later Carnage version.
 2. Clear **Sandcano → Challenge Stage** **three times** using **Land Decimator** from the Base Panel. Repeat casts until the map is clear. Hostage Negotiator can turn kills into prisoners; it does not guarantee a prisoner from each kill. Heal between clears.

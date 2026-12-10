@@ -8,7 +8,9 @@ est: 90m
 
 Full **six-star mastery** gives an individual unit its growth/learning benefits. **Class Master** checks the unlocked class tiers, normally reached at **five of six stars**. The attackers' earlier full mastery may already have awarded it; check before doing duplicate work.
 
-::::step{#054-class-master-2-supports kind=grind priority=required est=65m learn="hb:05-classes#subclasses,hb:07-evilities"}
+::area[Carnage Eclair mastery runs]{ends="Class Master unlocks"}
+
+::::step{#054-class-master-2-supports at="First: the supports" kind=grind priority=required est=65m learn="hb:05-classes#subclasses,hb:07-evilities"}
 ### Master the supports' role subclasses
 1. List the **five supports** you plan to keep. For each, mark existing mastery in **Celestial Host**, **Chimera**, **Slumber Cat** and **Pirate**. These supply access to Angel Song, Evil Eye, Softening Aura and Explorer respectively; do not train an already-complete family again.
 2. Use [the prepared mastery loop](step:051-class-master-1-master): select the first missing subclass at the **Strategy Assembly**, enter the retained **Carnage Eclair**, destroy symbols with **Geo Blast**, confirm progress and leave with **Gency** before switching class.
@@ -25,7 +27,7 @@ Rate: the 20–45-minute reports cover a prepared unit mastering every subclass.
 Done when: each support has full mastery in its listed role families, the group-item user's Maid prerequisite is satisfied where applicable, and current combat/support setups are restored. Save at base.
 ::::
 
-:::step{#054-class-master-2-achievement kind=achievement priority=required est=20m achievement=class-master learn="hb:05-classes#tiers-and-class-ranks"}
+:::step{#054-class-master-2-achievement at="Then: the class audit" kind=achievement priority=required est=20m achievement=class-master learn="hb:05-classes#tiers-and-class-ranks"}
 ### Finish the Class Master unlock audit
 1. Check **Class Master** in the achievement list. If already unlocked, record it and skip further trophy-only grinding.
 2. If locked, inspect the **Recruiter** and **subclass lists** for missing families and ranks. Check every listed original class entry rather than assuming another gender/class entry shares its progress. Train any incomplete entry with [the mastery method](step:051-class-master-1-master) until its final tier is unlocked; the attackers' six-star completion already exceeds the five-star tier-unlock threshold where recorded.
@@ -36,7 +38,7 @@ Done when: each support has full mastery in its listed role families, the group-
 Done when: **Class Master** is unlocked and all original class families/final tiers have been checked.
 :::
 
-:::step{#054-class-master-2-imports kind=info priority=required est=5m when="mod:overlord-v3" verify="Author data establishes imported recruits, but the captured notes do not prove whether each appears as a selectable subclass family in the live mod. Check the actual list. To be confirmed while playing"}
+:::step{#054-class-master-2-imports at="Any time at the Assembly" kind=info priority=required est=5m when="mod:overlord-v3" verify="Author data establishes imported recruits, but the captured notes do not prove whether each appears as a selectable subclass family in the live mod. Check the actual list. To be confirmed while playing"}
 ### Record imported units' actual subclass entries
 1. At the **Strategy Assembly → Change Subclass**, inspect the list for **Majin, Battle Suit and Android** and any other imported entry.
 2. If an entry actually exists, add it to the five attackers' mastery checklist and train it with the same demonstrated method. Check the ranks shown rather than inventing a six-tier family.

@@ -9,7 +9,9 @@ recommendedLevel: "300–500"
 
 Two battles against the same boss, the second at Lv 500. Clearing them recruits her and opens the bill for the third area.
 
-:::step{#033-cursed-witch-bill kind=unlock priority=required est=5m learn="hb:12-dark-assembly#passing-bills"}
+::area[At the base]{ends="you leave the base"}
+
+:::step{#033-cursed-witch-bill at="On arrival" kind=unlock priority=required est=5m learn="hb:12-dark-assembly#passing-bills"}
 ### Pass Restore Toto Bunny!
 1. At the **Strategy Assembly**, select a unit holding **5,000 Mana** → **Restore Toto Bunny!**
 2. Its starting approval is about **15%**: bribe the opposing senators before voting. If it fails, choose **Give Up** and try again after another battle.
@@ -17,7 +19,9 @@ Two battles against the same boss, the second at Lv 500. Clearing them recruits 
 Done when: **The Cursed Witch** is listed at the Dimension Guide.
 :::
 
-::::step{#033-cursed-witch-reviving-evil kind=boss priority=required est=20m learn="hb:07-evilities,hb:02-battle"}
+::area[The Cursed Witch]{ends="Hypocrite's Sigh is cleared"}
+
+::::step{#033-cursed-witch-reviving-evil at="First battle" kind=boss priority=required est=20m learn="hb:07-evilities,hb:02-battle"}
 ### Clear Reviving Evil
 **Prep:** team at **Lv 300** or more, Enemy Strength **0★**. Bring your monster units as well as humanoids, and your hardest single-target hitters. Heal and save.
 
@@ -39,7 +43,7 @@ Done when: **The Cursed Witch** is listed at the Dimension Guide.
 Done when: Reviving Evil is cleared. Its One Time Bonus is a **Skadi's Ice Staff** (Legendary).
 ::::
 
-::::step{#033-cursed-witch-hypocrites-sigh kind=boss priority=required est=25m learn="hb:22-magichange,hb:03-geo-panels,hb:02-battle#lift-and-throw" collects="char-majorita"}
+::::step{#033-cursed-witch-hypocrites-sigh at="Second battle" kind=boss priority=required est=25m learn="hb:22-magichange,hb:03-geo-panels,hb:02-battle#lift-and-throw" collects="char-majorita"}
 ### Clear Hypocrite's Sigh
 **Prep:** team at **Lv 400–500**. Bring a long-range **caster** (a level 99 spell, or the **Enlarge** Evility helps) and two throwers. Heal and save.
 

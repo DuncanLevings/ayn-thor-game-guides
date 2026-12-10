@@ -8,7 +8,9 @@ est: 90m
 
 Keep **one eligible carrier item** throughout these rounds. Unlocks belong to that item, cannot be moved to another item, and are not all active at once. This is collection progress, not an instruction to equip every newly found effect.
 
-::::step{#058-unique-innocents-1-setup kind=prep priority=required est=10m learn="hb:11-innocents#unique-innocents,hb:10-item-world#floors-and-exits"}
+::area[At the base]{ends="you enter the carrier"}
+
+::::step{#058-unique-innocents-1-setup at="On arrival" kind=prep priority=required est=10m learn="hb:11-innocents#unique-innocents,hb:10-item-world#floors-and-exits"}
 ### Choose the carrier and stock safe exits
 1. Choose the carrier (see below).
 2. Do **not** choose **Axel Gear** or a **rank 40 Nether Research weapon**: these are documented exceptions that cannot gain this ordinary unlock pool. An Item God weapon is a different source. Record the exact carrier name/Carnage status and current floor so you do not accidentally start the next round on another copy.
@@ -27,7 +29,9 @@ Choose a **useful combat item** whose actual stats you want as the carrier; unde
 Done when: the eligible carrier is identified, its starting pool is recorded, and Diver/Gency supplies and difficulty are ready.
 ::::
 
-::::step{#058-unique-innocents-1-farm kind=grind priority=required est=80m learn="hb:10-item-world#item-bosses" verify="The 46-option method and 0-star setting are sourced; how the active mod changes the unlock pool is unconfirmed. To be confirmed while playing" verifyWhen="!vanilla"}
+::area[The carrier's Item World]{ends="you bank the round's progress"}
+
+::::step{#058-unique-innocents-1-farm at="Throughout the session" kind=grind priority=required est=80m learn="hb:10-item-world#item-bosses" verify="The 46-option method and 0-star setting are sourced; how the active mod changes the unlock pool is unconfirmed. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Add Item God unlocks to the chosen carrier
 1. Enter the recorded carrier at the **Item Worlder**. Advance to its next **hundred-floor Item God** encounter. From boss floors, use **Diver-10** repeatedly to advance through the intervening tens; inspect the floor number so you stop on the new Item God rather than skipping past it.
 2. Defeat that **Item God** with your trained damage carry, buffs and healing. Finish the encounter normally and check the new Unique Innocent notification/available list. Keep supports safe; a repeated boss is not harmless.
@@ -52,7 +56,9 @@ Rate: the prepared vanilla report is **roughly 2–3 hours for the remaining poo
 Done when: the same saved carrier meets this round's checkpoint above, with its actual option names/count recorded. If the full applicable pool is already present, later rounds need no extra farming.
 ::::
 
-:::step{#058-unique-innocents-1-overlord-audit kind=collect priority=required est=5m when="mod:overlord-v3" collects="innocent-no-1-man,innocent-flyer,innocent-howler,innocent-joke-slapper,innocent-sun-bather,innocent-pacifier,innocent-lover-therapist,innocent-ambusher,innocent-town-crier,innocent-bug-king,innocent-slide-tackler,innocent-watermelon-smasher,innocent-incubator,innocent-tag-champion,innocent-watersport-athlete,innocent-hostage-negotiator,innocent-balanced-dieter,innocent-mogul,innocent-berry-picker,innocent-sand-thrower,innocent-blood-pumper,innocent-mana-robber,innocent-rubber,innocent-habitual-licker,innocent-personal-trainer,innocent-45-degree-angler,innocent-secret-trainer,innocent-homeopathic-healer,innocent-boomerang-hunter,innocent-juicer,innocent-sumo-wrestler,innocent-indoor-fighter,innocent-secret-spice-chef,innocent-rainbow-warrior,innocent-gourmet-chef,innocent-caregiver,innocent-wuss,innocent-kinder-gardener,innocent-all-digger,innocent-chalkboard-scraper,innocent-combo-maker,innocent-utilitarian,innocent-sweet-tempter,innocent-spear-fisherman,innocent-cat-burglar,innocent-punisher"}
+::area[Back at the base]{ends="you leave the base"}
+
+:::step{#058-unique-innocents-1-overlord-audit at="After the round" kind=collect priority=required est=5m when="mod:overlord-v3" collects="innocent-no-1-man,innocent-flyer,innocent-howler,innocent-joke-slapper,innocent-sun-bather,innocent-pacifier,innocent-lover-therapist,innocent-ambusher,innocent-town-crier,innocent-bug-king,innocent-slide-tackler,innocent-watermelon-smasher,innocent-incubator,innocent-tag-champion,innocent-watersport-athlete,innocent-hostage-negotiator,innocent-balanced-dieter,innocent-mogul,innocent-berry-picker,innocent-sand-thrower,innocent-blood-pumper,innocent-mana-robber,innocent-rubber,innocent-habitual-licker,innocent-personal-trainer,innocent-45-degree-angler,innocent-secret-trainer,innocent-homeopathic-healer,innocent-boomerang-hunter,innocent-juicer,innocent-sumo-wrestler,innocent-indoor-fighter,innocent-secret-spice-chef,innocent-rainbow-warrior,innocent-gourmet-chef,innocent-caregiver,innocent-wuss,innocent-kinder-gardener,innocent-all-digger,innocent-chalkboard-scraper,innocent-combo-maker,innocent-utilitarian,innocent-sweet-tempter,innocent-spear-fisherman,innocent-cat-burglar,innocent-punisher"}
 ### Audit Overlord's complete Item God pool
 1. At **Item Assembly**, inspect the recorded carrier's **available Unique Innocent selection**. Check all 46 ordinary Item God options are present, including any already owned on separate joke weapons.
 2. Record the full list. Only one choice is active on each item; unlocks are not transferred between items and duplicate copies of the same effect do not stack just because more equipment carries it.

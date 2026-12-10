@@ -10,7 +10,9 @@ recommendedLevel: "Use your strongest trained attacker"
 
 Finish **Overlord** difficulty once to earn the second Carnage key. If you skipped [the early Chara World runs](step:012-chara-world-1-runs), work through the two lower difficulties first. **Super Overlord** is a separate later unlock; it is not this quest's requirement. Save at the base between runs and resume the chain next session if needed; 75m is a budget, not a measured clear time.
 
-::::step{#040-carnage-key-chara-world-prep kind=prep priority=required est=5m learn="hb:16-chara-world"}
+::area[At the base]{ends="you start the first run"}
+
+::::step{#040-carnage-key-chara-world-prep at="On arrival" kind=prep priority=required est=5m learn="hb:16-chara-world"}
 ### Check the key quest and entry Mana
 1. At the **Quest Shop**, accept **Chara World Victory** (reward **2,500,000 HL**). If already completed, check that **Only Victors Wanted** is unlocked and mark this phase done.
 2. Choose your strongest trained attacker, keeping its best weapon and accessories equipped. Heal at the **Hospital** and save in your main slot.
@@ -24,7 +26,9 @@ Entry stays at **100 Mana per run**, so three successful runs need **300 Mana** 
 Done when: Chara World Victory is active, the attacker is healed, and you know its next entry cost and available difficulties.
 ::::
 
-:::step{#040-carnage-key-chara-world-unlock kind=grind priority=required est=25m}
+::area[Chara World runs]{ends="you turn in Chara World Victory"}
+
+:::step{#040-carnage-key-chara-world-unlock at="First, if Overlord difficulty is locked" kind=grind priority=required est=25m}
 ### Unlock Overlord difficulty through the two tasks
 If **Overlord** is already selectable at the Chara Worlder, this step is done.
 
@@ -39,7 +43,7 @@ If a run fails, its gains are lost. Heal and make another attempt; do not reload
 Done when: **Overlord** difficulty is selectable.
 :::
 
-::::step{#040-carnage-key-chara-world-victory kind=grind priority=required est=45m}
+::::step{#040-carnage-key-chara-world-victory at="Last: the Overlord-difficulty run" kind=grind priority=required est=45m}
 ### Clear Overlord and turn in Chara World Victory
 1. Confirm **Chara World Victory** is still accepted. At the **Chara Worlder**, choose your healed attacker and **Overlord** difficulty; pay the displayed Mana cost.
 2. Head for **Goal** before turns run out. Spend movement on progress, not optional chests or Dark Hearts. Avoid red damage/turn-loss panels when a safe route is available; heart panels restore half maximum HP.

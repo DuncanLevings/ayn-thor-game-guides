@@ -9,7 +9,9 @@ when: "mod:classic-enhanced"
 
 CD5E round **3 of 4** continues the **same eligible carrier** from [round 1](step:058-unique-innocents-1-farm). These extra blocks pace the work; they do not assert a measured doubled farming time. If the pool is already complete, record it and skip redundant kills.
 
-:::step{#060-unique-innocents-3-continue kind=grind priority=required est=90m learn="hb:11-innocents#unlock-pool-versus-active-effect" verify="The boss-unlock method is sourced; CD5E's actual remaining pool needs checking. To be confirmed while playing"}
+::area[The carrier's Item World]{ends="the carrier has 36 options"}
+
+:::step{#060-unique-innocents-3-continue at="Throughout the session" kind=grind priority=required est=90m learn="hb:11-innocents#unlock-pool-versus-active-effect" verify="The boss-unlock method is sourced; CD5E's actual remaining pool needs checking. To be confirmed while playing"}
 ### Reach 36 applicable options on the carrier
 1. At **Item Assembly**, inspect the recorded carrier's available Unique Innocent names/count. Do not substitute effects on another item, including the earlier quest weapons.
 2. Restock **Diver-10** and **Mr. Gency Exits** through the staffed Alchemy Squad, keep **Enemy Strength 0 stars** and **Boss Floor Forever on**, then heal and save.

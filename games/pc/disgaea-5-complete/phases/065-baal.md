@@ -9,7 +9,9 @@ recommendedLevel: "9999, about 40M unequipped main stats, every deployed unit ab
 
 Four copies of the series' super boss guard four orbiting Bits. You win by destroying all four Bits. Every unit that leaves the Base Panel takes a huge hit, so this fight tests HP as much as damage. Do it after [Evil God of Tyranny](step:063-evil-god-void-dark): its extra Unique Evility slot is part of the standard build.
 
-:::step{#065-baal-bill kind=unlock priority=required est=5m learn="hb:12-dark-assembly#forcing-a-bill"}
+::area[At the base]{ends="you enter Call of Hell"}
+
+:::step{#065-baal-bill at="On arrival" kind=unlock priority=required est=5m learn="hb:12-dark-assembly#forcing-a-bill"}
 ### Pass Fight the Super Overlord!
 1. At the **Strategy Assembly**, propose **Fight the Super Overlord!** (**100 Mana**). The senators start strongly against it: bribe the swing votes, and force it by battle if it fails.
 2. **Celestial Hell → Call of Hell** appears on the Dimension Guide.
@@ -17,7 +19,9 @@ Four copies of the series' super boss guard four orbiting Bits. You win by destr
 Done when: Call of Hell is selectable.
 :::
 
-::::step{#065-baal-call-of-hell kind=boss priority=required est=75m collects=innocent-overclocker learn="hb:04-revenge-overloads,hb:08-squads,hb:15-curry,hb:21-saves-and-retries#after-a-lost-battle" verify="CD5E has no sourced clear: no Overloads, no curry and a 0-slot Foot Soldier Squad. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
+::area[Call of Hell]{ends="the last Bit falls"}
+
+::::step{#065-baal-call-of-hell at="The whole battle" kind=boss priority=required est=75m collects=innocent-overclocker learn="hb:04-revenge-overloads,hb:08-squads,hb:15-curry,hb:21-saves-and-retries#after-a-lost-battle" verify="CD5E has no sourced clear: no Overloads, no curry and a 0-slot Foot Soldier Squad. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Clear Call of Hell
 **Prep:** this is a one-turn burst from the Base Panel. Set it up before entering:
 
@@ -53,7 +57,9 @@ CD5E has no Overloads for your units, no curry, and a 0-slot Foot Soldier Squad,
 Done when: Call of Hell is cleared and Axel Gear (with Overclocker) is in your storage. Save in your main slot.
 ::::
 
-:::step{#065-baal-recruit kind=recruit priority=recommended est=5m when="mod:overlord-v3" collects="ole-char-baal,ole-char-baal-bit-fire,ole-char-baal-bit-ice,ole-char-baal-bit-wind,ole-char-baal-bit-star" grants="Baal (255% aptitude) and the four Baal Bits as playable units" learn="hb:25-overlord-edition#other-imported-recruits,hb:12-dark-assembly#forcing-a-bill"}
+::area[Back at the base]{ends="you leave the base"}
+
+:::step{#065-baal-recruit at="After the clear" kind=recruit priority=recommended est=5m when="mod:overlord-v3" collects="ole-char-baal,ole-char-baal-bit-fire,ole-char-baal-bit-ice,ole-char-baal-bit-wind,ole-char-baal-bit-star" grants="Baal (255% aptitude) and the four Baal Bits as playable units" learn="hb:25-overlord-edition#other-imported-recruits,hb:12-dark-assembly#forcing-a-bill"}
 ### Recruit Baal and the four Baal Bits
 Overlord adds recruit bills once Baal is beaten.
 
@@ -63,7 +69,7 @@ Overlord adds recruit bills once Baal is beaten.
 Done when: Baal and all four Baal Bits are on your roster.
 :::
 
-:::step{#065-baal-overlord-bills kind=recruit priority=required est=5m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits"}
+:::step{#065-baal-overlord-bills at="Last" kind=recruit priority=required est=5m when="mod:overlord-v3" learn="hb:25-overlord-edition#other-imported-recruits"}
 ### Check the bill list for Overlord imports
 1. Scroll the **Strategy Assembly** bill list for any Overlord recruit you haven't passed yet: **Battle Suit**, **Android**, **Stella**, **Rutile**, **Majin** (10 Mana each), **Liezerota Dark** or **Prinny Overlord**.
 2. Pass any that are listed. If one you expected isn't there yet, note it; [the import step](step:028-postgame-setup-overlord-recruits) explains the gates.

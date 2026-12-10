@@ -9,7 +9,9 @@ recommendedLevel: "9999 with mastery, growth and effective gear"
 
 Finish the [first four quest stages](step:049-carnage-line-1-demunshroom) before starting. Use your completed mastery, growth and extract setup. Start **0 stars** if readiness is uncertain; raise stars before the next fight when the previous one was comfortably below your team. Enemy levels below are **0-star references**, not maximum-strength predictions. None of these maps has a One Time Bonus.
 
-::::step{#053-carnage-line-2-icic-hell kind=boss priority=required est=15m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::area[Carnage quest maps]{ends="C. Dark Testament is turned in"}
+
+::::step{#053-carnage-line-2-icic-hell at="First: Icic-Hell" kind=boss priority=required est=15m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear C. Icic-Hell
 **Prep:** accept **C. Icic-Hell** at the **Quest Shop**, heal and save in your main slot. Bring elemental ranged damage, healer and **10 Fairy Dust** (Item Shop, **40 HL each**) for ailments. Prefer good water resistance. Enter **Carnage Guide → Icic-Hell → Carnage Stage**.
 
@@ -30,7 +32,7 @@ Finish the [first four quest stages](step:049-carnage-line-1-demunshroom) before
 Done when: C. Icic-Hell is turned in and C. Dragon Fang is accepted.
 ::::
 
-::::step{#053-carnage-line-2-dragon-fang kind=boss priority=required est=20m verify="Roster and ranged approach are sourced; the exact counter effects under the active mod are untested. To be confirmed while playing" verifyWhen="!vanilla"}
+::::step{#053-carnage-line-2-dragon-fang at="Second: Dragon Fang" kind=boss priority=required est=20m verify="Roster and ranged approach are sourced; the exact counter effects under the active mod are untested. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Clear C. Dragon Fang
 **Prep:** accept the follow-up, heal and save. Bring strong ranged skills, healer and ailment cures; keep Fairy Dust stocked. Enter **Carnage Guide → Dragon Fang → Carnage Stage**.
 
@@ -51,7 +53,7 @@ Done when: C. Icic-Hell is turned in and C. Dragon Fang is accepted.
 Done when: C. Dragon Fang is turned in and C. Sandcano is accepted.
 ::::
 
-::::step{#053-carnage-line-2-sandcano kind=boss priority=required est=20m}
+::::step{#053-carnage-line-2-sandcano at="Third: Sandcano" kind=boss priority=required est=20m}
 ### Clear C. Sandcano
 **Prep:** accept **C. Sandcano**, heal and save. Bring ranged/elemental damage, healer and curing items. Enter **Carnage Guide → Sandcano → Carnage Stage**; this is not the 76-Hitman challenge farm.
 
@@ -72,7 +74,7 @@ Done when: C. Dragon Fang is turned in and C. Sandcano is accepted.
 Done when: C. Sandcano is turned in and C. Dark Testament is accepted.
 ::::
 
-::::step{#053-carnage-line-2-dark-testament kind=boss priority=required est=20m verify="Default roster and Charm/counter precautions are sourced; whether the active mod still offers the protection is untested. To be confirmed while playing" verifyWhen="!vanilla"}
+::::step{#053-carnage-line-2-dark-testament at="Fourth: Dark Testament" kind=boss priority=required est=20m verify="Default roster and Charm/counter precautions are sourced; whether the active mod still offers the protection is untested. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Clear C. Dark Testament
 **Prep:** accept the quest, heal and save. Put **Charm Vaccine** on key units if they aren't already protected (see below). Bring an elemental caster, healer and **10 Fairy Dust**. Enter **Carnage Guide → Dark Testament → Carnage Stage**.
 

@@ -9,7 +9,9 @@ recommendedLevel: "1500+ at 0 stars; tune stars to team power"
 
 Use the difficulty routine from [the first pair](step:043-special-battles-1-challenger). Enemy levels below are **0-star references**. Raise stars before entry if your team comfortably outclasses the previous battle; reduce excess stars after a genuine loss instead of grinding only for a harder setting. These maps disappear after clearing.
 
-::::step{#044-special-battles-2-winners kind=boss priority=required est=30m}
+::area[Special battles]{ends="both quests are turned in"}
+
+::::step{#044-special-battles-2-winners at="First: Sandcano" kind=boss priority=required est=30m}
 ### Clear Winner's Only
 **Prep:** finish [Chara World Victory](step:040-carnage-key-chara-world-victory), then accept **Only Victors Wanted** at the **Quest Shop**. Heal and save in your main slot. Bring main attackers, healer, a caster and a thrower; give a melee attacker **Jump36+** if available. Enter **Dimension Guide → Sandcano → Winner's Only**.
 
@@ -30,7 +32,7 @@ Use the difficulty routine from [the first pair](step:043-special-battles-1-chal
 Done when: Only Victors Wanted is turned in and its 4M-HL reward collected.
 ::::
 
-::::step{#044-special-battles-2-harbinger kind=boss priority=required est=30m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::::step{#044-special-battles-2-harbinger at="Second: Flowerful" kind=boss priority=required est=30m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear Where It All Began
 **Prep:** finish [Master Researcher](step:041-carnage-key-research-key), then accept **Harbinger** at the Quest Shop. Heal and save in your main slot. Bring your main attackers, healer and an elemental caster; prefer good wind resistance. Enter **Dimension Guide → Flowerful → Where It All Began**.
 

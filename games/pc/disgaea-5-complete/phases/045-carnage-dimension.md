@@ -9,7 +9,9 @@ recommendedLevel: "2000+ starting target at 0 stars; inspect actual stats"
 
 This named area precedes access to the full Carnage map set. Enemy stats jump sharply; level alone is a poor readiness check. Use 0 stars for the initial unlock if needed, and raise stars only if current fights are comfortably below your team. The numbers below describe 0 stars.
 
-:::step{#045-carnage-dimension-enter kind=unlock priority=required est=10m achievement=to-carnfinity-and-beyond learn="hb:12-dark-assembly"}
+::area[At the base]{ends="you enter Fearless Laughter"}
+
+:::step{#045-carnage-dimension-enter at="On arrival" kind=unlock priority=required est=10m achievement=to-carnfinity-and-beyond learn="hb:12-dark-assembly"}
 ### Pass Fight New Enemies! and enter the area
 1. Confirm all four special quests from [the previous phase](step:044-special-battles-2-harbinger) are turned in, and Possessed By Heart is cleared.
 2. At the **Strategy Assembly**, propose **Fight New Enemies!** with a character holding **50,000 Mana**. If short, earn Mana on the established Fourth Trial with that character, then return. Use the [Assembly procedure](hb:12-dark-assembly#passing-bills) for votes; do not reload them.
@@ -18,7 +20,9 @@ This named area precedes access to the full Carnage map set. Enemy stats jump sh
 Done when: the area is unlocked and you have entered Fearless Laughter. If To Carnfinity and Beyond has not awarded yet, finish the arc below and check again.
 :::
 
-::::step{#045-carnage-dimension-laughter kind=boss priority=required est=20m}
+::area[Attack of the Carnage Dimension]{ends="Overture of Downfall is cleared"}
+
+::::step{#045-carnage-dimension-laughter at="First map" kind=boss priority=required est=20m}
 ### Clear Fearless Laughter
 **Prep:** healed attackers/healer, current gear, main-slot save from the entry step. Inspect equipped stats; the source baseline has ordinary enemy attack stats around **50–60k**, and the boss has roughly **80k DEF**. Check the **Legendary Insanity Eye** One Time Bonus before the final kill.
 
@@ -38,7 +42,7 @@ Done when: the area is unlocked and you have entered Fearless Laughter. If To Ca
 Done when: Fearless Laughter is cleared and its Legendary Insanity Eye collected.
 ::::
 
-::::step{#045-carnage-dimension-god-return kind=boss priority=required est=25m}
+::::step{#045-carnage-dimension-god-return at="Second map" kind=boss priority=required est=25m}
 ### Clear Fight God's Return
 **Prep:** heal and save at base, then enter **Attack of the Carnage Dimension → Fight God's Return**. Bring focused single-target damage, healer and ranged attacks. Check the **Legendary Golden Right** One Time Bonus before finishing.
 
@@ -59,7 +63,7 @@ Done when: Fearless Laughter is cleared and its Legendary Insanity Eye collected
 Done when: Fight God's Return is cleared and its Legendary Golden Right collected.
 ::::
 
-::::step{#045-carnage-dimension-overture kind=boss priority=required est=30m collects=char-goldion learn="hb:07-evilities"}
+::::step{#045-carnage-dimension-overture at="Third map" kind=boss priority=required est=30m collects=char-goldion learn="hb:07-evilities"}
 ### Clear Overture of Downfall with a direct final blow
 **Prep:** heal and save, then enter **Attack of the Carnage Dimension → Overture of Downfall**. Choose which main attacker should receive the extra **Unique Evility slot** and keep it available for the final blow. Bring ailment protection and healing. Check the **Legendary Overlord Armor** One Time Bonus.
 
@@ -84,7 +88,9 @@ Repeat Overture later for other attackers: each character can gain this killing-
 Done when: Goldion is recruited, full Carnage maps are accessible, Overlord Armor is collected and your chosen finisher has its extra Unique Evility slot.
 ::::
 
-:::step{#045-carnage-dimension-prinny-recruit kind=recruit priority=required est=5m when="mod:overlord-v3" collects=ole-char-prinny-overlord}
+::area[Back at the base]{ends="you leave the base"}
+
+:::step{#045-carnage-dimension-prinny-recruit at="After Overture" kind=recruit priority=required est=5m when="mod:overlord-v3" collects=ole-char-prinny-overlord}
 ### Recruit Overlord Edition's Prinny Overlord
 1. After clearing Overture, visit the **Strategy Assembly** and select **Recruit Prinny Overlord**. Use a proposer with **100,000 Mana**; earn missing Mana on Fourth Trial before returning.
 2. Pass it through the normal Assembly procedure. The author's config adds one **Lv2000** Prinny Overlord and hides the bill while that unit is owned.

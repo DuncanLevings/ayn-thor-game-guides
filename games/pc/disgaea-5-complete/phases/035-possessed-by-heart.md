@@ -9,7 +9,9 @@ recommendedLevel: "800–1000"
 
 Three battles, ending with a Lv 1,000 boss you've met before. Clearing them recruits him, opens the **Elite Four** squad and the bill for Martial Training's last trial.
 
-:::step{#035-possessed-by-heart-bill kind=unlock priority=required est=10m learn="hb:12-dark-assembly#forcing-a-bill"}
+::area[At the base]{ends="you leave the base"}
+
+:::step{#035-possessed-by-heart-bill at="On arrival" kind=unlock priority=required est=10m learn="hb:12-dark-assembly#forcing-a-bill"}
 ### Pass Pursue Powerful Energies!
 1. At the **Strategy Assembly**, select a unit holding **10,000 Mana** → **Pursue Powerful Energies!** It appears once both Cursed Witch battles are cleared.
 2. Its base approval is about **1%**. Bribe the senators, and if the vote fails, **force it by battle** ([how](hb:12-dark-assembly#forcing-a-bill)) with your Lv 1,000 team.
@@ -17,7 +19,9 @@ Three battles, ending with a Lv 1,000 boss you've met before. Clearing them recr
 Done when: **Possessed By Heart** is listed at the Dimension Guide.
 :::
 
-::::step{#035-possessed-by-heart-map-1 kind=story priority=required est=20m learn="hb:02-battle#healing-undead,hb:07-evilities"}
+::area[Possessed By Heart]{ends="Grudgeful Spirit is cleared"}
+
+::::step{#035-possessed-by-heart-map-1 at="First battle" kind=story priority=required est=20m learn="hb:02-battle#healing-undead,hb:07-evilities"}
 ### Clear Dark's Second Coming
 **Prep:** team at **Lv 800+**. Bring **Fire** spells or fire weapons. Heal and save.
 
@@ -38,7 +42,7 @@ Done when: **Possessed By Heart** is listed at the Dimension Guide.
 Done when: Dark's Second Coming is cleared. Its One Time Bonus is an **Ubermensch** (Legendary).
 ::::
 
-::::step{#035-possessed-by-heart-map-2 kind=boss priority=required est=20m learn="hb:04-revenge-overloads,hb:07-evilities"}
+::::step{#035-possessed-by-heart-map-2 at="Second battle" kind=boss priority=required est=20m learn="hb:04-revenge-overloads,hb:07-evilities"}
 ### Clear Endless Effort
 **Prep:** team at **Lv 900+**. Equip ailment resistance where you can (Shrink especially). Bring melee hitters. Heal and save.
 
@@ -58,7 +62,7 @@ Done when: Dark's Second Coming is cleared. Its One Time Bonus is an **Ubermensc
 Done when: Endless Effort is cleared. Its One Time Bonus is a **Destiny Lens** (Legendary).
 ::::
 
-::::step{#035-possessed-by-heart-map-3 kind=boss priority=required est=25m learn="hb:04-revenge-overloads" collects="char-void-dark"}
+::::step{#035-possessed-by-heart-map-3 at="Third battle" kind=boss priority=required est=25m learn="hb:04-revenge-overloads" collects="char-void-dark"}
 ### Clear Grudgeful Spirit
 **Prep:** team at **Lv 1,000**. Bring resistances to **Ice, Fire, Wind** and **Star** where you can, and fast, mobile attackers. Heal and save.
 
@@ -79,7 +83,9 @@ Done when: Endless Effort is cleared. Its One Time Bonus is a **Destiny Lens** (
 Done when: Grudgeful Spirit is cleared and :spoiler[Void Dark] has joined at Lv 1,000. Its One Time Bonus is a **Chaos Orb** (Legendary). The **Elite Four** squad opens and the Cheat Shop pool rises by **100**.
 ::::
 
-:::step{#035-possessed-by-heart-final-trial-bill kind=unlock priority=required est=10m learn="hb:12-dark-assembly#forcing-a-bill"}
+::area[Back at the base]{ends="you leave the base"}
+
+:::step{#035-possessed-by-heart-final-trial-bill at="After the third clear" kind=unlock priority=required est=10m learn="hb:12-dark-assembly#forcing-a-bill"}
 ### Pass Master Martial Training!
 1. At the **Strategy Assembly**, select a unit holding **100,000 Mana** → **Master Martial Training!** It needs Possessed By Heart and the Fourth Trial cleared.
 2. Its base approval is about **1%**: bribe, then force it by battle if it fails.

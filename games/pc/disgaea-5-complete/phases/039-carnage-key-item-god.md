@@ -10,7 +10,9 @@ recommendedLevel: "1000; Enemy Strength 0★"
 
 This is a **quest kill**, not an item-maxing trip. Use a fresh, cheap item and keep its level low while reaching floor 100. The four Carnage-key quests can be completed separately; this phase finishes the Item God key.
 
-:::step{#039-carnage-key-item-god-prep kind=prep priority=required est=5m learn="hb:10-item-world#floors-and-exits,hb:21-saves-and-retries"}
+::area[At the base]{ends="you enter the Thimble"}
+
+:::step{#039-carnage-key-item-god-prep at="On arrival" kind=prep priority=required est=5m learn="hb:10-item-world#floors-and-exits,hb:21-saves-and-retries"}
 ### Accept God of an Item before entering
 1. At the **Quest Shop**, accept **God of an Item** (reward **2,500,000 HL**). Make room if you already have ten active quests. If it is already complete, skip directly to the turn-in check below.
 2. Set **Cheat Shop → Enemy Strength** to **0★**. Buy a fresh **Thimble** at **Weapon Shop → Fists** (the weakest fist weapon); do not equip it over your combat weapon. This is the item whose world you will enter.
@@ -20,7 +22,9 @@ This is a **quest kill**, not an item-maxing trip. Use a fresh, cheap item and k
 Done when: the quest is active and you have entered the fresh Thimble at 0★.
 :::
 
-::::step{#039-carnage-key-item-god-floors kind=grind priority=required est=60m learn="hb:02-battle#lift-and-throw,hb:10-item-world#item-routes"}
+::area[The Thimble's Item World]{ends="you turn in God of an Item"}
+
+::::step{#039-carnage-key-item-god-floors at="On the way to floor 100" kind=grind priority=required est=60m learn="hb:02-battle#lift-and-throw,hb:10-item-world#item-routes"}
 ### Reach floor 100 without levelling the item
 1. On each floor, locate the **Skip Gate**. Defeat its gatekeeper if occupied, then send the runner onto the gate. Throw the runner closer when a direct walk cannot reach it. Do not spend time clearing every enemy.
 2. At **Innocent Town**, keep a route that does not add item levels: **Normal** is sufficient. Avoid Item Enhance Route, level spheres and level fish. Keep the **item level below 80** so you seek an ordinary Item God rather than Item God 2.
@@ -41,7 +45,7 @@ Enemies have much higher HP and defence. Focus on the gatekeeper and portal; use
 Done when: you are on **floor 100** with **God of an Item** active and an **Item God** present.
 ::::
 
-::::step{#039-carnage-key-item-god-kill kind=boss priority=required est=10m}
+::::step{#039-carnage-key-item-god-kill at="Floor 100" kind=boss priority=required est=10m}
 ### Defeat the Item God and turn in the key
 **Prep:** strongest attacker around Lv 1000, current combat weapon and accessories, healer ready, Enemy Strength 0★. Use the low-level Thimble from this phase. Check that the target is named **Item God**.
 

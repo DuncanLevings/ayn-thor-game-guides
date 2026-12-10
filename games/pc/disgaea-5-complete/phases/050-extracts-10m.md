@@ -9,7 +9,9 @@ when: "!mod:classic-enhanced"
 
 The route now places **Class Master round 1 before this phase**. Finish its mastery and post-mastery growth run first; initial Lv9999 alone is not the preparation assumed by these farm reports. Extracts, Shards and Chara World stat rewards share the same **10M** pool per combat stat.
 
-:::step{#050-extracts-10m-setup kind=prep priority=required est=10m learn="hb:14-prisoners-extracts,hb:24-endgame-builds#support-evilities"}
+::area[At the base]{ends="you start farming"}
+
+:::step{#050-extracts-10m-setup at="On arrival" kind=prep priority=required est=10m learn="hb:14-prisoners-extracts,hb:24-endgame-builds#support-evilities"}
 ### Prepare group extract use and a baseline
 1. Keep the **five attackers** from the team setup. At fixed **Lv9999**, remove gear and record each unit's current **ATK, DEF, INT, RES, HIT and SPD**, then restore combat gear. Record known earlier extract/Shard/Chara World gains separately from level-up stats.
 2. On a unit whose **Maid rank 6** access is complete, visit the **Skill Shop** and learn **Licensed Caregiver** for that unit, using the displayed Mana price. Equip it in the **Evility** menu. If no attacker can equip it yet, finish that mastery/skill purchase before banking large extract batches.
@@ -20,7 +22,9 @@ The route now places **Class Master round 1 before this phase**. Finish its mast
 Done when: five baselines are recorded, Licensed Caregiver is equipped, and Capture/Interrogation plus the Sage farm setup are ready.
 :::
 
-::::step{#050-extracts-10m-farm kind=grind priority=required est=50m learn="hb:14-prisoners-extracts#interrogation-and-extracts"}
+::area[Extract farm]{ends="every pool reaches 10M"}
+
+::::step{#050-extracts-10m-farm at="Throughout the farm" kind=grind priority=required est=50m learn="hb:14-prisoners-extracts#interrogation-and-extracts"}
 ### Fill all five attackers' six-stat extract pools
 1. **Asagi loop:** enter **Carnage Guide → The Phantom Copies → Double Fake** at 0 stars. Cast **Land Decimator** from the Sage without moving first if using a stationary extra-attack setup already owned. Repeat casts, then use ordinary targeted skills to finish survivors and the boss. Megaphone can make defeated copies surrender; the boss cannot be captured.
 2. If **Metallia** is trained with strong INT and **already in Revenge Mode**, her **Overload** can capture nonboss enemies instead of relying on Megaphone surrenders. Do not wait idle for the gauge or sacrifice the team to force it; use the ordinary farm when it is not available.

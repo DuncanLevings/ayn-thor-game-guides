@@ -8,7 +8,9 @@ est: 75m
 
 Keep your five attackers and five trained supports. Mastering a class unlocks learning options; it does not equip a passive or turn every unit into a Maid. Work in saved sessions if bill Mana, boss finishers or Chara World offerings take longer than the 75m allocation.
 
-:::step{#056-support-build-slots kind=unlock priority=required est=20m learn="hb:12-dark-assembly,hb:07-evilities"}
+::area[At the base]{ends="you start the test battle"}
+
+:::step{#056-support-build-slots at="First, with Overture repeats as needed" kind=unlock priority=required est=20m learn="hb:12-dark-assembly,hb:07-evilities"}
 ### Open the team's acquired Unique Evility slots
 1. At the **Strategy Assembly**, select each of the **five attackers** and pass **Equip Unique Evility** for **10,000 Mana** if not already passed on that unit. Repeat for supports needing acquired Unique passives. Record each unit separately; the bill is not a party-wide unlock.
 2. For a support whose active setup needs **Angel Song and Evil Eye as acquired Unique Evilities** besides its native one, also earn its direct killing-blow slot from [Overture of Downfall](step:045-carnage-dimension-overture). Repeat the map with your trained damage carry, weaken the Prinny Overlord, then have the intended support land the final blow. Keep it healed and finish normally; never use an explosion shortcut for this reward.
@@ -18,7 +20,7 @@ Keep your five attackers and five trained supports. Mastering a class unlocks le
 Done when: all five attackers have the Assembly slot, and each intended support has enough acquired slots for its planned Unique passives. Record which Overture finishers are complete.
 :::
 
-::::step{#056-support-build-passives kind=prep priority=required est=20m learn="hb:24-endgame-builds#support-evilities" verify="The setup is documented; live mod menus and Chara World offerings are unconfirmed. To be confirmed while playing" verifyWhen="!vanilla"}
+::::step{#056-support-build-passives at="Then" kind=prep priority=required est=20m learn="hb:24-endgame-builds#support-evilities" verify="The setup is documented; live mod menus and Chara World offerings are unconfirmed. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Learn and equip the support passives
 
 :::variant{when="!mod:classic-enhanced"}
@@ -38,7 +40,7 @@ Keep native Angel Song active or buy its unlocked acquired form from the mastere
 Done when: the five supports have their planned passives learned/equipped (including native ones), and the healer/buffer/role skills actually available in the active setup are recorded and restored.
 ::::
 
-:::step{#056-support-build-cd5e-buff kind=prep priority=required est=10m when="mod:classic-enhanced" learn="hb:26-classic-enhanced"}
+:::step{#056-support-build-cd5e-buff at="Then, on eligible casters" kind=prep priority=required est=10m when="mod:classic-enhanced" learn="hb:26-classic-enhanced"}
 ### Prepare Celestia's Blessing on eligible CD5E casters
 1. On the trained **Celestial Host** and **Christo**, inspect the skill list for **Celestia's Blessing** (called **Celestia's Gift** by the changelog). The author also gives it to **Celestial Hostess, Flonne, Sicily and Artina**; use an already-trained one if it better fits your party.
 2. Do not try to make a Skill Secret Scroll for it: the author explicitly says this spell cannot be converted. Keep an eligible caster in the support rotation.
@@ -48,7 +50,7 @@ Done when: the five supports have their planned passives learned/equipped (inclu
 Done when: an eligible trained support has Celestia's Blessing available at an affordable power, and its current effect/SP cost is recorded.
 :::
 
-:::step{#056-support-build-alchemy kind=grind priority=recommended est=15m grants="Maxed Alchemy production for faster Gency and other supply replacement" ifSkipped="Alchemy supplies arrive more slowly; keep the squad staffed and allow extra normal battles before long Item World trips"}
+:::step{#056-support-build-alchemy at="Any time before the test" kind=grind priority=recommended est=15m grants="Maxed Alchemy production for faster Gency and other supply replacement" ifSkipped="Alchemy supplies arrive more slowly; keep the squad staffed and allow extra normal battles before long Item World trips"}
 ### Optional: Finish maxing Alchemy for supply production
 1. At the **Squad Shop**, check **Alchemy**. If already **level 8**, this is done. Keep **Elite Four level 9** from [the final growth setup](step:051-class-master-1-growth); do not regrind it here.
 2. Use surplus prisoners from the established Capture Skill 3 Bear route. At the **Interrogation Room**, reduce SP to 0, then spend them at **Strengthen Squad → Alchemy**. Each fully interrogated prisoner supplies three times its level in squad EXP; the squad needs **90,000 total**.
@@ -57,7 +59,9 @@ Done when: an eligible trained support has Celestia's Blessing available at an a
 Done when: Alchemy is level 8, staffed and producing the selected supplies. If skipped, use the existing level/production pace and check inventory before every dive.
 :::
 
-::::step{#056-support-build-test kind=prep priority=required est=10m learn="hb:21-saves-and-retries"}
+::area[Test battle]{ends="the test map is cleared"}
+
+::::step{#056-support-build-test at="One easy map" kind=prep priority=required est=10m learn="hb:21-saves-and-retries"}
 ### Test the support rotation in an easy battle
 1. Save at base, then enter a **normal early story map**, such as **1-1**, with a trained damage carry and the supports. This is a function check, not a reason to increase difficulty.
 2. Place **Angel Song** supports adjacent to the attacker and keep **Evil Eye** units deployed. Keep the healer within actual skill range; protect fragile supports rather than spreading them across enemy ranges.

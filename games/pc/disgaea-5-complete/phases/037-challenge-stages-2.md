@@ -9,7 +9,9 @@ recommendedLevel: "1000"
 
 The same routine as [the first five](step:036-challenge-stages-1-blood-parch): accept the quest, pick the area at the Dimension Guide, clear, turn in. Enemy Strength **0★**. Give Up and restart if a puzzle goes wrong.
 
-:::step{#037-challenge-stages-2-dark-testament kind=collect priority=recommended est=10m learn="hb:07-evilities"}
+::area[Challenge maps]{ends="you turn in the fifth quest"}
+
+:::step{#037-challenge-stages-2-dark-testament at="At Dark Testament" kind=collect priority=recommended est=10m learn="hb:07-evilities"}
 ### Clear Dark Testament's challenge (I'm Curious, Dood!)
 A **Lilith** (Succubus, Lv 250) leads about 30 weak enemies (Lv 18–77). Nearly all of them count as male, and every male on the map makes her stronger (up to +100%). There are no Geo effects to worry about.
 
@@ -19,7 +21,7 @@ A **Lilith** (Succubus, Lv 250) leads about 30 weak enemies (Lv 18–77). Nearly
 Done when: the map is cleared and you've turned in I'm Curious, Dood! for the **Angel's Medal** (Legendary).
 :::
 
-:::step{#037-challenge-stages-2-scorching-flame kind=collect priority=recommended est=25m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw"}
+:::step{#037-challenge-stages-2-scorching-flame at="At Scorching Flame" kind=collect priority=recommended est=25m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw"}
 ### Clear Scorching Flame's challenge (Clone Fighter!)
 **9 Martial Artists** (Lv 120) sit on yellow **No Ranged** panels, separated by green **Absolute Area** panels. Near your base, red panels carry **Ally Damage 50%** twice (a unit ending its turn there dies) and **Super Encroach**, which spreads the red area every turn.
 
@@ -31,7 +33,7 @@ Done when: the map is cleared and you've turned in I'm Curious, Dood! for the **
 Done when: the map is cleared and you've turned in Clone Fighter! for the **Three-Year Killer** (Legendary).
 :::
 
-:::step{#037-challenge-stages-2-toto-bunny-castle kind=collect priority=recommended est=10m learn="hb:03-geo-panels"}
+:::step{#037-challenge-stages-2-toto-bunny-castle at="At Toto Bunny Castle" kind=collect priority=recommended est=10m learn="hb:03-geo-panels"}
 ### Clear Toto Bunny Castle's challenge (Ugyaaahhh!!!)
 You start on a high area with **4 Eryngi** (Lv 120) in front of Absolute Area panels. Below, on purple **Mighty Enemy** panels, are **18 Iron Boxes** and **2 giant Eryndoms** (Lv 160) that can't be lifted.
 
@@ -42,7 +44,7 @@ You start on a high area with **4 Eryngi** (Lv 120) in front of Absolute Area pa
 Done when: the map is cleared and you've turned in Ugyaaahhh!!! for the **Satan Sword** (Legendary).
 :::
 
-:::step{#037-challenge-stages-2-flowerful kind=collect priority=recommended est=15m learn="hb:03-geo-panels"}
+:::step{#037-challenge-stages-2-flowerful at="At Flowerful" kind=collect priority=recommended est=15m learn="hb:03-geo-panels"}
 ### Clear Flowerful's challenge (Strongest Bro Evah!)
 A race. A **Lonely** effect allows one unit. A **Diabolos** (Lv 300, **13 Move**) heads for the **Game Over** panel (purple) at the far end; you need to reach the **Stage Clear** panel (yellow) first.
 
@@ -54,7 +56,7 @@ A race. A **Lonely** effect allows one unit. A **Diabolos** (Lv 300, **13 Move**
 Done when: the map is cleared and you've turned in Strongest Bro Evah! for the **Fenrir's Fang** (Legendary).
 :::
 
-:::step{#037-challenge-stages-2-gorgeous kind=collect priority=recommended est=20m learn="hb:24-endgame-builds#damage-builds,hb:02-battle#lift-and-throw"}
+:::step{#037-challenge-stages-2-gorgeous at="At Gorgeous" kind=collect priority=recommended est=20m learn="hb:24-endgame-builds#damage-builds,hb:02-battle#lift-and-throw"}
 ### Clear Gorgeous' challenge (Judgment Is Here!?)
 Four towers in the corners: your Base Panel tops one, and **15 Wrestlers** (12 Heavyweights and 3 Gigatonweights, Lv 300) wait on the other three. A **Protection Beam** hits a marked spot at the end of every turn. Wrestlers' lift-and-throw skills can toss your units around.
 

@@ -9,7 +9,9 @@ recommendedLevel: "1500+; Enemy Strength 0★"
 
 Finish the fourth key quest. The first visit is a combat puzzle; later visits become a levelling map. Keep the **Legendary Arcadia** One Time Bonus for later equipment work.
 
-:::step{#042-carnage-key-final-trial-unlock kind=unlock priority=required est=15m learn="hb:12-dark-assembly,hb:10-item-world"}
+::area[At the base]{ends="you enter the Final Trial"}
+
+:::step{#042-carnage-key-final-trial-unlock at="On arrival" kind=unlock priority=required est=15m learn="hb:12-dark-assembly,hb:10-item-world"}
 ### Pass Master Martial Training!
 1. Confirm [Possessed By Heart](step:035-possessed-by-heart-map-3) and the **Fourth Trial** are cleared. At the **Strategy Assembly**, select a character with **100,000 Mana** and propose **Master Martial Training!**. If Final Trial is already listed at the Dimension Guide, do not pass it again.
 2. If short of Mana, use the established [Fourth Trial loop](step:034-levels-1000-mt) with the intended proposer earning kills, then return to the Assembly. The 15m allocation does not predict a Mana farming time.
@@ -20,7 +22,9 @@ Finish the fourth key quest. The first visit is a combat puzzle; later visits be
 Done when: **Dimension Guide → Martial Training → Final Trial** is available and Bloodthirsty Den is accepted.
 :::
 
-::::step{#042-carnage-key-final-trial-clear kind=boss priority=required est=45m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw"}
+::area[Final Trial]{ends="you turn in Bloodthirsty Den"}
+
+::::step{#042-carnage-key-final-trial-clear at="First visit" kind=boss priority=required est=45m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw"}
 ### Clear Final Trial and collect the fourth key
 **Prep:** Enemy Strength **0★**, healed main attackers with current equipment, healer and caster, main-slot save from the unlock step. Bring **Bonus Gauge Fillers** already owned if you need help collecting the One Time Bonus; see [the bonus audit](step:026-final-prep-bonuses).
 

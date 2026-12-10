@@ -8,7 +8,9 @@ est: 90m
 
 Choose a **generic collector**, such as a trained Sage, for the ten-category record: it can change to a monster class and back while keeping mastery through **Genius** reincarnation. A story/DLC unique cannot make that class change. Ninety minutes is a session budget; setup and unfinished types can span several sessions.
 
-::::step{#055-weapon-mastery-setup kind=prep priority=required est=10m learn="hb:07-evilities,hb:11-innocents" verify="The ally loop is documented, but CD5E Softening Aura's Chara World tier isn't in the author notes. Use the safe fallback if it isn't learned. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
+::area[At the base]{ends="you enter the Final Trial"}
+
+::::step{#055-weapon-mastery-setup at="On arrival" kind=prep priority=required est=10m learn="hb:07-evilities,hb:11-innocents" verify="The ally loop is documented, but CD5E Softening Aura's Chara World tier isn't in the author notes. Use the safe fallback if it isn't learned. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Prepare two safe counter partners
 1. Choose the **generic collector** and a trained helper. Use [the mastery loop](step:051-class-master-1-master) to finish their **Martial Artist** and **Slumber Cat** prerequisites if needed.
 2. Equip **Forced Counter** and **Softening Aura** on **both units** (how to learn them is below). Softening Aura prevents allied damage; Forced Counter extends exchanges.
@@ -29,7 +31,9 @@ If either safety/passive is missing, do **ordinary enemy training** on a managea
 Done when: the mastery allocation and gear are set, and either both partners have the safe counter passives or the ordinary-battle fallback is selected.
 ::::
 
-::::step{#055-weapon-mastery-collector kind=grind priority=required est=60m learn="hb:09-reincarnation#cost-and-quality" verify="The loop is documented; actual mastery gains and safety on the active mod need a pilot. To be confirmed while playing" verifyWhen="!vanilla"}
+::area[Final Trial counter loop]{ends="every attacker's weapon is at 100"}
+
+::::step{#055-weapon-mastery-collector at="First: the collector" kind=grind priority=required est=60m learn="hb:09-reincarnation#cost-and-quality" verify="The loop is documented; actual mastery gains and safety on the active mod need a pilot. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Reach mastery 100 in all ten categories on one generic
 1. Equip the collector's first weak human weapon. Place it and the helper **adjacent**, each with a weapon that can counter at that range. Keep enemies undisturbed and a carry ready to finish the map.
 2. With **Forced Counter and Softening Aura on both**, order one normal attack against the ally. Execute one exchange, then check **both HP and mastery progress**. Continue only if allied damage is prevented and the intended meter increases. If the chain does not extend, check passives/range and use ordinary attacks rather than assuming twenty counters.
@@ -48,7 +52,7 @@ Rate: **5–10 minutes per type** is a prepared-counter report with Instructor 1
 Done when: the same generic retains mastery 100 in all ten categories, is restored to its intended class and battle-ready, with the result saved.
 ::::
 
-:::step{#055-weapon-mastery-rewards kind=collect priority=required est=10m collects="innocent-flyer,innocent-watermelon-smasher,innocent-berry-picker,innocent-tag-champion,innocent-combo-maker,innocent-cat-burglar,innocent-all-digger"}
+:::step{#055-weapon-mastery-rewards at="Between maps, at the Quest Shop" kind=collect priority=required est=10m collects="innocent-flyer,innocent-watermelon-smasher,innocent-berry-picker,innocent-tag-champion,innocent-combo-maker,innocent-cat-burglar,innocent-all-digger"}
 ### Turn in all ten mastery quest chains
 1. At the **Quest Shop**, turn in each category's chain at thresholds **15 → 30 → 60 → 90 → 100**. Accept the follow-up after each turn-in. Earlier requirements are already met; do not repeat training just because the quest was accepted late.
 2. Collect the final human-weapon rewards: **Ambitious Fist → Watermelon**, **Sword Master → Leek**, **Lan Lan Lancer → Shovel**, **Guardian's Master → Flower Wreath**, **Hand of God → Chopstick Gun**, **Inherited Skill → Kitty Paw Stick**, **Top Witch! → Balloon**.
@@ -58,7 +62,7 @@ Done when: the same generic retains mastery 100 in all ten categories, is restor
 Done when: all ten final quests are turned in and their reward items, including the seven named unique Innocents, are collected.
 :::
 
-:::step{#055-weapon-mastery-attackers kind=grind priority=required est=10m learn="hb:18-equipment"}
+:::step{#055-weapon-mastery-attackers at="Last: each attacker's weapon" kind=grind priority=required est=10m learn="hb:18-equipment"}
 ### Cap each attacker's own weapon mastery
 1. Check the **five attackers' intended main weapons**. Record each matching mastery level and skip any already at 100 from collection or normal play.
 2. Rotate the Instructor gear to each unfinished trainee. Use the same safe ally counter loop, or ordinary enemy attacks when safety passives are unavailable, with that attacker's intended weapon category.

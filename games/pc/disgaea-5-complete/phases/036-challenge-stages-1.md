@@ -11,7 +11,9 @@ Ten Quest Shop quests each open a puzzle map in a story area. They're about Geo 
 
 For each one: accept the quest at the **Quest Shop**, then at the **Dimension Guide** pick the named area: the challenge map is listed there. Turn the quest in after the clear. At most 10 quests can be active at once. Enemy Strength **0★** for all of them. If a puzzle goes wrong, choose **Give Up** and start the map again: that's a normal retry, not a reload.
 
-:::step{#036-challenge-stages-1-blood-parch kind=collect priority=recommended est=15m learn="hb:03-geo-panels#restricted-panels"}
+::area[Challenge maps]{ends="you turn in the fifth quest"}
+
+:::step{#036-challenge-stages-1-blood-parch at="At Blood Parch" kind=collect priority=recommended est=15m learn="hb:03-geo-panels#restricted-panels"}
 ### Clear Blood Parch's challenge (Murder Trick)
 One **Slust** (Dragon King, Lv 300) stands far away on a **Disperse Damage** panel, behind **Absolute Area** panels you can't cross. The **Weapon Boy** Lucky Boards on the map are neutral distractions.
 
@@ -23,7 +25,7 @@ One **Slust** (Dragon King, Lv 300) stands far away on a **Disperse Damage** pan
 Done when: the Slust is defeated and you've turned in Murder Trick for the **Eclipse Wand** (Legendary).
 :::
 
-:::step{#036-challenge-stages-1-spirit-interment kind=collect priority=recommended est=20m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw"}
+:::step{#036-challenge-stages-1-spirit-interment at="At Spirit Interment" kind=collect priority=recommended est=20m learn="hb:03-geo-panels,hb:02-battle#lift-and-throw"}
 ### Clear Spirit Interment's challenge (RIP, Friend)
 **8 Wights** (Lv 150) and a **Shogun** boss (Lv 200) stand on **Mighty Enemy** panels: they can't be harmed until that effect is gone. The Wights use **Hold the Line** while defending, which stops you walking past them.
 
@@ -35,7 +37,7 @@ Done when: the Slust is defeated and you've turned in Murder Trick for the **Ecl
 Done when: the map is cleared and you've turned in RIP, Friend for the **Romulus Spear** (Legendary).
 :::
 
-:::step{#036-challenge-stages-1-icic-hell kind=collect priority=recommended est=20m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#lift-and-throw"}
+:::step{#036-challenge-stages-1-icic-hell at="At Icic-Hell" kind=collect priority=recommended est=20m learn="hb:03-geo-panels#restricted-panels,hb:02-battle#lift-and-throw"}
 ### Clear Icic-Hell's challenge (Freedom!)
 One **Prinny** (Lv 100) walks a fixed path through ice blocks toward a **Game Over** panel (yellow). He's **Invincible** and can't be lifted on the red panels; if he stands on the Game Over panel, you lose. The yellow ice blocks have no Invincible effect.
 
@@ -47,7 +49,7 @@ One **Prinny** (Lv 100) walks a fixed path through ice blocks toward a **Game Ov
 Done when: the map is cleared and you've turned in Freedom! for the **Holy Axe Clover** (Legendary).
 :::
 
-:::step{#036-challenge-stages-1-dragon-fang kind=collect priority=recommended est=10m learn="hb:03-geo-panels"}
+:::step{#036-challenge-stages-1-dragon-fang at="At Dragon Fang" kind=collect priority=recommended est=10m learn="hb:03-geo-panels"}
 ### Clear Dragon Fang's challenge (Letter of Challenge)
 A one-on-one against the **Carnage Princess** (Lady Samurai, Lv 130). A **Lonely** effect covers the map, so only one of your units can be out.
 
@@ -59,7 +61,7 @@ A one-on-one against the **Carnage Princess** (Lady Samurai, Lv 130). A **Lonely
 Done when: the map is cleared and you've turned in Letter of Challenge for the **Erythros** (Legendary).
 :::
 
-:::step{#036-challenge-stages-1-sandcano kind=collect priority=recommended est=15m learn="hb:24-endgame-builds#damage-builds"}
+:::step{#036-challenge-stages-1-sandcano at="At Sandcano" kind=collect priority=recommended est=15m learn="hb:24-endgame-builds#damage-builds"}
 ### Clear Sandcano's challenge (CHM77 Invitation)
 **76 Hitmen** (Lv 120) with **1 HP** each and very high Move. Your Base Panel is ringed by Absolute Area panels; a sandstorm lowers your accuracy by 20%.
 

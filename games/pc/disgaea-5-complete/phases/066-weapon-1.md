@@ -9,7 +9,9 @@ recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 
 Each attacker's weapon goes to the **soft cap**: item level 500, Kill Bonus 400 and rarity 100. Four rounds per attacker: levels 0→150, 150→300, 300→500, then Kill Bonus and rarity. SpeedBump's guide puts a Carnage item at 3–8 hours to soft cap; ordinary items take about three times as long, so use a Carnage weapon. This round picks attacker 1's weapon and sets up the floor-clearing loop every later weapon and Trapezohedron round reuses.
 
-:::step{#066-weapon-1-pick kind=prep priority=required est=10m learn="hb:18-equipment,hb:10-item-world#kill-bonus-and-training-bonus"}
+::area[At the base]{ends="you enter the weapon"}
+
+:::step{#066-weapon-1-pick at="On arrival" kind=prep priority=required est=10m learn="hb:18-equipment,hb:10-item-world#kill-bonus-and-training-bonus"}
 ### Choose attacker 1's weapon
 1. Pick the weapon attacker 1 will keep for the rest of the game, in its [mastered weapon type](step:055-weapon-mastery-attackers). Use a **Carnage** weapon. Ones from Carnage Item Gods carry extra Move and Jump, which SpeedBump rates above the stat edge of other rank-40 weapons.
 2. **Avoid axes** unless you accept the risk. Axes start with HIT and SPD penalties that Training Bonus makes worse, and on high-rank Carnage axes the penalty can't be undone.
@@ -19,7 +21,20 @@ Each attacker's weapon goes to the **soft cap**: item level 500, Kill Bonus 400 
 Done when: attacker 1's weapon is chosen and recorded.
 :::
 
-::::step{#066-weapon-1-level kind=grind priority=required est=65m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes,hb:19-mystery-rooms"}
+::area[The weapon's Item World]{ends="the weapon reaches level 150"}
+
+:::step{#066-weapon-1-eclipse at="Before the first floor" kind=info priority=recommended est=1m learn="hb:24-endgame-builds"}
+### Let Eclipse Power take boss kills
+The finisher from [Evil God of Tyranny](step:063-evil-god-void-dark) learned **Eclipse Power**. Each Item World boss, Mystery Room enemy or invader its holder finishes adds **1/100,000 of that enemy's base stats** to its own, permanently. The pool caps at **300,000** at first; Chara World Unlimiters raise it up to 30M.
+
+1. Keep Eclipse Power equipped on that unit during these rounds.
+2. When an Item Boss or invader is low, let that unit land the final hit if it costs no extra turn.
+3. Don't farm it on its own: it's far too slow. It's a free bonus on kills you make anyway.
+
+Done when: you've read this; it's a habit, not a target.
+:::
+
+::::step{#066-weapon-1-level at="Throughout the session" kind=grind priority=required est=65m learn="hb:10-item-world#floors-and-exits,hb:10-item-world#item-routes,hb:19-mystery-rooms"}
 ### Level the weapon from 0 to 150
 **The floor loop** (every weapon and Trapezohedron round uses it):
 
@@ -44,14 +59,3 @@ CD5E Item World enemies have **6× HP** and **2.5× DEF/RES/SPD**, and Land Deci
 
 Done when: attacker 1's weapon is **item level 150** or higher.
 ::::
-
-:::step{#066-weapon-1-eclipse kind=info priority=recommended est=1m learn="hb:24-endgame-builds"}
-### Let Eclipse Power take boss kills
-The finisher from [Evil God of Tyranny](step:063-evil-god-void-dark) learned **Eclipse Power**. Each Item World boss, Mystery Room enemy or invader its holder finishes adds **1/100,000 of that enemy's base stats** to its own, permanently. The pool caps at **300,000** at first; Chara World Unlimiters raise it up to 30M.
-
-1. Keep Eclipse Power equipped on that unit during these rounds.
-2. When an Item Boss or invader is low, let that unit land the final hit if it costs no extra turn.
-3. Don't farm it on its own: it's far too slow. It's a free bonus on kills you make anyway.
-
-Done when: you've read this; it's a habit, not a target.
-:::

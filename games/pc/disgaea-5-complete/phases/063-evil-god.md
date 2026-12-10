@@ -9,7 +9,20 @@ recommendedLevel: "9999 with about 40M main stats on the finishers, plus the tes
 
 Finish [C. Dark Demise](step:062-carnage-line-4-dark-demise) first. This is the last Carnage quest and the end of the Carnage quest line. The battle **ends the moment its boss falls**, so the whole plan is about one burst on one target. The finisher earns a permanent extra **Unique Evility slot**. Pick that unit before you start.
 
-::::step{#063-evil-god-all-out-attack kind=unlock priority=required est=10m when="!mod:classic-enhanced" learn="hb:12-dark-assembly#forcing-a-bill"}
+::area[At the base]{ends="you enter Evil God of Tyranny"}
+
+:::step{#063-evil-god-dispatch-cd5e at="Before the fight" kind=unlock priority=required est=15m when="mod:classic-enhanced" learn="hb:12-dark-assembly#forcing-a-bill"}
+### Raise the dispatch limit to 15
+Classic Disgaea 5 Enhanced (CD5E) prices All-out Attack! out of reach, so the 20-unit bill is gone. The permanent dispatch chain to 15 still works. Each bill appears after the one before it passes, and each one starts with the senators strongly against it.
+
+1. If you skipped [the first one](step:034-levels-1000-dispatch), propose **I Wanna Expand Strategies!** (**1,000,000 Mana**, limit 11).
+2. Then **I Wanna Expand More Strategies!** (**2,500,000**, limit 12), **I Wanna Expand Even More Strategies!** (**5,000,000**, 13), **I Wanna Expand Beyond Strategies!** (**7,500,000**, 14) and **I Wanna Overdose on Strategies!** (**9,999,999**, 15).
+3. Bribe what you can and force each by battle when it fails. Spread the Mana across any units that have it; the full chain needs about **26M Mana** in all.
+
+Done when: the dispatch limit is 15.
+:::
+
+::::step{#063-evil-god-all-out-attack at="Last, just before the fight" kind=unlock priority=required est=10m when="!mod:classic-enhanced" learn="hb:12-dark-assembly#forcing-a-bill"}
 ### Pass All-out Attack! right before the fight
 The bill raises the dispatch limit to **20 for the next battle only**. Pass it after all other preparation, just before you enter.
 
@@ -24,18 +37,9 @@ The Overlord bill table confirms **1,000,000 Mana**.
 Done when: All-out Attack! has passed and you haven't fought another battle since.
 ::::
 
-:::step{#063-evil-god-dispatch-cd5e kind=unlock priority=required est=15m when="mod:classic-enhanced" learn="hb:12-dark-assembly#forcing-a-bill"}
-### Raise the dispatch limit to 15
-Classic Disgaea 5 Enhanced (CD5E) prices All-out Attack! out of reach, so the 20-unit bill is gone. The permanent dispatch chain to 15 still works. Each bill appears after the one before it passes, and each one starts with the senators strongly against it.
+::area[Evil God of Tyranny]{ends="you turn in King of Carnage"}
 
-1. If you skipped [the first one](step:034-levels-1000-dispatch), propose **I Wanna Expand Strategies!** (**1,000,000 Mana**, limit 11).
-2. Then **I Wanna Expand More Strategies!** (**2,500,000**, limit 12), **I Wanna Expand Even More Strategies!** (**5,000,000**, 13), **I Wanna Expand Beyond Strategies!** (**7,500,000**, 14) and **I Wanna Overdose on Strategies!** (**9,999,999**, 15).
-3. Bribe what you can and force each by battle when it fails. Spread the Mana across any units that have it; the full chain needs about **26M Mana** in all.
-
-Done when: the dispatch limit is 15.
-:::
-
-::::step{#063-evil-god-void-dark kind=boss priority=required est=65m achievement=dimensional-devastation learn="hb:24-endgame-builds,hb:21-saves-and-retries#after-a-lost-battle"}
+::::step{#063-evil-god-void-dark at="The whole battle" kind=boss priority=required est=65m achievement=dimensional-devastation learn="hb:24-endgame-builds,hb:21-saves-and-retries#after-a-lost-battle"}
 ### Defeat :spoiler[Carnage Void Dark] in Evil God of Tyranny
 **Prep:** accept **King of Carnage** at the Quest Shop, heal everyone and save in your main slot. Enter **Carnage Guide → Inner Dark Demise → Evil God of Tyranny**. Bring:
 

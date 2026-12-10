@@ -8,7 +8,9 @@ est: 90m
 
 This phase now comes **before Extracts to 10M**. Work in saved sessions: reports give roughly 20–45 minutes per prepared trainee, so five attackers plus setup can take several sessions. The 90m is one session allocation. Full mastery means **six filled stars**, not merely unlocking the sixth rank with five.
 
-::::step{#051-class-master-1-supplies kind=prep priority=required est=10m learn="hb:05-classes#subclasses,hb:16-chara-world"}
+::area[At the base]{ends="you enter the Carnage Eclair"}
+
+::::step{#051-class-master-1-supplies at="On arrival" kind=prep priority=required est=10m learn="hb:05-classes#subclasses,hb:16-chara-world"}
 ### Prepare Geo Blast, Carnage Eclair and exits
 1. At the **Squad Shop**, staff the **Alchemy Squad** and strengthen it with fully interrogated surplus prisoners until its recipes include **Carnage Eclair**. Maxing it takes **90,000 squad EXP** and speeds later production; each prisoner at 0 SP gives triple its level in squad EXP.
 2. At the **Alchemist**, select **Carnage Eclair** for production. Complete ordinary battles while it is made, collect one, then change production to **Mr. Gency Exit** and build a supply. Keep the Eclair for Item World entry, not consumption.
@@ -32,7 +34,9 @@ Lower class-proficiency boosts are removed. Skip the Workshop Intern purchase; u
 Done when: the Eclair, Gency supply, Geo Blast and first unmastered subclass are ready.
 ::::
 
-::::step{#051-class-master-1-master kind=grind priority=required est=50m learn="hb:10-item-world#floors-and-exits" verify="The method is sourced; the CD5E Geo-symbol class-proficiency pilot is untested. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
+::area[Carnage Eclair runs]{ends="every subclass is mastered"}
+
+::::step{#051-class-master-1-master at="Throughout, one subclass at a time" kind=grind priority=required est=50m learn="hb:10-item-world#floors-and-exits" verify="The method is sourced; the CD5E Geo-symbol class-proficiency pilot is untested. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Master every subclass on all five attackers
 1. At the **Item Worlder**, enter **Carnage Eclair** with the trainee's unmastered subclass selected. Find a **Geo Symbol**, move into Geo Blast range and destroy it with **Geo Blast**. Keep the rest of the team out of unnecessary combat with high-star enemies.
 2. Check the trainee's class-progress display. Continue destroying symbols until that subclass has **six filled stars/full mastery**. Reports often need one or two symbols, but the display decides completion; do not switch merely because rank 6 became available.
@@ -53,7 +57,19 @@ If a high-star run is lost, follow [lost-battle recovery](hb:21-saves-and-retrie
 Done when: all five attackers show full mastery for every unlocked subclass, with no known class family left locked or unchecked. Save at base.
 ::::
 
-::::step{#051-class-master-1-growth kind=grind priority=required est=30m learn="hb:09-reincarnation,hb:14-prisoners-extracts" verify="The mastery/growth method is sourced; the mod's cap behaviour and component accounting need observation. To be confirmed while playing" verifyWhen="!vanilla"}
+::area[Growth runs]{ends="every attacker is back at Lv 9999"}
+
+:::step{#051-class-master-1-eclipse at="First, at the base" kind=prep priority=required est=5m when="mod:classic-enhanced" learn="hb:26-classic-enhanced"}
+### Buy CD5E's Eclipse Power after Warrior mastery
+1. Confirm the intended attacker has fully mastered **Warrior** (the Fighter class family).
+2. Earn **500,000 Mana** on that unit using actual kills on a manageable Martial Training map; set the Cheat Shop pool toward Mana for this session.
+3. At the **Skill Shop**, buy **Eclipse Power** for **500,000 Mana** and equip it in an available **Unique Evility slot**, for example on the attacker who earned the [Overture killing-blow slot](step:045-carnage-dimension-overture). Unequip another acquired Unique Evility if that slot is occupied. CD5E makes it a Unique Evility; do not follow the vanilla boss-kill acquisition rule.
+4. Restore the Cheat Shop allocation for the next task and save.
+
+Done when: Eclipse Power is learned and equipped on the intended CD5E attacker.
+:::
+
+::::step{#051-class-master-1-growth at="Then, one attacker at a time" kind=grind priority=required est=30m learn="hb:09-reincarnation,hb:14-prisoners-extracts" verify="The mastery/growth method is sourced; the mod's cap behaviour and component accounting need observation. To be confirmed while playing" verifyWhen="!vanilla"}
 ### Finish the post-mastery growth targets
 1. At the **Squad Shop**, max **Elite Four to level 9** before the final growth runs. It needs **5,000,000 total squad EXP**. Feed fully interrogated prisoners from the established Capture Skill 3 Bear route, at a strength you can reliably capture. At0SP each prisoner gives three times its level; keep checking the squad level. This setup may take more than one session.
 2. Keep one fully trained carry available. For each mastered attacker, earn the displayed **Genius Reincarnation** cost and reincarnate at the Assembly, retaining its intended final class/rank. Record its naked level 1 stats and point allocation.
@@ -71,13 +87,3 @@ Use **500k level-up contribution per combat stat**, completing the target carrie
 
 Done when: each of the five fully mastered attackers has completed its prepared Genius→Lv9999 life, the relevant growth target is recorded or any observed shortfall is explicitly flagged, and normal combat gear is restored.
 ::::
-
-:::step{#051-class-master-1-eclipse kind=prep priority=required est=5m when="mod:classic-enhanced" learn="hb:26-classic-enhanced"}
-### Buy CD5E's Eclipse Power after Warrior mastery
-1. Confirm the intended attacker has fully mastered **Warrior** (the Fighter class family).
-2. Earn **500,000 Mana** on that unit using actual kills on a manageable Martial Training map; set the Cheat Shop pool toward Mana for this session.
-3. At the **Skill Shop**, buy **Eclipse Power** for **500,000 Mana** and equip it in an available **Unique Evility slot**, for example on the attacker who earned the [Overture killing-blow slot](step:045-carnage-dimension-overture). Unequip another acquired Unique Evility if that slot is occupied. CD5E makes it a Unique Evility; do not follow the vanilla boss-kill acquisition rule.
-4. Restore the Cheat Shop allocation for the next task and save.
-
-Done when: Eclipse Power is learned and equipped on the intended CD5E attacker.
-:::
