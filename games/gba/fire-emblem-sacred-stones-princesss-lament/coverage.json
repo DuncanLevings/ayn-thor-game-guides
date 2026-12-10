@@ -36,7 +36,10 @@
     {
       "id": "talk-9-joshua-tana",
       "group": "Stat-raising talks",
-      "name": "Ch 9: Joshua and Tana"
+      "name": "Ch 9: Joshua and Tana",
+      "steps": [
+        "l11-ch9-joshua-tana"
+      ]
     },
     {
       "id": "talk-11-neimi-innes",
@@ -386,7 +389,10 @@
     {
       "id": "recruit-tana",
       "group": "Recruits",
-      "name": "Tana"
+      "name": "Tana",
+      "steps": [
+        "l11-ch9-prep"
+      ]
     },
     {
       "id": "recruit-syrene",
@@ -614,7 +620,10 @@
     {
       "id": "reward-ch9-angelic-robe",
       "group": "Conditional rewards",
-      "name": "Ch 9 Angelic Robe"
+      "name": "Ch 9 Angelic Robe",
+      "steps": [
+        "l11-ch9-villages"
+      ]
     },
     {
       "id": "reward-ch21x-dark-pearl",
