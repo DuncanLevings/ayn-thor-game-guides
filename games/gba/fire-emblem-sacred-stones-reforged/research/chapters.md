@@ -326,3 +326,39 @@ Read 2026-12-09. R-S02: chapter dumps `11`, `1e`, `12`, `1f`, `13`, `20`, their 
 - **Chests:** west room **Energy Ring** (was Runesword), **Spear** (was Fenrir), **Speedwing**; east column **10,000 G** (was 5,000), **Longbow** (Eirika) or **Arcane Edge** (Ephraim) (was Fortify), **Bolting** (Eirika) or **Longbow** (Ephraim).
 - **Secret shop** (Member Card), east side: Ninis's Grace, Thor's Ire, Fa's Lullaby, Master Seal, Elixir.
 - The ending (turn 14 or Riev's defeat) gives **Ivaldi**, **Latona**, **10,000 G** and **Forge** (vanilla Light Brand). Eirika's version also gives **Memento** (new staff: raises Skill and Luck). Three Lv 0 monster placeholders load in the north-east in Eirika's ending, probably scene actors.
+
+## Batch 14 evidence and limits
+
+Read 2026-12-09. R-S02: chapter dumps `14`, `21`, `15`, `22`, `16`, `23`, their maps and clean-ROM comparisons; objectives from chapter data; Darkling Woods' Glen/Fado branch read in the event script (load main army → check flag 0x7A → if set, remove Glen and load Fado → load Morva → Lunatic group). Each chapter's scene-actor loads come out garbled in the reader and are ignored. Reforged numbering (RF-57): Darkling Woods **Ch 21**, Sacred Stone **Ch 22**, then the **Final** chapter (Sacred Stone, second part). This completes the story chapters. Held items are not drops unless called drops.
+
+## Ch 21 — Darkling Woods (0x14 Eirika, 0x21 Ephraim)
+
+- **Objective: seize the lair gate.** Map 30×21: dark woods with thickets. The gate is in the west-centre, ringed by cliffs and a small lake; peaks fill the north-east and the west edge; open woods in the east where you start. Bonus **+7**.
+- **Morva** (red Manakete Lv 18) stands on the gate and **drops a Soulstone** (new).
+- **Revived bosses:**
+  - **Riev** (Bishop Lv 17, Aura) near the gate; no drop.
+  - **Selena** (Mage Knight Lv 15) in the north-centre; **drops Berserk**.
+  - **Caellach** (Hero Lv 15) in the south-east; **drops a Solar Brand**.
+  - **Valter** (Dracoknight Lv 15) in the north-west; **drops a Blight Lance**.
+  - **Glen** (Wyvern Lord Lv 15) in the south-centre; **drops a Mortal Axe**. **Eirika only:** if Glen was saved (flag 0x7A, RF-42), Glen is removed and **Fado** (General Lv 15) takes his place and **drops Dainsleif** (RF-48). Ephraim's version always has Glen.
+- Other drops: Cyclopes (Pure Water and Elixir on Eirika's; Antitoxin and Elixir on Ephraim's, where one holds a Dragon Axe), a Deathgoyle (Antitoxin). Vanilla's Wight weapon drops are gone.
+- 46-unit army: 20 Wights, 9 Arch Mogalls, 9 Deathgoyles, 6 Maelduins, 3 Gorgons, 3 Cyclopes, 2 Elder Baels, 2 Gwyllgis, an Entombed.
+- Reinforcements: three Deathgoyles from the north-west corner and three from the south-west, three Arch Mogalls from the centre, every turn until a unit enters the north, south or centre band (RF-36). Three **Summoners** with an Entombed appear in the south-west by area trigger; one **drops a Speedwing**. **Lunatic only:** three Arch Mogalls at the west, north and south edges at the start; an Elder Bael from the south-west on turns 15–21.
+
+## Ch 22 — Sacred Stone (0x15 Eirika, 0x22 Ephraim)
+
+- **Objective: defeat Lyon.** Map 23×25: the Darkling temple. Lyon (Necromancer Lv 20, Naglfar, Sleep) on the dais at the top centre; stair blocks either side; two chest rooms in the south-west and south-east corners behind doors; you enter from the south. Bonus **+8**.
+- **Lunatic uses its own army** (32 units, different from lower modes):
+  - Gorgons beside Lyon carry **Shadowshot** (halves HP).
+  - Two **Dracozombies** in the top corners **drop an Energy Ring** (north-west) and a **Dragonshield** (north-east). On lower modes they hold these without dropping.
+  - Two more Dracozombies appear in the west and east halls on turn 1 (Lunatic; a Lv 0 placeholder loads with each, RF-C5).
+  - Wights drop keys: Door Keys (Blight Lance, Runesword holders) and Chest Keys (Silver Lance, Silver Blade holders).
+- Army: 38 Wights in all groups, 16 Gorgons, 6 Dracozombies, Arch Mogalls, Deathgoyles, Elder Baels, Gwyllgis, Maelduins.
+- Reinforcements every turn: a trio at the top centre (listed under a "Great Lord" class name; check in play), a group of five in the west and four in the east; each stops once a unit enters the area in front of Lyon or that side's half (RF-36).
+- **Chests:** south-east **Angelic Robe**; south-west **Fortify** (Eirika) or **Restore** (Ephraim) (vanilla Master Seal).
+
+## Final — Sacred Stone, part 2 (0x16 Eirika, 0x23 Ephraim)
+
+- **Objective: defeat Fomortiis, the Demon King.** Map 23×20: a dark arena. Fomortiis (Lv 20, Demon Light, Ravager, Nightmare) in the upper centre; you start at the bottom centre. Bonus **+8**.
+- **New:** two **Dracozombies** arrive at the bottom-left and bottom-right corners on turn 5. Vanilla has Fomortiis alone at the start.
+- No chests, villages or shops.
