@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 8 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 9 next.
+- Current stage: **Stage 2, batch 9 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 10 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,6 +31,22 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Batch 9 results (2026-12-09)
+
+Details in delta.md RF-46 to RF-49 and the new chapters.md.
+
+1. **Chapter reads started** (chapters.md): Prologue to Ch 5xx, with map landmarks, enemies, drops, loot, shops, recruits, reinforcement triggers and changes from vanilla.
+2. **Lunatic bonus levels (RF-46):** +2 early, rising to +8 in the finale, +10 in Lagdou 10; generic enemies and bosses only.
+3. **Maps decoded (RF-47):** all 85 maps rendered privately as terrain grids for landmark descriptions.
+4. **Darkling Woods (RF-48):** saving Glen swaps an enemy Glen (Mortal Axe drop) for Fado (Dainsleif drop).
+5. Not done: district opening visits (world-map events; RF-34 table reading stands, confirm in play).
+
+## Next bounded tasks (batch 10)
+
+1. chapters.md: Ch 6 to Ch 8 and the route split (Waterside Renvall, It's a Trap!, Eirika Ch 9–10 and Ephraim Ch 9–10), same fields as batch 9.
+2. For each chapter read, add reinforcement trigger landmarks from the private dump and the map grid.
+3. Districts' opening visit (world-map events), if budget remains.
+
 ## Batch 8 results (2026-12-09)
 
 Details in delta.md RF-41 to RF-45.
@@ -41,12 +57,6 @@ Details in delta.md RF-41 to RF-45.
 4. **Serafew item (RF-44).** One Balmthorn for 1,000 G; the Steel Blade reading was wrong.
 5. **Skill-drop kill side (RF-45).** Not found after four more search patterns; drops are routed as optional with a fallback.
 6. Not done: which world-map visit opens each district (table reading RF-34 stands; confirm in play).
-
-## Next bounded tasks (batch 9)
-
-1. Begin the per-chapter full read for Stage 4, Prologue to Ch 5x: Lunatic enemy lists (classes, levels, items, drops), chests, villages, shops, recruit talks, and the trigger areas from the private reinforcement dump described by landmark.
-2. Darkling Woods' Fado: read the unit-state command (0x34 sub F) before his load to see whether he is a normal enemy.
-3. District opening: read the world-map events of chapters 3, 7, 8, 10 and 11 for the district node, within a fixed budget.
 
 ## Batch 7 results (2026-12-09)
 
