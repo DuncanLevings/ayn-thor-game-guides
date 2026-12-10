@@ -236,17 +236,26 @@
     {
       "id": "talk-22-myrrh-dara",
       "group": "Stat-raising talks",
-      "name": "Ch 22: Myrrh and Dara"
+      "name": "Ch 22: Myrrh and Dara",
+      "steps": [
+        "l25-ch22-talks"
+      ]
     },
     {
       "id": "talk-22-myrrh-saleh",
       "group": "Stat-raising talks",
-      "name": "Ch 22: Myrrh and Saleh"
+      "name": "Ch 22: Myrrh and Saleh",
+      "steps": [
+        "l25-ch22-talks"
+      ]
     },
     {
       "id": "talk-22-mia-kyle",
       "group": "Stat-raising talks",
-      "name": "Ch 22: Mia and Kyle"
+      "name": "Ch 22: Mia and Kyle",
+      "steps": [
+        "l25-ch22-talks"
+      ]
     },
     {
       "id": "talk-23-amelia-soldier",
