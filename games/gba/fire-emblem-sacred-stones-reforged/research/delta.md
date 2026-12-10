@@ -98,6 +98,7 @@ Private working files: `source-notes/rom/promotions.txt` (promotion table dump).
 
   This agrees with R-S04's "kills and heals" and adds the doubled action type 4. Within budget I didn't find the new caller of the gain routine. So the 3-tile range, the per-pair gain values ("16 points") and which actions call it at all remain **R-S04 single-source**.
 - **RF-C4 Beran's drop (conflict).** R-S04 lists Beran (Hawkeye) as a stealable skill. In the 1.0.4 ROM his marker script (0x17E4588) exists, but no chapter event list or script calls it, so on 1.0.4 he isn't marked and drops nothing. Code wins for 1.0.4: don't route a Hawkeye drop. If he shows the start-of-map animation in Turning Traitor, flag it then.
+- **RF-33 RetroAchievements: no Reforged set.** The owner checked retroachievements.org on 2026-12-09 and found no set for Reforged. Vanilla sets are tied to the unmodified ROM's hash and don't load on the patched ROM, so the base pack's achievement checklist doesn't apply. Coverage comes from the 100% audit alone. Agrees with FEU #441 (Oct 2025), which only wishes for a set.
 - **RF-B3 settled.** The 1.0.4 changelog line is a **fix** ("Summoners transcended mortality at level 20"), not a feature. Post #509 (2026-09-10, after 1.0.4) shows Lyon and Summoners still passing level 20 by summoning Phantoms at level 20. It's a bug, so it's excluded by the exploit policy.
 
 ## Batch 5 reads (2026-12-09)

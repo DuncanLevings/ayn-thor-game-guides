@@ -12,7 +12,7 @@ Recorded 2026-12-09 (Stage 1); **owner-approved 2026-12-09**. Versions survey is
   - Reset method: as vanilla. Primary reset is RetroArch's Reset Content on R3; the in-game soft reset is the fallback. Stage 2 checks that Reforged keeps the vanilla soft-reset combo (base pack DC-04).
   - Game-native undo: **death-only** (as vanilla). After a death or a lost map, reset and Resume or Restart Chapter. Never reset to reroll level-ups, crits, hits, drops, fishing or a bad turn.
   - Native PC games: save-file restores: n/a (emulated).
-- **RetroAchievements:** checklist content only (as vanilla). Whether Reforged has its own set is unknown (base pack relay R02); if none exists, coverage comes from the 100% audit alone.
+- **RetroAchievements:** checklist content only (as vanilla). **No Reforged set exists** (owner checked retroachievements.org, 2026-12-09; vanilla sets are tied to the unmodified ROM and don't load on the patched one), so coverage comes from the 100% audit alone.
 - **100% scope:** as vanilla: **both story routes** on Lunatic as two playthroughs (Eirika's first, then Ephraim's from a copy of the route-split save), plus the **full post-game Creature Campaign**. Includes everything Reforged adds: new recruits, the two added chapters, world-map districts (shops, fishing, the Rausten statue), secret events (e.g. "Save Glen" on Eirika's route), new supports, skills, classes and weapons, and anything else the 100% audit finds.
 - **Grind types to de-prioritise:** none (as vanilla).
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md).
