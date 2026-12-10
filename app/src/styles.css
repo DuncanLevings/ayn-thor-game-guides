@@ -203,6 +203,34 @@ p, li, dd { overflow-wrap: anywhere; }
 .locked-phase { text-align: center; padding: 2rem 1rem; color: var(--text-muted); }
 .next-phase { margin-top: 1rem; }
 
+/* ---------- areas: steps on one map/town grouped by a rail ---------- */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.area-strip { display: flex; gap: 3px; height: 0.4rem; margin: 0.5rem 0 0.75rem; }
+.area-strip .seg { flex: 1 1 0; min-width: 0.5rem; border-radius: 999px; background: var(--surface-alt); }
+.area-strip .seg-done { background: var(--ok); }
+.area-strip .seg-current { background: var(--accent); }
+.area {
+  margin: 0.75rem 0; padding: 0 0 0 0.6rem; border-left: 3px solid var(--border);
+  scroll-margin-top: calc(var(--bar-h) + 2.5rem);
+}
+.area-current { border-left-color: var(--accent); }
+.area-done { border-left-color: var(--ok); }
+.area-ahead { border-left-style: dashed; }
+.area-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.1rem 0.75rem;
+  width: 100%; min-height: var(--tap); padding: 0.3rem 0.25rem; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer;
+}
+.area-title { display: inline-flex; align-items: center; gap: 0.35rem; min-width: 0; font-family: var(--heading-font); font-weight: 700; overflow-wrap: anywhere; }
+.area-done .area-title, .area-ahead .area-title { color: var(--text-muted); }
+.area-done .area-title .icon { color: var(--ok); }
+.area-count { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.8rem; color: var(--text-muted); white-space: nowrap; }
+.area-before { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0 0 0.25rem; }
+.area-before-label { font-size: 0.8rem; color: var(--text-muted); }
+.area-before .chip { min-height: var(--tap); max-width: 100%; text-align: left; overflow-wrap: anywhere; }
+.chip-warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 50%, transparent); }
+.area-before-line { margin: -0.2rem 0 0.25rem 0.25rem; font-size: 0.8rem; color: var(--text-muted); overflow-wrap: anywhere; }
+.area-steps > .step:first-child { margin-top: 0.25rem; }
+
 /* ---------- steps ---------- */
 .step {
   position: relative; margin: 0.5rem 0; border: 1px solid var(--border); border-radius: var(--radius);
@@ -210,6 +238,7 @@ p, li, dd { overflow-wrap: anywhere; }
   scroll-margin-top: calc(var(--bar-h) + 2.5rem); /* clear the sticky top bar + phase header */
 }
 .step.is-target { border-color: var(--accent); }
+.step.is-current { border-left: 4px solid var(--accent); }
 .step.is-done, .step.is-skipped { background: var(--bg); }
 .step.is-done .step-title, .step.is-skipped .step-title { color: var(--text-muted); }
 .step.is-skipped .step-title { text-decoration: line-through; text-decoration-color: var(--skipped); }
@@ -241,6 +270,7 @@ p, li, dd { overflow-wrap: anywhere; }
 
 .step-title-area { flex: 1; min-width: 0; padding: 0.7rem 0.25rem 0.6rem 0.4rem; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .step-title { margin: 0 0 0.3rem; font-size: 1rem; }
+.step-at { display: flex; align-items: center; gap: 0.3rem; margin: -0.15rem 0 0.3rem; font-size: 0.8rem; color: var(--text-muted); }
 .step-more { margin: 0.25rem 0.1rem 0 0; color: var(--text-muted); }
 
 .badges { display: flex; flex-wrap: wrap; gap: 0.3rem; }

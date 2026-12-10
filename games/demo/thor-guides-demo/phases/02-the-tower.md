@@ -8,7 +8,9 @@ recommendedLevel: "15"
 deathRisk: medium
 ---
 
-:::step{#02-the-tower-sword kind=collect priority=required est=20m collects="sword-dawn"}
+::area[The tower]{ends="the guardian falls"}
+
+:::step{#02-the-tower-sword at="Floors 1–10" kind=collect priority=required est=20m collects="sword-dawn"}
 ### Grab the [Dawn Blade](db:items/dawn-blade) on floor 10
 It's in the chest behind the breakable wall on the east side.
 

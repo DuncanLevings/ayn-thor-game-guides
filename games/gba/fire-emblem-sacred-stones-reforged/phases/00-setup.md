@@ -9,6 +9,8 @@ deathRisk: low
 
 Do this once before the first file. Afterwards the patched game boots, no button or menu can save or load a state, R3 resets the game, and you know how to quit without losing a save. Menu names are from RetroArch 1.22.2; a newer version may move an item slightly.
 
+::area[Emulator and patch setup]{ends="you start the game"}
+
 :::step{#00-setup-rom-check kind=prep priority=required est=3m}
 ### Check the ROM is the unpatched US release
 The Reforged patch only fits the North American ROM.

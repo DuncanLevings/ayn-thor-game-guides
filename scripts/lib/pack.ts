@@ -170,8 +170,29 @@ export function compilePack(dir: string): CompiledPack {
       pending = [];
     };
 
+    const areaIds = new Set<string>();
+    let areaSteps = -1; // steps since the last ::area; -1 = no area yet
+    const closeArea = () => {
+      const last = [...blocks].reverse().find((b) => b.type === 'area');
+      if (areaSteps === 0 && last?.type === 'area') errors.push(`${where}: ::area "${last.title}" has no steps after it`);
+    };
     for (const node of tree.children) {
       const n = node as any;
+      if (n.type === 'leafDirective' && n.name === 'area') {
+        flush();
+        closeArea();
+        const title = toString(n).trim();
+        const aid = slugify(title);
+        if (!title) errors.push(`${where}: ::area needs a title, e.g. ::area[On the map: Chapter 7]`);
+        else if (areaIds.has(aid)) errors.push(`${where}: duplicate ::area "${title}"`);
+        areaIds.add(aid);
+        const ends = n.attributes?.ends ? String(n.attributes.ends) : undefined;
+        for (const k of Object.keys(n.attributes ?? {})) if (k !== 'ends') errors.push(`${where}: ::area "${title}" has unknown attribute ${k}= (only ends= is allowed)`);
+        modMentions.text(title, fmWhen, `${where} area`);
+        blocks.push({ type: 'area', id: aid, title, ends });
+        areaSteps = 0;
+        continue;
+      }
       if (n.type !== 'containerDirective' || n.name !== 'step') {
         pending.push(node);
         continue;
@@ -208,7 +229,9 @@ export function compilePack(dir: string): CompiledPack {
         affects: list(a.affects), requires: list(a.requires), learn: list(a.learn),
         achievement: list(a.achievement), collects: list(a.collects),
         verify: a.verify, verifyWhen: checkWhen(a.verifyWhen, sw), when: checkWhen(a.when, sw), risk: a.risk, deprecated: a.deprecated,
+        at: a.at,
       };
+      if (areaSteps >= 0) areaSteps++;
       if (s.kind === 'grind') {
         if (!s.est) errors.push(`${sw}: grind needs est=`);
         if (!/^\s*Done when:/m.test(bodyText)) doneWhenMissing.push(sw);
@@ -236,6 +259,7 @@ export function compilePack(dir: string): CompiledPack {
       blocks.push({ type: 'step', id, titleHtml, html });
     }
     flush();
+    closeArea();
     phases.push(meta);
     compiledPhases.push({ id: pid, introHtml: intro.length ? renderNodes(intro, ctx) : '', blocks });
   }

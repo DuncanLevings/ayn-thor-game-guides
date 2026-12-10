@@ -1,11 +1,14 @@
-// A phase: sticky header with progress, intro, then step cards. Opens on the target step or the first incomplete one.
+// A phase: sticky header with progress, intro, then step cards grouped into area bands.
+// Opens on the target step or the first incomplete one.
 import { useEffect, useState } from 'preact/hooks';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { StepCard } from '../components/StepCard';
+import { AreaBand, AreaStrip } from '../components/AreaBand';
 import { Html } from '../components/Html';
 import { Icon } from '../components/Icon';
 import { Loading, ErrorView } from '../components/Chrome';
-import { loadPhase, useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes } from '../lib/content';
+import { loadPhase, useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes, groupAreas, type AreaGroup } from '../lib/content';
+import type { PhaseBlock, StepMeta } from '../content-types';
 import { markPhaseReached, revealSpoilers } from '../lib/store';
 import { navigate } from '../lib/router';
 
@@ -13,10 +16,15 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   const phase = m.phases.find((p) => p.id === phaseId);
   const res = useAsync(() => loadPhase(m.id, phaseId), [m.id, phaseId]);
   const [expanded, setExpanded] = useState<Set<string>>(new Set());
+  // Areas the player opened or closed by hand; cleared when the route moves into another area.
+  const [areaOverride, setAreaOverride] = useState<Map<string, boolean>>(new Map());
 
   const visible = phase ? visibleSteps(m, phase, prog.activeMods) : [];
   const currentId = visible.find((s) => !prog.steps[s.id])?.id;
   const focusId = stepId ?? currentId;
+  const groups = res.data ? groupAreas(m, prog, res.data.blocks, visible, currentId) : [];
+  const currentArea = groups.find((g) => g.state === 'current')?.area?.id;
+  useEffect(() => setAreaOverride(new Map()), [currentArea, phaseId]);
 
   // The step you're now on has nothing left to spoil: reveal every spoiler in its title and body.
   const revealStep = (id: string) => {
@@ -79,6 +87,24 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     });
   };
   const visibleIds = new Set(visible.map((s) => s.id));
+  // The current area is open, and so is one holding a step opened from a link or search.
+  const areaOpen = (g: AreaGroup) => areaOverride.get(g.area!.id) ?? (g.state === 'current' || g.steps.some((s) => s.id === stepId));
+  const toggleArea = (g: AreaGroup) => setAreaOverride((prev) => new Map(prev).set(g.area!.id, !areaOpen(g)));
+  const jumpTo = (s: StepMeta) => {
+    setExpanded((prev) => new Set(prev).add(s.id));
+    requestAnimationFrame(() => document.getElementById(`step-${s.id}`)?.scrollIntoView({ block: 'start' }));
+  };
+  const renderBlock = (b: PhaseBlock, i: number) => {
+    if (b.type === 'html') return <Html key={i} html={b.html} m={m} prog={prog} />;
+    if (b.type === 'area' || !visibleIds.has(b.id)) return null;
+    return (
+      <StepCard
+        key={b.id} m={m} prog={prog} s={m.steps[b.id]} titleHtml={b.titleHtml} html={b.html}
+        expanded={expanded.has(b.id)} onToggle={() => toggle(b.id)} onFinished={() => advanceFrom(b.id)}
+        highlight={b.id === stepId} current={b.id === currentId}
+      />
+    );
+  };
   const idx = m.phases.indexOf(phase);
   const nextPhase = m.phases.slice(idx + 1).find((p) => phaseVisible(p, prog.activeMods));
   // A finished phase shows its own "Continue" button, so the floating Next would be redundant.
@@ -106,16 +132,15 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
         <>
           {phase.summary && <p class="phase-intro-summary">{phase.summary}</p>}
           {res.data.introHtml && <Html html={res.data.introHtml} m={m} prog={prog} />}
-          {res.data.blocks.map((b, i) => {
-            if (b.type === 'html') return <Html key={i} html={b.html} m={m} prog={prog} />;
-            if (!visibleIds.has(b.id)) return null;
-            return (
-              <StepCard
-                key={b.id} m={m} prog={prog} s={m.steps[b.id]} titleHtml={b.titleHtml} html={b.html}
-                expanded={expanded.has(b.id)} onToggle={() => toggle(b.id)} onFinished={() => advanceFrom(b.id)} highlight={b.id === stepId}
-              />
-            );
-          })}
+          <AreaStrip groups={groups} />
+          {groups.map((g, gi) => (g.area
+            ? (
+              <AreaBand key={g.area.id} g={g} open={areaOpen(g)} onToggle={() => toggleArea(g)} onJump={jumpTo}>
+                {g.blocks.map(renderBlock)}
+              </AreaBand>
+            )
+            : <div key={`loose-${gi}`}>{g.blocks.map(renderBlock)}</div>
+          ))}
           {showContinue && nextPhase && (
             <button class="btn primary block next-phase" onClick={() => { markPhaseReached(m.id, nextPhase.id); navigate(`/g/${m.id}/p/${nextPhase.id}`); }}>
               Phase complete. Continue to {phaseOpen(m, prog, nextPhase.id) ? nextPhase.title : nextPhase.spoilerTitle} <Icon name="next" size={18} />

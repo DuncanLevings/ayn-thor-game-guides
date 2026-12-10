@@ -61,6 +61,16 @@ Done when: <checkable condition>
 - `Done when:` — required for grinds, encouraged for everything else.
 - **Bold** in-game names of menus, NPCs, items on first mention in a step.
 
+## Play order and areas
+
+The player reads a step, switches to the game and plays until that step is done. So a phase is written **in the order things happen in play**, and a step ends where the next one begins.
+
+- **Split by time, not by topic.** Don't write "Collect the loot", then "Get the skill", then "Beat the boss" when all three happen during the same map: a player who reads only the first can finish the map before reaching the others. Write stretches of play instead ("Turns 1–4: cross the river, steal the ring", "Turns 5–8: kill the boss and seize"), each with its own `at=`.
+- Goals that happen at the same time are numbered moments **inside** one step, not separate steps.
+- A goal with its own checklist item, `missable` deadline or skip consequence keeps its own step, placed where it happens in play.
+- Group the steps of one map, town or dungeon under an `::area` with an `ends=` (`content-schema.md` → Areas). The app then lists everything still open before the area ends, so a missed step shows in the band's header.
+- Never let a step's last instruction end the area (seize, escape, leave town) while a later step in the same area still has work. Put the ending action in the area's last step.
+
 ## Grinds
 
 Every grind must answer, in this order:

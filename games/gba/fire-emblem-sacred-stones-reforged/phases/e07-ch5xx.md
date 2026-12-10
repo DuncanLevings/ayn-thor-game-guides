@@ -14,7 +14,9 @@ This chapter only appears if you cleared Chapter 5x in 10 turns or fewer. If it 
 
 If Ephraim, Forde or Kyle dies: **R3**, then **Restart Chapter** on slot 1.
 
-:::step{#e07-ch5xx-escape kind=prep priority=required est=3m missable="Escaping instead of defeating Valter loses the later Glen event for good"}
+::area[Chapter 5xx map]{ends="Valter falls"}
+
+:::step{#e07-ch5xx-escape at="Before turn 1" kind=prep priority=required est=3m missable="Escaping instead of defeating Valter loses the later Glen event for good"}
 ### Plan to defeat Valter, not to escape
 The escape point is far away, on the **north edge at the top-left road**. **Don't use it.** Escaping ends the chapter without beating Valter, and the later event where :spoiler[Glen survives Valter's attack] never happens.
 
@@ -31,7 +33,7 @@ The house north of the ridge only has a villager's story; there's no item in it.
 Done when: you've read the plan.
 :::
 
-::::step{#e07-ch5xx-body-ring kind=collect priority=recommended est=30m grants="Body Ring (+2 Constitution: lets a unit carry heavier allies and lose less Speed to heavy weapons)" ifSkipped="No Body Ring. Defeating Valter first ends the chapter and loses it"}
+::::step{#e07-ch5xx-body-ring at="Turns 1–5" kind=collect priority=recommended est=30m grants="Body Ring (+2 Constitution: lets a unit carry heavier allies and lose less Speed to heavy weapons)" ifSkipped="No Body Ring. Defeating Valter first ends the chapter and loses it"}
 ### Take Bram's Body Ring before Valter
 **Bram** (promoted **Warrior**, Steel Axe) waits in the **north-east corner** with a Soldier. He **drops a Body Ring**.
 
@@ -49,7 +51,7 @@ Done when: you've read the plan.
 Done when: Bram is defeated and the Body Ring is in someone's inventory.
 ::::
 
-::::step{#e07-ch5xx-save-glen kind=boss priority=required est=45m collects="secret-save-glen" missable="Glen's later survival needs Valter defeated here, and later the Eirika route"}
+::::step{#e07-ch5xx-save-glen at="From turn 5, after Bram" kind=boss priority=required est=45m collects="secret-save-glen" missable="Glen's later survival needs Valter defeated here, and later the Eirika route"}
 ### Defeat Valter
 **Valter** is a **Dracoknight** (wyvern rider) with a **Killer Lance**: strong, fast and with a high critical rate. He flies 8 tiles, so on enemy phases he can reach most of your side of the map. Defeating him ends the chapter.
 

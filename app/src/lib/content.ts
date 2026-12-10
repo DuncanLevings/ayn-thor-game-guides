@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import type {
   CoverageItem, Library, GameManifest, CompiledPhase, CompiledHandbook, CompiledDb, SearchDoc, StepMeta, PhaseMeta, DbEntry,
+  AreaBlock, PhaseBlock,
 } from '../content-types';
 import { evalWhen } from './when';
 import type { GameProgress } from './store';
@@ -117,6 +118,52 @@ export function phaseStats(m: GameManifest, prog: GameProgress, p: PhaseMeta) {
     }
   }
   return { total: steps.length, done, skipped, later, openMissables, complete: steps.length > 0 && done + skipped === steps.length };
+}
+
+/** A run of phase blocks: the steps under one `::area`, or the loose blocks before the first one. */
+export interface AreaGroup {
+  area?: AreaBlock;
+  blocks: PhaseBlock[];
+  steps: StepMeta[];
+  state: 'done' | 'current' | 'ahead';
+  settled: number;
+  /** Unsettled steps worth a reminder before the area ends: missable, optional or recommended. */
+  open: StepMeta[];
+  openMissable: boolean;
+  minutes: number;
+}
+
+/** Splits a phase's blocks into areas. `currentId` is the route's current step (first with no status). */
+export function groupAreas(m: GameManifest, prog: GameProgress, blocks: PhaseBlock[], visible: StepMeta[], currentId?: string): AreaGroup[] {
+  const visibleIds = new Set(visible.map((s) => s.id));
+  const groups: AreaGroup[] = [];
+  let g: AreaGroup | undefined;
+  const start = (area?: AreaBlock) => {
+    g = { area, blocks: [], steps: [], state: 'ahead', settled: 0, open: [], openMissable: false, minutes: 0 };
+    groups.push(g);
+  };
+  for (const b of blocks) {
+    if (b.type === 'area') { start(b); continue; }
+    if (!g) start();
+    g!.blocks.push(b);
+    if (b.type === 'step' && visibleIds.has(b.id)) g!.steps.push(m.steps[b.id]);
+  }
+  let seenCurrent = !currentId;
+  for (const x of groups) {
+    for (const s of x.steps) {
+      const settled = isSettled(prog, s.id);
+      if (settled) x.settled++;
+      else if (s.missable || s.priority !== 'required') x.open.push(s);
+      if (!settled && s.missable) x.openMissable = true;
+      x.minutes += parseEst(s.est);
+    }
+    const hasCurrent = x.steps.some((s) => s.id === currentId);
+    x.state = hasCurrent ? 'current' : seenCurrent ? 'ahead' : 'done';
+    if (hasCurrent) seenCurrent = true;
+    if (!currentId) x.state = 'done';
+  }
+  // An area whose steps are all hidden by the mod setup has nothing to show.
+  return groups.filter((x) => x.steps.length || (!x.area && x.blocks.length));
 }
 
 export function gameStats(m: GameManifest, prog: GameProgress) {

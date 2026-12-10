@@ -10,7 +10,9 @@ deathRisk: medium
 
 Start the Lunatic file and clear the two opening maps. Enemies here have 2 bonus levels, so even ordinary Fighters can kill Eirika in two hits. Seth carries the fights; Eirika, Franz and Gilliam take only the kills they can survive. If anyone dies: **R3**, then **Restart Chapter** on slot 1 ([Permadeath and resets](hb:04-permadeath-and-resets#resetting-after-a-death)).
 
-:::step{#e01-prologue-ch1-new-file kind=prep priority=required est=3m learn="hb:03-playthrough-plan#save-slots,hb:01-basics#difficulty"}
+::area[Title screen]{ends="the Prologue starts"}
+
+:::step{#e01-prologue-ch1-new-file at="Title screen" kind=prep priority=required est=3m learn="hb:03-playthrough-plan#save-slots,hb:01-basics#difficulty"}
 ### Start a new Lunatic file in slot 1
 1. Load `FE8 Reforged.gba` and press Start at the title screen.
 2. Choose **New Game**, then **slot 1**.
@@ -21,7 +23,9 @@ Start the Lunatic file and clear the two opening maps. Enemies here have 2 bonus
 Done when: the Prologue map appears with Eirika and Seth, on a Lunatic file without Iron Mode.
 :::
 
-:::step{#e01-prologue-ch1-options kind=prep priority=recommended est=3m}
+::area[Prologue map]{ends="O'Neill falls"}
+
+:::step{#e01-prologue-ch1-options at="Turn 1, before you move" kind=prep priority=recommended est=3m}
 ### Set the game options
 Open the map menu (A on an empty tile) → **Options**, and set:
 
@@ -36,7 +40,7 @@ Leave the rest as they are.
 Done when: the options match the list.
 :::
 
-::::step{#e01-prologue-ch1-prologue kind=boss priority=required est=10m collects="recruit-eirika,recruit-seth" learn="hb:01-basics#controls-ui"}
+::::step{#e01-prologue-ch1-prologue at="Turn 1 to the end of the map" kind=boss priority=required est=10m collects="recruit-eirika,recruit-seth" learn="hb:01-basics#controls-ui"}
 ### Prologue: defeat O'Neill
 Seth gives Eirika the **Rapier** before the battle. Seth carries a **Steel Lance**, a **Steel Sword** and a **Vulnerary**. Win by defeating **O'Neill** (Fighter, Iron Axe), who starts in the south-east corner with two Fighters.
 
@@ -60,7 +64,9 @@ After the win, the game asks where to save: choose **slot 1**.
 Done when: O'Neill is defeated and the file is saved in slot 1.
 ::::
 
-:::step{#e01-prologue-ch1-save-check kind=prep priority=recommended est=4m learn="hb:04-permadeath-and-resets#chapter-end-saves-and-resume"}
+::area[After the Prologue]{ends="Chapter 1 starts"}
+
+:::step{#e01-prologue-ch1-save-check at="Right after the chapter-end save" kind=prep priority=recommended est=4m learn="hb:04-permadeath-and-resets#chapter-end-saves-and-resume"}
 ### Check saving and Resume once
 A one-time test on your own file, right after the first chapter-end save.
 
@@ -75,7 +81,9 @@ If the save is missing after step 5, stop and re-check the clean-exit step in Se
 Done when: slot 1 survives a close and reopen, and Suspend/Resume returns to Chapter 1 without a stall.
 :::
 
-::::step{#e01-prologue-ch1-seize kind=boss priority=required est=25m collects="recruit-franz,recruit-gilliam"}
+::area[Chapter 1 map]{ends="Eirika seizes the gate"}
+
+::::step{#e01-prologue-ch1-seize at="Turn 1 to the seize" kind=boss priority=required est=25m collects="recruit-franz,recruit-gilliam"}
 ### Chapter 1: defeat Breguet and seize the gate
 Eirika must **Seize** the castle gate in the north-west corner, where the boss **Breguet** (Knight, Iron Lance) stands. He never moves. **Franz** (Cavalier, Iron Lance and Iron Sword) and **Gilliam** (Knight, Iron Lance) arrive at the north edge on turn 2 and join automatically.
 
@@ -101,7 +109,9 @@ Seth starts with a **Steel Sword** and a **Silver Lance**. Give the kills to Eir
 Done when: Eirika has seized the gate with no losses.
 ::::
 
-:::step{#e01-prologue-ch1-after-ch1 kind=recruit priority=required est=2m collects="recruit-vanessa,recruit-moulder"}
+::area[Castle Frelia]{ends="Chapter 2 starts"}
+
+:::step{#e01-prologue-ch1-after-ch1 at="After the seize" kind=recruit priority=required est=2m collects="recruit-vanessa,recruit-moulder"}
 ### Collect Vanessa, Moulder and the 5,000 G
 After the seize, the story moves to Castle Frelia, adds **Vanessa** (Pegasus Knight) and **Moulder** (Priest, heals with staves) to the army and gives **5,000 gold**. Nothing to do but watch.
 

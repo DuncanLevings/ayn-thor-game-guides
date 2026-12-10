@@ -22,9 +22,11 @@ interface Props {
   /** Called when the step becomes done/skipped/later (by any route: button, swipe, sheet), not on mount. */
   onFinished: () => void;
   highlight?: boolean;
+  /** The route's current step: marked "you are here". */
+  current?: boolean;
 }
 
-export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFinished, highlight }: Props) {
+export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFinished, highlight, current }: Props) {
   const status = prog.steps[s.id]?.status;
 
   const prevStatus = useRef(status);
@@ -42,7 +44,7 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
   const swipeClass = dx === 0 ? '' : `${dx < 0 ? 'done' : 'skip'}${Math.abs(dx) >= SWIPE_THRESHOLD ? '' : '-pre'}`;
 
   return (
-    <article id={`step-${s.id}`} class={`step ${status ? `is-${status}` : ''} ${expanded ? 'is-open' : ''} ${highlight ? 'is-target' : ''}`}>
+    <article id={`step-${s.id}`} class={`step ${status ? `is-${status}` : ''} ${expanded ? 'is-open' : ''} ${highlight ? 'is-target' : ''} ${current ? 'is-current' : ''}`}>
       <div class={`swipe-bg ${swipeClass}`} aria-hidden="true">
         <span><Icon name="skip" /> Skip</span>
         <span>Done <Icon name="check" /></span>
@@ -62,6 +64,7 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
           onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onToggle(); } }}
         >
           <h3 class="step-title"><Html inline html={titleHtml} m={m} prog={prog} /></h3>
+          {s.at && <p class="step-at"><Icon name="clock" size={13} /> {s.at}</p>}
           <Badges m={m} s={s} status={status} mods={prog.activeMods} />
         </div>
         <button class="icon-btn step-more" aria-label="Step actions" onClick={openActions}>

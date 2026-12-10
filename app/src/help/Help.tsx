@@ -35,6 +35,12 @@ export function HelpView() {
         </section>
 
         <section>
+          <h2>Areas</h2>
+          <p>Steps played on the same map, in the same town or dungeon, are grouped in an <strong>area</strong>: a band with a coloured line down its left side (blue while you're there, green once finished, dashed for later). Its header shows how many steps are done and, under it, <strong>Before …</strong> chips listing what's still open on that map, such as a missable item or an optional skill, before whatever ends it. Tap a chip to jump to that step. Check that list before you seize, escape or leave.</p>
+          <p>Finished and later areas fold to one line; tap the header to open or fold any area. A <Icon name="warn" size={14} /> on a folded line means a missable step there is still open. Phases with several areas show a thin bar at the top, one segment per area: green finished, blue current, grey still ahead. The step you're on has a blue bar on its left edge, and the small <Icon name="clock" size={14} /> line under a step's title says when in the map it happens (for example "Turns 1–5").</p>
+        </section>
+
+        <section>
           <h2>Boss help</h2>
           <p>Boss and tough-fight steps come in layers so the guide doesn't solve the fight for you. The step itself is the <strong>prep</strong> (levels, team, items, when to save). Below it, <span class="help-legend">Show threats</span> reveals what can wipe you, and after that <span class="help-legend">Show full plan</span> reveals the turn-by-turn strategy. Whatever you open stays open.</p>
           <p>Choose how much shows by default in <strong>Settings → Boss help</strong>, or per game in <strong>More → Game settings</strong>. Missables and death risks are always shown.</p>

@@ -81,6 +81,8 @@ export interface StepMeta {
   when?: string;
   risk?: string;
   deprecated?: string;
+  /** When in the area's play this step happens ("Turns 1–5"), shown under the title. */
+  at?: string;
 }
 
 export interface PhaseMeta {
@@ -142,9 +144,19 @@ export interface GameManifest {
   builtAt: string;
 }
 
+/** An area (one map, town or dungeon) groups the steps that follow it, up to the next area. */
+export interface AreaBlock {
+  type: 'area';
+  id: string;
+  title: string;
+  /** What ends play in this area ("Ephraim seizes"); heads the "Before …" list. */
+  ends?: string;
+}
+
 export type PhaseBlock =
   | { type: 'html'; html: string }
-  | { type: 'step'; id: string; titleHtml: string; html: string };
+  | { type: 'step'; id: string; titleHtml: string; html: string }
+  | AreaBlock;
 
 export interface CompiledPhase {
   id: string;

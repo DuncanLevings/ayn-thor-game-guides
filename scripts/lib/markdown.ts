@@ -76,6 +76,10 @@ function transform(tree: Root, ctx: RenderContext): void {
     }
 
     if (n.type === 'leafDirective') {
+      if (n.name === 'area') {
+        ctx.errors.push(`${ctx.file}: ::area only goes in a phase file, on its own line between steps`);
+        return;
+      }
       if (!KNOWN_LEAF.has(n.name!)) {
         ctx.errors.push(`${ctx.file}: unknown directive ::${n.name}`);
         return;

@@ -220,12 +220,23 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | `verifyWhen` | — | `verifyWhen="mod:x"`: show the `verify` flag only under this condition (`when` syntax). Use it when the doubt is about one mod setup but the step is shared, so other setups don't see it. |
 | `when` | — | Mod condition (see above). |
 | `risk` | — | Permadeath games: `risk="Unit X is targeted by the ambush on turn 3"`. Shows a danger badge and a "Risk:" box at the top of the step, so don't repeat it in a `danger` callout. |
+| `at` | — | When in the area's play the step happens: `at="Turns 1–5"`, `at="Turns 6–8, alongside the seize"`, `at="On arrival"`. Shown under the title. Use it on every step inside an area that isn't the whole area. |
 | `deprecated` | — | See "Deprecating a step". |
 
 Rules:
 - Grinds MUST end with a `Done when:` line giving a **concrete, checkable** condition.
 - `required` steps can still be skipped by the owner, but the UI warns. Only mark `required` what 100% truly needs.
 - All numbers (recommended levels, grind targets, boss advice) assume **max difficulty** as defined in `game.json` `difficulty`.
+
+### Areas
+
+`::area[On the map: Chapter 7]{ends="Eirika seizes"}` on its own line between steps starts an **area**: one map, town, dungeon or stop where the player stays for a while. Every step after it, up to the next `::area`, belongs to it. The app draws the area as a band with a rail down its side, a "N of M done" count and a **"Before <ends>:"** list built from the area's unfinished missable, optional and recommended steps (nothing extra to write). Finished and upcoming areas fold to one line; the current one is open. A phase with two or more areas also gets a progress strip.
+
+- Every phase written from now on SHOULD put all its steps in areas; a single-map phase still gets one area, because the "Before" list is the point. Steps before the first `::area` (a phase-wide prep step) render as normal steps above the bands.
+- `ends` is what ends play in the area, worded to follow "Before": `ends="Ephraim seizes"`, `ends="you leave Serafew"`. Without it the list reads "Before you leave".
+- One level only: areas don't nest, and `::area` is only allowed in phase files, outside steps.
+- The title is plain text (no spoilers, no Markdown) and unique within the phase. An area needs at least one step. Never name a mod in a title; an area whose steps are all hidden by the mod setup disappears.
+- Order the steps by **when they're played** (see `writing-style.md` → Play order), and give each an `at=`.
 
 ### Other directives
 

@@ -14,7 +14,9 @@ The story jumps to **Ephraim**, holding out in a Grado castle with three knights
 
 Your save from Chapter 5 is in slot 1. A death here means **R3**, then **Restart Chapter** on slot 1.
 
-:::step{#e06-ch5x-plan kind=prep priority=required est=5m missable="Chapter 5xx opens only if this chapter is cleared in 10 turns or fewer"}
+::area[Chapter 5x map]{ends="Ephraim seizes the throne"}
+
+:::step{#e06-ch5x-plan at="Before turn 1" kind=prep priority=required est=5m missable="Chapter 5xx opens only if this chapter is cleared in 10 turns or fewer"}
 ### Plan the 10-turn route through the cracked wall
 Walking round the castle's outer halls to the throne is about 47 tiles. There's a shortcut: a **cracked wall** on the **east side of your starting area**, a few tiles north-east of where you begin, opens straight into the **long hall south of the throne room**. Through it, the throne is about 23 tiles away.
 
@@ -36,7 +38,7 @@ A carried unit can't be attacked. Carrying halves the carrier's Skill and Speed,
 Done when: you've read the route and know where the cracked wall is.
 :::
 
-:::step{#e06-ch5x-chests kind=collect priority=optional est=10m grants="Energy Ring (+1 Strength or Magic) and a Javelin" ifSkipped="One less stat booster; the Javelin is easy to buy later"}
+:::step{#e06-ch5x-chests at="Turns 1–4, only if ahead of plan" kind=collect priority=optional est=10m grants="Energy Ring (+1 Strength or Magic) and a Javelin" ifSkipped="One less stat booster; the Javelin is easy to buy later"}
 ### Optional: Open the two chests off the west side
 Two chests stand in a small locked room on the west side, about level with the middle of the map: an **Energy Ring** and a **Javelin**. Its door opens from the south, at the top of a short stair.
 
@@ -49,7 +51,7 @@ The room is away from the shortcut. Only send **Kyle** if you're ahead of the pl
 Done when: both chests are open, or you've decided to skip them for the clear.
 :::
 
-::::step{#e06-ch5x-skill-zonta kind=collect priority=recommended est=10m collects="skill-drop-e-zonta,skill-drop-p-zonta" learn="hb:06-skills#lunatic-skill-drops" ifSkipped="Someone else (or nobody) gets Precision. Nothing later depends on who holds it"}
+::::step{#e06-ch5x-skill-zonta at="Turn 7 or 8, before the seize" kind=collect priority=recommended est=10m collects="skill-drop-e-zonta,skill-drop-p-zonta" learn="hb:06-skills#lunatic-skill-drops" ifSkipped="Someone else (or nobody) gets Precision. Nothing later depends on who holds it"}
 ### Give Zonta's Precision to Forde
 **Zonta** (promoted Rebel, **Lancereaver** and **Steel Blade**) sits on the throne. He's this chapter's marked enemy: whoever defeats him learns **Precision** (+20 hit when attacking). Forde fights for the rest of the game; Orson doesn't.
 
@@ -67,7 +69,7 @@ Done when: both chests are open, or you've decided to skip them for the clear.
 Done when: Zonta is defeated, ideally by Forde on either phase, and Precision shows on his skill list.
 ::::
 
-::::step{#e06-ch5x-clear kind=boss priority=required est=1h collects="secret-ch5xx" missable="Chapter 5xx opens only if the seize happens on turn 10 or earlier"}
+::::step{#e06-ch5x-clear at="Turns 1–10" kind=boss priority=required est=1h collects="secret-ch5xx" missable="Chapter 5xx opens only if the seize happens on turn 10 or earlier"}
 ### Seize the throne by turn 10
 Follow the plan step. Fight only what blocks the route; the rest can chase you.
 
