@@ -70,6 +70,7 @@ The player reads a step, switches to the game and plays until that step is done.
 - A goal with its own checklist item, `missable` deadline or skip consequence keeps its own step, placed where it happens in play.
 - Group the steps of one map, town or dungeon under an `::area` with an `ends=` (`content-schema.md` → Areas). The app then lists everything still open before the area ends, so a missed step shows in the band's header.
 - Never let a step's last instruction end the area (seize, escape, leave town) while a later step in the same area still has work. Put the ending action in the area's last step.
+- **Converting a published phase** to this style: reuse each existing step ID for the stretch of play where its main action happens (its `collects`/`achievement` and checklist meaning stay with it, and the step keeps that same meaning). A new stretch gets a new ID. An old step whose content is fully absorbed elsewhere is kept with `deprecated="merged into <id>"` (`content-schema.md` → Deprecating a step), never deleted or reused. Keep `missable=`, `risk=` and `ifSkipped=` on the step that now holds that action.
 
 ## Grinds
 

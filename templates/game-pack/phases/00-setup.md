@@ -8,6 +8,9 @@ est: 15m
 
 Configure the game and device so nothing needs changing mid-run.
 
+<!-- Group steps in play order under ::area lines (content-schema.md → Areas). -->
+::area[Game and emulator setup]{ends="you start the game"}
+
 :::step{#00-setup-settings kind=prep priority=recommended est=5m}
 ### Set recommended game options
 1. Open **Options**.
