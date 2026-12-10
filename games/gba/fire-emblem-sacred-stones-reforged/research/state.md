@@ -67,7 +67,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **cc01–cc03** written (start on slot 2 Extras → Map, Master Seals, team + copy; Valni climb 1: Caellach, Orson, Riev count, legendary heroes, Dioltach, Ismaire) and handbook 15 and 17; no verify.
 - 2026-12-10: **cc04–cc13** written (Lagdou climb 1 with Hayden, Glen, Valter, Skulvacht + Fado; Valni and Lagdou climbs 2 and 3 with Selena and Lyon); no verify.
 - 2026-12-10: **cc14-catch-up** and handbook 18 written (Sound Room by title; new tracks traced through chapter music, event 0x1220 and the boss-music table; Precious Things and Fodlan Winds verify).
-- Next: the phase after cc14-catch-up in game.json order.
+- 2026-12-10: **cc15–cc37** written (11 optional Lagdou rounds with booster shopping at Rausten Court; final check). **All phases written.**
+- Next: the phase after cc37-strongest-check in game.json order.
 
 ## Findings for the owner (batch 1)
 
