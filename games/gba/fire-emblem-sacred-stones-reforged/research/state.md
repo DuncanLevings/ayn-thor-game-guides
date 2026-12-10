@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 4 done; Discord relay R01 answered and folded in** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. Owner task T3 open. Batch 5 next.
+- Current stage: **Stage 2, batch 4 done; Discord relay R01 answered and folded in** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 5 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -36,7 +36,7 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 Batch 4 done 2026-12-09: Lunatic = vanilla Difficult flag; Lunatic enemy levels = chapter field 0x14 bonus nibble on generic enemies (RF-09, RF-13, RF-14); Valni opens on Lunatic before Darkling Woods (RF-14); Iron Mode text read (RF-15); skill table search stopped (RF-11), moved to relay R01.
 
 1. Chapter contents from the event tables: units (with Lunatic CHECK_HARD branches: Lunatic-only enemies and reinforcements, RF-17; skill-drop markers, RF-18), turn/area events, chests, villages, shops; untitled chapter entries (districts?); cross-check R-S03 loot/shops; stages.md skeleton.
-2. Lunatic skill carriers: no list exists anywhere (RF-18), so build it from the ROM (drop-marker events plus boss skill lists); use the +Calc sheet (T3) for holders. Also read the L'Arachel WIP event and the Phantom Ship Scylla trigger (RF-20, RF-C3), and settle RF-B3 from the 1.0.4 changelog.
+2. Lunatic skill carriers: no list exists anywhere (RF-18), so build it from the ROM (drop-marker events plus boss skill lists); skill holders from R-S04 plus the 1.0.4 changelog until the ROM table is found (the +Calc sheet R-S06 is older; don't use). Also read the L'Arachel WIP event and the Phantom Ship Scylla trigger (RF-20, RF-C3), and settle RF-B3 from the 1.0.4 changelog.
 3. Save/Suspend/Restart and Copy under ExModularSave (code; R01 found nothing); Valni/Lagdou exit black-screen reports RF-B7/B8; mGBA vs VBA lag report; device-compat delta.
 4. Promotion branches; support gain rule (RF-C1 single-source part).
 5. RetroAchievements: no Reforged set seen (#441); confirm via the base pack's R02 route.

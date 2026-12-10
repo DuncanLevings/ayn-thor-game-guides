@@ -59,4 +59,11 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Reply: `relay/R01-discord-open-questions.response.md` (git-ignored; quotes the source), dated 2026-12-09, access partial: #updates, #download, #changelogs, #guides, #how-to-patch read in their displayed form; #reforged-chat, #bug-reports, #suggestions, #reforged-pics, #tier-list by targeted search; the author's pinned secrets post read. The 1.0.1 and 1.0.3 changelog attachments were not opened.
 - Independence: author posts are the hack author's statements (primary for intent); player reports are single-player observations.
 - Claims: RF-16 to RF-20, RF-C2, RF-C3, RF-B7 to RF-B11
-- Next action: owner task T3 (the +Calc sheet tabs and the two changelog .txt files)
+- Next action: none (T3 closed: the +Calc sheet was captured directly as R-S06; the forum first post already carries the 1.0.1–1.0.4 changelogs)
+
+### R-S06 — "Sacred Stones Reforged Skilldex + Unit Stats +Calc" (community Google Sheet)
+
+- URL: docs.google.com spreadsheet id 1VtTJGeNW5vuMV1uDu_NBnRGvwnT-khmmB5ypECnCPIo (linked in the Reforged Discord by player spich, May 2025). Download is disabled and CSV export needs a sign-in; the public per-tab HTML view works.
+- Capture status: **raw**, all 11 tabs (2026-12-09): `source-notes/cap/skilldex-calc/*.html` and converted `*.csv` (NOTES, FAQ, Unit Stats + Promo Gains, Unit Base Stats, Unit Growths, Promotion Bonus, Average Growths Calculator, Skilldex, Vanilla Stats+Comp, Vanilla Stat Growths+Comp, New Unit Supports + Affinities). Restore: `https://docs.google.com/spreadsheets/d/<id>/htmlview/sheet?headers=false&gid=<gid>`, then convert the table rows.
+- Version: **pre-1.0.3** (delta.md, R-S04 status): older skills and names; growths differ from the ROM for 17 of 39 units. Derived from R-S04 by a player.
+- Use: vanilla comparison only. Not a source for 1.0.4 unit or skill data.
