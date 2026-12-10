@@ -65,7 +65,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **p18-final** written (e30 adapted: copy slot 2 → 3); no verify.
 - 2026-12-10: **p19-wrap-up** written (save the clear in slot 2, freeze fallback from slot 3). **Ephraim's route is complete.**
 - 2026-12-10: **cc01–cc03** written (start on slot 2 Extras → Map, Master Seals, team + copy; Valni climb 1: Caellach, Orson, Riev count, legendary heroes, Dioltach, Ismaire) and handbook 15 and 17; no verify.
-- Next: the phase after cc03-valni-1b in game.json order.
+- 2026-12-10: **cc04–cc13** written (Lagdou climb 1 with Hayden, Glen, Valter, Skulvacht + Fado; Valni and Lagdou climbs 2 and 3 with Selena and Lyon); no verify.
+- Next: the phase after cc13-lagdou-3b in game.json order.
 
 ## Findings for the owner (batch 1)
 
