@@ -44,6 +44,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Batch 15 (2026-12-09): chapter dumps 0x24–0x2B, maps, chapter-data objectives and bonuses; hand decode of Valni unit groups and the random-monster table at 0x8D2060, clean vs patched (private source-notes/rom/valni-floors.txt) (RF-63, RF-64, chapters.md).
 - Batch 16 (2026-12-09): chapter dumps 0x2E–0x37, chapter-data objectives and bonuses, hand decode of Lagdou unit groups vs the 0x8D2060 table, clean vs patched (private source-notes/rom/lagdou-floors.txt); R-S01 FEU posts #140 (randomized chests) and #416–#417 (Skulvacht crash) (RF-65, RF-66, RF-B1).
 - Batch 17 (2026-12-09): post-game recruit table 0xD801C, skirmish encounter groups (event fields 15–17) for all chapters, Castle Frelia and Melkaen Coast groups, world-map node shops (0x2060B0), clean vs patched (private source-notes/rom/skirmish-groups.txt, frelia-melkaen.txt, worldmap-shops.txt); R-S01 FEU #80–#81, #307, #357–#358, #511 (RF-67 to RF-69, RF-B14, RF-B5).
+- Batch 18 (2026-12-09): R-S03 loot tab (cap/sheet/loot.csv) checked entry by entry against R chapter reads for Ch 1 to Final, both routes (RF-70); Sound Room table 0x19776A0 vs vanilla 0xA20E74 and chapter music fields (RF-71); item sell values for gems and fish (rates.md).
 - Second download (owner, from the Reforged Discord, 2026-12-09): `Sacred Stones Reforged (1.0.4) (1).ups`, byte-identical (same SHA-1). So the Discord's latest build is also v1.0.4 as of 2026-12-09.
 
 ### R-S03 — "A Guide to looting Magvel" (community Google Sheet)
@@ -56,7 +57,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Coordinates are tiles counted from the top-left corner (0,0); use only to cross-check ROM data, never in guide text (owner rule: landmarks)
 - Independence: one player's record; numbers come from play, so it is independent of the ROM reads. Pre-dates 1.0.3/1.0.4 chest and shop changes (e.g. Ch 14 Mystic Bow → Talisman, Ch 20 10,000 G), so 1.0.4 values come from the ROM
 - Reviewed sections: Notes tab; first chapters of both tabs skimmed for format
-- Next action: cross-check every chapter's loot and shops against the ROM in batch 2
+- Next action: none. Batch 18 (2026-12-09) cross-checked the whole Loot tab and the Creature Campaign shops (delta RF-70)
 - Batch 10 review (2026-12-09): Loot tab Ch 6–8, route split and both Ch 9–10 columns; Shops tab Distant Blade / Turning Traitor and nearby district headings. Most loot agrees with 1.0.4. Differences: Fort Rigwald middle chest is 3,000 G in ROM vs Horseslayer here; Distant Blade's chapter vendor lacks the sheet's Thunder/Shine/Luna. Reinforcement arrival turns in the sheet are player observations, superseded by the actual trigger scripts (notably Carcino's Talisman flier). Conditional rewards additionally checked in ROM. Remaining chapter and district sections are not claimed fully reviewed by this batch.
 
 ### R-S04 — "Sacred Stones Reforged Skilldex + Unit Stats" (community Google Sheet)

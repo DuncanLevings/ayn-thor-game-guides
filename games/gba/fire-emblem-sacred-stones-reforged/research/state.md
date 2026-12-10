@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 17 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Research gate checked: not passed yet (gate.md). Batch 18 next.
+- Current stage: **Stage 2, batch 18 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Research gate re-checked (gate.md): fixable gaps closed; waiting on owner acceptance of the remaining gaps.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,16 +31,18 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Batch 18 results (2026-12-09)
+
+R-S03 cross-check done for every story chapter (RF-70: five item conflicts, ROM wins). coverage.json filled: 158 items (40 recruits, 10 post-game recruits, 9 + 9 Lunatic skill drops, 5 secrets, 2 district items, 2 post-game bosses, 80 Sound Room tracks (RF-71: 11 new), support log excluded pending owner confirmation). rates.md written (RR-01 to RR-14, budgets). gate.md updated.
+
+## Next bounded tasks (after owner gate decision)
+
+1. Owner: accept or reject the remaining gaps in gate.md (skill-holder list, single-source support values, support-log exclusion carried from vanilla, super trainees, play-confirmation list).
+2. On approval: Stage 3 route skeleton (game.json phases and handbook stubs), presented to the owner.
+
 ## Batch 17 results (2026-12-09)
 
 chapters.md now covers the Creature Campaign and post-game (RF-67 to RF-69, RF-B14, RF-B5): same ten recruits with item changes; skirmish groups identical to vanilla except for table rolls; Rausten Court's secret shop sells every booster including Swiftsoles, and its vendor unlimited Master Seals. Private: source-notes/rom/skirmish-groups.txt, frelia-melkaen.txt, worldmap-shops.txt. Not settled: Valni/Lagdou opening on Lunatic (RF-C2, RF-19).
-
-## Next bounded tasks (batch 18, from gate.md)
-
-1. Cross-check R-S03 Loot and Shops tabs against chapters.md for the Prologue–Ch 5xx and Ch 11 onward; log conflicts (current ROM wins).
-2. Fill coverage.json from the base pack's E/P/CC template adjusted for Reforged (recruits, supports, Lunatic skill drops, Kinship, district items, Halo Band, post-game recruits, dungeon clears and gem drops).
-3. Write rates.md for the Reforged grinds (Lunatic EXP, arena limit, late Valni, fishing, boosters, generated-monster floors), measured rates or labelled budgets.
-4. Re-present gate.md to the owner with the remaining gaps for acceptance.
 
 ## Batch 16 results (2026-12-09)
 

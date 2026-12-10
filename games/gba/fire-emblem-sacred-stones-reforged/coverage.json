@@ -1,4 +1,830 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "recruit-eirika",
+      "group": "Recruits",
+      "name": "Eirika"
+    },
+    {
+      "id": "recruit-seth",
+      "group": "Recruits",
+      "name": "Seth"
+    },
+    {
+      "id": "recruit-franz",
+      "group": "Recruits",
+      "name": "Franz"
+    },
+    {
+      "id": "recruit-gilliam",
+      "group": "Recruits",
+      "name": "Gilliam"
+    },
+    {
+      "id": "recruit-vanessa",
+      "group": "Recruits",
+      "name": "Vanessa"
+    },
+    {
+      "id": "recruit-moulder",
+      "group": "Recruits",
+      "name": "Moulder"
+    },
+    {
+      "id": "recruit-ross",
+      "group": "Recruits",
+      "name": "Ross"
+    },
+    {
+      "id": "recruit-garcia",
+      "group": "Recruits",
+      "name": "Garcia"
+    },
+    {
+      "id": "recruit-neimi",
+      "group": "Recruits",
+      "name": "Neimi"
+    },
+    {
+      "id": "recruit-colm",
+      "group": "Recruits",
+      "name": "Colm"
+    },
+    {
+      "id": "recruit-artur",
+      "group": "Recruits",
+      "name": "Artur"
+    },
+    {
+      "id": "recruit-lute",
+      "group": "Recruits",
+      "name": "Lute"
+    },
+    {
+      "id": "recruit-natasha",
+      "group": "Recruits",
+      "name": "Natasha"
+    },
+    {
+      "id": "recruit-joshua",
+      "group": "Recruits",
+      "name": "Joshua"
+    },
+    {
+      "id": "recruit-ephraim",
+      "group": "Recruits",
+      "name": "Ephraim"
+    },
+    {
+      "id": "recruit-forde",
+      "group": "Recruits",
+      "name": "Forde"
+    },
+    {
+      "id": "recruit-kyle",
+      "group": "Recruits",
+      "name": "Kyle"
+    },
+    {
+      "id": "recruit-tana",
+      "group": "Recruits",
+      "name": "Tana"
+    },
+    {
+      "id": "recruit-amelia",
+      "group": "Recruits",
+      "name": "Amelia"
+    },
+    {
+      "id": "recruit-innes",
+      "group": "Recruits",
+      "name": "Innes"
+    },
+    {
+      "id": "recruit-gerik",
+      "group": "Recruits",
+      "name": "Gerik"
+    },
+    {
+      "id": "recruit-tethys",
+      "group": "Recruits",
+      "name": "Tethys"
+    },
+    {
+      "id": "recruit-marisa",
+      "group": "Recruits",
+      "name": "Marisa"
+    },
+    {
+      "id": "recruit-larachel",
+      "group": "Recruits",
+      "name": "L'Arachel"
+    },
+    {
+      "id": "recruit-dozla",
+      "group": "Recruits",
+      "name": "Dozla"
+    },
+    {
+      "id": "recruit-saleh",
+      "group": "Recruits",
+      "name": "Saleh"
+    },
+    {
+      "id": "recruit-ewan",
+      "group": "Recruits",
+      "name": "Ewan"
+    },
+    {
+      "id": "recruit-cormag",
+      "group": "Recruits",
+      "name": "Cormag"
+    },
+    {
+      "id": "recruit-rennac",
+      "group": "Recruits",
+      "name": "Rennac"
+    },
+    {
+      "id": "recruit-duessel",
+      "group": "Recruits",
+      "name": "Duessel"
+    },
+    {
+      "id": "recruit-knoll",
+      "group": "Recruits",
+      "name": "Knoll"
+    },
+    {
+      "id": "recruit-myrrh",
+      "group": "Recruits",
+      "name": "Myrrh"
+    },
+    {
+      "id": "recruit-syrene",
+      "group": "Recruits",
+      "name": "Syrene"
+    },
+    {
+      "id": "recruit-mina",
+      "group": "Recruits",
+      "name": "Mina",
+      "desc": "Serafew district, Eirika"
+    },
+    {
+      "id": "recruit-zenald",
+      "group": "Recruits",
+      "name": "Zenald",
+      "desc": "Serafew district, Eirika"
+    },
+    {
+      "id": "recruit-lucan",
+      "group": "Recruits",
+      "name": "Lucan",
+      "desc": "Port Kiris district, Eirika; hire before Queen of White Dunes"
+    },
+    {
+      "id": "recruit-alice",
+      "group": "Recruits",
+      "name": "Alice",
+      "desc": "Bethroen district, Ephraim; hire before Father and Son"
+    },
+    {
+      "id": "recruit-vike",
+      "group": "Recruits",
+      "name": "Vike",
+      "desc": "Jehanna district, either route"
+    },
+    {
+      "id": "recruit-groth",
+      "group": "Recruits",
+      "name": "Groth",
+      "desc": "Hamill Canyon, Eirika: Dozla defeats Aias, then talks to Groth"
+    },
+    {
+      "id": "recruit-scylla",
+      "group": "Recruits",
+      "name": "Scylla",
+      "desc": "Phantom Ship, Ephraim: Neimi triggers her square; she must survive"
+    },
+    {
+      "id": "cc-recruit-caellach",
+      "group": "Creature Campaign recruits",
+      "name": "Caellach"
+    },
+    {
+      "id": "cc-recruit-orson",
+      "group": "Creature Campaign recruits",
+      "name": "Orson"
+    },
+    {
+      "id": "cc-recruit-riev",
+      "group": "Creature Campaign recruits",
+      "name": "Riev"
+    },
+    {
+      "id": "cc-recruit-ismaire",
+      "group": "Creature Campaign recruits",
+      "name": "Ismaire"
+    },
+    {
+      "id": "cc-recruit-selena",
+      "group": "Creature Campaign recruits",
+      "name": "Selena"
+    },
+    {
+      "id": "cc-recruit-glen",
+      "group": "Creature Campaign recruits",
+      "name": "Glen"
+    },
+    {
+      "id": "cc-recruit-valter",
+      "group": "Creature Campaign recruits",
+      "name": "Valter"
+    },
+    {
+      "id": "cc-recruit-hayden",
+      "group": "Creature Campaign recruits",
+      "name": "Hayden"
+    },
+    {
+      "id": "cc-recruit-fado",
+      "group": "Creature Campaign recruits",
+      "name": "Fado"
+    },
+    {
+      "id": "cc-recruit-lyon",
+      "group": "Creature Campaign recruits",
+      "name": "Lyon"
+    },
+    {
+      "id": "skill-drop-e-bone",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Bone (Wrath)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-e-zonta",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Zonta (Precision)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-e-novala",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Novala (Natural Cover)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-e-tirado",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Tirado (Cleave)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-e-pablo",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Pablo (Soul Shackle)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-e-aias",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Aias (Frontline)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-e-caellach",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Caellach (Ambition)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-e-gorgon",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Two Faces Gorgon (Dark Binding)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-e-riev",
+      "group": "Lunatic skill drops (Eirika route)",
+      "name": "Riev (Soulbound)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-bone",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Bone (Wrath)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-zonta",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Zonta (Precision)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-novala",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Novala (Natural Cover)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-tirado",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Tirado (Cleave)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-beran",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Beran (Hawkeye)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-selena",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Selena (Stormcall)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-caellach",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Caellach (Ambition)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-gorgon",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Two Faces Gorgon (Dark Binding)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "skill-drop-p-riev",
+      "group": "Lunatic skill drops (Ephraim route)",
+      "name": "Riev (Soulbound)",
+      "desc": "Defeat the marked enemy to take its skill"
+    },
+    {
+      "id": "secret-ch5xx",
+      "group": "Secrets",
+      "name": "Ch 5xx Unbent Will",
+      "desc": "Clear Ch 5x in 10 turns or fewer"
+    },
+    {
+      "id": "secret-save-glen",
+      "group": "Secrets",
+      "name": "Save Glen",
+      "desc": "Defeat Valter in Ch 5xx; Eirika route"
+    },
+    {
+      "id": "secret-kinship",
+      "group": "Secrets",
+      "name": "Cormag: Kinship",
+      "desc": "Glen survives Beyond Escape with Cormag in the army"
+    },
+    {
+      "id": "secret-memento",
+      "group": "Secrets",
+      "name": "L'Arachel: Memento",
+      "desc": "Eirika's Last Hope with L'Arachel, Dozla and Rennac"
+    },
+    {
+      "id": "secret-fado-dainsleif",
+      "group": "Secrets",
+      "name": "Dainsleif from Fado",
+      "desc": "Darkling Woods, Eirika route, after saving Glen"
+    },
+    {
+      "id": "district-balmthorn",
+      "group": "District items",
+      "name": "Balmthorn",
+      "desc": "Serafew vendor, one only"
+    },
+    {
+      "id": "district-halo-band",
+      "group": "District items",
+      "name": "Halo Band",
+      "desc": "Rausten shrine"
+    },
+    {
+      "id": "boss-valni-dioltach",
+      "group": "Post-game bosses",
+      "name": "Dioltach",
+      "desc": "Tower of Valni 8 boss"
+    },
+    {
+      "id": "boss-lagdou-skulvacht",
+      "group": "Post-game bosses",
+      "name": "Skulvacht",
+      "desc": "Lagdou Ruins 10 boss"
+    },
+    {
+      "id": "track-01-the-valiant",
+      "group": "Sound Room",
+      "name": "The Valiant"
+    },
+    {
+      "id": "track-02-main-theme",
+      "group": "Sound Room",
+      "name": "Main Theme"
+    },
+    {
+      "id": "track-03-prologue",
+      "group": "Sound Room",
+      "name": "Prologue"
+    },
+    {
+      "id": "track-04-the-beginning",
+      "group": "Sound Room",
+      "name": "The Beginning"
+    },
+    {
+      "id": "track-05-treasured-memories",
+      "group": "Sound Room",
+      "name": "Treasured Memories"
+    },
+    {
+      "id": "track-06-grim-journey",
+      "group": "Sound Room",
+      "name": "Grim Journey"
+    },
+    {
+      "id": "track-07-ties-of-friendship",
+      "group": "Sound Room",
+      "name": "Ties of Friendship"
+    },
+    {
+      "id": "track-08-friendship-and-adventure",
+      "group": "Sound Room",
+      "name": "Friendship and Adventure"
+    },
+    {
+      "id": "track-09-distant-roads",
+      "group": "Sound Room",
+      "name": "Distant Roads"
+    },
+    {
+      "id": "track-10-precious-things",
+      "group": "Sound Room",
+      "name": "Precious Things"
+    },
+    {
+      "id": "track-11-confront-the-past",
+      "group": "Sound Room",
+      "name": "Confront the Past"
+    },
+    {
+      "id": "track-12-follow-me",
+      "group": "Sound Room",
+      "name": "Follow Me!"
+    },
+    {
+      "id": "track-13-shadows-approach",
+      "group": "Sound Room",
+      "name": "Shadows Approach"
+    },
+    {
+      "id": "track-14-ray-of-hope",
+      "group": "Sound Room",
+      "name": "Ray of Hope"
+    },
+    {
+      "id": "track-15-companions",
+      "group": "Sound Room",
+      "name": "Companions"
+    },
+    {
+      "id": "track-16-rise-above",
+      "group": "Sound Room",
+      "name": "Rise Above"
+    },
+    {
+      "id": "track-17-determination",
+      "group": "Sound Room",
+      "name": "Determination"
+    },
+    {
+      "id": "track-18-distant-travels",
+      "group": "Sound Room",
+      "name": "Distant Travels"
+    },
+    {
+      "id": "track-19-truth-despair-and-hope",
+      "group": "Sound Room",
+      "name": "Truth, Despair, and Hope"
+    },
+    {
+      "id": "track-20-inescapable-fate",
+      "group": "Sound Room",
+      "name": "Inescapable Fate"
+    },
+    {
+      "id": "track-21-land-of-promise",
+      "group": "Sound Room",
+      "name": "Land of Promise"
+    },
+    {
+      "id": "track-22-the-final-battle",
+      "group": "Sound Room",
+      "name": "The Final Battle"
+    },
+    {
+      "id": "track-23-valley",
+      "group": "Sound Room",
+      "name": "Valley"
+    },
+    {
+      "id": "track-24-premonition",
+      "group": "Sound Room",
+      "name": "Premonition"
+    },
+    {
+      "id": "track-25-fodlan-winds",
+      "group": "Sound Room",
+      "name": "Fodlan Winds"
+    },
+    {
+      "id": "track-26-binding-vow",
+      "group": "Sound Room",
+      "name": "Binding Vow"
+    },
+    {
+      "id": "track-27-grasp-at-victory",
+      "group": "Sound Room",
+      "name": "Grasp at Victory"
+    },
+    {
+      "id": "track-28-shadow-of-the-enemy",
+      "group": "Sound Room",
+      "name": "Shadow of the Enemy"
+    },
+    {
+      "id": "track-29-assault",
+      "group": "Sound Room",
+      "name": "Assault"
+    },
+    {
+      "id": "track-30-from-the-darkness",
+      "group": "Sound Room",
+      "name": "From the Darkness"
+    },
+    {
+      "id": "track-31-twisted-shadows-a",
+      "group": "Sound Room",
+      "name": "Twisted Shadows A"
+    },
+    {
+      "id": "track-32-twisted-shadows-b",
+      "group": "Sound Room",
+      "name": "Twisted Shadows B"
+    },
+    {
+      "id": "track-33-envoy-from-the-dark",
+      "group": "Sound Room",
+      "name": "Envoy from the Dark"
+    },
+    {
+      "id": "track-34-attack",
+      "group": "Sound Room",
+      "name": "Attack"
+    },
+    {
+      "id": "track-35-defense",
+      "group": "Sound Room",
+      "name": "Defense"
+    },
+    {
+      "id": "track-36-the-battle-must-be-won",
+      "group": "Sound Room",
+      "name": "The Battle Must Be Won"
+    },
+    {
+      "id": "track-37-powerful-foe",
+      "group": "Sound Room",
+      "name": "Powerful Foe"
+    },
+    {
+      "id": "track-38-rise-to-the-challenge",
+      "group": "Sound Room",
+      "name": "Rise to the Challenge"
+    },
+    {
+      "id": "track-39-softly-with-grace",
+      "group": "Sound Room",
+      "name": "Softly with Grace"
+    },
+    {
+      "id": "track-40-everything-into-the-dark",
+      "group": "Sound Room",
+      "name": "Everything into the Dark"
+    },
+    {
+      "id": "track-41-the-princes-despair",
+      "group": "Sound Room",
+      "name": "The Prince's Despair"
+    },
+    {
+      "id": "track-42-return-of-the-demon-king",
+      "group": "Sound Room",
+      "name": "Return of the Demon King"
+    },
+    {
+      "id": "track-43-sacred-strength",
+      "group": "Sound Room",
+      "name": "Sacred Strength"
+    },
+    {
+      "id": "track-44-tethys",
+      "group": "Sound Room",
+      "name": "Tethys"
+    },
+    {
+      "id": "track-45-healing",
+      "group": "Sound Room",
+      "name": "Healing"
+    },
+    {
+      "id": "track-46-curing",
+      "group": "Sound Room",
+      "name": "Curing"
+    },
+    {
+      "id": "track-47-to-a-higher-place",
+      "group": "Sound Room",
+      "name": "To a Higher Place"
+    },
+    {
+      "id": "track-48-advance",
+      "group": "Sound Room",
+      "name": "Advance"
+    },
+    {
+      "id": "track-49-tension",
+      "group": "Sound Room",
+      "name": "Tension"
+    },
+    {
+      "id": "track-50-raid",
+      "group": "Sound Room",
+      "name": "Raid!"
+    },
+    {
+      "id": "track-51-reunion",
+      "group": "Sound Room",
+      "name": "Reunion"
+    },
+    {
+      "id": "track-52-indignation",
+      "group": "Sound Room",
+      "name": "Indignation"
+    },
+    {
+      "id": "track-53-sorrow",
+      "group": "Sound Room",
+      "name": "Sorrow"
+    },
+    {
+      "id": "track-54-laughter",
+      "group": "Sound Room",
+      "name": "Laughter"
+    },
+    {
+      "id": "track-55-legacy",
+      "group": "Sound Room",
+      "name": "Legacy"
+    },
+    {
+      "id": "track-56-lyon",
+      "group": "Sound Room",
+      "name": "Lyon"
+    },
+    {
+      "id": "track-57-lost-heart",
+      "group": "Sound Room",
+      "name": "Lost Heart"
+    },
+    {
+      "id": "track-58-lyon-organ-arrangement",
+      "group": "Sound Room",
+      "name": "Lyon (Organ Arrangement)"
+    },
+    {
+      "id": "track-59-solve-the-riddle",
+      "group": "Sound Room",
+      "name": "Solve the Riddle"
+    },
+    {
+      "id": "track-60-lights-in-the-dark",
+      "group": "Sound Room",
+      "name": "Lights in the Dark"
+    },
+    {
+      "id": "track-61-comrades",
+      "group": "Sound Room",
+      "name": "Comrades"
+    },
+    {
+      "id": "track-62-victory",
+      "group": "Sound Room",
+      "name": "Victory"
+    },
+    {
+      "id": "track-63-into-the-shadow-of-victory",
+      "group": "Sound Room",
+      "name": "Into the Shadow of Victory"
+    },
+    {
+      "id": "track-64-main-theme-reprise",
+      "group": "Sound Room",
+      "name": "Main Theme (Reprise)"
+    },
+    {
+      "id": "track-65-combat-preparation",
+      "group": "Sound Room",
+      "name": "Combat Preparation"
+    },
+    {
+      "id": "track-66-shops",
+      "group": "Sound Room",
+      "name": "Shops"
+    },
+    {
+      "id": "track-67-armories",
+      "group": "Sound Room",
+      "name": "Armories"
+    },
+    {
+      "id": "track-68-bonds",
+      "group": "Sound Room",
+      "name": "Bonds"
+    },
+    {
+      "id": "track-69-colosseum-entrance",
+      "group": "Sound Room",
+      "name": "Colosseum Entrance"
+    },
+    {
+      "id": "track-70-in-the-colosseum",
+      "group": "Sound Room",
+      "name": "In the Colosseum"
+    },
+    {
+      "id": "track-71-colosseum-victory",
+      "group": "Sound Room",
+      "name": "Colosseum Victory"
+    },
+    {
+      "id": "track-72-colosseum-defeat",
+      "group": "Sound Room",
+      "name": "Colosseum Defeat"
+    },
+    {
+      "id": "track-73-victory-song-a",
+      "group": "Sound Room",
+      "name": "Victory Song A"
+    },
+    {
+      "id": "track-74-victory-song-b",
+      "group": "Sound Room",
+      "name": "Victory Song B"
+    },
+    {
+      "id": "track-75-game-over",
+      "group": "Sound Room",
+      "name": "Game Over"
+    },
+    {
+      "id": "track-76-in-sorrows-shroud",
+      "group": "Sound Room",
+      "name": "In Sorrow's Shroud"
+    },
+    {
+      "id": "track-77-records",
+      "group": "Sound Room",
+      "name": "Records"
+    },
+    {
+      "id": "track-78-victory-and-the-future",
+      "group": "Sound Room",
+      "name": "Victory and the Future"
+    },
+    {
+      "id": "track-79-fly-with-the-breeze",
+      "group": "Sound Room",
+      "name": "Fly with the Breeze"
+    },
+    {
+      "id": "track-80-epilogue",
+      "group": "Sound Room",
+      "name": "Epilogue"
+    },
+    {
+      "id": "support-log-all",
+      "group": "Supports",
+      "name": "Support log: every conversation",
+      "excluded": "Carried over from the vanilla guide's owner scope decision (2026-12-09); Reforged also caps each unit at three partners. The route covers the pairs it builds. Owner to confirm for Reforged at the research gate."
+    }
+  ]
 }
