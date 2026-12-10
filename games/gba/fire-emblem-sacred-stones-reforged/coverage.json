@@ -824,7 +824,7 @@
       "id": "support-log-all",
       "group": "Supports",
       "name": "Support log: every conversation",
-      "excluded": "Carried over from the vanilla guide's owner scope decision (2026-12-09); Reforged also caps each unit at three partners. The route covers the pairs it builds. Owner to confirm for Reforged at the research gate."
+      "excluded": "Carried over from the vanilla guide's owner scope decision (2026-12-09); Reforged also caps each unit at three partners. The route covers the pairs it builds. Owner confirmed for Reforged at the research gate (2026-12-09)."
     }
   ]
 }

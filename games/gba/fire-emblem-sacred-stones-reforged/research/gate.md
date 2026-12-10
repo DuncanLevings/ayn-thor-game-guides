@@ -1,6 +1,6 @@
 # Research gate — Fire Emblem: The Sacred Stones Reforged
 
-Checked 2026-12-09: first after batch 17, again after batch 18. This is a version pack (`research-and-sourcing.md` → Version groups): the vanilla pack owns the shared research, and this pack's evidence is `delta.md` (area table and RF claims), `chapters.md` (every map, read from the patched ROM), `rates.md` and `coverage.json`. **Every item the research can close is closed.** The gate passes once the owner accepts the gaps under "Owner decisions".
+Checked 2026-12-09: first after batch 17, again after batch 18. This is a version pack (`research-and-sourcing.md` → Version groups): the vanilla pack owns the shared research, and this pack's evidence is `delta.md` (area table and RF claims), `chapters.md` (every map, read from the patched ROM), `rates.md` and `coverage.json`. **Gate passed 2026-12-09:** the owner accepted all four gaps under "Owner decisions".
 
 - [x] **Core sources in the manifest.** R-S01 FEU thread (full), R-S02 patched ROM (every chapter, dungeon, skirmish, shop, recruit and Sound Room table read), R-S03/R-S04/R-S06 community sheets, R-S05 Discord relay. Base sources stay in the base pack. No complete Reforged walkthrough exists; the ROM is the primary source and the R-S03 loot sheet the second.
 - [x] **Every chapter and map, two sources agreeing.** All maps are in `chapters.md` with Lunatic levels and bonuses, objectives, drops, chests, shops, recruits and reinforcements. R-S03 was checked against every story chapter and the Creature Campaign shops (RF-70): it agrees except five items and one shop entry that 1.0.3/1.0.4 changed (ROM wins, logged). Valni, Lagdou and the skirmishes have one source (the ROM; R-S03 leaves them out); their monsters are random per visit anyway (RF-63, RF-65).
@@ -16,12 +16,12 @@ Checked 2026-12-09: first after batch 17, again after batch 18. This is a versio
 - [x] **Relays.** R01 answered (R-S05), R02 closed (no set). Owner tasks T1 done, T2 partly (sheets supplied), T3 closed.
 - [x] **Source registry.** FEU and the community sheets are recorded; no new blocked sites.
 
-## Owner decisions (needed to pass)
+## Owner decisions (all accepted 2026-12-09)
 
-1. **Which units hold which skills (RF-11).** No assignment table was found in the ROM and the community says no complete list exists (R-S05). The route will name skills from R-S04/R-S06 and the in-game skill screen. Accept as a gap?
-2. **Support numbers (RR-10).** Partner limits and how points are earned come from the game code; each pair's start value and the thresholds come from one community sheet (R-S04). Accept?
-3. **Support log.** The vanilla guide excludes "every support conversation" (owner decision, 2026-12-09). Carry that over to Reforged? Reforged also limits each unit to three partners.
-4. **Super trainees.** The vanilla guide excludes them (they need a third playthrough). Reforged changed the trainee classes (RF-40) and it isn't confirmed that super trainees still exist, so they're left out of `coverage.json`. Accept?
+1. **Which units hold which skills (RF-11).** No assignment table was found in the ROM and the community says no complete list exists (R-S05). The route will name skills from R-S04/R-S06 and the in-game skill screen. **Accepted.**
+2. **Support numbers (RR-10).** Partner limits and how points are earned come from the game code; each pair's start value and the thresholds come from one community sheet (R-S04). **Accepted.**
+3. **Support log.** The vanilla guide excludes "every support conversation" (owner decision, 2026-12-09). Carry that over to Reforged? Reforged also limits each unit to three partners. **Accepted: excluded, as vanilla.**
+4. **Super trainees.** The vanilla guide excludes them (they need a third playthrough). Reforged changed the trainee classes (RF-40) and it isn't confirmed that super trainees still exist, so they're left out of `coverage.json`. **Accepted: left out.**
 
 ## Left for play confirmation (become `verify` steps, listed in `to-confirm.md` when steps are written)
 
