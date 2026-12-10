@@ -36,7 +36,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e20-jehanna** written (Vike free, Warp from the Savant, Killer weapons, leave + save); no verify.
 - 2026-12-10: **e21-ch16** written in play order (south + Dragonshield, Glen for Kinship, Wyrmslayer + Brave Bow, -bane shop, Valter with Fili Shield); bane weapon types read from items.json; no verify.
 - 2026-12-10: **e22-ch17** written in play order (Myrrh; lower castle + Master Seal steal + Recover without tripping the wave; wave set off in the SW hall + Null Brace; chest column before turn 11; NW rooms; Orson Duskblade + seize); no verify.
-- Next: the phase after e22-ch17 in game.json order.
+- 2026-12-10: **e23-ch18** written (Speedwing vendor, west bank, Syrene via Innes, Brave Axe Commander, Fimbulvetr Commander + stop the Warrior pairs, Lyon Sariel); Juna Fruit found unconditional, greens step dropped; no verify.
+- Next: the phase after e23-ch18 in game.json order.
 
 ## Findings for the owner (batch 1)
 
