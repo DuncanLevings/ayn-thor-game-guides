@@ -1,9 +1,10 @@
 # Relay requests
 
-Sources the agent couldn't read. Each request is a ready-made prompt for ChatGPT; see docs/research/relay-request-template.md.
+Sources the agent couldn't read. Each request is a ready-made prompt for an assistant that can open the source (ChatGPT, or the owner's Codex with Discord access); see docs/research/relay-request-template.md.
 
 | ID | Topic | Prompt file | Unblocks | Status |
 |---|---|---|---|---|
+| R01 | Reforged Discord: open questions (skills, Lunatic boss drops, Lunatic vs Hard, Valni/Lagdou, saves, bugs, missables, release status) | `relay/R01-discord-open-questions.prompt.md` | Skill holders (RF-11), Lunatic carriers, save behaviour (RF-15), missables, post-game scope | Sent to owner 2026-12-09 |
 
 ## Owner tasks (files ChatGPT can't open, e.g. a readme inside a download)
 
