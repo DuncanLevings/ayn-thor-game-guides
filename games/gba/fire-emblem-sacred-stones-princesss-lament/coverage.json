@@ -284,12 +284,18 @@
     {
       "id": "recruit-artur",
       "group": "Recruits",
-      "name": "Artur"
+      "name": "Artur",
+      "steps": [
+        "l04-ch4-prep"
+      ]
     },
     {
       "id": "recruit-lute",
       "group": "Recruits",
-      "name": "Lute"
+      "name": "Lute",
+      "steps": [
+        "l04-ch4-lute"
+      ]
     },
     {
       "id": "recruit-natasha",
