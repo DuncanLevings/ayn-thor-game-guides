@@ -108,7 +108,10 @@
     {
       "id": "talk-18-derica-susana",
       "group": "Stat-raising talks",
-      "name": "Ch 18: D'Erica and Susana"
+      "name": "Ch 18: D'Erica and Susana",
+      "steps": [
+        "l20-ch18-talks"
+      ]
     },
     {
       "id": "talk-19-artur-natasha",
@@ -621,7 +624,10 @@
     {
       "id": "recruit-myrrh",
       "group": "Recruits",
-      "name": "Myrrh"
+      "name": "Myrrh",
+      "steps": [
+        "l20-ch18-recruits"
+      ]
     },
     {
       "id": "recruit-rennac",
