@@ -127,6 +127,6 @@ Details and evidence in delta.md RF-25 to RF-32, RF-C4, RF-B12; device notes in 
 
 - Open gaps and consequences: final release pending (post-game may change; continue on 1.0.4 and re-check the post-game when it ships); skill assignment table not found (RF-11, relay R01); bugs RF-B1, RF-B2, RF-B4 to RF-B12 to check in play or flag.
 - Sources or private captures unavailable: Reforged Discord (login); owner supplied R-S03 and R-S04 from it. Base pack blocks (romhacking.net, retroachievements.org) apply; Reforged has no RetroAchievements set (owner, RF-33).
-- Gate / owner checkpoint status: Stage 1 intake approved 2026-12-09. Research gate not started.
+- Gate / owner checkpoint status: Stage 1 intake approved 2026-12-09. Research gate passed 2026-12-09; Stage 3 skeleton approved 2026-12-10.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
