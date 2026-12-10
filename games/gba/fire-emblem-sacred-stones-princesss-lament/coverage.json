@@ -28,7 +28,10 @@
     {
       "id": "talk-7-ross-garcia",
       "group": "Stat-raising talks",
-      "name": "Ch 7: Ross and Garcia"
+      "name": "Ch 7: Ross and Garcia",
+      "steps": [
+        "l09-ch7-ross-garcia"
+      ]
     },
     {
       "id": "talk-9-joshua-tana",

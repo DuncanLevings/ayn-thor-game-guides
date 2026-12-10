@@ -68,11 +68,13 @@ Give the **Killer Lance** to Ephraim or Kyle, not Orson.
 Done when: both chests are open.
 :::
 
-::::step{#l06-ch5x-harriett at="North-west corner, after the chest room" kind=recruit priority=required est=8m collects="recruit-harriett" missable="Harriett joins only if Ephraim talks to her and she's alive at the end; she must also talk to Elaine, or neither joins" risk="Harriett's Killer Bow hits Ephraim for about 18 from 2 tiles, and its criticals triple that"}
+::::step{#l06-ch5x-harriett at="North-west corner, after the chest room" kind=recruit priority=required est=8m collects="recruit-harriett" missable="Harriett joins only if Ephraim talks to her and she's alive at the end; she must also talk to Elaine, or neither joins"}
 ### Ephraim recruits Harriett
 **Harriett** (Archer, Killer Bow) waits in the **north-west corner**, with a Fighter and a Mercenary near her (both charge, so they may already be dead).
 
-1. Lead up the west edge with **Orson**; Ephraim follows one tile behind, outside Harriett's range at the end of each turn.
+Harriett never attacks while she's an enemy (from turn 2 she may walk toward you), so she's safe to approach.
+
+1. Lead up the west edge with **Orson** to deal with the soldiers near her; Ephraim follows.
 2. When Ephraim can reach a tile next to her, he moves there and chooses **Talk**. Harriett joins.
 3. Heal her with a Vulnerary if she's hurt. Don't let Ephraim or Kyle attack her by accident: nobody else can recruit her.
 
