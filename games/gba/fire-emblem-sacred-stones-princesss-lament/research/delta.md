@@ -4,6 +4,96 @@ Every area of the base pack (`../../fire-emblem-sacred-stones/research/`) is lis
 
 Sources: L-S01 (FEU thread, private capture `source-notes/cap/feu/`, post numbers given), L-S02 (patched ROM read in place, offsets are file offsets; the author's `Recruitment and Gaiden Guide.pdf`, cited as "PDF"). Claim IDs `LM-*`, bugs `LM-B*`.
 
+## Area table (batch 5, 2026-12-10)
+
+Every area of the base pack, with Lament's status. Base claims live in `../../fire-emblem-sacred-stones/research/` (systems.md SYS-*, stages.md STG-*, missables.md MIS-*, endgame.md END-*, rates.md RATE-*, device-compat.md DC-*).
+
+| Area | Base claims | Status | Lament evidence |
+|---|---|---|---|
+| Emulator, lockdown, reset button, clean exit | DC-01 to DC-14 | **unchanged (runtime)** | Same platform; author recommends mGBA (L-S01 #1); LDC-01 to LDC-05 |
+| Soft reset combo | DC-04 | **unchanged** | LM-04: routine byte-identical |
+| Save, Suspend, Resume, Restart Chapter | SYS-51, SYS-56 | **changed code, same save type** | LM-36: save routines are hooked into new code (save-data expansion), save type still SRAM. Menus and timing not reported changed; patching a newer version over an old save keeps it (L-S01 #1803, #2608). One VBA convoy-corruption report (LM-B7). Device check: save, core reset, Resume, Restart Chapter |
+| Difficulty modes | DIFF-* | **changed** | Easy removed; Normal and Hard remain; Hard still adds enemy levels (LM-20); author tested on Hard only (intake) |
+| Route split | STG-08 onward | **removed** | One playthrough covers both twins' chapters (LM-07, LM-17) |
+| Chapters | stages.md | **changed + new** | 34 maps in chapters.md with objective, bosses, loot, rewards, reinforcements; new maps Castle Frelia, 6x Night Break, 13 Creeping Darkness, 14 Phantom Ship, 21x The Price of Betrayal, 26 The Ghosts of Grado, 27 A Knight's Pride (LM-17) |
+| Units: bases, growths, joining | stages.md recruits, MIS-01 to MIS-33 | **changed** | LM-26 table; recruit conditions LM-09, LM-18, LM-27 |
+| Classes, caps, promotions | SYS-17, END caps | **changed** | LM-25; trainee paths LM-30 |
+| Items, weapons, prices | SYS items, END-07 | **changed** | LM-24 (119 entries); Master Seal 1,000 G |
+| Shops and secret shops | stages.md shops | **changed** | chapters.md per map; Member Card from Rennac (LM-27); Ch 28 secret shop sells all nine boosters at 8,000 G |
+| Supports | SYS-57, RATE-07 | **changed** | New pairs and growth values (LM-28); points build within 3 tiles; cap unchanged (LM-31); 8 new written conversations |
+| Stat-raising talks | (none in vanilla) | **new** | LM-21 |
+| Fog of war | stages.md | **removed** | No fog (LM-13) |
+| Arena, Tower of Valni, Lagdou Ruins, skirmishes | SYS-42 to SYS-47, STG-VAL, STG-LAG, RATE-01 to RATE-05 | **removed** | Author (L-S01 #13, #138, #6112); no arena location in any chapter (LM-10) |
+| Creature Campaign and post-game recruits | STG-CC, MIS post-game | **removed (content)** | Post-game recruit table zeroed (LM-19); author could not restore Tower/Ruins for the Creature Campaign (L-S01 #3609). Whether the empty world map opens after the credits is a play check (LM-33) |
+| Sound Room | SYS-50 | **changed** | 80 tracks, the 69 vanilla ones plus 11 new (LM-34) |
+| Link Arena | SYS-49 | **unchanged (not modified)** | Not mentioned anywhere; track 61 route as vanilla |
+| Super trainees | SYS-41 | **unchanged mechanism, out of scope** | They need a cleared file and a new game; vanilla excluded them (owner); Lament's trainee table changes in LM-30 |
+| RetroAchievements | coverage achievements | **none** | No Lament set found (relay O1) |
+| Bugs | — | **new** | LM-B1 to LM-B8, LM-35 |
+
+## Missables (batch 5, 2026-12-10)
+
+Lament's own deadlines, beyond the base pack's generic rules (zero-loss covers every death lock). Each item becomes a step or a step warning in Stage 3.
+
+| ID | What | Deadline / condition | Claim |
+|---|---|---|---|
+| LMIS-01 | Ross and Garcia, Neimi and Colm, Joshua, Lute | As vanilla (MIS-04 to MIS-11) | LM-09 "same as vanilla" |
+| LMIS-02 | Harold | Ch 5, Colm or Neimi talks | LM-09, LM-18 |
+| LMIS-03 | Harriett and Elaine | Ch 5x, Ephraim → Harriett, Harriett → Elaine, both alive | LM-18 |
+| LMIS-04 | Ch 6x Night Break and Novala, Melville | Ch 6: Natasha talks to Novala and survives | LM-18 |
+| LMIS-05 | Ch 5 Master Seal | Visit all four villages | LM-27 |
+| LMIS-06 | Ch 6 Master Seal | Renais citizen survives | LM-27 |
+| LMIS-07 | Ch 6x Red Gem | Rescue all four prisoners | LM-27 |
+| LMIS-08 | D'Erica | Ch 7: let her escape unharmed | LM-09 |
+| LMIS-09 | Ch 9 Angelic Robe | Save both villages | LM-27, LM-29 |
+| LMIS-10 | Ramón | Ch 10: Mia talks to him or he survives | LM-18 |
+| LMIS-11 | Secret character, step 1 | Ch 10: recruit Amelia; **Amelia defeats Gheb** | LM-27 |
+| LMIS-12 | Salvador | Ch 11 ending dialogue: pick Salvador | LM-22, LM-27 |
+| LMIS-13 | L'Arachel, Dozla, Cormag | Ch 12 talks (Cormag only by Duessel) | LM-09 |
+| LMIS-14 | Afrira, Na'amah, Qastimon | Ch 14 talks, all three alive | LM-18 |
+| LMIS-15 | Dara | Saleh alive at the end of Ch 17 | LM-18 |
+| LMIS-16 | Ch 18 summoned dog | Must not die (softlock) | LM-B2 |
+| LMIS-17 | Rennac (paid) and the Member Card | Ch 20: Ephraim pays 9,980 G | LM-09, LM-27 |
+| LMIS-18 | Ismaire | Ch 21: Joshua, then Moulder/Natasha/Saleh by the end of turn 8, then Joshua | LM-09 |
+| LMIS-19 | Ch 21x The Price of Betrayal | Margaret and Na'amah alive at the end of Ch 21 | LM-18 |
+| LMIS-20 | Lorell | Ch 21x: talk and pay 8,000 G | LM-09, LM-22 |
+| LMIS-21 | Secret character, step 2 | Amelia a **General** by the end of Ch 23; Amelia talks to the soldier; **Drau defeated**, nobody talks to him | LM-18, LM-27, LM-30 |
+| LMIS-22 | Ch 25 Swiftsole | At least six allied (green) units alive at the end | LM-27, LM-32 |
+| LMIS-23 | Ch 28 Elaine/Harriett talk | A support by Ch 28 | LM-27 |
+| LMIS-24 | Stat-raising talks | Each in its own chapter only | LM-21 |
+| LMIS-25 | Chests, villages, drops | Per chapter (chapters.md) | — |
+
+## Batch 5 (2026-12-10)
+
+### LM-30 Trainee promotion paths (settles LM-25's open item)
+
+From the promotion branch table (0x95DFA4, unmoved): **Amelia** (Recruit, class 0x47) promotes at level 10 to **Knight** or **Soldier** (vanilla: Knight or Cavalier). Knight then promotes to **General** or Great Knight with a Knight Crest or Master Seal. So the secret character's General condition is: Knight at level 10, then promote. **Ewan** (Pupil) → Mage or **Dark Rider** (vanilla: Mage or Shaman). **Ross** (Journeyman) → Fighter or Pirate, as vanilla. Soldier (new for players) → Halberdier or Paladin.
+
+### LM-31 Support cap and range (settles LM-28's open item)
+
+The cap check that follows the gain routine (`bl 0x8028264; cmp r0,#4`) is byte-identical to vanilla, so the per-unit limit is vanilla's. The changed comparison at 0x284E4 is in the routine that decides which units build support points each turn: vanilla accepts distance 0 (rescued) or 1 (adjacent); Lament accepts distance 0 or **up to 3** (`cmp r0,#3; ble`). So **support points build between partners within 3 tiles**, not only when adjacent. The other changed bytes (0x288BC–0x288E8) are a jump table whose cases now share one target; its purpose is not identified and it does not touch the cap or gain logic.
+
+### LM-32 Ch 25 allied units (partly open)
+
+The Swiftsole needs CHECK_NPCS ≥ 6 at the end of Ch 25 (LM-27). The chapter's opening loads Mansel, a Rausten General and a Frelian Cavalier as green, and Rausten Knights through a group the reader shows once but loads twice; the default load list ("LOAD -1") isn't decoded by the tools. So the number of allied units on the map is not read. Tried: opening/ending scripts, chapter dump, turn events. Remaining: count the green units on the map at the start. **Play check.**
+
+### LM-33 Post-game
+
+The author never restored the Tower and Ruins for the Creature Campaign and had nothing planned for it beyond an idea (L-S01 #389, #3607, #3609); the post-game recruit table is zeroed (LM-19); skirmishes are disabled. So nothing in the 100% scope sits in a post-game. Whether the world map opens after the credits is irrelevant to coverage; the guide's last step saves the cleared file and notes this.
+
+### LM-34 Sound Room
+
+Table at 0x1617700 (vanilla 0xA20E74): **80 tracks**, all 69 vanilla tracks kept, **11 new**: For The Commanders, Frontier, Attack!, Revenge!, Battle For Tomorrow, The Last Dragon, Priestess in the Dark (FE6); A Knight's Oath, Blessing of the 8 Generals II (FE7); The Path to Greatness (FE6); Strong One (Mother 3). Unlock is the vanilla "heard once" rule (no condition field set). Where seven play, from the chapter music fields: For The Commanders and Frontier (player and enemy phase, Ch 2–7 incl. 6x), Attack! and Revenge! (Ch 5x, 10, 12, 14, 16, 18, 20, 21x), The Last Dragon (Ch 8, Ch 22, Ch 27), Blessing of the 8 Generals II (Ch 13, 18, 27, 28), The Path to Greatness (Ch 27). The other four (Battle For Tomorrow, Priestess in the Dark, A Knight's Oath, Strong One) are not in any chapter's music fields; they come from cutscenes or boss themes (not traced). Vanilla tracks whose only source was the Tower, Ruins, arena or Creature Campaign may now be unreachable; which ones is a play check at the final Sound Room review.
+
+### LM-36 Save code
+
+The save/load region (0xA0000–0xA8000) differs from vanilla in about 20 places, almost all the 16-byte FEBuilder jump-to-hack stub (`bx pc; ldr r12,[pc]; bx r12; .word 0x08B8xxxx`) at the start of save, load and suspend routines (e.g. 0xA2FB0, 0xA4E08, 0xA5010 → 0x8B8A735, 0x8B8A531, 0x8B8A5A5). The ROM still declares SRAM (`SRAM_F_V`), as vanilla. So the game saves to the same 32 KB SRAM in a modified layout. The hook targets were not disassembled (budget); nothing in the thread reports changed save menus or Suspend behaviour. The 00-setup device check confirms save → core reset → Resume and Restart Chapter.
+
+### LM-35 Bug status additions
+
+- Ch 22 repeating after a clear, and the final battle auto-skipping to the epilogue: both fixed in early patches (release notes #35 and later, L-S01). Not present in 1.17.
+- Ch 29: a crash when Gorgons use Shadowshot was reported and never reproduced by the author (release notes). Play check; zero-loss reset covers it.
+
 ## Batch 4 (2026-12-10)
 
 Tools: `itemdiff.js`, class diff (inline), `units.js`, `giftctx.js`, plus `thumb.js` and `cond.js`. Private outputs: `source-notes/rom/items-diff.txt`, `classes-diff.txt`, `units.md`, `supports.txt`, `reinforcements.txt`.
@@ -117,9 +207,9 @@ Notes: values are as stored in the character table (Myrrh 580 and Margaret 525 g
 
 ### LM-28 Supports
 
-Support data for every unit is read (`source-notes/rom/supports.txt`: partner, starting points, points per turn adjacent). Vanilla support pairs and conversations are unchanged (author, L-S01 #1, #4307). New pairs exist for the new cast and many have no written conversation (a placeholder text shows instead, L-S01 #4344). Author's list of **written new supports** (seven, L-S01 #1): Dozla–Ramón, Qastimon–Na'amah, Qastimon–Afrira, Elaine–Harriett, Ramón–Elaine, Ismaire–Fado, Amelia–secret character. (LM-22 said "eight"; corrected to seven.)
+Support data for every unit is read (`source-notes/rom/supports.txt`: partner, starting points, points per turn adjacent). Vanilla support pairs and conversations are unchanged (author, L-S01 #1, #4307). New pairs exist for the new cast and many have no written conversation (a placeholder text shows instead, L-S01 #4344). Author's list of **written new supports** (eight, L-S01 #1, as LM-11): Dozla–Ramón, Qastimon–Na'amah, Qastimon–Afrira, Elaine–Harriett, Ramón–Elaine, Ismaire–Fado, Amelia–secret character, Novala–Melville. (Batch 4 briefly said seven; that misread the list and is withdrawn.)
 
-Open: whether the per-unit support cap (vanilla five conversations) changed. Tried: diffed the vanilla support code region 0x28000–0x28C00 (24 halfwords differ; one is the moved support-table pointer, one changes a comparison from "== 1" to "≤ 3" in a routine not identified). The thread question about the cap (L-S01 #166) got no answer. Remaining: identify that routine. The route treats five as the cap until confirmed.
+Cap and range: settled in LM-31.
 
 ### LM-29 Serenes LP cross-check, Prologue to Ch 9 (L-S03)
 
@@ -205,7 +295,7 @@ Recommendations (the route follows these; the skipped side gets a one-line note,
 
 1. **Salvador over Klimt.** Far better growths and Speed for a magic attacker with A Light; Klimt's Valkyrie bases are low and the army already has several healers (Moulder, Natasha, L'Arachel, Aristobulus, Saleh). Nothing exclusive is lost: both get the same Ch 15 talk (+3 Lck with Saleh), and Ismaire's chain has three other helpers (Moulder, Natasha, Saleh).
 2. **Lorell over Avery.** Mounted (Mov 7) with A bows plus axes gives 1–2 range and Canto for the last eight maps, and the bulkiest bases of the pair. Avery is the faster fighter (Spd 18, Skl 19) and a fine alternative; their exclusive content is symmetric (one Ch 26 talk each, +1 Def). Both cost 8,000 G. The author called Lorell the more distinctive character (L-S01 #138).
-3. **Secret character over Drau.** It is the hack's hidden recruit, it has one of the seven new support conversations the author actually wrote (with Amelia, L-S01 #1), and its chain (Amelia recruited in Ch 10 and kills Gheb, promoted to General by Ch 23, the Ch 23 talk, Drau defeated) is exactly the kind of thing a guide is for. Drau is the much stronger unit, so the cost is combat power plus Drau's Ch 27 talk with Fado (+1 Str/Mag each). Under 1.17 Drau joins automatically if he survives Ch 23, so the route has to **defeat** him there.
+3. **Secret character over Drau.** It is the hack's hidden recruit, it has one of the eight new support conversations the author actually wrote (with Amelia, L-S01 #1), and its chain (Amelia recruited in Ch 10 and kills Gheb, promoted to General by Ch 23, the Ch 23 talk, Drau defeated) is exactly the kind of thing a guide is for. Drau is the much stronger unit, so the cost is combat power plus Drau's Ch 27 talk with Fado (+1 Str/Mag each). Under 1.17 Drau joins automatically if he survives Ch 23, so the route has to **defeat** him there.
 
 ### LM-23 Loot findings that shape the route
 
