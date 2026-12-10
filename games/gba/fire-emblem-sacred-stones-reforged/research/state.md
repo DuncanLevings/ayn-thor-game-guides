@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 15 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 16 next.
+- Current stage: **Stage 2, batch 16 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 17 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,15 +31,19 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Batch 16 results (2026-12-09)
+
+chapters.md now covers Lagdou Ruins 1–10 (RF-65, RF-66, RF-B13). Placement matches vanilla except floors 2, 9 and 10; the new floor-10 boss Skulvacht drops a Gold Gem, and inspecting his weapon crashes 1.0.4. Dungeon chests are randomized per the author. Private: source-notes/rom/lagdou-floors.txt. Not done: Lagdou Lunatic unlock timing; where table row 27 (Dullahan) is used.
+
+## Next bounded tasks (batch 17)
+
+1. chapters.md: Creature Campaign and post-game content (Melkaen Coast 0x3A?, skirmish maps, post-game Valni with Ismaire, Riev's Creature Campaign recruit, Lunatic unlocks of Valni and Lagdou: RF-C2, RF-19). Find where row 27 (Dullahan) is used (skirmish tables likely).
+2. Valni 8 chest script, Phantom Ship change layer and district opening visits, if budget remains.
+3. After batch 17: check the research gate in guide-authoring.md and tell the owner whether Stage 2 can close.
+
 ## Batch 15 results (2026-12-09)
 
 chapters.md now covers Tower of Valni 1–8 (RF-63, RF-64): generated-monster table decoded, floor-by-floor monster rows, levels, fixed units and loot. Floors 1–7 match vanilla placement; floor 8 has the new Dioltach boss and two random legendary heroes. Private: source-notes/rom/valni-floors.txt. Not done: Valni 8 chest script and hero pick; Phantom Ship change layer; district opening visits.
-
-## Next bounded tasks (batch 16)
-
-1. chapters.md: Lagdou Ruins 1–10 (0x2C onward): objectives, generated-monster rows (reuse the 0x8D2060 table decode and the valni.js approach), fixed units, loot, bonus levels (+5 to +10). Check where row 23 (Gorgon/Ramallae) and row 27 (Dullahan) are used.
-2. Creature Campaign and post-game in batch 17.
-3. Valni 8 chest script, Phantom Ship change layer and district opening visits, if budget remains.
 
 ## Batch 14 results (2026-12-09)
 

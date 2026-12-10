@@ -42,6 +42,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Batch 13 (2026-12-09): chapter reader outputs, maps, talk lists and clean-ROM comparisons for 0x11, 0x1E, 0x12, 0x1F, 0x13, 0x20; chapter-data objectives; hand-decoded Last Hope army (private source-notes/rom/last-hope-units.txt) (RF-60, RF-61, chapters.md).
 - Batch 14 (2026-12-09): chapter reader outputs, maps and clean-ROM comparisons for 0x14, 0x21, 0x15, 0x22, 0x16, 0x23; chapter-data objectives; Darkling Woods flag 0x7A branch at 0x1F907A0 (RF-62, chapters.md).
 - Batch 15 (2026-12-09): chapter dumps 0x24–0x2B, maps, chapter-data objectives and bonuses; hand decode of Valni unit groups and the random-monster table at 0x8D2060, clean vs patched (private source-notes/rom/valni-floors.txt) (RF-63, RF-64, chapters.md).
+- Batch 16 (2026-12-09): chapter dumps 0x2E–0x37, chapter-data objectives and bonuses, hand decode of Lagdou unit groups vs the 0x8D2060 table, clean vs patched (private source-notes/rom/lagdou-floors.txt); R-S01 FEU posts #140 (randomized chests) and #416–#417 (Skulvacht crash) (RF-65, RF-66, RF-B13).
 - Second download (owner, from the Reforged Discord, 2026-12-09): `Sacred Stones Reforged (1.0.4) (1).ups`, byte-identical (same SHA-1). So the Discord's latest build is also v1.0.4 as of 2026-12-09.
 
 ### R-S03 — "A Guide to looting Magvel" (community Google Sheet)

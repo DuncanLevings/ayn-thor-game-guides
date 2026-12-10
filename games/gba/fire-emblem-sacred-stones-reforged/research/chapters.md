@@ -385,3 +385,28 @@ Read 2026-12-09. R-S02: chapter dumps `24`–`2b`, maps, chapter-data objectives
 - Which hero appears on each side wasn't traced (the turn-1 script was not read); RF-19 says the pick is random.
 - New weapon effects (item table): Sol Siegmund is effective against monsters; Nox Garm gives +10 Skill; Arc Ivaldi +20 Crit when attacking; Rex Vidofnir can't be countered; Kin Audhulma always strikes first when attacked. Glaistig: Mt 18, range up to 3.
 - When the tower opens on Lunatic is still conflict RF-C2.
+
+## Batch 16 evidence and limits
+
+Read 2026-12-09. R-S02: chapter dumps `2e`–`37`, chapter-data objectives and bonus levels, and a hand decode of every Lagdou unit group against the random-monster table (method and rows as batch 15), clean vs patched (private: `source-notes/rom/lagdou-floors.txt`). FEU thread (R-S01) for the 1.0.1 note that Valni and Lagdou chests are randomized, and a 1.0.4 crash report. Every floor's objective is **defeat all monsters**. Floors 1, 3–8 place the same units as vanilla; Reforged changed floor 2 (four fewer monsters), floor 9 (a fixed Ramallae) and floor 10 (new boss). The table changes from RF-63 also reach Lagdou: the Cyclops row (row 8: 5% Ramallae, 20% Entombed) on floors 1, 2, 5, 8 and 9, and the Gorgon row (row 23: 10% Ramallae) on floors 4 and 7. The all-Dullahan row 27 isn't used in Lagdou either. Bonus levels: +5 (1–2), +6 (3–4), +7 (5–6), +8 (7–8), +9 (9), +10 (10).
+
+**Extra rows used here:** row 5 Wights; row 7 Elder Bael 70%, Gwyllgi 20%, Maelduin 10%; row 10 Gwyllgi 70%, Maelduin 20%, Elder Bael 10%; row 12 Maelduin 70%, Elder Bael 20%, Gwyllgi 10%; row 16 Arch Mogall 75%, Elder Bael 10%, Deathgoyle 10%, Gwyllgi 5%; row 17 Arch Mogall 80%, Elder Bael 20%; row 18 Arch Mogall 80%, Deathgoyle 20%; row 19 Gargoyle 80%, Mogall 10%, Bael 10%; row 22 Deathgoyle 80%, Arch Mogall 20%; row 24 Dracozombie 100%.
+
+## Lagdou Ruins (0x2E–0x37)
+
+| Floor | Generated monsters (row, base level) | Fixed units, loot and arrivals |
+|---|---|---|
+| 1 | 18 × row 3, 8 × row 5, 3 × row 12, 3 × row 19, 1 each rows 1, 7, 8; Lv 13 | Four Wights (Steel Blade, Spear, Longbow, Killer Bow), a Maelduin (Hammer). Pairs of Wights and of row-7 monsters arrive on turns 6–10. |
+| 2 | 17 × row 12, 10 × row 3, 10 × row 8, 6 × row 5; Lv 14 (vanilla 21 × row 12) | Two Cyclopes (Battle Axe; Tomahawk), a Bonewalker. |
+| 3 | 14 × row 3, 14 × row 10, 7 × row 5; Lv 15 | Six Gorgons (Stone). A Wight in the top centre **drops a Blue Gem**; another **drops a Chest Key**. Chest **3,000 G**. Wights with Door Keys and small groups arrive on turns 2–10. |
+| 4 | 11 × row 12, 9 × row 5, 8 × row 23, 2 × row 10; Lv 16 | A Gwyllgi (Hellfang), five bow Wights. Lv 20 **Thieves** (Lockpick) arrive on turn 4 and turns 8–9. |
+| 5 | 22 × row 12, 6 × row 8; Lv 17 | Three Maelduins in the top-right; the leader **drops a White Gem**. Lv 20 Thieves on turns 2, 4 and 8; one **drops a Lockpick**. |
+| 6 | 13 × row 3, 6 × row 5, 1 × row 7; Lv 18 | Fourteen Elder Baels (three with Lethal Talon), three Gorgons, an Arch Mogall (Shadowshot). A Cyclops and a Wight each **drop a Door Key**. Pairs arrive every turn 4–10. |
+| 7 | 9 × row 23, 7 × row 16; Lv 19 | Seven Gorgons and five Wights; the Gorgon leader in the bottom-right **drops a Black Gem**. Single Arch Mogall-row monsters arrive on turns 3–10. |
+| 8 | 17 × row 22, 8 × row 18, 4 × row 12, 3 × row 8; Lv 20 | Three Deathgoyles (Brave Lance, Axereaver, Horseslayer), two Arch Mogalls, three Cyclopes (one **drops a Door Key**). Single monsters arrive each turn. |
+| 9 | 18 × row 3, 9 × row 8, 7 × row 5; Lv 20 | A Cyclops (Brave Axe), six Arch Mogalls with Shadowshot, a Maelduin (Brave Bow), and **a Ramallae** (Lv 20, Rancid Ooze; vanilla Maelduin with a Steel Bow). Cyclops-row monsters arrive each turn. |
+| 10 | 5 × row 24 (Dracozombies), Lv 20 | **New boss: Skulvacht** (Great Drake Lv 20, **Ruintongue**: Mt 15, 100 hit, range up to 3) at the top centre; **drops a Gold Gem** (worth 20,000 G). Four more Dracozombies flank the top and bottom. |
+
+- **Chests:** Reforged 1.0.1 says Valni and Lagdou chests are randomized; the chest reader still sees Lagdou 3's 3,000 G entry, so its contents may vary. Check in play.
+- **Crash (RF-B13):** opening the item description of Skulvacht's weapon crashes the game on 1.0.4 (FEU report, Aug 2025; the author confirmed it as a known issue caused by monster-weapon changes, to be fixed next update). Don't inspect his items; the same may apply to other new monster weapons.
+- When Lagdou opens on Lunatic is still unposted (RF-19).
