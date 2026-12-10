@@ -568,7 +568,10 @@
     {
       "id": "chapter-6x",
       "group": "Side chapters",
-      "name": "Ch 6x Night Break"
+      "name": "Ch 6x Night Break",
+      "steps": [
+        "l07-ch6-novala"
+      ]
     },
     {
       "id": "chapter-21x",
@@ -586,7 +589,10 @@
     {
       "id": "reward-ch6-master-seal",
       "group": "Conditional rewards",
-      "name": "Ch 6 Master Seal"
+      "name": "Ch 6 Master Seal",
+      "steps": [
+        "l07-ch6-citizens"
+      ]
     },
     {
       "id": "reward-ch6x-red-gem",
