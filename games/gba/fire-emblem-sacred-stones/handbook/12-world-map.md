@@ -21,9 +21,18 @@ The **Tower of Valni** also opens now, initially with only floor 1. More floors 
 
 A monster icon on a node is a separate battle. Bands appear after story chapters and visits to Valni or Lagdou. A band blocks travel through its node until cleared; **entering and choosing Retreat also clears that band**, so you need not fight every roadblock.
 
+- **How many:** one band at first, rising to at most three as the story goes on.
+- **Shops:** a band sitting on a node with an Armory or Vendor closes that shop until the band is gone. If a step sends you shopping there, clear or retreat from the band first.
+- **Quick clear:** entering the Tower of Valni or Lagdou Ruins removes **every** band on the map. New ones spawn in random places when you come back, so this clears a roadblock but can put another one in your way.
+- **Who deploys:** Eirika and Ephraim do not have to join a skirmish. Field only the units you want to train.
+
 To train, inspect the generated map and enemies in preparations, pick the units you want to build and enter. Use the same enemy-range checks and zero-loss reset policy as a story chapter. Fog can occur, so bring Colm and a Torch when needed. A skirmish has no fixed EXP yield.
 
 Strength depends on location: **Za'ha Woods** is the gentlest starting point, while later areas have tougher monsters. Check the actual enemies rather than assuming every random band matches your team's level.
+
+A sword-wielding **Bonewalker** or **Wight** in a skirmish may carry a **Runesword**: a magic sword that hits from 1–2 squares away and heals its user. Check each skeleton's inventory, not just its class, before you end a turn in what looks like melee-only range.
+
+**Melkaen Coast** is the hardest skirmish map. It always holds one **Lv 20 Elder Bael**, well above the Lv 13 monsters around it; players report it waits in the north-east corner. It often carries something valuable, but the item is random and not always marked to drop. Inspect it before attacking: if the item isn't marked, have a thief steal it first.
 
 Retreat if the encounter is unsuitable, or return to an easier area. It is an intended in-game exit; a death still means a restart of the battle from the last in-game save, not continuing with a missing unit.
 

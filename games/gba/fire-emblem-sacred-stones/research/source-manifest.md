@@ -161,6 +161,14 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 - Findings: Cormag middle of three SW mountain-pocket arrivals before player turn5; Body Ring Brigand in Pablo's turn9 west wave. Map imagery alone cannot settle each adjacent tile's Mountain/Peak type. Does not prove a turn5 Eirika talk. STG-13A-06; optional R03.
 - Blocked supplementary discussions: reddit.com/r/fireemblem/comments/befmyl, em7hag, de7udo inaccessible to web reader; R03 ready-made targeted relay. Search snippets treated as leads only, not evidence. No alternate/cached retrieval attempted.
 
+### S018 — Fire Emblem Wiki (Fandom), Skirmish page, Sacred Stones section
+
+- URL: https://fireemblem.fandom.com/wiki/Skirmish
+- Source: owner-pasted section, 2026-12-10 (not fetched). Community wiki; the section has no citations.
+- Capture: the owner's chat paste only; no text copied into the pack.
+- Claims: STG-SKM-06, STG-SKM-07 (Melkaen placement and item). STG-SKM-05 (Valni wipe, post-game respawn) was checked against S014 instead.
+- Not used: "no fog at Neleras Peak" (conflicts with S001's random fog on every skirmish; unsettled, low impact); the enemy-control glitch note (excluded as a bug, gate.md EXP-09).
+
 ### S015 — Bulbapedia "Soft reset"; TCRF FE8 prototype debugging functions
 
 - https://bulbapedia.bulbagarden.net/wiki/Soft_reset, https://tcrf.net/Proto:Fire_Emblem:_The_Sacred_Stones/Debugging_Functions (search snippets)

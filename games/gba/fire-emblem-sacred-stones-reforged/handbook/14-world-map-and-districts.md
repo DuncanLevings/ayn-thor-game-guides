@@ -19,7 +19,16 @@ On Lunatic the **Tower of Valni** doesn't open after Chapter 8 as on lower diffi
 
 A monster icon on a location is an optional battle. Bands appear after story chapters and dungeon visits, and a band blocks travel through its location until it's dealt with. Entering it and choosing **Retreat** in the preparations clears the band too, so you don't have to fight every roadblock.
 
+- **How many:** one band at first, rising to at most three as the story goes on.
+- **Shops:** a band sitting on a location with an Armory or Vendor closes that shop until the band is gone. If a step sends you shopping there, clear or retreat from the band first.
+- **Quick clear:** once the Tower of Valni is open, entering it (or the Lagdou Ruins) removes **every** band on the map. New ones spawn in random places when you come back, so this clears a roadblock but can put another one in your way.
+- **Who deploys:** the lords don't have to join a skirmish, but see the district warning below before leaving them out.
+
 Reforged keeps the original encounter groups; only the monster types they roll changed. Use a skirmish to train: check the enemies in preparations, pick the units you want to build, and fight with the same range checks and reset rule as a story chapter. Skirmishes have no skill drops.
+
+A sword-wielding **Bonewalker** or **Wight** may carry a **Runesword**: a magic sword that hits from 1–2 squares away and heals its user. Check each skeleton's inventory, not just its class.
+
+**Melkaen Coast** is the hardest skirmish map. It always holds one **Lv 20 Elder Bael** above the Lv 13 monsters around it (in Reforged it's an ordinary Elder Bael rather than the original's tougher boss version), and its Cyclops and Gorgon groups can roll **Ramallae**. The Elder Bael often carries a random valuable item; inspect it, and if the item isn't marked to drop, steal it with a thief first. Players also report large stat drops on units here: deploy a small team and check stats in preparations.
 
 **Districts and the party leader:** a player reported that entering a district while someone other than the route's lord leads the army can leave that unit off-screen. Keep **Eirika** (or **Ephraim** on his route) deployed in skirmishes and dungeon floors before a district visit.
 

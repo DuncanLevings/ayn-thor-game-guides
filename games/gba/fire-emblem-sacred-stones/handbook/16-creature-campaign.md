@@ -9,6 +9,8 @@ firstSeen: cc01-start
 
 After the ending, save the Epilogue. From the title screen, **Extras → Map** lists every Epilogue save; picking one puts that army back on the world map with no story. Its units, items and money carry on, and you save from the world map as usual. Everything is open: all shops, the Tower of Valni, the Lagdou Ruins and monster skirmishes. Secret shops now appear in the world-map menus of **Grado Keep**, **Jehanna Hall** and **Rausten Court**; only a unit carrying the **Member Card** can enter.
 
+Skirmishes work differently here: **three bands** appear at the start and after each Valni or Lagdou visit, and as soon as you clear the last band on the map a fresh set appears. You never need a dungeon trip just to get more skirmishes.
+
 Each Valni or Lagdou visit is one **climb**: floor after floor with no save in between. After each floor you choose to go on or to return; returning ends the climb, and the next visit starts again at floor 1. A death means resetting to the last world-map save, so the whole climb is lost. **Suspend** works as a pause, not a retry point.
 
 ## The ten recruits

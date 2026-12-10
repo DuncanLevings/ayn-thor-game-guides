@@ -265,6 +265,9 @@ Original summary, written 2026-12-09 from the private library. Source IDs are in
 - STG-SKM-02 Skirmish drops include promotion items: Elysian Whip (Elder Bael, Cyclops, Deathgoyle), Guiding Ring (Elder Bael, Cyclops, Arch Mogall, Gorgon), Hero Crest (Elder Bael, Cyclops, Wight), Knight Crest (Elder Bael, Cyclops, Maelduin), Ocean Seal (Cyclops), Master Seal (Elder Bael, Cyclops, Wight). [S004]
 - STG-SKM-03 Arenas exist only in Ch 5, 10A and 12B, can't be reached outside those chapters, and a unit that dies there is dead. [S001 Arena]
 - STG-SKM-04 Caer Pelyn has a vendor but no skirmishes after 11A/12A. Melkaen Coast never hosts a story chapter. [S001 Caer Pelyn, Skirmish; S003 world map]
+- STG-SKM-05 Entering any battle node (story chapter, skirmish, Valni or Lagdou) calls `WmRemoveRandomMonsters`, so a dungeon visit wipes every band on the map; on return from a dungeon with no bands left, `NewGmapTimeMons` spawns a new set. In the post-game the same spawn runs whenever no bands remain. [S014 `worldmap_main.c` WorldMap_CallIntroEvent, WorldMap_GenerateRandomMonsters]
+- STG-SKM-06 Band count starts at one and rises to at most three with story progress; a band on a shop node closes that node's shops until it's gone; the lords aren't required in a skirmish; sword Bonewalkers and Wights can carry a Runesword (sword rank raised to use it). Single source; low impact (all read off the map and preparations screen in play). [S018]
+- STG-SKM-07 Melkaen Coast's group (event 200, chapter 0x39) always loads one generated Lv 20 Elder Bael (monster row 28, boss class in vanilla) among Lv 13 monsters. [Reforged pack R-S02 clean-ROM read, `frelia-melkaen.txt`] Its north-east corner placement and its often valuable, sometimes undroppable item are reported by S018 only; route text treats the item as random and says to inspect and steal.
 
 ## Creature Campaign
 

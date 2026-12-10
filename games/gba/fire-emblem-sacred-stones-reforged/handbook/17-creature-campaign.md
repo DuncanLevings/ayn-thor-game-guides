@@ -10,7 +10,7 @@ firstSeen: cc01-start
 After the ending, the game keeps an **Epilogue** save. On the title screen choose **Extras → Map**, then pick that save: the file reopens on the world map with the whole army and no story. From there you can:
 
 - climb the **Tower of Valni** and the **Lagdou Ruins** as often as you like ([how climbs work](hb:15-valni-and-lagdou#how-a-climb-works));
-- fight **monster skirmishes** that appear on world-map paths (three at the start and after each dungeon visit);
+- fight **monster skirmishes** that appear on world-map paths (three at the start and after each dungeon visit, and a fresh set as soon as you clear the last one);
 - shop everywhere, including the world-map **secret shops** (they need a unit carrying the **Member Card**);
 - build supports and earn ten bonus characters.
 
