@@ -6,7 +6,7 @@
   "platform": "gba",
   "edition": "The Princess's Lament v1.17 UPS patch on the US ROM",
   "status": "draft",
-  "writtenThrough": "l02-ch2",
+  "writtenThrough": "l03-ch3",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core",
