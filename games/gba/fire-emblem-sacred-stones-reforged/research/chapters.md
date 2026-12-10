@@ -344,7 +344,7 @@ Read 2026-12-09. R-S02: chapter dumps `14`, `21`, `15`, `22`, `16`, `23`, their 
   - **Glen** (Wyvern Lord Lv 15) in the south-centre; **drops a Mortal Axe**. **Eirika only:** if Glen was saved (flag 0x7A, RF-42), Glen is removed and **Fado** (General Lv 15) takes his place and **drops Dainsleif** (RF-48). Ephraim's version always has Glen.
 - Other drops: Cyclopes (Pure Water and Elixir on Eirika's; Antitoxin and Elixir on Ephraim's, where one holds a Dragon Axe), a Deathgoyle (Antitoxin). Vanilla's Wight weapon drops are gone.
 - 46-unit army: 20 Wights, 9 Arch Mogalls, 9 Deathgoyles, 6 Maelduins, 3 Gorgons, 3 Cyclopes, 2 Elder Baels, 2 Gwyllgis, an Entombed.
-- Reinforcements: three Deathgoyles from the north-west corner and three from the south-west, three Arch Mogalls from the centre, every turn until a unit enters the north, south or centre band (RF-36). Three **Summoners** with an Entombed appear in the south-west by area trigger; one **drops a Speedwing**. **Lunatic only:** three Arch Mogalls at the west, north and south edges at the start; an Elder Bael from the south-west on turns 15–21.
+- Reinforcements: three Deathgoyles from the north-west corner and three from the south-west, three Arch Mogalls from the centre, starting when a unit first stops in the north, south or centre band and repeating every other turn (four waves each for the Deathgoyles, six for the Mogalls; decomp, e28 phase notes). Three **Summoners** with an Entombed appear in the south-west by area trigger; one **drops a Speedwing**. **Lunatic only:** three Arch Mogalls at the west, north and south edges at the start; an Elder Bael from the south-west on turns 15–21.
 
 ## Ch 22 — Sacred Stone (0x15 Eirika, 0x22 Ephraim)
 

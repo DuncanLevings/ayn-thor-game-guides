@@ -11,7 +11,13 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: pages that refused access (with relay request, if any)
 -->
 
-No open factual `verify` entries in the currently written phases. Separate device persistence/latency checks remain in the route.
+### e28-ch21-southwest
+- **Question**: do the three Summoners (one drops a Speedwing) ever appear in Eirika's Darkling Woods, and what makes them appear?
+- **Tried**: chapter event group 94, area list entry 7 (flag 0x20, script 0x966B3E0): it loads the Summoners (0x166B2E8) and an Entombed for player units only, but its rectangle bytes are (15,20)-(0,4), with x1 > x2. The other area entries in the chapter use x1 ≤ x2, and vanilla's area check needs the unit inside x1..x2. Probably meant (0,15)-(4,20), the south-west corner.
+- **Unchecked**: Reforged's area-check code (whether it normalises swapped corners); no player or author report found in the source library.
+- To be confirmed while playing: stop a unit in the south-west corner and see whether Summoners appear.
+
+Separate device persistence/latency checks remain in the route.
 
 ## Resolved
 
