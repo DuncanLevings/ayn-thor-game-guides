@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 13 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 14 next.
+- Current stage: **Stage 2, batch 14 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 15 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,14 +31,19 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Batch 14 results (2026-12-09)
+
+chapters.md now covers every story chapter on both routes, through the Final (RF-62). Darkling Woods' Glen/Fado swap confirmed in the event script (Eirika only). Lunatic Sacred Stone has its own army with two ring/shield Dracozombie drops. Not done: Phantom Ship change layer, district opening visits, Tower of Valni, Lagdou Ruins, Creature Campaign and post-game content.
+
+## Next bounded tasks (batch 15)
+
+1. chapters.md: Tower of Valni floors 1–8 (0x24 onward): objectives, monster sets, drops, bonus levels (RF-46: +5 to +8), unlock points. Check for slot-loaded armies (RF-61).
+2. Then Lagdou Ruins 1–10 in batch 16, Creature Campaign and post-game in batch 17.
+3. Phantom Ship change layer and district opening visits, if budget remains.
+
 ## Batch 13 results (2026-12-09)
 
 chapters.md now covers Ch 18 to Ch 20 on both routes (RF-60, RF-61) and records objectives for Ch 14 to Ch 20 from the chapter data; Beyond Escape's objective is defeat Valter. Last Hope's main army needed a hand decode (private: source-notes/rom/last-hope-units.txt). Not done: Phantom Ship change layer, district opening visits.
-
-## Next bounded tasks (batch 14)
-
-1. chapters.md: Ch 21 Darkling Woods onward on both routes (0x14, 0x21 and the following chapters), Reforged numbering, objectives from chapter data; check for slot-loaded armies (RF-61). Keep RF-42/RF-48 Glen/Fado branch.
-2. Phantom Ship change layer and district opening visits, if budget remains.
 
 ## Batch 12 results (2026-12-09)
 

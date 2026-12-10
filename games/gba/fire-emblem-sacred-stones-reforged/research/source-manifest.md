@@ -40,6 +40,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Batch 11 (2026-12-09): chapter reader outputs, maps, talk lists and clean-ROM comparisons for 0x3D, 0x3E, 0x0C, 0x0D, 0x19, 0x1A (RF-55, RF-56, chapters.md).
 - Batch 12 (2026-12-09): chapter reader outputs, maps, talk lists and clean-ROM comparisons for 0x0E, 0x1B, 0x0F, 0x1C, 0x52, 0x53, 0x10, 0x1D; FEU notes for Beyond Escape numbering and Glen (RF-57 to RF-59, RF-C5, chapters.md).
 - Batch 13 (2026-12-09): chapter reader outputs, maps, talk lists and clean-ROM comparisons for 0x11, 0x1E, 0x12, 0x1F, 0x13, 0x20; chapter-data objectives; hand-decoded Last Hope army (private source-notes/rom/last-hope-units.txt) (RF-60, RF-61, chapters.md).
+- Batch 14 (2026-12-09): chapter reader outputs, maps and clean-ROM comparisons for 0x14, 0x21, 0x15, 0x22, 0x16, 0x23; chapter-data objectives; Darkling Woods flag 0x7A branch at 0x1F907A0 (RF-62, chapters.md).
 - Second download (owner, from the Reforged Discord, 2026-12-09): `Sacred Stones Reforged (1.0.4) (1).ups`, byte-identical (same SHA-1). So the Discord's latest build is also v1.0.4 as of 2026-12-09.
 
 ### R-S03 — "A Guide to looting Magvel" (community Google Sheet)
