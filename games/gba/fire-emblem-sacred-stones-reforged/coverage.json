@@ -499,402 +499,642 @@
     {
       "id": "track-01-the-valiant",
       "group": "Sound Room",
-      "name": "The Valiant"
+      "name": "The Valiant",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-02-main-theme",
       "group": "Sound Room",
-      "name": "Main Theme"
+      "name": "Main Theme",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-03-prologue",
       "group": "Sound Room",
-      "name": "Prologue"
+      "name": "Prologue",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-04-the-beginning",
       "group": "Sound Room",
-      "name": "The Beginning"
+      "name": "The Beginning",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-05-treasured-memories",
       "group": "Sound Room",
-      "name": "Treasured Memories"
+      "name": "Treasured Memories",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-06-grim-journey",
       "group": "Sound Room",
-      "name": "Grim Journey"
+      "name": "Grim Journey",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-07-ties-of-friendship",
       "group": "Sound Room",
-      "name": "Ties of Friendship"
+      "name": "Ties of Friendship",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-08-friendship-and-adventure",
       "group": "Sound Room",
-      "name": "Friendship and Adventure"
+      "name": "Friendship and Adventure",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-09-distant-roads",
       "group": "Sound Room",
-      "name": "Distant Roads"
+      "name": "Distant Roads",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-10-precious-things",
       "group": "Sound Room",
-      "name": "Precious Things"
+      "name": "Precious Things",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-11-confront-the-past",
       "group": "Sound Room",
-      "name": "Confront the Past"
+      "name": "Confront the Past",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-12-follow-me",
       "group": "Sound Room",
-      "name": "Follow Me!"
+      "name": "Follow Me!",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-13-shadows-approach",
       "group": "Sound Room",
-      "name": "Shadows Approach"
+      "name": "Shadows Approach",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-14-ray-of-hope",
       "group": "Sound Room",
-      "name": "Ray of Hope"
+      "name": "Ray of Hope",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-15-companions",
       "group": "Sound Room",
-      "name": "Companions"
+      "name": "Companions",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-16-rise-above",
       "group": "Sound Room",
-      "name": "Rise Above"
+      "name": "Rise Above",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-17-determination",
       "group": "Sound Room",
-      "name": "Determination"
+      "name": "Determination",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-18-distant-travels",
       "group": "Sound Room",
-      "name": "Distant Travels"
+      "name": "Distant Travels",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-19-truth-despair-and-hope",
       "group": "Sound Room",
-      "name": "Truth, Despair, and Hope"
+      "name": "Truth, Despair, and Hope",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-20-inescapable-fate",
       "group": "Sound Room",
-      "name": "Inescapable Fate"
+      "name": "Inescapable Fate",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-21-land-of-promise",
       "group": "Sound Room",
-      "name": "Land of Promise"
+      "name": "Land of Promise",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-22-the-final-battle",
       "group": "Sound Room",
-      "name": "The Final Battle"
+      "name": "The Final Battle",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-23-valley",
       "group": "Sound Room",
-      "name": "Valley"
+      "name": "Valley",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-24-premonition",
       "group": "Sound Room",
-      "name": "Premonition"
+      "name": "Premonition",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-25-fodlan-winds",
       "group": "Sound Room",
-      "name": "Fodlan Winds"
+      "name": "Fodlan Winds",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-26-binding-vow",
       "group": "Sound Room",
-      "name": "Binding Vow"
+      "name": "Binding Vow",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-27-grasp-at-victory",
       "group": "Sound Room",
-      "name": "Grasp at Victory"
+      "name": "Grasp at Victory",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-28-shadow-of-the-enemy",
       "group": "Sound Room",
-      "name": "Shadow of the Enemy"
+      "name": "Shadow of the Enemy",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-29-assault",
       "group": "Sound Room",
-      "name": "Assault"
+      "name": "Assault",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-30-from-the-darkness",
       "group": "Sound Room",
-      "name": "From the Darkness"
+      "name": "From the Darkness",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-31-twisted-shadows-a",
       "group": "Sound Room",
-      "name": "Twisted Shadows A"
+      "name": "Twisted Shadows A",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-32-twisted-shadows-b",
       "group": "Sound Room",
-      "name": "Twisted Shadows B"
+      "name": "Twisted Shadows B",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-33-envoy-from-the-dark",
       "group": "Sound Room",
-      "name": "Envoy from the Dark"
+      "name": "Envoy from the Dark",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-34-attack",
       "group": "Sound Room",
-      "name": "Attack"
+      "name": "Attack",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-35-defense",
       "group": "Sound Room",
-      "name": "Defense"
+      "name": "Defense",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-36-the-battle-must-be-won",
       "group": "Sound Room",
-      "name": "The Battle Must Be Won"
+      "name": "The Battle Must Be Won",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-37-powerful-foe",
       "group": "Sound Room",
-      "name": "Powerful Foe"
+      "name": "Powerful Foe",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-38-rise-to-the-challenge",
       "group": "Sound Room",
-      "name": "Rise to the Challenge"
+      "name": "Rise to the Challenge",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-39-softly-with-grace",
       "group": "Sound Room",
-      "name": "Softly with Grace"
+      "name": "Softly with Grace",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-40-everything-into-the-dark",
       "group": "Sound Room",
-      "name": "Everything into the Dark"
+      "name": "Everything into the Dark",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-41-the-princes-despair",
       "group": "Sound Room",
-      "name": "The Prince's Despair"
+      "name": "The Prince's Despair",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-42-return-of-the-demon-king",
       "group": "Sound Room",
-      "name": "Return of the Demon King"
+      "name": "Return of the Demon King",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-43-sacred-strength",
       "group": "Sound Room",
-      "name": "Sacred Strength"
+      "name": "Sacred Strength",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-44-tethys",
       "group": "Sound Room",
-      "name": "Tethys"
+      "name": "Tethys",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-45-healing",
       "group": "Sound Room",
-      "name": "Healing"
+      "name": "Healing",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-46-curing",
       "group": "Sound Room",
-      "name": "Curing"
+      "name": "Curing",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-47-to-a-higher-place",
       "group": "Sound Room",
-      "name": "To a Higher Place"
+      "name": "To a Higher Place",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-48-advance",
       "group": "Sound Room",
-      "name": "Advance"
+      "name": "Advance",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-49-tension",
       "group": "Sound Room",
-      "name": "Tension"
+      "name": "Tension",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-50-raid",
       "group": "Sound Room",
-      "name": "Raid!"
+      "name": "Raid!",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-51-reunion",
       "group": "Sound Room",
-      "name": "Reunion"
+      "name": "Reunion",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-52-indignation",
       "group": "Sound Room",
-      "name": "Indignation"
+      "name": "Indignation",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-53-sorrow",
       "group": "Sound Room",
-      "name": "Sorrow"
+      "name": "Sorrow",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-54-laughter",
       "group": "Sound Room",
-      "name": "Laughter"
+      "name": "Laughter",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-55-legacy",
       "group": "Sound Room",
-      "name": "Legacy"
+      "name": "Legacy",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-56-lyon",
       "group": "Sound Room",
-      "name": "Lyon"
+      "name": "Lyon",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-57-lost-heart",
       "group": "Sound Room",
-      "name": "Lost Heart"
+      "name": "Lost Heart",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-58-lyon-organ-arrangement",
       "group": "Sound Room",
-      "name": "Lyon (Organ Arrangement)"
+      "name": "Lyon (Organ Arrangement)",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-59-solve-the-riddle",
       "group": "Sound Room",
-      "name": "Solve the Riddle"
+      "name": "Solve the Riddle",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-60-lights-in-the-dark",
       "group": "Sound Room",
-      "name": "Lights in the Dark"
+      "name": "Lights in the Dark",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-61-comrades",
       "group": "Sound Room",
-      "name": "Comrades"
+      "name": "Comrades",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-62-victory",
       "group": "Sound Room",
-      "name": "Victory"
+      "name": "Victory",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-63-into-the-shadow-of-victory",
       "group": "Sound Room",
-      "name": "Into the Shadow of Victory"
+      "name": "Into the Shadow of Victory",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-64-main-theme-reprise",
       "group": "Sound Room",
-      "name": "Main Theme (Reprise)"
+      "name": "Main Theme (Reprise)",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-65-combat-preparation",
       "group": "Sound Room",
-      "name": "Combat Preparation"
+      "name": "Combat Preparation",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-66-shops",
       "group": "Sound Room",
-      "name": "Shops"
+      "name": "Shops",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-67-armories",
       "group": "Sound Room",
-      "name": "Armories"
+      "name": "Armories",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-68-bonds",
       "group": "Sound Room",
-      "name": "Bonds"
+      "name": "Bonds",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-69-colosseum-entrance",
       "group": "Sound Room",
-      "name": "Colosseum Entrance"
+      "name": "Colosseum Entrance",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-70-in-the-colosseum",
       "group": "Sound Room",
-      "name": "In the Colosseum"
+      "name": "In the Colosseum",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-71-colosseum-victory",
       "group": "Sound Room",
-      "name": "Colosseum Victory"
+      "name": "Colosseum Victory",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-72-colosseum-defeat",
       "group": "Sound Room",
-      "name": "Colosseum Defeat"
+      "name": "Colosseum Defeat",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-73-victory-song-a",
       "group": "Sound Room",
-      "name": "Victory Song A"
+      "name": "Victory Song A",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-74-victory-song-b",
       "group": "Sound Room",
-      "name": "Victory Song B"
+      "name": "Victory Song B",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-75-game-over",
       "group": "Sound Room",
-      "name": "Game Over"
+      "name": "Game Over",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-76-in-sorrows-shroud",
       "group": "Sound Room",
-      "name": "In Sorrow's Shroud"
+      "name": "In Sorrow's Shroud",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-77-records",
       "group": "Sound Room",
-      "name": "Records"
+      "name": "Records",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-78-victory-and-the-future",
       "group": "Sound Room",
-      "name": "Victory and the Future"
+      "name": "Victory and the Future",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-79-fly-with-the-breeze",
       "group": "Sound Room",
-      "name": "Fly with the Breeze"
+      "name": "Fly with the Breeze",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "track-80-epilogue",
       "group": "Sound Room",
-      "name": "Epilogue"
+      "name": "Epilogue",
+      "steps": [
+        "cc14-catch-up-sound-room"
+      ]
     },
     {
       "id": "support-log-all",
