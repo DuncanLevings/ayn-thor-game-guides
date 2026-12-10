@@ -328,7 +328,10 @@
       "id": "skill-drop-e-novala",
       "group": "Lunatic skill drops (Eirika route)",
       "name": "Novala (Natural Cover)",
-      "desc": "Defeat the marked enemy to take its skill"
+      "desc": "Defeat the marked enemy to take its skill",
+      "steps": [
+        "e09-ch6-skill-novala"
+      ]
     },
     {
       "id": "skill-drop-e-tirado",
@@ -388,7 +391,10 @@
       "id": "skill-drop-p-novala",
       "group": "Lunatic skill drops (Ephraim route)",
       "name": "Novala (Natural Cover)",
-      "desc": "Defeat the marked enemy to take its skill"
+      "desc": "Defeat the marked enemy to take its skill",
+      "steps": [
+        "e09-ch6-skill-novala"
+      ]
     },
     {
       "id": "skill-drop-p-tirado",
