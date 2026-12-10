@@ -47,7 +47,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e31-wrap-up** written (ending + freeze fallback from slot 3, Sound Room check); Eirika's route complete; no verify.
 - 2026-12-10: **p01-ch9** written (slot 2 start + Ephraim choice, western hall, Amelia via Ephraim, Tana + three chests + corridor waves, Gheb + seize); Ephraim run saves to slot 2; no verify.
 - 2026-12-10: **p02-ch10** written (north + Torch + Goddess Icon + Secret Book Fleet, Duessel and Cormag talks, Mercenaries for the Angelic Robe + village/shops, turn-6 cavalry, Beran last for Hawkeye); no verify.
-- Next: the phase after p02-ch10 in game.json order.
+- 2026-12-10: **p03-bethroen** written (Alice 5,000 G, village Dragonshield + free Horseslayer, shops, optional fishing for Res/Str-Mag fish, save slot 2); no verify.
+- Next: the phase after p03-bethroen in game.json order.
 
 ## Findings for the owner (batch 1)
 
