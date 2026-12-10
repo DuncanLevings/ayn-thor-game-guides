@@ -3,9 +3,17 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2 complete; research gate passed** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Owner accepted all four gate gaps (gate.md). **Stage 3 skeleton approved by the owner** (2026-12-10). Stage 4 next, from 00-setup.
-- Last updated: 2026-12-09
+- Current stage: **Stage 2 complete; research gate passed** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Owner accepted all four gate gaps (gate.md). **Stage 3 skeleton approved by the owner** (2026-12-10). **Stage 4 in progress** (see Stage 4 progress below).
+- Last updated: 2026-12-10
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
+
+## Stage 4 progress
+
+Phases are written in game.json order; each has a research pass in `phase-notes/<phase-id>.md`. `writtenThrough` in game.json is the last finished phase.
+
+- 2026-12-10: **00-setup** written (soft-patched `FE8 Reforged.gba`, lockdown, R3 reset, clean exit, app switching, Reforged save rules). Handbook 01-basics, 03-playthrough-plan and 04-permadeath-and-resets written. `ids.lock.json` created.
+- Handbook topics still stubs: 02 and 05–18. Write each before or with the phase that first links it (06-skills with e02, 13-monsters with e04, 14 with e08).
+- Next: e01-prologue-ch1, then the E phases in order.
 
 ## Findings for the owner (batch 1)
 
