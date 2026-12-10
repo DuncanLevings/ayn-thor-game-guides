@@ -22,6 +22,12 @@ Sources: R-S01 (FEU thread, private capture `source-notes/cap/feu/`, post number
 - **RF-11 Skills.** Skill description table at 0xB2B3A8 (256 text IDs; named skills 0x3D–0xFF, many of them unused Skill System defaults). Which units and classes get which skills (and the Lunatic skill carriers) is not decoded yet; R-S04 "Skilldex" lists 17 personal, 28 class, 11 stealable and 10 enemy-only skills (pre-1.0.4 wording, e.g. Ambition still "4+ items").
 - **RF-C1 Supports (settled 2026-12-09, batch 3).** Reforged replaces vanilla `CanUnitSupportNow` (the two "total support level > 4" checks at 0x2833E/0x2834E) with a jump to new code at 0x0815D744. Rules in that code: a pair can reach **C** only if neither unit already has **3 partners at C or higher**; **B** has no extra limit; **A** only if neither unit already has an A partner. So at most 3 partners per unit, one of them at A, as R-S04's FAQ says; the R-S01 credit "5 people instead of 5 times" names an earlier patch that this code supersedes. R-S04 also says support points come only from kills and heals within 3 tiles of a partner (16 points per event for most pairs, 80 per level): **single source, not yet checked in code**; and a 5-skill limit per unit (single source).
 
+## Stage 3 reads (2026-12-10)
+
+- **RF-72 Corrections found while building the skeleton.**
+  - **Riev's skill marker is in Darkling Woods**, as the carrier table says (RF-25, RF-37): Riev appears there again near the gate (Bishop Lv 17, Aura, no drop). chapters.md had marked the Last Hope boss as the carrier; fixed.
+  - **District opening, second source.** R-S03's Shops tab names when each district appears on the world map: Serafew after Ch 5x/5xx, Port Kiris after Ch 9 (Eirika), Bethroen after Ch 10 (Ephraim), Jehanna after Ch 15, Rausten after Ch 20 (Eirika). This fits the route codes of RF-34 and settles the open "which visit" question for planning; the route still checks it in play (1.0.2 source).
+
 ## Batch 18 reads (2026-12-09)
 
 - **RF-70 Second-source cross-check (R-S03 loot sheet, v1.0.2, Lunatic).** Every story-chapter entry of the sheet was matched against the ROM chapter reads (Ch 1 to Final, both routes; the sheet has no Prologue, Valni or Lagdou entries). 196 entries match item and position, 75 match the item with a shifted position (units seen after moving, or villages listed without position in the reader), and the rest are the conflicts below. The ROM (1.0.4) wins each; the sheet predates 1.0.3:

@@ -1,0 +1,172 @@
+# Skeleton coverage map — Fire Emblem: The Sacred Stones Reforged
+
+Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **planned** step IDs (first = primary, later = fallback). `coverage.json` gets the real `steps` as each phase is written in Stage 4; until then the validator warns that items are unmapped. Excluded items keep their reasons in `coverage.json`.
+
+## Time totals (budgets from rates.md)
+
+- Setup: 0h15
+- Eirika's route (E): 35h40m (optional grinds 1h30m)
+- Ephraim's route (P): 22h40m (optional grinds 1h30m)
+- Creature Campaign (CC): 49h (optional strongest-state rounds 31h10m)
+- Total: 107h35m; without optional phases 73h25m
+
+## Collectibles
+
+- `recruit-eirika` → `e01-prologue-ch1-prologue`
+- `recruit-seth` → `e01-prologue-ch1-prologue`
+- `recruit-franz` → `e01-prologue-ch1-seize`
+- `recruit-gilliam` → `e01-prologue-ch1-seize`
+- `recruit-vanessa` → `e01-prologue-ch1-after-ch1`
+- `recruit-moulder` → `e01-prologue-ch1-after-ch1`
+- `recruit-ross` → `e02-ch2-recruit-ross-garcia`
+- `recruit-garcia` → `e02-ch2-recruit-ross-garcia`
+- `recruit-neimi` → `e03-ch3-recruit-neimi-colm`
+- `recruit-colm` → `e03-ch3-recruit-neimi-colm`
+- `recruit-artur` → `e04-ch4-recruit-artur`
+- `recruit-lute` → `e04-ch4-recruit-lute`
+- `recruit-natasha` → `e05-ch5-recruit-natasha-joshua`
+- `recruit-joshua` → `e05-ch5-recruit-natasha-joshua`
+- `recruit-ephraim` → `e11-ch8-recruit-ephraim`
+- `recruit-forde` → `e11-ch8-recruit-ephraim`
+- `recruit-kyle` → `e11-ch8-recruit-ephraim`
+- `recruit-tana` → `e12-ch9-recruit-tana`
+- `recruit-amelia` → `e12-ch9-recruit-amelia`
+- `recruit-innes` → `e14-ch10-recruit-gerik-tethys-innes`
+- `recruit-gerik` → `e14-ch10-recruit-gerik-tethys-innes`
+- `recruit-tethys` → `e14-ch10-recruit-gerik-tethys-innes`
+- `recruit-marisa` → `e14-ch10-recruit-marisa`
+- `recruit-larachel` → `e15-ch11-recruit-larachel-dozla`
+- `recruit-dozla` → `e15-ch11-recruit-larachel-dozla`
+- `recruit-saleh` → `e16-ch12-recruit-saleh`
+- `recruit-ewan` → `e16-ch12-recruit-ewan`
+- `recruit-cormag` → `e17-ch13-recruit-cormag`
+- `recruit-rennac` → `e18-ch14-recruit-rennac`
+- `recruit-duessel` → `e19-ch15-recruit-others`
+- `recruit-knoll` → `e19-ch15-recruit-others`
+- `recruit-myrrh` → `e22-ch17-recruit-myrrh`
+- `recruit-syrene` → `e23-ch18-recruit-syrene`
+- `recruit-mina` → `e08-serafew-recruits`
+- `recruit-zenald` → `e08-serafew-recruits`
+- `recruit-lucan` → `e13-port-kiris-recruit-lucan`
+- `recruit-alice` → `p03-bethroen-recruit-alice`
+- `recruit-vike` → `e20-jehanna-recruit-vike`
+- `recruit-groth` → `e17-ch13-recruit-groth`
+- `recruit-scylla` → `p04-ch11-recruit-scylla`
+- `cc-recruit-caellach` → `cc02-valni-1a-caellach`
+- `cc-recruit-orson` → `cc03-valni-1b-orson`
+- `cc-recruit-riev` → `cc03-valni-1b-riev`
+- `cc-recruit-ismaire` → `cc03-valni-1b-ismaire`
+- `cc-recruit-selena` → `cc11-valni-3b-selena`
+- `cc-recruit-glen` → `cc04-lagdou-1a-glen`
+- `cc-recruit-valter` → `cc05-lagdou-1b-valter`
+- `cc-recruit-hayden` → `cc04-lagdou-1a-hayden`
+- `cc-recruit-fado` → `cc05-lagdou-1b-skulvacht`
+- `cc-recruit-lyon` → `cc13-lagdou-3b-lyon`
+- `skill-drop-e-bone` → `e02-ch2-skill-bone`
+- `skill-drop-e-zonta` → `e06-ch5x-skill-zonta`
+- `skill-drop-e-novala` → `e09-ch6-skill-novala`
+- `skill-drop-e-tirado` → `e11-ch8-skill-tirado`
+- `skill-drop-e-pablo` → `e14-ch10-skill-pablo`
+- `skill-drop-e-aias` → `e17-ch13-skill-aias`
+- `skill-drop-e-caellach` → `e19-ch15-skill-caellach`
+- `skill-drop-e-gorgon` → `e24-ch19-skill-gorgon`
+- `skill-drop-e-riev` → `e28-ch21-skill-riev`
+- `skill-drop-p-bone` → `e02-ch2-skill-bone`
+- `skill-drop-p-zonta` → `e06-ch5x-skill-zonta`
+- `skill-drop-p-novala` → `e09-ch6-skill-novala`
+- `skill-drop-p-tirado` → `e11-ch8-skill-tirado`
+- `skill-drop-p-beran` → `p02-ch10-skill-beran`
+- `skill-drop-p-selena` → `p06-ch13-skill-selena`
+- `skill-drop-p-caellach` → `p08-ch15-skill-caellach`
+- `skill-drop-p-gorgon` → `p13-ch19-skill-gorgon`
+- `skill-drop-p-riev` → `p16-ch21-skill-riev`
+- `secret-ch5xx` → `e06-ch5x-clear`
+- `secret-save-glen` → `e07-ch5xx-save-glen`
+- `secret-kinship` → `e21-ch16-kinship`
+- `secret-memento` → `e25-ch20-memento`
+- `secret-fado-dainsleif` → `e28-ch21-fado`
+- `district-balmthorn` → `e08-serafew-balmthorn`
+- `district-halo-band` → `e26-rausten-halo-band`
+- `boss-valni-dioltach` → `cc03-valni-1b-dioltach`
+- `boss-lagdou-skulvacht` → `cc05-lagdou-1b-skulvacht`
+- `track-01-the-valiant` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-02-main-theme` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-03-prologue` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-04-the-beginning` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-05-treasured-memories` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-06-grim-journey` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-07-ties-of-friendship` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-08-friendship-and-adventure` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-09-distant-roads` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-10-precious-things` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-11-confront-the-past` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-12-follow-me` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-13-shadows-approach` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-14-ray-of-hope` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-15-companions` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-16-rise-above` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-17-determination` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-18-distant-travels` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-19-truth-despair-and-hope` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-20-inescapable-fate` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-21-land-of-promise` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-22-the-final-battle` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-23-valley` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-24-premonition` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-25-fodlan-winds` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-26-binding-vow` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-27-grasp-at-victory` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-28-shadow-of-the-enemy` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-29-assault` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-30-from-the-darkness` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-31-twisted-shadows-a` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-32-twisted-shadows-b` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-33-envoy-from-the-dark` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-34-attack` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-35-defense` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-36-the-battle-must-be-won` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-37-powerful-foe` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-38-rise-to-the-challenge` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-39-softly-with-grace` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-40-everything-into-the-dark` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-41-the-princes-despair` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-42-return-of-the-demon-king` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-43-sacred-strength` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-44-tethys` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-45-healing` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-46-curing` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-47-to-a-higher-place` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-48-advance` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-49-tension` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-50-raid` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-51-reunion` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-52-indignation` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-53-sorrow` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-54-laughter` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-55-legacy` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-56-lyon` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-57-lost-heart` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-58-lyon-organ-arrangement` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-59-solve-the-riddle` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-60-lights-in-the-dark` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-61-comrades` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-62-victory` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-63-into-the-shadow-of-victory` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-64-main-theme-reprise` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-65-combat-preparation` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-66-shops` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-67-armories` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-68-bonds` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-69-colosseum-entrance` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-70-in-the-colosseum` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-71-colosseum-victory` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-72-colosseum-defeat` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-73-victory-song-a` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-74-victory-song-b` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-75-game-over` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-76-in-sorrows-shroud` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-77-records` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-78-victory-and-the-future` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-79-fly-with-the-breeze` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `track-80-epilogue` → `e31-wrap-up-sound-room`, `cc14-catch-up-sound-room`
+- `support-log-all` → excluded

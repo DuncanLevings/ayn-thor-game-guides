@@ -4,6 +4,7 @@ title: "Setup"
 spoilerTitle: "Setup"
 summary: "Get the game running well on the Odin 3 Portal and set options before starting."
 est: 15m
+deathRisk: low
 ---
 
 Configure the game and device so nothing needs changing mid-run.

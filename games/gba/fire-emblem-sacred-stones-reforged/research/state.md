@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2 complete; research gate passed** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Owner accepted all four gate gaps (gate.md). Stage 3 next.
+- Current stage: **Stage 2 complete; research gate passed** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Owner accepted all four gate gaps (gate.md). **Stage 3 skeleton written** (2026-12-10), awaiting owner approval.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,14 +31,18 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Stage 3 results (2026-12-10)
+
+game.json now lists 88 phases (00-setup; E e01–e31; P p01–p19; CC cc01–cc37) and 18 handbook topics, each with a stub. research/skeleton-coverage.md maps every coverage item to planned steps (none unmapped) and totals the budgets: about 107h35m, 73h25m without optional phases. RF-72: Riev carrier location corrected; district opening times from R-S03.
+
+## Next bounded tasks
+
+1. Owner checkpoint: approve the skeleton (phase list, handbook topics, times, optional grinds, missables, setup).
+2. On approval: Stage 4, phases in order from 00-setup, each with its own research pass (guide-authoring.md Stage 4).
+
 ## Batch 18 results (2026-12-09)
 
 R-S03 cross-check done for every story chapter (RF-70: five item conflicts, ROM wins). coverage.json filled: 158 items (40 recruits, 10 post-game recruits, 9 + 9 Lunatic skill drops, 5 secrets, 2 district items, 2 post-game bosses, 80 Sound Room tracks (RF-71: 11 new), support log excluded pending owner confirmation). rates.md written (RR-01 to RR-14, budgets). gate.md updated.
-
-## Next bounded tasks (Stage 3)
-
-1. Route skeleton per guide-authoring.md Stage 3: game.json phases (E / P / CC split as the base pack, adjusted for Reforged chapters, districts and late Valni) and handbook topics, a stub for each, times from rates.md.
-2. Present the skeleton to the owner (checkpoint).
 
 ## Batch 17 results (2026-12-09)
 

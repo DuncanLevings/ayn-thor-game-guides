@@ -317,7 +317,7 @@ Read 2026-12-09. R-S02: chapter dumps `11`, `1e`, `12`, `1f`, `13`, `20`, their 
 ## Ch 20 — Last Hope (0x13 Eirika, 0x20 Ephraim)
 
 - **Objective: guard Mansel for 13 turns, or defeat Riev.** Map 29×25: Rausten Court. The throne in the centre-north; chest rooms at the west-centre and east edge; pillared halls in the centre and south-east; open ground at the north-east corner. Bonus **+7**.
-- Boss **Riev** (Bishop Lv 16, Aura) in the south-west corner; **drops Aura**. A Lunatic carrier (RF-25).
+- Boss **Riev** (Bishop Lv 16, Aura) in the south-west corner; **drops Aura**. Not the skill carrier: the Lunatic marker runs in Darkling Woods (RF-72).
 - Main army (28): Knights, Myrmidons (Armorslayer, Zanbato), Archers in the north; Assassins, Druids, Generals (Brave Lance, Brave Sword) in the west-centre; Heroes and Swordmasters (Arcane Edge, Runesword) in the south-centre; Fighters in the south-east; Warriors, Snipers (Brave Bow, Silver Bow), Heroes (Light Brand, Brave Axe) and Swordmasters in the north-east.
 - **Drop:** a **Commander** Hero at the north-east corner (**Wyrmslayer**). Vanilla's Brave Lance, Sword and Bow drops are now held only.
 - Held (steal): an Assassin's **Secret Book**, an Archer's **Swiftsoles**, a Hero's **Dragonshield**, a Druid's **Goddess Icon**.
@@ -336,7 +336,7 @@ Read 2026-12-09. R-S02: chapter dumps `14`, `21`, `15`, `22`, `16`, `23`, their 
 - **Objective: seize the lair gate.** Map 30×21: dark woods with thickets. The gate is in the west-centre, ringed by cliffs and a small lake; peaks fill the north-east and the west edge; open woods in the east where you start. Bonus **+7**.
 - **Morva** (red Manakete Lv 18) stands on the gate and **drops a Soulstone** (new).
 - **Revived bosses:**
-  - **Riev** (Bishop Lv 17, Aura) near the gate; no drop.
+  - **Riev** (Bishop Lv 17, Aura) near the gate; no drop. **The Lunatic skill carrier** (Soulbound, RF-25, RF-37, RF-72).
   - **Selena** (Mage Knight Lv 15) in the north-centre; **drops Berserk**.
   - **Caellach** (Hero Lv 15) in the south-east; **drops a Solar Brand**.
   - **Valter** (Dracoknight Lv 15) in the north-west; **drops a Blight Lance**.

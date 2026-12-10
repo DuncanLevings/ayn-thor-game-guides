@@ -45,6 +45,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Batch 16 (2026-12-09): chapter dumps 0x2E–0x37, chapter-data objectives and bonuses, hand decode of Lagdou unit groups vs the 0x8D2060 table, clean vs patched (private source-notes/rom/lagdou-floors.txt); R-S01 FEU posts #140 (randomized chests) and #416–#417 (Skulvacht crash) (RF-65, RF-66, RF-B1).
 - Batch 17 (2026-12-09): post-game recruit table 0xD801C, skirmish encounter groups (event fields 15–17) for all chapters, Castle Frelia and Melkaen Coast groups, world-map node shops (0x2060B0), clean vs patched (private source-notes/rom/skirmish-groups.txt, frelia-melkaen.txt, worldmap-shops.txt); R-S01 FEU #80–#81, #307, #357–#358, #511 (RF-67 to RF-69, RF-B14, RF-B5).
 - Batch 18 (2026-12-09): R-S03 loot tab (cap/sheet/loot.csv) checked entry by entry against R chapter reads for Ch 1 to Final, both routes (RF-70); Sound Room table 0x19776A0 vs vanilla 0xA20E74 and chapter music fields (RF-71); item sell values for gems and fish (rates.md).
+- Stage 3 (2026-12-10): R chapter dumps 13/14/20/21 for Riev placement; R-S03 Shops tab district headings (RF-72).
 - Second download (owner, from the Reforged Discord, 2026-12-09): `Sacred Stones Reforged (1.0.4) (1).ups`, byte-identical (same SHA-1). So the Discord's latest build is also v1.0.4 as of 2026-12-09.
 
 ### R-S03 — "A Guide to looting Magvel" (community Google Sheet)
