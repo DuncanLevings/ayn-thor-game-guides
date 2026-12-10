@@ -34,7 +34,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e18-ch14** written in play order (Rennac, six chests, secret shop with the Member Card, Carlyle + seize); deploy tiles read from the event group's prep list; no verify.
 - 2026-12-10: **e19-ch15** written in play order (north patches + Energy Ring steal, Ephraim/Duessel/Knoll + village, centre patches + two steals, turn 8 west wave, SE patches + Master Seal steal + Caellach Ambition, sacred weapons); Limpet corrected to a received staff; no verify.
 - 2026-12-10: **e20-jehanna** written (Vike free, Warp from the Savant, Killer weapons, leave + save); no verify.
-- Next: the phase after e20-jehanna in game.json order.
+- 2026-12-10: **e21-ch16** written in play order (south + Dragonshield, Glen for Kinship, Wyrmslayer + Brave Bow, -bane shop, Valter with Fili Shield); bane weapon types read from items.json; no verify.
+- Next: the phase after e21-ch16 in game.json order.
 
 ## Findings for the owner (batch 1)
 

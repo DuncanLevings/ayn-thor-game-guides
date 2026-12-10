@@ -6,7 +6,7 @@
   "platform": "gba",
   "edition": "Sacred Stones Reforged v1.0.4 patch on the US ROM",
   "status": "in-progress",
-  "writtenThrough": "e20-jehanna",
+  "writtenThrough": "e21-ch16",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core",
