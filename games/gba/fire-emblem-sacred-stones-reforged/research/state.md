@@ -43,7 +43,9 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e27-valni** written (save + copy to slot 3, Suspend/exit test, optional climb with floor notes and a promoted-level-10 stop); no verify.
 - 2026-12-10: **e28-ch21** written (east woods, Caellach + Fado/Dainsleif, Selena + Valter, SW corner, Riev Soulbound + Morva Soulstone, seize); band reinforcements settled from decomp (start on entry, alternate turns); 1 verify (Summoner trigger rect swapped).
 - 2026-12-10: **e29-ch22** written (two corner chests, hall waves one at a time, corner Dracozombies for Energy Ring + Dragonshield, Lyon from the side stairs avoiding the ten-turn centre-stairs trigger); no verify.
-- Next: the phase after e29-ch22 in game.json order.
+- 2026-12-10: **e30-final** written (copy to slot 3, twin weapons effective vs monsters, Demon King with Nightmare/Latona plan, turn-5 Dracozombies); no verify.
+- 2026-12-10: **e31-wrap-up** written (ending + freeze fallback from slot 3, Sound Room check); Eirika's route complete; no verify.
+- Next: the phase after e31-wrap-up in game.json order.
 
 ## Findings for the owner (batch 1)
 
