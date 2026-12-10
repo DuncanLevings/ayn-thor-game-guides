@@ -27,7 +27,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e11-ch8** written in play order (prep, east hall, Ephraim rejoin + turn 5 cavalry, NE 3,000 G, west side + NW room (Angelic Robe, Hammer, Zanbato), central-hall wave (Speedwing), Tirado Cleave → Ephraim, seize, save + copy 1→2, choose Eirika); no verify.
 - 2026-12-10: **e12-ch9** written in play order (Tana/prep, north road + Sniper Dragonshield, both villages → Angelic Robe, Amelia turns 5–11, south road + Talisman steal, Binks rout); no verify.
 - 2026-12-10: **e13-port-kiris** written (hire Lucan 5,000 G, inn Elixir + shops, optional fishing to 5,000 G, leave + save); out-of-bounds armory excluded; no verify.
-- Next: the phase after e13-port-kiris in game.json order.
+- 2026-12-10: **e14-ch10** written in play order (refuge recruits, centre + Red Gem steal, Marisa + Lunatic wave, door + gate approach, optional arena, Pablo Soul Shackle → Seth, seize); goal text read from chapter data; no verify.
+- Next: the phase after e14-ch10 in game.json order.
 
 ## Findings for the owner (batch 1)
 
