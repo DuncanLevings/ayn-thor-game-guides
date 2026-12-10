@@ -57,7 +57,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **p10-ch16** written (same map as e21 without Glen: south hold + Dragonshield Hero, south-west village Wyrmslayer + Brave Bow Commander + Red Gem steal, middle shops, Valter); no verify.
 - 2026-12-10: **p11-ch17** written (SW start; south strip + Master Seal steal; SW hall trap 1 + Plate Shield + Thief + west column Recover/Blue Gem; middle + trap 2 cavalry Red Gem + east Angelic Robe + chest column; NW; Orson + Bolting Sage + Red Gem); Myrrh joins here (p07 mention fixed); no verify.
 - 2026-12-10: **p12-ch18** written (e23 adapted: Commander Warrior Brave Axe, Goddess Icon steal from the Wyvern Lord, no Energy Ring, Berserker pairs); no verify.
-- Next: the phase after p12-ch18 in game.json order.
+- 2026-12-10: **p13-ch19** written (e24 adapted; Talisman steal from the Axebane Gargoyle; Dark Binding from the big Gorgon); no verify.
+- Next: the phase after p13-ch19 in game.json order.
 
 ## Findings for the owner (batch 1)
 
