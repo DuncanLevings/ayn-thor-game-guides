@@ -7,7 +7,7 @@ import { AreaBand, AreaStrip } from '../components/AreaBand';
 import { Html } from '../components/Html';
 import { Icon } from '../components/Icon';
 import { Loading, ErrorView } from '../components/Chrome';
-import { loadPhase, useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes, groupAreas, type AreaGroup } from '../lib/content';
+import { loadPhase, useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes, groupAreas, nextStep, type AreaGroup } from '../lib/content';
 import type { PhaseBlock, StepMeta } from '../content-types';
 import { markPhaseReached, revealSpoilers } from '../lib/store';
 import { navigate } from '../lib/router';
@@ -25,6 +25,19 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   const groups = res.data ? groupAreas(m, prog, res.data.blocks, visible, currentId) : [];
   const currentArea = groups.find((g) => g.state === 'current')?.area?.id;
   useEffect(() => setAreaOverride(new Map()), [currentArea, phaseId]);
+
+  // Next is hidden while the step it jumps to is already on screen; it comes back once you scroll away.
+  const next = nextStep(m, prog);
+  const nextHere = next?.phase === phaseId ? next.id : undefined;
+  const [nextOnScreen, setNextOnScreen] = useState(false);
+  useEffect(() => {
+    setNextOnScreen(false);
+    const el = nextHere ? document.getElementById(`step-${nextHere}`) : null;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => setNextOnScreen(e.isIntersecting), { rootMargin: '-52px 0px 0px 0px' });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [nextHere, res.data]);
 
   // The step you're now on has nothing left to spoil: reveal every spoiler in its title and body.
   const revealStep = (id: string) => {
@@ -122,7 +135,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   );
 
   return (
-    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab={!showContinue} meta={stats}>
+    <GamePage m={m} prog={prog} title={phase.title} back={`/g/${m.id}/route`} fab={!showContinue && !nextOnScreen} meta={stats}>
       <div class="phase-header">
         <div class="phase-header-row">{stats}</div>
       </div>
