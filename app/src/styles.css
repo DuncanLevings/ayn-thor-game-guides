@@ -261,12 +261,13 @@ p, li, dd { overflow-wrap: anywhere; }
   background: var(--surface); overflow: hidden;
   scroll-margin-top: calc(var(--bar-h) + 2.5rem); /* clear the sticky top bar + phase header */
 }
-.step.is-target { border-color: var(--accent); }
+.step.is-target:not(.is-current):not(.is-done):not(.is-skipped) { border-color: var(--text-muted); }
 /* "You are here": the one place the theme accent marks progress. */
 .step.is-current { border: 2px solid var(--accent); }
 .is-current .check::before { border-color: var(--accent); }
 /* Every other closed step is a plain row, so the open card stands out; settled ones shrink to their title. */
-.step:not(.is-current):not(.is-open):not(.is-target) { margin: 0; border-color: transparent transparent var(--border); border-radius: 0; background: transparent; }
+.step:not(.is-current):not(.is-open):not(.is-target),
+.step.is-target:is(.is-done, .is-skipped):not(.is-open) { margin: 0; border-color: transparent transparent var(--border); border-radius: 0; background: transparent; }
 .step.is-done:not(.is-open) .badges, .step.is-skipped:not(.is-open) .badges,
 .step.is-done:not(.is-open) .step-at, .step.is-skipped:not(.is-open) .step-at { display: none; }
 .step.is-done:not(.is-open) .step-title, .step.is-skipped:not(.is-open) .step-title { margin: 0; font-weight: 500; }
