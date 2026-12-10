@@ -367,12 +367,18 @@
     {
       "id": "recruit-novala",
       "group": "Recruits",
-      "name": "Novala"
+      "name": "Novala",
+      "steps": [
+        "l08-ch6x-start"
+      ]
     },
     {
       "id": "recruit-melville",
       "group": "Recruits",
-      "name": "Melville"
+      "name": "Melville",
+      "steps": [
+        "l08-ch6x-start"
+      ]
     },
     {
       "id": "recruit-tana",
@@ -597,7 +603,10 @@
     {
       "id": "reward-ch6x-red-gem",
       "group": "Conditional rewards",
-      "name": "Ch 6x Red Gem"
+      "name": "Ch 6x Red Gem",
+      "steps": [
+        "l08-ch6x-prisoners"
+      ]
     },
     {
       "id": "reward-ch9-angelic-robe",
