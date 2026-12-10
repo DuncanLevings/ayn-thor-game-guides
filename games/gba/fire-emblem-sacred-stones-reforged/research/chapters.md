@@ -252,7 +252,7 @@ Read 2026-12-09. R-S02: chapter dumps `0e`, `1b`, `0f`, `1c`, `10`, `1d`, `52`, 
 - **Rennac** arrives on turn 2 at the east edge; **Ephraim or L'Arachel talks**. Drops a Member Card if killed.
 - **Chests:** centre room **Talisman** (was Guiding Ring), **Rescue** (was Hammerne), **10,000 G**; north-east corner **Short Spear**; north-west corner **Angelic Robe**.
 - **Secret shop** (Member Card), west side: same stock as Ch 14 Eirika.
-- Reinforcements: pairs from the edges on turns 2, 3, 4 and 7–9; recurring Shaman pairs while their trigger flags stay unset; **Lunatic only:** two recurring groups of three (Shamans) from the north-west.
+- Reinforcements: pairs from the edges on turns 2, 3, 4 and 7–9; opening the chest-room door brings a Shaman pair on its inner stairs for four turns on Lunatic (two otherwise); **Lunatic only:** opening the throne-room door brings two groups of three inside it, once (corrected 2026-12-10, p07 notes).
 
 ## Ch 15 — Scorched Sand (0x0F Eirika, 0x1C Ephraim)
 
