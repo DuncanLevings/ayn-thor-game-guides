@@ -59,7 +59,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **p12-ch18** written (e23 adapted: Commander Warrior Brave Axe, Goddess Icon steal from the Wyvern Lord, no Energy Ring, Berserker pairs); no verify.
 - 2026-12-10: **p13-ch19** written (e24 adapted; Talisman steal from the Axebane Gargoyle; Dark Binding from the big Gorgon); no verify.
 - 2026-12-10: **p14-ch20** written (e25 adapted: no Memento on this route, Arcane Edge + Longbow chests); no verify.
-- Next: the phase after p14-ch20 in game.json order.
+- 2026-12-10: **p15-valni** written (e27 adapted: slot 2 live, copy 2 → 3); no verify.
+- Next: the phase after p15-valni in game.json order.
 
 ## Findings for the owner (batch 1)
 
