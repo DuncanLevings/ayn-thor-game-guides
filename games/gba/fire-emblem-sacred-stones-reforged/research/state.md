@@ -17,7 +17,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e02-ch2** written, handbook 06-skills written; verify: e02-ch2-skill-bone (drop hand-over, RF-45).
 - 2026-12-10: **e03-ch3** written; no verify.
 - 2026-12-10: **e04-ch4** written, handbook 13-monsters written; no verify.
-- Next: the phase after e04-ch4 in game.json order.
+- 2026-12-10: **e05-ch5** written (Sacred Scroll needs all four villages: ending-scene read); no verify.
+- Next: the phase after e05-ch5 in game.json order.
 
 ## Findings for the owner (batch 1)
 

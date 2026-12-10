@@ -100,12 +100,18 @@
     {
       "id": "recruit-natasha",
       "group": "Recruits",
-      "name": "Natasha"
+      "name": "Natasha",
+      "steps": [
+        "e05-ch5-recruit-natasha-joshua"
+      ]
     },
     {
       "id": "recruit-joshua",
       "group": "Recruits",
-      "name": "Joshua"
+      "name": "Joshua",
+      "steps": [
+        "e05-ch5-recruit-natasha-joshua"
+      ]
     },
     {
       "id": "recruit-ephraim",
