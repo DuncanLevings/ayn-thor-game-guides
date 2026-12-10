@@ -1,13 +1,13 @@
 ---
 id: 01-basics
 title: "Basics"
-summary: "Controls, UI, the core gameplay loop, and how difficulty works in this game."
+summary: "Controls, the map screen, the core loop and how Hard works in Lament."
 ---
 
-## Controls & UI
+## Controls and UI
 
 ## The core loop
 
 ## Difficulty
 
-## Key stats & attributes
+## Key stats

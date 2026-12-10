@@ -9,14 +9,14 @@
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "GBA emulator (to research)",
-    "compat": "unknown",
-    "notes": "",
+    "runsVia": "RetroArch (Android) with the mGBA core",
+    "compat": "great",
+    "notes": "Same runtime as the vanilla guide; save lockdown and one-button reset in 00-setup. Lament-specific: Autoend Turns off, and one save/reset test (hooked save code).",
     "verified": false
   },
   "difficulty": {
-    "setting": "Hard (Easy removed; Normal and Hard remain; no hard-mode bonus levels by design)",
-    "notes": "The author balanced and tested on Hard."
+    "setting": "Hard",
+    "notes": "Hard from a new file (Easy is removed). The author balanced and tested on Hard. Owner rule on top: nobody dies (zero-loss)."
   },
   "theme": {
     "family": "fire-emblem"
@@ -25,16 +25,68 @@
     "of": "fire-emblem-sacred-stones",
     "ofTitle": "Fire Emblem: The Sacred Stones",
     "label": "The Princess's Lament",
-    "summary": "Story rewrite: both twins played, about 27 new characters, 4 new chapters.",
+    "summary": "Story rewrite: both twins in one run, 27 new playable characters, new chapters and side chapters.",
     "order": 2
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "l01-prologue-ch1",
+    "l02-ch2",
+    "l03-ch3",
+    "l04-ch4",
+    "l05-ch5",
+    "l06-ch5x",
+    "l07-ch6",
+    "l08-ch6x",
+    "l09-ch7",
+    "l10-ch8",
+    "l11-ch9",
+    "l12-ch10",
+    "l13-ch11",
+    "l14-ch12",
+    "l15-ch13",
+    "l16-ch14",
+    "l17-ch15",
+    "l18-ch16",
+    "l19-ch17",
+    "l20-ch18",
+    "l21-ch19",
+    "l22-ch20",
+    "l23-ch21",
+    "l24-ch21x",
+    "l25-ch22",
+    "l26-ch23",
+    "l27-ch24",
+    "l28-ch25",
+    "l29-ch26",
+    "l30-ch27",
+    "l31-ch28",
+    "l32-final",
+    "l33-wrap-up"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-lament-changes",
+    "03-playthrough-plan",
+    "04-permadeath-and-resets",
+    "05-combat",
+    "06-classes-and-skills",
+    "07-weapons-and-items",
+    "08-units-and-growth",
+    "09-promotion",
+    "10-supports",
+    "11-stat-talks",
+    "12-map-commands",
+    "13-shops-and-gold",
+    "14-monsters",
+    "15-manaketes",
+    "16-sound-room-and-extras"
   ],
   "databases": [],
-  "glossary": {}
+  "glossary": {},
+  "permadeath": {
+    "enabled": true,
+    "policy": "zero-loss"
+  }
 }

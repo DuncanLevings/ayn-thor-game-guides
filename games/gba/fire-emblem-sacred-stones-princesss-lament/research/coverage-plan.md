@@ -12,9 +12,9 @@ Written 2026-12-10 (Stage 2 batch 5). Lists every item `coverage.json` will hold
 
 - Ch 6x Night Break (LMIS-04), Ch 21x The Price of Betrayal (LMIS-19).
 
-## Stat-raising talks (45)
+## Stat-raising talks (42)
 
-- Every row of LM-21's table. Ch 15's talk is the Salvador version; Ch 26's is the Lorell version; Drau's Ch 27 talk is excluded with Drau. Ch 28 Elaine/Harriett needs their A support (LMIS-23).
+- Every row of LM-21's table except the three that need an excluded unit (Klimt/Saleh, Avery/Neimi, Drau/Fado). Ch 15's talk is the Salvador version; Ch 26's is the Lorell version; Drau's Ch 27 talk is excluded with Drau. Ch 28 Elaine/Harriett needs their A support (LMIS-23).
 
 ## Conditional rewards (7)
 

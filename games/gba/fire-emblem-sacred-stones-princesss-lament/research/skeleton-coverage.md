@@ -1,0 +1,218 @@
+# Skeleton coverage map — The Princess's Lament
+
+Generated at Stage 3 (2026-12-10). Maps every planned `coverage.json` item to its **planned** step ID. `coverage.json` gets the real steps as each phase is written in Stage 4. Excluded: Klimt, Avery, Drau (LM-22), the vanilla support log and super trainees (gate Q2, Q4).
+
+## Time totals (budgets from rates.md LR-09)
+
+- Setup: 40m
+- Story, Prologue to Ch 29 (32 phases): 39h00m
+- Wrap-up: 30m
+- Total: 40h10m; no optional grinds exist (LR-01)
+
+## Items by group
+
+- Stat-raising talks: 42
+- Recruits: 57
+- Side chapters: 2
+- Conditional rewards: 7
+- Supports: 8
+- Sound Room: 80
+
+## Map
+
+- `talk-1-seth-franz` (Stat-raising talks: Ch 1: Seth and Franz) → `l01-prologue-ch1-1-talks` — Franz +1 Lck
+- `talk-1-eirika-franz` (Stat-raising talks: Ch 1: Eirika and Franz) → `l01-prologue-ch1-1-talks` — Franz +1 Lck
+- `talk-5-seth-garcia` (Stat-raising talks: Ch 5: Seth and Garcia) → `l05-ch5-talks` — Seth +2 Skl, Garcia +2 Skl, Garcia +1 Spd, Garcia +2 Def
+- `talk-7-ross-garcia` (Stat-raising talks: Ch 7: Ross and Garcia) → `l09-ch7-talks` — Ross +2 Spd
+- `talk-9-joshua-tana` (Stat-raising talks: Ch 9: Joshua and Tana) → `l11-ch9-talks` — Tana +2 Def, Joshua +1 Def
+- `talk-11-neimi-innes` (Stat-raising talks: Ch 11: Neimi and Innes) → `l13-ch11-talks` — Neimi +1 Str/Mag
+- `talk-11-colm-gerik` (Stat-raising talks: Ch 11: Colm and Gerik) → `l13-ch11-talks` — Colm +2 Str/Mag
+- `talk-13-novala-harold` (Stat-raising talks: Ch 13: Novala and Harold) → `l15-ch13-talks` — Harold +2 Def
+- `talk-14-ramon-larachel` (Stat-raising talks: Ch 14: Ramón and L'Arachel) → `l16-ch14-talks` — Ramón +2 Spd, L'Arachel +2 Spd
+- `talk-15-marisa-tethys` (Stat-raising talks: Ch 15: Marisa and Tethys) → `l17-ch15-talks` — Marisa +1 Str/Mag, Tethys +3 Skl
+- `talk-15-salvador-saleh` (Stat-raising talks: Ch 15: Salvador and Saleh) → `l17-ch15-talks` — Salvador +3 Lck
+- `talk-16-elaine-harriett` (Stat-raising talks: Ch 16: Elaine and Harriett) → `l18-ch16-talks` — Harriett +1 Spd, Elaine +1 Str/Mag
+- `talk-17-saleh-ewan` (Stat-raising talks: Ch 17: Saleh and Ewan) → `l19-ch17-talks` — Ewan +1 Str/Mag, Ewan +1 Spd
+- `talk-18-derica-susana` (Stat-raising talks: Ch 18: D'Erica and Susana) → `l20-ch18-talks` — Susana +2 Spd, D'Erica +2 Res
+- `talk-19-artur-natasha` (Stat-raising talks: Ch 19: Artur and Natasha) → `l21-ch19-talks` — Artur +3 HP, Natasha +3 HP
+- `talk-19-gilliam-tana` (Stat-raising talks: Ch 19: Gilliam and Tana) → `l21-ch19-talks` — Gilliam +1 Mov, Gilliam +3 Def
+- `talk-20-ephraim-rennac` (Stat-raising talks: Ch 20: Ephraim and Rennac) → `l22-ch20-talks` — Rennac +3 to HP, Str, Skl, Spd, Def, Res and Lck (paid recruitment, 9,980 G)
+- `talk-20-ephraim-fado` (Stat-raising talks: Ch 20: Ephraim and Fado) → `l22-ch20-talks` — Ephraim +1 Str/Mag
+- `talk-20-fado-franz` (Stat-raising talks: Ch 20: Fado and Franz) → `l22-ch20-talks` — Franz +1 Str/Mag
+- `talk-20-valent-liselotte` (Stat-raising talks: Ch 20: Valent and Liselotte) → `l22-ch20-talks` — Valent +2 Skl, Liselotte +2 Spd
+- `talk-21-ephraim-forde` (Stat-raising talks: Ch 21: Ephraim and Forde) → `l23-ch21-talks` — Forde +1 Def
+- `talk-21-ephraim-kyle` (Stat-raising talks: Ch 21: Ephraim and Kyle) → `l23-ch21-talks` — Kyle +1 Spd
+- `talk-21-ephraim-innes` (Stat-raising talks: Ch 21: Ephraim and Innes) → `l23-ch21-talks` — Innes +1 Str/Mag
+- `talk-21-glen-cormag` (Stat-raising talks: Ch 21: Glen and Cormag) → `l23-ch21-talks` — Cormag +1 Spd
+- `talk-21-syrene-moulder` (Stat-raising talks: Ch 21: Syrene and Moulder) → `l23-ch21-talks` — Syrene +3 HP, Moulder +3 HP
+- `talk-21-duessel-glen` (Stat-raising talks: Ch 21: Duessel and Glen) → `l23-ch21-talks` — Glen +2 Skl, Duessel +2 Skl
+- `talk-21-saleh-dara` (Stat-raising talks: Ch 21: Saleh and Dara) → `l23-ch21-talks` — Saleh +3 Lck
+- `talk-21-syrene-vanessa` (Stat-raising talks: Ch 21: Syrene and Vanessa) → `l23-ch21-talks` — Vanessa +1 Str/Mag, Vanessa +1 Def, Syrene +1 Str/Mag, Syrene +1 Def
+- `talk-21x-margaret-aristobulus` (Stat-raising talks: Ch 21x: Margaret and Aristobulus) → `l24-ch21x-talks` — Aristobulus +1 Def, Aristobulus +3 HP
+- `talk-22-myrrh-dara` (Stat-raising talks: Ch 22: Myrrh and Dara) → `l25-ch22-talks` — Dara +2 Res
+- `talk-22-myrrh-saleh` (Stat-raising talks: Ch 22: Myrrh and Saleh) → `l25-ch22-talks` — Myrrh +2 Lck
+- `talk-22-mia-kyle` (Stat-raising talks: Ch 22: Mia and Kyle) → `l25-ch22-talks` — Mia +2 Str/Mag, Kyle +1 Str/Mag
+- `talk-23-amelia-soldier` (Stat-raising talks: Ch 23: Amelia and Soldier) → `l26-ch23-talks` — Amelia +2 Str/Mag, Amelia +2 Skl, Amelia +1 Spd
+- `talk-23-melville-afrira` (Stat-raising talks: Ch 23: Melville and Afrira) → `l26-ch23-talks` — Afrira +1 Str/Mag, Afrira +1 Def, Melville +1 Spd, Melville +1 Def
+- `talk-24-moulder-naamah` (Stat-raising talks: Ch 24: Moulder and Na'amah) → `l27-ch24-talks` — Moulder +2 Res if already a Druid, otherwise +2 Mag, Na'amah +2 Spd
+- `talk-24-qastimon-lute` (Stat-raising talks: Ch 24: Qastimon and Lute) → `l27-ch24-talks` — Qastimon +1 Str/Mag, Qastimon +1 Spd, Lute +2 Skl
+- `talk-25-dozla-mansel` (Stat-raising talks: Ch 25: Dozla and Mansel) → `l28-ch25-talks` — Dozla +2 Def
+- `talk-25-rennac-mansel` (Stat-raising talks: Ch 25: Rennac and Mansel) → `l28-ch25-talks` — Rennac +2 Str/Mag
+- `talk-25-fado-ismaire` (Stat-raising talks: Ch 25: Fado and Ismaire) → `l28-ch25-talks` — Ismaire +1 Res, Fado +1 Res
+- `talk-26-knoll-glen` (Stat-raising talks: Ch 26: Knoll and Glen) → `l29-ch26-talks` — Knoll +1 Str/Mag, Knoll +1 Spd
+- `talk-26-lorell-marisa` (Stat-raising talks: Ch 26: Lorell and Marisa) → `l29-ch26-talks` — Lorell +1 Def
+- `talk-28-elaine-harriett` (Stat-raising talks: Ch 28: Elaine and Harriett) → `l31-ch28-talks` — Elaine +3 Lck, Harriett +3 Lck
+- `recruit-eirika` (Recruits: Eirika) → `l01-prologue-ch1-prologue-recruits`
+- `recruit-seth` (Recruits: Seth) → `l01-prologue-ch1-prologue-recruits`
+- `recruit-franz` (Recruits: Franz) → `l01-prologue-ch1-1-recruits`
+- `recruit-gilliam` (Recruits: Gilliam) → `l01-prologue-ch1-1-recruits`
+- `recruit-ross` (Recruits: Ross) → `l02-ch2-recruits`
+- `recruit-garcia` (Recruits: Garcia) → `l02-ch2-recruits`
+- `recruit-neimi` (Recruits: Neimi) → `l03-ch3-recruits`
+- `recruit-colm` (Recruits: Colm) → `l03-ch3-recruits`
+- `recruit-artur` (Recruits: Artur) → `l04-ch4-recruits`
+- `recruit-lute` (Recruits: Lute) → `l04-ch4-recruits`
+- `recruit-natasha` (Recruits: Natasha) → `l05-ch5-recruits`
+- `recruit-joshua` (Recruits: Joshua) → `l05-ch5-recruits`
+- `recruit-harold` (Recruits: Harold) → `l05-ch5-recruits`
+- `recruit-ephraim` (Recruits: Ephraim) → `l06-ch5x-recruits`
+- `recruit-forde` (Recruits: Forde) → `l06-ch5x-recruits`
+- `recruit-kyle` (Recruits: Kyle) → `l06-ch5x-recruits`
+- `recruit-harriett` (Recruits: Harriett) → `l06-ch5x-recruits`
+- `recruit-elaine` (Recruits: Elaine) → `l06-ch5x-recruits`
+- `recruit-novala` (Recruits: Novala) → `l08-ch6x-recruits`
+- `recruit-melville` (Recruits: Melville) → `l08-ch6x-recruits`
+- `recruit-tana` (Recruits: Tana) → `l11-ch9-recruits`
+- `recruit-syrene` (Recruits: Syrene) → `l12-ch10-recruits`
+- `recruit-margaret` (Recruits: Margaret) → `l12-ch10-recruits`
+- `recruit-aristobulus` (Recruits: Aristobulus) → `l12-ch10-recruits`
+- `recruit-albertus` (Recruits: Albertus) → `l12-ch10-recruits`
+- `recruit-liselotte` (Recruits: Liselotte) → `l12-ch10-recruits`
+- `recruit-valent` (Recruits: Valent) → `l12-ch10-recruits`
+- `recruit-susana` (Recruits: Susana) → `l12-ch10-recruits`
+- `recruit-mia` (Recruits: Mia) → `l12-ch10-recruits`
+- `recruit-ramon` (Recruits: Ramón) → `l12-ch10-recruits`
+- `recruit-amelia` (Recruits: Amelia) → `l12-ch10-recruits`
+- `recruit-derica` (Recruits: D'Erica) → `l12-ch10-recruits`
+- `recruit-innes` (Recruits: Innes) → `l13-ch11-recruits`
+- `recruit-gerik` (Recruits: Gerik) → `l13-ch11-recruits`
+- `recruit-tethys` (Recruits: Tethys) → `l13-ch11-recruits`
+- `recruit-marisa` (Recruits: Marisa) → `l13-ch11-recruits`
+- `recruit-larachel` (Recruits: L'Arachel) → `l14-ch12-recruits`
+- `recruit-dozla` (Recruits: Dozla) → `l14-ch12-recruits`
+- `recruit-cormag` (Recruits: Cormag) → `l14-ch12-recruits`
+- `recruit-duessel` (Recruits: Duessel) → `l14-ch12-recruits`
+- `recruit-ewan` (Recruits: Ewan) → `l15-ch13-recruits`
+- `recruit-salvador` (Recruits: Salvador) → `l15-ch13-recruits`
+- `recruit-afrira` (Recruits: Afrira) → `l16-ch14-recruits`
+- `recruit-naamah` (Recruits: Na'amah) → `l16-ch14-recruits`
+- `recruit-qastimon` (Recruits: Qastimon) → `l16-ch14-recruits`
+- `recruit-saleh` (Recruits: Saleh) → `l17-ch15-recruits`
+- `recruit-myrrh` (Recruits: Myrrh) → `l20-ch18-recruits`
+- `recruit-rennac` (Recruits: Rennac) → `l22-ch20-rennac`
+- `recruit-fado` (Recruits: Fado) → `l22-ch20-recruits`
+- `recruit-ismaire` (Recruits: Ismaire) → `l23-ch21-recruits`
+- `recruit-dara` (Recruits: Dara) → `l23-ch21-recruits`
+- `recruit-glen` (Recruits: Glen) → `l23-ch21-recruits`
+- `recruit-knoll` (Recruits: Knoll) → `l23-ch21-recruits`
+- `recruit-lorell` (Recruits: Lorell) → `l24-ch21x-recruits`
+- `recruit-secret-character` (Recruits: Secret character) → `l26-ch23-recruits`
+- `recruit-vanessa` (Recruits: Vanessa) → `l01-prologue-ch1-castle-frelia`
+- `recruit-moulder` (Recruits: Moulder) → `l01-prologue-ch1-castle-frelia`
+- `chapter-6x` (Side chapters: Ch 6x Night Break) → `l07-ch6-unlock-6x`
+- `chapter-21x` (Side chapters: Ch 21x The Price of Betrayal) → `l23-ch21-unlock-21x`
+- `reward-castle-frelia-gold` (Conditional rewards: Castle Frelia: extra 5,000 G) → `l01-prologue-ch1-castle-frelia`
+- `reward-ch5-master-seal` (Conditional rewards: Ch 5 Master Seal) → `l05-ch5-villages`
+- `reward-ch6-master-seal` (Conditional rewards: Ch 6 Master Seal) → `l07-ch6-citizen`
+- `reward-ch6x-red-gem` (Conditional rewards: Ch 6x Red Gem) → `l08-ch6x-prisoners`
+- `reward-ch9-angelic-robe` (Conditional rewards: Ch 9 Angelic Robe) → `l11-ch9-villages`
+- `reward-ch21x-dark-pearl` (Conditional rewards: Ch 21x Dark Pearl) → `l24-ch21x-dark-pearl`
+- `reward-ch25-swiftsole` (Conditional rewards: Ch 25 Swiftsole) → `l28-ch25-allies`
+- `support-dozla-ramon` (Supports: Dozla and Ramón) → `l33-wrap-up-supports`
+- `support-qastimon-naamah` (Supports: Qastimon and Na'amah) → `l33-wrap-up-supports`
+- `support-qastimon-afrira` (Supports: Qastimon and Afrira) → `l33-wrap-up-supports`
+- `support-elaine-harriett` (Supports: Elaine and Harriett) → `l33-wrap-up-supports` — A needed for the Ch 28 talk
+- `support-ramon-elaine` (Supports: Ramón and Elaine) → `l33-wrap-up-supports`
+- `support-ismaire-fado` (Supports: Ismaire and Fado) → `l33-wrap-up-supports`
+- `support-amelia-secret-character` (Supports: Amelia and Secret character) → `l33-wrap-up-supports`
+- `support-novala-melville` (Supports: Novala and Melville) → `l33-wrap-up-supports`
+- `track-01-the-valiant` (Sound Room: 1. The Valiant) → `l33-wrap-up-sound-room`
+- `track-02-main-theme` (Sound Room: 2. Main Theme) → `l33-wrap-up-sound-room`
+- `track-03-prologue` (Sound Room: 3. Prologue) → `l33-wrap-up-sound-room`
+- `track-04-the-beginning` (Sound Room: 4. The Beginning) → `l33-wrap-up-sound-room`
+- `track-05-treasured-memories` (Sound Room: 5. Treasured Memories) → `l33-wrap-up-sound-room`
+- `track-06-grim-journey` (Sound Room: 6. Grim Journey) → `l33-wrap-up-sound-room`
+- `track-07-ties-of-friendship` (Sound Room: 7. Ties of Friendship) → `l33-wrap-up-sound-room`
+- `track-08-ray-of-hope` (Sound Room: 8. Ray of Hope) → `l33-wrap-up-sound-room`
+- `track-09-distant-roads` (Sound Room: 9. Distant Roads) → `l33-wrap-up-sound-room`
+- `track-10-rise-above` (Sound Room: 10. Rise Above) → `l33-wrap-up-sound-room`
+- `track-11-follow-me` (Sound Room: 11. Follow Me!) → `l33-wrap-up-sound-room`
+- `track-12-determination` (Sound Room: 12. Determination) → `l33-wrap-up-sound-room`
+- `track-13-truth-despair-and-hope` (Sound Room: 13. Truth, Despair, and Hope) → `l33-wrap-up-sound-room`
+- `track-14-land-of-promise` (Sound Room: 14. Land of Promise) → `l33-wrap-up-sound-room`
+- `track-15-binding-vow` (Sound Room: 15. Binding Vow) → `l33-wrap-up-sound-room`
+- `track-16-grasp-at-victory` (Sound Room: 16. Grasp at Victory) → `l33-wrap-up-sound-room`
+- `track-17-confront-the-past` (Sound Room: 17. Confront the Past) → `l33-wrap-up-sound-room`
+- `track-18-shadows-approach` (Sound Room: 18. Shadows Approach) → `l33-wrap-up-sound-room`
+- `track-19-shadow-of-the-enemy` (Sound Room: 19. Shadow of the Enemy) → `l33-wrap-up-sound-room`
+- `track-20-assault` (Sound Room: 20. Assault) → `l33-wrap-up-sound-room`
+- `track-21-from-the-darkness` (Sound Room: 21. From the Darkness) → `l33-wrap-up-sound-room`
+- `track-22-twisted-shadows-a` (Sound Room: 22. Twisted Shadows A) → `l33-wrap-up-sound-room`
+- `track-23-twisted-shadows-b` (Sound Room: 23. Twisted Shadows B) → `l33-wrap-up-sound-room`
+- `track-24-envoy-from-the-dark` (Sound Room: 24. Envoy from the Dark) → `l33-wrap-up-sound-room`
+- `track-25-attack` (Sound Room: 25. Attack) → `l33-wrap-up-sound-room`
+- `track-26-defense` (Sound Room: 26. Defense) → `l33-wrap-up-sound-room`
+- `track-27-the-battle-must-be-won` (Sound Room: 27. The Battle Must Be Won) → `l33-wrap-up-sound-room`
+- `track-28-powerful-foe` (Sound Room: 28. Powerful Foe) → `l33-wrap-up-sound-room`
+- `track-29-the-princes-despair` (Sound Room: 29. The Prince's Despair) → `l33-wrap-up-sound-room`
+- `track-30-return-of-the-demon-king` (Sound Room: 30. Return of the Demon King) → `l33-wrap-up-sound-room`
+- `track-31-sacred-strength` (Sound Room: 31. Sacred Strength) → `l33-wrap-up-sound-room`
+- `track-32-tethys` (Sound Room: 32. Tethys) → `l33-wrap-up-sound-room`
+- `track-33-healing` (Sound Room: 33. Healing) → `l33-wrap-up-sound-room`
+- `track-34-curing` (Sound Room: 34. Curing) → `l33-wrap-up-sound-room`
+- `track-35-to-a-higher-place` (Sound Room: 35. To a Higher Place) → `l33-wrap-up-sound-room`
+- `track-36-advance` (Sound Room: 36. Advance) → `l33-wrap-up-sound-room`
+- `track-37-tension` (Sound Room: 37. Tension) → `l33-wrap-up-sound-room`
+- `track-38-raid` (Sound Room: 38. Raid!) → `l33-wrap-up-sound-room`
+- `track-39-reunion` (Sound Room: 39. Reunion) → `l33-wrap-up-sound-room`
+- `track-40-indignation` (Sound Room: 40. Indignation) → `l33-wrap-up-sound-room`
+- `track-41-sorrow` (Sound Room: 41. Sorrow) → `l33-wrap-up-sound-room`
+- `track-42-laughter` (Sound Room: 42. Laughter) → `l33-wrap-up-sound-room`
+- `track-43-legacy` (Sound Room: 43. Legacy) → `l33-wrap-up-sound-room`
+- `track-44-lyon` (Sound Room: 44. Lyon) → `l33-wrap-up-sound-room`
+- `track-45-lost-heart` (Sound Room: 45. Lost Heart) → `l33-wrap-up-sound-room`
+- `track-46-lyon-organ-arrangement` (Sound Room: 46. Lyon (Organ Arrangement)) → `l33-wrap-up-sound-room`
+- `track-47-the-final-battle` (Sound Room: 47. The Final Battle) → `l33-wrap-up-sound-room`
+- `track-48-solve-the-riddle` (Sound Room: 48. Solve the Riddle) → `l33-wrap-up-sound-room`
+- `track-49-lights-in-the-dark` (Sound Room: 49. Lights in the Dark) → `l33-wrap-up-sound-room`
+- `track-50-comrades` (Sound Room: 50. Comrades) → `l33-wrap-up-sound-room`
+- `track-51-victory` (Sound Room: 51. Victory) → `l33-wrap-up-sound-room`
+- `track-52-into-the-shadow-of-victory` (Sound Room: 52. Into the Shadow of Victory) → `l33-wrap-up-sound-room`
+- `track-53-main-theme-reprise` (Sound Room: 53. Main Theme (Reprise)) → `l33-wrap-up-sound-room`
+- `track-54-combat-preparation` (Sound Room: 54. Combat Preparation) → `l33-wrap-up-sound-room`
+- `track-55-shops` (Sound Room: 55. Shops) → `l33-wrap-up-sound-room`
+- `track-56-armories` (Sound Room: 56. Armories) → `l33-wrap-up-sound-room`
+- `track-57-bonds` (Sound Room: 57. Bonds) → `l33-wrap-up-sound-room`
+- `track-58-colosseum-entrance` (Sound Room: 58. Colosseum Entrance) → `l33-wrap-up-sound-room`
+- `track-59-in-the-colosseum` (Sound Room: 59. In the Colosseum) → `l33-wrap-up-sound-room`
+- `track-60-colosseum-victory` (Sound Room: 60. Colosseum Victory) → `l33-wrap-up-sound-room`
+- `track-61-colosseum-defeat` (Sound Room: 61. Colosseum Defeat) → `l33-wrap-up-link-arena`
+- `track-62-victory-song-a` (Sound Room: 62. Victory Song A) → `l33-wrap-up-sound-room`
+- `track-63-victory-song-b` (Sound Room: 63. Victory Song B) → `l33-wrap-up-sound-room`
+- `track-64-game-over` (Sound Room: 64. Game Over) → `l01-prologue-ch1-death-tracks`
+- `track-65-in-sorrows-shroud` (Sound Room: 65. In Sorrow's Shroud) → `l01-prologue-ch1-death-tracks`
+- `track-66-records` (Sound Room: 66. Records) → `l33-wrap-up-sound-room`
+- `track-67-victory-and-the-future` (Sound Room: 67. Victory and the Future) → `l33-wrap-up-sound-room`
+- `track-68-fly-with-the-breeze` (Sound Room: 68. Fly with the Breeze) → `l33-wrap-up-sound-room`
+- `track-69-epilogue` (Sound Room: 69. Epilogue) → `l33-wrap-up-sound-room`
+- `track-70-for-the-commanders-fe6` (Sound Room: 70. For The Commanders (FE6)) → `l33-wrap-up-sound-room`
+- `track-71-frontier-fe6` (Sound Room: 71. Frontier (FE6)) → `l33-wrap-up-sound-room`
+- `track-72-attack-fe6` (Sound Room: 72. Attack! (FE6)) → `l33-wrap-up-sound-room`
+- `track-73-revenge-fe6` (Sound Room: 73. Revenge! (FE6)) → `l33-wrap-up-sound-room`
+- `track-74-battle-for-tomorrow-fe6` (Sound Room: 74. Battle For Tomorrow (FE6)) → `l33-wrap-up-sound-room`
+- `track-75-the-last-dragon-fe6` (Sound Room: 75. The Last Dragon (FE6)) → `l33-wrap-up-sound-room`
+- `track-76-priestess-in-the-dark-fe6` (Sound Room: 76. Priestess in the Dark (FE6)) → `l33-wrap-up-sound-room`
+- `track-77-a-knights-oath-fe7` (Sound Room: 77. A Knight's Oath (FE7)) → `l33-wrap-up-sound-room`
+- `track-78-blessing-of-the-8-generals-ii-fe7` (Sound Room: 78. Blessing of the 8 Generals II (FE7)) → `l33-wrap-up-sound-room`
+- `track-79-the-path-to-greatness-fe6` (Sound Room: 79. The Path to Greatness (FE6)) → `l33-wrap-up-sound-room`
+- `track-80-strong-one-mother-3` (Sound Room: 80. Strong One (Mother 3)) → `l33-wrap-up-sound-room`
