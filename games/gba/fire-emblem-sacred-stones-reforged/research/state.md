@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 12 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 13 next.
+- Current stage: **Stage 2, batch 13 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 14 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,15 +31,18 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Batch 13 results (2026-12-09)
+
+chapters.md now covers Ch 18 to Ch 20 on both routes (RF-60, RF-61) and records objectives for Ch 14 to Ch 20 from the chapter data; Beyond Escape's objective is defeat Valter. Last Hope's main army needed a hand decode (private: source-notes/rom/last-hope-units.txt). Not done: Phantom Ship change layer, district opening visits.
+
+## Next bounded tasks (batch 14)
+
+1. chapters.md: Ch 21 Darkling Woods onward on both routes (0x14, 0x21 and the following chapters), Reforged numbering, objectives from chapter data; check for slot-loaded armies (RF-61). Keep RF-42/RF-48 Glen/Fado branch.
+2. Phantom Ship change layer and district opening visits, if budget remains.
+
 ## Batch 12 results (2026-12-09)
 
 chapters.md now covers Ch 14 to Ch 17 on both routes (RF-57 to RF-59, RF-C5). Main finds: Beyond Escape is a new Ch 16, so Ruled by Madness is Ch 17 and later numbers shift by one; Valter moves from Scorched Sand (now Caellach) to Beyond Escape; secret shops sell dance items and Master Seals; new hidden treasure in Scorched Sand. Not done: Beyond Escape objective, Phantom Ship change layer, district opening visits.
-
-## Next bounded tasks (batch 13)
-
-1. chapters.md: Ch 18 to Ch 20 on both routes (River of Regrets, Two Faces of Evil, Last Hope and the Ephraim counterparts), Reforged numbering; same fields.
-2. Read Beyond Escape's objective from the chapter data if cheap.
-3. Phantom Ship change layer and district opening visits, if budget remains.
 
 ## Batch 11 results (2026-12-09)
 

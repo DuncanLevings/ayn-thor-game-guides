@@ -257,6 +257,7 @@ Read 2026-12-09. R-S02: chapter dumps `0e`, `1b`, `0f`, `1c`, `10`, `1d`, `52`, 
 
 The two routes share the map and treasures; enemy placement differs a little.
 
+- **Objective: defeat Caellach** (chapter data, batch 13).
 - Map 24×22: desert. A lake and the vendor at the north-centre (armory beside it); a village at the west edge; ruins in the south-east; cliffs through the north-east; forts scattered. Bonus **+4**.
 - **Boss change:** **Valter is gone** from this chapter (he moves to Beyond Escape). **Caellach** (Hero Lv 12, Tomahawk) takes the boss spot and **drops a Hoplon Guard** (negates enemy crits). Eirika: south-east by the ruins; Ephraim: centre.
 - **Drops:** Eirika: a **Commander** Paladin in the south (Brave Lance). Ephraim: a **Commander** Savant in the north-east (Brave Sword), a Shaman (Master Seal), a Sniper (Speedwing). Both: a Seraph Knight in the north-west holds an Energy Ring.
@@ -276,7 +277,7 @@ The two routes share the map and treasures; enemy placement differs a little.
 - **Glen (Eirika only, RF-42):** if saved in Unbent Will, arrives green at the south-west corner on turn 5. **Eirika or Cormag talks to him**; if he survives and Cormag is in your army, Cormag gets **Kinship** (+2 Str and Spd). Ephraim's version has no Glen.
 - A placeholder **Bandit Dracoknight** (Lv 0) loads in the south-centre; probably a scene unit. Check in play.
 - Village (south-west): **Wyrmslayer**. **Vendor:** Rune, Physic, Dragonshield, Elixir, Pure Water, Antitoxin. **Armory:** Lancebane, Axebane, Swordbane (new "-bane" reavers, very strong against the named weapon), Silver Bow.
-- Objective text not read; the community notes give no objective either. Check in play.
+- **Objective: defeat Valter** (chapter data, batch 13).
 
 ## Ch 17 — Ruled by Madness (0x10 Eirika, 0x1D Ephraim)
 
@@ -287,3 +288,41 @@ The two routes share the map and treasures; enemy placement differs a little.
 - **Thieves** with **Stiletto** (negates Def): Eirika: turn 11 from the east hall (drops a Lockpick); Ephraim: turn 6 in the south (drops a Lockpick) and turn 11 in the east.
 - **Chests:** top-east column **5,000 G**, **Brave Sword** (Eirika) or **Brave Lance** (Ephraim) (vanilla Knight Crest), **Tomahawk** (was Talisman); west-centre room **Recover** (was Tomahawk).
 - Reinforcements from the south-west corner (Great Knights, Mage Knights) repeat while their flags hold; a unit entering the throne-room half or the south-west halls stops them (RF-36).
+
+## Batch 13 evidence and limits
+
+Read 2026-12-09. R-S02: chapter dumps `11`, `1e`, `12`, `1f`, `13`, `20`, their maps, talk lists and clean-ROM comparisons; objectives from the chapter data's goal text. **Last Hope's main army** loads through an event slot that the chapter reader doesn't follow, so it was decoded by hand from the beginning scene's slot values (private: `source-notes/rom/last-hope-units.txt`). Reforged numbering (RF-57): River of Regrets is **Ch 18**, Two Faces of Evil **Ch 19**, Last Hope **Ch 20**; both routes use the same titles. Held items are not drops unless called drops.
+
+## Ch 18 — River of Regrets (0x11 Eirika, 0x1E Ephraim)
+
+- **Objective: defeat Lyon.** Map 23×21: a river delta. Lyon stands at the gate in the north-east; peaks cover the north-west; a vendor sits at the south-west corner; forts at the west edge and south-east. Bonus **+6**.
+- Boss **Lyon** (Necromancer Lv 15) **drops Sariel** (new dark tome, Mt 18; a kill restores half HP). Vanilla's Fenrir/Nosferatu drop is gone.
+- **Drops:** a **Commander** Sage by the north-east (**Fimbulvetr**); a **Commander** Berserker (Eirika) or Warrior (Ephraim) in the north-west (**Brave Axe**).
+- Enemies: a wyvern wing in the north-west corner (Wyvern Riders Lv 16, a Wyvern Lord), Fighters, a Paladin (Axebane on Eirika's, Axereaver on Ephraim's), a Mage Knight holding an Elixir, Heroes, Berserkers and Warriors in the south-centre, a Light Sage, a Swordmaster near Lyon (holds an **Energy Ring** on Eirika's). Ephraim's Wyvern Lord holds a **Goddess Icon**.
+- Green Frelian knights and fliers start in the west and south as allies. Green **Syrene** (Falcoknight) with four civilians in the north-centre; **Tana, Innes or Vanessa** talks to her.
+- Reinforcements: two Wyvern Riders from the north-west corner on turns 3, 5, 7, 9 and 11; groups on turns 4, 6 and 8; Great Knights from the west edge on turns 10 and 12; a pair that repeats each turn until a unit enters the north-east (RF-36).
+- **Vendor** (south-west): Bolting, Luce, Fenrir, Silence, Limpet, Speedwing, Elixir, Pure Water, Antitoxin. Vanilla's armory is gone.
+- The ending gives **Nidhogg**, **Vidofnir** and a **Juna Fruit** (vanilla Rescue).
+
+## Ch 19 — Two Faces of Evil (0x12 Eirika, 0x1F Ephraim)
+
+- **Objective: defeat all monsters.** Map 23×28: a valley maze between cliffs, open flats in the north-east and south-west. Bonus **+6**.
+- A **Gorgon** (Lv 15, Demon Surge, Stone, Shadowshot) in the north-east; a Lunatic carrier (RF-25). Two more Gorgons (Lv 5–8) in the north-centre and east.
+- **24 Gorgon Eggs** across the map (many carry Stone); **Lunatic only:** six more, some with Shadowshot (halves HP). Plus Baels, Gargoyles (Lv 18) and Mogalls.
+- Held (steal): a Gorgon (Eirika) or a Gargoyle with an Axebane (Ephraim) in the north-centre holds a **Talisman**.
+- Green Frelian soldiers (seven) start at the south-west.
+- Recurring monster groups each turn; **Lunatic only:** six more groups that start once a unit enters the south-east, the east-centre, the north-east or the north-centre (RF-36).
+- No villages, chests or shops; no talks.
+
+## Ch 20 — Last Hope (0x13 Eirika, 0x20 Ephraim)
+
+- **Objective: guard Mansel for 13 turns, or defeat Riev.** Map 29×25: Rausten Court. The throne in the centre-north; chest rooms at the west-centre and east edge; pillared halls in the centre and south-east; open ground at the north-east corner. Bonus **+7**.
+- Boss **Riev** (Bishop Lv 16, Aura) in the south-west corner; **drops Aura**. A Lunatic carrier (RF-25).
+- Main army (28): Knights, Myrmidons (Armorslayer, Zanbato), Archers in the north; Assassins, Druids, Generals (Brave Lance, Brave Sword) in the west-centre; Heroes and Swordmasters (Arcane Edge, Runesword) in the south-centre; Fighters in the south-east; Warriors, Snipers (Brave Bow, Silver Bow), Heroes (Light Brand, Brave Axe) and Swordmasters in the north-east.
+- **Drop:** a **Commander** Hero at the north-east corner (**Wyrmslayer**). Vanilla's Brave Lance, Sword and Bow drops are now held only.
+- Held (steal): an Assassin's **Secret Book**, an Archer's **Swiftsoles**, a Hero's **Dragonshield**, a Druid's **Goddess Icon**.
+- Green Mansel, a Saint and eight Rausten Veterans and Knights defend.
+- Reinforcements every turn from turn 2 to 13 from the corners and the south: Great Knights, Mage Knights, Assassins (Main Gauche), Rogues with Stiletto on turns 6–7.
+- **Chests:** west room **Energy Ring** (was Runesword), **Spear** (was Fenrir), **Speedwing**; east column **10,000 G** (was 5,000), **Longbow** (Eirika) or **Arcane Edge** (Ephraim) (was Fortify), **Bolting** (Eirika) or **Longbow** (Ephraim).
+- **Secret shop** (Member Card), east side: Ninis's Grace, Thor's Ire, Fa's Lullaby, Master Seal, Elixir.
+- The ending (turn 14 or Riev's defeat) gives **Ivaldi**, **Latona**, **10,000 G** and **Forge** (vanilla Light Brand). Eirika's version also gives **Memento** (new staff: raises Skill and Luck). Three Lv 0 monster placeholders load in the north-east in Eirika's ending, probably scene actors.
