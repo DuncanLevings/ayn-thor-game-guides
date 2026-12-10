@@ -76,12 +76,18 @@
     {
       "id": "talk-15-marisa-tethys",
       "group": "Stat-raising talks",
-      "name": "Ch 15: Marisa and Tethys"
+      "name": "Ch 15: Marisa and Tethys",
+      "steps": [
+        "l17-ch15-talks"
+      ]
     },
     {
       "id": "talk-15-salvador-saleh",
       "group": "Stat-raising talks",
-      "name": "Ch 15: Salvador and Saleh"
+      "name": "Ch 15: Salvador and Saleh",
+      "steps": [
+        "l17-ch15-talks"
+      ]
     },
     {
       "id": "talk-16-elaine-harriett",
@@ -601,7 +607,10 @@
     {
       "id": "recruit-saleh",
       "group": "Recruits",
-      "name": "Saleh"
+      "name": "Saleh",
+      "steps": [
+        "l17-ch15-recruits"
+      ]
     },
     {
       "id": "recruit-myrrh",
