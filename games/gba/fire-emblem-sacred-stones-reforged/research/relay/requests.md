@@ -5,6 +5,7 @@ Sources the agent couldn't read. Each request is a ready-made prompt for an assi
 | ID | Topic | Prompt file | Unblocks | Status |
 |---|---|---|---|---|
 | R01 | Reforged Discord: open questions (skills, Lunatic boss drops, Lunatic vs Hard, Valni/Lagdou, saves, bugs, missables, release status) | `relay/R01-discord-open-questions.prompt.md` | Skill holders (RF-11), Lunatic carriers, save behaviour (RF-15), missables, post-game scope | **Answered** 2026-12-09 (R-S05): partial access; no complete skill or Lunatic drop list exists |
+| R02 | RetroAchievements: does a Sacred Stones Reforged set exist (full hub, both pages, plus site search) | `relay/R02-retroachievements-reforged.prompt.md` | Achievement coverage scope (rule 6); base pack R02 read only 50 hub rows | **Open** 2026-12-09 |
 
 ## Owner tasks (files ChatGPT can't open, e.g. a readme inside a download)
 

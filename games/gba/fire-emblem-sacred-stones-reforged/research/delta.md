@@ -22,6 +22,84 @@ Sources: R-S01 (FEU thread, private capture `source-notes/cap/feu/`, post number
 - **RF-11 Skills.** Skill description table at 0xB2B3A8 (256 text IDs; named skills 0x3D–0xFF, many of them unused Skill System defaults). Which units and classes get which skills (and the Lunatic skill carriers) is not decoded yet; R-S04 "Skilldex" lists 17 personal, 28 class, 11 stealable and 10 enemy-only skills (pre-1.0.4 wording, e.g. Ambition still "4+ items").
 - **RF-C1 Supports (settled 2026-12-09, batch 3).** Reforged replaces vanilla `CanUnitSupportNow` (the two "total support level > 4" checks at 0x2833E/0x2834E) with a jump to new code at 0x0815D744. Rules in that code: a pair can reach **C** only if neither unit already has **3 partners at C or higher**; **B** has no extra limit; **A** only if neither unit already has an A partner. So at most 3 partners per unit, one of them at A, as R-S04's FAQ says; the R-S01 credit "5 people instead of 5 times" names an earlier patch that this code supersedes. R-S04 also says support points come only from kills and heals within 3 tiles of a partner (16 points per event for most pairs, 80 per level): **single source, not yet checked in code**; and a 5-skill limit per unit (single source).
 
+## Batch 6 reads (2026-12-09)
+
+Private working files: `source-notes/rom/promotions.txt` (promotion table dump). Scratch scripts stayed in the session scratchpad.
+
+- **RF-25 Lunatic skill carriers (code).** Each carrier gets a Lunatic-only event on turn 1, player phase. It checks the Lunatic flag (RF-14), puts the cursor on the carrier, plays an effect on its square, then sets unit state bit 0x20000000 on that character (event command 0x34 sub 7 with slot 1 = 0x20000000; vanilla's sub 7 only sets "has moved", so Reforged's handler presumably ORs slot 1 into the state. The handler itself wasn't disassembled). The Ch 2 event also shows help text 0x922, which sits among the Prologue tutorial texts. A pattern search of the whole ROM finds **13 such scripts**. 12 are hooked into chapter turn lists; carriers are picked by character ID, so the list is fixed:
+
+  | Chapter (route) | Carrier | Skill passed on (first skill; R-S04 "stealable" column, wording from ROM 1.0.4) |
+  |---|---|---|
+  | Ch 2 The Protected (both) | Bone, Brigand | Wrath: +25 crit below half HP |
+  | Ch 5x Unbroken Heart (both) | Zonta, Rebel | Precision: +20 hit when initiating |
+  | Ch 6 Victims of War (both) | Novala, Shaman | Natural Cover: −3 damage taken on terrain with effects. The same event also loads a Lunatic-only unit list |
+  | Ch 8 It's a Trap! (both) | Tirado, General (the boss unit, not the cutscene copy) | Cleave: 5 damage to foes adjacent to the target |
+  | Revolt at Carcino (Eirika) | Pablo, Light Sage | Soul Shackle: −5 Str/Mag to the foe after combat |
+  | Hamill Canyon (Eirika) | Aias, Great Knight | Frontline. The ROM has **two** skills of that name (ID 0xAD "+10 Avoid when foe initiates", ID 0xD9 "+6 Strength when foe initiates"); R-S04 gives the Avoid one. Which one Aias holds is not decoded (RF-11) |
+  | Fluorspar's Oath (Ephraim) | Selena, Mage Knight | Stormcall: +4 damage if the foe can't counter |
+  | Scorched Sand (both) | Caellach, Hero | Ambition: +5 damage when holding only one item (1.0.4) |
+  | Two Faces of Evil (both) | the Gorgon with Shadowshot (its own character slot 0x56, shown as "Monster") | Dark Binding: −5 Res to the foe after combat |
+  | Darkling Woods (both) | Riev, Bishop | Soulbound: +4 damage and Res when the foe initiates |
+
+  Eirika's route has 9 carriers, Ephraim's 8. The 13th script marks **Beran** (Turning Traitor, Ephraim) but nothing calls it in 1.0.4 (conflict RF-C4). No marker exists outside story chapters, so Valni, Lagdou, skirmishes and the Creature Campaign have **no skill drops**; the Discord mention of Caellach in the Creature Campaign (RF-18) fits him as the post-game recruit who holds Ambition, not as a drop (to check in Stage 4). The skill list order itself is still unread (RF-11): the drop is taken from R-S04's stealable column, which the Discord confirms for Caellach and the Gorgon. Skill IDs: Wrath 0x5E, Precision 0x5A, Natural Cover 0xA0, Cleave 0x95, Soul Shackle 0xA1, Stormcall 0x91, Ambition 0xAF, Dark Binding 0xA6, Soulbound 0xDB, Hawkeye 0xD5. Not read: the kill-side code that consumes bit 0x20000000 (so RF-B9 can't be checked from the marker side; Riev's two marker scripts are identical on both routes).
+- **RF-26 Lunatic EXP penalty (code).** New code at 0x0BA9A98 multiplies EXP gained by 85/100 when the Lunatic flag is set. Confirms RF-17's 15% penalty.
+- **RF-27 Save, Suspend, Restart Chapter and Copy under ExModularSave (code).** 18 vanilla save routines now jump to new code at 0xE96xxx, among them WriteGameSave (0xA5128), WriteSuspendSave (0xA5A48), CopyGameSave (0xA4E08) and the slot reader (0xA5010). Their callers are vanilla code, so **when** the game saves and suspends is unchanged: SYS-51 (Suspend rewritten at each action and phase, Resume can't undo a death) carries over. Details:
+  - **Copy** copies the whole slot block (0x1344 bytes) and writes the destination header, as vanilla. The base pack's route-split copy (SYS-56, STG-08-06) works.
+  - **Loading a slot** (Restart Chapter, Continue) clears the Suspend unconditionally. Vanilla does the same except in the link arena.
+  - **Saving to a slot** doesn't clear the Suspend on Lunatic. Vanilla clears it unless in the link arena (`gBmSt` state bit 0x40). Reforged's copy tests bit 0x40 of `gPlaySt.chapterStateBits` instead, which is the difficulty flag that Lunatic sets (RF-14). So on Lunatic an old Suspend can survive a chapter-end save. Whether the title menu then offers a stale **Resume** depends on later clears (vanilla also clears the Suspend at some chapter transitions; not traced). Recorded as RF-B12; confirm in play. Route rule either way: after a soft reset, pick Restart Chapter (or Continue) deliberately and never assume Resume is current.
+  - The Suspend isn't written in tutorial mode, as vanilla.
+  - **Save type unchanged**: the ROM carries vanilla's SRAM marker (`SRAM_F_V`), so emulators detect the same 32 KB SRAM save. RetroArch mGBA needs no save-type override (base DC claims hold).
+  - Not read: Restart Chapter under Iron Mode (off by owner choice).
+- **RF-28 Valni and Lagdou black screens (RF-B7, RF-B8): not found in code.** The tried budget: compared the save routines (RF-27) and the replaced entry points. No dungeon-specific save path was identified, and the exit flows (retreat, game over, floor clear) were not traced. The reports have no build or emulator stated. Device-compat consequence (`device-compat.md` RF-DC3): before entering either dungeon, save to a slot and Copy it to a spare slot. Inside, don't rely on Suspend. On the first visit, test once: Suspend and Resume on floor 1, then leave. If the screen goes black, soft reset and Continue from the slot. Remaining: trace the dungeon exit flow, or find an author answer.
+- **RF-29 Untitled chapter entries.** Entries **0x3F–0x4E** are vanilla's unused placeholder entries: event group 197, data equal to vanilla except two map/tileset bytes in 0x3F and 0x41. They are not content. The **districts** (free-roam world-map towns, opened from the world map) are 0x3B, 0x3C and 0x4F–0x51, identified by their dialogue. Entries 0x52–0x54 are the titled chapters (RF-09). From **0x55** on, the reader is past the end of the chapter table: there are no maps or titles, and the "titles" read as unrelated text. 0x5A–0x5D are therefore **not chapters**. District contents, from their scripts:
+  - **Serafew** (0x3B): **Mina** joins after a yes/no prompt. **Zenald** ("mysterious man") is hired for 3,000 G, plus one tome of your choice (Shine, Thunder or Miasma). A vendor sells a "mysterious item" for 1,000 G: Balmthorn or Steel Blade (branch condition unread). A house gives Pure Water. Shops: iron weapons; Fire, Flash, Flux, Cure, Vulnerary. Mina's and Zenald's talk events exist for **Eirika only**.
+  - **Jehanna** (0x3C): **Vike** joins after a prompt (both lords). A Savant gives Warp. Shops: killer weapons; Elfire, Divine, Miasma, Heal, Mend, Vulnerary, Elixir.
+  - **Port Kiris** (0x4F): **fishing**, 800 G a cast. Catches: Waterbass, Old Sword, Chest Key, Shrimplet, Cure, Saberfish, Puffbonnet; odds unread. **Lucan** is hired for 5,000 G (talk event for Eirika only). A house gives an Elixir. Several shops.
+  - **Bethroen** (0x50): **fishing**, 800 G. Catches: Waterbass, Old Lance, Chest Key, Saberfish, Cure, Trenchcraw, Squillifish. **Alice** is hired for 5,000 G (talk event for Ephraim only). A soldier gives a Horseslayer (both lords). A house gives a Dragonshield. Shops.
+  - **Rausten** (0x51): "Saint Latona's Shrine": offering 10,000 G gives a **Halo Band** (two adjacent shrine tiles each carry the event; whether it can be bought twice is unread). A smith reforges an Old (broken) Sword or Lance into its Gilded version for 3,000 G. Houses give Fortify and a Goddess Icon. An armory sells silver weapons.
+  - Still open: when each district opens on the world map, and the recruit conditions for the other lord (Lucan and Alice also appear as enemies: Lucan in Queen of White Dunes, Alice in Father and Son).
+- **RF-30 Ch 4 Revenants (first RF-22 case).** The 4-Revenant group (one holds a Vulnerary) loads from a player-phase turn event, turns 1–255, gated by event flag 8. The opening scene sets flag 8. An **area event** covering columns 0–14, rows 9–14 clears it when a unit stops there. So the Revenants arrive at the start of the player phase **after a unit first enters the south part of the map**, not on a fixed turn. R-S03's "turn 3" is one player's timing. The scripts are identical to vanilla. Method for the rest of RF-22: a flag-gated turn event usually pairs with an area or flag event that clears its flag. Stage 4 reads that pair per chapter and describes the trigger area by landmark.
+- **RF-31 Promotion branches (code table).** The table the code reads is at **0x1E068A8** (2 class IDs per class; all vanilla literal sites point there; four older copies are unreferenced). Dump: `source-notes/rom/promotions.txt`. Player branches:
+
+  | From | To |
+  |---|---|
+  | Cavalier | Paladin / Great Knight |
+  | Chevalier | Justicar / Great Knight |
+  | Knight (two IDs) | General / Great Knight, or General / Sentinel |
+  | General | Dullahan (the Dark Seal, matches RF-19) |
+  | Mercenary | Hero / Rebel |
+  | Myrmidon (three IDs) | Swordmaster / Savant, Swordmaster / Assassin, or Swordmaster / Duelist |
+  | Thief (three IDs) | Assassin / Rogue |
+  | Archer | Sniper / Ranger |
+  | Wyvern Rider | Wyvern Lord / Dracoknight |
+  | Pegasus Knight | Falcoknight / Seraph Knight |
+  | Mage | Sage / Mage Knight |
+  | Shaman (three IDs) | Druid / Dark Sage, or Druid / Summoner |
+  | Monk, Priest | Bishop / Light Sage |
+  | Cleric | Maiden / Valkyrie |
+  | Troubadour | Valkyrie / Mage Knight |
+  | Fighter | Warrior / Hero |
+  | Brigand | Warrior / Berserker |
+  | Pirate | Berserker / Captain |
+  | Fencer | Myrmidon / Thief, or Swordmaster / a second Fencer tier (Mina's trainee tiers) |
+  | Recruit, Journeyman, Pupil | trainee chains with extra tiers |
+  | Lord | Great Lord |
+
+  Monster lines are as vanilla; Gorgon Egg becomes Gorgon. Entries 0x88–0x8B (Ramallae, Great Drake and other enemy classes) hold junk values, so ignore them. Which class ID each playable unit uses (and so its branch) comes from the character dump in Stage 4.
+- **RF-32 Support gain (code; adds to RF-C1).** The start-of-player-phase call to vanilla's per-turn support routine (`bl` at 0x153C6) is replaced by no-ops, so **standing near a partner no longer builds support**. Vanilla's per-unit gain routine (0x28290) is hooked (0xE5FC6C). Points = the pair's gain value × a factor from the last action, read from 0xE60A0C–0xE60A18:
+
+  | Last action | Factor |
+  |---|---|
+  | Combat in which a unit died | ×1 |
+  | Combat with no death | ×0 |
+  | Staff | ×1 |
+  | Action type 4 (probably Dance/Play) | ×2 |
+  | Other actions | ×1 |
+
+  This agrees with R-S04's "kills and heals" and adds the doubled action type 4. Within budget I didn't find the new caller of the gain routine. So the 3-tile range, the per-pair gain values ("16 points") and which actions call it at all remain **R-S04 single-source**.
+- **RF-C4 Beran's drop (conflict).** R-S04 lists Beran (Hawkeye) as a stealable skill. In the 1.0.4 ROM his marker script (0x17E4588) exists, but no chapter event list or script calls it, so on 1.0.4 he isn't marked and drops nothing. Code wins for 1.0.4: don't route a Hawkeye drop. If he shows the start-of-map animation in Turning Traitor, flag it then.
+- **RF-B3 settled.** The 1.0.4 changelog line is a **fix** ("Summoners transcended mortality at level 20"), not a feature. Post #509 (2026-09-10, after 1.0.4) shows Lyon and Summoners still passing level 20 by summoning Phantoms at level 20. It's a bug, so it's excluded by the exploit policy.
+
 ## Batch 5 reads (2026-12-09)
 
 - **RF-21 Chapter reader.** A scratch reader runs every chapter's opening scene, turn, talk, location and misc events twice, with the Lunatic flag (RF-14) on and off. It follows script calls, labels and branches, and the unit lists loaded through the slot-2 helper (0x089EE274, unchanged from vanilla). Branches on anything it can't resolve (event flags, unit checks) are followed both ways. Output: each loaded unit list (side, class, level, items, drop flag), each chest, village/house gift, shop list and talk event, tagged as loaded on both settings, Lunatic only or not on Lunatic. Private dumps: `source-notes/rom/chapters/{V,R}/<chapter>.txt` with `_summary.txt`. Checked on vanilla against the base pack's decomp captures (Ch 2 matches).
@@ -64,15 +142,15 @@ Facts below are from the R01 reply (author posts unless marked "player"). Messag
 |---|---|---|---|
 | Emulator, lockdown, reset button, clean exit | DC-01 to DC-14 | **unchanged (runtime)** | Same ROM platform; author tests on mGBA and VBA (R-S01 #28, #80, #217); a maintainer recommends mGBA (#223). One report of saves vanishing after Ch 14 on mGBA 0.10.4 (#216), unreproduced. Check that the patched ROM boots and saves in RetroArch mGBA |
 | Soft reset combo | DC-04 | **unchanged** | RF-10: routine byte-identical |
-| Save, Suspend, Copy, Restart Chapter | SYS-51, SYS-56 | **open** | ExModularSave (RF-01); menu and help texts as vanilla (RF-15); code not yet checked; Discord relay R01 Q7 |
+| Save, Suspend, Copy, Restart Chapter | SYS-51, SYS-56 | **unchanged, one difference** | ExModularSave replaces the routines but not their callers (RF-27): Suspend timing, Restart Chapter and Copy work as vanilla. On Lunatic a slot save doesn't clear the Suspend (RF-B12, confirm in play). Save type still SRAM |
 | Weapon durability | END-07 etc. | **changed** | Weapons have 0 uses = unbreakable; staves keep uses (Cure 15) (R-S02 item table; R-S01 #70, #129, changelog 1.0.1) |
-| Class bases, caps, promotions | SYS (classes), END caps | **changed** | RF-06 (150 classes, new list); caps per R-S04 caps tab and ROM; promotion branches still to decode |
+| Class bases, caps, promotions | SYS (classes), END caps | **changed** | RF-06 (150 classes, new list); caps per R-S04 caps tab and ROM; promotion branches from the ROM table (RF-31); per-unit class IDs in Stage 4 |
 | Unit bases, growths, joining | stages.md recruits | **changed** | e.g. Eirika growths 90/55/60/60/35/40/60 vs vanilla 70/40/60/60/30/30/60 (R-S02 0x803D64). Recruit changes: Lute joins in Ch 4; Mina optional; Zenald, Lucan, Alice, Vike new (changelogs) |
-| Skills | (none in vanilla) | **new** | Condition-based stacking skills, charges (R-S01 #1). **Lunatic only:** marked enemies pass their first skill to the unit that defeats them; a chapter-start animation marks them (R-S02 text at 0x17E3763; R-S01 changelog 1.0.3). This is collectible 100% content on Lunatic |
-| Supports | SYS-57, support thresholds | **changed** | 3 partners, one A (RF-C1, settled from code); building rule single-source; new support lists for new units (R-S04 affinities tab); written supports for Lucan and Alice (1.0.4) |
+| Skills | (none in vanilla) | **new** | Condition-based stacking skills, charges (R-S01 #1). **Lunatic only:** marked enemies pass their first skill to the unit that defeats them; a chapter-start animation marks them. The full carrier list comes from the ROM: 9 on Eirika's route, 8 on Ephraim's, none in Valni, Lagdou or the Creature Campaign (RF-25; Beran unmarked, RF-C4). This is collectible 100% content on Lunatic |
+| Supports | SYS-57, support thresholds | **changed** | 3 partners, one A (RF-C1, settled from code); no per-turn gain, action-based gain with kill and staff ×1, plain combat ×0, action type 4 ×2 (RF-32); range and point values still single-source; new support lists for new units (R-S04 affinities tab); written supports for Lucan and Alice (1.0.4) |
 | Weapon ranks | weapon level rules | **changed** | Multiple S ranks allowed (1.0.1); ranks lost on promotion patch (RF-01) |
 | Chapters | stages.md | **changed + new** | RF-09 chapter IDs. Two added chapters (5x/5xx, "Unbent Will", Bram), a Ch 16 "Beyond Escape" that isn't in vanilla (the author says the end-of-game turn list is off because of it, #80; numbering shift to confirm), many enemy/item edits (changelogs). Full map read pending |
-| World map | SYS world map | **new** | Free-roam districts (Jehanna, Rausten, Bethroen, Port Kiris, Serafew…), fishing 800 G (Bethroen, Port Kiris), Rausten statue Halo Band 10,000 G, blacksmith repairs rare fished weapons 3,000 G (1.0.3) |
+| World map | SYS world map | **new** | Five free-roam districts, all read from the ROM (RF-29): Serafew (Mina, Zenald), Jehanna (Vike), Port Kiris (fishing, Lucan), Bethroen (fishing, Alice), Rausten (Halo Band shrine 10,000 G, smith reforges Old weapons into Gilded ones for 3,000 G). Opening times and other-lord recruit conditions are open |
 | Tower of Valni | STG-VAL-* | **changed** | **On Lunatic it opens on the world map right before Darkling Woods** (RF-14, code + author); Normal/Hard after Ch 8 as vanilla. Arena limited to 5 uses per chapter on Lunatic. Lunatic EXP plan changes completely |
 | Lagdou, Creature Campaign | STG-LAG-*, STG-CC-* | **changed** | Riev joins with Slayer and Healer; new monster weapons; Melkaen Coast large skirmish (#357); post-game recruits include General, Deathgoyle, Wight (#511). Full read pending |
 | Missables | MIS-* | **changed** | Ch 5xx (5x in ≤10 turns), Groth, Scylla (square from code), Save Glen per RF-20; L'Arachel Memento event RF-24 |
@@ -83,17 +161,18 @@ Facts below are from the R01 reply (author posts unless marked "player"). Messag
 |---|---|---|---|
 | RF-B1 | Viewing the Lagdou final boss's monster weapon crashes the game (#416) | Author: fix in next update (#417) | Guide must warn: don't open that weapon's info |
 | RF-B2 | Colm's Shadowstep never triggers as Assassin; charge bar always shown (#418) | Unanswered | Affects Colm's Assassin promotion advice |
-| RF-B3 | Lyon and Summoners can level past 20 by summoning Phantoms at level 20 (#509) | Unanswered | Bug → excluded by exploit policy |
+| RF-B3 | Lyon and Summoners can level past 20 by summoning Phantoms at level 20 (#509, after 1.0.4) | **Bug, settled** (1.0.4 fixed a related case, this one remains; batch 6) | Excluded by exploit policy |
 | RF-B4 | Ch 14 Eirika mini-boss (Cleave Bow) may not spawn after Restart Chapter (#442) | Unanswered | Restart Chapter after a death could lose a skill/drop; check |
 | RF-B5 | Credits turn-count screen freeze on reload (#79) | Author: emulator-related (#80) | Check on device |
 | RF-B6 | Ruins softlock report with Myrrh solo and Stone (#511) | Unclear | Check |
 | RF-B7 | Black screen leaving Lagdou by retreat, game over, Suspend or floor clear (player, R-S05, build not stated) | No author workaround found | Critical for zero-loss: save before entering, avoid Suspend there; test on the device |
 | RF-B8 | Black screen after retreat or Suspend in Valni (player, R-S05, 2026, build not stated) | No author workaround found | As RF-B7 |
-| RF-B9 | Riev's Lunatic skill drop fails on Ephraim's route (player, R-S05) | Unconfirmed | Route note for Riev's drop |
+| RF-B9 | Riev's Lunatic skill drop fails on Ephraim's route (player, R-S05) | Unconfirmed; his marker event is identical on both routes (RF-25), kill-side code unread | Route note for Riev's drop |
 | RF-B10 | If the last action of a turn is Galeforce, the turn doesn't end automatically (author confirmed, R-S05) | Confirmed | End the turn by hand |
 | RF-B11 | Einherjar's description says adjacent; the author says it hits within 2 tiles (R-S05) | Text error | Use 2 tiles |
+| RF-B12 | On Lunatic, saving to a slot doesn't clear the Suspend (ExModularSave tests the difficulty flag where vanilla tests the link-arena flag; RF-27) | Code reading, effect on the title menu unconfirmed | After a soft reset choose Restart Chapter or Continue deliberately; check once on the device whether a stale Resume appears after a chapter-end save |
 
-RF-B3 note: the 1.0.4 changelog says summoners can now pass level 20 on purpose ("transcended mortality"), so RF-B3 may be intended, not a bug; settle from the 1.0.4 changelog text and the class data before routing.
+RF-B3 settled in batch 6: the 1.0.4 changelog line is a fix, and the #509 report postdates it (bug, excluded).
 
 ## Pending release
 

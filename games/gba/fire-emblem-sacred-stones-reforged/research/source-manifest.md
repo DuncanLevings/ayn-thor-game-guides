@@ -22,6 +22,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Reviewed sections: first post in full (features, changelogs 1.0.1–1.0.4, credits/patch list); keyword sweeps of all replies (Iron Mode, bugs/crashes/softlocks, emulators, durability, Valni/Lagdou/Creature Campaign, versions, RetroAchievements) with the matching posts read in full. Not read: general discussion and feedback posts outside those sweeps.
 - Original research files and claim IDs: delta.md (RF-01…, RF-B1…), state.md
 - Next action: read remaining replies only for named gaps
+- Batch 6: #441 (RetroAchievements wish, 2025-10-29) and #509 (Phantom levelling report, 2026-09-10, after 1.0.4) used for RF-B3 and the RetroAchievements gap; the 1.0.4 changelog's bug-fix list re-read for RF-B3.
 
 ### R-S02 — Reforged UPS patch (owner download)
 
@@ -30,6 +31,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Patched copy: `C:/Users/Duncan Levings/Downloads/reforged-work/FE8-Reforged-1.0.4.gba`, 33,409,172 bytes (expanded past 16 MiB, not padded to 32 MiB), SHA-1 `d39c61e2b197df109218d0868e096303d2dccefb`; UPS output checksum verified. Header game code unchanged (BE8E). Applied with a throwaway Node UPS applier in the session scratchpad (not kept). Never copied into the repo.
 - In-game version string: none in the ROM text (RF-03); version per file name and thread link label.
 - Tables and text read in place for delta.md (RF-02, RF-03); scratch decoders in the session scratchpad, not kept.
+- Batch 6 (2026-12-09): code and event reads for RF-25 to RF-32 (Lunatic markers, EXP penalty, ExModularSave routines, districts, Ch 4 events, promotion table, support hooks). Private outputs: `source-notes/rom/promotions.txt`. The tools folder now has `package.json` (`"type": "commonjs"`) so the Node tools run inside the repo, whose root package is ESM. Base-pack decomp captures (`../../fire-emblem-sacred-stones/research/source-notes/cap/decomp/`, S014) were used for vanilla function semantics.
 - Second download (owner, from the Reforged Discord, 2026-12-09): `Sacred Stones Reforged (1.0.4) (1).ups`, byte-identical (same SHA-1). So the Discord's latest build is also v1.0.4 as of 2026-12-09.
 
 ### R-S03 — "A Guide to looting Magvel" (community Google Sheet)
