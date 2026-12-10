@@ -92,7 +92,10 @@
     {
       "id": "talk-16-elaine-harriett",
       "group": "Stat-raising talks",
-      "name": "Ch 16: Elaine and Harriett"
+      "name": "Ch 16: Elaine and Harriett",
+      "steps": [
+        "l18-ch16-talks"
+      ]
     },
     {
       "id": "talk-17-saleh-ewan",
