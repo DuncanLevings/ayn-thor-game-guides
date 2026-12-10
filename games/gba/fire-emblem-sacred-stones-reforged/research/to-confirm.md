@@ -17,6 +17,12 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Unchecked**: Reforged's area-check code (whether it normalises swapped corners); no player or author report found in the source library.
 - To be confirmed while playing: stop a unit in the south-west corner and see whether Summoners appear.
 
+### cc14-catch-up-sound-room
+- **Question**: where do the new tracks **Precious Things** (song 0x3D8) and **Fodlan Winds** (song 0xA8) play?
+- **Tried**: Sound Room table 0x19776A0 (song IDs); every chapter's music fields (found Companions, Distant Travels, Inescapable Fate, Valley, Premonition, Friendship and Adventure); event music command 0x1220 across the ROM (only Companions and Inescapable Fate hits); the boss-music table at 0x1FA8CA0 (Rise to the Challenge, Softly with Grace, Everything into the Dark). No hit for these two.
+- **Unchecked**: other music opcodes (0x1420/0x1520 variants), world-map and menu music, arena and district scripts.
+- To be confirmed while playing: note when each one first appears in the Sound Room.
+
 Separate device persistence/latency checks remain in the route.
 
 ## Resolved
