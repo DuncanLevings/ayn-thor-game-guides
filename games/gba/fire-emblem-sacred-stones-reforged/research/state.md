@@ -30,7 +30,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e14-ch10** written in play order (refuge recruits, centre + Red Gem steal, Marisa + Lunatic wave, door + gate approach, optional arena, Pablo Soul Shackle → Seth, seize); goal text read from chapter data; no verify.
 - 2026-12-10: **e15-ch11** written in play order (west room + Restore, SW corner + Talisman steal + L'Arachel/Dozla, centre Master Seal + NE Secret Book, SE Deathgoyle Master Seal, rout); fog confirmed from chapter data; no verify.
 - 2026-12-10: **e16-ch12** written in play order (Saleh, start ambush on entering the middle band, villages Ewan + Rune, Terror Dragonspear + vendor Master Seal, Maelduin); Fado settled as a scene actor; no verify.
-- Next: the phase after e16-ch12 in game.json order.
+- 2026-12-10: **e17-ch13** written (survive 12: Cormag turn 3, Dozla kills Aias for Frontline by turn 8, turn 6 west wave, Groth via flag 0x10 event, hold to turn 12); no verify.
+- Next: the phase after e17-ch13 in game.json order.
 
 ## Findings for the owner (batch 1)
 
