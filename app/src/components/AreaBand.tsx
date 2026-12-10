@@ -1,7 +1,8 @@
-// Area bands: one per map/town/dungeon in a phase. The open band has a neutral rail that fills as its steps
-// are done, and lists what's still open before the area ends. Finished and upcoming areas fold to one row.
+// Area bands: one per map/town/dungeon in a phase. The open band has a neutral rail that fills down to the
+// first unfinished step, and lists what's still open before the area ends. Finished and upcoming areas fold to one row.
 // The theme accent is kept for the current step only, so these use neutral and status colours.
 import type { ComponentChildren } from 'preact';
+import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { StepMeta } from '../content-types';
 import type { AreaGroup } from '../lib/content';
 import { Icon } from './Icon';
@@ -22,11 +23,26 @@ export function AreaBand({ g, open, currentId, onToggle, onJump, children }: Pro
   const area = g.area!;
   const before = area.ends ? `Before ${area.ends}` : 'Before you leave';
   const pending = g.open.filter((s) => s.id !== currentId);
-  const fill = g.steps.length ? Math.round((g.settled / g.steps.length) * 100) : 0;
+  const ref = useRef<HTMLElement>(null);
+  // The rail fills down to the first unsettled step, so it always ends on a step boundary.
+  // Re-measured when progress changes and whenever the band resizes (a step opens, the text size changes).
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el || !open) return;
+    const measure = () => {
+      const steps = [...el.querySelectorAll<HTMLElement>(':scope > .area-steps > .step')];
+      const next = steps.find((x) => !x.classList.contains('is-done') && !x.classList.contains('is-skipped'));
+      const px = !g.settled ? 0 : next ? next.offsetTop : el.offsetHeight;
+      el.style.setProperty('--area-fill', `${px}px`);
+    };
+    measure();
+    const ro = new ResizeObserver(measure);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [open, g.settled]);
   return (
     <section
-      id={`area-${area.id}`} class={`area area-${g.state} ${open ? 'is-open' : ''}`} aria-label={area.title}
-      style={{ '--area-fill': `${fill}%` }}
+      ref={ref} id={`area-${area.id}`} class={`area area-${g.state} ${open ? 'is-open' : ''}`} aria-label={area.title}
     >
       <button class="area-head" aria-expanded={open} onClick={onToggle}>
         <span class="area-title">

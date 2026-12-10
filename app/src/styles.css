@@ -231,7 +231,7 @@ p, li, dd { overflow-wrap: anywhere; }
 .area.is-open { padding-left: 0.85rem; }
 .area.is-open::before, .area.is-open::after { content: ''; position: absolute; left: 0; top: 0; width: 3px; border-radius: 999px; }
 .area.is-open::before { bottom: 0; background: var(--border); }
-.area.is-open::after { height: var(--area-fill, 0%); background: var(--text-muted); }
+.area.is-open::after { height: var(--area-fill, 0px); background: var(--text-muted); }
 .area-head {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.1rem 0.75rem;
   width: 100%; min-height: var(--tap); padding: 0.3rem 0.25rem; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer;
