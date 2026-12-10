@@ -100,7 +100,10 @@
     {
       "id": "talk-17-saleh-ewan",
       "group": "Stat-raising talks",
-      "name": "Ch 17: Saleh and Ewan"
+      "name": "Ch 17: Saleh and Ewan",
+      "steps": [
+        "l19-ch17-talks"
+      ]
     },
     {
       "id": "talk-18-derica-susana",
