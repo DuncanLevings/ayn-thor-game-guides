@@ -228,7 +228,10 @@
     {
       "id": "talk-21x-margaret-aristobulus",
       "group": "Stat-raising talks",
-      "name": "Ch 21x: Margaret and Aristobulus"
+      "name": "Ch 21x: Margaret and Aristobulus",
+      "steps": [
+        "l24-ch21x-talks"
+      ]
     },
     {
       "id": "talk-22-myrrh-dara",
@@ -722,7 +725,10 @@
     {
       "id": "recruit-lorell",
       "group": "Recruits",
-      "name": "Lorell"
+      "name": "Lorell",
+      "steps": [
+        "l24-ch21x-recruits"
+      ]
     },
     {
       "id": "recruit-secret-character",
@@ -796,7 +802,10 @@
     {
       "id": "reward-ch21x-dark-pearl",
       "group": "Conditional rewards",
-      "name": "Ch 21x Dark Pearl"
+      "name": "Ch 21x Dark Pearl",
+      "steps": [
+        "l24-ch21x-dark-pearl"
+      ]
     },
     {
       "id": "reward-ch25-swiftsole",

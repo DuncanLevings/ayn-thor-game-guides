@@ -11,6 +11,12 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: pages that refused access (with relay request, if any)
 -->
 
+### l24-ch21x-clear
+- **Question**: which unit gets the Seize command in Chapter 21x (Margaret, Na'amah, or both). Neither has the lord attribute; the hack uses the "multiple seize units" patch (L-S01 #1 patch list).
+- **Tried**: character and class attribute words for Margaret, Na'amah, Eirika, Ephraim (patched ROM); byte and halfword searches of the ROM for a unit-ID list holding Eirika, Ephraim and Margaret/Na'amah (no list found); vanilla decomp (seize usability code not in the saved files); FEU thread (a 1.6 report describes "the shaman" going to the throne at the end of 21x).
+- **Unchecked**: the patch's hook and table address; disassembly of the seize usability routine.
+- **Blocked**: none.
+
 ## Resolved
 
 <!-- Move entries here when settled: answer, source, date. -->
