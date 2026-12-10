@@ -225,3 +225,65 @@ Read 2026-12-09. R-S02: chapter dumps `3d`, `3e`, `0c`, `0d`, `19`, `1a`, their 
 - Reinforcements: turns 3–6 Pegasus Knights from the south edge; turns 7–8 a Pirate at the south-west corner.
 - **Gerik** and **Tethys** join as blue units at the east edge by event; talks Ephraim ↔ Gerik, Gerik ↔ Marisa, Tethys ↔ Ewan exist (supports or recruit lines; check in play).
 - Villages: south-west **Rune**, east-centre **Talisman** (vanilla Barrier gone).
+
+## Batch 12 evidence and limits
+
+Read 2026-12-09. R-S02: chapter dumps `0e`, `1b`, `0f`, `1c`, `10`, `1d`, `52`, `53`, their maps, talk lists and clean-ROM comparisons (no clean-ROM entry exists for 0x52/0x53). **Numbering (RF-57):** Reforged inserts **Beyond Escape as Ch 16**, so vanilla's Ruled by Madness becomes **Ch 17** and later chapters shift by one (the author's notes call Darkling Woods Ch 21). Beyond Escape comes straight after Scorched Sand (Ch 15). Held items are not drops unless called drops.
+
+## Eirika Ch 14 — Queen of White Dunes (0x0E)
+
+- Map 25×27: Jehanna Hall, an indoor fortress. The throne room is in the upper middle; a long west corridor runs down the left edge; a pillared east wing; south halls with chest rooms; a sandy courtyard in the south-east. Bonus **+4**.
+- Boss **Carlyle** (Swordmaster Lv 11, Windshear) on the throne beside green **Ismaire**. On the first enemy phase, Caellach, Lyon and a small group (Veteran with Heavy Spear, Sniper) appear in the centre as part of a scene.
+- 42 enemies at Lv 12–13 plus promoted units: Monks (Shine), a Bishop (Divine, Berserk), a Druid holding a Goddess Icon, Shamans, Knights (one Horseslayer), Archers (one **Mystic Bow**: swaps places with the target), a Savant (Killing Edge), Fighters.
+- **Door and chest keys** drop from several Knights and Soldiers (one Knight drops a Chest Key).
+- **Rennac** (Rogue Lv 4, Main Gauche: can't be countered) in the east wing; **Eirika or L'Arachel talks**; he joins for a token fee. He **drops a Member Card** if killed.
+- **Lucan** (Ranger Lv 8, Cleaver Bow) loads as an enemy in the north-west only if he wasn't hired in Port Kiris (RF-41).
+- **Chests:** Rescue (was Hammerne), Unlock (was Dragonspear), Short Spear (was Spear), **Energy Ring**, **Talisman** (was Guiding Ring), **10,000 G**.
+- **Secret shop** (needs the Member Card), west side: Ninis's Grace, Thor's Ire, Fa's Lullaby (new dance items), **Master Seal**, Elixir. Vanilla's Crests and Killer weapons are gone from it.
+- Reinforcements: a Longbow Archer from the south hall, turns 5–8; three Soldiers, turns 6–8; groups that start once a unit reaches the west corridor's north end or the south-west halls (RF-36).
+
+## Ephraim Ch 14 — Father and Son (0x1B)
+
+- Map 29×31: Grado Keep, a symmetric indoor castle. Throne at the top centre; locked door blocks in the middle; a chest room in the centre; stair rooms at each corner. Bonus **+4**.
+- Boss **Vigarde** (General Lv 13, **Runeglaive**) **drops a Master Seal** (vanilla Knight Crest).
+- **Alice** (General Lv 8, drops a Dragonspear) loads as an enemy in the north-east only if she wasn't hired in Bethroen (RF-41).
+- Enemies: Bishops, Druids (one holds a **Goddess Icon**, one a **Red Gem**), a Sage and a Dark Sage (door and chest keys), Veterans and a Rebel (door keys), Archers with Mystic Bows (one holds an **Energy Ring**, one a **Dragonshield**), Myrmidon (Lancereaver), Sniper.
+- **Rennac** arrives on turn 2 at the east edge; **Ephraim or L'Arachel talks**. Drops a Member Card if killed.
+- **Chests:** centre room **Talisman** (was Guiding Ring), **Rescue** (was Hammerne), **10,000 G**; north-east corner **Short Spear**; north-west corner **Angelic Robe**.
+- **Secret shop** (Member Card), west side: same stock as Ch 14 Eirika.
+- Reinforcements: pairs from the edges on turns 2, 3, 4 and 7–9; recurring Shaman pairs while their trigger flags stay unset; **Lunatic only:** two recurring groups of three (Shamans) from the north-west.
+
+## Ch 15 — Scorched Sand (0x0F Eirika, 0x1C Ephraim)
+
+The two routes share the map and treasures; enemy placement differs a little.
+
+- Map 24×22: desert. A lake and the vendor at the north-centre (armory beside it); a village at the west edge; ruins in the south-east; cliffs through the north-east; forts scattered. Bonus **+4**.
+- **Boss change:** **Valter is gone** from this chapter (he moves to Beyond Escape). **Caellach** (Hero Lv 12, Tomahawk) takes the boss spot and **drops a Hoplon Guard** (negates enemy crits). Eirika: south-east by the ruins; Ephraim: centre.
+- **Drops:** Eirika: a **Commander** Paladin in the south (Brave Lance). Ephraim: a **Commander** Savant in the north-east (Brave Sword), a Shaman (Master Seal), a Sniper (Speedwing). Both: a Seraph Knight in the north-west holds an Energy Ring.
+- Enemies: Pegasus and Seraph Knights in the north, Mages with **Shatter** (anti-armour) and **Vortex** (anti-flier), Berserker (Devil Axe), Warriors (Killer Axe, Silver Axe), Savants (Lancereaver, Silver Blade, **Wyrmslayer** on Ephraim's).
+- A placeholder **Bandit Hero** (Lv 6, no items) loads at the boss spot or centre in a separate group; probably part of a scene. Check in play.
+- Reinforcements: Pegasus pairs from the north edge on turns 3–6; groups on turns 8–9; an enemy-phase group on turn 2 (Eirika).
+- **Hidden desert treasure** (searched by standing in the area; same on both routes): north-east cliffs **Limpet** (a trap item: the space explodes when stepped on), north-west corner **Dragonshield**, north-east corner **White Gem**, west edge **Secret Book**, west-centre **Body Ring**, centre-south **Elixir**, centre-east **Swiftsoles** (+2 Movement), south-east edge **Berserk**, west edge **Silence**. Vanilla's Metis's Tome, Warp, Silver Card, Wyrmslayer, Killer Bow and Eclipse are gone; the vanilla Master Seal gift is gone.
+- Village (west edge): **Goddess Icon**. Armory: Windshear, Short Spear, Devil Axe, Longbow. The ending gives the four sacred weapons (Gleipnir, Garm, Audhulma, Excalibur) as in vanilla.
+
+## Ch 16 — Beyond Escape (0x52 Eirika, 0x53 Ephraim) — new chapter
+
+- Map 17×30: a mountain pass running north–south. Your party starts in the south; a village sits in the south-west pocket; the middle has houses, a vendor and an armory on the east side; the north is a narrow road between peaks, with forts at the top. Bonus **+5**.
+- Boss **Valter** (Dracoknight Lv 13, Killer Lance, Spear) in the north pass with a large wyvern wing; he **drops a Fili Shield**.
+- 43 opening enemies, the same on both routes: about fifteen Wyvern Riders (Steel Lance or Axe; one Horseslayer, one Toxin Lance), a Wyvern Lord (Silver Axe), and a ground group around the middle (Warrior, Brigand, Knight with Axereaver, Priest, Myrmidon, Mercenary with Lancereaver, Chevalier, Troubadour, Mage with Shatter).
+- **Drops:** a Hero in the centre-east (**Dragonshield**); a **Commander** Sniper on the west side (**Brave Bow**).
+- Reinforcements: turn 2, Brigands from the south-west corner; turn 6, a Great Knight group from the south-east corner; turns 7–8, four Wyvern Riders from the north edge.
+- **Glen (Eirika only, RF-42):** if saved in Unbent Will, arrives green at the south-west corner on turn 5. **Eirika or Cormag talks to him**; if he survives and Cormag is in your army, Cormag gets **Kinship** (+2 Str and Spd). Ephraim's version has no Glen.
+- A placeholder **Bandit Dracoknight** (Lv 0) loads in the south-centre; probably a scene unit. Check in play.
+- Village (south-west): **Wyrmslayer**. **Vendor:** Rune, Physic, Dragonshield, Elixir, Pure Water, Antitoxin. **Armory:** Lancebane, Axebane, Swordbane (new "-bane" reavers, very strong against the named weapon), Silver Bow.
+- Objective text not read; the community notes give no objective either. Check in play.
+
+## Ch 17 — Ruled by Madness (0x10 Eirika, 0x1D Ephraim)
+
+- Map 22×28: Renais Castle. Throne room at the top centre; a chest column on the east side of the top; a chest room at the west-centre; pillared halls in the east and south-centre; an outside strip with forest along the west and south. Bonus **+5**.
+- Boss **Orson** (Paladin Lv 14) **drops a Duskblade** (new sword, Mt 16).
+- **Eirika:** a **Commander** Dark Sage in the south-west **drops a Null Brace**; a Druid near the throne **drops a Master Seal**; a Sage drops a Red Gem; a Hero in the east holds an **Angelic Robe**; a Veteran and a Druid drop Door and Chest Keys. **Lunatic only:** a General, Knight (Horseslayer), Swordmaster (Killing Edge) and others.
+- **Ephraim:** a **Commander** Hero in the south-west **drops a Plate Shield**; a Sage near the throne **drops a Master Seal**; a Rebel (Wyrmslayer) drops a Door Key; a Myrmidon in the far south holds a **Master Seal**; Veteran and Shaman drop keys. **Lunatic only:** two Swordmasters (Killing Edge) and a General near the throne, and others.
+- **Thieves** with **Stiletto** (negates Def): Eirika: turn 11 from the east hall (drops a Lockpick); Ephraim: turn 6 in the south (drops a Lockpick) and turn 11 in the east.
+- **Chests:** top-east column **5,000 G**, **Brave Sword** (Eirika) or **Brave Lance** (Ephraim) (vanilla Knight Crest), **Tomahawk** (was Talisman); west-centre room **Recover** (was Tomahawk).
+- Reinforcements from the south-west corner (Great Knights, Mage Knights) repeat while their flags hold; a unit entering the throne-room half or the south-west halls stops them (RF-36).
