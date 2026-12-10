@@ -362,3 +362,26 @@ Read 2026-12-09. R-S02: chapter dumps `14`, `21`, `15`, `22`, `16`, `23`, their 
 - **Objective: defeat Fomortiis, the Demon King.** Map 23×20: a dark arena. Fomortiis (Lv 20, Demon Light, Ravager, Nightmare) in the upper centre; you start at the bottom centre. Bonus **+8**.
 - **New:** two **Dracozombies** arrive at the bottom-left and bottom-right corners on turn 5. Vanilla has Fomortiis alone at the start.
 - No chests, villages or shops.
+
+## Batch 15 evidence and limits
+
+Read 2026-12-09. R-S02: chapter dumps `24`–`2b`, maps, chapter-data objectives and bonus levels, and a hand decode of every Valni unit group and the random-monster table at 0x8D2060 (28 rows of up to five classes with percentages), clean vs patched (private: `source-notes/rom/valni-floors.txt`). Most Valni enemies are **generated monsters**: the floor fixes position and base level and names a table row; the class, weapon and any drop are rolled when the floor loads (vanilla `LoadUnit` → `GenerateMonsterClass`). The level also gets a small random variance (vanilla) plus the Lunatic bonus. Floors 1–7 place exactly the same units as vanilla; Reforged changed three table rows and floor 8. Every floor's objective is **defeat all monsters**.
+
+**Table rows used by Valni** (same in both ROMs unless noted): row 0 Revenant 82%, Bonewalkers 15%, Entombed 3%; row 1 Revenant 60%, Entombed 30%, Bonewalkers 10%; row 2 Bonewalkers 85%, Revenant 10%, Entombed 5%; row 3 Wights 100%; row 4 Bonewalkers 95%, Revenant 5%; row 6 Bael 70%, Mauthe Doog 20%, Tarvos 10%; row 8 **Cyclops 75%, Entombed 20%, Ramallae 5%** (vanilla Cyclops 95%, Entombed 5%; Ramallae is a new monster class); row 9 Mauthe Doog 70%, Tarvos 20%, Bael 10%; row 11 Tarvos 70%, Bael 20%, Mauthe Doog 10%; row 14 Mogall 80%, Bael 20%. Other changed rows (not used in Valni): row 23 Gorgon 90%, Ramallae 10% (was Gorgon 100%); row 27 Dullahan 100% (was Cyclops 100%).
+
+## Tower of Valni (0x24–0x2B)
+
+| Floor | Bonus | Generated monsters (row, base level) | Fixed units and loot |
+|---|---|---|---|
+| 1 | +5 | 16 × row 0, Lv 6 | Entombed Lv 1 near the top. Armory **Windshear** (vanilla Wind Sword); vendor **Master Seal** (vanilla Ocean Seal), both in the bottom-left corner. |
+| 2 | +5 | 10 × row 2 Lv 7, 7 × row 11 Lv 6, 5 × row 4 Lv 7 | Maelduin Lv 2 (Tomahawk), two Longbow Bonewalkers. Four more row-11 monsters each turn once a unit enters the east column (RF-36). |
+| 3 | +5 | 20 × row 6 Lv 8, 3 × row 0, 2 × row 2 | Elder Bael Lv 3. Chest **3,000 G**. |
+| 4 | +6 | 13 × row 9 Lv 9, 3 × row 2, 2 × row 4, 1 × row 1 Lv 2 | Gwyllgi Lv 4 (Hellfang). |
+| 5 | +6 | 38 × row 0 Lv 10 | Two Entombed Lv 5 each **drop a Chest Key**. Two more row-0 monsters each turn 2–6. |
+| 6 | +6 | 11 × row 2 Lv 11, 7 × row 4, 1 × row 1 | Seven Wights (one Brave Sword; one drops its Steel Lance) and eleven Bonewalkers (mostly Longbows; one with a Killing Edge **drops a Chest Key**). Chest **5,000 G** (top-right). |
+| 7 | +7 | 6 × row 0, 6 × row 9, 4 × row 14, 3 × row 6, 2 × row 2, 2 × row 4, Lv 12 | One each Deathgoyle, Arch Mogall, Elder Bael, Wight, Entombed, Gwyllgi (Lv 5), two Gargoyles Lv 13. Three Gargoyle pairs released by flag events (RF-36). |
+| 8 | +8 | 18 × row 3 Lv 4, 4 × row 8 Lv 4 | **New boss: Dioltach** (Dullahan Lv 20, **Glaistig**) at the top; **drops a Black Gem** (worth 10,000 G). Two Cyclopes (Devil Axe, Hammer), a Gorgon (Shadowshot). On turn 1 **two legendary heroes** appear on the middle landings: one on the left from Siegfried (Paladin: Sol Siegmund, Sol Sieglinde), a Jehanna Savant (Kin Audhulma, Kin Excalibur) or a Frelia Seraph Knight (Rex Vidofnir, Rex Nidhogg), and one on the right from a Grado Dark Sage (Nox Garm, Nox Gleipnir) or a Latona Bishop (Arc Ivaldi, Arc Latona); all Lv 20 with new upgraded legendary weapons. Vanilla's Blue Gem chest (centre, below the boss) now runs a custom script that wasn't decoded; the author says it can rarely hold Glaistig or a Dark Seal (RF-19). |
+
+- Which hero appears on each side wasn't traced (the turn-1 script was not read); RF-19 says the pick is random.
+- New weapon effects (item table): Sol Siegmund is effective against monsters; Nox Garm gives +10 Skill; Arc Ivaldi +20 Crit when attacking; Rex Vidofnir can't be countered; Kin Audhulma always strikes first when attacked. Glaistig: Mt 18, range up to 3.
+- When the tower opens on Lunatic is still conflict RF-C2.

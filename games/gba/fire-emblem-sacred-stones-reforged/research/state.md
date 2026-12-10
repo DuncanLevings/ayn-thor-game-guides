@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 14 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 15 next.
+- Current stage: **Stage 2, batch 15 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 16 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,15 +31,19 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Batch 15 results (2026-12-09)
+
+chapters.md now covers Tower of Valni 1–8 (RF-63, RF-64): generated-monster table decoded, floor-by-floor monster rows, levels, fixed units and loot. Floors 1–7 match vanilla placement; floor 8 has the new Dioltach boss and two random legendary heroes. Private: source-notes/rom/valni-floors.txt. Not done: Valni 8 chest script and hero pick; Phantom Ship change layer; district opening visits.
+
+## Next bounded tasks (batch 16)
+
+1. chapters.md: Lagdou Ruins 1–10 (0x2C onward): objectives, generated-monster rows (reuse the 0x8D2060 table decode and the valni.js approach), fixed units, loot, bonus levels (+5 to +10). Check where row 23 (Gorgon/Ramallae) and row 27 (Dullahan) are used.
+2. Creature Campaign and post-game in batch 17.
+3. Valni 8 chest script, Phantom Ship change layer and district opening visits, if budget remains.
+
 ## Batch 14 results (2026-12-09)
 
 chapters.md now covers every story chapter on both routes, through the Final (RF-62). Darkling Woods' Glen/Fado swap confirmed in the event script (Eirika only). Lunatic Sacred Stone has its own army with two ring/shield Dracozombie drops. Not done: Phantom Ship change layer, district opening visits, Tower of Valni, Lagdou Ruins, Creature Campaign and post-game content.
-
-## Next bounded tasks (batch 15)
-
-1. chapters.md: Tower of Valni floors 1–8 (0x24 onward): objectives, monster sets, drops, bonus levels (RF-46: +5 to +8), unlock points. Check for slot-loaded armies (RF-61).
-2. Then Lagdou Ruins 1–10 in batch 16, Creature Campaign and post-game in batch 17.
-3. Phantom Ship change layer and district opening visits, if budget remains.
 
 ## Batch 13 results (2026-12-09)
 
