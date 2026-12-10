@@ -252,12 +252,18 @@
     {
       "id": "recruit-ross",
       "group": "Recruits",
-      "name": "Ross"
+      "name": "Ross",
+      "steps": [
+        "l02-ch2-rescue-ross"
+      ]
     },
     {
       "id": "recruit-garcia",
       "group": "Recruits",
-      "name": "Garcia"
+      "name": "Garcia",
+      "steps": [
+        "l02-ch2-garcia"
+      ]
     },
     {
       "id": "recruit-neimi",
@@ -918,12 +924,18 @@
     {
       "id": "track-64-game-over",
       "group": "Sound Room",
-      "name": "64. Game Over"
+      "name": "64. Game Over",
+      "steps": [
+        "l02-ch2-death-tracks"
+      ]
     },
     {
       "id": "track-65-in-sorrows-shroud",
       "group": "Sound Room",
-      "name": "65. In Sorrow's Shroud"
+      "name": "65. In Sorrow's Shroud",
+      "steps": [
+        "l02-ch2-death-tracks"
+      ]
     },
     {
       "id": "track-66-records",

@@ -8,7 +8,7 @@ recommendedLevel: "1–3"
 deathRisk: medium
 ---
 
-Start the Hard file and clear the two opening maps. Lament's enemies hit far harder than the original's: two hits from almost anything kill Eirika (18 HP). Seth carries the fights; Eirika takes only the kills she can survive. If anyone dies: **R3**, then **Restart Chapter** on slot 1 ([Deaths and resets](hb:04-permadeath-and-resets#resetting-after-a-death)).
+Start the Hard file and clear the two opening maps. Lament's enemies hit far harder than the original's: two hits from almost anything kill Eirika (18 HP). Seth carries the fights once he is healed; Eirika takes only the kills she can survive. If anyone dies: **R3**, then **Restart Chapter** on slot 1 ([Deaths and resets](hb:04-permadeath-and-resets#resetting-after-a-death)).
 
 ::area[Title screen]{ends="the Prologue starts"}
 
@@ -38,11 +38,11 @@ Leave the rest as they are. Then try the two displays Lament adds: press **Selec
 Done when: Autoend Turns is OFF and the other options match the list.
 :::
 
-::::step{#l01-prologue-ch1-prologue at="Turn 1 to the seize" kind=boss priority=required est=15m collects="recruit-eirika,recruit-seth" learn="hb:01-basics#controls-and-ui"}
+::::step{#l01-prologue-ch1-prologue at="Turn 1 to the seize" kind=boss priority=required est=15m collects="recruit-eirika,recruit-seth" risk="Seth starts at 13 of 30 HP: one Halberd hit (about 26) kills him until he has healed past it, and Halberds stay dangerous to him all map" learn="hb:01-basics#controls-and-ui"}
 ### Prologue: defeat O'Neill and seize the fort
 Eirika (Rapier) and Seth start in the middle of a mountain pass. The goal is the **fort** in the top-left corner, across two bridge tiles; the boss **O'Neill** (Fighter, Hand Axe) sits on it and never moves. Eirika must stand on the fort and choose **Seize**.
 
-Before moving, give Seth the **Silver Lance**: select Seth → **Item** → Silver Lance → **Equip**. His **Crimson Javelin** reaches two tiles and never misses, but it's so heavy that every axe user would strike him twice. Leave it in his bag for now.
+Seth starts **wounded, at 13 of 30 HP** (press **R** on him to check). Before moving, give him the **Silver Lance**: select Seth → **Item** → Silver Lance → **Equip**. His **Crimson Javelin** reaches two tiles and never misses, but it's so heavy that every axe user would strike him twice. Leave it in his bag for now. His **Vulnerary** has 3 uses and heals 10 each.
 
 :::threats
 - **Two Soldiers** (lances) come from the south-east. Each hits Eirika for about **12**, Seth for about **4**.
@@ -53,13 +53,14 @@ Before moving, give Seth the **Silver Lance**: select Seth → **Item** → Silv
 :::
 
 :::plan
-1. Turn 1: Seth attacks the nearer Soldier. He strikes twice for about 27 each and kills it. Eirika stays one step behind Seth, outside the western Fighters' red zone (press **Select**).
-2. On the enemy phase the other Soldier usually attacks Seth and dies to his counter.
-3. **Halberd Fighters:** Eirika hits first. Her sword beats axes, so she strikes twice for about 8 and they hit her only about one time in four. Then Seth finishes the Fighter: his first hit (about 22) kills it if Eirika landed at least one hit, so it never swings back. Only one Fighter may reach Eirika per enemy phase; check with Select.
-4. Eirika drinks her **Vulnerary** (Item → Vulnerary) whenever she's below 13 HP instead of attacking.
-5. Treat the Steel Axe Fighter the same way.
-6. **O'Neill:** Seth attacks him from next to the fort. Each hit does about 20 and O'Neill hits back for only about 4. When the forecast shows Eirika's attack kills him, she takes the kill from full HP.
-7. Move Eirika onto the fort and choose **Seize** unless you want the optional Brigand below first.
+1. Turn 1: Seth uses his **Vulnerary** (Item → Vulnerary) where he stands. Soldiers only do about 4 to him, so let them come. Eirika stays next to Seth on the side away from the Soldiers, outside the western Fighters' red zone (press **Select**).
+2. On the enemy phase the Soldiers attack Seth; each counter from his Silver Lance (about 27, twice) kills one.
+3. Keep Seth out of every **Halberd** Fighter's red zone for the whole map, even when healed: each of their hits is about 26.
+4. **Halberd Fighters:** Eirika fights them. Her sword beats axes, so she strikes twice for about 8 and they hit her only about one time in four. A Fighter she has hit at least once dies to Seth's first hit (about 22), so it never swings back: Seth may finish it on your turn, then must end his move out of the other Halberd Fighter's reach. Only one Fighter may reach Eirika per enemy phase; check with Select.
+5. Eirika drinks her **Vulnerary** whenever she's below 13 HP instead of attacking.
+6. The **Steel Axe Fighter** hits Seth for about 8 and Eirika for about 13; let Seth take it once he is above 20 HP.
+7. **O'Neill:** Seth attacks him from next to the fort. Each hit does about 20 and O'Neill hits back for only about 4. When the forecast shows Eirika's attack kills him, she takes the kill from full HP.
+8. Move Eirika onto the fort and choose **Seize** unless you want the optional Brigand below first.
 :::
 
 After the seize, the game asks where to save: choose **slot 1**.
@@ -77,8 +78,8 @@ The Brigand on the village at the right edge is an optional boss. Only Seth can 
 :::
 
 :::plan
-1. Seth at **full HP** with the **Silver Lance** equipped attacks the Brigand. He hits for about 21 at roughly two in three, the Brigand back for about 14.
-2. If Seth is below 16 HP afterwards, move him 3+ tiles away (the Brigand never follows) and drink the **Vulnerary** next turn before attacking again.
+1. Seth, at **25 HP or more** with the **Silver Lance** equipped, attacks the Brigand. He hits for about 21 at roughly two in three, the Brigand back for about 14.
+2. If Seth is below 16 HP afterwards, move him 3+ tiles away (the Brigand never follows) and drink a **Vulnerary** next turn before attacking again. If the Vulnerary is used up, skip the Brigand.
 3. Two rounds usually kill him. Eirika stays out of his reach the whole time.
 4. Move Seth (or Eirika, once it's safe) onto the village and choose **Visit** for the **Iron Sword**.
 :::
