@@ -23,6 +23,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Original research files and claim IDs: delta.md (RF-01…, RF-B1…), state.md
 - Next action: read remaining replies only for named gaps
 - Batch 6: #441 (RetroAchievements wish, 2025-10-29) and #509 (Phantom levelling report, 2026-09-10, after 1.0.4) used for RF-B3 and the RetroAchievements gap; the 1.0.4 changelog's bug-fix list re-read for RF-B3.
+- Batch 7: #173 (Lucan and Alice route split), #485 (Zenald missed), ~#1064 (district leader off-screen, Port Kiris out-of-bounds armory) and #76 (district flag fix) used for RF-34 and RF-35.
 
 ### R-S02 — Reforged UPS patch (owner download)
 
@@ -32,6 +33,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - In-game version string: none in the ROM text (RF-03); version per file name and thread link label.
 - Tables and text read in place for delta.md (RF-02, RF-03); scratch decoders in the session scratchpad, not kept.
 - Batch 6 (2026-12-09): code and event reads for RF-25 to RF-32 (Lunatic markers, EXP penalty, ExModularSave routines, districts, Ch 4 events, promotion table, support hooks). Private outputs: `source-notes/rom/promotions.txt`. The tools folder now has `package.json` (`"type": "commonjs"`) so the Node tools run inside the repo, whose root package is ESM. Base-pack decomp captures (`../../fire-emblem-sacred-stones/research/source-notes/cap/decomp/`, S014) were used for vanilla function semantics.
+- Batch 7 (2026-12-09): district access table, district scripts (shrine, fishing, recruits), all flag-gated reinforcement pairs, event command 0x34 handler, support post-action hook, trainee class IDs (RF-34 to RF-40). Private output: `source-notes/rom/gated-reinforcements.txt`. Base decomp (S014) bmreliance.c and gamecontrol.c used for RF-38/RF-39.
 - Second download (owner, from the Reforged Discord, 2026-12-09): `Sacred Stones Reforged (1.0.4) (1).ups`, byte-identical (same SHA-1). So the Discord's latest build is also v1.0.4 as of 2026-12-09.
 
 ### R-S03 — "A Guide to looting Magvel" (community Google Sheet)

@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 6 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 7 next.
+- Current stage: **Stage 2, batch 7 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 8 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,6 +31,25 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Batch 7 results (2026-12-09)
+
+Details in delta.md RF-34 to RF-40; private dump source-notes/rom/gated-reinforcements.txt.
+
+1. **Districts (RF-34, RF-35).** An access table gives each district a chapter number and a route: Serafew (Mina, Zenald) and Port Kiris (Lucan) and Rausten are Eirika's, Bethroen (Alice) Ephraim's, Jehanna (Vike) both. Halo Band shrine is once only; its prompt says 10,000 G but the script takes 1,000 G (check in play). Fishing odds decoded (6/14 Waterbass, rare stat fish 2/14 each). Open: the exact world-map visit that opens each district, the Serafew mystery-item branch.
+2. **Gated reinforcements (RF-36).** Every flag-gated group is paired with its release: area triggers (some re-arming each turn), the Gerik–Marisa talk in Revolt at Carcino (Lunatic), fixed turns, objective flags, and permanent flags from earlier chapters (0x7A, 0x86, 0x88, 0xA6) whose setters are still to read.
+3. **Skill drops (RF-37).** Command 0x34 sub 7 confirmed as the marker. Riev's two route scripts are identical, so RF-B9 has no event-side cause. Kill-side code and Aias's Frontline variant not found in budget.
+4. **Supports (RF-38).** Gain runs once per finished action, from a hook in the post-action (Canto) function. Range and values still single-source.
+5. **Saves (RF-39).** A stale Suspend (RF-B12) lasts only until the next chapter's first player phase (vanilla reasoning). Valni/Lagdou exit flow not traced; RF-DC3 workaround stands.
+6. **Classes (RF-40).** Trainee chains for Ross, Amelia (Recruit → Knight or Wyvern Rider), Ewan, Mina (Fencer → Myrmidon or Thief); Zenald, Lucan, Vike, Alice classes.
+
+## Next bounded tasks (batch 8)
+
+1. Permanent flags 0x7A, 0x86, 0x88, 0xA6: find which earlier events set them and what each alternative enemy set means (route choices, recruits, Lucan/Alice as enemies).
+2. Release of the turn-5 Sacred Stone monster (flag 0x23) and the Landing at Taizel groups (flag 8).
+3. Serafew mystery-item branch (Balmthorn or Steel Blade) and which world-map visit opens each district (world-map event scripts for chapters 3, 7, 8, 10, 11).
+4. Skill drop kill side: trace from the post-battle death handling (vanilla BattleApplyUnitUpdates / unit death paths that Reforged hooks) to the 0x20000000 test; then Aias's Frontline and the unit skill lists (RF-11).
+5. Start the per-chapter full read for Stage 4 (maps, Lunatic enemies, chests, villages, shops) if 1–4 close early.
+
 ## Batch 6 results (2026-12-09)
 
 Details and evidence in delta.md RF-25 to RF-32, RF-C4, RF-B12; device notes in device-compat.md.
@@ -41,15 +60,6 @@ Details and evidence in delta.md RF-25 to RF-32, RF-C4, RF-B12; device notes in 
 4. **Ch 4 Revenants (RF-30).** An area trigger clears the gating flag, so they come the phase after a unit enters the south area. The method for the other RF-22 cases is recorded.
 5. **Promotions (RF-31)** from the ROM table, dumped privately. **Supports (RF-32):** no per-turn gain; action factors decoded. Range and point values are still single-source. **RF-B3 settled**: bug, excluded.
 6. **RetroAchievements: settled, no set** (RF-33): the owner checked the site on 2026-12-09. Relay R02 closed unsent.
-
-## Next bounded tasks (batch 7)
-
-1. Districts: when each one opens (world-map event table, RF-14 entries), the recruit conditions for the other lord (Mina, Zenald and Lucan talks are Eirika-only, Alice's Ephraim-only; Lucan and Alice are also enemies in Queen of White Dunes and Father and Son), whether the Halo Band can be bought twice, the mystery item's branch, fishing odds (ASMC code).
-2. RF-22 pass over all chapters: pair each flag-gated turn event with the area or flag event that clears its flag (the Ch 4 pattern) and record the trigger areas by landmark for Stage 4.
-3. Skill drops: disassemble the command 0x34 sub 7 handler and the consumer of state bit 0x20000000 (kill side); check RF-B9 (Riev, Ephraim route); which Frontline Aias holds; unit skill lists (RF-11).
-4. Supports: find the new caller of the gain routine (0x28290) and the per-pair gain values; confirm or replace the 3-tile range.
-5. Saves: trace when the Suspend is otherwise cleared at chapter transitions (settles RF-B12's visible effect); trace the Valni and Lagdou exit flow for RF-B7/B8 within a fixed budget.
-6. Per-unit class IDs mapped onto RF-31 branches (trainee tiers for Ross, Amelia, Ewan and Mina).
 
 - Open gaps and consequences: final release pending (post-game may change; continue on 1.0.4 and re-check the post-game when it ships); skill assignment table not found (RF-11, relay R01); bugs RF-B1, RF-B2, RF-B4 to RF-B12 to check in play or flag.
 - Sources or private captures unavailable: Reforged Discord (login); owner supplied R-S03 and R-S04 from it. Base pack blocks (romhacking.net, retroachievements.org) apply; Reforged has no RetroAchievements set (owner, RF-33).
