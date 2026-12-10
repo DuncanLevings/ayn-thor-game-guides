@@ -60,7 +60,10 @@
     {
       "id": "talk-13-novala-harold",
       "group": "Stat-raising talks",
-      "name": "Ch 13: Novala and Harold"
+      "name": "Ch 13: Novala and Harold",
+      "steps": [
+        "l15-ch13-talks"
+      ]
     },
     {
       "id": "talk-14-ramon-larachel",
@@ -555,12 +558,18 @@
     {
       "id": "recruit-ewan",
       "group": "Recruits",
-      "name": "Ewan"
+      "name": "Ewan",
+      "steps": [
+        "l15-ch13-recruits"
+      ]
     },
     {
       "id": "recruit-salvador",
       "group": "Recruits",
-      "name": "Salvador"
+      "name": "Salvador",
+      "steps": [
+        "l15-ch13-recruits"
+      ]
     },
     {
       "id": "recruit-afrira",

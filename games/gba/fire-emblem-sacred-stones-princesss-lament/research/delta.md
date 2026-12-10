@@ -52,7 +52,7 @@ Lament's own deadlines, beyond the base pack's generic rules (zero-loss covers e
 | LMIS-13 | L'Arachel, Dozla, Cormag | Ch 12 talks (Cormag only by Duessel) | LM-09 |
 | LMIS-14 | Afrira, Na'amah, Qastimon | Ch 14 talks, all three alive | LM-18 |
 | LMIS-15 | Dara | Saleh alive at the end of Ch 17 | LM-18 |
-| LMIS-16 | Ch 18 summoned dog | Must not die (softlock) | LM-B2 |
+| LMIS-16 | Ch 13 and Ch 18 dog ("???") | Must not die (softlock) | LM-B2 |
 | LMIS-17 | Rennac (paid) and the Member Card | Ch 20: Ephraim pays 9,980 G | LM-09, LM-27 |
 | LMIS-18 | Ismaire | Ch 21: Joshua, then Moulder/Natasha/Saleh by the end of turn 8, then Joshua | LM-09 |
 | LMIS-19 | Ch 21x The Price of Betrayal | Margaret and Na'amah alive at the end of Ch 21 | LM-18 |
@@ -322,7 +322,7 @@ Tools: `source-notes/tools/chread.js` (now lists every talk pair), `cond.js` (co
   - **Ch 20:** Fado arrives green on turn 5. **Ch 6x:** Novala and Melville start blue.
 - **LM-19 Post-game recruits removed.** The vanilla post-game recruit table at 0xD801C (pointers to the Valni/Lagdou recruit groups) is **all zeros** in Lament. With the tower and ruins removed (#13, #138) and world-map skirmishes disabled (patch list), no post-game content is known. Not traced: whether loading a cleared save opens a post-game world map at all (vanilla sets the post-game flag from the save menu, S014 `savemenu.c`, and the world-map code reads it; Lament's "Skip World Map Fix (Disable Skirmishes & World Map)" patch touches that path). Route plan: the guide ends at the ending, with one check step after it.
 - **LM-20 Enemy difficulty bonus unchanged.** Chapter data byte +0x14 (vanilla's per-mode level adjustments) is identical to vanilla for every story chapter (new chapters use 0x34 or 0x44 like their neighbours). So Hard mode keeps vanilla's enemy level bonus (base pack's difficulty research applies). The author's "no hard-mode bonuses" (#20) refers to **recruitable enemies** not getting bonus stats, not to generic enemies. LM-05 is read in that sense.
-- **LM-B2 corrected.** The summoned dog ("???", Gwyllgi Lv 18, green, Hellfang) is in **Ch 18 Fluorspar's Oath** (0x1A), vanilla Ephraim's Ch 13, which is the number the reports used. Creeping Darkness (Ch 13) has no dog.
+- **LM-B2 corrected.** The summoned dog ("???", Gwyllgi Lv 18, green, Hellfang) is in **Ch 18 Fluorspar's Oath** (0x1A), vanilla Ephraim's Ch 13, which is the number the reports used. Creeping Darkness (Ch 13) has no dog. **Corrected again 2026-12-10 (l15 pass):** Ch 13 (0x3D) also has a dog: char 0xD5 "???" (Gwyllgi L18, same stats as Bastion 0x1B) loads red at (12,10), turns green on turn 1 player phase (0x9415b3c, CUSN) and warps out on turn 5 (0x9410390 calls the warp-out helper on it by character). Which chapter the reports meant is unsettled; the route protects the dog in both.
 - **Talk pairs beyond recruits** (likely the stat-raising "Kaga" talks, LM-12) are listed in each dump: e.g. Ch 1 Seth/Franz and Eirika/Franz, Ch 6 Seth/Garcia, Ch 8 Ross/Garcia, Ch 9 Franz/Forde, Ch 14 Ramón/L'Arachel, Ch 18 D'Erica/Susana, Ch 20 Fado/Franz and Valent/Liselotte, Ch 21 nine pairs, Ch 26 Knoll/Glen, Lorell/Marisa, Avery/Neimi, Ch 27 Drau/Fado. Which ones raise stats, and by how much, needs the talk scripts (stat-change commands) read: **open**.
 
 ## Batch 1 (2026-12-10)
