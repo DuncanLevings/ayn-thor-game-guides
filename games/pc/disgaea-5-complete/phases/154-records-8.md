@@ -9,7 +9,9 @@ recommendedLevel: "9999 Item World team"
 
 The Carnage entries need **Epic rarity** just like the normal ones. The loop is the same as the [normal Epic rounds](step:115-records-4-epic). Carnage items count about 100 ranks higher than normal ones, so even a rank-1 Carnage item's floors hit hard at 0★: start with the lowest ranks and keep the healers close.
 
-:::step{#154-records-8-epic kind=grind priority=required est=80m learn="hb:27-records#item-list-rarity-and-carnage-entries,hb:10-item-world#item-bosses"}
+::area[Item World: Epic rarity runs]{ends="you end this round"}
+
+:::step{#154-records-8-epic at="Throughout the round" kind=grind priority=required est=80m learn="hb:27-records#item-list-rarity-and-carnage-entries,hb:10-item-world#item-bosses"}
 ### Raise Carnage items to Epic
 1. At the **Data Shop**, note which **Carnage** entries aren't complete. Turn **More Carnage Gear** off for this round: the boss loop doesn't need it.
 2. Take one Carnage item you've collected, the lowest rank first.

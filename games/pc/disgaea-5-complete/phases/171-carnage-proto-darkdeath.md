@@ -9,7 +9,9 @@ recommendedLevel: "Item World team at 9999 with capped gear"
 
 :spoiler[Proto Darkdeath]'s level follows the enemy level of the item you meet it in. In a Thimble it sits around Lv 400; deep inside one of your level-9999 Carnage weapons it's the strongest thing the Item World can throw at you. Beating it there is the Item World's top strength check, and it adds +3 Training Bonus to that weapon.
 
-::::step{#171-carnage-proto-darkdeath-fight kind=boss priority=recommended est=90m grants="The Item World's strongest fight beaten, and +3 Training Bonus on the weapon you fight it in" ifSkipped="Nothing later depends on it; the completion check lists it as not done." learn="hb:10-item-world,hb:19-mystery-rooms#the-rooms,hb:21-saves-and-retries#after-a-lost-battle"}
+::area[Item World: a Carnage weapon]{ends="you leave the weapon"}
+
+::::step{#171-carnage-proto-darkdeath-fight at="Throughout the run" kind=boss priority=recommended est=90m grants="The Item World's strongest fight beaten, and +3 Training Bonus on the weapon you fight it in" ifSkipped="Nothing later depends on it; the completion check lists it as not done." learn="hb:10-item-world,hb:19-mystery-rooms#the-rooms,hb:21-saves-and-retries#after-a-lost-battle"}
 ### Defeat :spoiler[Proto Darkdeath] in a Carnage weapon
 **Prep:** your Item World team, healed, with Mr. Gency Exits. Save in your main slot.
 

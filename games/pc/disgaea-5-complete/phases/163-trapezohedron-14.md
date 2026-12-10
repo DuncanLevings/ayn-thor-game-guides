@@ -9,7 +9,9 @@ recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 
 The Trapezohedron is at level 9999. Two things finish the hard cap: **Kill Bonus 550** (the hard-capped item's limit, 150 more than the soft cap) and **full Training Bonus**, which keeps adding stats long after rarity reaches 100. After this, the item gets copied.
 
-::::step{#163-trapezohedron-14-kill-bonus kind=grind priority=required est=45m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:19-mystery-rooms"}
+::area[Item World: the Trapezohedron]{ends="it reaches the hard cap"}
+
+::::step{#163-trapezohedron-14-kill-bonus at="First, at high stars" kind=grind priority=required est=45m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:19-mystery-rooms"}
 ### Raise the Kill Bonus to 550
 1. Set **Enemy Strength** to **20★**, or the highest stars your [floor loop](step:066-weapon-1-level) still clears in one turn.
 2. Enter the Trapezohedron. **Clear every floor**, with **Invader Route** or **Mystery Room Route** set at Innocent Town for extra kills, and **More Enemies** from Mystery Room Cheat Shops when you find one.
@@ -22,7 +24,7 @@ Use the CD5E loop at the stars your team clears reliably. The CD5E extra round a
 Done when: the Trapezohedron shows **Kill Bonus 550**.
 ::::
 
-:::step{#163-trapezohedron-14-training kind=grind priority=required est=40m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:10-item-world#item-bosses"}
+:::step{#163-trapezohedron-14-training at="Then, at 0★ with Boss Floor Forever" kind=grind priority=required est=40m learn="hb:10-item-world#kill-bonus-and-training-bonus,hb:10-item-world#item-bosses"}
 ### Max the Training Bonus
 Training Bonus has no cap of its own; the item's stats do. When a stat is maxed, its stat bill at Item Assembly greys out.
 

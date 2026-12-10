@@ -8,7 +8,9 @@ est: 90m
 
 The last stat trophy wants one hit of more than 10 billion damage. Your attackers are now far past the 20M base stats the trophy guides were written for, so this is a setup exercise more than a grind: stack every damage multiplier on one attacker and hit a single, easy target. If the trophy already unlocked during [Carnage Baal](step:170-carnage-baal-fight), tick the step.
 
-::::step{#173-big-damage-hit kind=achievement priority=required est=45m achievement=damage-oholic learn="hb:24-endgame-builds#damage-builds,hb:07-evilities,hb:15-curry"}
+::area[Final Trial]{ends="the big hit lands"}
+
+::::step{#173-big-damage-hit at="The whole battle" kind=achievement priority=required est=45m achievement=damage-oholic learn="hb:24-endgame-builds#damage-builds,hb:07-evilities,hb:15-curry"}
 ### Deal more than 10 billion damage in one hit
 **Prep:** one attacker with a strong single-target skill. Players used a Sage with **Tera Star** (or a Tera Fire/Wind/Ice spell) levelled to the Skill Shop cap.
 

@@ -9,7 +9,9 @@ recommendedLevel: "Full team plus bench at 9999; attackers at the display cap; e
 
 The hardest fight in the game. It works like [Call of Hell](step:065-baal-call-of-hell), with bigger numbers: four Baals guard four Bits, and you win by destroying all four Baals and all four Bits. Every reported clear, at 0★ and at 20★, uses the same shape: survive the entry hit, charge two attackers, debuff the room, build a 20-hit combo, then finish with **two Squad Attacks** in one turn, one on the Baals and one on the Bits. Players have cleared 20★ with units around 20–40M stats, so your team has room to spare.
 
-::::step{#170-carnage-baal-fight kind=boss priority=recommended est=90m grants="The game's hardest win: the strongest-state check for the whole team" ifSkipped="Nothing later depends on it; the completion check lists it as not done." learn="hb:04-revenge-overloads,hb:08-squads,hb:15-curry,hb:03-geo-panels,hb:21-saves-and-retries#after-a-lost-battle"}
+::area[Carnage Dimension]{ends="the rematch is won"}
+
+::::step{#170-carnage-baal-fight at="The whole battle" kind=boss priority=recommended est=90m grants="The game's hardest win: the strongest-state check for the whole team" ifSkipped="Nothing later depends on it; the completion check lists it as not done." learn="hb:04-revenge-overloads,hb:08-squads,hb:15-curry,hb:03-geo-panels,hb:21-saves-and-retries#after-a-lost-battle"}
 ### Clear Song of Calamity
 **Prep:**
 

@@ -9,7 +9,9 @@ when: "mod:classic-enhanced"
 
 CD5E extra round 1 of 4 for attacker 5's weapon. CD5E Item World enemies have 6× HP and 2.5× DEF/RES/SPD and Wormhole replaces Land Decimator, so the route assumes double the base-game time. Keep going on whatever is still short; if attacker 5's weapon reaches its target early, mark the remaining extra rounds done.
 
-:::step{#142-weapon-5-cd5e-1-grind kind=grind priority=required est=80m learn="hb:10-item-world#kill-bonus-and-training-bonus"}
+::area[Item World: attacker 5's weapon]{ends="you end this round"}
+
+:::step{#142-weapon-5-cd5e-1-grind at="Throughout the round" kind=grind priority=required est=80m learn="hb:10-item-world#kill-bonus-and-training-bonus"}
 ### Continue the CD5E grind (extra round 1 of 4)
 1. Check attacker 5's weapon: **item level**, **Kill Bonus** and **rarity**.
 2. Work on what's missing, in this order:

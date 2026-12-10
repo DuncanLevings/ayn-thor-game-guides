@@ -9,7 +9,9 @@ recommendedLevel: "9999 Item World team"
 
 Epic round 3 of 3: the same loop as [round 1](step:115-records-4-epic), one session each. Move up through the item ranks as the low ones finish: higher-rank items have stronger floors even at 0★. Turn in any [item-list quest](step:115-records-4-quests) you now qualify for. After this round, the Carnage rounds take over.
 
-:::step{#135-records-6-epic kind=grind priority=required est=80m learn="hb:27-records#item-list-rarity-and-carnage-entries,hb:10-item-world#item-bosses"}
+::area[Item World: Epic rarity runs]{ends="you end this round"}
+
+:::step{#135-records-6-epic at="Throughout the round" kind=grind priority=required est=80m learn="hb:27-records#item-list-rarity-and-carnage-entries,hb:10-item-world#item-bosses"}
 ### Raise items to Epic
 1. Pick up where the last Epic round stopped. Check the **Data Shop** item list for entries still incomplete.
 2. Buy a **Common** copy of one, the lowest rank first. Low-rank items have weak Item World enemies, so 0★ floors are quick.
