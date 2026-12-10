@@ -288,7 +288,7 @@ The two routes share the map and treasures; enemy placement differs a little.
 - **Ephraim:** a **Commander** Hero in the south-west **drops a Plate Shield**; a Sage near the throne **drops a Master Seal**; a Rebel (Wyrmslayer) drops a Door Key; a Myrmidon in the far south holds a **Master Seal**; Veteran and Shaman drop keys. **Lunatic only:** two Swordmasters (Killing Edge) and a General near the throne, and others.
 - **Thieves** with **Stiletto** (negates Def): Eirika: turn 11 from the east hall (drops a Lockpick); Ephraim: turn 6 in the south (drops a Lockpick) and turn 11 in the east.
 - **Chests:** top-east column **5,000 G**, **Brave Sword** (Eirika) or **Brave Lance** (Ephraim) (vanilla Knight Crest), **Tomahawk** (was Talisman); west-centre room **Recover** (was Tomahawk).
-- Reinforcements from the south-west corner (Great Knights, Mage Knights) repeat while their flags hold; a unit entering the throne-room half or the south-west halls stops them (RF-36).
+- Reinforcements from the south-west corner (Great Knights, Mage Knights), the south edge and a Thief arrive **once**, the turn after a unit first stops in the throne-room half or the south-west hall (turn script has no counter; corrected 2026-12-10, e22 notes).
 
 ## Batch 13 evidence and limits
 
@@ -301,7 +301,7 @@ Read 2026-12-09. R-S02: chapter dumps `11`, `1e`, `12`, `1f`, `13`, `20`, their 
 - **Drops:** a **Commander** Sage by the north-east (**Fimbulvetr**); a **Commander** Berserker (Eirika) or Warrior (Ephraim) in the north-west (**Brave Axe**).
 - Enemies: a wyvern wing in the north-west corner (Wyvern Riders Lv 16, a Wyvern Lord), Fighters, a Paladin (Axebane on Eirika's, Axereaver on Ephraim's), a Mage Knight holding an Elixir, Heroes, Berserkers and Warriors in the south-centre, a Light Sage, a Swordmaster near Lyon (holds an **Energy Ring** on Eirika's). Ephraim's Wyvern Lord holds a **Goddess Icon**.
 - Green Frelian knights and fliers start in the west and south as allies. Green **Syrene** (Falcoknight) with four civilians in the north-centre; **Tana, Innes or Vanessa** talks to her.
-- Reinforcements: two Wyvern Riders from the north-west corner on turns 3, 5, 7, 9 and 11; groups on turns 4, 6 and 8; Great Knights from the west edge on turns 10 and 12; a pair that repeats each turn until a unit enters the north-east (RF-36).
+- Reinforcements: two Wyvern Riders from the north-west corner on turns 3, 5, 7, 9 and 11; groups on turns 4, 6 and 8; Great Knights from the west edge on turns 10 and 12; a Warrior pair at the south-east corner on each of the five turns after a unit first stops in the north-east (counter 5; corrected 2026-12-10, e23 notes).
 - **Vendor** (south-west): Bolting, Luce, Fenrir, Silence, Limpet, Speedwing, Elixir, Pure Water, Antitoxin. Vanilla's armory is gone.
 - The ending gives **Nidhogg**, **Vidofnir** and a **Juna Fruit** (vanilla Rescue).
 
