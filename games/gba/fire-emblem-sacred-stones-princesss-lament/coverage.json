@@ -327,27 +327,42 @@
     {
       "id": "recruit-ephraim",
       "group": "Recruits",
-      "name": "Ephraim"
+      "name": "Ephraim",
+      "steps": [
+        "l06-ch5x-start"
+      ]
     },
     {
       "id": "recruit-forde",
       "group": "Recruits",
-      "name": "Forde"
+      "name": "Forde",
+      "steps": [
+        "l06-ch5x-start"
+      ]
     },
     {
       "id": "recruit-kyle",
       "group": "Recruits",
-      "name": "Kyle"
+      "name": "Kyle",
+      "steps": [
+        "l06-ch5x-start"
+      ]
     },
     {
       "id": "recruit-harriett",
       "group": "Recruits",
-      "name": "Harriett"
+      "name": "Harriett",
+      "steps": [
+        "l06-ch5x-harriett"
+      ]
     },
     {
       "id": "recruit-elaine",
       "group": "Recruits",
-      "name": "Elaine"
+      "name": "Elaine",
+      "steps": [
+        "l06-ch5x-elaine"
+      ]
     },
     {
       "id": "recruit-novala",
