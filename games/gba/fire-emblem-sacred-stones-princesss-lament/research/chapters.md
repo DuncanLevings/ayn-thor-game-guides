@@ -39,3 +39,203 @@ Batches 1–2 (2026-12-10): order, numbers and recruit conditions. Flow read fro
 | 29 | 0x15, 0x16 | Sacred Stone (parts 1 and 2) | Ends the game (0x16 → ending) |
 
 Ephraim-route chapter IDs not in the flow (0x1C–0x23 Scorched Sand … Sacred Stone) remain in the ROM "mostly unmodified" but unused (author, L-S01 #161). Valni 0x24–0x2B and Lagdou 0x2E–0x37 remain in the table, but the post-game recruit table is wiped (LM-19); no post-game content is known.
+
+## Per-chapter data (batch 3, ROM)
+
+Read with `source-notes/tools/chsum.js` (goal text from chapter data +0x88/+0x8A, end turn +0x8D; bosses are red units whose character has the boss ability bit; loot from chapter location events and village/house scripts; "drops" are enemies flagged to drop their last item). Level-0/1 copies of story characters in the boss lists are cutscene actors, dropped here. Coordinates stay private (owner rule: landmarks in guide text). Shops: armory, vendor, **secret shop** (needs a Member Card).
+
+### Prologue — The Fall of Renais (0x0)
+- Objective: Seize the fort
+- Bosses: Valter (Wyvern Kn. L5, Silver Lance); O'Neill (Fighter L4, Hand Axe)
+- Villages/houses: Iron Sword
+
+### Ch 1 — Escape! (0x1)
+- Objective: Seize the castle gate
+- Bosses: Breguet (Knight L5, Short Spear)
+
+### Ch 2 — The Protected (0x2)
+- Objective: Defeat all bandits
+- Bosses: Bone (Brigand L4, Iron Axe); Bazba (Brigand L6, Steel Axe)
+- Chests and shops: Armory: Slim Sword, Iron Sword, Slim Lance, Iron Lance, Iron Axe, Compact Axe
+- Villages/houses: Red Gem, Elixir, Pure Water
+- Enemy drops: Vulnerary
+
+### Ch 3 — The Bandits of Borgo (0x3)
+- Objective: Seize the throne
+- Bosses: Bazba (Brigand L9, Hatchet)
+- Chests and shops: chest Shadowkiller; chest Bright Lance; chest Fiendcleaver; chest Beacon Bow
+- Enemy drops: Door Key, Chest Key, Iron Blade, Heal
+
+### Ch 4 — Ancient Horrors (0x4)
+- Objective: Defeat all monsters
+- Bosses: -
+- Villages/houses: Devil Axe
+
+### Ch 5 — The Empire's Reach (0x6)
+- Objective: Defeat Saar
+- Bosses: Saar (Knight L8, Javelin/Vulnerary)
+- Chests and shops: Armory: Slim Sword, Iron Sword, Steel Sword, Slim Lance, Iron Lance, Steel Lance, Iron Axe, Compact Axe, Steel Axe, Iron Bow, Short Bow, Steel Bow; Vendor: Fire, Lightning, Flux, Heal, Bloom Festal, Restore, Vulnerary
+- Villages/houses: Armorslayer, Dragonshield, Secret Book, Metis's Tome
+
+### Ch 5x — Unbroken Heart (0x5)
+- Objective: Seize the throne
+- Bosses: Zonta (Mercenary L8, Steel Blade)
+- Chests and shops: chest Elixir; chest Killer Lance
+- Enemy drops: Door Key, Elixir, Chest Key
+
+### Ch 6 — Victims of War (0x7)
+- Objective: Defeat Novala
+- Bosses: Novala (Shaman L5, Flux)
+- Villages/houses: Antitoxin
+- Enemy drops: Iron Blade, Elixir, Halberd
+
+### Ch 6x — Night Break (0x3b)
+- Objective: Defeat boss
+- Bosses: Einar (Halberdier L12, Short Spear/Master Seal)
+- Enemy drops: Master Seal, Vulnerary, Door Key
+
+### Ch 7 — Waterside Renvall (0x8)
+- Objective: Defeat all enemy units
+- Bosses: Murray (Cavalier L12, Steel Sword/Javelin/Master Seal)
+- Enemy drops: Pure Water, Master Seal
+
+### Ch 8 — Sacrifice (0x9)
+- Objective: Seize the throne
+- Bosses: Tirado (General L10)
+- Chests and shops: chest Silver Sword; chest Master Seal; chest Angelic Robe
+- Enemy drops: Door Key, Lancereaver
+
+### Ch 9 — Distant Blade (0xa)
+- Objective: Defeat Binks
+- Bosses: Binks (Warrior L5, Steel Axe/Steel Bow)
+- Chests and shops: Vendor: Fire, Thunder, Lightning, Shine, Flux, Heal, Mend, Unlock, Vulnerary, Antitoxin; Armory: Iron Sword, Steel Sword, Iron Blade, Light Brand, Iron Lance, Steel Lance, Javelin, Iron Axe, Steel Axe, Hand Axe, Iron Bow, Steel Bow
+- Villages/houses: Dragonshield, Rapier
+- Enemy drops: Axereaver, Killing Edge, Master Seal, Silver Bow, Swordreaver, Elfire
+
+### Ch 10 — Fort Rigwald (0x17)
+- Objective: Seize the throne
+- Bosses: Gheb (Warrior L5, Iron Axe/Killer Axe)
+- Chests and shops: chest Restore; chest 2500 G; chest Master Seal
+- Enemy drops: Killer Axe, Longbow, Dragon Axe, Door Key, Chest Key, Heavy Spear, Lockpick, Axereaver
+
+### Ch 11 — Revolt at Carcino (0xb)
+- Objective: Seize the castle gate
+- Bosses: Pablo (Sage L7, Divine/Master Seal)
+- Enemy drops: Master Seal, Longbow, Door Key, Lancereaver, Killer Axe, Swordslayer
+
+### Ch 12 — Turning Traitor (0x18)
+- Objective: Guard Duessel for 10 turns/Defeat Beran (end turn 11)
+- Bosses: Selena (Mage Knight L8, Bolting/Elfire); Valter (Wyvern Kn. L8); Selena (Fleet L11); Valter (Wyvern Kn. L4); Beran (Ranger L7, Lancereaver/Killer Bow)
+- Chests and shops: Armory: Iron Sword, Steel Sword, Iron Blade, Iron Lance, Steel Lance, Javelin, Iron Axe, Steel Axe, Hand Axe, Iron Bow, Steel Bow; Vendor: Fire, Thunder, Lightning, Shine, Heal, Mend, Restore, Unlock, Vulnerary, Antitoxin, Torch
+- Villages/houses: Speedwing, Master Seal
+- Enemy drops: Secret Book, Horseslayer, Killing Edge, Lancereaver, Master Seal
+
+### Ch 13 — Creeping Darkness (0x3d)
+- Objective: Defeat all monsters
+- Bosses: ??? (Gwyllgi L18, Hellfang)
+- Chests and shops: chest Restore; chest Dragonspear; chest Secret Book
+- Enemy drops: Chest Key
+
+### Ch 14 — Phantom Ship (0x3e)
+- Objective: Defeat all monsters
+- Bosses: -
+- Enemy drops: Bright Lance, Spear, Beacon Bow, Wyrmslayer, Shadowkiller, Fiendcleaver
+
+### Ch 15 — Village of Silence (0xc)
+- Objective: Seize gate
+- Bosses: Monster (Tarvos L20, Bolt Axe/Dark Bow)
+- Chests and shops: Vendor: Fire, Thunder, Lightning, Shine, Heal, Mend, Restore, Vulnerary, Elixir, Pure Water, Antitoxin
+- Villages/houses: Barrier, Nosferatu
+- Enemy drops: Dark Bow, Flesh Render, Energy Ring, Horseslayer
+
+### Ch 16 — Landing at Taizel (0x19)
+- Objective: Defeat the 2 bosses
+- Bosses: Bartholomew (Paladin L7, Brave Sword/Flame Spear/Master Seal); Caellach (Hero L12, Tomahawk/Silver Axe/Hoplon Guard); Monster (Cyclops L9, Bolt Axe); Bartholomew (Paladin L7, Spear)
+- Chests and shops: Vendor: Fire, Thunder, Lightning, Shine, Heal, Mend, Restore, Vulnerary, Elixir, Pure Water, Antitoxin; Armory: Iron Sword, Steel Sword, Light Brand, Iron Axe, Steel Axe, Hatchet, Iron Lance, Steel Lance, Javelin, Iron Bow, Steel Bow
+- Villages/houses: Body Ring
+- Enemy drops: Master Seal, Elfire, Fenrir, Bolt Axe
+
+### Ch 17 — Hamill Canyon (0xd)
+- Objective: Survive for 11 turns or defeat bosses (end turn 12)
+- Bosses: Caellach (Hero L9); Aias (Great Knight L10, Short Spear/Swordslayer/Silver Blade); Caellach (Hero L12, Silver Axe); Aias (Great Knight L9); Pablo (Sage L10, Elfire/Purge/Mend/Sleep)
+- Enemy drops: Silver Blade, Sleep, Tomahawk, Zanbato, Master Seal
+
+### Ch 18 — Fluorspar's Oath (0x1a)
+- Objective: Defeat Selena
+- Bosses: Selena (Mage Knight L11, Bolting/Elfire/Dragonstone)
+- Villages/houses: Unlock, Master Seal
+- Enemy drops: Halberd, Speedwing, Dragonstone, Zanbato
+
+### Ch 19 — Queen of White Dunes (0xe)
+- Objective: Seize the throne
+- Bosses: Carlyle (Swordmaster L11, Wind Sword); Caellach (Hero L12); Lyon (Necromancer L12)
+- Chests and shops: chest Hammerne; chest Set's Litany; chest Thor's Ire; **Secret shop:** Steel Blade, Silver Blade, Killing Edge, Killer Lance, Battle Axe, Killer Axe, Killer Bow, Barrier, Physic, Lockpick, Master Seal; chest Ninis's Grace; chest Master Seal; chest Filla's Might
+- Enemy drops: Mend, Chest Key, Door Key, Master Seal, Wind Sword, Heavy Spear
+
+### Ch 20 — Father and Son (0x1b)
+- Objective: Seize the throne
+- Bosses: Vigarde (General L10, Spear/Master Seal); Lyon (Necromancer L13); Jude (Sniper L10, Silver Bow)
+- Chests and shops: chest Brave Lance; chest Brave Sword; **Secret shop:** Steel Blade, Silver Blade, Killing Edge, Killer Lance, Battle Axe, Killer Axe, Killer Bow, Barrier, Physic, Lockpick, Master Seal; chest Angelic Robe; chest Brave Axe; chest 10000 G
+- Enemy drops: Master Seal, Divine, Red Gem, Door Key, Restore, Swordreaver, Armorslayer, Longbow, Arbalest, Aircalibur, Member Card, Hammer
+
+### Ch 21 — Scorched Sand (0xf)
+- Objective: Defeat the 2 bosses
+- Bosses: Valter (Wyvern Kn. L13, Spear/Killer Lance/Fili Shield); Caellach (Hero L12, Tomahawk/Silver Axe/Hoplon Guard)
+- Chests and shops: Vendor: Thunder, Elfire, Shine, Divine, Flux, Heal, Mend, Restore, Bloom Festal, Vulnerary, Elixir, Pure Water, Antitoxin
+- Villages/houses: Master Seal
+- Enemy drops: Fili Shield, Mend, Devil Axe, Hoplon Guard, Hand Axe, Shamshir, Recover
+
+### Ch 21x — The Price of Betrayal (0x3c)
+- Objective: Seize the throne
+- Bosses: Pratau (Wyvern K. (D) L8, Swordslayer/Halberd)
+- Chests and shops: chest Reginleif; chest 1 Gold; chest 1 Gold; chest Shadowshot; chest 1 Gold; chest Dragonshield
+- Enemy drops: Door Key, Physic, Chest Key
+
+### Ch 22 — Ruled by Madness (0x10)
+- Objective: Seize the throne
+- Bosses: Orson (Paladin L13, Runesword)
+- Chests and shops: chest 5000 G; chest Master Seal; chest Warp; chest Fortify
+- Enemy drops: Runesword, Silver Blade, Chest Key
+
+### Ch 23 — River of Regrets (0x11)
+- Objective: Defeat Lyon
+- Bosses: Jude (Sniper L3, Hammer); Lyon (Necromancer L14, Fenrir/Nosferatu); Jude (Sniper L10, Silver Bow); Lyon (Necromancer L14, Luna)
+- Chests and shops: Vendor: Thunder, Elfire, Shine, Divine, Flux, Luna, Heal, Mend, Restore, Elixir, Pure Water, Antitoxin; Armory: Iron Sword, Steel Sword, Lancereaver, Killing Edge, Iron Lance, Steel Lance, Axereaver, Killer Lance, Short Spear, Iron Axe, Steel Axe, Swordreaver, Killer Axe, Hand Axe, Iron Bow, Steel Bow, Killer Bow
+- Enemy drops: Fimbulvetr, Nosferatu
+
+### Ch 24 — Two Faces of Evil (0x12)
+- Objective: Defeat all monsters
+- Bosses: Monster (Gorgon L15, Demon Surge/Stone); Lyon (Necromancer L14, Naglfar)
+- Enemy drops: Stone, Sharp Claw
+
+### Ch 25 — Last Hope (0x13)
+- Objective: Guard Mansel for 13 turns/Defeat bosses (end turn 14)
+- Bosses: Riev (Bishop L5); Monster (Revenant L8, Flux/Fire/Flux/Poison Bow); Jude (Sniper L10, Silver Bow)
+- Chests and shops: chest Tomahawk; chest Fenrir; chest Energy Ring; chest 5000 G; **Secret shop:** Barrier, Physic, Master Seal; chest Speedwing; chest Spear
+- Enemy drops: Arbalest
+
+### Ch 26 — The Ghosts of Grado (0x39)
+- Objective: Defeat the 3 bosses before 16 turns pass (end turn 17)
+- Bosses: Selena (Mage Knight L11, Elfire/Bolting); Valter (Wyvern Kn. L13, Spear/Killer Lance); Caellach (Hero L12, Silver Axe/Tomahawk)
+- Villages/houses: Goddess Icon
+
+### Ch 27 — A Knight's Pride (0x4d)
+- Objective: Defeat the 2 bosses (end turn 15)
+- Bosses: -
+- Enemy drops: Door Key
+
+### Ch 28 — Darkling Woods (0x14)
+- Objective: Seize the lair gate
+- Bosses: Morva (Manakete L18, Wretched Air); Jude (Sniper L18, Demon's Arrow)
+- Chests and shops: **Secret shop:** Angelic Robe, Energy Ring, Secret Book, Speedwing, Goddess Icon, Dragonshield, Talisman, Body Ring, Swiftsole
+- Enemy drops: Killing Edge, Vulnerary, Antitoxin, Steel Sword, Lancereaver, Axereaver, Swordslayer, Elixir, Steel Blade, Spear, Longbow
+
+### Ch 29 — Sacred Stone (0x15)
+- Objective: Defeat Lyon
+- Bosses: Lyon (Necromancer L18, Naglfar); Jude (Sniper L18, Demon's Arrow)
+- Chests and shops: chest Angelic Robe; chest Master Seal
+- Enemy drops: Door Key
+
+### Ch 29 part 2 — Sacred Stone (0x16)
+- Objective: Defeat Fomortiis, the Demon King
+- Bosses: Fomortiis (Demon King L20, Ravager); Fomortiis (Demon King L20, Demon Light/Nightmare); Jude (Sniper L18, Demon's Arrow)

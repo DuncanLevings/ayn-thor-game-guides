@@ -4,6 +4,91 @@ Every area of the base pack (`../../fire-emblem-sacred-stones/research/`) is lis
 
 Sources: L-S01 (FEU thread, private capture `source-notes/cap/feu/`, post numbers given), L-S02 (patched ROM read in place, offsets are file offsets; the author's `Recruitment and Gaiden Guide.pdf`, cited as "PDF"). Claim IDs `LM-*`, bugs `LM-B*`.
 
+## Batch 3 (2026-12-10)
+
+Tools: `source-notes/tools/stattalks.js`, `talkscan.js`, `chsum.js`, `thumb.js` (Thumb disassembler from the Reforged pack). Private outputs `source-notes/rom/stat-talks.txt`, `chapter-summary.txt`. Per-chapter objectives, bosses and loot are in chapters.md → Per-chapter data.
+
+### LM-21 Stat-raising talks (settles LM-12)
+
+Mechanism: the talk script reads a unit's stat with the Set Unit Status patch's getter (ASMC 0x815E0DD, unit ID and unit-struct offset in the argument), sets slot 2 to N, adds the read value (event 0x06 SADD), and writes it back with the setter (ASMC 0x815DFB9; disassembly at 0x15DFB8 stores slot 2 into the field). So every entry is a **permanent +N**. Fields: +0x12 HP, +0x14 Str/Mag, +0x15 Skl, +0x16 Spd, +0x17 Def, +0x18 Res, +0x19 Lck, +0x1D Mov. Writes to +0x1F, +0x40 and +0x41 on recruit talks (Novala, Tethys, Duessel, Na'amah/Qastimon, Ismaire, Drau) are not stat gains and are left out; their purpose is open. Paired talks share one flag, so each conversation happens once whichever unit starts it. Where the gain depends on state the script branches (Moulder, below); caps still apply (game rule, not checked per unit). Talks with no stat gain (pure recruit or story talks) are in the chapter dumps.
+
+| Ch | Talk (either speaker) | Gains |
+|---|---|---|
+| 1 | Seth / Franz | Franz +1 Lck |
+| 1 | Eirika / Franz | Franz +1 Lck |
+| 5 | Seth / Garcia | Seth +2 Skl, Garcia +2 Skl, Garcia +1 Spd, Garcia +2 Def |
+| 7 | Ross / Garcia | Ross +2 Spd |
+| 9 | Joshua / Tana | Tana +2 Def, Joshua +1 Def |
+| 11 | Neimi / Innes | Neimi +1 Str/Mag |
+| 11 | Colm / Gerik | Colm +2 Str/Mag |
+| 13 | Novala / Harold | Harold +2 Def |
+| 14 | Ramón / L'Arachel | Ramón +2 Spd, L'Arachel +2 Spd |
+| 15 | Marisa / Tethys | Marisa +1 Str/Mag, Tethys +3 Skl |
+| 15 | Salvador / Saleh | Salvador +3 Lck |
+| 15 | Klimt / Saleh | Klimt +3 Lck |
+| 16 | Elaine / Harriett | Harriett +1 Spd, Elaine +1 Str/Mag |
+| 17 | Saleh / Ewan | Ewan +1 Str/Mag, Ewan +1 Spd |
+| 18 | D'Erica / Susana | Susana +2 Spd, D'Erica +2 Res |
+| 19 | Artur / Natasha | Artur +3 HP, Natasha +3 HP |
+| 19 | Gilliam / Tana | Gilliam +1 Mov, Gilliam +3 Def |
+| 20 | Ephraim / Rennac | Rennac +3 to HP, Str, Skl, Spd, Def, Res and Lck (paid recruitment, 9,980 G) |
+| 20 | Ephraim / Fado | Ephraim +1 Str/Mag |
+| 20 | Fado / Franz | Franz +1 Str/Mag |
+| 20 | Valent / Liselotte | Valent +2 Skl, Liselotte +2 Spd |
+| 21 | Ephraim / Forde | Forde +1 Def |
+| 21 | Ephraim / Kyle | Kyle +1 Spd |
+| 21 | Ephraim / Innes | Innes +1 Str/Mag |
+| 21 | Glen / Cormag | Cormag +1 Spd |
+| 21 | Syrene / Moulder | Syrene +3 HP, Moulder +3 HP |
+| 21 | Duessel / Glen | Glen +2 Skl, Duessel +2 Skl |
+| 21 | Saleh / Dara | Saleh +3 Lck |
+| 21 | Syrene / Vanessa | Vanessa +1 Str/Mag, Vanessa +1 Def, Syrene +1 Str/Mag, Syrene +1 Def |
+| 21x | Margaret / Aristobulus | Aristobulus +1 Def, Aristobulus +3 HP |
+| 22 | Myrrh / Dara | Dara +2 Res |
+| 22 | Myrrh / Saleh | Myrrh +2 Lck |
+| 22 | Mia / Kyle | Mia +2 Str/Mag, Kyle +1 Str/Mag |
+| 23 | Amelia / Soldier | Amelia +2 Str/Mag, Amelia +2 Skl, Amelia +1 Spd |
+| 23 | Melville / Afrira | Afrira +1 Str/Mag, Afrira +1 Def, Melville +1 Spd, Melville +1 Def |
+| 24 | Moulder / Na'amah | Moulder +2 Res if already a Druid, otherwise +2 Mag, Na'amah +2 Spd |
+| 24 | Qastimon / Lute | Qastimon +1 Str/Mag, Qastimon +1 Spd, Lute +2 Skl |
+| 25 | Dozla / Mansel | Dozla +2 Def |
+| 25 | Rennac / Mansel | Rennac +2 Str/Mag |
+| 25 | Fado / Ismaire | Ismaire +1 Res, Fado +1 Res |
+| 26 | Knoll / Glen | Knoll +1 Str/Mag, Knoll +1 Spd |
+| 26 | Lorell / Marisa | Lorell +1 Def |
+| 26 | Avery / Neimi | Avery +1 Def |
+| 27 | Drau / Fado | Fado +1 Str/Mag, Drau +1 Str/Mag |
+| 28 | Elaine / Harriett | Elaine +3 Lck, Harriett +3 Lck |
+
+Ch 1's two Franz talks have different flags, so both can be seen (+2 Lck in total). Ch 15's Salvador/Klimt talk only exists for whichever of the two was recruited. Ch 26's Lorell/Avery talks likewise.
+
+### LM-22 Exclusive recruits: data and recommendation
+
+Owner decision (2026-12-10): one run; the guide takes the agent's recommended side of each choice. Bases are class + personal (signed), from the character and class tables at join data level; growths are personal.
+
+| Choice | Unit | Class (join level) | HP/Str/Skl/Spd/Def/Res/Lck/Con | Growth total | Weapons |
+|---|---|---|---|---|---|
+| Ch 11 | **Salvador** | Bishop L1, Mov 6 | 27/13/12/15/9/11/7/8 | 290 (HP 60, Str 50, Spd 50) | Light A, Staff E |
+| | Klimt | Valkyrie L5, Mov 7 | 24/16/14/10/5/7/3/5 | 200 | Staff A, Light D |
+| Ch 21x | **Lorell** | Wrangler L2, Mov 7 | 41/19/13/14/12/7/9/13 | 315 (HP 90, Spd 55) | Bow A, Axe C |
+| | Avery | Hero L3, Mov 6 | 34/17/19/18/11/6/8/12 | 290 | Axe A, Sword B |
+| Ch 23 | **Secret character** | Soldier L16, Mov 5 | 34/15/13/11/7/4/12/8 | 200 (caps 20) | Lance C |
+| | Drau | Halberdier L13, Mov 6 | 49/19/21/17/17/7/8/14 | 205 | Lance S |
+
+Recommendations (the route follows these; the skipped side gets a one-line note, not steps):
+
+1. **Salvador over Klimt.** Far better growths and Speed for a magic attacker with A Light; Klimt's Valkyrie bases are low and the army already has several healers (Moulder, Natasha, L'Arachel, Aristobulus, Saleh). Nothing exclusive is lost: both get the same Ch 15 talk (+3 Lck with Saleh), and Ismaire's chain has three other helpers (Moulder, Natasha, Saleh).
+2. **Lorell over Avery.** Mounted (Mov 7) with A bows plus axes gives 1–2 range and Canto for the last eight maps, and the bulkiest bases of the pair. Avery is the faster fighter (Spd 18, Skl 19) and a fine alternative; their exclusive content is symmetric (one Ch 26 talk each, +1 Def). Both cost 8,000 G. The author called Lorell the more distinctive character (L-S01 #138).
+3. **Secret character over Drau.** It is the hack's hidden recruit, it has one of the eight support conversations the author actually wrote (with Amelia, L-S01 #1), and its chain (Amelia recruited in Ch 10 and kills Gheb, promoted to General by Ch 23, the Ch 23 talk, Drau defeated) is exactly the kind of thing a guide is for. Drau is the much stronger unit, so the cost is combat power plus Drau's Ch 27 talk with Fado (+1 Str/Mag each). Under 1.17 Drau joins automatically if he survives Ch 23, so the route has to **defeat** him there.
+
+### LM-23 Loot findings that shape the route
+
+- **Member Card:** an enemy in Ch 20 Father and Son drops it. Secret shops appear in Ch 19, Ch 20, Ch 25 and **Ch 28 Darkling Woods**; the Ch 28 one sells all nine stat boosters (Angelic Robe, Energy Ring, Secret Book, Speedwing, Goddess Icon, Dragonshield, Talisman, Body Ring, Swiftsole), the main strongest-state lever before the finale. The Ch 19 secret shop comes before the card drop, so it is only usable with a card from an earlier source (open: whether one exists). Prices: open.
+- **Ch 21x chests:** three hold **1 gold** (decoys); the real ones are Reginleif, Shadowshot and a Dragonshield.
+- **Ch 19 Queen of White Dunes** chests hold the sacred tomes and staff (Set's Litany, Thor's Ire, Ninis's Grace, Filla's Might) plus Hammerne and a Master Seal.
+- Gold chests: Ch 10 2,500 G, Ch 20 10,000 G, Ch 22 5,000 G, Ch 25 5,000 G (budget for the 8,000 G Lorell fee and the 9,980 G Rennac option).
+- No arena or world-map shops were found in the chapter events; arena status remains open (LM-10).
+
 ## Batch 2 (2026-12-10)
 
 Tools: `source-notes/tools/chread.js` (now lists every talk pair), `cond.js` (condition listing of opening/ending scripts and their calls), `fe8.js` with NarrowFont names (LM-03). Private dumps `source-notes/rom/ch-<id>.txt` for all 35 story chapter IDs.
