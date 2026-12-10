@@ -523,22 +523,34 @@
     {
       "id": "recruit-larachel",
       "group": "Recruits",
-      "name": "L'Arachel"
+      "name": "L'Arachel",
+      "steps": [
+        "l14-ch12-recruits"
+      ]
     },
     {
       "id": "recruit-dozla",
       "group": "Recruits",
-      "name": "Dozla"
+      "name": "Dozla",
+      "steps": [
+        "l14-ch12-recruits"
+      ]
     },
     {
       "id": "recruit-cormag",
       "group": "Recruits",
-      "name": "Cormag"
+      "name": "Cormag",
+      "steps": [
+        "l14-ch12-cormag"
+      ]
     },
     {
       "id": "recruit-duessel",
       "group": "Recruits",
-      "name": "Duessel"
+      "name": "Duessel",
+      "steps": [
+        "l14-ch12-duessel"
+      ]
     },
     {
       "id": "recruit-ewan",
