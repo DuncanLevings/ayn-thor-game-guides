@@ -59,6 +59,7 @@ Conventions:
 - **Drops:** Knight in the south-west (Door Key), Mage on the west side (Chest Key), Fighter west of centre (Chest Key), Fighter in the north-west corner (Draught). Vanilla's Elixir-dropping Archer is gone.
 - **Chests** (west room): **Energy Ring** and **Javelin** (vanilla: Elixir, Killer Lance).
 - Clear in **10 turns or fewer** to unlock Ch 5xx (RF-20).
+- **Cracked wall** (terrain 0x1B) on the east side of the starting area opens into the long central hall; HP **20** (chapter field 0x2C; vanilla 50). Shortcut: 23 tiles start→throne instead of 47 (Stage 4; author hint FEU #142).
 
 ## Ch 5 — The Empire's Reach (0x06)
 
@@ -77,6 +78,7 @@ Conventions:
 - Opening enemies: **Bram** (Warrior Lv 1, promoted, Steel Axe, **drops a Body Ring**) in the north-east with a Soldier; ten more Soldiers, Cavaliers, Fighters, a Pegasus Knight, a Monk and an Archer. A Fighter in the south-centre drops an **Elixir**.
 - Turn 5: **Valter** (Dracoknight Lv 7, Killer Lance) with two Wyvern Riders from the west edge. Turn 7: two more Wyvern Riders. Turn 8: a General (Silver Lance), Warrior (Silver Axe) and Druid (Sariel tome) at Lv 10 from the south-west.
 - Saving Glen means defeating Valter instead of escaping (RF-20); consequences in RF-42 and RF-48.
+- Stage 4 reads: escape tiles on the north edge, top-left road (location cmd 0x13, two tiles); house north-centre is flavour only. Valter's death-quote row sets flag 2 (ends the chapter); Bram's sets none, so Bram must die first for the Body Ring. Player units: Ephraim, Forde, Kyle (Orson gone).
 
 ## Batch 10 evidence and limits
 

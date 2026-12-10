@@ -434,7 +434,10 @@
       "id": "secret-save-glen",
       "group": "Secrets",
       "name": "Save Glen",
-      "desc": "Defeat Valter in Ch 5xx; Eirika route"
+      "desc": "Defeat Valter in Ch 5xx; Eirika route",
+      "steps": [
+        "e07-ch5xx-save-glen"
+      ]
     },
     {
       "id": "secret-kinship",
