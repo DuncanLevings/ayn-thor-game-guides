@@ -68,7 +68,10 @@
     {
       "id": "talk-14-ramon-larachel",
       "group": "Stat-raising talks",
-      "name": "Ch 14: Ramón and L'Arachel"
+      "name": "Ch 14: Ramón and L'Arachel",
+      "steps": [
+        "l16-ch14-talks"
+      ]
     },
     {
       "id": "talk-15-marisa-tethys",
@@ -574,17 +577,26 @@
     {
       "id": "recruit-afrira",
       "group": "Recruits",
-      "name": "Afrira"
+      "name": "Afrira",
+      "steps": [
+        "l16-ch14-recruits"
+      ]
     },
     {
       "id": "recruit-naamah",
       "group": "Recruits",
-      "name": "Na'amah"
+      "name": "Na'amah",
+      "steps": [
+        "l16-ch14-recruits"
+      ]
     },
     {
       "id": "recruit-qastimon",
       "group": "Recruits",
-      "name": "Qastimon"
+      "name": "Qastimon",
+      "steps": [
+        "l16-ch14-recruits"
+      ]
     },
     {
       "id": "recruit-saleh",
