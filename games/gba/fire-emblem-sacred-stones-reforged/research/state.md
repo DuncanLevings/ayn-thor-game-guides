@@ -55,7 +55,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **p08-ch15** written (SW start; west side village + three patches + Speedwing + Energy Ring + turn-8 group; centre group + three patches; north-east Commander Brave Sword + White Gem + Limpet + Talisman; south + ruins Master Seal + Berserk; Caellach Ambition at the centre fort); no verify.
 - 2026-12-10: **p09-jehanna** written (same as e20 on Ephraim's file: Vike free, Warp, Killer weapons, save slot 2); no verify.
 - 2026-12-10: **p10-ch16** written (same map as e21 without Glen: south hold + Dragonshield Hero, south-west village Wyrmslayer + Brave Bow Commander + Red Gem steal, middle shops, Valter); no verify.
-- Next: the phase after p10-ch16 in game.json order.
+- 2026-12-10: **p11-ch17** written (SW start; south strip + Master Seal steal; SW hall trap 1 + Plate Shield + Thief + west column Recover/Blue Gem; middle + trap 2 cavalry Red Gem + east Angelic Robe + chest column; NW; Orson + Bolting Sage + Red Gem); Myrrh joins here (p07 mention fixed); no verify.
+- Next: the phase after p11-ch17 in game.json order.
 
 ## Findings for the owner (batch 1)
 
