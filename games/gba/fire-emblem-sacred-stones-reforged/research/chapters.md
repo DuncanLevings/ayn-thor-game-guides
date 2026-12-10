@@ -54,8 +54,7 @@ Conventions:
 ## Ch 5x — Unbroken Heart (0x05, Ephraim)
 
 - Map 22×19, a castle: throne in the north-centre room; west room with two chests behind a door; water channels in the north-east and south; stairs between levels. Bonus **+3**.
-- Boss: **Tirado** (General) on the throne; a Lunatic carrier (Cleave).
-- **Zonta** is now a Rebel Lv 1 (promoted) with Lancereaver and Steel Blade (vanilla Mercenary Lv 8); a Lunatic carrier (Precision).
+- Boss: **Zonta** on the throne, now a Rebel Lv 1 (promoted) with Lancereaver and Steel Blade (vanilla Mercenary Lv 8); a Lunatic carrier (Precision). Objective: seize the throne. Corrected in Stage 4 from dump R/05: **Tirado** appears only in the opening scene here; he is fought in Ch 8 (Cleave).
 - 31 enemies: Soldiers, Knights, Archers, Mages, Shamans, a Monk (Flash), Cavaliers, a Chevalier (Steel Axe), Fighters, a Mercenary (Iron Blade).
 - **Drops:** Knight in the south-west (Door Key), Mage on the west side (Chest Key), Fighter west of centre (Chest Key), Fighter in the north-west corner (Draught). Vanilla's Elixir-dropping Archer is gone.
 - **Chests** (west room): **Energy Ring** and **Javelin** (vanilla: Elixir, Killer Lance).
@@ -70,7 +69,7 @@ Conventions:
 - Reinforcements: Brigands on turn 2 at the south-east (one holds a **Body Ring**, not marked as a drop), turn 5 on the east edge, turn 7 at the north-east. **Lunatic only:** turn 9, four Cavaliers and a Chevalier from the south edge.
 - Villages: east-centre **Armorslayer**, south-east **Provoke** (staff: makes an ally draw enemy attacks for a turn), west **Secret Book**, north-west **Torch** (vanilla: Dragonshield and Guiding Ring among them).
 - Armory: **Lancereaver, Axereaver, Swordreaver, Mageseeker**. Vendor: **Shatter** (tome effective against armour), Heal, Vulnerary, Pure Water.
-- Chapter-clear event gives a **Sacred Scroll** (+5% to all growths).
+- Chapter-clear event gives a **Sacred Scroll** (+5% to all growths) **only if all four villages were visited**: the ending scene (0x9F2090) checks the four village flags before giving it (Stage 4 ROM read).
 
 ## Ch 5xx — Unbent Will (0x54, new)
 

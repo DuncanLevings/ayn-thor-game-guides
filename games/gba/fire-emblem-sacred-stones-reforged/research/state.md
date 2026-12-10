@@ -18,7 +18,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e03-ch3** written; no verify.
 - 2026-12-10: **e04-ch4** written, handbook 13-monsters written; no verify.
 - 2026-12-10: **e05-ch5** written (Sacred Scroll needs all four villages: ending-scene read); no verify.
-- Next: the phase after e05-ch5 in game.json order.
+- 2026-12-10: - 2026-12-10: e06-ch5x written (plan, chests, skill-zonta, clear). chapters.md Ch 5x boss corrected to Zonta; Ch 5 Sacred Scroll condition recorded.
+- Next: the phase after e06-ch5x in game.json order.
 
 ## Findings for the owner (batch 1)
 

@@ -313,7 +313,10 @@
       "id": "skill-drop-e-zonta",
       "group": "Lunatic skill drops (Eirika route)",
       "name": "Zonta (Precision)",
-      "desc": "Defeat the marked enemy to take its skill"
+      "desc": "Defeat the marked enemy to take its skill",
+      "steps": [
+        "e06-ch5x-skill-zonta"
+      ]
     },
     {
       "id": "skill-drop-e-novala",
@@ -370,7 +373,10 @@
       "id": "skill-drop-p-zonta",
       "group": "Lunatic skill drops (Ephraim route)",
       "name": "Zonta (Precision)",
-      "desc": "Defeat the marked enemy to take its skill"
+      "desc": "Defeat the marked enemy to take its skill",
+      "steps": [
+        "e06-ch5x-skill-zonta"
+      ]
     },
     {
       "id": "skill-drop-p-novala",
@@ -418,7 +424,10 @@
       "id": "secret-ch5xx",
       "group": "Secrets",
       "name": "Ch 5xx Unbent Will",
-      "desc": "Clear Ch 5x in 10 turns or fewer"
+      "desc": "Clear Ch 5x in 10 turns or fewer",
+      "steps": [
+        "e06-ch5x-clear"
+      ]
     },
     {
       "id": "secret-save-glen",

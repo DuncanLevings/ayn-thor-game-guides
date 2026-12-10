@@ -16,7 +16,7 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: ExModularSave routines read in the ROM (RF-27: the Lunatic difficulty flag is tested where vanilla tests the link-arena flag, so the Suspend isn't cleared); vanilla chapter-transition clears reasoned from the decomp (RF-39); FEU thread and Discord relay have no report. The transition code that might clear it later wasn't traced.
 - **Blocked**: none. Needs one look at the title menu on the device; the step's rule (choose Restart Chapter on purpose) is safe either way.
 
-### e02-ch2-skill-bone (and every later skill-drop step)
+### e02-ch2-skill-bone (and every later skill-drop step, e.g. e06-ch5x-skill-zonta)
 - **Question**: how the Lunatic skill drop is handed over: does a kill on the enemy phase (counter-attack) count, and can a unit that already has 5 skills take it?
 - **Tried**: marker events read in the ROM (RF-25, RF-37, RF-54); help text 0x922 (the unit that defeats the marked enemy gets its first skill only); community FAQ (R-S04: granted to the unit who kills them; 5-skill limit); four code searches for the consumer of state bit 0x20000000 (RF-45), none found. Next approach: trace from the unit-death routine.
 - **Blocked**: none.
