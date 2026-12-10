@@ -52,3 +52,11 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Version: not stated. Unit rows predate 1.0.3 (RF-07); Skilldex wording predates 1.0.4 (RF-11). Maker is a player, not the author. Independent of the ROM reads (hand-compiled).
 - Reviewed sections: all six tabs read in full (2026-12-09)
 - Claims: RF-06, RF-07, RF-11, RF-C1
+
+### R-S05 — Reforged Discord, relay R01 (owner's Codex, logged in)
+
+- Source: the Sacred Stones Reforged Discord server (needs a login; read through the owner's session). Prompt: relay/R01-discord-open-questions.prompt.md
+- Reply: `relay/R01-discord-open-questions.response.md` (git-ignored; quotes the source), dated 2026-12-09, access partial: #updates, #download, #changelogs, #guides, #how-to-patch read in their displayed form; #reforged-chat, #bug-reports, #suggestions, #reforged-pics, #tier-list by targeted search; the author's pinned secrets post read. The 1.0.1 and 1.0.3 changelog attachments were not opened.
+- Independence: author posts are the hack author's statements (primary for intent); player reports are single-player observations.
+- Claims: RF-16 to RF-20, RF-C2, RF-C3, RF-B7 to RF-B11
+- Next action: owner task T3 (the +Calc sheet tabs and the two changelog .txt files)
