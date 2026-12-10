@@ -1,4 +1,1040 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "talk-1-seth-franz",
+      "group": "Stat-raising talks",
+      "name": "Ch 1: Seth and Franz",
+      "steps": [
+        "l01-prologue-ch1-franz-talks"
+      ]
+    },
+    {
+      "id": "talk-1-eirika-franz",
+      "group": "Stat-raising talks",
+      "name": "Ch 1: Eirika and Franz",
+      "steps": [
+        "l01-prologue-ch1-franz-talks"
+      ]
+    },
+    {
+      "id": "talk-5-seth-garcia",
+      "group": "Stat-raising talks",
+      "name": "Ch 5: Seth and Garcia"
+    },
+    {
+      "id": "talk-7-ross-garcia",
+      "group": "Stat-raising talks",
+      "name": "Ch 7: Ross and Garcia"
+    },
+    {
+      "id": "talk-9-joshua-tana",
+      "group": "Stat-raising talks",
+      "name": "Ch 9: Joshua and Tana"
+    },
+    {
+      "id": "talk-11-neimi-innes",
+      "group": "Stat-raising talks",
+      "name": "Ch 11: Neimi and Innes"
+    },
+    {
+      "id": "talk-11-colm-gerik",
+      "group": "Stat-raising talks",
+      "name": "Ch 11: Colm and Gerik"
+    },
+    {
+      "id": "talk-13-novala-harold",
+      "group": "Stat-raising talks",
+      "name": "Ch 13: Novala and Harold"
+    },
+    {
+      "id": "talk-14-ramon-larachel",
+      "group": "Stat-raising talks",
+      "name": "Ch 14: Ramón and L'Arachel"
+    },
+    {
+      "id": "talk-15-marisa-tethys",
+      "group": "Stat-raising talks",
+      "name": "Ch 15: Marisa and Tethys"
+    },
+    {
+      "id": "talk-15-salvador-saleh",
+      "group": "Stat-raising talks",
+      "name": "Ch 15: Salvador and Saleh"
+    },
+    {
+      "id": "talk-16-elaine-harriett",
+      "group": "Stat-raising talks",
+      "name": "Ch 16: Elaine and Harriett"
+    },
+    {
+      "id": "talk-17-saleh-ewan",
+      "group": "Stat-raising talks",
+      "name": "Ch 17: Saleh and Ewan"
+    },
+    {
+      "id": "talk-18-derica-susana",
+      "group": "Stat-raising talks",
+      "name": "Ch 18: D'Erica and Susana"
+    },
+    {
+      "id": "talk-19-artur-natasha",
+      "group": "Stat-raising talks",
+      "name": "Ch 19: Artur and Natasha"
+    },
+    {
+      "id": "talk-19-gilliam-tana",
+      "group": "Stat-raising talks",
+      "name": "Ch 19: Gilliam and Tana"
+    },
+    {
+      "id": "talk-20-ephraim-rennac",
+      "group": "Stat-raising talks",
+      "name": "Ch 20: Ephraim and Rennac"
+    },
+    {
+      "id": "talk-20-ephraim-fado",
+      "group": "Stat-raising talks",
+      "name": "Ch 20: Ephraim and Fado"
+    },
+    {
+      "id": "talk-20-fado-franz",
+      "group": "Stat-raising talks",
+      "name": "Ch 20: Fado and Franz"
+    },
+    {
+      "id": "talk-20-valent-liselotte",
+      "group": "Stat-raising talks",
+      "name": "Ch 20: Valent and Liselotte"
+    },
+    {
+      "id": "talk-21-ephraim-forde",
+      "group": "Stat-raising talks",
+      "name": "Ch 21: Ephraim and Forde"
+    },
+    {
+      "id": "talk-21-ephraim-kyle",
+      "group": "Stat-raising talks",
+      "name": "Ch 21: Ephraim and Kyle"
+    },
+    {
+      "id": "talk-21-ephraim-innes",
+      "group": "Stat-raising talks",
+      "name": "Ch 21: Ephraim and Innes"
+    },
+    {
+      "id": "talk-21-glen-cormag",
+      "group": "Stat-raising talks",
+      "name": "Ch 21: Glen and Cormag"
+    },
+    {
+      "id": "talk-21-syrene-moulder",
+      "group": "Stat-raising talks",
+      "name": "Ch 21: Syrene and Moulder"
+    },
+    {
+      "id": "talk-21-duessel-glen",
+      "group": "Stat-raising talks",
+      "name": "Ch 21: Duessel and Glen"
+    },
+    {
+      "id": "talk-21-saleh-dara",
+      "group": "Stat-raising talks",
+      "name": "Ch 21: Saleh and Dara"
+    },
+    {
+      "id": "talk-21-syrene-vanessa",
+      "group": "Stat-raising talks",
+      "name": "Ch 21: Syrene and Vanessa"
+    },
+    {
+      "id": "talk-21x-margaret-aristobulus",
+      "group": "Stat-raising talks",
+      "name": "Ch 21x: Margaret and Aristobulus"
+    },
+    {
+      "id": "talk-22-myrrh-dara",
+      "group": "Stat-raising talks",
+      "name": "Ch 22: Myrrh and Dara"
+    },
+    {
+      "id": "talk-22-myrrh-saleh",
+      "group": "Stat-raising talks",
+      "name": "Ch 22: Myrrh and Saleh"
+    },
+    {
+      "id": "talk-22-mia-kyle",
+      "group": "Stat-raising talks",
+      "name": "Ch 22: Mia and Kyle"
+    },
+    {
+      "id": "talk-23-amelia-soldier",
+      "group": "Stat-raising talks",
+      "name": "Ch 23: Amelia and Soldier"
+    },
+    {
+      "id": "talk-23-melville-afrira",
+      "group": "Stat-raising talks",
+      "name": "Ch 23: Melville and Afrira"
+    },
+    {
+      "id": "talk-24-moulder-naamah",
+      "group": "Stat-raising talks",
+      "name": "Ch 24: Moulder and Na'amah"
+    },
+    {
+      "id": "talk-24-qastimon-lute",
+      "group": "Stat-raising talks",
+      "name": "Ch 24: Qastimon and Lute"
+    },
+    {
+      "id": "talk-25-dozla-mansel",
+      "group": "Stat-raising talks",
+      "name": "Ch 25: Dozla and Mansel"
+    },
+    {
+      "id": "talk-25-rennac-mansel",
+      "group": "Stat-raising talks",
+      "name": "Ch 25: Rennac and Mansel"
+    },
+    {
+      "id": "talk-25-fado-ismaire",
+      "group": "Stat-raising talks",
+      "name": "Ch 25: Fado and Ismaire"
+    },
+    {
+      "id": "talk-26-knoll-glen",
+      "group": "Stat-raising talks",
+      "name": "Ch 26: Knoll and Glen"
+    },
+    {
+      "id": "talk-26-lorell-marisa",
+      "group": "Stat-raising talks",
+      "name": "Ch 26: Lorell and Marisa"
+    },
+    {
+      "id": "talk-28-elaine-harriett",
+      "group": "Stat-raising talks",
+      "name": "Ch 28: Elaine and Harriett"
+    },
+    {
+      "id": "recruit-eirika",
+      "group": "Recruits",
+      "name": "Eirika",
+      "steps": [
+        "l01-prologue-ch1-prologue"
+      ]
+    },
+    {
+      "id": "recruit-seth",
+      "group": "Recruits",
+      "name": "Seth",
+      "steps": [
+        "l01-prologue-ch1-prologue"
+      ]
+    },
+    {
+      "id": "recruit-franz",
+      "group": "Recruits",
+      "name": "Franz",
+      "steps": [
+        "l01-prologue-ch1-ch1"
+      ]
+    },
+    {
+      "id": "recruit-gilliam",
+      "group": "Recruits",
+      "name": "Gilliam",
+      "steps": [
+        "l01-prologue-ch1-ch1"
+      ]
+    },
+    {
+      "id": "recruit-ross",
+      "group": "Recruits",
+      "name": "Ross"
+    },
+    {
+      "id": "recruit-garcia",
+      "group": "Recruits",
+      "name": "Garcia"
+    },
+    {
+      "id": "recruit-neimi",
+      "group": "Recruits",
+      "name": "Neimi"
+    },
+    {
+      "id": "recruit-colm",
+      "group": "Recruits",
+      "name": "Colm"
+    },
+    {
+      "id": "recruit-artur",
+      "group": "Recruits",
+      "name": "Artur"
+    },
+    {
+      "id": "recruit-lute",
+      "group": "Recruits",
+      "name": "Lute"
+    },
+    {
+      "id": "recruit-natasha",
+      "group": "Recruits",
+      "name": "Natasha"
+    },
+    {
+      "id": "recruit-joshua",
+      "group": "Recruits",
+      "name": "Joshua"
+    },
+    {
+      "id": "recruit-harold",
+      "group": "Recruits",
+      "name": "Harold"
+    },
+    {
+      "id": "recruit-ephraim",
+      "group": "Recruits",
+      "name": "Ephraim"
+    },
+    {
+      "id": "recruit-forde",
+      "group": "Recruits",
+      "name": "Forde"
+    },
+    {
+      "id": "recruit-kyle",
+      "group": "Recruits",
+      "name": "Kyle"
+    },
+    {
+      "id": "recruit-harriett",
+      "group": "Recruits",
+      "name": "Harriett"
+    },
+    {
+      "id": "recruit-elaine",
+      "group": "Recruits",
+      "name": "Elaine"
+    },
+    {
+      "id": "recruit-novala",
+      "group": "Recruits",
+      "name": "Novala"
+    },
+    {
+      "id": "recruit-melville",
+      "group": "Recruits",
+      "name": "Melville"
+    },
+    {
+      "id": "recruit-tana",
+      "group": "Recruits",
+      "name": "Tana"
+    },
+    {
+      "id": "recruit-syrene",
+      "group": "Recruits",
+      "name": "Syrene"
+    },
+    {
+      "id": "recruit-margaret",
+      "group": "Recruits",
+      "name": "Margaret"
+    },
+    {
+      "id": "recruit-aristobulus",
+      "group": "Recruits",
+      "name": "Aristobulus"
+    },
+    {
+      "id": "recruit-albertus",
+      "group": "Recruits",
+      "name": "Albertus"
+    },
+    {
+      "id": "recruit-liselotte",
+      "group": "Recruits",
+      "name": "Liselotte"
+    },
+    {
+      "id": "recruit-valent",
+      "group": "Recruits",
+      "name": "Valent"
+    },
+    {
+      "id": "recruit-susana",
+      "group": "Recruits",
+      "name": "Susana"
+    },
+    {
+      "id": "recruit-mia",
+      "group": "Recruits",
+      "name": "Mia"
+    },
+    {
+      "id": "recruit-ramon",
+      "group": "Recruits",
+      "name": "Ramón"
+    },
+    {
+      "id": "recruit-amelia",
+      "group": "Recruits",
+      "name": "Amelia"
+    },
+    {
+      "id": "recruit-derica",
+      "group": "Recruits",
+      "name": "D'Erica"
+    },
+    {
+      "id": "recruit-innes",
+      "group": "Recruits",
+      "name": "Innes"
+    },
+    {
+      "id": "recruit-gerik",
+      "group": "Recruits",
+      "name": "Gerik"
+    },
+    {
+      "id": "recruit-tethys",
+      "group": "Recruits",
+      "name": "Tethys"
+    },
+    {
+      "id": "recruit-marisa",
+      "group": "Recruits",
+      "name": "Marisa"
+    },
+    {
+      "id": "recruit-larachel",
+      "group": "Recruits",
+      "name": "L'Arachel"
+    },
+    {
+      "id": "recruit-dozla",
+      "group": "Recruits",
+      "name": "Dozla"
+    },
+    {
+      "id": "recruit-cormag",
+      "group": "Recruits",
+      "name": "Cormag"
+    },
+    {
+      "id": "recruit-duessel",
+      "group": "Recruits",
+      "name": "Duessel"
+    },
+    {
+      "id": "recruit-ewan",
+      "group": "Recruits",
+      "name": "Ewan"
+    },
+    {
+      "id": "recruit-salvador",
+      "group": "Recruits",
+      "name": "Salvador"
+    },
+    {
+      "id": "recruit-afrira",
+      "group": "Recruits",
+      "name": "Afrira"
+    },
+    {
+      "id": "recruit-naamah",
+      "group": "Recruits",
+      "name": "Na'amah"
+    },
+    {
+      "id": "recruit-qastimon",
+      "group": "Recruits",
+      "name": "Qastimon"
+    },
+    {
+      "id": "recruit-saleh",
+      "group": "Recruits",
+      "name": "Saleh"
+    },
+    {
+      "id": "recruit-myrrh",
+      "group": "Recruits",
+      "name": "Myrrh"
+    },
+    {
+      "id": "recruit-rennac",
+      "group": "Recruits",
+      "name": "Rennac"
+    },
+    {
+      "id": "recruit-fado",
+      "group": "Recruits",
+      "name": "Fado"
+    },
+    {
+      "id": "recruit-ismaire",
+      "group": "Recruits",
+      "name": "Ismaire"
+    },
+    {
+      "id": "recruit-dara",
+      "group": "Recruits",
+      "name": "Dara"
+    },
+    {
+      "id": "recruit-glen",
+      "group": "Recruits",
+      "name": "Glen"
+    },
+    {
+      "id": "recruit-knoll",
+      "group": "Recruits",
+      "name": "Knoll"
+    },
+    {
+      "id": "recruit-lorell",
+      "group": "Recruits",
+      "name": "Lorell"
+    },
+    {
+      "id": "recruit-secret-character",
+      "group": "Recruits",
+      "name": "Secret character"
+    },
+    {
+      "id": "recruit-vanessa",
+      "group": "Recruits",
+      "name": "Vanessa",
+      "steps": [
+        "l01-prologue-ch1-castle-frelia"
+      ]
+    },
+    {
+      "id": "recruit-moulder",
+      "group": "Recruits",
+      "name": "Moulder",
+      "steps": [
+        "l01-prologue-ch1-castle-frelia"
+      ]
+    },
+    {
+      "id": "chapter-6x",
+      "group": "Side chapters",
+      "name": "Ch 6x Night Break"
+    },
+    {
+      "id": "chapter-21x",
+      "group": "Side chapters",
+      "name": "Ch 21x The Price of Betrayal"
+    },
+    {
+      "id": "reward-ch5-master-seal",
+      "group": "Conditional rewards",
+      "name": "Ch 5 Master Seal"
+    },
+    {
+      "id": "reward-ch6-master-seal",
+      "group": "Conditional rewards",
+      "name": "Ch 6 Master Seal"
+    },
+    {
+      "id": "reward-ch6x-red-gem",
+      "group": "Conditional rewards",
+      "name": "Ch 6x Red Gem"
+    },
+    {
+      "id": "reward-ch9-angelic-robe",
+      "group": "Conditional rewards",
+      "name": "Ch 9 Angelic Robe"
+    },
+    {
+      "id": "reward-ch21x-dark-pearl",
+      "group": "Conditional rewards",
+      "name": "Ch 21x Dark Pearl"
+    },
+    {
+      "id": "reward-ch25-swiftsole",
+      "group": "Conditional rewards",
+      "name": "Ch 25 Swiftsole"
+    },
+    {
+      "id": "support-dozla-ramon",
+      "group": "Supports",
+      "name": "Dozla and Ramón"
+    },
+    {
+      "id": "support-qastimon-naamah",
+      "group": "Supports",
+      "name": "Qastimon and Na'amah"
+    },
+    {
+      "id": "support-qastimon-afrira",
+      "group": "Supports",
+      "name": "Qastimon and Afrira"
+    },
+    {
+      "id": "support-elaine-harriett",
+      "group": "Supports",
+      "name": "Elaine and Harriett"
+    },
+    {
+      "id": "support-ramon-elaine",
+      "group": "Supports",
+      "name": "Ramón and Elaine"
+    },
+    {
+      "id": "support-ismaire-fado",
+      "group": "Supports",
+      "name": "Ismaire and Fado"
+    },
+    {
+      "id": "support-amelia-secret-character",
+      "group": "Supports",
+      "name": "Amelia and Secret character"
+    },
+    {
+      "id": "support-novala-melville",
+      "group": "Supports",
+      "name": "Novala and Melville"
+    },
+    {
+      "id": "track-01-the-valiant",
+      "group": "Sound Room",
+      "name": "1. The Valiant"
+    },
+    {
+      "id": "track-02-main-theme",
+      "group": "Sound Room",
+      "name": "2. Main Theme"
+    },
+    {
+      "id": "track-03-prologue",
+      "group": "Sound Room",
+      "name": "3. Prologue"
+    },
+    {
+      "id": "track-04-the-beginning",
+      "group": "Sound Room",
+      "name": "4. The Beginning"
+    },
+    {
+      "id": "track-05-treasured-memories",
+      "group": "Sound Room",
+      "name": "5. Treasured Memories"
+    },
+    {
+      "id": "track-06-grim-journey",
+      "group": "Sound Room",
+      "name": "6. Grim Journey"
+    },
+    {
+      "id": "track-07-ties-of-friendship",
+      "group": "Sound Room",
+      "name": "7. Ties of Friendship"
+    },
+    {
+      "id": "track-08-ray-of-hope",
+      "group": "Sound Room",
+      "name": "8. Ray of Hope"
+    },
+    {
+      "id": "track-09-distant-roads",
+      "group": "Sound Room",
+      "name": "9. Distant Roads"
+    },
+    {
+      "id": "track-10-rise-above",
+      "group": "Sound Room",
+      "name": "10. Rise Above"
+    },
+    {
+      "id": "track-11-follow-me",
+      "group": "Sound Room",
+      "name": "11. Follow Me!"
+    },
+    {
+      "id": "track-12-determination",
+      "group": "Sound Room",
+      "name": "12. Determination"
+    },
+    {
+      "id": "track-13-truth-despair-and-hope",
+      "group": "Sound Room",
+      "name": "13. Truth, Despair, and Hope"
+    },
+    {
+      "id": "track-14-land-of-promise",
+      "group": "Sound Room",
+      "name": "14. Land of Promise"
+    },
+    {
+      "id": "track-15-binding-vow",
+      "group": "Sound Room",
+      "name": "15. Binding Vow"
+    },
+    {
+      "id": "track-16-grasp-at-victory",
+      "group": "Sound Room",
+      "name": "16. Grasp at Victory"
+    },
+    {
+      "id": "track-17-confront-the-past",
+      "group": "Sound Room",
+      "name": "17. Confront the Past"
+    },
+    {
+      "id": "track-18-shadows-approach",
+      "group": "Sound Room",
+      "name": "18. Shadows Approach"
+    },
+    {
+      "id": "track-19-shadow-of-the-enemy",
+      "group": "Sound Room",
+      "name": "19. Shadow of the Enemy"
+    },
+    {
+      "id": "track-20-assault",
+      "group": "Sound Room",
+      "name": "20. Assault"
+    },
+    {
+      "id": "track-21-from-the-darkness",
+      "group": "Sound Room",
+      "name": "21. From the Darkness"
+    },
+    {
+      "id": "track-22-twisted-shadows-a",
+      "group": "Sound Room",
+      "name": "22. Twisted Shadows A"
+    },
+    {
+      "id": "track-23-twisted-shadows-b",
+      "group": "Sound Room",
+      "name": "23. Twisted Shadows B"
+    },
+    {
+      "id": "track-24-envoy-from-the-dark",
+      "group": "Sound Room",
+      "name": "24. Envoy from the Dark"
+    },
+    {
+      "id": "track-25-attack",
+      "group": "Sound Room",
+      "name": "25. Attack"
+    },
+    {
+      "id": "track-26-defense",
+      "group": "Sound Room",
+      "name": "26. Defense"
+    },
+    {
+      "id": "track-27-the-battle-must-be-won",
+      "group": "Sound Room",
+      "name": "27. The Battle Must Be Won"
+    },
+    {
+      "id": "track-28-powerful-foe",
+      "group": "Sound Room",
+      "name": "28. Powerful Foe"
+    },
+    {
+      "id": "track-29-the-princes-despair",
+      "group": "Sound Room",
+      "name": "29. The Prince's Despair"
+    },
+    {
+      "id": "track-30-return-of-the-demon-king",
+      "group": "Sound Room",
+      "name": "30. Return of the Demon King"
+    },
+    {
+      "id": "track-31-sacred-strength",
+      "group": "Sound Room",
+      "name": "31. Sacred Strength"
+    },
+    {
+      "id": "track-32-tethys",
+      "group": "Sound Room",
+      "name": "32. Tethys"
+    },
+    {
+      "id": "track-33-healing",
+      "group": "Sound Room",
+      "name": "33. Healing"
+    },
+    {
+      "id": "track-34-curing",
+      "group": "Sound Room",
+      "name": "34. Curing"
+    },
+    {
+      "id": "track-35-to-a-higher-place",
+      "group": "Sound Room",
+      "name": "35. To a Higher Place"
+    },
+    {
+      "id": "track-36-advance",
+      "group": "Sound Room",
+      "name": "36. Advance"
+    },
+    {
+      "id": "track-37-tension",
+      "group": "Sound Room",
+      "name": "37. Tension"
+    },
+    {
+      "id": "track-38-raid",
+      "group": "Sound Room",
+      "name": "38. Raid!"
+    },
+    {
+      "id": "track-39-reunion",
+      "group": "Sound Room",
+      "name": "39. Reunion"
+    },
+    {
+      "id": "track-40-indignation",
+      "group": "Sound Room",
+      "name": "40. Indignation"
+    },
+    {
+      "id": "track-41-sorrow",
+      "group": "Sound Room",
+      "name": "41. Sorrow"
+    },
+    {
+      "id": "track-42-laughter",
+      "group": "Sound Room",
+      "name": "42. Laughter"
+    },
+    {
+      "id": "track-43-legacy",
+      "group": "Sound Room",
+      "name": "43. Legacy"
+    },
+    {
+      "id": "track-44-lyon",
+      "group": "Sound Room",
+      "name": "44. Lyon"
+    },
+    {
+      "id": "track-45-lost-heart",
+      "group": "Sound Room",
+      "name": "45. Lost Heart"
+    },
+    {
+      "id": "track-46-lyon-organ-arrangement",
+      "group": "Sound Room",
+      "name": "46. Lyon (Organ Arrangement)"
+    },
+    {
+      "id": "track-47-the-final-battle",
+      "group": "Sound Room",
+      "name": "47. The Final Battle"
+    },
+    {
+      "id": "track-48-solve-the-riddle",
+      "group": "Sound Room",
+      "name": "48. Solve the Riddle"
+    },
+    {
+      "id": "track-49-lights-in-the-dark",
+      "group": "Sound Room",
+      "name": "49. Lights in the Dark"
+    },
+    {
+      "id": "track-50-comrades",
+      "group": "Sound Room",
+      "name": "50. Comrades"
+    },
+    {
+      "id": "track-51-victory",
+      "group": "Sound Room",
+      "name": "51. Victory"
+    },
+    {
+      "id": "track-52-into-the-shadow-of-victory",
+      "group": "Sound Room",
+      "name": "52. Into the Shadow of Victory"
+    },
+    {
+      "id": "track-53-main-theme-reprise",
+      "group": "Sound Room",
+      "name": "53. Main Theme (Reprise)"
+    },
+    {
+      "id": "track-54-combat-preparation",
+      "group": "Sound Room",
+      "name": "54. Combat Preparation"
+    },
+    {
+      "id": "track-55-shops",
+      "group": "Sound Room",
+      "name": "55. Shops"
+    },
+    {
+      "id": "track-56-armories",
+      "group": "Sound Room",
+      "name": "56. Armories"
+    },
+    {
+      "id": "track-57-bonds",
+      "group": "Sound Room",
+      "name": "57. Bonds"
+    },
+    {
+      "id": "track-58-colosseum-entrance",
+      "group": "Sound Room",
+      "name": "58. Colosseum Entrance"
+    },
+    {
+      "id": "track-59-in-the-colosseum",
+      "group": "Sound Room",
+      "name": "59. In the Colosseum"
+    },
+    {
+      "id": "track-60-colosseum-victory",
+      "group": "Sound Room",
+      "name": "60. Colosseum Victory"
+    },
+    {
+      "id": "track-61-colosseum-defeat",
+      "group": "Sound Room",
+      "name": "61. Colosseum Defeat"
+    },
+    {
+      "id": "track-62-victory-song-a",
+      "group": "Sound Room",
+      "name": "62. Victory Song A"
+    },
+    {
+      "id": "track-63-victory-song-b",
+      "group": "Sound Room",
+      "name": "63. Victory Song B"
+    },
+    {
+      "id": "track-64-game-over",
+      "group": "Sound Room",
+      "name": "64. Game Over"
+    },
+    {
+      "id": "track-65-in-sorrows-shroud",
+      "group": "Sound Room",
+      "name": "65. In Sorrow's Shroud"
+    },
+    {
+      "id": "track-66-records",
+      "group": "Sound Room",
+      "name": "66. Records"
+    },
+    {
+      "id": "track-67-victory-and-the-future",
+      "group": "Sound Room",
+      "name": "67. Victory and the Future"
+    },
+    {
+      "id": "track-68-fly-with-the-breeze",
+      "group": "Sound Room",
+      "name": "68. Fly with the Breeze"
+    },
+    {
+      "id": "track-69-epilogue",
+      "group": "Sound Room",
+      "name": "69. Epilogue"
+    },
+    {
+      "id": "track-70-for-the-commanders-fe6",
+      "group": "Sound Room",
+      "name": "70. For The Commanders (FE6)"
+    },
+    {
+      "id": "track-71-frontier-fe6",
+      "group": "Sound Room",
+      "name": "71. Frontier (FE6)"
+    },
+    {
+      "id": "track-72-attack-fe6",
+      "group": "Sound Room",
+      "name": "72. Attack! (FE6)"
+    },
+    {
+      "id": "track-73-revenge-fe6",
+      "group": "Sound Room",
+      "name": "73. Revenge! (FE6)"
+    },
+    {
+      "id": "track-74-battle-for-tomorrow-fe6",
+      "group": "Sound Room",
+      "name": "74. Battle For Tomorrow (FE6)"
+    },
+    {
+      "id": "track-75-the-last-dragon-fe6",
+      "group": "Sound Room",
+      "name": "75. The Last Dragon (FE6)"
+    },
+    {
+      "id": "track-76-priestess-in-the-dark-fe6",
+      "group": "Sound Room",
+      "name": "76. Priestess in the Dark (FE6)"
+    },
+    {
+      "id": "track-77-a-knights-oath-fe7",
+      "group": "Sound Room",
+      "name": "77. A Knight's Oath (FE7)"
+    },
+    {
+      "id": "track-78-blessing-of-the-8-generals-ii-fe7",
+      "group": "Sound Room",
+      "name": "78. Blessing of the 8 Generals II (FE7)"
+    },
+    {
+      "id": "track-79-the-path-to-greatness-fe6",
+      "group": "Sound Room",
+      "name": "79. The Path to Greatness (FE6)"
+    },
+    {
+      "id": "track-80-strong-one-mother-3",
+      "group": "Sound Room",
+      "name": "80. Strong One (Mother 3)"
+    },
+    {
+      "id": "recruit-klimt",
+      "group": "Recruits",
+      "name": "Klimt",
+      "excluded": "Either/or with Salvador (Ch 11); the owner took Salvador (intake, LM-22)"
+    },
+    {
+      "id": "recruit-avery",
+      "group": "Recruits",
+      "name": "Avery",
+      "excluded": "Either/or with Lorell (Ch 21x); the owner took Lorell (intake, LM-22)"
+    },
+    {
+      "id": "recruit-drau",
+      "group": "Recruits",
+      "name": "Drau",
+      "excluded": "Either/or with the secret character (Ch 23); the owner took the secret character (intake, LM-22)"
+    },
+    {
+      "id": "talk-15-klimt-saleh",
+      "group": "Stat-raising talks",
+      "name": "Ch 15: Klimt and Saleh",
+      "excluded": "Needs Klimt, who the route does not recruit"
+    },
+    {
+      "id": "talk-26-avery-neimi",
+      "group": "Stat-raising talks",
+      "name": "Ch 26: Avery and Neimi",
+      "excluded": "Needs Avery, who the route does not recruit"
+    },
+    {
+      "id": "talk-27-drau-fado",
+      "group": "Stat-raising talks",
+      "name": "Ch 27: Drau and Fado",
+      "excluded": "Needs Drau, who the route does not recruit"
+    }
+  ]
 }

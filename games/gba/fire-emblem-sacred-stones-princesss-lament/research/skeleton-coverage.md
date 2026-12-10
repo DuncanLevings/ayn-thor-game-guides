@@ -14,7 +14,7 @@ Generated at Stage 3 (2026-12-10). Maps every planned `coverage.json` item to it
 - Stat-raising talks: 42
 - Recruits: 57
 - Side chapters: 2
-- Conditional rewards: 7
+- Conditional rewards: 6
 - Supports: 8
 - Sound Room: 80
 
@@ -121,7 +121,6 @@ Generated at Stage 3 (2026-12-10). Maps every planned `coverage.json` item to it
 - `recruit-moulder` (Recruits: Moulder) → `l01-prologue-ch1-castle-frelia`
 - `chapter-6x` (Side chapters: Ch 6x Night Break) → `l07-ch6-unlock-6x`
 - `chapter-21x` (Side chapters: Ch 21x The Price of Betrayal) → `l23-ch21-unlock-21x`
-- `reward-castle-frelia-gold` (Conditional rewards: Castle Frelia: extra 5,000 G) → `l01-prologue-ch1-castle-frelia`
 - `reward-ch5-master-seal` (Conditional rewards: Ch 5 Master Seal) → `l05-ch5-villages`
 - `reward-ch6-master-seal` (Conditional rewards: Ch 6 Master Seal) → `l07-ch6-citizen`
 - `reward-ch6x-red-gem` (Conditional rewards: Ch 6x Red Gem) → `l08-ch6x-prisoners`
@@ -199,8 +198,8 @@ Generated at Stage 3 (2026-12-10). Maps every planned `coverage.json` item to it
 - `track-61-colosseum-defeat` (Sound Room: 61. Colosseum Defeat) → `l33-wrap-up-link-arena`
 - `track-62-victory-song-a` (Sound Room: 62. Victory Song A) → `l33-wrap-up-sound-room`
 - `track-63-victory-song-b` (Sound Room: 63. Victory Song B) → `l33-wrap-up-sound-room`
-- `track-64-game-over` (Sound Room: 64. Game Over) → `l01-prologue-ch1-death-tracks`
-- `track-65-in-sorrows-shroud` (Sound Room: 65. In Sorrow's Shroud) → `l01-prologue-ch1-death-tracks`
+- `track-64-game-over` (Sound Room: 64. Game Over) → `l02-ch2-death-tracks`
+- `track-65-in-sorrows-shroud` (Sound Room: 65. In Sorrow's Shroud) → `l02-ch2-death-tracks`
 - `track-66-records` (Sound Room: 66. Records) → `l33-wrap-up-sound-room`
 - `track-67-victory-and-the-future` (Sound Room: 67. Victory and the Future) → `l33-wrap-up-sound-room`
 - `track-68-fly-with-the-breeze` (Sound Room: 68. Fly with the Breeze) → `l33-wrap-up-sound-room`

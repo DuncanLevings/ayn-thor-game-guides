@@ -191,7 +191,7 @@ Notes: values are as stored in the character table (Myrrh 580 and Margaret 525 g
 - **Member Card**: carried by Rennac in Ch 20 (vanilla behaviour). Recruiting him with Ephraim's paid talk brings it. Earlier secret shops (Ch 19) need a card the route will not have yet.
 - **Ch 28 Elaine/Harriett talk** (+3 Lck each) needs them at **A support** (L-S01 #4588 list). Their pair is the fastest-building support in the game (LM-28).
 - **Scripted gifts in openings and endings** (chsum missed these; now in chapters.md):
-  - Castle Frelia: 10,000 G, plus 5,000 G if Gilliam is alive.
+  - Castle Frelia: **corrected at the l01 phase pass (2026-12-10)**: the first visit (after Ch 1) gives 5,000 G whether or not Gilliam lives (his check only changes dialogue); the same scene runs again before Ch 9 (flag 0x88 set) and gives 10,000 G, then moves to Ch 9 Distant Blade. Neither is conditional.
   - Prologue: Rapier to Eirika.
   - Ch 5: Master Seal if **all four villages** are visited (flags 8–B).
   - Ch 6: Master Seal if the Renais citizen survives.

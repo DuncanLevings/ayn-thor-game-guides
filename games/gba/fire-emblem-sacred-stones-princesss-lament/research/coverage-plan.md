@@ -16,9 +16,9 @@ Written 2026-12-10 (Stage 2 batch 5). Lists every item `coverage.json` will hold
 
 - Every row of LM-21's table except the three that need an excluded unit (Klimt/Saleh, Avery/Neimi, Drau/Fado). Ch 15's talk is the Salvador version; Ch 26's is the Lorell version; Drau's Ch 27 talk is excluded with Drau. Ch 28 Elaine/Harriett needs their A support (LMIS-23).
 
-## Conditional rewards (7)
+## Conditional rewards (6)
 
-- Ch 5 Master Seal (all villages), Ch 6 Master Seal (citizen lives), Ch 6x Red Gem (all prisoners), Ch 9 Angelic Robe (both villages), Ch 21x Dark Pearl (Aristobulus lives), Ch 25 Swiftsole (six allies live), Castle Frelia's extra 5,000 G (Gilliam lives). LM-27.
+- Ch 5 Master Seal (all villages), Ch 6 Master Seal (citizen lives), Ch 6x Red Gem (all prisoners), Ch 9 Angelic Robe (both villages), Ch 21x Dark Pearl (Aristobulus lives), Ch 25 Swiftsole (six allies live). LM-27. (Castle Frelia's gold was listed here until the l01 research pass showed it is not conditional, LM-27 correction.)
 
 ## Written supports (8), gate Q2 accepted 2026-12-10
 
