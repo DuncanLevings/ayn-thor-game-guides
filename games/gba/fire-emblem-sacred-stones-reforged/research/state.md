@@ -197,3 +197,4 @@ Details and evidence in delta.md RF-25 to RF-32, RF-C4, RF-B12; device notes in 
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
 - 2026-12-10: handbook topics **02, 05, 07–12, 16** written (weapon triangle and stone bonuses read from the ROM; see phase-notes/handbook-topics.md). Coverage: all 80 tracks map to cc14. **Stage 4 content complete; 0 warnings for this pack.**
+- 2026-12-10: game.json status set to **complete** (owner request).
