@@ -20,7 +20,10 @@
     {
       "id": "talk-5-seth-garcia",
       "group": "Stat-raising talks",
-      "name": "Ch 5: Seth and Garcia"
+      "name": "Ch 5: Seth and Garcia",
+      "steps": [
+        "l05-ch5-seth-garcia"
+      ]
     },
     {
       "id": "talk-7-ross-garcia",
@@ -300,17 +303,26 @@
     {
       "id": "recruit-natasha",
       "group": "Recruits",
-      "name": "Natasha"
+      "name": "Natasha",
+      "steps": [
+        "l05-ch5-prep"
+      ]
     },
     {
       "id": "recruit-joshua",
       "group": "Recruits",
-      "name": "Joshua"
+      "name": "Joshua",
+      "steps": [
+        "l05-ch5-joshua"
+      ]
     },
     {
       "id": "recruit-harold",
       "group": "Recruits",
-      "name": "Harold"
+      "name": "Harold",
+      "steps": [
+        "l05-ch5-harold"
+      ]
     },
     {
       "id": "recruit-ephraim",
@@ -551,7 +563,10 @@
     {
       "id": "reward-ch5-master-seal",
       "group": "Conditional rewards",
-      "name": "Ch 5 Master Seal"
+      "name": "Ch 5 Master Seal",
+      "steps": [
+        "l05-ch5-villages"
+      ]
     },
     {
       "id": "reward-ch6-master-seal",
