@@ -61,7 +61,7 @@ Done when: both chests are open, or you've decided to skip them for the clear.
 
 :::threats
 - Zonta is promoted: he likely strikes twice. Check his forecast against each attacker; anyone the forecast says could fall to two of his hits stays out of reach of the throne.
-- The throne raises his Defence and avoid and heals him each turn: kill him in one turn, not over two.
+- The throne raises his Defence and avoid. It doesn't heal him in Reforged, so damage from one turn carries over to the next.
 :::
 
 Done when: Zonta is defeated, ideally by Forde on either phase, and Precision shows on his skill list.

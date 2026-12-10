@@ -22,7 +22,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: - 2026-12-10: **e07-ch5xx** written (plan, Body Ring before Valter, defeat Valter); no verify. e06-ch5x plan and clear rewritten around the cracked-wall shortcut (wall HP 20).
 - 2026-12-10: - 2026-12-10: **e08-serafew** written (recruits, Steel Blade, Balmthorn, shop); handbook 14 written; no verify.
 - 2026-12-10: - 2026-12-10: **e09-ch6** written (prep, civilians, loot incl. Red Gem steal, Novala skill to Gilliam, clear); no verify.
-- Next: the phase after e09-ch6 in game.json order.
+- 2026-12-10: - 2026-12-10: **e10-ch7** written (prep, drops incl. Energy Ring steal, Murray + seize); RF-77 (no throne/gate healing) fixed in e03/e06; no verify.
+- Next: the phase after e10-ch7 in game.json order.
 
 ## Findings for the owner (batch 1)
 

@@ -6,6 +6,7 @@ Sources: R-S01 (FEU thread, private capture `source-notes/cap/feu/`, post number
 
 ## Chapter-end Resume resolved (2026-12-10)
 
+- **RF-77 (R-S02, Stage 4): throne and gate healing removed.** The terrain heal table at 0x80C744 (still the only literal used by vanilla code at 0x1A264; Reforged also references it at 0xB53AD4) reads in vanilla: fort 20, gate 10, throne 10, terrain 0x23 10, 0x24 10. Reforged: **fort 20, 0x24 10, everything else 0**. Gates and thrones keep their Defence/avoid bonus but no longer heal; forts still heal. Matches a player post (FEU #~1061). Fixed in e03 and e06 text.
 - **RF-76 (R-S02): RF-B12 withdrawn.** The actual slot writer is `0xA5010` → `0xE966C0`, which unconditionally invalidates **both** Suspend copies before saving. `0xA5128` → `0xE96738`, whose Lunatic test led to the earlier claim, is the **slot reader**. Confirmed saves therefore leave no stale Resume during Chapter 1's opening; its first phase checkpoint creates a fresh Chapter 1 Resume. Fourteen asserted isolated ROM-execution cases cover all three slots, flag combinations, fresh-RAM resets, real validity/menu decisions and reader controls. [Complete transition/menu trace](phase-notes/chapter-end-resume.md). RF-27 is corrected below; RF-39/RF-73's prior stale-Suspend hypothesis is superseded.
 
 ## Marked-skill transfer resolved (2026-12-10)
