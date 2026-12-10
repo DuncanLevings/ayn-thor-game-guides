@@ -8,6 +8,12 @@
     "00-setup-reset-and-exit",
     "00-setup-reset-button",
     "00-setup-rom-check",
-    "00-setup-save-lockdown"
+    "00-setup-save-lockdown",
+    "e01-prologue-ch1-after-ch1",
+    "e01-prologue-ch1-new-file",
+    "e01-prologue-ch1-options",
+    "e01-prologue-ch1-prologue",
+    "e01-prologue-ch1-save-check",
+    "e01-prologue-ch1-seize"
   ]
 }

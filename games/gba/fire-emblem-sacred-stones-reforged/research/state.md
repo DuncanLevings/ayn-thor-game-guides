@@ -13,7 +13,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 
 - 2026-12-10: **00-setup** written (soft-patched `FE8 Reforged.gba`, lockdown, R3 reset, clean exit, app switching, Reforged save rules). Handbook 01-basics, 03-playthrough-plan and 04-permadeath-and-resets written. `ids.lock.json` created.
 - Handbook topics still stubs: 02 and 05–18. Write each before or with the phase that first links it (06-skills with e02, 13-monsters with e04, 14 with e08).
-- Next: e01-prologue-ch1, then the E phases in order.
+- 2026-12-10: **e01-prologue-ch1** written; verify: e01-prologue-ch1-save-check (RF-B12).
+- Next: the phase after e01-prologue-ch1 in game.json order.
 
 ## Findings for the owner (batch 1)
 

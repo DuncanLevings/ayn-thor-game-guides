@@ -4,32 +4,50 @@
     {
       "id": "recruit-eirika",
       "group": "Recruits",
-      "name": "Eirika"
+      "name": "Eirika",
+      "steps": [
+        "e01-prologue-ch1-prologue"
+      ]
     },
     {
       "id": "recruit-seth",
       "group": "Recruits",
-      "name": "Seth"
+      "name": "Seth",
+      "steps": [
+        "e01-prologue-ch1-prologue"
+      ]
     },
     {
       "id": "recruit-franz",
       "group": "Recruits",
-      "name": "Franz"
+      "name": "Franz",
+      "steps": [
+        "e01-prologue-ch1-seize"
+      ]
     },
     {
       "id": "recruit-gilliam",
       "group": "Recruits",
-      "name": "Gilliam"
+      "name": "Gilliam",
+      "steps": [
+        "e01-prologue-ch1-seize"
+      ]
     },
     {
       "id": "recruit-vanessa",
       "group": "Recruits",
-      "name": "Vanessa"
+      "name": "Vanessa",
+      "steps": [
+        "e01-prologue-ch1-after-ch1"
+      ]
     },
     {
       "id": "recruit-moulder",
       "group": "Recruits",
-      "name": "Moulder"
+      "name": "Moulder",
+      "steps": [
+        "e01-prologue-ch1-after-ch1"
+      ]
     },
     {
       "id": "recruit-ross",
