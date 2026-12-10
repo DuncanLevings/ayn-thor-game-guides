@@ -71,6 +71,7 @@ export function HelpView() {
             <li><span class="badge b-est">30m</span> Estimated play time.</li>
             <li><span class="badge b-missable"><Icon name="warn" size={14} /></span> Missable: lost forever after a deadline. Open the step to see when.</li>
             <li><span class="badge b-risk"><Icon name="skull" size={14} /></span> Death risk: a character can permanently die here.</li>
+            <li>Beside a phase's title, <span class="warn-text"><Icon name="warn" size={14} /> 2</span> counts its open missable steps, and <span class="risk-high"><Icon name="skull" size={14} /> high</span> is its death risk (low, medium or high).</li>
             <li><span class="badge b-verify"><Icon name="help" size={14} /></span> Unverified: the guide isn't fully sure. Open the step and tap the dashed <em>Unverified</em> box to read what's uncertain. A doubt that only concerns one mod shows only while that mod is on.</li>
             <li><span class="badge b-mod"><Icon name="mod" size={13} /> Mod</span> Only applies with a mod you have on. Mods you have off are never named; a boxed note that only applies with a mod off is labelled with your current setup.</li>
             <li><span class="badge b-skipped">Skipped</span> You skipped this step.</li>

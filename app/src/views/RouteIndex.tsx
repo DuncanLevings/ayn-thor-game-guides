@@ -67,8 +67,8 @@ function PhaseRow({ m, prog, p }: GameViewProps & { p: PhaseMeta }) {
           {p.summary && <span class="phase-summary">{p.summary}</span>}
           <span class="phase-meta">
             {p.est && <span>{fmtMinutes(parseEst(p.est))}</span>}
-            {st.openMissables > 0 && <span class="warn-text"><Icon name="warn" size={13} /> {st.openMissables} missable</span>}
-            {p.deathRisk && <span class={`risk-${p.deathRisk}`}><Icon name="skull" size={13} /> {p.deathRisk}</span>}
+            {st.openMissables > 0 && <span class="warn-text" aria-label={`${st.openMissables} open missable`}><Icon name="warn" size={13} /> {st.openMissables}</span>}
+            {p.deathRisk && <span class={`risk-${p.deathRisk}`} aria-label={`${p.deathRisk} death risk`}><Icon name="skull" size={13} /> {p.deathRisk}</span>}
           </span>
         </span>
         <span class="phase-count" aria-label={`${st.done + st.skipped} of ${st.total} steps`}>

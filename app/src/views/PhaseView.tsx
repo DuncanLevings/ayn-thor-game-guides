@@ -116,8 +116,8 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
       <strong>{st.done + st.skipped}/{st.total}</strong>
       {phase.est && <span>{fmtMinutes(parseEst(phase.est))}</span>}
       {phase.recommendedLevel && <span>Lv {phase.recommendedLevel}</span>}
-      {st.openMissables > 0 && <span class="warn-text"><Icon name="warn" size={14} /> {st.openMissables} missable</span>}
-      {phase.deathRisk && <span class={`risk-${phase.deathRisk}`}><Icon name="skull" size={14} /> {phase.deathRisk} risk</span>}
+      {st.openMissables > 0 && <span class="warn-text" aria-label={`${st.openMissables} open missable`}><Icon name="warn" size={14} /> {st.openMissables}</span>}
+      {phase.deathRisk && <span class={`risk-${phase.deathRisk}`} aria-label={`${phase.deathRisk} death risk`}><Icon name="skull" size={14} /> {phase.deathRisk}</span>}
     </>
   );
 
