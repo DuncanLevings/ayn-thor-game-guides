@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2 complete; research gate passed** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Owner accepted all four gate gaps (gate.md). **Stage 3 skeleton written** (2026-12-10), awaiting owner approval.
+- Current stage: **Stage 2 complete; research gate passed** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Owner accepted all four gate gaps (gate.md). **Stage 3 skeleton approved by the owner** (2026-12-10). Stage 4 next, from 00-setup.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -37,8 +37,8 @@ game.json now lists 88 phases (00-setup; E e01–e31; P p01–p19; CC cc01–cc3
 
 ## Next bounded tasks
 
-1. Owner checkpoint: approve the skeleton (phase list, handbook topics, times, optional grinds, missables, setup).
-2. On approval: Stage 4, phases in order from 00-setup, each with its own research pass (guide-authoring.md Stage 4).
+1. Owner approved the skeleton 2026-12-10.
+2. Stage 4, phases in order from 00-setup, each with its own research pass (guide-authoring.md Stage 4).
 
 ## Batch 18 results (2026-12-09)
 
