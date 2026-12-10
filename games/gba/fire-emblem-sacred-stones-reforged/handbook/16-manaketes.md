@@ -9,10 +9,8 @@ firstSeen: e22-ch17
 
 **Myrrh** is a **Manakete**: she fights by transforming into a dragon with a stone. She joins in Chapter 17 on both routes, at level 1, with very high growths (95% HP, Strength, Defence and Resistance).
 
-| Stone | Might | Hit | Crit | Range | Bonus while equipped |
-|---|---|---|---|---|---|
-| **Dragonstone** | 16 | 100 | 15 | 1 | +12 Strength, +12 Skill, +15 Defence, +20 Resistance |
-| **Soulstone** | 10 | 100 | 0 | 1–2 | none |
+- **Dragonstone**: Might 16, Hit 100, Crit 15, range 1. While equipped: **+12 Strength, +12 Skill, +15 Defence, +20 Resistance**.
+- **Soulstone**: Might 10, Hit 100, Crit 0, range **1–2**. No stat bonus.
 
 - The **Dragonstone** is her main weapon. Its bonuses are why her level-1 status screen looks weak but her forecast doesn't. It is effective against monsters, and in Reforged it **never runs out**, so use it freely.
 - The **Soulstone** drops from **Morva** in Darkling Woods (Chapter 21). It's weaker and gives no bonuses, but hits from 2 tiles: swap to it to attack an enemy that can't counter at range, then swap back before the enemy phase so the Dragonstone's Defence and Resistance protect her.
