@@ -213,7 +213,7 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | `ifSkipped` | — | Consequence of skipping. MUST on every skippable step that `affects` anything. |
 | `affects` | — | Comma-separated step IDs that show a skip warning if this step is skipped. |
 | `requires` | — | Comma-separated step IDs that must be done first (non-linear content). |
-| `learn` | — | Comma-separated `hb:` links shown as "Read first" chips. |
+| `learn` | — | Comma-separated `hb:` links shown as "Read first" links. |
 | `achievement` | — | Comma-separated achievement IDs from `coverage.json`. |
 | `collects` | — | Comma-separated collectible IDs from `coverage.json`. |
 | `verify` | — | `verify="Unsure if it's 3 or 5 clears"`. Shows an "unverified" badge and an "Unverified:" note at the top of the step. Never for time estimates or readiness alone. |

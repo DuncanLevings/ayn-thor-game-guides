@@ -36,8 +36,8 @@ export function HelpView() {
 
         <section>
           <h2>Areas</h2>
-          <p>Steps played on the same map, in the same town or dungeon, are grouped in an <strong>area</strong>: a band with a coloured line down its left side (blue while you're there, green once finished, dashed for later). Its header shows how many steps are done and, under it, <strong>Before …</strong> chips listing what's still open on that map, such as a missable item or an optional skill, before whatever ends it. Tap a chip to jump to that step. Check that list before you seize, escape or leave.</p>
-          <p>Finished and later areas fold to one line; tap the header to open or fold any area. A <Icon name="warn" size={14} /> on a folded line means a missable step there is still open. Phases with several areas show a thin bar at the top, one segment per area: green finished, blue current, grey still ahead. The step you're on has a blue bar on its left edge, and the small <Icon name="clock" size={14} /> line under a step's title says when in the map it happens (for example "Turns 1–5").</p>
+          <p>Steps played on the same map, in the same town or dungeon, are grouped in an <strong>area</strong>. The area you're in is open, with a grey line down its left side that fills in as its steps get done. Its header shows how many steps are done and, under it, a <strong>Before …</strong> list of what's still open on that map before whatever ends it: a missable step in the warning colour with <Icon name="warn" size={14} />, recommended steps in normal text, optional ones dimmed. The step you're on is left out, since it's open right below. Tap an entry to jump to that step. Check that list before you seize, escape or leave.</p>
+          <p>Finished areas fold to a filled row with <Icon name="check" size={14} />, and areas still to come fold to a dashed row with <Icon name="lock" size={14} />; tap any area's header to open or fold it. A <Icon name="warn" size={14} /> on a folded row means a missable step there is still open. Phases with several areas show a bar at the top, one segment per area with its name underneath: solid grey for finished, the current one filling in as you go, empty for still ahead. Only the step you're on is outlined in the game's accent colour; other closed steps are plain rows, and finished ones shrink to their title. The small <Icon name="clock" size={14} /> line under a step's title says when in the map it happens (for example "Turns 1–5").</p>
         </section>
 
         <section>
@@ -86,7 +86,7 @@ export function HelpView() {
 
         <section>
           <h2>Links and lookups</h2>
-          <p><span class="ref-sample">Underlined links</span> open handbook topics or data entries in a panel without leaving the step. Drag the panel's handle down, tap outside, or tap <Icon name="close" size={14} /> to close it. <strong>Read first</strong> chips link the mechanics a step relies on. Long-press a data entry to pin it to the top of the Data tab.</p>
+          <p><span class="ref-sample">Underlined links</span> open handbook topics or data entries in a panel without leaving the step. Drag the panel's handle down, tap outside, or tap <Icon name="close" size={14} /> to close it. <strong>Read first</strong> links (with a <Icon name="book" size={14} />) open the mechanics a step relies on. Long-press a data entry to pin it to the top of the Data tab.</p>
           <p>Video links (<Icon name="play" size={14} />) need internet and open in YouTube. Images open full screen. Pinch to zoom.</p>
         </section>
 

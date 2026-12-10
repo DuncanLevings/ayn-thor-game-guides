@@ -130,12 +130,12 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
       {res.error && <ErrorView error={res.error} />}
       {!res.data ? <Loading /> : (
         <>
+          <AreaStrip groups={groups} />
           {phase.summary && <p class="phase-intro-summary">{phase.summary}</p>}
           {res.data.introHtml && <Html html={res.data.introHtml} m={m} prog={prog} />}
-          <AreaStrip groups={groups} />
           {groups.map((g, gi) => (g.area
             ? (
-              <AreaBand key={g.area.id} g={g} open={areaOpen(g)} onToggle={() => toggleArea(g)} onJump={jumpTo}>
+              <AreaBand key={g.area.id} g={g} open={areaOpen(g)} currentId={currentId} onToggle={() => toggleArea(g)} onJump={jumpTo}>
                 {g.blocks.map(renderBlock)}
               </AreaBand>
             )

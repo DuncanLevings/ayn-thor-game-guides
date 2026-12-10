@@ -122,12 +122,12 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
 
 function LearnChips({ m, learn }: { m: GameManifest; learn: string[] }) {
   return (
-    <div class="chips">
+    <div class="learn-links">
       {learn.map((l) => {
         const [topic, anchor] = l.replace(/^hb:/, '').split('#');
         const title = m.handbook.find((h) => h.id === topic)?.title ?? topic;
         return (
-          <button key={l} class="chip" onClick={() => openSheet({ kind: 'hb', game: m.id, topic, anchor })}>
+          <button key={l} class="learn-link" onClick={() => openSheet({ kind: 'hb', game: m.id, topic, anchor })}>
             <Icon name="book" size={15} /> Read first: {title}
           </button>
         );

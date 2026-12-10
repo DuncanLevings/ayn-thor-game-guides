@@ -203,32 +203,56 @@ p, li, dd { overflow-wrap: anywhere; }
 .locked-phase { text-align: center; padding: 2rem 1rem; color: var(--text-muted); }
 .next-phase { margin-top: 1rem; }
 
-/* ---------- areas: steps on one map/town grouped by a rail ---------- */
+/* ---------- areas: steps on one map/town grouped by a rail ----------
+   The theme accent is kept for the current step; areas use neutral and status colours so the two don't blend. */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.area-strip { display: flex; gap: 3px; height: 0.4rem; margin: 0.5rem 0 0.75rem; }
-.area-strip .seg { flex: 1 1 0; min-width: 0.5rem; border-radius: 999px; background: var(--surface-alt); }
-.area-strip .seg-done { background: var(--ok); }
-.area-strip .seg-current { background: var(--accent); }
-.area {
-  margin: 0.75rem 0; padding: 0 0 0 0.6rem; border-left: 3px solid var(--border);
-  scroll-margin-top: calc(var(--bar-h) + 2.5rem);
+.area-strip { margin: 0.25rem 0 0.9rem; }
+.area-strip-where { margin: 0 0 0.3rem; font-size: 0.75rem; color: var(--text-muted); }
+.area-strip-bar, .area-strip-names { display: flex; gap: 4px; }
+.area-strip .seg { position: relative; flex: 1 1 0; min-width: 0.5rem; height: 0.4rem; border-radius: 999px; background: var(--surface-alt); overflow: hidden; }
+.area-strip .seg-done { background: var(--text-muted); }
+.area-strip .seg-current { background: var(--border); box-shadow: inset 0 0 0 1px var(--text-muted); }
+.area-strip .seg-fill { position: absolute; inset: 0 auto 0 0; background: var(--text); }
+.area-strip-names { margin-top: 0.25rem; }
+.seg-name {
+  flex: 1 1 0; min-width: 0.5rem; display: block;
+  font-size: 0.72rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
-.area-current { border-left-color: var(--accent); }
-.area-done { border-left-color: var(--ok); }
-.area-ahead { border-left-style: dashed; }
+.seg-name-current { color: var(--text); font-weight: 600; }
+.seg-name .icon { margin-right: 0.15rem; vertical-align: -0.1em; color: var(--ok); }
+
+.area { position: relative; margin: 0.6rem 0; scroll-margin-top: calc(var(--bar-h) + 2.5rem); }
+/* Folded: one row. Finished = filled row with a check; coming up = dashed outline with a lock. */
+.area:not(.is-open) { border-radius: var(--radius); }
+.area-done:not(.is-open) { background: var(--surface-alt); }
+.area-ahead:not(.is-open), .area-current:not(.is-open) { border: 1px dashed var(--border); }
+.area:not(.is-open) .area-head { padding: 0.3rem 0.75rem; }
+/* Open: a neutral rail down the left that fills from the top as the area's steps are settled. */
+.area.is-open { padding-left: 0.85rem; }
+.area.is-open::before, .area.is-open::after { content: ''; position: absolute; left: 0; top: 0; width: 3px; border-radius: 999px; }
+.area.is-open::before { bottom: 0; background: var(--border); }
+.area.is-open::after { height: var(--area-fill, 0%); background: var(--text-muted); }
 .area-head {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.1rem 0.75rem;
   width: 100%; min-height: var(--tap); padding: 0.3rem 0.25rem; border: 0; background: none; color: var(--text); text-align: left; cursor: pointer;
 }
-.area-title { display: inline-flex; align-items: center; gap: 0.35rem; min-width: 0; font-family: var(--heading-font); font-weight: 700; overflow-wrap: anywhere; }
-.area-done .area-title, .area-ahead .area-title { color: var(--text-muted); }
+.area-title { display: inline-flex; align-items: center; gap: 0.4rem; min-width: 0; font-family: var(--heading-font); font-weight: 700; overflow-wrap: anywhere; }
+.area:not(.is-open) .area-title { color: var(--text-muted); font-weight: 600; }
+.area-title .icon { flex: none; color: var(--text-muted); }
 .area-done .area-title .icon { color: var(--ok); }
 .area-count { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.8rem; color: var(--text-muted); white-space: nowrap; }
-.area-before { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0 0 0.25rem; }
-.area-before-label { font-size: 0.8rem; color: var(--text-muted); }
-.area-before .chip { min-height: var(--tap); max-width: 100%; text-align: left; overflow-wrap: anywhere; }
-.chip-warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 50%, transparent); }
-.area-before-line { margin: -0.2rem 0 0.25rem 0.25rem; font-size: 0.8rem; color: var(--text-muted); overflow-wrap: anywhere; }
+.area-before { margin: 0 0 0.4rem 0.25rem; }
+.area-before-label { margin: 0 0 0.1rem; font-size: 0.78rem; color: var(--text-muted); }
+.area-before ul { margin: 0; padding: 0; list-style: none; }
+.before-item {
+  display: flex; align-items: center; gap: 0.5rem; width: 100%; min-height: 40px; padding: 0.2rem 0; border: 0; background: none;
+  font-size: 0.9rem; text-align: left; color: var(--text); cursor: pointer; overflow-wrap: anywhere;
+}
+.before-item .icon { flex: none; color: var(--text-muted); }
+.before-missable, .before-missable .icon { color: var(--warn); }
+.before-optional { color: var(--text-muted); }
+.before-tag { color: var(--text-muted); font-size: 0.8rem; }
+.area-before-line { margin: -0.1rem 0.75rem 0.45rem; font-size: 0.8rem; color: var(--text-muted); overflow-wrap: anywhere; }
 .area-steps > .step:first-child { margin-top: 0.25rem; }
 
 /* ---------- steps ---------- */
@@ -238,7 +262,15 @@ p, li, dd { overflow-wrap: anywhere; }
   scroll-margin-top: calc(var(--bar-h) + 2.5rem); /* clear the sticky top bar + phase header */
 }
 .step.is-target { border-color: var(--accent); }
-.step.is-current { border-left: 4px solid var(--accent); }
+/* "You are here": the one place the theme accent marks progress. */
+.step.is-current { border: 2px solid var(--accent); }
+.is-current .check::before { border-color: var(--accent); }
+/* Every other closed step is a plain row, so the open card stands out; settled ones shrink to their title. */
+.step:not(.is-current):not(.is-open):not(.is-target) { margin: 0; border-color: transparent transparent var(--border); border-radius: 0; background: transparent; }
+.step.is-done:not(.is-open) .badges, .step.is-skipped:not(.is-open) .badges,
+.step.is-done:not(.is-open) .step-at, .step.is-skipped:not(.is-open) .step-at { display: none; }
+.step.is-done:not(.is-open) .step-title, .step.is-skipped:not(.is-open) .step-title { margin: 0; font-weight: 500; }
+.step.is-open:not(.is-current) { margin: 0.5rem 0; }
 .step.is-done, .step.is-skipped { background: var(--bg); }
 .step.is-done .step-title, .step.is-skipped .step-title { color: var(--text-muted); }
 .step.is-skipped .step-title { text-decoration: line-through; text-decoration-color: var(--skipped); }
@@ -270,7 +302,7 @@ p, li, dd { overflow-wrap: anywhere; }
 
 .step-title-area { flex: 1; min-width: 0; padding: 0.7rem 0.25rem 0.6rem 0.4rem; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 .step-title { margin: 0 0 0.3rem; font-size: 1rem; }
-.step-at { display: flex; align-items: center; gap: 0.3rem; margin: -0.15rem 0 0.3rem; font-size: 0.8rem; color: var(--text-muted); }
+.step-at { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem; margin: -0.15rem 0 0.3rem; font-size: 0.8rem; color: var(--text-muted); }
 .step-more { margin: 0.25rem 0.1rem 0 0; color: var(--text-muted); }
 
 .badges { display: flex; flex-wrap: wrap; gap: 0.3rem; }
@@ -513,3 +545,11 @@ label.btn { position: relative; }
   .phase-header { display: none; }
   .step { scroll-margin-top: calc(var(--bar-h) + 0.5rem); }
 }
+
+/* "Read first" handbook links: plain underlined text, not pills. */
+.learn-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0.6rem 0; }
+.learn-link {
+  display: inline-flex; align-items: center; gap: 0.35rem; min-height: 40px; padding: 0; border: 0; background: none; cursor: pointer;
+  color: var(--text); font-size: 0.9rem; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px;
+}
+.learn-link .icon { color: var(--text-muted); }

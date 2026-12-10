@@ -1,5 +1,6 @@
-// Area bands: one per map/town/dungeon in a phase. A rail groups the area's steps, the header lists what's
-// still open before the area ends, and finished or upcoming areas fold to one line.
+// Area bands: one per map/town/dungeon in a phase. The open band has a neutral rail that fills as its steps
+// are done, and lists what's still open before the area ends. Finished and upcoming areas fold to one row.
+// The theme accent is kept for the current step only, so these use neutral and status colours.
 import type { ComponentChildren } from 'preact';
 import type { StepMeta } from '../content-types';
 import type { AreaGroup } from '../lib/content';
@@ -10,19 +11,27 @@ const STATE_LABEL: Record<AreaGroup['state'], string> = { done: 'Finished', curr
 interface Props {
   g: AreaGroup;
   open: boolean;
+  /** The route's current step: left out of the "Before" list, since it's already open below. */
+  currentId?: string;
   onToggle: () => void;
   onJump: (s: StepMeta) => void;
   children: ComponentChildren;
 }
 
-export function AreaBand({ g, open, onToggle, onJump, children }: Props) {
+export function AreaBand({ g, open, currentId, onToggle, onJump, children }: Props) {
   const area = g.area!;
   const before = area.ends ? `Before ${area.ends}` : 'Before you leave';
+  const pending = g.open.filter((s) => s.id !== currentId);
+  const fill = g.steps.length ? Math.round((g.settled / g.steps.length) * 100) : 0;
   return (
-    <section id={`area-${area.id}`} class={`area area-${g.state} ${open ? 'is-open' : ''}`} aria-label={area.title}>
+    <section
+      id={`area-${area.id}`} class={`area area-${g.state} ${open ? 'is-open' : ''}`} aria-label={area.title}
+      style={{ '--area-fill': `${fill}%` }}
+    >
       <button class="area-head" aria-expanded={open} onClick={onToggle}>
         <span class="area-title">
           {g.state === 'done' && <Icon name="check" size={16} />}
+          {g.state === 'ahead' && !open && <Icon name="lock" size={15} />}
           {area.title}
         </span>
         <span class="area-count">
@@ -31,18 +40,26 @@ export function AreaBand({ g, open, onToggle, onJump, children }: Props) {
           <span class="visually-hidden">, {STATE_LABEL[g.state]}</span>
         </span>
       </button>
-      {g.open.length > 0 && (open
+      {pending.length > 0 && (open
         ? (
           <div class="area-before">
-            <span class="area-before-label">{before}:</span>
-            {g.open.map((s) => (
-              <button key={s.id} class={`chip ${s.missable ? 'chip-warn' : ''}`} onClick={() => onJump(s)}>
-                {s.missable && <Icon name="warn" size={14} />} {s.title}
-              </button>
-            ))}
+            <p class="area-before-label">{before}</p>
+            <ul>
+              {pending.map((s) => {
+                const kind = s.missable ? 'missable' : s.priority === 'optional' ? 'optional' : 'recommended';
+                return (
+                  <li key={s.id}>
+                    <button class={`before-item before-${kind}`} onClick={() => onJump(s)}>
+                      <Icon name={s.missable ? 'warn' : 'next'} size={15} />
+                      <span>{s.title}{s.missable && <span class="before-tag"> · missable</span>}</span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         )
-        : g.state !== 'done' && <p class="area-before-line">{before}: {g.open.map((s) => s.title).join(' · ')}</p>
+        : g.state === 'ahead' && <p class="area-before-line">{before}: {pending.map((s) => s.title).join(' · ')}</p>
       )}
       {/* Folded steps stay mounted (just hidden) so finishing an area's last step still opens the next one. */}
       <div class="area-steps" hidden={!open}>{children}</div>
@@ -50,14 +67,30 @@ export function AreaBand({ g, open, onToggle, onJump, children }: Props) {
   );
 }
 
-/** One segment per area, sized by its time estimate: finished, current, ahead. Only for phases with 2+ areas. */
+/** One segment per area, sized by its time estimate, with the area names under it. Only for phases with 2+ areas. */
 export function AreaStrip({ groups }: { groups: AreaGroup[] }) {
   const areas = groups.filter((g) => g.area);
   if (areas.length < 2) return null;
+  const at = areas.findIndex((g) => g.state === 'current');
   const label = areas.map((g) => `${g.area!.title}: ${STATE_LABEL[g.state].toLowerCase()}`).join('; ');
+  const grow = (g: AreaGroup) => ({ flexGrow: Math.max(g.minutes, 10) });
   return (
     <div class="area-strip" role="img" aria-label={label}>
-      {areas.map((g) => <span key={g.area!.id} class={`seg seg-${g.state}`} style={{ flexGrow: Math.max(g.minutes, 10) }} />)}
+      <p class="area-strip-where" aria-hidden="true">{at >= 0 ? `Area ${at + 1} of ${areas.length}` : `${areas.length} areas`}</p>
+      <div class="area-strip-bar" aria-hidden="true">
+        {areas.map((g) => (
+          <span key={g.area!.id} class={`seg seg-${g.state}`} style={grow(g)}>
+            {g.state === 'current' && <span class="seg-fill" style={{ width: `${g.steps.length ? (g.settled / g.steps.length) * 100 : 0}%` }} />}
+          </span>
+        ))}
+      </div>
+      <div class="area-strip-names" aria-hidden="true">
+        {areas.map((g) => (
+          <span key={g.area!.id} class={`seg-name seg-name-${g.state}`} style={grow(g)}>
+            {g.state === 'done' && <Icon name="check" size={12} />}{g.area!.title}
+          </span>
+        ))}
+      </div>
     </div>
   );
 }
