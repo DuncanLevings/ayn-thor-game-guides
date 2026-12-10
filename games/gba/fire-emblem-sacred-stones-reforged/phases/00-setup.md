@@ -104,11 +104,11 @@ You'll switch between the game and this guide many times per session.
 Done when: you've switched away and back once and the game continued where it was.
 :::
 
-:::step{#00-setup-reforged-save-rules kind=info priority=required est=3m learn="hb:04-permadeath-and-resets#the-lunatic-suspend-quirk,hb:04-permadeath-and-resets#dungeon-black-screens"}
+:::step{#00-setup-reforged-save-rules kind=info priority=required est=3m learn="hb:04-permadeath-and-resets#chapter-end-saves-and-resume,hb:04-permadeath-and-resets#dungeon-black-screens"}
 ### Learn Reforged's two save rules
 Reforged rewrote the game's save code. Two habits keep a zero-loss run safe:
 
-1. **Choose Resume or Restart on purpose.** On Lunatic, a chapter-end save may leave the old Suspend in place, so **Resume Chapter** can point at a map you've already finished. After a death, always **Restart Chapter**. Resume only when your last action was a Suspend inside the map you're playing now.
+1. **Choose Resume or Restart on purpose.** A chapter-end slot save clears the old Suspend. Before the new chapter's first phase checkpoint, use **Restart Chapter** to load that chapter's start; afterwards **Resume Chapter** continues the new map. After a death, always **Restart Chapter**.
 2. **Copy before every dungeon.** Players report black screens when leaving the Tower of Valni or the Lagdou Ruins. Before each visit, save on the world map, then **Copy** your slot to slot 3 from the title screen. The guide reminds you at each visit; both dungeons open only late in the story on Lunatic.
 
 Done when: you know both rules. The first story phase checks the first one on your own file.

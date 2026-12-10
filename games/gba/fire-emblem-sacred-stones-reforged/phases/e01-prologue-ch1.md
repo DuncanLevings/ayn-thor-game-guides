@@ -2,7 +2,7 @@
 id: e01-prologue-ch1
 title: "Prologue and Chapter 1: The Fall of Renais, Escape!"
 spoilerTitle: "Prologue and Chapter 1"
-summary: "Start the Lunatic file, set the options, check Reforged's save behaviour, and clear the two opening maps."
+summary: "Start the Lunatic file, set the options, check saving and Resume on your device, and clear the two opening maps."
 est: 1h
 recommendedLevel: "1–3"
 deathRisk: medium
@@ -60,19 +60,19 @@ After the win, the game asks where to save: choose **slot 1**.
 Done when: O'Neill is defeated and the file is saved in slot 1.
 ::::
 
-:::step{#e01-prologue-ch1-save-check kind=prep priority=recommended est=4m learn="hb:04-permadeath-and-resets#the-lunatic-suspend-quirk" verify="Reforged's save code may leave the old Suspend after a chapter-end save on Lunatic. The code difference is read, but whether the title screen then offers a stale Resume Chapter hasn't been seen in play. To be confirmed while playing"}
-### Check the save and the Resume quirk once
+:::step{#e01-prologue-ch1-save-check kind=prep priority=recommended est=4m learn="hb:04-permadeath-and-resets#chapter-end-saves-and-resume"}
+### Check saving and Resume once
 A one-time test on your own file, right after the first chapter-end save.
 
-1. When the Chapter 1 opening scene starts, press **R3**.
-2. On the title screen, look at the menu. If **Resume Chapter** is offered, that's Reforged's Lunatic quirk: it points at the Prologue you already finished. Don't choose it. Note what you saw.
+1. When the Chapter 1 opening scene starts, press **R3**, before the first phase begins.
+2. **Resume Chapter** is absent because the Prologue's chapter-end save cleared it. If you let the opening and first phase events finish before resetting, Resume instead points to a fresh **Chapter 1** checkpoint.
 3. Choose **Restart Chapter** → slot 1. Chapter 1 should start from its opening.
 4. On the Chapter 1 map, open the map menu → **Suspend**, then **Resume Chapter** from the title screen. It should take a second or two, with no stall.
 5. **Back** → **Close Content**, wait 10 seconds, load the game again, and check that slot 1 still shows Chapter 1.
 
 If the save is missing after step 5, stop and re-check the clean-exit step in Setup before playing on.
 
-Done when: slot 1 survives a close and reopen, and you know whether Resume Chapter appears after a chapter-end save.
+Done when: slot 1 survives a close and reopen, and Suspend/Resume returns to Chapter 1 without a stall.
 :::
 
 ::::step{#e01-prologue-ch1-seize kind=boss priority=required est=25m collects="recruit-franz,recruit-gilliam"}

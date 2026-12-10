@@ -28,8 +28,8 @@ Checked 2026-12-09: first after batch 17, again after batch 18. This is a versio
 - When Valni and Lagdou open on Lunatic (RF-C2, RF-19).
 - Which world-map visit opens each district (RF-34).
 - Halo Band shrine price, 1,000 G taken vs the 10,000 G prompt (RF-35).
-- Lunatic skill-drop transfer code not read; Riev's drop on Ephraim's route (RF-45, RF-B9); which Frontline Aias passes on.
+- **Resolved after gate, RF-75 (2026-12-10):** both-phase Lunatic skill transfer and the full-slot replacement menu traced; Aias gives +10 Avoid Frontline. Riev's Ephraim-route grant is broken by an inverted branch (RF-B9), excluded under the bug policy. See `phase-notes/marked-skill-transfer.md`.
 - Valni 8's chest script and which legendary heroes appear (RF-64); randomized dungeon chests (RF-66).
 - Phantom Ship's ghost-ship layout (RF-56); placeholder "Bandit" units and the "Great Lord" trio (RF-C5).
 - Where five new Sound Room tracks play (RF-71).
-- Bugs to test on the device: black screens leaving Valni or Lagdou (RF-B7, RF-B8), Lunatic slot save vs Suspend (RF-B12), epilogue freeze (RF-B5), Melkaen debuffs (RF-B14).
+- Bugs to test on the device: black screens leaving Valni or Lagdou (RF-B7, RF-B8), epilogue freeze (RF-B5), Melkaen debuffs (RF-B14). RF-B12 withdrawn by RF-76: slot saves clear both Suspend copies; the original trace had reversed save/read entry points.

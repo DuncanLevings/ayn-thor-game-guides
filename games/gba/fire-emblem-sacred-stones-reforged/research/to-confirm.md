@@ -11,16 +11,16 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: pages that refused access (with relay request, if any)
 -->
 
-### e01-prologue-ch1-save-check
-- **Question**: on Lunatic, after a chapter-end slot save, does the title screen still offer Resume Chapter for the finished map (RF-B12)?
-- **Tried**: ExModularSave routines read in the ROM (RF-27: the Lunatic difficulty flag is tested where vanilla tests the link-arena flag, so the Suspend isn't cleared); vanilla chapter-transition clears reasoned from the decomp (RF-39); FEU thread and Discord relay have no report. The transition code that might clear it later wasn't traced.
-- **Blocked**: none. Needs one look at the title menu on the device; the step's rule (choose Restart Chapter on purpose) is safe either way.
-
-### e02-ch2-skill-bone (and every later skill-drop step, e.g. e06-ch5x-skill-zonta)
-- **Question**: how the Lunatic skill drop is handed over: does a kill on the enemy phase (counter-attack) count, and can a unit that already has 5 skills take it?
-- **Tried**: marker events read in the ROM (RF-25, RF-37, RF-54); help text 0x922 (the unit that defeats the marked enemy gets its first skill only); community FAQ (R-S04: granted to the unit who kills them; 5-skill limit); four code searches for the consumer of state bit 0x20000000 (RF-45), none found. Next approach: trace from the unit-death routine.
-- **Blocked**: none.
+No open factual `verify` entries in the currently written phases. Separate device persistence/latency checks remain in the route.
 
 ## Resolved
 
 <!-- Move entries here when settled: answer, source, date. -->
+
+### e01-prologue-ch1-save-check
+- **Answer (2026-12-10)**: no stale finished-map Resume after a completed Lunatic chapter-end slot save. The writer clears both Suspend copies; during Chapter 1's opening Resume is absent, and its first phase checkpoint creates a new Chapter 1 Resume. `verify` removed; the existing save-persistence/latency check remains.
+- **Evidence**: R-S02 ROM, RF-76 [transition, opening, title-menu trace and 14 asserted execution cases](phase-notes/chapter-end-resume.md). RF-27/RF-73 had reversed reader and writer addresses; **RF-B12 withdrawn**. No device test needed for this rule.
+
+### e02-ch2-skill-bone (and later skill drops, including e06-ch5x-skill-zonta)
+- **Answer (2026-12-10)**: enemy-phase counter-kills count. Five displayed skills do not block a drop: the learner checks four learned slots separately from personal/class skills. Empty slot: append; all four occupied: forget-skill menu, choose a learned skill to replace. The active death-flag events call the surviving-combatant selector, then the event learner and its pending-skill writer. Both step `verify` flags removed.
+- **Evidence**: R-S02 ROM, RF-75 [complete trace and 42 asserted isolated execution cases](phase-notes/marked-skill-transfer.md). No device test needed for these rules. Additional exception: Riev's Ephraim-route grant has an inverted ownership check (RF-B9); exclude that broken opportunity. Aias's Frontline is the +10 Avoid version.

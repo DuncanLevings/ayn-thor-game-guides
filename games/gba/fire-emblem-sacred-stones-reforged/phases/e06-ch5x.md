@@ -48,7 +48,7 @@ Only do this with **Kyle or Orson** while the others keep Ephraim moving, and on
 Done when: both chests are open, or you've decided to skip them for the clear.
 :::
 
-::::step{#e06-ch5x-skill-zonta kind=collect priority=recommended est=10m collects="skill-drop-e-zonta,skill-drop-p-zonta" learn="hb:06-skills#lunatic-skill-drops" ifSkipped="Someone else (or nobody) gets Precision. Nothing later depends on who holds it" verify="Same hand-over question as Bone's drop: the code that passes the skill wasn't found, so whether an enemy-phase kill counts is unconfirmed. The step uses a player-phase kill. To be confirmed while playing"}
+::::step{#e06-ch5x-skill-zonta kind=collect priority=recommended est=10m collects="skill-drop-e-zonta,skill-drop-p-zonta" learn="hb:06-skills#lunatic-skill-drops" ifSkipped="Someone else (or nobody) gets Precision. Nothing later depends on who holds it"}
 ### Give Zonta's Precision to Forde
 **Zonta** (promoted Rebel, **Lancereaver** and **Steel Blade**) sits on the throne. He's this chapter's marked enemy: whoever defeats him learns **Precision** (+20 hit when attacking). Forde fights for the rest of the game; Orson doesn't.
 
@@ -56,13 +56,14 @@ Done when: both chests are open, or you've decided to skip them for the clear.
 2. **Forde** with his **Steel Axe** has the double advantage instead. Check the forecast: if Forde kills him in one exchange, attack.
 3. If not, let **Kyle** (Steel Sword) or Forde's **Iron Bow** from 2 tiles soften him first, then Forde finishes on the same turn.
 4. Never let Orson take the kill.
+5. Forde also gets Precision if his counter-attack kills Zonta on the enemy phase. After the kill, finish any **forget-skill menu** by replacing a learned skill with Precision, then check Forde's skill list with **R**.
 
 :::threats
 - Zonta is promoted: he likely strikes twice. Check his forecast against each attacker; anyone the forecast says could fall to two of his hits stays out of reach of the throne.
 - The throne raises his Defence and avoid and heals him each turn: kill him in one turn, not over two.
 :::
 
-Done when: Zonta is defeated, ideally by Forde on your turn.
+Done when: Zonta is defeated, ideally by Forde on either phase, and Precision shows on his skill list.
 ::::
 
 ::::step{#e06-ch5x-clear kind=boss priority=required est=1h collects="secret-ch5xx" missable="Chapter 5xx opens only if the seize happens on turn 10 or earlier"}

@@ -79,7 +79,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `skill-drop-p-selena` → `p06-ch13-skill-selena`
 - `skill-drop-p-caellach` → `p08-ch15-skill-caellach`
 - `skill-drop-p-gorgon` → `p13-ch19-skill-gorgon`
-- `skill-drop-p-riev` → `p16-ch21-skill-riev`
+- `skill-drop-p-riev` → excluded: 1.0.4's inverted ownership branch prevents a new Soulbound grant (RF-75, RF-B9); `p16-ch21-skill-riev` explains the bug
 - `secret-ch5xx` → `e06-ch5x-clear`
 - `secret-save-glen` → `e07-ch5xx-save-glen`
 - `secret-kinship` → `e21-ch16-kinship`

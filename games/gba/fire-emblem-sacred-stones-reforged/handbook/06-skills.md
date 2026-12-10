@@ -15,7 +15,7 @@ Units get skills from three places:
 - **Class skills**: a class can carry a skill, such as **Canto** on mounted units or **Lawless** on Thieves. Some only come with a promotion; the promotion screen shows the skill a class adds.
 - **Lunatic skill drops**: see below.
 
-A unit holds at most **5 skills**. Skills stack: two damage bonuses that both apply both count.
+A unit has room for **four learned skills**, alongside its personal and current class skills. Five displayed skills do not necessarily mean its learned slots are full. Skills stack: two damage bonuses that both apply both count.
 
 Bosses and important enemies have skills too. Before attacking a boss, highlight its skills on its status screen (R on it).
 
@@ -43,9 +43,10 @@ The promotion topic lists the skill each promoted class adds.
 
 On Lunatic, a short animation at the start of some chapters marks one enemy, usually the boss. **The unit that defeats it gains that enemy's first skill**, and only that one. These rare skills can't be learned any other way.
 
-- Each route has **9 marked enemies**. The guide names the skill and the unit that should get it in each chapter's step.
-- Take the kill on your **own turn**, with a unit that has a free skill slot (fewer than 5 skills).
-- If the skill goes to the wrong unit, or the kill happens on the enemy phase, carry on. Never reset for a skill drop; the guide adapts later steps.
+- Each route has **9 marked enemies**. In v1.0.4, :spoiler[Riev's Soulbound drop is broken on Ephraim's route], leaving **8 obtainable drops** there. The guide excludes that broken opportunity.
+- Give the intended unit the kill. **An enemy-phase counter-attack counts**, just like an attack on your turn.
+- If all four learned slots are occupied, the game opens a **forget-skill menu**. Choose a learned skill to replace with the new one; personal and class skills stay separate. Having five displayed skills does not make the drop fail.
+- After the kill and any replacement choice, check the recipient's status screen for the skill. If another unit gets it, carry on. Never reset for a skill drop; the guide adapts later steps.
 - The Ephraim run starts from a copy of the Eirika file after Chapter 8, so drops taken before then are already on that file.
 
 ## Which skills matter

@@ -13,8 +13,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 
 - 2026-12-10: **00-setup** written (soft-patched `FE8 Reforged.gba`, lockdown, R3 reset, clean exit, app switching, Reforged save rules). Handbook 01-basics, 03-playthrough-plan and 04-permadeath-and-resets written. `ids.lock.json` created.
 - Handbook topics still stubs: 02 and 05–18. Write each before or with the phase that first links it (06-skills with e02, 13-monsters with e04, 14 with e08).
-- 2026-12-10: **e01-prologue-ch1** written; verify: e01-prologue-ch1-save-check (RF-B12).
-- 2026-12-10: **e02-ch2** written, handbook 06-skills written; verify: e02-ch2-skill-bone (drop hand-over, RF-45).
+- 2026-12-10: **e01-prologue-ch1** written; RF-B12 withdrawn by RF-76, `verify` removed from the save-check step. Its device persistence/latency checks remain.
+- 2026-12-10: **e02-ch2** written, handbook 06-skills written; skill-drop hand-over resolved by RF-75, `verify` removed from Bone and Zonta.
 - 2026-12-10: **e03-ch3** written; no verify.
 - 2026-12-10: **e04-ch4** written, handbook 13-monsters written; no verify.
 - 2026-12-10: **e05-ch5** written (Sacred Scroll needs all four villages: ending-scene read); no verify.
@@ -50,6 +50,9 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 game.json now lists 88 phases (00-setup; E e01–e31; P p01–p19; CC cc01–cc37) and 18 handbook topics, each with a stub. research/skeleton-coverage.md maps every coverage item to planned steps (none unmapped) and totals the budgets: about 107h35m, 73h25m without optional phases. RF-72: Riev carrier location corrected; district opening times from R-S03.
 
 ## Next bounded tasks
+
+- 2026-12-10 **RF-75 resolves RF-45**: active death-flag grant scripts call the surviving-combatant selector, then the event learner and pending-skill writer. Enemy-phase kills count; four learned slots are separate from personal/class skills, and full learned storage opens replacement. Both step `verify` flags removed; 42 asserted isolated execution cases pass. Aias gives +10 Avoid Frontline; runtime carrier IDs corrected. **RF-B9 confirmed:** Riev's Ephraim-route branch skips new Soulbound grants, now excluded from coverage. Full trace: `phase-notes/marked-skill-transfer.md`.
+- 2026-12-10 **RF-76 resolves Resume and withdraws RF-B12**: the actual writer `0xA5010` → `0xE966C0` clears both Suspend copies unconditionally; RF-27/RF-73 had reversed it with the reader. No stale Resume during Chapter 1's opening; fresh Chapter 1 Resume after its first phase checkpoint. Fourteen asserted save/reset/menu/reader cases pass. Save-check `verify` and the alleged handbook quirk removed. Full evidence: `phase-notes/chapter-end-resume.md`.
 
 1. Owner approved the skeleton 2026-12-10.
 2. Stage 4, phases in order from 00-setup, each with its own research pass (guide-authoring.md Stage 4).
@@ -125,7 +128,7 @@ Details in delta.md RF-34 to RF-40; private dump source-notes/rom/gated-reinforc
 2. **Gated reinforcements (RF-36).** Every flag-gated group is paired with its release: area triggers (some re-arming each turn), the Gerik–Marisa talk in Revolt at Carcino (Lunatic), fixed turns, objective flags, and permanent flags from earlier chapters (0x7A, 0x86, 0x88, 0xA6) whose setters are still to read.
 3. **Skill drops (RF-37).** Command 0x34 sub 7 confirmed as the marker. Riev's two route scripts are identical, so RF-B9 has no event-side cause. Kill-side code and Aias's Frontline variant not found in budget.
 4. **Supports (RF-38).** Gain runs once per finished action, from a hook in the post-action (Canto) function. Range and values still single-source.
-5. **Saves (RF-39).** A stale Suspend (RF-B12) lasts only until the next chapter's first player phase (vanilla reasoning). Valni/Lagdou exit flow not traced; RF-DC3 workaround stands.
+5. **Saves (RF-39, corrected by RF-76).** The slot save clears both Suspend copies; the next chapter's first phase checkpoint creates a fresh one. RF-B12 withdrawn. Valni/Lagdou exit flow remains a separate question; RF-DC3 workaround stands.
 6. **Classes (RF-40).** Trainee chains for Ross, Amelia (Recruit → Knight or Wyvern Rider), Ewan, Mina (Fencer → Myrmidon or Thief); Zenald, Lucan, Vike, Alice classes.
 
 ## Batch 6 results (2026-12-09)
@@ -133,13 +136,13 @@ Details in delta.md RF-34 to RF-40; private dump source-notes/rom/gated-reinforc
 Details and evidence in delta.md RF-25 to RF-32, RF-C4, RF-B12; device notes in device-compat.md.
 
 1. **Lunatic skill carriers (RF-25), settled from code.** The marker is a Lunatic-only turn-1 event that flags one named unit. There are 9 carriers on Eirika's route and 8 on Ephraim's: Bone, Zonta, Novala, Tirado, Pablo (E), Aias (E), Selena (Ep), Caellach, the Two Faces of Evil Gorgon, and Riev. None in Valni, Lagdou or the Creature Campaign. Beran has an uncalled marker (RF-C4: no drop on 1.0.4). Aias's Frontline variant and the kill-side code are unread.
-2. **Saves (RF-27).** ExModularSave keeps vanilla timing, Restart Chapter and Copy (SYS-51 and SYS-56 carry over; save type SRAM). New quirk: on Lunatic a slot save doesn't clear the Suspend (RF-B12, confirm in play). Black screens (RF-28) aren't found in code; mitigation and a device test are in device-compat.md RF-DC3. Lunatic EXP ×0.85 confirmed in code (RF-26).
+2. **Saves (RF-27, corrected by RF-76).** ExModularSave keeps the save/Suspend timing, Restart Chapter and Copy (SYS-51/SYS-56; SRAM). Slot saves clear both Suspend copies, including on Lunatic; RF-B12 was a reversed writer/reader identification and is withdrawn. Dungeon black screens (RF-28) remain separate; mitigation/device check in RF-DC3. Lunatic EXP ×0.85 confirmed in RF-26.
 3. **Untitled entries (RF-29).** 0x3F–0x4E are vanilla placeholders. The districts are 0x3B Serafew (Mina, Zenald), 0x3C Jehanna (Vike), 0x4F Port Kiris (fishing, Lucan), 0x50 Bethroen (fishing, Alice) and 0x51 Rausten (Halo Band shrine, Gilded reforge). From 0x55 on, the reads are past the table end, so 0x5A–0x5D are not chapters.
 4. **Ch 4 Revenants (RF-30).** An area trigger clears the gating flag, so they come the phase after a unit enters the south area. The method for the other RF-22 cases is recorded.
 5. **Promotions (RF-31)** from the ROM table, dumped privately. **Supports (RF-32):** no per-turn gain; action factors decoded. Range and point values are still single-source. **RF-B3 settled**: bug, excluded.
 6. **RetroAchievements: settled, no set** (RF-33): the owner checked the site on 2026-12-09. Relay R02 closed unsent.
 
-- Open gaps and consequences: final release pending (post-game may change; continue on 1.0.4 and re-check the post-game when it ships); skill assignment table not found (RF-11, relay R01); bugs RF-B1, RF-B2, RF-B4 to RF-B12 to check in play or flag.
+- Open gaps and consequences: final release pending (post-game may change; continue on 1.0.4 and re-check the post-game when it ships); full skill-assignment review remains beyond RF-75's decoded carrier assignments; bugs RF-B1, RF-B2, RF-B4–RF-B8 and RF-B10–RF-B11 to check in play or flag. RF-B9 is confirmed/excluded by RF-75; RF-B12 is withdrawn by RF-76.
 - Sources or private captures unavailable: Reforged Discord (login); owner supplied R-S03 and R-S04 from it. Base pack blocks (romhacking.net, retroachievements.org) apply; Reforged has no RetroAchievements set (owner, RF-33).
 - Gate / owner checkpoint status: Stage 1 intake approved 2026-12-09. Research gate passed 2026-12-09; Stage 3 skeleton approved 2026-12-10.
 

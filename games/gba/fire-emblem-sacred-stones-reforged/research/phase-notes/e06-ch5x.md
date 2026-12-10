@@ -14,5 +14,5 @@ Written 2026-12-10, Stage 4.
 - Chests optional (Energy Ring, Javelin); keys from Knight (Door Key), Mage and Fighter (Chest Keys).
 - Missing the 10 turns: finish anyway, no reset (timed goals are not reset targets in this pack).
 
-## Verify
-- Skill hand-over (shared entry with e02-ch2-skill-bone in to-confirm.md).
+## Transfer check resolved
+- RF-75 (2026-12-10): Zonta's active death-flag grant uses the same survivor selector and learner as Bone. Enemy-phase counter-kills count; full learned storage opens the replacement menu. `verify` removed; see `marked-skill-transfer.md`.

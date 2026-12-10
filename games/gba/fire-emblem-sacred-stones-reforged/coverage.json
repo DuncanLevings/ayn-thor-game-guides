@@ -418,7 +418,8 @@
       "id": "skill-drop-p-riev",
       "group": "Lunatic skill drops (Ephraim route)",
       "name": "Riev (Soulbound)",
-      "desc": "Defeat the marked enemy to take its skill"
+      "desc": "Marked in Darkling Woods, but its grant is broken on this route in 1.0.4",
+      "excluded": "RF-75 / RF-B9: the Ephraim-route event skips the grant when the killer lacks Soulbound. An already-learned copy adds nothing. Broken opportunity excluded under the bug policy."
     },
     {
       "id": "secret-ch5xx",

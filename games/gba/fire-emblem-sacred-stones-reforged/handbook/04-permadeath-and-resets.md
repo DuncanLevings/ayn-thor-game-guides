@@ -41,16 +41,13 @@ Reset **only** after a death or a game over. Never to re-roll a level-up, a miss
 
 No emulator save state, load state or rewind is ever part of the plan. The Setup phase removes them.
 
-## The Lunatic Suspend quirk
+## Chapter-end saves and Resume
 
-Reforged rewrote the game's save code. On Lunatic, saving to a slot at the end of a chapter may **not** clear the old Suspend, as it would in the original game. The code shows the difference; whether it ever shows up on the title screen hasn't been seen in play yet.
+Saving to a slot at chapter end **clears both Suspend copies**, including on Lunatic. If you reboot during the next chapter's opening, before its first phase checkpoint, **Resume Chapter** is absent. Choose **Restart Chapter** and your saved slot to begin that new chapter.
 
-What it could do: right after a chapter-end save, the title screen might still offer **Resume Chapter**, pointing at the map you just finished. Resuming it would put you back in that old map.
+After the opening and first phase events finish, the game writes a fresh Suspend for the **new chapter**. Resume then continues that chapter. It does not return to the finished map.
 
-The rule that keeps you safe either way:
-
-- After any reset or reboot, choose on purpose. **Restart Chapter** after a death. **Resume Chapter** only when you know the last thing you did was a Suspend in the map you're playing now.
-- After a chapter ends and you've saved, the next session starts with **Restart Chapter** (the next chapter's start) unless you suspended inside the new chapter.
+After a death, always choose **Restart Chapter**. Use **Resume Chapter** to continue the current map after a break; it cannot undo a death.
 
 ## Dungeon black screens
 

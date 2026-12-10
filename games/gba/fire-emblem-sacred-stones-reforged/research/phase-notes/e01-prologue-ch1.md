@@ -7,4 +7,4 @@ Budget: local only. chapters.md Prologue and Ch 1; ROM dumps chapters/R/00.txt a
 - Forecast numbers are estimates from class bases + character bases + average bonus-level growth (enemy auto-levels are random within growth), so the text says "about" and tells the player to trust the forecast. Boss personal bases (O'Neill, Breguet) aren't dumped; their numbers are class-based estimates.
 - Options labels from ROM text 0x90–0x9F; Growth Display help 0xAB.
 - Iron Mode prompt text 0x1122/0x1123; menu order (difficulty vs Iron Mode) not read, so the step doesn't depend on order.
-- Verify: `e01-prologue-ch1-save-check` (RF-B12), listed in to-confirm.md. Device checks RF-DC1 (save survives) and RF-DC4 (Suspend lag) are in the same step, unflagged.
+- RF-B12 resolved by RF-76 (2026-12-10): the actual slot writer clears both Suspend copies; the earlier trace had reversed writer/reader addresses. No stale Resume during Chapter 1's opening; fresh Chapter 1 Resume after the first phase checkpoint. `verify` removed from `e01-prologue-ch1-save-check`. Its separate RF-DC1 persistence and RF-DC4 latency checks remain.
