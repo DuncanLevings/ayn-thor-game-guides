@@ -54,7 +54,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **p07-ch14** written (two corner groups, south hall, Rennac talk, wings + three steals + secret shop, chest room (door trigger) + corner chests, Vigarde Master Seal + two steals + seize); door-trigger waves read; no verify.
 - 2026-12-10: **p08-ch15** written (SW start; west side village + three patches + Speedwing + Energy Ring + turn-8 group; centre group + three patches; north-east Commander Brave Sword + White Gem + Limpet + Talisman; south + ruins Master Seal + Berserk; Caellach Ambition at the centre fort); no verify.
 - 2026-12-10: **p09-jehanna** written (same as e20 on Ephraim's file: Vike free, Warp, Killer weapons, save slot 2); no verify.
-- Next: the phase after p09-jehanna in game.json order.
+- 2026-12-10: **p10-ch16** written (same map as e21 without Glen: south hold + Dragonshield Hero, south-west village Wyrmslayer + Brave Bow Commander + Red Gem steal, middle shops, Valter); no verify.
+- Next: the phase after p10-ch16 in game.json order.
 
 ## Findings for the owner (batch 1)
 
