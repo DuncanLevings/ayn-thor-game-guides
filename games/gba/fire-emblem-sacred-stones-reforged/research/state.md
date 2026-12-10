@@ -40,7 +40,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e24-ch19** written (centre eggs, east + SE, north + Talisman steal, big Gorgon (char 0x56) for Dark Binding, rout); no verify.
 - 2026-12-10: **e25-ch20** written (Memento deploy, hold the throne + two steals, west chests + two steals, east chests + secret shop + Wyrmslayer, survive or Riev); fog confirmed; no verify.
 - 2026-12-10: **e26-rausten** written (Halo Band shrine with 10,000 G in hand / script takes 1,000, village + houses, optional Old Sword reforge, Master Seals); no verify.
-- Next: the phase after e26-rausten in game.json order.
+- 2026-12-10: **e27-valni** written (save + copy to slot 3, Suspend/exit test, optional climb with floor notes and a promoted-level-10 stop); no verify.
+- Next: the phase after e27-valni in game.json order.
 
 ## Findings for the owner (batch 1)
 
