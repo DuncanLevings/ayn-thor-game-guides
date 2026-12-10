@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Reforged v1.0.4 on the US ROM, Lunatic, no mods, both routes + Creature Campaign, Iron Mode off)
-- Current stage: **Stage 2, batch 7 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 8 next.
+- Current stage: **Stage 2, batch 8 done** (2026-12-09). Iron Mode off (owner). Working on 1.0.4. No owner tasks open. Batch 9 next.
 - Last updated: 2026-12-09
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-sacred-stones/research/versions.md); Stage 1 intake approved 2026-12-09 (../intake.md); patch applied and checksummed (source-manifest R-S02); **batch 1**: FEU thread captured in full and swept (R-S01), table locator pass on the patched ROM, first delta map (./delta.md, RF-01 to RF-04, bugs RF-B1 to RF-B6).
 
@@ -31,6 +31,23 @@ Rule (research-and-sourcing.md → Version groups): the base pack owns shared re
 
 - Handbook: `02-reforged-changes` stub added 2026-12-09 (owner rule: version differences topic, content-schema.md → Handbook). Write it from delta.md once Stage 2 settles the areas.
 
+## Batch 8 results (2026-12-09)
+
+Details in delta.md RF-41 to RF-45.
+
+1. **Missable recruits (RF-41).** Lucan must be hired in Port Kiris before Queen of White Dunes, Alice in Bethroen before Father and Son; otherwise each loads as an enemy with no talk option and is lost.
+2. **Glen (RF-42).** Saving Glen in Unbent Will changes a Hamill Canyon scene, brings Glen as a green unit on turn 5 of Eirika's Beyond Escape, adds Fado as an enemy in Darkling Woods, and enables the Cormag reunion. Flags 0x86 and 0x88 are vanilla.
+3. **Turn arrivals (RF-43).** Sacred Stone (turn 5), Landing at Taizel (turn 2) and Last Hope (turn 14) are single fixed-turn arrivals.
+4. **Serafew item (RF-44).** One Balmthorn for 1,000 G; the Steel Blade reading was wrong.
+5. **Skill-drop kill side (RF-45).** Not found after four more search patterns; drops are routed as optional with a fallback.
+6. Not done: which world-map visit opens each district (table reading RF-34 stands; confirm in play).
+
+## Next bounded tasks (batch 9)
+
+1. Begin the per-chapter full read for Stage 4, Prologue to Ch 5x: Lunatic enemy lists (classes, levels, items, drops), chests, villages, shops, recruit talks, and the trigger areas from the private reinforcement dump described by landmark.
+2. Darkling Woods' Fado: read the unit-state command (0x34 sub F) before his load to see whether he is a normal enemy.
+3. District opening: read the world-map events of chapters 3, 7, 8, 10 and 11 for the district node, within a fixed budget.
+
 ## Batch 7 results (2026-12-09)
 
 Details in delta.md RF-34 to RF-40; private dump source-notes/rom/gated-reinforcements.txt.
@@ -41,14 +58,6 @@ Details in delta.md RF-34 to RF-40; private dump source-notes/rom/gated-reinforc
 4. **Supports (RF-38).** Gain runs once per finished action, from a hook in the post-action (Canto) function. Range and values still single-source.
 5. **Saves (RF-39).** A stale Suspend (RF-B12) lasts only until the next chapter's first player phase (vanilla reasoning). Valni/Lagdou exit flow not traced; RF-DC3 workaround stands.
 6. **Classes (RF-40).** Trainee chains for Ross, Amelia (Recruit → Knight or Wyvern Rider), Ewan, Mina (Fencer → Myrmidon or Thief); Zenald, Lucan, Vike, Alice classes.
-
-## Next bounded tasks (batch 8)
-
-1. Permanent flags 0x7A, 0x86, 0x88, 0xA6: find which earlier events set them and what each alternative enemy set means (route choices, recruits, Lucan/Alice as enemies).
-2. Release of the turn-5 Sacred Stone monster (flag 0x23) and the Landing at Taizel groups (flag 8).
-3. Serafew mystery-item branch (Balmthorn or Steel Blade) and which world-map visit opens each district (world-map event scripts for chapters 3, 7, 8, 10, 11).
-4. Skill drop kill side: trace from the post-battle death handling (vanilla BattleApplyUnitUpdates / unit death paths that Reforged hooks) to the 0x20000000 test; then Aias's Frontline and the unit skill lists (RF-11).
-5. Start the per-chapter full read for Stage 4 (maps, Lunatic enemies, chests, villages, shops) if 1–4 close early.
 
 ## Batch 6 results (2026-12-09)
 
