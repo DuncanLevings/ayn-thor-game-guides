@@ -16,7 +16,8 @@ Phases are written in game.json order; each has a research pass in `phase-notes/
 - 2026-12-10: **e01-prologue-ch1** written; verify: e01-prologue-ch1-save-check (RF-B12).
 - 2026-12-10: **e02-ch2** written, handbook 06-skills written; verify: e02-ch2-skill-bone (drop hand-over, RF-45).
 - 2026-12-10: **e03-ch3** written; no verify.
-- Next: the phase after e03-ch3 in game.json order.
+- 2026-12-10: **e04-ch4** written, handbook 13-monsters written; no verify.
+- Next: the phase after e04-ch4 in game.json order.
 
 ## Findings for the owner (batch 1)
 

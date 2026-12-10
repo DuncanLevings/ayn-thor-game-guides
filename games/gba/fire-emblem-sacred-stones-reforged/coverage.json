@@ -84,12 +84,18 @@
     {
       "id": "recruit-artur",
       "group": "Recruits",
-      "name": "Artur"
+      "name": "Artur",
+      "steps": [
+        "e04-ch4-recruit-artur"
+      ]
     },
     {
       "id": "recruit-lute",
       "group": "Recruits",
-      "name": "Lute"
+      "name": "Lute",
+      "steps": [
+        "e04-ch4-recruit-lute"
+      ]
     },
     {
       "id": "recruit-natasha",
