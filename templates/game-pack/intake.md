@@ -10,6 +10,6 @@
   - Native PC games: save-file restores to undo outcomes allowed? yes / no
 - **Grind types to de-prioritise:**
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
-- **Prior experience:**
+- **Prior experience:** (context only; handbooks always assume the player has never played the game)
 - **Starting point:** new game / already at …
 - **Extra spoiler notes:**

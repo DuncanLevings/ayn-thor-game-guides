@@ -7,6 +7,7 @@ How to create (or extend) a game guide. Follow the stages in order. **Stages 1, 
 - **Goal: full 100%.** Every grind, collectible, boss, achievement and the strongest possible state. Every *optional* grind stays skippable, and skipping adapts later steps.
 - **Max difficulty.** The hardest available setting, so grinds and optional unlocks actually matter. All recommended levels, targets and strategies are calibrated for it.
 - **Progressive spoiler reveal.**
+- **The player has never played the game (owner rule, 2026-12-10).** Every handbook teaches from scratch, for every game and every version pack, whatever the owner's real experience. See `writing-style.md` → Handbook topics.
 - **Permadeath games: zero-loss.** Every death means a reset to the last in-game save, because a dead unit usually locks out recruits, supports or endings.
 - **Save discipline: in-game saves only.** No emulator save states or rewind, ever. See the next section; it applies to every game.
 - **Achievement sets are checklist content only (owner, 2026-12-09).** For emulated games, the RetroAchievements set (or a similar community set) is a *source* for the 100% checklist: its achievements go into `coverage.json` and map to steps the owner ticks off in the app. The owner never uses the integration: no RetroAchievements account or login, no Hardcore mode, no automatic unlocks or pop-ups, and the setup never depends on the ROM hash the set supports. Pick the ROM for the game and its mods, not for the set. Achievements whose conditions read emulator data still map to in-game actions.
@@ -63,7 +64,7 @@ Ask the owner (batch the questions, offer defaults) and record answers in `intak
 - **Save discipline grey areas** (see Save discipline): game-native undo/rewind mechanics, and for native PC games, save-file restores.
 - **Skip tolerance**: grind types the owner already knows they dislike.
 - **Exploit policy**: fixed by the owner, no need to ask. Only **actual exploits and bugs** are excluded (glitches, unintended behaviour the game was never meant to allow, things a patch fixed or would fix). Everything reached through intended systems is fair game, however extreme the result: formula quirks hit through normal settings, Evility/skill stacking, AFK or auto-battle loops. Route the fastest method that qualifies.
-- **Prior experience** with this game or series (sets handbook depth).
+- **Prior experience** with this game or series: for context only. It never reduces handbook depth (Owner defaults: the player has never played the game).
 - **Starting point**: new game, or already partway (where)?
 
 Don't proceed until the answers are in `intake.md`.

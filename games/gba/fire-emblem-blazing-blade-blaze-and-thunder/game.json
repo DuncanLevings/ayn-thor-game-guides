@@ -4,7 +4,7 @@
   "title": "Fire Emblem: The Blazing Blade: Blaze and Thunder",
   "series": "fire-emblem",
   "platform": "gba",
-  "edition": "Blaze and Thunder patch (itch.io build, version to confirm at intake) on the US ROM",
+  "edition": "Blaze and Thunder patch (current itch.io build) on the US ROM",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
@@ -15,8 +15,8 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Hector Hard Mode (to confirm at intake)",
-    "notes": ""
+    "setting": "Hector Hard Mode (each tale on its hardest setting)",
+    "notes": "Owner rule on top: nobody dies (zero-loss). See intake.md."
   },
   "theme": {
     "family": "fire-emblem"

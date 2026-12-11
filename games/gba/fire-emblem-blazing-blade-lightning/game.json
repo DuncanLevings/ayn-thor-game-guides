@@ -4,7 +4,7 @@
   "title": "Fire Emblem: The Blazing Blade: The Lightning Hack",
   "series": "fire-emblem",
   "platform": "gba",
-  "edition": "The Lightning Hack v1.0 (Apr 2026 update) patch on the US ROM; LEM-HMB / FG variant to confirm at intake",
+  "edition": "The Lightning Hack v1.0 (Apr 2026 update) patch on the US ROM, LEM-HMB variant",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
@@ -15,8 +15,8 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Hector Hard Mode (to confirm at intake)",
-    "notes": ""
+    "setting": "Hector Hard Mode, LEM-HMB patch (each tale on its hardest setting)",
+    "notes": "Owner rule on top: nobody dies (zero-loss). See intake.md."
   },
   "theme": {
     "family": "fire-emblem"

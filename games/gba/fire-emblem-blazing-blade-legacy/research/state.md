@@ -3,10 +3,10 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Fire Emblem 7 Legacy v1.1.0 (TheSmithPlays team))
-- Current stage: intake
+- Current stage: intake done; Stage 2 waits for the vanilla research gate
 - Last updated: 2026-12-10
 - Completed: Stage 0 scaffold; versions survey (../../fire-emblem-blazing-blade/research/versions.md)
-- Current task: Stage 1 intake (confirm patch version and difficulty option)
+- Current task: none until the vanilla research gate passes; then delta research (research-and-sourcing.md → Version groups)
 - Relevant research files / claim IDs:
   - Versions survey and why this version was chosen: ../../fire-emblem-blazing-blade/research/versions.md
   - Group: one of four Blazing Blade packs sharing `variant.of = fire-emblem-blazing-blade`; each has its own intake, research and route.
@@ -17,6 +17,6 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Sources or private captures unavailable:
 - Next bounded investigation:
 - Search/time budget and stopping condition:
-- Gate / owner checkpoint status: intake not started
+- Gate / owner checkpoint status: intake approved 2026-12-10
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.

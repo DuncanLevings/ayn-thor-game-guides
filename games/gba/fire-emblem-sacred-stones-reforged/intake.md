@@ -16,6 +16,6 @@ Recorded 2026-12-09 (Stage 1); **owner-approved 2026-12-09**. Versions survey is
 - **100% scope:** as vanilla: **both story routes** on Lunatic as two playthroughs (Eirika's first, then Ephraim's from a copy of the route-split save), plus the **full post-game Creature Campaign**. Includes everything Reforged adds: new recruits, the two added chapters, world-map districts (shops, fishing, the Rausten statue), secret events (e.g. "Save Glen" on Eirika's route), new supports, skills, classes and weapons, and anything else the 100% audit finds.
 - **Grind types to de-prioritise:** none (as vanilla).
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md).
-- **Prior experience:** new to Fire Emblem before the vanilla guide; Reforged will be played after the vanilla run. The handbook explains Reforged's differences in full and reuses vanilla basics where the delta map shows they're unchanged.
+- **Prior experience:** new to Fire Emblem before the vanilla guide; Reforged will be played after the vanilla run. The handbook treats the player as never having played (owner rule, 2026-12-10): it teaches every system in full, and the delta map only decides what the "What Reforged changes" topic lists.
 - **Starting point:** new game (fresh Lunatic file).
 - **Extra spoiler notes:** default progressive reveal.

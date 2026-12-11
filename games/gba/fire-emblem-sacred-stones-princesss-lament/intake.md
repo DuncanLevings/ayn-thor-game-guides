@@ -17,6 +17,6 @@ Recorded 2026-12-10 (Stage 1); **owner-approved 2026-12-10**. Versions survey is
   - **Exclusive recruits** (owner, 2026-12-10): one run is fine; take the agent's recommended side of each either/or choice: **Salvador** (not Klimt, Ch 11), **Lorell** (not Avery, Ch 21x), the **secret character** (not Drau, Ch 23). Reasons in `research/delta.md` → LM-22. The skipped units are excluded from 100% with that reason.
 - **Grind types to de-prioritise:** none (as vanilla); the hack has none to offer.
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md).
-- **Prior experience:** vanilla and Reforged guides come first. The handbook explains Lament's differences in full and reuses vanilla basics where the delta map shows they're unchanged.
+- **Prior experience:** vanilla and Reforged guides come first. The handbook treats the player as never having played (owner rule, 2026-12-10): it teaches every system in full, and the delta map only decides what the "What Lament changes" topic lists.
 - **Starting point:** new game (fresh Hard file).
 - **Extra spoiler notes:** default progressive reveal. Lament's story changes begin at Chapter 8 (L-S01 #1), so new-character and plot text from there on stays behind spoilers until reached.
