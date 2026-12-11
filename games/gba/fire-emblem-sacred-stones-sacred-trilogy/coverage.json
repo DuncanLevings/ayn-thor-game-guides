@@ -558,6 +558,90 @@
       "group": "Other",
       "name": "Ch 18 (Eirika file): Great Lance, Deathgoyle drop",
       "steps": []
+    },
+    {
+      "id": "scroll-e-slayer",
+      "group": "Skill scrolls",
+      "name": "Ch 19 (Eirika file): Slayer, all green allies alive",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-paragon",
+      "group": "Skill scrolls",
+      "name": "Ch 19 (Eirika file): Paragon, east chest",
+      "steps": []
+    },
+    {
+      "id": "item-e-ch19-chests",
+      "group": "Other",
+      "name": "Ch 19 (Eirika file): Runesword, Fenrir, Speed Blend, Fortify, 5,000 G chests",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-smite",
+      "group": "Skill scrolls",
+      "name": "Ch 19 (Eirika file): Smite, stolen from the south-east Warrior",
+      "steps": []
+    },
+    {
+      "id": "ore-ch19-e",
+      "group": "Magvelian Ores",
+      "name": "Ch 19 (Eirika file): Riev drops it",
+      "steps": []
+    },
+    {
+      "id": "item-e-ivaldi-latona",
+      "group": "Other",
+      "name": "Ch 19 (Eirika file): Ivaldi and Latona",
+      "steps": []
+    },
+    {
+      "id": "recruit-anna",
+      "group": "Recruits",
+      "name": "Anna (Ch 19x)",
+      "steps": []
+    },
+    {
+      "id": "recruit-jake",
+      "group": "Recruits",
+      "name": "Jake (Ch 19x)",
+      "steps": []
+    },
+    {
+      "id": "item-e-opulary",
+      "group": "Other",
+      "name": "Ch 19x (Eirika file): Opulary, Anna talks to Jake",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-blue-flame",
+      "group": "Skill scrolls",
+      "name": "Ch 19x (Eirika file): Blue Flame, north village",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-fury",
+      "group": "Skill scrolls",
+      "name": "Ch 19x (Eirika file): Fury, Ogre drop",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-nihil",
+      "group": "Skill scrolls",
+      "name": "Ch 19x (Eirika file): Nihil, Melkaens alive + all villages",
+      "steps": []
+    },
+    {
+      "id": "item-e-ch19x-villages",
+      "group": "Other",
+      "name": "Ch 19x (Eirika file): 8,000 G and Fortify villages",
+      "steps": []
+    },
+    {
+      "id": "support-anna-jake",
+      "group": "New supports",
+      "name": "Support: Anna and Jake (C, B, A)",
+      "steps": []
     }
   ]
 }
