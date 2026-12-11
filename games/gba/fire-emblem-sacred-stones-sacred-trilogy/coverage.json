@@ -210,6 +210,60 @@
       "group": "Skill scrolls",
       "name": "Ch 10: Watchful, Anna talk (Eirika file)",
       "steps": []
+    },
+    {
+      "id": "scroll-e-rally-luck",
+      "group": "Skill scrolls",
+      "name": "Tower 1 first clear: Rally Luck (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-armor-march",
+      "group": "Skill scrolls",
+      "name": "Tower 2 first clear: Armor March (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-rally-skill",
+      "group": "Skill scrolls",
+      "name": "Tower 3 first clear: Rally Skill (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-rally-speed",
+      "group": "Skill scrolls",
+      "name": "Tower 3 first clear: Rally Speed (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "recruit-larachel",
+      "group": "Recruits",
+      "name": "Larachel",
+      "steps": []
+    },
+    {
+      "id": "recruit-dozla",
+      "group": "Recruits",
+      "name": "Dozla",
+      "steps": []
+    },
+    {
+      "id": "recruit-saleh",
+      "group": "Recruits",
+      "name": "Saleh",
+      "steps": []
+    },
+    {
+      "id": "recruit-ewan",
+      "group": "Recruits",
+      "name": "Ewan",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-poison-strike",
+      "group": "Skill scrolls",
+      "name": "Ch 12: Poison Strike, village house (Eirika file)",
+      "steps": []
     }
   ]
 }
