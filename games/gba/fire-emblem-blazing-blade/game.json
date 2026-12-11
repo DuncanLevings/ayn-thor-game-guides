@@ -6,7 +6,7 @@
   "platform": "gba",
   "edition": "Game Boy Advance, North American (US) release (\"Fire Emblem\"), unpatched",
   "status": "in-progress",
-  "writtenThrough": "h1-16-final-1-final-2",
+  "writtenThrough": "hh-32-final-2",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core (device-compat.md DC-01)",

@@ -6,7 +6,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Current stage: Stage 4 (writing). Skeleton approved by the owner 2026-12-10, including the FE7 Plus run split (l2 standalone, eh required under Plus)
 - Last updated: 2026-12-10 (batch 5: systems SYS-22–35, collectibles, endgame, rates, enemy levels, gate)
 - Completed: versions survey (versions.md; owner chose all four proposed packs, 2026-12-10); Stage 0 scaffold of all four packs
-- Current task: Stage 4: Runs 1 and 2 fully written (l1, e1, l2, h1) and handbook 01–16 (2026-12-11). Next: Run 3 (l3 Lyn Hard with Nils Lv7 + White gem, hh Hector Hard Mode). Carry-overs: (1) hh-16 stub plans the pegasus triangle attack in Ch22H, but Farina joins in 25H: move it to an hh step at/after her recruit. (2) eh-09/eh-12 need mod variants for Vaida (kill under Plus, recruit without). (3) Lyn Hard prologue power-on sequence is allowed (owner 2026-12-10); l2 routes it via Close/Load Content.
+- Current task: Runs 1–3 written (l1, e1, l2, h1, l3, hh). Next: Run 4 (eh, Eliwood Hard), then the Stage 5 review.
 - Relevant research files / claim IDs: gate.md; versions.md; device-compat.md (DC-01–15); stages.md; difficulty.md (DF-01–10); missables.md (MS-01–04); systems.md (SYS-01–35); coverage-notes.md (CV-01–10); endgame.md (END-01–05); rates.md (RT-01–07); mods.md. Sources in source-manifest.md. This pack owns the research shared by the group.
 - Open gaps and consequences:
   - RetroAchievements: base set read (87 achievements, coverage.json, coverage-notes.md); hack sets unknown (V22); hash list not pasted (low impact)
