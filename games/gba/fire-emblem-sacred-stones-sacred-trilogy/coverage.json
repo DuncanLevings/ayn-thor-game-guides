@@ -132,6 +132,36 @@
       "group": "Sound Room",
       "name": "Track 60: Colosseum Victory",
       "steps": []
+    },
+    {
+      "id": "ore-ch6",
+      "group": "Magvelian Ores",
+      "name": "Ch 6: lone plain tile among the south-east peaks (shared by both files)",
+      "steps": []
+    },
+    {
+      "id": "recruit-ephraim",
+      "group": "Recruits",
+      "name": "Ephraim",
+      "steps": []
+    },
+    {
+      "id": "recruit-forde",
+      "group": "Recruits",
+      "name": "Forde",
+      "steps": []
+    },
+    {
+      "id": "recruit-kyle",
+      "group": "Recruits",
+      "name": "Kyle",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-discipline",
+      "group": "Skill scrolls",
+      "name": "Ch 8: Discipline, enemy Thief (Eirika file)",
+      "steps": []
     }
   ]
 }
