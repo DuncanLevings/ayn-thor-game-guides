@@ -69,5 +69,6 @@ Research pass 2026-12-10 (S001 chapter pages A Girl from the Plains, Footsteps o
 - **Normal Ch1 Iron Sword:** S001 lists it as an item gained, but S002's dialogue has Kent lending his spare. If Kent keeps his own sword, it's a new 460 G item for Lyn's-tale assets. Checked S001, S002 part 2, S003 Starting Items. Check Kent's inventory after turn 1 while playing.
 - **Starting gold** for Lyn's tale isn't stated in any local source (S001, S003, S002 part 1, S005 Update-01). Read it off the prep or status screen while playing.
 - **Hard Prologue RNG route (S001):** it depends on a hard power-on, and the owner's resets are soft resets or the core's Restart. Is a known power-on RNG sequence an intended system or an exploit? Owner decision; don't route it until settled. S001's route also uses tile counts that would need landmark wording.
+  - **Owner decision (2026-12-10): not an exploit.** Usable in l2.
 - **Boss Hard stats:** S003 Boss Data's tables didn't survive capture (JS-rendered; the text has headers only). S001 Difficulty says Lyn's tale gets no visible Hard boost, so Normal stats should stand.
 - Ch2 wall HP: not in local sources. Only S002's three-hit observation.
