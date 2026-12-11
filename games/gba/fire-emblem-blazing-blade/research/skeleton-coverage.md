@@ -21,12 +21,12 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `dragons-gate-with-eliwood` → `e1-06-ch18x-ch19-find-lord-elbert`, `eh-06-ch18x-ch19-find-lord-elbert`
 - `sword-of-flame` → `e1-12-ch27-ch28-get-durandal`, `eh-12-ch27-ch28-get-durandal`
 - `world-savior-as-eliwood` → `e1-15-final-1-final-2-clear-eliwoods-tale`, `eh-15-final-1-final-2-clear-eliwoods-tale-on-hard`
-- `crossed-paths-with-hector` → `h1-04-ch16-ch17-clear-caelin-as-hector`, `hh-07-ch16-clear-caelin-as-hector-on-hard`
+- `crossed-paths-with-hector` → `h1-04-ch16-ch17-clear-whereabouts-unknown`, `hh-08-ch17-clear-whereabouts-unknown` (Castle Caelin is retaken in 17H)
 - `dragons-gate-with-hector` → `h1-07-ch20-ch21-find-lord-elbert`, `hh-14-ch20-find-lord-elbert-on-hard`
 - `berserker-axe` → `h1-13-ch29-ch30-get-armads`, `hh-26-ch30-get-armads`
 - `world-savior-as-hector` → `h1-16-final-1-final-2-clear-hectors-tale`, `hh-32-final-2-clear-hector-hard-mode`
 - `lundgrens-revenge` → `l2-04-ch8-ch9-ch10-clear-lyns-tale-on-hard`, `l3-04-ch8-ch9-ch10-clear-lyns-tale-on-hard`
-- `united-we-stand` → `hh-07-ch16-clear-caelin-as-hector-on-hard`
+- `united-we-stand` → `hh-08-ch17-clear-whereabouts-unknown`
 - `reliving-that-moment` → `hh-14-ch20-find-lord-elbert-on-hard`
 - `name-of-the-game` → `hh-22-ch27-recover-the-fire-emblem-from-kenneth-on`
 - `a-true-legend` → `hh-32-final-2-clear-hector-hard-mode`
@@ -125,7 +125,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `recruit-hector` → `e1-01-ch11-ch12-clear-birds-of-a-feather`, `h1-01-ch11-ch12-clear-another-journey`, `hh-01-ch11-clear-another-journey`, `eh-01-ch11-ch12-clear-birds-of-a-feather`
 - `recruit-oswin` → `e1-01-ch11-ch12-clear-birds-of-a-feather`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `hh-02-ch12-clear-birds-of-a-feather`, `eh-01-ch11-ch12-clear-birds-of-a-feather`
 - `recruit-guy` → `e1-02-ch13-ch13x-recruit-guy`, `h1-02-ch13-ch13x-recruit-guy`, `hh-03-ch13-recruit-guy`, `eh-02-ch13-ch13x-recruit-guy`
-- `recruit-merlinus` → `e1-04-ch16-ch16x-recruit-merlinus`, `h1-04-ch16-ch17-recruit-merlinus`, `hh-08-ch17-recruit-merlinus`, `eh-04-ch16-ch16x-recruit-merlinus`
+- `recruit-merlinus` → `e1-02-ch13-ch13x-protect-merlinus-for-7-turns`, `h1-02-ch13-ch13x-protect-merlinus-for-7-turns`, `hh-04-ch13x-protect-merlinus-for-7-turns`, eh: its 13x step (the eh-04 stub step is a stub error: drop it)
 - `recruit-priscilla` → `e1-03-ch14-ch15-recruit-priscilla`, `h1-03-ch14-ch15-recruit-priscilla`, `hh-05-ch14-recruit-priscilla`, `eh-03-ch14-ch15-recruit-priscilla`
 - `recruit-raven` → `e1-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla`, `h1-04-ch16-ch17-recruit-raven-by-talking-with-priscilla`, `hh-08-ch17-recruit-raven-by-talking-with-priscilla`, `eh-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla`
 - `recruit-canas` → `e1-04-ch16-ch16x-recruit-canas`, `h1-05-ch17x-ch18-recruit-canas`, `hh-09-ch17x-recruit-canas`, `eh-04-ch16-ch16x-recruit-canas`
