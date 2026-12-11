@@ -3,12 +3,12 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Fire Emblem 7 Legacy v1.1.0, TheSmithPlays team); no mods.
-- Current stage: Stage 4 done 2026-12-11: handbook 01–16, 00-setup and all 61 phases written; every coverage item mapped (validator clean). Next: Stage 5 review.
+- Current stage: Stage 5 review done 2026-12-11; status complete. Next: owner play-testing (to-confirm.md lists the open checks).
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
   - Stage 2 delta research: patch built and checked (device-compat.md), sources preserved (source-manifest.md P01–P05), delta.md (area table, LG-01 to LG-07, bugs), chapters.md (all three tales), rates.md, coverage.json (162 items), to-confirm.md, gate.md.
-- Current task: Stage 5 review pass (guide-authoring.md). Cross-phase fixes 2026-12-11 in phase-notes/fixes-2026-12-11.md (Karla needs Bartre Warrior Lv 2+; Knave Seal = Ocean Seal id, promotes pirates and thieves; Sound Room tracks 085/089 need verify).
+- Current task: none. Stage 5 review 2026-12-11: seven parallel readers (handbook, l1+eh-01–04, eh-05–13, eh-14–21, hh-01–11, hh-12–22, hh-23–33) plus a cross-phase pass. Main fixes: Bartre trained to level 10 by 17H, promoted there and fielded again in 28H–31H for Karla; Member Card goes to Florina in Hector's tale and back to Legault in Eliwood's; Pale Flower fortress chests settled from the ROM; Hard Mode bonus values (+3 Ch 11–12, +4 13x, +5 elsewhere); lord promotion and Heaven Seals stated as ROM-settled; missing risk/missable/affects added; spoiler leaks (Linus, Geitz, Uhai) closed; Short Bows double, not triple; track 97 dropped from the Sound Room done line; handbook 04 allows Restart Chapter for route-gating goals; Dracoshield spelled one way. Earlier cross-phase fixes: phase-notes/fixes-2026-12-11.md.
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - Version note: the only full doc is v1.0 (LG-03); the v1.1 changelog (P03) and the ROM (P05) override it.
