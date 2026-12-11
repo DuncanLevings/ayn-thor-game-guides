@@ -2,17 +2,58 @@
 id: hh-33-final-2
 title: "Hector Hard · Final chapter, part 2: Light"
 spoilerTitle: "Hector Hard · Final chapter, part 2"
-summary: "Legacy Hard: Final chapter, part 2."
-est: 30m
-recommendedLevel: "Promoted, 15–20"
+summary: "Bring down the last dragon with the legendary weapons, watch the extended ending, and finish the Sound Room checklist."
+est: 45m
 deathRisk: high
 ---
 
-<!-- Stage 3 stub. Base plan: vanilla phase hh-32-final-2; Stage 4 rewrites every step for Legacy. Vanilla achievement-only steps are left out (no achievement set for Legacy).
+One battle left: legendary weapons against the last dragon. Then the extended ending plays, the Hector Hard clear is saved, and the Sound Room gets its final check.
 
-Legacy changes:
-- Dragon HMB +8.
+::area[Final chapter, part 2]{ends="the dragon falls"}
 
-Planned steps (from the vanilla plan, to adapt):
-- Defeat the dragon on turn 1 (`kind=boss`, `priority=required`)
--->
+:::::step{#hh-33-final-2-defeat-the-dragon at="Turn 1 onward" kind=boss priority=required est=10m collects="track-096-the-path-to-greatness" learn="hb:06-weapons#special-weapons,hb:04-permadeath-and-resets#resetting"}
+### Defeat the dragon
+Win by defeating the :spoiler[**Fire Dragon**]. There's no preparations screen: you fight with the units from part 1, starting at the top of a long ramp facing it. If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
+
+::::threats
+- :spoiler[The dragon] has about **126 HP** and huge Def and Res. It never moves. Its fire is very strong: select it with **A** to see its reach, and check every forecast before attacking.
+- Druids, Sages and a Bishop line the ramp, some with **Sleep**, **Silence** or **Berserk**. They only attack units that walk into their range.
+::::
+
+::::plan
+1. Only the legendary weapons hurt it properly: :spoiler[Armads] (Hector), **Durandal** (Eliwood), :spoiler[Sol Katti] (Lyn), **Forblaze** (:spoiler[Athos]).
+2. **Hector** attacks first with :spoiler[Armads], at full HP, only if the forecast shows he survives its counter.
+3. :spoiler[**Nils**] plays for an attacker who has already acted so they go again.
+4. Eliwood, Lyn and :spoiler[Athos] follow, each only if their forecast shows they survive the counter.
+5. Before ending a turn, move everyone the forecast says it could kill out of its reach, and heal.
+::::
+
+Done when: the dragon falls with nobody lost.
+:::::
+
+::area[Ending and extras]{ends="you're done with Hector Hard"}
+
+:::step{#hh-33-final-2-watch-the-ending at="After the dragon falls" kind=story priority=required est=20m learn="hb:16-sound-room-and-extras#extras"}
+### Watch the extended ending and save the clear
+1. Watch the closing scenes, the epilogue and the credits. A-support pairs get shared ending cards.
+2. Because this run played all of Hector's side chapters, the **extended epilogue** should play: an extra scene with its own music near the end. Watch it through; that's how its Sound Room track is heard.
+3. Save the clear when the game offers, and let it return to the title screen.
+
+Done when: you're back at the title screen and the clear is saved.
+:::
+
+:::step{#hh-33-final-2-sound-room at="Title screen, after the clear" kind=collect priority=required est=10m collects="track-001-opening-history-unveiled,track-002-fire-emblem-theme,track-003-a-hint-of-things-to-come,track-004-road-of-trials,track-005-destiny-enlaced-by-fear,track-006-winds-across-the-plains,track-007-precious-things,track-008-companions,track-009-friendship-and-adventure,track-010-distant-travels,track-011-inescapable-fate,track-012-dragons-gate-ii,track-013-winning-road,track-014-binding-ties,track-015-scars-of-the-scouring,track-016-raise-your-spirits,track-017-shadow-approaches,track-018-enemies-appear,track-019-the-messenger,track-020-darkness-comes,track-021-dragons-gate-i,track-022-nabatas-wandering-messenger,track-023-legendary-inheritance,track-024-raid,track-025-messenger-from-the-darkness,track-026-strike,track-027-safeguard,track-028-victory-now,track-029-rise-to-the-challenge,track-030-softly-with-grace,track-031-everything-into-the-dark,track-032-campaign-of-fire,track-033-blessing-of-the-eight-generals-i,track-034-healing,track-035-curing,track-036-receive-the-blessings-of-water,track-037-ride-the-wind,track-038-to-the-heights,track-039-an-unexpected-caller,track-040-when-the-rush-comes,track-041-land-of-swirling-sands,track-042-ships-and-homes,track-043-silent-ground,track-044-the-inn,track-045-going-my-way,track-046-together-we-ride,track-047-a-knights-oath,track-048-happiness-abounds,track-049-merlinus,track-050-final-farewell,track-051-requiem,track-052-recollection-of-a-petal,track-053-the-cogs-of-fate,track-054-the-eight-generals,track-055-the-archsage-athos,track-056-distant-utopia,track-057-what-comes-from-darkness,track-058-black-fang,track-059-calamity-bringer-nergals-theme,track-060-nergals-wrath,track-061-stratagem,track-062-the-kingdom-of-bern,track-063-bern-a-mothers-wish,track-064-shocking-truth-i,track-065-shocking-truth-ii,track-066-triumph,track-067-into-the-shadow-of-triumph,track-068-main-theme-arrangement,track-069-blessing-of-the-eight-generals-ii,track-070-girl-of-the-plains-lyns-theme,track-071-lyns-desire,track-072-light-to-tomorrow,track-073-one-heart-eliwoods-theme,track-074-eyes-of-sorrow,track-075-unshakable-faith,track-076-loyalty-hectors-theme,track-077-the-grieving-heart,track-078-reminiscence,track-080-anguish,track-082-prepare-to-charge,track-083-armoury,track-084-shop,track-085-fortune-telling,track-086-arena-entrance,track-087-arena-battle,track-088-arena-victory,track-089-arena-tactics,track-090-within-sadness,track-091-game-over,track-092-legend-of-athos,track-093-results,track-094-treasured-hope,track-097-in-the-name-of-bern,track-098-avoided-fate" verify="Whether a lord falling in the Game Over attempt also unlocks Sound Room track 90 (Within Sadness, which plays when a character dies). To be confirmed while playing" learn="hb:16-sound-room-and-extras#sound-room"}
+### Check the Sound Room
+1. On the title screen open **Extras** → **Sound Room**.
+2. Scroll the list. A track shows its name once you've heard it, in any run; unheard ones are blank.
+3. Tick each heard track in the guide's checklist. Track **98**, **Avoided Fate**, comes from the extended epilogue you just watched.
+4. Track **97**, **In the Name of Bern**, unlocks once every track from 1 to 94 has been heard.
+
+Track **91**, **Game Over**, plays only on the Game Over screen, which the no-deaths rule normally avoids. If it's still blank: load any file that still has a chapter save, start the chapter, and on turn 1 leave a lord where a single enemy can finish him. When the Game Over screen plays, the track is unlocked; reset without saving. Nothing is lost, because that chapter was never saved past its start. If 91 was the last one missing from 1–94, check track 97 again afterwards.
+
+Track **90**, **Within Sadness**, plays when a unit dies, which the no-deaths rule also avoids. Check it after that Game Over attempt too. If it stays blank, note it.
+
+Tracks 99 and 100 are out of reach on this setup.
+
+Done when: every track you've heard is ticked, and 97 and 98 are among them.
+:::

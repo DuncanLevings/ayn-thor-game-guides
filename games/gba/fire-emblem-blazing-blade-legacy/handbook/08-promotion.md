@@ -62,7 +62,7 @@ Lyn, Eliwood and Hector are the **lords**. They don't use ordinary promotion ite
 - Two seals plus the main lord's promotion cover all three lords.
 - Lyn can't promote during her own tale.
 
-Legacy's design notes mention a third seal, but the game's event data shows only these two (the original's third gift was removed). The guide counts on two and notes it if a third turns up.
+Legacy's design notes mention a third seal, but the game's event data shows only these two (the original's third gift was removed). The guide counts on two.
 
 ## When to promote
 

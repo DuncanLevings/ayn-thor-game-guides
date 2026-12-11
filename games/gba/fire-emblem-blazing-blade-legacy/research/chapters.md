@@ -43,7 +43,7 @@ HMB: 11E +3, 12E +3, 13xE +4, all others +5; Light part 2 dragon +8 (p.97–98, 
 | 18E The Dread Isle | **New ruins with a Body Ring.** Thief drops Recover; new Short Spear (Pegasus) and Short Bow (Nomad) drops. v1.1: ruins backgrounds. | p.137–140, P03 |
 | 18xE Imprisoner of Magic | As vanilla per doc. | p.141–144 |
 | 19E Dragon's Gate | Legault talk now also by Hector; ROM (LG-07): unchanged from vanilla, Legault turn 2 and the Member Card Thief turn 7 (player phase); on Hard a second Thief (no card) turn 6. Shaman drops Nosferatu. v1.1: Wind Edge Myrmidon drops it. | p.145–150, P03 |
-| 20E New Resolve | Eliwood gets Ninis's Grace on turn 1; Ninian copies Nils's Lyn's-tale stats. Lowest Brigand drops a Halberd. v1.1: village-destroy events fixed and **two new villages** added (contents open). | p.151–154, P03 |
+| 20E New Resolve | Eliwood gets Ninis's Grace on turn 1; Ninian copies Nils's Lyn's-tale stats. Lowest Brigand drops a Halberd. v1.1: village-destroy events fixed and **two new villages**: Pure Water (top edge) and Antitoxin (south-right); the Wyrmslayer village moved south-left (ROM, eh-10 notes). | p.151–154, P03 |
 | 21E Kinship's Bond | As vanilla per doc (chests 10,000 G and Brave Axe, Eubans's Knight Crest, secret shop). | p.155–159 |
 | 22E Living Legend | Hawkeye by Eliwood **or Hector**. New Elfire drop. Pent stays green with a Restore; **ROM: his death still ends the game here** (LG-07; the doc's "not a loss" is wrong). **New Blue Gem under the new north bones** in the desert. v1.1: Pent doesn't move and stands on a forest; his first enemies weakened. | p.160–168, p.53, P03 |
 | 22xE Genesis | Chests now Physic, Speedwing, Berserk (vanilla Silver Blade, Secret Book, Berserk). New Light Brand and Restore drops; two Sleep staves. | p.166–169 |
@@ -51,7 +51,7 @@ HMB: 11E +3, 12E +3, 13xE +4, all others +5; Light part 2 dragon +8 (p.97–98, 
 | 23E Four-Fanged Offense (Linus, Yes at the prompt when the living lords' levels total 50+) | **First Heaven Seal** (same scene). Map changes on turns 5 and 7. Gietz by Dart. Secret shop (vanilla: Ocean Seal): doc silent. | p.175–180 |
 | 24E Unfulfilled Heart | **Second Heaven Seal.** New: a buffed Lv 15 General (Spear, Tomahawk) and **eight Lv 15 Wyvern Knights (Killer Lance, Axereaver) on turns 9–11**. Pent and Louise: doc silent. | p.181–185 |
 | 25E Pale Flower of Darkness (merged) | Seize Kenneth's throne. Snow on turns 1–2, 7–9, 14–16. **Karel arrives turn 10 (green; talk: Eliwood, Hector, Lyn). Harken arrives after Jerme falls (red; talk: Eliwood, Hector, Marcus, Lowen, Oswin, Isadora).** **Both join in one run** (ROM, LG-07). New Chest Key drop (Druid); Guiding Ring chest. Kenneth drops Aura, Jerme a Light Brand. v1.1: Kenneth shown in the opening scene; Karel's recruit music. | p.186–192, P03 |
-| 26E Battle Before Dawn | **The lord auto-promotes at the end** (doc). The ROM removed vanilla's Heaven Seal gift here; the doc's "third seal": open (LG-07). New boss Maxime (Paladin). Druid drops the Earth Seal (vanilla steal). v1.1: Jaffar has a crit-negating Killing Edge and a death quote; Nino starts in a corner; nearby enemies weakened; the Sage no longer heads for Zephiel (Hector Hard). | p.193–197, P03 |
+| 26E Battle Before Dawn | **Eliwood auto-promotes at the end** (ROM, eh-16 notes); this replaces vanilla's Heaven Seal gift. No third seal. New boss Maxime (Paladin). Druid drops the Earth Seal (vanilla steal). v1.1: Jaffar has a crit-negating Killing Edge and a death quote; Nino starts in a corner; nearby enemies weakened; the Sage no longer heads for Zephiel (Hector Hard). | p.193–197, P03 |
 | 26xE Night of Farewells | As vanilla per doc. Sonia drops the **Emblem Seal: a new item, not usable**; its text claims +10 Hit/Avoid while carried (effect: play check, LG-07). | p.198–202, p.55 |
 | 27E Cog of Destiny | No promotion here now. Orange zone is three Generals. New drops: Aura, Fenrir, Fimbulvetr. v1.1: Lloyd carries a Wo Dao. | p.203–207, P03 |
 | 28E Valorous Roland | Druid drops Pure Water; Generals drop Elixirs. | p.208–212 |
@@ -67,21 +67,21 @@ HMB: 11H +3, 12H +3, 13xH +4, everything else +5; Light part 2's dragon +8 (p.23
 
 | Map | Legacy changes (Hard) | Source |
 |---|---|---|
-| 11H Another Journey | HMB eased to +3. Middle chest Red Gem; NW chest Iron Axe (vanilla: check); Archer and Knight drop Vulneraries. | p.241–244 |
+| 11H Another Journey | HMB eased to +3. Middle chest Red Gem; NW chest Iron Axe (new; ROM, hh-01 notes); Archer and Knight drop Vulneraries. | p.241–244 |
 | 12H Birds of a Feather | HMB +3. Zagan carries an Iron Axe. | p.245–248 |
 | 13H In Search of Truth | NW Cavalier drops a Slim Sword; Boies a Steel Lance. Waves as vanilla. | p.249–252 |
 | 13xH The Peddler Merlinus | HMB +4. Puzon drops an Armorslayer. Waves as vanilla. | p.253–256 |
 | 14H False Friends | New drops: Lancereaver (Myrmidon), Steel Bow (Archer). Priscilla also joins if Erk lives and her village is untouched. | p.257–260 |
-| 15H Talons Alight | Hammer Fighter on turns 2 and 5 (vanilla 3 and 5): check. | p.261–264 |
+| 15H Talons Alight | Chest holds a **Silver Axe** (ROM; the doc says Silver Lance). Hammer Fighter turns per hh-06 notes. | p.261–264 |
 | 16H Noble Lady of Caelin | **The Thief carries a stealable Energy Ring** (and Lockpick); SW village Red Gem. Middle Mage drops Thunder. v1.1: Kent and Sain's inventories same on both difficulties. | p.54, 265–268, P03 |
-| 17H Whereabouts Unknown | Thieves on turns 5 (Killing Edge, Lockpick) and 6 (vanilla 4 and 5): check. Hallway Archer drops a Chest Key; a Myrmidon drops a Wind Edge. | p.269–273 |
+| 17H Whereabouts Unknown | Thieves on turns 5 (Killing Edge, Lockpick) and 6 (vanilla 4 and 5; ROM, hh-08 notes). Hallway Archer drops a Chest Key; a Myrmidon drops a Wind Edge. | p.269–273 |
 | 17xH The Port of Badon | Short Bow village is now a Torch staff. Damian's squad moves on turn 2. | p.274–277 |
-| 18H Pirate Ship | Two Shamans with stealable Torch staves; Longsword and Pure Water drops; vendor lists no Thunder. Third boat turn 7. | p.278–282 |
+| 18H Pirate Ship | Two Shamans with stealable Torches (the item, not the staff: ROM); Longsword and Pure Water drops; vendor lists no Thunder. Third boat turn 7. | p.278–282 |
 | 19H The Dread Isle | **New ruins: Body Ring.** Thief drops Recover; Short Spear, Torch, Short Bow, Shine drops. Pegasus reinforcements carry Slim Lances. | p.283–286 |
 | 19xH Imprisoner of Magic | **Defeating Kishuna opens 19xx.** Guards: two Lv 20 female Archers (Short Bow), two Lv 15 female Knights (Spear). **Kishuna** arrives turn 3 enemy phase (earlier if Aion dies) and **leaves after his first combat, or at turn 12 enemy phase on Hard** (15 on Normal; no limit once Aion is dead). Unchanged from vanilla (LG-07; the doc's "turn 15" is the Normal value). | p.287–291 |
 | 19xxH A Glimpse in Time | **Unlock: Kishuna killed in 19x, then Yes to the side-quest prompt; no Nils requirement** (LG-07). Win: seize the throne, as vanilla. Chests as vanilla. v1.1: Teodor green in the opening scene; the lower-chest Thief has a second sword. | p.4, 292–295, P03 |
-| 20H Dragon's Gate | ROM (LG-07): Legault turn 1, the Member Card Thief turn 2, a second Thief turn 3 on Hard (player phase), as vanilla. Secret shops: one on the top-left ruin, one in the **lower-left** corner (vanilla bottom-right): open. v1.1: Wind Edge Myrmidon drops it. | p.296–300, P03 |
-| 21H New Resolve | **Six villages** (vanilla four): adds Pure Water and Antitoxin. Hard air waves are Wyvern Knights (vanilla Pegasus). Ninian copies Nils's Lyn's-tale stats. v1.1: village-destroy events. | p.302–305, P03 |
+| 20H Dragon's Gate | ROM (LG-07): Legault turn 1, the Member Card Thief turn 2, a second Thief turn 3 on Hard (player phase), as vanilla. Secret shops: one on the top-left ruin, the other **bottom-right, as vanilla** (ROM; the doc's lower-left is wrong). v1.1: Wind Edge Myrmidon drops it. | p.296–300, P03 |
+| 21H New Resolve | **Six villages** (vanilla four; ROM): Restore, Light Rune, Pure Water, Wyrmslayer, Antitoxin, Elysian Whip. Hard air waves are Wyvern Knights (vanilla Pegasus). Ninian copies Nils's Lyn's-tale stats. v1.1: village-destroy events. | p.302–305, P03 |
 | 22H Kinship's Bond | v1.1: Eubans is "the Fierce Eagle". Rest as vanilla per doc (Hard table unreliable). | p.306–310, P03 |
 | 23H Living Legend | Hawkeye by Hector or Eliwood. **Jasmine's White Gem drops** (vanilla steal): check. New Blue Gem in the desert. v1.1: Pent static on a forest, first enemies weakened. | p.53, 311–316, P03 |
 | 23xH Genesis | Chests Physic, Speedwing, Berserk. **On turn 5, if Kishuna is still there, most doors and walls vanish.** Light Brand drop. | p.317–320 |
@@ -89,7 +89,7 @@ HMB: 11H +3, 12H +3, 13xH +4, everything else +5; Light part 2's dragon +8 (p.23
 | 25H Crazed Beast | **Village: Earth Seal** (vanilla Elysian Whip). **Farina arrives turn 3** (vanilla 5–6), 20,000 G. Zones rewritten. v1.1: Cavalier reinforcements 2 levels lower; Monks 3 per wave; Pirates 3 waves. P04: a hidden Iron Axe chest for Hector. | p.55, 332–336, P03, P04 |
 | 26H Unfulfilled Heart | **Second Heaven Seal.** Buffed Lv 15 General; **eight Lv 15 Wyvern Knights (Killer Lance, Axereaver) turns 9–11.** Druid drops Luna. | p.337–341 |
 | 27H Pale Flower of Darkness (merged) | As 25E: one map, seize Kenneth's throne, snow schedule, **Karel turn 10, Harken after Jerme** (both in one run, LG-07), six chests (Dracoshield, White Gem, Bolting, Hero Crest, Talisman, Guiding Ring; no Blue Gem). | p.342–348, P03 |
-| 28H Battle Before Dawn | **Hector auto-promotes at the end** (doc); vanilla's Heaven Seal gift removed, "third seal" open (LG-07). New boss Maxime (Paladin). Nino by any lord; Druid drops the Earth Seal. v1.1: as 26E. | p.6, 349–353, P03 |
+| 28H Battle Before Dawn | **Hector auto-promotes at the end** (doc; the ROM shows the same for Eliwood's tale); vanilla's Heaven Seal gift removed, no third seal. New boss Maxime (Paladin). Nino by any lord; Druid drops the Earth Seal. v1.1: as 26E. | p.6, 349–353, P03 |
 | 28xH Night of Farewells | **Sonia drops the Emblem Seal** (new item, not usable; claimed +10 Hit/Avoid carried). The vanilla Fell Contract item is renamed "Lord seal" (lord promotion, 20,000 G) (LG-07). Light Brand on a Falcon Knight. | p.55, 354–357 |
 | 29H Cog of Destiny | No promotion here. Vaida by Hector or Eliwood. Zones: Valkyries, three Bishops, three Druids, Wyverns. v1.1: Lloyd has a Wo Dao. | p.358–362, P03 |
 | 30H The Berserker | Hero drops a Steel Blade. Rest as vanilla per doc. | p.363–366 |
@@ -108,4 +108,4 @@ HMB: 11H +3, 12H +3, 13xH +4, everything else +5; Light part 2's dragon +8 (p.23
 5. **Pent** dying in Living Legend still ends the game; in Genesis it doesn't. **Dragon's Gate** unchanged: Legault turn 2 and Member Card Thief turn 7 (Eliwood), turn 1 and turn 2 (Hector); a second Thief on Hard.
 6. **Eliwood start gold** 10,000 G.
 
-Still open (play checks): Lyn and Hector starting gold; the Emblem Seal's carry bonus; the doc's third Heaven Seal; New Resolve's added villages and Lyn Ch 3's gold.
+Still open (play checks): Lyn and Hector starting gold; the Emblem Seal's carry bonus. Settled since: no third Heaven Seal; New Resolve's villages; Lyn Ch 3 gives 2,000 G.

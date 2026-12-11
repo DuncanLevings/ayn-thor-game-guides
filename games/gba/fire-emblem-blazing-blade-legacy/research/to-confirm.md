@@ -16,17 +16,21 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 - **Tried**: P05 item data (LG-07: no use effect, no stat-bonus field found); P02 p.55 (says "usable").
 - **Blocked**: none.
 
-### A third Heaven Seal
-- **Question**: P02 says three Heaven Seals; the ROM events give two (before Four-Fanged Offense, Unfulfilled Heart) and remove vanilla's Battle Before Dawn gift. Is there a third (chest, drop, shop)? Does the main lord auto-promote at the end of Battle Before Dawn?
-- **Tried**: P02 pp.6, 55; P05 events (LG-07).
-- **Blocked**: the v1.1 doc (owner task T1).
-
-### New villages in New Resolve
-- **Question**: what the two villages added to New Resolve (20E) give.
-- **Tried**: P02, P03 (lists the villages, not contents).
-- **Blocked**: the v1.1 doc (owner task T1).
 
 ## Open (written phases)
+
+### Eliwood's tale difficulty after Lyn's tale
+- **Step**: `eh-01-ch11-ch12-continue-file-1`.
+- **Question**: where does Legacy let you choose Eliwood's tale's difficulty after Lyn's tale (end-of-tale prompt or on Continue), and does file 1 go on to Hard?
+- **Tried**: vanilla stages (difficulty can change at the hand-off); P02/P03 (silent); l1-06 notes.
+- **Not tried**: the ROM's end-of-Lyn's-tale menu code.
+- **Check**: Chapter 11 on Hard has two Brigands in the north-west corner and one in the centre.
+
+### Pale Flower's "open building" chests
+- **Step**: `eh-15-ch25-town-chests`.
+- **Question**: which building holds the Talisman and Guiding Ring chests?
+- **Tried**: doc 25E text, map image p189-1, ROM chest coordinates (two chests share a south-centre building the image can't separate at that scale).
+- **Not tried**: rendering the map tiles from the ROM.
 
 ### Lyn's tale rank targets
 - **Step**: `l1-01-prologue-ch1-ch2-rank-rules` (optional).
@@ -43,6 +47,9 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 - **Check**: note the assets before the end of Lyn's tale; see which gem Lyn carries when she rejoins in Eliwood's tale.
 
 ## Resolved
+
+- Third Heaven Seal: none. Two seals (the Athos scene after Genesis or Living Legend, and Unfulfilled Heart turn 1); the ROM replaces vanilla's Battle Before Dawn seal with the main lord's automatic promotion at the end of that chapter (eh-16 notes, 2026-12-11).
+- New Resolve's villages: Restore, Light Rune, Pure Water (new), Elysian Whip, Wyrmslayer (moved), Antitoxin (new) (ROM, eh-10 and hh-16 notes, 2026-12-11).
 
 - Lyn Ch 3 north-west village: gives 2,000 G and no item in v1.1 (ROM event `MONE 2000`, no item give; no Ch 3 enemy carries a Red Gem). The doc's Red Gem is v1.0 (2026-12-11, l1-02 phase notes).
 - Lyn Ch 4 Dorcas: still starts as an enemy (loaded green, switched to red in the opening) and joins by Lyn's talk; the ROM read's "14 to 13 enemies" was Dorcas counted as green (2026-12-11).

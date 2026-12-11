@@ -6,7 +6,7 @@
   "platform": "gba",
   "edition": "Fire Emblem 7 Legacy v1.1.0 patch on the US ROM",
   "status": "in-progress",
-  "writtenThrough": "l1-06-ch10",
+  "writtenThrough": "hh-33-final-2",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core (research/device-compat.md)",
