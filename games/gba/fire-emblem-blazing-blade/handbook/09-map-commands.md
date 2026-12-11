@@ -19,7 +19,7 @@ A common move: a unit attacks, then a mounted ally rescues it back out of enemy 
 
 **Trade** swaps items between two adjacent units. It doesn't use up either unit's action, so you can trade, then move and attack.
 
-From mid-Eliwood's tale, **Merlinus** carries the **convoy**, the army's shared storage. Units next to him can use **Supply** to store or take items. On the preparations screen everyone can reach the convoy, whether he's deployed or not.
+From mid-Eliwood's tale, :spoiler[**Merlinus**] carries the **convoy**, the army's shared storage. Units next to him can use **Supply** to store or take items. On the preparations screen everyone can reach the convoy, whether he's deployed or not.
 
 ## Visit and talk
 
@@ -38,7 +38,7 @@ Stealing uses the thief's action, so it can't attack that turn. Thieves also ope
 
 ## Dancers and bards
 
-**Ninian** (a dancer) and **Nils** (a bard) can't fight. Their **Dance** or **Play** command lets one adjacent ally that has already acted **act again** this turn. Every use gives them EXP.
+:spoiler[**Ninian**] (a dancer) and :spoiler[**Nils**] (a bard) can't fight. Their **Dance** or **Play** command lets one adjacent ally that has already acted **act again** this turn. Every use gives them EXP.
 
 Uses:
 - A second attack from your strongest unit.

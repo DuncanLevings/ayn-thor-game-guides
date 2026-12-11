@@ -2,7 +2,7 @@
 id: hh-09-ch17x
 title: "Hector Hard · Chapter 17x: The Port of Badon"
 spoilerTitle: "Hector Hard · Chapter 17x"
-summary: "Recruit Canas, rout a level 17 pirate crew, then end the map by talking to Fargus, with a throwaway play to defeat him first if the achievement still needs it."
+summary: "Recruit a dark mage, rout a level 17 pirate crew, then end the map by talking to Fargus, with a throwaway play to defeat him first if the achievement still needs it."
 est: 130m
 recommendedLevel: "10–14"
 deathRisk: high
@@ -13,30 +13,30 @@ Only six units fit on this map, and Fargus's crew is level 17 with killer weapon
 ::area[Chapter 17x map]{ends="you talk to Fargus"}
 
 ::::step{#hh-09-ch17x-recruit-canas at="Preparations to turn 2" kind=recruit priority=required est=8m collects="recruit-canas" achievement="dark-scholar" learn="hb:09-map-commands#visit-and-talk,hb:14-side-chapters-and-branches#the-pale-flower-branch"}
-### Chapter 17x: deploy six and recruit Canas from the far-east village
+### Chapter 17x: deploy six and recruit :spoiler[Canas] from the far-east village
 :::variant{when="!mod:fe7-plus"}
-If **Dark Scholar** unlocked in an earlier run, you can skip the extra effort: Canas still joins here and you need him.
+If **Dark Scholar** unlocked in an earlier run, you can skip the extra effort: :spoiler[Canas] still joins here and you need him.
 :::
 
 When Chapter 17 ends, choose to go to the port.
 
 **The map:**
-- A harbour town. **Fargus**, the pirate captain, and his mate **Dart** stand by the docks. Neither ever acts.
+- A harbour town. **Fargus**, the pirate captain, and his mate :spoiler[**Dart**] stand by the docks. Neither ever acts.
 - Most of the crew waits until one of your units walks into the **south-west part of town**. Two Pirates, one with a **Swordslayer** (an axe that beats swords) and one with a **Halberd** (a lance that wrecks horseback units), attack anyone in reach anyway.
 - A path along the **north edge**, past the inn, reaches the villages without entering that zone.
 - Villages: :spoiler[**Canas**] in the far east; a **Short Bow** in the middle; a **Lancereaver** in the north-west; a **Devil Axe** in the south-east; a **Sleep** staff in the west by the shop. The shop sells staves and tomes. Skip the arena.
 
 **Preparations:** deploy **6**: **Hector**, **Eliwood**, **Lyn**, **Marcus**, **Sain** and **Priscilla**. Leave **Merlinus** out. Give Sain a lance and a **Hand Axe** or Javelin, and give **Marcus** every **Javelin** in the army (**Trade** or **Convoy**): he needs them for the Fargus step.
 
-1. Turn 1: **Sain** rides the north path toward the **far-east village**. Turn 2: he visits it. :spoiler[**Canas**] (**Shaman**, dark magic) joins. Canas isn't counted by either branch check, so he can take kills freely.
+1. Turn 1: **Sain** rides the north path toward the **far-east village**. Turn 2: he visits it. :spoiler[**Canas**] (**Shaman**, dark magic) joins. :spoiler[Canas] isn't counted by either branch check, so he can take kills freely.
 2. Visit the middle village for the **Short Bow** on the way.
 
-Done when: Canas is on your side.
+Done when: :spoiler[Canas] is on your side.
 ::::
 
 ::::step{#hh-09-ch17x-clear-the-port-of-badon at="Turns 2–8" kind=boss priority=required est=30m risk="Level 17 Pirates with a Killer Axe, a Devil Axe and a Hammer, plus a Killer Bow Archer, an Elfire Mage and a Nosferatu Shaman. Two of them can kill Priscilla or Canas in one enemy phase" learn="hb:05-weapons#the-weapon-triangle,hb:05-weapons#effective-weapons"}
 ### Chapter 17x: rout the crew and :spoiler[Damian]
-**Never attack Fargus or Dart** in a real play: fighting Fargus is a Game Over, and a beaten Dart won't join (:spoiler[he's needed for a recruit in Chapter 24]). Defeat every other enemy.
+**Never attack Fargus or :spoiler[Dart]** in a real play: fighting Fargus is a Game Over, and a beaten :spoiler[Dart] won't join (:spoiler[he's needed for a recruit in Chapter 24]). Defeat every other enemy.
 
 :::threats
 - Five **level 17 Pirates** (32–38 HP, Def 4–6, Res 1–4): a **Killer Axe**, a **Devil Axe**, a **Hammer** (wrecks armour), a **Swordslayer** and a **Halberd**. The last two attack in reach from the start.
@@ -55,10 +55,10 @@ Done when: Canas is on your side.
 :::
 
 :::variant{when="mod:fe7-plus"}
-Effective weapons hit three times as hard: the Wolf Beil kills Damian in one hit, but the **Halberd** Pirate kills Marcus, Sain or Priscilla in one hit. Keep every horse out of his reach until he's dead.
+Effective weapons hit three times as hard: the Wolf Beil kills :spoiler[Damian] in one hit, but the **Halberd** Pirate kills Marcus, Sain or Priscilla in one hit. Keep every horse out of his reach until he's dead.
 :::
 
-Done when: every enemy except Fargus and Dart is defeated and every village is visited.
+Done when: every enemy except Fargus and :spoiler[Dart] is defeated and every village is visited.
 ::::
 
 ::::step{#hh-09-ch17x-defeat-fargus-method-checked-in-phase-re at="After the crew, before talking to Fargus" kind=achievement priority=required est=75m achievement="what-mooncalves" risk="Defeating Fargus always ends in Game Over. The whole play of this map is thrown away and replayed"}

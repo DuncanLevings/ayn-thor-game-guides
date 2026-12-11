@@ -28,7 +28,7 @@ A unit gains a **level** at 100 EXP. Each level, every stat has its own chance t
 - **Defeating** an enemy gives much more. Bosses give a large bonus, and thieves a smaller one.
 - **Missing, or being attacked without dealing damage,** gives 1 EXP.
 - **Healing** with a staff gives EXP every time, so healers grow by healing.
-- **Nils and Ninian** gain EXP each time they play or dance for someone (about 10 each time).
+- **:spoiler[Nils] and :spoiler[Ninian]** gain EXP each time they play or dance for someone (about 10 each time).
 - Promoted units and high-level units earn less, so experience is worth more on weaker units.
 
 Sharing kills: a strong unit can bring an enemy down to low HP, then a weaker unit finishes it and takes the big kill EXP. The guide uses this to raise units it needs later.

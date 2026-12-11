@@ -70,12 +70,12 @@ Load the save from preparations if anything goes wrong below.
 6. **Thieves:** kill them as they come up the south, or block the doors; a faster thief of yours can **Steal** their Lockpicks first. Steal the **Antitoxin** from the Poison Bow Sniper on the west side.
 7. Spread the kills to units below level 20, and let the healers heal every turn.
 8. **Kent:** end each safe turn with him next to a partner from the prep list that still lacks a C. If **Talk** appears between them on a later turn, use it.
-9. **Denning:** stay out of his range until late. Kill the Sleep Druid beside him first. On turn 10, surround him on all four sides with melee units and keep everyone else four or more tiles away; kill him on **turn 11**, after the last Cavaliers spawn.
+9. :spoiler[**Denning**]: stay out of his range until late. Kill the Sleep Druid beside him first. On turn 10, surround him on all four sides with melee units and keep everyone else four or more tiles away; kill him on **turn 11**, after the last Cavaliers spawn.
 10. Do the shop warp on turn 10 or 11 ([the step above](step:eh-13-ch29-ch29x-enter-the-secret-shop-needs-warp)).
 11. If anyone dies, soft reset and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 
 :::variant{when="mod:fe7-plus"}
-**5★ target:** 11 turns, but a hold map counts 12, one over: the turns banked on 22x, 25 and 26x cover it (running total 312). **2,050 EXP:** farm the waves; that's why Denning dies on turn 11.
+**5★ target:** 11 turns, but a hold map counts 12, one over: the turns banked on 22x, 25 and 26x cover it (running total 312). **2,050 EXP:** farm the waves; that's why :spoiler[Denning] dies on turn 11.
 
 :spoiler[Denning] is faster here (Spd 21, Def 15, Res 23): he doubles anyone with attack speed 16 or less. Effective damage is tripled: every bow on this map is lethal to fliers, so keep them in the throne room.
 :::

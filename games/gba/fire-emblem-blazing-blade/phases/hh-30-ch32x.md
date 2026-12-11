@@ -10,7 +10,7 @@ deathRisk: high
 
 Hector's last side chapter: five units in ruins where magic and staves fail and every enemy is a Berserker. Work round the edge, take the door key from the one who comes for you, and corner the boss.
 
-::area[Chapter 32xH map]{ends="Kishuna falls"}
+::area[Chapter 32xH map]{ends="the boss falls"}
 
 :::::step{#hh-30-ch32x-clear-the-value-of-life at="Preparations to the boss" kind=boss priority=required est=60m achievement="sorrow" requires="hh-29-ch32-clear-in-20-turns-or-fewer" risk="Every enemy is a Berserker with a high critical rate; with no staves, a unit left in reach of two of them can die in one enemy phase"}
 ### Clear the ruins and defeat :spoiler[Kishuna]

@@ -55,11 +55,11 @@ When Lyn's tale runs straight into a later tale on the same file, some of it car
 
 - **Levels and classes.** Lyn and her companions rejoin later at the levels they reached in Lyn's tale. Their items don't come with them.
 - **Lyn's money** decides which gem she brings when she rejoins. **33,000 G or more** gives the most valuable one, the White Gem.
-- **Nils' level.** :spoiler[A Hector-only side chapter, and an extra scene in that tale's ending, need Nils to reach level 7 in Lyn's tale.]
+- **:spoiler[Nils]' level.** :spoiler[A Hector-only side chapter, and an extra scene in that tale's ending, need Nils to reach level 7 in Lyn's tale.]
 
 If a file skips Lyn's tale, her group joins at default levels, Lyn brings a mid-value gem, and :spoiler[that Hector-only side chapter can't open].
 
-That's why the Hector Hard run plays Lyn's tale first even though it's a second trip through it. That trip is set up to get the money and Nils' levels; the other Lyn's tale Hard run goes for the top rank instead. Both goals at once would be very tight.
+That's why the Hector Hard run plays Lyn's tale first even though it's a second trip through it. That trip is set up to get the money and :spoiler[Nils]' levels; the other Lyn's tale Hard run goes for the top rank instead. Both goals at once would be very tight.
 
 ## Branches split across runs
 

@@ -14,7 +14,7 @@ Some deaths end the map at once with a **Game Over**:
 
 Two exceptions:
 - **In Lyn's tale**, a companion who falls only leaves for the rest of Lyn's tale. They come back later at default levels.
-- **Merlinus**, the merchant who carries your spare items, never dies for good. See [Merlinus](hb:03-permadeath-and-resets#merlinus) below.
+- :spoiler[**Merlinus**], the merchant who carries your spare items, never dies for good. See [his section](hb:03-permadeath-and-resets#merlinus) below.
 
 This guide's rule is **nobody dies**, exceptions included. A fall means you reset and replay the chapter from its start, as if it never happened. Story scenes where a character leaves don't count; you can't prevent those.
 
@@ -47,11 +47,11 @@ Reset **only** after a death or a Game Over. Never to:
 
 No emulator save state, load state or rewind is ever part of the plan. The Setup phase removes them.
 
-## Merlinus
+## :spoiler[Merlinus]
 
-Merlinus is a merchant who joins in Eliwood's and Hector's tales and carries your **convoy**: the spare items you can't hold. Deploying him doesn't use one of the map's unit slots, and he's the only way to reach the convoy in the middle of a map.
+:spoiler[Merlinus] is a merchant who joins in Eliwood's and Hector's tales and carries your **convoy**: the spare items you can't hold. Deploying him doesn't use one of the map's unit slots, and he's the only way to reach the convoy in the middle of a map.
 
-Unlike everyone else, Merlinus isn't lost if defeated. He sits out the rest of that map and can be deployed again next chapter. But he gains **one level for each map he's deployed on and not defeated**, and an achievement needs him promoted, which takes many such maps. So for this guide, **Merlinus being defeated counts as a death: reset**. On one early map he must survive anyway, because protecting him is the objective.
+Unlike everyone else, :spoiler[Merlinus] isn't lost if defeated. He sits out the rest of that map and can be deployed again next chapter. But he gains **one level for each map he's deployed on and not defeated**, and an achievement needs him promoted, which takes many such maps. So for this guide, **:spoiler[Merlinus] being defeated counts as a death: reset**. On one early map he must survive anyway, because protecting him is the objective.
 
 ## Who you can't afford to lose
 
@@ -59,14 +59,14 @@ Everyone is protected by the no-deaths rule. These are the ones to watch most cl
 
 | Who must live | Or you lose |
 |---|---|
-| **Matthew** | :spoiler[Guy, who only joins by talking to Matthew] |
-| **Serra or Priscilla** | :spoiler[Erk, who joins by talking to one of them] |
-| **Priscilla** | :spoiler[Raven, and with him Lucius] |
+| :spoiler[**Matthew**] | :spoiler[Guy, who only joins by talking to Matthew] |
+| **:spoiler[Serra] or :spoiler[Priscilla]** | :spoiler[Erk, who joins by talking to one of them] |
+| :spoiler[**Priscilla**] | :spoiler[Raven, and with him Lucius] |
 | **Florina** | :spoiler[Fiora] |
-| **Hawkeye** | :spoiler[the side chapter where you get the Genesis achievement] |
-| **Nino** | :spoiler[Jaffar, and a side chapter] |
-| **Dart** | :spoiler[Geitz, on one version of a branch chapter] |
-| **Bartre** | :spoiler[Karla (Hector's tale)] |
+| :spoiler[**Hawkeye**] | :spoiler[the side chapter where you get the Genesis achievement] |
+| :spoiler[**Nino**] | :spoiler[Jaffar, and a side chapter] |
+| :spoiler[**Dart**] | :spoiler[Geitz, on one version of a branch chapter] |
+| :spoiler[**Bartre**] | :spoiler[Karla (Hector's tale)] |
 | **Hector** | :spoiler[Farina (Hector's tale)]. Losing Hector ends the map anyway |
-| **Nils** in Lyn's tale | :spoiler[the level 7 goal for a Hector-only side chapter] |
+| :spoiler[**Nils**] in Lyn's tale | :spoiler[the level 7 goal for a Hector-only side chapter] |
 | Anyone | The achievement for finishing with every recruit alive |

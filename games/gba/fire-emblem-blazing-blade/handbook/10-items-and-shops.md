@@ -12,7 +12,7 @@ Shops are buildings on the battle map. Move a unit onto one and choose the comma
 - **Armory**: weapons.
 - **Vendor**: tomes, staves and consumables like Vulneraries.
 
-The unit buys into its own items. If its hands are full, the new item goes to the **convoy** (your shared storage, carried by Merlinus from mid-Eliwood's tale) once you have one.
+The unit buys into its own items. If its hands are full, the new item goes to the **convoy** (your shared storage, carried by :spoiler[Merlinus] from mid-Eliwood's tale) once you have one.
 
 Selling gives back half the price, less for worn items.
 

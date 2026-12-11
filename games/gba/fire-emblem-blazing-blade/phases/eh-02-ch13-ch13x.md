@@ -12,9 +12,9 @@ Visit the north-west village in Chapter 13: it opens the side chapter where a tr
 
 ::area[Chapter 13 map]{ends="Eliwood seizes the gate"}
 
-:::step{#eh-02-ch13-ch13x-visit-the-north-west-village at="Turns 1–3" kind=prep priority=required est=8m missable="Side chapter 13x and the early Merlinus are lost if this village is destroyed or not visited before the seize" affects="eh-02-ch13-ch13x-protect-merlinus-for-7-turns,eh-02-ch13-ch13x-gold-village" ifSkipped="No Chapter 13x: Merlinus joins later, the Hocus Pocus achievement and the side chapter's 5,000 G are lost"}
+:::step{#eh-02-ch13-ch13x-visit-the-north-west-village at="Turns 1–3" kind=prep priority=required est=8m missable="Side chapter 13x and the early merchant recruit are lost if this village is destroyed or not visited before the seize" affects="eh-02-ch13-ch13x-protect-merlinus-for-7-turns,eh-02-ch13-ch13x-gold-village" ifSkipped="No Chapter 13x: the merchant joins later, the Hocus Pocus achievement and the side chapter's 5,000 G are lost"}
 ### Chapter 13: race Marcus to the north-west village
-Every unit is deployed automatically. **Matthew** (**Thief**, level 2) and **Serra** (**Cleric**, heals with a staff, level 1) join at the start.
+Every unit is deployed automatically. :spoiler[**Matthew**] (**Thief**, level 2) and :spoiler[**Serra**] (**Cleric**, heals with a staff, level 1) join at the start.
 
 **The map:**
 - You start along the top of the map, east of the middle. The castle is in the west; the boss, :spoiler[**Boies**] (**Knight**), stands on its gate.
@@ -27,8 +27,8 @@ Every unit is deployed automatically. **Matthew** (**Thief**, level 2) and **Ser
 
 1. Turn 1: send **Marcus** north-west at full speed. Kill the Archer on the path if it blocks him.
 2. If the west-edge Brigand is closing on the village, Marcus kills it first: he does it in one round. Then he visits.
-3. Visit the village. Give the **Torch** to **Matthew** before Chapter 13x.
-4. When a unit passes the armoury, buy a **Javelin** for :spoiler[Oswin] and a **Hand Axe** for **Dorcas**. Buying doesn't lower your funds: the gold becomes an item worth the same.
+3. Visit the village. Give the **Torch** to :spoiler[**Matthew**] before Chapter 13x.
+4. When a unit passes the armoury, buy a **Javelin** for Oswin and a **Hand Axe** for **Dorcas**. Buying doesn't lower your funds: the gold becomes an item worth the same.
 
 Done when: the north-west village is visited and the Torch is in your items.
 :::
@@ -44,25 +44,25 @@ Done when: the Mine is in your items.
 
 ::::step{#eh-02-ch13-ch13x-recruit-guy at="Turns 2–5" kind=recruit priority=required est=10m collects="recruit-guy" achievement="just-some-guy" missable="The swordsman is lost if he's defeated before Matthew talks to him" risk="Matthew has 18 HP: two Hand Axe hits (about 9 each) kill him, and the swordsman's Killing Edge lands critical hits often"}
 ### Chapter 13: recruit :spoiler[Guy] with Matthew
-If **Just Some Guy** unlocked in an earlier run, you can skip the extra effort of a careful approach: he still joins here, and this run needs him.
+If :spoiler[**Just Some Guy**] unlocked in an earlier run, you can skip the extra effort of a careful approach: he still joins here, and this run needs him.
 
 :spoiler[**Guy**] (**Myrmidon**, a fast swordsman, Killing Edge) stands south of the middle, beside the fort west of the south bridge. **Matthew** recruits him by talking to him.
 
 :::threats
-- Guy attacks any unit that ends its move in his reach. His **Killing Edge** crits often.
-- Turns 2, 3 and 4: a **Hand Axe Brigand** comes out of the fort right beside Guy. Hand Axe Brigands attack units that can't hit back first, like Matthew.
+- :spoiler[Guy] attacks any unit that ends its move in his reach. His **Killing Edge** crits often.
+- Turns 2, 3 and 4: a **Hand Axe Brigand** comes out of the fort right beside :spoiler[Guy]. Hand Axe Brigands attack units that can't hit back first, like Matthew.
 - A **Steel Bow Archer** walks up from the south-east from turn 1.
 :::
 
 :::plan
-1. Move Matthew south behind **Lowen**, **Dorcas** and **Bartre**. Keep him out of reach of Guy and of every other enemy: select an enemy and press **A** to see its reach.
+1. Move Matthew south behind **Lowen**, **Dorcas** and **Bartre**. Keep him out of reach of :spoiler[Guy] and of every other enemy: select an enemy and press **A** to see its reach.
 2. Kill each Hand Axe Brigand on the turn it appears, with the Fighters and Lowen. Rebecca and Lowen handle the Steel Bow Archer.
-3. The turn before you talk, park Matthew just outside Guy's reach, on your side of him.
-4. Next turn: Matthew moves next to Guy and chooses **Talk**. Guy joins with his Killing Edge and a Vulnerary.
-5. From now on **Guy** takes kills with Dorcas and Bartre. Use his **Iron Sword** on ordinary enemies and save the Killing Edge for tough ones.
+3. The turn before you talk, park Matthew just outside :spoiler[Guy]'s reach, on your side of him.
+4. Next turn: Matthew moves next to :spoiler[Guy] and chooses **Talk**. :spoiler[Guy] joins with his Killing Edge and a Vulnerary.
+5. From now on :spoiler[**Guy**] takes kills with Dorcas and Bartre. Use his **Iron Sword** on ordinary enemies and save the Killing Edge for tough ones.
 :::
 
-Done when: Guy is on your side.
+Done when: :spoiler[Guy] is on your side.
 ::::
 
 ::::step{#eh-02-ch13-ch13x-clear-in-search-of-truth at="Turn 1 to the seize" kind=boss priority=required est=30m risk="Eliwood or Hector dying is a Game Over. The boss's Steel Lance hits Hector for about 15 of his 20 HP"}
@@ -76,16 +76,16 @@ Win when Eliwood seizes the gate. If anyone falls, soft reset and **Restart Chap
 :::
 
 :::plan
-1. North group: Marcus (after the village), Eliwood, Hector, :spoiler[Oswin]. South group: everyone else, then Guy. Both close on the castle after Guy joins.
-2. Kills go to **Dorcas**, **Bartre**, **Guy**, **Lowen**, **Rebecca** and :spoiler[Oswin]. **Serra** heals only when a Vulnerary won't do; Eliwood and Hector stay out of the fighting.
+1. North group: Marcus (after the village), Eliwood, Hector, Oswin. South group: everyone else, then Guy. Both close on the castle after Guy joins.
+2. Kills go to **Dorcas**, **Bartre**, **Guy**, **Lowen**, **Rebecca** and Oswin. **Serra** heals only when a Vulnerary won't do; Eliwood and Hector stay out of the fighting.
 3. Optional, for funds: **Matthew** can **Steal** a Vulnerary from several enemies before they die (each Hand Axe Brigand, two Archers, a Soldier) ([Steal](hb:09-map-commands#steal)).
 4. Clear the reinforcements as they arrive, then gather at the gate.
-5. **Boies**: **Marcus** attacks with his **Steel Lance** and strikes twice. Then **Dorcas** finishes with his Steel Axe if the forecast shows a kill; if not, **Hector**'s **Wolf Beil** (extra effective against armour, about 15) finishes him. Never leave Hector next to Boies at the end of a turn.
+5. :spoiler[**Boies**]: **Marcus** attacks with his **Steel Lance** and strikes twice. Then **Dorcas** finishes with his Steel Axe if the forecast shows a kill; if not, **Hector**'s **Wolf Beil** (extra effective against armour, about 15) finishes him. Never leave Hector next to :spoiler[Boies] at the end of a turn.
 6. Kill what's left in easy reach, then Eliwood steps onto the gate and chooses **Seize**.
 :::
 
 :::variant{when="mod:fe7-plus"}
-The Wolf Beil hits Boies for about 25 here, and Eliwood's Rapier about 13. **5★ target:** seize on **turn 12** or earlier, aim for **9** to bank turns for 13x (running total **28**). 750 EXP: take the turn 5–8 reinforcements before you seize.
+The Wolf Beil hits :spoiler[Boies] for about 25 here, and Eliwood's Rapier about 13. **5★ target:** seize on **turn 12** or earlier, aim for **9** to bank turns for 13x (running total **28**). 750 EXP: take the turn 5–8 reinforcements before you seize.
 :::
 
 Done when: Eliwood has seized, Guy has joined, nobody has died, and you've saved in this run's file.
@@ -98,11 +98,11 @@ Done when: Eliwood has seized, Guy has joined, nobody has died, and you've saved
 The side chapter starts by itself after Chapter 13. Every unit is deployed automatically. **Fog** covers the map: you see only a few tiles around each unit ([Fog of war](hb:13-fog-weather-terrain#fog-of-war)).
 
 **The map:**
-- Your army starts just south of the middle, around **Merlinus** (a green merchant in a forest). He doesn't move except to heal himself.
+- Your army starts just south of the middle, around :spoiler[**Merlinus**] (a green merchant in a forest). He doesn't move except to heal himself.
 - The boss, :spoiler[**Puzon**], waits in the **north-west corner** on an island with forts.
 - A village in the **north-east** gives **5,000 G**.
 - Fallen trees block several paths. Most Brigands chop their tree first, then come for you.
-- An **Archer** and a **Brigand** stand right beside Merlinus at the start.
+- An **Archer** and a **Brigand** stand right beside the merchant at the start.
 
 1. Turn 1: send **Lowen** to the north-east village. He arrives on turn 3 or 4. Visit it.
 2. Turn 2, when the first Nomads arrive: **Matthew** uses the **Torch** (**Items** → **Torch** → **Use**) to light a wide circle for a few turns. Thieves already see further than anyone else in fog.
@@ -110,45 +110,45 @@ The side chapter starts by itself after Chapter 13. Every unit is deployed autom
 Done when: the 5,000 G is yours.
 :::
 
-::::step{#eh-02-ch13-ch13x-clear-the-peddler-merlinus at="Turns 1–6" kind=boss priority=required est=25m risk="Merlinus has 13 HP: two hits from almost anything kill him, and his death is a Game Over. The Archer beside him shoots on the first enemy phase"}
-### Chapter 13x: guard Merlinus and defeat :spoiler[Puzon]
-You win by keeping Merlinus alive to the end of **turn 7**. Killing :spoiler[Puzon] or every enemy doesn't end the map early, so spend the turns earning EXP.
+::::step{#eh-02-ch13-ch13x-clear-the-peddler-merlinus at="Turns 1–6" kind=boss priority=required est=25m risk="The merchant has 13 HP: two hits from almost anything kill him, and his death is a Game Over. The Archer beside him shoots on the first enemy phase"}
+### Chapter 13x: guard :spoiler[Merlinus] and defeat :spoiler[Puzon]
+You win by keeping :spoiler[Merlinus] alive to the end of **turn 7**. Killing :spoiler[Puzon] or every enemy doesn't end the map early, so spend the turns earning EXP.
 
 :::threats
-- At the start an **Archer** stands two tiles from Merlinus and a **Brigand** just north of him; a **Mercenary** is a little further north.
+- At the start an **Archer** stands two tiles from :spoiler[Merlinus] and a **Brigand** just north of him; a **Mercenary** is a little further north.
 - On Hard, a **Nomad** (mounted archer) and an **Archer** charge from the west side from turn 1, with two more Brigands.
 - Reinforcements: turns 2 and 5, a :spoiler[Myrmidon] and a **Nomad** from the north-west forts; turn 3, a Brigand (raids the village) and a Nomad from the south-east forts; turn 4, a **Mercenary** and a **Mage** (Fire) from the north-west forts. Nomads come out of the fog and shoot from two tiles.
 - :spoiler[**Puzon**] (**Mercenary**, Steel Sword, 26 HP) attacks anyone in his reach and heals on his forts. **All reinforcements stop the moment he dies.**
 :::
 
 :::plan
-1. Turn 1: **Eliwood** moves next to Merlinus and chooses **Rescue**. A carried unit can't be attacked. Eliwood carries him all map, inside the ring of your other units, and never attacks.
-2. Turn 1: kill the **Archer** and the **Brigand** beside Merlinus with **Dorcas**, **Bartre**, **Guy** and Rebecca.
-3. Hold a ring around Eliwood: :spoiler[Oswin] and the Fighters on the outside, **Serra** and **Rebecca** inside, never at the edge of what you can see. Kills go to Dorcas, Bartre, Guy, Lowen, Rebecca and Oswin.
-4. **Puzon**: send :spoiler[Oswin] toward the north-west with Dorcas and Guy behind. Puzon hits Oswin for only about 4 (8 if he strikes twice). Let Puzon attack Oswin, whose counter does about 15; then **Dorcas** (Steel Axe, about 11) or **Guy** finishes him.
-5. Optional, for funds: **Matthew** can **Steal** Vulneraries from Puzon, the first Myrmidon, the Archer and a Brigand.
+1. Turn 1: **Eliwood** moves next to :spoiler[Merlinus] and chooses **Rescue**. A carried unit can't be attacked. Eliwood carries him all map, inside the ring of your other units, and never attacks.
+2. Turn 1: kill the **Archer** and the **Brigand** beside :spoiler[Merlinus] with **Dorcas**, **Bartre**, **Guy** and Rebecca.
+3. Hold a ring around Eliwood: Oswin and the Fighters on the outside, **Serra** and **Rebecca** inside, never at the edge of what you can see. Kills go to Dorcas, Bartre, Guy, Lowen, Rebecca and Oswin.
+4. :spoiler[**Puzon**]: send Oswin toward the north-west with Dorcas and Guy behind. :spoiler[Puzon] hits Oswin for only about 4 (8 if he strikes twice). Let :spoiler[Puzon] attack Oswin, whose counter does about 15; then **Dorcas** (Steel Axe, about 11) or **Guy** finishes him.
+5. Optional, for funds: **Matthew** can **Steal** Vulneraries from :spoiler[Puzon], the first Myrmidon, the Archer and a Brigand.
 :::
 
 :::variant{when="mod:fe7-plus"}
-If your ring is safe, let the turn-5 pair appear before Puzon dies: they're extra EXP, and the map lasts 7 turns anyway. 700 EXP for 5★.
+If your ring is safe, let the turn-5 pair appear before :spoiler[Puzon] dies: they're extra EXP, and the map lasts 7 turns anyway. 700 EXP for 5★.
 :::
 
-Done when: :spoiler[Puzon] is defeated and Merlinus is unhurt.
+Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is unhurt.
 ::::
 
 ::::step{#eh-02-ch13-ch13x-protect-merlinus-for-7-turns at="Turns 6–7" kind=achievement priority=required est=5m achievement="hocus-pocus" collects="recruit-merlinus" learn="hb:03-permadeath-and-resets#merlinus"}
-### Chapter 13x: see out turn 7 and recruit Merlinus
-If **Hocus Pocus** unlocked in an earlier run, there's no extra effort here anyway: Merlinus still joins, and this run uses him.
+### Chapter 13x: see out turn 7 and recruit :spoiler[Merlinus]
+If **Hocus Pocus** unlocked in an earlier run, there's no extra effort here anyway: :spoiler[Merlinus] still joins, and this run uses him.
 
-1. Kill whatever is left in reach while Eliwood keeps Merlinus safe.
-2. End turn 7. The map ends and **Merlinus** joins as a **Transporter**: he carries your **convoy** (spare items) from now on.
+1. Kill whatever is left in reach while Eliwood keeps :spoiler[Merlinus] safe.
+2. End turn 7. The map ends and :spoiler[**Merlinus**] joins as a **Transporter**: he carries your **convoy** (spare items) from now on.
 3. Save in this run's file.
 
-Deploy Merlinus only where a step says so. **His defeat counts as a death: reset.**
+Deploy :spoiler[Merlinus] only where a step says so. **His defeat counts as a death: reset.**
 
 :::variant{when="mod:fe7-plus"}
 This map always counts **8 turns** against a target of 7 (running total **35**, so you book 36 if Chapters 11–13 met their targets exactly). Chapter 13's spare turns cover it.
 :::
 
-Done when: Merlinus has joined and you've saved in this run's file.
+Done when: :spoiler[Merlinus] has joined and you've saved in this run's file.
 ::::

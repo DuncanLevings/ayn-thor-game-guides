@@ -42,7 +42,7 @@ That means picking pairs with care. The guide picks them for you.
 
 The guide builds only the supports that unlock something:
 
-- **Eliwood and Ninian to A** before a set point in Eliwood's tale, for a Sound Room track.
+- **Eliwood and :spoiler[Ninian] to A** before a set point in Eliwood's tale, for a Sound Room track.
 - **Lyn and Hector to A**, for another track and a scene.
 - **One unit with five C supports**, for an achievement.
 - Pairs that help a hard map, named in the run's phases.

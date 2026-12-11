@@ -11,9 +11,9 @@ when: "!mod:fe7-plus"
 
 The last two maps of Hector's tale, the same as at the end of Eliwood's: a hall of sealed rooms with a boss behind each door, then one battle that should end on your first turn. Clearing them finishes Run 2 and unlocks Hector Hard Mode for Run 3.
 
-::area[Final chapter, part 1]{ends="Nergal falls"}
+::area[Final chapter, part 1]{ends="the boss falls"}
 
-::::step{#h1-16-final-1-final-2-clear-light-part-1 at="Preparations to Nergal's defeat" kind=boss priority=required est=40m collects="recruit-athos" risk="The last two room bosses fight as a supported pair and hit very hard together; keep them apart"}
+::::step{#h1-16-final-1-final-2-clear-light-part-1 at="Preparations to the boss's defeat" kind=boss priority=required est=40m collects="recruit-athos" risk="The last two room bosses fight as a supported pair and hit very hard together; keep them apart"}
 ### Final part 1: clear the rooms and defeat :spoiler[Nergal]
 Win by defeating :spoiler[**Nergal**]. You lose if a lord dies.
 
@@ -24,9 +24,9 @@ Win by defeating :spoiler[**Nergal**]. You lose if a lord dies.
 4. Make an in-game save in **file 2**.
 
 **On turn 1**, :spoiler[**Athos**] joins with five legendary weapons. **Trade** them out:
-- :spoiler[**Armads**] to Hector, **Durandal** to Eliwood, :spoiler[**Sol Katti**] to Lyn. They can't be sold.
-- Athos keeps **Forblaze** and **Aureola**; Aureola is extra effective against :spoiler[Nergal].
-- If the Armads achievement didn't unlock in Chapter 30, check now that Hector holds :spoiler[Armads].
+- :spoiler[**Armads**] to Hector, :spoiler[**Durandal**] to Eliwood, :spoiler[**Sol Katti**] to Lyn. They can't be sold.
+- :spoiler[Athos] keeps :spoiler[**Forblaze**] and :spoiler[**Aureola**]; :spoiler[Aureola] is extra effective against :spoiler[Nergal].
+- If the :spoiler[Armads] achievement didn't unlock in Chapter 30, check now that Hector holds :spoiler[Armads].
 
 Optional talks, Hector's tale only: Lyn → Eliwood, Eliwood → Hector, Hector → Oswin, and Lyn → Hector if they have an A support.
 
@@ -40,13 +40,13 @@ Optional talks, Hector's tale only: Lyn → Eliwood, Eliwood → Hector, Hector 
 :::
 
 :::plan
-1. Match each room: magic for :spoiler[Darin] and :spoiler[Brendan]; physical attacks, or a high-Res unit with **Barrier** or **Pure Water**, for :spoiler[Kenneth]; bait :spoiler[Uhai] with a unit he can't double. Hector with **Armads** or a **Wolf Beil** does big damage to :spoiler[Darin].
+1. Match each room: magic for :spoiler[Darin] and :spoiler[Brendan]; physical attacks, or a high-Res unit with **Barrier** or **Pure Water**, for :spoiler[Kenneth]; bait :spoiler[Uhai] with a unit he can't double. Hector with :spoiler[**Armads**] or a **Wolf Beil** does big damage to :spoiler[Darin].
 2. When your front has nothing to fight, use a **Door Key** or **Unlock** on a door that isn't due next turn, so two rooms never pile onto you at once.
-3. :spoiler[Lloyd] and :spoiler[Linus]: pull one out of the other's reach before fighting. A **Sleep** staff on Athos can take one out of the fight.
+3. :spoiler[Lloyd] and :spoiler[Linus]: pull one out of the other's reach before fighting. A **Sleep** staff on :spoiler[Athos] can take one out of the fight.
 4. Give kills to units below level 20: :spoiler[Athos] earns no experience. Keep the dropped weapons unused if you like them for funds.
 5. Before the last side room falls, line up at full HP near :spoiler[Nergal]'s door.
 6. Kill the **Berserk Druid** first, then the Fortify Sage.
-7. :spoiler[Nergal]: Athos brings him down with **Aureola**; Hector finishes with **Armads** when the forecast shows a kill.
+7. :spoiler[Nergal]: :spoiler[Athos] brings him down with :spoiler[**Aureola**]; Hector finishes with :spoiler[**Armads**] when the forecast shows a kill.
 8. If anyone dies, soft reset and choose **Restart Chapter** on file 2 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
@@ -80,7 +80,7 @@ Done when: the dragon falls with nobody lost.
 
 :::step{#h1-16-final-1-final-2-clear-hectors-tale at="After the dragon falls" kind=achievement priority=required est=15m achievement="world-savior-as-hector"}
 ### Watch the ending and save the clear
-1. Watch the closing scenes, the epilogue and the credits. A-support pairs get shared ending cards; Hector's coronation scene changes if he has an A support with Lyn, Florina or :spoiler[Farina].
+1. Watch the closing scenes, the epilogue and the credits. A-support pairs get shared ending cards; Hector's coronation scene changes if he has an A support with Lyn, Florina or Farina.
 2. If the game offers a save, save in **file 2**.
 3. Let it return to the title screen. Clearing Hector's tale on Normal unlocks **Hector Hard Mode** for new games: Run 3 uses it.
 

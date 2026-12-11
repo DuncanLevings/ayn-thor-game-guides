@@ -23,8 +23,8 @@ Win by defeating :spoiler[**Nergal**]. You lose if Eliwood, Hector or Lyn dies.
 4. Make an in-game save in this run's file.
 
 **On turn 1**, :spoiler[**Athos**] (**Archsage**, level 20, S rank in every magic type and staves) joins carrying five legendary weapons. **Trade** them out before anyone moves:
-- **Durandal** to Eliwood, :spoiler[**Armads**] to Hector, :spoiler[**Sol Katti**] to Lyn. They can't be sold and add nothing to funds, so use them freely. Durandal and Sol Katti are heavy and slow their wielders down.
-- Athos keeps **Forblaze** and **Aureola**. Aureola is extra effective against :spoiler[Nergal].
+- **Durandal** to Eliwood, :spoiler[**Armads**] to Hector, :spoiler[**Sol Katti**] to Lyn. They can't be sold and add nothing to funds, so use them freely. Durandal and :spoiler[Sol Katti] are heavy and slow their wielders down.
+- :spoiler[Athos] keeps **Forblaze** and **Aureola**. Aureola is extra effective against :spoiler[Nergal].
 
 ::::threats
 - The **bottom-right** room is open from **turn 1**: :spoiler[**Uhai**] (**Nomadic Trooper**, 55 HP, **Spd 25**) and two **Snipers** (Silver Bow, Longbow). His bow **Rienfleche** hits for about 42 from **two tiles** and doubles anyone with attack speed 20 or less; it can't hit a unit standing right next to him. He moves 8 and acts at once.
@@ -36,7 +36,7 @@ Win by defeating :spoiler[**Nergal**]. You lose if Eliwood, Hector or Lyn dies.
 
 ::::plan
 1. **Turn 1, :spoiler[Uhai]:** attack him only from **adjacent tiles**, where he can't hit back: :spoiler[Athos] with **Aureola** first (about 27 damage), then Hector with :spoiler[Armads] and Eliwood with **Durandal** (about 20 each), and a unit below level 20 for the kill. Check each forecast: if the total can't reach 55, don't start. Instead, leave in his reach only **one** bait at full HP with high Def that he can't kill in a double (never a flier, never :spoiler[Athos] at two tiles), and kill him on turn 2. Then kill the two Snipers from adjacent tiles too.
-2. Match each room: physical attacks, or a high-Res unit with **Barrier** or **Pure Water**, for :spoiler[Kenneth]'s room (kill its **Bolting Sage** first); magic to soften :spoiler[Brendan], then a sword to finish; magic or Armads for :spoiler[Darin]; Canas with **Luna** or a brave weapon for :spoiler[Ursula] and :spoiler[Jerme], who are slowed by heavy weapons.
+2. Match each room: physical attacks, or a high-Res unit with **Barrier** or **Pure Water**, for :spoiler[Kenneth]'s room (kill its **Bolting Sage** first); magic to soften :spoiler[Brendan], then a sword to finish; magic or :spoiler[Armads] for :spoiler[Darin]; Canas with **Luna** or a brave weapon for :spoiler[Ursula] and :spoiler[Jerme], who are slowed by heavy weapons.
 3. When your front has nothing to fight, use a **Door Key** or **Unlock** on a door that isn't due next turn, so two rooms never pile onto you at once.
 4. :spoiler[Lloyd] and :spoiler[Linus]: lure :spoiler[Linus] out of :spoiler[Lloyd]'s reach with a ranged unit and fight him alone. Tank :spoiler[Lloyd] with the **Swordreaver** axe user. A **Sleep** staff on :spoiler[Athos] can take one out of the fight.
 5. Give the kills and staff casts to units below level 20: :spoiler[Athos] earns no experience. Keep every dropped weapon **unused**: :spoiler[Rienfleche], :spoiler[Luce], :spoiler[Gespenst], :spoiler[Basilikos], :spoiler[Rex Hasta], :spoiler[Excalibur] and :spoiler[Regal Blade] are worth a fortune toward funds at full uses.
@@ -58,7 +58,7 @@ Done when: :spoiler[Nergal] is defeated with nobody lost, and every dropped weap
 ::area[Final chapter, part 2]{ends="the last boss falls"}
 
 :::::step{#eh-15-final-1-final-2-clear-light-part-2 at="Turn 1" kind=boss priority=required est=10m learn="hb:05-weapons#legendary-weapons"}
-### Final part 2: defeat the dragon on turn 1
+### Final part 2: defeat :spoiler[the dragon] on turn 1
 Win by defeating the :spoiler[**Fire Dragon**]. There's no preparations screen: you fight with the units from part 1, starting at the top of a long ramp facing it. Part 1 ended with a save offer: if anyone falls here, soft reset and choose **Restart Chapter** ([Resetting](hb:03-permadeath-and-resets#resetting)).
 
 ::::threats
@@ -80,7 +80,7 @@ Win by defeating the :spoiler[**Fire Dragon**]. There's no preparations screen: 
 :::
 ::::
 
-Done when: the dragon falls with nobody lost.
+Done when: :spoiler[the dragon] falls with nobody lost.
 :::::
 
 ::area[Ending and extras]{ends="you're done with Eliwood's tale"}

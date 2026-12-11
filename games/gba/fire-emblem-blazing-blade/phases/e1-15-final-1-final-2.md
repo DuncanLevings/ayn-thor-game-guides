@@ -11,10 +11,10 @@ when: "!mod:fe7-plus"
 
 The last two maps of Eliwood's tale: a hall of sealed rooms with a boss behind each door, then one battle that should end on your first turn. Only the units you take into the first part carry over into the second, so pick them for both.
 
-::area[Final chapter, part 1]{ends="Nergal falls"}
+::area[Final chapter, part 1]{ends="the boss falls"}
 
-::::step{#e1-15-final-1-final-2-clear-light-part-1 at="Preparations to Nergal's defeat" kind=boss priority=required est=40m collects="recruit-athos" risk="The last two room bosses fight as a supported pair and hit very hard together; keep them apart"}
-### Final part 1: clear the rooms and defeat Nergal within 9 turns
+::::step{#e1-15-final-1-final-2-clear-light-part-1 at="Preparations to the boss's defeat" kind=boss priority=required est=40m collects="recruit-athos" risk="The last two room bosses fight as a supported pair and hit very hard together; keep them apart"}
+### Final part 1: clear the rooms and defeat :spoiler[Nergal] within 9 turns
 Win by defeating :spoiler[**Nergal**]. **Turn target (5★): 9**, experience target **3,300**.
 
 **Preparations** (items only: no map, no repositioning):
@@ -25,7 +25,7 @@ Win by defeating :spoiler[**Nergal**]. **Turn target (5★): 9**, experience tar
 
 **On turn 1**, :spoiler[**Athos**] (**Archsage**, level 20, S rank in every magic type and staves) joins carrying five legendary weapons. **Trade** them out:
 - **Durandal** to Eliwood, :spoiler[**Armads**] to Hector, :spoiler[**Sol Katti**] to Lyn. They can't be sold and add nothing to funds, so use them freely. Durandal and Sol Katti are heavy and slow their wielders down.
-- Athos keeps **Forblaze** and **Aureola**. Aureola is extra effective against :spoiler[Nergal].
+- :spoiler[Athos] keeps **Forblaze** and **Aureola**. Aureola is extra effective against :spoiler[Nergal].
 
 :::threats
 - One room door opens on its own each turn, in this order: turn 1 :spoiler[Uhai], 2 :spoiler[Kenneth], 3 :spoiler[Brendan], 4 :spoiler[Darin], 5 :spoiler[Ursula] and :spoiler[Jerme], 6 :spoiler[Lloyd] and :spoiler[Linus]. Each room's boss and guards stay put until their door opens.
@@ -39,11 +39,11 @@ Win by defeating :spoiler[**Nergal**]. **Turn target (5★): 9**, experience tar
 :::plan
 1. Fight each sub-boss with what beats it: magic for :spoiler[Darin] and :spoiler[Brendan]; physical attacks or a high-Res unit with **Barrier** or **Pure Water** for :spoiler[Kenneth]; bait :spoiler[Uhai] with a unit he can't attack twice.
 2. When your front has nothing to fight, use a **Door Key** on a door that isn't due next turn, so two rooms never pile onto you at once.
-3. :spoiler[Lloyd] and :spoiler[Linus]: pull one out of the other's reach before fighting. If you have a **Sleep** staff, Athos can put one of them to sleep. Tank :spoiler[Lloyd] with an axe user holding a **Swordreaver** or **Swordslayer** if you have one.
+3. :spoiler[Lloyd] and :spoiler[Linus]: pull one out of the other's reach before fighting. If you have a **Sleep** staff, :spoiler[Athos] can put one of them to sleep. Tank :spoiler[Lloyd] with an axe user holding a **Swordreaver** or **Swordslayer** if you have one.
 4. Give the kills to units below level 20: :spoiler[Athos] earns no experience. Keep every dropped weapon **unused**: :spoiler[Luce], :spoiler[Gespenst], :spoiler[Excalibur], :spoiler[Regal Blade], :spoiler[Basilikos], :spoiler[Rex Hasta] and :spoiler[Rienfleche] are worth a fortune toward funds at full uses.
 5. Before the last side room falls, have your team at full HP and lined up near :spoiler[Nergal]'s door.
 6. Kill the **Berserk Druid** first, then the Fortify Sage.
-7. :spoiler[Nergal]: :spoiler[Athos] attacks with **Aureola** to bring him down, then Eliwood finishes with **Durandal** when the forecast shows a kill (Eliwood earns the experience; Athos doesn't).
+7. :spoiler[Nergal]: :spoiler[Athos] attacks with **Aureola** to bring him down, then Eliwood finishes with **Durandal** when the forecast shows a kill (Eliwood earns the experience; :spoiler[Athos] doesn't).
 8. Keep the arriving Druids and Generals off your healers while you do it. Aim to finish by **turn 9**.
 9. If anyone dies, soft reset and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
@@ -51,10 +51,10 @@ Win by defeating :spoiler[**Nergal**]. **Turn target (5★): 9**, experience tar
 Done when: :spoiler[Nergal] is defeated by turn 9 with nobody lost, and every dropped weapon is in someone's items, unused.
 ::::
 
-::area[Final chapter, part 2]{ends="the dragon falls"}
+::area[Final chapter, part 2]{ends="the last boss falls"}
 
 ::::step{#e1-15-final-1-final-2-clear-light-part-2 at="Turn 1" kind=boss priority=required est=10m}
-### Final part 2: defeat the dragon on turn 1
+### Final part 2: defeat :spoiler[the dragon] on turn 1
 Win by defeating the :spoiler[**Fire Dragon**]. **Turn target (5★): 1.** There's no preparations screen: you fight with the units from part 1, starting at the top of a long ramp facing it.
 
 :::threats
@@ -79,7 +79,7 @@ Done when: the dragon falls on turn 1 with nobody lost.
 
 ::area[Ending and extras]{ends="you're done with Eliwood's tale"}
 
-:::step{#e1-15-final-1-final-2-clear-eliwoods-tale at="After the dragon falls" kind=achievement priority=required est=15m achievement="world-savior-as-eliwood"}
+:::step{#e1-15-final-1-final-2-clear-eliwoods-tale at="After the last boss falls" kind=achievement priority=required est=15m achievement="world-savior-as-eliwood"}
 ### Watch the ending and save the clear
 1. Watch the closing scenes, the epilogue and the credits. With Eliwood and Ninian at A support, :spoiler[Ninian stays in Elibe]; every A-support pair gets a shared ending card.
 2. If the game offers a save, save in **file 1**.

@@ -9,16 +9,16 @@ summary: "Fog of war, rain and snow, and terrain bonuses."
 On some maps a **fog** covers everything your units can't see. Each unit sees **3 tiles** around itself; anything further is hidden, enemies included. Enemies aren't affected: they see your units wherever they are.
 
 What helps:
-- **Thieves** (Matthew, later Legault) see much further, about 8 tiles.
+- **Thieves** (:spoiler[Matthew], later :spoiler[Legault]) see much further, about 8 tiles.
 - A **Torch** lights up 4 more tiles around its user. The light shrinks by 1 tile each turn. 5 uses.
 - The **Torch staff** does the same for a healer, from a distance.
 
 How to play fog maps:
 - Move in a tight group, strongest units on the outside.
-- Before ending a turn, assume an enemy could be just outside your sight. Keep weak units (healers, Nils, Ninian) behind others, never on the edge.
+- Before ending a turn, assume an enemy could be just outside your sight. Keep weak units (healers, :spoiler[Nils], :spoiler[Ninian]) behind others, never on the edge.
 - Light the way with the thief or a Torch before sending anyone forward alone.
 
-Fog maps in this game: Lyn's tale Chapter 9 (from turn 3), 13x, 18E/19H, 20E/21H, the Lloyd version of 23E/24H, 26E/28H, a Hector-only side chapter, and on Hector Hard one more Hector-only map.
+Fog maps in this game: Lyn's tale Chapter 9 (from turn 3), 13x, 18E/19H, 20E/21H, the :spoiler[Lloyd] version of 23E/24H, 26E/28H, a Hector-only side chapter, and on Hector Hard one more Hector-only map.
 
 ## Weather
 

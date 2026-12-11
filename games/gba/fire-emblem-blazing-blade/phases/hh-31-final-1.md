@@ -10,7 +10,7 @@ deathRisk: high
 
 The hall of sealed rooms, built for Hector Hard: every room boss is faster and tougher than before. Pick seven units with no convoy behind them, finish the weapon S ranks, and save the dark sorcerer for the archsage's light tome.
 
-::area[Final chapter, part 1]{ends="Nergal falls"}
+::area[Final chapter, part 1]{ends="the final villain falls"}
 
 :::step{#hh-31-final-1-merlinus-promoted-by-this-point at="Preparations" kind=achievement priority=required est=2m achievement="moving-convoy" learn="hb:07-promotion#merlinus"}
 ### Check that Merlinus has promoted
@@ -23,7 +23,7 @@ Merlinus gains a level for every map he was deployed on and not defeated, and ch
 Done when: you've checked Merlinus's class.
 :::
 
-:::::step{#hh-31-final-1-finish-the-weapon-s-ranks at="Turn 1 to Nergal's fall, alongside the battle" kind=achievement priority=required est=10m achievement="slasher,chopper,stabber,shooter,elementalist,support-artist,shadowy-magics,enlightened" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
+:::::step{#hh-31-final-1-finish-the-weapon-s-ranks at="Turn 1 to the final villain's fall, alongside the battle" kind=achievement priority=required est=10m achievement="slasher,chopper,stabber,shooter,elementalist,support-artist,shadowy-magics,enlightened" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Finish and view the last weapon S ranks
 This is the last real chance: the next map lasts one turn. Finish the picks from [Chapter 31x](step:hh-28-ch31x-eight-weapon-s-ranks-each-viewed) who are still short.
 
@@ -43,7 +43,7 @@ The doors open two at a time here, so the room fights come faster: keep the shor
 Done when: all eight weapon S achievements have unlocked, or every short pick has fought all it safely could.
 :::::
 
-:::::step{#hh-31-final-1-clear-light-part-1 at="Preparations to Nergal's defeat" kind=boss priority=required est=65m collects="recruit-athos" risk="The first room boss is loose from turn 1 and doubles almost anyone; the last two fight as a supported pair"}
+:::::step{#hh-31-final-1-clear-light-part-1 at="Preparations to the final villain's defeat" kind=boss priority=required est=65m collects="recruit-athos" risk="The first room boss is loose from turn 1 and doubles almost anyone; the last two fight as a supported pair"}
 ### Clear the rooms and defeat :spoiler[Nergal]
 Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 
@@ -56,7 +56,7 @@ Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 
 **On turn 1**, :spoiler[**Athos**] joins with five legendary weapons. **Trade** them out:
 - :spoiler[**Armads**] to Hector, **Durandal** to Eliwood, :spoiler[**Sol Katti**] to Lyn. They can't be sold.
-- Athos keeps **Forblaze** and **Aureola**; Aureola is extra effective against :spoiler[Nergal].
+- :spoiler[Athos] keeps **Forblaze** and **Aureola**; Aureola is extra effective against :spoiler[Nergal].
 - If the Armads achievement didn't unlock in Chapter 30, it should when Hector holds :spoiler[Armads] now.
 
 ::::threats
@@ -76,7 +76,7 @@ Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 4. :spoiler[Lloyd] and :spoiler[Linus]: lure :spoiler[Linus] out of :spoiler[Lloyd]'s reach with a ranged unit, fight him alone. **Hector** with the **Swordslayer** and **Iron Rune** takes :spoiler[Lloyd]: the rune removes his critical hits.
 5. Give kills to units below level 20 and to the S-rank picks: :spoiler[Athos] earns no experience.
 6. Before the last side room falls, line up at full HP near :spoiler[Nergal]'s door. Kill the **Berserk Druid** first (if no one can reach him, :spoiler[Athos] can **Warp** a unit in with Chapter 29's staff: trade it to him), then the Fortify Sage.
-7. :spoiler[Nergal]: Athos with **Aureola** beats him outright; Hector finishes with **Armads** when the forecast shows a kill.
+7. :spoiler[Nergal]: :spoiler[Athos] with **Aureola** beats him outright; Hector finishes with **Armads** when the forecast shows a kill.
 8. If anyone dies, soft reset and load your preparations save, or choose **Restart Chapter** ([Resetting](hb:03-permadeath-and-resets#resetting)).
 
 :::variant{when="mod:fe7-plus"}

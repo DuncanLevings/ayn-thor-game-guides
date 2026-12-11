@@ -43,6 +43,6 @@ These items are rare: chests, villages, enemies who drop them and story rewards.
 - The other lords need a **Heaven Seal**. The story hands out two, one at a time, a few chapters apart.
 - Lyn can't promote during her own tale.
 
-## Merlinus
+## :spoiler[Merlinus]
 
-Merlinus doesn't use an item. He gains one level for every map where he's deployed and not defeated, and at **level 20** he changes class by himself into a transporter that can move like a mounted unit. An achievement needs this, which is why this guide treats his defeat as a reset ([Permadeath and resets](hb:03-permadeath-and-resets#merlinus)).
+:spoiler[Merlinus] doesn't use an item. He gains one level for every map where he's deployed and not defeated, and at **level 20** he changes class by himself into a transporter that can move like a mounted unit. An achievement needs this, which is why this guide treats his defeat as a reset ([Permadeath and resets](hb:03-permadeath-and-resets#merlinus)).

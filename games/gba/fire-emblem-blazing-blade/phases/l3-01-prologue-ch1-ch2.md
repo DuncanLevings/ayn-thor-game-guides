@@ -8,7 +8,7 @@ recommendedLevel: "1–5"
 deathRisk: medium
 ---
 
-Lyn's tale on Hard once more, on a new file that later becomes the Hector Hard run. There's no rank to chase: this trip is about training the units who rejoin later, keeping the money, and, from Chapter 7, levelling Nils.
+Lyn's tale on Hard once more, on a new file that later becomes the Hector Hard run. There's no rank to chase: this trip is about training the units who rejoin later, keeping the money, and, from Chapter 7, levelling a new recruit.
 
 ::area[New game]{ends="the Prologue map appears"}
 
@@ -24,7 +24,7 @@ This run lives on **file 2**. File 1 (the first Lyn Hard run) stays as it is.
 1. Optional, for the Prologue's fixed sequence: start fresh with **Back** → **Close Content**, then **Load Content** and the game again. Go straight to the menu without letting the title screen sit.
 2. **Start** → **New Game** → pick this run's file (above). Confirm an overwrite only if it's the right file number.
 3. On the mode screen pick **Lyn** and the **Hard** line.
-4. Make the tactician: any **name**; birth month **April**, which gives the **Thunder** affinity, shared with **Hector** and **Serra**, so they get a small hit and avoid bonus as your tactician stars grow; either **gender**. The tactician must be on this file: it's needed for an item at the end of Chapter 23 of Hector's tale.
+4. Make the tactician: any **name**; birth month **April**, which gives the **Thunder** affinity, shared with **Hector** and :spoiler[**Serra**], so they get a small hit and avoid bonus as your tactician stars grow; either **gender**. The tactician must be on this file: it's needed for an item at the end of Chapter 23 of Hector's tale.
 5. Skip each opening scene with **Start**.
 
 Done when: the Prologue map appears with Lyn on it, on Hard.
@@ -34,7 +34,7 @@ Done when: the Prologue map appears with Lyn on it, on Hard.
 ### Learn what this Lyn's tale is for
 Everything about this trip serves Hector's tale on Hard, played next on the same file.
 
-**1. Nils reaches level 7.** :spoiler[A Hector-only side chapter needs it.] Nils joins in Chapter 7 and gains 10 EXP each time he plays: 60 songs in all. The Chapter 7 steps give the plan and a level check for every chapter after it.
+**1. :spoiler[Nils] reaches level 7.** :spoiler[A Hector-only side chapter needs it.] :spoiler[Nils] joins in Chapter 7 and gains 10 EXP each time he plays: 60 songs in all. The Chapter 7 steps give the plan and a level check for every chapter after it.
 
 **2. Lyn's assets end at 33,000 G or more**, so she rejoins carrying the **White Gem**. Assets are your gold plus the value of every item, and an item loses value as its uses run down.
 - Never **sell**: selling halves the value. Buying is free: the gold becomes an item worth the same.
@@ -43,13 +43,13 @@ Everything about this trip serves Hector's tale on Hard, played next on the same
 
 **3. Train the units who rejoin later.** Levels and classes carry over; items and gold don't.
 - **Lyn** first: take every kill she can make safely. :spoiler[Her level counts toward a story branch in Hector's tale.]
-- **Sain**: the Knight Crest goes to him in Chapter 10, and the higher his level then, the stronger he rejoins. **Florina** and **Kent** next.
-- Spread the rest among **Wil**, **Erk**, **Serra** (heal whenever someone is hurt: each heal is EXP), **Dorcas**, **Rath**, **Matthew** and **Lucius**.
+- :spoiler[**Sain**]: the Knight Crest goes to him in Chapter 10, and the higher his level then, the stronger he rejoins. :spoiler[**Florina**] and :spoiler[**Kent**] next.
+- Spread the rest among :spoiler[**Wil**], :spoiler[**Erk**], :spoiler[**Serra**] (heal whenever someone is hurt: each heal is EXP), :spoiler[**Dorcas**], :spoiler[**Rath**], :spoiler[**Matthew**] and :spoiler[**Lucius**].
 
 No turn targets apply, so take the extra turn whenever it makes a kill safer.
 
 :::variant{when="mod:fe7-plus"}
-Effective weapons do triple damage here. All tale long, **Florina** never ends a turn where an enemy archer can reach her.
+Effective weapons do triple damage here. All tale long, :spoiler[**Florina**] never ends a turn where an enemy archer can reach her.
 :::
 
 Done when: you've read the three goals.
@@ -68,14 +68,14 @@ Press **A** on an empty tile → **Options**. Set:
 Done when: the options match the list.
 :::
 
-:::::step{#l3-01-prologue-ch1-ch2-clear-a-girl-from-the-plains at="The whole map" kind=boss priority=required est=15m collects="recruit-lyn" risk="Lyn dies to two hits: the Brigand and Batta each do about 10, she has 16 HP" learn="hb:03-permadeath-and-resets#resetting,hb:04-combat#hit-avoid-and-true-hit"}
-### Prologue: defeat Batta and seize the gate
-Lyn is alone against a **Brigand** and the boss, **Batta**, who stands on the gate and never moves. Win by moving Lyn onto the gate and choosing **Seize**. There's no turn target this run.
+:::::step{#l3-01-prologue-ch1-ch2-clear-a-girl-from-the-plains at="The whole map" kind=boss priority=required est=15m collects="recruit-lyn" risk="Lyn dies to two hits: the Brigand and the boss each do about 10, she has 16 HP" learn="hb:03-permadeath-and-resets#resetting,hb:04-combat#hit-avoid-and-true-hit"}
+### Prologue: defeat :spoiler[Batta] and seize the gate
+Lyn is alone against a **Brigand** and the boss, :spoiler[**Batta**], who stands on the gate and never moves. Win by moving Lyn onto the gate and choosing **Seize**. There's no turn target this run.
 
 :::threats
 - The **Brigand** (20 HP, Iron Axe) hits Lyn for about **10**, with about a 40% chance.
-- **Batta** (21 HP) also hits her for about **10**, about 40%. The gate makes him harder to hit and heals him 2 HP a turn.
-- Two hits of any kind kill Lyn. Batta never moves, so one tile away is always safe from him.
+- :spoiler[**Batta**] (21 HP) also hits her for about **10**, about 40%. The gate makes him harder to hit and heals him 2 HP a turn.
+- Two hits of any kind kill Lyn. :spoiler[Batta] never moves, so one tile away is always safe from him.
 :::
 
 ::::plan
@@ -85,8 +85,8 @@ Lyn is alone against a **Brigand** and the boss, **Batta**, who stands on the ga
 
 1. Let the Brigand come to Lyn and attack her on the enemy phase. She strikes twice back for about 7 each.
 2. Next turn, attack it. Her first hit kills it before it can swing.
-3. If she's under 16 HP, use a **Vulnerary** (Items → Vulnerary) out of Batta's reach.
-4. At full HP, move Lyn next to Batta and choose **Wait**. On the enemy phase he attacks and she counters twice, about 4 each.
+3. If she's under 16 HP, use a **Vulnerary** (Items → Vulnerary) out of :spoiler[Batta]'s reach.
+4. At full HP, move Lyn next to :spoiler[Batta] and choose **Wait**. On the enemy phase he attacks and she counters twice, about 4 each.
 5. If he hit her, step one tile away and use a Vulnerary. If not, wait next to him again. Never attack him yourself while he can survive it.
 6. When he's at **4 HP or less**, attack: her first hit ends it.
 7. Seize.
@@ -94,7 +94,7 @@ Lyn is alone against a **Brigand** and the boss, **Batta**, who stands on the ga
 **If Lyn falls:** press **R3**, then **Restart Chapter** on this run's file (or **New Game** on it again if Restart Chapter isn't offered).
 ::::
 
-**Don't reset after Batta falls** while Lyn is starting to speak: let the scene finish.
+**Don't reset after :spoiler[Batta] falls** while Lyn is starting to speak: let the scene finish.
 
 Save in this run's file when asked.
 
@@ -107,26 +107,26 @@ Done when: Lyn has seized the gate and the game is saved.
 
 ::::step{#l3-01-prologue-ch1-ch2-clear-footsteps-of-fate at="The whole map" kind=boss priority=required est=15m collects="recruit-sain,recruit-kent" learn="hb:05-weapons#the-weapon-triangle,hb:09-map-commands#trade-and-the-convoy"}
 ### Chapter 1: rout the bandits and feed Lyn
-**Sain** and **Kent** (**Cavaliers**) join from the start. Win by defeating all five enemies: four Brigands and the boss **Zugu**, in the top-right corner, who never moves. Sain gets no free sword on Hard.
+:spoiler[**Sain**] and :spoiler[**Kent**] (**Cavaliers**) join from the start. Win by defeating all five enemies: four Brigands and the boss :spoiler[**Zugu**], in the top-right corner, who never moves. :spoiler[Sain] gets no free sword on Hard.
 
-**The map:** open ground with forests. One group of Brigands is near you to the south, another to the north-east with Zugu.
+**The map:** open ground with forests. One group of Brigands is near you to the south, another to the north-east with :spoiler[Zugu].
 
 :::threats
 - All enemies use **Iron Axes**. Axes lose to swords, beat lances.
-- **Zugu** hits Lyn for about **11** of her 16 HP. He never moves.
+- :spoiler[**Zugu**] hits Lyn for about **11** of her 16 HP. He never moves.
 :::
 
 :::plan
-1. Turn 1: **Kent** trades his **Iron Sword** to Sain (select Kent → **Trade**), then attacks the nearest Brigand. **Lyn** stands on a forest tile nearby.
+1. Turn 1: :spoiler[**Kent**] trades his **Iron Sword** to :spoiler[Sain] (select :spoiler[Kent] → **Trade**), then attacks the nearest Brigand. **Lyn** stands on a forest tile nearby.
 2. Each turn, a cavalier hits a Brigand first and **Lyn** finishes it from forest. Let the Brigands come to her forest on the enemy phase: she counters twice.
-3. Lyn takes the kills when she's above half HP; Sain takes the rest.
-4. **Zugu**: Sain and Kent hit him from two sides; Lyn finishes him at full HP only if the forecast shows her kill. Otherwise Sain takes the boss.
+3. Lyn takes the kills when she's above half HP; :spoiler[Sain] takes the rest.
+4. :spoiler[**Zugu**]: :spoiler[Sain] and :spoiler[Kent] hit him from two sides; Lyn finishes him at full HP only if the forecast shows her kill. Otherwise :spoiler[Sain] takes the boss.
 5. Heal with a Vulnerary only below half HP: 100 G of funds each.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
-Funds: Sain and Kent's items add 1,480 G (running total 2,540).
+Funds: :spoiler[Sain] and :spoiler[Kent]'s items add 1,480 G (running total 2,540).
 
 Done when: every enemy is defeated and you've saved.
 ::::
@@ -135,7 +135,7 @@ Done when: every enemy is defeated and you've saved.
 
 ::::step{#l3-01-prologue-ch1-ch2-clear-sword-of-spirits at="Turn 1 to the seize" kind=boss priority=required est=20m}
 ### Chapter 2: clear the bandits, then seize the throne
-The boss, **Glass** (**Mercenary**, sword), sits on the shrine's throne and never moves. Lyn wins by seizing the throne, but this run kills every Brigand first for EXP.
+The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's throne and never moves. Lyn wins by seizing the throne, but this run kills every Brigand first for EXP.
 
 **The map:**
 - You start west of a shrine. Its **west wall is cracked**: attack it until it breaks, and the cavaliers can ride in.
@@ -143,15 +143,15 @@ The boss, **Glass** (**Mercenary**, sword), sits on the shrine's throne and neve
 
 :::threats
 - Five Brigands. One waits north of the cracked wall; the ones south of the mountains walk toward you.
-- **Glass** hits Lyn for about **8**, Kent and Sain about **5**. His sword beats lances. The throne makes him harder to hit and heals him each turn.
+- :spoiler[**Glass**] hits Lyn for about **8**, Kent and Sain about **5**. His sword beats lances. The throne makes him harder to hit and heals him each turn.
 :::
 
 :::plan
 1. Turn 1: **Kent** or **Sain** rescues **Lyn** (**Rescue**) and drops her on a forest or fort within reach of the Brigand by the wall. She weakens it; Kent finishes it next, or she does if the forecast shows the kill.
 2. **Sain** attacks the wall until it breaks.
 3. Wait for the southern Brigands on forest or pillar tiles; give Lyn the kills.
-4. When every Brigand is dead and the wall is open, Kent rescues Sain and drops him next to Glass with his **Iron Lance** equipped. Sain kills Glass in about two rounds.
-5. Glass drops a **Vulnerary**. Keep it.
+4. When every Brigand is dead and the wall is open, Kent rescues Sain and drops him next to :spoiler[Glass] with his **Iron Lance** equipped. Sain kills :spoiler[Glass] in about two rounds.
+5. :spoiler[Glass] drops a **Vulnerary**. Keep it.
 6. Lyn steps onto the throne → **Seize**.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).

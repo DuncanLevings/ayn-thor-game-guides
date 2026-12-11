@@ -14,12 +14,12 @@ Chapter 22 asks for a lot in one map: recruit the right way, earn 750 EXP and di
 
 :::step{#eh-08-ch22-ch22x-recruit-hawkeye-by-talking at="Preparations" kind=prep priority=required est=8m learn="hb:14-side-chapters-and-branches#side-chapters,hb:13-fog-weather-terrain#terrain" ifSkipped="If he only joins at the end, or not at all, the Genesis side chapter doesn't open and its achievement is lost for this run" affects="eh-08-ch22-ch22x-clear-genesis,eh-08-ch22-ch22x-clear-genesis-with-the-tactician-present"}
 ### Chapter 22: deploy for the sand and the Genesis gate
-Win by defeating every enemy. You lose if a lord dies or if the green Sage **:spoiler[Pent]** dies. Up to **8** units; only **Eliwood** is required.
+Win by defeating every enemy. You lose if a lord dies or if the green Sage :spoiler[**Pent**] dies. Up to **8** units; only **Eliwood** is required.
 
 **The map:**
 - A desert. You start in the north-east, on the only plains. **Sand** slows everyone except fliers and foot mages and healers; mounted units crawl.
 - :spoiler[Pent], a strong green Sage, fights on his own and kills a lot. Every enemy he kills is EXP your army never gets.
-- Two bosses, :spoiler[**Paul** and **Jasmine**], both Warriors. Paul carries a **White Gem** and the enemy **Monk** a **Guiding Ring**, both to steal.
+- Two bosses, :spoiler[**Paul** and **Jasmine**], both Warriors. :spoiler[Paul] carries a **White Gem** and the enemy **Monk** a **Guiding Ring**, both to steal.
 - Nine **Mages**, four **Archers**, five **Wyvern Riders**, and a Shaman holding the **Luna** tome (it drops).
 - Six items lie buried in the sand.
 - A few enemies in the top right never move: the map can't end until you go and kill them.
@@ -41,17 +41,17 @@ If **Desert Protector** unlocked in an earlier run, you can skip the extra effor
 :spoiler[**Hawkeye**] (**Berserker**, a promoted axe fighter, 50 HP, **Killer Axe**) appears as a green unit on turn 2 in the south-east corner and walks toward Eliwood.
 
 1. Turn 1: move **Eliwood** south toward the south-east with **Raven** beside him, both outside the Wyvern Riders' reach (press **A** on them to see it).
-2. Turn 2 or 3: Eliwood walks next to Hawkeye and chooses **Talk**. He joins.
-3. Press **R** on Hawkeye.
+2. Turn 2 or 3: Eliwood walks next to :spoiler[Hawkeye] and chooses **Talk**. He joins.
+3. Press **R** on :spoiler[Hawkeye].
 4. Keep him alive from here on: alive at the start of Chapter 24, he earns you a promotion item there.
 
-Done when: Hawkeye has joined by Talk.
+Done when: :spoiler[Hawkeye] has joined by Talk.
 :::
 
 :::step{#eh-08-ch22-ch22x-gain-750-party-exp at="Turn 1 to the last kill" kind=prep priority=required est=10m learn="hb:06-units-and-growth#earning-exp,hb:09-map-commands#rescue-and-drop" ifSkipped="Under 700 EXP earned on this map and the Genesis side chapter doesn't open: its achievement is lost for this run" affects="eh-08-ch22-ch22x-clear-genesis,eh-08-ch22-ch22x-clear-genesis-with-the-tactician-present"}
-### Chapter 22: carry Pent and earn 750 EXP
+### Chapter 22: carry :spoiler[Pent] and earn 750 EXP
 1. Turn 1: **Fiora** flies toward :spoiler[Pent]; **Ninian** dances her so she reaches him, and she **Rescues** him (he's green, so you can). Carry him from then on.
-2. A carrier has half its Spd, so Wyvern Riders can strike Fiora twice. End her turns outside every Wyvern Rider's and Archer's reach, or hand Pent with **Give** to a sturdy unit when she must move away.
+2. A carrier has half its Spd, so Wyvern Riders can strike Fiora twice. End her turns outside every Wyvern Rider's and Archer's reach, or hand :spoiler[Pent] with **Give** to a sturdy unit when she must move away.
 3. Every turn: Ninian dances (10 EXP a dance, 20 with the ring).
 4. Kills go to **Raven** and **Guy** first (they need the EXP for Chapter 25), then **Canas**, Fiora and the thieves. **Hawkeye** weakens enemies; give him kills only when no one else can. Eliwood takes none.
 5. Kill the Wyvern Riders and casters as they arrive instead of outrunning them.
@@ -65,8 +65,8 @@ Done when: your tally reaches 750 or more and :spoiler[Pent] is alive.
 Clear the map, but **keep one harmless enemy alive** so it doesn't end before the digging is done.
 
 ::::threats
-- **Paul** (**Warrior**, 47 HP, Str 19, Spd 12, Def 11, Res 9) has a **Killer Axe**: high critical chance, and two hits kill most of your units. He may hold his ground on this difficulty: select him with **A** to see whether his reach covers you.
-- **Jasmine** (**Warrior**, 46 HP, Str 17, Spd 14, Def 8, Res 11) has a Steel Axe and a **Hand Axe** (one or two tiles) and walks to anyone in his reach.
+- :spoiler[**Paul**] (**Warrior**, 47 HP, Str 19, Spd 12, Def 11, Res 9) has a **Killer Axe**: high critical chance, and two hits kill most of your units. He may hold his ground on this difficulty: select him with **A** to see whether his reach covers you.
+- :spoiler[**Jasmine**] (**Warrior**, 46 HP, Str 17, Spd 14, Def 8, Res 11) has a Steel Axe and a **Hand Axe** (one or two tiles) and walks to anyone in his reach.
 - Within 3 tiles of each other they both fight better. Never fight them side by side.
 - Wyvern Riders: five at the start; turns 2–3 and 4–5, one from the south-west corner and one from the north-west edge. Turns 4–6: a Mage from the fort. Turns 6–8: two Shamans from the west.
 - Four **Archers** and a Nomad: deadly to Fiora. Nine Mages with Thunder hit Raven and Guy hard (low Res).
@@ -77,9 +77,9 @@ Enemy bows do triple damage to fliers: one Archer shot can kill Fiora.
 
 ::::plan
 1. Turns 1–3: kill the first Wyvern Riders with **Canas** (their Res is 1–2) and Raven; then the Archers, before Fiora goes near them.
-2. Turn 3 or so: **Jasmine** comes first. Bait him onto a full-HP unit on solid ground, then kill him on your turn: Canas first from two tiles, then Raven and Guy (swords beat axes). Check each forecast.
+2. Turn 3 or so: :spoiler[**Jasmine**] comes first. Bait him onto a full-HP unit on solid ground, then kill him on your turn: Canas first from two tiles, then Raven and Guy (swords beat axes). Check each forecast.
 3. **Matthew** **Steals** the **Guiding Ring** from the Monk before anyone kills it.
-4. **Paul**: get him alone, away from Jasmine. **Legault** walks next to him and **Steals** the **White Gem** (his Spd beats Paul's 12). Then Canas, Raven and Guy kill him in the same turn, each at full HP. Nobody ends a turn in his reach below full HP.
+4. :spoiler[**Paul**]: get him alone, away from :spoiler[Jasmine]. **Legault** walks next to him and **Steals** the **White Gem** (his Spd beats :spoiler[Paul]'s 12). Then Canas, Raven and Guy kill him in the same turn, each at full HP. Nobody ends a turn in his reach below full HP.
 5. March to the top right and kill the units that never move.
 6. Leave one weak enemy alive with no one in its reach.
 7. If anyone dies, reset ([Resetting](hb:03-permadeath-and-resets#resetting)), choose **Restart Chapter** on this run's file, and replay with a sturdier bait for each boss.
@@ -139,8 +139,8 @@ Eliwood takes no kills and fights nothing: the lords' total must stay at 49 or l
 - Three **Druids** with **Luna** (ignores Res; the two northern ones come at you), one with Nosferatu. Bishops with Shine. Casters have 27–34 HP and low Def: hit them with weapons.
 - Five **Generals** with Silver Lances (Def 16–20): only strong hits get through.
 - Two **Snipers** with Silver Bows. The one on the south-middle chest comes at anyone in reach.
-- Kishuna's room holds a **General** (Spear), a **Hero** (Silver Axe, Hand Axe), a **Swordmaster** with the **Light Brand** (strikes at range even in the field) and a Sniper. They come out at anyone in reach.
-- **One choice** about Kishuna: attack him, or open his door. Either way he and his room's four leave, and four new enemies appear.
+- :spoiler[Kishuna]'s room holds a **General** (Spear), a **Hero** (Silver Axe, Hand Axe), a **Swordmaster** with the **Light Brand** (strikes at range even in the field) and a Sniper. They come out at anyone in reach.
+- **One choice** about :spoiler[Kishuna]: attack him, or open his door. Either way he and his room's four leave, and four new enemies appear.
 :::variant{when="mod:fe7-plus"}
 The Snipers' Silver Bows do triple damage to fliers.
 :::
@@ -148,8 +148,8 @@ The Snipers' Silver Bows do triple damage to fliers.
 
 ::::plan
 1. Turn 1: Priscilla stays out of the Bolting Sage's line (3–10 tiles from the north-west quarter); move everyone else into doorways so only one or two enemies reach each unit.
-2. Turns 1–3: kill the **Nosferatu Druid** just south of your start (it drops a **Door Key**), then head west along the north for the **Bolting Sage** and the northern Luna Druids. Lure casters into Kishuna's field, where they can't counter, and kill each in one round.
-3. Turn 3 or 4: **Legault** opens **Kishuna's door** (just south of his room) with his Lockpick. Don't attack him. He and his four leave, and an Archer, a Mercenary, a Knight and a Fighter appear; they drop a **Silver Bow**, **Silver Sword**, **Silver Lance** and **Silver Axe**.
+2. Turns 1–3: kill the **Nosferatu Druid** just south of your start (it drops a **Door Key**), then head west along the north for the **Bolting Sage** and the northern Luna Druids. Lure casters into :spoiler[Kishuna]'s field, where they can't counter, and kill each in one round.
+3. Turn 3 or 4: **Legault** opens :spoiler[Kishuna]'s **door** (just south of his room) with his Lockpick. Don't attack him. He and his four leave, and an Archer, a Mercenary, a Knight and a Fighter appear; they drop a **Silver Bow**, **Silver Sword**, **Silver Lance** and **Silver Axe**.
 4. Turns 4 and on: clear room by room. Steal the **Door Key** from the south-east General, or use the Lockpick, and open all three chests.
 5. Heal with the **Physic** from outside the field.
 6. If anyone dies, reset, choose **Restart Chapter**, and kill the Bolting Sage a turn sooner.

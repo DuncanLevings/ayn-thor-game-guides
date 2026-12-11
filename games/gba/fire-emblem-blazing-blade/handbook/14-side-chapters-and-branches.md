@@ -40,7 +40,7 @@ Chapter 25E / 27H also has two versions.
 - :spoiler[Magic users ahead, or level, gives the **Kenneth** version; fighters ahead gives the **Jerme** version.] A unit that has fallen counts as 0.
 - This is decided over many chapters, so the guide steers it from the start of the tale by choosing who takes kills.
 
-## Karel or Harken
+## :spoiler[Karel] or :spoiler[Harken]
 
 In the same chapter, one of two swordsmen joins, never both.
 
