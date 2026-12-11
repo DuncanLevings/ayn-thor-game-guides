@@ -14,7 +14,7 @@ Stage 3 stub: planned steps (title — planned id · kind / priority · coverage
 
 - Enter the secret shop (needs Warp) — `eh-13-ch29-ch29x-enter-the-secret-shop-needs-warp` · objective / required · covers: anything-else-youll-be-needing
 - Clear Sands of Time — `eh-13-ch29-ch29x-clear-sands-of-time` · boss / required · save first; reset on any death (zero-loss)
-- Lyn and Hector talk (A support) — `eh-13-ch29-ch29x-lyn-and-hector-talk-a-support` · objective / required · covers: fight-together-die-alone · Sound Room 81 fallback
+- Lyn and Hector talk (A support) — `eh-13-ch29-ch29x-lyn-and-hector-talk-a-support` · objective / required · covers: fight-together-die-alone · Sound Room 81 under FE7 Plus
 - One unit with five C supports, viewed — `eh-13-ch29-ch29x-one-unit-with-five-c-supports-viewed` · objective / required · covers: make-friends-and-war · fallback
 - Clear Battle Preparations — `eh-13-ch29-ch29x-clear-battle-preparations` · boss / required · save first; reset on any death (zero-loss)
 -->

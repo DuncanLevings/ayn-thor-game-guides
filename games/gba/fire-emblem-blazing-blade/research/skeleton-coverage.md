@@ -10,7 +10,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - Run 3: Lyn Hard, Nils (l3) 7h00 + Hector Hard (hh) 39h15
 - Run 4, optional: Eliwood Hard (eh) 21h00
 - Total without FE7 Plus: 86h15, or 107h15 with Eliwood Hard
-- With FE7 Plus (l1, e1, h1 hidden; eh required for the Eliwood-side achievements and branch set A): 73h45
+- With FE7 Plus (l1, e1, h1 hidden; 56 phases): 73h45. Branch set A moves to eh (Lloyd, Jerme, Harken) and set B to hh (Linus, Kenneth); every item keeps a visible step (checked 2026-12-10)
 
 ## Achievements
 
@@ -28,7 +28,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `lundgrens-revenge` → `l2-04-ch8-ch9-ch10-clear-lyns-tale-on-hard`, `l3-04-ch8-ch9-ch10-clear-lyns-tale-on-hard`
 - `united-we-stand` → `hh-07-ch16-clear-caelin-as-hector-on-hard`
 - `reliving-that-moment` → `hh-14-ch20-find-lord-elbert-on-hard`
-- `name-of-the-game` → `hh-22-ch27-recover-the-fire-emblem-on-hard`
+- `name-of-the-game` → `hh-22-ch27-recover-the-fire-emblem-from-kenneth-on`
 - `a-true-legend` → `hh-32-final-2-clear-hector-hard-mode`
 - `niniss-grace` → `e1-07-ch20-ch21-get-niniss-grace`, `h1-07-ch20-ch21-get-niniss-grace`, `hh-15-ch21-get-niniss-grace`, `eh-07-ch20-ch21-get-niniss-grace`
 - `hocus-pocus` → `e1-02-ch13-ch13x-protect-merlinus-for-7-turns`, `h1-02-ch13-ch13x-protect-merlinus-for-7-turns`, `hh-04-ch13x-protect-merlinus-for-7-turns`, `eh-02-ch13-ch13x-protect-merlinus-for-7-turns`
@@ -36,10 +36,10 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `aion-of-aeons` → `e1-06-ch18x-ch19-clear-imprisoner-of-magic`, `h1-06-ch19-ch19x-clear-imprisoner-of-magic`, `hh-12-ch19x-clear-imprisoner-of-magic`, `eh-06-ch18x-ch19-clear-imprisoner-of-magic`
 - `darkness-consumes-thee` → `e1-08-ch22-ch22x-clear-genesis-with-the-tactician-present`, `h1-09-ch23x-ch24-clear-genesis-with-the-tactician-present`, `hh-18-ch23x-clear-genesis-with-the-tactician-present`, `eh-08-ch22-ch22x-clear-genesis-with-the-tactician-present`
 - `nulmag` → `hh-13-ch19xx-clear-a-glimpse-in-time`
-- `lordy-lifty-theyre-all-fifty` → `h1-09-ch23x-ch24-defeat-linus`
-- `the-white-wolf` → `e1-09-ch23-ch24-defeat-lloyd`
-- `power-of-magic` → `e1-10-ch25-recover-the-fire-emblem-from-kenneth`
-- `warriors-strength` → `h1-11-ch27-recover-the-fire-emblem-from-jerme`
+- `lordy-lifty-theyre-all-fifty` → `h1-09-ch23x-ch24-defeat-linus`, `hh-19-ch24-defeat-linus`
+- `the-white-wolf` → `e1-09-ch23-ch24-defeat-lloyd`, `eh-09-ch23-ch24-defeat-lloyd`
+- `power-of-magic` → `e1-10-ch25-recover-the-fire-emblem-from-kenneth`, `hh-22-ch27-recover-the-fire-emblem-from-kenneth-on`
+- `warriors-strength` → `h1-11-ch27-recover-the-fire-emblem-from-jerme`, `eh-10-ch25-recover-the-fire-emblem-from-jerme`
 - `narcissism` → `e1-11-ch26-ch26x-clear-night-of-farewells`, `h1-12-ch28-ch28x-clear-night-of-farewells`, `hh-24-ch28x-clear-night-of-farewells`, `eh-11-ch26-ch26x-clear-night-of-farewells`
 - `sorrow` → `h1-15-ch32-ch32x-clear-the-value-of-life`, `hh-30-ch32x-clear-the-value-of-life`
 - `nobody-left-behind` → `hh-32-final-2-finish-with-all-42-recruited-and-alive`
@@ -51,17 +51,17 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `dead-and-buried` → `e1-08-ch22-ch22x-dig-up-all-six-desert-items-with-a-thief`, `h1-08-ch22-ch23-dig-up-all-six-desert-items-with-a-thief`, `hh-17-ch23-dig-up-all-six-desert-items-with-a-thief`, `eh-08-ch22-ch22x-dig-up-all-six-desert-items-with-a-thief`
 - `what-mooncalves` → `e1-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re`, `h1-05-ch17x-ch18-defeat-fargus-method-checked-in-phase-re`, `hh-09-ch17x-defeat-fargus-method-checked-in-phase-re`, `eh-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re`
 - `drop-from-the-sky` → `e1-09-ch23-ch24-kill-vaida-and-clear`, `h1-10-ch25-ch26-kill-vaida-and-clear`, `hh-21-ch26-kill-vaida-and-clear`, `eh-09-ch23-ch24-kill-vaida-and-clear`
-- `deadly-harem` → `h1-08-ch22-ch23-triangle-attack-with-farina-fiora-and-fl`
+- `deadly-harem` → `h1-08-ch22-ch23-triangle-attack-with-farina-fiora-and-fl`, `hh-16-ch22-triangle-attack-with-farina-fiora-and-fl`
 - `make-friends-and-war` → `e1-13-ch29-ch29x-one-unit-with-five-c-supports-viewed`, `eh-13-ch29-ch29x-one-unit-with-five-c-supports-viewed`
 - `fight-together-die-alone` → `e1-13-ch29-ch29x-lyn-and-hector-talk-a-support`, `eh-13-ch29-ch29x-lyn-and-hector-talk-a-support`
 - `exclusive-club` → `e1-06-ch18x-ch19-steal-the-member-card-from-the-reinforce`, `h1-07-ch20-ch21-steal-the-member-card-from-the-reinforce`, `hh-14-ch20-steal-the-member-card-from-the-reinforce`, `eh-06-ch18x-ch19-steal-the-member-card-from-the-reinforce`
 - `this-is-a-secret-shop` → `e1-06-ch18x-ch19-enter-both-secret-shops`, `h1-07-ch20-ch21-enter-both-secret-shops`, `hh-14-ch20-enter-both-secret-shops`, `eh-06-ch18x-ch19-enter-both-secret-shops`
 - `shhh` → `e1-06-ch18x-ch19-enter-both-secret-shops`, `h1-07-ch20-ch21-enter-both-secret-shops`, `hh-14-ch20-enter-both-secret-shops`, `eh-06-ch18x-ch19-enter-both-secret-shops`
 - `hee-hee` → `e1-07-ch20-ch21-enter-the-secret-shop`, `h1-08-ch22-ch23-enter-the-secret-shop`, `hh-16-ch22-enter-the-secret-shop`, `eh-07-ch20-ch21-enter-the-secret-shop`
-- `what-do-you-need` → `e1-09-ch23-ch24-enter-the-secret-shop`
+- `what-do-you-need` → `e1-09-ch23-ch24-enter-the-secret-shop`, `eh-09-ch23-ch24-enter-the-secret-shop`
 - `anything-else-youll-be-needing` → `e1-13-ch29-ch29x-enter-the-secret-shop-needs-warp`, `h1-14-ch31-ch31x-enter-the-secret-shop-needs-warp`, `hh-27-ch31-enter-the-secret-shop-needs-warp`, `eh-13-ch29-ch29x-enter-the-secret-shop-needs-warp`
 - `acceptable` → `e1-14-ch30-enter-the-secret-shop`, `h1-15-ch32-ch32x-enter-the-secret-shop`, `hh-29-ch32-enter-the-secret-shop`, `eh-14-ch30-enter-the-secret-shop`
-- `hee-hee-buh-bye` → `h1-09-ch23x-ch24-enter-the-linus-map-secret-shop`
+- `hee-hee-buh-bye` → `h1-09-ch23x-ch24-enter-the-linus-map-secret-shop`, `hh-19-ch24-enter-the-linus-map-secret-shop`
 - `moving-convoy` → `hh-31-final-1-merlinus-promoted-by-this-point`
 - `grow-big-and-strong` → `e1-09-ch23-ch24-promote-a-unit-at-level-20`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
 - `so-you-wanna-be-a-hero-kid` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
@@ -226,9 +226,9 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `track-076-loyalty-hectors-theme` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
 - `track-077-the-grieving-heart` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
 - `track-078-reminiscence` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
-- `track-079-shattered-life` → `e1-12-ch27-ch28-eliwood-and-ninian-reach-an-a-support-be`
+- `track-079-shattered-life` → `e1-12-ch27-ch28-eliwood-and-ninian-reach-an-a-support-be`, `eh-12-ch27-ch28-eliwood-and-ninian-reach-an-a-support-be`
 - `track-080-anguish` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
-- `track-081-respite-in-battle` → `e1-13-ch29-ch29x-lyn-and-hector-talk-a-support`
+- `track-081-respite-in-battle` → `e1-13-ch29-ch29x-lyn-and-hector-talk-a-support`, `eh-13-ch29-ch29x-lyn-and-hector-talk-a-support`
 - `track-082-prepare-to-charge` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
 - `track-083-armoury` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
 - `track-084-shop` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
@@ -242,7 +242,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `track-092-legend-of-athos` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
 - `track-093-results` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
 - `track-094-treasured-hope` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
-- `track-095-beneath-a-new-light` → `e1-15-final-1-final-2-clear-light-part-1`
+- `track-095-beneath-a-new-light` → `e1-15-final-1-final-2-clear-light-part-1`, `eh-15-final-1-final-2-clear-light-part-1`
 - `track-096-the-path-to-greatness` → `h1-16-final-1-final-2-clear-light-part-1`, `hh-32-final-2-clear-light-part-2`
 - `track-097-in-the-name-of-bern` → `hh-32-final-2-check-the-sound-room-including-the-exten`
 - `track-098-avoided-fate` → `hh-32-final-2-check-the-sound-room-including-the-exten`
