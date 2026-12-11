@@ -1,4 +1,47 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "recruit-eirika",
+      "group": "Recruits",
+      "name": "Eirika",
+      "steps": []
+    },
+    {
+      "id": "recruit-seth",
+      "group": "Recruits",
+      "name": "Seth",
+      "steps": []
+    },
+    {
+      "id": "recruit-franz",
+      "group": "Recruits",
+      "name": "Franz",
+      "steps": []
+    },
+    {
+      "id": "recruit-gilliam",
+      "group": "Recruits",
+      "name": "Gilliam",
+      "steps": []
+    },
+    {
+      "id": "recruit-vanessa",
+      "group": "Recruits",
+      "name": "Vanessa",
+      "steps": []
+    },
+    {
+      "id": "recruit-moulder",
+      "group": "Recruits",
+      "name": "Moulder",
+      "steps": []
+    },
+    {
+      "id": "ore-prologue",
+      "group": "Magvelian Ores",
+      "name": "Prologue: Seth never fights (shared by both route files)",
+      "steps": []
+    }
+  ]
 }
