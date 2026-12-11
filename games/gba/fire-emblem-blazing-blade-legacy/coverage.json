@@ -755,11 +755,6 @@
       "name": "Eliwood: 22x Genesis"
     },
     {
-      "id": "chapter-eliwood-23-linus",
-      "group": "Side chapters",
-      "name": "Eliwood: 23 Four-Fanged Offense (Linus)"
-    },
-    {
       "id": "chapter-eliwood-26x",
       "group": "Side chapters",
       "name": "Eliwood: 26x Night of Farewells"
@@ -795,11 +790,6 @@
       "name": "Hector: 23x Genesis"
     },
     {
-      "id": "chapter-hector-24-linus",
-      "group": "Side chapters",
-      "name": "Hector: 24 Four-Fanged Offense (Linus)"
-    },
-    {
       "id": "chapter-hector-28x",
       "group": "Side chapters",
       "name": "Hector: 28x Night of Farewells"
@@ -813,6 +803,16 @@
       "id": "chapter-hector-32x",
       "group": "Side chapters",
       "name": "Hector: 32x The Value of Life"
+    },
+    {
+      "id": "chapter-four-fanged-lloyd",
+      "group": "Side chapters",
+      "name": "Four-Fanged Offense: Lloyd version"
+    },
+    {
+      "id": "chapter-four-fanged-linus",
+      "group": "Side chapters",
+      "name": "Four-Fanged Offense: Linus version"
     }
   ]
 }

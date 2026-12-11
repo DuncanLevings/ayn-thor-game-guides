@@ -7,7 +7,7 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 - `device-compat.md`
 - `coverage.json`
 
-**Status: decisions 1–3 accepted 2026-12-11; waiting for owner task T1** (decision 4).
+**Gate passed 2026-12-11:** decisions 1–4 accepted (T1 skipped).
 
 ## Checklist
 
@@ -39,8 +39,8 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 - [x] **Version changes from its own changelog and files.** P03 (v1.1) and P02 (v1.0), checked against P05.
 - [x] **Exploit classification.** Light part 1 warp bug LG-B1: avoided by killing on player phase. The Mine glitch is removed (LG-B2). Casual Mode is never used (zero-loss).
 - [x] **Device compatibility and `00-setup`.** Vanilla DC-01 to DC-15 carry over. The Legacy notes are in `device-compat.md`: patch once on PC with the CRC match, soft reset unchanged, the L-button animation toggle, and Select for danger zone and growths. Device tests wait for the owner's hardware.
-- [ ] **Relays and owner tasks.**
-  - T1 (the v1.1 doc as PDF): **required before Stage 3** (owner decision 4).
+- [x] **Relays and owner tasks.**
+  - T1 (the v1.1 doc as PDF): skipped by the owner 2026-12-11.
   - L01 (the RetroAchievements search paste) is open.
 
 ## Owner decisions
@@ -58,7 +58,7 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 
    None is in the 100% list. Accept? **Accepted 2026-12-11.**
 3. **No achievement set.** No RetroAchievements set for Legacy has been found (L01 is unanswered). The 100% list is recruits, Sound Room tracks and side chapters. If a set turns up, it is added before Stage 4. Accept? **Accepted 2026-12-11.**
-4. **v1.0 doc.** The only full doc is v1.0. The guide uses it, overridden by the v1.1 changelog and the ROM. Accept, with T1 optional? **Owner 2026-12-11: wait for T1.** When the v1.1 PDF is in place, read it against chapters.md and delta.md (v1.1 values replace v1.0; the ROM still wins), then go to Stage 3.
+4. **v1.0 doc.** The only full doc is v1.0. The guide uses it, overridden by the v1.1 changelog and the ROM. Accept, with T1 optional? **Owner 2026-12-11: first chose to wait for T1, then skipped it** (the file supplied was the v1.0 PDF again, same SHA-1). Proceed on v1.0 + changelog + ROM.
 
 ## Left for play confirmation
 
