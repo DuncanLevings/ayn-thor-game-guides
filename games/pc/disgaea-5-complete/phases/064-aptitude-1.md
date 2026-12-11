@@ -7,7 +7,7 @@ est: 85m
 recommendedLevel: "9999 attacker with its best gear"
 ---
 
-Equipment aptitude multiplies everything your gear gives, so 300% in every aptitude is a permanent attacker target. Only **Super Overlord** Chara World gets there at a sensible pace. Players report about **2 hours per unit** with a prepared setup. The rounds work through one queue: attacker 1 first, then 2 to 5. Each round is one session, and the next round picks up wherever you stopped.
+Equipment aptitude multiplies everything your gear gives, so 300% in every aptitude is a permanent attacker target, and only **Super Overlord** Chara World gets there at a sensible pace. The rounds work through one queue (attacker 1 first, then 2 to 5), one session each, and the next round picks up wherever you stopped.
 
 ::area[Chara World runs]{ends="this round's session ends"}
 

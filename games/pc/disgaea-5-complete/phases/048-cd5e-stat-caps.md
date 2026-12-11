@@ -7,7 +7,7 @@ est: 60m
 when: "mod:classic-enhanced"
 ---
 
-CD5E targets **500,000 level-up stats** and **2,000,000 extracted stats** per combat stat. These are separate pools, not a reason to reincarnate repeatedly without improving class mastery. Gear supplies much of the later power. The 60m is a budget; full completion may take several sessions.
+CD5E targets **500,000 level-up stats** and **2,000,000 extracted stats** per combat stat: separate pools, not a reason to reincarnate repeatedly without improving class mastery. Gear supplies much of the later power.
 
 ::area[Final Trial training]{ends="the core team is Lv 9999"}
 

@@ -6,7 +6,7 @@ summary: "Optional: collect Statistician and Manager breeding pairs, then grow t
 est: 60m
 ---
 
-Start two breeding pairs: **Statisticians** boost EXP and **Managers** boost Mana. This is early setup; the later Statistician rounds build toward 900. The hour is a session budget, not a guaranteed completion time. If the random search drags, save unfinished steps for later and continue Episode 10.
+Start two breeding pairs: **Statisticians** boost EXP and **Managers** boost Mana. This is early setup; the later Statistician rounds build toward 900, so if the random search drags, save unfinished steps for later and continue Episode 10.
 
 ::area[At the Innocent Shop]{ends="you enter the Item World"}
 

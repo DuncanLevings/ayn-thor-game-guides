@@ -7,7 +7,7 @@ est: 90m
 recommendedLevel: "2000+ starting target at 0 stars; inspect actual stats"
 ---
 
-This named area precedes access to the full Carnage map set. Enemy stats jump sharply; level alone is a poor readiness check. Use 0 stars for the initial unlock if needed, and raise stars only if current fights are comfortably below your team. The numbers below describe 0 stars.
+This named area precedes access to the full Carnage map set, and enemy stats jump sharply: level alone is a poor readiness check. The numbers below describe 0 stars.
 
 ::area[At the base]{ends="you enter Fearless Laughter"}
 
@@ -15,7 +15,7 @@ This named area precedes access to the full Carnage map set. Enemy stats jump sh
 ### Pass Fight New Enemies! and enter the area
 1. Confirm all four special quests from [the previous phase](step:044-special-battles-2-harbinger) are turned in, and Possessed By Heart is cleared.
 2. At the **Strategy Assembly**, propose **Fight New Enemies!** with a character holding **50,000 Mana**. If short, earn Mana on the established Fourth Trial with that character, then return. Use the [Assembly procedure](hb:12-dark-assembly#passing-bills) for votes; do not reload them.
-3. Heal, save in your main slot, and use the **Dimension Guide** to enter **Attack of the Carnage Dimension → Fearless Laughter**. Bring main attackers, a healer, buffs and your best current combat gear; Lv2000+ is a starting target, not a guarantee.
+3. Heal, save in your main slot, and use the **Dimension Guide** to enter **Attack of the Carnage Dimension → Fearless Laughter**. Bring main attackers, a healer, buffs and your best current combat gear; Lv2000+ is a starting target, not a guarantee. Use 0 stars for the initial unlock if needed, and raise stars only if current fights are comfortably below your team.
 
 Done when: the area is unlocked and you have entered Fearless Laughter. If To Carnfinity and Beyond has not awarded yet, finish the arc below and check again.
 :::

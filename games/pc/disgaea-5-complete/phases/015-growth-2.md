@@ -7,7 +7,7 @@ est: 90m
 recommendedLevel: "50–80"
 ---
 
-An optional levelling block before Episode 9, now that **Martial Training** is open. Its First Trial is the best levelling map until the post-game, but its enemies start at Lv 81, so the team climbs there in two moves first.
+An optional levelling block before Episode 9, now that **Martial Training** is open: its First Trial is the best levelling map until the post-game.
 
 ::callout[Never set Enemy Strength to **1★** for Martial Training: that's the excluded Lv 99 trick. Every other setting is fine.]{type=warn}
 
@@ -15,7 +15,7 @@ An optional levelling block before Episode 9, now that **Martial Training** is o
 
 ::::step{#015-growth-2-pre-level at="Until Lv 65" kind=grind priority=optional est=20m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#enemy-strength" grants="About 15 levels for the team, enough to take on Martial Training's First Trial" ifSkipped="The First Trial's first clear gets much harder; skip it too and play Episode 9 at 5★" affects="015-growth-2-mt1-first-clear,015-growth-2-mt1"}
 ### Optional: Level on 2-1 at high Enemy Strength
-The 2-1 setup from [Growth block 1](step:008-growth-1-exp-panels), with the stars turned up. At the top of the slider its enemies reach about Lv 65.
+The First Trial's enemies start at Lv 81, so climb toward it here first. The 2-1 setup from [Growth block 1](step:008-growth-1-exp-panels), with the stars turned up. At the top of the slider its enemies reach about Lv 65.
 
 1. At the **Cheat Shop**, page 2, raise **Enemy Strength** until 2-1's enemies sit a few levels above your team. 20★ is fine once you're around Lv 55.
 2. On **2-1 Companion Zone**, break the **Enemy Boost** symbol, then throw the **EXP +50%** symbol onto the enemies' panels.

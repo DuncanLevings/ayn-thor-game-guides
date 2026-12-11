@@ -7,12 +7,14 @@ est: 90m
 recommendedLevel: "1500+ at 0 stars; tune difficulty to team power"
 ---
 
-Start at **0 stars** if the recent unlocks were difficult. If your team comfortably outclasses the last fight, raise Enemy Strength one notch before the next encounter. All enemy levels below describe **0 stars only**. Keep first clears challenging without grinding just to force maximum difficulty. Each map disappears after its clear.
+Clear the first two special battles; each map disappears after its clear. All enemy levels below describe **0 stars only**.
 
 ::area[Special battles]{ends="both quests are turned in"}
 
 ::::step{#043-special-battles-1-challenger at="First: Blood Parch" kind=boss priority=required est=40m learn="hb:07-evilities,hb:21-saves-and-retries"}
 ### Clear Violent Challenger
+Difficulty routine for every special battle: start at **0 stars** if the recent unlocks were difficult, and if your team comfortably outclasses the last fight, raise Enemy Strength one notch before the next encounter. Keep first clears challenging without grinding just to force maximum difficulty.
+
 **Prep:** turn in [Bloodthirsty Den](step:042-carnage-key-final-trial-clear), then accept **Violent Challenger** at the **Quest Shop**. Heal your strongest attackers and healer, equip ailment protection available to them, and save in your main slot. Enter **Dimension Guide → Blood Parch → Violent Challenger**. Start with Lv1500+ attackers and current combat gear at 0 stars.
 
 :::threats

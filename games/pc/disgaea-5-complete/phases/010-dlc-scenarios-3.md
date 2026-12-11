@@ -7,16 +7,14 @@ est: 90m
 recommendedLevel: "30–40"
 ---
 
-The two hardest scenarios, while their levels are as low as they'll ever be again. With Episode 5 done they scale to Episode 6's first map: ordinary enemies around Lv 25–29, bosses Lv 32–40. Waiting makes them harder, because each new episode raises them.
-
-Both put bosses on **Super Enemy Boost ×6** panels ([Geo Panels](hb:03-geo-panels)). Deal with the boost before you fight the bosses: break the symbol, throw it off their panels, or set off a chain that removes it. Fighting a ×6 boss head-on at this level loses units.
-
-Pick each at the **Dimension Guide**. Save in your main slot before each scenario.
+The two hardest scenarios, while their levels are as low as they'll ever be again: with Episode 5 done they scale to Episode 6's first map (enemies around Lv 25–29, bosses Lv 32–40), and each new episode raises them. Both put bosses on **Super Enemy Boost ×6** panels ([Geo Panels](hb:03-geo-panels)), and fighting a ×6 boss head-on at this level loses units.
 
 ::area[The Prinny Coach]{ends="you clear its third map"}
 
 ::::step{#010-dlc-scenarios-3-prinny-coach at="All three maps" kind=recruit priority=recommended est=40m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-valvatorez,dlc-fenrich,dlc-artina"}
 ### Clear The Prinny Coach
+Pick each scenario at the **Dimension Guide**, and save in your main slot before each one. In both scenarios, deal with a ×6 boost before you fight the boss on it: break the symbol, throw it off their panels, or set off a chain that removes it.
+
 Three maps against Valvatorez, Fenrich and, from map 2, Artina. Bring your strongest attackers, a healer and a Brawler (or anyone with fist skills).
 
 :::threats

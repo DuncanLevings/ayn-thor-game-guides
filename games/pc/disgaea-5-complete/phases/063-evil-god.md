@@ -7,7 +7,7 @@ est: 90m
 recommendedLevel: "9999 with about 40M main stats on the finishers, plus the tested support core"
 ---
 
-Finish [C. Dark Demise](step:062-carnage-line-4-dark-demise) first. This is the last Carnage quest and the end of the Carnage quest line. The battle **ends the moment its boss falls**, so the whole plan is about one burst on one target. The finisher earns a permanent extra **Unique Evility slot**. Pick that unit before you start.
+The last Carnage quest, after [C. Dark Demise](step:062-carnage-line-4-dark-demise): the battle **ends the moment its boss falls**, so the whole plan is about one burst on one target. The finisher earns a permanent extra **Unique Evility slot**, so pick that unit before you start.
 
 ::area[At the base]{ends="you enter Evil God of Tyranny"}
 

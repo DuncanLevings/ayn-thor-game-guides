@@ -7,9 +7,7 @@ est: 90m
 recommendedLevel: "20–28"
 ---
 
-Five maps in Icic-Hell, plus the Mushroom King's quest map back in Demunshroom. The Curry Shop opens, and five quests arrive: three monster classes, the next generic Overlord and the first item-collector quest.
-
-Netherworld Effect on 5-1 to 5-5: **Snow**. Everyone on the map has **Ice resistance −50%**, so ice attacks hit harder, yours and theirs.
+Five maps in Icic-Hell, plus the Mushroom King's quest map back in Demunshroom; the Curry Shop opens at the base. Netherworld Effect on 5-1 to 5-5: **Snow**, which gives everyone on the map **Ice resistance −50%**, so ice attacks hit harder, yours and theirs.
 
 ::area[At the base]{ends="you leave for 5-1"}
 

@@ -7,9 +7,9 @@ est: 90m
 recommendedLevel: "75–95"
 ---
 
-Episode 15's enemies jump to about Lv 90 before stars. This block takes the team there with the same **First Trial** loop as [Growth block 2](step:015-growth-2-mt1). The Second Trial isn't used yet: its repeat-visit Wrestlers start around Lv 150.
+Episode 15's enemies jump to about Lv 90 before stars, and this block takes the team there with the same **First Trial** loop as [Growth block 2](step:015-growth-2-mt1).
 
-::callout[Never set Enemy Strength to **1★** for Martial Training: that's the excluded Lv 99 trick. Every other setting is fine.]{type=warn}
+::callout[Never set Enemy Strength to **1★** for Martial Training: that's the excluded Lv 99 trick; every other setting is fine.]{type=warn}
 
 ::area[Martial Training First Trial]{ends="you stop levelling"}
 
@@ -38,6 +38,8 @@ Done when: each character you reincarnated is back to Lv 60 or higher, and your 
 
 :::step{#024-growth-3-mt1 at="Throughout, until Lv 95; the star reset is last" kind=grind priority=optional est=75m learn="hb:02-battle#lift-and-throw,hb:13-cheat-shop#enemy-strength" grants="About 15 levels for the core team, enough to play Episode 15 at the story setting" ifSkipped="Play Episode 15 at 5★"}
 ### Optional: Level in the First Trial to Lv 95
+Stay on the First Trial: the Second Trial's repeat-visit Wrestlers start around Lv 150.
+
 1. At the **Cheat Shop**, set **Enemy Strength**:
    - **0★** while the team is below about Lv 85.
    - **2★ or higher** once one turn of tower attacks still clears all three Humbabas. Higher stars mean more EXP per run.

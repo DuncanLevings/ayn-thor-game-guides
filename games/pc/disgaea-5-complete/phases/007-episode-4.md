@@ -7,9 +7,7 @@ est: 75m
 recommendedLevel: "15–20"
 ---
 
-Five maps in Demunshroom. Nether Research opens, four monster classes unlock, and 4-5 has a protect-the-neutral rule with an alternate ending. Shop Product Rank is already 3 if you passed "Better Items at the Store!" in Episode 3; pass it again now to bring rank 4 forward.
-
-Netherworld Effect for the whole episode: **Mushroom Paradise**. Mushrooms sprout on the map at the end of each turn. They carry random ailments: pick them up and throw them at enemies. A Giant Mushroom buffs your own unit instead.
+Five maps in Demunshroom, ending with a protect-the-neutral rule and an alternate ending on 4-5. Netherworld Effect for the whole episode: **Mushroom Paradise**, where mushrooms with random ailments sprout at the end of each turn for you to pick up and throw at enemies (a Giant Mushroom buffs your own unit instead).
 
 ::area[At the base]{ends="you leave for 4-1"}
 
@@ -35,7 +33,7 @@ Done when: one unit is out researching.
 
 :::step{#007-episode-4-assembly at="Same visit" kind=prep priority=recommended est=3m learn="hb:12-dark-assembly"}
 ### Raise the shop rank again
-At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana). It moves next episode's Product Rank forward to now; without it the rank rises at the start of Episode 5 anyway. Then check the shops for new gear.
+At the Strategy Assembly, pass **"Better Items at the Store!"** (30 Mana). Product Rank is already 3 if you passed it in Episode 3; passing it again moves rank 4 forward to now. Without it the rank rises at the start of Episode 5 anyway. Then check the shops for new gear.
 
 Side tip: if the random quest **"Looking For People"** is on the board, hand in a **Taiyaki** (Item Shop, 1,000 HL) for 12,000 HL.
 

@@ -7,8 +7,7 @@ est: 75m
 recommendedLevel: "Use your strongest trained attacker"
 ---
 
-
-Finish **Overlord** difficulty once to earn the second Carnage key. If you skipped [the early Chara World runs](step:012-chara-world-1-runs), work through the two lower difficulties first. **Super Overlord** is a separate later unlock; it is not this quest's requirement. Save at the base between runs and resume the chain next session if needed; 75m is a budget, not a measured clear time.
+Finish **Overlord** difficulty once to earn the second Carnage key; if you skipped [the early Chara World runs](step:012-chara-world-1-runs), work through the two lower difficulties first. **Super Overlord** is a separate later unlock and not this quest's requirement.
 
 ::area[At the base]{ends="you start the first run"}
 

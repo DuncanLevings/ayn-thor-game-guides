@@ -6,7 +6,7 @@ summary: "Master the five attackers' subclasses, then finish their prepared grow
 est: 90m
 ---
 
-This phase now comes **before Extracts to 10M**. Work in saved sessions: reports give roughly 20–45 minutes per prepared trainee, so five attackers plus setup can take several sessions. The 90m is one session allocation. Full mastery means **six filled stars**, not merely unlocking the sixth rank with five.
+This phase comes **before Extracts to 10M**; work through it in saved sessions. Full mastery means **six filled stars**, not merely unlocking the sixth rank with five.
 
 ::area[At the base]{ends="you enter the Carnage Eclair"}
 

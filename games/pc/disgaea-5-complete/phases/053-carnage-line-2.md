@@ -7,12 +7,14 @@ est: 75m
 recommendedLevel: "9999 with mastery, growth and effective gear"
 ---
 
-Finish the [first four quest stages](step:049-carnage-line-1-demunshroom) before starting. Use your completed mastery, growth and extract setup. Start **0 stars** if readiness is uncertain; raise stars before the next fight when the previous one was comfortably below your team. Enemy levels below are **0-star references**, not maximum-strength predictions. None of these maps has a One Time Bonus.
+Finish the [first four quest stages](step:049-carnage-line-1-demunshroom) before starting, and use your completed mastery, growth and extract setup. Enemy levels below are **0-star references**, not maximum-strength predictions.
 
 ::area[Carnage quest maps]{ends="C. Dark Testament is turned in"}
 
 ::::step{#053-carnage-line-2-icic-hell at="First: Icic-Hell" kind=boss priority=required est=15m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear C. Icic-Hell
+Start **0 stars** if readiness is uncertain; raise stars before the next fight when the previous one was comfortably below your team. None of these maps has a One Time Bonus.
+
 **Prep:** accept **C. Icic-Hell** at the **Quest Shop**, heal and save in your main slot. Bring elemental ranged damage, healer and **10 Fairy Dust** (Item Shop, **40 HL each**) for ailments. Prefer good water resistance. Enter **Carnage Guide → Icic-Hell → Carnage Stage**.
 
 :::threats

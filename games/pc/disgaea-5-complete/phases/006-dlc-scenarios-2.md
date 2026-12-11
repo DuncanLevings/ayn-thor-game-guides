@@ -7,14 +7,14 @@ est: 60m
 recommendedLevel: "15–20"
 ---
 
-Two more scenarios while their enemies are still low level. They now scale to Episode 4's first map, so expect enemies around Lv 15 and bosses a few levels higher. Both have rule-twisting maps: boosted bosses, **Lonely** panels and a **No Ranged Attacks** zone ([Geo Panels](hb:03-geo-panels)).
-
-Pick each at the **Dimension Guide**. Save in your main slot before each scenario.
+Two more scenarios while their enemies are still low level: they now scale to Episode 4's first map, so expect enemies around Lv 15 and bosses a few levels higher. Both have rule-twisting maps: boosted bosses, **Lonely** panels and a **No Ranged Attacks** zone ([Geo Panels](hb:03-geo-panels)).
 
 ::area[Lover's Quarrel]{ends="you clear its third map"}
 
 ::::step{#006-dlc-scenarios-2-lovers-quarrel at="All three maps" kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters,hb:03-geo-panels" collects="dlc-almaz,dlc-sapphire"}
 ### Clear Lover's Quarrel
+Pick each scenario at the **Dimension Guide**, and save in your main slot before each one.
+
 Three maps against Almaz and Sapphire. Bring strong spells and a healer.
 
 :::threats

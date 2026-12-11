@@ -7,8 +7,7 @@ est: 75m
 recommendedLevel: "1000; Enemy Strength 0★"
 ---
 
-
-Use **Sandcano → Challenge Stage**, already cleared in [phase 036](step:036-challenge-stages-1-sandcano). Its 76 Hitmen have **1 HP**. Capture them for the achievement before switching to kills with a Megaphone for surplus prisoners. The 75m is a session budget; save unfinished captures for another session.
+Use **Sandcano → Challenge Stage**, already cleared in [phase 036](step:036-challenge-stages-1-sandcano), whose 76 Hitmen have **1 HP**: capture them for the achievement before switching to kills with a Megaphone for surplus prisoners.
 
 ::area[At the base]{ends="you head to Sandcano"}
 

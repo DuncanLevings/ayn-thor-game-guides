@@ -8,10 +8,12 @@ when: "mod:overlord-v3"
 recommendedLevel: "9999 attackers; one spare save slot"
 ---
 
-Overlord raises the displayed stat cap to **199,999,999**, but its raised base-stat ceiling has no known way to be filled: reincarnation cycles don't stack, and Chara World stats share the 10M extract cap. The route reaches the display cap with gear plus Evilities, squads and a buff spell instead. These four checks test that plan before the Trapezohedron rounds commit to it. Record every number in your notes; the strongest-state check at the end of the route uses them.
+Overlord raises the displayed stat cap to **199,999,999**, but its raised base-stat ceiling has no known way to be filled: reincarnation cycles don't stack, and Chara World stats share the 10M extract cap. The route reaches the display cap with gear plus Evilities, squads and a buff spell instead; these four checks test that plan before the Trapezohedron rounds commit to it.
 
 :::step{#107-overlord-stat-checks-save kind=prep priority=required est=2m learn="hb:21-saves-and-retries"}
 ### Make a test save
+Record every number from these checks in your notes; the strongest-state check at the end of the route uses them.
+
 1. Save in your **main slot** as usual.
 2. Save again in a **separate spare slot**. Every test below runs on the spare; load your main slot afterwards.
 

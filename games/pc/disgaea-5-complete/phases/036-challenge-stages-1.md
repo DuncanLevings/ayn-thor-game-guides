@@ -7,14 +7,14 @@ est: 90m
 recommendedLevel: "1000"
 ---
 
-Ten Quest Shop quests each open a puzzle map in a story area. They're about Geo effects and movement more than raw power, and each turn-in gives a Rank 34 Legendary. Your Lv 1,000 team overpowers the enemies; the puzzles are what take time.
-
-For each one: accept the quest at the **Quest Shop**, then at the **Dimension Guide** pick the named area: the challenge map is listed there. Turn the quest in after the clear. At most 10 quests can be active at once. Enemy Strength **0★** for all of them. If a puzzle goes wrong, choose **Give Up** and start the map again: that's a normal retry, not a reload.
+Ten Quest Shop quests each open a puzzle map in a story area, about Geo effects and movement more than raw power; each turn-in gives a Rank 34 Legendary. Your Lv 1,000 team overpowers the enemies; the puzzles are what take time.
 
 ::area[Challenge maps]{ends="you turn in the fifth quest"}
 
 :::step{#036-challenge-stages-1-blood-parch at="At Blood Parch" kind=collect priority=recommended est=15m learn="hb:03-geo-panels#restricted-panels"}
 ### Clear Blood Parch's challenge (Murder Trick)
+For each challenge: accept the quest at the **Quest Shop** (at most 10 can be active at once), then at the **Dimension Guide** pick the named area: the challenge map is listed there. Use Enemy Strength **0★** for all of them, and turn the quest in after the clear. If a puzzle goes wrong, choose **Give Up** and start the map again: that's a normal retry, not a reload.
+
 One **Slust** (Dragon King, Lv 300) stands far away on a **Disperse Damage** panel, behind **Absolute Area** panels you can't cross. The **Weapon Boy** Lucky Boards on the map are neutral distractions.
 
 1. **Long-range option**: a caster with a **level 99 spell** and the **Enlarge** Evility (or Land Decimator) can hit the Slust from the edge of the Absolute Area. Do that if you have one.

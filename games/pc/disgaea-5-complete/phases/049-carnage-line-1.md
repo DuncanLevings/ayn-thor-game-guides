@@ -7,14 +7,14 @@ est: 75m
 recommendedLevel: "9999; equipment and trained stats decide readiness"
 ---
 
-Start these new quest maps at **0 stars** through the **Carnage Guide**, not the ordinary Dimension Guide. Listed enemy levels are default-strength references. Turn in each quest before accepting the next. None of these four maps has a One Time Bonus.
-
-**Readiness:** Lv9999 alone does not establish enough power. If the first fight is beyond the team, mark it **Later** and continue the planned mastery/equipment work, then return. The sources recommend mastery and extract preparation before pushing the Carnage chain. Do not assume the preliminary growth checkpoint already supplied the final training cap. These four clears remain required.
+Four new quest maps, started at **0 stars** through the **Carnage Guide**, not the ordinary Dimension Guide; listed enemy levels are default-strength references. **Readiness:** Lv9999 alone does not establish enough power, and these four clears remain required.
 
 ::area[Carnage quest maps]{ends="C. Demunshroom is turned in"}
 
 ::::step{#049-carnage-line-1-blood-parch at="First: Blood Parch" kind=boss priority=required est=15m}
 ### Clear C. Blood Parch
+Turn in each quest before accepting the next; none of these four maps has a One Time Bonus. The sources recommend mastery and extract preparation before pushing the Carnage chain, so don't assume the preliminary growth checkpoint already supplied the final training cap. If the first fight is beyond the team, mark it **Later** and continue the planned mastery/equipment work, then return.
+
 **Prep:** finish the [Carnage unlock](step:045-carnage-dimension-overture), accept **C. Blood Parch** at the **Quest Shop**, heal and save in your main slot. Bring main attackers, healer and elemental ranged damage. Enter **Carnage Guide → Blood Parch → Carnage Stage** at 0 stars.
 
 :::threats

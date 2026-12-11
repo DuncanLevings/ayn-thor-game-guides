@@ -7,14 +7,14 @@ est: 90m
 recommendedLevel: "10–15"
 ---
 
-Scenario enemies scale to your story progress: after each episode, every scenario map resets to about the level of the current episode's first map, with bosses a few levels higher. Right after Episode 2 they're around Lv 10–15, so these four are cheap now and much harder later. Each scenario's characters join when you clear its third map.
-
-You claimed all eight scenarios at the Special Content Shop in Episode 1. Pick one at the **Dimension Guide**. Save in your main slot before each scenario.
+Four guest scenarios while they're cheap: after each episode, every scenario map resets to about the level of the current episode's first map (bosses a few levels higher), so right after Episode 2 they're around Lv 10–15 and much harder later.
 
 ::area[The Legend Begins]{ends="you clear its third map"}
 
 ::::step{#003-dlc-scenarios-1-legend-begins at="All three maps" kind=recruit priority=recommended est=25m learn="hb:20-dlc-characters" collects="dlc-laharl,dlc-etna,dlc-flonne,dlc-sicily"}
 ### Clear The Legend Begins
+You claimed all eight scenarios at the Special Content Shop in Episode 1. Pick each one at the **Dimension Guide**, and save in your main slot before each scenario.
+
 Three maps against Laharl's crew. Bring strong **physical** attackers (swords, spears, axes) for map 3.
 
 :::threats

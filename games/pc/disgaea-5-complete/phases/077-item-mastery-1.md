@@ -7,7 +7,7 @@ est: 90m
 recommendedLevel: "9999 team with Explorer on five units"
 ---
 
-Attacker 1's soft-capped weapon already covers two Item World achievements. This phase confirms them, then hunts two specific Mystery Rooms: the **Legendary Weapon** room and the **Pie Master Bar**. Both are random. Five Explorers make a room appear after every floor, which turns the hunt into a short floor-skipping loop.
+Attacker 1's soft-capped weapon already covers two Item World achievements; this phase confirms them, then hunts two random Mystery Rooms, the **Legendary Weapon** room and the **Pie Master Bar**. Five Explorers make a room appear after every floor, which turns the hunt into a short floor-skipping loop.
 
 ::area[Pocket Netherworld]{ends="you enter the search weapon"}
 

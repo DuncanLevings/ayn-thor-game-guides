@@ -7,12 +7,14 @@ est: 75m
 recommendedLevel: "9999 with the trained support build and effective gear"
 ---
 
-Finish [C. Dark Testament](step:053-carnage-line-2-dark-testament), then turn in each new quest before accepting the next. Use the [tested support build](step:056-support-build-test). All listed enemy levels are **9999 at default strength**. Start at 0 stars if needed; raise stars when current fights are comfortably below your team. No One Time Bonuses are present.
+Finish [C. Dark Testament](step:053-carnage-line-2-dark-testament), then turn in each new quest before accepting the next, using the [tested support build](step:056-support-build-test). All listed enemy levels are **9999 at default strength**.
 
 ::area[Carnage quest maps]{ends="C. F. de Gaulle is turned in"}
 
 ::::step{#057-carnage-line-3-scorching-flame at="First: Scorching Flame" kind=boss priority=required est=15m}
 ### Clear C. Scorching Flame
+Start at 0 stars if needed; raise stars when current fights are comfortably below your team. None of these maps has a One Time Bonus.
+
 **Prep:** accept **C. Scorching Flame**, heal and save. Bring main attackers, healer, ranged damage and **10 Fairy Dust** (Item Shop, 40 HL each). Enter **Carnage Guide → Scorching Flame → Carnage Stage**.
 
 :::threats

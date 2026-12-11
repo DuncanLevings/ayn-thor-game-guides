@@ -7,7 +7,7 @@ est: 90m
 recommendedLevel: "9999, about 40M unequipped main stats, every deployed unit above 20M HP"
 ---
 
-Four copies of the series' super boss guard four orbiting Bits. You win by destroying all four Bits. Every unit that leaves the Base Panel takes a huge hit, so this fight tests HP as much as damage. Do it after [Evil God of Tyranny](step:063-evil-god-void-dark): its extra Unique Evility slot is part of the standard build.
+Four copies of the series' super boss guard four orbiting Bits, and you win by destroying all four Bits. Do it after [Evil God of Tyranny](step:063-evil-god-void-dark): its extra Unique Evility slot is part of the standard build.
 
 ::area[At the base]{ends="you enter Call of Hell"}
 
@@ -23,7 +23,7 @@ Done when: Call of Hell is selectable.
 
 ::::step{#065-baal-call-of-hell at="The whole battle" kind=boss priority=required est=75m collects=innocent-overclocker learn="hb:04-revenge-overloads,hb:08-squads,hb:15-curry,hb:21-saves-and-retries#after-a-lost-battle" verify="CD5E has no sourced clear: no Overloads, no curry and a 0-slot Foot Soldier Squad. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Clear Call of Hell
-**Prep:** this is a one-turn burst from the Base Panel. Set it up before entering:
+**Prep:** this is a one-turn burst from the Base Panel, and it tests HP as much as damage. Set it up before entering:
 
 - **Attacker:** a magic attacker with **Comet Disaster**. A generic Sage learns it by proposing **I Wanna Learn Izuna's Overload!** (**1,000 Mana**) at the Strategy Assembly. **Usalia's Murmur of Rage** is a stronger alternative if she's one of your attackers. The attacker needs a **full Revenge Gauge** when the battle starts.
 - **Attacker Evilities:** your strongest stat stackers, plus **Impact Charge** if you have it. MasterVG782's Sage ran Greedy Disposition, Assault Attack, Impact Charge, Violence, Purgatory and Overlimit, with Professional Innocents on the weapon.

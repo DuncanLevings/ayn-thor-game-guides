@@ -7,12 +7,14 @@ est: 60m
 recommendedLevel: "1500+ at 0 stars; tune stars to team power"
 ---
 
-Use the difficulty routine from [the first pair](step:043-special-battles-1-challenger). Enemy levels below are **0-star references**. Raise stars before entry if your team comfortably outclasses the previous battle; reduce excess stars after a genuine loss instead of grinding only for a harder setting. These maps disappear after clearing.
+Clear the last two special battles with the difficulty routine from [the first pair](step:043-special-battles-1-challenger); these maps disappear after clearing. Enemy levels below are **0-star references**.
 
 ::area[Special battles]{ends="both quests are turned in"}
 
 ::::step{#044-special-battles-2-winners at="First: Sandcano" kind=boss priority=required est=30m}
 ### Clear Winner's Only
+Raise stars before entry if your team comfortably outclasses the previous battle; reduce excess stars after a genuine loss instead of grinding only for a harder setting.
+
 **Prep:** finish [Chara World Victory](step:040-carnage-key-chara-world-victory), then accept **Only Victors Wanted** at the **Quest Shop**. Heal and save in your main slot. Bring main attackers, healer, a caster and a thrower; give a melee attacker **Jump36+** if available. Enter **Dimension Guide → Sandcano → Winner's Only**.
 
 :::threats

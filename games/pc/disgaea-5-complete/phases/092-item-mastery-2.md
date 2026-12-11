@@ -7,7 +7,7 @@ est: 90m
 recommendedLevel: "9999 team"
 ---
 
-Very rarely, beating **Mr. Egg** in the Item World releases a powerful item boss instead of the usual Bottlemail or Lucky Board. Beating it unlocks **Unlosing Ranger Status** and adds Training Bonus to the item. The first encounter is pure luck; after that a bill can force it. Hunt it inside whichever weapon you're levelling so the floors aren't wasted.
+Very rarely, beating **Mr. Egg** in the Item World releases a powerful item boss; beating it unlocks **Unlosing Ranger Status** and adds Training Bonus to the item. The first encounter is pure luck, so hunt it inside whichever weapon you're levelling and the floors aren't wasted.
 
 ::area[Item World: Mr. Egg hunt]{ends="you leave the item"}
 

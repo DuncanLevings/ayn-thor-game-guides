@@ -7,12 +7,14 @@ est: 75m
 recommendedLevel: "9999 with trained supports and effective late-game gear"
 ---
 
-Finish [C. F. de Gaulle](step:057-carnage-line-3-fortress) first. All enemies below are **Lv 9999 at default strength**; stats matter more than level here. Use the [tested support rotation](step:056-support-build-test), start 0 stars if needed, and raise stars only while the fights stay challenging and efficient. Turn in each quest to open the next; none of these maps has a One Time Bonus.
+Finish [the previous Carnage quest line](step:057-carnage-line-3-fortress) first; all enemies below are **Lv 9999 at default strength**, and stats matter more than level here.
 
 ::area[Carnage quest maps]{ends="C. Dark Demise is turned in"}
 
 ::::step{#062-carnage-line-4-flowerful at="First: Flowerful" kind=boss priority=required est=25m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear C. Flowerful
+Use the [tested support rotation](step:056-support-build-test), start 0 stars if needed, and raise stars only while the fights stay challenging and efficient. Turn in each quest to open the next; none of these maps has a One Time Bonus.
+
 **Prep:** accept **C. Flowerful**, heal and save in your main slot. Bring wind-resistant gear, ailment/charm protection available in the active setup, healer and **10 Fairy Dust** (Item Shop, 40 HL each). Enter **Carnage Guide → Flowerful → Carnage Stage**.
 
 :::threats

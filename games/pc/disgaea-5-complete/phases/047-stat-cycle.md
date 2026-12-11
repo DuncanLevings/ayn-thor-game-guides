@@ -7,12 +7,14 @@ est: 90m
 when: "!mod:classic-enhanced"
 ---
 
-A reincarnation uses the class mastery you have **now**. It does not add the previous life's stats. Full mastery comes in phase051, so this checkpoint improves current readiness without promising 10M training stats yet. Keep your strongest carry at 9999 while training the rest.
+A reincarnation uses the class mastery you have **now**; it does not add the previous life's stats. Full mastery comes in phase051, so this checkpoint improves current readiness without promising 10M training stats yet.
 
 ::area[At the base]{ends="you start training"}
 
 :::step{#047-stat-cycle-setup at="On arrival" kind=prep priority=required est=10m learn="hb:08-squads,hb:09-reincarnation"}
 ### Prepare one growth setup to rotate between trainees
+Keep your strongest carry at 9999 while you train the rest.
+
 1. At the **Squad Shop**, inspect **Elite Four**, unlocked from Possessed By Heart. Its growth bonus starts at **+50%** and reaches **+100% at squad level 9**; members earn only **one quarter** of normal EXP. Record its current level.
 2. If you already have fully interrogated surplus prisoners, use **Strengthen Squad → Elite Four**. Each gives three times its level as squad EXP. Do not delay this preliminary checkpoint to fill the entire **5,000,000 EXP** requirement with low-level prisoners; finish maxing it before the final cap run in phase 051.
 3. Collect **Raised Flag** from [the Index quest chain](step:041-carnage-key-research-rewards). Keep it for the trainee's secondary weapon slot: **Secret Trainer** gives **+10% level-up growth**. Use the main slot for its combat weapon. Move the flag to the next trainee between runs.

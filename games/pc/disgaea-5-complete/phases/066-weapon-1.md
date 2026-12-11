@@ -7,13 +7,13 @@ est: 80m
 recommendedLevel: "9999 Sage with Land Decimator plus the four supports"
 ---
 
-Each attacker's weapon goes to the **soft cap**: item level 500, Kill Bonus 400 and rarity 100. Four rounds per attacker: levels 0→150, 150→300, 300→500, then Kill Bonus and rarity. SpeedBump's guide puts a Carnage item at 3–8 hours to soft cap; ordinary items take about three times as long, so use a Carnage weapon. This round picks attacker 1's weapon and sets up the floor-clearing loop every later weapon and Trapezohedron round reuses.
+Each attacker's weapon goes to the **soft cap** (item level 500, Kill Bonus 400 and rarity 100) in four rounds: levels 0→150, 150→300, 300→500, then Kill Bonus and rarity. This round picks attacker 1's weapon and sets up the floor-clearing loop every later weapon and Trapezohedron round reuses.
 
 ::area[At the base]{ends="you enter the weapon"}
 
 :::step{#066-weapon-1-pick at="On arrival" kind=prep priority=required est=10m learn="hb:18-equipment,hb:10-item-world#kill-bonus-and-training-bonus"}
 ### Choose attacker 1's weapon
-1. Pick the weapon attacker 1 will keep for the rest of the game, in its [mastered weapon type](step:055-weapon-mastery-attackers). Use a **Carnage** weapon. Ones from Carnage Item Gods carry extra Move and Jump, which SpeedBump rates above the stat edge of other rank-40 weapons.
+1. Pick the weapon attacker 1 will keep for the rest of the game, in its [mastered weapon type](step:055-weapon-mastery-attackers). Use a **Carnage** weapon: ordinary items take about three times as long to reach the soft cap. Ones from Carnage Item Gods carry extra Move and Jump, which SpeedBump rates above the stat edge of other rank-40 weapons.
 2. **Avoid axes** unless you accept the risk. Axes start with HIT and SPD penalties that Training Bonus makes worse, and on high-rank Carnage axes the penalty can't be undone.
 3. Check its current **item level**, **Kill Bonus** and **rarity** in the item's status. If it's already past 150, skip to the matching later round.
 4. Note the weapon's name in this step's notes so later rounds use the same one.

@@ -6,12 +6,14 @@ summary: "Statistician stacks toward 900 for the five attackers (round 1 of 2)."
 est: 90m
 ---
 
-A **Statistician** adds 1% EXP per level, up to **900** per unit: nine times more EXP from every kill. Every levelling phase after this one assumes it, so it comes first. Sources put the whole job at "a few hours" with a plan; this round covers the five attackers and the next round the supports. Read [Innocents](hb:11-innocents#breeding) first.
+A **Statistician** adds 1% EXP per level, up to **900** per unit: nine times more EXP from every kill. Every levelling phase after this one assumes it, so it comes first.
 
 ::area[At the base]{ends="the breeding loop starts"}
 
 ::::step{#029-statisticians-1-squads at="First" kind=prep priority=recommended est=20m learn="hb:08-squads,hb:14-prisoners-extracts,hb:11-innocents#subduing-and-combining"}
 ### Set up the Hunter Team and Innocent Aid
+This round covers the five attackers; the next round covers the supports. Read [Innocents](hb:11-innocents#breeding) first.
+
 The trick: let newborn Statisticians grow on the farm **unsubdued**, then subdue them with a **Hunter Team** member, which multiplies their value several times.
 
 1. At the **Squad Shop**, put your two or three best **ranged** units (casters, archers, gunners) in the **Hunter Team**, up to its size.
