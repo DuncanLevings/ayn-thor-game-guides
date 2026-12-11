@@ -21,12 +21,31 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 - **Tried**: P02 pp.6, 55; P05 events (LG-07).
 - **Blocked**: the v1.1 doc (owner task T1).
 
-### New villages and gold changes
-- **Question**: what the two villages added to New Resolve (20E) give, and whether Lyn Ch 3's NW house still gives 2,000 G as well as the Red Gem.
+### New villages in New Resolve
+- **Question**: what the two villages added to New Resolve (20E) give.
 - **Tried**: P02, P03 (lists the villages, not contents).
 - **Blocked**: the v1.1 doc (owner task T1).
 
+## Open (written phases)
+
+### Lyn's tale rank targets
+- **Step**: `l1-01-prologue-ch1-ch2-rank-rules` (optional).
+- **Question**: does Legacy keep the original game's Lyn's-tale rank targets (85 turns, 4,150 EXP, 35,008 G funds, 40% combat)?
+- **Tried**: P02 and P03 (silent on rankings except the Hector-tale ranking fix); gate decision 2 (follow vanilla, check in play).
+- **Not tried**: the ROM's ranking tables.
+- **Check**: after Chapter 10, Extras → Battle History → Lyn's tale, Hard: compare the stars with the totals you reached.
+
+### Lyn's gem thresholds
+- **Step**: `l1-06-ch10-lyns-gem`.
+- **Question**: does Legacy keep the original asset bands for Lyn's gem (33,000 G or more for the White Gem)?
+- **Tried**: P02 (names the gem Lyn brings when her tale is skipped, so the rule exists; no thresholds), P03 (silent), rates.md LR-02.
+- **Not tried**: the ROM routine that picks the gem.
+- **Check**: note the assets before the end of Lyn's tale; see which gem Lyn carries when she rejoins in Eliwood's tale.
+
 ## Resolved
+
+- Lyn Ch 3 north-west village: gives 2,000 G and no item in v1.1 (ROM event `MONE 2000`, no item give; no Ch 3 enemy carries a Red Gem). The doc's Red Gem is v1.0 (2026-12-11, l1-02 phase notes).
+- Lyn Ch 4 Dorcas: still starts as an enemy (loaded green, switched to red in the opening) and joins by Lyn's talk; the ROM read's "14 to 13 enemies" was Dorcas counted as green (2026-12-11).
 
 - Karel and Harken in one run: yes (LG-07, 2026-12-11).
 - Kishuna's leave turn in 19xH: turn 12 enemy phase, or after his first combat (LG-07).

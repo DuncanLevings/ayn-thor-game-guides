@@ -3,12 +3,12 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Fire Emblem 7 Legacy v1.1.0, TheSmithPlays team); no mods.
-- Current stage: Stage 3 approved 2026-12-11 (long phases split); Stage 4 next.
+- Current stage: Stage 4. Written: handbook 01–16, 00-setup, Lyn Hard l1-01 to l1-06 (writtenThrough l1-06-ch10).
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
   - Stage 2 delta research: patch built and checked (device-compat.md), sources preserved (source-manifest.md P01–P05), delta.md (area table, LG-01 to LG-07, bugs), chapters.md (all three tales), rates.md, coverage.json (162 items), to-confirm.md, gate.md.
-- Current task: Stage 4 (handbook 01–02 first, then l1-01 with its phase research pass).
+- Current task: Eliwood Hard eh-01 onward, each with a phase research pass (phase-notes/). Sound Room tracks get mapped to steps as phases are written (none mapped yet).
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - Version note: the only full doc is v1.0 (LG-03); the v1.1 changelog (P03) and the ROM (P05) override it.

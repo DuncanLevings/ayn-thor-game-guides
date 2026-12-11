@@ -4,8 +4,70 @@ title: "Promotion"
 summary: "Promotion items, Heaven Seals and when to promote."
 ---
 
+**Promotion** turns a unit into the stronger version of its class: a Cavalier becomes a **Paladin**, an Archer a **Sniper**, a Mage a **Sage**, and so on.
+
+What it does:
+
+- a one-off boost to most stats and HP,
+- higher stat caps,
+- often a new weapon type, and ranks that can now reach **S**,
+- the level goes back to **1**. It can climb to 20 again, but promoted units earn less EXP per fight.
+
+A unit can promote from **level 10** by using the right item: on the map (**Item** → the item → **Use**) or from the preparations screen before a chapter. The item is used up.
+
 ## Promotion items
+
+| Item | Promotes |
+|---|---|
+| **Hero Crest** | Fighters, Mercenaries, Myrmidons |
+| **Knight Crest** | Cavaliers, Knights |
+| **Orion's Bolt** | Archers, Nomads |
+| **Elysian Whip** | Pegasus Knights, Wyvern Riders |
+| **Guiding Ring** | Mages, Shamans, Clerics, Monks, Troubadours |
+| **Knave's Seal** | Thieves (new in Legacy) |
+| **Ocean Seal** | Pirates |
+| **Earth Seal** | Anyone a crest, bolt, whip, ring or Knave's Seal could promote |
+| **Heaven Seal** | The lords who don't promote through the story (below) |
+| **Lord seal** | A lord of level 10 or higher (new in Legacy) |
+
+They come from chests, villages, enemy drops, story events and late secret shops ([Items and shops](hb:11-items-and-shops#secret-shops)). Each step names the one it collects.
+
+**Legacy changes:**
+
+- The **Fell Contract** (the original thief item) is gone. The **Knave's Seal** promotes thieves instead; the secret shops in :spoiler[the Lloyd version of Four-Fanged Offense and in Sands of Time] sell it.
+- :spoiler[Wallace] in Lyn's tale brings an **Earth Seal** instead of a Knight Crest. Hector's tale's :spoiler[Crazed Beast] village gives an Earth Seal instead of an Elysian Whip. The aim is that no single unit is the obvious one to promote first.
+- The **Lord seal** costs 20,000 G. Where it's sold or found isn't confirmed; the guide doesn't plan around it.
+- The **Emblem Seal** that one late boss drops is **not** a promotion item and can't be used ([Items and shops](hb:11-items-and-shops#useful-items)).
+- The original game's last secret shop sold the Ocean Seal; Legacy's doesn't. The phases name any copy the run can reach.
+
+## Class changes on promotion
+
+Legacy makes promotion more generous:
+
+- A class that gains a new weapon type starts it at **D** or better; most new swords start at **C**, most new staves at **D**.
+- **Blade Lord** (Lyn) gains C rank in bows and 7 Mov.
+- **Sage** (female) starts staves at B.
+- **Snipers** get +15 crit.
+- **Assassins** get **Canto** (they can keep moving after acting) and +1 Mov.
+- **Bishops** get +1 to their Skl cap.
 
 ## Lords and Heaven Seals
 
+Lyn, Eliwood and Hector are the **lords**. They don't use ordinary promotion items.
+
+- In each later tale, **the main lord promotes through the story** (Eliwood in Eliwood's tale, Hector in Hector's). In Legacy that happens at the end of :spoiler[Battle Before Dawn], earlier than in the original, according to Legacy's design notes. The phase step confirms it when you get there.
+- The other two lords each need a **Heaven Seal**. Legacy hands out two by story event:
+  1. one in a scene just before :spoiler[Four-Fanged Offense] (new in Legacy),
+  2. one at :spoiler[Unfulfilled Heart], as in the original.
+- Two seals plus the main lord's promotion cover all three lords.
+- Lyn can't promote during her own tale.
+
+Legacy's design notes mention a third seal, but the game's event data shows only these two (the original's third gift was removed). The guide counts on two and notes it if a third turns up.
+
 ## When to promote
+
+- **Level 20** gives the most total stats: ten more level-ups before the reset to 1. Unpromoted units stop gaining EXP at 20, so promote then at the latest.
+- **Earlier (10 to 15)** is fine when you need the power now: on a hard map, or when the unit has fallen behind and the promotion boost will help it catch up.
+- The phases name the promotion moment for each main unit and which item it uses.
+
+**:spoiler[Merlinus]** uses no item. As in the original, he gains a level for each map where he's deployed and survives, and changes class by himself at level 20. Legacy starts him at a higher level.
