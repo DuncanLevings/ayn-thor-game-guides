@@ -46,11 +46,3 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: V21 RA list (description only), S001 The Black Shadow and New Resolve, S003 Item Locations (ring first exists as an item when Ninian joins in Ch20), FEU captures (only a hack changelog mentions the ring), FEW item list (15 uses, activated via Dance).
 - **Blocked**: the RA achievement's trigger logic/code notes aren't captured. The owner can paste the achievement's RetroAchievements comments.
 
-### e1-08-ch22-ch22x-dig-up-all-six-desert-items-with-a-thief
-- **Question**: the exact spots of the Ocean Seal, Hero Crest and Light Brand in Living Legend (Eclipse, Filla's Might and Body Ring have text landmarks; Ocean Seal only "east/start side").
-- **Tried**: S001 Living Legend, S002 part 29, S003 Hidden Treasure (its tile map is an image), S005 Update-31.
-- **Blocked**: none refused; the map images (S003's FE7_Desert.png, S002's treasure map) weren't captured as text. The owner can paste the image or a text list of tiles.
-
-## Resolved
-
-<!-- Move entries here when settled: answer, source, date. -->
