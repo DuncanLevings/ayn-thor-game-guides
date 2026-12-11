@@ -46,6 +46,27 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 - **Not tried**: the ROM routine that picks the gem.
 - **Check**: note the assets before the end of Lyn's tale; see which gem Lyn carries when she rejoins in Eliwood's tale.
 
+### Fortune-teller reading on Normal (Sound Room track 85)
+- **Step**: `hh-33-final-2-fortune-telling`.
+- **Question**: which early Normal chapter first offers the fortune-teller's reading in Legacy, and does Legacy still offer it on Normal?
+- **Tried**: vanilla research (S001 via DF-08: readings are Normal only; vanilla eh-03/hh-05 notes: the fortune-teller's lines are skipped on Hard; vanilla e1-03: reading offered in Chapter 14 on Normal); Serenes Forest Sound Room page (track 85 is the reading's music).
+- **Not tried**: the ROM's preparations-menu code for the Fortune option.
+- **Check**: on file 3, Eliwood's tale Normal, note the first preparations screen whose Fortune option gives a reading.
+
+### Link Arena on one device (Sound Room track 89)
+- **Step**: `hh-33-final-2-link-arena`.
+- **Question**: can the Link Arena be set up and played to its results screen with one game and no link?
+- **Tried**: Serenes Forest Sound Room page (track 89 is the Link Arena results music); vanilla SYS-35 (Link Arena is multiplayer, no story effect).
+- **Not tried**: the Link Arena's menu code; a play test.
+- **Check**: title screen → Extras → Link Arena.
+
+### Within Sadness without a story death (Sound Room track 90)
+- **Step**: `hh-33-final-2-sound-room` (and `hh-33-final-2-fortune-telling` for the spare-file route).
+- **Question**: does a unit or lord falling in a throwaway attempt unlock track 90?
+- **Tried**: Serenes Forest Sound Room page (track 90 plays when a character dies); vanilla research (same open question).
+- **Not tried**: a play test.
+- **Check**: after the Game Over attempt or a death on the spare file, look for track 90 in the Sound Room.
+
 ## Resolved
 
 - Third Heaven Seal: none. Two seals (the Athos scene after Genesis or Living Legend, and Unfulfilled Heart turn 1); the ROM replaces vanilla's Battle Before Dawn seal with the main lord's automatic promotion at the end of that chapter (eh-16 notes, 2026-12-11).
@@ -56,7 +77,7 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 
 - Karel and Harken in one run: yes (LG-07, 2026-12-11).
 - Kishuna's leave turn in 19xH: turn 12 enemy phase, or after his first combat (LG-07).
-- Karla's recruitment: no Bartre level check; Karel's talk works (LG-07).
+- Karla's recruitment: she appears only if Bartre is deployed as a Warrior Lv 2+ (corrected 2026-12-11); then Karel's talk works, or Bartre's talk-fight (LG-07).
 - Linus chapter: Yes/No prompt at lord total 50+ (LG-07).
 - Pent in Living Legend: still a loss condition (LG-07).
 - Eliwood start gold: 10,000 G (LG-07).

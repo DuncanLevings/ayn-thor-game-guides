@@ -29,25 +29,25 @@ Win by defeating :spoiler[**Nergal**]. You lose if Eliwood, Hector or Lyn dies.
 :::threats
 - The **bottom-right** room is open from **turn 1**: :spoiler[**Uhai**] (**Nomadic Trooper**, **Rienfleche**: a bow that hits hard from two tiles and doubles most units) and two **Snipers** (Silver Bow, Longbow). A bow can't hit a unit standing right next to it.
 - One more door opens on its own each turn:
-  - turn 2, **upper-left**: :spoiler[**Kenneth**] (Bishop, very high Res, **Luce**), a Druid with **Gespenst** and a Sage with **Bolting** (3 to 10 tiles);
+  - turn 2, **upper-left**: three named casters share this room: :spoiler[**Kenneth**] (Bishop, very high Res, **Luce**), :spoiler[**Theodor**] (Druid, **Gespenst**) and :spoiler[**Aion**] (Sage, **Bolting** from 3 to 10 tiles, Fimbulvetr and a **Physic** staff that heals the others);
   - turn 3, **middle-left**: :spoiler[**Brendan**] (Warrior, very high Str) and a Warrior with a Silver Axe and Silver Bow;
   - turn 4, **middle-right**: :spoiler[**Darin**] (General, very high Def) and a General with Silver weapons;
   - turn 5, **bottom-left**: :spoiler[**Ursula**] (Valkyrie, **Excalibur**) and :spoiler[**Jerme**] (Assassin; in Legacy a **Runesword**, magic from two tiles that heals him);
   - turn 6, **upper-right**: :spoiler[**Lloyd**] (Swordmaster; in Legacy the **Regal Blade**) and :spoiler[**Linus**] (Hero, **Brave Sword** and **Tomahawk**). They support each other: together they hit and dodge better.
 - From **turn 7**, reinforcements arrive: Druids, Bishops and Sages from the **north edge**, and **Generals** with Silver Lances from the **south**.
-- Clearing every side room opens :spoiler[Nergal]'s door at once, even mid-turn. Inside: a Sage with **Fortify** and a Druid with **Berserk** and **Eclipse** staves.
+- Clearing every side room opens :spoiler[Nergal]'s door at once, even mid-turn. Inside: a Sage with **Fortify** and a Druid with **Berserk** and **Eclipse** staves. At the same moment **five more** appear in and around his room: three **Heroes** (Tomahawk plus a Silver or Brave Sword) and two **Druids** with **Fenrir**. (Hector's tale on Hard sends twelve; Eliwood's sends these five.)
 - :spoiler[**Nergal**] never moves and has very high Def and Res.
 - **Legacy bug:** if the last enemy of the six side rooms dies on the **enemy phase**, an enemy from the top room can be moved onto the same tile. Kill the last one on **your own turn**.
 :::
 
 :::plan
 1. **Turn 1, :spoiler[Uhai]:** attack him only from **next to him**, where his bow can't answer: :spoiler[Athos] with **Aureola**, then Hector with :spoiler[Armads] and Eliwood with **Durandal**, and a unit below level 20 for the kill. Check each forecast first: if the total can't kill him, don't start; instead leave **one** high-Def bait at full HP (never a flier) in his reach and kill him on turn 2. Then kill the two Snipers from next to them.
-2. Match each room: physical hits for :spoiler[Kenneth]'s room (kill its **Bolting Sage** first; Barrier or Pure Water helps); magic to soften :spoiler[Brendan], then a sword; magic or :spoiler[Armads] for :spoiler[Darin]; high-Res units and Luna for :spoiler[Ursula] and :spoiler[Jerme].
+2. Match each room: physical hits for :spoiler[Kenneth]'s room (kill :spoiler[Aion] first: his Bolting reaches far and he heals the other two; Barrier or Pure Water helps); magic to soften :spoiler[Brendan], then a sword; magic or :spoiler[Armads] for :spoiler[Darin]; high-Res units and Luna for :spoiler[Ursula] and :spoiler[Jerme].
 3. When your front has nothing to fight, use a **Door Key** on a door that isn't due next turn, so two rooms never land on you at once.
 4. :spoiler[Lloyd] and :spoiler[Linus]: lure :spoiler[Linus] out of :spoiler[Lloyd]'s reach with a ranged unit and fight him alone. Tank :spoiler[Lloyd] with the **Swordreaver** axe user or a high-Def unit.
 5. Give kills and staff casts to units below level 20: :spoiler[Athos] gains no experience. Keep every dropped weapon **unused**: :spoiler[Rienfleche], :spoiler[Luce], :spoiler[Gespenst], :spoiler[Basilikos], :spoiler[Rex Hasta], :spoiler[Excalibur] and :spoiler[Regal Blade].
 6. Before the last side-room enemy falls, line your team up at full HP below :spoiler[Nergal]'s door, and kill that last enemy on your turn with units still left to move.
-7. Kill the **Berserk Druid** first, then the Fortify Sage. Keep the arriving reinforcements off your healers.
+7. Kill the **Berserk Druid** first, then the Fortify Sage. Meet the five newcomers with high-Res units against the Fenrir Druids and high-Def units against the Heroes, and keep them off your healers.
 8. :spoiler[Nergal]: :spoiler[Athos] wears him down with **Aureola**, then Eliwood finishes with **Durandal** when the forecast shows a kill.
 9. If anyone dies, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
@@ -82,11 +82,12 @@ Done when: :spoiler[the dragon] falls with nobody lost.
 
 ::area[Ending]{ends="you're back at the title screen"}
 
-:::step{#eh-21-final-1-final-2-ending at="After the last battle" kind=story priority=required est=5m learn="hb:13-tactician-and-rankings#rankings,hb:03-playthrough-plan#the-two-runs"}
+:::step{#eh-21-final-1-final-2-ending at="After the last battle" kind=story priority=required est=5m collects="track-095-beneath-a-new-light" learn="hb:13-tactician-and-rankings#rankings,hb:03-playthrough-plan#the-two-runs"}
 ### Watch the ending and save the clear
 1. Watch the closing scenes, the epilogue and the credits. Pairs with an A support get a shared ending.
 2. Save the clear in **file 1** when the game offers.
 3. On the title screen, **Extras** shows your rank for the tale ([Rankings](hb:13-tactician-and-rankings#rankings)).
+4. Clearing Eliwood's tale unlocks Sound Room track **95**, **Beneath a New Light**. Check it under **Extras** → **Sound Room**.
 
 Done when: you're back at the title screen and the clear is saved.
 :::

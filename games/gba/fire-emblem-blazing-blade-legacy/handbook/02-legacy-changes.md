@@ -56,7 +56,7 @@ Whether the S-rank limit (one weapon type at S per unit) still holds is unconfir
 
 **Item changes:**
 - **Earth Seal** (promotes most classes) replaces two rewards: :spoiler[Wallace's Knight Crest in Lyn's tale] and :spoiler[a village's Elysian Whip in Hector's tale].
-- **Fell Contract** is removed; the **Knave's Seal** promotes thieves. :spoiler[Late secret shops sell it.]
+- **Fell Contract** and **Ocean Seal** are removed; the **Knave's Seal** promotes thieves and pirates. :spoiler[Late secret shops sell it.]
 - **Mine** works normally (the original's glitch is gone).
 - A **Red Gem** (sells for gold) replaces an Iron Sword drop in Lyn's tale Chapter 5.
 - New finds: :spoiler[a Blue Gem in Living Legend, a Body Ring in new ruins on the Dread Isle, a stealable Energy Ring in Noble Lady of Caelin (Hector's tale), a Runesword chest in Sands of Time].
@@ -76,7 +76,7 @@ Full topics: [Weapons](hb:06-weapons#notable-weapons), [Items and shops](hb:11-i
 - Female Sages: B rank staves. Snipers: +15 critical. Assassins: Canto and +1 move. Bishops: +1 Skl cap.
 - Higher stat caps for unpromoted lords: Lyn +4 Spd and Skl, Hector +4 Def and Str, Eliwood +2 in every stat.
 
-**Recruits.** Several recruits that needed one particular lord now accept either: :spoiler[Legault, Hawkeye, Karel, Nino and Vaida, plus Pent's talk in Living Legend]. :spoiler[Karel and Harken both join in one run (the original let you get only one). Karla joins if Karel talks to her, or after Bartre's talk-fight with no level or class check.] :spoiler[Merlinus] starts at a higher level.
+**Recruits.** Several recruits that needed one particular lord now accept either: :spoiler[Legault, Hawkeye, Karel, Nino and Vaida, plus Pent's talk in Living Legend]. :spoiler[Karel and Harken both join in one run (the original let you get only one). Karla still needs Bartre deployed as a Warrior, but only at level 2 or higher (the original wanted level 5). Once she appears, Karel's talk recruits her at once, or Bartre's talk-fight works as before.] :spoiler[Merlinus] starts at a higher level.
 
 **Lyn's tale carry-over.** If a file skips Lyn's tale, her companions now join the later tale at about the level an even Lyn's tale would give, so skipping it no longer leaves them weak. :spoiler[Dorcas is set lower, Rath joins at level 13, and Lucius joins Lyn's tale at level 5 (v1.1). Ninian copies Nils's end-of-Lyn's-tale stats if Lyn's tale was played.]
 
@@ -133,12 +133,12 @@ Full topics: [Map commands](hb:10-map-commands#danger-zone-and-growths), [Tactic
 ## Removed features
 
 - The **unlock chain**: no Normal playthroughs needed first.
-- The **Fell Contract** (replaced by the Knave's Seal for thieves).
+- The **Fell Contract** and the **Ocean Seal** (both replaced by the Knave's Seal, for thieves and pirates).
 - The **Mine glitch**.
 - **Rain** in Lyn's Chapter 10.
 - :spoiler[The Heaven Seal gift in Battle Before Dawn.]
 - :spoiler[The separate Kenneth and Jerme maps of Pale Flower of Darkness, and the choice between Karel and Harken.]
-- :spoiler[Nils's level 7 requirement for A Glimpse in Time, and the Bartre level check for Karla.]
+- :spoiler[Nils's level 7 requirement for A Glimpse in Time.]
 
 **Known bug:** :spoiler[in the first part of the final chapter, if the last enemy of one of the six lower rooms dies on the enemy phase, an enemy from the top room can appear on that tile. Kill those last enemies on your own turn.]
 

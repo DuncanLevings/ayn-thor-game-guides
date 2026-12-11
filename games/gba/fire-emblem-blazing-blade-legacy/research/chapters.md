@@ -58,7 +58,7 @@ HMB: 11E +3, 12E +3, 13xE +4, all others +5; Light part 2 dragon +8 (p.97–98, 
 | 29E Sands of Time | New Runesword chest; Druid drops Silence; **secret shop adds Brave weapons and the Knave's Seal** to the promotion items. | p.213–217 |
 | 29xE Battle Preparations | As vanilla per doc (30,000 G, shops). Arena: doc silent. | p.218–219 |
 | 30E Victory or Death | Zones rewritten (four Paladins; Warriors with Silver Axes). **Secret shop now: Earth Seal, Bolting, Purge, Eclipse, Hammerne, Rescue, Warp** (no Fell Contract or Ocean Seal). | p.221–225 |
-| Light part 1 | Enemies get HMB +5 (vanilla none on Eliwood Hard). Bug LG-B1. | p.227–234 |
+| Light part 1 | Enemies get HMB +5 (vanilla none on Eliwood Hard). Bug LG-B1. **ROM (fixes-2026-12-11):** Kenneth's room has named Theodor (Druid, Gespenst) and Aion (Sage, Bolting/Fimbulvetr/Physic), same room group as Hector's; clearing the last side room loads 5 units on Eliwood Normal/Hard (3 Heroes Tomahawk + Silver/Brave Sword, 2 Druids Fenrir; vanilla none). | p.227–234 |
 | Light part 2 | Dragon HMB +8 (126 HP). | p.235–237 |
 
 ## Hector's tale (Hector Hard)
@@ -67,7 +67,7 @@ HMB: 11H +3, 12H +3, 13xH +4, everything else +5; Light part 2's dragon +8 (p.23
 
 | Map | Legacy changes (Hard) | Source |
 |---|---|---|
-| 11H Another Journey | HMB eased to +3. Middle chest Red Gem; NW chest Iron Axe (new; ROM, hh-01 notes); Archer and Knight drop Vulneraries. | p.241–244 |
+| 11H Another Journey | HMB eased to +3. Middle chest Red Gem (11,5); NW chest (1,1) Iron Axe (new; ROM location list, rechecked fixes-2026-12-11; P04's "Iron Axe chest for Hector" is this one); Archer and Knight drop Vulneraries. | p.241–244 |
 | 12H Birds of a Feather | HMB +3. Zagan carries an Iron Axe. | p.245–248 |
 | 13H In Search of Truth | NW Cavalier drops a Slim Sword; Boies a Steel Lance. Waves as vanilla. | p.249–252 |
 | 13xH The Peddler Merlinus | HMB +4. Puzon drops an Armorslayer. Waves as vanilla. | p.253–256 |
@@ -86,7 +86,7 @@ HMB: 11H +3, 12H +3, 13xH +4, everything else +5; Light part 2's dragon +8 (p.23
 | 23H Living Legend | Hawkeye by Hector or Eliwood. **Jasmine's White Gem drops** (vanilla steal): check. New Blue Gem in the desert. v1.1: Pent static on a forest, first enemies weakened. | p.53, 311–316, P03 |
 | 23xH Genesis | Chests Physic, Speedwing, Berserk. **On turn 5, if Kishuna is still there, most doors and walls vanish.** Light Brand drop. | p.317–320 |
 | 24H Four-Fanged Offense (Lloyd / optional Linus) | **First Heaven Seal, given in the Athos scene before this map.** At lord total 50+, a Yes/No prompt offers Linus (LG-07). Lloyd map: secret shop sells reaver-slayer weapons and the **Knave's Seal**. | p.4, 55, 321–331 |
-| 25H Crazed Beast | **Village: Earth Seal** (vanilla Elysian Whip). **Farina arrives turn 3** (vanilla 5–6), 20,000 G. Zones rewritten. v1.1: Cavalier reinforcements 2 levels lower; Monks 3 per wave; Pirates 3 waves. P04: a hidden Iron Axe chest for Hector. | p.55, 332–336, P03, P04 |
+| 25H Crazed Beast | **Village: Earth Seal** (vanilla Elysian Whip). **Farina arrives turn 3** (vanilla 5–6), 20,000 G. Zones rewritten. v1.1: Cavalier reinforcements 2 levels lower; Monks 3 per wave; Pirates 3 waves. No chest or hidden item (ROM; P04's Iron Axe chest is 11H's, fixes-2026-12-11). | p.55, 332–336, P03, P04 |
 | 26H Unfulfilled Heart | **Second Heaven Seal.** Buffed Lv 15 General; **eight Lv 15 Wyvern Knights (Killer Lance, Axereaver) turns 9–11.** Druid drops Luna. | p.337–341 |
 | 27H Pale Flower of Darkness (merged) | As 25E: one map, seize Kenneth's throne, snow schedule, **Karel turn 10, Harken after Jerme** (both in one run, LG-07), six chests (Dracoshield, White Gem, Bolting, Hero Crest, Talisman, Guiding Ring; no Blue Gem). | p.342–348, P03 |
 | 28H Battle Before Dawn | **Hector auto-promotes at the end** (doc; the ROM shows the same for Eliwood's tale); vanilla's Heaven Seal gift removed, no third seal. New boss Maxime (Paladin). Nino by any lord; Druid drops the Earth Seal. v1.1: as 26E. | p.6, 349–353, P03 |
@@ -94,16 +94,16 @@ HMB: 11H +3, 12H +3, 13xH +4, everything else +5; Light part 2's dragon +8 (p.23
 | 29H Cog of Destiny | No promotion here. Vaida by Hector or Eliwood. Zones: Valkyries, three Bishops, three Druids, Wyverns. v1.1: Lloyd has a Wo Dao. | p.358–362, P03 |
 | 30H The Berserker | Hero drops a Steel Blade. Rest as vanilla per doc. | p.363–366 |
 | 31H Sands of Time | **New Runesword chest. Secret shop adds four Brave weapons and the Knave's Seal.** | p.367–371 |
-| 31xH Battle Preparations | **Karla: Bartre as a Warrior (doc "level 2") talks to her and both survive a round, or Karel talks to her** (vanilla Warrior Lv 5+). **ROM: no class or level check**; the talk starts a real fight and she joins if both survive. **Karel talking to her recruits her at once, no fight** (new; Karel must be recruited and deployed). LG-07. | p.372–374 |
+| 31xH Battle Preparations | **Karla: Bartre as a Warrior (doc "level 2") talks to her and both survive a round, or Karel talks to her** (vanilla Warrior Lv 5+). **ROM: she only appears on turn 1 if Bartre is deployed as a Warrior of level 2+** (appearance check `sub_0807D9E4`, Legacy `level > 1`); the talk itself has no further check, starts a real fight and she joins if both survive. **Karel talking to her recruits her at once, no fight** (new; Karel must be recruited and deployed). LG-07. | p.372–374 |
 | 32H Victory or Death | Zones rewritten (Druids, Monks + Bishop, Nomads, Sages). **Secret shop: Earth Seal, Bolting, Purge, Eclipse, Hammerne, Rescue, Warp.** 32x: clear in 20 turns or fewer (unchanged). | p.375–381 |
 | 32xH The Value of Life | As vanilla per doc; Swordmaster drops (Light Brand, Wind Edge, Runesword). | p.382–385 |
-| Light part 1 / 2 | As 30E's finals: bug LG-B1, dragon HMB +8. | p.386–396 |
+| Light part 1 / 2 | As 30E's finals: bug LG-B1, dragon HMB +8. Named Theodor and Aion in Kenneth's room. Clearing the last side room loads **12** units on Hector Hard (6 Druids Fenrir, Sage Bolting/Elfire, 3 Heroes, 2 Paladins Spear; Hector Normal gets the 5-unit group) (ROM, hh-32 notes, fixes-2026-12-11). | p.386–396 |
 
 ## Settled from the ROM (LG-07, 2026-12-11)
 
 1. **Pale Flower:** every route goes to the merged map. Karel (turn 10, any lord talks) and Harken (after Jerme dies; a lord, Oswin, Lowen, Marcus or Isadora talks) are **both recruitable in one run** in Eliwood and Hector mode. Win: seize the throne.
 2. **19xH Kishuna:** leaves after his first combat or at turn 12 enemy phase on Hard.
-3. **Karla:** no Bartre level or class check; Karel's talk recruits her outright.
+3. **Karla:** she appears on turn 1 only if Bartre is deployed as a **Warrior of level 2+** (corrected 2026-12-11; the earlier read missed the appearance check). Once she is on the map, Karel's talk recruits her outright and Bartre's talk-fight has no further check.
 4. **Linus:** a Yes/No prompt after Living Legend (or Genesis) when the living lords' levels total 50+; Yes = Linus, No = Lloyd. First Heaven Seal in the scene just before.
 5. **Pent** dying in Living Legend still ends the game; in Genesis it doesn't. **Dragon's Gate** unchanged: Legault turn 2 and Member Card Thief turn 7 (Eliwood), turn 1 and turn 2 (Hector); a second Thief on Hard.
 6. **Eliwood start gold** 10,000 G.

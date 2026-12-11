@@ -65,9 +65,9 @@ So to get :spoiler[Harken] you must defeat :spoiler[Jerme], even though that sid
 
 ### :spoiler[Karla]
 
-:spoiler[Karla appears in Battle Preparations (31xH, Hector's tale only). Legacy gives two ways to recruit her:]
+:spoiler[Karla appears in Battle Preparations (31xH, Hector's tale only), but **only if Bartre is deployed there as a Warrior of level 2 or higher** (the original wanted level 5). Without that she never shows up. Promote Bartre with a Hero Crest and give him one level before that map. Once she appears, Legacy gives two ways to recruit her:]
 
 - :spoiler[**Karel** talks to her: she joins at once, no fight. Karel must have been recruited and be deployed. This is new in Legacy.]
-- :spoiler[**Bartre** talks to her: they fight one real round, and she joins if both survive. Legacy has no class or level requirement for Bartre (the original wanted him promoted to Warrior and at level 5 or higher).]
+- :spoiler[**Bartre** talks to her: they fight one real round, and she joins if both survive.]
 
 :spoiler[The Karel route avoids the fight entirely.]

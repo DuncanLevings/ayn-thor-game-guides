@@ -21,7 +21,7 @@ The rule exists because one death can quietly cost far more than one unit: a rec
 - **Florina** must live to recruit :spoiler[Fiora].
 - :spoiler[**Nino**] must live to recruit :spoiler[Jaffar].
 - :spoiler[**Dart** must live to recruit Gietz in Linus's version of Four-Fanged Offense.]
-- :spoiler[**Karel** or **Bartre** must live to recruit Karla.]
+- :spoiler[**Bartre** must live (and be a Warrior) for Karla to appear at all, and **Karel** recruits her without a fight.]
 - **Hector** must live for :spoiler[Farina]; losing Hector ends the map anyway.
 
 :spoiler[**Merlinus**], the merchant who carries your spare items, counts too: if he's defeated, reset.

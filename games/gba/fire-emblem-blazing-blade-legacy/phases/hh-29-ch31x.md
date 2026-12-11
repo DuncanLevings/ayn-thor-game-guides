@@ -44,6 +44,18 @@ If **Lyn and Hector** have an **A support**, a special **Talk** between them ope
 Done when: they've talked, or you've confirmed there's no Talk.
 :::
 
+:::step{#hh-29-ch31x-arena-bout at="Turns 1–5" kind=collect priority=required est=5m collects="track-086-arena-entrance,track-087-arena-battle,track-088-arena-victory" missable="No later map in this route has an arena; the arena tracks need one bout won here" risk="A unit that falls in the arena is dead like anywhere else" learn="hb:11-items-and-shops#arenas"}
+### Win one arena bout, for three Sound Room tracks
+The town has an **arena**, a building in its **west half**. Entering it, fighting and winning each play a track that unlocks in the Sound Room (tracks **86**, **87** and **88**). The guide skips every other arena, so win one bout here.
+
+1. Pick a promoted unit with high HP and Def and a weapon it's strong with, at full HP.
+2. Move it onto the arena → **Arena** → pay the bet.
+3. Fight. Between exchanges, press **B** to give up if the bout turns risky; then try again next turn.
+4. One win is enough.
+
+Done when: one unit has won an arena bout.
+:::
+
 :::step{#hh-29-ch31x-shop-and-end at="Turns 1–5" kind=prep priority=required est=20m collects="chapter-hector-31x" learn="hb:11-items-and-shops#shops,hb:11-items-and-shops#arenas"}
 ### Shop for the last chapters and let the turns run out
 **Shops** (Legacy prices):
@@ -59,7 +71,7 @@ Done when: they've talked, or you've confirmed there's no Talk.
 3. For Chapter 32x, where every enemy swings an axe: **Axereavers** for lance users, and **Vulneraries** and **Elixirs** for five units.
 4. Two more **Restore** staves for the final chapter's status staves.
 5. Keep **20,000 G** for Chapter 32's secret shop (**Earth Seal**, **Hammerne**).
-6. Use the **arena** for EXP if you like; press **B** between exchanges to give up a bout that turns risky.
+6. More **arena** bouts for EXP if you like; press **B** between exchanges to give up a bout that turns risky.
 7. End turn 5, and save in file 2 when the game offers.
 
 Done when: turn 5 has ended and you've saved.

@@ -16,7 +16,7 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 - [x] **Every system in scope with unlock, caps and use.** Area table in `delta.md`. Some systems the doc doesn't mention are left open (owner decision 2).
 - [x] **Every recruit: condition and timing.** All 44 vanilla recruits remain. Legacy's changes:
   - Karel and Harken both join in one run.
-  - Karla joins via Karel's talk, or Bartre's (no level check).
+  - Karla joins via Karel's talk, or Bartre's; she only appears if Bartre is deployed as a Warrior Lv 2+ (vanilla Lv 5+; corrected 2026-12-11).
   - Either lord recruits Legault, Hawkeye, Karel, Nino and Vaida.
   - Ninian copies Nils's stats.
 
@@ -32,7 +32,7 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
   - 19xx: Kishuna must be killed in 19xH before he leaves (turn 12 enemy phase, or after his first combat).
   - The Linus version needs a lord total of 50+ at the end of Living Legend or Genesis, plus Yes at the prompt.
   - Genesis keeps its vanilla EXP rule.
-  - Karla needs Karel deployed, or Bartre with a weapon.
+  - Karla needs Bartre deployed as a Warrior Lv 2+ (so he must be promoted by 31x), plus Karel deployed or Bartre with a weapon (corrected 2026-12-11).
   - Steals and drops per map are listed in `chapters.md` (for example the Energy Ring in 16H and the Emblem Seal).
 - [x] **Every grind in rates with a rate or labelled budget.** `rates.md` LR-01 to LR-07. The Nils grind is gone. Supports are faster.
 - [x] **Post-game mapped.** Same as vanilla: no post-game content. The doc lists none.

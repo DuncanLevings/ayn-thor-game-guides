@@ -12,6 +12,9 @@ The **Sound Room** (title screen → **Extras**) replays the game's music. It ha
 - Two unlock by finishing a tale: one for Eliwood's tale, one for Hector's.
 - One needs tracks 1–94 all unlocked first.
 - One plays only in the **extended epilogue** ([Extras](#extras)).
+- Three play in an **arena**: entering, fighting and winning a bout. The guide wins one bout in :spoiler[Battle Preparations].
+- One plays only during a fortune-teller's reading, which **Hard mode** leaves out; the guide hears it on a spare **Normal** file at the end.
+- One plays on the **Link Arena**'s results screen ([Extras](#extras)).
 - Two need particular **A supports** by a set point in the story: :spoiler[Eliwood and Ninian] before the end of :spoiler[Cog of Destiny], and Lyn and Hector plus a Talk in :spoiler[Battle Preparations] ([Supports](hb:09-supports#limits)).
 - The last two (**99 and 100**) needed a link cable to a GameCube game. They can't be unlocked on this setup and are left out of the checklist.
 
@@ -42,4 +45,4 @@ Hector's tale can end with an extra scene and a Sound Room track that play nowhe
 
 ### Link Arena
 
-The **Link Arena** is a multiplayer mode for several players. It gives nothing to the story save and isn't part of this guide.
+The **Link Arena** is a multiplayer mode for several players. It gives nothing to the story save. The guide only tries it once, at the end, for the Sound Room track on its results screen; whether it can be played on one device alone is still to be checked.

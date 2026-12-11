@@ -24,8 +24,7 @@ A unit can promote from **level 10** by using the right item: on the map (**Item
 | **Orion's Bolt** | Archers, Nomads |
 | **Elysian Whip** | Pegasus Knights, Wyvern Riders |
 | **Guiding Ring** | Mages, Shamans, Clerics, Monks, Troubadours |
-| **Knave's Seal** | Thieves (new in Legacy) |
-| **Ocean Seal** | Pirates |
+| **Knave's Seal** | Thieves and Pirates (new in Legacy) |
 | **Earth Seal** | Anyone a crest, bolt, whip, ring or Knave's Seal could promote |
 | **Heaven Seal** | The lords who don't promote through the story (below) |
 | **Lord seal** | A lord of level 10 or higher (new in Legacy) |
@@ -34,11 +33,11 @@ They come from chests, villages, enemy drops, story events and late secret shops
 
 **Legacy changes:**
 
-- The **Fell Contract** (the original thief item) is gone. The **Knave's Seal** promotes thieves instead; the secret shops in :spoiler[the Lloyd version of Four-Fanged Offense and in Sands of Time] sell it.
+- The **Fell Contract** (the original thief item) is gone. The **Knave's Seal** promotes thieves and pirates instead, for 10,000 G; the secret shops in :spoiler[the Lloyd version of Four-Fanged Offense and in Sands of Time] sell it.
 - :spoiler[Wallace] in Lyn's tale brings an **Earth Seal** instead of a Knight Crest. Hector's tale's :spoiler[Crazed Beast] village gives an Earth Seal instead of an Elysian Whip. The aim is that no single unit is the obvious one to promote first.
 - The **Lord seal** costs 20,000 G. Where it's sold or found isn't confirmed; the guide doesn't plan around it.
 - The **Emblem Seal** that one late boss drops is **not** a promotion item and can't be used ([Items and shops](hb:11-items-and-shops#useful-items)).
-- The original game's last secret shop sold the Ocean Seal; Legacy's doesn't. The phases name any copy the run can reach.
+- The original's **Ocean Seal** (pirates) is gone too: the Knave's Seal takes its place, including the copy buried in the desert of :spoiler[Living Legend]. The original's last secret shop sold the Ocean Seal and the Fell Contract; Legacy's sells neither.
 
 ## Class changes on promotion
 
