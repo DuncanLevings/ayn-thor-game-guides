@@ -8,7 +8,7 @@ recommendedLevel: "6–9"
 deathRisk: medium
 ---
 
-<!-- Stage 3 stub. Base plan: vanilla phase l2-03-ch6-ch7-ch7x; Stage 4 rewrites every step for Legacy.
+<!-- Stage 3 stub. Base plan: vanilla phase l2-03-ch6-ch7-ch7x; Stage 4 rewrites every step for Legacy. Vanilla achievement-only steps are left out (no achievement set for Legacy).
 
 Legacy changes:
 - Ch 6: Hard-only reinforcements (LG-06).
