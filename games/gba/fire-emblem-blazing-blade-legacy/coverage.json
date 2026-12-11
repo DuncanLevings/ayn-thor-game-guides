@@ -1,4 +1,818 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "recruit-lyn",
+      "group": "Recruits",
+      "name": "Lyn"
+    },
+    {
+      "id": "recruit-sain",
+      "group": "Recruits",
+      "name": "Sain"
+    },
+    {
+      "id": "recruit-kent",
+      "group": "Recruits",
+      "name": "Kent"
+    },
+    {
+      "id": "recruit-florina",
+      "group": "Recruits",
+      "name": "Florina"
+    },
+    {
+      "id": "recruit-wil",
+      "group": "Recruits",
+      "name": "Wil"
+    },
+    {
+      "id": "recruit-dorcas",
+      "group": "Recruits",
+      "name": "Dorcas"
+    },
+    {
+      "id": "recruit-serra",
+      "group": "Recruits",
+      "name": "Serra"
+    },
+    {
+      "id": "recruit-erk",
+      "group": "Recruits",
+      "name": "Erk"
+    },
+    {
+      "id": "recruit-rath",
+      "group": "Recruits",
+      "name": "Rath"
+    },
+    {
+      "id": "recruit-matthew",
+      "group": "Recruits",
+      "name": "Matthew"
+    },
+    {
+      "id": "recruit-nils",
+      "group": "Recruits",
+      "name": "Nils"
+    },
+    {
+      "id": "recruit-lucius",
+      "group": "Recruits",
+      "name": "Lucius"
+    },
+    {
+      "id": "recruit-wallace",
+      "group": "Recruits",
+      "name": "Wallace"
+    },
+    {
+      "id": "recruit-eliwood",
+      "group": "Recruits",
+      "name": "Eliwood"
+    },
+    {
+      "id": "recruit-marcus",
+      "group": "Recruits",
+      "name": "Marcus"
+    },
+    {
+      "id": "recruit-lowen",
+      "group": "Recruits",
+      "name": "Lowen"
+    },
+    {
+      "id": "recruit-rebecca",
+      "group": "Recruits",
+      "name": "Rebecca"
+    },
+    {
+      "id": "recruit-bartre",
+      "group": "Recruits",
+      "name": "Bartre"
+    },
+    {
+      "id": "recruit-hector",
+      "group": "Recruits",
+      "name": "Hector"
+    },
+    {
+      "id": "recruit-oswin",
+      "group": "Recruits",
+      "name": "Oswin"
+    },
+    {
+      "id": "recruit-guy",
+      "group": "Recruits",
+      "name": "Guy"
+    },
+    {
+      "id": "recruit-merlinus",
+      "group": "Recruits",
+      "name": "Merlinus"
+    },
+    {
+      "id": "recruit-priscilla",
+      "group": "Recruits",
+      "name": "Priscilla"
+    },
+    {
+      "id": "recruit-raven",
+      "group": "Recruits",
+      "name": "Raven"
+    },
+    {
+      "id": "recruit-canas",
+      "group": "Recruits",
+      "name": "Canas"
+    },
+    {
+      "id": "recruit-dart",
+      "group": "Recruits",
+      "name": "Dart"
+    },
+    {
+      "id": "recruit-fiora",
+      "group": "Recruits",
+      "name": "Fiora"
+    },
+    {
+      "id": "recruit-legault",
+      "group": "Recruits",
+      "name": "Legault"
+    },
+    {
+      "id": "recruit-ninian",
+      "group": "Recruits",
+      "name": "Ninian"
+    },
+    {
+      "id": "recruit-isadora",
+      "group": "Recruits",
+      "name": "Isadora"
+    },
+    {
+      "id": "recruit-heath",
+      "group": "Recruits",
+      "name": "Heath"
+    },
+    {
+      "id": "recruit-hawkeye",
+      "group": "Recruits",
+      "name": "Hawkeye"
+    },
+    {
+      "id": "recruit-geitz",
+      "group": "Recruits",
+      "name": "Geitz"
+    },
+    {
+      "id": "recruit-farina",
+      "group": "Recruits",
+      "name": "Farina"
+    },
+    {
+      "id": "recruit-pent",
+      "group": "Recruits",
+      "name": "Pent"
+    },
+    {
+      "id": "recruit-louise",
+      "group": "Recruits",
+      "name": "Louise"
+    },
+    {
+      "id": "recruit-karel",
+      "group": "Recruits",
+      "name": "Karel"
+    },
+    {
+      "id": "recruit-harken",
+      "group": "Recruits",
+      "name": "Harken"
+    },
+    {
+      "id": "recruit-nino",
+      "group": "Recruits",
+      "name": "Nino"
+    },
+    {
+      "id": "recruit-jaffar",
+      "group": "Recruits",
+      "name": "Jaffar"
+    },
+    {
+      "id": "recruit-vaida",
+      "group": "Recruits",
+      "name": "Vaida"
+    },
+    {
+      "id": "recruit-karla",
+      "group": "Recruits",
+      "name": "Karla"
+    },
+    {
+      "id": "recruit-renault",
+      "group": "Recruits",
+      "name": "Renault"
+    },
+    {
+      "id": "recruit-athos",
+      "group": "Recruits",
+      "name": "Athos"
+    },
+    {
+      "id": "track-001-opening-history-unveiled",
+      "group": "Sound Room",
+      "name": "1. Opening: History Unveiled"
+    },
+    {
+      "id": "track-002-fire-emblem-theme",
+      "group": "Sound Room",
+      "name": "2. Fire Emblem Theme"
+    },
+    {
+      "id": "track-003-a-hint-of-things-to-come",
+      "group": "Sound Room",
+      "name": "3. A Hint of Things to Come"
+    },
+    {
+      "id": "track-004-road-of-trials",
+      "group": "Sound Room",
+      "name": "4. Road of Trials"
+    },
+    {
+      "id": "track-005-destiny-enlaced-by-fear",
+      "group": "Sound Room",
+      "name": "5. Destiny Enlaced by Fear"
+    },
+    {
+      "id": "track-006-winds-across-the-plains",
+      "group": "Sound Room",
+      "name": "6. Winds across the Plains"
+    },
+    {
+      "id": "track-007-precious-things",
+      "group": "Sound Room",
+      "name": "7. Precious Things"
+    },
+    {
+      "id": "track-008-companions",
+      "group": "Sound Room",
+      "name": "8. Companions"
+    },
+    {
+      "id": "track-009-friendship-and-adventure",
+      "group": "Sound Room",
+      "name": "9. Friendship and Adventure"
+    },
+    {
+      "id": "track-010-distant-travels",
+      "group": "Sound Room",
+      "name": "10. Distant Travels"
+    },
+    {
+      "id": "track-011-inescapable-fate",
+      "group": "Sound Room",
+      "name": "11. Inescapable Fate"
+    },
+    {
+      "id": "track-012-dragons-gate-ii",
+      "group": "Sound Room",
+      "name": "12. Dragon's Gate II"
+    },
+    {
+      "id": "track-013-winning-road",
+      "group": "Sound Room",
+      "name": "13. Winning Road"
+    },
+    {
+      "id": "track-014-binding-ties",
+      "group": "Sound Room",
+      "name": "14. Binding Ties"
+    },
+    {
+      "id": "track-015-scars-of-the-scouring",
+      "group": "Sound Room",
+      "name": "15. Scars of the Scouring"
+    },
+    {
+      "id": "track-016-raise-your-spirits",
+      "group": "Sound Room",
+      "name": "16. Raise Your Spirits"
+    },
+    {
+      "id": "track-017-shadow-approaches",
+      "group": "Sound Room",
+      "name": "17. Shadow Approaches"
+    },
+    {
+      "id": "track-018-enemies-appear",
+      "group": "Sound Room",
+      "name": "18. Enemies Appear"
+    },
+    {
+      "id": "track-019-the-messenger",
+      "group": "Sound Room",
+      "name": "19. The Messenger"
+    },
+    {
+      "id": "track-020-darkness-comes",
+      "group": "Sound Room",
+      "name": "20. Darkness Comes"
+    },
+    {
+      "id": "track-021-dragons-gate-i",
+      "group": "Sound Room",
+      "name": "21. Dragon's Gate I"
+    },
+    {
+      "id": "track-022-nabatas-wandering-messenger",
+      "group": "Sound Room",
+      "name": "22. Nabata's Wandering Messenger"
+    },
+    {
+      "id": "track-023-legendary-inheritance",
+      "group": "Sound Room",
+      "name": "23. Legendary Inheritance"
+    },
+    {
+      "id": "track-024-raid",
+      "group": "Sound Room",
+      "name": "24. Raid"
+    },
+    {
+      "id": "track-025-messenger-from-the-darkness",
+      "group": "Sound Room",
+      "name": "25. Messenger from the Darkness"
+    },
+    {
+      "id": "track-026-strike",
+      "group": "Sound Room",
+      "name": "26. Strike"
+    },
+    {
+      "id": "track-027-safeguard",
+      "group": "Sound Room",
+      "name": "27. Safeguard"
+    },
+    {
+      "id": "track-028-victory-now",
+      "group": "Sound Room",
+      "name": "28. Victory Now!"
+    },
+    {
+      "id": "track-029-rise-to-the-challenge",
+      "group": "Sound Room",
+      "name": "29. Rise to the Challenge"
+    },
+    {
+      "id": "track-030-softly-with-grace",
+      "group": "Sound Room",
+      "name": "30. Softly with Grace"
+    },
+    {
+      "id": "track-031-everything-into-the-dark",
+      "group": "Sound Room",
+      "name": "31. Everything into the Dark"
+    },
+    {
+      "id": "track-032-campaign-of-fire",
+      "group": "Sound Room",
+      "name": "32. Campaign of Fire"
+    },
+    {
+      "id": "track-033-blessing-of-the-eight-generals-i",
+      "group": "Sound Room",
+      "name": "33. Blessing of the Eight Generals I"
+    },
+    {
+      "id": "track-034-healing",
+      "group": "Sound Room",
+      "name": "34. Healing"
+    },
+    {
+      "id": "track-035-curing",
+      "group": "Sound Room",
+      "name": "35. Curing"
+    },
+    {
+      "id": "track-036-receive-the-blessings-of-water",
+      "group": "Sound Room",
+      "name": "36. Receive the Blessings of Water"
+    },
+    {
+      "id": "track-037-ride-the-wind",
+      "group": "Sound Room",
+      "name": "37. Ride the Wind"
+    },
+    {
+      "id": "track-038-to-the-heights",
+      "group": "Sound Room",
+      "name": "38. To the Heights"
+    },
+    {
+      "id": "track-039-an-unexpected-caller",
+      "group": "Sound Room",
+      "name": "39. An Unexpected Caller"
+    },
+    {
+      "id": "track-040-when-the-rush-comes",
+      "group": "Sound Room",
+      "name": "40. When the Rush Comes"
+    },
+    {
+      "id": "track-041-land-of-swirling-sands",
+      "group": "Sound Room",
+      "name": "41. Land of Swirling Sands"
+    },
+    {
+      "id": "track-042-ships-and-homes",
+      "group": "Sound Room",
+      "name": "42. Ships and Homes"
+    },
+    {
+      "id": "track-043-silent-ground",
+      "group": "Sound Room",
+      "name": "43. Silent Ground"
+    },
+    {
+      "id": "track-044-the-inn",
+      "group": "Sound Room",
+      "name": "44. The Inn"
+    },
+    {
+      "id": "track-045-going-my-way",
+      "group": "Sound Room",
+      "name": "45. Going My Way"
+    },
+    {
+      "id": "track-046-together-we-ride",
+      "group": "Sound Room",
+      "name": "46. Together, We Ride!"
+    },
+    {
+      "id": "track-047-a-knights-oath",
+      "group": "Sound Room",
+      "name": "47. A Knight's Oath"
+    },
+    {
+      "id": "track-048-happiness-abounds",
+      "group": "Sound Room",
+      "name": "48. Happiness Abounds"
+    },
+    {
+      "id": "track-049-merlinus",
+      "group": "Sound Room",
+      "name": "49. Merlinus"
+    },
+    {
+      "id": "track-050-final-farewell",
+      "group": "Sound Room",
+      "name": "50. Final Farewell"
+    },
+    {
+      "id": "track-051-requiem",
+      "group": "Sound Room",
+      "name": "51. Requiem"
+    },
+    {
+      "id": "track-052-recollection-of-a-petal",
+      "group": "Sound Room",
+      "name": "52. Recollection of a Petal"
+    },
+    {
+      "id": "track-053-the-cogs-of-fate",
+      "group": "Sound Room",
+      "name": "53. The Cogs of Fate"
+    },
+    {
+      "id": "track-054-the-eight-generals",
+      "group": "Sound Room",
+      "name": "54. The Eight Generals"
+    },
+    {
+      "id": "track-055-the-archsage-athos",
+      "group": "Sound Room",
+      "name": "55. The Archsage Athos"
+    },
+    {
+      "id": "track-056-distant-utopia",
+      "group": "Sound Room",
+      "name": "56. Distant Utopia"
+    },
+    {
+      "id": "track-057-what-comes-from-darkness",
+      "group": "Sound Room",
+      "name": "57. What Comes from Darkness"
+    },
+    {
+      "id": "track-058-black-fang",
+      "group": "Sound Room",
+      "name": "58. Black Fang"
+    },
+    {
+      "id": "track-059-calamity-bringer-nergals-theme",
+      "group": "Sound Room",
+      "name": "59. Calamity Bringer: Nergal's Theme"
+    },
+    {
+      "id": "track-060-nergals-wrath",
+      "group": "Sound Room",
+      "name": "60. Nergal's Wrath"
+    },
+    {
+      "id": "track-061-stratagem",
+      "group": "Sound Room",
+      "name": "61. Stratagem"
+    },
+    {
+      "id": "track-062-the-kingdom-of-bern",
+      "group": "Sound Room",
+      "name": "62. The Kingdom of Bern"
+    },
+    {
+      "id": "track-063-bern-a-mothers-wish",
+      "group": "Sound Room",
+      "name": "63. Bern- A Mother's Wish"
+    },
+    {
+      "id": "track-064-shocking-truth-i",
+      "group": "Sound Room",
+      "name": "64. Shocking Truth I"
+    },
+    {
+      "id": "track-065-shocking-truth-ii",
+      "group": "Sound Room",
+      "name": "65. Shocking Truth II"
+    },
+    {
+      "id": "track-066-triumph",
+      "group": "Sound Room",
+      "name": "66. Triumph"
+    },
+    {
+      "id": "track-067-into-the-shadow-of-triumph",
+      "group": "Sound Room",
+      "name": "67. Into the Shadow of Triumph"
+    },
+    {
+      "id": "track-068-main-theme-arrangement",
+      "group": "Sound Room",
+      "name": "68. Main Theme Arrangement"
+    },
+    {
+      "id": "track-069-blessing-of-the-eight-generals-ii",
+      "group": "Sound Room",
+      "name": "69. Blessing of the Eight Generals II"
+    },
+    {
+      "id": "track-070-girl-of-the-plains-lyns-theme",
+      "group": "Sound Room",
+      "name": "70. Girl of the Plains: Lyn's Theme"
+    },
+    {
+      "id": "track-071-lyns-desire",
+      "group": "Sound Room",
+      "name": "71. Lyn's Desire"
+    },
+    {
+      "id": "track-072-light-to-tomorrow",
+      "group": "Sound Room",
+      "name": "72. Light to Tomorrow"
+    },
+    {
+      "id": "track-073-one-heart-eliwoods-theme",
+      "group": "Sound Room",
+      "name": "73. One Heart: Eliwood's Theme"
+    },
+    {
+      "id": "track-074-eyes-of-sorrow",
+      "group": "Sound Room",
+      "name": "74. Eyes of Sorrow"
+    },
+    {
+      "id": "track-075-unshakable-faith",
+      "group": "Sound Room",
+      "name": "75. Unshakable Faith"
+    },
+    {
+      "id": "track-076-loyalty-hectors-theme",
+      "group": "Sound Room",
+      "name": "76. Loyalty: Hector's Theme"
+    },
+    {
+      "id": "track-077-the-grieving-heart",
+      "group": "Sound Room",
+      "name": "77. The Grieving Heart"
+    },
+    {
+      "id": "track-078-reminiscence",
+      "group": "Sound Room",
+      "name": "78. Reminiscence"
+    },
+    {
+      "id": "track-079-shattered-life",
+      "group": "Sound Room",
+      "name": "79. Shattered Life"
+    },
+    {
+      "id": "track-080-anguish",
+      "group": "Sound Room",
+      "name": "80. Anguish"
+    },
+    {
+      "id": "track-081-respite-in-battle",
+      "group": "Sound Room",
+      "name": "81. Respite in Battle"
+    },
+    {
+      "id": "track-082-prepare-to-charge",
+      "group": "Sound Room",
+      "name": "82. Prepare to Charge"
+    },
+    {
+      "id": "track-083-armoury",
+      "group": "Sound Room",
+      "name": "83. Armoury"
+    },
+    {
+      "id": "track-084-shop",
+      "group": "Sound Room",
+      "name": "84. Shop"
+    },
+    {
+      "id": "track-085-fortune-telling",
+      "group": "Sound Room",
+      "name": "85. Fortune-Telling"
+    },
+    {
+      "id": "track-086-arena-entrance",
+      "group": "Sound Room",
+      "name": "86. Arena Entrance"
+    },
+    {
+      "id": "track-087-arena-battle",
+      "group": "Sound Room",
+      "name": "87. Arena Battle"
+    },
+    {
+      "id": "track-088-arena-victory",
+      "group": "Sound Room",
+      "name": "88. Arena Victory"
+    },
+    {
+      "id": "track-089-arena-tactics",
+      "group": "Sound Room",
+      "name": "89. Arena Tactics"
+    },
+    {
+      "id": "track-090-within-sadness",
+      "group": "Sound Room",
+      "name": "90. Within Sadness"
+    },
+    {
+      "id": "track-091-game-over",
+      "group": "Sound Room",
+      "name": "91. Game Over"
+    },
+    {
+      "id": "track-092-legend-of-athos",
+      "group": "Sound Room",
+      "name": "92. Legend of Athos"
+    },
+    {
+      "id": "track-093-results",
+      "group": "Sound Room",
+      "name": "93. Results"
+    },
+    {
+      "id": "track-094-treasured-hope",
+      "group": "Sound Room",
+      "name": "94. Treasured Hope"
+    },
+    {
+      "id": "track-095-beneath-a-new-light",
+      "group": "Sound Room",
+      "name": "95. Beneath a New Light"
+    },
+    {
+      "id": "track-096-the-path-to-greatness",
+      "group": "Sound Room",
+      "name": "96. The Path to Greatness"
+    },
+    {
+      "id": "track-097-in-the-name-of-bern",
+      "group": "Sound Room",
+      "name": "97. In the Name of Bern"
+    },
+    {
+      "id": "track-098-avoided-fate",
+      "group": "Sound Room",
+      "name": "98. Avoided Fate"
+    },
+    {
+      "id": "track-099-legend-of-the-dragon-god",
+      "group": "Sound Room",
+      "name": "99. Legend of the Dragon God",
+      "excluded": "Needs a GameCube link to the Mario Kart: Double Dash!! bonus disc, which this setup cannot do (vanilla SYS-17, SYS-32; Legacy keeps the same Sound Room table, LG-04)"
+    },
+    {
+      "id": "track-100-royal-palace-of-silezha",
+      "group": "Sound Room",
+      "name": "100. Royal Palace of Silezha",
+      "excluded": "Needs a GameCube link to the Mario Kart: Double Dash!! bonus disc, which this setup cannot do (vanilla SYS-17, SYS-32; Legacy keeps the same Sound Room table, LG-04)"
+    },
+    {
+      "id": "support-log-all",
+      "group": "Supports",
+      "name": "Every support conversation",
+      "excluded": "Carried over from the vanilla guide (owner scope decision 2026-12-10), pending the owner at the Legacy research gate: every conversation under the per-unit support cap needs many extra runs. Legacy speeds supports up but keeps the cap (delta.md)."
+    },
+    {
+      "id": "chapter-lyn-7x",
+      "group": "Side chapters",
+      "name": "Lyn: 7x The Black Shadow"
+    },
+    {
+      "id": "chapter-eliwood-13x",
+      "group": "Side chapters",
+      "name": "Eliwood: 13x The Peddler Merlinus"
+    },
+    {
+      "id": "chapter-eliwood-16x",
+      "group": "Side chapters",
+      "name": "Eliwood: 16x The Port of Badon"
+    },
+    {
+      "id": "chapter-eliwood-18x",
+      "group": "Side chapters",
+      "name": "Eliwood: 18x Imprisoner of Magic"
+    },
+    {
+      "id": "chapter-eliwood-22x",
+      "group": "Side chapters",
+      "name": "Eliwood: 22x Genesis"
+    },
+    {
+      "id": "chapter-eliwood-23-linus",
+      "group": "Side chapters",
+      "name": "Eliwood: 23 Four-Fanged Offense (Linus)"
+    },
+    {
+      "id": "chapter-eliwood-26x",
+      "group": "Side chapters",
+      "name": "Eliwood: 26x Night of Farewells"
+    },
+    {
+      "id": "chapter-eliwood-29x",
+      "group": "Side chapters",
+      "name": "Eliwood: 29x Battle Preparations"
+    },
+    {
+      "id": "chapter-hector-13x",
+      "group": "Side chapters",
+      "name": "Hector: 13x The Peddler Merlinus"
+    },
+    {
+      "id": "chapter-hector-17x",
+      "group": "Side chapters",
+      "name": "Hector: 17x The Port of Badon"
+    },
+    {
+      "id": "chapter-hector-19x",
+      "group": "Side chapters",
+      "name": "Hector: 19x Imprisoner of Magic"
+    },
+    {
+      "id": "chapter-hector-19xx",
+      "group": "Side chapters",
+      "name": "Hector: 19xx A Glimpse in Time"
+    },
+    {
+      "id": "chapter-hector-23x",
+      "group": "Side chapters",
+      "name": "Hector: 23x Genesis"
+    },
+    {
+      "id": "chapter-hector-24-linus",
+      "group": "Side chapters",
+      "name": "Hector: 24 Four-Fanged Offense (Linus)"
+    },
+    {
+      "id": "chapter-hector-28x",
+      "group": "Side chapters",
+      "name": "Hector: 28x Night of Farewells"
+    },
+    {
+      "id": "chapter-hector-31x",
+      "group": "Side chapters",
+      "name": "Hector: 31x Battle Preparations"
+    },
+    {
+      "id": "chapter-hector-32x",
+      "group": "Side chapters",
+      "name": "Hector: 32x The Value of Life"
+    }
+  ]
 }
