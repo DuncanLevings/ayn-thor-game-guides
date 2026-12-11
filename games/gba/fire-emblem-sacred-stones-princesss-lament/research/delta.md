@@ -380,7 +380,7 @@ The author's PDF (dated 2022-12-27, so written for 1.0/1.1) lists every new or c
 | 21 | (unlock 21x) | Margaret and Na'amah alive at the end of Ch 21 |
 | 21x | Lorell **or** Avery | Talk to one and pay the other 8,000 G (wording in PDF: "Lorell: talk to Avery and pay her"; exact mechanics open) |
 | 23 | Drau | Tana, Innes or Syrene talks to him; since 1.17 he also joins if he survives the chapter (#271) |
-| 24 | Secret character | Ch 10: recruit Amelia and have her defeat Gheb; promote Amelia to General before the end of Ch 23; Ch 23: Amelia talks to "the soldier"; clear Ch 23 with the soldier and Amelia alive and **Drau dead** |
+| 24 | Secret character | Ch 10: recruit Amelia and have her defeat Gheb; promote Amelia to General before the end of Ch 23; Ch 23: Amelia talks to "the soldier"; clear Ch 23 with Amelia alive and **Drau not recruited** (l26 correction; was "Drau dead") |
 
 **Exclusive choices that affect 100%:** Salvador vs Klimt (Ch 11), Lorell vs Avery (Ch 21x), and **Drau vs the secret character** (Ch 23). An owner decision is needed at the research gate.
 

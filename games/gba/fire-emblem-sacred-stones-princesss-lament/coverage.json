@@ -276,12 +276,18 @@
     {
       "id": "talk-24-moulder-naamah",
       "group": "Stat-raising talks",
-      "name": "Ch 24: Moulder and Na'amah"
+      "name": "Ch 24: Moulder and Na'amah",
+      "steps": [
+        "l27-ch24-talks"
+      ]
     },
     {
       "id": "talk-24-qastimon-lute",
       "group": "Stat-raising talks",
-      "name": "Ch 24: Qastimon and Lute"
+      "name": "Ch 24: Qastimon and Lute",
+      "steps": [
+        "l27-ch24-talks"
+      ]
     },
     {
       "id": "talk-25-dozla-mansel",
