@@ -1261,7 +1261,10 @@
       "id": "sound-room-unlocked",
       "group": "Sound Room",
       "name": "Sound Room (every track unlocked from the start)",
-      "when": "mod:fe7-plus"
+      "when": "mod:fe7-plus",
+      "steps": [
+        "00-setup-sound-room-unlocked"
+      ]
     },
     {
       "id": "support-log-all",

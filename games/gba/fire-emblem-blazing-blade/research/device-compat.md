@@ -17,7 +17,7 @@ FE7 runs on the same emulator setup as the Sacred Stones packs. That setup's res
 ## Save lockdown, saving and clean exits
 
 - **DC-06 to DC-12, DC-14:** identical to FE8 (clear the save-state, rewind and replay hotkeys; turn off rewind and auto save/load state; hide the Quick Menu entries; no RetroAchievements login; SaveRAM autosave every 10 s on Android; always quit with Close Content, never by swiping RetroArch away; Unrestricted battery use; save before long guide reads).
-- **DC-15 FE7 save layout:** to research in the next batch (how many save slots, how the suspend works, whether Lyn's tale, Eliwood's tale and Hector's tale can sit on separate slots at once). That decides how the three playthroughs share the one save file.
+- **DC-15 FE7 save layout (settled 2026-12-10):** three game save files plus a suspend save. The decompiled save code defines `SAVE_GAME0`–`SAVE_GAME2`, then `SAVE_SUSPEND` and a backup suspend block (S014 `include/gbafe/save.h`, capture `cap/decomp/include_gbafe_save.h`). One file per run: runs 1–3 each take a file. Run 4 (Eliwood Hard) reuses run 1's file after run 1 is finished. All runs share the one `.srm`, so the tale unlocks carry across files (DF-02).
 
 ## Patches
 
@@ -25,4 +25,4 @@ FE7 runs on the same emulator setup as the Sacred Stones packs. That setup's res
 
 ## Open
 
-- DC-15 (save slots). The on-device checks carried over from FE8 (controller name, app-switch behaviour).
+- The on-device checks carried over from FE8 (controller name, app-switch behaviour).
