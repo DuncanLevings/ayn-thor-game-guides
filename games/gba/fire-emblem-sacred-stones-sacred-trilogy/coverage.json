@@ -82,7 +82,7 @@
     {
       "id": "scroll-e-nature-rush",
       "group": "Skill scrolls",
-      "name": "Ch 3: Nature Rush (Eirika file)",
+      "name": "Ch 3: Nature Rush (before the split: shared by both files)",
       "steps": []
     },
     {
@@ -106,7 +106,7 @@
     {
       "id": "scroll-e-miracle",
       "group": "Skill scrolls",
-      "name": "Ch 5: Miracle (Eirika file)",
+      "name": "Ch 5: Miracle (before the split: shared by both files)",
       "steps": []
     },
     {
@@ -160,7 +160,55 @@
     {
       "id": "scroll-e-discipline",
       "group": "Skill scrolls",
-      "name": "Ch 8: Discipline, enemy Thief (Eirika file)",
+      "name": "Ch 8: Discipline, enemy Thief (before the split: shared by both files)",
+      "steps": []
+    },
+    {
+      "id": "recruit-tana",
+      "group": "Recruits",
+      "name": "Tana",
+      "steps": []
+    },
+    {
+      "id": "recruit-amelia",
+      "group": "Recruits",
+      "name": "Amelia",
+      "steps": []
+    },
+    {
+      "id": "recruit-innes",
+      "group": "Recruits",
+      "name": "Innes",
+      "steps": []
+    },
+    {
+      "id": "recruit-gerik",
+      "group": "Recruits",
+      "name": "Gerik",
+      "steps": []
+    },
+    {
+      "id": "recruit-tethys",
+      "group": "Recruits",
+      "name": "Tethys",
+      "steps": []
+    },
+    {
+      "id": "recruit-marisa",
+      "group": "Recruits",
+      "name": "Marisa",
+      "steps": []
+    },
+    {
+      "id": "reward-e-anna-parchment",
+      "group": "Optional-objective rewards",
+      "name": "Ch 10: Parchment from Anna (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-watchful",
+      "group": "Skill scrolls",
+      "name": "Ch 10: Watchful, Anna talk (Eirika file)",
       "steps": []
     }
   ]
