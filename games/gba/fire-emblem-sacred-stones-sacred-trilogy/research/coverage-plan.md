@@ -25,13 +25,17 @@ Each route's file collects its own, since P's file carries into the Creature Cam
 - Six secret weapons (TMIS-20): Sol Katti, Durandal, Armads, Binding Blade, Forblaze, Wishblade.
 - The Champion duel (9th Ore, TMIS-21); both secret shops visited (Ruins 5, Ruins 9).
 
-## Written supports (9 new), gate Q2
+## Written supports (9 new), gate Q2 (accepted)
 
 - The nine new pairs with written C/B/A conversations (TM-26): Hayden–Innes, Hayden–Tana, Hayden–Gilliam, Hayden–Moulder, Hayden–Syrene, Moulder–Dozla, Garcia–Gerik, Ewan–Knoll, Anna–Jake. Proposed: each as far as the route takes it (A where the pair can, within the vanilla per-unit limit). The rest of the support log: excluded, as in the vanilla guide.
 
-## Sound Room (69), gate Q3
+## Sound Room (69), gate Q3 (accepted)
 
 - The vanilla 69 tracks (TM-25), heard across E, P and CC, with the vanilla handling of #61 (Link Arena Practice), #64 and #65 (trigger once after a save, then reset; the unlock survives the reset). Track 52 may be unreachable (TM-25): play check, excluded with that reason if it never plays.
+
+## Promotion classes (gate Q4, owner 2026-12-10)
+
+- Every promoted class reached at least once across E, P and CC. The ROM's branch tables give about 36 (`source-notes/rom/classes.txt`: three options per base class, plus the lords' Solar/Lunar Brace classes, TM-12, TM-18). E and P each promote their whole roster, so the two files give two picks per unit; Stage 3 assigns each class to a unit and file (as the base plan did for its 20) and lists any unreachable class as excluded with the reason.
 
 ## Optional grinds (intake: build-only)
 
@@ -44,6 +48,5 @@ Each route's file collects its own, since P's file carries into the Creature Cam
 ## Not in scope
 
 - RetroAchievements: no set.
-- Every promotion class: vanilla counted classes only through its achievements; here classes follow the team build (gate Q4).
 - Super trainees: need a third file after both routes; excluded as vanilla (gate Q4).
 - Unused leftover units (Hector, Lyn, Eliwood, Roy, Lilina, TM-10): never loaded.

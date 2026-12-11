@@ -1,6 +1,6 @@
 # Research gate — Fire Emblem: The Sacred Stones, Sacred Trilogy
 
-Checked 2026-12-10 after batch 4. This is a version pack (`research-and-sourcing.md` → Version groups): the vanilla pack owns the shared research, and this pack's evidence is `delta.md` (area table, TM claims, missables TMIS-01 to -21, bugs), `rates.md`, `coverage-plan.md`, `device-compat.md` and the private ROM dumps (`source-notes/rom/`). **Awaiting the owner:** four decisions below.
+Checked 2026-12-10 after batch 4. This is a version pack (`research-and-sourcing.md` → Version groups): the vanilla pack owns the shared research, and this pack's evidence is `delta.md` (area table, TM claims, missables TMIS-01 to -21, bugs), `rates.md`, `coverage-plan.md`, `device-compat.md` and the private ROM dumps (`source-notes/rom/`). **Gate passed 2026-12-10:** the owner accepted Q1 to Q3 as recommended and chose "every promotion class" for Q4.
 
 - [x] **Core sources in the manifest.** T-S01 FEU thread (all 1,740 posts, every release note to 2.1.3, the author's OP guide), T-S02 patched 2.1.3 Full ROM, T-S05 the author's class and skill sheets. T-S03 (Serenes) is the outdated 2021 text; T-S04 RetroAchievements has no set. Base sources stay in the base pack.
 - [x] **Every chapter and map, two sources (Q1).** Every story chapter, Ch 19x, every Tower and Ruins floor and Castle Frelia read from the ROM (units, loot, villages, shops, rewards, conditions). The author's OP guide is the second source for every added reward, recruit and secret, and agrees with the ROM wherever both cover it (TM-20, TM-23, TM-24). Unchanged map layouts lean on the vanilla pack's two-source research. **No independent walkthrough or playthrough exists** (TM-29). Owner decision Q1.
@@ -16,12 +16,12 @@ Checked 2026-12-10 after batch 4. This is a version pack (`research-and-sourcing
 - [x] **Relays.** R01 withdrawn; O1 closed (no RetroAchievements set).
 - [x] **Source registry.** No new blocked sites; FEU raw export already recorded.
 
-## Owner decisions
+## Owner decisions (answered 2026-12-10)
 
-1. **Q1. One source for map contents.** Every map's units, loot and events are read straight from the 2.1.3 ROM; the author's own guide covers every added reward, recruit and secret and matches the ROM. No independent walkthrough exists. Lament and Reforged passed on the same basis. **Recommended: accept;** what the ROM can't settle is in the play-check list below.
-2. **Q2. Supports.** **Recommended:** the nine new written pairs (Hayden ×5, Moulder–Dozla, Garcia–Gerik, Ewan–Knoll, Anna–Jake), each as far as the route takes it; the rest of the support log excluded, as vanilla.
-3. **Q3. Sound Room.** **Recommended:** all 69 tracks with vanilla's handling of #61, #64 and #65; track 52 excluded if it turns out never to play.
-4. **Q4. Classes and super trainees.** Without an achievement set, nothing requires every promotion class. **Recommended:** classes follow the team build (no "every class" goal); super trainees excluded, as vanilla.
+1. **Q1. One source for map contents.** Every map's units, loot and events are read straight from the 2.1.3 ROM; the author's own guide covers every added reward, recruit and secret and matches the ROM. No independent walkthrough exists. Lament and Reforged passed on the same basis. **Recommended: accept;** what the ROM can't settle is in the play-check list below. **Accepted.**
+2. **Q2. Supports.** **Recommended:** the nine new written pairs (Hayden ×5, Moulder–Dozla, Garcia–Gerik, Ewan–Knoll, Anna–Jake), each as far as the route takes it; the rest of the support log excluded, as vanilla. **Accepted.**
+3. **Q3. Sound Room.** **Recommended:** all 69 tracks with vanilla's handling of #61, #64 and #65; track 52 excluded if it turns out never to play. **Accepted.**
+4. **Q4. Classes and super trainees.** Without an achievement set, nothing requires every promotion class. **Recommended:** classes follow the team build (no "every class" goal); super trainees excluded, as vanilla. **Owner chose instead: every promotion class reached at least once across E, P and the Creature Campaign; super trainees still excluded.** The ROM's branch tables offer about 36 promoted classes (`source-notes/rom/classes.txt`, including the lords' Brace classes); Stage 3 assigns each to a unit and file, as vanilla did for its 20, and lists any class no unit can reach as excluded with the reason.
 
 ## Left for play confirmation (become `verify` steps, listed in `to-confirm.md` when steps are written)
 
