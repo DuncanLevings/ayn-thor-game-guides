@@ -44,5 +44,5 @@ Chapter 25E / 27H also has two versions.
 
 In the same chapter, one of two swordsmen joins, never both.
 
-- :spoiler[**Karel** appears if at least two of three marked enemies are defeated before the end of turn 9. Otherwise **Harken** appears.]
+- What decides it depends on which version of the chapter you're in. :spoiler[In the **Kenneth** version, **Karel** appears if at least two of three marked enemies are defeated before the end of turn 9. In the **Jerme** version, **Karel** appears if at least four doors are opened before the end of turn 9.] Otherwise :spoiler[**Harken**] appears.
 - Each one comes with an achievement, so again the runs split them.

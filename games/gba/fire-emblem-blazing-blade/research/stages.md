@@ -128,7 +128,7 @@ The win and lose conditions, joins and bosses come from S001's chapter list. "No
 Branches (S003 Gaiden chapters):
 - **23E/24H:** Linus if Lyn + Eliwood + Hector total level is 50 or more; Lloyd if 49 or less. Recruits differ (Geitz on the Linus map, Wallace on the Lloyd map).
 - **25E/27H:** Kenneth if Erk + Serra + Priscilla + Lucius EXP gained in Eliwood's/Hector's tale ≥ Guy + Dorcas + Bartre + Raven; Jerme otherwise. Fallen units count as 0.
-- **Karel or Harken** on 25E/27H, decided on turn 10: Karel appears if at least two of three marked promoted enemies die before the end of turn 9 (Eliwood's tale: the Sage, Bishop and Druid; Hector's tale: the General, Bishop and north-west Sniper); otherwise Harken. Karel joins by talking to Eliwood/Hector or Lyn; Harken by talking to Eliwood, Marcus, Lowen, Hector, Oswin or Isadora (S001 Pale Flower of Darkness, Kenneth page; the Jerme version to read in its phase pass).
+- **Karel or Harken** on 25E/27H, decided on turn 10. **Jerme version** (corrected 2026-12-11, S001 Pale Flower Jerme tab + S002 part 67): Karel appears if four or more doors are opened before the end of turn 9; Harken otherwise. **Kenneth version:** Karel appears if at least two of three marked promoted enemies die before the end of turn 9 (Eliwood's tale: the Sage, Bishop and Druid; Hector's tale: the General, Bishop and north-west Sniper); otherwise Harken. Karel joins by talking to Eliwood/Hector or Lyn; Harken by talking to Eliwood, Marcus, Lowen, Hector, Oswin or Isadora (S001 Pale Flower of Darkness, Kenneth page; the Jerme version to read in its phase pass).
 - FE7 is the only GBA FE where an unlocked side chapter can be declined (S001 Side quest).
 
 ## Cross-check (batch 2, 2026-12-10)
