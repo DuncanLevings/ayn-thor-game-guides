@@ -36,11 +36,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 Battle before Dawn (strategy, no map coordinates in text), S002 part 34, e1-11 phase notes. Not checked: S003 chapter map image (not captured as text). The step splits the army so either wing is covered, and tells Lyn to go west if the east group hasn't found her by turn 3.
 - **Blocked**: none.
 
-### e1-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re
-- **Question**: what "What Mooncalves!" (RA text: "Defeat Captain Fargus in the chapter 'The Port of Badon'") actually checks. Fighting Fargus is a loss condition (Game Over win or lose), and a kill isn't realistic at this point on Normal. The step routes the superset: provoke the crew so Fargus says his "mooncalves" line, defeat every enemy except Fargus and Dart, then talk to him.
-- **Tried**: V21 RA list (description only), decomp message table (MSG_B14 is Fargus's crew-trigger line), S001 The Port of Badon (loss condition, NPC data, strategy), S002 part 22, S005 Update-22, S003 NPC data. All agree that fighting Fargus ends in Game Over.
-- **Blocked**: the RA achievement's trigger logic and comments page aren't captured. The owner can open the achievement on RetroAchievements and paste its comments/guide text. If a literal kill is required, it's a separate attempt from a save at the start of 16x.
-
 ### e1-07-ch20-ch21-get-niniss-grace
 - **Question**: what fires "Ninis's Grace" (RA text: "Recover Ninian's stolen keepsake"): finishing Lyn's 7x (the story recovery), Ninian joining in 20E holding the ring, or the ring being used. The step covers all three (7x is already played on this file; Ninian joins; she uses the ring once in 20E).
 - **Tried**: V21 RA list (description only), S001 The Black Shadow and New Resolve, S003 Item Locations (ring first exists as an item when Ninian joins in Ch20), FEU captures (only a hack changelog mentions the ring), FEW item list (15 uses, activated via Dance).
