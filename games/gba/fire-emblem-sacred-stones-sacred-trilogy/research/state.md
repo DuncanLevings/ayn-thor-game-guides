@@ -19,3 +19,19 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Gate / owner checkpoint status: intake approved; research complete, gate awaiting owner.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
+
+## Resume here (2026-12-10, end of session)
+Written and pushed: 00-setup, handbook 01/03/04/08, every Eirika phase e01–e30 and every Ephraim phase p01–p20. Next: the Creature Campaign cc01–cc20 (stubs only), then handbook topics 02, 05–07, 09–19, then game.json writtenThrough and the handover note.
+
+Revised CC plan from today's ROM reads (TM-32 to TM-38), replacing the skeleton order where they differ:
+- cc01 start: load slot 2 (Ephraim Epilogue, Extras → Map as vanilla), overview, team, Warp for the secret shops.
+- cc02 Tower 1–4 (Caellach at 3); cc03 Tower 5–8 (Riev, Orson, Ismaire, Selena). **Binding Blade moves to cc08**: it needs Eckesachs from Ruins 8.
+- cc04 Ruins 1–3: first-clear gifts (Mulagir + Adept; Rex Hasta, Mjolnir + Luna; Blue Flame chest), Sol Katti (Ismaire kills Uhai). **Champion moves to cc20.**
+- cc05 Ruins 4–6: Luce, Aureola + Sol; Basilikos, Regal Blade, Axefaith + Shadowgift; Rienfleche, Gespenst, Aegis + Pavise; Hammerne and Surveying Kit chests; Glen, Mansel; Ruins 5 secret shop by Warp.
+- cc06 Ruins 7–8: Ereshkigal, Apocalypse, Pass; Eckesachs, Astra; Durandal (Orson kills Nergal), Armads (Caellach kills the Fire Dragon); Valter; Ruins 7 Survey Kit chest.
+- cc07 Ruins 9–10: Dragonstone + Galeforce; Forblaze (all five fire tomes on the west ledge tile); Ruins 9 secret shop; Peerless Tactician; Juna Fruit chest; Fado, Lyon. **Wishblade moves to cc20** (needs Lyon, who joins after this clear, and the Champion).
+- cc08 catch-up: Binding Blade (Tower 8 revisit, Eckesachs holder on the tile just south of the centre room), supports, Sound Room (collect the remaining tracks with vanilla ids; 52 verify; 61 Link Arena Practice; 66 Records), class check.
+- cc09 chance scrolls (optional). cc10–cc19 strongest state (optional): replay Ruins floors for boss booster drops, a Cursed Orb per Ruins 10 clear (+2 all), EXP; set unit targets from fixed growths.
+- cc20 retitle "Champion and the Wishblade": required. Champion (ore-champion) then a Ruins 10 clear with the six killing blows (Lyon→Grado, Ephraim→Renais, L'Arachel→Latona, Innes/Tana/Hayden→Frelia, Myrrh→Morva, Joshua/Ismaire→Jehanna). Readiness fallback: forecast; if the team can't take him, the strongest-state rounds are what fixes it (ifSkipped on cc10–19 says so).
+- Supports: the GBA limit of 5 support levels per unit means Hayden can't reach A with all five partners on one file. Plan each Hayden pair across the E file (Ch 20 and Final) and P/CC, and state which levels are reachable. Handbook 10-supports needs the limit explained.
+- Collect ids: ccr-<name> for CC recruits, scroll-p-<skill> for Ruins scrolls, secret-<weapon>, secret-shop-ruins-5/9, ore-champion.

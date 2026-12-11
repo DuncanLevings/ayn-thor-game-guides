@@ -2,18 +2,18 @@
 id: e20-valni-4
 title: "Tower of Valni floor 8"
 spoilerTitle: "Tower IV (Eirika's route)"
-summary: "Clear the top floor for two scrolls and a Magvelian Ore, then make this file's main round of promotions."
+summary: "Clear the top floor for the Lumina scroll and a Magvelian Ore, then make this file's main round of promotions."
 est: 1h30m
 recommendedLevel: "promoted 5–12"
 deathRisk: high
 ---
 
-The Tower's top floor is open. Its first clear gives this file's Tower **Magvelian Ore** and two skill scrolls; then promote everyone the class plan assigns to this file.
+The Tower's top floor is open. Its first clear gives this file's Tower **Magvelian Ore** and the **Lumina** scroll; then promote everyone the class plan assigns to this file.
 
 ::area[Tower of Valni]{ends="you leave the tower"}
 
 ::::step{#e20-valni-4-floor-8 at="Floors 1–8, one climb" kind=collect priority=required est=70m collects="ore-valni-8-e,scroll-e-lumina" learn="hb:15-valni-and-lagdou#first-clear-rewards" risk="Floor 8's Gorgon turns a unit to stone from up to 10 tiles; its Shadowshot hits from the same range"}
-### Clear floor 8 for the Ore and two scrolls
+### Clear floor 8 for the Ore and Lumina
 1. Refill healing and weapons, **Save → slot 1**, and enter **Tower of Valni** with the strongest ten plus a thief. Rout floors 1–7 (saving between floors), then **proceed** to 8.
 2. On floor 8, open the **chest in the middle of the map** before the last kill (random contents).
 
