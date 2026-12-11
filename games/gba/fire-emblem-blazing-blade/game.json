@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-blazing-blade",
+  "title": "Fire Emblem: The Blazing Blade",
+  "series": "fire-emblem",
+  "platform": "gba",
+  "edition": "Game Boy Advance, North American (US) release (\"Fire Emblem\"), unpatched",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "RetroArch (Android) with the mGBA core (to confirm in Stage 2; same setup as the Sacred Stones packs)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hector Hard Mode (to confirm at intake)",
+    "notes": ""
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "variant": {
+    "of": "fire-emblem-blazing-blade",
+    "ofTitle": "Fire Emblem: The Blazing Blade",
+    "label": "Vanilla",
+    "summary": "The original game.",
+    "order": 0
+  },
+  "mods": [
+    {
+      "id": "fe7-plus",
+      "name": "FE7 Plus",
+      "url": "https://feuniverse.us/t/fe6-fe7-fe8-plus-enhancement-patch/12603",
+      "summary": "Quality-of-life and localization-fix patch for the US ROM (part of FE6 + FE7 + FE8 Plus), with optional Japanese-version values. Patch variant to confirm from its readme.",
+      "changes": [
+        "qol",
+        "bugfix"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

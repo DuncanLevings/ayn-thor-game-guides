@@ -2,7 +2,7 @@
 
 Original summary of the version survey run before intake. It proposes which versions of Fire Emblem (GBA, 2003; Japanese title *Rekka no Ken*, Western subtitle *The Blazing Blade*) get guides. Each chosen version would be its own pack under `variant.of = fire-emblem-blazing-blade` (`docs/agents/content-schema.md` → Versions vs mods). Like the FE8 hacks, every FE7 hack here is a single UPS patch on a clean **US** ROM, so they can't be combined.
 
-**Status: awaiting the owner's choice.** Nothing below is decided yet.
+**Owner decision (2026-12-10): all four proposed packs**, with **FE7 Plus as an optional mod in the vanilla pack**, like Sacred Stones Plus. Packs: `fire-emblem-blazing-blade` (vanilla), `-legacy`, `-blaze-and-thunder`, `-lightning`. The second tier stays on the watch list.
 
 Evidence is FEU thread data (likes, views and posts are thread totals read 2026-12-10), first posts and the latest replies, the FEU curated list, the Fire Emblem Wiki version-differences page, and the FE7 Legacy release doc. Captures are in `source-notes/cap/` (private). Romhacking.net, RetroAchievements and Reddit weren't readable: see relay R01.
 
@@ -12,7 +12,7 @@ Evidence is FEU thread data (likes, views and posts are thread totals read 2026-
 - **Japanese vs US** (S1 § Japanese to US changes): the US release lowered throne and gate terrain bonuses (JP: +3 Def / +30 Avo), cut most effective-weapon multipliers from ×3 to ×2, changed some boss stats and items (Lloyd and Linus get Light Brands instead of Runeswords), and made Final Chapter doors open more slowly. Several hacks below restore the Japanese values, and that makes the game harder.
 - **No curated pick exists for FE7.** The FEU vetted list (V7) has a "Rebalances and Reskins" section with Sacred Stones Reforged and Sacred Trilogy for FE8, but **no FE7 rebalance at all**. Its only FE7 entries are original campaigns. FEU users note that most FE6 and FE7 rebalances "have either been canceled or removed" (V20 post 7). The FE7 field is thinner and younger than FE8's.
 
-## Proposed
+## Chosen (owner decision, 2026-12-10)
 
 | Pack | Version | Why |
 |---|---|---|

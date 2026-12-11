@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-blazing-blade-blaze-and-thunder",
+  "title": "Fire Emblem: The Blazing Blade: Blaze and Thunder",
+  "series": "fire-emblem",
+  "platform": "gba",
+  "edition": "Blaze and Thunder patch (itch.io build, version to confirm at intake) on the US ROM",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "RetroArch (Android) with the mGBA core (to confirm in Stage 2; same setup as the Sacred Stones packs)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hector Hard Mode (to confirm at intake)",
+    "notes": ""
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "variant": {
+    "of": "fire-emblem-blazing-blade",
+    "ofTitle": "Fire Emblem: The Blazing Blade",
+    "label": "Blaze and Thunder",
+    "summary": "Harder FE6-style rebalance: Japanese values, scaling enemies, ambush reinforcements, Hector chapters in Eliwood mode.",
+    "order": 2
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}
