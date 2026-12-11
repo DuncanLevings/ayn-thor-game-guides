@@ -50,7 +50,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `eubanned` → `e1-07-ch20-ch21-defeat-eubans-by-turn-10`, `h1-08-ch22-ch23-defeat-eubans-by-turn-10`, `hh-16-ch22-defeat-eubans-by-turn-10`, `eh-07-ch20-ch21-defeat-eubans-by-turn-10`
 - `dead-and-buried` → `e1-08-ch22-ch22x-dig-up-all-six-desert-items-with-a-thief`, `h1-08-ch22-ch23-dig-up-all-six-desert-items-with-a-thief`, `hh-17-ch23-dig-up-all-six-desert-items-with-a-thief`, `eh-08-ch22-ch22x-dig-up-all-six-desert-items-with-a-thief`
 - `what-mooncalves` → `e1-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re`, `h1-05-ch17x-ch18-defeat-fargus-method-checked-in-phase-re`, `hh-09-ch17x-defeat-fargus-method-checked-in-phase-re`, `eh-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re`
-- `drop-from-the-sky` → `e1-09-ch23-ch24-kill-vaida-and-clear`, `h1-10-ch25-ch26-kill-vaida-and-clear`, `hh-21-ch26-kill-vaida-and-clear`, `eh-09-ch23-ch24-kill-vaida-and-clear`
+- `drop-from-the-sky` → `h1-10-ch25-ch26-kill-vaida-and-clear`; under FE7 Plus `eh-09-ch23-ch24-kill-vaida-and-clear` (when mod:fe7-plus). Fixed 2026-12-10: a Vaida killed in 24E/26H never appears in 27E/29H (S001, S003), so a run can't both kill and recruit her. e1, hh and (without Plus) eh recruit her instead
 - `deadly-harem` → `h1-08-ch22-ch23-triangle-attack-with-farina-fiora-and-fl`, `hh-16-ch22-triangle-attack-with-farina-fiora-and-fl`
 - `make-friends-and-war` → `e1-13-ch29-ch29x-one-unit-with-five-c-supports-viewed`, `eh-13-ch29-ch29x-one-unit-with-five-c-supports-viewed`
 - `fight-together-die-alone` → `e1-13-ch29-ch29x-lyn-and-hector-talk-a-support`, `eh-13-ch29-ch29x-lyn-and-hector-talk-a-support`
@@ -98,7 +98,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `the-feast` → `e1-10-ch25-recruit-karel`, `hh-22-ch27-recruit-karel`
 - `little-assassin` → `e1-11-ch26-ch26x-recruit-nino`, `h1-12-ch28-ch28x-recruit-nino`, `hh-23-ch28-recruit-nino`, `eh-11-ch26-ch26x-recruit-nino`
 - `warmed-soul` → `e1-11-ch26-ch26x-recruit-jaffar`, `e1-11-ch26-ch26x-clear-night-of-farewells`, `h1-12-ch28-ch28x-recruit-jaffar`, `h1-12-ch28-ch28x-clear-night-of-farewells`, `hh-23-ch28-recruit-jaffar`, `hh-24-ch28x-clear-night-of-farewells`, `eh-11-ch26-ch26x-recruit-jaffar`, `eh-11-ch26-ch26x-clear-night-of-farewells`
-- `wyvern-commander` → `e1-12-ch27-ch28-recruit-vaida`, `h1-13-ch29-ch30-recruit-vaida`, `hh-25-ch29-recruit-vaida`, `eh-12-ch27-ch28-recruit-vaida`
+- `wyvern-commander` → `e1-12-ch27-ch28-recruit-vaida`, `hh-25-ch29-recruit-vaida`, `eh-12-ch27-ch28-recruit-vaida` (when !mod:fe7-plus)
 - `a-challenger-approaches` → `h1-14-ch31-ch31x-recruit-karla`, `h1-14-ch31-ch31x-recruit-karla-with-bartre`, `hh-28-ch31x-recruit-karla`, `hh-28-ch31x-recruit-karla-with-bartre`
 - `tranquility` → `e1-14-ch30-recruit-renault`, `h1-15-ch32-ch32x-recruit-renault`, `hh-29-ch32-recruit-renault`, `eh-14-ch30-recruit-renault`
 
@@ -144,7 +144,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `recruit-harken` → `h1-11-ch27-recruit-harken`, `hh-22-ch27-recruit-harken`, `eh-10-ch25-recruit-harken`
 - `recruit-nino` → `e1-11-ch26-ch26x-recruit-nino`, `h1-12-ch28-ch28x-recruit-nino`, `hh-23-ch28-recruit-nino`, `eh-11-ch26-ch26x-recruit-nino`
 - `recruit-jaffar` → `e1-11-ch26-ch26x-recruit-jaffar`, `e1-11-ch26-ch26x-clear-night-of-farewells`, `h1-12-ch28-ch28x-recruit-jaffar`, `h1-12-ch28-ch28x-clear-night-of-farewells`, `hh-23-ch28-recruit-jaffar`, `hh-24-ch28x-clear-night-of-farewells`, `eh-11-ch26-ch26x-recruit-jaffar`, `eh-11-ch26-ch26x-clear-night-of-farewells`
-- `recruit-vaida` → `e1-12-ch27-ch28-recruit-vaida`, `h1-13-ch29-ch30-recruit-vaida`, `hh-25-ch29-recruit-vaida`, `eh-12-ch27-ch28-recruit-vaida`
+- `recruit-vaida` → `e1-12-ch27-ch28-recruit-vaida`, `hh-25-ch29-recruit-vaida`, `eh-12-ch27-ch28-recruit-vaida` (when !mod:fe7-plus)
 - `recruit-karla` → `h1-14-ch31-ch31x-recruit-karla`, `hh-28-ch31x-recruit-karla`
 - `recruit-renault` → `e1-14-ch30-recruit-renault`, `h1-15-ch32-ch32x-recruit-renault`, `hh-29-ch32-recruit-renault`, `eh-14-ch30-recruit-renault`
 - `recruit-athos` → `e1-15-final-1-final-2-clear-light-part-1`, `h1-16-final-1-final-2-clear-light-part-1`, `hh-31-final-1-clear-light-part-1`, `eh-15-final-1-final-2-clear-light-part-1`
