@@ -498,6 +498,66 @@
       "group": "Promotion classes",
       "name": "Mage Knight",
       "steps": []
+    },
+    {
+      "id": "recruit-myrrh",
+      "group": "Recruits",
+      "name": "Myrrh",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-imbue",
+      "group": "Skill scrolls",
+      "name": "Ch 16 (Eirika file): Imbue, west chest",
+      "steps": []
+    },
+    {
+      "id": "item-e-ch16-chests",
+      "group": "Other",
+      "name": "Ch 16 (Eirika file): Warding Dew, Knight Crest, 5,000 G chests",
+      "steps": []
+    },
+    {
+      "id": "class-mage-lord",
+      "group": "Promotion classes",
+      "name": "Mage Lord (Eirika)",
+      "steps": []
+    },
+    {
+      "id": "class-trooper-lord",
+      "group": "Promotion classes",
+      "name": "Trooper Lord (Ephraim)",
+      "steps": []
+    },
+    {
+      "id": "recruit-syrene",
+      "group": "Recruits",
+      "name": "Syrene",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-bond",
+      "group": "Skill scrolls",
+      "name": "Ch 17 (Eirika file): Bond, all four civilians alive",
+      "steps": []
+    },
+    {
+      "id": "ore-ch17-e",
+      "group": "Magvelian Ores",
+      "name": "Ch 17 (Eirika file): riddle house code",
+      "steps": []
+    },
+    {
+      "id": "item-e-nidhogg-vidofnir",
+      "group": "Other",
+      "name": "Ch 17 (Eirika file): Nidhogg and Vidofnir",
+      "steps": []
+    },
+    {
+      "id": "item-e-great-lance",
+      "group": "Other",
+      "name": "Ch 18 (Eirika file): Great Lance, Deathgoyle drop",
+      "steps": []
     }
   ]
 }
