@@ -21,7 +21,7 @@ Win by seizing the throne the boss sits on. You lose if a lord dies. **Hector** 
 - A **north-east island** holds three chests that no bridge reaches; a **southern island** holds one, with a General standing on it.
 - Status staves everywhere: **Sleep**, **Silence** and **Berserk** (a berserked unit attacks its own side).
 
-1. Deploy 10 plus Hector, :spoiler[Nino] and :spoiler[Jaffar]: **every flier** you have (**Heath**, **Florina**, **Fiora**, :spoiler[**Farina**]), **Ninian**, a thief (**Legault** or **Matthew**), **two Restore users** (**Priscilla** and :spoiler[**Pent**] or **Serra**), **Canas** with **Luna** and **Physic**, and :spoiler[**Karel**].
+1. The map takes 11 units, Hector and :spoiler[Nino] included; :spoiler[Jaffar] comes on top. Pick these 9: **every flier** you have (**Heath**, **Florina**, **Fiora**, :spoiler[**Farina**]), **Ninian**, a thief (**Legault** or **Matthew**), **two Restore users** (**Priscilla** and :spoiler[**Pent**] or **Serra**) and **Canas** with **Luna** and **Physic**.
 2. Give the **Boots** to Ninian, the **Delphi Shield** to the flier who'll carry the thief, and everyone a **Vulnerary**.
 3. **North-east island**: a flier **Rescues** the thief and **Drops** him there once the Sniper and Archers near it are dead. Open the three chests: **Fenrir**, **Thor's Ire**, **Recover**.
 4. **Southern island**: kill the General standing on it, then open the **Speedwings** chest.
@@ -40,7 +40,7 @@ If "Narcissism" unlocked in an earlier run, there's nothing extra to do: just cl
 **Prep:** save in this run's file before you start; this map can take several attempts.
 
 ::::threats
-- :spoiler[**Sonia**] (**Sage**, 45–47 HP, Mag 20–22, Skl 19–20, Spd 19–20, Def 19–20, Res 24–25) never leaves the throne. **Bolting** from 3 to 10 tiles kills most frail units in one hit; **Fimbulvetr** up close is heavier, so she won't double with it. Only high-Res units like **Canas** and **Ninian** can take her Bolting.
+- :spoiler[**Sonia**] (**Sage**, 45–47 HP, Mag 20–22, Skl 19–20, Spd 19–20, Def 19–20, Res 24–25) never leaves the throne. **Bolting** from 3 to 10 tiles kills most frail units in one hit; **Fimbulvetr** up close is heavier, so she won't double with it.
 - **Staff users**: a Druid with **Luna** and **Sleep** in the bottom right with a huge reach; two Bishops near the throne with **Berserk** and **Sleep**; a Sage with **Silence** among three **Mages** with **Bolting** on the middle island.
 - Ten **Wyvern Riders**; the southern four and a **Wyvern Lord** with a Silver Lance start moving on turn 8. Snipers, Archers and ballistae near the throne. Pegasus Knights and a Falcoknight in the south-west. Three Generals with Silver Lances. Pirates in the water with Swordreaver, Swordslayer, Poison and **Devil Axe**.
 - Reinforcements: Nomad + Cavalier from the north-east stairs turns 2–4; Wyvern Riders from the southern stairs turns 3–8; a Cavalier turns 10–16; Pegasus Knights, a Falcoknight and three Pirates from the north turns 11–14; Pirates, a Nomad and Thieves from the southern stairs turns 13–16. Nothing comes after turn 16.
@@ -50,7 +50,7 @@ If "Narcissism" unlocked in an earlier run, there's nothing extra to do: just cl
 ::::
 
 ::::plan
-1. Turns 1–9: advance only as far as the bridges allow. Every turn, leave one healthy, high-Res unit just inside the reach of each staff user, Bolting Mage, ballista and :spoiler[Sonia]'s Bolting, so they spend their uses on it. Heal it every turn.
+1. Turns 1–9: advance only as far as the bridges allow. Every turn, leave one healthy, high-Res unit (**Canas** or **Ninian**: few others survive her Bolting) just inside the reach of each staff user, Bolting Mage, ballista and :spoiler[Sonia]'s Bolting, so they spend their uses on it. Heal it every turn.
 2. Restore anyone hit by Sleep, Silence or Berserk before the enemy phase. The two Restore users never stand in the same status reach.
 3. **At the end of turns 9 and 19, get everyone off the bridges** onto solid ground or onto a flier.
 4. Kill the Wyvern Riders as they come with bows, :spoiler[Nino] and Canas; Heath takes their hits. Kills to :spoiler[Nino] and the low-level units where safe.

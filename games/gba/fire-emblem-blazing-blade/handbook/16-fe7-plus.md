@@ -17,8 +17,9 @@ Help on the map:
 - With animations off, the battle stats still show.
 - **Select** on a unit's status screen shows its growth rates.
 - Faster default settings for text and movement.
+- Holding **A** speeds up map movement from the first game, without a cleared save.
 
-Bug fixes: several glitches in the original are fixed, including one that broke the ranking at the end of Hector's tale. Some translation errors are corrected.
+Bug fixes: several glitches in the original are fixed, including one that broke the ranking at the end of Hector's tale, a healing mistake in the enemy AI, an enemy-control glitch and a glitch with the Fimbulvetr tome. Some translation errors are corrected.
 
 ## Unlocks
 
@@ -32,7 +33,8 @@ The JP version also restores settings from the Japanese release:
 - **Bosses from Chapter 23 on are stronger**: most gain about +2 Skl, +3 Spd and +1 Str, Def and Res. Units that just barely doubled a boss may no longer do so.
 - **Thrones and gates give more** defence and avoid. Bosses sitting on them are harder to break, and so are your units if they stand on one.
 - **Effective weapons do triple might** instead of double: your bows against fliers and your Rapier against knights, but also enemy archers against your fliers, and enemy horse- and armour-killing weapons against your units.
-- In one late chapter the boss pair use different swords, and the final chapter's doors open at a different pace. The phases cover both.
+- In one late chapter the boss pair carry **Runeswords**: magic swords that strike from one or two tiles against Res and heal the user by the damage dealt. The phases plan for them.
+- The final chapter's doors open two at a time every other turn, a different pace from the original. The phases cover it.
 
 ## Casual Mode
 

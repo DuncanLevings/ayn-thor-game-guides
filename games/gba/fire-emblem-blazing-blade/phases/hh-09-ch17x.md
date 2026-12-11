@@ -50,7 +50,7 @@ Done when: Canas is on your side.
 2. Each player phase, kill the **Mage**, the **Archer** and the **Shaman** first when they're in reach, then the strongest Pirate. **Canas**'s Flux nearly ignores their Res.
 3. **Sain** and **Marcus** fight with lances (lances beat axes) but stay out of the **Halberd** Pirate's reach. Lyn and Eliwood keep their swords away from the **Swordslayer** Pirate.
 4. Kills go to the lords and Canas; **Priscilla** heals every turn (her staff EXP counts for the Chapter 27 branch).
-5. :spoiler[**Damian**]: kill the Troubadour first. **Hector**'s **Wolf Beil** is extra effective against horseback units: about 19 damage a hit, so two hits. Lyn's **Mani Katti** works too.
+5. :spoiler[**Damian**]: kill the Troubadour first. **Hector**'s **Wolf Beil** is extra effective against horseback units: about 17–19 damage a hit, so chip him first (Canas or a lance), then two Wolf Beil hits finish him. Lyn's **Mani Katti** works too.
 6. If anyone falls, reset and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 

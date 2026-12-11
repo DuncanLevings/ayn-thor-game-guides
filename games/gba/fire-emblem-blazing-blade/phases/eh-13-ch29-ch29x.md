@@ -94,7 +94,7 @@ If **Make Friends and War** unlocked in an earlier run, you can skip the extra e
 
 This map has **no enemies**. You start with **30,000 G** from Ostia's treasury, and it ends by itself after 5 turns. Deploy up to 10; only Eliwood is forced and Nils can't come. Take **Kent** and every partner of his that still lacks a C, plus your arena fighter.
 
-Kent's five partners are **Sain**, **Lyn**, **Fiora**, **Wallace** and **Heath**.
+Kent's five partners are **Sain**, **Lyn**, **Fiora**, **Wallace** and **Heath**. If Wallace never joined because Chapter 23 loaded its other version, do this with **Florina** and her partners instead ([the Chapter 23 check](step:eh-09-ch23-ch24-keep-the-lords-total-level-at-49-or-less)).
 
 1. Select Kent, press **R**, and scroll to the supports page. Note which partners already show **C**.
 2. For each partner without a C: move them next to Kent. If **Talk** appears, use it.

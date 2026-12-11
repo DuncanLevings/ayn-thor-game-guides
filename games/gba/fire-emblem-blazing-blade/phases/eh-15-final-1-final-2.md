@@ -2,7 +2,7 @@
 id: eh-15-final-1-final-2
 title: "Eliwood Hard · Final chapter, parts 1 and 2: Light"
 spoilerTitle: "Eliwood Hard · Final chapter, parts 1 and 2"
-summary: "Eliwood Hard: clear the hall of sealed rooms and its boss, bring down the last dragon in one turn, then check the tale's rank and Eliwood's battle record."
+summary: "Eliwood Hard: clear the hall of sealed rooms and its boss, win the last battle in one turn, then check the tale's rank and Eliwood's battle record."
 est: 90m
 recommendedLevel: "Promoted, 12–20"
 deathRisk: high
@@ -10,9 +10,9 @@ deathRisk: high
 
 The last two maps of Eliwood's tale: a hall of sealed rooms with a boss behind each door, then one battle that should end on your first turn. Only the units you take into the first part carry over into the second, so pick them for both.
 
-::area[Final chapter, part 1]{ends="Nergal falls"}
+::area[Final chapter, part 1]{ends="the boss falls"}
 
-:::::step{#eh-15-final-1-final-2-clear-light-part-1 at="Preparations to Nergal's defeat" kind=boss priority=required est=60m collects="recruit-athos" risk="The bottom-right room is open from turn 1 and its boss doubles almost anyone from two tiles; Lloyd and Linus fight as a supported pair"}
+:::::step{#eh-15-final-1-final-2-clear-light-part-1 at="Preparations to the boss's defeat" kind=boss priority=required est=60m collects="recruit-athos" risk="The bottom-right room is open from turn 1 and its boss doubles almost anyone from two tiles; the upper-right room's two bosses fight as a supported pair"}
 ### Final part 1: clear the rooms and defeat :spoiler[Nergal]
 Win by defeating :spoiler[**Nergal**]. You lose if Eliwood, Hector or Lyn dies.
 
@@ -55,7 +55,7 @@ The doors open **two at a time, every other turn**, so two rooms reach you toget
 Done when: :spoiler[Nergal] is defeated with nobody lost, and every dropped weapon is in someone's items, unused.
 :::::
 
-::area[Final chapter, part 2]{ends="the dragon falls"}
+::area[Final chapter, part 2]{ends="the last boss falls"}
 
 :::::step{#eh-15-final-1-final-2-clear-light-part-2 at="Turn 1" kind=boss priority=required est=10m learn="hb:05-weapons#legendary-weapons"}
 ### Final part 2: defeat the dragon on turn 1
@@ -85,7 +85,7 @@ Done when: the dragon falls with nobody lost.
 
 ::area[Ending and extras]{ends="you're done with Eliwood's tale"}
 
-::::step{#eh-15-final-1-final-2-clear-eliwoods-tale-on-hard at="After the dragon falls" kind=achievement priority=required est=15m achievement="world-savior-as-eliwood" learn="hb:15-sound-room-and-extras#endings"}
+::::step{#eh-15-final-1-final-2-clear-eliwoods-tale-on-hard at="After the last battle" kind=achievement priority=required est=15m achievement="world-savior-as-eliwood" learn="hb:15-sound-room-and-extras#endings"}
 ### Watch the ending and save the clear
 :::variant{when="!mod:fe7-plus"}
 **World Savior as Eliwood** unlocked in Run 1; this clear is for the Hard record and the rank.

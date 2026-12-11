@@ -43,14 +43,14 @@ The doors open two at a time here, so the room fights come faster: keep the shor
 Done when: all eight weapon S achievements have unlocked, or every short pick has fought all it safely could.
 :::::
 
-:::::step{#hh-31-final-1-clear-light-part-1 at="Preparations to Nergal's defeat" kind=boss priority=required est=65m collects="recruit-athos" risk="Uhai is loose from turn 1 and doubles almost anyone; Lloyd and Linus fight as a supported pair"}
+:::::step{#hh-31-final-1-clear-light-part-1 at="Preparations to Nergal's defeat" kind=boss priority=required est=65m collects="recruit-athos" risk="The first room boss is loose from turn 1 and doubles almost anyone; the last two fight as a supported pair"}
 ### Clear the rooms and defeat :spoiler[Nergal]
 Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 
 **Preparations** (items only: no map, no repositioning):
 1. **12 slots.** Hector, Eliwood, Lyn, Nils and :spoiler[Athos] are forced, which leaves **7 picks**. Merlinus can't come, so there's **no convoy on the map**.
 2. Pick the seven with the next map in mind too: they're the only others who carry over. Take two healers (one with **Physic** or **Restore**), the S-rank picks still short, Canas or another Luna user, and your strongest physical attackers.
-3. Hector carries a **Swordslayer** if you have one (effective against :spoiler[Lloyd]) and the **Iron Rune**.
+3. Hector carries a **Swordslayer** (effective against :spoiler[Lloyd]; the level 20 Berserker in Chapter 32x drops one) and the **Iron Rune**.
 4. Anyone who might kill a room boss keeps a **free item slot** for the dropped weapon. Give the **Door Keys** and **Unlock** to fast units.
 5. Make an in-game save in this run's file.
 
@@ -73,9 +73,9 @@ Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 1. :spoiler[Uhai]: on turn 1, leave in his reach only one bait at full HP that he can't kill in one round, such as a General or another high-HP, high-Def unit; never a flier. Kill the Snipers beside him first, then gang up on him on your turn.
 2. Match each room: magic for :spoiler[Darin] and :spoiler[Brendan]; physical attacks, or Canas with **Luna**, for :spoiler[Kenneth]; Luna or a brave weapon for :spoiler[Ursula] and :spoiler[Jerme] (both slowed by heavy weapons).
 3. Use a **Door Key** or **Unlock** on a door that isn't due next turn, so two rooms never pile onto you at once.
-4. :spoiler[Lloyd] and :spoiler[Linus]: lure :spoiler[Linus] out of :spoiler[Lloyd]'s reach with a ranged unit, fight him alone. **Hector** with the **Swordslayer** and **Iron Rune** takes :spoiler[Lloyd]: the rune removes his critical hits. A **Sleep** staff on Athos can take one out of the fight.
+4. :spoiler[Lloyd] and :spoiler[Linus]: lure :spoiler[Linus] out of :spoiler[Lloyd]'s reach with a ranged unit, fight him alone. **Hector** with the **Swordslayer** and **Iron Rune** takes :spoiler[Lloyd]: the rune removes his critical hits.
 5. Give kills to units below level 20 and to the S-rank picks: :spoiler[Athos] earns no experience.
-6. Before the last side room falls, line up at full HP near :spoiler[Nergal]'s door. Kill the **Berserk Druid** first (Warp a unit in with Athos if needed), then the Fortify Sage.
+6. Before the last side room falls, line up at full HP near :spoiler[Nergal]'s door. Kill the **Berserk Druid** first (if no one can reach him, :spoiler[Athos] can **Warp** a unit in with Chapter 29's staff: trade it to him), then the Fortify Sage.
 7. :spoiler[Nergal]: Athos with **Aureola** beats him outright; Hector finishes with **Armads** when the forecast shows a kill.
 8. If anyone dies, soft reset and load your preparations save, or choose **Restart Chapter** ([Resetting](hb:03-permadeath-and-resets#resetting)).
 

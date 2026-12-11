@@ -44,5 +44,13 @@ Chapter 25E / 27H also has two versions.
 
 In the same chapter, one of two swordsmen joins, never both.
 
-- What decides it depends on which version of the chapter you're in. :spoiler[In the **Kenneth** version, **Karel** appears if at least two of three marked enemies are defeated before the end of turn 9. In the **Jerme** version, **Karel** appears if at least four doors are opened before the end of turn 9.] Otherwise :spoiler[**Harken**] appears.
+- He arrives on turn 10 and joins when the right character talks to him. What decides which one comes depends on the version of the chapter:
+  - :spoiler[In the **Kenneth** version, **Karel** comes if at least two of three marked enemies are defeated by the end of turn 9; otherwise **Harken** comes.]
+  - :spoiler[In the **Jerme** version, **Harken** comes if fewer than four doors have been opened by the end of turn 9; four or more bring **Karel**.]
 - Each one comes with an achievement, so again the runs split them.
+
+## A boss who can join later
+
+:spoiler[**Vaida**, the boss of Chapter 24E / 26H, can't be recruited there. If she's still alive when that map ends, she comes back in Chapter 27E / 29H and joins when Eliwood (or Hector, in his tale) talks to her. Defeat her in 24E / 26H and she never returns.]
+
+Defeating her and recruiting her each have an achievement, so one run spares her and another defeats her. The run's phases say which.

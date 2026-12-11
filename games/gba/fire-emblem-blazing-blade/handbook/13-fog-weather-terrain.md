@@ -27,7 +27,7 @@ Fog maps in this game: Lyn's tale Chapter 9 (from turn 3), 13x, 18E/19H, 20E/21H
 - Fliers are slowed everywhere.
 - Bridges, shops and indoor floors aren't affected.
 
-A character warns you a turn before the weather changes. Plan long moves for the clear turns.
+The weather changes at set turns. In Lyn's tale, and on Normal in the later tales, a character warns you a turn before the first changes. **On Hard there's no warning** in Chapter 14 or the snow chapter, and even on Normal the snow chapter's later changes come unannounced. Each chapter's steps give the turns. Plan long moves for the clear turns.
 
 ## Terrain
 

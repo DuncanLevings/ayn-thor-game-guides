@@ -2,17 +2,17 @@
 id: hh-12-ch19x
 title: "Hector Hard · Chapter 19x: Imprisoner of Magic"
 spoilerTitle: "Hector Hard · Chapter 19x"
-summary: "Kill a sealed Aion, clear the four guards from safe tiles, then defeat Kishuna in a single player phase to open A Glimpse in Time."
+summary: "Kill a sealed Aion, clear the four guards from safe tiles, then defeat the figure behind the seal in a single player phase to open A Glimpse in Time."
 est: 150m
 recommendedLevel: "13–16"
 deathRisk: high
 ---
 
-This map is about one player phase: :spoiler[Kishuna] must die in a single turn, by turn 12, or the next side chapter never opens. Expect to restart the map a few times.
+This map is about one player phase: the figure who seals magic here must die in a single turn, by turn 12, or the next side chapter never opens. Expect to restart the map a few times.
 
 ::area[Chapter 19x map]{ends="Hector seizes the gate"}
 
-::::step{#hh-12-ch19x-kill-kishuna-before-turn-12-hard-15-norm at="Preparations, then the strike turn (turn 12 at the latest)" kind=prep priority=required est=90m affects="hh-13-ch19xx-clear-a-glimpse-in-time" missable="Lost if Kishuna leaves: on the turn-12 enemy phase, or on the enemy phase after he's attacked and survives" ifSkipped="A Glimpse in Time never opens on this file: no NulMag, no Talisman, Dragonshield or Eclipse from it" learn="hb:14-side-chapters-and-branches#side-chapters,hb:09-map-commands#rescue-and-drop,hb:04-combat#hit-avoid-and-true-hit"}
+::::step{#hh-12-ch19x-kill-kishuna-before-turn-12-hard-15-norm at="Preparations, then the strike turn (turn 12 at the latest)" kind=prep priority=required est=90m affects="hh-13-ch19xx-clear-a-glimpse-in-time" missable="Lost if the sealing figure leaves: on the turn-12 enemy phase, or on the enemy phase after he's attacked and survives" ifSkipped="A Glimpse in Time never opens on this file: no NulMag, no Talisman, Dragonshield or Eclipse from it" learn="hb:14-side-chapters-and-branches#side-chapters,hb:09-map-commands#rescue-and-drop,hb:04-combat#hit-avoid-and-true-hit"}
 ### Chapter 19x: deploy for the one-turn kill on :spoiler[Kishuna]
 At the end of Chapter 19 the game asks whether to go on to the side chapter: choose **Yes**. Win by seizing the gate the boss, **Aion** (**Sage**), stands on.
 
@@ -30,7 +30,7 @@ Give the heaviest weapon each striker can use (check the rank letter):
 - **Marcus**: **Silver Lance**, plus the **Heavy Spear** for the Knights.
 - **Hector**: **Silver Axe** if his axe rank is A, otherwise the **Wolf Beil**.
 - **Sain**: Silver Lance if lance rank A, otherwise Steel Lance; a Javelin.
-- **Lyn**: the **Killing Edge** (from Chapter 17's thief). Against Luck 0 she lands a critical hit about 40% of the time.
+- **Lyn**: the **Killing Edge** (Guy's, from Chapter 13). Against Luck 0 she lands a critical hit about 40% of the time.
 - **Eliwood**: Silver Sword if sword rank A, otherwise Steel Sword; the **Rapier** for the Knights.
 - **Oswin**: Steel Lance (Silver Lance if he has rank A).
 - **Florina** and **Fiora**: they ferry and, on the strike turn, carry strikers away. Their own hits barely scratch Kishuna.
@@ -81,7 +81,7 @@ If **Aion of Aeons** unlocked in an earlier run, the achievement is done; the ma
 :::
 
 :::variant{when="mod:fe7-plus"}
-Effective weapons hit three times as hard: the Heavy Spear and the Rapier kill a guard Knight in one hit. The Axereaver Pegasus Knights and Kishuna himself have no special weakness, so the strike turn's odds don't change.
+Effective weapons hit three times as hard: the Heavy Spear and the Rapier kill a guard Knight in one hit. The Axereaver Pegasus Knights and :spoiler[Kishuna] himself have no special weakness, so the strike turn's odds don't change.
 :::
 
 Done when: Hector has seized the gate and you've saved in this run's file.

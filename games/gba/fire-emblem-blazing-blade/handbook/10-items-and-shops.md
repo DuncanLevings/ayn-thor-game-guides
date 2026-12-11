@@ -35,7 +35,7 @@ An **arena** is a building on some maps where one unit fights a one-on-one match
 - The bet is set by the game from your unit's stats. Win and you get it back doubled, plus experience.
 - Fights continue until someone falls. Between exchanges you can press **B** to give up, losing the bet but saving the unit.
 - **A death in the arena is permanent.** Give up the moment the unit is at risk.
-- Each match uses up that unit's action for the turn, so arena sessions add turns to the chapter, which lowers your speed rating ([The tactician and rankings](hb:12-tactician-and-rankings)).
+- Each match uses up that unit's action for the turn, so arena sessions add turns to the chapter, which lowers your tactics rating ([The tactician and rankings](hb:12-tactician-and-rankings)).
 
 The guide only sends units into the arena when they clearly outclass the opponents.
 
@@ -46,7 +46,7 @@ You'll need money for weapon repairs (by buying replacements), staves, and later
 - **Villages** give gold or items. Many get destroyed if a Brigand or pirate reaches them first, so the guide sends someone early.
 - **Chests** need a key, a Lockpick, or a thief.
 - Enemies carrying a **droppable** item (it flashes in their items) drop it when they're defeated.
-- Sell items you'll never use, except in Lyn's tale (her tale's end counts your items' value).
+- Selling returns only half an item's price, and the end-of-tale rank counts your items' value as part of your funds ([The tactician and rankings](hb:12-tactician-and-rankings#going-for-an-s-rank)). Runs chasing a rank never sell; elsewhere a step says when selling is worth it, such as a gem sold for weapons.
 
 ## Useful items
 

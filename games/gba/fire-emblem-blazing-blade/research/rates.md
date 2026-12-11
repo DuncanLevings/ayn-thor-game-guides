@@ -9,7 +9,7 @@ Stage 2 batch 5, 2026-12-10. No source measured grind times. Every figure here i
 | RT-03 | Arena bouts (16xE/17xH, 20E/21H, 23E/24H, 29xE/31xH) | EXP and gold | Per arena chapter: bouts only where the matchup is clearly winnable (zero-loss) | S001 Arena |
 | RT-04 | Support turns | A supports, five-C unit, endings | The pair's 240 points (SYS-12) | S003 Supports (per-pair rates) |
 | RT-05 | Weapon EXP to S rank | Eight S-rank achievements | S rank viewed | S005 War Room 31 (values per action) |
-| RT-06 | Merlinus deployed and alive on 20 maps | "Moving Convoy" | Merlinus promotes | S001 Merlinus (+1 level per map) |
+| RT-06 | Merlinus deployed and alive on 15 maps (joins as Transporter Lv 5) | "Moving Convoy" | Merlinus promotes | S001 Merlinus (+1 level per map) |
 | RT-07 | Genesis EXP | 22xE/23xH | 750+ party EXP in Living Legend | S001 (700 threshold) |
 
 The tactics ranks (CV-02) work against RT-01 and RT-03: arena turns and long Nils stalls add turns (SYS-09, S001 Arena). Stage 3 keeps the S-rank runs apart from the grind runs.

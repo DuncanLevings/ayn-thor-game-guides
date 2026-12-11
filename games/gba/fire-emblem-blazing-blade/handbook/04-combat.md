@@ -14,6 +14,8 @@ Every turn has a **player phase**, then an **enemy phase**, then an **other phas
 
 Most enemies charge the nearest target they can hurt. Some only attack what comes into reach, and bosses usually never leave their tile. The guide's steps say which.
 
+**Reinforcements** are enemies that appear partway through a map, usually from a fort, a stairway or the map's edge, at set turns. Some move and attack as soon as they appear, so never leave a weak unit on or beside a tile they come from. Each step's threats list the turns and places. On many maps, defeating the boss stops them.
+
 ## The combat exchange
 
 When one unit attacks another, they trade blows:
@@ -61,6 +63,7 @@ A critical hit does **triple damage**.
 - Critical chance = weapon crit + Skl ÷ 2 (plus 15 for Swordmasters and Berserkers), minus the target's **Lck**.
 - Killer weapons (Killing Edge, Killer Axe and so on) add a lot of crit.
 - Low-Luck units are the ones enemies crit. A 3% crit from a strong enemy can still kill.
+- **Triangle attack:** three pegasus sisters who all stand next to the same enemy turn the attacking sister's strike into a guaranteed critical hit. It's needed once, for an achievement.
 
 Each tactician star also gives your units 1 point of critical evade ([The tactician and rankings](hb:12-tactician-and-rankings)).
 
@@ -68,12 +71,12 @@ Each tactician star also gives your units 1 point of critical evade ([The tactic
 
 The tile a unit stands on adds to its avoid, and sometimes its Def:
 
-| Tile | Avoid | Def | Other |
-|---|---|---|---|
-| Forest | +20 | +1 | |
-| Fort | +20 | +2 | Heals 20% HP each turn |
-| Gate | +20 | +3 | Heals 10% HP each turn |
-| Throne | +20 | +2 | +5 Res; heals 10% HP each turn |
-| Mountain, peak | large | | Slow or impassable to most units |
+| Tile | Bonus |
+|---|---|
+| Forest | +20 avoid, +1 Def |
+| Fort | +20 avoid, +2 Def, heals 20% HP a turn |
+| Gate | +20 avoid, +3 Def, heals 10% HP a turn |
+| Throne | +20 avoid, +2 Def, +5 Res, heals 10% HP a turn |
+| Mountain, peak | Large avoid; slow or impassable for most |
 
 Bosses usually sit on a gate or throne, so they're harder to hit and heal between your turns. Plan to finish them in one turn when you can. Fliers get no terrain bonus. More in [Fog, weather and terrain](hb:13-fog-weather-terrain).

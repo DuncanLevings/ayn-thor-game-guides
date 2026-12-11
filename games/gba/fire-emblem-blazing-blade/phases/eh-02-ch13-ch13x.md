@@ -2,13 +2,13 @@
 id: eh-02-ch13-ch13x
 title: "Eliwood Hard · Chapters 13 and 13x: In Search of Truth, The Peddler Merlinus"
 spoilerTitle: "Eliwood Hard · Chapters 13 and 13x"
-summary: "Recruit Guy, open the side chapter through the north-west village before a Hard raider gets there, and keep Merlinus safe for seven turns."
+summary: "Recruit a swordsman, open the side chapter through the north-west village before a Hard raider gets there, and keep a merchant safe for seven turns."
 est: 85m
 recommendedLevel: "2–6"
 deathRisk: high
 ---
 
-Visit the north-west village in Chapter 13: it opens the side chapter where Merlinus, your travelling convoy, joins early, and on Hard a raiding Brigand heads that way too. Guy joins mid-map and takes kills from then on.
+Visit the north-west village in Chapter 13: it opens the side chapter where a travelling merchant joins early, and on Hard a raiding Brigand heads that way too. A swordsman joins mid-map and takes kills from then on.
 
 ::area[Chapter 13 map]{ends="Eliwood seizes the gate"}
 
@@ -42,9 +42,9 @@ Done when: the north-west village is visited and the Torch is in your items.
 Done when: the Mine is in your items.
 :::
 
-::::step{#eh-02-ch13-ch13x-recruit-guy at="Turns 2–5" kind=recruit priority=required est=10m collects="recruit-guy" achievement="just-some-guy" missable="Guy is lost if he's defeated before Matthew talks to him" risk="Matthew has 18 HP: two Hand Axe hits (about 9 each) kill him, and Guy's Killing Edge lands critical hits often"}
-### Chapter 13: recruit Guy with Matthew
-If **Just Some Guy** unlocked in an earlier run, you can skip the extra effort of a careful approach: Guy still joins here, and this run needs him.
+::::step{#eh-02-ch13-ch13x-recruit-guy at="Turns 2–5" kind=recruit priority=required est=10m collects="recruit-guy" achievement="just-some-guy" missable="The swordsman is lost if he's defeated before Matthew talks to him" risk="Matthew has 18 HP: two Hand Axe hits (about 9 each) kill him, and the swordsman's Killing Edge lands critical hits often"}
+### Chapter 13: recruit :spoiler[Guy] with Matthew
+If **Just Some Guy** unlocked in an earlier run, you can skip the extra effort of a careful approach: he still joins here, and this run needs him.
 
 :spoiler[**Guy**] (**Myrmidon**, a fast swordsman, Killing Edge) stands south of the middle, beside the fort west of the south bridge. **Matthew** recruits him by talking to him.
 
@@ -65,8 +65,8 @@ If **Just Some Guy** unlocked in an earlier run, you can skip the extra effort o
 Done when: Guy is on your side.
 ::::
 
-::::step{#eh-02-ch13-ch13x-clear-in-search-of-truth at="Turn 1 to the seize" kind=boss priority=required est=30m risk="Eliwood or Hector dying is a Game Over. Boies's Steel Lance hits Hector for about 15 of his 20 HP"}
-### Chapter 13: defeat Boies and seize the gate
+::::step{#eh-02-ch13-ch13x-clear-in-search-of-truth at="Turn 1 to the seize" kind=boss priority=required est=30m risk="Eliwood or Hector dying is a Game Over. The boss's Steel Lance hits Hector for about 15 of his 20 HP"}
+### Chapter 13: defeat :spoiler[Boies] and seize the gate
 Win when Eliwood seizes the gate. If anyone falls, soft reset and **Restart Chapter** on this run's file.
 
 :::threats
@@ -111,8 +111,8 @@ Done when: the 5,000 G is yours.
 :::
 
 ::::step{#eh-02-ch13-ch13x-clear-the-peddler-merlinus at="Turns 1–6" kind=boss priority=required est=25m risk="Merlinus has 13 HP: two hits from almost anything kill him, and his death is a Game Over. The Archer beside him shoots on the first enemy phase"}
-### Chapter 13x: guard Merlinus and defeat Puzon
-You win by keeping Merlinus alive to the end of **turn 7**. Killing Puzon or every enemy doesn't end the map early, so spend the turns earning EXP.
+### Chapter 13x: guard Merlinus and defeat :spoiler[Puzon]
+You win by keeping Merlinus alive to the end of **turn 7**. Killing :spoiler[Puzon] or every enemy doesn't end the map early, so spend the turns earning EXP.
 
 :::threats
 - At the start an **Archer** stands two tiles from Merlinus and a **Brigand** just north of him; a **Mercenary** is a little further north.
@@ -133,7 +133,7 @@ You win by keeping Merlinus alive to the end of **turn 7**. Killing Puzon or eve
 If your ring is safe, let the turn-5 pair appear before Puzon dies: they're extra EXP, and the map lasts 7 turns anyway. 700 EXP for 5★.
 :::
 
-Done when: Puzon is defeated and Merlinus is unhurt.
+Done when: :spoiler[Puzon] is defeated and Merlinus is unhurt.
 ::::
 
 ::::step{#eh-02-ch13-ch13x-protect-merlinus-for-7-turns at="Turns 6–7" kind=achievement priority=required est=5m achievement="hocus-pocus" collects="recruit-merlinus" learn="hb:03-permadeath-and-resets#merlinus"}

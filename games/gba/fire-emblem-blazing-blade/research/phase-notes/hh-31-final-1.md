@@ -31,7 +31,7 @@ Research pass 2026-12-11 (S001 raw-Light_(part_1).wiki: Hector's-tale characters
 - Warp a unit to kill the Berserk Druid as Nergal's door opens; Athos brings Nergal down with Aureola.
 
 ### Merlinus (moving-convoy)
-- Joins Lv 1 (S001 Merlinus). **+1 level per map deployed and not defeated; promotes at Lv 20** (S001; SYS-27). 19 maps needed.
+- Joins as Transporter Lv 5 at the end of 13x (S001 13x; hh-04 notes); the Lv 1 figure is his green Civilian unit on 13x. **+1 level per map deployed and not defeated; promotes at Lv 20** (S001; SYS-27). 15 maps needed (Stage 5 correction).
 - He can't deploy in 30H or here; the last maps he can join are 32H and 32xH. 31xH (no enemies) is a free one. So by this phase the count is final.
 - The step checks his class/level on the preparations screen. If he's short, nothing in this run can fix it now.
 

@@ -103,18 +103,27 @@ You'll switch between the game and this guide many times per session.
 Done when: you've switched away and back once and the game continued where it was.
 :::
 
-:::step{#00-setup-save-slots kind=prep priority=required est=2m}
+::::step{#00-setup-save-slots kind=prep priority=required est=2m}
 ### Plan which save file each run uses
 The game has three save files plus one suspend save, and every run in this guide is a separate file.
 
+:::variant{when="!mod:fe7-plus"}
 1. **File 1:** Run 1 (Lyn's tale into Eliwood's tale, Normal).
 2. **File 2:** Run 2 (Lyn's tale on Hard into Hector's tale).
 3. **File 3:** Run 3 (Lyn's tale on Hard into Hector Hard Mode).
 4. Run 4 (Eliwood Hard), if you play it, goes into file 1 once Run 1 is finished.
-5. Never start a new game on a file that holds a run still in progress: starting over a file erases it.
+:::
+
+:::variant{when="mod:fe7-plus"}
+1. **File 1:** Run A (Lyn's tale on Hard, then stop).
+2. **File 2:** Run B (Lyn's tale on Hard into Hector Hard Mode).
+3. **File 3:** Run C (Eliwood's tale on Hard).
+:::
+
+Never start a new game on a file that holds a run still in progress: starting over a file erases it.
 
 Done when: you know which file each run goes in.
-:::
+::::
 
 :::step{#00-setup-sound-room-unlocked kind=collect priority=optional est=1m collects="sound-room-unlocked" when="mod:fe7-plus"}
 ### Tick the Sound Room as complete

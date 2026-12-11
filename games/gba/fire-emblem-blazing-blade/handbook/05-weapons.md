@@ -1,7 +1,7 @@
 ---
 id: 05-weapons
 title: "Weapons"
-summary: "The weapon triangle, the trinity of magic, weapon ranks, effective weapons and the legendary weapons."
+summary: "The weapon triangle, magic, weapon ranks, effective and special weapons, staves and status, and the legendary weapons."
 ---
 
 ## The weapon triangle
@@ -56,6 +56,38 @@ The same rule applies to enemies' weapons. An enemy archer is the biggest threat
 :::variant{when="mod:fe7-plus"}
 With the FE7 Plus JP patch, effective weapons **triple** might instead of doubling it, for both sides. Dragon-slaying weapons stay at double. Keep fliers well away from archers and ballistae.
 :::
+
+## Special weapons
+
+Some weapons do more than hit. Check an enemy's items (A on it, or R) for these before you move near it:
+
+- **Killer** weapons (Killing Edge, Killer Lance, Killer Axe, Killer Bow): a large critical bonus.
+- **Brave** weapons: strike twice in a row each time they attack, so four hits when the user also doubles.
+- **Slim** weapons: light and accurate, but weak.
+- **Poison** weapons: a hit also poisons the target, which then loses a few HP at the start of each of its turns for several turns, or until cured.
+- **Devil Axe**: sometimes hits its own wielder instead. The guide keeps any you find unused.
+- **Magic swords** (Light Brand, Wind Sword, Runesword): they strike from one or two tiles, and the hit from two tiles is magic, checked against Res. The Runesword also heals its user by the damage it deals.
+- **Longbow**: reaches two or three tiles, so it can hit from beyond most counters.
+- **Long-range tomes** (Bolting, Purge): strike from 3 to 10 tiles, where almost nothing can answer. Low hit, few uses.
+- **Nosferatu** (light) heals its user by the damage it deals. **Eclipse** (dark) also casts from far away; instead of normal damage it halves the target's current HP. It misses often.
+- **Ballistae** are giant fixed bows on some maps. An archer standing on one fires it at long range. Keep fliers out of their reach, or kill the archer before it gets there.
+
+## Staves and status
+
+Staves are used by healers (Clerics, Troubadours, Monks and their promoted classes, plus Sages and Druids) from the unit's items. Each use earns EXP.
+
+- **Heal**, **Mend** and **Recover** restore HP to an adjacent ally, more with each. **Physic** heals from far away.
+- **Restore** cures a status problem. **Antitoxin** (an item) cures poison.
+- **Barrier** raises an ally's Res for a few turns. **Pure Water** does the same as an item.
+- **Rescue** pulls a distant ally next to the healer; **Warp** sends an adjacent ally to a chosen tile within the staff's reach.
+- **Unlock** opens doors at a distance, **Torch** lights fog, and **Hammerne** restores a weapon or item to full uses.
+
+Enemies carry staves too:
+- **Sleep**: the target can't act until it wears off.
+- **Silence**: the target can't cast magic or use staves.
+- **Berserk**: the target attacks whoever is nearest, ally or foe, and you can't control it.
+
+These effects last a few turns and wear off by themselves; **Restore** ends them at once. The steps say who carries status staves and who should hold the Restore.
 
 ## Legendary weapons
 

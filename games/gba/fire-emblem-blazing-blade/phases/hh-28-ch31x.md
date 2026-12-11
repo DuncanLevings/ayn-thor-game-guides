@@ -56,7 +56,7 @@ Eight achievements, one per weapon type: a unit reaches **S** in that type and y
 | Bow | **Louise** (Rebecca or Wil) |
 | Anima | **Pent** (Erk) |
 | Staff | **Serra** (Priscilla) |
-| Light | **Lucius** (Renault, from Chapter 32) |
+| Light | **Lucius** (:spoiler[Renault], from Chapter 32) |
 | Dark | **Canas** (no one else) |
 
 **How the rank grows:** every combat earns weapon experience, hit or miss, and a kill doubles it. Heavier weapons earn 2 per fight: **Iron/Steel Blades**, **Steel Lance**, **Steel Axe**, **Hammer**, **Short Bow**, **Elfire**, **Shine**. Staves earn more per cast: Heal 2, Physic and Restore 3, Barrier 4, **Unlock 5**, **Warp 7**. From A, S is 70 more.

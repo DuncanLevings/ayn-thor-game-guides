@@ -2,7 +2,7 @@
 id: eh-04-ch16-ch16x
 title: "Eliwood Hard · Chapters 16 and 16x: Whereabouts Unknown, The Port of Badon"
 spoilerTitle: "Eliwood Hard · Chapters 16 and 16x"
-summary: "Storm the archer-filled castle: recruit two units from its cell, open four chests with Matthew, keep a Caelin soldier alive, then rout Fargus's level 12–17 crew and end the port map by talking to him."
+summary: "Storm the archer-filled castle: recruit two units from its cell, open four chests with Matthew, keep a Caelin soldier alive, then rout a pirate captain's level 12–17 crew and end the port map by talking to him."
 est: 150m
 recommendedLevel: "9–13"
 deathRisk: high
@@ -17,7 +17,7 @@ Chapter 16 is a long castle full of archers, with no Chest Key on Hard, so Matth
 Win when **Eliwood** seizes the throne.
 
 **The map:**
-- A tall castle. You start at the **south end**. The boss, **Bernard** (**General**), sits on the throne in the **top-right**.
+- A tall castle. You start at the **south end**. The boss, :spoiler[**Bernard**] (**General**), sits on the throne in the **top-right**.
 - **South treasure room**: far west, a little north of the start: an **Unlock** staff and a **Hero Crest**.
 - **North treasure room**: the **top-left** corner: a **Knight Crest** and a **Silver Sword**.
 - A locked **cell** on the **east edge**, about a third of the way down, holds :spoiler[**Raven**] (enemy **Mercenary**), :spoiler[**Lucius**] (green **Monk**) and **three Caelin soldiers** (green).
@@ -39,8 +39,8 @@ Press **Select** to see the enemies' combined danger zone before each move.
 Done when: you press **Fight** with that team.
 ::::
 
-::::step{#eh-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla at="Turns 1–6" kind=recruit priority=required est=12m collects="recruit-raven" missable="Raven is lost if he's defeated before Priscilla talks to him" risk="Raven attacks anyone in his reach and may attack Priscilla too. Never end her turn where he can reach her" learn="hb:09-map-commands#visit-and-talk"}
-### Chapter 16: recruit Raven with Priscilla
+::::step{#eh-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla at="Turns 1–6" kind=recruit priority=required est=12m collects="recruit-raven" missable="The mercenary is lost if he's defeated before Priscilla talks to him" risk="The mercenary attacks anyone in his reach and may attack Priscilla too. Never end her turn where he can reach her" learn="hb:09-map-commands#visit-and-talk"}
+### Chapter 16: recruit :spoiler[Raven] with Priscilla
 1. On the turn-1 enemy phase :spoiler[Raven] walks out of the cell into the corridor beside it. From then on he attacks anyone who comes into his reach, but he doesn't come looking.
 2. Advance north up the middle and east, killing Archers and Knights on the way (prep step's kill rules). **Dorcas** and **Bartre** take the Knights with axes (axes beat lances); swords barely scratch them.
 3. Bring **Priscilla** up behind the front line. Select :spoiler[Raven] with **A** each turn and keep her outside his reach.
@@ -63,8 +63,8 @@ Done when: :spoiler[Raven] is on your side.
 Done when: the Unlock, Hero Crest, Knight Crest and Silver Sword are in your items.
 :::
 
-::::step{#eh-04-ch16-ch16x-recruit-lucius at="Turn 7" kind=recruit priority=required est=3m collects="recruit-lucius" achievement="everybody-loves-raven" missable="Lucius joins only if Raven talks to him in this chapter"}
-### Chapter 16: Raven recruits Lucius when the cell opens
+::::step{#eh-04-ch16-ch16x-recruit-lucius at="Turn 7" kind=recruit priority=required est=3m collects="recruit-lucius" achievement="everybody-loves-raven" missable="The monk joins only if the mercenary talks to him in this chapter"}
+### Chapter 16: :spoiler[Raven] recruits :spoiler[Lucius] when the cell opens
 If **Everybody Loves Raven** unlocked in an earlier run, you can skip the extra effort: :spoiler[Lucius] still joins here and you need him.
 
 :spoiler[**Lucius**] (**Monk**, light magic) waits in the cell and never attacks, so he's in no danger.
@@ -78,7 +78,7 @@ If **Everybody Loves Raven** unlocked in an earlier run, you can skip the extra 
 Done when: :spoiler[Lucius] is on your side.
 ::::
 
-:::step{#eh-04-ch16-ch16x-keep-a-caelin-soldier-alive at="Turn 7 to the seize" kind=prep priority=required est=6m missable="Side chapter 16x is lost if all three Caelin soldiers die" affects="eh-04-ch16-ch16x-recruit-canas,eh-04-ch16-ch16x-clear-the-port-of-badon,eh-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re,eh-04-ch16-ch16x-talk-to-fargus-to-clear" ifSkipped="16x doesn't open: no Canas, no 16x achievements, and the soldiers' reward is lost" learn="hb:14-side-chapters-and-branches#side-chapters,hb:09-map-commands#rescue-and-drop"}
+:::step{#eh-04-ch16-ch16x-keep-a-caelin-soldier-alive at="Turn 7 to the seize" kind=prep priority=required est=6m missable="Side chapter 16x is lost if all three Caelin soldiers die" affects="eh-04-ch16-ch16x-recruit-canas,eh-04-ch16-ch16x-clear-the-port-of-badon,eh-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re,eh-04-ch16-ch16x-talk-to-fargus-to-clear" ifSkipped="16x doesn't open: no recruit there, no 16x achievements, and the soldiers' reward is lost" learn="hb:14-side-chapters-and-branches#side-chapters,hb:09-map-commands#rescue-and-drop"}
 ### Chapter 16: keep the three Caelin soldiers alive
 The soldiers (two with Steel Lances, one with a Javelin) come out when the cell opens on turn 7. From turn 8 they charge the nearest enemy on their own and tend to die. One alive at the end opens 16x. All three alive give the best reward: a **Red Gem** (worth 5,000 in funds) instead of a Light Rune (two) or a Mine (one).
 
@@ -90,42 +90,45 @@ The soldiers (two with Steel Lances, one with a Javelin) come out when the cell 
 Done when: Eliwood seizes with at least one soldier alive (all three for the Red Gem).
 :::
 
-::::step{#eh-04-ch16-ch16x-clear-whereabouts-unknown at="Turn 1 to the seize" kind=boss priority=required est=35m achievement="crossed-paths-with-eliwood" risk="Eliwood, Hector or Lyn dying is a Game Over. Turns 7–11: two Cavaliers appear at the west end of the start rows, behind the army" learn="hb:13-fog-weather-terrain#terrain,hb:05-weapons#effective-weapons"}
-### Chapter 16: clear the castle and seize Bernard's throne
+:::::step{#eh-04-ch16-ch16x-clear-whereabouts-unknown at="Turn 1 to the seize" kind=boss priority=required est=35m achievement="crossed-paths-with-eliwood" risk="Eliwood, Hector or Lyn dying is a Game Over. Turns 7–11: two Cavaliers appear at the west end of the start rows, behind the army" learn="hb:13-fog-weather-terrain#terrain,hb:05-weapons#effective-weapons"}
+### Chapter 16: clear the castle and seize :spoiler[Bernard]'s throne
 :::variant{when="!mod:fe7-plus"}
 If **Crossed Paths with Eliwood** unlocked in an earlier run, the achievement is done; seizing is still how the map ends.
 :::
 
 Seizing the throne retakes Castle Caelin and unlocks **Crossed Paths with Eliwood**.
 
-:::threats
+::::threats
 - **Archers** everywhere (Iron, Steel and Short Bows), shooting at two tiles, but helpless against a unit right next to them. **Knights** block corridors: swords barely hurt them.
 - Turns 7–11: an Iron Sword **Cavalier** and an Iron Lance **Cavalier** from the **south-west corner**, behind the army. Turns 8–12: an Archer from the west-side stairs each turn.
 - **Bernard** (**General**, 29 HP, Def 13, Res 10) never moves. **Steel Lance** up close, **Hand Axe** at two tiles: everyone who attacks him takes a counter. The throne adds 2 Def and 5 Res and heals him a little each turn.
-:::
+::::
 
-:::plan
+::::plan
 1. Turns 1–6: clear north in one group (previous steps). Kill each Archer from the next tile with Guy or :spoiler[Raven], or from two tiles with a Javelin or Hand Axe.
 2. Turn 7: **Oswin** and **Sain** drop back to the south-west side of the army as a rear guard. Each Cavalier that appears dies on the next player phase: Oswin's lance holds, Dorcas's axe beats the lance one. **Matthew** can **Steal** a **Vulnerary** from the sword Cavalier.
 3. Turns 8–12: hold the middle by the cell (soldier step) while Matthew opens the north room.
 4. **Bernard**: **Bartre** attacks with the **Hammer** (strong against armour): about 16–18 damage a hit, and Bernard's counter does about 18 to him. Heal Bartre to full, then **Dorcas** finishes with the Hammer or an axe when the forecast shows a kill. Only attack when the attacker's HP is above twice Bernard's forecast damage.
 5. **Eliwood** steps onto the throne and chooses **Seize**.
 6. If anyone falls, reset (R3, or A + B + Start + Select) and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)). Change what failed first.
+:::variant{when="mod:fe7-plus"}
+The Hammer does three times its might against armour here: about 26–28 a hit, so Bartre alone kills Bernard in two attacks, or one after any chip damage.
 :::
+::::
 
 :::variant{when="mod:fe7-plus"}
-**5★ target:** 18 turns (running total 70). 1,100 EXP: kill every enemy on the way, reinforcements included. The Hammer does three times its might against armour here: about 26–28 a hit, so Bartre alone kills Bernard in two attacks, or one after any chip damage.
+**5★ target:** 18 turns (running total 70). 1,100 EXP: kill every enemy on the way, reinforcements included.
 :::
 
 The soldiers give their reward after the battle. Keep it unsold.
 
 Done when: Eliwood has seized, at least one soldier lived, and you've saved in this run's file.
-::::
+:::::
 
 ::area[Chapter 16x map]{ends="you talk to Fargus"}
 
 ::::step{#eh-04-ch16-ch16x-recruit-canas at="Preparations to turn 1" kind=recruit priority=required est=8m collects="recruit-canas" achievement="dark-scholar" learn="hb:09-map-commands#visit-and-talk,hb:14-side-chapters-and-branches#the-pale-flower-branch"}
-### Chapter 16x: deploy six and recruit Canas beside the start
+### Chapter 16x: deploy six and recruit :spoiler[Canas] beside the start
 If **Dark Scholar** unlocked in an earlier run, you can skip the extra effort: :spoiler[Canas] still joins here and you need him.
 
 When Chapter 16 ends, choose to go to the port.
@@ -144,20 +147,23 @@ When Chapter 16 ends, choose to go to the port.
 Done when: :spoiler[Canas] is on your side.
 ::::
 
-::::step{#eh-04-ch16-ch16x-clear-the-port-of-badon at="Turns 1–8" kind=boss priority=required est=35m risk="The Killer Axe Pirate, the Killer Bow Archer and Damian's Killing Edge land critical hits often (three times normal damage), and the Elfire Mage hits hard from two tiles. Keep Priscilla and Canas out of every enemy's reach" learn="hb:05-weapons#the-weapon-triangle,hb:04-combat#critical-hits"}
+:::::step{#eh-04-ch16-ch16x-clear-the-port-of-badon at="Turns 1–8" kind=boss priority=required est=35m risk="The Killer Axe Pirate, the Killer Bow Archer and the Paladin's Killing Edge land critical hits often (three times normal damage), and the Elfire Mage hits hard from two tiles. Keep Priscilla and Canas out of every enemy's reach" learn="hb:05-weapons#the-weapon-triangle,hb:04-combat#critical-hits"}
 ### Chapter 16x: rout the crew and :spoiler[Damian]
 **Never attack Fargus or Dart** in a real play: fighting Fargus is a Game Over, and a beaten Dart won't join (:spoiler[he's a recruit in Chapter 18]). Defeat every other enemy.
 
 **Prep:** everyone at full HP with a Vulnerary before anyone steps into the crew's zone.
 
-:::threats
+::::threats
 - **Killer Axe Pirate** (level 12): about 19–22 damage minus Def, and roughly a one-in-three chance of a critical hit on a low-Luck unit. **Silver Axe** and **Hammer** Pirates hit nearly as hard; the Hammer wrecks Oswin-type armour.
 - **Archer** (level 17, **Killer Bow**): about 17–20 minus Def from two tiles, critical hits often. **Mage** (level 15, **Elfire**): about 17–20 minus Res from two tiles. The **Shaman**'s Flux is weaker.
 - The two south-middle Silver Axe Pirates attack anyone in reach from the start.
 - The enemy phase of turn 2: :spoiler[**Damian**] (**Paladin**, 34 HP, Def 14, Res 13, **Killing Edge**) arrives in the **south-west** with two level 10 **Cavaliers** and a **Troubadour** who heals them. They move once the crew is provoked.
+:::variant{when="mod:fe7-plus"}
+Effective weapons hit three times as hard: the Hammer Pirate kills Oswin-type armour in one hit.
 :::
+::::
 
-:::plan
+::::plan
 1. Turns 1–2: collect the **Short Bow** (north-middle village) and the **Devil Axe** (middle village) on the way west. Kill the weak Pirates along the north edge with Guy and :spoiler[Raven] (swords beat axes).
 2. Turn 2 or 3: step **Marcus** (full HP) one tile into the zone at its **north-east edge**, the rest two or three tiles behind him. Fargus says his "mooncalves" line and the crew comes over the next two enemy phases.
 3. Each player phase, kill the **Archer**, the **Mage** and the **Killer Axe Pirate** first when they're in reach, then the strongest Pirate left. :spoiler[**Canas**]'s Flux does about 15 to a Pirate; **Guy** strikes them twice with a light **Iron Sword** (about 9 a hit). Kills go to Guy, Dorcas, :spoiler[Raven] and :spoiler[Canas].
@@ -165,14 +171,10 @@ Done when: :spoiler[Canas] is on your side.
 5. :spoiler[**Damian**]: kill the Troubadour first. His Killing Edge only reaches adjacent tiles, so hit him from **two tiles**: **Marcus** throws a **Javelin** (about 7 a hit, twice), **Dorcas** a **Hand Axe**, :spoiler[Canas] casts Flux (only about 4: his Res is high). Finish him from the next tile only when the forecast shows a kill.
 6. Visit the **Sleep** village (west) and the **Lancereaver** village (north-west) once the crew is down.
 7. If anyone falls, reset and choose **Restart Chapter** on this run's file.
-:::
-
-:::variant{when="mod:fe7-plus"}
-Effective weapons hit three times as hard: the Hammer Pirate kills Oswin-type armour in one hit, so leave armoured units out of this map.
-:::
+::::
 
 Done when: every enemy except Fargus and Dart is defeated and every village is visited.
-::::
+:::::
 
 ::::step{#eh-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re at="After the crew, before talking to Fargus" kind=achievement priority=required est=90m achievement="what-mooncalves" risk="Defeating Fargus always ends in Game Over. The whole play of this map is thrown away and replayed"}
 ### Chapter 16x: defeat Fargus in a throwaway play

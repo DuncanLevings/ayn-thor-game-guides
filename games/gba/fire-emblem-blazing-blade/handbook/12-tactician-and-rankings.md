@@ -39,7 +39,7 @@ The categories combine into an overall letter rank, from **E** up to **A** and *
 Three achievements ask for a rank, and the guide earns them in the early runs, not on Hector Hard Mode. On an S-rank run:
 
 - **Turns:** each chapter's step gives its turn target. Finishing early on one map banks spare turns for a later one, because only the tale's total counts.
-- **Funds:** never sell. Visit every gold village and open every chest.
+- **Funds:** never sell. Visit every gold village and open every chest. An item counts at its shop price, scaled by the uses it has left, so buying doesn't lower funds: the gold becomes an item worth the same. Using an item up does, and selling does too, because a sale returns only half the price.
 - **Experience:** defeat most enemies rather than rushing past them, except where the step says to rush.
 - **Combat:** avoid attacks that do nothing, such as chipping at a boss you can't hurt. Each one counts as a battle not won.
 - **Survival:** no deaths, which the guide's reset rule already gives you.
