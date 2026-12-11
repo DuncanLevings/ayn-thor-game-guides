@@ -1,0 +1,46 @@
+# Phase notes: eh-06-ch18x-ch19
+
+Research pass 2026-12-11 (sources used): S001 Imprisoner of Magic and Dragon's Gate (chapter) (Eliwood Hard tabs via `s001tab.js`: chapter data, enemy lists, item data, reinforcement lists, boss tabs); decomp `src/events/ch18.c` (18xE) and `ch1a.c` (19E); S003 inventory pages (weapon stats); existing notes e1-06 (layout, Kishuna, Legault, secret shops, the Member Card thief), hh-12 and hh-14 (Hard strategy on the shared maps), eh-run-wide. Local sources plus the decompilation only.
+
+Run context: Run 4, Eliwood Hard. Jerme branch (physical four take kills), Lloyd branch (lords take only named kills). Kent next to Lyn, Sain and Fiora when safe. The Member Card is needed again for the 21E and 23E (Lloyd map) secret shops (eh-run-wide).
+
+## How the decomp modes were read
+
+- ch18.c: mode 1 (turn-1 Brigand, turn-9 Mages) = Eliwood Normal; mode 2 (Mages turns 9–12) = Hector Normal; mode 4 (Mages turns 10–12) = Hector Hard; mode 5 (Brigand turns 1–2, Mages turns 8–9) = Hard in both tales. No mode-3 entries: Eliwood Hard = mode 5 events plus the shared ones. Kishuna's group: turn-3 enemy phase (TURN 3 red, all modes), or on Aion's death (S001).
+- ch1a.c: mode 1 = Eliwood Normal (Legault turn 2, card thief turn 7); mode 2 = Hector Normal; mode 4 = Hector Hard (thieves turns 2 and 3); **mode 3 = Eliwood Hard** (Legault turn 2, a stairs reinforcement turns 4–5, **decoy thief turn 6, Member Card thief turn 7**); mode 5 = both Hard tales (south-stairs Archer + Fighter turns 4–6, middle-west Mage turns 4–5, Mercenary turns 3/5/7, Shaman turns 4/6/8, **Pegasus Knights turns 8–10**, north-west Mage/Knight waves turns 15–25). Matches S001's EH list.
+- Talkers (decomp CHAR): Eliwood → Legault only in Eliwood's tale (mode argument 1), Lyn → Legault in any tale, Hector → Legault only in Hector's tale.
+
+## Chapter 18xE: Imprisoner of Magic (Eliwood Hard)
+
+- Objective: seize the gate (Aion's tile). **Deploy 1–8.** **27 enemies + 10 reinforcements** (S001 EH).
+- Layout (decomp; map 21×17): start in the **east** (`Units_Ch18_PlayerHard`, upper-east). **Aion** on the gate in the **west** (2,6). **Ruin** (works as a village; the Goddess Icon, ITGV Luck booster) **south of the start**, in the lower-east (18,14). Kishuna's fort in the **north-west**, between the start and Aion (group spawns at 6,5 and moves around it). North-east forts beside the start (17,3 / 18,3) spawn the turn-8/9 Mages.
+- Enemies EH (S001; decomp): Aion; Knights L6 ×8 (Iron Lance, one Steel Lance, one Javelin); Mages L5–7 ×11 (Fire/Thunder; one L6 **drops Fire**); Shaman L10 Nosferatu (south-middle); **Pegasus Knights L6 ×5** in the **north-west corner** (one carries an **Elysian Whip** to steal; the two closest to Aion attack in reach, the others hold); **Brigand L6 Swordreaver** (drops it) in the **south-middle**, raids the ruin; **Brigands L6** (Iron Axe) from the **south-west corner** on turns 1 and 2 (mode 5), also heading for the ruin.
+  - Swordreaver Brigand (8,15) to the ruin (18,14) is about 10 tiles: two enemy phases. Visit the ruin on turn 1 or 2.
+- **Aion EH** (S001 "Normal/Eliwood Hard"): Sage Lv 4, 32 HP, Mag 12, Skl 9, Spd 12, Lck 9, Def 6, Res 16. **Elfire + Bolting + Silver Card** (stealable on Hard; S001 item data). Gate +3 Def, +20 avoid, heals 10%. Bolting (S003): Mt 12, range 3–10, Hit 60, can't be countered; Elfire Mt 10 at 1–2.
+  - Calc: Raven Steel Sword ≈ 9 a hit vs Def 9, twice if his attack speed beats Aion's by 4 (Aion's Elfire weighs 10); Bartre/Dorcas Steel Axe ≈ 13–15. Inside Kishuna's seal he can't cast, so he can't counter. Silver Card steal: Matthew's Spd ≥ 12.
+- **Kishuna** (S001): Magic Seal L1, 50 HP, Spd 24, Def 13, Res 0; doesn't move; attacked and not killed → leaves on the enemy phase. Escorts: morph Knights L15 ×2 (Silver Lance, Javelin), morph **Snipers L15 ×2** (38–46 HP, Str 14–19, **Silver Bow**, S003 Mt 13): don't move until Kishuna leaves. Seal blocks all magic and staves in its area (e1-06; S002). No turn limit in Eliwood's tale; not needed.
+- Reinforcements EH: turns 1–2 Brigand (south-west corner); turn-3 enemy phase Kishuna group (north-west fort); **turns 8 and 9** a Fire Mage + a Thunder Mage from the **north-east forts by the start**. All but Kishuna's group stop when Aion dies.
+- Items EH (S001): Goddess Icon (ruin), **Silver Card** (steal Aion), **Elysian Whip** (steal a Pegasus Knight, Eliwood Hard only), Fire (Mage drop), Swordreaver (Brigand drop).
+- 5★ EH: 10 turns / 1,000 EXP / 19,600 assets. Running 5★ total 111. `aion-of-aeons` on the clear (earned by hh/h1 earlier: plain skip line not needed on a required clear; tag it).
+
+## Chapter 19E: Dragon's Gate (Eliwood Hard)
+
+- Objective: seize the throne. Loss: a lord dies. **Deploy 3–12** (Eliwood, Hector, Lyn forced) + Legault. **33 enemies + 46 reinforcements** (S001 EH).
+- Layout (decomp; map 22×22): start **south-west of centre** (`Units_Ch1A_PlayerHard`). Throne **north, right of centre** (12,2). Chests: **Brave Bow** just **west of the start** (2,17), its door on the south side (2,19); **Blue Gem** + **Luna** in the **north-west room** (0,9 / 1,8); **Guiding Ring** + **Barrier** in the **east room** (21,9 / 21,7). Secret shops: **bottom-right corner** forest (21,21) and the north-west grass strip (7,5).
+- **No Sniper on Hard** in the south-west room (S001 EH list has none); a stationary **Knight L8 with a Door Key** (steal) sits at the west edge north of the Brave Bow room, another Knight L7 beside the room.
+- Enemies EH (S001; decomp): Darin; **Cameron** (Paladin L4, 31 HP, Str 9, Skl 10, Spd 12, Def 10, Res 11, Steel Lance + Steel Sword, **Elixir drop**) in the middle-north; **Archer L9 Longbow** (drops it; moves at once) in the centre; **Archer L7 Killer Bow** (drops it; moves at once) in the south-east; Nomads ×4, Cavaliers ×7 (one Steel Lance drop), Knights ×12 (one **Poison Lance** + stealable **Antitoxin** in the north-east; one **Axereaver**; one Steel Lance + stealable **Door Key** in the west), Soldier, **Myrmidon L9 Armorslayer** in the north-west corner, **Shaman L8 Luna** by the throne, Shaman Flux, Mage Thunder, **Troubadour Mend** in the south-east.
+- Hard drops/steals (S001 item data): Elixir (Cameron), Longbow, Killer Bow (Archers), Steel Lance (Cavalier); steals Antitoxin, Door Key (Knights). **No Chest Key or Door Key drops** on Hard. Legault brings Lockpick + Light Rune; the thieves carry Chest Keys (stealable).
+- **Legault** (Thief L12, 26 HP, Spd 15; Steel Sword, Lockpick, Light Rune): turn 2 from the **north-west corner** (decomp: Eliwood-tale spawn 0,1). Ignores combat, opens chests, then escapes north-west. Recruit with **Eliwood or Lyn**.
+  - From the north-west corner the closest closed chests are the north-west room's. Open those first (turns 1–5) so he heads for the east room; anything he takes comes back when he joins (e1-06; S002).
+- **Thieves EH**: turn 6 a Thief L4 **without** the card, turn 7 the **Member Card** Thief L4 (Spd 10–11; Iron Sword, Chest Key, Member Card), both from the **south-east stairs** (20,16), near the east room. They open closed chests, then run for the north-west.
+- **Darin EH** (S001 "Normal/Eliwood Hard"): General Lv 5, 34 HP, Str 14, Skl 9, Spd 8, Def 15, Res 13, **Spear** (S003: Mt 12, range 1–2). Throne +2 Def +5 Res → Def 17, Res 18.
+  - Calc: Spear does 26 − Def at one or two tiles. Hammer (Mt 10 ×2) + Bartre Str ~13 − 17 ≈ 16. Canas Luna (Mt 0, ignores Res) ≈ his Mag, about 11. Dorcas Steel Axe vs Spear (axe beats lance) ≈ 8. FE7 Plus: Hammer ×3 ≈ 26.
+- Reinforcements EH (S001; decomp): turn 2 Legault + a Hand Axe Fighter (north-west corner); turn 3, 5, 7 Mercenary (centre stairs); turns 4, 6, 8 Shaman (centre stairs); turns 4–6 an Archer and a Fighter (south stairs); turns 4–5 a Mage (stairs just north of the start, decomp 4,13) and a Steel Bow Archer (south-west stairs); turn 6 decoy Thief, turn 7 card Thief (south-east stairs); **turns 8–10 two Pegasus Knights from the south-west corner** (by the start); from turn 15, Mages (even turns) and Knights (odd turns) from the north-west corner. **All stop when Darin dies.**
+- Secret shops (S001; S003; e1-06): south-east stock Killing Edge, Killer Lance, Killer Axe, Killer Bow, Elixir, Chest Key, Lockpick; north-west stock Iron/Steel/Silver Blade, Physic, Unlock. Achievements `this-is-a-secret-shop`, `shhh` (enter both). `exclusive-club` (Member Card). All earned by hh in both setups: plain skip lines. `dragons-gate-with-eliwood` (seize in Eliwood's tale): e1-only → `!mod` skip variant.
+- 5★ EH: 16 turns / 2,100 EXP / 41,200 assets. Running 5★ total 127. The card thief arrives turn 7, so Darin dies turn 8 or later; 16 turns leaves room.
+- Promotion items here: Guiding Ring (east chest, via Legault). With the Hard-only Guiding Ring stolen from Zoldam in 17E, the run has two by now (eh-run-wide planned one from here for Canas).
+
+## Open questions
+
+- Legault's chest order on Hard (north-west room first or the east room): not stated by S001; S005 is Hector Hard with another spawn. The route opens the north-west chests early and recruits him either way, so nothing is lost.
+- Whether the Pegasus Knights in 18x's north-west corner (the Elysian Whip carrier included) come to you: S001 says only the two closest to Aion attack in reach. The steal is optional.
