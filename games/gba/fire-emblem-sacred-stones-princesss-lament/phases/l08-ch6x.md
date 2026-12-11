@@ -8,11 +8,7 @@ recommendedLevel: "8–10"
 deathRisk: high
 ---
 
-An optional side chapter, opened by Natasha's talk in Chapter 6. It's a prison: four cells, one in each corner block, each holding a prisoner behind a locked door. Win by defeating the boss, **Einar** (Halberdier), who never leaves his room at the **top middle**. Freeing **all four prisoners** before that earns a **Red Gem** after the map.
-
-**This map is a race.** From **turn 4**, six enemies arrive **every turn**: four along the **top edge**, right by Einar's room, and two Cavaliers in the **room just above your main army**. From turn 17 a General joins them each turn. Plan to free the prisoners by about turn 5 and defeat Einar soon after.
-
-If anyone dies: **R3**, then **Restart Chapter** on slot 1.
+An optional prison side chapter, opened by Natasha's talk in Chapter 6: free **all four prisoners**, then defeat **Einar** in his room at the top middle. **It's a race**: from **turn 4** six enemies arrive every turn, so free the prisoners by about turn 5 and defeat Einar soon after.
 
 ::area[The prison]{ends="Einar falls"}
 
@@ -78,7 +74,7 @@ Done when: all four cells are open. Tick it once the Red Gem arrives.
 
 :::threats
 - Einar hits **Eirika** for about 20 (she does nothing to him), **Novala** about 18, **Melville** 17 twice, **Seth** about 12, **Neimi** 20 twice.
-- Four reinforcements a turn from the top edge land right around his room from turn 4.
+- Four reinforcements a turn from the top edge land right around his room from turn 4. From **turn 17** a **General** joins them each turn.
 :::
 
 :::plan

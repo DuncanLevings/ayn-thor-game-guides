@@ -10,8 +10,6 @@ deathRisk: high
 
 The final chapter has **two parts**. Both use the same deployed units, and there is **no save between them**. A death in either part means restarting the whole chapter from slot 1.
 
-If anyone dies: **R3**, then **Restart Chapter** on slot 1.
-
 ::area[Preparations]{ends="part 1 starts"}
 
 :::step{#l32-final-29-prep at="Preparations" kind=prep priority=recommended est=10m}
@@ -82,7 +80,7 @@ Done when: Lyon is defeated and part 2 begins.
 
 :::step{#l32-final-29-part-2-prep at="Start of part 2" kind=prep priority=recommended est=1m}
 ### Get ready
-Part 2 starts straight away, with the same units. Heal and re-equip on the first turn.
+Part 2 starts straight away, with the same units and no save in between: a death here means restarting the whole chapter from slot 1. Heal and re-equip on the first turn.
 
 :spoiler[If **Jude** survived part 1 after returning, he appears again at the bottom on **turn 3**. Kill him first.]
 

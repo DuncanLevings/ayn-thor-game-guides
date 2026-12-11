@@ -260,6 +260,7 @@ export function compilePack(dir: string): CompiledPack {
     }
     flush();
     closeArea();
+    checkIntro(intro, where, warnings);
     phases.push(meta);
     compiledPhases.push({ id: pid, introHtml: intro.length ? renderNodes(intro, ctx) : '', blocks });
   }
@@ -469,6 +470,26 @@ function addStep(items: CoverageItem[], id: string, step: string) {
 const SPOILER_RE = /<span class="spoiler"[^>]*>[\s\S]*?<\/span>/g;
 
 /** Plain text from HTML. Spoiler contents are replaced so they never leak into titles or the search index. */
+/**
+ * A phase intro is 1–3 sentences (content-schema.md → Phases). Map layouts, threats and
+ * objective details belong in steps: the player lands on the current step, not the intro.
+ */
+const INTRO_MAX_SENTENCES = 3;
+const INTRO_MAX_WORDS = 80;
+function checkIntro(intro: RootContent[], where: string, out: string[]): void {
+  if (!intro.length) return;
+  if (intro.some((n) => n.type === 'list' || n.type === 'table' || n.type === 'heading')) {
+    out.push(`${where}: phase intro must be 1–3 sentences with no lists, tables or headings; move details into steps`);
+    return;
+  }
+  const text = intro.map((n) => toString(n)).join(' ').replace(/\s+/g, ' ').trim();
+  const words = text ? text.split(' ').length : 0;
+  const sentences = text.split(/[.!?](?:\s|$)/).filter((s) => s.trim()).length;
+  if (sentences > INTRO_MAX_SENTENCES || words > INTRO_MAX_WORDS) {
+    out.push(`${where}: phase intro is ${sentences} sentences / ${words} words (max ${INTRO_MAX_SENTENCES} / ${INTRO_MAX_WORDS}); move details into steps`);
+  }
+}
+
 /** A `:::` line that reaches the page as text means a directive closed early (e.g. a 3-colon step holding a `:::variant`). */
 function strayFences(node: any, where: string, errors: string[]): void {
   if (node.type === 'text' && /^:{3,}\s*$/m.test(node.value)) {

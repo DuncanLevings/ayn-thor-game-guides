@@ -8,7 +8,7 @@ recommendedLevel: "1–3"
 deathRisk: medium
 ---
 
-Start the Hard file and clear the two opening maps. Lament's enemies hit far harder than the original's: two hits from almost anything kill Eirika (18 HP). Seth carries the fights once he is healed; Eirika takes only the kills she can survive. If anyone dies: **R3**, then **Restart Chapter** on slot 1 ([Deaths and resets](hb:04-permadeath-and-resets#resetting-after-a-death)).
+Start the Hard file and clear the two opening maps. Lament's enemies hit far harder than the original's: two hits from almost anything kill Eirika (18 HP). Seth carries the fights once he is healed; Eirika takes only the kills she can survive.
 
 ::area[Title screen]{ends="the Prologue starts"}
 

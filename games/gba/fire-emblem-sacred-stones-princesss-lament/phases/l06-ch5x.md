@@ -8,22 +8,16 @@ recommendedLevel: "Ephraim's team, fixed"
 deathRisk: high
 ---
 
-Ephraim's side story, on a new castle map. You control only **Ephraim, Forde, Kyle** and **Orson** against about thirty soldiers. Win by having **Ephraim** **Seize** the throne in the middle of the castle. Most enemies wait until you come into their range, so you can take them a few at a time.
-
-Two new recruits start here as enemies: **Harriett** (Archer) in the **north-west corner** and **Elaine** (Fighter) in the **north-east**. Both join only if **Ephraim talks to Harriett**, **Harriett talks to Elaine**, and **both are alive** when the chapter ends.
-
-**Orson** is strong but leaves after this chapter, so give him no items you want to keep and let the others take kills where it's safe.
-
-If anyone dies: **R3**, then **Restart Chapter** on slot 1.
+Ephraim's side story: four units against about thirty soldiers, and **Ephraim** must **Seize** the throne in the middle of the castle. **Harriett** and **Elaine** join only if Ephraim talks to Harriett, Harriett talks to Elaine, and both are alive at the end.
 
 ::area[The castle]{ends="Ephraim seizes the throne"}
 
 :::step{#l06-ch5x-start at="At the start" kind=recruit priority=required est=2m collects="recruit-ephraim,recruit-forde,recruit-kyle"}
 ### Ephraim, Forde and Kyle join
-Your four units start in the **south-west corner**.
+This is a new castle map in Lament. Your four units start in the **south-west corner**.
 
 - **Ephraim** (Lord) carries **Reginleif**, a lance that deals triple damage to mounted and armoured units (Cavaliers, Knights, Paladins, Generals): about **27–32 per hit** on them.
-- **Orson** (Paladin) is your tank: most soldiers do 0–7 to him, and he hits for 20–26.
+- **Orson** (Paladin) is your tank: most soldiers do 0–7 to him, and he hits for 20–26. He **leaves after this chapter**, so give him no items you want to keep and let the others take kills where it's safe.
 - **Forde** and **Kyle** (Cavaliers) take 7–16 from most soldiers; keep them behind Orson.
 
 Done when: you've read this.

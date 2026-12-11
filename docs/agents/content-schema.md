@@ -187,7 +187,8 @@ deathRisk: high                    # permadeath games only: low | medium | high
 when: vanilla                      # optional mod condition
 ---
 
-Short intro (1–3 sentences): what this phase achieves and why it's ordered here.
+Short intro (MUST be 1–3 sentences, no lists): what this phase achieves and why it's ordered here.
+Map layout, threats and objective details go in steps (writing-style.md → Play order and areas).
 
 :::step{#02-chapter-1-buy-gear kind=prep priority=required est=5m learn="hb:basics#equipment"}
 ### Buy starter weapons for everyone

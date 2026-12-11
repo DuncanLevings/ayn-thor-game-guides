@@ -69,6 +69,7 @@ The player reads a step, switches to the game and plays until that step is done.
 - Goals that happen at the same time are numbered moments **inside** one step, not separate steps.
 - A goal with its own checklist item, `missable` deadline or skip consequence keeps its own step, placed where it happens in play.
 - Group the steps of one map, town or dungeon under an `::area` with an `ends=` (`content-schema.md` → Areas). The app then lists everything still open before the area ends, so a missed step shows in the band's header. When the steps have no logical place in the game or a section of it (device setup, menu-only planning, a whole-game checklist), skip the area border; play order still applies.
+- **The phase intro is 1–3 sentences**: the objective and, at most, the one thing that matters most. The player switches to the guide and lands on the current step, so an intro is read once at best. Map layout goes at the top of the prep step (`**The map:**` list); map-wide threats go in the prep step's threat list; anything tied to one stretch of play goes in that step's `:::threats` or plan. Don't repeat the zero-loss reset line in intros: 00-setup and the handbook cover it. The validator warns on intros over 3 sentences or 80 words, or with lists, tables or headings.
 - Never let a step's last instruction end the area (seize, escape, leave town) while a later step in the same area still has work. Put the ending action in the area's last step.
 - **Converting a published phase** to this style: reuse each existing step ID for the stretch of play where its main action happens (its `collects`/`achievement` and checklist meaning stay with it, and the step keeps that same meaning). A new stretch gets a new ID. An old step whose content is fully absorbed elsewhere is kept with `deprecated="merged into <id>"` (`content-schema.md` → Deprecating a step), never deleted or reused. Keep `missable=`, `risk=` and `ifSkipped=` on the step that now holds that action.
 
@@ -112,7 +113,7 @@ Boss steps use the **help ladder** (`content-schema.md` → Help ladder), so the
 
 ## Things not to do
 
-- No walls of prose. No "In this chapter we will…".
+- No walls of prose. No "In this chapter we will…". No briefing in the phase intro (see Play order and areas).
 - No tables wider than 2 columns in step bodies. Use lists or link a database.
 - No "see the wiki". The guide must be self-sufficient; sources go in `sources.md`.
 - No guessing dressed up as fact — use `verify=`.
