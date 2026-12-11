@@ -7,7 +7,7 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 - `device-compat.md`
 - `coverage.json`
 
-**Status: waiting for the owner** (decisions below).
+**Status: decisions 1–3 accepted 2026-12-11; waiting for owner task T1** (decision 4).
 
 ## Checklist
 
@@ -40,12 +40,12 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 - [x] **Exploit classification.** Light part 1 warp bug LG-B1: avoided by killing on player phase. The Mine glitch is removed (LG-B2). Casual Mode is never used (zero-loss).
 - [x] **Device compatibility and `00-setup`.** Vanilla DC-01 to DC-15 carry over. The Legacy notes are in `device-compat.md`: patch once on PC with the CRC match, soft reset unchanged, the L-button animation toggle, and Select for danger zone and growths. Device tests wait for the owner's hardware.
 - [ ] **Relays and owner tasks.**
-  - T1 (the v1.1 doc as PDF) is optional: v1.0 plus the changelog plus the ROM cover the route.
+  - T1 (the v1.1 doc as PDF): **required before Stage 3** (owner decision 4).
   - L01 (the RetroAchievements search paste) is open.
 
 ## Owner decisions
 
-1. **Support log.** The vanilla guide excludes "every support conversation" (owner decision 2026-12-10). Legacy makes supports faster but keeps the vanilla support system. Carry the exclusion over?
+1. **Support log.** The vanilla guide excludes "every support conversation" (owner decision 2026-12-10). Legacy makes supports faster but keeps the vanilla support system. Carry the exclusion over? **Accepted 2026-12-11: excluded, as vanilla.**
 2. **Systems the doc doesn't mention.** These would follow the vanilla research and be checked in play where a step relies on them:
    - the tactician and Afa's Drops
    - arena payouts
@@ -56,9 +56,9 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
    - Lyn's tale gem rule
    - the exact dance and steal EXP
 
-   None is in the 100% list. Accept?
-3. **No achievement set.** No RetroAchievements set for Legacy has been found (L01 is unanswered). The 100% list is recruits, Sound Room tracks and side chapters. If a set turns up, it is added before Stage 4. Accept?
-4. **v1.0 doc.** The only full doc is v1.0. The guide uses it, overridden by the v1.1 changelog and the ROM. Accept, with T1 optional?
+   None is in the 100% list. Accept? **Accepted 2026-12-11.**
+3. **No achievement set.** No RetroAchievements set for Legacy has been found (L01 is unanswered). The 100% list is recruits, Sound Room tracks and side chapters. If a set turns up, it is added before Stage 4. Accept? **Accepted 2026-12-11.**
+4. **v1.0 doc.** The only full doc is v1.0. The guide uses it, overridden by the v1.1 changelog and the ROM. Accept, with T1 optional? **Owner 2026-12-11: wait for T1.** When the v1.1 PDF is in place, read it against chapters.md and delta.md (v1.1 values replace v1.0; the ROM still wins), then go to Stage 3.
 
 ## Left for play confirmation
 
