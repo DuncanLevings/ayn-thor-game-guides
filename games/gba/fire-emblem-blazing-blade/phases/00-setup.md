@@ -2,38 +2,24 @@
 id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "Get the game running well on the Odin 3 Portal and set options before starting."
-est: 15m
+summary: "Get the game running on the Odin 3 Portal with save states locked out and a one-button reset."
+est: 30m
+deathRisk: low
 ---
 
-Configure the game and device so nothing needs changing mid-run.
+RetroArch with the mGBA core, every save-state and rewind shortcut removed, the reset on R3, and a clean way to quit. Do this once before the first file.
 
-<!-- Steps go in play order. Story and map phases group them under ::area lines (content-schema.md → Areas); device setup has no in-game place, so it has none. -->
+<!--
+Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
 
-:::step{#00-setup-settings kind=prep priority=recommended est=5m}
-### Set recommended game options
-1. Open **Options**.
-2. REPLACE with concrete settings and one-line reasons.
-
-Done when: options match the list above.
-:::
-
-<!-- Emulated games only (delete for native games). See guide-authoring.md → Save discipline. -->
-:::step{#00-setup-save-lockdown kind=prep priority=required est=10m}
-### Lock out save states and rewind
-1. REPLACE with the exact emulator settings: unbind every Save State / Load State / State Slot / Rewind hotkey.
-2. REPLACE: turn off rewind and auto save/load state.
-3. REPLACE: hide the save/load state entries from the emulator's menus, if it allows.
-4. REPLACE: set the menu hotkey to a combo that doesn't use Start + Select or the game's reset combo.
-
-Done when: no button combo or menu shortcut can save or load a state.
-:::
-
-<!-- Emulated games only. -->
-:::step{#00-setup-reset-and-exit kind=prep priority=required est=2m}
-### Learn how to reset and quit cleanly
-1. REPLACE: the game's soft-reset combo, and the emulator's Restart path as a fallback.
-2. Always quit through the emulator's **Close Content / Quit**, never by swiping it away from Recents, or the last in-game save may not be written.
-
-Done when: you've soft reset once to the title screen and quit cleanly once.
-:::
+- Check the ROM is the unpatched US release — `00-setup-rom-check` · prep / required · SHA-1 and CRC from source-manifest V26 (DC-01)
+- Patch the US ROM with FE7 Plus JP (mod setup only) — `00-setup-patch-rom` · prep / required · when=mod:fe7-plus; `FE7 (JP).ups`, no Fixed (DC-13)
+- Install RetroArch and the mGBA core — `00-setup-install` · prep / required · DC-01, DC-02
+- Lock out save states and rewind — `00-setup-save-lockdown` · prep / required · DC-06 to DC-08
+- Bind Reset Content to R3 — `00-setup-reset-button` · prep / required · DC-05
+- Learn the reset and the clean exit — `00-setup-reset-and-exit` · prep / required · soft reset A+B+Start+Select or L+R+A+B (DC-04), Close Content (DC-11)
+- Set battery to Unrestricted and test app switching — `00-setup-app-switching` · prep / recommended · DC-12
+- Check how the save slots work — `00-setup-save-slots` · prep / required · DC-15: three tales and runs share one save file
+- Set the game options — `00-setup-settings` · prep / recommended · text speed, animations
+- Tick the Sound Room as unlocked — `00-setup-sound-room-unlocked` · collect / optional · covers: sound-room-unlocked · when=mod:fe7-plus
+-->

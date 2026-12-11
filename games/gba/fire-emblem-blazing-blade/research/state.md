@@ -3,10 +3,10 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (unpatched US ROM; FE7 Plus as an optional mod)
-- Current stage: Stage 3 (route skeleton). Research gate approved 2026-12-10 (Q1–Q6 as recommended)
+- Current stage: Stage 3 route skeleton written (91 phase stubs, 16 handbook stubs, research/skeleton-coverage.md); waiting for owner approval
 - Last updated: 2026-12-10 (batch 5: systems SYS-22–35, collectibles, endgame, rates, enemy levels, gate)
 - Completed: versions survey (versions.md; owner chose all four proposed packs, 2026-12-10); Stage 0 scaffold of all four packs
-- Current task: Stage 3 route skeleton: runs 1–3 plus optional Eliwood Hard run 4 (gate Q1–Q2)
+- Current task: owner review of the skeleton. Then Stage 4, starting with 00-setup and the basics handbook topics
 - Relevant research files / claim IDs: gate.md; versions.md; device-compat.md (DC-01–15); stages.md; difficulty.md (DF-01–10); missables.md (MS-01–04); systems.md (SYS-01–35); coverage-notes.md (CV-01–10); endgame.md (END-01–05); rates.md (RT-01–07); mods.md. Sources in source-manifest.md. This pack owns the research shared by the group.
 - Open gaps and consequences:
   - RetroAchievements: base set read (87 achievements, coverage.json, coverage-notes.md); hack sets unknown (V22); hash list not pasted (low impact)

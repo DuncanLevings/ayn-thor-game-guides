@@ -1,0 +1,253 @@
+# Skeleton coverage map: Fire Emblem (The Blazing Blade, vanilla)
+
+Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **planned** step IDs (first = primary, later = fallback in a later run). `coverage.json` gets the real `steps` as each phase is written in Stage 4. With FE7 Plus, runs l1, e1 and h1 are hidden, so the first planned step that exists in the l2/l3/hh/eh runs becomes primary.
+
+## Time totals (budgets from rates.md and per-map budgets)
+
+- Setup 0h30
+- Run 1: Lyn Normal (l1) 4h00 + Eliwood Normal (e1) 14h00
+- Run 2: Lyn Hard, S rank (l2) 6h00 + Hector Normal (h1) 15h30
+- Run 3: Lyn Hard, Nils (l3) 7h00 + Hector Hard (hh) 39h15
+- Run 4, optional: Eliwood Hard (eh) 21h00
+- Total without FE7 Plus: 86h15, or 107h15 with Eliwood Hard
+- With FE7 Plus (l1, e1, h1 hidden; eh required for the Eliwood-side achievements and branch set A): 73h45
+
+## Achievements
+
+- `chosen-one` → `l1-01-prologue-ch1-ch2-recover-the-mani-katti`, `l2-01-prologue-ch1-ch2-recover-the-mani-katti`
+- `i-see-lycia` → `l1-02-ch3-ch4-ch5-cross-into-lycia`, `l2-02-ch3-ch4-ch5-cross-into-lycia`
+- `long-live-the-marquess` → `l1-04-ch8-ch9-ch10-clear-lyns-tale`, `l2-04-ch8-ch9-ch10-clear-lyns-tale-on-hard`
+- `crossed-paths-with-eliwood` → `e1-03-ch14-ch15-clear-caelin-as-eliwood`, `eh-03-ch14-ch15-clear-caelin-as-eliwood`
+- `dragons-gate-with-eliwood` → `e1-06-ch18x-ch19-find-lord-elbert`, `eh-06-ch18x-ch19-find-lord-elbert`
+- `sword-of-flame` → `e1-12-ch27-ch28-get-durandal`, `eh-12-ch27-ch28-get-durandal`
+- `world-savior-as-eliwood` → `e1-15-final-1-final-2-clear-eliwoods-tale`, `eh-15-final-1-final-2-clear-eliwoods-tale-on-hard`
+- `crossed-paths-with-hector` → `h1-04-ch16-ch17-clear-caelin-as-hector`, `hh-07-ch16-clear-caelin-as-hector-on-hard`
+- `dragons-gate-with-hector` → `h1-07-ch20-ch21-find-lord-elbert`, `hh-14-ch20-find-lord-elbert-on-hard`
+- `berserker-axe` → `h1-13-ch29-ch30-get-armads`, `hh-26-ch30-get-armads`
+- `world-savior-as-hector` → `h1-16-final-1-final-2-clear-hectors-tale`, `hh-32-final-2-clear-hector-hard-mode`
+- `lundgrens-revenge` → `l2-04-ch8-ch9-ch10-clear-lyns-tale-on-hard`, `l3-04-ch8-ch9-ch10-clear-lyns-tale-on-hard`
+- `united-we-stand` → `hh-07-ch16-clear-caelin-as-hector-on-hard`
+- `reliving-that-moment` → `hh-14-ch20-find-lord-elbert-on-hard`
+- `name-of-the-game` → `hh-22-ch27-recover-the-fire-emblem-on-hard`
+- `a-true-legend` → `hh-32-final-2-clear-hector-hard-mode`
+- `niniss-grace` → `e1-07-ch20-ch21-get-niniss-grace`, `h1-07-ch20-ch21-get-niniss-grace`, `hh-15-ch21-get-niniss-grace`, `eh-07-ch20-ch21-get-niniss-grace`
+- `hocus-pocus` → `e1-02-ch13-ch13x-protect-merlinus-for-7-turns`, `h1-02-ch13-ch13x-protect-merlinus-for-7-turns`, `hh-04-ch13x-protect-merlinus-for-7-turns`, `eh-02-ch13-ch13x-protect-merlinus-for-7-turns`
+- `commander-of-the-pirate-armada` → `e1-04-ch16-ch16x-talk-to-fargus-to-clear`, `h1-05-ch17x-ch18-talk-to-fargus-to-clear`, `hh-09-ch17x-talk-to-fargus-to-clear`, `eh-04-ch16-ch16x-talk-to-fargus-to-clear`
+- `aion-of-aeons` → `e1-06-ch18x-ch19-clear-imprisoner-of-magic`, `h1-06-ch19-ch19x-clear-imprisoner-of-magic`, `hh-12-ch19x-clear-imprisoner-of-magic`, `eh-06-ch18x-ch19-clear-imprisoner-of-magic`
+- `darkness-consumes-thee` → `e1-08-ch22-ch22x-clear-genesis-with-the-tactician-present`, `h1-09-ch23x-ch24-clear-genesis-with-the-tactician-present`, `hh-18-ch23x-clear-genesis-with-the-tactician-present`, `eh-08-ch22-ch22x-clear-genesis-with-the-tactician-present`
+- `nulmag` → `hh-13-ch19xx-clear-a-glimpse-in-time`
+- `lordy-lifty-theyre-all-fifty` → `h1-09-ch23x-ch24-defeat-linus`
+- `the-white-wolf` → `e1-09-ch23-ch24-defeat-lloyd`
+- `power-of-magic` → `e1-10-ch25-recover-the-fire-emblem-from-kenneth`
+- `warriors-strength` → `h1-11-ch27-recover-the-fire-emblem-from-jerme`
+- `narcissism` → `e1-11-ch26-ch26x-clear-night-of-farewells`, `h1-12-ch28-ch28x-clear-night-of-farewells`, `hh-24-ch28x-clear-night-of-farewells`, `eh-11-ch26-ch26x-clear-night-of-farewells`
+- `sorrow` → `h1-15-ch32-ch32x-clear-the-value-of-life`, `hh-30-ch32x-clear-the-value-of-life`
+- `nobody-left-behind` → `hh-32-final-2-finish-with-all-42-recruited-and-alive`
+- `sacaen-pride` → `l2-04-ch8-ch9-ch10-finish-lyns-tale-on-hard-with-an-s-rank`
+- `expert-tactician` → `e1-15-final-1-final-2-get-the-a-s-rank-and-view-eliwoods-battl`, `h1-16-final-1-final-2-rank-fallback-a-s-and-view-hectors-battl`, `eh-15-final-1-final-2-rank-fallback-a-s-and-view-eliwoods-batt`
+- `grandmaster-tactician` → `e1-15-final-1-final-2-get-the-a-s-rank-and-view-eliwoods-battl`, `h1-16-final-1-final-2-rank-fallback-a-s-and-view-hectors-battl`, `eh-15-final-1-final-2-rank-fallback-a-s-and-view-eliwoods-batt`
+- `zoldamned` → `e1-05-ch17-ch18-defeat-zoldam-by-turn-10`, `h1-05-ch17x-ch18-defeat-zoldam-by-turn-10`, `hh-10-ch18-defeat-zoldam-by-turn-10`, `eh-05-ch17-ch18-defeat-zoldam-by-turn-10`
+- `eubanned` → `e1-07-ch20-ch21-defeat-eubans-by-turn-10`, `h1-08-ch22-ch23-defeat-eubans-by-turn-10`, `hh-16-ch22-defeat-eubans-by-turn-10`, `eh-07-ch20-ch21-defeat-eubans-by-turn-10`
+- `dead-and-buried` → `e1-08-ch22-ch22x-dig-up-all-six-desert-items-with-a-thief`, `h1-08-ch22-ch23-dig-up-all-six-desert-items-with-a-thief`, `hh-17-ch23-dig-up-all-six-desert-items-with-a-thief`, `eh-08-ch22-ch22x-dig-up-all-six-desert-items-with-a-thief`
+- `what-mooncalves` → `e1-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re`, `h1-05-ch17x-ch18-defeat-fargus-method-checked-in-phase-re`, `hh-09-ch17x-defeat-fargus-method-checked-in-phase-re`, `eh-04-ch16-ch16x-defeat-fargus-method-checked-in-phase-re`
+- `drop-from-the-sky` → `e1-09-ch23-ch24-kill-vaida-and-clear`, `h1-10-ch25-ch26-kill-vaida-and-clear`, `hh-21-ch26-kill-vaida-and-clear`, `eh-09-ch23-ch24-kill-vaida-and-clear`
+- `deadly-harem` → `h1-08-ch22-ch23-triangle-attack-with-farina-fiora-and-fl`
+- `make-friends-and-war` → `e1-13-ch29-ch29x-one-unit-with-five-c-supports-viewed`, `eh-13-ch29-ch29x-one-unit-with-five-c-supports-viewed`
+- `fight-together-die-alone` → `e1-13-ch29-ch29x-lyn-and-hector-talk-a-support`, `eh-13-ch29-ch29x-lyn-and-hector-talk-a-support`
+- `exclusive-club` → `e1-06-ch18x-ch19-steal-the-member-card-from-the-reinforce`, `h1-07-ch20-ch21-steal-the-member-card-from-the-reinforce`, `hh-14-ch20-steal-the-member-card-from-the-reinforce`, `eh-06-ch18x-ch19-steal-the-member-card-from-the-reinforce`
+- `this-is-a-secret-shop` → `e1-06-ch18x-ch19-enter-both-secret-shops`, `h1-07-ch20-ch21-enter-both-secret-shops`, `hh-14-ch20-enter-both-secret-shops`, `eh-06-ch18x-ch19-enter-both-secret-shops`
+- `shhh` → `e1-06-ch18x-ch19-enter-both-secret-shops`, `h1-07-ch20-ch21-enter-both-secret-shops`, `hh-14-ch20-enter-both-secret-shops`, `eh-06-ch18x-ch19-enter-both-secret-shops`
+- `hee-hee` → `e1-07-ch20-ch21-enter-the-secret-shop`, `h1-08-ch22-ch23-enter-the-secret-shop`, `hh-16-ch22-enter-the-secret-shop`, `eh-07-ch20-ch21-enter-the-secret-shop`
+- `what-do-you-need` → `e1-09-ch23-ch24-enter-the-secret-shop`
+- `anything-else-youll-be-needing` → `e1-13-ch29-ch29x-enter-the-secret-shop-needs-warp`, `h1-14-ch31-ch31x-enter-the-secret-shop-needs-warp`, `hh-27-ch31-enter-the-secret-shop-needs-warp`, `eh-13-ch29-ch29x-enter-the-secret-shop-needs-warp`
+- `acceptable` → `e1-14-ch30-enter-the-secret-shop`, `h1-15-ch32-ch32x-enter-the-secret-shop`, `hh-29-ch32-enter-the-secret-shop`, `eh-14-ch30-enter-the-secret-shop`
+- `hee-hee-buh-bye` → `h1-09-ch23x-ch24-enter-the-linus-map-secret-shop`
+- `moving-convoy` → `hh-31-final-1-merlinus-promoted-by-this-point`
+- `grow-big-and-strong` → `e1-09-ch23-ch24-promote-a-unit-at-level-20`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `so-you-wanna-be-a-hero-kid` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `super-magico` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `skylord` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `chivalry` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `my-ex-wife-still-misses-me` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `true-swashbuckler` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `what-a-cad` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `my-three-lords` → `e1-12-ch27-ch28-promote-all-three-lords-and-view-them`, `eh-12-ch27-ch28-promote-all-three-lords-and-view-them`
+- `slasher` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
+- `chopper` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
+- `stabber` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
+- `shooter` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
+- `elementalist` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
+- `support-artist` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
+- `shadowy-magics` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
+- `enlightened` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
+- `just-some-guy` → `e1-02-ch13-ch13x-recruit-guy`, `h1-02-ch13-ch13x-recruit-guy`, `hh-03-ch13-recruit-guy`, `eh-02-ch13-ch13x-recruit-guy`
+- `el-trovador` → `e1-03-ch14-ch15-recruit-priscilla`, `h1-03-ch14-ch15-recruit-priscilla`, `hh-05-ch14-recruit-priscilla`, `eh-03-ch14-ch15-recruit-priscilla`
+- `workin-with-erk` → `e1-03-ch14-ch15-recruit-erk`, `h1-03-ch14-ch15-recruit-erk`, `hh-05-ch14-recruit-erk`, `eh-03-ch14-ch15-recruit-erk`
+- `everybody-loves-raven` → `e1-04-ch16-ch16x-recruit-lucius`, `h1-04-ch16-ch17-recruit-lucius`, `hh-08-ch17-recruit-lucius`, `eh-04-ch16-ch16x-recruit-lucius`
+- `dark-scholar` → `e1-04-ch16-ch16x-recruit-canas`, `h1-05-ch17x-ch18-recruit-canas`, `hh-09-ch17x-recruit-canas`, `eh-04-ch16-ch16x-recruit-canas`
+- `suicide-squad` → `e1-05-ch17-ch18-clear-the-dread-isle`, `h1-06-ch19-ch19x-clear-the-dread-isle`, `hh-11-ch19-clear-the-dread-isle`, `eh-05-ch17-ch18-clear-the-dread-isle`
+- `pegasisters` → `e1-05-ch17-ch18-recruit-fiora`, `h1-06-ch19-ch19x-recruit-fiora`, `hh-11-ch19-recruit-fiora`, `eh-05-ch17-ch18-recruit-fiora`
+- `turncoat` → `e1-06-ch18x-ch19-recruit-legault`, `h1-07-ch20-ch21-recruit-legault`, `hh-14-ch20-recruit-legault`, `eh-06-ch18x-ch19-recruit-legault`
+- `the-cooler-pegasus` → `e1-07-ch20-ch21-recruit-heath`, `h1-08-ch22-ch23-recruit-heath`, `hh-16-ch22-recruit-heath`, `eh-07-ch20-ch21-recruit-heath`
+- `mercenary` → `e1-07-ch20-ch21-recruit-rath`, `h1-08-ch22-ch23-recruit-rath`, `hh-16-ch22-recruit-rath`, `eh-07-ch20-ch21-recruit-rath`
+- `desert-protector` → `e1-08-ch22-ch22x-recruit-hawkeye`, `h1-08-ch22-ch23-recruit-hawkeye`, `hh-17-ch23-recruit-hawkeye`, `eh-08-ch22-ch22x-recruit-hawkeye`
+- `carefree` → `h1-09-ch23x-ch24-recruit-geitz`, `hh-19-ch24-recruit-geitz`
+- `wayward-knight` → `e1-09-ch23-ch24-recruit-wallace`, `eh-09-ch23-ch24-recruit-wallace`
+- `paygasus` → `h1-10-ch25-ch26-recruit-farina`, `hh-20-ch25-recruit-farina`
+- `royal-hero` → `h1-11-ch27-recruit-harken`, `hh-22-ch27-recruit-harken`, `eh-10-ch25-recruit-harken`
+- `the-feast` → `e1-10-ch25-recruit-karel`, `hh-22-ch27-recruit-karel`
+- `little-assassin` → `e1-11-ch26-ch26x-recruit-nino`, `h1-12-ch28-ch28x-recruit-nino`, `hh-23-ch28-recruit-nino`, `eh-11-ch26-ch26x-recruit-nino`
+- `warmed-soul` → `e1-11-ch26-ch26x-recruit-jaffar`, `e1-11-ch26-ch26x-clear-night-of-farewells`, `h1-12-ch28-ch28x-recruit-jaffar`, `h1-12-ch28-ch28x-clear-night-of-farewells`, `hh-23-ch28-recruit-jaffar`, `hh-24-ch28x-clear-night-of-farewells`, `eh-11-ch26-ch26x-recruit-jaffar`, `eh-11-ch26-ch26x-clear-night-of-farewells`
+- `wyvern-commander` → `e1-12-ch27-ch28-recruit-vaida`, `h1-13-ch29-ch30-recruit-vaida`, `hh-25-ch29-recruit-vaida`, `eh-12-ch27-ch28-recruit-vaida`
+- `a-challenger-approaches` → `h1-14-ch31-ch31x-recruit-karla`, `h1-14-ch31-ch31x-recruit-karla-with-bartre`, `hh-28-ch31x-recruit-karla`, `hh-28-ch31x-recruit-karla-with-bartre`
+- `tranquility` → `e1-14-ch30-recruit-renault`, `h1-15-ch32-ch32x-recruit-renault`, `hh-29-ch32-recruit-renault`, `eh-14-ch30-recruit-renault`
+
+## Collectibles
+
+- `recruit-lyn` → `l1-01-prologue-ch1-ch2-clear-a-girl-from-the-plains`, `e1-03-ch14-ch15-clear-noble-lady-of-caelin`, `l2-01-prologue-ch1-ch2-clear-a-girl-from-the-plains`, `h1-04-ch16-ch17-clear-noble-lady-of-caelin`, `l3-01-prologue-ch1-ch2-clear-a-girl-from-the-plains`, `hh-07-ch16-clear-noble-lady-of-caelin`, `eh-03-ch14-ch15-clear-noble-lady-of-caelin`
+- `recruit-sain` → `l1-01-prologue-ch1-ch2-clear-footsteps-of-fate`, `e1-03-ch14-ch15-clear-noble-lady-of-caelin`, `l2-01-prologue-ch1-ch2-clear-footsteps-of-fate`, `h1-04-ch16-ch17-clear-noble-lady-of-caelin`, `l3-01-prologue-ch1-ch2-clear-footsteps-of-fate`, `hh-07-ch16-clear-noble-lady-of-caelin`, `eh-03-ch14-ch15-clear-noble-lady-of-caelin`
+- `recruit-kent` → `l1-01-prologue-ch1-ch2-clear-footsteps-of-fate`, `e1-03-ch14-ch15-clear-noble-lady-of-caelin`, `l2-01-prologue-ch1-ch2-clear-footsteps-of-fate`, `h1-04-ch16-ch17-clear-noble-lady-of-caelin`, `l3-01-prologue-ch1-ch2-clear-footsteps-of-fate`, `hh-07-ch16-clear-noble-lady-of-caelin`, `eh-03-ch14-ch15-clear-noble-lady-of-caelin`
+- `recruit-florina` → `l1-02-ch3-ch4-ch5-clear-band-of-mercenaries`, `e1-03-ch14-ch15-clear-noble-lady-of-caelin`, `l2-02-ch3-ch4-ch5-clear-band-of-mercenaries`, `h1-04-ch16-ch17-clear-noble-lady-of-caelin`, `l3-02-ch3-ch4-ch5-clear-band-of-mercenaries`, `hh-07-ch16-clear-noble-lady-of-caelin`, `eh-03-ch14-ch15-clear-noble-lady-of-caelin`
+- `recruit-wil` → `l1-02-ch3-ch4-ch5-clear-band-of-mercenaries`, `e1-03-ch14-ch15-clear-noble-lady-of-caelin`, `l2-02-ch3-ch4-ch5-clear-band-of-mercenaries`, `h1-04-ch16-ch17-clear-noble-lady-of-caelin`, `l3-02-ch3-ch4-ch5-clear-band-of-mercenaries`, `hh-07-ch16-clear-noble-lady-of-caelin`, `eh-03-ch14-ch15-clear-noble-lady-of-caelin`
+- `recruit-dorcas` → `l1-02-ch3-ch4-ch5-recruit-dorcas`, `l2-02-ch3-ch4-ch5-recruit-dorcas`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `l3-02-ch3-ch4-ch5-recruit-dorcas`, `hh-02-ch12-clear-birds-of-a-feather`
+- `recruit-serra` → `l1-02-ch3-ch4-ch5-recruit-serra`, `l2-02-ch3-ch4-ch5-recruit-serra`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `l3-02-ch3-ch4-ch5-recruit-serra`, `hh-02-ch12-clear-birds-of-a-feather`
+- `recruit-erk` → `l1-02-ch3-ch4-ch5-recruit-erk`, `e1-03-ch14-ch15-recruit-erk`, `l2-02-ch3-ch4-ch5-recruit-erk`, `h1-03-ch14-ch15-recruit-erk`, `l3-02-ch3-ch4-ch5-recruit-erk`, `hh-05-ch14-recruit-erk`, `eh-03-ch14-ch15-recruit-erk`
+- `recruit-rath` → `l1-03-ch6-ch7-ch7x-clear-blood-of-pride`, `e1-07-ch20-ch21-recruit-rath`, `l2-03-ch6-ch7-ch7x-clear-blood-of-pride`, `h1-08-ch22-ch23-recruit-rath`, `l3-03-ch6-ch7-ch7x-clear-blood-of-pride`, `hh-16-ch22-recruit-rath`, `eh-07-ch20-ch21-recruit-rath`
+- `recruit-matthew` → `l1-03-ch6-ch7-ch7x-recruit-matthew`, `l2-03-ch6-ch7-ch7x-recruit-matthew`, `l3-03-ch6-ch7-ch7x-recruit-matthew`
+- `recruit-nils` → `l1-03-ch6-ch7-ch7x-clear-siblings-abroad`, `e1-12-ch27-ch28-clear-valorous-roland`, `l2-03-ch6-ch7-ch7x-clear-siblings-abroad`, `h1-13-ch29-ch30-clear-the-berserker`, `l3-03-ch6-ch7-ch7x-clear-siblings-abroad`, `hh-26-ch30-clear-the-berserker`, `eh-12-ch27-ch28-clear-valorous-roland`
+- `recruit-lucius` → `l1-03-ch6-ch7-ch7x-clear-siblings-abroad`, `e1-04-ch16-ch16x-recruit-lucius`, `l2-03-ch6-ch7-ch7x-clear-siblings-abroad`, `h1-04-ch16-ch17-recruit-lucius`, `l3-03-ch6-ch7-ch7x-clear-siblings-abroad`, `hh-08-ch17-recruit-lucius`, `eh-04-ch16-ch16x-recruit-lucius`
+- `recruit-wallace` → `l1-04-ch8-ch9-ch10-clear-a-grim-reunion`, `e1-09-ch23-ch24-recruit-wallace`, `l2-04-ch8-ch9-ch10-clear-a-grim-reunion`, `l3-04-ch8-ch9-ch10-clear-a-grim-reunion`, `eh-09-ch23-ch24-recruit-wallace`
+- `recruit-eliwood` → `e1-01-ch11-ch12-clear-taking-leave`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `hh-02-ch12-clear-birds-of-a-feather`, `eh-01-ch11-ch12-clear-taking-leave`
+- `recruit-marcus` → `e1-01-ch11-ch12-clear-taking-leave`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `hh-02-ch12-clear-birds-of-a-feather`, `eh-01-ch11-ch12-clear-taking-leave`
+- `recruit-lowen` → `e1-01-ch11-ch12-clear-taking-leave`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `hh-02-ch12-clear-birds-of-a-feather`, `eh-01-ch11-ch12-clear-taking-leave`
+- `recruit-rebecca` → `e1-01-ch11-ch12-clear-taking-leave`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `hh-02-ch12-clear-birds-of-a-feather`, `eh-01-ch11-ch12-clear-taking-leave`
+- `recruit-bartre` → `e1-01-ch11-ch12-clear-taking-leave`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `hh-02-ch12-clear-birds-of-a-feather`, `eh-01-ch11-ch12-clear-taking-leave`
+- `recruit-hector` → `e1-01-ch11-ch12-clear-birds-of-a-feather`, `h1-01-ch11-ch12-clear-another-journey`, `hh-01-ch11-clear-another-journey`, `eh-01-ch11-ch12-clear-birds-of-a-feather`
+- `recruit-oswin` → `e1-01-ch11-ch12-clear-birds-of-a-feather`, `h1-01-ch11-ch12-clear-birds-of-a-feather`, `hh-02-ch12-clear-birds-of-a-feather`, `eh-01-ch11-ch12-clear-birds-of-a-feather`
+- `recruit-guy` → `e1-02-ch13-ch13x-recruit-guy`, `h1-02-ch13-ch13x-recruit-guy`, `hh-03-ch13-recruit-guy`, `eh-02-ch13-ch13x-recruit-guy`
+- `recruit-merlinus` → `e1-04-ch16-ch16x-recruit-merlinus`, `h1-04-ch16-ch17-recruit-merlinus`, `hh-08-ch17-recruit-merlinus`, `eh-04-ch16-ch16x-recruit-merlinus`
+- `recruit-priscilla` → `e1-03-ch14-ch15-recruit-priscilla`, `h1-03-ch14-ch15-recruit-priscilla`, `hh-05-ch14-recruit-priscilla`, `eh-03-ch14-ch15-recruit-priscilla`
+- `recruit-raven` → `e1-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla`, `h1-04-ch16-ch17-recruit-raven-by-talking-with-priscilla`, `hh-08-ch17-recruit-raven-by-talking-with-priscilla`, `eh-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla`
+- `recruit-canas` → `e1-04-ch16-ch16x-recruit-canas`, `h1-05-ch17x-ch18-recruit-canas`, `hh-09-ch17x-recruit-canas`, `eh-04-ch16-ch16x-recruit-canas`
+- `recruit-dart` → `e1-05-ch17-ch18-clear-the-dread-isle`, `h1-06-ch19-ch19x-clear-the-dread-isle`, `hh-11-ch19-clear-the-dread-isle`, `eh-05-ch17-ch18-clear-the-dread-isle`
+- `recruit-fiora` → `e1-05-ch17-ch18-recruit-fiora`, `h1-06-ch19-ch19x-recruit-fiora`, `hh-11-ch19-recruit-fiora`, `eh-05-ch17-ch18-recruit-fiora`
+- `recruit-legault` → `e1-06-ch18x-ch19-recruit-legault`, `h1-07-ch20-ch21-recruit-legault`, `hh-14-ch20-recruit-legault`, `eh-06-ch18x-ch19-recruit-legault`
+- `recruit-ninian` → `e1-07-ch20-ch21-clear-new-resolve`, `h1-07-ch20-ch21-clear-new-resolve`, `hh-15-ch21-clear-new-resolve`, `eh-07-ch20-ch21-clear-new-resolve`
+- `recruit-isadora` → `e1-07-ch20-ch21-clear-kinships-bond`, `h1-08-ch22-ch23-clear-kinships-bond`, `hh-16-ch22-clear-kinships-bond`, `eh-07-ch20-ch21-clear-kinships-bond`
+- `recruit-heath` → `e1-07-ch20-ch21-recruit-heath`, `h1-08-ch22-ch23-recruit-heath`, `hh-16-ch22-recruit-heath`, `eh-07-ch20-ch21-recruit-heath`
+- `recruit-hawkeye` → `e1-08-ch22-ch22x-recruit-hawkeye`, `h1-08-ch22-ch23-recruit-hawkeye`, `hh-17-ch23-recruit-hawkeye`, `eh-08-ch22-ch22x-recruit-hawkeye`
+- `recruit-geitz` → `h1-09-ch23x-ch24-recruit-geitz`, `hh-19-ch24-recruit-geitz`
+- `recruit-farina` → `h1-10-ch25-ch26-recruit-farina`, `hh-20-ch25-recruit-farina`
+- `recruit-pent` → `e1-09-ch23-ch24-clear-unfulfilled-heart`, `h1-10-ch25-ch26-clear-unfulfilled-heart`, `hh-21-ch26-clear-unfulfilled-heart`, `eh-09-ch23-ch24-clear-unfulfilled-heart`
+- `recruit-louise` → `e1-09-ch23-ch24-clear-unfulfilled-heart`, `h1-10-ch25-ch26-clear-unfulfilled-heart`, `hh-21-ch26-clear-unfulfilled-heart`, `eh-09-ch23-ch24-clear-unfulfilled-heart`
+- `recruit-karel` → `e1-10-ch25-recruit-karel`, `hh-22-ch27-recruit-karel`
+- `recruit-harken` → `h1-11-ch27-recruit-harken`, `hh-22-ch27-recruit-harken`, `eh-10-ch25-recruit-harken`
+- `recruit-nino` → `e1-11-ch26-ch26x-recruit-nino`, `h1-12-ch28-ch28x-recruit-nino`, `hh-23-ch28-recruit-nino`, `eh-11-ch26-ch26x-recruit-nino`
+- `recruit-jaffar` → `e1-11-ch26-ch26x-recruit-jaffar`, `e1-11-ch26-ch26x-clear-night-of-farewells`, `h1-12-ch28-ch28x-recruit-jaffar`, `h1-12-ch28-ch28x-clear-night-of-farewells`, `hh-23-ch28-recruit-jaffar`, `hh-24-ch28x-clear-night-of-farewells`, `eh-11-ch26-ch26x-recruit-jaffar`, `eh-11-ch26-ch26x-clear-night-of-farewells`
+- `recruit-vaida` → `e1-12-ch27-ch28-recruit-vaida`, `h1-13-ch29-ch30-recruit-vaida`, `hh-25-ch29-recruit-vaida`, `eh-12-ch27-ch28-recruit-vaida`
+- `recruit-karla` → `h1-14-ch31-ch31x-recruit-karla`, `hh-28-ch31x-recruit-karla`
+- `recruit-renault` → `e1-14-ch30-recruit-renault`, `h1-15-ch32-ch32x-recruit-renault`, `hh-29-ch32-recruit-renault`, `eh-14-ch30-recruit-renault`
+- `recruit-athos` → `e1-15-final-1-final-2-clear-light-part-1`, `h1-16-final-1-final-2-clear-light-part-1`, `hh-31-final-1-clear-light-part-1`, `eh-15-final-1-final-2-clear-light-part-1`
+- `track-001-opening-history-unveiled` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-002-fire-emblem-theme` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-003-a-hint-of-things-to-come` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-004-road-of-trials` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-005-destiny-enlaced-by-fear` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-006-winds-across-the-plains` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-007-precious-things` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-008-companions` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-009-friendship-and-adventure` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-010-distant-travels` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-011-inescapable-fate` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-012-dragons-gate-ii` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-013-winning-road` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-014-binding-ties` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-015-scars-of-the-scouring` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-016-raise-your-spirits` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-017-shadow-approaches` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-018-enemies-appear` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-019-the-messenger` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-020-darkness-comes` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-021-dragons-gate-i` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-022-nabatas-wandering-messenger` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-023-legendary-inheritance` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-024-raid` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-025-messenger-from-the-darkness` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-026-strike` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-027-safeguard` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-028-victory-now` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-029-rise-to-the-challenge` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-030-softly-with-grace` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-031-everything-into-the-dark` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-032-campaign-of-fire` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-033-blessing-of-the-eight-generals-i` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-034-healing` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-035-curing` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-036-receive-the-blessings-of-water` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-037-ride-the-wind` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-038-to-the-heights` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-039-an-unexpected-caller` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-040-when-the-rush-comes` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-041-land-of-swirling-sands` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-042-ships-and-homes` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-043-silent-ground` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-044-the-inn` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-045-going-my-way` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-046-together-we-ride` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-047-a-knights-oath` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-048-happiness-abounds` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-049-merlinus` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-050-final-farewell` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-051-requiem` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-052-recollection-of-a-petal` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-053-the-cogs-of-fate` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-054-the-eight-generals` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-055-the-archsage-athos` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-056-distant-utopia` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-057-what-comes-from-darkness` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-058-black-fang` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-059-calamity-bringer-nergals-theme` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-060-nergals-wrath` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-061-stratagem` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-062-the-kingdom-of-bern` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-063-bern-a-mothers-wish` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-064-shocking-truth-i` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-065-shocking-truth-ii` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-066-triumph` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-067-into-the-shadow-of-triumph` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-068-main-theme-arrangement` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-069-blessing-of-the-eight-generals-ii` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-070-girl-of-the-plains-lyns-theme` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-071-lyns-desire` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-072-light-to-tomorrow` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-073-one-heart-eliwoods-theme` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-074-eyes-of-sorrow` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-075-unshakable-faith` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-076-loyalty-hectors-theme` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-077-the-grieving-heart` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-078-reminiscence` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-079-shattered-life` → `e1-12-ch27-ch28-eliwood-and-ninian-reach-an-a-support-be`
+- `track-080-anguish` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-081-respite-in-battle` → `e1-13-ch29-ch29x-lyn-and-hector-talk-a-support`
+- `track-082-prepare-to-charge` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-083-armoury` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-084-shop` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-085-fortune-telling` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-086-arena-entrance` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-087-arena-battle` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-088-arena-victory` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-089-arena-tactics` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-090-within-sadness` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-091-game-over` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-092-legend-of-athos` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-093-results` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-094-treasured-hope` → `e1-15-final-1-final-2-check-the-sound-room`, `h1-16-final-1-final-2-check-the-sound-room`, `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-095-beneath-a-new-light` → `e1-15-final-1-final-2-clear-light-part-1`
+- `track-096-the-path-to-greatness` → `h1-16-final-1-final-2-clear-light-part-1`, `hh-32-final-2-clear-light-part-2`
+- `track-097-in-the-name-of-bern` → `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-098-avoided-fate` → `hh-32-final-2-check-the-sound-room-including-the-exten`
+- `track-099-legend-of-the-dragon-god` → excluded: Needs a GameCube link to the Mario Kart: Double Dash!! bonus disc, which this setup cannot
+- `track-100-royal-palace-of-silezha` → excluded: Needs a GameCube link to the Mario Kart: Double Dash!! bonus disc, which this setup cannot
+- `sound-room-unlocked` → `00-setup-sound-room-unlocked`
+- `support-log-all` → excluded: Owner scope decision 2026-12-10 (gate Q4): every conversation under a five-level cap per u
+
