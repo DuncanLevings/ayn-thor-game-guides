@@ -251,3 +251,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `sound-room-unlocked` → `00-setup-sound-room-unlocked`
 - `support-log-all` → excluded: Owner scope decision 2026-12-10 (gate Q4): every conversation under a five-level cap per u
 
+
+## Moved 2026-12-11 (decomp + owner paste V27)
+- niniss-grace → l1-03 / l2-03 clear-the-black-shadow (fires in Lyn 7x, RA comments).
+- crossed-paths-with-eliwood → e1-04-ch16-ch16x-clear-whereabouts-unknown; crossed-paths-with-hector → h1-04-ch16-ch17-clear-whereabouts-unknown (Castle Caelin is retaken in Whereabouts Unknown, S001 location).

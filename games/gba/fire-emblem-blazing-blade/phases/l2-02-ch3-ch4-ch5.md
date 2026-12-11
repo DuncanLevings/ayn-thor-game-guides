@@ -118,12 +118,12 @@ The same talk recruits **Erk**. If he's still green, Lyn can't talk again this t
 Done when: Erk is blue.
 :::
 
-::::step{#l2-02-ch3-ch4-ch5-clear-beyond-the-borders at="Turns 1–4" kind=boss priority=required est=25m verify="Where the armoury stands: the wiki chapter page lists only its stock, and two playthroughs show it without naming the spot. To be confirmed while playing"}
+::::step{#l2-02-ch3-ch4-ch5-clear-beyond-the-borders at="Turns 1–4" kind=boss priority=required est=25m}
 ### Chapter 5: ferry Lyn to Bug and rout the map fast
 **The map:**
 - A lake in the middle; forests and mountains everywhere, so walking is slow.
 - The boss, **Bug**, sits in the south-east next to a forest and never moves.
-- A small **armoury** sells **Javelins** (400), lances that also reach two tiles. Buy one for Florina if a unit passes it: buying doesn't lower funds.
+- A small **armoury** at the east edge, near the top of the map, sells **Javelins** (400), lances that also reach two tiles. Buy one for Florina if a unit passes it: buying doesn't lower funds.
 
 :::threats
 - Two fast **Mercenaries**; one attacks anything in reach.
@@ -147,7 +147,7 @@ Done when: every enemy is defeated and you've saved. Running total: 38 turns or 
 
 ::area[After Chapter 5]{ends="Chapter 6 starts"}
 
-::::step{#l2-02-ch3-ch4-ch5-cross-into-lycia at="Story scenes after Chapter 5" kind=achievement priority=required est=2m achievement="i-see-lycia" verify="Whether the achievement fires at the end of Chapter 5 or as Chapter 6 opens: only its badge text is available, no trigger details. The step covers both moments. To be confirmed while playing"}
+::::step{#l2-02-ch3-ch4-ch5-cross-into-lycia at="Story scenes after Chapter 5" kind=achievement priority=required est=2m achievement="i-see-lycia"}
 ### Cross the border into Lycia
 :::variant{when="!mod:fe7-plus"}
 If this achievement unlocked in Run 1, there's nothing extra to do: just play on.

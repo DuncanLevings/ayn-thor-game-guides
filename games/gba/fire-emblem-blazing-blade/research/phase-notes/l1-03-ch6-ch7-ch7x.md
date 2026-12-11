@@ -66,3 +66,6 @@ Difficulty note: S002 parts 8–10 are Lyn Normal; S002 part 45 is Lyn Hard. S00
 - Ch6: which hint house gives what text (S005 mentions the Araphen backstory house); S001/S003 don't list them. No items involved.
 - Play EXP: 10 per play comes from S005 alone. S001 confirms only that playing always gives EXP. Being attacked without dealing damage gives 1 EXP (S003 Calculations; S001 Experience).
 - S003 Boss Data captured as an empty shell (table loaded by script); boss stats here come from S001 only.
+
+## Settled 2026-12-11 (owner paste V27, RA comments)
+- Ninis's Grace fires in Lyn's 7x (missable if 7x is skipped). Achievement moved to the 7x clear step.

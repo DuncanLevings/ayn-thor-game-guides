@@ -117,12 +117,12 @@ Recruit them on turn 1 even when the game doesn't make you: while Erk is green h
 Done when: Serra and Erk are blue (your units).
 ::::
 
-::::step{#l1-02-ch3-ch4-ch5-clear-beyond-the-borders at="Turn 1 to the last enemy" kind=boss priority=required est=20m verify="The sources don't pin down where the armoury stands on this map"}
+::::step{#l1-02-ch3-ch4-ch5-clear-beyond-the-borders at="Turn 1 to the last enemy" kind=boss priority=required est=20m}
 ### Chapter 5: buy a Javelin and defeat Bug
 **The map:**
 - A lake in the middle; lots of forest and mountains, so walking units move slowly. Florina can carry a unit across with **Rescue**.
 - The boss, **Bug**, sits in the south-east next to a forest and never moves.
-- A small **armoury** sells **Javelins** (400 G), lances that can also be thrown at an enemy two tiles away. It's the only shop in Lyn's tale that sells weapons like this.
+- A small **armoury** at the east edge, near the top of the map, sells **Javelins** (400 G), lances that can also be thrown at an enemy two tiles away. It's the only shop in Lyn's tale that sells weapons like this.
 
 Buy one **Javelin** for Florina: walk a unit onto the armoury tile → **Armory** → **Buy**. It lets her hit back at archers' range.
 
@@ -145,7 +145,7 @@ Done when: every enemy is defeated and you've saved in file 1.
 
 ::area[After Chapter 5]{ends="Chapter 6 starts"}
 
-:::step{#l1-02-ch3-ch4-ch5-cross-into-lycia at="Story scenes after Chapter 5" kind=achievement priority=required est=2m achievement="i-see-lycia" verify="Which moment counts as reaching Lycia isn't confirmed: the end of Chapter 5 or the start of Chapter 6. To be confirmed while playing"}
+:::step{#l1-02-ch3-ch4-ch5-cross-into-lycia at="Story scenes after Chapter 5" kind=achievement priority=required est=2m achievement="i-see-lycia"}
 ### Cross the border into Lycia
 After the battle the party crosses the border into Lycia, Lyn's homeland. Chapter 6 opens in the Lycian region of Araphen.
 

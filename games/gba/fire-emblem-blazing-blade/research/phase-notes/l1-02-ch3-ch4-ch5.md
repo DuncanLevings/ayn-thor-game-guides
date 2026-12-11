@@ -87,3 +87,7 @@ Research pass 2026-12-10 (S001 chapter pages Band of Mercenaries, In Occupation'
 - **Ch5 armoury landmark:** S002 shows it's reachable once the area is clear, but neither source places it clearly. Check while playing.
 - **Ch4 turn-2 Brigand reinforcement** "if Carjiga was defeated" (S001) is odd, since Carjiga can't normally be killed by turn 2. Recorded as given; low impact.
 - **Hard boss and enemy stats:** S003 Boss Data didn't capture. S001 Difficulty says Lyn's tale has no visible Hard stat change; the only listed Hard difference is the Ch5 archer's HP.
+
+## Settled 2026-12-11
+- Ch5 armoury: decomp src/events/ch05.c SHOP at the east edge, near the top of the 15×10 map. Verify removed.
+- I See Lycia: unlocks when crossing into Lycia after Chapter 5; the step covers both moments, so no verify.

@@ -113,7 +113,7 @@ At the end of Chapter 7 the game asks whether to chase the stolen treasure. Choo
 Done when: the Hammer is in Matthew's items.
 ::::
 
-::::step{#l1-03-ch6-ch7-ch7x-clear-the-black-shadow at="Turn 1 to the last enemy" kind=boss priority=required est=25m}
+::::step{#l1-03-ch6-ch7-ch7x-clear-the-black-shadow at="Turn 1 to the last enemy" kind=boss priority=required est=25m achievement="niniss-grace"}
 ### Chapter 7x: rout the fortress and defeat Beyard
 Win by defeating every enemy.
 

@@ -123,7 +123,7 @@ Pick 10 units, including **Matthew**, **Florina** with a **Javelin**, **Rath**, 
 Done when: the Hammer is in Matthew's items.
 ::::
 
-::::step{#l2-03-ch6-ch7-ch7x-clear-the-black-shadow at="Turn 2 to the last enemy" kind=boss priority=required est=25m}
+::::step{#l2-03-ch6-ch7-ch7x-clear-the-black-shadow at="Turn 2 to the last enemy" kind=boss priority=required est=25m achievement="niniss-grace"}
 ### Chapter 7x: steal everything and defeat Beyard
 :::threats
 - Mercenaries and Brigands in the corridors; a Cavalier and an Archer attack anything in reach.
