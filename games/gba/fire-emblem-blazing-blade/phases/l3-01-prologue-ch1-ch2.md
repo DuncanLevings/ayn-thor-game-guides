@@ -122,6 +122,8 @@ Done when: Lyn has seized the gate and the game is saved.
 3. Lyn takes the kills when she's above half HP; Sain takes the rest.
 4. **Zugu**: Sain and Kent hit him from two sides; Lyn finishes him at full HP only if the forecast shows her kill. Otherwise Sain takes the boss.
 5. Heal with a Vulnerary only below half HP: 100 G of funds each.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Funds: Sain and Kent's items add 1,480 G (running total 2,540).
@@ -151,6 +153,8 @@ The boss, **Glass** (**Mercenary**, sword), sits on the shrine's throne and neve
 4. When every Brigand is dead and the wall is open, Kent rescues Sain and drops him next to Glass with his **Iron Lance** equipped. Sain kills Glass in about two rounds.
 5. Glass drops a **Vulnerary**. Keep it.
 6. Lyn steps onto the throne → **Seize**.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 In the closing scene Lyn takes the shrine's sword, the **Mani Katti**. On Chapter 3's first turn, select Lyn → **Items** → **Mani Katti** → **Equip**. It costs nothing to swing, so she uses it for the rest of the tale.

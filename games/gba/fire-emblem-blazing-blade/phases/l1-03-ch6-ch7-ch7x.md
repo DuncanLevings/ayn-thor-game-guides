@@ -49,6 +49,8 @@ Done when: Matthew has joined and the Angelic Robe is in your items.
 4. Attack Bool only from **two tiles away**, where his lance can't reach: **Erk's Fire** does about 10 a hit, twice per attack. Two turns of Erk finish his 26 HP.
 5. Nobody stands next to Bool. Lyn's Mani Katti hurts him, but his counter could kill her.
 6. With Bool gone, Lyn steps onto his tile to press the last switch.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 After the battle Rath gives Lyn **5,000 G** and joins. A locked room next to Bool's holds an **Armorslayer** (a sword strong against armour); take it with Matthew before the last switch if you like. It adds to your total but isn't needed.
@@ -60,7 +62,7 @@ Done when: all three switches are pressed, Rath is alive, and you've saved in fi
 
 ::::step{#l1-03-ch6-ch7-ch7x-pure-water at="Turns 1–4" kind=collect priority=recommended est=5m missable="Lost if the southern Brigand reaches the village first"}
 ### Chapter 7: set up and visit the village
-This is the first **preparation** screen. Pick 8 units plus Lyn: leave out **Matthew** (nothing to steal here). Then **Fight**.
+This is the first **preparation** screen. Pick 8 units, Lyn included: leave out **Matthew** (nothing to steal here) and **Erk** (fire magic is weak against this map's dark mages). Then **Fight**.
 
 **Nils** (**Bard**) and **Lucius** (**Monk**, light magic) join automatically on turn 1. Nils can't fight: his **Play** command lets a unit that has already acted move again.
 
@@ -90,6 +92,8 @@ Win by defeating **Heintz**, who stands at the far end of the map and never move
 2. From turn 2, **Florina** can **Rescue** Lucius (pick him up), and **Nils** plays for her so she flies again. Drop Lucius on a forest tile across the peaks, near Heintz.
 3. Lucius hits Heintz for about 7. Add Sain or Kent's lance (about 12) once they arrive.
 4. Keep a turn count in mind: the map's status screen shows the turn. Heintz should be down by turn 10 with this plan.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: Heintz is defeated on turn 15 or earlier and you've saved in file 1.
@@ -127,6 +131,8 @@ Win by defeating every enemy.
 1. Clear one corridor at a time, Kent and Sain in front, healers behind.
 2. Optional, for money: Matthew can **Steal** a **Vulnerary** from the Archer, the upper-right Mercenary and the Cavalier, and a **Door Key** from the Mage. Steal before anyone kills them.
 3. Hit Beyard from **two tiles** with Erk, Lucius and Wil: his sword can't reach them. He has 24 HP.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: every enemy is defeated and you've saved in file 1.

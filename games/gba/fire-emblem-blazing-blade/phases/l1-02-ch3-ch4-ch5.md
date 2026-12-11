@@ -13,7 +13,7 @@ Five units join over these three maps, and none of them can be missed unless som
 
 ::area[Chapter 3 map]{ends="the last enemy falls"}
 
-::::step{#l1-02-ch3-ch4-ch5-north-village at="Turns 1–2" kind=collect priority=required est=5m missable="Lost if the north-east Brigand reaches the village first (by about turn 3)"}
+::::step{#l1-02-ch3-ch4-ch5-north-village at="Turns 1–2" kind=collect priority=required est=5m missable="Lost if the north-east Brigand reaches the village first"}
 ### Chapter 3: recruit Wil and fly Florina to the gold village
 **Florina** (**Pegasus Knight**, a flying lance user) joins at the start. She flies over walls and mountains but has low defence.
 
@@ -43,17 +43,19 @@ On Normal the game has Wil shoot a Mercenary on turn 2 and Florina finish it. Go
 
 :::threats
 - Enemies come through a gap east of the south-west village. A forest tile sits right at the gap.
-- Mercenaries' swords beat Sain and Kent's lances; use Kent's **Iron Sword** against them.
+- Mercenaries' swords beat Sain and Kent's lances.
 - **Migal** has a **Steel Axe** that hits Lyn for about **15**. She has 16–17 HP by now, so one hit nearly kills her and she must never be left next to him wounded.
 - The heavy Steel Axe makes him slow: everyone except Wil strikes him twice.
 :::
 
 :::plan
-1. Put **Sain** or **Kent** on the forest tile at the gap. Wil stands behind the wall and shoots over it; Lyn and the other cavalier finish wounded enemies.
+1. Put **Kent** on the forest tile at the gap, with his **Iron Sword** equipped against the Mercenaries. Wil stands behind the wall and shoots over it; Sain finishes wounded enemies. Lyn stays behind the wall.
 2. Keep Florina behind the wall unless both Archers are dead. She can then use her **Slim Lance** on Brigands.
 3. Heal with Vulneraries whenever someone is under half HP.
-4. With only Migal left: Sain attacks first, then Kent with the Iron Sword, then Lyn with the **Mani Katti** (about 8 a hit, twice). He has 25 HP.
-5. Lyn only attacks Migal at **full HP**, and only if he'll die or someone else already took his counter-attack.
+4. With only Migal left: **Sain** attacks first (about 10 a hit, twice), then **Kent** with the Iron Sword (about 8, twice). That's usually enough for his 25 HP; if not, finish him next turn after healing.
+5. Lyn doesn't attack Migal. If both cavaliers are too hurt to go again, she can finish him with the **Mani Katti** (about 8 a hit, twice), at **full HP** only.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: every enemy is defeated and you've saved in file 1.
@@ -90,12 +92,14 @@ Done when: Dorcas is on your side.
 
 :::plan
 1. Put **Sain** and **Kent** side by side in the hallway south of Natalie, so nothing can walk past them. Everyone else stays behind them, between them and Natalie.
-2. Each turn, attack whatever is next to your wall of cavaliers. Give the kills to Lyn, Florina, Dorcas and Wil.
-3. Cover the **east entrance** with one strong unit, such as Dorcas or Lyn at high HP, so nothing reaches Natalie from that side.
+2. Each turn, attack whatever is next to your wall of cavaliers. Give the kills to Florina, Dorcas and Wil.
+3. Cover the **east entrance** with **Dorcas** at high HP, so nothing reaches Natalie from that side. Lyn stays inside, behind the others.
 4. Heal anyone under half HP. Serra isn't here yet, so this means Vulneraries.
 5. Optional: Florina with Kent's **Iron Lance** does well against the Mercenaries that arrive from the north-east, if she can reach one with no archer in range.
 6. Optional: Dorcas can **Talk** to Natalie for a short scene.
 7. The map ends by itself after turn 7. Kill whatever you safely can before then for experience.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 One Brigand carries an **Iron Axe** that he drops when defeated (it flashes in his items). Keep it.
@@ -134,10 +138,12 @@ Buy one **Javelin** for Florina: walk a unit onto the armoury tile → **Armory*
 :::
 
 :::plan
-1. Clear the north group first with Kent, Sain, Dorcas and Lyn, Florina staying out of archer range.
+1. Clear the north group first with Kent, Sain and Dorcas, Florina staying out of archer range. Lyn follows behind them.
 2. Let Serra heal with **Heal** rather than using Vulneraries. She gains experience every time.
-3. For **Bug**: he can't move and can't hit anyone two tiles away. Attack him only from two tiles: **Erk's Fire** does about 10 a hit, and Erk strikes twice; **Wil's bow** and Florina's **Javelin** add the rest. He has 29 HP.
+3. For **Bug**: he can't move and can't hit anyone two tiles away. Attack him only from two tiles: **Erk's Fire** does about 10 a hit, and Erk strikes twice; **Wil's bow** and Florina's **Javelin** add a few points each. He has 29 HP, so it may take two turns: he can't hit back at that range.
 4. Nobody stands next to Bug at any point.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: every enemy is defeated and you've saved in file 1.

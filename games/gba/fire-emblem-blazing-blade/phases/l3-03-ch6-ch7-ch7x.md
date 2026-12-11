@@ -47,6 +47,8 @@ Done when: Matthew has joined and the Angelic Robe is in your items.
 5. Find the hidden Archer before Florina goes near Bool.
 6. **Erk** attacks Bool from **two tiles**: about 20 a round. Then **Lyn** finishes him with the **Mani Katti**, which is effective against armour.
 7. Lyn steps onto Bool's tile to press the last switch.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 After the battle Rath gives Lyn **5,000 G** and joins.
@@ -103,7 +105,9 @@ Win by defeating **Heintz**, at the far end of the map; he never moves. Defeatin
 2. **Nils** plays every turn: for whoever can make a second kill, or for a unit that just waited.
 3. A Brigand carries an **Iron Lance** he drops; kill him.
 4. By turn 10, have every enemy except Heintz dead and your army near him, out of his two-tile reach.
-5. **Turn 12:** Nils plays first, then Lucius and others attack Heintz; give the last hit to the lowest-level unit whose forecast shows the kill. If he's still standing, finish him on turn 13. **Never let it reach turn 15.**
+5. **Turn 12:** Nils plays first, then Lucius and others attack Heintz; give the last hit to Lyn if her forecast shows the kill, otherwise to the lowest-level unit whose forecast does. If he's still standing, finish him on turn 13. **Never let it reach turn 15.**
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 At the end the game asks whether to chase the stolen ring: choose **Yes**.
@@ -180,6 +184,8 @@ This side chapter's clear gives the Ninis's Grace achievement, earned already in
 1. Nils plays this turn as usual.
 2. **Erk**, **Lucius** and **Rath** hit Beyard from **two tiles**: his sword can't answer.
 3. When the forecast shows a kill, give the last hit to the lowest-level unit that can make it from two tiles, or to Lyn at full HP if hers shows the kill.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Funds: +3,250 G this side chapter (the Hammer and the steals), running total 32,030 at full value. Keep wear since Chapter 6 under about 3,000 (5,000 in all so far).

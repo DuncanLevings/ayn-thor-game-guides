@@ -30,7 +30,7 @@ This run lives on **file 1**. Every tale and difficulty is already open, so Hard
 Done when: the Prologue map appears with Lyn on it, on Hard.
 ::::
 
-:::step{#l2-01-prologue-ch1-ch2-s-rank-rules at="Before you play the Prologue" kind=prep priority=required est=5m learn="hb:12-tactician-and-rankings#rankings,hb:12-tactician-and-rankings#going-for-an-s-rank"}
+::::step{#l2-01-prologue-ch1-ch2-s-rank-rules at="Before you play the Prologue" kind=prep priority=required est=5m learn="hb:12-tactician-and-rankings#rankings,hb:12-tactician-and-rankings#going-for-an-s-rank"}
 ### Learn the S-rank rules for this tale
 The **S** rank needs 5★ in all five categories, scored on the whole tale at the end. Lyn's tale Hard asks for, in total:
 
@@ -40,10 +40,14 @@ The **S** rank needs 5★ in all five categories, scored on the whole tale at th
 - **Combat:** at least 40% of all fights must end with the enemy dead. Attack when the attack will kill, or sets up a kill this turn. Avoid chip attacks that leave enemies standing.
 - **Survival:** nobody dies, which the reset rule already gives you.
 
+:::variant{when="!mod:fe7-plus"}
+Lyn's level also carries into the next tale on this file, where :spoiler[a high combined level for Lyn, Eliwood and Hector gives Run 2 the story branch it wants]. When Lyn and another unit could take a kill for about the same EXP, give it to Lyn.
+:::
+
 How funds wear down: every weapon swing, staff use and Vulnerary lowers an item's value. Lyn's **Mani Katti** (from Chapter 2) costs nothing, so let her fight with it. The whole tale can afford about **8,000 G** of wear. Expensive per use: **Vulnerary** 100, **Lancereaver** 120, **Short Bow** 80, **Lockpick** 80. Cheap: iron weapons about 10, **Heal** staff 20.
 
 Done when: you've read the targets.
-:::
+::::
 
 ::area[Prologue map]{ends="Lyn seizes the gate"}
 
@@ -130,6 +134,8 @@ There's no tutorial on Hard, and Sain gets no free sword.
 4. Spread the kills: all three are level 1, so each kill is worth about the same, and three trained units speed up Chapter 3.
 5. **Zugu**: attack from two or three sides on one turn so he falls before his turn. Lyn only goes in at full HP.
 6. Heal with a Vulnerary only below half HP; each use costs 100 G of funds.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: every enemy is defeated, the turn is 7 or less, and you've saved.
@@ -157,6 +163,8 @@ The boss, **Glass** (**Mercenary**, sword), sits on the shrine's throne and neve
 4. When the wall is open, Kent rescues Sain and drops him next to Glass with his **Iron Lance** equipped. Sain kills Glass in two rounds at base stats.
 5. Glass drops a **Vulnerary**. Keep it.
 6. Lyn steps onto the throne → **Seize**. Kill any Brigand still standing first only if it fits within the 7 turns: each kill adds EXP.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: Lyn has seized the throne by turn 7.

@@ -47,6 +47,8 @@ Done when: Matthew has joined and the Angelic Robe is in your items.
 5. Kill the two standing Soldiers for their Door Keys (funds and EXP).
 6. If it fits in 7 turns: Matthew opens the room next to Bool's (its guard never moves) and the chest inside for an **Armorslayer**, worth 1,260 G of funds unused.
 7. Lyn steps onto Bool's tile to press the last switch.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 After the battle Rath gives Lyn **5,000 G** and joins.
@@ -62,7 +64,7 @@ Win by defeating **Heintz**, at the far end of the map. Defeating him by **turn 
 
 **Nils** (**Bard**) and **Lucius** (**Monk**, light magic) join on turn 1. Nils's **Play** lets a unit that has acted move again.
 
-**Preparations:** pick 8 units plus Lyn. Take **Florina**, **Sain**, **Kent**, **Serra** and fighters who need kills; leave **Matthew** (nothing to open or steal) and **Erk** (fire magic is weak against this map's dark mages). Then **Fight**.
+**Preparations:** pick 8 units, Lyn included. Take **Florina**, **Sain**, **Kent**, **Serra** and fighters who need kills; leave **Matthew** (nothing to open or steal) and **Erk** (fire magic is weak against this map's dark mages). Then **Fight**.
 
 **The map:**
 - Brown peaks only fliers can cross; green mountains block horses.
@@ -98,6 +100,8 @@ Done when: you have the Pure Water.
 2. **Nils** plays every turn for whoever can do most with a second move. Each song also gives Nils EXP toward the rank.
 3. The army kills what comes at it on the way. A Brigand carries an **Iron Lance** he drops; kill him if he's in reach.
 4. Don't wait for stragglers once Heintz is low: the turn target matters more than one more kill here.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 At the end the game asks whether to chase the stolen ring: choose **Yes**.
@@ -139,6 +143,8 @@ Done when: the Hammer is in Matthew's items.
 2. Keep Lyn and Dorcas from killing a target before Matthew has stolen from it.
 3. A sword user holds the corridor south of the nearest Brigand; plan for the turn-3 and turn-4 arrivals and kill them as they come.
 4. **Beyard**: hit him from **two tiles** with Erk, Lucius and Wil (his sword can't reach), then finish him with a low-level unit.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: every enemy is defeated, the turn is 7 or less, and you've saved. Running total: 58 turns or less.

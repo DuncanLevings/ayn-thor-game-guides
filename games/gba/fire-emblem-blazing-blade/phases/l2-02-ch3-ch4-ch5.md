@@ -51,6 +51,8 @@ Win by defeating all nine enemies. **Target: 7 turns** (running total 26), and 3
 3. Give kills to Florina, Wil and Lyn when it's safe: low-level units earn the most.
 4. Florina stays behind the wall until both Archers are dead, then uses her **Slim Lance** on Mercenaries.
 5. **Migal**: the cavaliers attack first, then Lyn finishes him (about 8 a hit, twice). Lyn only attacks at full HP and only if he'll die or someone already took his counter.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: every enemy is defeated, the turn is 7 or less, and you've saved in this run's file.
@@ -93,6 +95,8 @@ This map always counts as **8 turns** toward the rank (the target is 8, running 
 4. One Brigand drops an **Iron Axe** when defeated (it flashes in his items). Make sure he dies.
 5. From turn 4, if the area around the fortress is clear, send a group after **Carjiga**: he gives a large boss bonus. Lyn attacks from the forest tile beside him, where he rarely hits her, and only at full HP.
 6. On turns 6–7, ride out to kill the new arrivals while they can't act.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: turn 7 ends with Natalie alive and you've saved.
@@ -138,6 +142,8 @@ Done when: Erk is blue.
 3. Lyn attacks Bug with the Mani Katti; **Erk** adds **Fire** (about 10 a hit, twice) from two tiles. Bug should fall by that enemy phase.
 4. **Serra** heals with **Heal** rather than Vulneraries: 20 G of funds per use instead of 100, and she earns EXP.
 5. Make sure every enemy is dead by turn 4. If it runs to 5 or 6, Chapter 1's spare turns cover it; keep the running total at 38 or less.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 One Brigand drops an **Iron Sword**. Kill him for it.

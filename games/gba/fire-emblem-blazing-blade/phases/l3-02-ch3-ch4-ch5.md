@@ -46,11 +46,13 @@ Win by defeating all nine enemies.
 :::
 
 :::plan
-1. Hold the gap with **Kent** (he has a sword for the Mercenaries) on the forest tile. Everyone else waits behind him.
+1. Hold the gap with **Sain** on the forest tile, holding the **Iron Sword** Kent traded him in Chapter 1 for the Mercenaries. Everyone else waits behind him.
 2. Each player phase, a cavalier or **Wil** (over the wall) hits the enemy at the gap, and **Lyn** finishes it with the **Mani Katti**. Florina and Wil take the leftovers.
 3. Florina stays behind the wall until both Archers are dead, then uses her **Slim Lance** on Brigands only.
 4. **Serra** isn't here yet: heal with a **Vulnerary** only below half HP.
 5. **Migal**: Sain or Kent hits him first to take his counter, then **Lyn** finishes him at full HP if the forecast shows the kill. Otherwise give him to Sain.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Funds: +3,290 G this chapter (the gold plus Florina's and Wil's items), running total 6,130 at full value.
@@ -95,6 +97,8 @@ The map ends after turn 7 whatever you do, so every enemy you kill before then i
 4. One Brigand drops an **Iron Axe** when defeated (it flashes in his items). Make sure he dies.
 5. From turn 4, if the area around the fortress is clear, send a group after **Carjiga**: he gives a large boss bonus. Lyn attacks from the forest tile beside him only at full HP, after a cavalier has taken his counter.
 6. On turns 6–7, ride out to kill the new arrivals while they can't act.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Funds: +870 G (the axe and Dorcas's items), running total 7,000.
@@ -141,6 +145,8 @@ Done when: Erk is blue.
 2. Fight from forest tiles and let enemies come to you; give the finishing blows to Lyn, Florina, Wil and **Erk**.
 3. **Serra** heals with **Heal** whenever someone is hurt: 20 G of assets per use instead of a Vulnerary's 100, and she earns EXP each time.
 4. **Bug**: Lyn stands on the forest tile north of him at **17 HP or more** and attacks with the Mani Katti; **Erk** adds **Fire** (about 10 a hit, twice) from two tiles. Whoever's forecast shows the kill takes it.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on this run's file ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 One Brigand drops an **Iron Sword**. Kill him for it.

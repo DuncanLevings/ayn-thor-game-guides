@@ -54,6 +54,8 @@ Done when: Lyn has seized the gate and the game is saved in file 1.
 
 The first three turns are scripted lessons: Sain attacks first and misses, the game shows how weapons beat each other, how forests help you dodge, and how to trade items. Follow the prompts; free play starts on turn 4.
 
+**Keep Lyn's level low for the whole tale.** She rejoins Eliwood's tale at the level she ends with here, and :spoiler[this run needs Lyn, Eliwood and Hector's combined level to stay low for a story branch in Chapter 23]. Give kills to everyone else. Lyn attacks only when the game makes her, or when nobody else can safely finish an enemy that threatens someone.
+
 **The map:**
 - Open ground with patches of forest. Units standing in a forest are harder to hit.
 - The bandits come at you in two groups, one from the south and one from the east.
@@ -65,10 +67,12 @@ The first three turns are scripted lessons: Sain attacks first and misses, the g
 :::
 
 :::plan
-1. Fight the Brigands as they come, the cavaliers in front. Let Lyn finish the wounded ones, because she gains most from the experience.
+1. Fight the Brigands as they come, the cavaliers in front and Lyn on a forest tile behind them. Sain and Kent take the kills.
 2. Heal anyone under half HP with a **Vulnerary** before ending the turn.
-3. With only Zugu left, attack him from three sides. Lyn strikes twice per attack (she's much faster) for about **6** each with her Iron Sword. Sain's lance does about **10**, Kent's sword about **8**.
-4. Lyn only attacks Zugu at full HP, so a counter-hit can't leave her in reach of a second one.
+3. With only Zugu left, **Sain** and **Kent** attack him on the same turn: Sain's lance does about **10**, Kent's sword about **8**, against his 23 HP. He hits each of them for about 8, so both survive his counter and his next attack. Heal, then finish him next turn.
+4. Lyn stays out of his reach. She attacks him only if both cavaliers are too hurt to go again, and only at full HP: about **6** a hit, twice.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: the last enemy is defeated, the map ends, and you've saved in file 1.
@@ -113,12 +117,14 @@ On Normal, the chapter opens by making you visit all three houses, one unit each
 
 :::plan
 1. Visit the three houses on turn 1 as the game asks.
-2. Kill the Brigands that come at you first, Lyn on forest tiles where possible.
+2. Kill the Brigands that come at you first, Sain and Kent taking the kills and Lyn on forest tiles behind them.
 3. Send Kent and Sain to the cracked west wall and attack it until it breaks. It takes a few hits.
-4. Kill the Brigand inside. Then, on one turn, with everyone healthy: **Sain** attacks Glass first (about 9 damage), then **Kent** with his Iron Sword (about 6), then **Lyn**, who strikes twice for about 4 each. That's just over his 20 HP if most attacks hit.
-5. If he survives, keep Lyn out of his reach (he can't move, so one tile away is enough) and repeat next turn.
+4. Kill the Brigand inside. Then, with both healthy: **Sain** attacks Glass (about 9 damage), then **Kent** with his Iron Sword (about 6). He has 20 HP, so this takes two turns; heal them in between.
+5. Lyn stays one tile out of his reach (he can't move) and doesn't attack him: a boss kill is a lot of EXP.
 6. Glass drops a **Vulnerary** when defeated. Keep it.
 7. Move Lyn onto the throne and choose **Seize**.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:03-permadeath-and-resets#resetting)).
 :::
 
 Done when: Lyn has seized the throne.
