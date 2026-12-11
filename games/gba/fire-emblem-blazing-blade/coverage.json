@@ -1262,6 +1262,12 @@
       "group": "Sound Room",
       "name": "Sound Room (every track unlocked from the start)",
       "when": "mod:fe7-plus"
+    },
+    {
+      "id": "support-log-all",
+      "group": "Supports",
+      "name": "Every support conversation",
+      "excluded": "Owner scope decision 2026-12-10 (gate Q4): every conversation under a five-level cap per unit needs many extra runs. The route builds the A supports that unlock content and the achievement pairs."
     }
   ]
 }

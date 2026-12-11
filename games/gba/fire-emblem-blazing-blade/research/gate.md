@@ -1,6 +1,6 @@
 # Research gate: Fire Emblem (The Blazing Blade, vanilla base pack)
 
-Written 2026-12-10, end of Stage 2. **Waiting for the owner.** Stage 3 starts once the owner approves the open gaps and answers Q1–Q6.
+Written 2026-12-10, end of Stage 2. **Approved by the owner 2026-12-10 with every recommended answer (Q1–Q6) and the gaps listed in the checklist.** Stage 3 may start.
 
 ## Checklist
 
@@ -54,6 +54,8 @@ Written 2026-12-10, end of Stage 2. **Waiting for the owner.** Stage 3 starts on
 | EXP-09 | GameCube bonus-disc items | free weapons, Silver Card | Intended, but needs hardware | **Excluded** (SYS-32) |
 
 ## Owner questions
+
+Owner decision 2026-12-10: **all six as recommended.**
 
 - **Q1 Playthrough plan (unpatched).** HHM needs a Hector Normal clear first, and both branches and the rank achievements need separate runs. Recommended:
   - **Run 1:** Lyn Normal → Eliwood Normal (forced first game). Lloyd and Kenneth branches, Karel. Eliwood achievements, and the A/S rank attempt.
