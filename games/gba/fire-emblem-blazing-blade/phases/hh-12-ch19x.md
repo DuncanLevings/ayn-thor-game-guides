@@ -1,7 +1,7 @@
 ---
 id: hh-12-ch19x
-title: "HHM Ch 19xH: Imprisoner of Magic"
-spoilerTitle: "HHM Ch 19xH"
+title: "Hector Hard · Chapter 19x: Imprisoner of Magic"
+spoilerTitle: "Hector Hard · Chapter 19x"
 summary: "Hector Hard: Imprisoner of Magic."
 est: 75m
 deathRisk: high

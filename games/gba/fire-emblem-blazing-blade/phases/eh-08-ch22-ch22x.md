@@ -1,7 +1,7 @@
 ---
 id: eh-08-ch22-ch22x
-title: "EHM Ch 22E–Ch 22xE: Living Legend / Genesis"
-spoilerTitle: "EHM Ch 22E–Ch 22xE"
+title: "Eliwood Hard · Chapters 22 and 22x: Living Legend, Genesis"
+spoilerTitle: "Eliwood Hard · Chapters 22 and 22x"
 summary: "Eliwood Hard: Living Legend / Genesis."
 est: 90m
 deathRisk: high

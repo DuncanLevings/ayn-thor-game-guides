@@ -1,7 +1,7 @@
 ---
 id: hh-24-ch28x
-title: "HHM Ch 28xH: Night of Farewells"
-spoilerTitle: "HHM Ch 28xH"
+title: "Hector Hard · Chapter 28x: Night of Farewells"
+spoilerTitle: "Hector Hard · Chapter 28x"
 summary: "Hector Hard: Night of Farewells."
 est: 75m
 deathRisk: high

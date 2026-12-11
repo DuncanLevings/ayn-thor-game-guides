@@ -1,7 +1,7 @@
 ---
 id: l1-01-prologue-ch1-ch2
-title: "Prologue–Ch 1–Ch 2: A Girl from the Plains / Footsteps of Fate / Sword of Spirits"
-spoilerTitle: "Prologue–Ch 1–Ch 2"
+title: "Lyn · Prologue to Chapter 2: A Girl from the Plains, Footsteps of Fate, Sword of Spirits"
+spoilerTitle: "Lyn · Prologue to Chapter 2"
 summary: "Start Run 1 on file 1 and clear Lyn's first three maps, which double as the game's tutorial."
 est: 60m
 recommendedLevel: "1–5"

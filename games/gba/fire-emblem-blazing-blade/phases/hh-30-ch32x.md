@@ -1,7 +1,7 @@
 ---
 id: hh-30-ch32x
-title: "HHM Ch 32xH: The Value of Life"
-spoilerTitle: "HHM Ch 32xH"
+title: "Hector Hard · Chapter 32x: The Value of Life"
+spoilerTitle: "Hector Hard · Chapter 32x"
 summary: "Hector Hard: The Value of Life."
 est: 75m
 deathRisk: high

@@ -1,7 +1,7 @@
 ---
 id: l1-03-ch6-ch7-ch7x
-title: "Ch 6–Ch 7–Ch 7x: Blood of Pride / Siblings Abroad / The Black Shadow"
-spoilerTitle: "Ch 6–Ch 7–Ch 7x"
+title: "Lyn · Chapters 6, 7 and 7x: Blood of Pride, Siblings Abroad, The Black Shadow"
+spoilerTitle: "Lyn · Chapters 6, 7 and 7x"
 summary: "Recruit four more units, beat Chapter 7 within 15 turns, and play the side chapter it opens."
 est: 75m
 recommendedLevel: "6–9"

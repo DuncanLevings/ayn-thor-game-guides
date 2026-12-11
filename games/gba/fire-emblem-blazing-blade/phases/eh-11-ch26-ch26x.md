@@ -1,7 +1,7 @@
 ---
 id: eh-11-ch26-ch26x
-title: "EHM Ch 26E–Ch 26xE: Battle before Dawn / Night of Farewells"
-spoilerTitle: "EHM Ch 26E–Ch 26xE"
+title: "Eliwood Hard · Chapters 26 and 26x: Battle before Dawn, Night of Farewells"
+spoilerTitle: "Eliwood Hard · Chapters 26 and 26x"
 summary: "Eliwood Hard: Battle before Dawn / Night of Farewells."
 est: 90m
 deathRisk: high

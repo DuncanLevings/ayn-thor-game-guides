@@ -1,7 +1,7 @@
 ---
 id: h1-16-final-1-final-2
-title: "Final 1–Final 2: Light (part 1) / Light (part 2)"
-spoilerTitle: "Final 1–Final 2"
+title: "Hector · Final chapter, parts 1 and 2: Light"
+spoilerTitle: "Hector · Final chapter, parts 1 and 2"
 summary: "Hector: Light (part 1) / Light (part 2)."
 est: 60m
 recommendedLevel: "14–20 (promoted)"

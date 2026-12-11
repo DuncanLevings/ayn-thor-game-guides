@@ -1,7 +1,7 @@
 ---
 id: l1-02-ch3-ch4-ch5
-title: "Ch 3–Ch 4–Ch 5: Band of Mercenaries / In Occupation's Shadow / Beyond the Borders"
-spoilerTitle: "Ch 3–Ch 4–Ch 5"
+title: "Lyn · Chapters 3 to 5: Band of Mercenaries, In Occupation's Shadow, Beyond the Borders"
+spoilerTitle: "Lyn · Chapters 3 to 5"
 summary: "Recruit five new units, hold a fortress for seven turns, and reach the Lycian border."
 est: 60m
 recommendedLevel: "4–7"

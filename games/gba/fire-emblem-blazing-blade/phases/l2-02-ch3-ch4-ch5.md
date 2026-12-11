@@ -1,7 +1,7 @@
 ---
 id: l2-02-ch3-ch4-ch5
-title: "Lyn Hard, Ch 3–Ch 4–Ch 5: Band of Mercenaries / In Occupation's Shadow / Beyond the Borders"
-spoilerTitle: "Lyn Hard, Ch 3–Ch 4–Ch 5"
+title: "Lyn Hard · Chapters 3 to 5: Band of Mercenaries, In Occupation's Shadow, Beyond the Borders"
+spoilerTitle: "Lyn Hard · Chapters 3 to 5"
 summary: "Lyn Hard: Band of Mercenaries / In Occupation's Shadow / Beyond the Borders."
 est: 90m
 recommendedLevel: "4–7"

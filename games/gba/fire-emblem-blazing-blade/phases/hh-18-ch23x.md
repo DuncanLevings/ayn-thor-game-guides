@@ -1,7 +1,7 @@
 ---
 id: hh-18-ch23x
-title: "HHM Ch 23xH: Genesis"
-spoilerTitle: "HHM Ch 23xH"
+title: "Hector Hard · Chapter 23x: Genesis"
+spoilerTitle: "Hector Hard · Chapter 23x"
 summary: "Hector Hard: Genesis."
 est: 75m
 deathRisk: high

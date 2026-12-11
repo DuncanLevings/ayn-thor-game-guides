@@ -1,7 +1,7 @@
 ---
 id: hh-28-ch31x
-title: "HHM Ch 31xH: Battle Preparations"
-spoilerTitle: "HHM Ch 31xH"
+title: "Hector Hard · Chapter 31x: Battle Preparations"
+spoilerTitle: "Hector Hard · Chapter 31x"
 summary: "Hector Hard: Battle Preparations."
 est: 30m
 deathRisk: high

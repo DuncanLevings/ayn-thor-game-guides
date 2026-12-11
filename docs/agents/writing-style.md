@@ -108,6 +108,7 @@ Boss steps use the **help ladder** (`content-schema.md` → Help ladder), so the
 ## Spoilers
 
 - Phase titles past the current phase show `spoilerTitle` — keep it neutral ("Chapter 6").
+- **Phase titles read like plain English**, the way the game names things: "Chapters 3 to 5: Band of Mercenaries, In Occupation's Shadow, Beyond the Borders", "Prologue to Chapter 2", "Chapters 16 and 16x", "Final chapter, part 1". No abbreviations ("Ch", "HHM"), no dashes chaining numbers, no slashes between names. When a pack has several runs or modes, prefix the run with a middle dot: "Hector Hard · Chapter 24: Four-Fanged Offense". `spoilerTitle` is the same without the names.
 - Wrap boss names, recruitable character names, plot reveals and late-game unlock names in `:spoiler[...]` **unless** the reader necessarily already knows them at that point.
 - Mechanical info is not a spoiler. "This boss is weak to fire" is fine; *who* the boss is might not be.
 

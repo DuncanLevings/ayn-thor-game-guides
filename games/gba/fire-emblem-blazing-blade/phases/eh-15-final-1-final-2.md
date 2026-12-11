@@ -1,7 +1,7 @@
 ---
 id: eh-15-final-1-final-2
-title: "EHM Final 1–Final 2: Light (part 1) / Light (part 2)"
-spoilerTitle: "EHM Final 1–Final 2"
+title: "Eliwood Hard · Final chapter, parts 1 and 2: Light"
+spoilerTitle: "Eliwood Hard · Final chapter, parts 1 and 2"
 summary: "Eliwood Hard: Light (part 1) / Light (part 2)."
 est: 90m
 deathRisk: high

@@ -1,7 +1,7 @@
 ---
 id: eh-06-ch18x-ch19
-title: "EHM Ch 18xE–Ch 19E: Imprisoner of Magic / Dragon's Gate"
-spoilerTitle: "EHM Ch 18xE–Ch 19E"
+title: "Eliwood Hard · Chapters 18x and 19: Imprisoner of Magic, Dragon's Gate"
+spoilerTitle: "Eliwood Hard · Chapters 18x and 19"
 summary: "Eliwood Hard: Imprisoner of Magic / Dragon's Gate."
 est: 90m
 deathRisk: high

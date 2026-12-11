@@ -1,7 +1,7 @@
 ---
 id: e1-15-final-1-final-2
-title: "Final 1–Final 2: Light (part 1) / Light (part 2)"
-spoilerTitle: "Final 1–Final 2"
+title: "Eliwood · Final chapter, parts 1 and 2: Light"
+spoilerTitle: "Eliwood · Final chapter, parts 1 and 2"
 summary: "Clear the final chapter's rooms and boss within 9 turns, win the last battle in one turn, then check the tale's rank and the Sound Room."
 est: 75m
 recommendedLevel: "14–20 (promoted)"

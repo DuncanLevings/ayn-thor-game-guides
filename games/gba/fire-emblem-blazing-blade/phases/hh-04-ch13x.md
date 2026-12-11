@@ -1,7 +1,7 @@
 ---
 id: hh-04-ch13x
-title: "HHM Ch 13xH: The Peddler Merlinus"
-spoilerTitle: "HHM Ch 13xH"
+title: "Hector Hard · Chapter 13x: The Peddler Merlinus"
+spoilerTitle: "Hector Hard · Chapter 13x"
 summary: "Hector Hard: The Peddler Merlinus."
 est: 75m
 deathRisk: high

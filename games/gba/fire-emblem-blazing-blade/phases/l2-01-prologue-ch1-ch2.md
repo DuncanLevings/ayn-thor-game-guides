@@ -1,7 +1,7 @@
 ---
 id: l2-01-prologue-ch1-ch2
-title: "Lyn Hard, Prologue–Ch 1–Ch 2: A Girl from the Plains / Footsteps of Fate / Sword of Spirits"
-spoilerTitle: "Lyn Hard, Prologue–Ch 1–Ch 2"
+title: "Lyn Hard · Prologue to Chapter 2: A Girl from the Plains, Footsteps of Fate, Sword of Spirits"
+spoilerTitle: "Lyn Hard · Prologue to Chapter 2"
 summary: "Lyn Hard: A Girl from the Plains / Footsteps of Fate / Sword of Spirits."
 est: 90m
 recommendedLevel: "1–5"

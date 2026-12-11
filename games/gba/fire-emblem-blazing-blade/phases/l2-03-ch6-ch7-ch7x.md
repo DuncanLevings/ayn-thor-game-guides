@@ -1,7 +1,7 @@
 ---
 id: l2-03-ch6-ch7-ch7x
-title: "Lyn Hard, Ch 6–Ch 7–Ch 7x: Blood of Pride / Siblings Abroad / The Black Shadow"
-spoilerTitle: "Lyn Hard, Ch 6–Ch 7–Ch 7x"
+title: "Lyn Hard · Chapters 6, 7 and 7x: Blood of Pride, Siblings Abroad, The Black Shadow"
+spoilerTitle: "Lyn Hard · Chapters 6, 7 and 7x"
 summary: "Lyn Hard: Blood of Pride / Siblings Abroad / The Black Shadow."
 est: 90m
 recommendedLevel: "6–9"

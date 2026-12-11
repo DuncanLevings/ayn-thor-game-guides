@@ -1,7 +1,7 @@
 ---
 id: eh-13-ch29-ch29x
-title: "EHM Ch 29E–Ch 29xE: Sands of Time / Battle Preparations"
-spoilerTitle: "EHM Ch 29E–Ch 29xE"
+title: "Eliwood Hard · Chapters 29 and 29x: Sands of Time, Battle Preparations"
+spoilerTitle: "Eliwood Hard · Chapters 29 and 29x"
 summary: "Eliwood Hard: Sands of Time / Battle Preparations."
 est: 90m
 deathRisk: high

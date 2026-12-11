@@ -1,7 +1,7 @@
 ---
 id: eh-04-ch16-ch16x
-title: "EHM Ch 16E–Ch 16xE: Whereabouts Unknown / The Port of Badon"
-spoilerTitle: "EHM Ch 16E–Ch 16xE"
+title: "Eliwood Hard · Chapters 16 and 16x: Whereabouts Unknown, The Port of Badon"
+spoilerTitle: "Eliwood Hard · Chapters 16 and 16x"
 summary: "Eliwood Hard: Whereabouts Unknown / The Port of Badon."
 est: 90m
 deathRisk: high

@@ -1,7 +1,7 @@
 ---
 id: hh-09-ch17x
-title: "HHM Ch 17xH: The Port of Badon"
-spoilerTitle: "HHM Ch 17xH"
+title: "Hector Hard · Chapter 17x: The Port of Badon"
+spoilerTitle: "Hector Hard · Chapter 17x"
 summary: "Hector Hard: The Port of Badon."
 est: 75m
 deathRisk: high

@@ -1,7 +1,7 @@
 ---
 id: hh-31-final-1
-title: "HHM Final 1: Light (part 1)"
-spoilerTitle: "HHM Final 1"
+title: "Hector Hard · Final chapter, part 1: Light"
+spoilerTitle: "Hector Hard · Final chapter, part 1"
 summary: "Hector Hard: Light (part 1)."
 est: 75m
 deathRisk: high

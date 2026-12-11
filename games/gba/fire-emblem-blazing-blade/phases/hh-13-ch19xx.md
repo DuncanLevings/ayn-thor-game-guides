@@ -1,7 +1,7 @@
 ---
 id: hh-13-ch19xx
-title: "HHM Ch 19xxH: A Glimpse in Time"
-spoilerTitle: "HHM Ch 19xxH"
+title: "Hector Hard · Chapter 19xx: A Glimpse in Time"
+spoilerTitle: "Hector Hard · Chapter 19xx"
 summary: "Hector Hard: A Glimpse in Time."
 est: 75m
 deathRisk: high

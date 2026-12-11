@@ -1,7 +1,7 @@
 ---
 id: eh-02-ch13-ch13x
-title: "EHM Ch 13E–Ch 13xE: In Search of Truth / The Peddler Merlinus"
-spoilerTitle: "EHM Ch 13E–Ch 13xE"
+title: "Eliwood Hard · Chapters 13 and 13x: In Search of Truth, The Peddler Merlinus"
+spoilerTitle: "Eliwood Hard · Chapters 13 and 13x"
 summary: "Eliwood Hard: In Search of Truth / The Peddler Merlinus."
 est: 90m
 deathRisk: high
