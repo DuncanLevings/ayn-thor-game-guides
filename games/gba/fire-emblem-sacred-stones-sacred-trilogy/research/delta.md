@@ -113,6 +113,12 @@ Sacred Trilogy's own deadlines beyond the base pack's (MIS-*, which carry over: 
 | TMIS-20 | Lagdou secret weapons | Killing blows: Uhai by Ismaire (Ruins 2, Sol Katti), Nergal by Orson (Ruins 7, Durandal), Fire Dragon by Caellach (Ruins 8, Armads); Eckesachs-holder on the Tower 8 statue tile (Binding Blade); all five fire tomes on the Ruins 9 ledge (Forblaze); Wishblade conditions in Ruins 10 (OP). Retryable on a later visit: open whether a failed attempt can be repeated (floor rewards are "first clear") |
 | TMIS-21 | Champion duel (9th Ore) | After the credits: a promoted Lv 20 unit with 100+ kills wins a Lagdou 1 arena round. Kill counts build all game, so the route picks the unit early |
 
-## Open for batch 4
+## Batch 4 (2026-12-10)
 
-Promoted-enemy Hard bonus (code not located; foe forecasts in Stage 4 need it, or one on-screen check); skill learnset tables in the ROM (the sheet stands meanwhile); TMIS-20 retry rule; device-compat.md; coverage plan; gate.md.
+- **TM-30 Promoted-enemy bonus.** The routine that returns extra auto-levels for promoted generic enemies (vanilla at 0x37B44, decomp `GetCurrentPromotedLevelBonus`) is patched in place: **Hard 14** (vanilla 19), **Easy and Normal 7** (vanilla 9). So a promoted Hard enemy's stats are its class base plus 14 auto-levels plus the chapter's Hard bonus (TM-07), 5 levels lower than vanilla's promoted foes. Read from the patched ROM's own code bytes; settles the batch 3 open item.
+- **TM-31 Skill learnset tables.** Not located in the ROM in this pass. The author's sheets (T-S05) list class and personal skills; the in-game skill screen confirms them in play (Stage 4 reads each unit's join loadout from the chapter dumps). Same basis as Reforged's accepted skill decision (Reforged gate Q1).
+- **TM-32 Secret-weapon retries (TMIS-20).** The OP describes each as a first-clear floor reward with a condition; whether a failed condition can be met on a later visit is not settled. Zero-loss covers it: the route meets each condition on the first visit, and a failure is followed by a soft reset to the floor's start save (saving inside the Ruins is allowed, #846). Kept as a play check.
+
+## Left for play confirmation
+
+Difficulty label on the new-game screen (TM-06); 33 MB ROM boot and the save/reset/resume test on the device (TDC-02, TDC-04); Riev's Ch 19 Ore (TM-23); the Ch 19 warrior's Smite and each enemy-carried scroll's skill (TM-20); whether held growth items affect fixed growths (TR-07); Sound Room track 52 (TM-25); TMIS-20 retries (TM-32); Ch 5 village destruction (TMIS-02, Stage 4 map read).
