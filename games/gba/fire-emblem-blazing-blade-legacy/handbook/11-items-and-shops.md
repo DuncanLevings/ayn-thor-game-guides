@@ -57,7 +57,7 @@ You need gold for replacement weapons, staves, and the expensive secret-shop ite
 - **Chests** need a key, a Lockpick or a thief.
 - Enemies carrying a **droppable** item (it shows highlighted in their items) drop it when defeated.
 - **Gems** (Red, Blue, White) do nothing but sell for gold. Legacy adds several: a Red Gem from a Brigand in Lyn's tale Chapter 5, and :spoiler[a Blue Gem in the desert of Living Legend]. Sell gems when the step says; they're the cleanest gold source.
-- **Lyn's assets:** in the original, the gold plus item value Lyn's army holds at the end of Lyn's tale decides which gem she brings when she rejoins later (33,000 G or more gives the White Gem). Legacy's notes don't mention this rule. The guide assumes it still applies and doesn't sell anything it will need.
+- **Lyn's assets:** in the original, the gold plus item value Lyn's army holds at the end of Lyn's tale decides which gem she brings when she rejoins later (33,000 G or more gives the White Gem). Legacy's notes don't mention this rule. The guide assumes it still applies and doesn't sell anything it will need. Stat boosters found in Lyn's tale are used on Lyn anyway: their stats carry into the later tales for good, which is worth more than their value toward the gem.
 
 The guide doesn't chase the funds ranking ([Tactician and rankings](hb:13-tactician-and-rankings#rankings)), so selling is fine whenever a step says so.
 

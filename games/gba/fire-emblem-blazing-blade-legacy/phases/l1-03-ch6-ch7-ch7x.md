@@ -28,9 +28,9 @@ You start in the town west of the castle of Araphen. Win by pressing the castle'
 1. Turn 1: **Lyn** visits the **northern house**. :spoiler[**Matthew**] (**Thief**) joins with a **Lockpick**.
 2. A mounted unit visits the **central village** for its **Door Key**.
 3. :spoiler[Matthew] heads into the castle and opens the **middle chest** with his Lockpick (stand next to it → **Chest**): the **Angelic Robe**.
-4. Keep the Robe unused for now; the Chapter 10 phase says what to do with it.
+4. When Matthew and Lyn next stand side by side (or at the next preparations screen), trade the Robe to **Lyn** and use it (**Items** → **Angelic Robe** → **Use**): +7 maximum HP for good. Stats gained in Lyn's tale stay with her when she rejoins in Eliwood's tale; an unused Robe would only vanish at the end of this tale.
 
-Done when: :spoiler[Matthew] has joined and the Angelic Robe is in your items.
+Done when: :spoiler[Matthew] has joined and Lyn has used the Angelic Robe.
 :::
 
 ::::step{#l1-03-ch6-ch7-ch7x-clear-blood-of-pride at="Turn 2 to the last switch" kind=boss priority=required est=25m collects="recruit-rath" risk="The nomad must survive the map to join for good"}
