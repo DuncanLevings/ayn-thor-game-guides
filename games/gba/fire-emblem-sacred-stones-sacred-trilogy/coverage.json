@@ -264,6 +264,108 @@
       "group": "Skill scrolls",
       "name": "Ch 12: Poison Strike, village house (Eirika file)",
       "steps": []
+    },
+    {
+      "id": "scroll-e-rally-defense",
+      "group": "Skill scrolls",
+      "name": "Tower 4 first clear: Rally Defense (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-rally-resistance",
+      "group": "Skill scrolls",
+      "name": "Tower 4 first clear: Rally Resistance (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-desperation",
+      "group": "Skill scrolls",
+      "name": "Tower 5 first clear: Desperation (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "class-gladiator",
+      "group": "Promotion classes",
+      "name": "Gladiator",
+      "steps": []
+    },
+    {
+      "id": "class-falcoknight",
+      "group": "Promotion classes",
+      "name": "Falcoknight",
+      "steps": []
+    },
+    {
+      "id": "class-sage",
+      "group": "Promotion classes",
+      "name": "Sage",
+      "steps": []
+    },
+    {
+      "id": "class-war-cleric",
+      "group": "Promotion classes",
+      "name": "War Cleric",
+      "steps": []
+    },
+    {
+      "id": "class-rogue",
+      "group": "Promotion classes",
+      "name": "Rogue",
+      "steps": []
+    },
+    {
+      "id": "class-ranger",
+      "group": "Promotion classes",
+      "name": "Ranger",
+      "steps": []
+    },
+    {
+      "id": "recruit-cormag",
+      "group": "Recruits",
+      "name": "Cormag",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-vantage",
+      "group": "Skill scrolls",
+      "name": "Ch 13: Vantage, stolen from the Ranger by Aias (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "ore-ch13a",
+      "group": "Magvelian Ores",
+      "name": "Ch 13 (Eirika): Pablo drops it (turn 9)",
+      "steps": []
+    },
+    {
+      "id": "item-e-devil-sword",
+      "group": "Other",
+      "name": "Ch 13 (Eirika): Devil Sword, Mercenary drop",
+      "steps": []
+    },
+    {
+      "id": "recruit-rennac",
+      "group": "Recruits",
+      "name": "Rennac",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-shove",
+      "group": "Skill scrolls",
+      "name": "Ch 14 (Eirika): Shove, west Knight drop",
+      "steps": []
+    },
+    {
+      "id": "item-e-magic-mixture-ch14",
+      "group": "Other",
+      "name": "Ch 14 (Eirika): Magic Mixture, Druid drop",
+      "steps": []
+    },
+    {
+      "id": "item-e-gem-necklace",
+      "group": "Other",
+      "name": "Ch 14 (Eirika): Gem Necklace, stolen from Carlyle",
+      "steps": []
     }
   ]
 }
