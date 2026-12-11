@@ -18,7 +18,7 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: none.
 
 ### l26-ch23-drau
-- **Question**: does the secret character join when Drau is left alive and green? The Ch 23 ending clears every green unit (CLEN) before it checks whether Drau is alive, so code says a Drau nobody recruited counts as gone; the hack's author speaks of sacrificing him (FEU 18764 #113).
+- **Question**: does the secret character join when Drau is left alive and green? (The Soldier's own survival is settled separately: his death sets flag 0x1F, which blocks him; the guide protects him.) The Ch 23 ending clears every green unit (CLEN) before it checks whether Drau is alive, so code says a Drau nobody recruited counts as gone; the hack's author speaks of sacrificing him (FEU 18764 #113).
 - **Tried**: the patched ending script (0x966E714) command by command; vanilla Event34 and CHECK_ALIVE code (decomp eventscr.c) and GetUnitFromCharId/ClearUnit (bmunit.c); byte comparison of Lament's Event34 against vanilla (one changed byte, unrelated to CLEN); search for anything setting flag 0x1F in this chapter (none).
 - **Unchecked**: an actual play of the ending with Drau alive and green.
 - **Blocked**: none.

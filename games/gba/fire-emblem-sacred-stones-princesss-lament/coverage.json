@@ -316,12 +316,18 @@
     {
       "id": "talk-26-knoll-glen",
       "group": "Stat-raising talks",
-      "name": "Ch 26: Knoll and Glen"
+      "name": "Ch 26: Knoll and Glen",
+      "steps": [
+        "l29-ch26-talks"
+      ]
     },
     {
       "id": "talk-26-lorell-marisa",
       "group": "Stat-raising talks",
-      "name": "Ch 26: Lorell and Marisa"
+      "name": "Ch 26: Lorell and Marisa",
+      "steps": [
+        "l29-ch26-talks"
+      ]
     },
     {
       "id": "talk-28-elaine-harriett",
