@@ -816,6 +816,354 @@
       "group": "Other",
       "name": "Ch 14 (Ephraim file): Guiding Ring, 10,000 G, Hammerne, Spear, Vitality Drop chests",
       "steps": []
+    },
+    {
+      "id": "scroll-p-rally-defense",
+      "group": "Skill scrolls",
+      "name": "Tower 4 (Ephraim file): Rally Defense",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-rally-resistance",
+      "group": "Skill scrolls",
+      "name": "Tower 4 (Ephraim file): Rally Resistance",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-desperation",
+      "group": "Skill scrolls",
+      "name": "Tower 5 (Ephraim file): Desperation",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-rally-strength",
+      "group": "Skill scrolls",
+      "name": "Tower 6 (Ephraim file): Rally Strength",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-rally-magic",
+      "group": "Skill scrolls",
+      "name": "Tower 6 (Ephraim file): Rally Magic",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-rally-movement",
+      "group": "Skill scrolls",
+      "name": "Tower 6 (Ephraim file): Rally Movement",
+      "steps": []
+    },
+    {
+      "id": "class-paladin",
+      "group": "Promotion classes",
+      "name": "Promotion class: Paladin",
+      "steps": []
+    },
+    {
+      "id": "class-praetor",
+      "group": "Promotion classes",
+      "name": "Promotion class: Praetor",
+      "steps": []
+    },
+    {
+      "id": "class-great-knight",
+      "group": "Promotion classes",
+      "name": "Promotion class: Great Knight",
+      "steps": []
+    },
+    {
+      "id": "class-trickster",
+      "group": "Promotion classes",
+      "name": "Promotion class: Trickster",
+      "steps": []
+    },
+    {
+      "id": "class-war-monk",
+      "group": "Promotion classes",
+      "name": "Promotion class: War Monk",
+      "steps": []
+    },
+    {
+      "id": "class-warrior",
+      "group": "Promotion classes",
+      "name": "Promotion class: Warrior",
+      "steps": []
+    },
+    {
+      "id": "class-sniper",
+      "group": "Promotion classes",
+      "name": "Promotion class: Sniper",
+      "steps": []
+    },
+    {
+      "id": "class-arbalest",
+      "group": "Promotion classes",
+      "name": "Promotion class: Arbalest",
+      "steps": []
+    },
+    {
+      "id": "class-wyvern-knight",
+      "group": "Promotion classes",
+      "name": "Promotion class: Wyvern Knight",
+      "steps": []
+    },
+    {
+      "id": "class-assassin",
+      "group": "Promotion classes",
+      "name": "Promotion class: Assassin",
+      "steps": []
+    },
+    {
+      "id": "class-hero",
+      "group": "Promotion classes",
+      "name": "Promotion class: Hero",
+      "steps": []
+    },
+    {
+      "id": "class-valkyrie",
+      "group": "Promotion classes",
+      "name": "Promotion class: Valkyrie",
+      "steps": []
+    },
+    {
+      "id": "class-dark-knight",
+      "group": "Promotion classes",
+      "name": "Promotion class: Dark Knight",
+      "steps": []
+    },
+    {
+      "id": "class-dragoon",
+      "group": "Promotion classes",
+      "name": "Promotion class: Dragoon",
+      "steps": []
+    },
+    {
+      "id": "class-berserker",
+      "group": "Promotion classes",
+      "name": "Promotion class: Berserker",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-resolve",
+      "group": "Skill scrolls",
+      "name": "Ch 15 (Ephraim file): Resolve, buried",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch15-buried",
+      "group": "Other",
+      "name": "Ch 15 (Ephraim file): nine other buried items",
+      "steps": []
+    },
+    {
+      "id": "item-p-master-seal-ch15",
+      "group": "Other",
+      "name": "Ch 15 (Ephraim file): Master Seal village and Guiding Ring steal",
+      "steps": []
+    },
+    {
+      "id": "ore-ch15-p",
+      "group": "Magvelian Ores",
+      "name": "Ch 15 (Ephraim file): rout by turn 16",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-imbue",
+      "group": "Skill scrolls",
+      "name": "Ch 16 (Ephraim file): Imbue chest",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch16-chests",
+      "group": "Other",
+      "name": "Ch 16 (Ephraim file): Warding Dew, Knight Crest, 5,000 G chests",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch16-drops",
+      "group": "Other",
+      "name": "Ch 16 (Ephraim file): officer drops",
+      "steps": []
+    },
+    {
+      "id": "class-great-lord",
+      "group": "Promotion classes",
+      "name": "Promotion class: Great Lord",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-boon",
+      "group": "Skill scrolls",
+      "name": "Tower 7 (Ephraim file): Boon",
+      "steps": []
+    },
+    {
+      "id": "ore-valni-8-p",
+      "group": "Magvelian Ores",
+      "name": "Tower 8 (Ephraim file): Magvelian Ore",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-lumina",
+      "group": "Skill scrolls",
+      "name": "Tower 8 (Ephraim file): Lumina",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-shadowgift",
+      "group": "Skill scrolls",
+      "name": "Tower 8 (Ephraim file): Shadowgift",
+      "steps": []
+    },
+    {
+      "id": "class-summoner",
+      "group": "Promotion classes",
+      "name": "Promotion class: Summoner",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-bond",
+      "group": "Skill scrolls",
+      "name": "Ch 17 (Ephraim file): Bond, villagers alive",
+      "steps": []
+    },
+    {
+      "id": "ore-ch17-p",
+      "group": "Magvelian Ores",
+      "name": "Ch 17 (Ephraim file): riddle house",
+      "steps": []
+    },
+    {
+      "id": "item-p-nidhogg-vidofnir",
+      "group": "Other",
+      "name": "Ch 17 (Ephraim file): Nidhogg and Vidofnir",
+      "steps": []
+    },
+    {
+      "id": "item-p-great-lance",
+      "group": "Other",
+      "name": "Ch 18 (Ephraim file): Great Lance",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-slayer",
+      "group": "Skill scrolls",
+      "name": "Ch 19 (Ephraim file): Slayer",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-paragon",
+      "group": "Skill scrolls",
+      "name": "Ch 19 (Ephraim file): Paragon",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch19-chests",
+      "group": "Other",
+      "name": "Ch 19 (Ephraim file): other chests",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-smite",
+      "group": "Skill scrolls",
+      "name": "Ch 19 (Ephraim file): Smite steal",
+      "steps": []
+    },
+    {
+      "id": "ore-ch19-p",
+      "group": "Magvelian Ores",
+      "name": "Ch 19 (Ephraim file): Riev",
+      "steps": []
+    },
+    {
+      "id": "item-p-ivaldi-latona",
+      "group": "Other",
+      "name": "Ch 19 (Ephraim file): Ivaldi and Latona",
+      "steps": []
+    },
+    {
+      "id": "item-p-opulary",
+      "group": "Other",
+      "name": "Ch 19x (Ephraim file): Opulary",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-blue-flame",
+      "group": "Skill scrolls",
+      "name": "Ch 19x (Ephraim file): Blue Flame",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-fury",
+      "group": "Skill scrolls",
+      "name": "Ch 19x (Ephraim file): Fury",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-nihil",
+      "group": "Skill scrolls",
+      "name": "Ch 19x (Ephraim file): Nihil",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch19x-villages",
+      "group": "Other",
+      "name": "Ch 19x (Ephraim file): villages",
+      "steps": []
+    },
+    {
+      "id": "ore-lagdou-1-smithy-p",
+      "group": "Magvelian Ores",
+      "name": "Lagdou 1 (Ephraim file): smithy Ore",
+      "steps": []
+    },
+    {
+      "id": "smithy-sacred-weapons-p",
+      "group": "Other",
+      "name": "Lagdou 1 (Ephraim file): eight sacred weapons unbreakable",
+      "steps": []
+    },
+    {
+      "id": "item-p-maltet",
+      "group": "Other",
+      "name": "Lagdou 1 (Ephraim file): Maltet",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-wary-fighter",
+      "group": "Skill scrolls",
+      "name": "Lagdou 1 (Ephraim file): Wary Fighter",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-petrify",
+      "group": "Skill scrolls",
+      "name": "Ch 20 (Ephraim file): Petrify",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch20-dragonstone",
+      "group": "Other",
+      "name": "Ch 20 (Ephraim file): Dragonstone",
+      "steps": []
+    },
+    {
+      "id": "item-p-swiftsole",
+      "group": "Other",
+      "name": "Ch 20 (Ephraim file): Swiftsole",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-renewal",
+      "group": "Skill scrolls",
+      "name": "Final (Ephraim file): Renewal",
+      "steps": []
+    },
+    {
+      "id": "item-p-final-chests",
+      "group": "Other",
+      "name": "Final (Ephraim file): Master Seal and Vitality Drop",
+      "steps": []
     }
   ]
 }
