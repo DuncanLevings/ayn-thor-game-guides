@@ -38,3 +38,5 @@ Revised CC plan from today's ROM reads (TM-32 to TM-38), replacing the skeleton 
 
 ## Stage 4 complete (2026-12-11)
 Every phase is written: 00-setup, e01–e30, p01–p20, cc01–cc20, and all 19 handbook topics. CC choices made while writing: Champion and Wishblade moved to cc20 (retitled "The Champion and the Wishblade"); Champion plan uses fixed scrolls on Ephraim (Peerless Tactician + Luna + Pavise + Nihil), so the optional rounds cc10–cc19 stay skippable; Binding Blade in cc08; supports on the P file: Hayden–Innes A, Hayden–Tana C, Hayden–Moulder C, Moulder–Dozla A, Garcia–Gerik A, Ewan–Knoll A; Hayden–Gilliam and Hayden–Syrene excluded (five-level limit). Booster names mapped to stats by item slot (vanilla 0x5B–0x63 order). Next: owner play-testing; open checks in to-confirm.md.
+
+Owner marked the guide complete (2026-12-11). Remaining work is play-testing and the checks in to-confirm.md.
