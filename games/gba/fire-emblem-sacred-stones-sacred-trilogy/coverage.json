@@ -642,6 +642,84 @@
       "group": "New supports",
       "name": "Support: Anna and Jake (C, B, A)",
       "steps": []
+    },
+    {
+      "id": "ore-lagdou-1-smithy-e",
+      "group": "Magvelian Ores",
+      "name": "Lagdou 1 (Eirika file): smithy Ore, 10,000 G",
+      "steps": []
+    },
+    {
+      "id": "smithy-sacred-weapons-e",
+      "group": "Other",
+      "name": "Lagdou 1 (Eirika file): eight sacred weapons made unbreakable",
+      "steps": []
+    },
+    {
+      "id": "item-e-maltet",
+      "group": "Other",
+      "name": "Lagdou 1 (Eirika file): Maltet, first clear",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-wary-fighter",
+      "group": "Skill scrolls",
+      "name": "Lagdou 1 (Eirika file): Wary Fighter, first clear",
+      "steps": []
+    },
+    {
+      "id": "recruit-hayden",
+      "group": "Recruits",
+      "name": "Hayden (Ch 20)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-petrify",
+      "group": "Skill scrolls",
+      "name": "Ch 20 (Eirika file): Petrify, Gorgon",
+      "steps": []
+    },
+    {
+      "id": "item-e-ch20-dragonstone",
+      "group": "Other",
+      "name": "Ch 20 (Eirika file): Dragonstone, Morva",
+      "steps": []
+    },
+    {
+      "id": "item-e-swiftsole",
+      "group": "Other",
+      "name": "Ch 20 (Eirika file): Swiftsole, Riev",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-renewal",
+      "group": "Skill scrolls",
+      "name": "Final (Eirika file): Renewal chest",
+      "steps": []
+    },
+    {
+      "id": "item-e-final-chests",
+      "group": "Other",
+      "name": "Final (Eirika file): Master Seal and Vitality Drop chests",
+      "steps": []
+    },
+    {
+      "id": "track-67-victory-and-the-future",
+      "group": "Sound Room",
+      "name": "Sound Room 67 Victory and the Future",
+      "steps": []
+    },
+    {
+      "id": "track-68-fly-with-the-breeze",
+      "group": "Sound Room",
+      "name": "Sound Room 68 Fly with the Breeze",
+      "steps": []
+    },
+    {
+      "id": "track-69-epilogue",
+      "group": "Sound Room",
+      "name": "Sound Room 69 Epilogue",
+      "steps": []
     }
   ]
 }
