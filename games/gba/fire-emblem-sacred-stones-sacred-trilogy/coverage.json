@@ -366,6 +366,138 @@
       "group": "Other",
       "name": "Ch 14 (Eirika): Gem Necklace, stolen from Carlyle",
       "steps": []
+    },
+    {
+      "id": "scroll-e-rally-strength",
+      "group": "Skill scrolls",
+      "name": "Tower 6 first clear: Rally Strength (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-rally-magic",
+      "group": "Skill scrolls",
+      "name": "Tower 6 first clear: Rally Magic (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-rally-movement",
+      "group": "Skill scrolls",
+      "name": "Tower 6 first clear: Rally Movement (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-boon",
+      "group": "Skill scrolls",
+      "name": "Tower 7 first clear: Boon (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "recruit-duessel",
+      "group": "Recruits",
+      "name": "Duessel",
+      "steps": []
+    },
+    {
+      "id": "recruit-knoll",
+      "group": "Recruits",
+      "name": "Knoll",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-resolve",
+      "group": "Skill scrolls",
+      "name": "Ch 15 (Eirika file): Resolve, buried on the east edge",
+      "steps": []
+    },
+    {
+      "id": "item-e-ch15-buried",
+      "group": "Other",
+      "name": "Ch 15 (Eirika file): the other nine buried items",
+      "steps": []
+    },
+    {
+      "id": "item-e-master-seal-ch15",
+      "group": "Other",
+      "name": "Ch 15 (Eirika file): Master Seal village",
+      "steps": []
+    },
+    {
+      "id": "ore-ch15-e",
+      "group": "Magvelian Ores",
+      "name": "Ch 15 (Eirika file): rout by turn 16",
+      "steps": []
+    },
+    {
+      "id": "ore-valni-8-e",
+      "group": "Magvelian Ores",
+      "name": "Tower 8 first clear (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-lumina",
+      "group": "Skill scrolls",
+      "name": "Tower 8 first clear: Lumina (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-shadowgift",
+      "group": "Skill scrolls",
+      "name": "Tower 8 first clear: Shadowgift (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "class-wyvern-lord",
+      "group": "Promotion classes",
+      "name": "Wyvern Lord",
+      "steps": []
+    },
+    {
+      "id": "class-swordmaster",
+      "group": "Promotion classes",
+      "name": "Swordmaster",
+      "steps": []
+    },
+    {
+      "id": "class-dread-fighter",
+      "group": "Promotion classes",
+      "name": "Dread Fighter",
+      "steps": []
+    },
+    {
+      "id": "class-general",
+      "group": "Promotion classes",
+      "name": "General",
+      "steps": []
+    },
+    {
+      "id": "class-halberdier",
+      "group": "Promotion classes",
+      "name": "Halberdier",
+      "steps": []
+    },
+    {
+      "id": "class-bishop",
+      "group": "Promotion classes",
+      "name": "Bishop",
+      "steps": []
+    },
+    {
+      "id": "class-jubilee",
+      "group": "Promotion classes",
+      "name": "Jubilee",
+      "steps": []
+    },
+    {
+      "id": "class-druid",
+      "group": "Promotion classes",
+      "name": "Druid",
+      "steps": []
+    },
+    {
+      "id": "class-mage-knight",
+      "group": "Promotion classes",
+      "name": "Mage Knight",
+      "steps": []
     }
   ]
 }
