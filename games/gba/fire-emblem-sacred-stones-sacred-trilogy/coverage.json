@@ -1006,7 +1006,7 @@
     {
       "id": "scroll-p-shadowgift",
       "group": "Skill scrolls",
-      "name": "Tower 8 (Ephraim file): Shadowgift",
+      "name": "Ruins 5: Shadowgift",
       "steps": []
     },
     {
@@ -1158,6 +1158,678 @@
       "group": "Other",
       "name": "Final (Ephraim file): Master Seal and Vitality Drop",
       "steps": []
+    },
+    {
+      "id": "ccr-caellach",
+      "group": "Creature Campaign recruits",
+      "name": "Caellach (Tower 3)",
+      "steps": []
+    },
+    {
+      "id": "ccr-riev",
+      "group": "Creature Campaign recruits",
+      "name": "Riev (Tower 5)",
+      "steps": []
+    },
+    {
+      "id": "ccr-orson",
+      "group": "Creature Campaign recruits",
+      "name": "Orson (Tower 6)",
+      "steps": []
+    },
+    {
+      "id": "ccr-ismaire",
+      "group": "Creature Campaign recruits",
+      "name": "Ismaire (Tower 7)",
+      "steps": []
+    },
+    {
+      "id": "ccr-selena",
+      "group": "Creature Campaign recruits",
+      "name": "Selena (Tower 8)",
+      "steps": []
+    },
+    {
+      "id": "secret-sol-katti",
+      "group": "Lagdou secrets",
+      "name": "Sol Katti: Ismaire kills Uhai (Ruins 2)",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-2",
+      "group": "Other",
+      "name": "Ruins 2: Mulagir",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-adept",
+      "group": "Skill scrolls",
+      "name": "Ruins 2: Adept",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-3",
+      "group": "Other",
+      "name": "Ruins 3: Rex Hasta and Mjolnir",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-luna",
+      "group": "Skill scrolls",
+      "name": "Ruins 3: Luna",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-blue-flame-ruins",
+      "group": "Skill scrolls",
+      "name": "Ruins 3 chest: Blue Flame",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-4",
+      "group": "Other",
+      "name": "Ruins 4: Luce and Aureola",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-sol",
+      "group": "Skill scrolls",
+      "name": "Ruins 4: Sol",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-4-hammerne",
+      "group": "Other",
+      "name": "Ruins 4 chest: Hammerne",
+      "steps": []
+    },
+    {
+      "id": "ccr-glen",
+      "group": "Creature Campaign recruits",
+      "name": "Glen (Ruins 5)",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-5",
+      "group": "Other",
+      "name": "Ruins 5: Basilikos and Regal Blade",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-axefaith",
+      "group": "Skill scrolls",
+      "name": "Ruins 5: Axefaith",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-5-kit",
+      "group": "Other",
+      "name": "Ruins 5 chest: Surveying Kit",
+      "steps": []
+    },
+    {
+      "id": "secret-shop-ruins-5",
+      "group": "Lagdou secrets",
+      "name": "Ruins 5 secret shop (Warp)",
+      "steps": []
+    },
+    {
+      "id": "ccr-mansel",
+      "group": "Creature Campaign recruits",
+      "name": "Mansel (Ruins 6)",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-6",
+      "group": "Other",
+      "name": "Ruins 6: Rienfleche and Gespenst",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-aegis",
+      "group": "Skill scrolls",
+      "name": "Ruins 6: Aegis",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-pavise",
+      "group": "Skill scrolls",
+      "name": "Ruins 6: Pavise",
+      "steps": []
+    },
+    {
+      "id": "ccr-valter",
+      "group": "Creature Campaign recruits",
+      "name": "Valter (Ruins 7)",
+      "steps": []
+    },
+    {
+      "id": "secret-durandal",
+      "group": "Lagdou secrets",
+      "name": "Durandal: Orson kills Nergal (Ruins 7)",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-7",
+      "group": "Other",
+      "name": "Ruins 7: Ereshkigal and Apocalypse",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-pass",
+      "group": "Skill scrolls",
+      "name": "Ruins 7: Pass",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-7-kit",
+      "group": "Other",
+      "name": "Ruins 7 chest: Surveying Kit",
+      "steps": []
+    },
+    {
+      "id": "secret-armads",
+      "group": "Lagdou secrets",
+      "name": "Armads: Caellach kills the Fire Dragon (Ruins 8)",
+      "steps": []
+    },
+    {
+      "id": "item-p-eckesachs",
+      "group": "Other",
+      "name": "Ruins 8: Eckesachs",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-astra",
+      "group": "Skill scrolls",
+      "name": "Ruins 8: Astra",
+      "steps": []
+    },
+    {
+      "id": "ccr-fado",
+      "group": "Creature Campaign recruits",
+      "name": "Fado (Ruins 9)",
+      "steps": []
+    },
+    {
+      "id": "secret-forblaze",
+      "group": "Lagdou secrets",
+      "name": "Forblaze: five fire tomes on the Ruins 9 ledge",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-9",
+      "group": "Other",
+      "name": "Ruins 9: Dragonstone",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-galeforce",
+      "group": "Skill scrolls",
+      "name": "Ruins 9: Galeforce",
+      "steps": []
+    },
+    {
+      "id": "secret-shop-ruins-9",
+      "group": "Lagdou secrets",
+      "name": "Ruins 9 secret shop (Warp)",
+      "steps": []
+    },
+    {
+      "id": "ccr-lyon",
+      "group": "Creature Campaign recruits",
+      "name": "Lyon (Ruins 10)",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-peerless-tactician",
+      "group": "Skill scrolls",
+      "name": "Ruins 10: Peerless Tactician",
+      "steps": []
+    },
+    {
+      "id": "item-p-ruins-10-juna",
+      "group": "Other",
+      "name": "Ruins 10 chest: Juna Fruit",
+      "steps": []
+    },
+    {
+      "id": "secret-binding-blade",
+      "group": "Lagdou secrets",
+      "name": "Binding Blade: Eckesachs at the Tower 8 statue",
+      "steps": []
+    },
+    {
+      "id": "support-hayden-innes",
+      "group": "New supports",
+      "name": "Hayden and Innes (A)",
+      "steps": []
+    },
+    {
+      "id": "support-hayden-tana",
+      "group": "New supports",
+      "name": "Hayden and Tana (C)",
+      "steps": []
+    },
+    {
+      "id": "support-hayden-moulder",
+      "group": "New supports",
+      "name": "Hayden and Moulder (C)",
+      "steps": []
+    },
+    {
+      "id": "support-moulder-dozla",
+      "group": "New supports",
+      "name": "Moulder and Dozla (A)",
+      "steps": []
+    },
+    {
+      "id": "support-garcia-gerik",
+      "group": "New supports",
+      "name": "Garcia and Gerik (A)",
+      "steps": []
+    },
+    {
+      "id": "support-ewan-knoll",
+      "group": "New supports",
+      "name": "Ewan and Knoll (A)",
+      "steps": []
+    },
+    {
+      "id": "track-01-the-valiant",
+      "group": "Sound Room",
+      "name": "1. The Valiant",
+      "steps": []
+    },
+    {
+      "id": "track-02-main-theme",
+      "group": "Sound Room",
+      "name": "2. Main Theme",
+      "steps": []
+    },
+    {
+      "id": "track-03-prologue",
+      "group": "Sound Room",
+      "name": "3. Prologue",
+      "steps": []
+    },
+    {
+      "id": "track-04-the-beginning",
+      "group": "Sound Room",
+      "name": "4. The Beginning",
+      "steps": []
+    },
+    {
+      "id": "track-05-treasured-memories",
+      "group": "Sound Room",
+      "name": "5. Treasured Memories",
+      "steps": []
+    },
+    {
+      "id": "track-06-grim-journey",
+      "group": "Sound Room",
+      "name": "6. Grim Journey",
+      "steps": []
+    },
+    {
+      "id": "track-07-ties-of-friendship",
+      "group": "Sound Room",
+      "name": "7. Ties of Friendship",
+      "steps": []
+    },
+    {
+      "id": "track-08-ray-of-hope",
+      "group": "Sound Room",
+      "name": "8. Ray of Hope",
+      "steps": []
+    },
+    {
+      "id": "track-09-distant-roads",
+      "group": "Sound Room",
+      "name": "9. Distant Roads",
+      "steps": []
+    },
+    {
+      "id": "track-10-rise-above",
+      "group": "Sound Room",
+      "name": "10. Rise Above",
+      "steps": []
+    },
+    {
+      "id": "track-11-follow-me",
+      "group": "Sound Room",
+      "name": "11. Follow Me!",
+      "steps": []
+    },
+    {
+      "id": "track-12-determination",
+      "group": "Sound Room",
+      "name": "12. Determination",
+      "steps": []
+    },
+    {
+      "id": "track-13-truth-despair-and-hope",
+      "group": "Sound Room",
+      "name": "13. Truth, Despair and Hope",
+      "steps": []
+    },
+    {
+      "id": "track-14-land-of-promise",
+      "group": "Sound Room",
+      "name": "14. Land of Promise",
+      "steps": []
+    },
+    {
+      "id": "track-15-binding-vow",
+      "group": "Sound Room",
+      "name": "15. Binding Vow",
+      "steps": []
+    },
+    {
+      "id": "track-16-grasp-at-victory",
+      "group": "Sound Room",
+      "name": "16. Grasp at Victory",
+      "steps": []
+    },
+    {
+      "id": "track-17-confront-the-past",
+      "group": "Sound Room",
+      "name": "17. Confront the Past",
+      "steps": []
+    },
+    {
+      "id": "track-18-shadows-approach",
+      "group": "Sound Room",
+      "name": "18. Shadows Approach",
+      "steps": []
+    },
+    {
+      "id": "track-19-shadow-of-the-enemy",
+      "group": "Sound Room",
+      "name": "19. Shadow of the Enemy",
+      "steps": []
+    },
+    {
+      "id": "track-20-assault",
+      "group": "Sound Room",
+      "name": "20. Assault",
+      "steps": []
+    },
+    {
+      "id": "track-21-from-the-darkness",
+      "group": "Sound Room",
+      "name": "21. From the Darkness",
+      "steps": []
+    },
+    {
+      "id": "track-22-twisted-shadows-a",
+      "group": "Sound Room",
+      "name": "22. Twisted Shadows A",
+      "steps": []
+    },
+    {
+      "id": "track-23-twisted-shadows-b",
+      "group": "Sound Room",
+      "name": "23. Twisted Shadows B",
+      "steps": []
+    },
+    {
+      "id": "track-24-envoy-from-the-dark",
+      "group": "Sound Room",
+      "name": "24. Envoy from the Dark",
+      "steps": []
+    },
+    {
+      "id": "track-25-attack",
+      "group": "Sound Room",
+      "name": "25. Attack",
+      "steps": []
+    },
+    {
+      "id": "track-26-defence",
+      "group": "Sound Room",
+      "name": "26. Defence",
+      "steps": []
+    },
+    {
+      "id": "track-27-the-battle-must-be-won",
+      "group": "Sound Room",
+      "name": "27. The Battle Must Be Won",
+      "steps": []
+    },
+    {
+      "id": "track-28-powerful-foe",
+      "group": "Sound Room",
+      "name": "28. Powerful Foe",
+      "steps": []
+    },
+    {
+      "id": "track-29-the-princes-despair",
+      "group": "Sound Room",
+      "name": "29. The Prince’s Despair",
+      "steps": []
+    },
+    {
+      "id": "track-30-return-of-the-demon-king",
+      "group": "Sound Room",
+      "name": "30. Return of the Demon King",
+      "steps": []
+    },
+    {
+      "id": "track-31-sacred-strength",
+      "group": "Sound Room",
+      "name": "31. Sacred Strength",
+      "steps": []
+    },
+    {
+      "id": "track-32-tethys",
+      "group": "Sound Room",
+      "name": "32. Tethys",
+      "steps": []
+    },
+    {
+      "id": "track-33-healing",
+      "group": "Sound Room",
+      "name": "33. Healing",
+      "steps": []
+    },
+    {
+      "id": "track-34-curing",
+      "group": "Sound Room",
+      "name": "34. Curing",
+      "steps": []
+    },
+    {
+      "id": "track-35-to-a-higher-place",
+      "group": "Sound Room",
+      "name": "35. To a Higher Place",
+      "steps": []
+    },
+    {
+      "id": "track-36-advance",
+      "group": "Sound Room",
+      "name": "36. Advance",
+      "steps": []
+    },
+    {
+      "id": "track-37-tension",
+      "group": "Sound Room",
+      "name": "37. Tension",
+      "steps": []
+    },
+    {
+      "id": "track-38-raid",
+      "group": "Sound Room",
+      "name": "38. Raid!",
+      "steps": []
+    },
+    {
+      "id": "track-39-reunion",
+      "group": "Sound Room",
+      "name": "39. Reunion",
+      "steps": []
+    },
+    {
+      "id": "track-40-indignation",
+      "group": "Sound Room",
+      "name": "40. Indignation",
+      "steps": []
+    },
+    {
+      "id": "track-41-sorrow",
+      "group": "Sound Room",
+      "name": "41. Sorrow",
+      "steps": []
+    },
+    {
+      "id": "track-42-laughter",
+      "group": "Sound Room",
+      "name": "42. Laughter",
+      "steps": []
+    },
+    {
+      "id": "track-43-legacy",
+      "group": "Sound Room",
+      "name": "43. Legacy",
+      "steps": []
+    },
+    {
+      "id": "track-44-lyon",
+      "group": "Sound Room",
+      "name": "44. Lyon",
+      "steps": []
+    },
+    {
+      "id": "track-45-lost-heart",
+      "group": "Sound Room",
+      "name": "45. Lost Heart",
+      "steps": []
+    },
+    {
+      "id": "track-46-lyon-organ-arrangement",
+      "group": "Sound Room",
+      "name": "46. Lyon (Organ Arrangement)",
+      "steps": []
+    },
+    {
+      "id": "track-47-the-final-battle",
+      "group": "Sound Room",
+      "name": "47. The Final Battle",
+      "steps": []
+    },
+    {
+      "id": "track-48-solve-the-riddle",
+      "group": "Sound Room",
+      "name": "48. Solve the Riddle",
+      "steps": []
+    },
+    {
+      "id": "track-49-lights-in-the-dark",
+      "group": "Sound Room",
+      "name": "49. Lights in the Dark",
+      "steps": []
+    },
+    {
+      "id": "track-50-comrades",
+      "group": "Sound Room",
+      "name": "50. Comrades",
+      "steps": []
+    },
+    {
+      "id": "track-51-victory",
+      "group": "Sound Room",
+      "name": "51. Victory",
+      "steps": []
+    },
+    {
+      "id": "track-53-main-theme-reprise",
+      "group": "Sound Room",
+      "name": "53. Main Theme (Reprise)",
+      "steps": []
+    },
+    {
+      "id": "track-54-combat-preparation",
+      "group": "Sound Room",
+      "name": "54. Combat Preparation",
+      "steps": []
+    },
+    {
+      "id": "track-55-shops",
+      "group": "Sound Room",
+      "name": "55. Shops",
+      "steps": []
+    },
+    {
+      "id": "track-56-armouries",
+      "group": "Sound Room",
+      "name": "56. Armouries",
+      "steps": []
+    },
+    {
+      "id": "track-57-bonds",
+      "group": "Sound Room",
+      "name": "57. Bonds",
+      "steps": []
+    },
+    {
+      "id": "track-62-victory-song-a",
+      "group": "Sound Room",
+      "name": "62. Victory Song A",
+      "steps": []
+    },
+    {
+      "id": "track-63-victory-song-b",
+      "group": "Sound Room",
+      "name": "63. Victory Song B",
+      "steps": []
+    },
+    {
+      "id": "track-66-records",
+      "group": "Sound Room",
+      "name": "66. Records",
+      "steps": []
+    },
+    {
+      "id": "track-61-colosseum-defeat",
+      "group": "Sound Room",
+      "name": "61. Colosseum Defeat",
+      "steps": []
+    },
+    {
+      "id": "track-52-into-the-shadow-of-victory",
+      "group": "Sound Room",
+      "name": "52. Into the Shadow of Victory",
+      "steps": []
+    },
+    {
+      "id": "ore-champion",
+      "group": "Magvelian Ores",
+      "name": "The Champion (Ruins 1, post-game)",
+      "steps": []
+    },
+    {
+      "id": "smithy-nidhogg-p",
+      "group": "Other",
+      "name": "Nidhogg made unbreakable with the ninth Ore",
+      "steps": []
+    },
+    {
+      "id": "secret-wishblade",
+      "group": "Lagdou secrets",
+      "name": "Wishblade: six killing blows on Ruins 10",
+      "steps": []
+    },
+    {
+      "id": "support-hayden-gilliam",
+      "group": "New supports",
+      "name": "Hayden and Gilliam",
+      "excluded": "Hayden can hold only five support levels on a file and joins in the last two chapters, so the route takes Innes (A), Tana (C) and Moulder (C). Owner scope (gate Q2): each new pair as far as the per-unit limit allows."
+    },
+    {
+      "id": "support-hayden-syrene",
+      "group": "New supports",
+      "name": "Hayden and Syrene",
+      "excluded": "Hayden can hold only five support levels on a file and joins in the last two chapters, so the route takes Innes (A), Tana (C) and Moulder (C). Owner scope (gate Q2): each new pair as far as the per-unit limit allows."
     }
   ]
 }

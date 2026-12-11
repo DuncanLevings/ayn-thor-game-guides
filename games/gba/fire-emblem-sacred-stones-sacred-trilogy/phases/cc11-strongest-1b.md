@@ -1,15 +1,23 @@
 ---
 id: cc11-strongest-1b
 title: "Strongest state 1b"
-spoilerTitle: "Strongest state 1b"
-summary: "Optional: Ruins climbs for boosters and EXP toward the final team's caps."
+spoilerTitle: "Post-game training 1b"
+summary: "Optional: Ruins floors 6–10 for boosters and a Cursed Orb (round 1 of 5)."
 est: 1h15m
-deathRisk: medium
+recommendedLevel: "promoted 20"
+deathRisk: high
 ---
 
-Optional strongest-state grind.
+The second half of round 1. Stop the rounds as soon as the check below shows every target met.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · notes). Steps are written in Stage 4.
+::area[Lagdou Ruins]{ends="floor 10 is cleared"}
 
-- Climb and fight toward the final team's level and stat targets — `cc11-strongest-1b-grind` · grind / optional · TR-10; targets set in Stage 4
--->
+:::step{#cc11-strongest-1b-grind at="Ruins floors 6–10" kind=grind priority=optional est=75m grants="EXP, five boosters and a Cursed Orb" ifSkipped="Nothing later needs it: the Champion and Wishblade plans use fixed scrolls, and the team stays further from its caps" learn="hb:17-creature-campaign#strongest-state"}
+### Optional: climb floors 6–10 (round 1)
+1. Continue from the floor 5 save through **floors 6–10**.
+2. Boss drops: **Skill Compound** (Skl, floor 6), **Defense Phial** (Def), **Spirit Draught** (Lck) and **Speed Blend** (Spd) on floor 7, **Fleetness Brew** (Move, floor 9), and a **Cursed Orb** from Fomortiis on floor 10 (held: +2 to Str, Mag, Skl, Spd, Def, Res and Luck).
+3. Give the Cursed Orb to the final-team unit that gains most from it; sell the **Gold Gem** from floor 8.
+4. On floor 9, take the two chance-chest rolls if you are chasing [the build scrolls](step:cc09-chance-scrolls-replays).
+
+Done when: floor 10 is cleared and the Cursed Orb has a holder.
+:::

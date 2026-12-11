@@ -1,16 +1,23 @@
 ---
 id: cc03-valni-1b
 title: "Tower of Valni climb: floors 5–8"
-spoilerTitle: "Tower of Valni climb: floors 5–8"
-summary: "Riev, Orson, Ismaire, Selena; the Binding Blade."
+spoilerTitle: "Post-game Tower 2"
+summary: "Riev, Orson, Ismaire and Selena join, one per floor."
 est: 1h30m
-deathRisk: high
+recommendedLevel: "promoted 10–20"
+deathRisk: medium
 ---
 
-The upper Tower and four recruits.
+Floors 5 to 8 each add one recruit. The Binding Blade on floor 8 waits until you hold Eckesachs from the Ruins.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · notes). Steps are written in Stage 4.
+::area[Tower of Valni]{ends="floor 8 is cleared"}
 
-- Clear floors 5–8: Riev, Orson, Ismaire, Selena unlock — `cc03-valni-1b-floors` · recruit / required · TM-14
-- Eckesachs holder on the floor 8 statue tile: Binding Blade — `cc03-valni-1b-binding-blade` · collect / required · TMIS-20
--->
+:::step{#cc03-valni-1b-floors at="Floors 5–8" kind=recruit priority=required est=90m collects="ccr-riev,ccr-orson,ccr-ismaire,ccr-selena" learn="hb:17-creature-campaign#recruits" risk="Floor 8's Gorgon (Stone and Shadowshot, 3–10 tiles)"}
+### Clear floors 5–8: four recruits
+1. Continue the climb. Each clear adds a recruit: **floor 5 → Riev** (Dark Druid), **6 → Orson** (Crusader), **7 → Ismaire** (Queen: swords and bows), **8 → Selena** (Warlock).
+2. Floors 7 and 8 are as in [the story climb](step:p11-valni-3-floors): kill floor 8's **Gorgon first**.
+3. Train **Orson** and **Ismaire** here: Orson must kill Nergal on Ruins 7 and Ismaire must kill Uhai on Ruins 2.
+4. After floor 8, leave the Tower and **Save → slot 2**.
+
+Done when: all four have joined and slot 2 is saved.
+:::

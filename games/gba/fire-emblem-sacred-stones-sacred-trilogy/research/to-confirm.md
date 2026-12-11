@@ -21,6 +21,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: patched ROM unit data (0x1CAA22C, AI bytes) and the ending script (five Melkaen alive checks + three village flags → Nihil); the author's guide only says to visit all villages and keep the NPCs alive.
 - **Blocked**: none.
 
+### cc08-catch-up-track-52
+Sound Room track 52 "Into the Shadow of Victory": no chapter in 2.1.3 uses it as map music (chapter music settings read for every map, TM-25). Not checked: event scenes that change music mid-chapter. If it's still locked after both routes, exclude it as unreachable. To be confirmed while playing.
+
 ## Resolved
 
 <!-- Move entries here when settled: answer, source, date. -->

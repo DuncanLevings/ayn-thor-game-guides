@@ -1,15 +1,23 @@
 ---
 id: cc12-strongest-2a
 title: "Strongest state 2a"
-spoilerTitle: "Strongest state 2a"
-summary: "Optional: Ruins climbs for boosters and EXP toward the final team's caps."
+spoilerTitle: "Post-game training 2a"
+summary: "Optional: Ruins floors 1–5 for EXP and boosters (round 2 of 5)."
 est: 1h15m
-deathRisk: medium
+recommendedLevel: "promoted 20"
+deathRisk: high
 ---
 
-Optional strongest-state grind.
+Optional round 2 of 5. Each round is one full Ruins climb that trains the final team and collects one of each boss booster plus a Cursed Orb.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · notes). Steps are written in Stage 4.
+::area[Lagdou Ruins]{ends="floor 5 is cleared"}
 
-- Climb and fight toward the final team's level and stat targets — `cc12-strongest-2a-grind` · grind / optional · TR-10; targets set in Stage 4
--->
+:::step{#cc12-strongest-2a-grind at="Ruins floors 1–5" kind=grind priority=optional est=75m grants="EXP toward level 20 and five stat boosters" ifSkipped="Nothing later needs it: the Champion and Wishblade plans use fixed scrolls, and the team stays further from its caps" learn="hb:17-creature-campaign#strongest-state"}
+### Optional: climb floors 1–5 (round 2)
+1. **Save → slot 2** and climb **floors 1–5** with the final 12, saving between floors.
+2. Give kills to units **below promoted level 20** first; units at 20 hold the line.
+3. Collect each floor's boss drop: **Body Solution** (Con, floor 1), **Vitality Drop** (HP, 2), **Energy Infusion** (Str, 3), **Magic Mixture** (Mag, 4), **Warding Dew** (Res, 5).
+4. Use each booster on a final-team unit that is already **level 20** and below that stat's cap, its most important stat first.
+
+Done when: floor 5 is cleared and its boosters are used.
+:::
