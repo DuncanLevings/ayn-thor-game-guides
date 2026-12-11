@@ -260,7 +260,7 @@ export function compilePack(dir: string): CompiledPack {
     }
     flush();
     closeArea();
-    checkIntro(intro, where, warnings);
+    checkIntro(intro, where, errors);
     phases.push(meta);
     compiledPhases.push({ id: pid, introHtml: intro.length ? renderNodes(intro, ctx) : '', blocks });
   }
@@ -476,7 +476,9 @@ const SPOILER_RE = /<span class="spoiler"[^>]*>[\s\S]*?<\/span>/g;
  */
 const INTRO_MAX_SENTENCES = 3;
 const INTRO_MAX_WORDS = 80;
-function checkIntro(intro: RootContent[], where: string, out: string[]): void {
+function checkIntro(nodes: RootContent[], where: string, out: string[]): void {
+  // HTML comments (authoring notes) never reach the player.
+  const intro = nodes.filter((n) => n.type !== 'html');
   if (!intro.length) return;
   if (intro.some((n) => n.type === 'list' || n.type === 'table' || n.type === 'heading')) {
     out.push(`${where}: phase intro must be 1–3 sentences with no lists, tables or headings; move details into steps`);
