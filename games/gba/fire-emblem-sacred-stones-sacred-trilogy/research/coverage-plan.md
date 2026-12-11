@@ -36,6 +36,7 @@ Each route's file collects its own, since P's file carries into the Creature Cam
 ## Promotion classes (gate Q4, owner 2026-12-10)
 
 - Every promoted class reached at least once across E, P and CC. The ROM's branch tables give about 36 (`source-notes/rom/classes.txt`: three options per base class, plus the lords' Solar/Lunar Brace classes, TM-12, TM-18). E and P each promote their whole roster, so the two files give two picks per unit; Stage 3 assigns each class to a unit and file (as the base plan did for its 20) and lists any unreachable class as excluded with the reason.
+- **Team first (owner, 2026-12-10):** each main-team unit takes the promotion that is strongest for the route (new classes included where they beat the vanilla options). Coverage classes go to bench units, the other route's file or the Creature Campaign; a main-team unit takes a weaker class only when no other unit can reach it, and the step says what that costs.
 
 ## Optional grinds (intake: build-only)
 

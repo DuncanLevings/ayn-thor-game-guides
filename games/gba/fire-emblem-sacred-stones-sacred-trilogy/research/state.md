@@ -15,7 +15,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - Theme family is `fire-emblem`, shared by all four packs.
   - The patched ROM is 33.3 MB: Stage 2 checks it boots in mGBA on the device.
 - Sources or private captures unavailable: none blocking (RA page T-S04 checked by the owner).
-- Next: **Stage 3 route skeleton** (phases for E, P and CC; coverage mapping incl. the promotion-class assignment), then the owner checkpoint.
+- Next: **Stage 3 route skeleton** (phases for E, P and CC; coverage mapping incl. the promotion-class assignment, team first: main-team units take their strongest class, coverage classes go to bench units or the other file), then the owner checkpoint.
 - Gate / owner checkpoint status: intake approved; research complete, gate awaiting owner.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
