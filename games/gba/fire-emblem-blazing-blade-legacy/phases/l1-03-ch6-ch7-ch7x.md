@@ -91,7 +91,7 @@ Done when: :spoiler[Lucius] is over the peaks on turn 1.
 Done when: you have the Wind Edge and the Pure Water.
 :::
 
-::::step{#l1-03-ch6-ch7-ch7x-clear-siblings-abroad at="Turn 2 to the boss's defeat" kind=boss priority=required est=20m collects="recruit-nils,recruit-lucius"}
+::::step{#l1-03-ch6-ch7-ch7x-clear-siblings-abroad at="Turn 2 to the boss's defeat" kind=boss priority=required est=20m collects="recruit-nils,recruit-lucius" risk="The monk is alone beyond the peaks: pull him out of the boss's reach whenever the forecast shows a kill"}
 ### Chapter 7: defeat :spoiler[Heintz] well before turn 15
 **Prep:** :spoiler[Lucius] stays on his forest tile next to the boss's reach; :spoiler[Serra] follows the army.
 
@@ -101,7 +101,7 @@ Done when: you have the Wind Edge and the Pure Water.
 :::
 
 :::plan
-1. :spoiler[**Lucius**] attacks :spoiler[Heintz] with **Lightning** each turn. Check the forecast; if :spoiler[Heintz] could kill him, step back and let him heal.
+1. :spoiler[**Lucius**] attacks :spoiler[Heintz] with **Lightning** each turn. Check the forecast; if :spoiler[Heintz] could kill him, step him one tile out of :spoiler[Heintz]'s reach (the boss never moves) and heal him: a **Vulnerary** if he has one, or **Florina** carries :spoiler[Serra] over the peaks (**Rescue**, fly, **Drop**).
 2. :spoiler[**Nils**] plays every turn for whoever can do most with a second move. His EXP matters later: :spoiler[a character you meet in the main story copies his stats when Lyn's tale ends].
 3. The army kills what comes at it on the way. Don't chase stragglers once :spoiler[Heintz] is low: turn 15 is the deadline.
 
@@ -132,7 +132,7 @@ Pick your units, including **Matthew**, **Florina** with a **Javelin**, **Rath**
 Done when: the Hammer is in Matthew's items.
 :::
 
-::::step{#l1-03-ch6-ch7-ch7x-clear-the-black-shadow at="Turn 2 to the last enemy" kind=boss priority=required est=25m collects="chapter-lyn-7x"}
+::::step{#l1-03-ch6-ch7-ch7x-clear-the-black-shadow at="Turn 2 to the last enemy" kind=boss priority=required est=25m collects="chapter-lyn-7x" risk="The thief is fragile while he steals, and the boss's Javelin reaches two tiles: attack the boss only with units the forecast shows surviving his counter"}
 ### Chapter 7x: steal what you can and defeat :spoiler[Beyard]
 **Prep:** Matthew needs a free item slot to steal. He can only steal from enemies no faster than him, and can't take weapons.
 

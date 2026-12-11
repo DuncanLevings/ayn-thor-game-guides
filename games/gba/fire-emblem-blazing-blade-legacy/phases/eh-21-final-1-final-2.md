@@ -35,7 +35,7 @@ Win by defeating :spoiler[**Nergal**]. You lose if Eliwood, Hector or Lyn dies.
   - turn 5, **bottom-left**: :spoiler[**Ursula**] (Valkyrie, **Excalibur**) and :spoiler[**Jerme**] (Assassin; in Legacy a **Runesword**, magic from two tiles that heals him);
   - turn 6, **upper-right**: :spoiler[**Lloyd**] (Swordmaster; in Legacy the **Regal Blade**) and :spoiler[**Linus**] (Hero, **Brave Sword** and **Tomahawk**). They support each other: together they hit and dodge better.
 - From **turn 7**, reinforcements arrive: Druids, Bishops and Sages from the **north edge**, and **Generals** with Silver Lances from the **south**.
-- Clearing every side room opens :spoiler[Nergal]'s door at once, even mid-turn. Inside: a Sage with **Fortify** and a Druid with **Berserk** and **Eclipse** staves. At the same moment **five more** appear in and around his room: three **Heroes** (Tomahawk plus a Silver or Brave Sword) and two **Druids** with **Fenrir**. (Hector's tale on Hard sends twelve; Eliwood's sends these five.)
+- Clearing every side room opens :spoiler[Nergal]'s door at once, even mid-turn. Inside: a Sage with **Fortify** and a Druid with **Berserk** and **Eclipse** staves. At the same moment **five more** appear in and around his room: three **Heroes** (Tomahawk plus a Silver or Brave Sword) and two **Druids** with **Fenrir**.
 - :spoiler[**Nergal**] never moves and has very high Def and Res.
 - **Legacy bug:** if the last enemy of the six side rooms dies on the **enemy phase**, an enemy from the top room can be moved onto the same tile. Kill the last one on **your own turn**.
 :::

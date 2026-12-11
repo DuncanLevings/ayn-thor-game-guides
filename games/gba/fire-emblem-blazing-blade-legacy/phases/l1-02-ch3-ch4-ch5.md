@@ -42,7 +42,7 @@ Done when: you have the 2,000 G.
 Done when: :spoiler[Wil] is in your army.
 :::
 
-::::step{#l1-02-ch3-ch4-ch5-clear-band-of-mercenaries at="Turn 1 to the last enemy" kind=boss priority=required est=20m collects="recruit-florina"}
+::::step{#l1-02-ch3-ch4-ch5-clear-band-of-mercenaries at="Turn 1 to the last enemy" kind=boss priority=required est=20m collects="recruit-florina" risk="Arrows are tripled against the pegasus knight: keep her behind the wall until both Archers are dead. Lyn faces the boss only at full HP"}
 ### Chapter 3: break the choke point and defeat :spoiler[Migal]
 Win by defeating all nine enemies.
 
@@ -88,7 +88,7 @@ Keep **Natalie**, a villager, and Lyn alive until the end of **turn 7**.
 Done when: :spoiler[Dorcas] is on your side.
 :::
 
-::::step{#l1-02-ch3-ch4-ch5-clear-in-occupations-shadow at="Turns 2–7" kind=boss priority=required est=25m}
+::::step{#l1-02-ch3-ch4-ch5-clear-in-occupations-shadow at="Turns 2–7" kind=boss priority=required est=25m risk="Natalie has 10 HP and her death is a Game Over: the cavaliers block the hallway so nothing reaches her"}
 ### Chapter 4: hold the hallway until turn 7 ends
 The map ends by itself after turn 7's enemy phase. Kill every enemy you safely can: each is EXP. Enemies here have smaller hidden bonuses than the maps around it, so this is the place to train weak units.
 
@@ -133,7 +133,7 @@ The same talk recruits :spoiler[**Erk**]. If he's still green, Lyn talks to him 
 Done when: :spoiler[Erk] is blue.
 :::
 
-::::step{#l1-02-ch3-ch4-ch5-clear-beyond-the-borders at="Turn 1 to the last enemy" kind=boss priority=required est=25m learn="hb:11-items-and-shops#shops,hb:05-combat#damage"}
+::::step{#l1-02-ch3-ch4-ch5-clear-beyond-the-borders at="Turn 1 to the last enemy" kind=boss priority=required est=25m risk="The mage is frail: let him attack the boss only when the forecast shows he survives the counter. Keep the pegasus knight out of the Archers' reach" learn="hb:11-items-and-shops#shops,hb:05-combat#damage"}
 ### Chapter 5: shop, then send magic at :spoiler[Bug]
 **The map:**
 - Forests and a lake in the middle; your units start closer to the fight than in the original game.

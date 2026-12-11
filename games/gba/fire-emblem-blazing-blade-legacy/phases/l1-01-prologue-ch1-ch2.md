@@ -94,7 +94,7 @@ Done when: Lyn has seized the gate and the game is saved.
 
 ::area[Chapter 1 map]{ends="the last enemy falls"}
 
-::::step{#l1-01-prologue-ch1-ch2-clear-footsteps-of-fate at="The whole map" kind=boss priority=required est=20m collects="recruit-sain,recruit-kent" learn="hb:05-combat#the-weapon-triangle,hb:10-map-commands#trade-and-items,hb:14-fog-weather-terrain#terrain"}
+::::step{#l1-01-prologue-ch1-ch2-clear-footsteps-of-fate at="The whole map" kind=boss priority=required est=20m collects="recruit-sain,recruit-kent" risk="Lyn's death is a Game Over, and the boss hits hardest. Keep her on the fort and send her at him only at full HP" learn="hb:05-combat#the-weapon-triangle,hb:10-map-commands#trade-and-items,hb:14-fog-weather-terrain#terrain"}
 ### Chapter 1: hold the forts and rout the bandits
 :spoiler[**Sain**] and :spoiler[**Kent**], two **Cavaliers** (mounted, swords and lances), join from the start. Win by defeating all five enemies: four Brigands and the boss :spoiler[**Zugu**].
 
@@ -124,7 +124,7 @@ Done when: every enemy is defeated and you've saved in file 1.
 
 ::area[Chapter 2 map]{ends="Lyn seizes the throne"}
 
-::::step{#l1-01-prologue-ch1-ch2-clear-sword-of-spirits at="Turn 1 to the seize" kind=boss priority=required est=25m learn="hb:10-map-commands#rescue-and-drop"}
+::::step{#l1-01-prologue-ch1-ch2-clear-sword-of-spirits at="Turn 1 to the seize" kind=boss priority=required est=25m risk="Lyn's death is a Game Over. A lance user attacking the boss takes his sword at a disadvantage: check every forecast" learn="hb:10-map-commands#rescue-and-drop"}
 ### Chapter 2: break into the shrine and seize the throne
 The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's throne at the top and never moves. Lyn wins by seizing the throne.
 
@@ -153,7 +153,7 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetti
 Done when: Lyn has seized the throne.
 ::::
 
-::area[After Chapter 2]{ends="Chapter 3 starts"}
+::area[After Chapter 2]{ends="Lyn has the Mani Katti equipped on Chapter 3's first turn"}
 
 :::step{#l1-01-prologue-ch1-ch2-mani-katti at="Story scene after the seize, then Chapter 3 turn 1" kind=prep priority=required est=3m learn="hb:05-combat#effective-weapons,hb:06-weapons#notable-weapons"}
 ### Take the Mani Katti and equip it on Lyn
