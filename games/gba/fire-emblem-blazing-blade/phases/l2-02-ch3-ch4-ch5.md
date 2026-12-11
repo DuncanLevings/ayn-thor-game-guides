@@ -1,7 +1,7 @@
 ---
 id: l2-02-ch3-ch4-ch5
-title: "Lyn Hard · Chapters 3 to 5: Band of Mercenaries, In Occupation's Shadow, Beyond the Borders"
-spoilerTitle: "Lyn Hard · Chapters 3 to 5"
+title: "Lyn Hard (S rank) · Chapters 3 to 5: Band of Mercenaries, In Occupation's Shadow, Beyond the Borders"
+spoilerTitle: "Lyn Hard (S rank) · Chapters 3 to 5"
 summary: "Five recruits, a seven-turn defence that is all about EXP, and the tale's tightest turn target."
 est: 90m
 recommendedLevel: "4–7"

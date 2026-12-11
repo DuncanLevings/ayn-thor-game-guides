@@ -1,7 +1,7 @@
 ---
 id: l2-03-ch6-ch7-ch7x
-title: "Lyn Hard · Chapters 6, 7 and 7x: Blood of Pride, Siblings Abroad, The Black Shadow"
-spoilerTitle: "Lyn Hard · Chapters 6, 7 and 7x"
+title: "Lyn Hard (S rank) · Chapters 6, 7 and 7x: Blood of Pride, Siblings Abroad, The Black Shadow"
+spoilerTitle: "Lyn Hard (S rank) · Chapters 6, 7 and 7x"
 summary: "Four recruits, the tale's biggest funds haul, a turn-one flight over the peaks, and the side chapter's steals."
 est: 90m
 recommendedLevel: "6–9"

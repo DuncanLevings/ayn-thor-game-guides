@@ -1,7 +1,7 @@
 ---
 id: l2-01-prologue-ch1-ch2
-title: "Lyn Hard · Prologue to Chapter 2: A Girl from the Plains, Footsteps of Fate, Sword of Spirits"
-spoilerTitle: "Lyn Hard · Prologue to Chapter 2"
+title: "Lyn Hard (S rank) · Prologue to Chapter 2: A Girl from the Plains, Footsteps of Fate, Sword of Spirits"
+spoilerTitle: "Lyn Hard (S rank) · Prologue to Chapter 2"
 summary: "Start a new file on Lyn's tale, Hard, and open the S-rank run with Lyn's first three maps."
 est: 90m
 recommendedLevel: "1–5"
