@@ -4,7 +4,7 @@ Original summary of the version survey run before intake. It proposes which vers
 
 **Owner decision (2026-12-10): all four proposed packs**, with **FE7 Plus as an optional mod in the vanilla pack**, like Sacred Stones Plus. Packs: `fire-emblem-blazing-blade` (vanilla), `-legacy`, `-blaze-and-thunder`, `-lightning`. The second tier stays on the watch list.
 
-Evidence is FEU thread data (likes, views and posts are thread totals read 2026-12-10), first posts and the latest replies, the FEU curated list, the Fire Emblem Wiki version-differences page, and the FE7 Legacy release doc. Captures are in `source-notes/cap/` (private). Romhacking.net, RetroAchievements and Reddit weren't readable: see relay R01.
+Evidence is FEU thread data (likes, views and posts are thread totals read 2026-12-10), first posts and the latest replies, the FEU curated list, the Fire Emblem Wiki version-differences page, and the FE7 Legacy release doc. Captures are in `source-notes/cap/` (private). Romhacking.net, RetroAchievements and Reddit weren't readable: see paste files V21–V24.
 
 ## Base game facts relevant to versions
 
@@ -49,13 +49,13 @@ Evidence is FEU thread data (likes, views and posts are thread totals read 2026-
 | PMEs (Blazing Silver, Elysium Ablaze and others) | Crowd-sourced character swaps, often deliberately absurd. Elysium Ablaze rewrites the story |
 | Original campaigns on the FE7 engine (Sword of Heaven and Earth, Elibian Nights, Accursed Fate, The Last Promise, Vision Quest and others) | Separate games, not versions. Sword of Heaven and Earth (a translated Japanese FE7 sequel, on the vetted list) is the strongest of these if the owner ever wants standalone fangame guides |
 | FE7 Kaizo, Blazing Blade Graphical Overhaul | A demo only, and a cancelled project |
-| Blazing Blade + (RomHack Plaza, "v2.0") | Not assessed: found only as a listing with no change list. Relay R01 asks about it |
+| Blazing Blade + (RomHack Plaza, "v2.0") | Not assessed: found only as a listing with no change list. Paste file V24 covers it |
 
 ## Open points
 
 - Exact patch versions are confirmed at intake (Legacy v1.1.0, Blaze and Thunder's current itch.io build, Lightning Hack's April 2026 build).
-- RetroAchievements: no guide for FE7 in the RA guides wiki. Set size, supported ROM hashes and any hack sets are unknown (relay R01).
-- Romhacking.net listings (download counts, versions, any FE7 hack not on FEU) are unknown (relay R01).
+- RetroAchievements: no guide for FE7 in the RA guides wiki. Set size, supported ROM hashes and any hack sets are unknown (paste files V21–V24).
+- Romhacking.net listings (download counts, versions, any FE7 hack not on FEU) are unknown (paste files V21–V24).
 - Device: all candidates are GBA UPS patches, so the same emulator setup as the FE8 packs applies. FE7Lex would need a separate engine check.
 
 ## Sources

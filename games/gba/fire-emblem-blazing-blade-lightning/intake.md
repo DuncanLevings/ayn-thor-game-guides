@@ -12,7 +12,7 @@ Recorded 2026-12-10 (Stage 1; owner accepted the proposed defaults, with the nev
   - Reset method: same as the Sacred Stones packs. The **primary reset is the emulator's core reset on a spare button** (RetroArch's Reset Content hotkey on a button GBA games never use), with the in-game soft reset as the documented fallback. Stage 2 confirms FE7's soft-reset combo (fireemblem7u decomp) and that nothing collides.
   - Game-native undo: **death-only.** After a death or a lost map: reset, then Resume (the game's suspend save) or Restart Chapter. **Never** reset or resume to reroll level-ups, crits, hits, drops or a bad turn.
   - Native PC games: save-file restores: n/a (emulated)
-- **RetroAchievements:** **checklist content only.** Every achievement in the set for this version (if one exists: relay R01 in the vanilla pack) maps to a step or is excluded with a reason. No integration: no account or login, no Hardcore, no automatic unlocks.
+- **RetroAchievements:** **checklist content only.** Every achievement in the set for this version (if one exists: paste files V21–V22 in the vanilla pack) maps to a step or is excluded with a reason. No integration: no account or login, no Hardcore, no automatic unlocks.
 - **Grind types to de-prioritise:** none
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
 - **Prior experience:** treated as **never played** (owner rule, 2026-12-10, every game). The handbook teaches everything from scratch: weapon triangle, hit and avoid, doubling, supports, promotion, rescue, fog of war and so on, and never relies on another guide or version.
