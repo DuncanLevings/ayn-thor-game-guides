@@ -14,7 +14,7 @@ Base claims live in `../../fire-emblem-sacred-stones/research/` (systems.md SYS-
 | Soft reset combo | DC-04 | **unchanged** | TM-04: routine byte-identical |
 | Save, Suspend, Resume, Restart Chapter | SYS-51, SYS-56 | **changed code, same save type**; open | TM-05: save type string still SRAM; 20 of 80 save-code blocks changed. Saving inside the Tower and Ruins added in 1.0 (#846) |
 | Difficulty modes | DIFF-01 to DIFF-03 | **changed** | TM-06: Easy/Normal/Hard × Classic/Casual; Hard level bonus raised (TM-07) |
-| Growth mode | SYS-13 (levels) | **new** | Fixed growths chosen in the Prologue (#748, OP); method open (TM-15) |
+| Growth mode | SYS-13 (levels) | **new** | TM-27: fixed growths chosen in the Prologue; accumulation rule known |
 | EXP | SYS-13 | **changed**; numbers open | Vanilla formula, lower yield (#748); 2021 build used an FE14-like formula (#286, superseded) |
 | Route split | STG-08 onward | **unchanged** | Both route chapter sets present at vanilla IDs (TM-08) |
 | Chapters | stages.md | **changed + new** | TM-08: all vanilla maps kept with new enemies and loot; new Ch 19x "Coastal Clash" in vanilla's Melkaen Coast slot (TM-09); optional objectives with rewards (TM-11) |
@@ -29,11 +29,11 @@ Base claims live in `../../fire-emblem-sacred-stones/research/` (systems.md SYS-
 | Tower of Valni | STG-VAL, RATE-01 | **changed** | 8 floors kept (TM-08); first-clear skill scroll rewards; Creature Campaign unit unlocks on floors 3, 5, 6, 7, 8 (OP) |
 | Lagdou Ruins | STG-LAG | **changed** | 10 floors, high-level enemies with exclusive weapons; first-clear legendary weapons and scrolls; chance-scroll chests; smithy, Champion duel, Wishblade (OP, #1725, #1726) |
 | Creature Campaign recruits | STG-CC, MIS post-game | **changed** | Unlock by clearing a floor once (#1177, OP, TM-14). Hector, Lyn, Eliwood, Roy and Lilina are leftover unused entries (TM-10) |
-| Monster skirmishes | STG-SKM-01 to -07 | **changed**; open | Melkaen Coast's skirmish chapter slot now holds Ch 19x (TM-09) |
+| Monster skirmishes | STG-SKM-01 to -07 | **changed** | Melkaen Coast's map now holds Ch 19x (TM-09); the rest behave as vanilla (#1371). No coverage depends on them (TR-03) |
 | Dragonstones | — | **changed** | Three dragonstones, all repairable with Hammerne (OP) |
 | Treasure hunting (Anna's Survey) | — | **new (Full build)** | Survey learned at Lv 10 uses Surveying Kits on adjacent tiles; odds table in OP, 2.1.3 moved 5% from boosters to scrolls (#1726) |
 | QoL | — | **new** | Danger zone on Select, HP bars, heal preview, drop/steal icons, growth display on Select in the status screen, support screen on L, hold R to speed animations, act after talking, staff/dance animations toggle (OP) |
-| Sound Room | SYS-50 | **open** | Music from all three GBA games (OP) |
+| Sound Room | SYS-50 | **unchanged table**; reachability open | TM-25: same 69 tracks; new songs are not in the Sound Room (#1588); track 52 no longer set as any chapter's music |
 | Link Arena | SYS-49 | **open** | — |
 | RetroAchievements | coverage achievements | **none** | Set 22463 announced with about 112 achievements (#1242), but the owner found no achievements on the page (2026-12-10, owner task O1). Coverage comes from the 100% audit alone |
 | Bugs | — | **new** | TM-B1 to TM-B3 |
@@ -76,6 +76,43 @@ Private dumps: `source-notes/rom/units.md` (playable units: class, level, bases,
 - **TM-22 Supports.** Support table (char +0x2C) diffed for every playable unit (`rom/supports.txt`): all vanilla pairs keep their start values and gains. New pairs: Hayden with Innes (start 40, +5), Tana (53, +5), Gilliam (5, +5), Moulder (10, +5), Syrene (8, +5); Dozla–Moulder (15, +3), Garcia–Gerik (0, +2), Ewan–Knoll (3, +3); Anna–Jake start at 241 (A ready at once, no gain). Points build within 3 tiles (OP). Which pairs have written conversations and paired endings: open (batch 3, text scan).
 - **TM-23 Magvelian Ores confirmed in the ROM.** Gifts in the Prologue, Ch 6, Ch 15 (both routes), Ch 17 (both routes), Tower 8 and Lagdou 1 (smithy), plus drops from Pablo (Eirika Ch 13), Beran (Ephraim Ch 10) and the Lagdou 1 Champion. Riev's Ch 19 Ore is not in the standard loads (Riev loads by a special script): check in Stage 4. Nine per route, as the OP says.
 
-## Open for batch 3
+## Batch 3 (2026-12-10)
 
-Tower, Ruins, Creature Campaign and skirmishes; arena; Sound Room; written supports and paired endings; missables table (TMIS-*); rates (gold, Ruins replays, chance scrolls); fixed-growth algorithm (TR143 patch: read the level-up code or its documentation); promoted-enemy Hard bonus; ROM skill learnset tables; a second walkthrough source (YouTube).
+- **TM-24 Tower, Ruins and Creature Campaign.** Every Valni and Lagdou floor is dumped (`rom/ch-24` to `ch-37`). Floors keep fixed named bosses with gold drops. Lagdou 1 holds the smithy (the nine sacred weapons and an Ore as its gifts) and the Champion (Lv 20, drops a Magvelian Ore); Lagdou 5 and 9 have the secret shops (Lagdou 5: poison weapons and held items; Lagdou 9: Fell weapons, Imhullu, shields, Royal Badge, Fleetness Brew, Surveying Kit); Lagdou 7–10 bosses are FE6/FE7/FE8 legends (Nergal, Jaffar, Limstella, Zephiel, Idunn, Jahn, the Fire Dragon, Fomortiis) and Lagdou 10 has six "nation" bosses for the Wishblade (OP). Lagdou 3 chest holds a Blue Flame scroll and Lagdou 4 a Hammerne; Lagdou 10 a Juna Fruit (not in the OP guide). The vanilla post-game recruit table (0xD801C) is unchanged in layout and now points to Caellach, Glen, Orson, Valter, Riev and Mansel groups among others; unlock conditions were changed in code to "clear the floor once during the Creature Campaign" (#1177, OP; TM-14), not traced. Mansel replaces vanilla's Hayden as a post-game recruit (Hayden joins in Ch 20).
+- **TM-25 Sound Room.** Table at the vanilla offset 0xA20E74, 69 entries with the same song IDs and names. The hack's new music doesn't unlock in it (#1588). Track 52 "Into the Shadow of Victory" was a chapter music track in vanilla and is no longer any chapter's music field: it may still play from an event; play check, or exclude if unreachable.
+- **TM-26 Written supports.** Support conversation table moved to 0x1F5EA80 (16-byte rows: two characters, three text IDs). 92 written pairs: all 83 vanilla pairs plus **9 new, each with C, B and A**: Hayden–Innes, Hayden–Tana, Hayden–Gilliam, Hayden–Moulder, Hayden–Syrene, Moulder–Dozla, Garcia–Gerik, Ewan–Knoll, Anna–Jake. Anna–Jake start at 241 points (TM-22), so A is available at once. New paired endings exist (Knoll + Ewan #846; "new paired ending texts" #1315); the full list is read from the ending table in Stage 4.
+- **TM-27 Fixed growths.** Rule from the author (#463) and a contributor (#1623): each stat's growth adds up per level; +1 each time it passes 100, carrying the remainder; unpromoted units start with 50 points in every stat at Lv 1; promoted units start at 0; the Lv 19 → 20 level-up raises every stat. Growth items (Metis' Tome) don't affect it (#546, #1401). Whether held growth items do: open (TR-07).
+- **TM-28 Anna's Survey.** Odds and item lists in TR-05 (OP, adjusted by #1726). Surveying Kit: 1 use, 5,000 G (item 0x9A), two free (Ruins 5 and 7 chests), sold in the Ruins 9 secret shop.
+- **TM-29 Second source.** No independent walkthrough or video playthrough found (web searches 2026-12-10). Chapter facts rest on the patched ROM, with the author's OP guide, release notes and sheets as the second source for every added reward, recruit and class option; unchanged map layouts lean on the base pack's vanilla walkthroughs. Owner decision at the gate, as for Lament.
+
+## Missables (batch 3, 2026-12-10)
+
+Sacred Trilogy's own deadlines beyond the base pack's (MIS-*, which carry over: the maps, recruits and route split are vanilla's). Zero-loss covers every death lock. Each becomes a step or a step warning in Stage 3. Sources: OP guide (current for 2.1+), ROM dumps.
+
+| ID | What | Deadline / condition |
+|---|---|---|
+| TMIS-01 | Magvelian Ore, Prologue | Clear the Prologue without Seth fighting |
+| TMIS-02 | Miracle scroll | Ch 5: south-west village (visit before brigands destroy it) |
+| TMIS-03 | Magvelian Ore, Ch 6 | Wait a turn on the lone plain tile ringed by mountains, south-east |
+| TMIS-04 | Discipline scroll | Ch 8: kill the thief before he escapes (he leaves once the chests are looted, #1177) |
+| TMIS-05 | Parchment + Watchful scroll (unlocks Anna and Jake) | Eirika Ch 10 / Ephraim Ch 9: the lord talks to Anna and she survives; she appears when 10 or fewer enemies remain (Eirika, #768) |
+| TMIS-06 | Poison Strike scroll | Eirika Ch 12 north house / Ephraim Ch 12 rightmost village |
+| TMIS-07 | Vantage scroll | Eirika Ch 13 ranger / Ephraim Ch 13 sniper: steal (needs a thief) |
+| TMIS-08 | Magvelian Ore | Eirika Ch 13 Pablo / Ephraim Ch 10 Beran: defeat |
+| TMIS-09 | Shove scroll | Ch 14: defeat the knight (west, Eirika; north-east, Ephraim) |
+| TMIS-10 | Magvelian Ore, Ch 15 | Clear in 16 turns or fewer |
+| TMIS-11 | Resolve scroll | Ch 15: buried in the north-east section |
+| TMIS-12 | Lord alternative promotion | End of Ch 16: decline the automatic promotion, then use the Solar/Lunar Brace (TM-12) |
+| TMIS-13 | Imbue scroll | Ch 16 west chest |
+| TMIS-14 | Bond scroll; Magvelian Ore | Ch 17: every villager survives; riddle house, Konami-code input |
+| TMIS-15 | Paragon, Smite, Slayer scrolls; Magvelian Ore | Ch 19: south-east chest; steal from the warrior; every NPC survives; defeat Riev |
+| TMIS-16 | Prepare for Ch 19x | No world map between Ch 19 and 19x (#1177): shopping, Warp/Rescue staves and siege tomes before Ch 19 |
+| TMIS-17 | Anna, Jake, Opulary, Blue Flame, Fury, Nihil | Ch 19x: lord with the Parchment talks to Anna; Anna talks to Jake; north village; first boss; every NPC alive and every village visited; Jake joins if Anna is recruited and both survive |
+| TMIS-18 | Petrify scroll; second dragonstone | Ch 20: gorgon boss; the boss |
+| TMIS-19 | Renewal scroll | Ch 21 south-east chest |
+| TMIS-20 | Lagdou secret weapons | Killing blows: Uhai by Ismaire (Ruins 2, Sol Katti), Nergal by Orson (Ruins 7, Durandal), Fire Dragon by Caellach (Ruins 8, Armads); Eckesachs-holder on the Tower 8 statue tile (Binding Blade); all five fire tomes on the Ruins 9 ledge (Forblaze); Wishblade conditions in Ruins 10 (OP). Retryable on a later visit: open whether a failed attempt can be repeated (floor rewards are "first clear") |
+| TMIS-21 | Champion duel (9th Ore) | After the credits: a promoted Lv 20 unit with 100+ kills wins a Lagdou 1 arena round. Kill counts build all game, so the route picks the unit early |
+
+## Open for batch 4
+
+Promoted-enemy Hard bonus (code not located; foe forecasts in Stage 4 need it, or one on-screen check); skill learnset tables in the ROM (the sheet stands meanwhile); TMIS-20 retry rule; device-compat.md; coverage plan; gate.md.
