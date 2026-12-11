@@ -52,12 +52,12 @@ The guide only uses the arena when the unit clearly outclasses its opponents.
 
 You need gold for replacement weapons, staves, and the expensive secret-shop items.
 
-- **Starting gold:** Eliwood's tale starts with 10,000 G. Lyn's and Hector's starting gold isn't confirmed yet; the first step of each tale records it.
+- **Starting gold:** Lyn's tale and Hector's tale start with **0 G**. Eliwood's tale starts with **10,000 G**, which replaces whatever gold Lyn's tale ended with.
 - **Villages** give gold or items. Many get destroyed if an enemy reaches them first.
 - **Chests** need a key, a Lockpick or a thief.
 - Enemies carrying a **droppable** item (it shows highlighted in their items) drop it when defeated.
 - **Gems** (Red, Blue, White) do nothing but sell for gold. Legacy adds several: a Red Gem from a Brigand in Lyn's tale Chapter 5, and :spoiler[a Blue Gem in the desert of Living Legend]. Sell gems when the step says; they're the cleanest gold source.
-- **Lyn's assets:** in the original, the gold plus item value Lyn's army holds at the end of Lyn's tale decides which gem she brings when she rejoins later (33,000 G or more gives the White Gem). Legacy's notes don't mention this rule. The guide assumes it still applies and doesn't sell anything it will need. Stat boosters found in Lyn's tale are used on Lyn anyway: their stats carry into the later tales for good, which is worth more than their value toward the gem.
+- **Lyn's assets:** when Lyn's tale ends, the game adds your gold to the value of every item in the convoy and in living units' hands. Each item counts at its full shop value for the uses it has left (selling would get only half). The total decides the gem Lyn carries when she rejoins in Eliwood's tale: **33,000 G or more** a White Gem, 30,000–32,999 a Blue Gem, 20,000–29,999 a Red Gem, under 20,000 none. Legacy keeps these bands unchanged. The guide doesn't sell anything before the end of the tale. Stat boosters found in Lyn's tale are used on Lyn anyway: their stats carry into the later tales for good, which is worth more than their value toward the gem.
 
 The guide doesn't chase the funds ranking ([Tactician and rankings](hb:13-tactician-and-rankings#rankings)), so selling is fine whenever a step says so.
 
@@ -88,4 +88,4 @@ Each run's steps collect every booster on its maps and say who gets it.
 
 The number of uses shows next to each item; Legacy changes many of them.
 
-**Emblem Seal** (new): one late boss drops it. It can't be used. Its description says it gives the holder +10 hit and +10 avoid; whether that really works is checked in play.
+**Emblem Seal** (new): one late boss drops it. It can't be used. Its description says it gives the holder +10 hit and +10 avoid, but the game never applies that bonus. Treat it as a 10,000 G item to sell.

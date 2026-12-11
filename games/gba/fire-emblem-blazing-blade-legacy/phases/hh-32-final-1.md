@@ -2,7 +2,7 @@
 id: hh-32-final-1
 title: "Hector Hard · Final chapter, part 1: Light"
 spoilerTitle: "Hector Hard · Final chapter, part 1"
-summary: "A hall of six sealed rooms with a boss pair behind each door, four chests, a crowd that floods in when the last room falls, and the final villain."
+summary: "A hall of six sealed rooms with a boss pair behind each door, a crowd that floods in when the last room falls, and the final villain."
 est: 80m
 deathRisk: high
 ---
@@ -17,7 +17,7 @@ Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 
 **Preparations** (items only: no map, no repositioning):
 1. Hector, Eliwood, Lyn, :spoiler[Nils] and :spoiler[Athos] are forced, which leaves **seven picks**. Merlinus can't come, so there's **no convoy on the map**.
-2. Pick the seven with the next map in mind too: they're the only others who carry over. Take two healers (one with **Physic**, one with **Restore**), **Legault** with a **Lockpick** (for the room chests), :spoiler[Pent] or Canas, and your strongest physical attackers (:spoiler[Karel], :spoiler[Harken], :spoiler[Karla], Marcus).
+2. Pick the seven with the next map in mind too: they're the only others who carry over. Take two healers (one with **Physic**, one with **Restore**), :spoiler[Pent] or Canas, and your strongest physical attackers (:spoiler[Karel], :spoiler[Harken], :spoiler[Karla], Marcus).
 3. Hector carries the **Iron Rune** and a **Swordslayer** if you have one (32x Berserkers drop it).
 4. Anyone who might kill a room boss keeps a **free item slot** for the dropped weapon. Give the **Door Keys** to fast units.
 
@@ -49,7 +49,7 @@ Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 Done when: every enemy in the six side rooms is dead, with nobody lost.
 :::::
 
-:::step{#hh-32-final-1-room-chests at="As each room is cleared" kind=collect priority=optional est=5m grants="An Elixir, a Fortify staff, a Barrier staff and a second pair of Boots" ifSkipped="Nothing later depends on them" verify="The final map's data lists four chests at the far corners of four rooms, but whether each sits inside its room and can be reached was read from positions only, and the earlier guide for this map never mentions them. Check each room's far corner for a chest. To be confirmed while playing" learn="hb:10-map-commands#doors-chests-and-keys"}
+:::step{#hh-32-final-1-room-chests at="As each room is cleared" kind=collect priority=optional est=5m grants="An Elixir, a Fortify staff, a Barrier staff and a second pair of Boots" ifSkipped="Nothing later depends on them" deprecated="The four chest entries in the map data sit on walls or off the map: none can be opened (ROM terrain decode, Stage 5 review 2026-12-11)" learn="hb:10-map-commands#doors-chests-and-keys"}
 ### Open the four room chests
 Each of four rooms has a chest at its far outer side:
 - **Top-left room** (:spoiler[Kenneth]'s): **Elixir**.

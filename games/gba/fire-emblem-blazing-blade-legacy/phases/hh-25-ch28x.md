@@ -35,7 +35,7 @@ Done when: all four chests are open and the stolen items are in your units' slot
 :::::step{#hh-25-ch28x-clear-night-of-farewells at="Turn 1 to the seize" kind=boss priority=required est=75m collects="chapter-hector-28x" requires="hh-24-ch28-recruit-jaffar" learn="hb:04-permadeath-and-resets#resetting,hb:06-weapons#staves-and-status"}
 ### Drain the long-range attacks, cross the lake, and defeat :spoiler[Sonia]
 ::::threats
-- :spoiler[**Sonia**] (**Sage**, promoted) never leaves the throne. **Bolting** from 3 to 10 tiles kills most frail units in one hit; **Fimbulvetr** up close. Her Res is very high. She drops an **Emblem Seal**: it can't be used and doesn't promote anyone; the game's text says it gives +10 hit and avoid while carried.
+- :spoiler[**Sonia**] (**Sage**, promoted) never leaves the throne. **Bolting** from 3 to 10 tiles kills most frail units in one hit; **Fimbulvetr** up close. Her Res is very high. She drops an **Emblem Seal**: it can't be used and doesn't promote anyone; its text promises +10 hit and avoid while carried, but carrying it does nothing.
 - **Staff users**: a Druid with **Luna** and one with **Berserk** in the north-east; two Bishops near the throne, one with **Sleep**; a Sage with **Silence** among three casters with **Bolting** on the middle island.
 - Ten **Wyvern Riders**; the southern group and a **Wyvern Lord** start moving on turn 8. Snipers and Archers near the throne. Pegasus Knights in the south-west. Three Generals. Pirates in the water.
 - Reinforcements: Nomad + Cavalier turns 2–4; two Wyvern Riders turns 3–6 and one more turns 4–8; a **Falcon Knight with a Light Brand** turns 9–12; three Pirates turns 11–14; a Thief + Pirate and a Pirate + Nomad turns 13–16. Nothing comes after turn 16.

@@ -23,3 +23,5 @@ Research pass 2026-12-11. Sources: `../chapters.md` (Light part 1), `../delta.md
 ## To-confirm entries
 
 - **Final chapter part 1 room chests (hh-32-final-1-room-chests):** the map's location list has four chests ((5,11) Elixir, (15,11) Fortify, (2,19) Barrier, (18,19) Boots) in both the clean and Legacy ROMs; the vanilla guide never mentions them. Tried: location lists, boss and door positions. Not checked: map terrain (whether each chest tile is inside a room and reachable). Check each room's far corner while playing.
+
+- **Superseded (Stage 5 review, 2026-12-11):** the four chest entries are unreachable leftovers (Elixir and Fortify on room walls, Barrier on a blank tile outside the middle-left door, Boots off the 17-wide map); identical in the clean ROM; no chest terrain anywhere on the map. The room-chests step is deprecated.

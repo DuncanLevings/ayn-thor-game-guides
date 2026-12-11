@@ -2,22 +2,19 @@
 
 Facts research couldn't settle, each flagged `verify` in its step. The owner may give this list to another agent to settle before playing. See `docs/agents/research-and-sourcing.md` → Settle it before flagging it.
 
-Steps aren't written yet (Stage 2). These are the questions known at the research gate; each gets its step id when the phase that uses it is written.
+"Open" holds questions from the research gate that no single step depends on; "Open (written phases)" names the step each one affects.
 
 ## Open
 
-### Lyn's tale and Hector's tale starting gold
-- **Question**: how much gold each tale starts with on Hard.
-- **Tried**: P02 (silent for Lyn and Hector), P05 event scripts (LG-07: no event sets it; it comes from new-game code, not traced).
-- **Blocked**: none.
-
-### Emblem Seal carry bonus
-- **Question**: does carrying Sonia's Emblem Seal really give +10 Hit and +10 Avoid, as its description says?
-- **Tried**: P05 item data (LG-07: no use effect, no stat-bonus field found); P02 p.55 (says "usable").
-- **Blocked**: none.
-
+None.
 
 ## Open (written phases)
+
+None.
+
+## Set aside by the owner (2026-12-11)
+
+The owner chose not to have these checked. The steps keep their `verify` notes so the uncertainty stays visible in play.
 
 ### Eliwood's tale difficulty after Lyn's tale
 - **Step**: `eh-01-ch11-ch12-continue-file-1`.
@@ -26,6 +23,7 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 - **Not tried**: the ROM's end-of-Lyn's-tale menu code.
 - **Check**: Chapter 11 on Hard has two Brigands in the north-west corner and one in the centre.
 
+
 ### Lyn's tale rank targets
 - **Step**: `l1-01-prologue-ch1-ch2-rank-rules` (optional).
 - **Question**: does Legacy keep the original game's Lyn's-tale rank targets (85 turns, 4,150 EXP, 35,008 G funds, 40% combat)?
@@ -33,36 +31,15 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 - **Not tried**: the ROM's ranking tables.
 - **Check**: after Chapter 10, Extras → Battle History → Lyn's tale, Hard: compare the stars with the totals you reached.
 
-### Lyn's gem thresholds
-- **Step**: `l1-06-ch10-lyns-gem`.
-- **Question**: does Legacy keep the original asset bands for Lyn's gem (33,000 G or more for the White Gem)?
-- **Tried**: P02 (names the gem Lyn brings when her tale is skipped, so the rule exists; no thresholds), P03 (silent), rates.md LR-02.
-- **Not tried**: the ROM routine that picks the gem.
-- **Check**: note the assets before the end of Lyn's tale; see which gem Lyn carries when she rejoins in Eliwood's tale.
-
-### Link Arena on one device (Sound Room track 89)
-- **Step**: `hh-33-final-2-link-arena`.
-- **Question**: can the Link Arena be set up and played to its results screen with one game and no link?
-- **Tried**: Serenes Forest Sound Room page (track 89 is the Link Arena results music); vanilla SYS-35 (Link Arena is multiplayer, no story effect).
-- **Not tried**: the Link Arena's menu code; a play test.
-- **Check**: title screen → Extras → Link Arena.
-
-### Within Sadness without a story death (Sound Room track 90)
-- **Step**: `hh-33-final-2-sound-room`.
-- **Question**: does a unit or lord falling in a throwaway attempt unlock track 90?
-- **Tried**: Serenes Forest Sound Room page (track 90 plays when a character dies); vanilla research (same open question).
-- **Not tried**: a play test.
-- **Check**: after the Game Over attempt, look for track 90 in the Sound Room.
-
-### Final chapter part 1 room chests
-- **Step**: `hh-32-final-1-room-chests` (optional).
-- **Question**: are the four chests in the final map's data (Elixir, Fortify, Barrier, Boots) inside the top-left, top-right, bottom-left and bottom-right rooms, and can each be reached?
-- **Tried**: the map's chest list in both ROMs, boss and door positions (hh-32 phase notes); the original game's guide for this map (never mentions them).
-- **Not tried**: the map's terrain tiles.
-- **Check**: as each room empties, look in its far outer corner for a chest.
 
 ## Resolved
 
+- Emblem Seal: no bonus. Its item data has no use effect or bonuses, the hit and avoid routines are byte-identical to the original, and no new code checks its id; only the description claims +10 hit and avoid (Stage 5 review 2026-12-11).
+- Link Arena on one device (track 89): yes. Practice battles the computer after a team is built in Edit Teams; the results screen plays track 89 after a short delay on a win (menu and results code, identical to the original). `hh-33-final-2-link-arena` verify removed (2026-12-11).
+- Track 90 (Within Sadness): unlocked the moment it plays (Sound Room bit written to global save at once, kept through a reset). A lord's or Game Over death plays track 91 instead and mutes music, so the throwaway attempt lets an ordinary recruit fall first. `hh-33-final-2-sound-room` verify removed (2026-12-11).
+- Lyn's tale and Hector's tale starting gold: 0 G on every difficulty. New-game setup zero-fills the play state and Legacy adds no gold setter; only Eliwood's Chapter 11 event sets 10,000 G (ROM and decomp, Stage 5 review 2026-12-11).
+- Lyn's gem thresholds: unchanged from the original (33,000 G White, 30,000 Blue, 20,000 Red, under 20,000 none); the gem routine and its constants are byte-identical; items count at full value for uses left, convoy included, dead units' items excluded. `l1-06-ch10-lyns-gem` verify removed (2026-12-11).
+- Final chapter part 1 chests (Elixir, Fortify, Barrier, Boots): leftover entries on walls, a blank tile and one off the map, the same in the clean ROM; none can be opened in either tale. `hh-32-final-1-room-chests` deprecated (ROM terrain decode of map 196 and its room overlays, Stage 5 review 2026-12-11).
 - Pale Flower (25E) Talisman and Guiding Ring chests: a small room in the fortress's north, just west of the throne, not a town building (ROM chapter 0x24 location list, Stage 5 review 2026-12-11). `eh-15-ch25-town-chests` covers the four town chests; the two fortress chests are in `eh-15-ch25-seize-the-throne`.
 - Sound Room track 85 (fortune-teller reading, Normal only): excluded by the owner 2026-12-11; track 97 excluded with it (needs 1–94).
 

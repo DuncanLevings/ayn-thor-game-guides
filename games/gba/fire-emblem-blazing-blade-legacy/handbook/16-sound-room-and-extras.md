@@ -15,6 +15,7 @@ The **Sound Room** (title screen → **Extras**) replays the game's music. It ha
 - Three play in an **arena**: entering, fighting and winning a bout. The guide wins one bout in :spoiler[Battle Preparations].
 - One plays only during a fortune-teller's reading, which **Hard mode** leaves out. Hearing it would take a separate Normal-mode file, so it's left out of the checklist.
 - One plays on the **Link Arena**'s results screen ([Extras](#extras)).
+- Two play only when a unit dies or the game ends. Tracks unlock the moment they start, even if you then reset without saving, so the guide gets both in one throwaway attempt at the end.
 - Two need particular **A supports** by a set point in the story: :spoiler[Eliwood and Ninian] before the end of :spoiler[Cog of Destiny], and Lyn and Hector plus a Talk in :spoiler[Battle Preparations] ([Supports](hb:09-supports#limits)).
 - Two more (**99 and 100**) needed a link cable to a GameCube game. They can't be unlocked on this setup and are left out of the checklist.
 
@@ -45,4 +46,4 @@ Hector's tale can end with an extra scene and a Sound Room track that play nowhe
 
 ### Link Arena
 
-The **Link Arena** is a multiplayer mode for several players. It gives nothing to the story save. The guide only tries it once, at the end, for the Sound Room track on its results screen; whether it can be played on one device alone is still to be checked.
+The **Link Arena** is a multiplayer mode for several players. It gives nothing to the story save. Its **Practice** option pits a team built from your save against the computer, so it works on one device with no link. The guide plays it once, at the end, for the Sound Room track on its results screen.

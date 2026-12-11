@@ -60,7 +60,7 @@ Whether the S-rank limit (one weapon type at S per unit) still holds is unconfir
 - **Mine** works normally (the original's glitch is gone).
 - A **Red Gem** (sells for gold) replaces an Iron Sword drop in Lyn's tale Chapter 5.
 - New finds: :spoiler[a Blue Gem in Living Legend, a Body Ring in new ruins on the Dread Isle, a stealable Energy Ring in Noble Lady of Caelin (Hector's tale), a Runesword chest in Sands of Time, and a Speedwing and a Physic in Genesis's chests (the original had a Silver Blade and a Secret Book there)].
-- :spoiler[**Emblem Seal**: Sonia drops it. It can't be used; its description claims +10 hit and avoid while carried (unconfirmed). It isn't the original's Fell Contract.]
+- :spoiler[**Emblem Seal**: Sonia drops it. It can't be used; its description claims +10 hit and avoid while carried, but the game's code gives no such bonus: it's only worth gold. It isn't the original's Fell Contract.]
 - **Lord seal**: a new item that promotes a lord at level 10 or higher (20,000 G). Where to get it is unconfirmed.
 - :spoiler[Victory or Death's secret shop now sells Earth Seal, Bolting, Purge, Eclipse, Hammerne, Rescue and Warp. Sands of Time's adds Brave weapons and the Knave's Seal.]
 
@@ -147,4 +147,4 @@ Full topics: [Map commands](hb:10-map-commands#danger-zone-and-growths), [Tactic
 
 **Known bug:** :spoiler[in the first part of the final chapter, if the last enemy of one of the six lower rooms dies on the enemy phase, an enemy from the top room can appear on that tile. Kill those last enemies on your own turn.]
 
-Not documented by Legacy, so the guide follows the original and checks in play: the tactician and Afa's Drops, arena payouts, endings, ranking scores, and the Lyn's-tale gem rule.
+Not documented by Legacy, so the guide follows the original and checks in play: the tactician and Afa's Drops, arena payouts, endings, and ranking scores. Lyn's-tale gem rule: unchanged (checked in the game's code).

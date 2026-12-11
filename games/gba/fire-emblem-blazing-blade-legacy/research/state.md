@@ -15,7 +15,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - ROM reads: LG-06 enemy armies (private source-notes/rom-enemies.md), LG-07 events (private source-notes/rom-events.md). Tools in source-notes/tools/; the patched ROM is rebuilt from P01 (source-manifest.md).
   - Private doc extracts per tale: source-notes/doc-lyn.md, doc-eliwood.md, doc-hector.md.
 - Skeleton: 61 phases following vanilla l2/eh/hh, one map per phase where a pair ran over 90 min, 19xH in two; Lloyd in eh, Linus in hh; about 65h30 (skeleton-coverage.md).
-- Open gaps and consequences: to-confirm.md (start gold, Emblem Seal bonus, third Heaven Seal, new village contents). None changes the 100% list.
+- Open gaps and consequences: none open (to-confirm.md). Starting gold, gem bands, Emblem Seal, Link Arena, track 90 and the final-chapter chests settled from the ROM 2026-12-11; the owner set aside the difficulty hand-off and Lyn rank targets.
 - Sources or private captures unavailable: the v1.1 Google Doc (HTTP 410 on export; owner task T1, skipped by the owner 2026-12-11). RetroAchievements search (L01 paste, open).
 - Next bounded investigation: none before the gate. In the phase passes, read each map's images (P02) for positions.
 - Search/time budget and stopping condition: Stage 2 used the doc, the changelog, the FEU thread and two bounded ROM reads. Stage 4 phase passes work from the library; read P02 map images for positions.
