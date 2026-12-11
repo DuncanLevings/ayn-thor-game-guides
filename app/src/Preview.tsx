@@ -1,14 +1,14 @@
 // Desktop preview: renders the app in an iframe at the target handheld's CSS size (see docs/agents/ui-guidelines.md).
 import { useState } from 'preact/hooks';
 
-// Odin sizes are provisional until measured on the device. Thor presets are deprecated, kept for reference.
+// Odin sizes are provisional until measured on the device. Thor sizes are measured (stock and LineageOS).
 const PRESETS = [
   { id: 'odin', label: 'Odin 3 Portal', w: 833, h: 468 },
   { id: 'odin-dense', label: 'Odin (420 dpi)', w: 731, h: 411 },
   { id: 'odin-browser', label: 'Odin (Chrome tab, floor)', w: 731, h: 355 },
-  { id: 'thor', label: 'Thor (deprecated)', w: 538, h: 468 },
-  { id: 'thor-browser', label: 'Thor tab (deprecated)', w: 538, h: 412 },
-  { id: 'thor-lineage', label: 'Thor LineageOS (deprecated)', w: 620, h: 540 },
+  { id: 'thor', label: 'Thor', w: 538, h: 468 },
+  { id: 'thor-browser', label: 'Thor tab', w: 538, h: 412 },
+  { id: 'thor-lineage', label: 'Thor LineageOS', w: 620, h: 540 },
 ];
 
 export function Preview() {

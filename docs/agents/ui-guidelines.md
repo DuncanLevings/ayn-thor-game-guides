@@ -31,7 +31,7 @@ The game runs full screen. The player switches to the guide with Android's recen
 
 ### Deprecated: Ayn Thor Max bottom screen
 
-Kept for reference and in the preview (`thor*` presets), but no longer a design target. Don't design for it or test against it unless the owner reinstates it.
+Kept for reference and available in the preview (`thor*` presets, not labelled deprecated), but no longer the design target: the Odin floor preset is what layouts must pass.
 
 **Ayn Thor Max bottom screen: 3.92" AMOLED, 1240 × 1080 physical px (landscape), 60 Hz, touch.**
 

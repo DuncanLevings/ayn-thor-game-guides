@@ -106,7 +106,7 @@ interface GameProgress {
 
 ## Desktop preview mode
 
-`?preview=odin` (or a Settings link on desktop) renders the app inside a frame sized to the target screen, with the presets from `ui-guidelines.md`: `odin` 833×468 (default, provisional), `odin-dense` 731×411, `odin-browser` 731×355 (floor). The deprecated `thor`, `thor-browser` and `thor-lineage` presets stay available, labelled deprecated. All UI testing happens here before the device arrives; replace the provisional sizes once measured.
+`?preview=odin` (or a Settings link on desktop) renders the app inside a frame sized to the target screen, with the presets from `ui-guidelines.md`: `odin` 833×468 (default, provisional), `odin-dense` 731×411, `odin-browser` 731×355 (floor). The `thor` 538×468, `thor-browser` 538×412 and `thor-lineage` 620×540 presets are also available. All UI testing happens here before the device arrives; replace the provisional sizes once measured.
 
 ## Non-goals
 
