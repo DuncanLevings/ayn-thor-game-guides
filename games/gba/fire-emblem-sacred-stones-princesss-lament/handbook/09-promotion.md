@@ -49,7 +49,7 @@ Trainees promote automatically when they reach **level 10**, choosing between tw
 
 - :spoiler[**Ross** (Journeyman): Fighter or Pirate.]
 - :spoiler[**Ewan** (Pupil): Mage or Dark Rider.]
-- :spoiler[**Amelia** (Recruit): **Knight** or **Soldier** (not Cavalier, as in the original). The secret character needs her to be a **General**, so take **Knight** at level 10 and promote that Knight to **General** with a Master Seal.]
+- :spoiler[**Amelia** (Recruit): **Knight** or **Soldier** (not Cavalier, as in the original). The secret character needs her to be a **General**, so take **Knight** at level 10 and promote that Knight to **General** with a Master Seal. The route feeds her kills from Chapter 12 to Chapter 20, with a level target in each of those chapters.]
 
 ## Soldiers promote now
 

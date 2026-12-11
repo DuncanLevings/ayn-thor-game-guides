@@ -260,12 +260,18 @@
     {
       "id": "talk-23-amelia-soldier",
       "group": "Stat-raising talks",
-      "name": "Ch 23: Amelia and Soldier"
+      "name": "Ch 23: Amelia and Soldier",
+      "steps": [
+        "l26-ch23-recruits"
+      ]
     },
     {
       "id": "talk-23-melville-afrira",
       "group": "Stat-raising talks",
-      "name": "Ch 23: Melville and Afrira"
+      "name": "Ch 23: Melville and Afrira",
+      "steps": [
+        "l26-ch23-talks"
+      ]
     },
     {
       "id": "talk-24-moulder-naamah",
@@ -742,7 +748,10 @@
     {
       "id": "recruit-secret-character",
       "group": "Recruits",
-      "name": "Secret character"
+      "name": "Secret character",
+      "steps": [
+        "l26-ch23-recruits"
+      ]
     },
     {
       "id": "recruit-vanessa",

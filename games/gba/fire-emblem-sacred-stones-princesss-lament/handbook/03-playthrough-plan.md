@@ -29,7 +29,7 @@ Three times, recruiting one character rules out another. One run can only take o
 | :spoiler[21x] | :spoiler[Lorell] | :spoiler[Avery] | :spoiler[Mounted, with bows and axes, and the sturdiest of the pair. Avery is a fine fighter; what each brings beyond combat is the same.] |
 | :spoiler[23] | :spoiler[the secret character] | :spoiler[Drau] | :spoiler[The hack's hidden recruit, with one of the eight written new supports. Drau is the stronger unit, so this costs combat power and one small talk bonus.] |
 
-:spoiler[The secret character needs a chain of conditions across the game: Amelia joins in Ch 10 and personally defeats Gheb there, she promotes to General by Ch 23, she talks to a soldier on that map, and Drau is defeated with nobody talking to him.] Each step sits in its own chapter's phase and is marked missable.
+:spoiler[The secret character needs a chain of conditions across the game: Amelia joins in Ch 10 and personally defeats Gheb there, she promotes to General by Ch 23, she talks to a soldier on that map, and nobody recruits Drau.] Each step sits in its own chapter's phase and is marked missable. :spoiler[Amelia starts as a level 1 Recruit, so reaching General takes about 24 kills: each Ephraim chapter from Ch 12 to Ch 20 has an "Amelia's training" step with a level target.]
 
 ## What counts for 100%
 

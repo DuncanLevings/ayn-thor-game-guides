@@ -6,7 +6,7 @@ Written 2026-12-10 (Stage 2 batch 5). Lists every item `coverage.json` will hold
 
 - **Vanilla cast (33):** Eirika, Seth, Franz, Gilliam, Vanessa, Moulder, Ross, Garcia, Neimi, Colm, Artur, Lute, Natasha, Joshua, Ephraim, Forde, Kyle, Amelia, Tana, Innes, Gerik, Tethys, Marisa, L'Arachel, Dozla, Saleh, Ewan, Cormag, Rennac, Duessel, Knoll, Myrrh, Syrene. Conditions as vanilla unless LM-09 changes them (Amelia, L'Arachel, Dozla, Cormag, Rennac, Myrrh, Ewan, Syrene). All 33 appear as units in Lament's chapter data (checked against the dumps, batch 5); Knoll joins in Ch 21 Scorched Sand.
 - **New or newly playable (24):** Harold, Harriett, Elaine, Novala, Melville, D'Erica, Margaret, Aristobulus, Albertus, Liselotte, Valent, Susana, Mia, Ramón, **Salvador**, Afrira, Na'amah, Qastimon, Fado, Ismaire, Dara, Glen, **Lorell**, the **secret character**. Conditions: LM-09, LM-18, LM-27; deadlines: missables LMIS-01 to LMIS-21.
-- **Excluded (3), owner decision 2026-12-10:** Klimt (Salvador taken), Avery (Lorell taken), Drau (the secret character needs him defeated). Reason in LM-22.
+- **Excluded (3), owner decision 2026-12-10:** Klimt (Salvador taken), Avery (Lorell taken), Drau (the secret character needs him not recruited; phase-notes/l26.md shows the ending clears green units before its Drau check). Reason in LM-22.
 
 ## Side chapters (2)
 
