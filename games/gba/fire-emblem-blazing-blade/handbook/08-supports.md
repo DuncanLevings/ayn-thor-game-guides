@@ -8,8 +8,9 @@ summary: "How support points build, the five-level cap, and the supports this gu
 
 From Eliwood's tale on, certain pairs of characters can build a **support**: a friendship (or romance) with three ranks, **C**, **B** and **A**.
 
-- Each turn that the two end within **3 tiles** of each other, the pair gains support points. How many depends on the pair.
+- Each turn the two spend **next to each other** (or one carrying the other with Rescue), the pair gains support points. How many depends on the pair. Being merely nearby builds nothing.
 - When the pair has enough points for the next rank, the **Talk** command appears when one moves next to the other. Talking plays a short conversation and raises the rank. Nothing happens until you Talk.
+- A pair can raise its rank only **once per map**, so an A takes at least three chapters.
 - Points don't build in Lyn's tale, and the last turn of a map adds nothing.
 - Some pairs start partway along, so their first rank comes sooner.
 

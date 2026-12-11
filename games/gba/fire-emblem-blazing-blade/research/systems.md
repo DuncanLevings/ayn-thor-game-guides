@@ -23,7 +23,7 @@ Stage 2 batch 3, 2026-12-10. Sources: S001 (FE Wiki system pages), S003 (Serenes
 - **SYS-11** Supports run in Eliwood's and Hector's tales only, not Lyn's (S001 Support).
 - **SYS-12** Ranks need 80 / 160 / 240 points for C / B / A. Pairs start with a fixed number of points and gain a fixed amount each turn they end within range, with values per pair in S003 Supports. Each conversation is viewed with Talk in a map (S003).
 - **SYS-13** Each unit can have at most **5 support levels** in total, e.g. one A plus one B, or five C (S001).
-- **SYS-14** Bonuses are active when the pair is within 3 tiles. The last turn of a non-survive map adds no points (S001).
+- **SYS-14** Bonuses are active when the pair is within 3 tiles. Points build only while the pair is adjacent (or one rescues the other), and a pair raises its rank at most once per map (S001 Support; S003 Supports; corrected 2026-12-10). The last turn of a non-survive map adds no points (S001).
 - **SYS-15** Pent and Louise are special: they start at A, and their conversations open by Talking in Cog of Destiny, Victory or Death and Light part 2, in order (S003).
 - **SYS-16** Support-gated content:
   - Sound Room track 79 needs Eliwood–Ninian A before the end of 27E/29H.
