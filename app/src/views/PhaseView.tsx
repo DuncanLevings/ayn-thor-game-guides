@@ -137,7 +137,8 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
       {!res.data ? <Loading /> : (
         <>
           <AreaStrip groups={groups} />
-          {phase.summary && <p class="phase-intro-summary">{phase.summary}</p>}
+          {/* The summary is the route list's one-liner; on the phase page the intro says the same, so show it only when there's no intro. */}
+          {phase.summary && !res.data.introHtml && <p class="phase-intro-summary">{phase.summary}</p>}
           {res.data.introHtml && <Html html={res.data.introHtml} m={m} prog={prog} />}
           {groups.map((g, gi) => (g.area
             ? (

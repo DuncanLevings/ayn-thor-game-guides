@@ -180,7 +180,7 @@ A phase = a chunk of play with one clear goal (a chapter, a post-game arc, a gri
 id: 02-chapter-1
 title: "Chapter 1"
 spoilerTitle: "Chapter 1"          # shown while the phase is unreached
-summary: "Clear chapter 1, unlock the Item World, set up your first grind loop."
+summary: "Clear chapter 1, unlock the Item World, set up your first grind loop."   # route list one-liner; the phase page shows it only when there is no intro
 est: 60m
 recommendedLevel: "15–20"          # calibrated for MAX difficulty
 deathRisk: high                    # permadeath games only: low | medium | high
