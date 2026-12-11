@@ -41,3 +41,13 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: V21 RA list (description only), S001 The Black Shadow and New Resolve, S003 Item Locations (ring first exists as an item when Ninian joins in Ch20), FEU captures (only a hack changelog mentions the ring), FEW item list (15 uses, activated via Dance).
 - **Blocked**: the RA achievement's trigger logic/code notes aren't captured. The owner can paste the achievement's RetroAchievements comments.
 
+### h1-04-ch16-ch17-villages
+- **Question**: what the Chapter 16H south-west village gives in Hector's tale on Normal: Red Gem (S001 item table, no tale split) or Energy Ring (S005, Hector Hard). Same question as e1-03-ch14-ch15-villages; one answer may settle both if the item turns out tale-specific.
+- **Tried**: S001 Noble Lady of Caelin item data and Hector Normal tabs, S005 Update-20, S003 item list (values only). If it's an Energy Ring, h1-05's Fargus attempt can use it on Marcus.
+- **Blocked**: none. Read the item on screen.
+
+### h1-04-ch16-ch17-clear-caelin-as-hector
+- **Question**: whether "Crossed Paths with Hector" (RA text: "Liberate Castle Caelin as Hector") fires at the end of Ch16H (gate seize) or Ch17H (castle retaken). Same open question as e1-03-ch14-ch15-clear-caelin-as-eliwood.
+- **Tried**: V21 RA list (description only), S001 Noble Lady of Caelin and Whereabouts Unknown. The step tells the owner to check after Ch16H and again after Ch17H; if it fires after Ch17H, move the mapping to h1-04-ch16-ch17-clear-whereabouts-unknown.
+- **Blocked**: none. RA trigger logic not available locally.
+
