@@ -6,7 +6,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Current stage: Stage 4 (writing). Skeleton approved by the owner 2026-12-10, including the FE7 Plus run split (l2 standalone, eh required under Plus)
 - Last updated: 2026-12-10 (batch 5: systems SYS-22–35, collectibles, endgame, rates, enemy levels, gate)
 - Completed: versions survey (versions.md; owner chose all four proposed packs, 2026-12-10); Stage 0 scaffold of all four packs
-- Current task: Runs 1–3 written (l1, e1, l2, h1, l3, hh). Next: Run 4 (eh, Eliwood Hard), then the Stage 5 review.
+- Current task: Runs 1–4 written (l1, e1, l2, h1, l3, hh, eh; eh 2026-12-11, run plan in phase-notes/eh-run-wide.md). Next: the Stage 5 review of the whole guide.
 - Relevant research files / claim IDs: gate.md; versions.md; device-compat.md (DC-01–15); stages.md; difficulty.md (DF-01–10); missables.md (MS-01–04); systems.md (SYS-01–35); coverage-notes.md (CV-01–10); endgame.md (END-01–05); rates.md (RT-01–07); mods.md. Sources in source-manifest.md. This pack owns the research shared by the group.
 - Open gaps and consequences:
   - RetroAchievements: base set read (87 achievements, coverage.json, coverage-notes.md); hack sets unknown (V22); hash list not pasted (low impact)

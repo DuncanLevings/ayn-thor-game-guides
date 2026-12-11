@@ -31,7 +31,7 @@ Win by defeating :spoiler[**Nergal**]. **Turn target (5★): 9**, experience tar
 - One room door opens on its own each turn, in this order: turn 1 :spoiler[Uhai], 2 :spoiler[Kenneth], 3 :spoiler[Brendan], 4 :spoiler[Darin], 5 :spoiler[Ursula] and :spoiler[Jerme], 6 :spoiler[Lloyd] and :spoiler[Linus]. Each room's boss and guards stay put until their door opens.
 - :spoiler[**Uhai**] (Nomadic Trooper): very fast, with a bow that reaches two tiles. :spoiler[**Kenneth**] (Bishop): **Res 29**; a Druid with Gespenst stands with him. :spoiler[**Brendan**] (Warrior): **Str 29** and an axe that hits for about 50, backed by a Warrior with a Silver Axe and Silver Bow. :spoiler[**Darin**] (General): **Def 29**. :spoiler[**Ursula**] (Valkyrie): strong magic. :spoiler[**Jerme**] (Assassin): a sword that drains HP from two tiles.
 - :spoiler[**Lloyd**] (Swordmaster, **Spd 27**) and :spoiler[**Linus**] (Hero, **Brave Sword** and Tomahawk) support each other: together they're much stronger.
-- Outside the rooms: Snipers with Longbows, Druids, a Sage with **Bolting** and a General.
+- Every enemy starts inside a room; only the late reinforcements arrive in the open hall. A Sage with **Bolting** waits in the upper-left room with :spoiler[Kenneth].
 - Clearing every side room opens :spoiler[Nergal]'s door at once, even in the middle of your turn. In his room are a Sage with **Fortify** and a Druid with a **Berserk** staff. One turn later, 2 Druids arrive from the north edge and 3 Generals from the south.
 - :spoiler[**Nergal**] (75 HP, **Def 28, Res 30**) never moves except to heal, and has S rank in every kind of magic.
 :::
