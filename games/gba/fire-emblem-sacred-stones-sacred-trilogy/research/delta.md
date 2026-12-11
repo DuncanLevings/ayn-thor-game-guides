@@ -92,7 +92,7 @@ Sacred Trilogy's own deadlines beyond the base pack's (MIS-*, which carry over: 
 | ID | What | Deadline / condition |
 |---|---|---|
 | TMIS-01 | Magvelian Ore, Prologue | Clear the Prologue without Seth fighting |
-| TMIS-02 | Miracle scroll | Ch 5: south-west village (visit before brigands destroy it) |
+| TMIS-02 | Miracle scroll | Ch 5: south-west village (whether enemies can destroy it first: Stage 4 map read) |
 | TMIS-03 | Magvelian Ore, Ch 6 | Wait a turn on the lone plain tile ringed by mountains, south-east |
 | TMIS-04 | Discipline scroll | Ch 8: kill the thief before he escapes (he leaves once the chests are looted, #1177) |
 | TMIS-05 | Parchment + Watchful scroll (unlocks Anna and Jake) | Eirika Ch 10 / Ephraim Ch 9: the lord talks to Anna and she survives; she appears when 10 or fewer enemies remain (Eirika, #768) |
