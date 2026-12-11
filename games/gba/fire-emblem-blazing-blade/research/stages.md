@@ -1,6 +1,6 @@
 # Stages: Fire Emblem: The Blazing Blade (US)
 
-Stage 2 batch 1, 2026-12-10. **Walkthrough 1** is the Fire Emblem Wiki chapter list and chapter pages (S001). The two cross-check walkthroughs are the Artix74 LP (S002, Lyn → Eliwood, then Hector) and the Melth HHM LP (S005). Both are captured in full; the per-chapter cross-check against them is the next batch. Until then, every row below has **one source**.
+Stage 2 batch 1, 2026-12-10. **Walkthrough 1** is the Fire Emblem Wiki chapter list and chapter pages (S001). The two cross-check walkthroughs are the Artix74 LP (S002, Lyn → Eliwood, then Hector) and the Melth HHM LP (S005). **Both LPs play Hector Hard Mode** for Hector's tale (S002 from part 45; S005 throughout). Both are captured in full; the per-chapter cross-check against them is the next batch. The batch 2 cross-check results are below.
 
 ## How the tales fit together
 
@@ -11,7 +11,7 @@ Stage 2 batch 1, 2026-12-10. **Walkthrough 1** is the Fire Emblem Wiki chapter l
   - Whether Hector-only side chapter 19xH (A Glimpse in Time) opens: it needs Nils at level 7 in Lyn's tale (S001 Side quest; S003 Gaiden chapters; S005 Update-08 and -11 confirm, and say it's needed for HHM's true ending).
   - Units carry their Lyn's-tale levels and class; items don't carry; anyone KO'd in Lyn's tale returns with default stats (S003 FAQ, Recruitment).
 - **Difficulty can change at the hand-off** from Lyn's tale to Eliwood's or Hector's (S003 FAQ).
-- **Open (next batch):** how the menu asks whether to play Lyn's tale before Eliwood's/Hector's on a new game after the first clear, and what Nils' "Lyn's tale level" counts as if it's skipped. Planned check: the decomp's new-game code and the Artix Hector-mode opening parts.
+- **Later saves:** a new game after the first clear can play Lyn's tale and then continue into Hector's (or Eliwood's) tale on the same save, or skip Lyn's tale. S002 does exactly that: Lyn Hard (part 45), then Hector Hard on the same file (parts 46 on). If Lyn's tale is skipped, her units join at default levels (S002 part 46 notes Matthew starts at level 2) and 19xxH can't open, since Nils never reaches level 7 (S002 part 58, S005). Which menu prompts appear is checked in 00-setup.
 - **FE7 Plus** unlocks every tale and difficulty from the start (mods.md MOD-01). That shortens the playthrough plan under the mod; Stage 3 handles it.
 
 Minimum order to reach Hector Hard Mode on an unpatched game: (1) Lyn Normal → Eliwood Normal, (2) Hector Normal, (3) Hector Hard. Eliwood Hard and Lyn Hard each need a further run unless they're folded into (2) or (3) at the Lyn-tale stage. Stage 3 proposes the order to the owner.
@@ -119,7 +119,7 @@ The win and lose conditions, joins and bosses come from S001's chapter list. "No
 | 13x The Peddler Merlinus | Visit the northwest village in Chapter 13 | S001, S003 |
 | 16xE / 17xH The Port of Badon | At least one Caelin soldier alive at the end of 16E/17H | S001, S003 |
 | 18xE / 19xH Imprisoner of Magic | Clear 18E/19H in 15 turns or fewer | S001, S003 |
-| 19xxH A Glimpse in Time (Hector only) | Nils level 7+ in Lyn's tale, and Kishuna defeated in 19xH | S001, S003, S005 |
+| 19xxH A Glimpse in Time (Hector only) | Nils level 7+ in Lyn's tale, and Kishuna defeated in 19xH. In Hector's tale Kishuna leaves on turn 12 (Hard) or 15 (Normal) unless Aion dies first, and he leaves if attacked but not killed that turn (S001 strategy; S002 part 57) | S001, S003, S005 |
 | 22xE / 23xH Genesis | Hawkeye recruited by talking and alive, and the party gains 700+ EXP in 22E/23H (S003 says "more than 700"; exact boundary to check) | S001, S003 |
 | 26xE / 28xH Night of Farewells | Nino recruited, Nino talks to Jaffar, Jaffar survives the chapter | S001, S003 |
 | 29xE / 31xH Battle Preparations | Always | S001, S003 |
@@ -130,3 +130,18 @@ Branches (S003 Gaiden chapters):
 - **25E/27H:** Kenneth if Erk + Serra + Priscilla + Lucius EXP gained in Eliwood's/Hector's tale ≥ Guy + Dorcas + Bartre + Raven; Jerme otherwise. Fallen units count as 0.
 - **Karel or Harken** joins on that map (which one: next batch).
 - FE7 is the only GBA FE where an unlocked side chapter can be declined (S001 Side quest).
+
+## Cross-check (batch 2, 2026-12-10)
+
+Method: each map in S001 was matched to its part(s) in S002 and S005. The script checked that every unit S001 says joins on that map is named in the matching LP part. Private output: `source-notes/xchk-stages.txt` (script beside it).
+
+- **Every map has a second walkthrough.**
+  - Lyn's tale: S002 parts 1–13 and 45 (Hard), S005 parts 1–11.
+  - Hector's tale: S002 parts 46–80 and S005 parts 14–57, both HHM.
+  - Eliwood's tale: S002 parts 14–43 only (Normal; no Eliwood Hard walkthrough yet).
+  - Small mapping fixes: S002 titles Chapter 3 "Bands of Mercenaries" (part 5); S005 part 26 is 19xxH.
+- **Recruits:** every S001 recruit appears in the matching LP part. Two exceptions, neither a contradiction:
+  - S005 took the Linus branch, so Wallace on the Lloyd map is S002 only.
+  - S002 doesn't name Nils on 30H, where he simply replaces Ninian.
+- **Items:** the LPs don't list every village, chest, steal and drop, so an item missing from an LP part isn't a contradiction. Per-chapter item lists stay single-source (S001) until the phase research pass reads them with S003 Item locations and Hidden treasure (captured).
+- **Eliwood Hard:** no captured walkthrough plays it. S001's Eliwood Hard tabs are the only source for its enemy changes. If Stage 3 keeps an Eliwood Hard run, its phase passes need a second source (a search is planned then).

@@ -13,7 +13,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - Romhacking.net FE7 listings: unchecked (paste file V23, low priority). "Blazing Blade +" = FE7 Plus (settled)
   - FE7 Plus: settled, JP patch without Fixed (mods.md)
 - Sources or private captures unavailable: romhacking.net, retroachievements.org, reddit (blocked; owner paste files V21–V24). The FE7 Legacy Google Doc doesn't export without sign-in; its PDF copy on GitHub was read instead
-- Next bounded investigation: (1) new-game flow after the first clear: is Lyn's tale replayed before Hector's, and what counts as Nils' level if skipped (decomp + Artix Hector opening); (2) HHM true-ending trigger; (3) chapter-by-chapter cross-check with S002/S005; (4) save slots (DC-15). Budget: local captures first, decomp second, no new sites unless a gap stays open
+- Next bounded investigation: (1) settled: Lyn's tale can precede Hector's on a later save (stages.md); (2) HHM true-ending trigger; (3) chapter-by-chapter cross-check with S002/S005; (4) save slots (DC-15). Budget: local captures first, decomp second, no new sites unless a gap stays open
 - Search/time budget and stopping condition: batch 1 stopped once all four core sources were fully captured and the chapter structure, unlocks and side-chapter conditions were drafted
 - Gate / owner checkpoint status: intake approved 2026-12-10 (all four packs); research gate next
 
