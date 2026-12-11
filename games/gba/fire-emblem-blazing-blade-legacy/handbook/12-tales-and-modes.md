@@ -51,4 +51,4 @@ What Legacy adds or changes on Hard:
 
 Legacy adds **Casual Mode**: a unit that falls in battle comes back next chapter instead of being lost for good. Without it, a fallen unit is gone for the rest of the tale.
 
-**This guide never uses Casual Mode.** Its rule is zero-loss: any death means a reset and a reload of your last in-game save, so nobody falls for good anyway ([Permadeath and resets](hb:04-permadeath-and-resets)). The setup phase says to leave it off.
+**This guide never uses Casual Mode.** Its rule is zero-loss: any death means a reset and a reload of your last in-game save, so nobody falls for good anyway ([Permadeath and resets](hb:04-permadeath-and-resets)). When a new file asks for **Casual** or **Classic**, the first step of each run picks **Classic**.

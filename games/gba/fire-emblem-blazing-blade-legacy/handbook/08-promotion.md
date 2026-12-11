@@ -54,10 +54,10 @@ Legacy makes promotion more generous:
 
 Lyn, Eliwood and Hector are the **lords**. They don't use ordinary promotion items.
 
-- In each later tale, **the main lord promotes through the story** (Eliwood in Eliwood's tale, Hector in Hector's). In Legacy that happens at the end of :spoiler[Battle Before Dawn], earlier than in the original, according to Legacy's design notes. The phase step confirms it when you get there.
+- In each later tale, **the main lord promotes through the story** (Eliwood in Eliwood's tale, Hector in Hector's). In Legacy that happens in the scenes after :spoiler[Battle Before Dawn], one chapter earlier than in the original. No item is needed.
 - The other two lords each need a **Heaven Seal**. Legacy hands out two by story event:
   1. one in a scene just before :spoiler[Four-Fanged Offense] (new in Legacy),
-  2. one at :spoiler[Unfulfilled Heart], as in the original.
+  2. one at the start of :spoiler[Unfulfilled Heart], as in the original, :spoiler[only if Hawkeye joined and is still alive].
 - Two seals plus the main lord's promotion cover all three lords.
 - Lyn can't promote during her own tale.
 

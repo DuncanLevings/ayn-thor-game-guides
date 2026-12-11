@@ -17,8 +17,8 @@ Legacy (version 1.1) keeps the original game's story, chapters and characters, a
 | Tale on Hard | Original | Legacy |
 |---|---|---|
 | Lyn's tale | none | +1 to +7 per map |
-| Eliwood's tale | none | +3, +3, +4 on the first three maps, then +5 |
-| Hector's tale | +5 everywhere | +3, +3, +4 on the first three maps, then +5 |
+| Eliwood's tale | none | +3 in Chapters 11 and 12, +4 in side chapter 13x, +5 everywhere else |
+| Hector's tale | +5 everywhere | +3 in Chapters 11 and 12, +4 in side chapter 13x, +5 everywhere else |
 
 Lyn Hard per map: Prologue +1 (v1.0 had +3), Chapter 1 +2, Chapters 2–3 +3, Chapter 4 +1, Chapter 5 +3, Chapters 6–7 and the side chapter +4, Chapter 8 +5, Chapter 10 +7. Chapter 9's value isn't printed.
 
@@ -26,7 +26,7 @@ Lyn Hard is built as a middle step: enemies stay at levels 1–3, so EXP stays l
 
 **Other Hard changes:**
 - Promoted enemies on Hard are built as if they promoted at level 16 (Normal: 12).
-- Enemy growth rates are higher, promoted classes most of all. From :spoiler[Pale Flower of Darkness] on, ordinary enemies are about 2–5 levels higher than in the original, with more promoted ones.
+- Enemy growth rates are higher, promoted classes most of all. From :spoiler[Pale Flower of Darkness] on, ordinary enemies are about 2–5 levels higher than in the original, with more promoted ones (for example, unpromoted enemies average level 17.5 instead of 13 in :spoiler[Night of Farewells], and 20 instead of 16 in :spoiler[Victory or Death]).
 - **Deployment slots:** most maps that allowed fewer units on Hard got at least 2 more; they're now usually one fewer than Normal.
 - **Recruits with an HMB:** :spoiler[Dart and Karel] now join with Hard bonuses too. :spoiler[Dorcas] had one in Lyn Hard in v1.0; v1.1 removed it.
 - **Lyn Hard reinforcements:** new Hard-only enemy waves in Chapters 6, 8 and 10. In v1.1, ambush waves in Chapters 8–10 appear on your turn, so they can't attack the moment they arrive.
@@ -59,7 +59,7 @@ Whether the S-rank limit (one weapon type at S per unit) still holds is unconfir
 - **Fell Contract** and **Ocean Seal** are removed; the **Knave's Seal** promotes thieves and pirates. :spoiler[Late secret shops sell it.]
 - **Mine** works normally (the original's glitch is gone).
 - A **Red Gem** (sells for gold) replaces an Iron Sword drop in Lyn's tale Chapter 5.
-- New finds: :spoiler[a Blue Gem in Living Legend, a Body Ring in new ruins on the Dread Isle, a stealable Energy Ring in Noble Lady of Caelin (Hector's tale), a Runesword chest in Sands of Time].
+- New finds: :spoiler[a Blue Gem in Living Legend, a Body Ring in new ruins on the Dread Isle, a stealable Energy Ring in Noble Lady of Caelin (Hector's tale), a Runesword chest in Sands of Time, and a Speedwing and a Physic in Genesis's chests (the original had a Silver Blade and a Secret Book there)].
 - :spoiler[**Emblem Seal**: Sonia drops it. It can't be used; its description claims +10 hit and avoid while carried (unconfirmed). It isn't the original's Fell Contract.]
 - **Lord seal**: a new item that promotes a lord at level 10 or higher (20,000 G). Where to get it is unconfirmed.
 - :spoiler[Victory or Death's secret shop now sells Earth Seal, Bolting, Purge, Eclipse, Hammerne, Rescue and Warp. Sands of Time's adds Brave weapons and the Knave's Seal.]
@@ -80,7 +80,7 @@ Full topics: [Weapons](hb:06-weapons#notable-weapons), [Items and shops](hb:11-i
 
 **Lyn's tale carry-over.** If a file skips Lyn's tale, her companions now join the later tale at about the level an even Lyn's tale would give, so skipping it no longer leaves them weak. :spoiler[Dorcas is set lower, Rath joins at level 13, and Lucius joins Lyn's tale at level 5 (v1.1). Ninian copies Nils's end-of-Lyn's-tale stats if Lyn's tale was played.]
 
-**Lord promotion.** A **Heaven Seal** promotes a lord. :spoiler[One is now given in a scene just before Four-Fanged Offense (new), one at Unfulfilled Heart (as in the original); the original's gift in Battle Before Dawn is gone. Per the designers' notes, the main lord promotes automatically at the end of Battle Before Dawn (unconfirmed). Their notes also mention a third Heaven Seal that the game's events don't show (unconfirmed).]
+**Lord promotion.** A **Heaven Seal** promotes a lord. :spoiler[One is now given in a scene just before Four-Fanged Offense (new), one at Unfulfilled Heart (as in the original); the original's gift in Battle Before Dawn is gone. Instead, the tale's main lord promotes automatically at the end of Battle Before Dawn (the original did it one chapter later, after Cog of Destiny). The designers' notes mention a third Heaven Seal, but the game's events hold only these two; the guide counts on two.]
 
 Full topics: [Units and growth](hb:07-units-and-growth), [Promotion](hb:08-promotion#lords-and-heaven-seals).
 
@@ -100,20 +100,25 @@ Chapter names and numbers are the original's. What changes on Hard:
 - Chapter 3: Lyn starts one tile further right (v1.1) to reach the Archer on turn 1.
 - Chapter 6: a Hard-only wave on turn 4; door guards drop Door Keys, a chest guard a Chest Key.
 - Chapter 7's side chapter: its boss is now a Soldier; the turn limit to open it (15) is unchanged.
+- Chapter 8: a Hard-only wave on turn 6 (a Thunder Mage and a Myrmidon with a Slim Sword).
 - Chapter 10: no rain, a new central bridge, and Hard-only waves: Pegasus Knights on turns 2–3, a Mercenary and a Brigand on turns 4–5, then Cavaliers on turns 5–7.
 - :spoiler[Chapter 5's boss Bug is rebuilt as a high-Defence, low-Resistance target for mages.]
 
 **Eliwood's and Hector's tales** (all spoilers):
 - :spoiler[**Pale Flower of Darkness** is one large map with both bosses and both recruits. Win by seizing Kenneth's throne; Jerme's side is optional. Snow falls on turns 1–2, 7–9 and 14–16. Karel arrives turn 10; Harken arrives after Jerme falls. The original picked one map and one recruit from how you played.]
 - :spoiler[**Four-Fanged Offense**: Lloyd's version is the default. If the living lords' levels total 50 or more, a Yes/No prompt offers Linus's version.]
-- :spoiler[**A Glimpse in Time** (Hector's tale): opens if Kishuna is killed in Imprisoner of Magic and you accept the offer; the original's Nils level requirement is gone.]
+- :spoiler[**Pale Flower of Darkness**: 24 enemies arrive by event on Eliwood Hard (the original's Jerme map had 12).]
+- :spoiler[**A Glimpse in Time** (Hector's tale): opens if Kishuna is killed in Imprisoner of Magic and you accept the offer; the original's Nils level requirement is gone. Teodor is no longer an enemy boss there.]
+- :spoiler[**Whereabouts Unknown** (Hector's tale): the enemy thieves arrive on turns 5 and 6 (original: 4 and 5).]
 - :spoiler[**Unfulfilled Heart**: a stronger General and eight level 15 Wyvern Knights on turns 9–11. Reinforcements rise from 14 to 23 (Eliwood) and 26 to 35 (Hector).]
 - :spoiler[**Battle Before Dawn** has a new boss, Maxime (a Paladin with lance, sword and axe).]
 - :spoiler[**Crazed Beast** (Hector's tale): Farina arrives on turn 3 (original: 5–6).]
 - :spoiler[**Genesis** (Hector's tale): if Kishuna is still on the map on turn 5, most doors and walls vanish.]
 - :spoiler[**Living Legend**: Pent's death still ends the game, whatever the designers' notes say; in Genesis it doesn't.]
-- :spoiler[Bosses: Bauker level 8 → 18 with an Axereaver; Georg 10 → 15; Lloyd carries a Light Brand in Four-Fanged Offense and a Wo Dao in Cog of Destiny; Victory or Death has fewer reinforcements (51 → 39 Eliwood, 61 → 48 Hector) but is the designers' pick for the hardest map.]
-- :spoiler[New Resolve: two new villages (contents unconfirmed). Dread Isle: new ruins.]
+- :spoiler[Bosses: Bauker level 8 → 18 with an Axereaver; Georg 10 → 15; Sealen level 16; Lloyd carries a Light Brand in Four-Fanged Offense and a Wo Dao in Cog of Destiny; Denning a Brave Bow; Zoldam Nosferatu; Lyn's last boss Lundgren a Hand Axe and a Silver Lance.]
+- :spoiler[**Victory or Death** has fewer reinforcements (51 → 39 Eliwood, 61 → 48 Hector) but is the designers' pick for the hardest map.]
+- :spoiler[**Final chapter, part 1**: enemies that arrive by event rise from 18 to 23 (Eliwood) and 30 (Hector), because clearing the last of the lower rooms now brings a new group: 5 units on Eliwood Hard, 12 on Hector Hard (the original had none).]
+- :spoiler[**New Resolve**: Eliwood's tale gains two villages (Pure Water, Antitoxin) and the Wyrmslayer village moves; Hector's tale has six villages (the original had four). Dread Isle: new ruins.]
 
 Full topics: [Side chapters and branches](hb:15-side-chapters-and-branches), [Fog, weather and terrain](hb:14-fog-weather-terrain#weather).
 

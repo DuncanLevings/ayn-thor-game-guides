@@ -44,6 +44,8 @@ On a long map this costs the whole chapter. That's intended: the guide's plans k
 - retry a turn that merely went badly,
 - redo a purchase, a promotion choice or a missed goal. Those have their own fallbacks in the guide.
 
+The one exception: a few goals decide whether a side chapter or a recruit exists at all, and missing them would cost the 100% list for good. Those steps say so and tell you to restart the chapter, the same way as after a death, before the game saves past them.
+
 The guide uses **in-game saves only**. No emulator save state, load state or rewind is ever part of the plan; the setup phase turns them off.
 
 ## Suspend and saves
@@ -55,4 +57,4 @@ The game has two kinds of save:
 
 Use Suspend and Resume for breaks only: when you close the game or put it down for a while. Never use Resume to undo a death or a bad result. After a death, always go back with **Restart Chapter** as above.
 
-Legacy's patch list adds nothing to the save system, so it's expected to offer three files plus the suspend, like the original. The setup phase checks this on the device. Keep the save file's name the same as the ROM's name, so the save stays linked to the ROM.
+Legacy's patch list adds nothing to the save system, so it's expected to offer three files plus the suspend, like the original. You'll see the file slots when you start the first new game. Never rename the ROM after you've played: RetroArch names the save file after the ROM, and a renamed ROM won't find its save.

@@ -65,8 +65,8 @@ The HMB in Legacy:
 | Tale on Hard | Hidden bonus levels |
 |---|---|
 | Lyn's tale | +1 to +7, set per map |
-| Eliwood's tale | +3 on the first two maps, +4 on the third, then +5 |
-| Hector's tale | +3 on the first two maps, +4 on the third, then +5 |
+| Eliwood's tale | +3 in Chapters 11 and 12, +4 in side chapter 13x, +5 everywhere else |
+| Hector's tale | +3 in Chapters 11 and 12, +4 in side chapter 13x, +5 everywhere else |
 
 So a "level 5 Knight" on Hector Hard fights like a level 10 one. EXP is worked out from the level shown, so Hard enemies give about the same EXP as Normal ones while hitting much harder. [Units and growth](hb:07-units-and-growth#hard-mode-bonus) explains it in full.
 

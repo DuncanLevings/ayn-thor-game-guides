@@ -26,12 +26,6 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 - **Not tried**: the ROM's end-of-Lyn's-tale menu code.
 - **Check**: Chapter 11 on Hard has two Brigands in the north-west corner and one in the centre.
 
-### Pale Flower's "open building" chests
-- **Step**: `eh-15-ch25-town-chests`.
-- **Question**: which building holds the Talisman and Guiding Ring chests?
-- **Tried**: doc 25E text, map image p189-1, ROM chest coordinates (two chests share a south-centre building the image can't separate at that scale).
-- **Not tried**: rendering the map tiles from the ROM.
-
 ### Lyn's tale rank targets
 - **Step**: `l1-01-prologue-ch1-ch2-rank-rules` (optional).
 - **Question**: does Legacy keep the original game's Lyn's-tale rank targets (85 turns, 4,150 EXP, 35,008 G funds, 40% combat)?
@@ -58,10 +52,18 @@ Steps aren't written yet (Stage 2). These are the questions known at the researc
 - **Question**: does a unit or lord falling in a throwaway attempt unlock track 90?
 - **Tried**: Serenes Forest Sound Room page (track 90 plays when a character dies); vanilla research (same open question).
 - **Not tried**: a play test.
-- **Check**: after the Game Over attempt or a death on the spare file, look for track 90 in the Sound Room.
+- **Check**: after the Game Over attempt, look for track 90 in the Sound Room.
+
+### Final chapter part 1 room chests
+- **Step**: `hh-32-final-1-room-chests` (optional).
+- **Question**: are the four chests in the final map's data (Elixir, Fortify, Barrier, Boots) inside the top-left, top-right, bottom-left and bottom-right rooms, and can each be reached?
+- **Tried**: the map's chest list in both ROMs, boss and door positions (hh-32 phase notes); the original game's guide for this map (never mentions them).
+- **Not tried**: the map's terrain tiles.
+- **Check**: as each room empties, look in its far outer corner for a chest.
 
 ## Resolved
 
+- Pale Flower (25E) Talisman and Guiding Ring chests: a small room in the fortress's north, just west of the throne, not a town building (ROM chapter 0x24 location list, Stage 5 review 2026-12-11). `eh-15-ch25-town-chests` covers the four town chests; the two fortress chests are in `eh-15-ch25-seize-the-throne`.
 - Sound Room track 85 (fortune-teller reading, Normal only): excluded by the owner 2026-12-11; track 97 excluded with it (needs 1–94).
 
 - Third Heaven Seal: none. Two seals (the Athos scene after Genesis or Living Legend, and Unfulfilled Heart turn 1); the ROM replaces vanilla's Battle Before Dawn seal with the main lord's automatic promotion at the end of that chapter (eh-16 notes, 2026-12-11).
