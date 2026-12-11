@@ -117,6 +117,7 @@ Generated at Stage 3 (2026-12-10). Maps every planned `coverage.json` item to it
 - `recruit-knoll` (Recruits: Knoll) → `l23-ch21-recruits`
 - `recruit-lorell` (Recruits: Lorell) → `l24-ch21x-recruits`
 - `recruit-secret-character` (Recruits: Secret character) → `l26-ch23-recruits`
+- `recruit-bastion` (Recruits: Bastion) → `l31-ch28-bastion`
 - `recruit-vanessa` (Recruits: Vanessa) → `l01-prologue-ch1-castle-frelia`
 - `recruit-moulder` (Recruits: Moulder) → `l01-prologue-ch1-castle-frelia`
 - `chapter-6x` (Side chapters: Ch 6x Night Break) → `l07-ch6-unlock-6x`

@@ -182,7 +182,7 @@ Join-time bases (class + personal), personal growths and starting weapon ranks f
 | Liselotte | Thief | 8 | 26/14/10/11/4/1/10/9 | 90/70/35/45/15/5/45 (305) | Sword A | new / repurposed slot |
 | Secret character | Soldier | 16 | 34/15/13/11/7/4/12/8 | 60/20/30/35/15/15/25 (200) | Lance C | new / repurposed slot |
 
-Notes: values are as stored in the character table (Myrrh 580 and Margaret 525 growth totals included). Bastion (Gwyllgi, 0 growths) is the Ch 18 summoned dog (LM-B2), not a recruit.
+Notes: values are as stored in the character table (Myrrh 580 and Margaret 525 growth totals included). Bastion (Gwyllgi, 0 growths) joins automatically in Ch 28: the opening (0x96E21B4) clears all units, then loads him blue at L20 (0x96E24E0); the author and players treat him as a playable prepromote (L-S01). Corrected in the l31 pass (phase-notes/l31.md).
 
 ### LM-27 Recruit and reward conditions traced (settles LM-18's open items)
 

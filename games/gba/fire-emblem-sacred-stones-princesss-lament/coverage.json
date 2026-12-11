@@ -332,7 +332,10 @@
     {
       "id": "talk-28-elaine-harriett",
       "group": "Stat-raising talks",
-      "name": "Ch 28: Elaine and Harriett"
+      "name": "Ch 28: Elaine and Harriett",
+      "steps": [
+        "l31-ch28-talks"
+      ]
     },
     {
       "id": "recruit-eirika",
@@ -772,6 +775,14 @@
       "name": "Secret character",
       "steps": [
         "l26-ch23-recruits"
+      ]
+    },
+    {
+      "id": "recruit-bastion",
+      "group": "Recruits",
+      "name": "Bastion",
+      "steps": [
+        "l31-ch28-bastion"
       ]
     },
     {
