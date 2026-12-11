@@ -8,11 +8,7 @@ recommendedLevel: "fixed units"
 deathRisk: high
 ---
 
-A side chapter with Eirika's brother **Ephraim** and three knights: **Forde** and **Kyle** (Cavaliers) and **Orson** (Paladin). No preparations, no healer, no reinforcements, 31 enemies. Win when Ephraim **seizes** the throne. You lose if Ephraim dies.
-
-Orson **leaves for good** after this chapter, with whatever he's holding. Forde and Kyle return later in the story.
-
-Your save from Chapter 5 is in slot 1. A death here means **R3**, then **Restart Chapter** on slot 1.
+A side chapter with Eirika's brother **Ephraim** and three knights, **Forde** and **Kyle** (Cavaliers) and **Orson** (Paladin): no preparations, no healer, no reinforcements, 31 enemies. Win when Ephraim **seizes** the throne; you lose if Ephraim dies. Orson **leaves for good** after this chapter with whatever he's holding, while Forde and Kyle return later in the story.
 
 ::area[Chapter 5x map]{ends="Ephraim seizes the throne"}
 

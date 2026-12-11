@@ -8,7 +8,7 @@ recommendedLevel: "promoted 10–15"
 deathRisk: high
 ---
 
-**Skippable.** Lagdou opens after Chapter 19. This story visit trains the final team; bonus recruits are post-game goals. Stop after floor 5, or earlier when the desired ranks are ready. Easier **Valni floors 1–3** are the fallback if the Ruins' enemies are unsafe.
+**Skippable.** Lagdou opens after Chapter 19; this story visit trains the final team, while its bonus recruits are post-game goals. Stop after floor 5, or earlier when the desired ranks are ready, and fall back to the easier **Valni floors 1–3** if the Ruins' enemies are unsafe.
 
 ::area[Lagdou Ruins]{ends="you leave the ruins"}
 

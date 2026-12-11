@@ -10,8 +10,6 @@ deathRisk: high
 
 At **Port Kiris**, save both villages and recruit **:spoiler[Amelia]** before finishing the rout. Pirates threaten the villages early, so move promptly; the boss can wait.
 
-Use **slot 1** for Eirika's preparation save. Keep the pre-choice copy in **slot 2** intact. On any death, **R3 → Restart → slot 1 → Restart Chapter** (fallback **A + B + Start + Select**).
-
 ::area[Preparations]{ends="the battle starts"}
 
 :::step{#e10-ch9a-recruit-tana at="Preparations" kind=recruit priority=required est=5m collects="recruit-tana" risk="Tana is vulnerable to bows; give her a light lance and keep her outside every archer's range" affects="e11-ch10a-recruit-innes"}
@@ -20,7 +18,7 @@ Use **slot 1** for Eirika's preparation save. Keep the pre-choice copy in **slot
 
 1. Deploy eleven: **Eirika, Tana, Seth, Franz, Vanessa, Ross, Moulder, Artur, Lute, Joshua and Colm**. If Ross is not yet a Pirate, keep him with the ground army rather than trying to cross water.
 2. Give Franz a sword, lance and Vulnerary; he will approach the south-west recruit. Equip Seth for the western push. Give Tana/Vanessa Vulneraries, and keep bow ranges clear of their flight paths.
-3. Save preparations in **slot 1**.
+3. Save preparations in **slot 1**. Keep the pre-choice copy in **slot 2** intact.
 
 Done when: Tana is blue, equipped and deployed, with Franz ready to recruit.
 :::

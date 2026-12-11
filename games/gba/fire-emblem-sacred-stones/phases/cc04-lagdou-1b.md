@@ -8,9 +8,7 @@ recommendedLevel: "promoted 15–20"
 deathRisk: high
 ---
 
-This continues the same climb from floor 6. There's still **no save between floors**: a death sends you back to the world-map save from before floor 1. Heal fully and refill weapons from the convoy at each floor's preparations.
-
-Floor 10 is **ten Draco Zombies**. Their **Wretched Air** ignores Defence, reaches 1–2 tiles and, on Hard, can hit for up to **about 44 damage**; some are faster than your slower units. They only start moving once one of your units is inside their range, so you can take them **one at a time**.
+This continues the same climb from floor 6, still with **no save between floors**: a death sends you back to the world-map save from before floor 1. Heal fully and refill weapons from the convoy at each floor's preparations.
 
 ::area[Lagdou Ruins]{ends="you leave the ruins"}
 
@@ -37,7 +35,7 @@ Done when: floor 7 is cleared and Valter appears as a new ally.
 - **Floor 8** is separate platforms over a void. **Bridges appear and disappear on a fixed schedule**, each on its own timetable, at the start of your turns.
 - **Floor 8** also brings reinforcements for a couple of turns after a unit acts on the **central platform**, the **south-east platform** or the **centre-east platform**, and for four turns after a unit enters the **north-east room**. The Cyclops there opens the room's door if you don't kill it first.
 - **Floor 9:** acting in the **north-west corner** brings one monster a turn from the north-west stairs for three turns. Entering the upper and western parts wakes monsters that were waiting.
-- **Floor 10:** ten Draco Zombies; see above.
+- **Floor 10** is **ten Draco Zombies**. Their **Wretched Air** ignores Defence, reaches 1–2 tiles and, on Hard, can hit for up to **about 44 damage**; some are faster than your slower units. They only start moving once one of your units is inside their range, so you can take them **one at a time**.
 :::
 
 :::plan

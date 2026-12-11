@@ -8,7 +8,7 @@ recommendedLevel: "promoted 10–15"
 deathRisk: high
 ---
 
-**Skippable.** Lagdou opens after Chapter 19. On this file the climb exists for two ranks: **Knoll's dark S** (Gleipnir) and **Artur's light S** (Ivaldi). Stop after floor 5, or sooner once both are S. Easier **Valni floors 1–3** are the fallback if Lagdou's enemies are too strong for this group.
+**Skippable.** Lagdou opens after Chapter 19; on this file the climb exists for two ranks, **Knoll's dark S** (Gleipnir) and **Artur's light S** (Ivaldi). Stop after floor 5, or sooner once both are S, and fall back to the easier **Valni floors 1–3** if Lagdou's enemies are too strong for this group.
 
 ::area[Lagdou Ruins]{ends="you leave the ruins"}
 

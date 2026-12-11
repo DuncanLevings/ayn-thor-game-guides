@@ -8,7 +8,7 @@ recommendedLevel: "12–15"
 deathRisk: medium
 ---
 
-**Skippable.** All five floors are open after Chapter 12. This visit gives **Pirate Ross** his level 10 promotion eligibility and prepares Artur for light-magic duties. It does not require training every recruit.
+**Skippable.** All five floors are open after Chapter 12. This visit gives **Pirate Ross** his level 10 promotion eligibility and prepares Artur for light-magic duties, without training every recruit.
 
 ::area[Tower of Valni]{ends="you leave the tower"}
 

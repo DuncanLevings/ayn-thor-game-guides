@@ -8,9 +8,7 @@ recommendedLevel: "promoted 10–15"
 deathRisk: low
 ---
 
-Stay on the world map after Chapter 19. **Entering Chapter 20 closes world-map shops and training until the ending.** Finish purchases and any desired Valni/Lagdou training first, then make a normal save in **slot 1**. Keep the pre-route **slot 2** intact.
-
-The S-rank goals below can be checked after the next optional training phase. Each unit can have **only one S rank**; do not try to give Saleh anima S and staff S, or Moulder light S and staff S. **Artur's light S and Knoll's dark S** remain later goals.
+Stay on the world map after Chapter 19: **entering Chapter 20 closes world-map shops and training until the ending.** Finish purchases and any desired Valni/Lagdou training first, then make a normal save in **slot 1**, keeping the pre-route **slot 2** intact.
 
 ::area[World map]{ends="you enter Chapter 20"}
 
@@ -39,6 +37,8 @@ Done when: a current level 20 unit's status screen has been opened.
 
 :::step{#e25-last-world-map-s-audhulma at="After the training, once S is reached" kind=achievement priority=recommended est=2m achievement="keeper-of-ymir" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Equip Audhulma at sword S
+Each unit can have **only one S rank**: don't try to give Saleh anima S and staff S, or Moulder light S and staff S. **Artur's light S and Knoll's dark S** remain later goals.
+
 Check **Eirika's sword rank** in status. At **S**, give her **Audhulma** → **Items → Equip** and confirm the equipped weapon. If a different promoted sword user already has sword S, use that unit instead.
 
 If still A, train ordinary swords in the next optional visit or defer this goal to the post-game. Keep **Sieglinde** for Eirika's major monster fights; it has **30 uses**, so it is not an unlimited training weapon.

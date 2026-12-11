@@ -7,18 +7,7 @@ est: 45m
 deathRisk: low
 ---
 
-The **Creature Campaign** is the post-game: Ephraim's army back on the world map with no story. Valni and Lagdou can be climbed again, skirmishes appear, all shops are open, and ten bonus characters join as you clear set floors. Only climbs made **after the ending** count toward them: your story-time Valni clears don't.
-
-| Joins | When |
-|---|---|
-| **Caellach**, **Orson**, **Ismaire** | Valni floors 3, 6 and 8 cleared |
-| **Riev** | 200 enemies defeated in one Valni climb |
-| **Selena** | Valni cleared to the top three times |
-| **Glen**, **Valter**, **Fado** | Lagdou floors 5, 7 and 10 cleared |
-| **Hayden** | 200 enemies defeated in one Lagdou climb |
-| **Lyon** | Lagdou cleared to the top three times |
-
-A new character appears at the next preparations screen after you earn them.
+The **Creature Campaign** is the post-game: Ephraim's army back on the world map with no story. Valni and Lagdou can be climbed again, skirmishes appear, all shops are open, and ten bonus characters join as you clear set floors.
 
 ::area[World map]{ends="you enter the Tower of Valni"}
 
@@ -27,6 +16,14 @@ A new character appears at the next preparations screen after you earn them.
 1. At the title screen choose **Extras → Map**, then pick **slot 2** (Ephraim's Epilogue). You arrive on the world map with the whole army.
 2. Three **monster skirmishes** appear on world-map paths. A skirmish blocks movement along its path until you fight it, so leave them for now unless one stands between you and a shop.
 3. Open the world-map menu → **Save** → **slot 2**. Keep **slot 1** (Eirika's Epilogue) as it is.
+
+The ten bonus characters, and what brings each one. Only climbs made **after the ending** count: your story-time Valni clears don't. A new character appears at the next preparations screen after you earn them.
+- **Caellach**, **Orson**, **Ismaire**: Valni floors 3, 6 and 8 cleared.
+- **Riev**: 200 enemies defeated in one Valni climb.
+- **Selena**: Valni cleared to the top three times.
+- **Glen**, **Valter**, **Fado**: Lagdou floors 5, 7 and 10 cleared.
+- **Hayden**: 200 enemies defeated in one Lagdou climb.
+- **Lyon**: Lagdou cleared to the top three times.
 
 Done when: the Creature Campaign is open on slot 2 and saved there.
 :::

@@ -8,15 +8,13 @@ recommendedLevel: "10–13"
 deathRisk: medium
 ---
 
-This is the last world-map stop before **Chapters 11 and 12**, which run consecutively. The training is optional; the supply check is useful even if you skip the tower. Train current recruits here—**Ewan has not joined yet**.
-
-On the world map, **Save → slot 1** before entering. Any death means **R3 → Restart → slot 1**, then restart the tower visit from that in-game save (fallback **A + B + Start + Select**). Do not choose Resume expecting a different outcome from the same suspended fight.
+The last world-map stop before **Chapters 11 and 12**, which run back to back. The training is optional and covers current recruits only (**Ewan has not joined yet**); the supply check is useful even if you skip the tower.
 
 ::area[Tower of Valni]{ends="you leave the tower"}
 
 ::::step{#e12-valni-1-train at="Floors 1–3, then floor 1 repeats" kind=grind priority=optional est=50m grants="Amelia reaches trainee level 10; safe EXP for Ross and the current bench; 3,000 G from the floor-3 chest" ifSkipped="Leave Amelia on the bench in Chapter 11; use Seth, Gerik and Innes for difficult fights and train her in a later tower visit" affects="e12-valni-1-shop" learn="hb:13-valni-and-lagdou#using-climbs-to-train" risk="Amelia cannot take normal enemy-phase pressure; feed her safe kills with a rescue carrier available"}
 ### Optional: Clear floors 1–3 and train Amelia to 10
-1. Move to **Tower of Valni** on the world map and enter. Deploy eight: **Seth, Moulder, Amelia, Ross, Lute, Colm, Neimi and Tethys**. If Amelia escaped Chapter 9, substitute a bench unit; recruit her in Chapter 13 instead of trying to train her now.
+1. On the world map, **Save → slot 1**, then move to **Tower of Valni** and enter. On a death, R3 → Restart → slot 1 to return to that save; never Resume the same suspended fight. Deploy eight: **Seth, Moulder, Amelia, Ross, Lute, Colm, Neimi and Tethys**. If Amelia escaped Chapter 9, substitute a bench unit; recruit her in Chapter 13 instead of trying to train her now.
 2. Bring iron weapons/tomes, Heal uses, Vulneraries and **Colm's Lockpick**. Seth covers the enemy phase; the weaker units take safe finishing hits. Use Tethys to refresh a trainee or healer, then keep her out of range.
 3. Rout each floor, choosing to **proceed to the next floor** after floors 1 and 2. On floor 3, open the **northern chest** with Colm for **3,000 G before the last kill**, then finish the rout and return to the world map. After Chapter 10, only floors **1–3** are open.
 4. If Amelia is below **trainee level 10**, repeat floor 1: weaken a slow monster with Seth or Ross, finish with Amelia only when she survives any counter, heal, then leave after clearing. Enter another battle once she reaches 10 and choose **Cavalier** for her free promotion. For Ross's free promotion choose **Pirate**.

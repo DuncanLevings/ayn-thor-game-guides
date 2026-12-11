@@ -8,16 +8,14 @@ recommendedLevel: "12–15"
 deathRisk: medium
 ---
 
-Five Valni floors are open after Chapter 12. Use this optional visit to prepare **Ewan** and any of **Franz, Neimi, Vanessa and Colm** still below the level-10 promotion minimum. If they already meet their targets, avoid unnecessary repeat clears.
-
-Save from the world-map menu in **slot 1** before entering. Any death means **R3 → Restart → slot 1**, returning to the last in-game save rather than replaying the same Suspend (fallback **A + B + Start + Select**).
+Five Valni floors are open after Chapter 12. Use this optional visit to prepare **Ewan** and any of **Franz, Neimi, Vanessa and Colm** still below the level-10 promotion minimum, and skip repeat clears once they meet their targets.
 
 ::area[Tower of Valni]{ends="you head to Chapter 13"}
 
 ::::step{#e15-valni-2-train at="Floors 1–5, then floor-1 repeats" kind=grind priority=optional est=65m grants="Ewan reaches Pupil 10; Franz, Neimi, Vanessa and Colm reach level 10+; floor-5 chest loot" ifSkipped="Keep Ewan benched and defer his Shaman/Summoner plan; any candidate below 10 must earn safe story EXP or train on easier floors before promoting" affects="e15-valni-2-ewan-shaman" learn="hb:13-valni-and-lagdou#using-climbs-to-train" risk="Ewan and Tethys cannot take the fast dogs' enemy phase; hold them behind a healthy frontline and keep a carrier ready"}
 ### Optional: Clear five floors and reach promotion levels
 1. Before entering, visit the **Port Kiris world-map Vendor** and buy **Flux (900 G)** for Ewan's future Shaman class. Keep his **Fire** for the Pupil training. Refill healing and ordinary weapons to at least **30 total uses** per active unit.
-2. Enter **Tower of Valni**, deploying eight: **Seth, Moulder, Tethys, Ewan, Franz, Neimi, Vanessa and Colm**. Colm needs his **Lockpick**. Replace an already-ready candidate with another bench unit only if the remaining targets can still be completed.
+2. Save from the world-map menu in **slot 1** (on a death, R3 → Restart → slot 1, never Resume), then enter **Tower of Valni**, deploying eight: **Seth, Moulder, Tethys, Ewan, Franz, Neimi, Vanessa and Colm**. Colm needs his **Lockpick**. Replace an already-ready candidate with another bench unit only if the remaining targets can still be completed.
 3. Clear floors **1–3** with the first-visit method: Seth weakens, trainees take safe kills, Tethys refreshes and Moulder heals. Open the floor-3 **3,000 G** chest before the last kill. If Ewan reaches Pupil 10, take the Shaman choice from the next step at the next battle.
 4. Continue through **floors 4 and 5** using the help below. Open both floor-5 chests before finishing the rout, then return to the world map rather than attempting unopened higher floors.
 5. Check levels. Repeat an **easy floor-1 clear** for candidates still short of **10**; leave after each clear so you can resupply. Give finishing hits to the missing candidates instead of letting Seth take every kill.

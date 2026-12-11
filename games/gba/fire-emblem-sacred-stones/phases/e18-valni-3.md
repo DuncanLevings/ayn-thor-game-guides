@@ -8,15 +8,13 @@ recommendedLevel: "14–17"
 deathRisk: medium
 ---
 
-Six Valni floors are open. Train the next promotion group only as much as needed, and finish **Neimi–Colm A** for the support goal. Save on the world map in **slot 1** before entering; keep slot 2 intact.
-
-Any death means **R3 → Restart → slot 1** to the last in-game save (fallback **A + B + Start + Select**). Retreat while everyone is alive if a generated floor or dwindling supplies makes continuing unsafe.
+Six Valni floors are open. Train the next promotion group only as much as needed, and finish **Neimi–Colm A** for the support goal.
 
 ::area[Tower of Valni]{ends="you head into the desert"}
 
 ::::step{#e18-valni-3-train at="Floors 1–6, then early-floor repeats" kind=grind priority=optional est=70m grants="Gilliam, Kyle, Marisa, Garcia, Cormag and Moulder reach ordinary level 10+; floor-6 chest loot and 5,000 G" ifSkipped="Defer each promotion until its unit reaches 10 through safe story actions or another early-floor visit; keep underlevelled candidates benched" affects="e18-valni-3-bonds-of-trust" learn="hb:05-weapons#brave-weapons" risk="The floor-6 Brave Sword can hit twice before a counter; keep trainees away and check the entire exchange on your frontliner"}
 ### Optional: Clear floor 6 and ready six promotions
-1. Refill healing and iron weapons/tomes before **Tower of Valni**. For the first visit, deploy **Seth, Moulder, Colm, Neimi, Tethys, Gilliam, Kyle and Marisa**. Colm opens chests without keys; Neimi and Colm can build support as you go.
+1. Save on the world map in **slot 1**, keeping slot 2 intact (on a death, R3 → Restart → slot 1). Refill healing and iron weapons/tomes before **Tower of Valni**. Retreat while everyone is alive if a generated floor or dwindling supplies makes continuing unsafe. For the first visit, deploy **Seth, Moulder, Colm, Neimi, Tethys, Gilliam, Kyle and Marisa**. Colm opens chests without keys; Neimi and Colm can build support as you go.
 2. Clear **floors 1–5** using the earlier training method. Give safe finishing kills to candidates below **10** and let Moulder heal real damage. Open the floor-3 fixed chest and both floor-5 random chests before their final kills.
 3. Continue to **floor 6**. Open its **south-west chest**, the **two north-central chests**, and the **north-east 5,000 G chest** with Colm before the rout ends. The three other contents vary; accept the rolled loot.
 4. Finish floor 6 and return to the world map. Check all six candidates: **Gilliam, Kyle, Marisa, Garcia, Cormag and Moulder** need **ordinary class level 10+** for their upcoming promotions.

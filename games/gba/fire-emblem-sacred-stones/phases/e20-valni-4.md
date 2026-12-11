@@ -10,13 +10,11 @@ deathRisk: medium
 
 All eight Valni floors are now open, but **every visit starts on floor 1**. This optional climb reaches the newly available floors 7–8 and builds weapon ranks; separate early-floor visits handle anyone still short of promotion level.
 
-Save on the world map in **slot 1** before entering. On a death, **R3 → Restart → slot 1** to the last in-game save; fallback **A + B + Start + Select**. Retreat while everyone lives if the team or supplies cannot safely finish a generated floor.
-
 ::area[Tower of Valni]{ends="you head to Renais Castle"}
 
 ::::step{#e20-valni-4-wexp at="One full climb, floors 1–8" kind=grind priority=optional est=60m grants="One full Valni clear; A rank for planned sword, anima, axe, bow, lance and staff users" ifSkipped="Build the missing ranks in later story fights, the last world-map training window or post-game catch-up; do not spend a legendary weapon just to force this visit" affects="e20-valni-4-train" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Optional: Clear eight floors and build A ranks
-1. Refill ordinary weapons, tomes and healing. If Moulder's staff rank is short of A, buy **Barrier** from the **Jehanna Hall world-map vendor**; it needs C staves. Put the **Silver Card on the shopper** to halve its 2,250 G price.
+1. Save on the world map in **slot 1** (on a death, R3 → Restart → slot 1). Refill ordinary weapons, tomes and healing. Retreat while everyone lives if the team or supplies cannot safely finish a generated floor. If Moulder's staff rank is short of A, buy **Barrier** from the **Jehanna Hall world-map vendor**; it needs C staves. Put the **Silver Card on the shopper** to halve its 2,250 G price.
 2. Enter **Tower of Valni** with **Eirika, Saleh, Garcia, Neimi, Vanessa, Moulder, Seth and Rennac**. Use the class-ready team; substitute a stronger unit if a deferred promotion leaves one too weak. Rennac opens chests without keys.
 3. Use **Eirika swords, Saleh anima, Garcia axes, Neimi bows, Vanessa lances and Moulder staves**. Give those units the safe attacks/heals rather than feeding all combat to Seth. Preserve legendary weapon uses; ordinary iron weapons and basic tomes work for rank training.
 4. Clear floors **1–6** with the earlier methods and open their chests before the final kills. Continue into floors **7–8** using the help below, then take the return to the world map after the full clear.

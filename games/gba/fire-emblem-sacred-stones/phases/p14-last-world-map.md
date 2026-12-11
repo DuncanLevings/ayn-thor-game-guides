@@ -8,25 +8,20 @@ recommendedLevel: "promoted 10–15"
 deathRisk: low
 ---
 
-Stay on the world map after Chapter 19. **Entering Chapter 20 closes world-map shops and training until the ending.** Finish shopping, the S-rank work below and any training first, then save in **slot 2**. Leave **slot 1** (Eirika's Epilogue) alone.
-
-This file's two legendary goals are **Gleipnir** (Knoll) and **Ivaldi** (Artur). Eirika's file already covers the other S-rank weapons. Both tomes need **S rank** in their type, and each unit can reach S in **only one** weapon type.
-
-## How weapon EXP adds up
-
-Every swing with a tome gives that tome's weapon EXP, **hit or miss**, and a killing blow counts as one extra swing. Going from **A to S takes 70** weapon EXP. The useful tomes for these two units:
-
-| Tome | Weapon EXP per swing | Where this file has it |
-|---|---|---|
-| **Eclipse** (dark) | **8** | The Chapter 15 sand item (5 uses) |
-| **Purge** (light) | **3** | The Chapter 16 Sage's drop (5 uses) |
-| **Shine** (light) | **2** | World-map vendors, 900 G per tome |
-| **Flux**, **Fenrir**, **Divine** | 1 | Vendors and drops |
+Stay on the world map after Chapter 19: **entering Chapter 20 closes world-map shops and training until the ending.** Finish shopping, the S-rank work below and any training first, then save in **slot 2**, leaving **slot 1** (Eirika's Epilogue) alone.
 
 ::area[World map]{ends="you enter Chapter 20"}
 
 :::step{#p14-last-world-map-s-gleipnir at="Before the climb, and again after it" kind=achievement priority=recommended est=5m achievement="path-to-ragnarok" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Equip Gleipnir on Knoll at dark S
+This file's two legendary goals are **Gleipnir** (Knoll) and **Ivaldi** (Artur); Eirika's file already covers the other S-rank weapons. Both tomes need **S rank** in their type, and each unit can reach S in **only one** weapon type.
+
+Every swing with a tome gives that tome's weapon EXP, **hit or miss**, and a killing blow counts as one extra swing. Going from **A to S takes 70** weapon EXP. The useful tomes for these two units, with weapon EXP per swing:
+- **Eclipse** (dark): **8**. The Chapter 15 sand item (5 uses).
+- **Purge** (light): **3**. The Chapter 16 Sage's drop (5 uses).
+- **Shine** (light): **2**. World-map vendors, 900 G per tome.
+- **Flux**, **Fenrir**, **Divine**: 1. Vendors and drops.
+
 1. Open **Knoll's status** and check his dark rank. At **S**, give him **Gleipnir** → **Items → Equip**, then check that it shows as equipped.
 2. If he's still A, his training comes next ([the Lagdou climb](step:p15-lagdou-1-wexp)). Spend the **desert Eclipse** there first: its five swings give **40** of the 70 he needs, even when they miss. Eclipse can't kill (it halves HP), so it softens targets for someone else's kill.
 3. Fill the rest with **Flux** or **Fenrir** finishing blows. Don't swing Gleipnir before S; he can't use it yet.

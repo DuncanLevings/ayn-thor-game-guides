@@ -8,9 +8,13 @@ recommendedLevel: "promoted 12–20"
 deathRisk: high
 ---
 
-Choose the final **12 units** before entering **Black Temple**. Use the roster prepared earlier, including **Tethys**, healing and either **Rennac or two usable Chest Keys**. Save preparations in **slot 1**. **Both parts use the same deployed units, with no normal save between them**: a death in either part means restarting this finale from slot 1.
+Choose the final **12 units** before entering **Black Temple**. **Both parts use the same deployed units, with no normal save between them**, so a death in either part means restarting this finale from slot 1.
 
-Before entering, confirm the **33 story recruits** are all alive in the army:
+::area[Black Temple, part 1]{ends="Lyon falls"}
+
+:::step{#e28-final-chests at="Before Lyon" kind=collect priority=recommended est=10m missable="Collect both chests before defeating Lyon"}
+### Open the two final treasure chests
+Before entering, pick the 12 from the roster prepared earlier, including **Tethys**, healing and either **Rennac or two usable Chest Keys**, and save preparations in **slot 1**. Confirm the **33 story recruits** are all alive in the army:
 
 - Eirika, Seth, Franz, Gilliam, Vanessa, Moulder, Ross, Garcia, Neimi, Colm, Artur, Lute.
 - Natasha, Joshua, Ephraim, Forde, Kyle, Tana, Amelia, Innes, Gerik, Tethys, Marisa.
@@ -18,10 +22,6 @@ Before entering, confirm the **33 story recruits** are all alive in the army:
 
 If a recruit was missed earlier, that file cannot claim the all-recruits ending; keep that goal pending for the second route. Never count a permanent death as acceptable progress.
 
-::area[Black Temple, part 1]{ends="Lyon falls"}
-
-:::step{#e28-final-chests at="Before Lyon" kind=collect priority=recommended est=10m missable="Collect both chests before defeating Lyon"}
-### Open the two final treasure chests
 1. Clear the southern approach enemies, then escort **Rennac** to the **western door** → the **Master Seal** chest in the small room behind it.
 2. Cross behind your cleared frontline to the **eastern door** → the **Angelic Robe** chest in the room behind it. If using keys instead, give a safe unit the keys and open each door/chest; nearby Wights also drop keys.
 3. Retain the Seal for any deferred promotion. Give the Robe to a boss attacker whose HP is short of its survival check, then **Use** it before the final exchanges. Keep it if nobody needs the HP.

@@ -8,15 +8,7 @@ recommendedLevel: "promoted 10–20"
 deathRisk: medium
 ---
 
-Climb all eight floors in one run with the [team from the last phase](step:cc01-start-team). Between floors the game asks whether to go on: choose **go on** every time until floor 8. Choosing to return ends the climb, and the next visit starts again at floor 1.
-
-There's **no save between floors**. If anyone dies, **R3** (or **A + B + Start + Select**) → slot 2: you're back on the world map before the climb, and the floors you cleared this run don't count.
-
-Valni's monsters are generated fresh on every floor at the Hard bonus for Chapters 4–14, so this promoted team outclasses most of them. The danger is being careless with a few strong ones: check every group's weapons and ranges before moving in.
-
-:::variant{when="mod:sacred-stones-plus"}
-**Sacred Stones Plus MIX** gives Valni's monsters a larger Hard bonus. Check the real enemy stats on floor 1 before committing to the full eight-floor run with this team.
-:::
+Climb all eight floors in one run with the [team from the last phase](step:cc01-start-team), choosing **go on** after every floor until floor 8. There's **no save between floors**: a death sends you back to the world-map save before the climb, and the floors cleared this run don't count.
 
 ::area[Tower of Valni]{ends="you leave the tower"}
 
@@ -31,15 +23,23 @@ Riev joins once **one climb** defeats **200 or more enemies**. The game checks t
 Done when: Riev appears as a new ally.
 :::
 
-:::step{#cc02-valni-1-caellach at="Floors 1–3" kind=recruit priority=required est=25m achievement="valni-explorer-i" collects="cc-recruit-caellach"}
+::::step{#cc02-valni-1-caellach at="Floors 1–3" kind=recruit priority=required est=25m achievement="valni-explorer-i" collects="cc-recruit-caellach"}
 ### Clear floors 1–3 (Caellach)
+Between floors the game asks whether to go on. Choosing to return ends the climb, and the next visit starts again at floor 1.
+
+Valni's monsters are generated fresh on every floor at the Hard bonus for Chapters 4–14, so this promoted team outclasses most of them. The danger is being careless with a few strong ones: check every group's weapons and ranges before moving in.
+
+:::variant{when="mod:sacred-stones-plus"}
+**Sacred Stones Plus MIX** gives Valni's monsters a larger Hard bonus. Check the real enemy stats on floor 1 before committing to the full eight-floor run with this team.
+:::
+
 1. **Floor 1:** clear everything, including the **Entombed** boss. Kill every enemy: each one counts toward the 200.
 2. **Floor 2:** the **Maelduin** boss has a **Tomahawk** (range 1–2). Walking into the **far eastern strip** wakes an extra group, so clear the rest first and keep the rear covered.
 3. **Floor 3:** Rennac opens the **northern chest (3,000 G)** before the last kill. The boss is an **Elder Bael**.
 4. Go on to floor 4. **Caellach** joins at the next preparations screen.
 
 Done when: floor 3 is cleared and Caellach appears as a new ally.
-:::
+::::
 
 :::step{#cc02-valni-1-orson at="Floors 4–6" kind=recruit priority=required est=25m achievement="valni-explorer-ii" collects="cc-recruit-orson"}
 ### Clear floors 4–6 (Orson)

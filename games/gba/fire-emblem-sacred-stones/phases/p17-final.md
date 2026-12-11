@@ -8,14 +8,16 @@ recommendedLevel: "promoted 12–20"
 deathRisk: high
 ---
 
-Pick the final **12 units** before entering **Black Temple**: the team from the [last world-map stop](step:p14-last-world-map-final-team), with **Tethys**, healing and either **Rennac** or **two Chest Keys**. **Both parts use the same 12, with no save between them**: a death in either part means restarting from slot 2.
-
-This map is Eirika's final map **flipped left to right**. The chests, the key-carrying Wights and the two flying reinforcement waves swap sides; Lyon, the stairs below him and the final boss are unchanged.
+Pick the final **12 units** before entering **Black Temple**. **Both parts use the same 12, with no save between them**, so a death in either part means restarting from slot 2.
 
 ::area[Final map, part 1]{ends="Lyon falls"}
 
 :::step{#p17-final-chests at="Before Lyon" kind=collect priority=recommended est=10m missable="Open both chests before defeating Lyon"}
 ### Open the two final chests
+Before entering, pick the team from the [last world-map stop](step:p14-last-world-map-final-team), with **Tethys**, healing and either **Rennac** or **two Chest Keys**.
+
+This map is Eirika's final map **flipped left to right**: the chests, the key-carrying Wights and the two flying reinforcement waves swap sides, while Lyon, the stairs below him and the final boss are unchanged.
+
 1. Clear the southern approach, then take **Rennac** through the **western door** to the **Master Seal** chest in the small room behind it.
 2. Cross behind your cleared front line to the **eastern door** and open the **Angelic Robe** chest behind it. Using keys instead? On this route the **western Wights** carry a Door Key and a Chest Key, and one **eastern Wight** carries another Door Key.
 3. Keep the Seal for any unfinished promotion. Give the Robe (+7 HP) to a boss attacker who is short of HP and **Use** it before the final fights.

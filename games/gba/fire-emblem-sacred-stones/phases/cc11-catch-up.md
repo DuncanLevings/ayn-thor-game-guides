@@ -7,7 +7,7 @@ recommendedLevel: "promoted 15–20"
 deathRisk: medium
 ---
 
-Every step here is a **fallback**. Skip any step whose checklist goal is already ticked from Eirika's or Ephraim's file. Training happens in **Valni**: its monsters are weaker than Lagdou's, and you can **return** after any floor (a return ends the climb but keeps everything earned). Save in **slot 2** before each visit.
+Every step here is a **fallback**: skip any step whose checklist goal is already ticked from Eirika's or Ephraim's file. Training happens in **Valni**, whose monsters are weaker than Lagdou's and where you can **return** after any floor (a return ends the climb but keeps everything earned); save in **slot 2** before each visit.
 
 :::step{#cc11-catch-up-s-ranks kind=achievement priority=optional est=40m achievement="keeper-of-ymir,sword-of-judgment,slayer-of-tyr,path-to-ragnarok,gnawer-of-the-tree,rooster-of-yggdrasil,light-of-creation,mother-of-the-sun" learn="hb:05-weapons#weapon-ranks-and-s-rank"}
 ### Reach S and equip any legendary weapon still missing
