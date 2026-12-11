@@ -42,6 +42,48 @@
       "group": "Magvelian Ores",
       "name": "Prologue: Seth never fights (shared by both route files)",
       "steps": []
+    },
+    {
+      "id": "track-64-game-over",
+      "group": "Sound Room",
+      "name": "Track 64: Game Over",
+      "steps": []
+    },
+    {
+      "id": "track-65-in-sorrows-shroud",
+      "group": "Sound Room",
+      "name": "Track 65: In Sorrow's Shroud",
+      "steps": []
+    },
+    {
+      "id": "recruit-ross",
+      "group": "Recruits",
+      "name": "Ross",
+      "steps": []
+    },
+    {
+      "id": "recruit-garcia",
+      "group": "Recruits",
+      "name": "Garcia",
+      "steps": []
+    },
+    {
+      "id": "recruit-neimi",
+      "group": "Recruits",
+      "name": "Neimi",
+      "steps": []
+    },
+    {
+      "id": "recruit-colm",
+      "group": "Recruits",
+      "name": "Colm",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-nature-rush",
+      "group": "Skill scrolls",
+      "name": "Ch 3: Nature Rush (Eirika file)",
+      "steps": []
     }
   ]
 }
