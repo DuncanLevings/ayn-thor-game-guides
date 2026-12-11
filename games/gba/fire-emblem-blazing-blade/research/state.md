@@ -6,7 +6,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Current stage: Stage 4 (writing). Skeleton approved by the owner 2026-12-10, including the FE7 Plus run split (l2 standalone, eh required under Plus)
 - Last updated: 2026-12-10 (batch 5: systems SYS-22–35, collectibles, endgame, rates, enemy levels, gate)
 - Completed: versions survey (versions.md; owner chose all four proposed packs, 2026-12-10); Stage 0 scaffold of all four packs
-- Current task: Stage 4: handbook basics (01–03), then l1 phases in order. 00-setup written 2026-12-10
+- Current task: Stage 4: e1 phases (Eliwood Normal) in order, after the handbook topics they link (04 combat, 05 weapons, 07 promotion, 10 items, 13 fog). Written: 00-setup, handbook 01–03, l1-01 to l1-04 (2026-12-10). Owner decision pending for l2: whether the Lyn Hard Prologue power-on RNG sequence (S001) counts as an exploit
 - Relevant research files / claim IDs: gate.md; versions.md; device-compat.md (DC-01–15); stages.md; difficulty.md (DF-01–10); missables.md (MS-01–04); systems.md (SYS-01–35); coverage-notes.md (CV-01–10); endgame.md (END-01–05); rates.md (RT-01–07); mods.md. Sources in source-manifest.md. This pack owns the research shared by the group.
 - Open gaps and consequences:
   - RetroAchievements: base set read (87 achievements, coverage.json, coverage-notes.md); hack sets unknown (V22); hash list not pasted (low impact)
