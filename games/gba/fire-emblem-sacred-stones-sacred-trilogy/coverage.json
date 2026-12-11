@@ -84,6 +84,54 @@
       "group": "Skill scrolls",
       "name": "Ch 3: Nature Rush (Eirika file)",
       "steps": []
+    },
+    {
+      "id": "recruit-artur",
+      "group": "Recruits",
+      "name": "Artur",
+      "steps": []
+    },
+    {
+      "id": "recruit-lute",
+      "group": "Recruits",
+      "name": "Lute",
+      "steps": []
+    },
+    {
+      "id": "recruit-natasha",
+      "group": "Recruits",
+      "name": "Natasha",
+      "steps": []
+    },
+    {
+      "id": "scroll-e-miracle",
+      "group": "Skill scrolls",
+      "name": "Ch 5: Miracle (Eirika file)",
+      "steps": []
+    },
+    {
+      "id": "recruit-joshua",
+      "group": "Recruits",
+      "name": "Joshua",
+      "steps": []
+    },
+    {
+      "id": "track-58-colosseum-entrance",
+      "group": "Sound Room",
+      "name": "Track 58: Colosseum Entrance",
+      "steps": []
+    },
+    {
+      "id": "track-59-in-the-colosseum",
+      "group": "Sound Room",
+      "name": "Track 59: In the Colosseum",
+      "steps": []
+    },
+    {
+      "id": "track-60-colosseum-victory",
+      "group": "Sound Room",
+      "name": "Track 60: Colosseum Victory",
+      "steps": []
     }
   ]
 }
