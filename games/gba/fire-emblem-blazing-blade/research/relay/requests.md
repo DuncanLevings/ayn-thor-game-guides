@@ -10,8 +10,9 @@ The owner can't run relay prompts (2026-12-10). Blocked sources go to the owner 
 
 | # | File | Why | Status |
 |---|---|---|---|
-| V21 | `V21-ra-fe7-game-p01.md` | RetroAchievements set for vanilla FE7: achievement list for the 100% checklist | awaiting paste |
-| V22 | `V22-ra-game-36979-p01.md` | Identify this RA page (an FE7 hack set?) | awaiting paste |
-| V23 | `V23-rhdn-fe7-hacks-p01.md` | Romhacking.net FE7 hack listings: versions, downloads, anything missed on FEU | awaiting paste |
-| V24 | `V24-romhackplaza-blazing-blade-plus-p01.md` | What "Blazing Blade +" is | awaiting paste |
-| V25 | `V25-fe7-plus-readme-p01.md` | FE7 Plus patch variants and change list; decides which variant the mod covers (was O1) | awaiting paste |
+| V21 | `V21-ra-fe7-game-p01.md` | RetroAchievements set for vanilla FE7: achievement list for the 100% checklist. Cloudflare check blocks the agent (curl and built-in browser, 2026-12-10) | awaiting paste |
+| V22 | `V22-ra-game-36979-p01.md` | Identify this RA page (an FE7 hack set?). Cloudflare-blocked | awaiting paste |
+| V23 | `V23-rhdn-fe7-hacks-p01.md` | Romhacking.net FE7 hack listings; lowest priority, since FEU and RomHack Plaza found nothing missing. Cloudflare-blocked | awaiting paste |
+| V24 | — | "Blazing Blade +" | done 2026-12-10: the agent read RomHack Plaza in the built-in browser; it's FE7 Plus |
+| V25 | — | FE7 Plus readme | done 2026-12-10: owner download; see mods.md |
+| D1 | Blaze and Thunder v2.3 patch + "Unlocked Modes Save" from https://anarch16sync.itch.io/fe-blaze-and-thunder | Patch checksum for the Blaze and Thunder pack; the save unlocks Hard Mode | awaiting download |

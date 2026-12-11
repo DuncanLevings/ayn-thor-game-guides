@@ -2,29 +2,16 @@
 
 ## Private library
 
-- Location: source-notes/ (git-ignored)
-- Backup/restore: not configured
-- Availability: not checked
-
-Keep credentials and private access links out of this file. If captures are unavailable, record the limit and use existing original research summaries before re-fetching.
+- Location: the vanilla pack's `research/source-notes/` holds the survey captures for this hack (git-ignored); this pack's own `source-notes/` holds anything added later.
+- Availability: present on the owner's PC (2026-12-10)
 
 ## Sources
 
-Add one entry per stable source ID:
+### P01 — Patch file
 
-### S001 — <title>
-
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
+- Owner's download: `Fire Emblem 7 - The Lightning Hack.7z` (SHA-1 `300081df0153f2a782c9f47e1cda92f30643cfb6`), files dated 2026-04-27 (the deployment-slot update)
+- Four UPS patches: base, `[FG]`, `[LEM-HMB]`, `[FG] [LEM-HMB]`. **Supported: `Fire Emblem 7 - The Lightning Hack [LEM-HMB].ups`** (intake). Source CRC32 `2a524221` = clean US ROM; output CRC32 `c5d69bf1`
+- `README-CREDITS.txt`: [FG] = fixed growths; [LEM-HMB] = enemy Hard Mode bonuses in Lyn and Eliwood Hard Modes too. Full patch and asset credit list (includes Casual Mode, danger zone, HP bars, Str/Mag split, ×3 effectiveness patch, support-range patch)
+- Capture: vanilla pack `cap/owner-downloads/fe7-lightning-README-CREDITS.txt`
 
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.

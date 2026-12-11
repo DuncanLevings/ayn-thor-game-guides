@@ -2,29 +2,16 @@
 
 ## Private library
 
-- Location: source-notes/ (git-ignored)
-- Backup/restore: not configured
-- Availability: not checked
-
-Keep credentials and private access links out of this file. If captures are unavailable, record the limit and use existing original research summaries before re-fetching.
+- Location: the vanilla pack's `research/source-notes/` holds the survey captures for this hack (git-ignored); this pack's own `source-notes/` holds anything added later.
+- Availability: present on the owner's PC (2026-12-10)
 
 ## Sources
 
-Add one entry per stable source ID:
+### P01 — Patch file
 
-### S001 — <title>
-
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
+- Download page: https://anarch16sync.itch.io/fe-blaze-and-thunder (read 2026-12-10). Files: **`Fire Emblem 7 - Blaze and Thunder v2.3`** (1.9 MB) and **`Unlocked Modes Save`** (32 kB)
+- The page says this version keeps the forced tutorial and locks Hard Mode, and offers the save file to unlock mode select. It's an in-game save file, not an emulator save state, so it's allowed (save discipline)
+- **Not yet downloaded by the owner.** Patch CRC to check once it is
+- Capture: vanilla pack `cap/owner-downloads/blaze-and-thunder-itch-page.html`
 
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.

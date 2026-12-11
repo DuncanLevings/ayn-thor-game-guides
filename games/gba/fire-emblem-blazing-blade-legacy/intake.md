@@ -2,7 +2,7 @@
 
 Recorded 2026-12-10 (Stage 1; owner accepted the proposed defaults, with the never-played handbook rule). Versions survey: `../fire-emblem-blazing-blade/research/versions.md`. One of four Blazing Blade packs; shared research lives in the vanilla pack.
 
-- **Edition / version / DLC:** Fire Emblem 7 Legacy (TheSmithPlays team) patch on the clean US ROM. Version seen: v1.1.0 (Jan 2026); Stage 2 records the patch file and checksum.
+- **Edition / version / DLC:** Fire Emblem 7 Legacy (TheSmithPlays team) patch on the clean US ROM. Patch `FE7 Legacy V1.1.bps` (v1.1, Jan 2026); checksums in research/source-manifest.md P01.
 - **Mods planned:** none (hacks can't be combined with other patches)
 - **Already tested on the Odin 3 Portal?:** no (agent researches compatibility in Stage 2)
 - **Difficulty:** each tale on its hardest setting: **Hector Hard Mode** as the main target, Eliwood Hard, Lyn Hard (Legacy adds Hard Mode bonuses to Lyn and Eliwood Hard). Casual Mode off.

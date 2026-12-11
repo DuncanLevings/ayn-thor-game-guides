@@ -13,7 +13,8 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - Shared research: the vanilla pack owns it. Record only differences in `delta.md` (research-and-sourcing.md → Version groups); start Stage 2 after the vanilla research gate passes.
   - Private captures from the survey (FEU threads, and for Legacy its v1.1 doc text) are in the vanilla pack's research/source-notes/cap/; reuse them, don't re-fetch.
 - Open gaps and consequences:
-  - RetroAchievements set for this hack unknown (vanilla pack paste files V21–V24).
+  - RetroAchievements set for this hack unknown (vanilla pack paste files V21–V22).
+  - Patch file not downloaded yet (vanilla pack owner task D1).
 - Sources or private captures unavailable:
 - Next bounded investigation:
 - Search/time budget and stopping condition:

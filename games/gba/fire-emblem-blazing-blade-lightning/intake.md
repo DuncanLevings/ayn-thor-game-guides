@@ -2,7 +2,7 @@
 
 Recorded 2026-12-10 (Stage 1; owner accepted the proposed defaults, with the never-played handbook rule). Versions survey: `../fire-emblem-blazing-blade/research/versions.md`. One of four Blazing Blade packs; shared research lives in the vanilla pack.
 
-- **Edition / version / DLC:** The Lightning Hack (CrimsonFox) on the clean US ROM, latest build (v1.0 with the Apr 2026 update seen). **Patch variant: LEM-HMB** (Hard Mode bonuses in Lyn and Eliwood Hard), **not FG** (random level-ups). Stage 2 records the exact file and checksum.
+- **Edition / version / DLC:** The Lightning Hack (CrimsonFox) on the clean US ROM, build dated 2026-04-27, file `Fire Emblem 7 - The Lightning Hack [LEM-HMB].ups`. **Patch variant: LEM-HMB** (Hard Mode bonuses in Lyn and Eliwood Hard), **not FG** (random level-ups). Checksums: research/source-manifest.md P01.
 - **Mods planned:** none (hacks can't be combined with other patches)
 - **Already tested on the Odin 3 Portal?:** no (agent researches compatibility in Stage 2)
 - **Difficulty:** each tale on its hardest setting with the LEM-HMB patch: **Hector Hard Mode** as the main target, Eliwood Hard, Lyn Hard. Casual Mode off.

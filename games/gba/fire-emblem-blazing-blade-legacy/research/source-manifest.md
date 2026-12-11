@@ -2,29 +2,16 @@
 
 ## Private library
 
-- Location: source-notes/ (git-ignored)
-- Backup/restore: not configured
-- Availability: not checked
-
-Keep credentials and private access links out of this file. If captures are unavailable, record the limit and use existing original research summaries before re-fetching.
+- Location: the vanilla pack's `research/source-notes/` holds the survey captures for this hack (git-ignored); this pack's own `source-notes/` holds anything added later.
+- Availability: present on the owner's PC (2026-12-10)
 
 ## Sources
 
-Add one entry per stable source ID:
+### P01 — Patch file
 
-### S001 — <title>
-
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
+- Owner's download: `Fire.Emblem.7.Legacy.V1.1.Patches.zip` (SHA-1 `ff655fea8f4324768666aceb9e8c52d1f329d5b8`) → `FE7 Legacy V1.1.bps` (**BPS**, not UPS)
+- Source CRC32 `2a524221` = clean US ROM (vanilla pack V26); output CRC32 `63f7b4d6`
+- Readme: requires the US ROM with SHA-1 `c735fdbb9e8abe19e0c6a44708df19acc962e204`; EU/AU ROMs won't work. Recommends Rom Patcher JS. Saves carry over between versions when the .sav name matches the ROM name (v1.1 release notes)
+- Capture: vanilla pack `cap/owner-downloads/fe7-legacy-v1.1-README.txt`; design doc text `cap/other/fe7-legacy-doc-v1.1.txt` (403 pages)
 
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.

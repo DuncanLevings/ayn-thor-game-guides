@@ -2,7 +2,7 @@
 
 Recorded 2026-12-10 (Stage 1; owner accepted the proposed defaults, with the never-played handbook rule). Versions survey: `../fire-emblem-blazing-blade/research/versions.md`. One of four Blazing Blade packs; shared research lives in the vanilla pack.
 
-- **Edition / version / DLC:** Blaze and Thunder (Anarch16sync) patch on the clean US ROM, current itch.io build (Oct 2026 hotfix seen); Stage 2 records the exact build and checksum.
+- **Edition / version / DLC:** Blaze and Thunder (Anarch16sync) patch on the clean US ROM, **v2.3** from itch.io (latest file on the page 2026-12-10), plus the "Unlocked Modes Save" file the author provides to unlock Hard modes. Stage 2 records the patch checksum.
 - **Mods planned:** none (hacks can't be combined with other patches)
 - **Already tested on the Odin 3 Portal?:** no (agent researches compatibility in Stage 2)
 - **Difficulty:** each tale on its hardest setting: **Hector Hard Mode** as the main target (ambush reinforcements), Eliwood Hard, Lyn Hard (this hack gives Hard Mode bonuses to every hard mode).
