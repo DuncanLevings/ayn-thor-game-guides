@@ -117,7 +117,7 @@ Transcripts are research input like any other source: paraphrase, never copy.
 
 ## Device compatibility research
 
-The target is the **AYN Odin 3 Portal** (Qualcomm Dragonwing Q8, reported as Snapdragon 8 Elite class). The Ayn Thor is deprecated as a target; Thor findings already recorded stay as evidence for the same runtime, not for this device.
+The target is the **AYN Odin 3 Portal** (Qualcomm Dragonwing Q8, reported as Snapdragon 8 Elite class). The **Ayn Thor** (any model; Snapdragon 8 Gen 2) is the alternate target and may replace it. When Thor-specific reports turn up during research, record them in the pack's `thor` / `thorCompat` fields rather than discarding them; don't spend extra research budget on the Thor unless the owner asks.
 
 For every game (and every mod the owner chose):
 - Search for reports on the **Odin 3 Portal** and the **Odin 3** (same chip family) first, then on other Snapdragon 8 Elite Android handhelds and phones. Older Snapdragon 8 Gen 2 reports (Ayn Thor, Odin 2 family, Retroid Pocket 5/Mini) are a weaker proxy: a game that works there usually works here, but GPU-driver issues differ between Adreno generations, so say which chip a report came from. Use similar emulator/Windows-layer setups too.

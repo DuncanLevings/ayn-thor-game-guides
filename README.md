@@ -16,7 +16,7 @@ Offline, step-by-step game guides built for the **AYN Odin 3 Portal** (7" 1080p 
 | `npm run build` | Validate → compile content → production build into `dist/` |
 | `npm run preview` | Serve the production build (http://localhost:4173) |
 
-Desktop preview of the device screen: open the app with `?preview=odin` (deprecated Thor presets are still listed).
+Desktop preview of the device screen: open the app with `?preview=odin` (Ayn Thor presets are listed too).
 
 ## On the Odin 3 Portal
 

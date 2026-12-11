@@ -171,7 +171,7 @@ Before setting `status: "complete"`:
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content
 - [ ] No text recommends save states, load states or rewind; every retry says how to soft reset and which save to load; emulated games have the lockdown and clean-exit steps in `00-setup`
-- [ ] Previewed at every `odin*` preset in the app's preview mode; nothing scrolls horizontally
+- [ ] Previewed at every `odin*` preset and the `thor` preset in the app's preview mode; nothing scrolls horizontally
 
 ## Extending or correcting a guide later
 

@@ -29,9 +29,9 @@ The game runs full screen. The player switches to the guide with Android's recen
 - Save on hide (`visibilitychange`), as the store already does, so nothing is lost if the app is killed in the background.
 - No "are you still there" state, timers or animations on resume. Showing the app must be instant.
 
-### Deprecated: Ayn Thor Max bottom screen
+### Alternate target: Ayn Thor bottom screen
 
-Kept for reference and available in the preview (`thor*` presets, not labelled deprecated), but no longer the design target: the Odin floor preset is what layouts must pass.
+The Odin 3 Portal is the design target, but the owner may switch to an Ayn Thor (any model). Keep layouts working at the `thor*` presets too: no horizontal scrolling or clipped controls at 538 px wide. The values below were measured on the Thor Max.
 
 **Ayn Thor Max bottom screen: 3.92" AMOLED, 1240 × 1080 physical px (landscape), 60 Hz, touch.**
 
@@ -48,7 +48,7 @@ Kept for reference and available in the preview (`thor*` presets, not labelled d
 
 Sources: [foldcade #43 hardware checklist](https://github.com/predmore/foldcade/issues/43) (adb `dumpsys display` / `wm density` output, Oct & Dec 2026), corroborated by [better-dual-screen-assistant AGENTS.md](https://github.com/stormpanda/better-dual-screen-assistant/blob/main/AGENTS.md) (`displayId = 4`, 1240×1080, 369 dpi). For reference, the top screen on stock is 1920×1080 at the same 369 dpi ≈ 833 × 468 CSS px.
 
-#### Deprecated presets
+#### Thor presets
 
 | Preset | CSS viewport | When |
 |---|---|---|

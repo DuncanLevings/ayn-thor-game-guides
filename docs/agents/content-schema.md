@@ -47,8 +47,8 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
     "notes": "Community reports + recommended settings; details in 00-setup",
     "verified": false                   // true only once the owner confirms on device
   },
-  // "thor": { … }                      // DEPRECATED: same shape, for the Ayn Thor. Still validated, not shown.
-                                        // Keep existing data; don't add it to new packs.
+  "thor": { … },                       // optional, same shape, for the Ayn Thor (alternate target; any model).
+                                        // Shown under About when present. Record it whenever research covers the Thor.
 
   "difficulty": {
     "setting": "Hardest available",     // what "max difficulty" means for THIS game
@@ -85,7 +85,7 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
       "changes": ["rebalance", "new-content"],   // rebalance | new-content | removes-content | qol | difficulty | visual
       "conflictsWith": ["classic-enhanced"],
       "requires": [],
-      "deviceCompat": "unknown",        // same scale as device.compat (thorCompat: deprecated)
+      "deviceCompat": "unknown",        // same scale as device.compat; thorCompat likewise for the Thor
       "achievements": "Still unlock"    // effect on achievements, if known
     }
   ],

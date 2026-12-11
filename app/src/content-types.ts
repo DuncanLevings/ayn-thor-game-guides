@@ -23,7 +23,7 @@ export interface ModDef {
   conflictsWith?: string[];
   requires?: string[];
   deviceCompat?: Compat;
-  /** @deprecated Ayn Thor; kept for existing data, not shown. */
+  /** Ayn Thor, the alternate target. */
   thorCompat?: Compat;
   achievements?: string;
 }
@@ -127,7 +127,7 @@ export interface GameManifest {
   writtenThrough: string | null;
   goal: string;
   device?: DeviceCompat;
-  /** @deprecated Ayn Thor; kept for existing data, not shown. */
+  /** Ayn Thor, the alternate target. */
   thor?: DeviceCompat;
   difficulty?: { setting?: string; notes?: string };
   permadeath?: { enabled: boolean; policy?: string; rewind?: string };
@@ -224,5 +224,5 @@ export interface ThemeFamily {
   libraryTile?: string; // CSS gradient
 }
 
-/** How a game runs on a handheld: `GameManifest.device` (current target) or the deprecated `thor`. */
+/** How a game runs on a handheld: `GameManifest.device` (current target, Odin 3 Portal) or `thor` (alternate target, Ayn Thor). */
 export interface DeviceCompat { runsVia?: string; compat?: Compat; notes?: string; verified?: boolean }

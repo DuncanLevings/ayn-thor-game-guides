@@ -5,7 +5,7 @@ Read this first. It is the entry point for any AI agent (Codex, Claude Code, etc
 ## What this project is
 
 A personal, offline-first **game guide web app** for the **AYN Odin 3 Portal** (Max, 16 GB / 1 TB): a single-screen Android handheld with a 7" 1920×1080 OLED touchscreen, held in landscape.
-The game and the guide share that one screen. The player **switches between them** with Android's recent-apps switch, so the guide is opened many times per session for a few seconds at a time. It must reopen exactly where it was and show the current step at a glance. The CSS viewport is provisional until measured on the device (`ui-guidelines.md` → Target device).
+The game and the guide share that one screen. The player **switches between them** with Android's recent-apps switch, so the guide is opened many times per session for a few seconds at a time. It must reopen exactly where it was and show the current step at a glance. The CSS viewport is provisional until measured on the device (`ui-guidelines.md` → Target device). The **Ayn Thor** (any model, dual screen) is the alternate target and may replace the Odin; keep the app working at its presets.
 
 The guides are **not** generic wikis. Each game has:
 
