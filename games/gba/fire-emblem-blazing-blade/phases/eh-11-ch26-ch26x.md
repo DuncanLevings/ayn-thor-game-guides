@@ -12,7 +12,7 @@ Hold out 15 turns in the fog with ten units while a young mage joins and talks t
 
 ::area[Chapter 26 map]{ends="turn 15 ends"}
 
-:::step{#eh-11-ch26-ch26x-recruit-nino at="Preparations to turn 6" kind=recruit priority=required est=15m collects="recruit-nino" achievement="little-assassin" affects="eh-11-ch26-ch26x-recruit-nino-and-have-her-talk-to-jaffar" learn="hb:13-fog-weather-terrain#fog-of-war,hb:09-map-commands#visit-and-talk"}
+:::step{#eh-11-ch26-ch26x-recruit-nino at="Preparations to turn 6" kind=recruit priority=required est=15m collects="recruit-nino" achievement="little-assassin" ifSkipped="Without her the assassin can't join, and the side chapter after this one doesn't open" affects="eh-11-ch26-ch26x-recruit-nino-and-have-her-talk-to-jaffar" learn="hb:13-fog-weather-terrain#fog-of-war,hb:09-map-commands#visit-and-talk"}
 ### Split up in the fog and recruit :spoiler[Nino] with Lyn
 If **Little Assassin** unlocked in an earlier run, you can skip the extra effort of viewing her, but recruit her anyway: she opens the side chapter.
 
@@ -53,7 +53,7 @@ Done when: :spoiler[Nino] has joined and you've viewed her status screen.
 Done when: the Boots, Brave Lance, Rescue staff and Delphi Shield are yours, and the Earth Seal if a thief could reach it safely.
 :::
 
-:::step{#eh-11-ch26-ch26x-recruit-nino-and-have-her-talk-to-jaffar at="Turns 2–12" kind=prep priority=required est=10m requires="eh-11-ch26-ch26x-recruit-nino" affects="eh-11-ch26-ch26x-recruit-jaffar,eh-11-ch26-ch26x-clear-night-of-farewells,eh-12-ch27-ch28-clear-cog-of-destiny" missable="Side chapter 26x, its recruit and the Fell Contract are lost unless the young mage talks to the assassin in this chapter and both survive it" risk="The assassin fights on his own, and the boss's Paladin rides out for anything in reach of the bottom-left" learn="hb:09-map-commands#rescue-and-drop"}
+:::step{#eh-11-ch26-ch26x-recruit-nino-and-have-her-talk-to-jaffar at="Turns 2–12" kind=prep priority=required est=10m requires="eh-11-ch26-ch26x-recruit-nino" ifSkipped="The side chapter doesn't open: the assassin and its achievement are lost for this run" affects="eh-11-ch26-ch26x-recruit-jaffar,eh-11-ch26-ch26x-clear-night-of-farewells,eh-12-ch27-ch28-clear-cog-of-destiny" missable="Side chapter 26x, its recruit and the Fell Contract are lost unless the young mage talks to the assassin in this chapter and both survive it" risk="The assassin fights on his own, and the boss's Paladin rides out for anything in reach of the bottom-left" learn="hb:09-map-commands#rescue-and-drop"}
 ### Bring :spoiler[Jaffar] to :spoiler[Nino] so they talk
 :spoiler[**Jaffar**] fights on his own with a **Killing Edge** until it breaks, then only heals. :spoiler[**Maxime**] (Paladin, **Silver Lance**, moves 8) waits by the boss in the bottom-left and attacks anything that comes in reach.
 
@@ -95,7 +95,7 @@ Done when: :spoiler[Nino] has talked to :spoiler[Jaffar] and both are alive.
 ::::
 
 :::variant{when="mod:fe7-plus"}
-**5★ target:** 15 turns, fixed by the objective (running total 243). 1,800 EXP: the reinforcements are EXP, so if the guard holds comfortably, kill :spoiler[Ursula] on turn 12–14 rather than early.
+**5★ target:** 15 turns, fixed by the objective (running total 243). Like every hold map it counts one over, 16: the turns banked in Chapters 22x and 25 cover it. 1,800 EXP: the reinforcements are EXP, so if the guard holds comfortably, kill :spoiler[Ursula] on turn 12–14 rather than early.
 :::
 
 After the map you receive a **Heaven Seal**. On 26x's preparations screen, open **Items** and use it on whichever of **Lyn** and **Hector** isn't promoted yet ([The lords](hb:07-promotion#the-lords)).

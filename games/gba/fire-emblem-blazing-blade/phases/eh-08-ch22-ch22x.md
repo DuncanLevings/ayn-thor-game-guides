@@ -12,7 +12,7 @@ Chapter 22 asks for a lot in one map: recruit the right way, earn 750 EXP and di
 
 ::area[Chapter 22 map]{ends="the last enemy falls"}
 
-:::step{#eh-08-ch22-ch22x-recruit-hawkeye-by-talking at="Preparations" kind=prep priority=required est=8m learn="hb:14-side-chapters-and-branches#side-chapters,hb:13-fog-weather-terrain#terrain" affects="eh-08-ch22-ch22x-clear-genesis,eh-08-ch22-ch22x-clear-genesis-with-the-tactician-present"}
+:::step{#eh-08-ch22-ch22x-recruit-hawkeye-by-talking at="Preparations" kind=prep priority=required est=8m learn="hb:14-side-chapters-and-branches#side-chapters,hb:13-fog-weather-terrain#terrain" ifSkipped="If he only joins at the end, or not at all, the Genesis side chapter doesn't open and its achievement is lost for this run" affects="eh-08-ch22-ch22x-clear-genesis,eh-08-ch22-ch22x-clear-genesis-with-the-tactician-present"}
 ### Chapter 22: deploy for the sand and the Genesis gate
 Win by defeating every enemy. You lose if a lord dies or if the green Sage **:spoiler[Pent]** dies. Up to **8** units; only **Eliwood** is required.
 
@@ -48,7 +48,7 @@ If **Desert Protector** unlocked in an earlier run, you can skip the extra effor
 Done when: Hawkeye has joined by Talk.
 :::
 
-:::step{#eh-08-ch22-ch22x-gain-750-party-exp at="Turn 1 to the last kill" kind=prep priority=required est=10m learn="hb:06-units-and-growth#earning-exp,hb:09-map-commands#rescue-and-drop" affects="eh-08-ch22-ch22x-clear-genesis,eh-08-ch22-ch22x-clear-genesis-with-the-tactician-present"}
+:::step{#eh-08-ch22-ch22x-gain-750-party-exp at="Turn 1 to the last kill" kind=prep priority=required est=10m learn="hb:06-units-and-growth#earning-exp,hb:09-map-commands#rescue-and-drop" ifSkipped="Under 750 EXP earned on this map and the Genesis side chapter doesn't open: its achievement is lost for this run" affects="eh-08-ch22-ch22x-clear-genesis,eh-08-ch22-ch22x-clear-genesis-with-the-tactician-present"}
 ### Chapter 22: carry Pent and earn 750 EXP
 1. Turn 1: **Fiora** flies toward :spoiler[Pent]; **Ninian** dances her so she reaches him, and she **Rescues** him (he's green, so you can). Carry him from then on.
 2. A carrier has half its Spd, so Wyvern Riders can strike Fiora twice. End her turns outside every Wyvern Rider's and Archer's reach, or hand Pent with **Give** to a sturdy unit when she must move away.
