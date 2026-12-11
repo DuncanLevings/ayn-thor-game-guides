@@ -10,4 +10,4 @@ Sources the agent couldn't read. Each request is a ready-made prompt for ChatGPT
 
 | # | File | Why | Status |
 |---|---|---|---|
-| O1 | https://retroachievements.org/game/22463 (Sacred Trilogy set) | Paste the full achievement list (title, description, points) into `research/source-notes/raw/ra-22463.md`, or into chat. The page shows a Cloudflare bot check to the agent. The list feeds `coverage.json` (checklist only, no RA login needed) | open |
+| O1 | https://retroachievements.org/game/22463 (Sacred Trilogy set) | Paste the full achievement list (title, description, points) into `research/source-notes/raw/ra-22463.md`, or into chat. The page shows a Cloudflare bot check to the agent. The list feeds `coverage.json` (checklist only, no RA login needed) | **closed** 2026-12-10: the owner found no achievements on the page |

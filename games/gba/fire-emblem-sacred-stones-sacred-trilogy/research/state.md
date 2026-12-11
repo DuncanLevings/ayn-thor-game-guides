@@ -11,11 +11,11 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - Shared research: the vanilla pack owns it. Record only differences in `delta.md` (research-and-sourcing.md → Version groups).
   - Models: the Lament pack's `research/` (delta.md, chapters.md, gate.md, private `source-notes/tools/` ROM readers, copied here).
 - Open gaps and consequences:
-  - RetroAchievements list: owner task O1 (page blocks agents).
+  - RetroAchievements: none exist (owner, 2026-12-10, O1 closed); coverage from the 100% audit alone.
   - Theme family is `fire-emblem`, shared by all four packs.
   - The patched ROM is 33.3 MB: Stage 2 checks it boots in mGBA on the device.
-- Sources or private captures unavailable: RA set page (T-S04).
-- Next bounded investigation: **batch 2** = units and class tables vs vanilla (bases, growths, join levels), promotions vs T-S05, skill table and learnsets vs T-S05, every OP-guide reward checked in the rom/ dumps (chest/village item words with durability, scroll IDs), supports list, Hector/Lyn/Eliwood/Roy/Lilina role, fixed-growth method, promoted-enemy bonus. **Batch 3**: Tower/Ruins/Creature Campaign and skirmishes, arena, Sound Room, missables table (TMIS-*), rates (gold, Ruins replays). **Batch 4**: device-compat, coverage plan (RA list from owner task O1), second-source search (YouTube), gate.md.
+- Sources or private captures unavailable: none blocking (RA page T-S04 checked by the owner).
+- Next bounded investigation: **batch 2** = units and class tables vs vanilla (bases, growths, join levels), promotions vs T-S05, skill table and learnsets vs T-S05, every OP-guide reward checked in the rom/ dumps (chest/village item words with durability, scroll IDs), supports list, Hector/Lyn/Eliwood/Roy/Lilina role, fixed-growth method, promoted-enemy bonus. **Batch 3**: Tower/Ruins/Creature Campaign and skirmishes, arena, Sound Room, missables table (TMIS-*), rates (gold, Ruins replays). **Batch 4**: device-compat, coverage plan (no RA set), second-source search (YouTube), gate.md.
 - Gate / owner checkpoint status: intake approved; research in progress (batch 1 of about 4).
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.

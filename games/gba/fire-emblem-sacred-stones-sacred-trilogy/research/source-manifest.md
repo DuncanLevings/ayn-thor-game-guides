@@ -41,7 +41,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 ### T-S04 — RetroAchievements set 22463
 
 - URL: https://retroachievements.org/game/22463
-- Status: **blocked** (Cloudflare challenge in the built-in browser, 2026-12-10). Owner task O1.
+- Status: blocked to the agent (Cloudflare challenge, 2026-12-10). **Owner checked it 2026-12-10: no achievements on the page** (the set announced in T-S01 #1242 was never published). Owner task O1 closed.
 
 ### T-S05 — Author's Google Sheets (linked in T-S01 OP)
 

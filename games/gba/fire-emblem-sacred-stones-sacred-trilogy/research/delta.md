@@ -35,7 +35,7 @@ Base claims live in `../../fire-emblem-sacred-stones/research/` (systems.md SYS-
 | QoL | — | **new** | Danger zone on Select, HP bars, heal preview, drop/steal icons, growth display on Select in the status screen, support screen on L, hold R to speed animations, act after talking, staff/dance animations toggle (OP) |
 | Sound Room | SYS-50 | **open** | Music from all three GBA games (OP) |
 | Link Arena | SYS-49 | **open** | — |
-| RetroAchievements | coverage achievements | **new** | Set 22463, about 112 achievements (#1242); list blocked (owner task O1) |
+| RetroAchievements | coverage achievements | **none** | Set 22463 announced with about 112 achievements (#1242), but the owner found no achievements on the page (2026-12-10, owner task O1). Coverage comes from the 100% audit alone |
 | Bugs | — | **new** | TM-B1 to TM-B3 |
 
 ## Claims
