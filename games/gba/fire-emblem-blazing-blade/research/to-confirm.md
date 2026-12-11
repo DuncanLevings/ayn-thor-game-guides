@@ -51,3 +51,17 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: V21 RA list (description only), S001 Noble Lady of Caelin and Whereabouts Unknown. The step tells the owner to check after Ch16H and again after Ch17H; if it fires after Ch17H, move the mapping to h1-04-ch16-ch17-clear-whereabouts-unknown.
 - **Blocked**: none. RA trigger logic not available locally.
 
+### l2-02-ch3-ch4-ch5-clear-beyond-the-borders
+- **Question**: where the Chapter 5 armoury stands on the map (same question as l1-02-ch3-ch4-ch5-clear-beyond-the-borders; one answer settles both).
+- **Tried**: S001 Beyond the Borders (stock only), S002 part 7, S005 Update-05, S003 Shops.
+- **Blocked**: none. Map images weren't captured as text.
+
+### l2-02-ch3-ch4-ch5-cross-into-lycia
+- **Question**: which moment fires "I See Lycia": the end of Chapter 5 or the opening of Chapter 6 (same question as l1-02-ch3-ch4-ch5-cross-into-lycia).
+- **Tried**: V21 (badge text only), S001 Beyond the Borders and Blood of Pride, S002 part 7, S005 Update-05. The step covers both moments.
+- **Blocked**: none.
+
+### l2-04-ch8-ch9-ch10-finish-lyns-tale-on-hard-with-an-s-rank
+- **Question**: whether Lyn's tale Hard appears in Extras → Battle History as soon as Lyn's tale ends on a file that continues into Hector's tale, or only after that file's main tale is cleared; and which screen "view her battle history" reads (Battle History or Lyn's own record).
+- **Tried**: V21 (badge text: S rank on Hard, then view her battle history), S001 Rankings (six rank sets, one per tale and difficulty), S002 part 44 (Battle History after a full clear), e1-15 notes. No source shows the menu right after Lyn's tale. The step checks right away and again after the next tale.
+- **Blocked**: none. RA trigger logic not available locally.
