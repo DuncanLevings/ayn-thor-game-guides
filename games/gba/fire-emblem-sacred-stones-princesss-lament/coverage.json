@@ -868,357 +868,570 @@
     {
       "id": "support-dozla-ramon",
       "group": "Supports",
-      "name": "Dozla and Ramón"
+      "name": "Dozla and Ramón",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "support-qastimon-naamah",
       "group": "Supports",
-      "name": "Qastimon and Na'amah"
+      "name": "Qastimon and Na'amah",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "support-qastimon-afrira",
       "group": "Supports",
-      "name": "Qastimon and Afrira"
+      "name": "Qastimon and Afrira",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "support-elaine-harriett",
       "group": "Supports",
-      "name": "Elaine and Harriett"
+      "name": "Elaine and Harriett",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "support-ramon-elaine",
       "group": "Supports",
-      "name": "Ramón and Elaine"
+      "name": "Ramón and Elaine",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "support-ismaire-fado",
       "group": "Supports",
-      "name": "Ismaire and Fado"
+      "name": "Ismaire and Fado",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "support-amelia-secret-character",
       "group": "Supports",
-      "name": "Amelia and Secret character"
+      "name": "Amelia and Secret character",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "support-novala-melville",
       "group": "Supports",
-      "name": "Novala and Melville"
+      "name": "Novala and Melville",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "track-01-the-valiant",
       "group": "Sound Room",
-      "name": "1. The Valiant"
+      "name": "1. The Valiant",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-02-main-theme",
       "group": "Sound Room",
-      "name": "2. Main Theme"
+      "name": "2. Main Theme",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-03-prologue",
       "group": "Sound Room",
-      "name": "3. Prologue"
+      "name": "3. Prologue",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-04-the-beginning",
       "group": "Sound Room",
-      "name": "4. The Beginning"
+      "name": "4. The Beginning",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-05-treasured-memories",
       "group": "Sound Room",
-      "name": "5. Treasured Memories"
+      "name": "5. Treasured Memories",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-06-grim-journey",
       "group": "Sound Room",
-      "name": "6. Grim Journey"
+      "name": "6. Grim Journey",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-07-ties-of-friendship",
       "group": "Sound Room",
-      "name": "7. Ties of Friendship"
+      "name": "7. Ties of Friendship",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-08-ray-of-hope",
       "group": "Sound Room",
-      "name": "8. Ray of Hope"
+      "name": "8. Ray of Hope",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-09-distant-roads",
       "group": "Sound Room",
-      "name": "9. Distant Roads"
+      "name": "9. Distant Roads",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-10-rise-above",
       "group": "Sound Room",
-      "name": "10. Rise Above"
+      "name": "10. Rise Above",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-11-follow-me",
       "group": "Sound Room",
-      "name": "11. Follow Me!"
+      "name": "11. Follow Me!",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-12-determination",
       "group": "Sound Room",
-      "name": "12. Determination"
+      "name": "12. Determination",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-13-truth-despair-and-hope",
       "group": "Sound Room",
-      "name": "13. Truth, Despair, and Hope"
+      "name": "13. Truth, Despair, and Hope",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-14-land-of-promise",
       "group": "Sound Room",
-      "name": "14. Land of Promise"
+      "name": "14. Land of Promise",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-15-binding-vow",
       "group": "Sound Room",
-      "name": "15. Binding Vow"
+      "name": "15. Binding Vow",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-16-grasp-at-victory",
       "group": "Sound Room",
-      "name": "16. Grasp at Victory"
+      "name": "16. Grasp at Victory",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-17-confront-the-past",
       "group": "Sound Room",
-      "name": "17. Confront the Past"
+      "name": "17. Confront the Past",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-18-shadows-approach",
       "group": "Sound Room",
-      "name": "18. Shadows Approach"
+      "name": "18. Shadows Approach",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-19-shadow-of-the-enemy",
       "group": "Sound Room",
-      "name": "19. Shadow of the Enemy"
+      "name": "19. Shadow of the Enemy",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-20-assault",
       "group": "Sound Room",
-      "name": "20. Assault"
+      "name": "20. Assault",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-21-from-the-darkness",
       "group": "Sound Room",
-      "name": "21. From the Darkness"
+      "name": "21. From the Darkness",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-22-twisted-shadows-a",
       "group": "Sound Room",
-      "name": "22. Twisted Shadows A"
+      "name": "22. Twisted Shadows A",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-23-twisted-shadows-b",
       "group": "Sound Room",
-      "name": "23. Twisted Shadows B"
+      "name": "23. Twisted Shadows B",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-24-envoy-from-the-dark",
       "group": "Sound Room",
-      "name": "24. Envoy from the Dark"
+      "name": "24. Envoy from the Dark",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-25-attack",
       "group": "Sound Room",
-      "name": "25. Attack"
+      "name": "25. Attack",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-26-defense",
       "group": "Sound Room",
-      "name": "26. Defense"
+      "name": "26. Defense",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-27-the-battle-must-be-won",
       "group": "Sound Room",
-      "name": "27. The Battle Must Be Won"
+      "name": "27. The Battle Must Be Won",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-28-powerful-foe",
       "group": "Sound Room",
-      "name": "28. Powerful Foe"
+      "name": "28. Powerful Foe",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-29-the-princes-despair",
       "group": "Sound Room",
-      "name": "29. The Prince's Despair"
+      "name": "29. The Prince's Despair",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-30-return-of-the-demon-king",
       "group": "Sound Room",
-      "name": "30. Return of the Demon King"
+      "name": "30. Return of the Demon King",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-31-sacred-strength",
       "group": "Sound Room",
-      "name": "31. Sacred Strength"
+      "name": "31. Sacred Strength",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-32-tethys",
       "group": "Sound Room",
-      "name": "32. Tethys"
+      "name": "32. Tethys",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-33-healing",
       "group": "Sound Room",
-      "name": "33. Healing"
+      "name": "33. Healing",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-34-curing",
       "group": "Sound Room",
-      "name": "34. Curing"
+      "name": "34. Curing",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-35-to-a-higher-place",
       "group": "Sound Room",
-      "name": "35. To a Higher Place"
+      "name": "35. To a Higher Place",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-36-advance",
       "group": "Sound Room",
-      "name": "36. Advance"
+      "name": "36. Advance",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-37-tension",
       "group": "Sound Room",
-      "name": "37. Tension"
+      "name": "37. Tension",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-38-raid",
       "group": "Sound Room",
-      "name": "38. Raid!"
+      "name": "38. Raid!",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-39-reunion",
       "group": "Sound Room",
-      "name": "39. Reunion"
+      "name": "39. Reunion",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-40-indignation",
       "group": "Sound Room",
-      "name": "40. Indignation"
+      "name": "40. Indignation",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-41-sorrow",
       "group": "Sound Room",
-      "name": "41. Sorrow"
+      "name": "41. Sorrow",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-42-laughter",
       "group": "Sound Room",
-      "name": "42. Laughter"
+      "name": "42. Laughter",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-43-legacy",
       "group": "Sound Room",
-      "name": "43. Legacy"
+      "name": "43. Legacy",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-44-lyon",
       "group": "Sound Room",
-      "name": "44. Lyon"
+      "name": "44. Lyon",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-45-lost-heart",
       "group": "Sound Room",
-      "name": "45. Lost Heart"
+      "name": "45. Lost Heart",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-46-lyon-organ-arrangement",
       "group": "Sound Room",
-      "name": "46. Lyon (Organ Arrangement)"
+      "name": "46. Lyon (Organ Arrangement)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-47-the-final-battle",
       "group": "Sound Room",
-      "name": "47. The Final Battle"
+      "name": "47. The Final Battle",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-48-solve-the-riddle",
       "group": "Sound Room",
-      "name": "48. Solve the Riddle"
+      "name": "48. Solve the Riddle",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-49-lights-in-the-dark",
       "group": "Sound Room",
-      "name": "49. Lights in the Dark"
+      "name": "49. Lights in the Dark",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-50-comrades",
       "group": "Sound Room",
-      "name": "50. Comrades"
+      "name": "50. Comrades",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-51-victory",
       "group": "Sound Room",
-      "name": "51. Victory"
+      "name": "51. Victory",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-52-into-the-shadow-of-victory",
       "group": "Sound Room",
-      "name": "52. Into the Shadow of Victory"
+      "name": "52. Into the Shadow of Victory",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-53-main-theme-reprise",
       "group": "Sound Room",
-      "name": "53. Main Theme (Reprise)"
+      "name": "53. Main Theme (Reprise)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-54-combat-preparation",
       "group": "Sound Room",
-      "name": "54. Combat Preparation"
+      "name": "54. Combat Preparation",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-55-shops",
       "group": "Sound Room",
-      "name": "55. Shops"
+      "name": "55. Shops",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-56-armories",
       "group": "Sound Room",
-      "name": "56. Armories"
+      "name": "56. Armories",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-57-bonds",
       "group": "Sound Room",
-      "name": "57. Bonds"
+      "name": "57. Bonds",
+      "steps": [
+        "l33-wrap-up-supports"
+      ]
     },
     {
       "id": "track-58-colosseum-entrance",
       "group": "Sound Room",
-      "name": "58. Colosseum Entrance"
+      "name": "58. Colosseum Entrance",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-59-in-the-colosseum",
       "group": "Sound Room",
-      "name": "59. In the Colosseum"
+      "name": "59. In the Colosseum",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-60-colosseum-victory",
       "group": "Sound Room",
-      "name": "60. Colosseum Victory"
+      "name": "60. Colosseum Victory",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-61-colosseum-defeat",
       "group": "Sound Room",
-      "name": "61. Colosseum Defeat"
+      "name": "61. Colosseum Defeat",
+      "steps": [
+        "l33-wrap-up-link-arena"
+      ]
     },
     {
       "id": "track-62-victory-song-a",
       "group": "Sound Room",
-      "name": "62. Victory Song A"
+      "name": "62. Victory Song A",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-63-victory-song-b",
       "group": "Sound Room",
-      "name": "63. Victory Song B"
+      "name": "63. Victory Song B",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-64-game-over",
@@ -1239,77 +1452,122 @@
     {
       "id": "track-66-records",
       "group": "Sound Room",
-      "name": "66. Records"
+      "name": "66. Records",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-67-victory-and-the-future",
       "group": "Sound Room",
-      "name": "67. Victory and the Future"
+      "name": "67. Victory and the Future",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-68-fly-with-the-breeze",
       "group": "Sound Room",
-      "name": "68. Fly with the Breeze"
+      "name": "68. Fly with the Breeze",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-69-epilogue",
       "group": "Sound Room",
-      "name": "69. Epilogue"
+      "name": "69. Epilogue",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-70-for-the-commanders-fe6",
       "group": "Sound Room",
-      "name": "70. For The Commanders (FE6)"
+      "name": "70. For The Commanders (FE6)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-71-frontier-fe6",
       "group": "Sound Room",
-      "name": "71. Frontier (FE6)"
+      "name": "71. Frontier (FE6)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-72-attack-fe6",
       "group": "Sound Room",
-      "name": "72. Attack! (FE6)"
+      "name": "72. Attack! (FE6)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-73-revenge-fe6",
       "group": "Sound Room",
-      "name": "73. Revenge! (FE6)"
+      "name": "73. Revenge! (FE6)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-74-battle-for-tomorrow-fe6",
       "group": "Sound Room",
-      "name": "74. Battle For Tomorrow (FE6)"
+      "name": "74. Battle For Tomorrow (FE6)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-75-the-last-dragon-fe6",
       "group": "Sound Room",
-      "name": "75. The Last Dragon (FE6)"
+      "name": "75. The Last Dragon (FE6)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-76-priestess-in-the-dark-fe6",
       "group": "Sound Room",
-      "name": "76. Priestess in the Dark (FE6)"
+      "name": "76. Priestess in the Dark (FE6)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-77-a-knights-oath-fe7",
       "group": "Sound Room",
-      "name": "77. A Knight's Oath (FE7)"
+      "name": "77. A Knight's Oath (FE7)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-78-blessing-of-the-8-generals-ii-fe7",
       "group": "Sound Room",
-      "name": "78. Blessing of the 8 Generals II (FE7)"
+      "name": "78. Blessing of the 8 Generals II (FE7)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-79-the-path-to-greatness-fe6",
       "group": "Sound Room",
-      "name": "79. The Path to Greatness (FE6)"
+      "name": "79. The Path to Greatness (FE6)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "track-80-strong-one-mother-3",
       "group": "Sound Room",
-      "name": "80. Strong One (Mother 3)"
+      "name": "80. Strong One (Mother 3)",
+      "steps": [
+        "l33-wrap-up-sound-room"
+      ]
     },
     {
       "id": "recruit-klimt",

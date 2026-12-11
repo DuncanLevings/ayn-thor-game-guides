@@ -23,6 +23,12 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Unchecked**: an actual play of the ending with Drau alive and green.
 - **Blocked**: none.
 
+### l33-wrap-up-sound-room
+- **Question**: which of the 69 original tracks still play anywhere in Lament: 6 Grim Journey and 12 Determination (Ephraim-route themes in the original), 8 Ray of Hope (Extras → Map), 58–60 (arenas, removed), 62–63 (dungeon floors, removed); and where the new tracks 74, 76, 77 and 80 play.
+- **Tried**: Lament Sound Room table at 0x1617700 (80 entries, no unlock conditions); every chapter's map-music fields (LM-34); delta rows for the arena, Tower, Ruins and post-game removals.
+- **Unchecked**: event-script music commands (cutscene and boss themes) and the Extras → Map / world map after the credits.
+- **Blocked**: none.
+
 ## Resolved
 
 <!-- Move entries here when settled: answer, source, date. -->
