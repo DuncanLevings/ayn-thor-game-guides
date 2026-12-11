@@ -42,3 +42,14 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 
 - URL: https://retroachievements.org/game/22463
 - Status: **blocked** (Cloudflare challenge in the built-in browser, 2026-12-10). Owner task O1.
+
+### T-S05 — Author's Google Sheets (linked in T-S01 OP)
+
+- URLs: https://docs.google.com/spreadsheets/d/1oeXwIH2tn0Y30FXr0Stx6cbXOHC0IaHVe_ZI9WC03tY (sheets "Class Skills", "Personal Skills") and https://docs.google.com/spreadsheets/d/1wXaWtr1oJjKHx4dJ-0xy9FrgwhPYzBA4aYm2V-n9IGs (sheet "Classes": three promotion options per base class)
+- Author: blood. Version not stated; the author points players to them for 2.1.3 questions (#1733).
+- Accessed: 2026-12-10. Capture status: **CSV export, complete** for all three sheets: `source-notes/cap/sheets/{class-skills,personal-skills,classes}.csv`. Restore: `curl -L "<sheet>/export?format=csv&gid=<gid>"` (gids 0 and 1196532653; 0).
+- Reviewed sections: headers and first rows of each. Full review in batch 2 against the ROM's class and skill tables.
+
+### Second walkthrough
+
+- Search 2026-12-10 (web, "Sacred Trilogy" playthrough/walkthrough): none found beyond the FEU thread. Next: YouTube search in batch 2; otherwise the gate rests on the ROM plus the author's guide and sheets, as Lament's did (owner decision at the gate).
