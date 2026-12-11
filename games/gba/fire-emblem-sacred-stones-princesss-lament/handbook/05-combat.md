@@ -39,5 +39,5 @@ The **combat forecast** before every attack shows both sides' damage, hit and cr
 - Every ordinary enemy class grows about **15 points more per stat** than in the original game, so a same-level enemy hits much harder. Durability rose less than damage: enemies die about as fast as before, but they kill much faster.
 - **Hard** adds the original game's enemy level bonus on top. Recruitable enemies don't get it.
 - Many weapons have **0 critical** instead of 5, so most enemy crits come from Killer weapons, Crit B classes and bosses. Check the crit number on the forecast before standing in reach of one.
-- **Luna** and the Demon King's **Wretched Air** ignore defence entirely. Units with high Def get no protection from them.
+- **Luna** and :spoiler[**Wretched Air**, a dragon's breath late in the game,] ignore defence entirely. Units with high Def get no protection from them.
 - Press **Select** to show every enemy's reach at once before you end a turn ([Map commands](hb:12-map-commands)).

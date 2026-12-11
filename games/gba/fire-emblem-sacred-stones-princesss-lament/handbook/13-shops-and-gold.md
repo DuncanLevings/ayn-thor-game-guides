@@ -42,7 +42,7 @@ Don't buy what you can find. The phases say before each chapter which chests and
 - :spoiler[A full set of nine boosters in Chapter 28 costs **72,000 G**. You won't have that much, so choose.]
 - Buy for the final team ([Units and growth](hb:08-units-and-growth)), and by need:
   - **Speedwing** for a unit just short of doubling, or getting doubled;
-  - **Dragonshield** or **Talisman** for the unit who holds the line against the Demon King or Lyon;
+  - **Dragonshield** or **Talisman** for the unit who holds the line against :spoiler[Lyon or the Demon King];
   - **Energy Ring** for whoever carries a Sacred Twin weapon;
   - **Angelic Robe** for anyone a single round can kill.
 - **Body Ring** and **Goddess Icon** come last.

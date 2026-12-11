@@ -27,7 +27,7 @@ There's no grinding in Lament, so every point of EXP comes from the story maps (
 The final chapter takes its own deployment, so plan who you'll take from Chapter 23 onward:
 
 - **Eirika** and **Ephraim** are always there, with their Sacred Twin weapons.
-- Units carrying a weapon that's effective against the Demon King (the Sacred Twins and the monster-slaying weapons): one for each such weapon you hold.
-- Units with high **Res** for Lyon's dark magic, and high **Def** for the Demon King.
+- Units carrying a weapon that's effective against :spoiler[the final boss (the Sacred Twins and the monster-slaying weapons)]: one for each such weapon you hold.
+- Units with high **Res** and units with high **Def**: :spoiler[Lyon uses dark magic, and the Demon King hits physically].
 - Three healers, the best ones you have.
 - The boosters from Chapter 28 go to this team.
