@@ -45,7 +45,7 @@ Run 2 starts at Chapter 11 without Lyn's tale. Legacy then has Lyn's companions 
 **The 100% checklist** in the app is:
 - every recruitable character (44),
 - every side chapter, both versions of Four-Fanged Offense included (17),
-- every Sound Room track (98; the last two need a link to a GameCube game and are left out).
+- every Sound Room track you can reach on Hard: 96 of 100. Two need a link to a GameCube game; the fortune-teller's track plays only on Normal, and track 97 needs it, so those four are left out.
 
 Seeing every support conversation is left out on purpose: it would take many extra files. There is no known achievement set for Legacy.
 

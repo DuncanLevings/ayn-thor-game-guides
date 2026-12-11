@@ -23,7 +23,7 @@ Why this order: Legacy opens every mode from the start, so the vanilla Normal un
   - Eliwood 13x, 16x, 18x, 22x, 26x, 29x: eh-02, eh-05, eh-08, eh-13, eh-17, eh-19.
   - Hector 13x, 17x, 19x, 19xx, 23x, 28x, 31x, 32x: hh-04, hh-09, hh-12/hh-13, hh-14, hh-19, hh-25, hh-29, hh-31.
   - Four-Fanged Offense: Lloyd in eh-14 (answer No, or lords under 50), Linus in hh-20 (lords at 50+, answer Yes).
-- **Sound Room (98 + 2 excluded).** Tracks unlock by being heard; same table and conditions as vanilla (LG-04). Each track maps to the first phase where it plays, from the vanilla SYS-17 list, in Stage 4.
+- **Sound Room (96 + 4 excluded: 99–100 GameCube link; 85 Normal-only fortune-telling and 97 which needs it, owner 2026-12-11).** Tracks unlock by being heard; same table and conditions as vanilla (LG-04). Each track maps to the first phase where it plays, from the vanilla SYS-17 list, in Stage 4.
 - **Support log:** excluded (owner, gate decision 1).
 
 ## Missables handled before their deadlines

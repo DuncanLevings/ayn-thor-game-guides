@@ -644,7 +644,8 @@
     {
       "id": "track-085-fortune-telling",
       "group": "Sound Room",
-      "name": "85. Fortune-Telling"
+      "name": "85. Fortune-Telling",
+      "excluded": "Owner decision 2026-12-11: plays only during a fortune-teller's reading, which Hard mode leaves out; hearing it needs a separate Normal-mode file (about 90 minutes)"
     },
     {
       "id": "track-086-arena-entrance",
@@ -704,7 +705,8 @@
     {
       "id": "track-097-in-the-name-of-bern",
       "group": "Sound Room",
-      "name": "97. In the Name of Bern"
+      "name": "97. In the Name of Bern",
+      "excluded": "Unlocks only once every track from 1 to 94 is heard, and track 85 is excluded (owner decision 2026-12-11)"
     },
     {
       "id": "track-098-avoided-fate",
