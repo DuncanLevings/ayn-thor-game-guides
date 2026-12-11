@@ -70,7 +70,7 @@ Generated at Stage 3 (2026-12-10). Maps every `coverage.json` item to its **plan
 - `chivalry` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
 - `my-ex-wife-still-misses-me` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
 - `true-swashbuckler` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
-- `what-a-cad` → `e1-09-ch23-ch24-promote-a-deployed-cavalier-knight-arche`, `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
+- `what-a-cad` → `e1-12-ch27-ch28-clear-cog-of-destiny` (moved 2026-12-10: no Fell Contract before 26x), `eh-09-ch23-ch24-promotion-set-if-run-1-was-skipped-fe7-p`
 - `my-three-lords` → `e1-12-ch27-ch28-promote-all-three-lords-and-view-them`, `eh-12-ch27-ch28-promote-all-three-lords-and-view-them`
 - `slasher` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
 - `chopper` → `hh-28-ch31x-eight-weapon-s-ranks-each-viewed`
