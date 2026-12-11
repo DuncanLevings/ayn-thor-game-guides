@@ -18,7 +18,7 @@ At the end of 19x you chose **Yes** to the side quest. Win by seizing the **thro
 
 **The map:**
 - An old ruin under **fog of war**. You start on the **west** side; rooms and hallways lead north and east.
-- **South-east room** (behind a door): two chests, a **Dragonshield** (+Def) and an **Eclipse** tome. A Thief with a **Lockpick** and a **Venin Edge** (poisons) starts north of it and goes for them.
+- **South-east room** (behind a door): two chests, a **Dracoshield** (+Def) and an **Eclipse** tome. A Thief with a **Lockpick** and a **Poison Sword** (poisons) starts north of it and goes for them.
 - **North-west room** (behind a door): a **Talisman** (+Res).
 - Other Thieves carry a **Chest Key** and a **Door Key**; two more just run for the exits.
 - **Knights** and a **General** fill the middle; **Archers** and a **Sniper** in the south; two **Wyvern Riders** guard the throne. A Troubadour with **Physic** heals enemies from far away. **No reinforcements** ever come.
@@ -31,15 +31,15 @@ At the end of 19x you chose **Yes** to the side quest. Win by seizing the **thro
 Done when: those ten are placed.
 :::
 
-:::step{#hh-14-ch19xx-chests at="Turns 1–7" kind=collect priority=recommended est=12m missable="Lost if a Thief opens a chest and escapes" grants="Dragonshield (+Def), Talisman (+Res), Eclipse tome" learn="hb:10-map-commands#steal,hb:10-map-commands#doors-chests-and-keys"}
+:::step{#hh-14-ch19xx-chests at="Turns 1–7" kind=collect priority=recommended est=12m missable="Lost if a Thief opens a chest and escapes" grants="Dracoshield (+Def), Talisman (+Res), Eclipse tome" learn="hb:10-map-commands#steal,hb:10-map-commands#doors-chests-and-keys"}
 ### Chapter 19xx: get the three chests
 1. Turn 1: Matthew lights the start with a **Torch**. A mounted unit carries Matthew east toward the **south-east room** with **Rescue** and **Drop**.
 2. If the **Lockpick Thief** opens a chest first, Matthew **Steals** the item back (his **Spd** must be at least the Thief's), or the army kills the Thief, who drops what he took. Kill him before he reaches the map edge.
-3. Matthew opens the south-east door and both chests with his **Lockpick**: **Dragonshield** and **Eclipse**.
+3. Matthew opens the south-east door and both chests with his **Lockpick**: **Dracoshield** and **Eclipse**.
 4. Later, Matthew or Florina carrying him reaches the **north-west room**: open the door and the **Talisman** chest.
-5. Steal the **Chest Key** and **Door Key** from their Thieves if Matthew passes them; kill the Venin Edge Thief from range, as his poison lasts after the fight.
+5. Steal the **Chest Key** and **Door Key** from their Thieves if Matthew passes them; kill the Poison Sword Thief from range, as his poison lasts after the fight.
 
-Done when: the Dragonshield, Talisman and Eclipse are in your items.
+Done when: the Dracoshield, Talisman and Eclipse are in your items.
 :::
 
 ::::step{#hh-14-ch19xx-clear-a-glimpse-in-time at="Turn 1 to the seize" kind=boss priority=required est=40m collects="chapter-hector-19xx" risk="The boss's Fenrir hits very hard at one or two tiles; his Eclipse halves the HP of anyone 3–10 tiles away, and the Wyvern Riders can then finish them" learn="hb:05-combat#effective-weapons,hb:05-combat#the-combat-forecast"}

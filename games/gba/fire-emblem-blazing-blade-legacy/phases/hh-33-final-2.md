@@ -78,5 +78,5 @@ Track **90**, **Within Sadness**, plays when a unit dies, which the no-deaths ru
 
 Tracks 99 and 100 are out of reach on this setup.
 
-Done when: every track you've heard is ticked, and 97 and 98 are among them.
+Done when: every track you've heard is ticked, and 98 is among them.
 :::

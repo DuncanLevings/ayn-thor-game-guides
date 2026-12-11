@@ -21,7 +21,7 @@ Win by seizing the throne the boss sits on. You lose if Hector dies. **Hector** 
 - A **north-east island** holds three chests that no bridge reaches; a **southern island** holds one, with a General standing next to it.
 - Status staves everywhere: **Sleep**, **Silence** and **Berserk** (a berserked unit attacks its own side).
 
-1. Pick these alongside Hector and :spoiler[Nino]: **every flier** you have (**Heath**, **Florina**, :spoiler[**Farina**]), **Ninian**, **Legault**, **two Restore users** (**Priscilla** and :spoiler[**Pent**] or **Serra**) and **Canas** with **Luna** and **Physic**.
+1. Pick these alongside Hector and :spoiler[Nino]: **every flier** you have (**Heath**, **Florina**, :spoiler[**Farina**]), **Ninian**, **Legault**, **two Restore users** (**Priscilla** and :spoiler[**Pent**] or **Serra**) and **Canas** with **Luna** and **Physic**. If **Bartre** isn't yet a **Warrior** of level 2 or more, bring him too and give him kills near the start: he must be one by [Chapter 31x](step:hh-29-ch31x-bartre-and-karel).
 2. Give the **Boots** to Ninian, the **Delphi Shield** to the flier who'll carry Legault, and everyone a **Vulnerary**.
 3. **North-east island**: a flier **Rescues** Legault and **Drops** him there once the Snipers and Archers near it are dead. Open the three chests: **Fenrir**, **Thor's Ire**, **Talisman**.
 4. **Southern island**: kill the General, then open the **Speedwings** chest.

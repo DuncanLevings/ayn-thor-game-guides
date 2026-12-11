@@ -12,7 +12,7 @@ A harbour town where Fargus's crew waits, many of them level 17 with killer weap
 
 ::area[Chapter 17x map]{ends="you talk to Fargus"}
 
-:::step{#hh-09-ch17x-recruit-canas at="Preparations to turn 1" kind=recruit priority=required est=6m collects="recruit-canas" learn="hb:10-map-commands#visit-and-talk"}
+:::step{#hh-09-ch17x-recruit-canas at="Preparations to turn 1" kind=recruit priority=required est=6m collects="recruit-canas" missable="He joins only from his village, before the map ends (talking to Fargus)" learn="hb:10-map-commands#visit-and-talk"}
 ### Chapter 17x: deploy and recruit :spoiler[Canas] next to the start
 When Chapter 17 ends, choose to go to the port.
 

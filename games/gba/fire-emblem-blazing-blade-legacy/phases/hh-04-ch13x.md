@@ -47,7 +47,7 @@ You win when **turn 7** ends with :spoiler[Merlinus] alive. Killing :spoiler[Puz
 1. Turn 1: **Dorcas** moves next to :spoiler[Merlinus] → **Rescue**. A carried unit can't be attacked. Once you see which side is quiet, Dorcas **Drops** him on a tile your units surround and stands guard ([Rescue and drop](hb:10-map-commands#rescue-and-drop)).
 2. Turn 1: kill the **Archer** and **Myrmidon** beside the ring; **Oswin** blocks the Mercenary.
 3. From turn 2, **Matthew** uses the **Torch** (**Items** → **Torch** → **Use**) to light the fog on the busiest side.
-4. Lords take the kills; **Serra** stays inside the ring and heals every turn. Matthew can **Steal** Vulneraries from the Myrmidon and Archer near the ring, and a Brigand in the south-east, if his Spd is high enough.
+4. Lords and **Bartre** take the kills (Bartre about four this map); **Serra** stays inside the ring and heals every turn. Matthew can **Steal** Vulneraries from the Myrmidon and Archer near the ring, and a Brigand in the south-east, if his Spd is high enough.
 5. :spoiler[**Puzon**]: when the west is clear, attack him only from **two tiles**, where he can't hit back: **Rebecca**'s bow, Hector's **Hand Axe**, and Javelins. Keep **Oswin** out of his reach. Check his reach with **A** before ending each turn.
 6. If anyone falls, :spoiler[Merlinus] included, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::

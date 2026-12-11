@@ -62,12 +62,12 @@ Under the seal :spoiler[Aion] has no usable tome, so he can't hit back.
 
 1. Walk Matthew to a tile next to :spoiler[Aion]'s gate. Stay **3 or more tiles** from every guard round :spoiler[Kishuna]: select each guard with **A** to see its red range.
 2. **Steal** → **Silver Card**. Matthew's **Spd** must be at least :spoiler[Aion]'s; check both with **R**. If it's too low, skip this step.
-3. Later, at the preparation screen, give the card to the unit who does your shopping.
+3. At the next preparation screen, give the card to **Florina**: from Chapter 22 she also carries the Member Card and does the shopping.
 
 Done when: the Silver Card is Matthew's, or his Spd was too low.
 :::
 
-::::step{#hh-12-ch19x-kishuna-kill-aion at="Turns 4–7" kind=boss priority=required est=8m learn="hb:05-combat#the-combat-forecast"}
+::::step{#hh-12-ch19x-kishuna-kill-aion at="Turns 4–7" kind=boss priority=required est=8m risk="The Knights south of the gate still fight, and the guards round the sealing figure hit anything within 2 tiles of them" learn="hb:05-combat#the-combat-forecast"}
 ### Chapter 19x: kill :spoiler[Aion] to remove the time limit
 While :spoiler[Aion] lives, :spoiler[Kishuna] leaves on the **turn-12 enemy phase**. Once :spoiler[Aion] is dead there's no time limit, and the later reinforcements stop too.
 

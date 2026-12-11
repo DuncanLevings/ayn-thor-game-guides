@@ -53,7 +53,7 @@ Win by defeating every enemy. **Hector** and **Hawkeye** are forced.
 Done when: every enemy is defeated and the three chests are open.
 ::::
 
-:::step{#hh-19-ch23x-lords-level-50 at="Turn 1 to the last kill, alongside the battle" kind=prep priority=required est=5m missable="Chapter 24's version is fixed when Genesis ends" affects="hh-19-ch23x-answer-yes,hh-20-ch24-defeat-linus,hh-20-ch24-recruit-geitz" ifSkipped="Under 50, the game goes to the other version of Chapter 24 with no question: Linus's chapter and Geitz are lost on this file" learn="hb:15-side-chapters-and-branches#four-fanged-offense,hb:07-units-and-growth#levels-and-exp"}
+:::step{#hh-19-ch23x-lords-level-50 at="Turn 1 to the last kill, alongside the battle" kind=prep priority=required est=5m missable="Chapter 24's version is fixed when Genesis ends" affects="hh-19-ch23x-answer-yes,hh-20-ch24-defeat-linus,hh-20-ch24-recruit-geitz" ifSkipped="Under 50, the game goes to the other version of Chapter 24 with no question: :spoiler[Linus's version and its recruit are] lost on this file" learn="hb:15-side-chapters-and-branches#four-fanged-offense,hb:07-units-and-growth#levels-and-exp"}
 ### Bring the lords to a combined level of 50
 When Genesis ends, the game adds up the levels of **Hector + Eliwood + Lyn**, deployed or not. At **50 or more** it offers the version of Chapter 24 this run needs.
 

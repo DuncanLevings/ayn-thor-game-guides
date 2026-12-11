@@ -29,7 +29,7 @@ Done when: Bartre (Warrior, level 2+) and :spoiler[Karel] are deployed.
 :spoiler[**Karla**] (**Swordmaster**, green, **Wo Dao**) walks in on the **west side** of town on turn 1.
 
 1. Move :spoiler[**Karel**] next to her → **Talk**. She joins at once, with no fight.
-2. Don't let Bartre talk to her: his talk starts a real duel instead.
+2. Don't let Bartre talk to her while :spoiler[Karel] can: his talk starts a real duel, and she joins only if both survive it. Use it only if :spoiler[Karel] isn't here, with Bartre at full HP and an **Iron Rune** if you have one.
 
 Done when: :spoiler[Karla] is in your army.
 :::
@@ -49,7 +49,7 @@ Done when: they've talked, or you've confirmed there's no Talk.
 The town has an **arena**, a building in its **west half**. Entering it, fighting and winning each play a track that unlocks in the Sound Room (tracks **86**, **87** and **88**). The guide skips every other arena, so win one bout here.
 
 1. Pick a promoted unit with high HP and Def and a weapon it's strong with, at full HP.
-2. Move it onto the arena → **Arena** → pay the bet.
+2. Move it onto the arena → **Arena** → pay the bet. :spoiler[Karla] appears standing on the arena, so recruit her and move her off it first.
 3. Fight. Between exchanges, press **B** to give up if the bout turns risky; then try again next turn.
 4. One win is enough.
 
