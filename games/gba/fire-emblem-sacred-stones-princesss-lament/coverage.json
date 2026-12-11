@@ -292,17 +292,26 @@
     {
       "id": "talk-25-dozla-mansel",
       "group": "Stat-raising talks",
-      "name": "Ch 25: Dozla and Mansel"
+      "name": "Ch 25: Dozla and Mansel",
+      "steps": [
+        "l28-ch25-talks"
+      ]
     },
     {
       "id": "talk-25-rennac-mansel",
       "group": "Stat-raising talks",
-      "name": "Ch 25: Rennac and Mansel"
+      "name": "Ch 25: Rennac and Mansel",
+      "steps": [
+        "l28-ch25-talks"
+      ]
     },
     {
       "id": "talk-25-fado-ismaire",
       "group": "Stat-raising talks",
-      "name": "Ch 25: Fado and Ismaire"
+      "name": "Ch 25: Fado and Ismaire",
+      "steps": [
+        "l28-ch25-talks"
+      ]
     },
     {
       "id": "talk-26-knoll-glen",
@@ -834,7 +843,10 @@
     {
       "id": "reward-ch25-swiftsole",
       "group": "Conditional rewards",
-      "name": "Ch 25 Swiftsole"
+      "name": "Ch 25 Swiftsole",
+      "steps": [
+        "l28-ch25-allies"
+      ]
     },
     {
       "id": "support-dozla-ramon",
