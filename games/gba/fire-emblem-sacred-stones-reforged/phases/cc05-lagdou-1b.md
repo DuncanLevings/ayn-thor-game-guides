@@ -7,9 +7,7 @@ est: 1h25m
 deathRisk: high
 ---
 
-The same climb continues from floor 6. Heal fully and refill weapons at each floor's preparations. A death still means **R3** and **slot 2**.
-
-**Never open the description of Skulvacht's weapon** on floor 10: it crashes the game on this version.
+The same climb continues from floor 6: heal fully and refill weapons at each floor's preparations, and a death still means **R3** and **slot 2**. **Never open the description of Skulvacht's weapon** on floor 10: it crashes the game on this version.
 
 ::area[Lagdou Ruins]{ends="floor 10 is cleared"}
 

@@ -8,7 +8,7 @@ recommendedLevel: "1–3"
 deathRisk: medium
 ---
 
-Start the Lunatic file and clear the two opening maps. Enemies here have 2 bonus levels, so even ordinary Fighters can kill Eirika in two hits. Seth carries the fights; Eirika, Franz and Gilliam take only the kills they can survive. If anyone dies: **R3**, then **Restart Chapter** on slot 1 ([Permadeath and resets](hb:04-permadeath-and-resets#resetting-after-a-death)).
+Start the Lunatic file and clear the two opening maps. Enemies here have 2 bonus levels, so even ordinary Fighters can kill Eirika in two hits. Seth carries the fights; Eirika, Franz and Gilliam take only the kills they can survive.
 
 ::area[Title screen]{ends="the Prologue starts"}
 

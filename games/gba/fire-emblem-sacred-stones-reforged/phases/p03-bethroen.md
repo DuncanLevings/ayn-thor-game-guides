@@ -7,14 +7,14 @@ est: 30m
 deathRisk: low
 ---
 
-After Chapter 10, **Bethroen** opens as a district on the world map: a small town by a lake, walked around with Ephraim. It exists on Ephraim's route only. Nothing here can kill anyone.
-
-**Gold needed: 5,000 G** for Alice, plus whatever you set aside for fishing. Hire Alice first.
+After Chapter 10, **Bethroen** opens on the world map: a small lakeside town on Ephraim's route only, where nothing can kill anyone. Bring **5,000 G** and hire Alice first.
 
 ::area[Bethroen district]{ends="you leave Bethroen"}
 
 :::step{#p03-bethroen-recruit-alice at="First" kind=recruit priority=required est=5m collects="recruit-alice" learn="hb:14-world-map-and-districts#districts" missable="If Alice isn't hired here, she fights you as an enemy in Chapter 14 and can't be recruited after that"}
 ### Enter Bethroen and hire Alice
+You need **5,000 G** for Alice, plus whatever you set aside for fishing.
+
 1. On the world map, select **Bethroen** and choose **Enter District**. Ephraim appears near the **top of town**, by the gate.
 2. Walk **left and down** to the armoured woman in the **middle of town**: **Alice**. Talk to her (**A**) and answer **Yes** to pay **5,000 G**.
 

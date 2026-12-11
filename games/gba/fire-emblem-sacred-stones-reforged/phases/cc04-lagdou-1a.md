@@ -7,14 +7,14 @@ est: 1h25m
 deathRisk: high
 ---
 
-Lagdou is **ten floors in one run**, with monsters far stronger than Valni's: around level 18 on floor 1, maximum level near the bottom. This phase covers floors 1–5; the next one carries straight on.
-
-There's **no save between floors**. A death means **R3**, then load **slot 2**: the whole climb is lost. Don't use **Suspend** inside the ruins ([black screens](hb:15-valni-and-lagdou#black-screens-save-and-copy-first)).
+Lagdou is **ten floors in one run**, with monsters far stronger than Valni's; this phase covers floors 1–5 and the next carries straight on. There's **no save between floors**: a death means **R3** and loading **slot 2**, and the whole climb is lost.
 
 ::area[World map]{ends="you enter the ruins"}
 
 :::step{#cc04-lagdou-1a-prep at="Before the climb" kind=prep priority=required est=10m learn="hb:15-valni-and-lagdou#lagdou-ruins-floors"}
 ### Prepare the Lagdou team, save and copy
+Monsters start around level 18 on floor 1 and reach maximum level near the bottom. Don't use **Suspend** inside the ruins ([black screens](hb:15-valni-and-lagdou#black-screens-save-and-copy-first)).
+
 1. Fill every deployment slot. Core: **Ephraim**, **Eirika**, **Seth**, **Duessel**, **Saleh**, your best archer, **Rennac** and two healers; add **Caellach**, **Orson**, **Riev** or **Ismaire** where they're stronger than a core unit.
 2. Give every attacker two weapons including a ranged one, the healers **Physic**, **Restore** (Gorgons cast Stone) and **Fortify**, and spread **Elixirs**. Keep **Hoplon Guard** and the **Fili Shield** on the front line.
 3. For floor 10, carry **Sieglinde** and **Siegmund** (effective against monsters) and strong light magic.

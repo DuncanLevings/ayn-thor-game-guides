@@ -7,14 +7,14 @@ est: 1h20m
 deathRisk: high
 ---
 
-Climb 2 of 3 in the Lagdou Ruins, toward **Lyon** (three full clears). The floors are the ones from [climb 1](step:cc04-lagdou-1a-hayden); only the rolled monsters and chest contents change. If **Hayden** hasn't joined yet, kill everything: the 200 count starts fresh with this climb.
-
-Before entering: **Save** in **slot 2**, copy it to **slot 3**, continue slot 2. A death means **R3** and **slot 2**. Don't use **Suspend** inside.
+Climb 2 of 3 in the Lagdou Ruins, toward **Lyon** (three full clears), on the floors from [climb 1](step:cc04-lagdou-1a-hayden) with new monsters and chest contents. A death means **R3** and **slot 2**.
 
 ::area[Lagdou Ruins]{ends="you go on to floor 6"}
 
 :::step{#cc08-lagdou-2a-floors at="Floors 1–5" kind=story priority=required est=1h15m grants="Blue Gem (3,500 G) and White Gem (5,000 G)"}
 ### Clear floors 1–5
+Before entering: **Save** in **slot 2**, copy it to **slot 3**, continue slot 2. Don't use **Suspend** inside. If **Hayden** hasn't joined yet, kill everything: the 200 count starts fresh with this climb.
+
 1. **Floor 1:** Killer Bow Wight, Hammer Maelduin; pairs on turns 6–10.
 2. **Floor 2:** two Cyclopes (one Tomahawk).
 3. **Floor 3:** six **Gorgons** (keep **Restore** ready). The top-centre Wight drops a **Blue Gem**, another a **Chest Key**.

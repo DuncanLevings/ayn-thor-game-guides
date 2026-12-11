@@ -7,17 +7,15 @@ est: 1h15m
 deathRisk: high
 ---
 
-Climb 1 of 3 in the Tower of Valni. All eight floors are one run: after each floor choose to **go on**. Choosing to return ends the climb, resets the **200-kill count** toward Riev, and the next visit starts at floor 1.
-
-There's **no save between floors**. A death means **R3**, then load **slot 2** from the title screen: you're back on the world map before the climb, and this run's floors don't count. Don't use **Suspend** inside the tower ([black screens](hb:15-valni-and-lagdou#black-screens-save-and-copy-first)).
-
-Most monsters are rolled fresh on every floor. Check each group's weapons and ranges with **R** before moving in.
+Climb 1 of 3 in the Tower of Valni: all eight floors are one run, so after each floor choose to **go on**. There's **no save between floors**: a death means **R3** and loading **slot 2**, back on the world map before the climb, and this run's floors don't count.
 
 ::area[Tower of Valni]{ends="you go on to floor 5"}
 
 :::step{#cc02-valni-1a-caellach at="Floors 1–3" kind=recruit priority=required est=50m collects="cc-recruit-caellach"}
 ### Clear floors 1–3 (Caellach)
-Kill **every** monster on every floor: each one counts toward the 200 for Riev.
+Kill **every** monster on every floor: each one counts toward the 200 for Riev. Choosing to return after a floor ends the climb, resets the **200-kill count**, and the next visit starts at floor 1. Don't use **Suspend** inside the tower ([black screens](hb:15-valni-and-lagdou#black-screens-save-and-copy-first)).
+
+Most monsters are rolled fresh on every floor. Check each group's weapons and ranges with **R** before moving in.
 
 1. **Floor 1:** zombies and an **Entombed** boss near the top. The armory (**Windshear**) and vendor (**Master Seals**) are in the **bottom-left corner** if you need either.
 2. **Floor 2:** a **Maelduin** boss with a **Tomahawk** (hits at 1–2 tiles) and two skeleton archers with **Longbows** (3 tiles). Stepping into the **east column** brings four more monsters **every turn** from then on: clear the rest of the floor first, then step in, kill each group as it comes and finish quickly.

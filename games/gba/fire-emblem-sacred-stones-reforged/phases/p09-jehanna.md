@@ -7,12 +7,14 @@ est: 30m
 deathRisk: low
 ---
 
-After Chapter 15, **Jehanna** opens as a district on the world map: a desert town around a small lake. It's the same district as on Eirika's file, but this file is a separate copy, so everything is here again. Nothing here can kill anyone. Everything is a one-time event, so do it all on this visit.
+After Chapter 15, **Jehanna** opens on the world map: a safe desert town where everything is a one-time event, so do it all on this visit. This file is a separate copy of Eirika's, so everything is here again.
 
 ::area[Jehanna district]{ends="you leave Jehanna"}
 
 :::step{#p09-jehanna-recruit-vike at="First" kind=recruit priority=required est=5m collects="recruit-vike" learn="hb:14-world-map-and-districts#districts" missable="Vike can only be recruited in this district"}
 ### Enter Jehanna and recruit Vike
+Jehanna is a desert town around a small lake.
+
 1. On the world map, select **Jehanna** and choose **Enter District**. Ephraim appears near the **top of town**, right of centre.
 2. Walk **left** to the man with a **wyvern** on the **west side of the lake**: **Vike**. Talk to him (**A**) and answer **Yes** to **"Recruit Vike?"**. He joins free.
 

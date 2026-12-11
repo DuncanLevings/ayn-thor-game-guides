@@ -7,12 +7,12 @@ est: 1h45m
 deathRisk: high
 ---
 
-On Lunatic the **Tower of Valni** opens on the world map **only now**, in the scene before **Darkling Woods**. It's a tower of **eight floors**, each a separate battle against monsters. The monsters are rolled at random on every visit, and they're stronger than in the story chapters. Each floor gives experience and gold and can be repeated. Floor 1 also has an armory (**Windshear**, a tome that hits fliers hard) and a vendor (**Master Seals**).
-
-Players report a **black screen** when leaving the tower, after a retreat, a game over, Suspend or a floor clear. The cause isn't known, so this phase starts by protecting your saves.
+On Lunatic the **Tower of Valni** opens on the world map **only now**, in the scene before **Darkling Woods**: eight repeatable floors of monsters for experience and gold. Players report black screens when leaving it, so protect your saves first.
 
 :::step{#p15-valni-safety-copy at="World map, before entering" kind=prep priority=required est=3m learn="hb:15-valni-and-lagdou#black-screens-save-and-copy-first"}
 ### Save and copy before the tower
+Players report a **black screen** when leaving the tower, after a retreat, a game over, Suspend or a floor clear. The cause isn't known.
+
 1. On the world map, **Save** in **slot 2**.
 2. Press **R3** to return to the title screen. Choose **Copy**, pick **slot 2** first (the source), then **slot 3**. This overwrites the spare copy from Eirika's file; her finished game stays in slot 1. Check the numbers before the second pick.
 3. **Continue** from slot 2.
@@ -32,6 +32,8 @@ Done when: you've seen Suspend and a floor clear either work or fail, and you're
 
 :::step{#p15-valni-climb at="Floors 1–8" kind=grind priority=optional est=1h30m grants="Levels for the final team, gold, and a Black Gem (sells for 10,000 G) from the floor 8 boss" ifSkipped="Darkling Woods and the last two chapters are fought at lower levels; nothing else is lost, and the tower stays open later"}
 ### Optional: Climb Valni for levels
+Each floor is a separate battle. The monsters are rolled at random on every visit, and they're stronger than in the story chapters. Floor 1 also has an armory (**Windshear**, a magic sword that hits at 1–2 tiles and is effective against fliers) and a vendor (**Master Seals**).
+
 Feed kills to the units you'll field in the last three maps, and give the low-level ones the weak monsters.
 
 1. **Floors 1–4:** zombies (Revenants, Entombed), skeleton archers (**Bonewalkers**, some with **Longbows** that hit from 3 tiles), Baels and dogs. Floor 3 has an **Elder Bael** and floor 4 a **Gwyllgi** (fast dogs).

@@ -7,16 +7,18 @@ est: 1h
 deathRisk: high
 ---
 
-A dark arena. **Eirika** and **Ephraim** start at the **bottom centre** with the rest of the army just behind them. The **Demon King** waits in the **upper centre**, past a narrow middle passage. Win by defeating him. On **turn 5**, two **Dracozombies** appear in the **bottom-left** and **bottom-right corners**, behind your army.
-
-There are no chests, villages or shops.
-
-Your save from the last chapter is in slot 1. A death here means **R3**, then **Restart Chapter** on slot 1.
+A dark arena: win by defeating the **Demon King** in the upper centre. There are no chests, villages or shops.
 
 ::area[Final map]{ends="the Demon King falls"}
 
 :::step{#e30-final-prep at="Before the map: title screen and preparations" kind=prep priority=required est=8m}
-### Copy the save, then deploy the final team
+### Read the map, copy the save, then deploy the final team
+**The map:**
+
+- **Eirika** and **Ephraim** start at the **bottom centre** with the rest of the army just behind them.
+- The **Demon King** waits in the **upper centre**, past a narrow middle passage.
+- On **turn 5**, two **Dracozombies** appear in the **bottom-left** and **bottom-right corners**, behind your army.
+
 Some players report the turn-count screen after the credits freezing. A spare copy of this save protects the clear.
 
 1. Press **R3**. On the title screen choose **Copy**, pick **slot 1** first, then **slot 3** (the old pre-Valni copy, no longer needed). Slot 2 keeps Ephraim's route.

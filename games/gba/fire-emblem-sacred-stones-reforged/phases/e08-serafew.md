@@ -7,16 +7,14 @@ est: 30m
 deathRisk: low
 ---
 
-Back with Eirika after Chapter 5x (and 5xx). **Serafew**, the town from Chapter 5, now has a district you can walk around. Both runs share this visit: it happens on the Eirika file before the Ephraim copy is made.
-
-Nothing here can kill anyone. Everything in this district is a one-time event, and the recruits can be missed for good once the story moves on, so do it all now, before Chapter 6.
-
-**Gold needed: 4,000 G** (3,000 for Zenald, 1,000 for the Balmthorn). If you're short, hire Zenald first.
+Back with Eirika after Chapter 5x (and 5xx): **Serafew**, the town from Chapter 5, now has a district you can walk around. Everything here is a one-time event, so do it all now, before Chapter 6. **Gold needed: 4,000 G** (3,000 for Zenald, 1,000 for the Balmthorn).
 
 ::area[Serafew district]{ends="you leave Serafew"}
 
 :::step{#e08-serafew-recruits at="First" kind=recruit priority=required est=10m collects="recruit-mina,recruit-zenald" learn="hb:14-world-map-and-districts#districts" missable="Mina and Zenald can only be recruited on this visit, before Chapter 6"}
 ### Enter Serafew and hire Mina and Zenald
+Nothing here can kill anyone. Both runs share this visit: it happens on the Eirika file before the Ephraim copy is made. The recruits are lost for good once the story moves on. If you're short of gold, hire Zenald first.
+
 1. On the world map, select **Serafew** and choose **Enter District**. Eirika appears near the **town gate** at the top-left.
 2. Walk east to the **girl with a sword** on the road in the east-centre: **Mina**. Talk to her (**A**) and answer **Yes** to recruit her. She joins free.
 3. Go to the **robed man** on the road at the **far east**, just below the vendor's shop: **Zenald**. Talk to him and answer **Yes** to pay **3,000 G**.

@@ -7,14 +7,14 @@ est: 45m
 deathRisk: low
 ---
 
-After Chapter 9, **Port Kiris** opens as a district on the world map: a small harbour town you walk around with Eirika. It exists on Eirika's route only. Nothing here can kill anyone.
-
-**Gold needed: 5,000 G** for Lucan, plus whatever you set aside for fishing. Hire Lucan first.
+After Chapter 9, **Port Kiris** opens as a district on the world map, on Eirika's route only. **Gold needed: 5,000 G** for Lucan, plus whatever you set aside for fishing.
 
 ::area[Port Kiris district]{ends="you leave Port Kiris"}
 
 :::step{#e13-port-kiris-recruit-lucan at="First" kind=recruit priority=required est=5m collects="recruit-lucan" learn="hb:14-world-map-and-districts#districts" missable="If Lucan isn't hired here, he fights you as an enemy in Chapter 14 and can't be recruited after that"}
 ### Enter Port Kiris and hire Lucan
+Port Kiris is a small harbour town you walk around with Eirika. Nothing here can kill anyone. Hire Lucan first, before any shopping or fishing.
+
 1. On the world map, select **Port Kiris** and choose **Enter District**. Eirika appears at the **top of town**, by the gate.
 2. Walk **right** to the man standing near the **lake on the east side**: **Lucan**. Talk to him (**A**) and answer **Yes** to pay **5,000 G**.
 

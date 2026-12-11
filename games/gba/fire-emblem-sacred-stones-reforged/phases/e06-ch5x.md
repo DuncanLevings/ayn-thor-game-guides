@@ -8,16 +8,17 @@ recommendedLevel: "Ephraim's squad as given"
 deathRisk: high
 ---
 
-The story jumps to **Ephraim**, holding out in a Grado castle with three knights: **Forde** (Chevalier), **Kyle** (Cavalier) and **Orson** (Paladin). You start in the **south-west corner**; the throne is in the **centre-north room**, held by **Zonta**. Win by having Ephraim **Seize** the throne. If he dies, the game is over.
-
-**Clear it in 10 turns or fewer** and a hidden chapter, 5xx, follows; it holds a rare item and decides a later secret. Read the plan step before turn 1.
-
-Your save from Chapter 5 is in slot 1. A death here means **R3**, then **Restart Chapter** on slot 1.
+The story jumps to **Ephraim**, holding out in a Grado castle with three knights: win by having him **Seize** the throne. **Clear it in 10 turns or fewer** and a hidden chapter, 5xx, follows; it holds a rare item and decides a later secret.
 
 ::area[Chapter 5x map]{ends="Ephraim seizes the throne"}
 
 :::step{#e06-ch5x-plan at="Before turn 1" kind=prep priority=required est=5m missable="Chapter 5xx opens only if this chapter is cleared in 10 turns or fewer"}
-### Plan the 10-turn route through the cracked wall
+### Read the map and plan the 10-turn route through the cracked wall
+**The map:**
+
+- Ephraim's knights: **Forde** (Chevalier), **Kyle** (Cavalier) and **Orson** (Paladin). If Ephraim dies, the game is over.
+- You start in the **south-west corner**; the throne is in the **centre-north room**, held by **Zonta**.
+
 Walking round the castle's outer halls to the throne is about 47 tiles. There's a shortcut: a **cracked wall** on the **east side of your starting area**, a few tiles north-east of where you begin, opens straight into the **long hall south of the throne room**. Through it, the throne is about 23 tiles away.
 
 **Breaking the wall:** select a unit next to it → **Attack** → pick the wall, as you would an enemy. It has **20 HP** and never fights back. Forde's Steel Axe and Orson's Steel Lance each take a big piece; two or three hits bring it down.

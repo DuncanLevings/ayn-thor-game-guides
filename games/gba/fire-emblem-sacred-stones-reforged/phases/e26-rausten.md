@@ -7,14 +7,14 @@ est: 30m
 deathRisk: low
 ---
 
-After Chapter 20, **Rausten** opens as a district on the world map: a walled town of four blocks. It exists on Eirika's route only. Nothing here can kill anyone.
-
-**Gold needed:** have **10,000 G** for the shrine, plus **3,000 G** if you have an **Old Sword** to reforge.
+After Chapter 20, **Rausten** opens as a district on the world map, on Eirika's route only. **Gold needed:** have **10,000 G** for the shrine, plus **3,000 G** if you have an **Old Sword** to reforge.
 
 ::area[Rausten district]{ends="you leave Rausten"}
 
 :::step{#e26-rausten-halo-band at="First" kind=collect priority=required est=5m collects="district-halo-band" learn="hb:14-world-map-and-districts#saint-latona-s-shrine-and-the-smith" grants="Halo Band (+2 to every stat while it's in the holder's inventory)" missable="The shrine gives the Halo Band once, on Eirika's route only"}
 ### Enter Rausten and buy the Halo Band
+Rausten is a walled town of four blocks. Nothing here can kill anyone.
+
 1. On the world map, select **Rausten** and choose **Enter District**. Eirika appears at the **top of town**, by the gate.
 2. Walk **right** to the **shrine**, the building in the **top-right block**. Stand on either tile in front of it and press **A**.
 3. Answer **Yes** to the offering. The prompt asks for **10,000 G**; the game's script actually checks for and takes **1,000 G**. Either way you receive the **Halo Band**.

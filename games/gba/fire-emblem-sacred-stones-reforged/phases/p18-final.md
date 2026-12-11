@@ -7,16 +7,16 @@ est: 1h
 deathRisk: high
 ---
 
-A dark arena. **Ephraim** and **Eirika** start at the **bottom centre** with the rest of the army just behind them. The **Demon King** waits in the **upper centre**, past a narrow middle passage. Win by defeating him. On **turn 5**, two **Dracozombies** appear in the **bottom-left** and **bottom-right corners**, behind your army.
-
-There are no chests, villages or shops.
-
-A death here means **R3**, then **Restart Chapter** on slot 2.
+Defeat the **Demon King** with the twin swords and sacred weapons. On **turn 5**, two **Dracozombies** appear in the bottom corners, behind your army.
 
 ::area[Final map]{ends="the Demon King falls"}
 
 :::step{#p18-final-prep at="Before the map: title screen and preparations" kind=prep priority=required est=8m}
-### Copy the save, then deploy the final team
+### Read the map, copy the save, then deploy the final team
+**The map:** a dark arena with no chests, villages or shops.
+- **Ephraim** and **Eirika** start at the **bottom centre** with the rest of the army just behind them.
+- The **Demon King** waits in the **upper centre**, past a narrow middle passage.
+
 Some players report the turn-count screen after the credits freezing. A spare copy of this save protects the clear.
 
 1. Press **R3**. On the title screen choose **Copy**, pick **slot 2** first, then **slot 3** (the old pre-Valni copy, no longer needed). Slot 1 keeps Eirika's cleared file.

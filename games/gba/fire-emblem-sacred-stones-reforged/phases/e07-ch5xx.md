@@ -8,16 +8,17 @@ recommendedLevel: "Ephraim's squad as given"
 deathRisk: high
 ---
 
-This chapter only appears if you cleared Chapter 5x in 10 turns or fewer. If it didn't appear, skip this phase.
-
-**Ephraim**, **Forde** and **Kyle** start on the **west edge**, south of a long mountain ridge. Orson is gone. The map is open ground cut by a river, with bridges in the centre and east. The objective on screen is **Escape**, but there's a second way to win: **defeat Valter**, who arrives later. That ends the chapter at once, and it's the only way to save a character later in the story.
-
-If Ephraim, Forde or Kyle dies: **R3**, then **Restart Chapter** on slot 1.
+This chapter only appears if you cleared Chapter 5x in 10 turns or fewer; if it didn't appear, skip this phase. The objective on screen is **Escape**, but defeating **Valter**, who arrives later, also ends the chapter at once, and it's the only way to save a character later in the story.
 
 ::area[Chapter 5xx map]{ends="Valter falls"}
 
 :::step{#e07-ch5xx-escape at="Before turn 1" kind=prep priority=required est=3m missable="Escaping instead of defeating Valter loses the later Glen event for good"}
-### Plan to defeat Valter, not to escape
+### Read the map and plan to defeat Valter, not to escape
+**The map:**
+
+- **Ephraim**, **Forde** and **Kyle** start on the **west edge**, south of a long mountain ridge. Orson is gone.
+- Open ground cut by a **river**, with bridges in the centre and east.
+
 The escape point is far away, on the **north edge at the top-left road**. **Don't use it.** Escaping ends the chapter without beating Valter, and the later event where :spoiler[Glen survives Valter's attack] never happens.
 
 The order that matters:
