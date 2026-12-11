@@ -87,4 +87,11 @@ Survey sources V1–V20 and S1 are listed in `versions.md` → Sources, with cap
 - Reviewed sections: soft-reset code (`src/hardware.c` 876–891, 440–449)
 - Original research files: device-compat.md DC-04
 
+### V21: RetroAchievements game page (owner paste)
+
+- URL: retroachievements.org, "Fire Emblem" (GBA) game page (reached via the search link in the paste file)
+- Pasted by the owner 2026-12-10; private at `source-notes/raw/V21-ra-fe7-game-p01.md`
+- Content: base set, 87 achievements, 730 points, one author; names, points and descriptions (paraphrased in `coverage.json`). Hash list not included
+- Reviewed: fully (coverage-notes.md)
+
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.

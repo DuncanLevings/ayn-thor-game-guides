@@ -120,7 +120,7 @@ The win and lose conditions, joins and bosses come from S001's chapter list. "No
 | 16xE / 17xH The Port of Badon | At least one Caelin soldier alive at the end of 16E/17H | S001, S003 |
 | 18xE / 19xH Imprisoner of Magic | Clear 18E/19H in 15 turns or fewer | S001, S003 |
 | 19xxH A Glimpse in Time (Hector only) | Nils level 7+ in Lyn's tale, and Kishuna defeated in 19xH. In Hector's tale Kishuna leaves on turn 12 (Hard) or 15 (Normal) unless Aion dies first, and he leaves if attacked but not killed that turn (S001 strategy; S002 part 57) | S001, S003, S005 |
-| 22xE / 23xH Genesis | Hawkeye recruited by talking and alive, and the party gains 700+ EXP in 22E/23H (S003 says "more than 700"; exact boundary to check) | S001, S003 |
+| 22xE / 23xH Genesis | Hawkeye recruited by talking and alive, and the party gains 700+ EXP in 22E/23H (S001 says "at least 700" on both chapter pages; S003 says "more than 700". Route target: 750+ so the boundary never matters) | S001, S003 |
 | 26xE / 28xH Night of Farewells | Nino recruited, Nino talks to Jaffar, Jaffar survives the chapter | S001, S003 |
 | 29xE / 31xH Battle Preparations | Always | S001, S003 |
 | 32xH The Value of Life (Hector only) | Clear 32H in 20 turns or fewer | S001, S003 |
@@ -128,7 +128,7 @@ The win and lose conditions, joins and bosses come from S001's chapter list. "No
 Branches (S003 Gaiden chapters):
 - **23E/24H:** Linus if Lyn + Eliwood + Hector total level is 50 or more; Lloyd if 49 or less. Recruits differ (Geitz on the Linus map, Wallace on the Lloyd map).
 - **25E/27H:** Kenneth if Erk + Serra + Priscilla + Lucius EXP gained in Eliwood's/Hector's tale ≥ Guy + Dorcas + Bartre + Raven; Jerme otherwise. Fallen units count as 0.
-- **Karel or Harken** joins on that map (which one: next batch).
+- **Karel or Harken** on 25E/27H, decided on turn 10: Karel appears if at least two of three marked promoted enemies die before the end of turn 9 (Eliwood's tale: the Sage, Bishop and Druid; Hector's tale: the General, Bishop and north-west Sniper); otherwise Harken. Karel joins by talking to Eliwood/Hector or Lyn; Harken by talking to Eliwood, Marcus, Lowen, Hector, Oswin or Isadora (S001 Pale Flower of Darkness, Kenneth page; the Jerme version to read in its phase pass).
 - FE7 is the only GBA FE where an unlocked side chapter can be declined (S001 Side quest).
 
 ## Cross-check (batch 2, 2026-12-10)
@@ -145,3 +145,57 @@ Method: each map in S001 was matched to its part(s) in S002 and S005. The script
   - S002 doesn't name Nils on 30H, where he simply replaces Ninian.
 - **Items:** the LPs don't list every village, chest, steal and drop, so an item missing from an LP part isn't a contradiction. Per-chapter item lists stay single-source (S001) until the phase research pass reads them with S003 Item locations and Hidden treasure (captured).
 - **Eliwood Hard:** no captured walkthrough plays it. S001's Eliwood Hard tabs are the only source for its enemy changes. If Stage 3 keeps an Eliwood Hard run, its phase passes need a second source (a search is planned then).
+
+## Enemy levels on Hard (S001)
+
+Per map: the lowest to highest listed enemy level, and the unit count summed from S001's tables, for each Hard tab. The count adds up every row, so maps with repeating reinforcement waves show large totals (Victory or Death); treat it as a rough size, not a headcount. "all" means S001 gives one table for the map: Lyn's-tale pages don't split Normal and Hard enemy data (DF-05: Lyn Hard mostly removes scripting), so Lyn Hard levels are a gap for the Lyn phase passes. These are data-mined numbers. S002 and S005 confirm the HHM maps play the same way, but they don't list every level, so the numbers are one source (S001), like enemy data in the Sacred Stones pack. Promoted enemies also get the HHM effective-level bonuses (DF-06, DF-07), so a "Lv 5" Hector Hard General is far stronger than the number suggests. Battle Preparations (29xE/31xH) has no enemies.
+
+| Map | Hard tabs |
+|---|---|
+| A Girl from the Plains | all: Lv 1–2, 2 units |
+| A Glimpse in Time | Hard: Lv 2–20, 27 units |
+| A Grim Reunion | all: Lv 1–3, 23 units |
+| Another Journey | Hard: Lv 1–7, 10 units |
+| Band of Mercenaries | all: Lv 1–6, 9 units |
+| Battle before Dawn | Eliwood Hard: Lv 5–15, 65 units; Hector Hard: Lv 5–15, 75 units |
+| Beyond the Borders | all: Lv 1–9, 7 units |
+| Birds of a Feather | Eliwood Hard: Lv 1–7, 20 units; Hector Hard: Lv 1–7, 16 units |
+| Blood of Pride | Hard: Lv 1–5, 7 units |
+| Cog of Destiny | Eliwood Hard: Lv 8–18, 122 units; Hector Hard: Lv 8–18, 120 units |
+| Crazed Beast | Hard: Lv 6–15, 101 units |
+| Dragon's Gate (chapter) | Eliwood Hard: Lv 4–12, 79 units; Hector Hard: Lv 4–15, 88 units |
+| False Friends | Eliwood Hard: Lv 2–14, 32 units; Hector Hard: Lv 1–14, 39 units |
+| Footsteps of Fate | all: Lv 1–4, 5 units |
+| Four-Fanged Offense (Linus) | Eliwood Hard: Lv 1–12, 75 units; Hector Hard: Lv 1–12, 85 units |
+| Four-Fanged Offense (Lloyd) | Eliwood Hard: Lv 7–15, 59 units; Hector Hard: Lv 4–15, 83 units |
+| Genesis | Eliwood Hard: Lv 5–12, 27 units; Hector Hard: Lv 5–12, 39 units |
+| Imprisoner of Magic | Eliwood Hard: Lv 1–15, 37 units; Hector Hard: Lv 1–15, 46 units |
+| In Occupation's Shadow | all: Lv 1–8, 25 units |
+| In Search of Truth | Eliwood Hard: Lv 1–13, 26 units; Hector Hard: Lv 1–13, 29 units |
+| Kinship's Bond | Eliwood Hard: Lv 6–9, 64 units; Hector Hard: Lv 6–9, 78 units |
+| Light (part 1) | Eliwood Hard: Lv 10–20, 22 units; Hector Hard: Lv 10–20, 22 units |
+| Light (part 2) | Eliwood Hard: Lv 10–20, 7 units; Hector Hard: Lv 10–20, 7 units |
+| Living Legend | Eliwood Hard: Lv 8–9, 44 units; Hector Hard: Lv 8–15, 48 units |
+| New Resolve | Eliwood Hard: Lv 5–9, 46 units; Hector Hard: Lv 5–14, 51 units |
+| Night of Farewells | Eliwood Hard: Lv 8–14, 85 units; Hector Hard: Lv 5–14, 116 units |
+| Noble Lady of Caelin | Eliwood Hard: Lv 2–18, 40 units; Hector Hard: Lv 2–8, 42 units |
+| Pale Flower of Darkness (Jerme) | Eliwood Hard: Lv 5–13, 89 units; Hector Hard: Lv 5–13, 93 units |
+| Pale Flower of Darkness (Kenneth) | Eliwood Hard: Lv 5–13, 59 units; Hector Hard: Lv 5–13, 65 units |
+| Pirate Ship | Eliwood Hard: Lv 4–18, 55 units; Hector Hard: Lv 4–18, 68 units |
+| Sands of Time | Eliwood Hard: Lv 3–19, 75 units; Hector Hard: Lv 3–20, 94 units |
+| Siblings Abroad | all: Lv 1–5, 11 units |
+| Sword of Spirits | all: Lv 1–3, 6 units |
+| Taking Leave | Hard: Lv 1–5, 13 units |
+| Talons Alight | Hard: Lv 3–15, 35 units |
+| The Berserker | Hard: Lv 9–20, 22 units |
+| The Black Shadow | all: Lv 1–7, 15 units |
+| The Distant Plains | all: Lv 1–5, 16 units |
+| The Dread Isle | Eliwood Hard: Lv 5–12, 42 units; Hector Hard: Lv 5–12, 46 units |
+| The Peddler Merlinus | Eliwood Hard: Lv 1–10, 23 units; Hector Hard: Lv 1–10, 31 units |
+| The Port of Badon | Eliwood Hard: Lv 4–18, 25 units; Hector Hard: Lv 4–18, 25 units |
+| The Value of Life | Hard: Lv 12–20, 66 units |
+| Unfulfilled Heart | Eliwood Hard: Lv 5–18, 70 units; Hector Hard: Lv 5–18, 76 units |
+| Valorous Roland | Hard: Lv 3–15, 32 units |
+| Victory or Death | Eliwood Hard: Lv 3–20, 250 units; Hector Hard: Lv 6–20, 307 units |
+| Vortex of Strategy | all: Lv 1–6, 18 units |
+| Whereabouts Unknown | Eliwood Hard: Lv 1–8, 43 units; Hector Hard: Lv 1–10, 46 units |
