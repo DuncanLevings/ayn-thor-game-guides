@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "fire-emblem-blazing-blade-legacy",
-  "title": "Fire Emblem: The Blazing Blade: Legacy",
+  "title": "Fire Emblem: Legacy",
   "series": "fire-emblem",
   "platform": "gba",
   "edition": "Fire Emblem 7 Legacy v1.1.0 patch on the US ROM",
@@ -23,7 +23,7 @@
   },
   "variant": {
     "of": "fire-emblem-blazing-blade",
-    "ofTitle": "Fire Emblem: The Blazing Blade",
+    "ofTitle": "Fire Emblem",
     "label": "Legacy",
     "summary": "Vanilla-plus remaster: rebalanced units and maps, merged and opened-up chapters, Hard Mode bonuses in every hard mode.",
     "order": 1

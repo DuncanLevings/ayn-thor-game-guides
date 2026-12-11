@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "fire-emblem-blazing-blade-lightning",
-  "title": "Fire Emblem: The Blazing Blade: The Lightning Hack",
+  "title": "Fire Emblem: The Lightning Hack",
   "series": "fire-emblem",
   "platform": "gba",
   "edition": "The Lightning Hack v1.0 (Apr 2026 update) patch on the US ROM, LEM-HMB variant",
@@ -23,7 +23,7 @@
   },
   "variant": {
     "of": "fire-emblem-blazing-blade",
-    "ofTitle": "Fire Emblem: The Blazing Blade",
+    "ofTitle": "Fire Emblem",
     "label": "Lightning",
     "summary": "Modern rebalance with a Strength/Magic split, new classes and weapons, and optional Hard Mode bonuses everywhere.",
     "order": 3

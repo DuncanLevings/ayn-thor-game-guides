@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "fire-emblem-blazing-blade-blaze-and-thunder",
-  "title": "Fire Emblem: The Blazing Blade: Blaze and Thunder",
+  "title": "Fire Emblem: Blaze and Thunder",
   "series": "fire-emblem",
   "platform": "gba",
   "edition": "Blaze and Thunder patch (v2.3) on the US ROM",
@@ -23,7 +23,7 @@
   },
   "variant": {
     "of": "fire-emblem-blazing-blade",
-    "ofTitle": "Fire Emblem: The Blazing Blade",
+    "ofTitle": "Fire Emblem",
     "label": "Blaze and Thunder",
     "summary": "Harder FE6-style rebalance: Japanese values, scaling enemies, ambush reinforcements, Hector chapters in Eliwood mode.",
     "order": 2

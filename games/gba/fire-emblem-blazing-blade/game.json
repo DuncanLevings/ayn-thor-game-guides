@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "fire-emblem-blazing-blade",
-  "title": "Fire Emblem: The Blazing Blade",
+  "title": "Fire Emblem",
   "series": "fire-emblem",
   "platform": "gba",
   "edition": "Game Boy Advance, North American (US) release (\"Fire Emblem\"), unpatched",
@@ -23,7 +23,7 @@
   },
   "variant": {
     "of": "fire-emblem-blazing-blade",
-    "ofTitle": "Fire Emblem: The Blazing Blade",
+    "ofTitle": "Fire Emblem",
     "label": "Vanilla",
     "summary": "The original game.",
     "order": 0
