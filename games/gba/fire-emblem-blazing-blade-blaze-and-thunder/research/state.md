@@ -14,7 +14,6 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - Private captures from the survey (FEU threads, and for Legacy its v1.1 doc text) are in the vanilla pack's research/source-notes/cap/; reuse them, don't re-fetch.
 - Open gaps and consequences:
   - RetroAchievements set for this hack unknown (vanilla pack paste files V21–V22).
-  - Patch file not downloaded yet (vanilla pack owner task D1).
 - Sources or private captures unavailable:
 - Next bounded investigation:
 - Search/time budget and stopping condition:

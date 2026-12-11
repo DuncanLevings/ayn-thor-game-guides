@@ -15,4 +15,4 @@ The owner can't run relay prompts (2026-12-10). Blocked sources go to the owner 
 | V23 | `V23-rhdn-fe7-hacks-p01.md` | Romhacking.net FE7 hack listings; lowest priority, since FEU and RomHack Plaza found nothing missing. Cloudflare-blocked | awaiting paste |
 | V24 | — | "Blazing Blade +" | done 2026-12-10: the agent read RomHack Plaza in the built-in browser; it's FE7 Plus |
 | V25 | — | FE7 Plus readme | done 2026-12-10: owner download; see mods.md |
-| D1 | Blaze and Thunder v2.3 patch + "Unlocked Modes Save" from https://anarch16sync.itch.io/fe-blaze-and-thunder | Patch checksum for the Blaze and Thunder pack; the save unlocks Hard Mode | awaiting download |
+| D1 | Blaze and Thunder v2.3 patch + "Unlocked Modes Save" from https://anarch16sync.itch.io/fe-blaze-and-thunder | Patch checksum for the Blaze and Thunder pack; the save unlocks Hard Mode | done 2026-12-10: checksums in that pack's source-manifest.md P01 |
