@@ -26,4 +26,4 @@ Evidence: the mod's own readme `FE7/readme.txt`, plus `READme.txt` and `Changelo
 - **MOD-05 Fixed patches** replace random level-ups with fixed growth: each stat starts at 50 growth points, adds its growth rate per level, and gains 1 each time the total passes a multiple of 100. The readme recommends this for veterans.
 - **MOD-06 Not stated:** whether unpatched saves carry over, the exact default-setting list, Casual Mode rules beyond the thread's "units return next chapter". "Not stated" doesn't mean unchanged.
 
-**Owner decision on the patch: pending.** Proposed: **JP without Fixed**, the FE7 equivalent of the MIX choice made for Sacred Stones Plus. It's harder than US, and it keeps random level-ups.
+**Owner decision (2026-12-10): the supported Plus patch is `FE7 (JP).ups`** (no Fixed growths). It's the FE7 equivalent of the MIX choice for Sacred Stones Plus. The guide supports unpatched US and Plus JP; Plus research covers MOD-03 and MOD-04, not MOD-05.

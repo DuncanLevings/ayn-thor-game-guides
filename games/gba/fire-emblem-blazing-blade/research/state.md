@@ -11,7 +11,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Open gaps and consequences:
   - RetroAchievements set size, hashes and any hack sets: unknown (paste files V21–V24)
   - Romhacking.net FE7 listings: unchecked (paste file V23, low priority). "Blazing Blade +" = FE7 Plus (settled)
-  - FE7 Plus: readme read (mods.md); owner picks Original or JP patch
+  - FE7 Plus: settled, JP patch without Fixed (mods.md)
 - Sources or private captures unavailable: romhacking.net, retroachievements.org, reddit (blocked; owner paste files V21–V24). The FE7 Legacy Google Doc doesn't export without sign-in; its PDF copy on GitHub was read instead
 - Next bounded investigation: Stage 1 intake answers, then Stage 2 source discovery for vanilla FE7 (the Sacred Stones source registry entries apply: Serenes Forest, Fire Emblem Wiki raw, LP Archive, fireemblem7u decomp)
 - Search/time budget and stopping condition: survey done; stopped at FEU title searches (about 25 queries) plus first posts and latest replies of 22 threads

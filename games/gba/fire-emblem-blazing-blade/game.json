@@ -33,10 +33,11 @@
       "id": "fe7-plus",
       "name": "FE7 Plus",
       "url": "https://feuniverse.us/t/fe6-fe7-fe8-plus-enhancement-patch/12603",
-      "summary": "Quality-of-life and localization-fix patch for the US ROM (part of FE6 + FE7 + FE8 Plus), with optional Japanese-version values. Patch variant to confirm from its readme.",
+      "summary": "Quality-of-life and bug-fix patch for the US ROM, used as its JP patch: also restores the Japanese boss stats, terrain bonuses and triple effectiveness, so late Hard is harder.",
       "changes": [
         "qol",
-        "bugfix"
+        "bugfix",
+        "difficulty"
       ],
       "deviceCompat": "unknown"
     }
