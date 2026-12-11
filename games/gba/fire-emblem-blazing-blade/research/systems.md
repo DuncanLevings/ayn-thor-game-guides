@@ -51,6 +51,35 @@ Stage 2 batch 3, 2026-12-10. Sources: S001 (FE Wiki system pages), S003 (Serenes
 
 - **SYS-21** Under the mod, all modes and the Sound Room and support viewer start unlocked, and Lyn's tutorials are off (mods.md MOD-01). Whether a Plus-unlocked Sound Room counts for the 100% item: decided with the coverage list.
 
-## Still to research (batch 4)
+## Weapons and ranks (batch 4)
 
-Weapon ranks and weapon EXP, promotion items and levels, arena, steal and rescue rules, fog of war and weather, Link Arena, morphs and the Fire Dragon, stat boosters, how the Member Card is obtained, support list totals, endings list. Sources are captured: S001 Weapon level, Class change, Arena, Steal, Rescue, Fog of war, Weather, Link Arena, Item pages; S003 Calculations, Items, Classes; S005 War Room parts 3–4, 16, 26–34.
+- **SYS-22** A unit can hold **one S rank** at a time. Once it has one, every other weapon type stops at A. Archsages and Dark Druids are the exception (S001 Weapon level; S003 Calculations note 6). The eight weapon-S achievements (CV-05) therefore need eight different units, or archsage/druid double S ranks.
+- **SYS-23** S rank gives +5 hit and +5 crit with that weapon type (S001; S005 part 47).
+- **SYS-24** Staff EXP comes from casting. Lucius (C to B in 50 weapon EXP) and Canas are the planned Physic users in S005 (part 47). Weapon-EXP values per action: S005 War Room 31, read in the phase passes.
+
+## Promotion
+
+- **SYS-25** Promotion items can now be used from the preparations screen. FE7 adds the **Earth Seal**, which promotes almost any class (S001 Class change).
+- **SYS-26** Lords promote by story: Eliwood in Eliwood's tale and Hector in Hector's tale promote at the end of 27E/29H. Lyn, and the other lord, use the Heaven Seals from 24E/26H and 26E/28H (S003 FAQ). "My Three Lords" (CV-06) needs both Heaven Seals in one run.
+- **SYS-27 Merlinus** gains one level for each map he's deployed on and not defeated, and promotes at level 20 (S001 Merlinus; S002 parts 34 and 66). He's the one unit **without permanent death**: if he's defeated he can be deployed again next chapter (S001). In 13x, though, his death is a loss condition. Proposed for Stage 3: treat a Merlinus defeat as a reset under zero-loss, because a map where he falls gives him no level toward "Moving Convoy".
+
+## Items and shops
+
+- **SYS-28 Member Card:** stolen from a reinforcement thief in 19E/20H (S001 extraction; S003 Item locations). This is the first secret-shop chapter, so it's an early missable for CV-07.
+- **SYS-29** Secret shop count (S001 Secret shop): 19E/20H has two, then one each in 21E/22H, the **Linus** map, the **Lloyd** map (different spots), 29E/31H (only reachable with **Warp**) and 30E/32H. That's seven locations in all, six per run. Whether RA's seven needs both branches is open. It's low impact, since CV-01 already plays both branches.
+- **SYS-30 Arenas:** 16xE/17xH, 20E/21H, both versions of 23E/24H, and 29xE/31xH (S001 Arena). Support bonuses don't apply in the arena (S001; S002 part 75). Arena turns count against the tactics rank.
+- **SYS-31 Steal:** thieves only (Matthew, Legault) (S001 Steal).
+- **SYS-32 GameCube bonus items:** the Mario Kart: Double Dash!! bonus disc could send bonus items to the save over a GameCube–GBA link (S002 part 75). The same link gives Sound Room 99–100 (SYS-17). **Excluded**: it needs hardware this setup can't use.
+
+## Map conditions
+
+- **SYS-33** Fog of war: Torch items and the Torch staff widen vision, shrinking one tile per turn (S001 Fog of war). HHM adds fog to some maps (S002 Hector intro).
+- **SYS-34** Weather: rain and snow cut movement for outdoor units and can start and stop mid-chapter. Snow is on both versions of 25E/27H, and Nils warns about it (S001 Weather). Sandstorms are cutscene-only.
+
+## Link Arena
+
+- **SYS-35** Link Arena is a multiplayer mode (up to four teams). It has no achievement and gives nothing to the story save, so it's out of 100% scope unless a collectible list says otherwise.
+
+## Still open
+
+Endings list and the extended-epilogue trigger (SYS-18), weapon-EXP values (phase passes), stat-booster locations (phase passes, S001 per-chapter items).
