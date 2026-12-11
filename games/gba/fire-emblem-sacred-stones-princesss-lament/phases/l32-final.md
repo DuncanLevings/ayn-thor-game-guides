@@ -25,7 +25,7 @@ Choose the units you'll take through both parts. Include:
 
 Use any boosters you still hold. Save on **slot 1**.
 
-**Support pairs:** also deploy Any support pair that still isn't finished (supports step).
+**Support pairs:** also deploy any support pair that still isn't finished (supports step).
 
 Done when: the team is set and saved.
 :::
