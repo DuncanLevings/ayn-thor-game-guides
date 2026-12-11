@@ -12,7 +12,7 @@ The Tower's top floor is open. Its first clear gives this file's Tower **Magveli
 
 ::area[Tower of Valni]{ends="you leave the tower"}
 
-::::step{#e20-valni-4-floor-8 at="Floors 1–8, one climb" kind=collect priority=required est=70m collects="ore-valni-8-e,scroll-e-lumina,scroll-e-shadowgift" learn="hb:15-valni-and-lagdou#first-clear-rewards" risk="Floor 8's Gorgon turns a unit to stone from up to 10 tiles; its Shadowshot hits from the same range"}
+::::step{#e20-valni-4-floor-8 at="Floors 1–8, one climb" kind=collect priority=required est=70m collects="ore-valni-8-e,scroll-e-lumina" learn="hb:15-valni-and-lagdou#first-clear-rewards" risk="Floor 8's Gorgon turns a unit to stone from up to 10 tiles; its Shadowshot hits from the same range"}
 ### Clear floor 8 for the Ore and two scrolls
 1. Refill healing and weapons, **Save → slot 1**, and enter **Tower of Valni** with the strongest ten plus a thief. Rout floors 1–7 (saving between floors), then **proceed** to 8.
 2. On floor 8, open the **chest in the middle of the map** before the last kill (random contents).
@@ -24,7 +24,7 @@ The Tower's top floor is open. Its first clear gives this file's Tower **Magveli
 | Two **Cyclopes** by the Sniper | **Devil Axe** and **Hammer** (triple damage to armoured units) |
 | Two **Wights** (bottom corners) | Silver Bow / **Wyrmslayer**; 500 G each |
 
-First clear gives: **Magvelian Ore**, skill scroll **Lumina** (a magic user can use light magic) and skill scroll **Shadowgift** (a magic user can use dark magic).
+First clear gives: **Magvelian Ore** and skill scroll **Lumina** (a magic user can use light magic). Its partner scroll, **Shadowgift**, comes from the Ruins instead.
 
 :::threats
 - The Gorgon's **Stone** can freeze your best unit for several turns where it can be killed. Carry **Restore**: it cures petrification.
@@ -38,7 +38,7 @@ First clear gives: **Magvelian Ore**, skill scroll **Lumina** (a magic user can 
 4. If healing runs low, **Retreat** while everyone is alive.
 :::
 
-Done when: floor 8 has been cleared once, and the Ore and both scrolls are in the convoy.
+Done when: floor 8 has been cleared once, and the Ore and the Lumina scroll are in the convoy.
 ::::
 
 :::step{#e20-valni-4-promotions at="Back on the world map" kind=prep priority=required est=15m collects="class-wyvern-lord,class-swordmaster,class-dread-fighter,class-general,class-halberdier,class-bishop,class-jubilee,class-druid,class-mage-knight" learn="hb:09-promotion#three-options-per-class"}
