@@ -720,6 +720,102 @@
       "group": "Sound Room",
       "name": "Sound Room 69 Epilogue",
       "steps": []
+    },
+    {
+      "id": "reward-p-anna-parchment",
+      "group": "Optional-objective rewards",
+      "name": "Ch 9 (Ephraim file): Parchment from Anna",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-watchful",
+      "group": "Skill scrolls",
+      "name": "Ch 9 (Ephraim file): Watchful, Anna",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch9b-chests",
+      "group": "Other",
+      "name": "Ch 9 (Ephraim file): Restore, 2,500 G, Ocean Seal chests",
+      "steps": []
+    },
+    {
+      "id": "ore-ch10b-p",
+      "group": "Magvelian Ores",
+      "name": "Ch 10 (Ephraim file): Beran drops it",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch10b-rewards",
+      "group": "Other",
+      "name": "Ch 10 (Ephraim file): Torch and Hero Crest villages, Knight Crest",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch11b-drops",
+      "group": "Other",
+      "name": "Ch 11 (Ephraim file): Energy Infusion and 500 G drops",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-poison-strike",
+      "group": "Skill scrolls",
+      "name": "Ch 12 (Ephraim file): Poison Strike, right village",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch12b-drops",
+      "group": "Other",
+      "name": "Ch 12 (Ephraim file): Skill Compound, Guiding Ring and gold drops",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-rally-luck",
+      "group": "Skill scrolls",
+      "name": "Tower 1 (Ephraim file): Rally Luck",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-armor-march",
+      "group": "Skill scrolls",
+      "name": "Tower 2 (Ephraim file): Armor March",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-rally-skill",
+      "group": "Skill scrolls",
+      "name": "Tower 3 (Ephraim file): Rally Skill",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-rally-speed",
+      "group": "Skill scrolls",
+      "name": "Tower 3 (Ephraim file): Rally Speed",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-vantage",
+      "group": "Skill scrolls",
+      "name": "Ch 13 (Ephraim file): Vantage, stolen from the Sniper",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch13b-villages",
+      "group": "Other",
+      "name": "Ch 13 (Ephraim file): Barrier and Warding Dew villages",
+      "steps": []
+    },
+    {
+      "id": "scroll-p-shove",
+      "group": "Skill scrolls",
+      "name": "Ch 14 (Ephraim file): Shove, north-east Knight",
+      "steps": []
+    },
+    {
+      "id": "item-p-ch14b-chests",
+      "group": "Other",
+      "name": "Ch 14 (Ephraim file): Guiding Ring, 10,000 G, Hammerne, Spear, Vitality Drop chests",
+      "steps": []
     }
   ]
 }
