@@ -25,7 +25,18 @@ Choose the units you'll take through both parts. Include:
 
 Use any boosters you still hold. Save on **slot 1**.
 
+**Support pairs:** also deploy Any support pair that still isn't finished (supports step).
+
 Done when: the team is set and saved.
+:::
+
+:::step{#l32-final-supports at="Every turn" kind=grind priority=required est=1m}
+### Supports
+Keep each pair **within 3 tiles** of each other at the end of every turn. When **Support** appears in one partner's menu while they stand side by side, choose it. Only choose Support for the pairs this guide names ([Supports](hb:10-supports)).
+
+- Last chance for any pair short of its goal: view what's due in either part.
+
+Done when: every pair is at its goal, or the game ends.
 :::
 
 ::area[Part 1: the temple]{ends="Lyon is defeated"}
