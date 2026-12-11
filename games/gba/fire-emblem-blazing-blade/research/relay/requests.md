@@ -10,7 +10,7 @@ The owner can't run relay prompts (2026-12-10). Blocked sources go to the owner 
 
 | # | File | Why | Status |
 |---|---|---|---|
-| V21 | `V21-ra-fe7-game-p01.md` | RetroAchievements set for vanilla FE7: achievement list for the 100% checklist. Cloudflare check blocks the agent (curl and built-in browser, 2026-12-10) | awaiting paste |
+| V21 | `V21-ra-fe7-game-p01.md` | RetroAchievements set for vanilla FE7: achievement list for the 100% checklist. Cloudflare check blocks the agent (curl and built-in browser, 2026-12-10) | Done 2026-12-10 (87 achievements; coverage-notes.md) |
 | V22 | `V22-ra-game-36979-p01.md` | Identify this RA page (an FE7 hack set?). Cloudflare-blocked | awaiting paste |
 | V23 | `V23-rhdn-fe7-hacks-p01.md` | Romhacking.net FE7 hack listings; lowest priority, since FEU and RomHack Plaza found nothing missing. Cloudflare-blocked | awaiting paste |
 | V24 | — | "Blazing Blade +" | done 2026-12-10: the agent read RomHack Plaza in the built-in browser; it's FE7 Plus |

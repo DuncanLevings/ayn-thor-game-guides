@@ -1,4 +1,440 @@
 {
-  "achievements": [],
+  "achievements": [
+    {
+      "id": "chosen-one",
+      "name": "Chosen One",
+      "desc": "Clear the Prologue's Mani Katti rescue (Lyn's tale, early)"
+    },
+    {
+      "id": "i-see-lycia",
+      "name": "I See Lycia",
+      "desc": "Reach Lycia in Lyn's tale"
+    },
+    {
+      "id": "long-live-the-marquess",
+      "name": "Long Live the Marquess",
+      "desc": "Clear Lyn's tale"
+    },
+    {
+      "id": "crossed-paths-with-eliwood",
+      "name": "Crossed Paths with Eliwood",
+      "desc": "Clear Noble Lady of Caelin in Eliwood's tale"
+    },
+    {
+      "id": "dragons-gate-with-eliwood",
+      "name": "Dragon's Gate with Eliwood",
+      "desc": "Clear Dragon's Gate in Eliwood's tale"
+    },
+    {
+      "id": "sword-of-flame",
+      "name": "Sword of Flame",
+      "desc": "Win Durandal in Eliwood's tale"
+    },
+    {
+      "id": "world-savior-as-eliwood",
+      "name": "World Savior as Eliwood",
+      "desc": "Clear Eliwood's tale"
+    },
+    {
+      "id": "crossed-paths-with-hector",
+      "name": "Crossed Paths with Hector",
+      "desc": "Clear Noble Lady of Caelin in Hector's tale"
+    },
+    {
+      "id": "dragons-gate-with-hector",
+      "name": "Dragon's Gate with Hector",
+      "desc": "Clear Dragon's Gate in Hector's tale"
+    },
+    {
+      "id": "berserker-axe",
+      "name": "Berserker Axe",
+      "desc": "Win Armads in Hector's tale"
+    },
+    {
+      "id": "world-savior-as-hector",
+      "name": "World Savior as Hector",
+      "desc": "Clear Hector's tale"
+    },
+    {
+      "id": "lundgrens-revenge",
+      "name": "Lundgren's Revenge",
+      "desc": "Clear Lyn's tale on Hard"
+    },
+    {
+      "id": "united-we-stand",
+      "name": "United We Stand",
+      "desc": "Clear Noble Lady of Caelin in Hector Hard"
+    },
+    {
+      "id": "reliving-that-moment",
+      "name": "Reliving That Moment",
+      "desc": "Clear Dragon's Gate in Hector Hard"
+    },
+    {
+      "id": "name-of-the-game",
+      "name": "Name of the Game",
+      "desc": "Clear Pale Flower of Darkness in Hector Hard"
+    },
+    {
+      "id": "a-true-legend",
+      "name": "A True Legend",
+      "desc": "Clear Hector Hard Mode"
+    },
+    {
+      "id": "niniss-grace",
+      "name": "Ninis's Grace",
+      "desc": "Get Ninian's keepsake back (Ninis's Grace)"
+    },
+    {
+      "id": "hocus-pocus",
+      "name": "Hocus Pocus",
+      "desc": "Recruit Merlinus early, through 13x"
+    },
+    {
+      "id": "commander-of-the-pirate-armada",
+      "name": "Commander of the Pirate Armada",
+      "desc": "Clear The Port of Badon"
+    },
+    {
+      "id": "aion-of-aeons",
+      "name": "Aion of Aeons",
+      "desc": "Clear Imprisoner of Magic"
+    },
+    {
+      "id": "darkness-consumes-thee",
+      "name": "Darkness Consumes Thee",
+      "desc": "Clear Genesis"
+    },
+    {
+      "id": "nulmag",
+      "name": "NulMag",
+      "desc": "Clear A Glimpse in Time"
+    },
+    {
+      "id": "lordy-lifty-theyre-all-fifty",
+      "name": "Lordy Lifty, They're All Fifty",
+      "desc": "Clear the Linus version of Four-Fanged Offense"
+    },
+    {
+      "id": "the-white-wolf",
+      "name": "The White Wolf",
+      "desc": "Clear the Lloyd version of Four-Fanged Offense"
+    },
+    {
+      "id": "power-of-magic",
+      "name": "Power of Magic",
+      "desc": "Clear the Kenneth version of Pale Flower of Darkness"
+    },
+    {
+      "id": "warriors-strength",
+      "name": "Warrior's Strength",
+      "desc": "Clear the Jerme version of Pale Flower of Darkness"
+    },
+    {
+      "id": "narcissism",
+      "name": "Narcissism",
+      "desc": "Clear Night of Farewells"
+    },
+    {
+      "id": "sorrow",
+      "name": "Sorrow",
+      "desc": "Clear The Value of Life"
+    },
+    {
+      "id": "nobody-left-behind",
+      "name": "Nobody Left Behind",
+      "desc": "Finish Eliwood's tale with all 40 recruits, or Hector's with all 42, recruited and alive"
+    },
+    {
+      "id": "sacaen-pride",
+      "name": "Sacaen Pride",
+      "desc": "S rank in Lyn Hard, then view Lyn's battle record"
+    },
+    {
+      "id": "expert-tactician",
+      "name": "Expert Tactician",
+      "desc": "A rank or better in Eliwood's or Hector's tale (any difficulty), then view the lord's battle record"
+    },
+    {
+      "id": "grandmaster-tactician",
+      "name": "Grandmaster Tactician",
+      "desc": "S rank in Eliwood's or Hector's tale (any difficulty), then view the lord's battle record"
+    },
+    {
+      "id": "zoldamned",
+      "name": "Zoldamned",
+      "desc": "Clear Pirate Ship in 10 turns or fewer"
+    },
+    {
+      "id": "eubanned",
+      "name": "Eubanned",
+      "desc": "Clear Kinship's Bond in 10 turns or fewer"
+    },
+    {
+      "id": "dead-and-buried",
+      "name": "Dead and Buried",
+      "desc": "Dig up all 6 desert items in Living Legend without resetting"
+    },
+    {
+      "id": "what-mooncalves",
+      "name": "What Mooncalves!",
+      "desc": "Defeat Fargus in The Port of Badon"
+    },
+    {
+      "id": "drop-from-the-sky",
+      "name": "Drop from the Sky",
+      "desc": "Kill Vaida and clear Unfulfilled Heart"
+    },
+    {
+      "id": "deadly-harem",
+      "name": "Deadly Harem",
+      "desc": "Land a triangle attack"
+    },
+    {
+      "id": "make-friends-and-war",
+      "name": "Make Friends and War",
+      "desc": "Give one unit five C supports, then view their support screen"
+    },
+    {
+      "id": "fight-together-die-alone",
+      "name": "Fight Together, Die Alone",
+      "desc": "Reach an A support, then view the unit"
+    },
+    {
+      "id": "exclusive-club",
+      "name": "Exclusive Club",
+      "desc": "Get the Member Card"
+    },
+    {
+      "id": "this-is-a-secret-shop",
+      "name": "This Is a Secret Shop!",
+      "desc": "Enter secret shop 1"
+    },
+    {
+      "id": "shhh",
+      "name": "Shhh...",
+      "desc": "Enter secret shop 2"
+    },
+    {
+      "id": "hee-hee",
+      "name": "Hee Hee...",
+      "desc": "Enter secret shop 3"
+    },
+    {
+      "id": "what-do-you-need",
+      "name": "What Do You Need?",
+      "desc": "Enter secret shop 4"
+    },
+    {
+      "id": "anything-else-youll-be-needing",
+      "name": "Anything Else You'll Be Needing?",
+      "desc": "Enter secret shop 5"
+    },
+    {
+      "id": "acceptable",
+      "name": "Acceptable?",
+      "desc": "Enter secret shop 6"
+    },
+    {
+      "id": "hee-hee-buh-bye",
+      "name": "Hee Hee... Buh-Bye!",
+      "desc": "Enter secret shop 7"
+    },
+    {
+      "id": "moving-convoy",
+      "name": "Moving Convoy",
+      "desc": "Get Merlinus promoted by protecting him"
+    },
+    {
+      "id": "grow-big-and-strong",
+      "name": "Grow Big and Strong",
+      "desc": "Promote a non-Merlinus unit at level 20"
+    },
+    {
+      "id": "so-you-wanna-be-a-hero-kid",
+      "name": "So You Wanna Be a Hero, Kid",
+      "desc": "Promote a deployed Mercenary, Myrmidon or Fighter"
+    },
+    {
+      "id": "super-magico",
+      "name": "Super Magico",
+      "desc": "Promote a deployed Mage, Cleric, Monk, Shaman or Troubadour"
+    },
+    {
+      "id": "skylord",
+      "name": "Skylord",
+      "desc": "Promote a deployed Pegasus Knight or Wyvern Rider"
+    },
+    {
+      "id": "chivalry",
+      "name": "Chivalry",
+      "desc": "Promote a deployed Cavalier or Knight after Chapter 10"
+    },
+    {
+      "id": "my-ex-wife-still-misses-me",
+      "name": "My Ex-Wife Still Misses Me",
+      "desc": "Promote a deployed Archer or Nomad"
+    },
+    {
+      "id": "true-swashbuckler",
+      "name": "True Swashbuckler",
+      "desc": "Promote a deployed Pirate"
+    },
+    {
+      "id": "what-a-cad",
+      "name": "What a Cad!",
+      "desc": "Promote a deployed Thief"
+    },
+    {
+      "id": "my-three-lords",
+      "name": "My Three Lords",
+      "desc": "Promote Lyn, Eliwood and Hector in one run, then view them"
+    },
+    {
+      "id": "slasher",
+      "name": "Slasher",
+      "desc": "Sword rank S, then view the unit"
+    },
+    {
+      "id": "chopper",
+      "name": "Chopper",
+      "desc": "Axe rank S, then view the unit"
+    },
+    {
+      "id": "stabber",
+      "name": "Stabber",
+      "desc": "Lance rank S, then view the unit"
+    },
+    {
+      "id": "shooter",
+      "name": "Shooter",
+      "desc": "Bow rank S, then view the unit"
+    },
+    {
+      "id": "elementalist",
+      "name": "Elementalist",
+      "desc": "Anima rank S, then view the unit"
+    },
+    {
+      "id": "support-artist",
+      "name": "Support Artist",
+      "desc": "Staff rank S, then view the unit"
+    },
+    {
+      "id": "shadowy-magics",
+      "name": "Shadowy Magics",
+      "desc": "Dark rank S, then view the unit"
+    },
+    {
+      "id": "enlightened",
+      "name": "Enlightened",
+      "desc": "Light rank S, then view the unit"
+    },
+    {
+      "id": "just-some-guy",
+      "name": "Just Some Guy",
+      "desc": "Recruit Guy"
+    },
+    {
+      "id": "el-trovador",
+      "name": "El Trovador",
+      "desc": "Recruit Priscilla, then view her"
+    },
+    {
+      "id": "workin-with-erk",
+      "name": "Workin' with Erk",
+      "desc": "Recruit Erk again in Eliwood's/Hector's tale, then view him"
+    },
+    {
+      "id": "everybody-loves-raven",
+      "name": "Everybody Loves Raven",
+      "desc": "Recruit Lucius again"
+    },
+    {
+      "id": "dark-scholar",
+      "name": "Dark Scholar",
+      "desc": "Recruit Canas"
+    },
+    {
+      "id": "suicide-squad",
+      "name": "Suicide Squad",
+      "desc": "Recruit Dart, then view him"
+    },
+    {
+      "id": "pegasisters",
+      "name": "Pegasisters",
+      "desc": "Recruit Fiora, then view her"
+    },
+    {
+      "id": "turncoat",
+      "name": "Turncoat",
+      "desc": "Recruit Legault, then view him"
+    },
+    {
+      "id": "the-cooler-pegasus",
+      "name": "The Cooler Pegasus",
+      "desc": "Recruit Heath"
+    },
+    {
+      "id": "mercenary",
+      "name": "Mercenary",
+      "desc": "Recruit Rath again, then view him"
+    },
+    {
+      "id": "desert-protector",
+      "name": "Desert Protector",
+      "desc": "Recruit Hawkeye, then view him"
+    },
+    {
+      "id": "carefree",
+      "name": "Carefree",
+      "desc": "Recruit Geitz, then view him"
+    },
+    {
+      "id": "wayward-knight",
+      "name": "Wayward Knight",
+      "desc": "Recruit Wallace again, then view him"
+    },
+    {
+      "id": "paygasus",
+      "name": "Paygasus",
+      "desc": "Recruit Farina, then view her"
+    },
+    {
+      "id": "royal-hero",
+      "name": "Royal Hero",
+      "desc": "Recruit Harken, then view him"
+    },
+    {
+      "id": "the-feast",
+      "name": "The Feast",
+      "desc": "Recruit Karel, then view him"
+    },
+    {
+      "id": "little-assassin",
+      "name": "Little Assassin",
+      "desc": "Recruit Nino, then view her"
+    },
+    {
+      "id": "warmed-soul",
+      "name": "Warmed Soul",
+      "desc": "Recruit Jaffar, then view him"
+    },
+    {
+      "id": "wyvern-commander",
+      "name": "Wyvern Commander",
+      "desc": "Recruit Vaida, then view her"
+    },
+    {
+      "id": "a-challenger-approaches",
+      "name": "A Challenger Approaches",
+      "desc": "Recruit Karla, then view her"
+    },
+    {
+      "id": "tranquility",
+      "name": "Tranquility",
+      "desc": "Recruit Renault, then view him"
+    }
+  ],
   "collectibles": []
 }

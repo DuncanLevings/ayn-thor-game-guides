@@ -9,7 +9,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Current task: Stage 2 batch 4: remaining systems (weapon ranks, promotion, arena, steal/rescue, fog/weather, Link Arena, Member Card, endings); then endgame.md, rates.md, coverage.json (needs V21), exploit classification, gate.md
 - Relevant research files / claim IDs: versions.md; device-compat.md (DC-01–15); stages.md (map table, side chapters, cross-check); difficulty.md (DF-01–10); missables.md (MS-01–04); systems.md (SYS-01–21); mods.md. Core sources S001, S002, S003, S005, S014 in source-manifest.md. This pack owns the research shared by the group.
 - Open gaps and consequences:
-  - RetroAchievements set size, hashes and any hack sets: unknown (paste files V21–V24)
+  - RetroAchievements: base set read (87 achievements, coverage.json, coverage-notes.md); hack sets unknown (V22); hash list not pasted (low impact)
   - Romhacking.net FE7 listings: unchecked (paste file V23, low priority). "Blazing Blade +" = FE7 Plus (settled)
   - FE7 Plus: settled, JP patch without Fixed (mods.md)
 - Sources or private captures unavailable: romhacking.net, retroachievements.org, reddit (blocked; owner paste files V21–V24). The FE7 Legacy Google Doc doesn't export without sign-in; its PDF copy on GitHub was read instead
