@@ -1,12 +1,12 @@
 ---
 id: 02-reforged-changes
 title: "What Reforged changes"
-summary: "Everything Reforged adds, changes or removes compared with vanilla Sacred Stones, area by area."
+summary: "Everything Reforged adds, changes or removes compared with the original Sacred Stones, area by area."
 ---
 
 ## At a glance
 
-Reforged (version 1.0.4) is a rebalance and expansion of Sacred Stones. If you know the original game, these are the changes that matter most:
+Reforged (version 1.0.4) is a fan-made rebalance and expansion of *Fire Emblem: The Sacred Stones* (2005). You don't need to have played the original: every system is taught in its own topic, linked below. This topic is for reference, and for spotting where advice written for the original game would mislead you. The changes that matter most:
 
 - A new **Lunatic** difficulty with higher-level enemies, extra enemies and reinforcements, less EXP and bosses that pass a **skill** to whoever kills them.
 - A **skill system**: units and classes have skills.
@@ -32,8 +32,8 @@ The new game menu offers Normal, Hard and **Lunatic**; this guide is written for
 
 ## Combat rules
 
-- **Weapon triangle**: +3 damage and +20 hit for swords, lances and axes; +4 damage and +15 hit for anima, light and dark magic ([The weapon triangle](hb:07-weapons-and-items#the-weapon-triangle)).
-- **Gates and thrones no longer heal**; forts still do.
+- **Weapon triangle** (swords beat axes, axes beat lances, lances beat swords; anima, light and dark magic in a loop of their own): the winning side gets +3 damage and +20 hit for swords, lances and axes, +4 damage and +15 hit for magic. The original gave +1 damage and +15 hit, so choosing the right weapon now matters far more ([The weapon triangle](hb:07-weapons-and-items#the-weapon-triangle)).
+- **Gates and thrones no longer heal.** In the original, a unit on a gate or throne healed 10% HP each turn, which made bosses sitting there hard to wear down. Now only forts heal (20%).
 - Skills add extra strikes, damage reductions and other effects to fights. Always read the forecast ([Combat](hb:05-combat)).
 
 ## Skills
@@ -42,9 +42,9 @@ Most story units have a **personal skill**, and classes add their own, especiall
 
 ## Weapons and items
 
-- **No durability** for any weapon; staves and consumables still run out.
-- About 90 new or changed items: reaver variants (**Swordbane, Lancebane, Axebane**), skill-cancelling weapons, new tomes, upgraded legendary weapons, the **Forge** staff and accessories such as the **Halo Band** and **Plate Shield** ([Weapons and items](hb:07-weapons-and-items)).
-- **Stat boosters** give smaller amounts (+1 to most stats) but cost much less, and the **Master Seal** costs 3,000 G.
+- **No durability** for any weapon; staves and consumables still run out. In the original every weapon broke after a set number of uses, so players saved strong weapons for bosses; here, always use the best one.
+- About 90 new or changed items: stronger reavers (**Swordbane, Lancebane, Axebane**: weapons that reverse the triangle), skill-cancelling weapons, new tomes, upgraded legendary weapons, the **Forge** staff and accessories such as the **Halo Band** and **Plate Shield** ([Weapons and items](hb:07-weapons-and-items)).
+- **Stat boosters** (items that permanently raise one stat) give smaller amounts: +1 to most stats where the original gave +2. In the post-game they cost 3,000 G instead of 8,000 G and are sold without limit ([Stat boosters](hb:12-shops-and-gold#stat-boosters)). The **Master Seal**, which promotes any class, costs 3,000 G.
 - **Fishing** catches in two districts: food that heals or raises a stat, and rare old weapons a smith can reforge.
 
 ## Units and classes
@@ -52,11 +52,11 @@ Most story units have a **personal skill**, and classes add their own, especiall
 - Most playable units have **higher growth rates**.
 - New recruits: :spoiler[Mina] and :spoiler[Zenald] (Serafew), :spoiler[Lucan] (Port Kiris), :spoiler[Alice] (Bethroen), :spoiler[Vike] (Jehanna), and :spoiler[Groth] and :spoiler[Scylla] from route-specific events. Several must be hired before a set chapter or they're lost; the steps say when.
 - Dozens of new classes, including new promotions for most basic classes (Rebel, Savant, Duelist, Sentinel, Captain, Seraph Knight, Dracoknight, Light Sage, Dark Sage, Maiden) ([Promotion](hb:09-promotion#every-class-branch)).
-- Trainees have new branches (Amelia can become a **Wyvern Rider**) and a third trainee, :spoiler[Mina], starts as a **Fencer**.
+- **Trainees** (units that start in a weak class and promote by themselves at level 10, [Trainees](hb:09-promotion#trainees)) have new branches (Amelia can become a **Wyvern Rider**), and a new trainee, :spoiler[Mina], starts as a **Fencer**.
 
 ## Supports
 
-Each unit can support at most **three** partners, and only **one** to rank A. Points come from **kills and staff use** near a partner, not from standing next to each other ([Supports](hb:10-supports)).
+A **support** is a bond between two units that gives both combat bonuses when they fight close together. Each unit can support at most **three** partners, and only **one** to rank A. Points come from **kills and staff use** near a partner. In the original, pairs built points just by standing near each other turn after turn; that does nothing here ([Supports](hb:10-supports)).
 
 ## Chapters and story
 
@@ -71,10 +71,12 @@ Five towns open as walkable **districts** at points in the story: **Serafew**, *
 
 ## Post-game
 
+After the ending, the **Creature Campaign** reopens the world map with two repeatable monster dungeons, the **Tower of Valni** and the **Lagdou Ruins** ([Creature Campaign](hb:17-creature-campaign)).
+
 - **Tower of Valni** floor 8 has a new boss and two **legendary heroes** at random; **Lagdou Ruins** floor 10 has a new boss.
 - Dungeon **chests are randomized**.
 - The **Rausten Court** secret shop sells **every stat booster without limit**, and its vendor sells **Master Seals**.
-- The same ten post-game recruits, with some new items ([Creature Campaign](hb:17-creature-campaign)).
+- The ten post-game recruits are the original's, for the same dungeon goals; some bring new items ([The ten recruits](hb:17-creature-campaign#the-ten-recruits)).
 - The Sound Room has **80** tracks, 11 of them new ([Sound Room and extras](hb:18-sound-room-and-extras#new-tracks-in-reforged)).
 
 ## Quality of life
@@ -86,8 +88,8 @@ Five towns open as walkable **districts** at points in the story: **Serafew**, *
 ## Removed or reworked
 
 - **Weapon durability** is gone: no repairs, no spare weapons.
-- **Ocean Seal** is gone; its slot is the **Dark Seal** (General to Dullahan).
-- The healing **Entombed** used for early grinding was removed, and the Tower of Valni opens late on Lunatic.
-- **Gate and throne healing** is gone.
-- Many original rewards moved or changed (for example the Knight Crests and Killer weapons in mid-game secret shops became Master Seals, Elixirs and dance items).
+- The **Ocean Seal** (the original's promotion item for Thieves and Pirates) is gone; those classes use a Master Seal. Its place went to the new **Dark Seal**, which turns a General into a Dullahan ([Promotion](hb:09-promotion)).
+- Early grinding is gone. In the original, an Entombed (a zombie monster) in Chapter 4 healed itself every turn, so players farmed it for endless EXP, and the Tower of Valni opened after Chapter 8. Here the Entombed doesn't heal, and on Lunatic the tower opens only before the final chapters ([EXP on Lunatic](hb:08-units-and-growth#exp-on-lunatic)).
+- **Gate and throne healing** is gone (see Combat rules above).
+- Many original rewards moved or changed. For example, the mid-game **secret shops** (hidden shops that need a Member Card, [Secret shops](hb:12-shops-and-gold#secret-shops-and-the-member-card)) sold Knight Crests and Killer weapons in the original; here they sell Master Seals, Elixirs and dance items.
 - Known bugs the guide works around: viewing the Lagdou floor-10 boss's weapon crashes the game, and players report black screens leaving the dungeons ([Black screens](hb:15-valni-and-lagdou#black-screens-save-and-copy-first)).

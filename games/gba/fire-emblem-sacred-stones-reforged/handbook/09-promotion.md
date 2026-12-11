@@ -20,11 +20,11 @@ At level 20 an unpromoted unit gains no more EXP, so promotion is also how train
 | **Master Seal** | Any class |
 | **Dark Seal** | A **General** into a **Dullahan** |
 
-Reforged has no Ocean Seal (its slot became the Dark Seal), so Thieves, Pirates and Brigands use a Master Seal. Eirika and Ephraim promote through the story, not with an item.
+Thieves, Pirates and Brigands have no item of their own: they promote with a **Master Seal**. Eirika and Ephraim promote through the story, not with an item.
 
 ## Master Seals
 
-Master Seals are the main promotion item in Reforged and much cheaper than before (**3,000 G**). The steps collect every one from chests, steals and drops, and they're sold at:
+The **Master Seal** promotes any class and costs **3,000 G**, so it's the promotion item you'll use most. The steps collect every one from chests, steals and drops, and they're sold at:
 
 - the vendor in the **Rausten** district (Eirika's route), and the **Tower of Valni**'s first-floor vendor;
 - the secret shops at **Jehanna Hall** and **Grado Keep** (with a **Member Card**);
@@ -54,7 +54,7 @@ So promotion is never short after the mid-game. Early on, the free seals go to t
 | Troubadour | Valkyrie / Mage Knight |
 | General | Dullahan (Dark Seal) |
 
-The promotion screen shows the two choices for the unit in front of you, with their stats and weapons; pick from that. Several new classes (Rebel, Savant, Duelist, Sentinel, Captain, Seraph Knight, Dracoknight, Light Sage, Dark Sage, Maiden) are Reforged's.
+The promotion screen shows the two choices for the unit in front of you, with their stats and weapons; pick from that. The chapter steps recommend a branch for each unit the route trains.
 
 ## Trainees
 

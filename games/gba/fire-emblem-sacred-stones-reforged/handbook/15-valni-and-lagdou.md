@@ -21,7 +21,7 @@ Both dungeons are entered from their node on the world map. Each floor is a sepa
 
 ## Tower of Valni floors
 
-Floors 1–7 have the same layout and fixed units as the original game; floor 8 is new. Enemy levels rise from about 11 on floor 1 to promoted monsters on floor 8.
+Each floor has a fixed layout and some fixed units (bosses, item carriers); the rest are rolled. Floor 8 holds the tower's final boss. Enemy levels rise from about 11 on floor 1 to promoted monsters on floor 8.
 
 | Floor | What to expect |
 |---|---|
@@ -36,7 +36,7 @@ Floors 1–7 have the same layout and fixed units as the original game; floor 8 
 
 ## Lagdou Ruins floors
 
-All ten floors are **defeat every monster**, with enemies around level 18 on floor 1 rising to maximum level near the bottom. Floors 1 and 3–8 match the original layout; floor 2 has fewer monsters, floor 9 adds a **Ramallae** (a slime with **Rancid Ooze**), and floor 10 has a new boss.
+All ten floors are **defeat every monster**, with enemies around level 18 on floor 1 rising to maximum level near the bottom. Floor 9 includes a **Ramallae** (a slime with **Rancid Ooze**), and floor 10 holds the ruins' final boss.
 
 | Floor | What to expect |
 |---|---|

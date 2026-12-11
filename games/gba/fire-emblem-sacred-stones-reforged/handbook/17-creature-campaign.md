@@ -18,7 +18,7 @@ This route continues **Ephraim's** Epilogue in slot 2 and keeps Eirika's in slot
 
 ## The ten recruits
 
-The same ten characters as the original game join, for the same dungeon goals ([conditions](hb:15-valni-and-lagdou#kill-counts-and-recruits)). Reforged changes some of what they bring: **Orson** carries the **Duskblade**, **Ismaire** a **Windshear** and a **White Gem**, **Glen** a Silver Axe and a **Brave Axe**, **Riev** a **Limpet** staff and the **Slayer** and **Healer** skills, and **Valter** is a **Dracoknight**. Sell the gems they bring.
+Ten characters from the story, most of them people you fought against, join as playable units when you reach dungeon goals ([conditions](hb:15-valni-and-lagdou#kill-counts-and-recruits)). They join already promoted. Some bring useful gear: **Orson** carries the **Duskblade**, **Ismaire** a **Windshear** and a **White Gem**, **Glen** a Silver Axe and a **Brave Axe**, **Riev** a **Limpet** staff and the **Slayer** and **Healer** skills, and **Valter** is a **Dracoknight**. Sell the gems they bring.
 
 ## Unlimited boosters at Rausten Court
 

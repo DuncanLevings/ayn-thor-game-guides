@@ -9,11 +9,11 @@ firstSeen: e08-serafew
 
 Between chapters the game shows a map of **Magvel**. Until Chapter 8 the story moves your army for you. From Chapter 8 on, you move freely along the roads between named locations: the next story destination advances the campaign; places you've been let you shop, fight skirmishes or enter a district.
 
-Select a location with shops to use its **Armory** (weapons) or **Vendor** (tomes, staves, supplies). Reforged trims the story armories and changes some stock, so check what's on sale rather than assuming the original game's lists.
+Select a location with shops to use its **Armory** (weapons) or **Vendor** (tomes, staves, supplies). Stock is small and differs from shop to shop; the steps say what's worth buying where.
 
 The world map's menu includes **Save**. Use your active run's slot: **1** for Eirika, **2** for Ephraim.
 
-On Lunatic the **Tower of Valni** doesn't open after Chapter 8 as on lower difficulties; it opens much later, just before Darkling Woods. The **Lagdou Ruins** come later still.
+Two monster dungeons also appear on the world map: the **Tower of Valni** and the **Lagdou Ruins** ([Tower of Valni and Lagdou Ruins](hb:15-valni-and-lagdou)). On Normal and Hard the tower opens after Chapter 8; on Lunatic it opens much later, just before Darkling Woods. The **Lagdou Ruins** come later still.
 
 ## Skirmishes
 
@@ -24,11 +24,11 @@ A monster icon on a location is an optional battle. Bands appear after story cha
 - **Quick clear:** once the Tower of Valni is open, entering it (or the Lagdou Ruins) removes **every** band on the map. New ones spawn in random places when you come back, so this clears a roadblock but can put another one in your way.
 - **Who deploys:** the lords don't have to join a skirmish, but see the district warning below before leaving them out.
 
-Reforged keeps the original encounter groups; only the monster types they roll changed. Use a skirmish to train: check the enemies in preparations, pick the units you want to build, and fight with the same range checks and reset rule as a story chapter. Skirmishes have no skill drops.
+Each skirmish location has its own map and set of enemy slots, but the monster type in each slot is **rolled at random** when the battle loads, so the same location can hold different monsters each time. Use a skirmish to train: check the enemies in preparations, pick the units you want to build, and fight with the same range checks and reset rule as a story chapter. Skirmishes have no skill drops.
 
 A sword-wielding **Bonewalker** or **Wight** may carry a **Runesword**: a magic sword that hits from 1–2 squares away and heals its user. Check each skeleton's inventory, not just its class.
 
-**Melkaen Coast** is the hardest skirmish map. It always holds one **Lv 20 Elder Bael** above the Lv 13 monsters around it (in Reforged it's an ordinary Elder Bael rather than the original's tougher boss version), and its Cyclops and Gorgon groups can roll **Ramallae**. The Elder Bael often carries a random valuable item; inspect it, and if the item isn't marked to drop, steal it with a thief first. Players also report large stat drops on units here: deploy a small team and check stats in preparations.
+**Melkaen Coast** is the hardest skirmish map. It always holds one **Lv 20 Elder Bael** above the Lv 13 monsters around it, and its Cyclops and Gorgon groups can roll **Ramallae**. The Elder Bael often carries a random valuable item; inspect it, and if the item isn't marked to drop, steal it with a thief first. Players also report large stat drops on units here: deploy a small team and check stats in preparations.
 
 **Districts and the party leader:** a player reported that entering a district while someone other than the route's lord leads the army can leave that unit off-screen. Keep **Eirika** (or **Ephraim** on his route) deployed in skirmishes and dungeon floors before a district visit.
 

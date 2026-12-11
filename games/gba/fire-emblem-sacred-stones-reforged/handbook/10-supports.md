@@ -6,7 +6,7 @@ summary: "Reforged support rules: action points and three partners."
 
 ## How supports build
 
-Two units who can support each other build **support points** when they fight or heal **near each other**. Reforged changed how:
+Two units who can support each other build **support points** when they fight or heal **near each other**, and only then:
 
 - Standing next to each other turn after turn does **nothing**.
 - Points come when one of them **kills an enemy** or **uses a staff** while the partner is close (within about 3 tiles). A fight that kills nobody gives nothing. Dancing appears to count double.

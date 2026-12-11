@@ -25,7 +25,7 @@ Press **R** on a unit to see its numbers.
 
 Each level-up rolls a separate chance for each growing stat to rise by 1: a 50% Strength growth means a coin flip every level, not one point every two. HP, Strength/Magic, Skill, Speed, Luck, Defence and Resistance grow; Constitution and Movement only change through promotion and boosters.
 
-Reforged raises most playable units' growths over the original game (Eirika's HP growth is 90% instead of 70%, for example), so trained units end strong. A bad level-up is never a reason to reset: keep going, adjust the unit's job, and fix weak stats later with boosters.
+Playable units in Reforged have generous growths (Eirika's are 90% HP, 55% Strength and 60% Skill, Speed and Resistance, for example), so trained units end strong. The game doesn't show growth rates, so judge a unit by how its stats rise over several levels. A bad level-up is never a reason to reset: keep going, adjust the unit's job, and fix weak stats later with boosters.
 
 ## EXP on Lunatic
 
@@ -36,7 +36,7 @@ On Lunatic, Reforged applies two things:
 - **All EXP is cut by 15%.** Plan on a few levels less than on other difficulties.
 - **Generic enemies are 2 to 10 levels higher** than their map's base, rising through the story: so they hit harder but also give more EXP per kill.
 
-The original Tower of Valni grinding spot is held back: on Lunatic the tower only opens shortly before the final chapters, and the old Entombed "farm" (an enemy that kept healing) is gone. So spread kills during the story: give finishing blows to the units furthest behind, and keep strong units for the openings.
+There's little room to grind on Lunatic. The **Tower of Valni**, a repeatable monster dungeon, only opens shortly before the final chapters ([Tower of Valni and Lagdou Ruins](hb:15-valni-and-lagdou)). Until then the only repeatable fights are the world-map **skirmishes** from Chapter 8 on ([Skirmishes](hb:14-world-map-and-districts#skirmishes)). So spread kills during the story: give finishing blows to the units furthest behind, and keep strong units for the openings.
 
 ## Stat caps
 

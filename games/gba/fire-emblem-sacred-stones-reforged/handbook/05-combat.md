@@ -10,7 +10,7 @@ Each turn is your **player phase**, then the **enemy phase**, then (if green all
 
 Most damage happens in the **enemy phase**: every enemy that can reach one of your units attacks it, and your unit hits back. So the question before **End** is always: *which enemies can reach each of my units, and can they kill it?* Press **Select** to show every enemy's reach at once ([Seeing enemy ranges](hb:11-map-commands#seeing-enemy-ranges)).
 
-On Lunatic, generic enemies are several levels above their vanilla counterparts and many maps add extra enemies and reinforcements, so a position that is safe at the start of a turn may not be safe after reinforcements arrive. The phase steps say when they come.
+On Lunatic, generic enemies are built with 2 to 10 extra levels ([Difficulty](hb:01-basics#difficulty)) and many maps add extra enemies and reinforcements, so a position that is safe at the start of a turn may not be safe after reinforcements arrive. The phase steps say when they come.
 
 ## The combat exchange
 
@@ -22,7 +22,9 @@ Skills can change this order: some give an extra strike, strike first, or cancel
 
 ## Attack speed and doubling
 
-A unit strikes twice when its **attack speed** is far enough above its opponent's: Speed, minus a penalty when the weapon is heavier than its Constitution. In the original game the gap is **4**; Reforged's skills can add or remove strikes, so trust the forecast's ×2.
+**Attack speed** = Speed − (weapon weight − Constitution). The penalty only applies when the weapon is heavier than the unit's Constitution; a light weapon never adds speed. A unit strikes twice when its attack speed is **at least 4 higher** than its opponent's.
+
+For example, a unit with 9 Speed and 5 Constitution holding a weight-8 axe has attack speed 6. Against an enemy with attack speed 3 it doesn't double (a gap of 3); with a weight-5 weapon it would (9 against 3). Some skills add or remove strikes, so the forecast's ×2 is the final word.
 
 - Heavy weapons on small units can cost the second strike and the dodge.
 - Doubling works both ways: check the enemy's ×2 too, not only yours.
@@ -39,11 +41,14 @@ The deadly case is "two hits that together beat a unit's HP". An enemy doing 9 a
 
 ## Hit, avoid and critical hits
 
-- **Hit** comes from the weapon's hit, the attacker's Skill and Luck, and the triangle.
-- **Avoid** comes from attack speed, Luck and terrain.
-- **Critical** chance comes from the weapon's crit and the attacker's Skill, reduced by the target's Luck. A **Hoplon Guard** in the target's inventory stops critical hits altogether.
+- **Hit** = the weapon's hit + 2 × Skill + Luck ÷ 2, plus or minus the triangle (±20 for swords, lances and axes, ±15 for magic).
+- **Avoid** = 2 × attack speed + Luck + the terrain's avoid.
+- The forecast's hit chance is the attacker's hit minus the defender's avoid, kept between 0 and 100. Skills can add to either side.
+- **Critical** chance = the weapon's crit + Skill ÷ 2 (+15 for a few classes such as the Swordmaster), minus the target's Luck. A **Hoplon Guard** in the target's inventory stops critical hits altogether.
 
-The forecast shows the final numbers. The game averages two random rolls for a hit, so high hit chances are a little more reliable than shown and low ones less likely, but **never bet a life on a miss**: under zero-loss, one unlucky hit costs the whole chapter.
+So Speed protects twice: it decides doubling and it is the largest part of avoid. Skill does the same for hit and crit, and Luck quietly lowers the enemy's crit chance against you.
+
+The game rolls **two** random numbers for each hit and averages them. A shown 80% lands about 92% of the time and a shown 30% only about 18%: high numbers are safer than they look, low ones less dangerous. **Never bet a life on a miss**, though: under zero-loss, a 10% hit that would kill a unit still breaks the plan about one time in fifty, and that costs the whole chapter.
 
 ## Terrain
 
@@ -53,11 +58,11 @@ The tile a unit stands on can add avoid and Defence; the terrain window shows th
 |---|---|
 | Forest | More avoid and a little Defence; costs foot units extra movement |
 | Fort | Avoid and Defence, and **heals 20% HP** at the start of its side's turn |
-| Gate, throne | High avoid and Defence. In Reforged they **don't heal** anyone |
+| Gate, throne | High avoid and Defence. They **don't heal** anyone in Reforged |
 | Mountain, peak | High avoid; most units can't enter, or pay heavily to |
 | Plain, road | Nothing |
 
-Fliers get no terrain bonus. Bosses usually sit on a gate or throne, so their numbers on the forecast are higher than on their status screen; at least they no longer heal there.
+Fliers get no terrain bonus. Bosses usually sit on a gate or throne, so their numbers on the forecast are higher than on their status screen. At least they don't heal there, so damage from one turn stays for the next.
 
 ## Common mistakes
 
