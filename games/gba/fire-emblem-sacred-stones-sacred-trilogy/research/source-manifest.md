@@ -4,27 +4,41 @@
 
 - Location: source-notes/ (git-ignored)
 - Backup/restore: not configured
-- Availability: not checked
+- Availability: present on the owner's PC (2026-12-10)
 
 Keep credentials and private access links out of this file. If captures are unavailable, record the limit and use existing original research summaries before re-fetching.
 
 ## Sources
 
-Add one entry per stable source ID:
+Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sacred-stones/research/source-manifest.md and versions.md. Never capture them again here. Sacred Trilogy IDs use the prefix T-.
 
-### S001 — <title>
+### T-S01 — Sacred Trilogy FEU thread (base V3)
 
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
+- URL: https://feuniverse.us/t/fe8-completed-the-sacred-trilogy-reskin-and-rebalance/5359
+- Author: blood (hack author); replies by players
+- Game edition, platform and patch: GBA, UPS patch over the US ROM; release posts from 2019 to 2.1.3 (#1726, 2026-04-10)
+- Accessed: 2026-12-10
+- Capture status: **raw**, complete: Discourse raw export of all 1,740 posts (#1 to #1742 by number, last post 2026-10-24), `source-notes/cap/feu/raw-5359-p1..p18.md`, joined in `all.md`; topic JSON `t5359.json`. Restore: `curl https://feuniverse.us/raw/5359?page=N` for N = 1..18, 2 s apart (the server sometimes answers "high load": retry). Images not captured; the first post's two Google Sheets links (class/skill data and promotions) not captured yet.
+- Reviewed sections (intake, 2026-12-10): first post in full (features, QoL list, item guide by chapter, Tower and Ruins rewards, Survey odds); release posts #286 (2021 final-version rundown), #852 (two builds, growth choice moved into the Prologue, AI tweak removed), #1177, #1219 (2.0), #1244 (2.1), #1315 (2.1.1), #1387 (2.1.2), #1726 (2.1.3); #1725 (Wishblade flag bug), #1730–#1742; keyword sweep for difficulty, casual, version, emulator, save state, RetroAchievements.
+- Findings used at intake: latest 2.1.3 (Full and Lite only); difficulty Easy/Normal/Hard × Classic/Casual; fixed growths chosen in the Prologue; one new chapter (19x: Anna, Jake); Hayden joins Ch 20; RA set 22463 (#1242); author recommends mGBA (#478, #878).
+- Next action: Stage 2 batch 1: every author post and changelog extracted to private notes; bug reports swept.
 
-A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.
+### T-S02 — Sacred Trilogy 2.1.3 Full UPS patch (Dropbox download)
+
+- Source: the author's Dropbox folder linked in T-S01 #1, downloaded 2026-12-10 with owner approval: `C:/Users/Duncan Levings/Downloads/trilogy-work/Sacred Trilogy 2.1.3 Full Version.ups`, 18,946,687 bytes, SHA-1 `a97d3e755030c22462e724211e6dc4e81f3d8a0a`. The folder also holds the Lite build (not downloaded), `INSTRUCTIONS.txt` (read in the browser: two builds, author's pick Full) and a "Legacy Versions" subfolder. Not copied into the repo.
+- Base ROM: UPS input checksum matches the clean US ROM (16,777,216 bytes, SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`).
+- Patched copy: `C:/Users/Duncan Levings/Downloads/trilogy-work/FE8-Trilogy-2.1.3-Full.gba`, 33,291,636 bytes, SHA-1 `b7cf952841f95bbca4a78dad49a0cf7eb0f2390d`; UPS output checksum verified. Header game code unchanged (BE8E). Applied with `source-notes/tools/ups.js` (copied from the Lament pack). Never copied into the repo.
+- Reviewed sections: none yet.
+- Next action: Stage 2 ROM reads (table locations, chapters, units, items, difficulty, save type, soft reset).
+
+### T-S03 — Sacred Trilogy Serenes Forest thread (base V4)
+
+- URL: https://forums.serenesforest.net/topic/86929-fe8-100-completed-the-sacred-trilogy-reskin-and-rebalance/
+- Status: readable in the built-in browser (curl gets 403). 26 pages, from 2019-03-28. First post is the 2021 final-version text, older than FEU's.
+- Reviewed sections: first post opening (2026-12-10).
+- Next action: sweep only for bug or walkthrough reports FEU lacks.
+
+### T-S04 — RetroAchievements set 22463
+
+- URL: https://retroachievements.org/game/22463
+- Status: **blocked** (Cloudflare challenge in the built-in browser, 2026-12-10). Owner task O1.

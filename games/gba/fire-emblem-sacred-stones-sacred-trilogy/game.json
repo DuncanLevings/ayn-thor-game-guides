@@ -4,7 +4,7 @@
   "title": "Fire Emblem: The Sacred Stones: Sacred Trilogy",
   "series": "fire-emblem",
   "platform": "gba",
-  "edition": "The Sacred Trilogy Reskin and Rebalance, latest patch on the US ROM (version to confirm at intake)",
+  "edition": "The Sacred Trilogy Reskin and Rebalance 2.1.3 (Full build) on the US ROM",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
@@ -15,8 +15,8 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "Hardest of its six difficulty options (to confirm at intake)",
-    "notes": ""
+    "setting": "Hard, Classic (permadeath), fixed growths",
+    "notes": "Easy/Normal/Hard, each Classic or Casual; growth mode is chosen in the Prologue."
   },
   "theme": {
     "family": "fire-emblem"
@@ -25,7 +25,7 @@
     "of": "fire-emblem-sacred-stones",
     "ofTitle": "Fire Emblem: The Sacred Stones",
     "label": "Sacred Trilogy",
-    "summary": "Close to vanilla: same story, with classes from all three GBA games, skills and a third promotion option.",
+    "summary": "Close to vanilla: same story plus one new chapter, classes from all three GBA games, skills and a third promotion option.",
     "order": 3
   },
   "mods": [],

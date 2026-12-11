@@ -1,15 +1,22 @@
 # Intake — Fire Emblem: The Sacred Stones: Sacred Trilogy
 
-- **Edition / version / DLC:**
-- **Mods planned:** (none / list — agent presents the notable mods first)
-- **Already tested on the Odin 3 Portal?:** no (agent researches compatibility)
-- **Difficulty:** max (confirm what "max" means for this game)
-- **Permadeath policy:** n/a / zero-loss (default)
-- **Save discipline:** in-game saves only, no save states/rewind (fixed owner rule)
-  - Game-native undo/rewind mechanic (if any): use / don't use
-  - Native PC games: save-file restores to undo outcomes allowed? yes / no
-- **Grind types to de-prioritise:**
-- **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
-- **Prior experience:**
-- **Starting point:** new game / already at …
-- **Extra spoiler notes:**
+Recorded 2026-12-10 (Stage 1); **owner-approved 2026-12-10**. Versions survey is settled in the base pack (`../fire-emblem-sacred-stones/research/versions.md`, row Sacred Trilogy, source V3). Owner decisions that carry over from the vanilla, Reforged and Lament intakes are marked "as vanilla".
+
+- **Edition / version / DLC:** *The Sacred Trilogy Reskin and Rebalance* (blood, first released 2019) applied as a UPS patch to the clean US ROM ("Fire Emblem: The Sacred Stones (USA)", SHA-1 `c25b145e37456171ada4b0d440bf88a19f4d509f`, the base pack's `00-setup-rom-check`). Target version **2.1.3**, **Full** build (owner, 2026-12-10). 2.1.3 (2026-04-10, FEU thread T-S01 #1726) is the latest release: it fixes the Lagdou Ruins 10 Wishblade flag bug and shifts Anna's Survey odds. The author's Dropbox offers only two builds, Full (community skill system, skill scrolls, Anna's Survey skill; the author's pick) and Lite (vanilla skills only). Downloaded 2026-12-10 with owner approval; the patch applies to the clean US ROM with matching UPS checksums (`research/source-manifest.md` → T-S02).
+- **Mods planned:** none. Sacred Trilogy is a whole-ROM hack; Sacred Stones Plus can't be stacked on it.
+- **Already tested on the Odin 3 Portal?:** no. Expected to run like vanilla (RetroArch + mGBA, base pack DC-01); the author recommends mGBA (T-S01 #478, #878). The patched ROM is 33.3 MB, near the GBA's 32 MiB limit: Stage 2 checks it boots in mGBA on Android and how saves behave.
+- **Difficulty:** **Hard, Classic** (owner, 2026-12-10). The new-game menu offers Easy / Normal / Hard, each as Classic (permadeath) or Casual (fallen units return next chapter): the "six difficulty options". The author calls Hard "quite nasty" (T-S01 #1095); in 2020 he cut its enemy stat bonus from vanilla's +4 to +2 (#67, #78). Stage 2 confirms the current values from the ROM. Owner rule on top: **no one dies** except deaths the story forces (as vanilla).
+- **Growths:** **fixed growths** (owner, 2026-12-10). The game asks during the Prologue; stats rise at set levels from each unit's growth rates. The author playtested on fixed growths (#1384). Step text can give exact stat targets.
+- **Permadeath policy:** **zero-loss** (as vanilla). Any unit death means a reset and reload. Scripted story deaths don't count.
+- **Save discipline:** in-game saves only, no save states or rewind (fixed owner rule).
+  - Reset method: as vanilla. Primary reset is RetroArch's Reset Content on R3; the in-game soft reset is the fallback. Stage 2 checks that Sacred Trilogy keeps the vanilla soft-reset combo.
+  - Game-native undo: **death-only** (as vanilla). After a death or a lost map, reset and Resume or Restart Chapter. Never reset to reroll level-ups, crits, hits, drops, chest rolls or Survey results.
+  - Native PC games: save-file restores: n/a (emulated).
+- **RetroAchievements:** checklist content only (as vanilla). A Sacred Trilogy set exists (retroachievements.org game 22463, about 112 achievements per the author, T-S01 #1242). The page blocks agents (Cloudflare challenge): owner task O1 in `research/relay/requests.md` is to paste its achievement list.
+- **100% scope:** as vanilla: **both story routes** on Hard as two playthroughs (Eirika's first, then Ephraim's from a copy of the route-split save), plus the **full post-game Creature Campaign**. Includes everything Sacred Trilogy adds: the new Chapter 19x (Anna and Jake), Hayden in Chapter 20, the 9 Magvelian Ores, every fixed skill scroll, the optional-objective rewards, the Lagdou Ruins secrets (Champion duel, smithy, secret shops, Binding Blade, Forblaze, Wishblade and the other legendary weapons), every Creature Campaign unlock, supports (including the new ones) and anything else the 100% audit finds.
+  - **Chance rewards** (owner, 2026-12-10): the Lagdou chests that give a skill scroll only by chance (5–15% per floor visit, six scroll sets) and Anna's Survey loot are an **optional grind by replaying floors from the world map**, done when the scrolls the route's team build uses are in hand. The rest are excluded from 100% with that reason. Never reset to reroll.
+- **Grind types to de-prioritise:** none (as vanilla).
+- **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md).
+- **Prior experience:** vanilla, Reforged and Lament guides come first. The handbook treats the player as never having played (owner rule, 2026-12-10): it teaches every system in full, and the delta map only decides what the "What Sacred Trilogy changes" topic lists.
+- **Starting point:** new game (fresh Hard / Classic file, fixed growths).
+- **Extra spoiler notes:** default progressive reveal.
