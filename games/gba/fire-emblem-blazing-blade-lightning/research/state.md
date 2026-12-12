@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (The Lightning Hack v1.0, Apr 2026 build, CrimsonFox, `[LEM-HMB]` patch, random growths). No mods.
-- **Current stage: Stage 3 route skeleton written 2026-12-11 (74 phases, 16 handbook topics, about 84h50; research/skeleton-coverage.md). Waiting for the owner checkpoint.**
+- **Current stage: Stage 3 route skeleton approved by the owner 2026-12-11 (74 phases, 16 handbook topics, about 84h50; research/skeleton-coverage.md). Next: Stage 4 writing, in play order.**
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
@@ -12,7 +12,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
     - read the FEU thread and the credits file in full;
     - ROM reads of code, data tables, events and armies against the clean ROM (private notes in `source-notes/`).
   - Committed: delta.md, chapters.md, rates.md, device-compat.md, gate.md, to-confirm.md, coverage.json (164 items), sources.md.
-- Current task: owner checkpoint on the Stage 3 skeleton. After approval, Stage 4 writes phases in play order, each with its own research pass from chapters.md, delta.md and the private ROM notes.
+- Current task: none. Next is Stage 4, starting with 00-setup and l1-01, each phase with its own research pass from chapters.md, delta.md and the private ROM notes.
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - The ROM is the authority (LT-00). Private reads:

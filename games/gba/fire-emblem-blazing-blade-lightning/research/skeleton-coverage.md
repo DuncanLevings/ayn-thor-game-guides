@@ -1,6 +1,6 @@
 # Skeleton coverage map: Fire Emblem: The Lightning Hack
 
-Generated at Stage 3 (2026-12-11). Maps each `coverage.json` group to its planned phases (first = primary, later = fallback). `coverage.json` gets the real `steps` as each phase is written in Stage 4. Every phase stub lists the hack's changes for its maps and the vanilla step plan to adapt.
+Generated at Stage 3 (2026-12-11); approved by the owner 2026-12-11. Maps each `coverage.json` group to its planned phases (first = primary, later = fallback). `coverage.json` gets the real `steps` as each phase is written in Stage 4. Every phase stub lists the hack's changes for its maps and the vanilla step plan to adapt.
 
 ## Runs
 
