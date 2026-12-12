@@ -2,21 +2,33 @@
 
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
-- Scope / edition / patch / active mods: see ../intake.md (Blaze and Thunder (Anarch16sync, itch.io build))
-- Current stage: intake done; Stage 2 waits for the vanilla research gate
-- Last updated: 2026-12-10
-- Completed: Stage 0 scaffold; versions survey (../../fire-emblem-blazing-blade/research/versions.md)
-- Current task: none until the vanilla research gate passes; then delta research (research-and-sourcing.md → Version groups)
+- Scope / edition / patch / active mods: see ../intake.md (Blaze and Thunder v2.3, Anarch16sync, itch.io build); no mods.
+- Current stage: Stage 2 done; research gate presented to the owner 2026-12-11, awaiting decisions 1–5 (gate.md).
+- Last updated: 2026-12-11
+- Completed:
+  - Stage 0 scaffold and intake (approved 2026-12-10).
+  - Stage 2 delta research:
+    - patch built and checked (device-compat.md BT-DC1);
+    - sources recorded (source-manifest.md P01–P03, B01);
+    - delta.md (BT-00 to BT-08, area table, bugs);
+    - chapters.md (chapter lists per mode, every map);
+    - rates.md (BR-01 to BR-09);
+    - coverage.json (167 items);
+    - to-confirm.md (7 open);
+    - gate.md.
+- Current task: none until the owner answers the gate decisions. Then Stage 3 (route skeleton).
 - Relevant research files / claim IDs:
-  - Versions survey and why this version was chosen: ../../fire-emblem-blazing-blade/research/versions.md
-  - Group: one of four Blazing Blade packs sharing `variant.of = fire-emblem-blazing-blade`; each has its own intake, research and route.
-  - Shared research: the vanilla pack owns it. Record only differences in `delta.md` (research-and-sourcing.md → Version groups); start Stage 2 after the vanilla research gate passes.
-  - Private captures from the survey (FEU threads, and for Legacy its v1.1 doc text) are in the vanilla pack's research/source-notes/cap/; reuse them, don't re-fetch.
-- Open gaps and consequences:
-  - RetroAchievements set for this hack unknown (vanilla pack paste files V21–V22).
-- Sources or private captures unavailable:
-- Next bounded investigation:
-- Search/time budget and stopping condition:
-- Gate / owner checkpoint status: intake approved 2026-12-10
+  - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
+  - No design doc exists. The ROM is the authority (BT-00). Private reads:
+    - source-notes/rom-code.md (BT-05)
+    - rom-enemies.md (BT-06)
+    - rom-events.md (BT-07)
+    - rom-data.md (BT-08)
+  - Tools are in source-notes/tools/. The patched ROM is rebuilt from P01 (source-manifest.md).
+- Open gaps and consequences: to-confirm.md (Emblem gifts, Farina in Eliwood mode, New Resolve arena, Dread Isle/19xx fog, gem bands, Eliwood's sword rank, Dragon Axe source). None blocks the route skeleton.
+- Sources or private captures unavailable: RetroAchievements search (B01 paste, open).
+- Next bounded investigation: in the phase passes, read each map's Hard positions and wave turns from rom-enemies.md and rom-events.md (re-run the tools with --text for detail).
+- Search/time budget and stopping condition: Stage 2 used the author's thread, the itch pages, web searches for third-party guides (none found), and four bounded ROM reads (armies, events, code, tables). Stopped when every area of the vanilla research had a status.
+- Gate / owner checkpoint status: intake approved 2026-12-10; research gate presented 2026-12-11.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
