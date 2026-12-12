@@ -3,10 +3,22 @@ id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
 summary: "Get the game running well on the Odin 3 Portal and set options before starting."
-est: 15m
+est: 40m
 ---
 
 Configure the game and device so nothing needs changing mid-run.
+
+<!-- Stage 3 plan (from the Blaze and Thunder setup and research/device-compat.md LT-DC1 to DC6):
+- Check the original ROM is the clean US release (`kind=prep`, `priority=required`)
+- Patch the Lightning LEM-HMB file onto a copy and check CRC32 c5d69bf1 (`kind=prep`, `priority=required`)
+- Install RetroArch and the mGBA core (`kind=prep`, `priority=required`)
+- Start from an empty save: vanilla saves don't work, and every mode is already open (`kind=prep`, `priority=required`)
+- Lock out save states, rewind and replays (`kind=prep`, `priority=required`)
+- Bind Reset Content to R3 (`kind=prep`, `priority=required`)
+- Learn the reset and the clean exit (`kind=prep`, `priority=required`)
+- Keep RetroArch alive while you read the guide (`kind=prep`, `priority=recommended`)
+- Plan which save file each run uses (`kind=prep`, `priority=required`)
+-->
 
 <!-- Steps go in play order. Story and map phases group them under ::area lines (content-schema.md → Areas); device setup has no in-game place, so it has none. -->
 
