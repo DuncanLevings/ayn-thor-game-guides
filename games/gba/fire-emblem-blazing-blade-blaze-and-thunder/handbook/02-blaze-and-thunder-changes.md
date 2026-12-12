@@ -218,6 +218,7 @@ Fog maps keep their list, but many now let you see further ([Fog, weather and te
 
 **One quirk:** :spoiler[Leila's] new class reuses an old class slot, so a **Swordslayer** counts as effective against her. It only matters if an enemy carries one in Lyn's tale.
 
-**Open**: the game files couldn't settle these. Steps that rely on one check it in play.
-- **Tactician gifts.** The author describes Emblem weapons for Eliwood in Chapter 11 and an Emblem Seal for :spoiler[Serra] in Chapter 12. No such gift was found in the game data.
+**No tactician gifts.** The author once described Emblem weapons for Eliwood and an Emblem Seal for :spoiler[Serra]. That was an older build: version 2.3 gives no such items, and the Emblem weapons get no extra might or critical bonus.
+
+**Open**: the game files couldn't settle these. No step relies on them.
 - **Lyn's gem.** The asset bands that decide which gem Lyn brings back weren't traced, and item values changed ([Items and shops](hb:11-items-and-shops#gold)).

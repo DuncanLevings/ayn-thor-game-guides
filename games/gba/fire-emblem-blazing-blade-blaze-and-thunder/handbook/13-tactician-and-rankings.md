@@ -17,7 +17,7 @@ The story is told as if **you** are the army's tactician. When you start Lyn's t
 
 The month only changes the small affinity bonus, so any month is fine.
 
-**Emblem gifts (open).** The hack's author describes the tactician giving Eliwood Emblem weapons in Chapter 11 and :spoiler[Serra] an Emblem Seal in Chapter 12. No such gift was found in the v2.3 game data. The steps at those chapters check your items; nothing in the guide depends on them.
+**No Emblem gifts.** The hack's author once described the tactician giving Eliwood Emblem weapons and :spoiler[Serra] an Emblem Seal. That was an older build: in version 2.3 the tactician gives nothing.
 
 ### Tactician stars
 

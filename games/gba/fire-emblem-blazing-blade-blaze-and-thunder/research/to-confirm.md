@@ -6,13 +6,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Open
 
-### Tactician Emblem gifts
-- **Step**: `eh-01-ch11-ch12-check-eliwood` (`verify`; info only, no step relies on the gifts).
-- **Question**: does a tactician profile give Eliwood the Emblem weapons in Ch 11 and Serra the Emblem Seal in Ch 12, and do those items have the buffs the author describes (+2 Mt / +5 crit; the Seal blocking crits)? The author described this in an older build (P02 post 27).
-- **Tried**: a whole-ROM scan for give commands with those item ids (none in either ROM); the Ch 11–12 scripts and join inventories (unchanged apart from a Slim Sword for Eliwood); the item table (Emblem entries unchanged); the changed code blocks (no hook traced to them).
-- **Unchecked**: new code hooks at 0x0808xxxx in the stat-screen/UI area.
-- **Blocked**: none.
-
 ### Lyn's-tale gem bands and asset values
 - **Step**: `l1-07-ch10-end-of-lyns-tale`, also shown in `l2-07-ch10-end-of-lyns-tale` (info only; no step depends on it, because the plan uses the Robe, Ring and Earth Seal anyway).
 - **Question**: the White/Blue/Red gem thresholds, and how item worth counts, now that prices changed.
@@ -25,6 +18,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: nothing (chapter-title graphics not read).
 
 ## Resolved
+
+### Tactician Emblem gifts
+- **Answer**: not in v2.3. The author's description (P02 post 27) predates the V2 rebuild. No event gives the items (whole-ROM give scan, Ch 11–12 join groups); no changed or new code calls MakeNewItem, UnitAddItem, StartGiveItem, AddItemToConvoy or EventGiveItem (literal-pool and BL scan of every byte that differs from the clean ROM); the tactician functions are byte-identical; the item getters for might, crit and bonuses differ only by the item-table repoint, and the Emblem items' table entries are unchanged apart from the Emblem Bow's flier effectiveness. The `verify` on `eh-01-ch11-ch12-check-eliwood` is removed; handbook 02, 11 and 13 and delta.md updated. Settled 2026-12-11 (P03).
 
 ### Dragon Axe availability
 - **Answer**: Hawkeye joins in Living Legend carrying a Killer Axe **and a Dragon Axe** in BT (clean ROM: only the Killer Axe). Step `eh-17-ch23-recruit-hawkeye` says to keep it. Source: ROM army groups, Eliwood Hard chapter 0x1D (eh-17 phase notes). Settled 2026-12-11.

@@ -92,4 +92,4 @@ Stat boosters permanently raise one stat ([Units and growth](hb:07-units-and-gro
 
 The number of uses shows next to each item.
 
-**Emblem weapons and the Emblem Seal.** The hack's author describes gifts from the tactician: Emblem weapons for Eliwood in Chapter 11 and an Emblem Seal for :spoiler[Serra] in Chapter 12. The game data shows no such gift. If they turn up, the step at that chapter says what to do with them ([Tactician and rankings](hb:13-tactician-and-rankings#the-tactician)).
+**Emblem weapons and the Emblem Seal.** The hack's author once described gifts from the tactician: Emblem weapons for Eliwood and an Emblem Seal for :spoiler[Serra]. Version 2.3 doesn't have them: no event or code gives these items, and their stats are the original's ([Tactician and rankings](hb:13-tactician-and-rankings#the-tactician)).
