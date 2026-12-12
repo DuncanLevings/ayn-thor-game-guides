@@ -46,25 +46,25 @@ Where the less common ones come from (each step names the item it collects; [Ite
 
 ### What each class becomes
 
-| Class | Becomes | New on promotion |
-|---|---|---|
-| Mercenary | Champion | Axes |
-| Myrmidon | Swordmaster | **+30 crit** |
-| Fighter | Warrior | Bows |
-| Knight | General | Axes, bows |
-| Cavalier | Paladin | Lances |
-| Jouster | Bastion | Axes |
-| Archer | Sniper | **+30 crit** |
-| Nomad | Wayfarer | Swords |
-| Pegasi | Falcoknight | Swords |
-| Wyvernier | Dracoknight | Axes |
-| Wizard | Sage | Staves, light |
-| Shaman | Druid | Staves, anima |
-| Pilgrim | Bishop | Staves, dark |
-| Curate | Bishop | Light, dark |
-| Troubadour | Valkyrie | Light |
-| Pirate | Berserker | **+30 crit** |
-| Thief | Assassin | Keeps **Steal** |
+| Class → promoted | Gains |
+|---|---|
+| Mercenary → Champion | Axes |
+| Myrmidon → Swordmaster | **+30 crit** |
+| Fighter → Warrior | Bows |
+| Knight → General | Axes, bows |
+| Cavalier → Paladin | Lances |
+| Jouster → Bastion | Axes |
+| Archer → Sniper | **+30 crit** |
+| Nomad → Wayfarer | Swords |
+| Pegasi → Falcoknight | Swords |
+| Wyvernier → Dracoknight | Axes |
+| Wizard → Sage | Staves, light |
+| Shaman → Druid | Staves, anima |
+| Pilgrim → Bishop | Staves, dark |
+| Curate → Bishop | Light, dark |
+| Troubadour → Valkyrie | Light |
+| Pirate → Berserker | **+30 crit** |
+| Thief → Assassin | Keeps **Steal** |
 
 - **Snipers** gain the +30 crit bonus in this hack, and Swordmasters and Berserkers have it doubled from the original's +15 ([Critical hits](hb:05-combat#critical-hits)).
 - **Assassins can steal** in this hack, so :spoiler[Matthew and Legault] keep stealing after promotion ([Map commands](hb:10-map-commands#steal)).
@@ -101,8 +101,9 @@ Lyn, Eliwood and Hector are the **lords**. They don't use ordinary promotion ite
 - In each later tale, **the main lord promotes through the story** at the end of :spoiler[Cog of Destiny]: Eliwood in Eliwood's tale, Hector in Hector's. No item is needed.
 - The other two lords each need a **Heaven Seal**. The story hands out two, unchanged from the original:
   1. :spoiler[at the start of Unfulfilled Heart, **only if Hawkeye joined and is still alive**,]
-  2. :spoiler[in Battle Before Dawn.]
+  2. :spoiler[after Battle before Dawn.]
 - Two seals plus the main lord's promotion cover all three lords. No shop sells a Heaven Seal.
+- A Heaven Seal works only on a lord at **level 10 or higher**, like every promotion item. If neither lord is there yet, hold the seal and use it the turn one reaches 10.
 - Lyn can't promote during her own tale.
 
 The promoted lord classes are stronger in this hack. Gains are HP / Str / Mag / Skl / Spd / Def / Res:

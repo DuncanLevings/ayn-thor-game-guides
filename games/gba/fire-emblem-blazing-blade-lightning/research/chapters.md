@@ -89,13 +89,13 @@ HMB +5 on every map. "Deploy" is the Hard deployment count (Eliwood and Hector H
 | 24 Four-Fanged (Linus) | | Linus a **Champion** with Magic. Secret shop as the Lloyd map |
 | 25H Crazed Beast (Hector) | | Pascal: Wide Spear, with sword and lance ranks fixed. Farina has a Short Spear |
 | 26 Unfulfilled Heart | | Vaida a **Dracoknight** with a Wide Spear. Pent joins with Elfire, **Thoron** and Physic; Louise with a Silver Bow and **Radiant Bow** |
-| 27 Pale Flower (both maps) | | Jerme has Magic for his Runeblade |
+| 27 Pale Flower (both maps) | | Jerme has Magic for his Light Brand (rom-enemies 0x24; the Runeblade appears only in the final chapter) |
 | 28 Battle Before Dawn | **10 → 12** | Ursula a **Battlemage** with a Levin Sword added. Promoted generics Lv 13 → 7 (two on Eliwood Hard, one on Hector Hard). Nino joins with Thunder; Jaffar with a Silver Knife |
 | 28x Night of Farewells | **11 → 12** | Sonia drops an **Ocean Seal** (was Fell Contract) |
 | 29 Cog of Destiny | **10 → 12** | Hector Hard: one promoted generic Lv 8 → 14 |
 | 30 Valorous Roland / The Berserker | | Kaim a Champion (Berserker map) |
 | 31 Sands of Time | **15 → 16** | Secret shop adds the Ocean Seal, Runeblade, Bolting, Purge and Eclipse |
-| 31x Battle Preparations | | **New secret shop** in the top-left corner (fenced: a flier with the Member Card). Brave weapons, Delphi Shield, Iron Rune. **Karla (Hector):** Bartre as a Warrior Lv 5+ deployed, then Karel's talk (no duel) or Bartre's duel. Renault joins in 32 as a **Warmonk** |
+| 31x Battle Preparations | | **New secret shop** in the top-left corner (fenced: a flier with the Member Card). Brave weapons, Delphi Shield, Iron Rune. **Karla (Hector):** Bartre as a Warrior Lv 5+ deployed, then Karel's talk (no duel) or, only without Karel, Bartre's duel (hh-29 fallback). Renault joins in 32 as a **Warmonk** |
 | 32 Victory or Death | | Secret shop: Master Seal, Fimbulvetr, Aura, Fenrir, Physic, Unlock, Barrier, Warp, Rescue, Elixir. Renault a Warmonk (Bolt Axe, Fortify) |
 | 32x The Value of Life (Hector) | | Morph Runeblade |
 | Final: Light | | The dragon-slaying S weapons are replaced by FE8-style legendaries, all effective against the Fire Dragon (Gleipnir, Audhulma, Garm, Vidofnir, Nidhogg; Durandal, Armads, Forblaze, Aureola and Sol Katti stay) |
@@ -104,5 +104,5 @@ The enemy dumps list Eliwood-Hard groups for the Hector-only maps (Talons Alight
 
 ## Open
 
-- The new 31x secret shop's reach and the Member Card check come from map and code data only. Owner check: fly a card holder to the top-left tile and take the Shop command.
+- The new 31x secret shop: settled 2026-12-12 from map, movement-cost and shop-command data (to-confirm.md → Resolved): a flier holding the Member Card opens it from the fenced top-left corner.
 - A few same-count generic swaps (7x, 13, 14, 19x, 24) weren't traced one by one. The phase passes read them per map from `rom-enemies.md`.

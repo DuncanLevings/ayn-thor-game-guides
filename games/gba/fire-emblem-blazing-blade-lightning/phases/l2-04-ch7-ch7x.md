@@ -28,7 +28,7 @@ From here the bard plays on every safe turn: he needs 27 songs by the end of Cha
 | Chapter 9 | 27 | Level 5 |
 | Chapter 10 | spare | Level 5 confirmed |
 
-Behind target? Chapters 7x, 9 and 10 each end with a boss who never moves; the steps there use spare turns to catch up.
+Behind target? Chapters 7x, 9 and 10 each leave spare turns before the end of the map; the steps there use them to catch up.
 
 **Preparations** (before the newcomers arrive): pick 8 units, Lyn included: Kent, :spoiler[Sain], :spoiler[Florina], :spoiler[Wil], :spoiler[Serra], :spoiler[Dorcas] and :spoiler[Rath]. Leave :spoiler[Erk] (dark magic beats his fire) and :spoiler[Matthew] (nothing to open). Then **Fight**.
 
@@ -50,7 +50,7 @@ Done when: you have the Pure Water.
 
 ::::step{#l2-04-ch7-ch7x-clear-siblings-abroad at="Turn 1 to the boss's defeat" kind=boss priority=required est=25m missable="Side chapter 7x is lost if the boss isn't defeated by turn 15" risk="Dark magic hits through armour: a Shaman takes about 10 off Lyn or Dorcas from two tiles" learn="hb:05-combat#the-magic-triangle,hb:15-side-chapters-and-branches#side-chapters"}
 ### Chapter 7: defeat :spoiler[Heintz] by turn 12
-Win by defeating :spoiler[**Heintz**], at the far end of the map; he never moves. Defeating him **by turn 15** opens side chapter 7x. Aim for turn 12. Check the turn on the map menu → **Status**.
+Win by defeating :spoiler[**Heintz**], at the far end of the map. Defeating him **by turn 15** opens side chapter 7x. Aim for turn 12. Check the turn on the map menu → **Status**.
 
 **Prep:** :spoiler[Lucius]'s **Light** beats dark magic, and his high Resistance shrugs it off.
 

@@ -32,7 +32,7 @@ What the hack adds to the screen:
 - **Battle stats with animations off**, so you still see the numbers.
 - **Fast text** by default.
 
-Battle animations are set in the **Options** menu (map menu → Options). Holding **L** as a fight starts swaps the animation setting for that fight. That was read from the game's code and hasn't been tested in play yet. [Map commands](hb:10-map-commands#danger-zone-and-hp-bars) covers the danger zone and HP bars in full.
+Battle animations are set in the **Options** menu (map menu → Options). Holding **L** as a fight starts swaps the animation setting for that fight. [Map commands](hb:10-map-commands#danger-zone-and-hp-bars) has the details.
 
 ## The core loop
 

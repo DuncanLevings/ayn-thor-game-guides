@@ -12,7 +12,7 @@ Research pass 2026-12-12 (Stage 4), Run 2 file 2, Hector Hard Chapter 17x The Po
   - Vanilla HH: level 17 Pirates 32–38 HP, Def 4–6, Res 1–4. Magic is the natural killer.
   - Turn-2 enemy phase, south-west: **Damian** Paladin L5 **Steel Sword + Steel Lance** (no killer weapons on HH; the Killer Lance is the EH group), **Jouster L5 Iron Lance, Troubadour L5 Iron Sword + Heal, Nomad L5 Iron Bow**. Vanilla HH Damian 37–38 HP, Def 14–15. Wolf Beil ×3 vs Paladin ≈ 30 + Str ~12 − 14–15 ≈ 27; Lyn's Mani Katti ×3 ≈ 18. Both his weapons are 1-range.
   - Fargus Berserker L18 **Silver Axe**, Dart Pirate L8: never act; never attack them.
-- **talk-to-fargus**: clear condition unchanged (LT-07). Covers `chapter-hector-17x`. Dart joins at the start of Ch 18 if not defeated (vanilla).
+- **talk-to-fargus**: clear condition unchanged (LT-07). Covers `chapter-hector-17x`. Dart joins at the start of Ch 19 (Dread Isle) if not defeated (vanilla hh-11, eh-08; corrected at Stage 5).
 
 ## Decisions
 

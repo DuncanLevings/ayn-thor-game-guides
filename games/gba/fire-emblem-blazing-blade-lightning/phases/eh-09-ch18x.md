@@ -33,7 +33,7 @@ Win when **Eliwood** seizes the **gate** the boss, :spoiler[**Aion**] (**Sage**)
 Done when: the Divine Icon is in your items.
 :::
 
-:::step{#eh-09-ch18x-holyspike at="Turns 2–4" kind=collect priority=recommended est=6m grants="A Holyspike: a light tome that does triple damage to every horseback unit (Lucius can use it once his Light rank reaches C)" ifSkipped="No Holyspike; nothing else changes" risk="Holyspike does triple damage to Priscilla and every rider. Keep her out of its reach" learn="hb:05-combat#effective-weapons,hb:06-weapons#magic-weapons"}
+:::step{#eh-09-ch18x-holyspike at="Turns 2–4" kind=collect priority=recommended est=6m missable="Lost if Eliwood seizes before the Pilgrim falls" grants="A Holyspike: a light tome that does triple damage to every horseback unit (Lucius can use it once his Light rank reaches C)" ifSkipped="No Holyspike; nothing else changes" risk="Holyspike does triple damage to Priscilla and every rider. Keep her out of its reach" learn="hb:05-combat#effective-weapons,hb:06-weapons#magic-weapons"}
 ### Chapter 18x: kill the Holyspike Pilgrim with foot soldiers
 The **Pilgrim** (level 10, light magic) in the **south-middle** attacks anyone who comes within his move plus two tiles. His **Holyspike** does triple damage to mounted units, so **Priscilla** must never end a turn in his shading.
 
@@ -44,8 +44,10 @@ The **Pilgrim** (level 10, light magic) in the **south-middle** attacks anyone w
 Done when: the Holyspike is in your items.
 :::
 
-::::step{#eh-09-ch18x-clear-imprisoner-of-magic at="Turn 1 to the seize" kind=boss priority=required est=40m collects="chapter-eliwood-18x" risk="The turn-3 Snipers hit very hard at two tiles; never end a turn within two tiles of one. The boss's Bolting reaches 10 tiles until the seal covers him" learn="hb:06-weapons#magic-weapons,hb:10-map-commands#steal,hb:15-side-chapters-and-branches#side-chapters"}
+::::step{#eh-09-ch18x-clear-imprisoner-of-magic at="Turn 1 to the seize" kind=boss priority=required est=40m collects="chapter-eliwood-18x" missable="The Silver Card and the Elysian Whip are lost if they aren't stolen before the seize" risk="The turn-3 Snipers hit very hard at two tiles; never end a turn within two tiles of one. The boss's Bolting reaches 10 tiles until the seal covers him" learn="hb:06-weapons#magic-weapons,hb:10-map-commands#steal,hb:15-side-chapters-and-branches#side-chapters"}
 ### Chapter 18x: wait for the seal, steal, then take :spoiler[Aion]'s gate
+**Prep:** everyone at full HP, **Matthew** with one empty item slot, **Wil** with his bow. Save in file 1 before **Fight**.
+
 :::threats
 - :spoiler[**Aion**] never moves, but his **Bolting** tome strikes from **3 to 10 tiles** away and can't be answered. In this version it misses more often, but it's heavy. Count the 10 tiles from his gate.
 - Knights and Wizards hold the way west; most attack only what's in their reach. A **Shaman** with **Demon** and two **Pilgrims** with **Shine** stand on the west side.

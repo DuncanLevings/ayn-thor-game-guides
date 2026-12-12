@@ -79,7 +79,7 @@ It sits on the **top-left corner tile** of the map, in a two-tile pocket fenced 
 2. Fly over the fence into the corner pocket and end the move on the corner tile itself.
 3. Choose the shop command and buy.
 
-This comes from the game's map and shop data; reaching it is to be confirmed while playing. The guide visits it in both main tales, with the gold you have spare.
+The guide visits it in both main tales, with the gold you have spare.
 
 ## Gold
 
@@ -96,9 +96,13 @@ You need gold for replacement weapons, staves, keys, and the expensive secret-sh
 
 ### Lyn's assets
 
-When Lyn's tale ends, the game adds your gold to the value of the items you hold. The total decides which gem Lyn carries when she rejoins in the main story. In the original: **33,000 G or more** a White Gem, 30,000 to 32,999 a Blue Gem, 20,000 to 29,999 a Red Gem, under 20,000 none.
+When Lyn's tale ends, the game adds your gold to the value of every item your units hold. Each item counts at its price per use times the uses left, so a half-used Vulnerary counts half. The total decides which gem Lyn carries when she rejoins in the main story. Lightning keeps the original's bands:
+- **33,000 G or more**: a White Gem;
+- 30,000 to 32,999: a Blue Gem;
+- 20,000 to 29,999: a Red Gem;
+- under 20,000: none.
 
-Lightning keeps that event but changes many item prices, so its bands and how items count weren't checked. The gem you get is to be confirmed while playing. It doesn't change the plan: the guide sells nothing before the end of Lyn's tale, and uses stat boosters found there on their units anyway, because their stats carry into the main story, which is worth more than a better gem.
+Buying never lowers the total: the gold becomes an item of the same value. Using an item does. The Master Seal counts 20,000 G and the Energy Ring 8,000, and the guide uses both anyway, because a promoted unit and the stat gains carry into the main story, which is worth more than a better gem. Expect a Red Gem or none; nothing in the plan depends on it.
 
 The guide doesn't chase the funds ranking ([Tactician and rankings](hb:13-tactician-and-rankings#rankings)), so selling is fine whenever a step says so.
 

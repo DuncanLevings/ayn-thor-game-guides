@@ -43,6 +43,8 @@ Done when: :spoiler[Jaffar] is in your army and the Heaven Seal is used or held 
    - the **Cavalier** with a **Poison Sword**, north edge: **Antitoxin**.
 5. An enemy Thief comes down the northern stairs on turns 10–12. He carries no key, so he can't open chests: kill him.
 
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
+
 Done when: all four chests are open and the stolen items are in your units' slots.
 :::
 

@@ -18,7 +18,7 @@ Win by defeating every enemy. **Hector** and :spoiler[**Hawkeye**] are forced; y
 
 **The map:**
 - Ruins of small rooms with doors and cracked walls. You start along the **north**. **At the start of turn 1 a wall rises** that splits your army in two: **Hector** and :spoiler[Hawkeye] end up in the **east** group, the rest of the start in the **west** group. The preparations map doesn't show the wall: on the **Formation** screen, look at which slots sit near Hector's; those units are cut off with him.
-- The seal-keeper, :spoiler[**Kishuna**], starts in the centre room. Inside his field nobody's tomes or staves work, yours or theirs. Every enemy phase he walks toward your nearest unit, and the field moves with him.
+- The seal-keeper, :spoiler[**Kishuna**], starts in the centre room. Inside his field nobody's tomes or staves work, yours or theirs.
 - Every enemy is a promoted morph: big EXP for your units.
 - Chests: south-west **Silver Blade**, south-middle **Secret Book** (+4 Skl in this version), south-east **Berserk** staff.
 
@@ -30,6 +30,7 @@ Win by defeating every enemy. **Hector** and :spoiler[**Hawkeye**] are forced; y
 
 ::::threats
 - Every enemy has 5 hidden levels on top of being promoted: trust **Select** and the forecast.
+- :spoiler[Kishuna] walks toward your nearest unit every enemy phase, and his field moves with him.
 - **Two Sages with Bolting** (3 to 10 tiles): one in the **north-west quarter**, one **east of the centre**. They die first.
 - **Status staves**: a Sage with **Sleep** and a Sage with **Silence** in the **south-east**, a Bishop with **Berserk** and **Purge** in the **south-centre**, another Bishop with **Purge** in the **west**. A berserked unit attacks your own army.
 - **Druids** with **Luna** (ignores Res) and **Nosferatu**; Bishops with **Shine** and **Divine**. Casters have low Def but high Res: hit them with weapons.

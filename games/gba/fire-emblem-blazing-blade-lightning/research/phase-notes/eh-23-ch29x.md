@@ -9,7 +9,7 @@ Research pass 2026-12-12 (Stage 4), Run 1 Eliwood Hard, Chapter 29x Battle Prepa
   - Shops (§7): sword armoury (Steel Sword, Silver Sword 1,500, Killing Edge 1,300, Lancereaver, Zanbato, Armorslayer, **Wyrmslayer 3,500**, Light Brand, Levin Sword, Wind Edge, knives); lance armoury (… Silver Lance 1,400, Javelin 400, Wide Spear 7,200); axe armoury (… Silver Axe 1,600, Hammer 1,100, Hand Axe 500, Tomahawk 3,600); bow armoury (… Silver Bow 1,600, Longbow 2,000); tome vendor (west; Thoron 4,600, Luna 4,200, Nosferatu 5,400 …); staff vendor (east; Restore 2,000, Elixir 3,000, Door Key 50). Prices = cost per use × uses from the hack's item table (read 2026-12-12).
   - Wyrmslayer: effective vs Wyvernier, Dracoknight, Fire Dragon, ×3 (§3a; rom-code list), rank C.
 - **flier-shop**
-  - Secret shop at the top-left corner tile, fenced pocket with the plain below; fence passable only to pegasus and wyvern classes; Member Card check unchanged (rom-events follow-up). Not yet tested in play: the step carries `verify` pointing at the existing to-confirm entry (not duplicated).
+  - Secret shop at the top-left corner tile, fenced pocket with the plain below; fence passable only to pegasus and wyvern classes; Member Card check unchanged (rom-events follow-up). Settled from ROM data 2026-12-12 (to-confirm.md → Resolved); verify removed. Stage 5 review dropped the step's "if the shop won't open" fallback.
   - Prices: Brave Sword 7,500, Brave Lance 7,200, Brave Axe 7,800, Brave Bow 7,500 (rank B each), Delphi Shield 10,000 and Iron Rune 10,000 (both unbreakable, so the price is the flat cost).
   - Fliers on this run: Vaida (Dracoknight), Fiora (Falcoknight), Heath (Wyvernier), Florina (Pegasi): all in the fence-passable class range.
 - **end-of-29x** (collects `chapter-eliwood-29x`): boosters from eh-22 used here.
@@ -21,4 +21,4 @@ Research pass 2026-12-12 (Stage 4), Run 1 Eliwood Hard, Chapter 29x Battle Prepa
 
 ## Gaps
 
-- The flier shop's reach (existing to-confirm entry).
+- None that change what the player does (the flier shop was settled 2026-12-12).

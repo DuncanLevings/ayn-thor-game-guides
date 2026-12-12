@@ -2,7 +2,7 @@
 id: eh-06-ch16x
 title: "Eliwood Hard · Chapter 16x: The Port of Badon"
 spoilerTitle: "Eliwood Hard · Chapter 16x"
-summary: "Canas joins beside the start; rout a hard-hitting pirate crew and a Paladin's squad, then end the map by talking to the captain."
+summary: "A dark mage joins beside the start; rout a hard-hitting pirate crew and a Paladin's squad, then end the map by talking to the captain."
 est: 45m
 recommendedLevel: "10–14"
 deathRisk: high
@@ -24,7 +24,7 @@ When Chapter 16 ends, the story takes you to the port.
 
 **Preparations:** deploy **7**: **Eliwood**, **Marcus**, **Guy**, **Raven**, **Dorcas**, **Bartre** and **Priscilla**. Leave Merlinus out.
 
-1. Give **Marcus** every **Javelin** in the army, and a **Ridersbane** if you have one (Trade, or the convoy on the preparations screen). Give **Dorcas** and **Bartre** a **Hand Axe** each. All of these are for the Paladin's squad in the next step.
+1. Give **Marcus** every **Javelin** in the army and the **Ridersbane** from Chapter 14 (Trade, or the convoy on the preparations screen). Give **Dorcas** and **Bartre** a **Hatchet** or **Hand Axe** each. All of these are for the Paladin's squad in the next step.
 2. Turn 1: any unit visits the village just west of the start. :spoiler[**Canas**] (**Shaman**, dark magic) joins with **Flux**, a **Secret Book** and a Vulnerary. Use the Secret Book (+4 Skill) on him now or keep it: it isn't missable.
 3. :spoiler[Canas] isn't counted by the Chapter 25 branch, and Pirates barely resist magic: he takes kills freely.
 4. Kills otherwise go to **Guy**, **Raven**, **Dorcas** and **Bartre** (they must out-earn the magic users for :spoiler[the Jerme version of Chapter 25]). **Eliwood** takes none.
@@ -32,7 +32,7 @@ When Chapter 16 ends, the story takes you to the port.
 Done when: :spoiler[Canas] is on your side.
 ::::
 
-:::::step{#eh-06-ch16x-rout-the-crew at="Turns 1–8" kind=boss priority=required est=30m risk="The Killer Axe Pirate, the Killer Bow Hunter and the Paladin's killer weapons land critical hits often (three times the damage), and the Elfire Wizard hits hard from two tiles. Keep Priscilla and Canas out of every shaded tile" learn="hb:05-combat#critical-hits,hb:05-combat#effective-weapons,hb:10-map-commands#danger-zone-and-hp-bars"}
+:::::step{#eh-06-ch16x-rout-the-crew at="Turns 1–8" kind=boss priority=required est=30m risk="The Killer Axe Pirate, the Killer Bow Hunter and the Paladin's killer weapons land critical hits often (three times the damage), and the Elfire Wizard hits hard from two tiles. Keep Priscilla and the new Shaman out of every shaded tile" learn="hb:05-combat#critical-hits,hb:05-combat#effective-weapons,hb:10-map-commands#danger-zone-and-hp-bars"}
 ### Chapter 16x: rout the crew and :spoiler[Damian]
 **Never attack Fargus or :spoiler[Dart]**: fighting Fargus is a Game Over, and a beaten :spoiler[Dart] won't join (:spoiler[he's a recruit in Chapter 18]). Defeat every other enemy.
 
@@ -50,7 +50,7 @@ Done when: :spoiler[Canas] is on your side.
 2. Turn 2 or 3: step **Marcus** (full HP) one tile into the zone at its **north-east edge**, the rest two or three tiles behind him. The crew comes over the next two enemy phases.
 3. Each player phase, kill the **Hunter**, the **Wizard** and the **Killer Axe Pirate** first when they're in reach, then the strongest Pirate left. **Canas**'s Flux and **Guy**'s two quick sword hits take Pirates well. Press **Select** before ending each turn: nobody but a full-HP **Marcus** or **Dorcas** ends inside the Hunter's or the Killer Axe Pirate's shading.
 4. :spoiler[**Damian**]'s squad: kill the **Troubadour** first (she heals the others), then the Jouster and the Cavalier. A **Ridersbane** does triple damage to every one of them.
-5. :spoiler[**Damian**]: hit him from **two tiles**, where neither of his weapons can answer: **Marcus** throws a **Javelin**, **Dorcas** and **Bartre** a **Hand Axe**, **Canas** casts Flux. Finish him from the next tile only when the forecast shows a kill.
+5. :spoiler[**Damian**]: hit him from **two tiles**, where neither of his weapons can answer: **Marcus** throws a **Javelin**, **Dorcas** and **Bartre** a **Hatchet** or **Hand Axe**, **Canas** casts Flux. Finish him from the next tile only when the forecast shows a kill.
 6. Visit the **Sleep** village (west) and the **Lancereaver** village (north-west) once the crew is down.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).

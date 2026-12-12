@@ -60,6 +60,8 @@ Done when: the Divine Icon and the Holyspike are in your items and the east is c
 
 :::::step{#hh-12-ch19x-kishuna-aion-and-guards at="Turns 3–11" kind=boss priority=required est=40m risk="The guard Snipers' critical chance is very high in this version (+30). Never end a turn within two tiles of one unless you stand right next to him" learn="hb:06-weapons#magic-weapons,hb:05-combat#effective-weapons,hb:10-map-commands#steal,hb:10-map-commands#danger-zone-and-hp-bars"}
 ### Chapter 19x: kill :spoiler[Aion] under the seal, then clear the four guards
+**Prep:** :spoiler[Aion] carries a **Silver Card** (halves shop prices while carried): **Matthew** steals it before anyone kills him. Press **R** on both: Matthew's Spd must be at least :spoiler[Aion]'s. Everyone carries a Vulnerary, and nobody ends a turn within 10 tiles of the gate before turn 4.
+
 ::::threats
 - Every enemy has 5 hidden levels: trust **Select** and the forecast.
 - :spoiler[**Aion**] never moves. Until the seal reaches him his **Bolting** strikes from 3 to 10 tiles and can't be answered. From **turn 4**, while :spoiler[Kishuna] is on the map, he has **no usable weapon**: he can't hit back, but the gate gives him extra Def and avoid and heals him a little each turn.
@@ -85,8 +87,10 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetti
 Done when: :spoiler[Aion] and all four guards are dead, you hold the Silver Card, and it's turn 12 or earlier.
 :::::
 
-:::::step{#hh-12-ch19x-kishuna-strike at="The strike turn, turn 12 at the latest" kind=boss priority=required est=25m missable="Lost if the sealing figure leaves: on the turn-12 enemy phase, or on the enemy phase after he's attacked and survives" affects="hh-14-ch19xx-clear-a-glimpse-in-time" ifSkipped="A Glimpse in Time never opens on this file" learn="hb:05-combat#hit-and-avoid,hb:05-combat#critical-hits,hb:10-map-commands#rescue-and-drop"}
+:::::step{#hh-12-ch19x-kishuna-strike at="The strike turn, turn 12 at the latest" kind=boss priority=required est=25m missable="Lost if the sealing figure leaves: on the turn-12 enemy phase, or on the enemy phase after he's attacked and survives" affects="hh-14-ch19xx-clear-a-glimpse-in-time" ifSkipped="The Hector-only side chapter after this map never opens on this file" learn="hb:05-combat#hit-and-avoid,hb:05-combat#critical-hits,hb:10-map-commands#rescue-and-drop"}
 ### Chapter 19x: kill :spoiler[Kishuna] in one player phase
+**Prep:** :spoiler[Aion] and all four guards dead; every striker at full HP with the weapon from the deploy step equipped; **Florina** and :spoiler[Fiora] haven't acted yet this turn; turn 12 at the latest.
+
 ::::threats
 - :spoiler[**Kishuna**] never hits back, so HP doesn't matter for the strike. The danger is a miss: if he's still alive when you end the turn, he leaves and 19xx is gone.
 - With :spoiler[Aion] and the guards dead, nothing else should be in reach. Press **Select** to check before you start.

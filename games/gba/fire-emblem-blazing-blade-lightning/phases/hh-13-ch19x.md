@@ -34,7 +34,7 @@ After the chapter, give the **Holyspike** to **Lucius**. He can use it once his 
 Done when: Hector has seized the gate.
 :::::
 
-:::step{#hh-13-ch19x-answer-yes at="The prompt after the clear" kind=prep priority=required est=2m ifSkipped="Answering No closes A Glimpse in Time for this file" affects="hh-14-ch19xx-clear-a-glimpse-in-time" learn="hb:15-side-chapters-and-branches#side-chapters"}
+:::step{#hh-13-ch19x-answer-yes at="The prompt after the clear" kind=prep priority=required est=2m ifSkipped="Answering No closes the Hector-only side chapter for this file" affects="hh-14-ch19xx-clear-a-glimpse-in-time" learn="hb:15-side-chapters-and-branches#side-chapters"}
 ### Answer Yes to the side quest, and save
 After the closing scenes the game asks whether to go on to a side quest. It appears only if :spoiler[Kishuna] died here and Nils ended Lyn's tale at level 5 or higher.
 

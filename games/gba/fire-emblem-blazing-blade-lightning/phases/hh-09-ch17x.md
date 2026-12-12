@@ -31,7 +31,7 @@ When Chapter 17 ends, the story takes you to the port.
 Done when: :spoiler[Canas] is on your side.
 ::::
 
-:::::step{#hh-09-ch17x-rout-the-crew at="Turns 1–8" kind=boss priority=required est=32m risk="The Killer Axe Pirate, the Killer Bow Hunter and the Hammer, Devil Axe, Elfire and Nosferatu units are level 17 and land critical hits (three times the damage). Two of them can kill Priscilla, Erk or Lucius in one enemy phase" learn="hb:05-combat#critical-hits,hb:05-combat#effective-weapons,hb:10-map-commands#danger-zone-and-hp-bars,hb:05-combat#the-magic-triangle"}
+:::::step{#hh-09-ch17x-rout-the-crew at="Turns 1–8" affects="hh-20-ch24-recruit-geitz" kind=boss priority=required est=32m risk="The Killer Axe Pirate, the Killer Bow Hunter and the Hammer, Devil Axe, Elfire and Nosferatu units are level 17 and land critical hits (three times the damage). Two of them can kill Priscilla, Erk or Lucius in one enemy phase" learn="hb:05-combat#critical-hits,hb:05-combat#effective-weapons,hb:10-map-commands#danger-zone-and-hp-bars,hb:05-combat#the-magic-triangle"}
 ### Chapter 17x: rout the crew and :spoiler[Damian]
 **Never attack Fargus or :spoiler[Dart]**: fighting Fargus is a Game Over, and a beaten :spoiler[Dart] won't join (:spoiler[he's needed for a recruit in Chapter 24]). Defeat every other enemy.
 
@@ -66,7 +66,7 @@ Done when: every enemy except Fargus and :spoiler[Dart] is defeated and every vi
 2. Move any unit next to **Fargus** and choose **Talk**. The map ends.
 3. Save in file 2.
 
-:spoiler[Dart] joins at the start of Chapter 18 as long as he wasn't defeated here.
+:spoiler[Dart] joins at the start of Chapter 19 as long as he wasn't defeated here.
 
 Done when: you've talked to Fargus and saved in file 2.
 :::

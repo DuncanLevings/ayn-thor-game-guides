@@ -2,7 +2,7 @@
 id: hh-29-ch31x
 title: "Hector Hard · Chapter 31x: Battle Preparations"
 spoilerTitle: "Hector Hard · Chapter 31x"
-summary: "No enemies and 30,000 G: recruit a Hector-only swordswoman through Karel with Bartre deployed, buy for the last chapters, fly the Member Card into the fenced top-left shop, and let five turns run out."
+summary: "No enemies and 30,000 G: recruit a Hector-only swordswoman through Chapter 27's swordsman with Bartre deployed, buy for the last chapters, fly the Member Card into the fenced top-left shop, and let five turns run out."
 est: 45m
 recommendedLevel: "Bartre: Warrior 5+"
 deathRisk: low
@@ -37,13 +37,15 @@ Done when: Hector, Bartre (a Warrior of level 5 or more), :spoiler[Karel] and th
 2. Move :spoiler[**Karel**] next to her → **Talk**. She joins at once, with a **Wo Dao**, a **Wind Edge** (a magic sword that reaches two tiles) and an **Elixir**.
 3. If the Talk command doesn't appear for :spoiler[Karel], check that Bartre is deployed and still a Warrior of level 5 or more.
 
+**Only if :spoiler[Karel] isn't in your army** (the Pale Flower chapter took the other version): Bartre recruits her instead, through a scripted duel. Heal him to **full HP**, give him the **Iron Rune** (no critical hits against him) and **equip his bow**, so he can't strike back from the next tile and can't hurt her. Then move him next to her → **Talk**. They fight one round; if both survive, she joins. If he falls, or she leaves because he had nothing equipped, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
+
 Done when: :spoiler[Karla] is in your army.
 :::
 
 :::step{#hh-29-ch31x-shop at="Turns 1–3" kind=prep priority=required est=15m learn="hb:11-items-and-shops#shops,hb:05-combat#effective-weapons,hb:10-map-commands#doors-chests-and-keys"}
 ### Chapter 31x: buy for the last chapters
 **What to buy**, in this order:
-1. **Four Door Keys** (50 each, staff vendor): they open the final chapter's sealed rooms early.
+1. **Four Door Keys** (50 each, staff vendor), unless you bought four in Chapter 29: they open the final chapter's sealed rooms early.
 2. A **Wyrmslayer** (3,500, sword armoury; needs Sword C) for your strongest sword user: it does triple damage to Chapter 32's many Wyverniers and to :spoiler[the last battle's boss].
 3. For Chapter 32x, where staves and magic don't work and every enemy swings an axe: an **Axereaver** for each lance user you'll take (lance armoury), and **Vulneraries** (staff vendor) and **Elixirs** (3,000) for five units.
 4. **Restore** (2,000) for any healer nearly out of uses.
@@ -53,7 +55,7 @@ Other stock worth knowing: **Killing Edge** 1,300, **Silver Sword** 1,500, **Sil
 
 Skip the arena: the route doesn't need its gold or EXP, and a death there is permanent.
 
-Done when: you hold four Door Keys, the Wyrmslayer, the Axereavers and the Vulneraries and Elixirs for Chapter 32x.
+Done when: you hold four Door Keys in all, the Wyrmslayer, the Axereavers and the Vulneraries and Elixirs for Chapter 32x.
 :::
 
 :::step{#hh-29-ch31x-flier-shop at="Turns 1–3" kind=collect priority=recommended est=8m grants="Brave weapons (two hits per attack), the Delphi Shield (stops triple damage to a flier) and the Iron Rune (no critical hits against its holder): this shop is the only seller of them" ifSkipped="Nothing the route needs; Chapter 32x is much harder without a second Iron Rune" missable="Lost when this map ends after turn 5" learn="hb:11-items-and-shops#secret-shops,hb:02-lightning-changes#shops-and-treasure"}

@@ -37,19 +37,19 @@ Every unit can use only the weapon types its class allows. The status screen (**
 
 ## Magic weapons
 
-A weapon with the magic mark adds the wielder's **Mag**, targets **Res**, and does so at **every range**. That covers every tome and nine other weapons:
+A weapon with the magic mark adds the wielder's **Mag**, targets **Res**, and does so at **every range**. That covers every tome and eight other weapons:
 
 | Weapon | Type, rank, range |
 |---|---|
 | **Light Brand** | sword, D, 1–2 |
-| **Runeblade** | sword, 1–2 |
+| **Runeblade** | sword, A, 1–2 |
 | **Levin Sword** | sword, C, 1–2 |
-| **Wind Edge** | sword, 1–2 |
+| **Wind Edge** | sword, B, 1–2 |
 | **Flame Lance** | lance, B, 1–2 |
 | **Bolt Axe** | axe, B, 1–2 |
-| **Radiant Bow** | bow, C |
+| **Radiant Bow** | bow, C, 2 |
 
-The ninth, the **Flametongue**, is an enemy-only weapon.
+The eighth, the **Flametongue**, is an enemy-only weapon.
 
 How to use them:
 

@@ -18,7 +18,7 @@ Win by defeating every enemy. **Eliwood** and :spoiler[**Hawkeye**] are forced; 
 
 **The map:**
 - Ruins of small rooms with doors and cracked walls. You start in the **north-east**. At the start a wall rises and can split your army: check the **Formation** screen, and give each group a fighter and everyone a Vulnerary.
-- The seal-keeper, :spoiler[**Kishuna**], stands in the centre room and never moves or attacks. Inside his field nobody's tomes or staves work, yours or theirs.
+- The seal-keeper, :spoiler[**Kishuna**], stands in the centre room. Inside his field nobody's tomes or staves work, yours or theirs.
 - Every enemy is a promoted morph: big EXP for your fighters.
 - Chests: south-west **Silver Blade**, south-middle **Secret Book** (+4 Skl in this hack; a Sniper stands on it), south-east **Berserk** staff.
 
@@ -33,6 +33,7 @@ Eliwood takes no kills and fights nothing. Kills go to Raven, Guy, Bartre and Do
 - Five **Generals** with Silver Lances: only strong hits get through.
 - Two **Snipers** with Silver Bows. Snipers add +30 to their critical chance in this hack, and so do Swordmasters. The one on the south-middle chest comes at anyone in reach.
 - :spoiler[Kishuna]'s room holds a **General** (Wide Spear, one or two tiles), a **Champion** (Silver Axe, Hand Axe), a **Swordmaster** with the **Light Brand** and a Sniper. They come out at anyone in reach. The Light Brand strikes from two tiles; plan as if it works anywhere, field or not.
+- :spoiler[Kishuna] never moves or attacks.
 - **One choice** about :spoiler[Kishuna]: attack him, or open his door. Either way he and his room's four leave, and four new enemies appear.
 ::::
 

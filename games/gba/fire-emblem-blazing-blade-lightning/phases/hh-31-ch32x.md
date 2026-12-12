@@ -2,7 +2,7 @@
 id: hh-31-ch32x
 title: "Hector Hard · Chapter 32x: The Value of Life"
 spoilerTitle: "Hector Hard · Chapter 32x"
-summary: "Five units, no magic or staves, and ruins full of Berserkers with +30 critical: work round the edge, take the Door Key from the one who comes for you, and corner a boss who can't fight back."
+summary: "Five units, no magic or staves, and ruins full of Berserkers with +30 critical: work round the edge, take the Door Key from the one who comes for you, and defeat the boss in the locked centre room."
 est: 70m
 recommendedLevel: "Promoted, 12–20"
 deathRisk: high
@@ -19,7 +19,7 @@ Win by defeating the boss. You lose if Hector dies. **Five** units go in, Hector
 **The map:** ruins with two chests, a **Runeblade** (west) and a **Fortify** staff (east), and the boss on a throne in a locked room in the centre. Pillars give extra avoid.
 
 **Preparations:**
-1. :spoiler[The boss] cancels **magic and staves** on this map: leave mages and healers out. Every unit carries two **Vulneraries** or an **Elixir**: they're the only healing.
+1. **Magic and staves don't work** on this map: leave mages and healers out. Every unit carries two **Vulneraries** or an **Elixir**: they're the only healing.
 2. Pick sturdy physical units with high HP and Def:
    - **Hector**, with his best sword (swords beat axes) and an axe for the Swordreaver holder;
    - **Oswin** (he has a sword rank in this hack, and the highest Def) with an **Iron Rune** and a sword;

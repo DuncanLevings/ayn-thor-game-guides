@@ -140,7 +140,7 @@ You win by keeping :spoiler[Merlinus] alive to the end of **turn 7**. Killing :s
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
-Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is unhurt.
+Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is alive.
 ::::
 
 :::step{#eh-02-ch13-ch13x-protect-merlinus at="Turns 6–7" kind=recruit priority=required est=5m collects="recruit-merlinus,chapter-eliwood-13x" learn="hb:04-permadeath-and-resets#permadeath"}

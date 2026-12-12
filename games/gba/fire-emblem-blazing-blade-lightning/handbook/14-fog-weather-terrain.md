@@ -44,7 +44,7 @@ How to play fog:
 - Light the way before sending anyone forward alone.
 - Don't trust the danger zone (**Select**, [Map commands](hb:10-map-commands#danger-zone-and-hp-bars)) alone in fog: plan for an unseen enemy too.
 
-**Fog maps**, as in the original: Lyn's tale Chapter 9 (from turn 3), 13x, :spoiler[The Dread Isle] (18E / 19H), :spoiler[New Resolve] (20E / 21H), the :spoiler[Lloyd] version of :spoiler[Four-Fanged Offense], :spoiler[Battle Before Dawn] (26E / 28H), a Hector-only side chapter, and on Hector Hard one more Hector-only map. Each prep step says when a map is fogged.
+**Fog maps**, as in the original: Lyn's tale Chapter 9 (from turn 3), 13x, :spoiler[The Dread Isle] (18E / 19H), :spoiler[New Resolve] (20E / 21H), the :spoiler[Lloyd] version of :spoiler[Four-Fanged Offense], :spoiler[Battle before Dawn] (26E / 28H), a Hector-only side chapter, and on Hector Hard one more Hector-only map. Each prep step says when a map is fogged.
 
 ## Weather
 

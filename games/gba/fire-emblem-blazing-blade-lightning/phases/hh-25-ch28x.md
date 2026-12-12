@@ -2,7 +2,7 @@
 id: hh-25-ch28x
 title: "Hector Hard · Chapter 28x: Night of Farewells"
 spoilerTitle: "Hector Hard · Chapter 28x"
-summary: "The side chapter the talk opened: promote the second lord, cross a lake of appearing and vanishing bridges, drain the status staves and Bolting, take four island chests, and seize Sonia's throne for an Ocean Seal."
+summary: "The side chapter the talk opened: promote the second lord, cross a lake of appearing and vanishing bridges, drain the status staves and Bolting, take four island chests, and seize the boss's throne for an Ocean Seal."
 est: 95m
 recommendedLevel: "Promoted, 6–13"
 deathRisk: high

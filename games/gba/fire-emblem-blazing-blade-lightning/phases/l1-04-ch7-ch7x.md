@@ -38,7 +38,7 @@ Done when: you have the Pure Water.
 
 ::::step{#l1-04-ch7-ch7x-clear-siblings-abroad at="Turn 1 to the boss's defeat" kind=boss priority=required est=30m collects="recruit-lucius" missable="Side chapter 7x is lost if the boss isn't defeated by turn 15" risk="Dark magic hits through armour: a Shaman takes about 10 off Lyn or Dorcas from two tiles" learn="hb:05-combat#the-magic-triangle,hb:15-side-chapters-and-branches#side-chapters"}
 ### Chapter 7: defeat :spoiler[Heintz] by turn 12
-Win by defeating :spoiler[**Heintz**], at the far end of the map; he never moves. Defeating him **by turn 15** opens side chapter 7x. Aim for turn 12: it leaves three turns to spare. Check the turn on the map menu → **Status**.
+Win by defeating :spoiler[**Heintz**], at the far end of the map. Defeating him **by turn 15** opens side chapter 7x. Aim for turn 12: it leaves three turns to spare. Check the turn on the map menu → **Status**.
 
 **Prep:** :spoiler[Lucius]'s **Light** beats dark magic, and his high Resistance shrugs it off.
 

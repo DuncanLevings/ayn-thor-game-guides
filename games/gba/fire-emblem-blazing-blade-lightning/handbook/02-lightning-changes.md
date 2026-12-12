@@ -89,7 +89,7 @@ Full explanations in [Combat](hb:05-combat).
 **Critical bonus +30** for **Swordmasters, Berserkers, Halberdiers, Snipers, and Lyn once she promotes to Blade Lord** ([Critical hits](hb:05-combat#critical-hits)). Enemy Swordmasters and Berserkers crit far more often than in the original. Keep Luck-poor units away from them.
 
 **Effectiveness ×3** ([Effective weapons](hb:05-combat#effective-weapons)):
-- Covers 38 weapons: every bow, the slayer and reaver types, the legendary weapons, the dragon-slaying weapons, **Galecut** and **Holyspike**.
+- Covers 38 weapons: every bow, the anti-armour and anti-rider weapons, the Wyrmslayer, the lords' and legendary weapons, **Wind Edge**, **Galecut** and **Holyspike**.
 - Any other weapon with an effectiveness list stays at ×2.
 - It works both ways. An enemy bow nearly always kills a flier in one or two hits, and enemy anti-cavalry weapons are deadly to your mounted units.
 
@@ -134,6 +134,7 @@ Full explanations in [Weapons](hb:06-weapons) and [Items and shops](hb:11-items-
 - The game has 45 new class slots and renames old ones.
 - **Cavaliers use swords only.** The new **Jouster** carries lances.
 - Lord classes gain movement.
+- **Mounted women** (pegasus riders, Troubadours) carry as much as mounted men: Aid **25 − Con** (original 20 − Con; [Rescue and drop](hb:10-map-commands#rescue-and-drop)).
 - The **Dancer** and **Bard** count as promoted units.
 - New mixed classes such as the **Battlemage** (a mounted mage with a sword) and **Warmonk** (axe and staff).
 
@@ -207,7 +208,6 @@ Full lists in [Items and shops](hb:11-items-and-shops).
 - In :spoiler[**Battle Preparations**], in the map's top-left corner.
 - It sells the four **Brave** weapons, the **Delphi Shield** and the **Iron Rune**.
 - The corner is fenced in, so only a **flier** holding the **Member Card** can reach it. The card is the one you steal in :spoiler[Dragon's Gate], as in the original.
-- That reach was read from the map data; the guide checks it in play.
 
 **Changed secret shops:**
 - :spoiler[**Victory or Death**: no longer sells the Fell Contract or Ocean Seal. It sells the Master Seal, Fimbulvetr, Aura, Fenrir, Physic, Unlock, Barrier, Warp, Rescue and an Elixir.]
@@ -233,8 +233,8 @@ Full lists in [Items and shops](hb:11-items-and-shops).
 - **HP bars** on the map.
 - A **heal preview** before you use a staff.
 - **Battle stats** still show with animations off.
-- Holding **L** as a battle starts swaps the animation setting for that fight. Read from the code, not yet tested in play.
+- Holding **L** as a battle starts swaps the animation setting for that fight ([Swapping battle animations](hb:10-map-commands#danger-zone-and-hp-bars)).
 - **Fast text** by default.
-- **Sound Room**: all 100 tracks are open from the first boot ([Sound Room](hb:16-sound-room-and-extras#sound-room)).
+- **Sound Room**: all 100 tracks are open from the first boot, and it always sits in the Extras menu. The original's **Bonus Claim** option is gone ([Sound Room](hb:16-sound-room-and-extras#sound-room)).
 - **Saves don't mix**: the hack stores units differently, so a save from the original game or another hack won't work. Still three files plus a suspend ([Suspend and saves](hb:04-permadeath-and-resets#suspend-and-saves)).
 - **Unchanged:** the soft-reset buttons, the rankings and fog and weather.

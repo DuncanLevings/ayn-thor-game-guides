@@ -120,7 +120,7 @@ Done when: every enemy is defeated and you've saved in file 1.
 
 ::::step{#l1-01-prologue-ch1-ch2-clear-sword-of-spirits at="Turn 1 to the seize" kind=boss priority=required est=25m risk="Lyn's death is a Game Over. Two Barbarian hits take most of her HP: fight them from forest" learn="hb:10-map-commands#rescue-and-drop,hb:06-weapons#notable-weapons,hb:05-combat#effective-weapons"}
 ### Chapter 2: clear the bandits, then seize the throne
-The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's throne at the top and never moves. Lyn wins by seizing the throne. Kill every Barbarian first: each is EXP for a cavalier.
+The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's throne at the top. Lyn wins by seizing the throne. Kill every Barbarian first: each is EXP for a cavalier.
 
 **The map:**
 - You start west of a shrine. Its **cracked west wall** can be broken by attacking it; then the cavaliers can ride in.
@@ -129,7 +129,7 @@ The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's thron
 
 :::threats
 - Five Barbarians with **Iron Axes**. One waits north of the cracked wall; the ones south of the mountains walk toward you.
-- :spoiler[**Glass**] (about 24 HP) hits Kent for about **8**, :spoiler[Sain] for about **6** and Lyn for about **10**. Lances beat swords, so :spoiler[Sain]'s **Iron Lance** has the edge; the Axereaver turns that around, so don't use it on him. The throne makes him harder to hit and heals him each turn.
+- :spoiler[**Glass**] never moves. He has about 24 HP and hits Kent for about **8**, :spoiler[Sain] for about **6** and Lyn for about **10**. Lances beat swords, so :spoiler[Sain]'s **Iron Lance** has the edge; the Axereaver turns that around, so don't use it on him. The throne makes him harder to hit and heals him each turn.
 :::
 
 :::plan
