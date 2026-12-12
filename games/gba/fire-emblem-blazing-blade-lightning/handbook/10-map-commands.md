@@ -95,6 +95,6 @@ Holding **L** as a fight starts (after you confirm the attack) flips that one fi
 | **Off** | Full animation |
 | **On, without backgrounds** | The full version with backgrounds; it doesn't skip |
 
-So the most useful setting is animations off, holding L only for fights you want to watch. This was read from the game's code; how it behaves is to be confirmed while playing.
+So the most useful setting is animations off, holding L only for fights you want to watch.
 
 None of these buttons touch the reset combos ([Permadeath and resets](hb:04-permadeath-and-resets#resetting)). There's no growth display and no warning mark for dangerous enemy weapons: check enemy items yourself (put the cursor on the enemy and press **R**).

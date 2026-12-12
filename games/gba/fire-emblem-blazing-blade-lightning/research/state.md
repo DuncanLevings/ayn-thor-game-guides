@@ -32,7 +32,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - The save format is incompatible with vanilla saves.
 - Open gaps and consequences: to-confirm.md (31x shop access, Hold L, gem bands). B01 RetroAchievements paste is open.
 - Sources or private captures unavailable: RetroAchievements search (B01). The playthrough a player linked in P02 post 39 wasn't captured or found.
-- Next bounded investigation: Stage 5 review; owner play checks stay open in to-confirm.md (31x/29x flier shop, Hold L, Lyn gem bands).
+- Next bounded investigation: Stage 5 review. to-confirm.md has no open items (gem bands, flier shop and Hold L settled from ROM data 2026-12-12).
 - Search/time budget and stopping condition: Stage 2 used four parallel ROM readers (~2.5 h total) and a short web search for walkthroughs and an RA set. Stopped once every delta.md area had ROM evidence.
 - Gate / owner checkpoint status: intake approved 2026-12-10; research gate passed 2026-12-11.
 

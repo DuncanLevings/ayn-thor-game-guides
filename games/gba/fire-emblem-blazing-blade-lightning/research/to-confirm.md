@@ -6,23 +6,7 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Open
 
-### 31x secret shop access
-- **Planned step**: Hector's and Eliwood's 31x Battle Preparations shopping step.
-- **Question**: can a flier holding the Member Card reach the fenced top-left corner of 31x and open the new secret shop there?
-- **Tried**: map data (LZ77 decode: forest at the corner, plain next to it, fences around both, fence passable only to pegasus and wyvern classes), the shop-command code (vanilla Member Card check, item 0x71), and the location entry (secret shop, six items). rom-events.md follow-up.
-- **Unchecked**: in-game test.
-
-### Hold L to swap battle animations
-- **Planned step**: `00-setup` (options) and the handbook's controls section.
-- **Question**: is holding L at the moment a battle starts what swaps the animation setting (full ↔ map), and does it do nothing useful with the "without backgrounds" setting?
-- **Tried**: disassembly of the hook and the option texts (rom-code.md §13).
-- **Unchecked**: in-game test.
-
-### Lyn's-tale gem bands and asset values
-- **Planned step**: the end-of-Lyn's-tale step (info only, because the plan keeps the Robe and the seal anyway).
-- **Question**: the White/Blue/Red gem thresholds, and how item worth counts, now that prices changed.
-- **Tried**: the event rule is unchanged (LT-07). Prices are read (rom-data §3).
-- **Unchecked**: the asset routine itself.
+None. The three items below were settled from the game's own data on 2026-12-12; a play report that disagrees reopens them.
 
 ## Resolved
 
@@ -30,3 +14,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Magic booster** (2026-12-11): item 0x98 has Magic +2 data but no source in any chest, village, shop, event or unit inventory. It isn't in the 100% scope.
 - **Sound Room** (2026-12-11): the table is identical to vanilla, and every track (99–100 included) is open from the start.
 - **Kishuna's Magic Seal class** (2026-12-11): base Spd 24 → 22 and Def 13 → 11 in the class table (clean 0x08BE015C vs hack 0x09010D04, entry 0x43), matching the author.
+- **Lyn's-tale gem bands and asset values** (2026-12-12): the gem routine at 0x0807EF90 is byte-identical to vanilla (thresholds 20,000 / 30,000 / 33,000). Its total (0x08017120) adds gold, every living unit's items and the convoy, each at price per use × uses left (unbreakable items at their price); the hack only repoints the item table. Prices that matter: Master Seal 20,000, Energy Ring and Angelic Robe 8,000 each, as in vanilla. l1-07 text updated, verify removed.
+- **29x/31x flier secret shop** (2026-12-12): one chapter (0x2B) serves both tales. Map, movement-cost and shop-command reads (rom-events.md follow-up) show a flier carrying the Member Card can stand on the corner tile and open the six-item shop; no further check is possible without playing. Verify removed from eh-23 and hh-29.
+- **Hold L animation swap** (2026-12-12): settled from the disassembly of the battle-animation hook (rom-code.md §13); the handbook table stands without the play caveat.

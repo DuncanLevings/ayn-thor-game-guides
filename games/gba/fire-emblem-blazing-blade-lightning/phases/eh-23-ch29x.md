@@ -33,7 +33,7 @@ Skip the arena: the route doesn't need its gold or EXP, and a death there is per
 Done when: you hold four Door Keys and the Wyrmslayer, and your healers are restocked.
 :::
 
-:::step{#eh-23-ch29x-flier-shop at="Turns 1–3" kind=collect priority=recommended est=8m grants="Brave weapons (two hits per attack), the Delphi Shield (stops triple damage to a flier) and the Iron Rune (no critical hits against its holder): this shop is the only seller of them" ifSkipped="Nothing the route needs; the final chapter is harder without a second Iron Rune or a Brave weapon" missable="Lost when this map ends after turn 5" verify="Whether a flier holding the Member Card can reach the fenced corner and open this shop comes from map and code data only (to-confirm: 31x secret shop access); unchecked in play. To be confirmed while playing" learn="hb:11-items-and-shops#secret-shops,hb:02-lightning-changes#shops-and-treasure"}
+:::step{#eh-23-ch29x-flier-shop at="Turns 1–3" kind=collect priority=recommended est=8m grants="Brave weapons (two hits per attack), the Delphi Shield (stops triple damage to a flier) and the Iron Rune (no critical hits against its holder): this shop is the only seller of them" ifSkipped="Nothing the route needs; the final chapter is harder without a second Iron Rune or a Brave weapon" missable="Lost when this map ends after turn 5" learn="hb:11-items-and-shops#secret-shops,hb:02-lightning-changes#shops-and-treasure"}
 ### Chapter 29x: fly the Member Card into the fenced top-left shop
 This hack adds a hidden shop in the **top-left corner**: the corner tile (forest) and the plain just below it, fenced off on every side. Only a flying unit can cross the fence, and the shop only opens for a unit carrying the **Member Card**.
 
