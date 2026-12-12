@@ -3,32 +3,28 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Blaze and Thunder v2.3, Anarch16sync, itch.io build); no mods.
-- Current stage: Stage 4 in progress (started 2026-12-11): handbook, 00-setup, l1 and eh being written in batches; then l2 and hh.
+- Current stage: **Stage 4 complete (2026-12-11).** Next: Stage 5 review, only when the owner asks.
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
-  - Stage 2 delta research:
-    - patch built and checked (device-compat.md BT-DC1);
-    - sources recorded (source-manifest.md P01–P03, B01);
-    - delta.md (BT-00 to BT-08, area table, bugs);
-    - chapters.md (chapter lists per mode, every map);
-    - rates.md (BR-01 to BR-09);
-    - coverage.json (167 items);
-    - to-confirm.md (7 open);
-    - gate.md.
-- Current task: Stage 4 writing. Phase research passes go in research/phase-notes/<phase-id>.md. Sound Room tracks 85, 97, 99, 100 excluded.
+  - Stage 2 delta research and research gate (passed 2026-12-11; gate.md).
+  - Stage 3 skeleton (approved 2026-12-11; skeleton-coverage.md).
+  - Stage 4: 16 handbook topics, 00-setup, l1-01…l1-07, eh-01…eh-32, l2-01…l2-07, hh-01…hh-33 (317 steps). One research pass per phase in `phase-notes/`. Every non-excluded coverage item is collected by at least one step (`collects=`); tracks 85, 97, 99, 100 and the support log are excluded. `npm run validate`: 0 errors, 0 warnings for this pack. game.json `status: in-progress`, `writtenThrough: hh-33-final-2`, permadeath zero-loss.
+- Current task: none.
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
-  - No design doc exists. The ROM is the authority (BT-00). Private reads:
-    - source-notes/rom-code.md (BT-05)
-    - rom-enemies.md (BT-06)
-    - rom-events.md (BT-07)
-    - rom-data.md (BT-08)
-  - Tools are in source-notes/tools/. The patched ROM is rebuilt from P01 (source-manifest.md).
-- Open gaps and consequences: to-confirm.md (Emblem gifts, Farina in Eliwood mode, New Resolve arena, Dread Isle/19xx fog, gem bands, Eliwood's sword rank, Dragon Axe source). None blocks the route skeleton.
+  - The ROM is the authority (BT-00). Private reads: source-notes/rom-code.md (BT-05), rom-enemies.md (BT-06), rom-events.md (BT-07), rom-data.md (BT-08); Stage 4 re-reads are cited per phase in phase-notes.
+- Stage 4 findings that corrected earlier research (applied to chapters.md / to-confirm.md):
+  - Lyn Hard Ch 6 has 10 enemies, not 17 (l1-03 notes). Wallace in Lyn Hard Ch 9 carries an Earth Seal.
+  - 19x has no Kishuna timer in Eliwood mode; in Hector mode he leaves on turn 12 on Hard (eh-11, hh-12 notes).
+  - Eliwood-mode 19xx uses its own army (eh-13 notes). Talons Alight's Eliwood waves keep coming after Sealen falls (eh-05).
+  - Cog of Destiny waves arrive on the player phase in every mode. Lloyd (Cog's boss on both routes' Linus/Lloyd outcome) drops the Iron Rune.
+  - Dragon Axe resolved: Hawkeye brings it (to-confirm.md Resolved).
+  - No Karel–Karla talk exists: Karla comes only through Bartre's duel (New Resolve if eligible, Four-Fanged primary, 31x fallback).
+  - Only Hector can hire Farina and talk to Vaida, in either tale.
+- Open gaps and consequences: to-confirm.md (Emblem gifts, Farina's second offer, New Resolve arena, Dread Isle/19xx fog, gem bands, Eliwood's sword rank, stealing staves, chapter-card numbers). Six steps carry `verify`; none blocks the route.
 - Sources or private captures unavailable: RetroAchievements search (B01 paste, open).
-- Next bounded investigation: in the phase passes, read each map's Hard positions and wave turns from rom-enemies.md and rom-events.md (re-run the tools with --text for detail).
-- Search/time budget and stopping condition: Stage 2 used the author's thread, the itch pages, web searches for third-party guides (none found), and four bounded ROM reads (armies, events, code, tables). Stopped when every area of the vanilla research had a status.
-- Gate / owner checkpoint status: intake approved 2026-12-10; research gate passed 2026-12-11; Stage 3 skeleton approved 2026-12-11.
+- Search/time budget and stopping condition: Stage 4 used the private ROM notes plus a few tool re-runs per map, the vanilla and Legacy phase notes, no web. Details the ROM reads didn't decode (some deploy counts, ballista tiles, a few boss stats) are handled in steps by the forecast and Select danger zone, and recorded in phase notes.
+- Gate / owner checkpoint status: intake approved 2026-12-10; research gate passed 2026-12-11; Stage 3 skeleton approved 2026-12-11. Stage 5 waits for the owner.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.

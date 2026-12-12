@@ -63,7 +63,7 @@ The two tales share chapter ids, so they share HMB values. "Gen." is the base le
 | 23x Genesis | +9 | 13 | | ambush (H) |
 | 24 Four-Fanged (Lloyd) | +9 | 14–15 (≈10) | Lloyd: Light Brand + **Fell Contract**. Fog 5. Wallace (E) / Geitz (H) / Karla (H). Armory: silver weapons. Secret shop: Earth Seal | ambush (H) |
 | 24 Four-Fanged (Linus) | +9 | 14 (10) | Same recruits as the Lloyd map. Hard start loop fixed in v2.3 | ambush (H) |
-| **25H Crazed Beast** (both tales) | +10 | E: 11–15, 27 enemies / H: 15, 38 enemies | Pascal adds a Knight Crest on Hector Hard. Vaida approaches at random (P02) | player phase in both modes |
+| **25H Crazed Beast** (both tales) | +10 | E: 11–15, 27 enemies / H: 15, 38 enemies | Pascal adds a Knight Crest on Hector Hard. (P02's "Vaida approaches at random" is a boss-AI note: Vaida is not in this map's army) | player phase in both modes |
 | 26 Unfulfilled Heart | +10 | 16 (≈11) | Promoted generics Lv 7 | ambush (H) |
 | 27 Pale Flower (Kenneth map) | +10 | 17 (12) | New boss-flagged Black Fang units (one drops Speedwings) | ambush (H) |
 | 27 Pale Flower (Jerme map) | +10 | 17 (12) | | ambush (H) |

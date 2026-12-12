@@ -20,12 +20,12 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Unchecked**: any new code; whether a first refusal still allows the second talk.
 
 ### Arena in New Resolve
-- **Step**: none in Eliwood's tale (eh-15 only says not to fight in an arena). Hector's tale: see the hh-16 phase notes.
+- **Step**: none in Eliwood's tale (eh-15 only says not to fight in an arena). No Hector step relies on an arena either (hh-16 phase notes).
 - **Question**: does New Resolve (Ch 21) have an arena? The author's post about Karla suggests it, and a village there still has the vanilla "arena in town" hint text (eh-15 phase notes).
 - **Tried**: events only. Map tiles weren't decoded.
 
 ### Fog in Dread Isle and 19xx
-- **Steps**: `eh-10-ch19-prepare-dread-isle` (assumes vision 3), `eh-13-ch19xx-prepare-a-glimpse-in-time` (assumes vision 2); Hector-tale steps in hh-11 and hh-14.
+- **Steps**: `eh-10-ch19-prepare-dread-isle` (assumes vision 3), `eh-13-ch19xx-prepare-a-glimpse-in-time` (assumes vision 2), `hh-11-ch19-prepare-the-dread-isle` (vision 3), `hh-14-ch19xx-prepare-a-glimpse-in-time` (vision 2).
 - **Question**: the vision actually in play. The chapter table says 5 and 4, but each opening sets vision itself (3 and 2 in both ROMs).
 - **Tried**: chapter-table bytes and opening scripts (`VCWF`).
 - **Unchecked**: the maps weren't played.
