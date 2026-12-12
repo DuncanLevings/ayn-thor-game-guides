@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-platinum",
+  "title": "Pokémon Platinum",
+  "series": "pokemon",
+  "platform": "nds",
+  "edition": "DS, North American (US) English release, unpatched",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "DS emulator on Android (researched in Stage 2)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty menu; Battle Style: Set (hardest in-game options, settled in Stage 2)",
+    "notes": "No self-imposed rules. See intake.md."
+  },
+  "theme": {
+    "family": "pokemon"
+  },
+  "variant": {
+    "of": "pokemon-platinum",
+    "ofTitle": "Pokémon Platinum",
+    "label": "Vanilla",
+    "summary": "The original game.",
+    "order": 0
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

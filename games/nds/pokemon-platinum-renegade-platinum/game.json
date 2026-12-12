@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-platinum-renegade-platinum",
+  "title": "Pokémon Renegade Platinum",
+  "series": "pokemon",
+  "platform": "nds",
+  "edition": "Renegade Platinum (Drayano), latest official version, patched on the US Platinum ROM (exact version pinned in Stage 2)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "DS emulator on Android (researched in Stage 2)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty menu; Battle Style: Set (hardest in-game options, settled in Stage 2)",
+    "notes": "No self-imposed rules. See intake.md."
+  },
+  "theme": {
+    "family": "pokemon"
+  },
+  "variant": {
+    "of": "pokemon-platinum",
+    "ofTitle": "Pokémon Platinum",
+    "label": "Renegade Platinum",
+    "summary": "Hard rebalance by Drayano: Fairy type, modern stats and typings, and much tougher trainers.",
+    "order": 1
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-platinum-redux",
+  "title": "Pokémon Platinum Redux",
+  "series": "pokemon",
+  "platform": "nds",
+  "edition": "Platinum Redux, latest official version (v2.9.3 or newer), patched on the US Platinum ROM (exact version pinned in Stage 2)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "DS emulator on Android (researched in Stage 2)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "No difficulty menu; Battle Style: Set (hardest in-game options, settled in Stage 2)",
+    "notes": "No self-imposed rules. See intake.md."
+  },
+  "theme": {
+    "family": "pokemon"
+  },
+  "variant": {
+    "of": "pokemon-platinum",
+    "ofTitle": "Pokémon Platinum",
+    "label": "Redux",
+    "summary": "Rebalance with smarter trainers, regional forms, no EVs and all 493 Pokémon catchable.",
+    "order": 2
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}
