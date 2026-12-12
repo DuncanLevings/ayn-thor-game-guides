@@ -51,6 +51,7 @@ Full explanations in [Combat](hb:05-combat).
 
 - **Crits** now hurt armoured targets much more and lightly armoured ones a little less. With 20 Attack against 15 Def, a crit did 15 and now does 25; against 5 Def it did 45 and now does 35.
 - **Effectiveness ×3** works both ways: an enemy bow nearly always kills a flier in one or two hits. These stay at **×2**: :spoiler[Durandal, Armads, Sol Katti, Aureola, Forblaze], the **Wyrmslayer** and the **Dragon Axe** ([Combat](hb:05-combat#effective-weapons)).
+- **One Dragon Axe per run:** :spoiler[Hawkeye] brings it when he joins in Living Legend.
 - The low-hit side of the old two-number roll is gone: a 20% shown hit now lands 20% of the time (it used to land about 8%). Enemy long shots are more dangerous than in the original.
 
 ## Weapons and items
@@ -220,7 +221,6 @@ Fog maps keep their list, but many now let you see further ([Fog, weather and te
 - **Tactician gifts.** The author describes Emblem weapons for Eliwood in Chapter 11 and an Emblem Seal for :spoiler[Serra] in Chapter 12. No such gift was found in the game data.
 - **Lyn's gem.** The asset bands that decide which gem Lyn brings back weren't traced, and item values changed ([Items and shops](hb:11-items-and-shops#gold)).
 - **New Resolve's arena.** The author suggests :spoiler[New Resolve] has one; not confirmed.
-- **The Dragon Axe.** The author says one per run; no source was found.
 - **Eliwood's sword rank.** The game's tables say E; an old post says D. The guide assumes E: he can use only E-rank swords before promoting.
 - :spoiler[**Farina** in Eliwood's tale.] :spoiler[Her events are the same as the original's, now running in Eliwood's tale too. Whether she behaves exactly as in Hector's tale is checked in play; the guide talks to her on the first offer and never refuses.]
 - **Fog in :spoiler[The Dread Isle] and :spoiler[A Glimpse in Time].** The chapter data says vision 5 and 4, but each map's opening sets its own value (likely 3 and 2).
