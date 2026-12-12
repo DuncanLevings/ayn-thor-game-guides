@@ -67,7 +67,7 @@ HMB +5 on every map. "Deploy" is the Hard deployment count (Eliwood and Hector H
 | Map | Deploy | Hack changes |
 |---|---|---|
 | 11E Taking Leave | | **Casual Mode prompt: answer No.** Groznyi a Barbarian. Isadora, Marcus and Lowen have new kits (Silver Sword and Silver Lance on Isadora) |
-| 11H Another Journey | | **Casual Mode prompt: answer No.** First enemy Pegasi (iron lances). Kits: Matthew Steel Knife, Dorcas Steel Axe, Oswin + Iron Blade |
+| 11H Another Journey | | **Casual Mode prompt: answer No.** No Pegasi on this map (vanilla Soldiers, Knight, Archers and Thief); the first enemy Pegasi are the seven in Ch 12 (hh-01 notes). Kits: Matthew Steel Knife, Dorcas Steel Axe, Oswin + Iron Blade |
 | 12 Birds of a Feather | | Generic changes |
 | 13 In Search of Truth | | A bandit archer drops a **Cleave Bow** (both tales). Boies adds a Steel Sword. Eliwood Hard: one generic Lv 4 → 1 |
 | 13x The Peddler Merlinus | | Reinforcement kits changed |

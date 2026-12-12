@@ -6,7 +6,7 @@
   "platform": "gba",
   "edition": "The Lightning Hack v1.0 (Apr 2026 update) patch on the US ROM, LEM-HMB variant",
   "status": "in-progress",
-  "writtenThrough": "eh-26-final-2",
+  "writtenThrough": "hh-33-final-2",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Android) with the mGBA core, ROM patched once on PC with the LEM-HMB UPS patch (same setup as the other Blazing Blade packs)",

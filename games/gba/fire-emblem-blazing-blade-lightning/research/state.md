@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (The Lightning Hack v1.0, Apr 2026 build, CrimsonFox, `[LEM-HMB]` patch, random growths). No mods.
-- **Current stage: Stage 4 writing. Run 1 complete (00-setup, all handbook topics, l1-01 to l1-07, eh-01 to eh-26). Next: Run 2 (l2-01 to l2-07, then hh-01 to hh-33).**
+- **Current stage: Stage 4 complete 2026-12-12: all 74 phases and 16 handbook topics written (314 steps), every coverage item mapped, validator clean. Next: Stage 5 review pass.**
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
@@ -12,7 +12,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
     - read the FEU thread and the credits file in full;
     - ROM reads of code, data tables, events and armies against the clean ROM (private notes in `source-notes/`).
   - Committed: delta.md, chapters.md, rates.md, device-compat.md, gate.md, to-confirm.md, coverage.json (164 items), sources.md.
-- Current task: none. Next is l2-01, adapting the l1 text for the Hector run (Nils to Lv 5).
+- Current task: none. Next is the Stage 5 review (guide-authoring.md → Stage 5).
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - The ROM is the authority (LT-00). Private reads:
@@ -32,7 +32,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - The save format is incompatible with vanilla saves.
 - Open gaps and consequences: to-confirm.md (31x shop access, Hold L, gem bands). B01 RetroAchievements paste is open.
 - Sources or private captures unavailable: RetroAchievements search (B01). The playthrough a player linked in P02 post 39 wasn't captured or found.
-- Next bounded investigation: eh-01 and eh-02 phase research (rom-enemies 0x0C, 0x0E, 0x0F, 0x10; rom-data §7 shops for Ch 11–13; vanilla eh-01, eh-02 notes).
+- Next bounded investigation: Stage 5 review; owner play checks stay open in to-confirm.md (31x/29x flier shop, Hold L, Lyn gem bands).
 - Search/time budget and stopping condition: Stage 2 used four parallel ROM readers (~2.5 h total) and a short web search for walkthroughs and an RA set. Stopped once every delta.md area had ROM evidence.
 - Gate / owner checkpoint status: intake approved 2026-12-10; research gate passed 2026-12-11.
 
@@ -45,3 +45,4 @@ When a budget is exhausted, preserve the gap and next action. Do not mark unsupp
 - Sain and Kent join with reavers they can't swap (Lance-only Sain, Sword-only Kent).
 - eh-01 to eh-15 (2026-12-12): Dorcas rejoins in Ch 11 carrying a second Energy Ring (unused so far; a later eh phase assigns it). Hand Axes are sold only in Ch 20 before the Lloyd map. The lords' total level is checked at the Ch 22 save too. Eliwood keeps his A support for Ninian (C and B only with Hector). On Eliwood Hard, Lloyd has a Silver Sword (Light Brand is Hector Hard only) and Cameron has no Ridersbane (chapters.md corrected). Dart is collected in eh-08, Isadora in eh-12.
 - eh-16 to eh-26 (2026-12-12): the second Energy Ring goes to Pent (Ch 25). Heaven Seals need the lord at Lv 10+ (rom-data §6). A promoted Hector (Great Lord) takes ×3 from anti-armour weapons. Sonia's Ocean Seal promotes Legault; the Ch 22 Ocean Seal is for Matthew. Added a promotion-planning step at the Lloyd map (eh-15-ch23-promote). The 29x flier shop step carries a verify pointing at the existing to-confirm entry. Athos is collected in eh-25.
+- Run 2 (2026-12-12): l2 trains Nils to Lv 5 (27 dances by the end of Ch 9; confirm step `l2-07-ch10-nils-level-5` affects the 19xx clear). Lyn takes kills and wears the Angelic Robe in l2 (lords' total 50+). Bartre: Fighter 10 by Ch 17, Hero Crest there, benched for the Kenneth branch, then fed in Ch 27–31 to Warrior 5+; Karel recruits Karla in 31x. 19x: Aion dies under the seal before the Kishuna strike (hh-12 holds both; hh-13 is the seize). On Hector Hard Lloyd (Ch 29) has a Levin Sword and drops the Iron Rune. Hector's Ch 11 has no Pegasi (chapters.md corrected). The Swordslayer slot is now the Bolt Axe.
