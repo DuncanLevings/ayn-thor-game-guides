@@ -16,7 +16,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
     - coverage.json (167 items);
     - to-confirm.md (7 open);
     - gate.md.
-- Current task: none. Stage 4 starts with the handbook, then 00-setup, l1, eh, l2, hh. Open owner question: exclude Sound Room tracks 85 and 97 (Normal-only fortune-telling) as Legacy did?
+- Current task: none. Stage 4 starts with the handbook, then 00-setup, l1, eh, l2, hh. Sound Room tracks 85 and 97 excluded (owner 2026-12-11).
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - No design doc exists. The ROM is the authority (BT-00). Private reads:

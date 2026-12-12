@@ -53,7 +53,7 @@ Nine single-map phases run 95–115 minutes and can't be split at a map boundary
   - Eliwood: 13x eh-03, 17x eh-08, 19x eh-11/eh-12, 19xx eh-13, 23x eh-18, 28x eh-24, 31x eh-28, 32x eh-30.
   - Hector: 13x hh-04, 17x hh-09, 19x hh-12/hh-13, 19xx hh-14, 23x hh-19, 28x hh-25, 31x hh-29, 32x hh-31.
   - Four-Fanged: Lloyd eh-19, Linus hh-20. Pale Flower: Jerme eh-22, Kenneth hh-23.
-- **Sound Room (100, with 99–100 excluded).** The table is unchanged from vanilla (BT-03). Each track maps to the first phase where it plays, from the vanilla SYS-17 list, in Stage 4. Tracks 85 and 97 are an open question for the owner: Legacy excluded them because they need Normal mode fortune-telling.
+- **Sound Room (100, with 99–100 excluded).** The table is unchanged from vanilla (BT-03). Each track maps to the first phase where it plays, from the vanilla SYS-17 list, in Stage 4. Tracks 85 and 97 are excluded too (owner decision 2026-12-11, as Legacy): 85 needs Normal-mode fortune-telling, and 97 needs every track up to 94.
 - **Support log:** excluded (gate decision 1).
 
 ## Missables handled before their deadlines

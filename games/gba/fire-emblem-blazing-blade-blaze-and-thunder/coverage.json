@@ -650,7 +650,7 @@
       "id": "track-085-fortune-telling",
       "group": "Sound Room",
       "name": "85. Fortune-Telling",
-      "excluded": "Needs a GameCube link to the Mario Kart: Double Dash!! bonus disc, which this setup cannot do (vanilla SYS-17, SYS-32; Blaze and Thunder keeps the same Sound Room table, BT-03)"
+      "excluded": "Owner decision 2026-12-11 (as Legacy): plays only during a fortune-teller's reading, which Hard mode leaves out; hearing it needs a separate Normal-mode file"
     },
     {
       "id": "track-086-arena-entrance",
@@ -711,7 +711,7 @@
       "id": "track-097-in-the-name-of-bern",
       "group": "Sound Room",
       "name": "97. In the Name of Bern",
-      "excluded": "Needs a GameCube link to the Mario Kart: Double Dash!! bonus disc, which this setup cannot do (vanilla SYS-17, SYS-32; Blaze and Thunder keeps the same Sound Room table, BT-03)"
+      "excluded": "Unlocks only once every track from 1 to 94 is heard, and track 85 is excluded (owner decision 2026-12-11)"
     },
     {
       "id": "track-098-avoided-fate",
