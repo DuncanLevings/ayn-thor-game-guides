@@ -8,7 +8,7 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 - `coverage.json`
 - `to-confirm.md`
 
-**Status: presented to the owner 2026-12-11, awaiting decisions 1–5.**
+**Gate passed 2026-12-11:** the owner accepted the recommendation for each of decisions 1–5 (below). B01 stays open: if a set turns up, it is added before Stage 4.
 
 ## Checklist
 
@@ -54,8 +54,8 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 
 ## Owner decisions
 
-1. **Support log.** The vanilla guide excludes "every support conversation" (decision 2026-12-10), and Legacy kept the exclusion. Blaze and Thunder keeps vanilla support rates and the cap, with 3-tile range. Carry the exclusion over?
-2. **Playthrough order and modes.** Intake set Lyn Hard, then Eliwood Hard, then Hector Hard, all from the author's unlock save. Each tale now has its own recruits: Wallace and Harken only with Eliwood; Geitz, Karel and Karla only with Hector; Leila only in Lyn's tale. Eliwood Hard now also plays 15H, 25H, and optionally 19xx and 32x. That gives about 40 maps in each main tale, against vanilla Eliwood's 31. Keep three separate runs in that order, with the unlock save installed in `00-setup`?
+1. **Support log.** The vanilla guide excludes "every support conversation" (decision 2026-12-10), and Legacy kept the exclusion. Blaze and Thunder keeps vanilla support rates and the cap, with 3-tile range. Carry the exclusion over? **Accepted 2026-12-11: excluded, as vanilla.**
+2. **Playthrough order and modes.** Intake set Lyn Hard, then Eliwood Hard, then Hector Hard, all from the author's unlock save. Each tale now has its own recruits: Wallace and Harken only with Eliwood; Geitz, Karel and Karla only with Hector; Leila only in Lyn's tale. Eliwood Hard now also plays 15H, 25H, and optionally 19xx and 32x. That gives about 40 maps in each main tale, against vanilla Eliwood's 31. Keep three separate runs in that order, with the unlock save installed in `00-setup`? **Accepted 2026-12-11: three Hard runs in that order.** Fallbacks the route assumes: Eliwood's sword rank is E (the stricter case), and Farina is talked to on the first offer and never refused.
 3. **Systems left open,** to be checked in play where a step relies on them (to-confirm.md):
    - the tactician Emblem gifts
    - Farina's Eliwood-mode behaviour
@@ -64,9 +64,9 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
    - Eliwood's starting sword rank
    - the Dragon Axe source
 
-   None is in the 100% list. Accept?
-4. **No achievement set.** No RetroAchievements set for this hack is known. B01 is unanswered; if a set turns up, it's added before Stage 4. The 100% list is recruits, Sound Room tracks and side chapters. Accept?
-5. **Stat boosters.** All nine are for sale in the last secret shop (Victory or Death). Should "strongest possible state" include buying them with every spare gold, with a stealing and selling plan to fund it? Or only what the normal route affords?
+   None is in the 100% list. Accept? **Accepted 2026-12-11.**
+4. **No achievement set.** No RetroAchievements set for this hack is known. B01 is unanswered; if a set turns up, it's added before Stage 4. The 100% list is recruits, Sound Room tracks and side chapters. Accept? **Accepted 2026-12-11.**
+5. **Stat boosters.** All nine are for sale in the last secret shop (Victory or Death). Should "strongest possible state" include buying them with every spare gold, with a stealing and selling plan to fund it? Or only what the normal route affords? **Owner 2026-12-11: capped plan.** Buy boosters with spare gold at the last secret shop, prioritised for the final team. Steal consumables only where a thief is already safe on the map. No dedicated money-farming detours.
 
 ## Left for play confirmation
 
