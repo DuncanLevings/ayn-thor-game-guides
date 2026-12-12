@@ -22,7 +22,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - Dragon Axe resolved: Hawkeye brings it (to-confirm.md Resolved).
   - No Karel–Karla talk exists: Karla comes only through Bartre's duel (New Resolve if eligible, Four-Fanged primary, 31x fallback).
   - Only Hector can hire Farina and talk to Vaida, in either tale.
-- Open gaps and consequences: to-confirm.md (Emblem gifts, Farina's second offer, New Resolve arena, Dread Isle/19xx fog, gem bands, Eliwood's sword rank, stealing staves, chapter-card numbers). Six steps carry `verify`; none blocks the route.
+- Open gaps and consequences: to-confirm.md: Emblem gifts (one verify step), Lyn's gem bands and chapter-card numbers (no step depends on them). Quick pass 2026-12-11 settled stealing staves, Dread Isle/19xx fog, Farina, the New Resolve arena and Eliwood's sword rank.
 - Sources or private captures unavailable: RetroAchievements search (B01 paste, open).
 - Search/time budget and stopping condition: Stage 4 used the private ROM notes plus a few tool re-runs per map, the vanilla and Legacy phase notes, no web. Details the ROM reads didn't decode (some deploy counts, ballista tiles, a few boss stats) are handled in steps by the forecast and Select danger zone, and recorded in phase notes.
 - Gate / owner checkpoint status: intake approved 2026-12-10; research gate passed 2026-12-11; Stage 3 skeleton approved 2026-12-11. Stage 5 waits for the owner.

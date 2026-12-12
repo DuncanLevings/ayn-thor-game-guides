@@ -47,7 +47,7 @@ An **arena** is a building where one unit fights a one-on-one match for gold and
 - **A death in the arena is permanent.** Give up the moment the unit is at risk.
 - Each match uses that unit's action for the turn, and support bonuses don't apply.
 
-In this hack, arena opponents are tougher and the weapon triangle gives less, so fewer matchups are clearly winnable. The guide only uses the arena when the unit clearly outclasses its opponents, and for the Sound Room's arena tracks ([Sound Room and extras](hb:16-sound-room-and-extras#sound-room)). :spoiler[Whether New Resolve has an arena is open; the step checks.]
+In this hack, arena opponents are tougher and the weapon triangle gives less, so fewer matchups are clearly winnable. The guide only uses the arena when the unit clearly outclasses its opponents, and for the Sound Room's arena tracks ([Sound Room and extras](hb:16-sound-room-and-extras#sound-room)). :spoiler[New Resolve has an arena, as in the original game; the guide doesn't use it.]
 
 ## Gold
 

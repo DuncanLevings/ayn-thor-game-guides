@@ -84,7 +84,7 @@ Notable changes:
 ## Units and classes
 
 **Playable characters** keep their original starting stats, growths and affinities. Changes:
-- **Eliwood** uses **lances** (rank C) as well as swords (rank E) from the start. His class gains lances at D, and his sword rank is open (below).
+- **Eliwood** uses **lances** (rank C) as well as swords (rank E) from the start. His class gains lances at D; his sword rank is E, so he uses only E-rank swords (the Slim Sword and Iron Sword) until it rises.
 - **Oswin** gains Axe E, and Knights in general gain axes. Generals gain Sword E, and their axes start at D.
 - :spoiler[**Wallace**] gains Axe C in the main story.
 - :spoiler[**Leila**] is a new recruit in Lyn's tale only, replacing :spoiler[Matthew] there ([Side chapters and branches](hb:15-side-chapters-and-branches#tale-only-recruits)). Her class is a new female Thief: Mov 6, Sword A, Spd growth 0, and she **can't promote**.
@@ -141,6 +141,7 @@ Full list: [Side chapters and branches](hb:15-side-chapters-and-branches#side-ch
 - :spoiler[**Geitz**] joins in Hector's tale only, on both versions (original: the other version only).
 - Pale Flower of Darkness: :spoiler[**Harken**] joins in Eliwood's tale, :spoiler[**Karel**] in Hector's, on either map, by a talk on turn 10. The original decided which one came by doors opened or enemies defeated; that test now only decides whether he arrives as an enemy or an ally.
 - :spoiler[**Karla**] (Hector's tale only) can now first appear in **New Resolve**, then in either Four-Fanged map, then in Battle Preparations. Each time she needs :spoiler[Bartre] deployed as a **Warrior of level 5 or higher**. Only the first meeting counts.
+- :spoiler[**Farina**] can now join in Eliwood's tale too, because Crazed Beast is part of it. Only Hector can hire her, for 20,000 G, in either tale.
 - :spoiler[**Leila**] joins in Lyn's tale instead of :spoiler[Matthew], who still joins the main story as usual.
 
 **Branch rules:**
@@ -196,7 +197,7 @@ Fog maps keep their list, but many now let you see further ([Fog, weather and te
 | :spoiler[New Resolve] | 3 → 4 |
 | :spoiler[Four-Fanged Offense, Lloyd's map] | 3 → 5 |
 | :spoiler[Battle Before Dawn] | 3 → 4, set on turn 1 |
-| :spoiler[The Dread Isle and A Glimpse in Time] | open (below) |
+| :spoiler[The Dread Isle and A Glimpse in Time] | 3 and 2: each opening resets the chapter value (5 and 4) |
 
 - :spoiler[Living Legend's fog and sandstorm, Hector Hard only in the original, now also hit Eliwood Hard.]
 - Lyn's tale Chapter 8 has **rain** on turns 3–4 and 8–11, on Hard only.
@@ -220,7 +221,3 @@ Fog maps keep their list, but many now let you see further ([Fog, weather and te
 **Open**: the game files couldn't settle these. Steps that rely on one check it in play.
 - **Tactician gifts.** The author describes Emblem weapons for Eliwood in Chapter 11 and an Emblem Seal for :spoiler[Serra] in Chapter 12. No such gift was found in the game data.
 - **Lyn's gem.** The asset bands that decide which gem Lyn brings back weren't traced, and item values changed ([Items and shops](hb:11-items-and-shops#gold)).
-- **New Resolve's arena.** The author suggests :spoiler[New Resolve] has one; not confirmed.
-- **Eliwood's sword rank.** The game's tables say E; an old post says D. The guide assumes E: he can use only E-rank swords before promoting.
-- :spoiler[**Farina** in Eliwood's tale.] :spoiler[Her events are the same as the original's, now running in Eliwood's tale too. Whether she behaves exactly as in Hector's tale is checked in play; the guide talks to her on the first offer and never refuses.]
-- **Fog in :spoiler[The Dread Isle] and :spoiler[A Glimpse in Time].** The chapter data says vision 5 and 4, but each map's opening sets its own value (likely 3 and 2).

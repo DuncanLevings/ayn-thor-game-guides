@@ -50,14 +50,14 @@ How to play fog:
 | Lyn's tale Chapter 7, **Hard only**, from turn 2 | 4 |
 | Lyn's tale Chapter 9, from turn 3 | 3 |
 | :spoiler[The Peddler Merlinus (13x)] | 4 |
-| :spoiler[The Dread Isle] | open, likely 3 |
-| :spoiler[A Glimpse in Time (19xx)] | open, likely 2 |
+| :spoiler[The Dread Isle] | 3 |
+| :spoiler[A Glimpse in Time (19xx)] | 2 |
 | :spoiler[New Resolve] | 4 |
 | :spoiler[Living Legend], **any Hard tale**, with a sandstorm | 3 |
 | :spoiler[Four-Fanged Offense, Lloyd's map] | 5 |
 | :spoiler[Battle Before Dawn], from turn 1 | 4 |
 
-The game's chapter data says 5 for :spoiler[The Dread Isle] and 4 for :spoiler[A Glimpse in Time], but each map's opening scene sets its own vision, and that wasn't confirmed in play. The steps for those maps plan for the lower value.
+The game's chapter data says 5 for :spoiler[The Dread Isle] and 4 for :spoiler[A Glimpse in Time], but each map's opening scene sets the vision again, to 3 and 2, and that is what you play with.
 
 ## Weather
 

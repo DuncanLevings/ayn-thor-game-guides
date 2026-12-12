@@ -92,7 +92,7 @@ Blaze and Thunder ties several recruits to one tale. That's why the guide plays 
 
 ### :spoiler[Farina]
 
-:spoiler[Farina, a pegasus knight, appears as an ally in Crazed Beast (Chapter 25) and offers to join Hector for a large sum of gold. This hack adds Crazed Beast to Eliwood's tale, with her events unchanged, so she should be recruitable in both tales. Whether she behaves exactly the same in Eliwood's tale is checked in play. Have the gold ready, talk on her first offer and never refuse: refusing or lacking the gold makes her leave.]
+:spoiler[Farina, a pegasus knight, appears as an ally in Crazed Beast (Chapter 25) and offers to join Hector for a large sum of gold. This hack adds Crazed Beast to Eliwood's tale, with her events unchanged, so she is recruitable in both tales, by Hector only. Have the gold ready and accept her first offer: refusing once leaves Hector one more talk, and a second refusal or too little gold makes her leave.]
 
 ### :spoiler[Vaida]
 

@@ -12,7 +12,7 @@ A side chapter in a dark ruin, opened by the strike in 19x. No reinforcements ev
 
 ::area[Chapter 19xx map]{ends="Hector seizes the throne"}
 
-:::step{#hh-14-ch19xx-prepare-a-glimpse-in-time at="Preparations" kind=prep priority=required est=10m verify="How far units see in this fog. The chapter's settings say 4 tiles, but the opening scene sets the vision itself, to 2 tiles in both the original and this version, so 2 is assumed. Only the chapter data and opening script were read; the map wasn't played. To be confirmed while playing" learn="hb:14-fog-weather-terrain#fog-of-war,hb:10-map-commands#doors-chests-and-keys,hb:06-weapons#staves-and-status,hb:15-side-chapters-and-branches#four-fanged-offense"}
+:::step{#hh-14-ch19xx-prepare-a-glimpse-in-time at="Preparations" kind=prep priority=required est=10m learn="hb:14-fog-weather-terrain#fog-of-war,hb:10-map-commands#doors-chests-and-keys,hb:06-weapons#staves-and-status,hb:15-side-chapters-and-branches#four-fanged-offense"}
 ### Chapter 19xx: deploy for fog, armour and staves
 At the end of 19x you chose **Yes**. Win by seizing the **throne** in the **north, right of centre**, which means defeating the boss on it, :spoiler[**Teodor**] (**Druid**), first.
 

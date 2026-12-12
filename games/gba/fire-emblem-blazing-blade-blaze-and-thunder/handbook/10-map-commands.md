@@ -40,7 +40,7 @@ Only a unit with the steal skill can **Steal**: thieves (:spoiler[Leila] in Lyn'
 - **Speed:** the thief's Spd (counting bonuses) must be at least the enemy's. If it isn't, the enemy doesn't show up as a target.
 - **Items** (anything that isn't a weapon, tome or staff: Vulneraries, keys, stat boosters, promotion items): always stealable, even from bosses.
 - **Weapons and tomes:** stealable if the thief's **Skl** is at least the weapon's **weight**, even the one the enemy is holding. In the original, weapons could never be stolen. Taking a strong enemy's only weapon leaves it unable to fight back.
-- **Staves:** the game code read for this guide says staves can be taken with no Skill check; this one hasn't been tried in play yet.
+- **Staves:** can be taken with no Skill check (bosses still keep theirs).
 - **Bosses** keep everything except items. Some special enemies count as bosses for this rule; the step says when.
 - **Unsellable** items (personal and legendary weapons) can never be stolen.
 - The thief needs a free item slot.
