@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (The Lightning Hack v1.0, Apr 2026 build, CrimsonFox, `[LEM-HMB]` patch, random growths). No mods.
-- **Current stage: Stage 4 writing (skeleton approved 2026-12-11). Written through l1-07-ch10: 00-setup, all 16 handbook topics, Lyn Hard Run 1 (l1-01 to l1-07). Next: eh-01.**
+- **Current stage: Stage 4 writing. Written through eh-15-ch23 (00-setup, all handbook topics, l1-01 to l1-07, eh-01 to eh-15). Next: eh-16.**
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
@@ -12,7 +12,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
     - read the FEU thread and the credits file in full;
     - ROM reads of code, data tables, events and armies against the clean ROM (private notes in `source-notes/`).
   - Committed: delta.md, chapters.md, rates.md, device-compat.md, gate.md, to-confirm.md, coverage.json (164 items), sources.md.
-- Current task: none. Next is eh-01-ch11-ch12, with its own research pass (phase-notes).
+- Current task: none. Next is eh-16-ch24 to eh-26-final-2, each with its own research pass.
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - The ROM is the authority (LT-00). Private reads:
@@ -43,3 +43,4 @@ When a budget is exhausted, preserve the gap and next action. Do not mark unsupp
 - Not every map uses the generic class swaps: Lyn Ch 3, 4, 6 and 7x still field Mercenaries, Archers, Soldiers and Cavaliers. Phases use per-map rom-enemies lists.
 - Lyn's-tale items don't carry into the main tale, so the Energy Ring is used in Ch 10 (Lucius) and the Master Seal promotes Kent or Sain. Lyn's gem from Run 1 is likely Red or none: eh gold plans must not assume a White Gem.
 - Sain and Kent join with reavers they can't swap (Lance-only Sain, Sword-only Kent).
+- eh-01 to eh-15 (2026-12-12): Dorcas rejoins in Ch 11 carrying a second Energy Ring (unused so far; a later eh phase assigns it). Hand Axes are sold only in Ch 20 before the Lloyd map. The lords' total level is checked at the Ch 22 save too. Eliwood keeps his A support for Ninian (C and B only with Hector). On Eliwood Hard, Lloyd has a Silver Sword (Light Brand is Hector Hard only) and Cameron has no Ridersbane (chapters.md corrected). Dart is collected in eh-08, Isadora in eh-12.

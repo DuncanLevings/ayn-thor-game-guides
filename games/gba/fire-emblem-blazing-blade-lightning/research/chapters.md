@@ -80,12 +80,12 @@ HMB +5 on every map. "Deploy" is the Hard deployment count (Eliwood and Hector H
 | 19 The Dread Isle | | Uhai a **Wayfarer**. **Fiora: Florina or Eliwood talks**; she joins as a **Falcoknight Lv 1** |
 | 19x Imprisoner of Magic | **8 → 10** | A Black Fang **Pilgrim drops Holyspike**. Reinforcement levels changed. Kishuna's class: Spd 24 → 22, Def 13 → 11 |
 | 19xx A Glimpse in Time (Hector) | **8 → 9** | Generic changes. Gate: **Nils Lv 5+** |
-| 20 Dragon's Gate | | Darin: Wide Spear and Tomahawk (Hector: plus a Longbow). Cameron's Ridersbane. Silver Knife in the secret shop. **Member Card** steal as vanilla |
+| 20 Dragon's Gate | | Darin: Wide Spear and Tomahawk (Hector: plus a Longbow). Cameron's Ridersbane is in a non-Eliwood-Hard group; on Eliwood Hard he keeps Steel Lance, Steel Sword and a droppable Elixir (eh-10 notes). Silver Knife in the secret shop. **Member Card** steal as vanilla |
 | 21 New Resolve | | Reinforcement kits changed |
 | 22 Kinship's Bond | **11 → 12** | Eubans: Wide Spear (was Spear), Knight Crest. Luna in the secret shop |
 | 23 Living Legend | **8 → 9** | Pent (green) has Galecut and Elfire |
 | 23x Genesis | **8 → 10** | |
-| 24 Four-Fanged (Lloyd) | | **Wallace** joins as a General with a Silver Blade, Wide Spear, Hand Axe and Elixir. Lloyd has Magic for his Light Brand. Secret shop: Ocean Seal, new bows and tomes |
+| 24 Four-Fanged (Lloyd) | | **Wallace** joins as a General with a Silver Blade, Wide Spear, Hand Axe and Elixir. Lloyd carries the Light Brand (with Magic) on Hector Hard only; on Eliwood Hard he has a Silver Sword and a Red Gem (eh-15 notes). Secret shop: Ocean Seal, new bows and tomes |
 | 24 Four-Fanged (Linus) | | Linus a **Champion** with Magic. Secret shop as the Lloyd map |
 | 25H Crazed Beast (Hector) | | Pascal: Wide Spear, with sword and lance ranks fixed. Farina has a Short Spear |
 | 26 Unfulfilled Heart | | Vaida a **Dracoknight** with a Wide Spear. Pent joins with Elfire, **Thoron** and Physic; Louise with a Silver Bow and **Radiant Bow** |
