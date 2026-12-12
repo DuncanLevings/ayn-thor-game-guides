@@ -8,7 +8,7 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 - `coverage.json`
 - `to-confirm.md`
 
-**Status: presented to the owner 2026-12-11, awaiting approval** of decisions 1–6 below.
+**Gate passed 2026-12-11:** the owner accepted the recommendation for each of decisions 1–6 (below). B01 stays open: if a set turns up, it is added before Stage 4.
 
 ## Checklist
 
@@ -53,26 +53,26 @@ Checked 2026-12-11. This is a version pack (`research-and-sourcing.md` → Versi
 
 ## Owner decisions
 
-1. **Support log.** The vanilla guide excludes "every support conversation" (decision 2026-12-10). Legacy and Blaze and Thunder kept the exclusion. Lightning doubles per-turn support gains (capped at 8) and gives points within 3 tiles, but keeps the partner lists and the per-unit cap of five. Seeing every conversation still needs many extra runs. **Recommend: keep it excluded, as vanilla.** The route will still pick up useful supports more cheaply.
+1. **Support log.** The vanilla guide excludes "every support conversation" (decision 2026-12-10). Legacy and Blaze and Thunder kept the exclusion. Lightning doubles per-turn support gains (capped at 8) and gives points within 3 tiles, but keeps the partner lists and the per-unit cap of five. Seeing every conversation still needs many extra runs. **Accepted 2026-12-11: excluded, as vanilla.** The route will still pick up useful supports more cheaply.
 2. **Playthrough order and modes.** Intake set Lyn Hard, then Eliwood Hard, then Hector Hard, as separate runs, all with LEM-HMB.
    - The chapter lists and recruits are vanilla, so Hector's tale is where the Hector-only maps and recruits sit (Talons Alight, 19xx, Crazed Beast, 32x, Farina, Karla). Eliwood's tale covers Valorous Roland and the Eliwood-only events.
    - A fresh save opens every mode, so `00-setup` needs no unlock save.
-   - **Recommend: three Hard runs in that order on one blank save file, answering No to Casual Mode in both main tales.** For Karla: Bartre reaches Warrior Lv 5 by 31x. Use Karel's talk when Karel is the Pale Flower recruit, otherwise Bartre's duel.
+   - **Recommend: three Hard runs in that order on one blank save file, answering No to Casual Mode in both main tales.** For Karla: Bartre reaches Warrior Lv 5 by 31x. Use Karel's talk when Karel is the Pale Flower recruit, otherwise Bartre's duel. **Accepted 2026-12-11.**
 3. **Items left for play confirmation** (to-confirm.md), none in the 100% list:
    - reaching the 31x flier shop;
    - the Hold L animation swap;
    - the Lyn's-tale gem bands under the new prices.
 
-   Accept?
-4. **No achievement set.** No RetroAchievements set for this hack is known. B01 is unanswered; if a set turns up, it's added before Stage 4. The 100% list is recruits, Sound Room tracks and side chapters. Accept?
+   **Accepted 2026-12-11.**
+4. **No achievement set.** No RetroAchievements set for this hack is known. B01 is unanswered; if a set turns up, it's added before Stage 4. The 100% list is recruits, Sound Room tracks and side chapters. **Accepted 2026-12-11.**
 5. **Stat boosters and the 31x shop.** No new booster source exists:
    - The vanilla booster pickups stand. The Secret Book and Divine Icon now give +4. The Energy Ring gives Str +2 and Mag +2 and is the only Magic boost.
    - The new 31x secret shop sells Brave weapons, the Delphi Shield and the Iron Rune to a flier holding the Member Card.
 
-   **Recommend the same capped plan as Blaze and Thunder:** take every booster on the normal route, steal the Member Card as vanilla, visit the 31x shop in each main tale with a flier and spare gold, and make no money-farming detours. Or should the strongest state include a gold plan for that shop?
+   **Recommend the same capped plan as Blaze and Thunder:** take every booster on the normal route, steal the Member Card as vanilla, visit the 31x shop in each main tale with a flier and spare gold, and make no money-farming detours. **Owner 2026-12-11: capped plan, as recommended.**
 6. **Hack-specific choices.**
-   - **Fiora's recruiter.** Florina or Eliwood. Recommend whoever is safer on the map that turn: Eliwood in Eliwood's tale, Florina where she's deployed. Either way Fiora joins as a Falcoknight.
-   - **Weapon-rank and S-rank plans.** Weapon EXP is about doubled and S gives +10 hit and crit. Stage 3 can plan more S ranks within the vanilla one-S-rank rule. OK to plan for that?
+   - **Fiora's recruiter.** Florina or Eliwood. Recommend whoever is safer on the map that turn: Eliwood in Eliwood's tale, Florina where she's deployed. Either way Fiora joins as a Falcoknight. **Accepted 2026-12-11.**
+   - **Weapon-rank and S-rank plans.** Weapon EXP is about doubled and S gives +10 hit and crit. Stage 3 can plan more S ranks within the vanilla one-S-rank rule. **Accepted 2026-12-11.**
    - **Patch variant locked to LEM-HMB with random growths** (intake). No change, listed for completeness.
 
 ## Left for play confirmation

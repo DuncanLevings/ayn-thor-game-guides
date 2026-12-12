@@ -725,7 +725,7 @@
       "id": "support-log-all",
       "group": "Supports",
       "name": "Every support conversation",
-      "excluded": "Carried over from the vanilla guide (owner scope decision 2026-12-10), pending the owner at this pack's research gate: every conversation under the per-unit support cap needs many extra runs. The Lightning Hack doubles per-turn support gains and widens the range to 3 tiles, but keeps the partner lists, thresholds and the cap (delta.md LT-05)."
+      "excluded": "Excluded, as in the vanilla guide (owner scope decision 2026-12-10, confirmed for this pack at the research gate 2026-12-11): every conversation under the per-unit support cap needs many extra runs. The Lightning Hack doubles per-turn support gains and widens the range to 3 tiles, but keeps the partner lists, thresholds and the cap (delta.md LT-05)."
     },
     {
       "id": "chapter-lyn-7x",

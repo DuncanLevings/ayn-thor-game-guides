@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (The Lightning Hack v1.0, Apr 2026 build, CrimsonFox, `[LEM-HMB]` patch, random growths). No mods.
-- **Current stage: Stage 2 research gate presented to the owner (2026-12-11); waiting for approval.** No route design until it passes.
+- **Current stage: research gate passed 2026-12-11 (owner accepted every recommendation, gate.md). Next: Stage 3 route skeleton.**
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
@@ -12,7 +12,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
     - read the FEU thread and the credits file in full;
     - ROM reads of code, data tables, events and armies against the clean ROM (private notes in `source-notes/`).
   - Committed: delta.md, chapters.md, rates.md, device-compat.md, gate.md, to-confirm.md, coverage.json (164 items), sources.md.
-- Current task: waiting for the owner at the research gate (gate.md decisions 1–6).
+- Current task: none. Next is Stage 3 (skeleton, then owner checkpoint).
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - The ROM is the authority (LT-00). Private reads:
@@ -32,8 +32,8 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - The save format is incompatible with vanilla saves.
 - Open gaps and consequences: to-confirm.md (31x shop access, Hold L, gem bands). B01 RetroAchievements paste is open.
 - Sources or private captures unavailable: RetroAchievements search (B01). The playthrough a player linked in P02 post 39 wasn't captured or found.
-- Next bounded investigation: once the gate passes, Stage 3 skeleton modelled on the Blaze and Thunder pack (skeleton-coverage.md, phase stubs, handbook stubs including `02-lightning-changes`).
+- Next bounded investigation: Stage 3 skeleton modelled on the Blaze and Thunder pack (skeleton-coverage.md, phase stubs, handbook stubs including `02-lightning-changes`).
 - Search/time budget and stopping condition: Stage 2 used four parallel ROM readers (~2.5 h total) and a short web search for walkthroughs and an RA set. Stopped once every delta.md area had ROM evidence.
-- Gate / owner checkpoint status: intake approved 2026-12-10; research gate presented 2026-12-11.
+- Gate / owner checkpoint status: intake approved 2026-12-10; research gate passed 2026-12-11.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
