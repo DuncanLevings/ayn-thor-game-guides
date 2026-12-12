@@ -69,7 +69,7 @@ The two tales share chapter ids, so they share HMB values. "Gen." is the base le
 | 27 Pale Flower (Jerme map) | +10 | 17 (12) | | ambush (H) |
 | 28 Battle Before Dawn | +11 | 18 (≈13) | **New boss Maxime** (Paladin, Silver Lance). Nino and Jaffar start red (scripted). Fog: vision 4 from turn 1. Chest **10,000 G** (was Rescue) | ambush (H) |
 | 28x Night of Farewells | +11 | 18 (14) | Sonia uses her own Sage class ("Sorcerer") and drops the Fell Contract | ambush (H) |
-| 29 Cog of Destiny | +11 | 19 (14) | Village **Fortify** (was Warp) | ambush (H) |
+| 29 Cog of Destiny | +11 | 19 (14) | Village **Fortify** (was Warp) | player phase in every mode (hh-26 phase notes) |
 | 30E Valorous Roland | +12 | 20 (10) | Promoted generics up to Lv 20 | |
 | 30H The Berserker | +12 | 20 (≈12) | | |
 | 31 Sands of Time | +12 | 20 (15) | | ambush (H) |
