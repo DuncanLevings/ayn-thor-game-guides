@@ -29,7 +29,7 @@ Generic enemy levels stay 1–2 as in vanilla. Lyn Hard is harder through HMB an
 | 3 Band of Mercenaries | +3 | Positions changed; Migal is now a Fighter (Steel Axe) with new AI | |
 | 4 In Occupation's Shadow | +3 | Carjiga a Fighter (Steel Axe), new AI; the turn 3 and 4–7 waves are ambushes on Hard | |
 | 5 Beyond the Borders | +4 | Positions changed; boss AI changed | |
-| 6 Blood of Pride | +4 | 17 starting enemies (vanilla 8). Bool carries a Javelin and a larger bonus | **Leila joins** at the village where Matthew joined in vanilla. Matthew doesn't join in Lyn's tale |
+| 6 Blood of Pride | +4 | 10 starting enemies on Hard (vanilla 8; the earlier 17 counted the Normal and Hard groups together, l1-03 phase notes). Bool carries a Javelin and a larger bonus | **Leila joins** at the village where Matthew joined in vanilla. Matthew doesn't join in Lyn's tale |
 | 7 Siblings Abroad | +4 | **Fog from turn 2 (vision 4), Hard only**; 13 enemies; Heintz adds Eclipse | |
 | 7x The Black Shadow | +5 | Waves are ambushes on Hard | Leila takes Matthew's deploy slot |
 | 8 Vortex of Strategy | +4 | **Rain on turns 3–4 and 8–11, Hard only**; Yogi adds a Hand Axe | |
