@@ -56,6 +56,22 @@ Sources: [foldcade #43 hardware checklist](https://github.com/predmore/foldcade/
 | `thor-browser` | 538 × ~412 | Chrome tab (address bar visible) |
 | `thor-lineage` | 620 × 540 | Custom ROM at 320 dpi |
 
+### Possible target: Steam Deck
+
+The owner is considering a Steam Deck (LCD or OLED). Keep layouts working at the `deck*` presets too. It is the widest and tallest target, so check that text stays at the capped reading width and nothing stretches awkwardly.
+
+**Steam Deck: 7" LCD or 7.4" OLED, 1280 × 800 physical px (16:10, landscape), touch.**
+
+The CSS viewport is **provisional**: no source reports what a Chromium browser reports on the Deck. The presets assume a device pixel ratio of 1 and 100% Desktop Mode scale.
+
+| Preset | CSS viewport | When |
+|---|---|---|
+| `deck` | 1280 × 800 | Installed PWA or browser running full screen (Gaming Mode non-Steam shortcut, or a full-screen app window) |
+| `deck-browser` | 1280 × ~712 | Chrome tab with tab strip and address bar visible |
+
+- On arrival, open **Settings → Device info** in both Gaming Mode and Desktop Mode, record the live values here, and update the presets in `app/src/Preview.tsx`.
+- On the Deck the guide is switched to with the Steam button (Gaming Mode) or with a window toggle mapped to a back paddle (Desktop Mode), not Android recents. The "many short visits" rules above apply unchanged.
+
 ### Input and holding
 
 - **Settings → Device info** shows the live `innerWidth`, `innerHeight`, `devicePixelRatio` and display mode. Firmware updates can change the density; if it differs from the table, update this file.
