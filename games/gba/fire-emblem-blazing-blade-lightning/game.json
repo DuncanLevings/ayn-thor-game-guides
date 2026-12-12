@@ -9,9 +9,9 @@
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "RetroArch (Android) with the mGBA core (to confirm in Stage 2; same setup as the Sacred Stones packs)",
+    "runsVia": "RetroArch (Android) with the mGBA core, ROM patched once on PC with the LEM-HMB UPS patch (same setup as the other Blazing Blade packs)",
     "compat": "unknown",
-    "notes": "",
+    "notes": "22.3 MB ROM (mGBA loads up to 32 MiB); 32 KiB SRAM save, not interchangeable with vanilla saves; no unlock save needed. See research/device-compat.md.",
     "verified": false
   },
   "difficulty": {

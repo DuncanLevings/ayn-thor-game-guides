@@ -2,21 +2,38 @@
 
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
-- Scope / edition / patch / active mods: see ../intake.md (The Lightning Hack v1.0, Apr 2026 update (CrimsonFox))
-- Current stage: intake done; Stage 2 waits for the vanilla research gate
-- Last updated: 2026-12-10
-- Completed: Stage 0 scaffold; versions survey (../../fire-emblem-blazing-blade/research/versions.md)
-- Current task: none until the vanilla research gate passes; then delta research (research-and-sourcing.md → Version groups)
+- Scope / edition / patch / active mods: see ../intake.md (The Lightning Hack v1.0, Apr 2026 build, CrimsonFox, `[LEM-HMB]` patch, random growths). No mods.
+- **Current stage: Stage 2 research gate presented to the owner (2026-12-11); waiting for approval.** No route design until it passes.
+- Last updated: 2026-12-11
+- Completed:
+  - Stage 0 scaffold and intake (approved 2026-12-10).
+  - Stage 2 delta research (2026-12-11):
+    - patched the base and LEM-HMB variants, with checksums in source-manifest.md P01;
+    - read the FEU thread and the credits file in full;
+    - ROM reads of code, data tables, events and armies against the clean ROM (private notes in `source-notes/`).
+  - Committed: delta.md, chapters.md, rates.md, device-compat.md, gate.md, to-confirm.md, coverage.json (164 items), sources.md.
+- Current task: waiting for the owner at the research gate (gate.md decisions 1–6).
 - Relevant research files / claim IDs:
-  - Versions survey and why this version was chosen: ../../fire-emblem-blazing-blade/research/versions.md
-  - Group: one of four Blazing Blade packs sharing `variant.of = fire-emblem-blazing-blade`; each has its own intake, research and route.
-  - Shared research: the vanilla pack owns it. Record only differences in `delta.md` (research-and-sourcing.md → Version groups); start Stage 2 after the vanilla research gate passes.
-  - Private captures from the survey (FEU threads, and for Legacy its v1.1 doc text) are in the vanilla pack's research/source-notes/cap/; reuse them, don't re-fetch.
-- Open gaps and consequences:
-  - RetroAchievements set for this hack unknown (vanilla pack paste files V21–V24).
-- Sources or private captures unavailable:
-- Next bounded investigation:
-- Search/time budget and stopping condition:
-- Gate / owner checkpoint status: intake approved 2026-12-10
+  - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
+  - The ROM is the authority (LT-00). Private reads:
+    - source-notes/rom-code.md (LT-05; its "Main-session corrections" section overrides §2's effectiveness list)
+    - rom-data.md (LT-08)
+    - rom-events.md (LT-07, including the 31x shop follow-up)
+    - rom-enemies.md (LT-06)
+- Key findings: see delta.md. In short:
+  - The Str/Mag split decides attack and defence by the weapon's magic flag.
+  - LEM-HMB means vanilla bonus values on every Hard mode.
+  - Armies and flow are vanilla.
+  - 19xx needs Nils Lv 5.
+  - Fiora gets a second talker (Eliwood). Karla can be recruited through Karel's talk.
+  - Hard mode has more deploy slots in 12 chapters.
+  - A new flier-only secret shop in 31x.
+  - All modes and all Sound Room tracks are open from the start.
+  - The save format is incompatible with vanilla saves.
+- Open gaps and consequences: to-confirm.md (31x shop access, Hold L, gem bands). B01 RetroAchievements paste is open.
+- Sources or private captures unavailable: RetroAchievements search (B01). The playthrough a player linked in P02 post 39 wasn't captured or found.
+- Next bounded investigation: once the gate passes, Stage 3 skeleton modelled on the Blaze and Thunder pack (skeleton-coverage.md, phase stubs, handbook stubs including `02-lightning-changes`).
+- Search/time budget and stopping condition: Stage 2 used four parallel ROM readers (~2.5 h total) and a short web search for walkthroughs and an RA set. Stopped once every delta.md area had ROM evidence.
+- Gate / owner checkpoint status: intake approved 2026-12-10; research gate presented 2026-12-11.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
