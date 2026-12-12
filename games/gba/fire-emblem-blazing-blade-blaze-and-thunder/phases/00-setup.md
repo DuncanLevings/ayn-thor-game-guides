@@ -57,7 +57,7 @@ Without it, the first New Game is a forced Lyn's tale on Normal with no tale or 
 6. If the game goes straight into Lyn's tale instead, the save wasn't found. Press the Android **Back** button → **Close Content**. With a file manager, search the device for `Fire Emblem 7 Blaze and Thunder.srm`, replace it with your renamed copy, and repeat 3 and 5.
 7. **Back** → **Close Content**.
 
-The save carries the author's own records: most Sound Room tracks already show as heard, and a few finished tales are listed. That's expected. Tick Sound Room tracks in this guide only when a step tells you to, never from the Sound Room screen ([Sound Room](hb:16-sound-room-and-extras#sound-room)).
+The save carries the author's own records: some Sound Room tracks already show as heard, and a few finished tales are listed. That's expected. Tick Sound Room tracks in this guide only when a step tells you to, never from the Sound Room screen ([Sound Room](hb:16-sound-room-and-extras#sound-room)).
 
 Done when: New Game offers every tale with a Hard option, and you've closed the game without starting one.
 :::
@@ -73,7 +73,7 @@ Your progress lives only in the game's own saves. This step removes every shortc
    - **Play Replay**, **Record Replay**, **Halt Record/Replay**, **Save Replay Checkpoint**, **Prev Replay Checkpoint**, **Next Replay Checkpoint**, **Next Replay Slot**, **Previous Replay Slot**
 3. In the same list, **Menu Toggle (Controller Combo)** and **Quit (Controller Combo)** must be **None**. Never use Start + Select for either: it's part of the game's own reset.
 4. **Settings** → **Frame Throttle** → **Rewind**: **Rewind Support** off.
-5. **Settings** → **Saving**: **Auto Save State** off and **Auto Load State** off.
+5. **Settings** → **Saving**: **Auto Save State** off and **Auto Load State** off. Check that **SaveRAM Autosave Interval** shows **10 seconds**: that's how often the game's own save reaches storage.
 6. **Settings** → **User Interface** → **Menu Item Visibility** → **Quick Menu**: turn off **Show 'Save States' Submenu**, **Show 'Save/Load State'**, **Show 'Undo Save/Load State'** and **Show 'Replay Controls'**.
 7. **Main Menu** → **Configuration File** → **Save Current Configuration**.
 
@@ -99,7 +99,7 @@ Done when: Reset Content shows R3 and no hotkey uses L, R, Start or Select.
 2. Press **R3**. The game restarts from the opening logos. That's the reset you'll use after a death.
 3. The game's own soft reset is the fallback: hold exactly **A + B + Start + Select** together (or **L + R + A + B**). Try it once from the title screen.
 4. To quit: **Back** → **Close Content**, then RetroArch **Main Menu** → **Quit**. Never swipe RetroArch away from Android's recent apps while a game is loaded; the last in-game save can be lost.
-5. After every in-game save, wait about 10 seconds before quitting. RetroArch writes the game's save to storage every 10 seconds.
+5. After every in-game save, wait about 10 seconds before quitting, so RetroArch's 10-second autosave has written it to storage.
 
 Done when: you've reset once with R3, once with the button combo, and quit once through Close Content.
 :::

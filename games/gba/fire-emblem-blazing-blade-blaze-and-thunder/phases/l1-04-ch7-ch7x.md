@@ -44,7 +44,7 @@ Done when: you have the Pure Water.
 
 ::::step{#l1-04-ch7-ch7x-clear-siblings-abroad at="Turn 1 to the boss's defeat" kind=boss priority=required est=30m collects="recruit-lucius" missable="Side chapter 7x is lost if the boss isn't defeated by turn 15" risk="Fog hides enemies from turn 2: a weak unit can be reached by an enemy you can't see" learn="hb:14-fog-weather-terrain#fog-of-war"}
 ### Chapter 7: defeat :spoiler[Heintz] by turn 12
-Win by defeating :spoiler[**Heintz**], in the lower left of the map beyond the peaks; he never moves. Defeating him **by turn 15** opens side chapter 7x. Aim for turn 12: it leaves three turns to spare.
+Win by defeating :spoiler[**Heintz**], in the lower left of the map beyond the peaks. Defeating him **by turn 15** opens side chapter 7x. Aim for turn 12: it leaves three turns to spare.
 
 **Prep:** :spoiler[Lucius] carries **Lightning**; light magic resists dark magic.
 
@@ -52,7 +52,7 @@ Win by defeating :spoiler[**Heintz**], in the lower left of the map beyond the p
 - **Fog from turn 2 (Hard only):** you see only four tiles around each unit. Enemy ranges in fog show only for enemies you can see.
 - Three **Shamans** with dark magic, which ignores armour and reaches two tiles. They do little to :spoiler[Lucius].
 - Hard adds a **Knight** (heavy armour) and two **Soldiers**; there are also Brigands, Mercenaries, an Archer (deadly to :spoiler[Florina]) and a Mage: 12 besides the boss.
-- :spoiler[**Heintz**] (**Shaman**) has **Flux** and, on Hard, **Eclipse**, which halves the HP of whoever it hits. It can't kill alone, but the next enemy can.
+- :spoiler[**Heintz**] (**Shaman**) never moves. He has **Flux** and, on Hard, **Eclipse**, which halves the HP of whoever it hits. It can't kill alone, but the next enemy can.
 :::
 
 :::plan

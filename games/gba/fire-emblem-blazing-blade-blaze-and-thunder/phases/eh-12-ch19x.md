@@ -14,8 +14,8 @@ With the sealing figure gone, magic works again on both sides. Clean up near the
 
 :::step{#eh-12-ch19x-regroup at="The turn after the strike" kind=prep priority=required est=5m risk="Enemy Mages and the Shaman that were silenced can cast again" learn="hb:10-map-commands#danger-zone-and-growths"}
 ### Chapter 19x: regroup now that magic is back
-1. The seal is gone: Priscilla can heal again, and every enemy **Mage** and **Shaman** still alive can cast again.
-2. Pull wounded units back to Priscilla and heal before advancing.
+1. The seal is gone: staves work again, and every enemy **Mage** and **Shaman** still alive can cast again.
+2. Pull wounded units back out of every enemy's reach and drink **Vulneraries** before advancing (Priscilla isn't deployed on this map, which also keeps her staff EXP down).
 3. Press **Select** and check every remaining enemy's reach before anyone moves next to the gate.
 
 Done when: everyone is above half HP.

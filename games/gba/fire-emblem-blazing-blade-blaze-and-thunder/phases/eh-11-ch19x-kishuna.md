@@ -58,6 +58,8 @@ Done when: the Goddess Icon is in your items.
 2. Meet the Pegasus Knights on open ground with Bartre, Dorcas and Dart (axes beat lances). Before killing the one with the **Elysian Whip**, Matthew moves next to her → **Steal** → **Elysian Whip** (promotes Pegasus Knights). Check with **R** that Matthew is at least as fast.
 3. Kill the Knights and Mages that walk east. Fighters take the Knights; Raven and Guy the Mages. Lords take no kills.
 4. From the **turn-3 enemy phase** the seal is up: :spoiler[Aion] and every enemy caster near him can no longer attack.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
 Done when: turn 3's enemy phase has passed and :spoiler[Kishuna] is on the map.
@@ -65,10 +67,11 @@ Done when: turn 3's enemy phase has passed and :spoiler[Kishuna] is on the map.
 
 ::::step{#eh-11-ch19x-kishuna-kill-aion at="Turns 4–7" kind=boss priority=required est=12m risk="The guards round the sealing figure hit anything within two tiles of them, and the Knights south of the gate still fight" learn="hb:10-map-commands#steal,hb:11-items-and-shops#gold,hb:05-combat#doubling"}
 ### Chapter 19x: steal the Silver Card, then kill :spoiler[Aion]
-Killing :spoiler[Aion] stops every later reinforcement, including two Mages that otherwise appear at the **north-east forts by your start** on the **turn-8 and turn-9 enemy phases** and attack at once.
+**Prep:** Florina and :spoiler[Fiora] at full HP to carry; Matthew with an empty item slot.
 
 :::threats
 - :spoiler[**Aion**] (**Sage**) on his gate: under the seal he has no usable tome, so he can't hit back. The gate raises his Defence and avoid.
+- While :spoiler[Aion] lives, two Mages appear at the **north-east forts by your start** on the **turn-8 and turn-9 enemy phases** and attack at once. His death stops every later reinforcement.
 - The four guards round :spoiler[Kishuna] never move, but each attacks anything within **two tiles** of it.
 - The Knights south of the gate fight normally.
 :::
@@ -78,12 +81,14 @@ Killing :spoiler[Aion] stops every later reinforcement, including two Mages that
 2. Matthew moves next to :spoiler[Aion] → **Steal** → **Silver Card** (shop prices halved while it's carried). Check that his Speed is at least :spoiler[Aion]'s. Keep the card unused; give it later to whoever shops.
 3. Attack :spoiler[Aion] from tiles next to his gate that are **3 or more tiles** from every guard. Raven, Guy and the Fighters attack; a fighter takes the kill. Bring three: the gate makes him dodge.
 4. Don't touch :spoiler[Kishuna] yet: the attack menu lists him if he's in reach.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
 Done when: :spoiler[Aion] is dead and the Silver Card is in your items.
 ::::
 
-::::step{#eh-11-ch19x-kishuna-strike at="After :spoiler[Aion] dies" kind=boss priority=required est=34m missable=":spoiler[Kishuna] leaves for good on the enemy phase after any fight he survives; then 19xx can't open" affects="eh-12-ch19x-clear-imprisoner-of-magic,eh-13-ch19xx-clear-a-glimpse-in-time" ifSkipped="Side chapter 19xx never opens on this file" risk="The guard Knights' lances and the guard Snipers' bows hit very hard; a unit left in reach of two guards can die in one enemy phase" learn="hb:10-map-commands#rescue-and-drop,hb:05-combat#critical-hits,hb:05-combat#effective-weapons"}
+::::step{#eh-11-ch19x-kishuna-strike at="After the gate boss dies" kind=boss priority=required est=34m missable="The sealing figure leaves for good on the enemy phase after any fight he survives; then 19xx can't open" affects="eh-12-ch19x-clear-imprisoner-of-magic,eh-13-ch19xx-clear-a-glimpse-in-time" ifSkipped="Side chapter 19xx never opens on this file" risk="The guard Knights' lances and the guard Snipers' bows hit very hard; a unit left in reach of two guards can die in one enemy phase" learn="hb:10-map-commands#rescue-and-drop,hb:05-combat#critical-hits,hb:05-combat#effective-weapons"}
 ### Chapter 19x: clear the four guards, then defeat :spoiler[Kishuna] in one turn
 :::threats
 - **Knights** north and south of him: **Silver Lance** and **Javelin**, reach one or two tiles.

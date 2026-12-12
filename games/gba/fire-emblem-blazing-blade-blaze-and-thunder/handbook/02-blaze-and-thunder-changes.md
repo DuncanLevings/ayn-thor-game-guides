@@ -27,7 +27,7 @@ The hack has no design document, and the author's forum posts describe several o
 - Each bonus level also rolls **Luck** now, so Hard enemies are harder to crit.
 - EXP still uses the shown level, so you don't earn more for the extra strength. But ordinary enemies' shown levels are also 3 to 8 higher than the original's from Noble Lady of Caelin on, so your units level faster than in the original.
 
-**Lyn's tale on Hard** is now a real Hard mode. Besides the HMB it has Hard-only enemy positions and behaviour, extra enemies (Chapter 6 has 17 at the start instead of 8), extra reinforcement waves that attack at once (Chapters 4, 7x, 9 and 10), **fog** in Chapter 7 and **rain** in Chapter 8 ([Fog, weather and terrain](hb:14-fog-weather-terrain)).
+**Lyn's tale on Hard** is now a real Hard mode. Besides the HMB it has Hard-only enemy positions and behaviour, extra enemies (Chapter 6 has 10 at the start instead of 8), extra reinforcement waves that attack at once (Chapters 4, 7x, 9 and 10), **fog** in Chapter 7 and **rain** in Chapter 8 ([Fog, weather and terrain](hb:14-fog-weather-terrain)).
 
 **Reinforcements.** In **Hector's tale** almost every reinforcement wave now arrives at the start of the enemy phase and acts at once: an **ambush**. In the original you always got a player phase to react. Eliwood's tale keeps most arrivals on your phase, with a handful of ambush waves on Hard. Hector Hard gets no extra waves, but its existing waves carry higher-level enemies. How to play around ambushes: [Tales and modes](hb:12-tales-and-modes#reinforcements-and-ambushes).
 
@@ -110,6 +110,7 @@ Full rules in [Map commands](hb:10-map-commands#steal).
 |---|---|---|
 | Speed check | Thief's Spd ≥ target's | Same, counting bonuses |
 | Weapons and tomes | Never | Yes, if the thief's **Skl ≥ the weapon's weight**, even the one the enemy is holding |
+| Staves | Never | Yes, with **no Skill check** |
 | Bosses | Like anyone else | Keep everything except items (Vulneraries, keys, boosters and so on) |
 
 Unsellable items (personal and legendary weapons and the like) can never be stolen. Some late enemies count as bosses for this rule even though they aren't the map's boss: :spoiler[Maxime and the special Black Fang units in Pale Flower of Darkness].
@@ -140,8 +141,10 @@ Full list: [Side chapters and branches](hb:15-side-chapters-and-branches#side-ch
 - :spoiler[**Wallace**] joins in Eliwood's tale only, on **both** versions of Four-Fanged Offense (original: one version, either tale).
 - :spoiler[**Geitz**] joins in Hector's tale only, on both versions (original: the other version only).
 - Pale Flower of Darkness: :spoiler[**Harken**] joins in Eliwood's tale, :spoiler[**Karel**] in Hector's, on either map, by a talk on turn 10. The original decided which one came by doors opened or enemies defeated; that test now only decides whether he arrives as an enemy or an ally.
-- :spoiler[**Karla**] (Hector's tale only) can now first appear in **New Resolve**, then in either Four-Fanged map, then in Battle Preparations. Each time she needs :spoiler[Bartre] deployed as a **Warrior of level 5 or higher**. Only the first meeting counts.
-- :spoiler[**Farina**] can now join in Eliwood's tale too, because Crazed Beast is part of it. Only Hector can hire her, for 20,000 G, in either tale.
+- :spoiler[**Karla**] (Hector's tale only) can now first appear in **New Resolve**, then in either Four-Fanged map, then in Battle Preparations. Each time she needs :spoiler[Bartre] deployed as a **Warrior of level 5 or higher**. Only the first meeting counts, and :spoiler[Bartre's] duel is the only way she joins: no other character's talk recruits her.
+- :spoiler[**Farina**] can now join in Eliwood's tale too, because Crazed Beast is part of it. Her events are the original's: only Hector can hire her, for 20,000 G, in either tale.
+- :spoiler[**Vaida**] still joins in Cog of Destiny if she survived Unfulfilled Heart. The tale's own lord talks to her: Eliwood in Eliwood's tale, Hector in Hector's.
+- :spoiler[In Lyn's tale on Hard, **Wallace** brings an **Earth Seal** instead of the original's Knight Crest.]
 - :spoiler[**Leila**] joins in Lyn's tale instead of :spoiler[Matthew], who still joins the main story as usual.
 
 **Branch rules:**
@@ -182,8 +185,8 @@ Full lists in [Items and shops](hb:11-items-and-shops).
 - :spoiler[The boss of False Friends drops a **Body Ring**.]
 - :spoiler[Talons Alight's boss drops a **Dragonshield**.]
 - :spoiler[One special Black Fang unit in Pale Flower of Darkness (Kenneth's map) drops **Speedwings**.]
-- :spoiler[Pascal carries a Knight Crest on Hector Hard.]
-- :spoiler[Lloyd carries a Fell Contract; Sonia drops one as before.]
+- :spoiler[Pascal carries a Knight Crest on Hector Hard. It doesn't drop: steal it.]
+- :spoiler[Lloyd carries a Fell Contract in Four-Fanged Offense; Sonia drops one as before.]
 - The two **Heaven Seals** come as in the original ([Promotion](hb:08-promotion#lords-and-heaven-seals)).
 
 ## Fog and weather
@@ -197,7 +200,7 @@ Fog maps keep their list, but many now let you see further ([Fog, weather and te
 | :spoiler[New Resolve] | 3 → 4 |
 | :spoiler[Four-Fanged Offense, Lloyd's map] | 3 → 5 |
 | :spoiler[Battle Before Dawn] | 3 → 4, set on turn 1 |
-| :spoiler[The Dread Isle and A Glimpse in Time] | 3 and 2: each opening resets the chapter value (5 and 4) |
+| :spoiler[The Dread Isle and A Glimpse in Time] | unchanged in play: 3 and 2. The chapter data now says 5 and 4, but each opening sets 3 and 2 again, as in the original |
 
 - :spoiler[Living Legend's fog and sandstorm, Hector Hard only in the original, now also hit Eliwood Hard.]
 - Lyn's tale Chapter 8 has **rain** on turns 3–4 and 8–11, on Hard only.
@@ -222,3 +225,4 @@ Fog maps keep their list, but many now let you see further ([Fog, weather and te
 
 **Open**: the game files couldn't settle these. No step relies on them.
 - **Lyn's gem.** The asset bands that decide which gem Lyn brings back weren't traced, and item values changed ([Items and shops](hb:11-items-and-shops#gold)).
+- **Chapter card numbers.** Whether Eliwood's tale's chapter title cards show the guide's numbers wasn't checked. Go by the chapter name ([Tales and modes](hb:12-tales-and-modes#the-three-tales)).

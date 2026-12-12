@@ -51,7 +51,7 @@ The one exception: a few goals decide whether a side chapter or a recruit exists
 
 The hack keeps the original save system: **three game files** plus a suspend.
 
-- **Chapter save.** After each chapter the game asks which file to save in. Always pick your run's file (Run 1: file 1, Run 2: file 2; see [Playthrough plan](hb:03-playthrough-plan#the-two-runs)). This is your checkpoint.
+- **Chapter save.** After each chapter the game asks which file to save in. Always pick your run's file (Run 1: file 1, Run 2: file 2; see [Playthrough plan](hb:03-playthrough-plan#the-two-runs)). This is your checkpoint. File 3 stays spare until the very end ([Sound Room and extras](hb:16-sound-room-and-extras#sound-room)).
 - **Suspend.** One extra save, kept as you play. Choosing **Suspend** from the map menu saves the battle mid-turn and returns to the title screen; **Resume Chapter** continues from it.
 
 Use Suspend and Resume for breaks only: when you close the game or put it down for a while. Never use Resume to undo a death or a bad result. After a death, always go back with **Restart Chapter** as above.

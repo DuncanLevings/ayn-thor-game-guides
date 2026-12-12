@@ -43,7 +43,7 @@ How to play fog:
 - Light the way before sending anyone forward alone.
 - In Hector's tale, an ambush wave in fog is doubly hidden. Trust the step's spawn points over what you can see.
 
-**Fog maps in Blaze and Thunder** (vision in brackets; the original used 3 on every fog map):
+**Fog maps in Blaze and Thunder** (the original used 3 on most of them):
 
 | Map | Vision |
 |---|---|
@@ -57,7 +57,7 @@ How to play fog:
 | :spoiler[Four-Fanged Offense, Lloyd's map] | 5 |
 | :spoiler[Battle Before Dawn], from turn 1 | 4 |
 
-The game's chapter data says 5 for :spoiler[The Dread Isle] and 4 for :spoiler[A Glimpse in Time], but each map's opening scene sets the vision again, to 3 and 2, and that is what you play with.
+The game's chapter data says 5 for :spoiler[The Dread Isle] and 4 for :spoiler[A Glimpse in Time], but each map's opening scene sets the vision again, to 3 and 2, as in the original. That is what you play with.
 
 ## Weather
 

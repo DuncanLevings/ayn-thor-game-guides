@@ -37,13 +37,13 @@ Done when: you have the Pure Water.
 
 ::::step{#l2-04-ch7-ch7x-clear-siblings-abroad at="Turn 1 to the boss's defeat" kind=boss priority=required est=25m collects="recruit-lucius" missable="Side chapter 7x is lost if the boss isn't defeated by turn 15" risk="Fog hides enemies from turn 2: a weak unit can be reached by an enemy you can't see" learn="hb:14-fog-weather-terrain#fog-of-war"}
 ### Chapter 7: defeat :spoiler[Heintz] by turn 12
-Win by defeating :spoiler[**Heintz**], in the lower left beyond the peaks; he never moves. Defeating him **by turn 15** opens side chapter 7x. Aim for turn 12.
+Win by defeating :spoiler[**Heintz**], in the lower left beyond the peaks. Defeating him **by turn 15** opens side chapter 7x. Aim for turn 12.
 
 :::threats
 - **Fog from turn 2:** you see only four tiles around each unit, and enemy ranges show only for enemies you can see.
 - Three **Shamans** with dark magic, which ignores armour and reaches two tiles. They do little to :spoiler[Lucius].
 - A **Knight**, two **Soldiers**, Brigands, Mercenaries, an **Archer** (deadly to :spoiler[Florina]) and a **Mage**: 12 besides the boss.
-- :spoiler[**Heintz**] (**Shaman**) has **Flux** and **Eclipse**, which halves the HP of whoever it hits. It can't kill alone, but the next enemy can.
+- :spoiler[**Heintz**] (**Shaman**) never moves. He has **Flux** and **Eclipse**, which halves the HP of whoever it hits. It can't kill alone, but the next enemy can.
 :::
 
 :::plan

@@ -29,9 +29,10 @@ A unit can promote from **level 10** by using the right item: on the map (**Item
 | **Earth Seal** | Anyone the items above could promote |
 | **Heaven Seal** | The lords who don't promote through the story (below) |
 
-They come from chests, villages, enemy drops, story events and two late secret shops ([Items and shops](hb:11-items-and-shops#secret-shops)). Each step names the one it collects. Changes from the original worth knowing:
+They come from chests, villages, enemy drops, story events and secret shops ([Items and shops](hb:11-items-and-shops#secret-shops)). Each step names the one it collects. Changes from the original worth knowing:
 
 - :spoiler[The Dread Isle's boss drops a **Hero Crest**, and the Whereabouts Unknown chest holds an **Orion's Bolt** (the original had them the other way round).]
+- :spoiler[In Lyn's tale on Hard, Wallace brings an **Earth Seal** instead of a Knight Crest.]
 - :spoiler[The buried item in Living Legend's desert is now an **Earth Seal**, and Four-Fanged Offense's secret shop sells one.]
 - :spoiler[The Fell Contract is carried by Lloyd and dropped by Sonia; no shop sells it any more.]
 - Brigands and Pirates can now use the much commoner Hero Crest or an Earth Seal, so the Ocean Seal hardly matters.

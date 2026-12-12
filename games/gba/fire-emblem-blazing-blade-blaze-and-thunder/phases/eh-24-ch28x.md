@@ -41,9 +41,9 @@ With an A support between them, a story scene later in this tale plays the music
 1. Put the cursor on **Eliwood**, press **R** and page to his supports. Note Ninian's rank.
 2. Every turn, end with **Ninian** within **3 tiles** of Eliwood (support range in this hack). As soon as **Talk** appears between them, use it. A pair can raise only one rank per chapter.
 3. If the A talk hasn't come when only the boss is left, don't seize yet: keep the pair together while the turns pass, as long as nobody is in danger.
-4. If the map ends with the support at B, keep the pair together in Chapter 29: it's the last map that allows the A.
+4. If the map ends with the support at B, keep the pair together in Chapter 29: it's the last map that allows the A, and its deploy step reminds you. Tick this step when the A comes there.
 
-Done when: Eliwood's support screen shows **A** with Ninian.
+Done when: Eliwood's support screen shows **A** with Ninian (here, or in Chapter 29 at the latest).
 :::
 
 :::step{#eh-24-ch28x-island-chests at="Turns 2–20" kind=collect priority=recommended est=15m grants="Fenrir (a dark tome), Thor's Ire, a Recover staff and Speedwings (+2 Spd), plus a stolen Angelic Robe (+7 HP), Blue Gem and Antitoxin" ifSkipped="A stat booster, a staff, two tomes and a gem are gone for good" missable="Lost if the map ends first, or if you kill a carrier before stealing" learn="hb:10-map-commands#steal,hb:10-map-commands#rescue-and-drop,hb:11-items-and-shops#stat-boosters"}

@@ -156,7 +156,7 @@ Each wears off after a few turns; **Restore** ends it at once. In this hack you 
 
 The lords receive unique weapons late in the story. They're far stronger than anything sold, can't be bought, stolen or repaired, and the guide saves them for bosses and the final chapters.
 
-- **Durandal**, a sword only Eliwood can use. Weight 12 in this hack (was 16).
+- :spoiler[**Durandal**, a sword only Eliwood can use. Weight 12 in this hack (was 16).]
 - :spoiler[**Armads**, an axe only Hector can use. Hit 75, weight 13, 20 uses.]
 - :spoiler[**Sol Katti**, a sword only Lyn can use: Mt 16, hit 80, weight 9, no crit bonus, 20 uses, +5 Res while held.]
 - :spoiler[One weapon of each type, handed out for the final battle. Pent's tome is renamed Gigascalibur and weighs 9.]

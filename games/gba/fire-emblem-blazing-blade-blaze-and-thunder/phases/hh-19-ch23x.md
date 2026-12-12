@@ -25,6 +25,8 @@ Win by defeating every enemy. You lose if a lord dies. **Hector** and :spoiler[*
 
 **Pick Units:** **Hector** and :spoiler[**Hawkeye**] are forced. Add **Eliwood**, **Lyn**, :spoiler[Ninian], **Matthew** (Lockpick), **Bartre** (while he's under Warrior level 5), then :spoiler[**Isadora**] or **Marcus**, as many as the screen allows. Magic users stay out: these enemies shrug off magic.
 
+**Support:** until Lyn and Hector reach **A** ([Lyn and Hector](step:hh-07-ch16-lyn-and-hector-support)), end safe turns with them within **3 tiles** of each other and use their **Talk** when it shows; neither takes any other support Talk.
+
 ::::threats
 - The two **Bolting Sages** hit from 3 to 10 tiles, from outside the seal's field. The **Bishops** with **Divine** and **Shine** reach almost as far.
 - **Luna** Druids ignore Resistance; **Nosferatu** Druids heal themselves with the damage.

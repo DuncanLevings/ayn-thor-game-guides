@@ -89,7 +89,12 @@ Stat boosters permanently raise one stat ([Units and growth](hb:07-units-and-gro
 | **Silver Card** | While held, shop prices are halved |
 | **Member Card** | Opens secret shops |
 | **Promotion items** | See [Promotion](hb:08-promotion#promotion-items) |
+| **Iron Rune** | While held, enemies can't land critical hits on its holder. Never used up |
+| **Delphi Shield** | While held, bows and other weapons effective against fliers do only normal damage to its holder |
+| **Dancer's rings** (:spoiler[Filla's Might, Ninis's Grace, Thor's Ire, Set's Litany]) | Used by a dancer or bard: when it refreshes a unit, pick a ring and the unit also gets a stat bonus until your next turn. :spoiler[Ninis's Grace] gives +10 Def and Res. The step says which ring to pick |
+| **Mine** | Placed on an empty tile; the first enemy to walk onto it takes damage |
+| **Light Rune** | Placed on an empty tile; it blocks the tile for a few turns, like a wall |
 
-The number of uses shows next to each item.
+The number of uses shows next to each item. Items that work **while held** only need to be in the unit's five slots; there's nothing to equip.
 
 **Emblem weapons and the Emblem Seal.** The hack's author once described gifts from the tactician: Emblem weapons for Eliwood and an Emblem Seal for :spoiler[Serra]. Version 2.3 doesn't have them: no event or code gives these items, and their stats are the original's ([Tactician and rankings](hb:13-tactician-and-rankings#the-tactician)).

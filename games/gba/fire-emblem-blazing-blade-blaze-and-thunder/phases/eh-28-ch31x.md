@@ -16,16 +16,16 @@ A quiet map with no enemies and the last regular shops. Buy only what the last m
 ### Shop, sell the White Gem, and let the turns run out
 This map has **no enemies**. You receive **30,000 G** at the start, and it ends by itself after turn 5. Deploy up to ten; Eliwood is forced.
 
-**Shops** (prices as in the base game):
+**Shops** (prices as in the base game; the **Silver Card** halves them for the unit carrying it):
 - **East vendor**: **Door Key** 50, **Elixir** 3,000, **Pure Water** 900, Restore 2,000, Recover, Mend, Heal, Vulnerary. Sell items here too.
 - **West vendor** (tomes): Divine, Elfire, Shine, **Flux** and the basics.
 - Armouries: **north-west** swords (**Killing Edge** 1,300, Silver Sword, Lancereaver); **north** lances (Silver Lance, Killer Lance, Axereaver, Javelin); **north-east** axes (Silver Axe, Killer Axe, Swordreaver, Hand Axe); **south** bows (Silver Bow, Killer Bow, Short Bow, Longbow).
 
-1. Sell the **White Gem** from the last chapter at the east vendor (10,000 G), and any Red or Blue Gems you carry.
+1. Sell every gem you still carry at the east vendor: each **White Gem** 10,000 G (Chapters 23, 26, 27 and 31 each gave one), a **Blue Gem** 5,000, a **Red Gem** 2,500.
 2. Buy **four Door Keys**: they open the final chapter's sealed rooms early.
 3. Buy a **Killing Edge** for your strongest sword user if they don't have one: the next boss has almost no Luck, so critical hits land often.
 4. Replace only a Silver weapon or Restore staff that's nearly used up, and top up to **two Elixirs** on the units who will fight the final rooms.
-5. Keep everything else. Each stat booster in the next chapter's secret shop costs **8,000 G**: count how many you can afford and aim to carry at least **24,000 G** (three boosters) out of this map.
+5. Keep everything else. Each stat booster in the next chapter's secret shop costs **8,000 G**, or **4,000 G** for the unit carrying the **Silver Card**: aim to carry at least **24,000 G** (six boosters with the card) out of this map.
 6. Skip the arena: a death there is permanent, and the route doesn't farm money.
 7. End turn 5 and save in **file 1** when the game offers.
 

@@ -32,7 +32,7 @@ The guide plays **four tales in two runs**, each run on its own save file, every
 - Lyn's tale in full: its side chapter (clear Chapter 7 in 15 turns or fewer), :spoiler[Leila] at the Chapter 6 village, and :spoiler[Nils] trained to **level 4** by the end of Chapter 10 by performing for others.
 - Every Eliwood's-tale side chapter: :spoiler[The Peddler Merlinus, The Port of Badon, Imprisoner of Magic, A Glimpse in Time, Genesis, Night of Farewells, Battle Preparations and The Value of Life].
 - Branch versions: :spoiler[**Lloyd's** map of Four-Fanged Offense] and :spoiler[**Jerme's** map of Pale Flower of Darkness].
-- Tale-only recruits: :spoiler[Wallace and Harken], and :spoiler[Farina], who now appears in Eliwood's tale too.
+- Tale-only recruits: :spoiler[Wallace and Harken], and :spoiler[Farina], who now appears in Eliwood's tale too (Hector hires her in both tales).
 - The :spoiler[Eliwood and Ninian] A support, for a Sound Room track.
 
 **Run 2: Lyn Hard, then Hector Hard**

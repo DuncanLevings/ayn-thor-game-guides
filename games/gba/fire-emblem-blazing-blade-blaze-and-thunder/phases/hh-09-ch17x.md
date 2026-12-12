@@ -23,7 +23,7 @@ When Chapter 17 ends, choose to go to the port.
 - Villages: :spoiler[**Canas**] a few tiles **west** of the start; a **Devil Axe** in the middle; a **Short Bow** in the north-middle; a **Sleep** staff further west, inside the crew's zone; a **Lancereaver** (a sword strong against lances) in the **north-west**.
 - A **vendor** in the west sells Heal, Mend, Fire, Thunder, Lightning, Shine and **Flux**.
 
-**Pick Units** (6): **Hector**, **Eliwood**, :spoiler[**Lyn**], **Marcus**, :spoiler[**Erk**] and :spoiler[**Priscilla**]. Leave **Merlinus** out. Give **Marcus** every spare **Javelin** and Hector a **Hand Axe**. Pirates have almost no Resistance, so magic does the heavy work here.
+**Pick Units** (6): **Hector**, **Eliwood**, :spoiler[**Lyn**], **Marcus**, :spoiler[**Erk**] and :spoiler[**Priscilla**]. Leave **Merlinus** out. Give **Marcus** every spare **Javelin** and Hector a **Hand Axe**. Pirates have almost no Resistance, so magic does the heavy work here. **Support** ([Lyn and Hector](step:hh-07-ch16-lyn-and-hector-support)): end turns with :spoiler[Lyn] within **3 tiles** of Hector and use their **Talk** when it appears; Hector takes no other support Talk.
 
 1. Turn 1: any unit visits the village just west of the start. :spoiler[**Canas**] (**Shaman**, dark magic) joins with a **Flux** tome and a **Secret Book** (+2 Skill): keep the book unused.
 2. :spoiler[Canas] is in the **caster group**: he takes kills after the lords, starting this map.

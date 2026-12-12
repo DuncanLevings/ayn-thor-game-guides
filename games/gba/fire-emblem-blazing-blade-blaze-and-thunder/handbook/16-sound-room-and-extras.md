@@ -13,7 +13,7 @@ The **Sound Room** (title screen → **Extras**) replays the game's music. It ha
 - One plays only in the **extended epilogue** ([Extras](#extras)).
 - Three play in an **arena**: entering, fighting and winning a bout. The guide wins one bout in :spoiler[Battle Preparations] in Hector's tale.
 - One plays on the **Link Arena**'s results screen ([Extras](#extras)).
-- Two play only when a unit dies or the game ends. Tracks unlock the moment they start, even if you then reset without saving, so the guide gets both in one throwaway attempt at the end.
+- Two play only when a unit dies or the game ends. Tracks unlock the moment they start, even if you then reset without saving, so the guide gets both in one throwaway attempt at the end, on the spare **file 3**, so your run files stay untouched.
 - Two need particular **A supports** by a set point in the story: :spoiler[Eliwood and Ninian] in Eliwood's tale, and Lyn and Hector plus a Talk in :spoiler[Battle Preparations] in Hector's tale ([Supports](hb:09-supports#limits)).
 
 **Left out of the checklist (four tracks):**

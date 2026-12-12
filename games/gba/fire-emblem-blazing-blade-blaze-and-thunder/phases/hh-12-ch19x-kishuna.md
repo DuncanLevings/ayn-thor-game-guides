@@ -32,17 +32,18 @@ At the end of Chapter 19 you chose **Yes**. Win when **Hector** seizes the **gat
 2. **Bartre**: the **Hero Crest**, the **Hammer** (triple damage to armour), the **Iron Bow** from Chapter 18 and an axe. **Hector**: the **Wolf Beil** and a **Hand Axe**. Marcus and :spoiler[Sain]: a **Javelin** each.
 3. :spoiler[Lyn] takes :spoiler[Guy]'s **Killing Edge** if her sword rank allows it (check the letter with **R**): it lands critical hits often against a target with no Luck.
 4. Keep one of Matthew's slots empty.
+5. **Support** ([Lyn and Hector](step:hh-07-ch16-lyn-and-hector-support)): end turns with :spoiler[Lyn] within **3 tiles** of Hector. When **Talk** appears between them, use it (one rank per map); Hector takes no other support Talk.
 
 Done when: those eight are placed.
 :::
 
-:::step{#hh-12-ch19x-kishuna-promote-bartre at="Turn 1" kind=prep priority=required est=3m missable="A Hector-only recruit appears only where Bartre is deployed as a Warrior of level 5 or more, by Battle Preparations (31x) at the latest" ifSkipped="Without the promotion, Bartre can't reach Warrior level 5 in time and that recruit is lost for this run" grants="Bartre as a Warrior: stronger, faster on foot, and able to use bows" learn="hb:08-promotion#promotion-items,hb:15-side-chapters-and-branches#tale-only-recruits"}
+:::step{#hh-12-ch19x-kishuna-promote-bartre at="Turn 1" kind=prep priority=required est=3m missable="A Hector-only recruit appears only where Bartre is deployed as a Warrior of level 5 or more, by Chapter 31x at the latest" ifSkipped="Without the promotion, Bartre can't reach Warrior level 5 in time and that recruit is lost for this run" grants="Bartre as a Warrior: stronger, faster on foot, and able to use bows" learn="hb:08-promotion#promotion-items,hb:15-side-chapters-and-branches#tale-only-recruits"}
 ### Promote Bartre with the Hero Crest
 :spoiler[Karla, a Hector-only recruit, needs Bartre deployed as a **Warrior** of **level 5** or more. The plan reaches that by Four-Fanged Offense.]
 
 1. Turn 1: if **Bartre** is **level 10** or more, select him → **Items** → **Hero Crest** → **Use**. He becomes a level 1 **Warrior**. It takes his action.
 2. If he's still level 9, he takes the next safe kill this map and uses the crest the turn he reaches 10.
-3. From now on he's the one fighter-group unit who takes kills: after the lords, before everyone else. His target: **Warrior level 5** before Four-Fanged Offense. His EXP still counts for the fighters, so the casters must keep well ahead ([plan](step:hh-01-ch11-plan-the-tale)).
+3. From now on he's the one fighter-group unit who takes kills: after the lords, before everyone else. His target: **Warrior level 5** before :spoiler[Four-Fanged Offense] (Chapter 24). His EXP still counts for the fighters, so the casters must keep well ahead ([plan](step:hh-01-ch11-plan-the-tale)).
 4. Equip his **Iron Bow** when a Pegasus Knight is in reach: bows deal triple damage to fliers.
 
 Done when: Bartre is a Warrior.
@@ -70,6 +71,8 @@ Done when: the Goddess Icon is in your items.
 2. Meet the Pegasus Knights on open ground: Lyn, Eliwood, Marcus and :spoiler[Sain] with **swords**, Bartre with the **Iron Bow** once he's a Warrior. Keep Hector and Florina back from them. Kills to the lords and Bartre.
 3. Kill the Mages and the Knight that walk east: Hector's Wolf Beil takes the Knight; swords and the Javelins take the Mages.
 4. From the **turn-3 enemy phase** the seal is up: :spoiler[Aion] and every enemy caster near :spoiler[Kishuna] can no longer attack.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
 Done when: turn 3's enemy phase has passed and :spoiler[Kishuna] is on the map.
@@ -77,9 +80,10 @@ Done when: turn 3's enemy phase has passed and :spoiler[Kishuna] is on the map.
 
 ::::step{#hh-12-ch19x-kishuna-kill-aion at="Turns 4–8" kind=boss priority=required est=12m missable="The Silver Card is lost if the boss dies before it's stolen" grants="A Silver Card (halves shop prices for whoever carries it)" risk="The guards round the sealing figure hit anything within two tiles of them, and the Knights by the gate still fight" learn="hb:10-map-commands#steal,hb:10-map-commands#rescue-and-drop,hb:11-items-and-shops#gold"}
 ### Chapter 19x: steal the Silver Card, then kill :spoiler[Aion]
-While :spoiler[Aion] lives, :spoiler[Kishuna] leaves on the **turn-12 enemy phase**, and two Mages appear at the **north-east forts by your start** on the enemy phases of turns 8–12 and attack at once. Killing :spoiler[Aion] stops both.
+**Prep:** Matthew has an empty slot; Florina is free to carry him; three attackers are ready for the gate.
 
 :::threats
+- While :spoiler[Aion] lives, :spoiler[Kishuna] leaves on the **turn-12 enemy phase**, and two Mages appear at the **north-east forts by your start** on the enemy phases of turns 8–12 and attack at once. Killing :spoiler[Aion] stops both.
 - :spoiler[**Aion**] (**Sage**) on his gate: under the seal he has no usable tome, so he can't hit back. The gate raises his Defence and avoid.
 - The four guards round :spoiler[Kishuna] never move, but each attacks anything within **two tiles** of it.
 - The Javelin **Knights** by the gate fight normally: they reach two tiles.
@@ -89,15 +93,17 @@ While :spoiler[Aion] lives, :spoiler[Kishuna] leaves on the **turn-12 enemy phas
 1. Clear the Javelin Knights round the gate one at a time: Hector's **Wolf Beil** and Bartre's **Hammer** deal triple damage to armour.
 2. Florina carries Matthew over the ridge (**Rescue**, fly, **Drop**), out of the guards' reach. Matthew moves next to :spoiler[Aion] → **Steal** → **Silver Card**. Check with **R** that his Speed is at least :spoiler[Aion]'s; if it isn't, skip the steal.
 3. Attack :spoiler[Aion] from tiles next to his gate that are **3 or more tiles** from every guard. Marcus and Bartre weaken; a lord takes the kill. Bring three attackers: the gate makes him dodge.
-4. Kill him by **turn 7** if you can: the Mage pair arrives on the turn-8 enemy phase otherwise. If it does arrive, keep your rear clear of the north-east forts.
+4. Kill him by **turn 7** if you can: the Mage pair arrives on the turn-8 enemy phase otherwise. While he lives, end turns 8 to 12 with nobody within **7 tiles** of the north-east forts.
 5. Don't touch :spoiler[Kishuna] yet: the attack menu lists him whenever he's in reach.
 6. Keep the Silver Card unused; give it later to whoever does the shopping.
+
+If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
 Done when: :spoiler[Aion] is dead and the Silver Card is in your items.
 ::::
 
-::::step{#hh-12-ch19x-kishuna-strike at="After :spoiler[Aion] dies" kind=boss priority=required est=31m missable=":spoiler[Kishuna] leaves for good on the enemy phase after any fight he survives, and on turn 12 if the boss still lives; then 19xx can't open" affects="hh-13-ch19x-clear-imprisoner-of-magic,hh-14-ch19xx-clear-a-glimpse-in-time" ifSkipped="Side chapter 19xx never opens on this file" risk="The guard Knights' lances and the guard Snipers' bows hit very hard; a unit left in reach of two guards can die in one enemy phase. Bows deal triple damage to Florina" learn="hb:05-combat#critical-hits,hb:05-combat#effective-weapons,hb:10-map-commands#danger-zone-and-growths"}
+::::step{#hh-12-ch19x-kishuna-strike at="After the gate boss dies" kind=boss priority=required est=31m missable="The sealing figure leaves for good on the enemy phase after any fight he survives, and on turn 12 if the boss still lives; then 19xx can't open" affects="hh-13-ch19x-clear-imprisoner-of-magic,hh-14-ch19xx-clear-a-glimpse-in-time" ifSkipped="Side chapter 19xx never opens on this file" risk="The guard Knights' lances and the guard Snipers' bows hit very hard; a unit left in reach of two guards can die in one enemy phase. Bows deal triple damage to Florina" learn="hb:05-combat#critical-hits,hb:05-combat#effective-weapons,hb:10-map-commands#danger-zone-and-growths"}
 ### Chapter 19x: clear the four guards, then defeat :spoiler[Kishuna] in one turn
 :::threats
 - **Knights** north and south of him: **Silver Lance** and **Javelin**, reach one or two tiles.

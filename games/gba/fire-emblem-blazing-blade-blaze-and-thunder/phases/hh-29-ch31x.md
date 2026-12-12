@@ -2,7 +2,7 @@
 id: hh-29-ch31x
 title: "Hector Hard · Chapter 31x: Battle Preparations"
 spoilerTitle: "Hector Hard · Chapter 31x"
-summary: "No enemies: Karla's last chance through Bartre, a Sound Room talk between Hector and Lyn, one arena bout for three tracks, then 30,000 G of shopping with the rest banked for stat boosters."
+summary: "No enemies: a recruit's last chance through Bartre, a Sound Room talk between Hector and Lyn, one arena bout for three tracks, then 30,000 G of shopping with the rest banked for stat boosters."
 est: 45m
 recommendedLevel: "Promoted, 9–17"
 deathRisk: low
@@ -12,7 +12,7 @@ A quiet map with no enemies, 30,000 G and the last regular shops. It's also the 
 
 ::area[Chapter 31x map]{ends="turn 5 ends"}
 
-:::step{#hh-29-ch31x-deploy at="Preparations" kind=prep priority=required est=5m affects="hh-29-ch31x-recruit-karla,hh-29-ch31x-lyn-and-hector-talk" ifSkipped="Without Bartre she doesn't appear, and this is her last chance; without Lyn the Sound Room talk is lost" missable="Karla appears only if Bartre is deployed here as a Warrior of level 5 or higher, and only if he hasn't fought her on an earlier map" learn="hb:15-side-chapters-and-branches#tale-only-recruits,hb:09-supports#limits"}
+:::step{#hh-29-ch31x-deploy at="Preparations" kind=prep priority=required est=5m affects="hh-29-ch31x-recruit-karla,hh-29-ch31x-lyn-and-hector-talk" ifSkipped="Without Bartre she doesn't appear, and this is her last chance; without Lyn the Sound Room talk is lost" missable="The swordswoman appears only if Bartre is deployed here as a Warrior of level 5 or higher, and only if he hasn't fought her on an earlier map" learn="hb:15-side-chapters-and-branches#tale-only-recruits,hb:09-supports#limits"}
 ### Deploy Bartre, Lyn and a strong arena fighter
 This map has **no enemies** and ends by itself after turn 5. You receive **30,000 G** from Ostia's treasury at the start. Deploy **10**; Hector is forced. **Merlinus** can come without a slot.
 
@@ -26,7 +26,7 @@ This map has **no enemies** and ends by itself after turn 5. You receive **30,00
 Done when: Bartre (Warrior, level 5 or higher, bow equipped, Iron Rune held) or no Bartre because :spoiler[Karla] already joined, plus Lyn and the arena fighter, are deployed.
 :::
 
-:::step{#hh-29-ch31x-recruit-karla at="Turn 1" kind=recruit priority=required est=5m collects="recruit-karla" requires="hh-29-ch31x-deploy" risk="Bartre and Karla fight one scripted round; if either drops to 0 HP she never joins" learn="hb:15-side-chapters-and-branches#tale-only-recruits,hb:04-permadeath-and-resets#resetting"}
+:::step{#hh-29-ch31x-recruit-karla at="Turn 1" kind=recruit priority=required est=5m collects="recruit-karla" requires="hh-29-ch31x-deploy" risk="Bartre and the swordswoman fight one scripted round; if either drops to 0 HP she never joins" learn="hb:15-side-chapters-and-branches#tale-only-recruits,hb:04-permadeath-and-resets#resetting"}
 ### Recruit :spoiler[Karla] with Bartre
 Skip this step if :spoiler[**Karla**] joined on an earlier map.
 
@@ -41,7 +41,7 @@ On turn 1, :spoiler[**Karla**] (**Swordmaster**, green, **Wo Dao**) walks in and
 Done when: :spoiler[Karla] is in your army.
 :::
 
-:::step{#hh-29-ch31x-lyn-and-hector-talk at="Turns 1–5" kind=collect priority=required est=2m collects="track-081-respite-in-battle" missable="Only on this map, and only if Lyn and Hector have an A support" requires="hh-29-ch31x-deploy" learn="hb:09-supports#limits,hb:16-sound-room-and-extras#sound-room"}
+:::step{#hh-29-ch31x-lyn-and-hector-talk at="Turns 1–5" kind=collect priority=required est=2m collects="track-081-respite-in-battle" missable="Only on this map, and only if Lyn and Hector have an A support" requires="hh-29-ch31x-deploy,hh-07-ch16-lyn-and-hector-support" learn="hb:09-supports#limits,hb:16-sound-room-and-extras#sound-room"}
 ### Let Hector and Lyn talk, for a Sound Room track
 If **Lyn and Hector** have an **A support**, a special **Talk** between them opens on this map. It plays the music that unlocks Sound Room track **81**, **Respite in Battle**.
 
@@ -71,12 +71,12 @@ Done when: one unit has won an arena bout.
 - **West vendor** (tomes): Divine, Elfire, Shine, **Flux** and the basics.
 - Armouries: **north-west** swords (**Killing Edge** 1,300, Silver Sword, Lancereaver); **north** lances (Silver Lance, Killer Lance, **Axereaver**, Javelin); **north-east** axes (Silver Axe, Killer Axe, Swordreaver, Hand Axe); **south** bows (Iron Bow, Silver Bow, Killer Bow, Short Bow, Longbow).
 
-1. Sell the **White Gem** from the last chapter at the east vendor (10,000 G), and any Red or Blue Gems you carry.
+1. Sell every **White Gem** you still hold at the east vendor (10,000 G each: the last chapter's, and Chapter 23's and :spoiler[Louise]'s if you kept them), and any Blue (5,000) or Red (2,500) Gems.
 2. Buy **four Door Keys**: they open the final chapter's sealed rooms early.
 3. For Chapter 32x, where every enemy is an axe-wielding Berserker and magic and staves fail: an **Axereaver** for each lance user you'll take, and enough **Vulneraries** and **Elixirs** for two on each of five units.
 4. Buy a **Killing Edge** for your strongest sword user if they don't have one: the next boss has almost no Luck, so critical hits land often.
 5. Replace only a Silver weapon or Restore staff that's nearly used up.
-6. Keep everything else. Each stat booster in the next chapter's secret shop costs **8,000 G**: aim to carry at least **24,000 G** (three boosters) out of this map.
+6. Keep everything else. Each stat booster in the next chapter's secret shop costs **4,000 G** with the **Silver Card** (8,000 G without): aim to carry at least **24,000 G** (six boosters with the card) out of this map. Shop here with the Silver Card in the buyer's items too.
 7. End turn 5 and save in **file 2** when the game offers.
 
 Done when: turn 5 has ended, you hold four Door Keys, and you've saved in file 2.

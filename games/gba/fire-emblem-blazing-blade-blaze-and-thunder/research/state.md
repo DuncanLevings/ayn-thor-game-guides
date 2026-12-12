@@ -21,7 +21,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - Cog of Destiny waves arrive on the player phase in every mode. Lloyd (Cog's boss on both routes' Linus/Lloyd outcome) drops the Iron Rune.
   - Dragon Axe resolved: Hawkeye brings it (to-confirm.md Resolved).
   - No Karel–Karla talk exists: Karla comes only through Bartre's duel (New Resolve if eligible, Four-Fanged primary, 31x fallback).
-  - Only Hector can hire Farina and talk to Vaida, in either tale.
+  - Only Hector can hire Farina, in either tale. Vaida is recruited by the tale's own lord (Eliwood in Eliwood mode, Hector in Hector mode).
 - Open gaps and consequences: to-confirm.md: Lyn's gem bands and chapter-card numbers (no step depends on them). No step carries `verify`. Passes on 2026-12-11 settled Emblem gifts (not in v2.3), stealing staves, Dread Isle/19xx fog, Farina, the New Resolve arena and Eliwood's sword rank.
 - Sources or private captures unavailable: RetroAchievements search (B01 paste, open).
 - Search/time budget and stopping condition: Stage 4 used the private ROM notes plus a few tool re-runs per map, the vanilla and Legacy phase notes, no web. Details the ROM reads didn't decode (some deploy counts, ballista tiles, a few boss stats) are handled in steps by the forecast and Select danger zone, and recorded in phase notes.

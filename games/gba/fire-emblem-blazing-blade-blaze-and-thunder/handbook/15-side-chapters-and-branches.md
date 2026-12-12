@@ -28,7 +28,7 @@ What changed from the original: :spoiler[19xx and 32x were Hector's tale only, a
 
 :spoiler[Three things, all needed:]
 - :spoiler[**Nils at level 4 or higher** at the end of Imprisoner of Magic. His level comes from Lyn's tale, where he earns EXP by performing for others; the guide gets him there by the end of Chapter 10.]
-- :spoiler[**Kishuna defeated** in Imprisoner of Magic. He's a magic-sealing enemy who appears partway through the map and leaves after his first fight if he survives it, or after a set turn. So the first unit to fight him must finish him, or the chance is gone for the run. The step gives the timing and the attackers.]
+- :spoiler[**Kishuna defeated** in Imprisoner of Magic. He's a magic-sealing enemy who appears partway through the map and leaves on the enemy phase after any fight he survives. So plan to finish him in the turn you first attack him, or the chance is gone for the run. In Hector's tale he also leaves on a set turn while the map's boss lives (turn 12 on Hard); in Eliwood's tale he has no turn limit. The step gives the timing and the attackers.]
 - :spoiler[**Yes** at the prompt after the map.]
 
 ## Four-Fanged Offense
@@ -87,8 +87,9 @@ Blaze and Thunder ties several recruits to one tale. That's why the guide plays 
 - :spoiler[**Bartre** talks to her. If he has a usable weapon, a scripted duel follows. If he has none, she walks off and is gone.]
 - :spoiler[After the duel: if both survive, she joins. If Bartre drops to 0 HP, he isn't killed, but she stays an enemy and never joins; under the zero-loss rule, reset. If she drops to 0 HP, she's gone; reset.]
 - :spoiler[**Only the first duel counts.** Once Bartre has fought her on any map, no later map brings her back.]
+- :spoiler[Bartre's duel is the **only** way she joins. No other character, Karel included, can recruit her by talking.]
 
-:spoiler[The plan: Bartre takes the Hero Crest from The Dread Isle and reaches Warrior level 5 for Four-Fanged Offense. If he isn't ready by then, don't deploy him there or in New Resolve; Battle Preparations is the fallback.]
+:spoiler[The plan: Bartre takes the Hero Crest from The Dread Isle and reaches Warrior level 5 for Four-Fanged Offense. If he's already a Warrior of level 5 in New Resolve, that earlier chance is taken instead. If he isn't ready by Four-Fanged Offense, don't deploy him there; Battle Preparations is the fallback, with the Iron Rune from Cog of Destiny in his items so she can't land a critical hit on him.]
 
 ### :spoiler[Farina]
 

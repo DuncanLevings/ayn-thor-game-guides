@@ -32,8 +32,8 @@ Everything about this trip serves Hector's tale on Hard, played next on file 2. 
 
 1. **:spoiler[Nils] reaches level 4 by the end of Chapter 10.** :spoiler[A side chapter in Hector's tale needs it.] :spoiler[He] joins in Chapter 7; the Chapter 7 steps give the plan.
 2. **Lyn takes kills freely.** :spoiler[Her level counts toward a branch in Hector's tale that needs the three lords' levels high.] Let her finish any enemy the forecast shows she survives, bosses included once a cavalier has reached level 10.
-3. **Feed Kent and Sain too.** One of them should be **level 10** by Chapter 10, when a promotion item arrives. Then :spoiler[Florina], :spoiler[Wil] and :spoiler[Rath].
-4. **Tie-breaks:** when :spoiler[Dorcas] or one of :spoiler[Erk], :spoiler[Lucius] or :spoiler[Serra] could take the same kill, give it to :spoiler[Erk], :spoiler[Lucius] or :spoiler[Serra]. :spoiler[Hector's tale later compares the EXP of those groups; this can only help.]
+3. **Feed :spoiler[Kent and Sain] too.** One of them should be **level 10** by Chapter 10, when a promotion item arrives. Then :spoiler[Florina], :spoiler[Wil] and :spoiler[Rath].
+4. **Tie-breaks:** when :spoiler[Dorcas] or one of :spoiler[Erk], :spoiler[Lucius] or :spoiler[Serra] could take the same kill, give it to :spoiler[Erk], :spoiler[Lucius] or :spoiler[Serra]. :spoiler[Hector's tale needs them strong enough to take kills safely. Its EXP contest between those groups counts only EXP earned in Hector's tale, so Lyn's-tale kills don't score for either side.]
 5. **Never sell anything.** Lyn rejoins later carrying a gem whose value depends on your gold plus your items' value when the tale ends; selling halves an item's value.
 
 Done when: you've read the five goals.
@@ -84,7 +84,7 @@ Done when: Lyn has seized the gate and the game is saved in file 2.
 ::area[Chapter 1 map]{ends="the last enemy falls"}
 
 ::::step{#l2-01-prologue-ch1-ch2-clear-footsteps-of-fate at="The whole map" kind=boss priority=required est=20m collects="recruit-sain,recruit-kent" risk="Lyn's death is a Game Over, and the boss hits hardest. She meets him only at full HP" learn="hb:05-combat#the-weapon-triangle,hb:10-map-commands#trade-and-items"}
-### Chapter 1: rout the bandits with Kent and Sain
+### Chapter 1: rout the bandits with :spoiler[Kent and Sain]
 :spoiler[**Sain**] and :spoiler[**Kent**], two **Cavaliers** (mounted, swords and lances), join on the west edge. Win by defeating all six enemies: four Brigands, a **Mercenary** and the boss :spoiler[**Zugu**] in the north-east.
 
 **The map:** open ground with forests and a fort. Forests and forts make units harder to hit; a fort also heals whoever stands on it each turn.
@@ -115,7 +115,7 @@ Done when: every enemy is defeated and you've saved in file 2.
 
 ::::step{#l2-01-prologue-ch1-ch2-clear-sword-of-spirits at="Turn 1 to the seize" kind=boss priority=required est=20m risk="Lyn's death is a Game Over. A lance user attacking the boss takes his sword at a disadvantage" learn="hb:10-map-commands#rescue-and-drop,hb:06-weapons#notable-weapons"}
 ### Chapter 2: break into the shrine and seize the throne
-The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's throne at the top and never moves. Lyn wins by seizing the throne.
+The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's throne at the top. Lyn wins by seizing the throne.
 
 **The map:**
 - You start west of a shrine. Its **cracked west wall** breaks when attacked.
@@ -123,7 +123,7 @@ The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's thron
 
 :::threats
 - Five Brigands with Iron Axes; on Hard three of them move to new places on turn 1.
-- :spoiler[**Glass**]'s sword beats lances. The throne makes him harder to hit and heals him each turn.
+- :spoiler[**Glass**] never moves. His sword beats lances. The throne makes him harder to hit and heals him each turn.
 :::
 
 :::plan

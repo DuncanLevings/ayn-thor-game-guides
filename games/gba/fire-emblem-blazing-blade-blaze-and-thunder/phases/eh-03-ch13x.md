@@ -50,7 +50,7 @@ You win when **turn 7** ends with :spoiler[Merlinus] alive. Killing :spoiler[Puz
 1. Turn 1: **Eliwood** moves next to :spoiler[Merlinus] → **Rescue**. A carried unit can't be attacked. Eliwood carries him all map, inside a ring of your units, and never attacks.
 2. Turn 1: kill the **Archer** and the **Brigand** beside :spoiler[Merlinus] with **Dorcas**, **Bartre**, **Guy** and **Rebecca**.
 3. Hold a ring around Eliwood: :spoiler[Oswin] and the Fighters outside, **Serra** and **Rebecca** inside. Before ending each turn, press **Select** to show enemy reach and make sure no gap lets an enemy reach Eliwood. Keep the ring off the edge of what you can see: anything can be standing in the dark.
-4. Kills go to **Dorcas**, **Bartre** and **Guy**, then Lowen, Rebecca and :spoiler[Oswin]. **Erk** isn't here yet; Serra heals only when a Vulnerary won't do.
+4. Kills go to **Dorcas**, **Bartre** and **Guy**, then Lowen, Rebecca and :spoiler[Oswin]. :spoiler[**Erk**] isn't here yet; Serra heals only when a Vulnerary won't do.
 5. :spoiler[**Puzon**]: send :spoiler[Oswin] toward the north-west with Guy and Dorcas behind. Let :spoiler[Puzon] attack :spoiler[Oswin], whose lance beats his sword. On your turn **Guy** finishes him (or Dorcas, if the forecast shows the kill).
 6. Kill what's left in reach while Eliwood keeps :spoiler[Merlinus] safe, then end turn 7.
 7. The map ends and :spoiler[**Merlinus**] joins as a **Transporter**: he carries your **convoy** (spare items) from now on. Deploy him only where a step says so; his defeat counts as a death.

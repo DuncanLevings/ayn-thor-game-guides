@@ -32,7 +32,7 @@ Done when: :spoiler[Canas] is on your side.
 
 ::::step{#eh-08-ch17x-clear-the-crew at="Turns 1–9" kind=boss priority=required est=40m missable="The four village items are lost if you talk to Fargus before visiting them" risk="Killer weapons and Silver Axes crit or hit hard, and crits here deal more than double. Turn 2's enemy phase: a mounted squad appears in the south-west and attacks anyone already in reach. Keep Priscilla and Canas out of every enemy's reach" learn="hb:05-combat#critical-hits,hb:05-combat#the-weapon-triangle,hb:12-tales-and-modes#reinforcements-and-ambushes"}
 ### Chapter 17x: rout the crew and :spoiler[Damian]
-**Never attack Fargus or :spoiler[Dart]**: fighting Fargus ends in a Game Over, and :spoiler[Dart joins in the next chapter]. Defeat every other enemy for the EXP, then talk.
+**Never attack Fargus or :spoiler[Dart]**: fighting Fargus ends in a Game Over, and :spoiler[Dart joins you two chapters from now]. Defeat every other enemy for the EXP, then talk.
 
 **Prep:** everyone at full HP with a Vulnerary before anyone steps into the crew's zone.
 

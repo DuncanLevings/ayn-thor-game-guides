@@ -29,8 +29,9 @@ Win by seizing the throne the boss sits on. You lose if a lord dies. **Hector** 
 2. **Merlinus** can't come: no convoy here. Leave free item slots for loot, and one empty slot on the unit you expect to kill the boss: she drops an item.
 3. Take every flier (**Florina**, **Fiora**, :spoiler[**Farina**], **Heath**), **Ninian**, a thief (**Legault** or **Matthew**), **two Restore users** (**Priscilla** and **Serra**, or :spoiler[Pent]), **Canas** with **Luna**, and :spoiler[**Karel**].
 4. If **Bartre** isn't yet a **Warrior** of level 5 or more, bring him and give him safe kills: [a later recruit](hb:15-side-chapters-and-branches#tale-only-recruits) needs it.
-5. Give the **Delphi Shield** to the flier who'll carry the thief, the **Boots** to Ninian, and everyone a Vulnerary.
-6. Turn 1: :spoiler[**Jaffar**] joins your army automatically.
+5. Bring **Lyn**. **Support:** until Lyn and Hector reach **A** ([Lyn and Hector](step:hh-07-ch16-lyn-and-hector-support)), end safe turns with them within **3 tiles** of each other and use their **Talk** when it shows; neither takes any other support Talk.
+6. Give the **Delphi Shield** to the flier who'll carry the thief, the **Boots** to Ninian, and everyone a Vulnerary.
+7. Turn 1: :spoiler[**Jaffar**] joins your army automatically.
 
 Done when: :spoiler[Jaffar] is in your army.
 :::
