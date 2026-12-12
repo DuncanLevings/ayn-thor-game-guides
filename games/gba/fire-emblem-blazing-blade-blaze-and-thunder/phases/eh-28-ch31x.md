@@ -2,20 +2,32 @@
 id: eh-28-ch31x
 title: "Eliwood Hard · Chapter 31x: Battle Preparations"
 spoilerTitle: "Eliwood Hard · Chapter 31x"
-summary: "The last shopping and arena stop."
-est: 40m
+summary: "No enemies: collect 30,000 G, buy Door Keys and essentials, and bank the rest for stat boosters in the next chapter."
+est: 20m
 recommendedLevel: "Promoted, 8–16"
-deathRisk: medium
+deathRisk: low
 ---
 
-<!-- Stage 3 stub. Base plan: vanilla hh-28-ch31x; Stage 4 rewrites every step for Blaze and Thunder from research/chapters.md, delta.md and the private ROM notes.
+A quiet map with no enemies and the last regular shops. Buy only what the last maps need and carry the rest of the gold into the next chapter, where a secret shop sells stat boosters.
 
-Blaze and Thunder changes:
-- 31x: HMB +12; Karla (Hector) if not met earlier.
-- Coverage: chapter-eliwood-31x.
+::area[Chapter 31x map]{ends="turn 5 ends"}
 
-Planned steps (from the vanilla plan, to adapt; vanilla achievement steps dropped):
-- Deploy Bartre as a level 5 Warrior (`kind=prep`, `priority=required`)
-- Recruit :spoiler[Karla] with Bartre (`kind=recruit`, `priority=required`)
-- Shop for the last chapters and let the turns run out (`kind=prep`, `priority=required`)
--->
+:::step{#eh-28-ch31x-shop-and-bank-gold at="Turns 1–5" kind=prep priority=required est=20m collects="chapter-eliwood-31x" learn="hb:11-items-and-shops#shops,hb:11-items-and-shops#gold,hb:11-items-and-shops#stat-boosters"}
+### Shop, sell the White Gem, and let the turns run out
+This map has **no enemies**. You receive **30,000 G** at the start, and it ends by itself after turn 5. Deploy up to ten; Eliwood is forced.
+
+**Shops** (prices as in the base game):
+- **East vendor**: **Door Key** 50, **Elixir** 3,000, **Pure Water** 900, Restore 2,000, Recover, Mend, Heal, Vulnerary. Sell items here too.
+- **West vendor** (tomes): Divine, Elfire, Shine, **Flux** and the basics.
+- Armouries: **north-west** swords (**Killing Edge** 1,300, Silver Sword, Lancereaver); **north** lances (Silver Lance, Killer Lance, Axereaver, Javelin); **north-east** axes (Silver Axe, Killer Axe, Swordreaver, Hand Axe); **south** bows (Silver Bow, Killer Bow, Short Bow, Longbow).
+
+1. Sell the **White Gem** from the last chapter at the east vendor (10,000 G), and any Red or Blue Gems you carry.
+2. Buy **four Door Keys**: they open the final chapter's sealed rooms early.
+3. Buy a **Killing Edge** for your strongest sword user if they don't have one: the next boss has almost no Luck, so critical hits land often.
+4. Replace only a Silver weapon or Restore staff that's nearly used up, and top up to **two Elixirs** on the units who will fight the final rooms.
+5. Keep everything else. Each stat booster in the next chapter's secret shop costs **8,000 G**: count how many you can afford and aim to carry at least **24,000 G** (three boosters) out of this map.
+6. Skip the arena: a death there is permanent, and the route doesn't farm money.
+7. End turn 5 and save in **file 1** when the game offers.
+
+Done when: turn 5 has ended, you hold four Door Keys, and you've saved in file 1.
+:::
