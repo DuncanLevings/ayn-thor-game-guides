@@ -40,7 +40,7 @@ What changed from the original:
 
 Where the less common ones come from (each step names the item it collects; [Items and shops](hb:11-items-and-shops#secret-shops)):
 
-- :spoiler[Lyn's tale: the Chapter 10 village now gives a **Master Seal** (the original gave an Energy Ring). The route keeps it to the end of the tale.]
+- :spoiler[Lyn's tale: the Chapter 10 village now gives a **Master Seal** (the original gave an Energy Ring). The route uses it in Chapter 10 to promote Kent or Sain at level 10 or higher.]
 - :spoiler[The Four-Fanged Offense secret shop (both versions) and the Sands of Time secret shop sell an **Ocean Seal**. Sonia drops one in Night of Farewells (she used to drop the Fell Contract).]
 - :spoiler[The Victory or Death secret shop sells the **Master Seal**, but no longer the Ocean Seal or Fell Contract. The Master Seal gift on that map is unchanged.]
 
