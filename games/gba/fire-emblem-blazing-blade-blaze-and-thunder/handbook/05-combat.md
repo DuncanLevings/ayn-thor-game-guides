@@ -77,7 +77,7 @@ Doubling is the biggest damage boost in the game, and being doubled is the bigge
 
 **A critical hit adds your full Attack to the normal damage**: (Attack − Def) + Attack. The original tripled the normal damage.
 
-| Attack 20 against | Normal hit | Crit, original | Crit, Blaze and Thunder |
+| Attack 20 vs | Hit | Old crit | New crit |
 |---|---|---|---|
 | Def 5 | 15 | 45 | 35 |
 | Def 10 | 10 | 30 | 30 |

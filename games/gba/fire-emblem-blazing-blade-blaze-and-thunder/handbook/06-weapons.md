@@ -38,10 +38,14 @@ Each weapon type a unit uses has a rank from **E** (lowest) up to **A**, then **
 - Every attack earns weapon experience in that type, hit or miss; a kill earns more.
 - Blaze and Thunder uses the older series thresholds, so each rank takes longer than in the original:
 
-| Rank | E | D | C | B | A | S |
-|---|---|---|---|---|---|---|
-| Weapon experience needed | 1 | 51 | 101 | 151 | 201 | 251 |
-| Original | 1 | 31 | 71 | 121 | 181 | 251 |
+| Rank | Weapon EXP needed | Original |
+|---|---|---|
+| E | 1 | 1 |
+| D | 51 | 31 |
+| C | 101 | 71 |
+| B | 151 | 121 |
+| A | 201 | 181 |
+| S | 251 | 251 |
 
 - Unpromoted units stop at **A**. Promoted units can reach **S**, which adds +5 hit and +5 crit with that type.
 - **A unit can hold several S ranks** in this hack. The original allowed only one.

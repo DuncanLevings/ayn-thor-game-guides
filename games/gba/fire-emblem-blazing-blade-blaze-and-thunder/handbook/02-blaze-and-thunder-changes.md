@@ -39,16 +39,17 @@ The hack has no design document, and the author's forum posts describe several o
 
 Full explanations in [Combat](hb:05-combat).
 
-| Rule | Original | Blaze and Thunder |
+| Rule | Original | This version |
 |---|---|---|
 | Hit roll | Two random numbers averaged: high chances land more often than shown, low ones less | One number: **the hit shown is the true chance** |
 | Hit range | 0 to 100% | **1 to 99%**: nothing is ever certain, nothing ever impossible |
 | Weapon triangle | ±15 hit, ±1 damage | **±10 hit**, ±1 damage |
 | Doubling | Attack speed lead of 4 | Lead of **5** |
-| Critical hit damage | 3 × (Attack − Def) | **(Attack − Def) + Attack** |
-| Class crit bonus | +15: Swordmaster, Berserker | **+30**: Swordmaster, Berserker and **Blade Lord** |
+| Crit damage | 3 × (Atk − Def) | **(Atk − Def) + Atk** |
+| Crit bonus by class | +15 | **+30**, and one more class gets it |
 | Effective weapons | Might × 2 | Might **× 3** |
 
+- **Crit bonus classes:** Swordmaster and Berserker, now joined by **Blade Lord**.
 - **Crits** now hurt armoured targets much more and lightly armoured ones a little less. With 20 Attack against 15 Def, a crit did 15 and now does 25; against 5 Def it did 45 and now does 35.
 - **Effectiveness ×3** works both ways: an enemy bow nearly always kills a flier in one or two hits. These stay at **×2**: :spoiler[Durandal, Armads, Sol Katti, Aureola, Forblaze], the **Wyrmslayer** and the **Dragon Axe** ([Combat](hb:05-combat#effective-weapons)).
 - **One Dragon Axe per run:** :spoiler[Hawkeye] brings it when he joins in Living Legend.
@@ -60,10 +61,14 @@ Full explanations in [Weapons](hb:06-weapons).
 
 **Weapon ranks** use the older game's thresholds, so ranks come later:
 
-| Rank | E | D | C | B | A | S |
-|---|---|---|---|---|---|---|
-| Original | 1 | 31 | 71 | 121 | 181 | 251 |
-| Blaze and Thunder | 1 | 51 | 101 | 151 | 201 | 251 |
+| Rank | Blaze and Thunder | Original |
+|---|---|---|
+| E | 1 | 1 |
+| D | 51 | 31 |
+| C | 101 | 71 |
+| B | 151 | 121 |
+| A | 201 | 181 |
+| S | 251 | 251 |
 
 A unit can now hold **several S ranks**; the original allowed one.
 

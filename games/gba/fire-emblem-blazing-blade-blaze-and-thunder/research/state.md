@@ -3,13 +3,14 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Blaze and Thunder v2.3, Anarch16sync, itch.io build); no mods.
-- Current stage: **Stage 4 complete (2026-12-11).** Next: Stage 5 review, only when the owner asks.
+- Current stage: **Stage 5 review complete (2026-12-11); game.json `status: complete`.** Next: owner play-testing (device checks in device-compat.md, the two open to-confirm items).
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
   - Stage 2 delta research and research gate (passed 2026-12-11; gate.md).
   - Stage 3 skeleton (approved 2026-12-11; skeleton-coverage.md).
   - Stage 4: 16 handbook topics, 00-setup, l1-01…l1-07, eh-01…eh-32, l2-01…l2-07, hh-01…hh-33 (317 steps). One research pass per phase in `phase-notes/`. Every non-excluded coverage item is collected by at least one step (`collects=`); tracks 85, 97, 99, 100 and the support log are excluded. `npm run validate`: 0 errors, 0 warnings for this pack. game.json `status: in-progress`, `writtenThrough: hh-33-final-2`, permadeath zero-loss.
+  - Stage 5 review (2026-12-11): six reviewers (Lyn, eh ×2, hh ×2, handbook) fixed help-ladder leaks, spoilers (incl. plain-text attributes), Hector ambush warnings that were one turn early, Silver Card and gem prices, EXP tallies counted from rejoin levels, track 79 collected once, Lyn–Hector support reminders, retry lines. Item types confirm crests, gems and cards are stealable from bosses. Preview: every route at 731×355 and 538×412 with the 28 px font, no horizontal overflow after narrowing three handbook tables. Reports: the session notes folder (`bt-review-*.md`).
 - Current task: none.
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
