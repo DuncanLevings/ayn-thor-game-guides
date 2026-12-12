@@ -18,6 +18,10 @@
     "setting": "Hector Hard Mode (each tale on its hardest setting)",
     "notes": "Owner rule on top: nobody dies (zero-loss). See intake.md."
   },
+  "permadeath": {
+    "enabled": true,
+    "policy": "zero-loss"
+  },
   "theme": {
     "family": "fire-emblem"
   },
