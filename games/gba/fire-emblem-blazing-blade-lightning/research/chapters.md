@@ -26,13 +26,13 @@ Same as vanilla, read from the flow commands:
 - **Eliwood:** 11E → 12 → 13 → [13x] → 14 → 16 → 17 → [17x] → 18 → 19 → [19x: clear Dread Isle by turn 15, Yes] → 20 → 21 → 22 → 23 → [23x] → Lloyd map (lords' total level under 50) or Linus map (50+) → 26 → Kenneth or Jerme map → 28 → [28x] → 29 → Valorous Roland → 31 → [31x] → 32 → Final.
 - **Hector:** 11H → as Eliwood, plus **15H Talons Alight**, **[19xx: Nils Lv 5+, Kishuna defeated, Yes]**, **25H Crazed Beast**, **The Berserker** instead of Valorous Roland, and **[32x: Victory or Death in 20 turns or fewer, Yes]**.
 
-## Generic class swaps (every tale)
+## Generic class swaps (map by map)
 
-Same unit, new class name and kit:
+Where a map uses one of these swaps, it is the same unit with a new class name and kit. Not every map swaps every class: Lyn's-tale Ch 3, 4, 6 and 7x still load Mercenaries, Archers, Soldiers and Cavaliers (rom-enemies, noted at Stage 4). Each phase uses the per-map list in rom-enemies.md.
 - Brigand → **Barbarian**
 - Mercenary → **Vandal** (sword and dark)
 - Soldier → **Militia**
-- Archer → **Hunter** (mounted archer)
+- Archer → **Hunter** (on foot; it promotes to the mounted Ranger)
 - Mage → **Wizard**
 - Cavalier → **Jouster** (lance cavalry)
 - Peg Knight → **Pegasi**
@@ -72,7 +72,7 @@ HMB +5 on every map. "Deploy" is the Hard deployment count (Eliwood and Hector H
 | 13 In Search of Truth | | A bandit archer drops a **Cleave Bow** (both tales). Boies adds a Steel Sword. Eliwood Hard: one generic Lv 4 → 1 |
 | 13x The Peddler Merlinus | | Reinforcement kits changed |
 | 14 False Friends | | Erik a **Jouster** with a Ridersbane (was Horseslayer). Priscilla joins with a Light Brand. A Laus generic drops a **Hunter Bow**. Iron Knife sold |
-| 15H Talons Alight (Hector) | | Sealen's Dracoshield (renamed Dragonshield) |
+| 15H Talons Alight (Hector) | | Sealen's shield is the hack's Dracoshield (the vanilla Dragonshield, renamed) |
 | 16 Noble Lady of Caelin | **8 → 9** | Sain joins as a **Jouster**; Kent with a Lancereaver and Light Brand; Wil with a Steel Bow and Longbow. Bauker adds a Steel Lance. Laus generic Ridersbane |
 | 17 Whereabouts Unknown | | |
 | 17x The Port of Badon | **6 → 7** | Damian adds a Killer Lance |

@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (The Lightning Hack v1.0, Apr 2026 build, CrimsonFox, `[LEM-HMB]` patch, random growths). No mods.
-- **Current stage: Stage 3 route skeleton approved by the owner 2026-12-11 (74 phases, 16 handbook topics, about 84h50; research/skeleton-coverage.md). Next: Stage 4 writing, in play order.**
+- **Current stage: Stage 4 writing (skeleton approved 2026-12-11). Written through l1-07-ch10: 00-setup, all 16 handbook topics, Lyn Hard Run 1 (l1-01 to l1-07). Next: eh-01.**
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
@@ -12,7 +12,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
     - read the FEU thread and the credits file in full;
     - ROM reads of code, data tables, events and armies against the clean ROM (private notes in `source-notes/`).
   - Committed: delta.md, chapters.md, rates.md, device-compat.md, gate.md, to-confirm.md, coverage.json (164 items), sources.md.
-- Current task: none. Next is Stage 4, starting with 00-setup and l1-01, each phase with its own research pass from chapters.md, delta.md and the private ROM notes.
+- Current task: none. Next is eh-01-ch11-ch12, with its own research pass (phase-notes).
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - The ROM is the authority (LT-00). Private reads:
@@ -32,8 +32,14 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
   - The save format is incompatible with vanilla saves.
 - Open gaps and consequences: to-confirm.md (31x shop access, Hold L, gem bands). B01 RetroAchievements paste is open.
 - Sources or private captures unavailable: RetroAchievements search (B01). The playthrough a player linked in P02 post 39 wasn't captured or found.
-- Next bounded investigation: Stage 4 phase research for 00-setup and l1-01 (enemy kits per map from rom-enemies.md; Lyn gem bands from rom-data §3).
+- Next bounded investigation: eh-01 and eh-02 phase research (rom-enemies 0x0C, 0x0E, 0x0F, 0x10; rom-data §7 shops for Ch 11–13; vanilla eh-01, eh-02 notes).
 - Search/time budget and stopping condition: Stage 2 used four parallel ROM readers (~2.5 h total) and a short web search for walkthroughs and an RA set. Stopped once every delta.md area had ROM evidence.
 - Gate / owner checkpoint status: intake approved 2026-12-10; research gate passed 2026-12-11.
 
 When a budget is exhausted, preserve the gap and next action. Do not mark unsupported facts settled or silently reduce the 100% scope.
+
+## Stage 4 findings (2026-12-12)
+- Class table corrections: Hunters are foot archers (Mov 5, no mounted flag; Ranger is mounted). Lyn's unpromoted Lord has no +30 crit flag; Blade Lord does. Thoron isn't brave. Carreau poisons (item effect 1). delta.md and chapters.md corrected.
+- Not every map uses the generic class swaps: Lyn Ch 3, 4, 6 and 7x still field Mercenaries, Archers, Soldiers and Cavaliers. Phases use per-map rom-enemies lists.
+- Lyn's-tale items don't carry into the main tale, so the Energy Ring is used in Ch 10 (Lucius) and the Master Seal promotes Kent or Sain. Lyn's gem from Run 1 is likely Red or none: eh gold plans must not assume a White Gem.
+- Sain and Kent join with reavers they can't swap (Lance-only Sain, Sword-only Kent).

@@ -34,7 +34,7 @@ Five single-map phases run 95–110 minutes. None can be split at a map boundary
   - Wallace and Harken join in this tale.
 - **Hector (hh):**
   - **Linus** map: the lords' total level is 50+.
-  - **Kenneth** map: feed EXP to Erk, Lucius, Canas, Priscilla and Serra.
+  - **Kenneth** map: feed EXP to Erk, Serra, Priscilla and Lucius.
   - Geitz, Karel, Farina and Karla join in this tale.
 
 ## Coverage groups
