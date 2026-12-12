@@ -3,7 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (Blaze and Thunder v2.3, Anarch16sync, itch.io build); no mods.
-- Current stage: Stage 3 approved by the owner 2026-12-11 (research/skeleton-coverage.md). Next: Stage 4, phase by phase.
+- Current stage: Stage 4 in progress (started 2026-12-11): handbook, 00-setup, l1 and eh being written in batches; then l2 and hh.
 - Last updated: 2026-12-11
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
@@ -16,7 +16,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
     - coverage.json (167 items);
     - to-confirm.md (7 open);
     - gate.md.
-- Current task: none. Stage 4 starts with the handbook, then 00-setup, l1, eh, l2, hh. Sound Room tracks 85 and 97 excluded (owner 2026-12-11).
+- Current task: Stage 4 writing. Phase research passes go in research/phase-notes/<phase-id>.md. Sound Room tracks 85, 97, 99, 100 excluded.
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.
   - No design doc exists. The ROM is the authority (BT-00). Private reads:
