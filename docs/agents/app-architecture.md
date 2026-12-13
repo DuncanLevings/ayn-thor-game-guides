@@ -89,7 +89,7 @@ interface GameProgress {
 ```
 
 - Call `navigator.storage.persist()` on first run, and show the result in Settings.
-- **Export**: one JSON file with settings plus all games' progress (`thor-guides-backup-YYYY-MM-DD.json`). **Import**: validate the schema version, show a summary of the games and steps affected, confirm, then merge (newest status per step wins; notes are appended if they differ). Merging into an empty device is a full restore.
+- **Export**: one JSON file with settings plus all games' progress (`game-guides-backup-YYYY-MM-DD.json`; the file's internal `app` id stays `thor-game-guides` so older backups still import). **Import**: validate the schema version, show a summary of the games and steps affected, confirm, then merge (newest status per step wins; notes are appended if they differ). Merging into an empty device is a full restore.
 - Write-through on every change (debounced ~300 ms), so nothing is lost if the app is killed.
 
 ## Behaviour that matters
@@ -106,7 +106,7 @@ interface GameProgress {
 
 ## Desktop preview mode
 
-`?preview=odin` (or a Settings link on desktop) renders the app inside a frame sized to the target screen, with the presets from `ui-guidelines.md`: `odin` 833×468 (default, provisional), `odin-dense` 731×411, `odin-browser` 731×355 (floor). The `thor` 538×468, `thor-browser` 538×412 and `thor-lineage` 620×540 presets are also available. All UI testing happens here before the device arrives; replace the provisional sizes once measured.
+`?preview=deck` (or a Settings link on desktop) renders the app inside a frame sized to the target screen, with the presets from `ui-guidelines.md`: `deck` 1280×800 (default, provisional) and `deck-browser` 1280×712 (floor). All UI testing happens here before the device arrives; replace the provisional sizes once measured.
 
 ## Non-goals
 

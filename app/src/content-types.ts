@@ -22,9 +22,8 @@ export interface ModDef {
   changes?: string[];
   conflictsWith?: string[];
   requires?: string[];
+  /** Steam Deck, the target device. */
   deviceCompat?: Compat;
-  /** Ayn Thor, the alternate target. */
-  thorCompat?: Compat;
   achievements?: string;
 }
 
@@ -126,9 +125,8 @@ export interface GameManifest {
   demo?: boolean;
   writtenThrough: string | null;
   goal: string;
+  /** Steam Deck, the target device. */
   device?: DeviceCompat;
-  /** Ayn Thor, the alternate target. */
-  thor?: DeviceCompat;
   difficulty?: { setting?: string; notes?: string };
   permadeath?: { enabled: boolean; policy?: string; rewind?: string };
   theme: ThemeRef;
@@ -224,5 +222,5 @@ export interface ThemeFamily {
   libraryTile?: string; // CSS gradient
 }
 
-/** How a game runs on a handheld: `GameManifest.device` (current target, Odin 3 Portal) or `thor` (alternate target, Ayn Thor). */
+/** How a game runs on the target device (Steam Deck): `GameManifest.device`. */
 export interface DeviceCompat { runsVia?: string; compat?: Compat; notes?: string; verified?: boolean }

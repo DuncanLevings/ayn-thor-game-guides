@@ -8,7 +8,7 @@
   "status": "complete",
   "writtenThrough": "eh-15-final-1-final-2",
   "goal": "full-100",
-  "device": {
+  "odin": {
     "runsVia": "RetroArch (Android) with the mGBA core (device-compat.md DC-01)",
     "compat": "unknown",
     "notes": "",
@@ -39,7 +39,7 @@
         "bugfix",
         "difficulty"
       ],
-      "deviceCompat": "unknown"
+      "odinCompat": "unknown"
     }
   ],
   "phases": [

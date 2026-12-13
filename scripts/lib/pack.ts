@@ -85,7 +85,7 @@ export function compilePack(dir: string): CompiledPack {
   for (const k of ['id', 'title', 'series', 'platform', 'edition', 'status', 'goal']) if (!g[k]) errors.push(`${P('game.json')}: missing "${k}"`);
   if (g.id && g.id !== slug) errors.push(`${P('game.json')}: id "${g.id}" must equal folder name "${slug}"`);
   if (g.platform && g.platform !== platform) errors.push(`${P('game.json')}: platform "${g.platform}" must equal folder "${platform}"`);
-  for (const k of ['device', 'thor']) if (g[k]?.compat && !COMPAT.includes(g[k].compat)) errors.push(`${P('game.json')}: ${k}.compat invalid`);
+  for (const k of ['device', 'odin', 'thor']) if (g[k]?.compat && !COMPAT.includes(g[k].compat)) errors.push(`${P('game.json')}: ${k}.compat invalid`);
   if (g.variant !== undefined) {
     const v = g.variant;
     if (!v || typeof v !== 'object') errors.push(`${P('game.json')}: variant must be an object`);
@@ -110,7 +110,7 @@ export function compilePack(dir: string): CompiledPack {
     if (!m.id || !ID_RE.test(m.id)) errors.push(`${P('game.json')}: mod id "${m.id}" invalid`);
     if (modIds.has(m.id)) errors.push(`${P('game.json')}: duplicate mod "${m.id}"`);
     modIds.add(m.id);
-    for (const k of ['deviceCompat', 'thorCompat']) if (m[k] && !COMPAT.includes(m[k])) errors.push(`${P('game.json')}: mod ${m.id} ${k} invalid`);
+    for (const k of ['deviceCompat', 'odinCompat', 'thorCompat']) if (m[k] && !COMPAT.includes(m[k])) errors.push(`${P('game.json')}: mod ${m.id} ${k} invalid`);
   }
   const modMentions = modMentionChecker(mods, errors);
   const allWhens: { when: string; where: string }[] = [];
@@ -454,8 +454,10 @@ export function compilePack(dir: string): CompiledPack {
     schemaVersion: 1,
     id: gameId, title: g.title, series: g.series, platform, edition: g.edition,
     status: g.status, demo: g.demo || undefined, writtenThrough: g.writtenThrough ?? null, goal: g.goal,
-    device: g.device, thor: g.thor, difficulty: g.difficulty, permadeath: g.permadeath,
-    theme: g.theme ?? { family: 'default' }, variant: g.variant, mods, glossary: g.glossary ?? {},
+    device: g.device, difficulty: g.difficulty, permadeath: g.permadeath,
+    theme: g.theme ?? { family: 'default' }, variant: g.variant,
+    // odin/thor fields are deprecated research records: validated above, never shipped to the app.
+    mods: mods.map(({ odinCompat, thorCompat, ...m }) => m), glossary: g.glossary ?? {},
     databases: g.databases ?? [], phases, handbook, steps, coverage, media,
     builtAt: new Date().toISOString(),
   };

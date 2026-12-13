@@ -1,82 +1,40 @@
-# UI guidelines — Odin 3 Portal (single screen, app switching)
+# UI guidelines — Steam Deck (one screen shared with the game)
 
 ## Target device
 
-**AYN Odin 3 Portal (Max, 16 GB / 1 TB): 7" OLED, 1920 × 1080 physical px (landscape), 120 Hz, touch, ≈ 314 ppi. One screen shared with the game.**
-
-Panel facts from launch coverage ([Notebookcheck](https://notebookcheck.net/Ayn-launches-7-inch-gaming-handheld-with-a-120Hz-OLED-display-and-9000mAh-battery-for-399.1430125.0.html), [Droix](https://droix.net/blogs/?p=416996), [RetroCatalog](https://retrocatalog.com/retro-handhelds/ayn-odin-3-portal); one outlier lists 6"). Chip: Qualcomm Dragonwing Q8 (Snapdragon 8 Elite class).
+**Steam Deck (LCD or OLED): 7" LCD or 7.4" OLED, 1280 × 800 physical px (16:10, landscape), touch. One screen shared with the game.**
 
 ### Viewport (provisional until measured)
 
-No source reports the Android density (`wm density`) the stock firmware uses, so the CSS viewport isn't known. The presets bracket the likely values:
+No source reports what a Chromium browser reports on the Deck. The presets assume a device pixel ratio of 1 and 100% Desktop Mode scale.
 
-| Preset | CSS viewport | Basis |
+| Preset | CSS viewport | When |
 |---|---|---|
-| `odin` (default, **design baseline**) | 833 × 468 | Assumes AYN's 369 dpi, which the Thor's 1920×1080 top screen uses (DPR 2.30625). Installed PWA, fullscreen |
-| `odin-dense` | 731 × 411 | 420 dpi (DPR 2.625), a common Android default for 1080p |
-| `odin-browser` (**floor**) | 731 × 355 | 420 dpi in a Chrome tab with the address bar, the worst case |
+| `deck` (default, **design baseline**) | 1280 × 800 | Installed PWA or browser running full screen (Gaming Mode non-Steam shortcut, a Steam client tab, or a full-screen app window) |
+| `deck-browser` (**floor**) | 1280 × ~712 | Chrome tab with tab strip and address bar visible |
 
-- Everything must work at **731 × 355 with the largest in-app font setting**.
-- **On arrival, open Settings → Device info on the device**, record the live viewport, DPR and display mode here, replace the provisional rows, and update the presets in `app/src/Preview.tsx`.
-- Android/Chrome text-scaling settings also enlarge text. Layouts must reflow, never clip.
+- Everything must work at **1280 × 712 with the largest in-app font setting**. It is a wide screen, so check that text stays at the capped reading width and nothing stretches awkwardly.
+- **On arrival, open Settings → Device info** in both Gaming Mode and Desktop Mode, record the live viewport, DPR and display mode here, replace the provisional rows, and update the presets in `app/src/Preview.tsx`.
+- Browser zoom and Desktop Mode scaling also enlarge text. Layouts must reflow, never clip.
 
 ### How it's used: switching between game and guide
 
-The game runs full screen. The player switches to the guide with Android's recent-apps switch (or a quick-switch gesture/button), reads, maybe marks a step, then switches back. Design for **many short visits**:
+The game runs full screen. The player brings the guide up with the Steam button (a Steam client tab in Gaming Mode) or with a window toggle mapped to a back paddle (Desktop Mode), reads, maybe marks a step, then goes back. Which wrapper is used is not decided yet; see `docs/research/steam-deck-delivery.md`. Design for **many short visits**:
 
-- **Reopen exactly where it was**: same route, scroll position and expanded step. Never reload or reset state when the app becomes visible again. If Android killed the app, cold start shows the library, whose **Continue** card is one tap from the game's last route (`lastRoute`).
+- **Reopen exactly where it was**: same route, scroll position and expanded step. Never reload or reset state when the app becomes visible again. If the app was closed, cold start shows the library, whose **Continue** card is one tap from the game's last route (`lastRoute`).
 - **The current step is visible without scrolling or tapping** on reopen whenever possible. Next must always be one tap away from any page other than the current step's phase.
-- Save on hide (`visibilitychange`), as the store already does, so nothing is lost if the app is killed in the background.
+- Save on hide (`visibilitychange`), as the store already does, so nothing is lost if the app is closed in the background.
 - No "are you still there" state, timers or animations on resume. Showing the app must be instant.
 
-### Alternate target: Ayn Thor bottom screen
+### Deprecated targets: AYN Odin 3 Portal and Ayn Thor
 
-The Odin 3 Portal is the design target, but the owner may switch to an Ayn Thor (any model). Keep layouts working at the `thor*` presets too: no horizontal scrolling or clipped controls at 538 px wide. The values below were measured on the Thor Max.
-
-**Ayn Thor Max bottom screen: 3.92" AMOLED, 1240 × 1080 physical px (landscape), 60 Hz, touch.**
-
-#### Measured values (community, via adb on device)
-
-| | Stock firmware (Android 13, `Thor_V1.0.0.377`) | LineageOS 24 (Android 17) |
-|---|---|---|
-| Display | `displayId 4`, name `Screen-2`, `FLAG_PRESENTATION` | `displayId 1` |
-| Real size | 1240 × 1080 (portrait-native 1080×1240 panel, rotation 1) | not reported (same panel) |
-| densityDpi | **369** (physical xdpi/ydpi ≈ 319 × 321) | **320** |
-| devicePixelRatio | **2.30625** | **2.0** |
-| CSS viewport | **≈ 538 × 468** | **620 × 540** |
-| System bars | none (status bar only on top screen) | — |
-
-Sources: [foldcade #43 hardware checklist](https://github.com/predmore/foldcade/issues/43) (adb `dumpsys display` / `wm density` output, Oct & Dec 2026), corroborated by [better-dual-screen-assistant AGENTS.md](https://github.com/stormpanda/better-dual-screen-assistant/blob/main/AGENTS.md) (`displayId = 4`, 1240×1080, 369 dpi). For reference, the top screen on stock is 1920×1080 at the same 369 dpi ≈ 833 × 468 CSS px.
-
-#### Thor presets
-
-| Preset | CSS viewport | When |
-|---|---|---|
-| `thor` | 538 × 468 | Installed PWA, stock firmware |
-| `thor-browser` | 538 × ~412 | Chrome tab (address bar visible) |
-| `thor-lineage` | 620 × 540 | Custom ROM at 320 dpi |
-
-### Possible target: Steam Deck
-
-The owner is considering a Steam Deck (LCD or OLED). Keep layouts working at the `deck*` presets too. It is the widest and tallest target, so check that text stays at the capped reading width and nothing stretches awkwardly.
-
-**Steam Deck: 7" LCD or 7.4" OLED, 1280 × 800 physical px (16:10, landscape), touch.**
-
-The CSS viewport is **provisional**: no source reports what a Chromium browser reports on the Deck. The presets assume a device pixel ratio of 1 and 100% Desktop Mode scale.
-
-| Preset | CSS viewport | When |
-|---|---|---|
-| `deck` | 1280 × 800 | Installed PWA or browser running full screen (Gaming Mode non-Steam shortcut, or a full-screen app window) |
-| `deck-browser` | 1280 × ~712 | Chrome tab with tab strip and address bar visible |
-
-- On arrival, open **Settings → Device info** in both Gaming Mode and Desktop Mode, record the live values here, and update the presets in `app/src/Preview.tsx`.
-- On the Deck the guide is switched to with the Steam button (Gaming Mode) or with a window toggle mapped to a back paddle (Desktop Mode), not Android recents. The "many short visits" rules above apply unchanged.
+On 2026-12-13 the owner made the Steam Deck the only target. The Odin and Thor presets were removed from the preview, the app no longer shows Odin or Thor compatibility, and their layouts are no longer checked. Packs keep earlier research in the deprecated `odin` / `odinCompat` and `thor` / `thorCompat` fields as a record only (`content-schema.md`); don't add to them.
 
 ### Input and holding
 
 - **Settings → Device info** shows the live `innerWidth`, `innerHeight`, `devicePixelRatio` and display mode. Firmware updates can change the density; if it differs from the table, update this file.
 - Operated **by thumb, by touch**, holding the handheld in landscape. Thumbs rest near the bottom corners, so the **bottom edge and the right side** are the easiest reach and the top-centre is the hardest. Put the primary action of a row on the right, secondary/rare actions on the left. The controller belongs to the game. Never require a keyboard except for search/notes.
-- The screen is **wide and short**. Spend height carefully: fixed chrome goes on the sides where possible (left rail), the top bar stays thin, and don't stack banners. Long prose lines are hard to read at 833 px wide, so text content is capped at a comfortable reading width (about 75 characters) and centred.
+- The screen is **wide and short**. Spend height carefully: fixed chrome goes on the sides where possible (left rail), the top bar stays thin, and don't stack banners. Long prose lines are hard to read at 1280 px wide, so text content is capped at a comfortable reading width (about 75 characters) and centred.
 - Secondary targets: phone and desktop browser (for preview/editing). They must work but don't drive design.
 
 ## Hard requirements
@@ -191,7 +149,7 @@ Every game has a theme. Games in the same series share a **theme family**, so al
 ## Accessibility & robustness
 
 - Semantic HTML. Visible focus styles.
-- Test every screen at the largest font setting on `odin-browser` (731 × 355), and check the baseline `odin` (833 × 468).
+- Test every screen at the largest font setting on `deck-browser` (1280 × 712), and check the baseline `deck` (1280 × 800).
 
 
 ## Progress dashboard

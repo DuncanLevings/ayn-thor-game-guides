@@ -41,14 +41,14 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
   "goal": "full-100",                   // full-100 | completionist-lite | main-story
   "demo": false,                        // optional; true only for the test-fixture pack (hideable in Settings)
 
-  "device": {                           // how the game runs on the target device, the AYN Odin 3 Portal
+  "device": {                           // how the game runs on the target device, the Steam Deck
     "runsVia": "Windows layer (GameHub / Winlator)",
     "compat": "unknown",                // unknown | great | good | playable | poor | broken
     "notes": "Community reports + recommended settings; details in 00-setup",
     "verified": false                   // true only once the owner confirms on device
   },
-  "thor": { … },                       // optional, same shape, for the Ayn Thor (alternate target; any model).
-                                        // Shown under About when present. Record it whenever research covers the Thor.
+  "odin": { … }, "thor": { … },       // DEPRECATED: earlier research for the AYN Odin 3 Portal / Ayn Thor.
+                                        // Validated, never shipped or shown. Keep as a record; don't add new ones.
 
   "difficulty": {
     "setting": "Hardest available",     // what "max difficulty" means for THIS game
@@ -85,7 +85,7 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
       "changes": ["rebalance", "new-content"],   // rebalance | new-content | removes-content | qol | difficulty | visual
       "conflictsWith": ["classic-enhanced"],
       "requires": [],
-      "deviceCompat": "unknown",        // same scale as device.compat; thorCompat likewise for the Thor
+      "deviceCompat": "unknown",        // Steam Deck, same scale as device.compat (odinCompat/thorCompat are deprecated)
       "achievements": "Still unlock"    // effect on achievements, if known
     }
   ],

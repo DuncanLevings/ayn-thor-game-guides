@@ -8,7 +8,7 @@
   "status": "complete",
   "writtenThrough": "cc20-strongest-check",
   "goal": "full-100",
-  "device": {
+  "odin": {
     "runsVia": "RetroArch (Android) with the mGBA core",
     "compat": "great",
     "notes": "Same runtime as the vanilla guide; save lockdown and one-button reset in 00-setup. Sacred Trilogy-specific: a boot test (33 MB ROM) and one save/reset test (changed save code).",

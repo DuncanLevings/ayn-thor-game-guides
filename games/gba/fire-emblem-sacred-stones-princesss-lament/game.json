@@ -8,7 +8,7 @@
   "status": "complete",
   "writtenThrough": "l33-wrap-up",
   "goal": "full-100",
-  "device": {
+  "odin": {
     "runsVia": "RetroArch (Android) with the mGBA core",
     "compat": "great",
     "notes": "Same runtime as the vanilla guide; save lockdown and one-button reset in 00-setup. Lament-specific: Autoend Turns off, and one save/reset test (hooked save code).",

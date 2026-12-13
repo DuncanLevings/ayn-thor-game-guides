@@ -8,7 +8,7 @@
   "status": "complete",
   "writtenThrough": "175-completion-check",
   "goal": "full-100",
-  "device": {
+  "odin": {
     "runsVia": "GameNative (Windows layer with Steam)",
     "compat": "unknown",
     "notes": "Odin 3 reports on GameNative: 5/5 at about 62 FPS with proton-9.0-x86_64 and Turnip Gen8 V30 (GameNative 1.2), some graphics glitches, many failures on older versions. No Portal reports yet. Settings in 000-setup.",
@@ -44,7 +44,7 @@
       "conflictsWith": [
         "overlord-v3"
       ],
-      "deviceCompat": "unknown",
+      "odinCompat": "unknown",
       "thorCompat": "unknown",
       "achievements": "Still unlock (owner-confirmed)"
     },
@@ -63,7 +63,7 @@
       "conflictsWith": [
         "classic-enhanced"
       ],
-      "deviceCompat": "unknown",
+      "odinCompat": "unknown",
       "thorCompat": "unknown",
       "achievements": "Still unlock (owner-confirmed)"
     }

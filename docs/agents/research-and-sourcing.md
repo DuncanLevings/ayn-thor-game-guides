@@ -117,13 +117,13 @@ Transcripts are research input like any other source: paraphrase, never copy.
 
 ## Device compatibility research
 
-The target is the **AYN Odin 3 Portal** (Qualcomm Dragonwing Q8, reported as Snapdragon 8 Elite class). The **Ayn Thor** (any model; Snapdragon 8 Gen 2) is the alternate target and may replace it. When Thor-specific reports turn up during research, record them in the pack's `thor` / `thorCompat` fields rather than discarding them; don't spend extra research budget on the Thor unless the owner asks.
+The target is the **Steam Deck** (LCD or OLED, SteamOS). The AYN Odin 3 Portal and Ayn Thor are deprecated: don't research them, and leave the old `odin` / `thor` fields as they are.
 
 For every game (and every mod the owner chose):
-- Search for reports on the **Odin 3 Portal** and the **Odin 3** (same chip family) first, then on other Snapdragon 8 Elite Android handhelds and phones. Older Snapdragon 8 Gen 2 reports (Ayn Thor, Odin 2 family, Retroid Pocket 5/Mini) are a weaker proxy: a game that works there usually works here, but GPU-driver issues differ between Adreno generations, so say which chip a report came from. Use similar emulator/Windows-layer setups too.
-- Good sources: community compatibility spreadsheets and databases for Android handhelds, Reddit (r/SBCGaming, r/EmulationOnAndroid, r/AYN), YouTube performance tests, emulator/Windows-layer compatibility lists.
+- Search for **Steam Deck** reports first: Valve's Deck Verified rating for Steam games, ProtonDB reports (say which Proton version), and emulator setups on SteamOS (EmuDeck, RetroArch, standalone emulators). Other Linux/Proton or x86 handheld reports are a weaker proxy; say where a report came from.
+- Good sources: ProtonDB, Steam's Deck Verified details, EmuDeck documentation, Reddit (r/SteamDeck, r/EmuDeck, r/SBCGaming), YouTube performance tests, emulator compatibility lists.
 - Record: runtime and version, key settings, expected performance, known issues and workarounds.
-- **App switching**: the owner switches to the guide through Android's recent apps mid-game. Record whether the runtime survives being backgrounded (keeps running or pauses cleanly, doesn't crash, lose audio, drop the controller or reload), and any setting that helps (e.g. a "keep running in background" option). If switching is unsafe, `00-setup` says so and tells the player to pause or save first.
+- **App switching**: the owner brings the guide up over the game mid-game (Steam button in Gaming Mode, or a window toggle in Desktop Mode). Record whether the runtime survives losing focus (keeps running or pauses cleanly, doesn't crash, lose audio, drop the controller or reload), and any setting that helps (e.g. a "keep running in background" option). If switching is unsafe, `00-setup` says so and tells the player to pause or save first.
 - **Dual-screen systems** (DS/3DS, Wii U): research the single-screen layout to use (side by side, stacked, swap hotkey), since both screens share the one display.
 - For emulated games, also research the **save lockdown** (`guide-authoring.md` → Save discipline): the exact settings to unbind, disable and hide save states, load states, slots and rewind in that emulator version; a menu/hotkey combo that doesn't collide with the soft-reset combos; the emulator's core Restart path; the game's own soft-reset combo; and whether the emulator loses SRAM writes if killed rather than quit.
 - It's always `verify` until the owner confirms it on device.

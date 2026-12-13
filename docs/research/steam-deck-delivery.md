@@ -1,6 +1,6 @@
-# Steam Deck delivery (idea, not started)
+# Steam Deck delivery (target device; wrapper not started)
 
-Status: **parked idea** (owner, 2026-12-12). Nothing is built. Pick it up if the owner switches to a Steam Deck. Two approaches, both loading the same GitHub Pages URL. The app and content packs stay unchanged; these are wrappers around the existing build.
+Status: **target chosen, wrapper not built** (owner, 2026-12-13: the Steam Deck is the primary target; the Odin and Thor are deprecated). Nothing below is built yet, and the owner picks the approach. Two approaches, both loading the same GitHub Pages URL. The app and content packs stay unchanged; these are wrappers around the existing build.
 
 The `deck` and `deck-browser` preview presets and the provisional Steam Deck section of `docs/agents/ui-guidelines.md` already exist (commit `15d2e70`).
 

@@ -19,9 +19,9 @@ export default defineConfig({
       injectRegister: false,
       includeAssets: ['icons/*.png', 'icons/*.svg'],
       manifest: {
-        name: 'Thor Game Guides',
+        name: 'Game Guides',
         short_name: 'Guides',
-        description: 'Offline step-by-step game guides for the AYN Odin 3 Portal.',
+        description: 'Offline step-by-step game guides for the Steam Deck.',
         display: 'fullscreen',
         display_override: ['fullscreen', 'standalone'],
         orientation: 'any',

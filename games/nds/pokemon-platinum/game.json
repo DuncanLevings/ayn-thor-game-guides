@@ -8,7 +8,7 @@
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
-  "device": {
+  "odin": {
     "runsVia": "DS emulator on Android (researched in Stage 2)",
     "compat": "unknown",
     "notes": "",

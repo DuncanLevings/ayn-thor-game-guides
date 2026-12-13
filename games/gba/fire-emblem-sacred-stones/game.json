@@ -8,7 +8,7 @@
   "status": "complete",
   "writtenThrough": "cc28-strongest-check",
   "goal": "full-100",
-  "device": {
+  "odin": {
     "runsVia": "RetroArch (Android) with the mGBA core",
     "compat": "great",
     "notes": "GBA is light work for this chip; no device-specific reports found. RetroArch with save lockdown and a one-button reset (no RetroAchievements login); details in 00-setup",
@@ -43,7 +43,7 @@
         "bugfix",
         "difficulty"
       ],
-      "deviceCompat": "unknown"
+      "odinCompat": "unknown"
     }
   ],
   "phases": [

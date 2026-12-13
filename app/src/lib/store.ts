@@ -142,6 +142,7 @@ export async function resetGame(gameId: string) {
 
 // ---- export / import
 export interface Backup {
+  /** Legacy app id, kept so older backups still import. */
   app: 'thor-game-guides';
   progressSchemaVersion: number;
   exportedAt: string;
@@ -158,7 +159,7 @@ export function makeBackup(): Backup {
 
 export function parseBackup(text: string): Backup {
   const b = JSON.parse(text) as Backup;
-  if (b.app !== 'thor-game-guides') throw new Error('Not a Thor Game Guides backup file.');
+  if (b.app !== 'thor-game-guides') throw new Error('Not a Game Guides backup file.');
   if (b.progressSchemaVersion > PROGRESS_SCHEMA) throw new Error('Backup is from a newer app version. Update the app first.');
   if (!b.games || typeof b.games !== 'object') throw new Error('Backup has no game data.');
   return b;

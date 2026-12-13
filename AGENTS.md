@@ -1,11 +1,11 @@
-# AGENTS.md — Ayn Thor Game Guides
+# AGENTS.md — Game Guides
 
 Read this first. It is the entry point for any AI agent (Codex, Claude Code, etc.) working in this repo.
 
 ## What this project is
 
-A personal, offline-first **game guide web app** for the **AYN Odin 3 Portal** (Max, 16 GB / 1 TB): a single-screen Android handheld with a 7" 1920×1080 OLED touchscreen, held in landscape.
-The game and the guide share that one screen. The player **switches between them** with Android's recent-apps switch, so the guide is opened many times per session for a few seconds at a time. It must reopen exactly where it was and show the current step at a glance. The CSS viewport is provisional until measured on the device (`ui-guidelines.md` → Target device). The **Ayn Thor** (any model, dual screen) is the alternate target and may replace the Odin; keep the app working at its presets.
+A personal, offline-first **game guide web app** for the **Steam Deck** (LCD or OLED): a single-screen handheld with a 7" or 7.4" 1280×800 touchscreen, held in landscape.
+The game and the guide share that one screen. The player **brings the guide up over the game** (a Steam client tab from the Steam button in Gaming Mode, or a window toggle on a back paddle in Desktop Mode; the wrapper is not chosen yet, see `docs/research/steam-deck-delivery.md`), so the guide is opened many times per session for a few seconds at a time. It must reopen exactly where it was and show the current step at a glance. The CSS viewport is provisional until measured on the device (`ui-guidelines.md` → Target device). The AYN Odin 3 Portal and Ayn Thor are **deprecated** targets: don't design, research or write for them.
 
 The guides are **not** generic wikis. Each game has:
 

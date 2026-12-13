@@ -38,9 +38,9 @@ The owner deliberately removes every shortcut that would undo a mistake outside 
 
 Steps and handbook text say exactly this: "soft reset (combo) and load the save from [step]", never "load a state" or "rewind".
 
-**Clean exits.** Android emulators (RetroArch especially, possibly others) may not flush buffered SRAM writes if the app is swiped away from Recents, so the save can be lost. Assume the owner always quits via the emulator's Close Content / Quit, and tell them to in `00-setup`.
+**Clean exits.** Emulators (RetroArch especially, possibly others) may not flush buffered SRAM writes if they are killed (for example with Steam's Exit Game) instead of quit, so the save can be lost. Assume the owner always quits via the emulator's Close Content / Quit, and tell them to in `00-setup`.
 
-**Hotkeys must not collide with the reset combos.** No emulator hotkey or menu-toggle combo may use Start + Select, L + R + Start + Select, or any other soft-reset combo above (or the current game's own reset combo). Research a combo or dedicated button that's free for that emulator on the Odin 3 Portal.
+**Hotkeys must not collide with the reset combos.** No emulator hotkey or menu-toggle combo may use Start + Select, L + R + Start + Select, or any other soft-reset combo above (or the current game's own reset combo). Research a combo or dedicated button that's free for that emulator on the Steam Deck (Steam Input can remap back paddles for this).
 
 **`00-setup` for every emulated game** includes a lockdown step: unbind every save-state, load-state, slot and rewind hotkey; turn rewind and auto save/load state off; hide those entries from the emulator's menus where it allows (e.g. menu-visibility settings). It also includes a step to learn the game's reset method and the clean-exit routine. Research the exact settings for that emulator; don't guess menu paths.
 
@@ -58,7 +58,7 @@ Ask the owner (batch the questions, offer defaults) and record answers in `intak
 
 - **Exact version/edition**, DLC owned, patches, region/language. If the game has versions that can't be combined (regional ROMs, ROM hacks and overhauls), list them with a summary and reception, and ask which get guides. Each becomes its own pack under one `variant.of` group (`content-schema.md` → Versions vs mods).
 - **Mods**: does the game have a mod scene? List the notable mods with a one-line summary each and their known device compatibility, then ask which the owner plans to use. The guide supports *those* (the owner toggles them in the app); don't research every mod in existence.
-- **How it runs on the Odin 3 Portal**: don't ask the owner to know this. Research it in Stage 2 and present the findings. Ask only whether they've already tested it.
+- **How it runs on the Steam Deck**: don't ask the owner to know this. Research it in Stage 2 and present the findings. Ask only whether they've already tested it.
 - **Difficulty**: confirm max. If the game has no difficulty menu, propose what "max" means (in-game levers, self-imposed rules) based on research.
 - **Permadeath** (if the game has it): confirm the zero-loss policy.
 - **Save discipline grey areas** (see Save discipline): game-native undo/rewind mechanics, and for native PC games, save-file restores.
@@ -75,7 +75,7 @@ Research is the foundation. A route or step built on thin research gets rewritte
 
 Follow `research-and-sourcing.md`. **Build the source library and manifest first** (`research-and-sourcing.md` → The source library): pick core sources, preserve permitted captures privately, track reviewed and missing sections, run `npm run raw-map` after pastes, and write original evidence summaries. Use bounded, distinct parallel assignments where useful; full captures don't need model-written transcriptions. Start from `docs/research/source-registry.md`, and add any new useful sites to it when done. When a source blocks you, follow its **Blocked sources** rule: flag it to the owner and log it in `research/relay/requests.md`; never work around the block. Produce, in `research/` (not shipped):
 
-- `device-compat.md`: how the game (and each chosen mod) runs on the Odin 3 Portal, or failing that on same-chip handhelds, including whether it survives switching to the guide and back. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. For emulated games it also covers the **save lockdown** (exact settings to unbind/hide save states and rewind), a hotkey layout that avoids the reset combos, the game's soft-reset combo, and the clean-exit path. This feeds `game.json` `device` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
+- `device-compat.md`: how the game (and each chosen mod) runs on the Steam Deck (SteamOS), including whether it survives bringing the guide up and going back. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. For emulated games it also covers the **save lockdown** (exact settings to unbind/hide save states and rewind), a hotkey layout that avoids the reset combos, the game's soft-reset combo, and the clean-exit path. This feeds `game.json` `device` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
 - `systems.md`: every system that matters for 100% and for playing well: how it unlocks and when it becomes efficient. This becomes the **handbook outline**.
 - `difficulty.md`: what max difficulty means here and how it shifts the route (higher level targets, mandatory prep, harder bosses).
 - `missables.md`: everything permanently missable and its deadline. For permadeath games, also every character whose death locks content.
@@ -171,7 +171,7 @@ Before setting `status: "complete"`:
 - [ ] Media is within budget; every video has a text strategy alongside it
 - [ ] No spoiler text outside `:spoiler[]` in unreached content
 - [ ] No text recommends save states, load states or rewind; every retry says how to soft reset and which save to load; emulated games have the lockdown and clean-exit steps in `00-setup`
-- [ ] Previewed at every `odin*` preset and the `thor` preset in the app's preview mode; nothing scrolls horizontally
+- [ ] Previewed at the `deck` and `deck-browser` presets in the app's preview mode; nothing scrolls horizontally
 
 ## Extending or correcting a guide later
 
