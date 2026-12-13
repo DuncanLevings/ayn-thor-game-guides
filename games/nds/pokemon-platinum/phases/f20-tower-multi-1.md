@@ -9,6 +9,11 @@ recommendedLevel: "50"
 
 Pick the partner whose team covers yours.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Win multi battles 1 to 25 — `f20-tower-multi-1-battles` · grind / optional · AC-086 part
--->
+:::step{#f20-tower-multi-1-battles kind=grind priority=optional est=70m grants="Progress to the Multi Ability Ribbon" ifSkipped="No Multi Ability Ribbon; the four-ribbon achievement stays open" learn="hb:21-battle-frontier#battle-tower"}
+### Win Multi battles 1 to 25
+1. In the Battle Tower, choose **Multi Battle** with a computer partner. Partners you can pick: **Cheryl**, **Riley**, **Marley**, **Buck** and **Mira**, the trainers who travelled with you.
+2. You bring **two** Pokémon; your partner brings two. Pick a partner whose Pokémon cover your two's weaknesses.
+3. Keep **one Pokémon** in every Tower run (Single, Double and Multi): the ribbon achievement needs all four Tower ribbons on the same Pokémon.
+
+Done when: your Multi streak reaches 25.
+:::

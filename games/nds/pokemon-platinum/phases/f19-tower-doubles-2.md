@@ -9,6 +9,10 @@ recommendedLevel: "50"
 
 The streak continues.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Win doubles 26 to 50 — `f19-tower-doubles-2-battles` · grind / optional · Double Ability Ribbon
--->
+:::step{#f19-tower-doubles-2-battles kind=grind priority=optional est=70m grants="Progress to the Double Ability Ribbon" ifSkipped="No Double Ability Ribbon; the four-ribbon achievement stays open" learn="hb:21-battle-frontier#battle-tower"}
+### Win Double battles 26 to 50
+1. Carry on the Double streak.
+2. At **50 wins**, each Pokémon in the team gets the **Double Ability Ribbon**.
+
+Done when: your Double streak reaches 50.
+:::

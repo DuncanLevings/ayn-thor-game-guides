@@ -19,7 +19,7 @@ Items are removed; the roulette sets each battle's effect.
 :::
 
 :::plan
-1. Tap to stop the board. Aim for red squares (bad for the opponent) and avoid blue ones; watch the light's rhythm for a few laps first.
+1. Tap to stop the board. Each square shows its effect: aim for one that helps you (a blue square that heals or boosts your side) or hurts them (a red square that gives their side a status condition), and avoid the reverse. Watch the light's rhythm for a few laps first.
 2. **Medicham** takes double from Flying and Ghost. **Ludicolo** takes double from Flying, Poison and Bug. **Dusknoir** is very bulky: Ghost and Dark moves do double.
 3. A Flying attacker covers two of the three. Keep the streak going after Dahlia: gold is at the 49th ([next](step:f06-arcade-gold-streak)).
 :::

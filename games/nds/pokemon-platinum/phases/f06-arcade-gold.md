@@ -20,7 +20,7 @@ The streak continues.
 :::plan
 1. **Blaziken** takes double from Water, Ground, Flying and Psychic.
 2. **Togekiss** and **Zapdos** both take double from Ice and Rock: a Rock or Ice attacker handles two of the three. Zapdos also hits Water and Flying types hard with Electric moves.
-3. Aim the roulette at red squares as before.
+3. Aim the roulette at helpful squares as before.
 :::
 
 Done when: you have the Arcade gold print.

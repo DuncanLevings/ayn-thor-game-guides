@@ -11,7 +11,7 @@ Your own team, three per battle.
 
 ::::step{#f03-tower-silver-streak kind=boss priority=optional est=60m achievement="catch-these-palms" collects="print-tower-silver" grants="The Tower silver print, the Ability Ribbon for the three that win and 26 BP" ifSkipped="No Tower print; the gold print continues the same streak, so it waits too" learn="hb:21-battle-frontier#battle-tower"}
 ### Win 21 single battles in a row and beat Palmer
-**Prep:** in the Battle Tower, choose **Single Battle** and register **three** of your Frontier six. You keep those three for the whole streak, so pick three that cover each other: for example a fast physical attacker, a fast special attacker and the bulky one. Save first. You can save and quit between battles.
+**Prep:** in the Battle Tower, choose **Single Battle** and register **three** of your Frontier six. You keep those three for the whole streak, so pick three that cover each other: for example a fast physical attacker, a fast special attacker and the bulky one. Use one of them in every later Tower run too (Doubles, Multi): an achievement wants all four Tower ribbons on the same Pokémon. Save first. You can save and quit between battles.
 
 :::threats
 - Opponents get stronger each round of seven.
