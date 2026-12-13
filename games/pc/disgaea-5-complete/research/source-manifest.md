@@ -6,7 +6,11 @@ Bootstrapped 2026-12-08 from the existing source register and private library; n
 
 Private library: research/source-notes/ beside this file (git-ignored). This checkout currently has it. Restore it from an owner-managed copy to this same path; no backup location was supplied. Raw owner pastes are under raw/; raw-map.md locates headings. If unavailable, use original committed research notes and retrieve only named gaps. Relay responses are also private under relay/*.response.md.
 
-## Current reviewed evidence — device change (2026-12-08)
+## Current reviewed evidence — Steam Deck (2026-12-13)
+
+- [S88]–[S94] (see sources.md): Valve Deck report, ProtonDB summary, Steam Deck and intro-movie threads, Disgaea5Fix page, store/SteamDB, VaporLens. Status: fetched 2026-12-13 through a summarising fetch tool; the private captures in source-notes/cap/steamdeck/ are summaries, not raw text. ProtonDB report text, PCGamingWiki and the SteamDB depot page were blocked (JS-rendered or 403). Used in device-compat.md, 000-setup and handbook 01/21.
+
+## Earlier evidence — device change to the Odin 3 Portal (2026-12-08, deprecated target)
 
 - [S84] GameNative compatibility list, Odin 3 rows. Status: structured rows and three report configs captured 2026-12-08 at source-notes/S84-gamenative-odin3-reports.md; complete for the Disgaea 5 Complete filter on that date. Used in device-compat.md and 000-setup.
 - [S85] GameNative v1.4.2 source files (ContainerUtils.kt, GPUInformation.java, BestConfigService.kt, arrays.xml, GeneralTab.kt, strings.xml, MainActivity.kt). Status: relevant functions read 2026-12-08, not captured (public repo; re-read at a tag if needed). Used in device-compat.md.

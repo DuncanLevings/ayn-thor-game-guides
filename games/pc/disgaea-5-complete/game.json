@@ -8,6 +8,12 @@
   "status": "complete",
   "writtenThrough": "175-completion-check",
   "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton), Steam Deck Verified",
+    "compat": "great",
+    "notes": "Deck Verified (all four checks pass) and ProtonDB Gold trending Platinum. Use Steam default Proton. The intro movie can black-screen: 000-setup sets SkipMovie=1. Mods need device tests.",
+    "verified": false
+  },
   "odin": {
     "runsVia": "GameNative (Windows layer with Steam)",
     "compat": "unknown",
@@ -31,7 +37,9 @@
     {
       "id": "classic-enhanced",
       "name": "Classic Disgaea 5 Enhanced",
-      "aliases": ["CD5E"],
+      "aliases": [
+        "CD5E"
+      ],
       "version": "1.2",
       "url": "https://steamcommunity.com/app/803600/discussions/0/1648792158828778141/",
       "summary": "Classic-style rebalance: no Overloads, harder Item World, extra permanent characters.",
@@ -44,6 +52,7 @@
       "conflictsWith": [
         "overlord-v3"
       ],
+      "deviceCompat": "unknown",
       "odinCompat": "unknown",
       "thorCompat": "unknown",
       "achievements": "Still unlock (owner-confirmed)"
@@ -51,7 +60,10 @@
     {
       "id": "overlord-v3",
       "name": "Overlord Edition",
-      "aliases": ["Overlord V3", "Overlord mod"],
+      "aliases": [
+        "Overlord V3",
+        "Overlord mod"
+      ],
       "version": "3",
       "url": "https://www.reddit.com/r/Disgaea/comments/1w99km7/disgaea_5_overlord_mod_v3_playable_majin_and_more/",
       "summary": "New classes and characters, special rebalance, raised caps and many quality-of-life changes.",
@@ -63,6 +75,7 @@
       "conflictsWith": [
         "classic-enhanced"
       ],
+      "deviceCompat": "unknown",
       "odinCompat": "unknown",
       "thorCompat": "unknown",
       "achievements": "Still unlock (owner-confirmed)"

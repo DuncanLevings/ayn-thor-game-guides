@@ -6,7 +6,11 @@ Updated 2026-12-08. Bootstrapped from existing research notes and sources.md bec
 
 Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 27 verify flags stay open for play-time confirmation (to-confirm.md).
 
-## Latest batch: device change to the Odin 3 Portal (2026-12-08)
+## Latest batch: device change to the Steam Deck (2026-12-13)
+
+See device-compat.md (SD-01 to SD-12; the Odin research moved to odin-compat.md). Deck Verified [S88], ProtonDB Gold [S89], stock Proton, SkipMovie=1 kept [S90][S91]. 000-setup rewritten for the Deck: install, switching (bring the guide up at the base or on your turn; verify), intro movie via Desktop Mode and Dolphin, options, cloud, Overlord via launch option [S92] (verify), CD5E via Browse local files (verify). 000-setup-container deprecated (GameNative-only). Handbook 01, 21 and 004 button note no longer mention the Odin or Android. game.json `device` filled (compat great, unverified); `odin`/`thor` kept as deprecated. Blocked: ProtonDB report text, PCGamingWiki, SteamDB depot (no relay needed; device tests settle the open items). Next: owner tests on the Deck.
+
+## Earlier batch: device change to the Odin 3 Portal (2026-12-08)
 
 See device-compat.md. Odin 3 GameNative reports [S84] and GameNative v1.4.2 source [S85] retargeted 000-setup: proton-9.0-x86_64 + Turnip Gen8 V30 container (verify: no Portal or 1.3+ reports), new step 000-setup-switching (Suspend and auto-resume; verify: no report of resuming this game), intro movie still skipped, button notes moved to the Odin (Nintendo-style ABXY [S86]). Handbook 01/21 and 004 button note updated. game.json gained `device`; `thor` kept as deprecated. No blocked sources, no relay needed. Next: owner tests on device; resolve the two new to-confirm entries.
 

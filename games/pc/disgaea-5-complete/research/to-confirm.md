@@ -9,24 +9,19 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 ## Open
 
 ### 000-setup-overlord (device test only)
-- **Question**: Does Overlord V3's `dinput8.dll` hook load under GameNative on the Odin 3 Portal (proton-9.0-x86_64 + Box64, per device-compat.md)?
-- **Tried**: the install route and DLL override are confirmed from GameNative 1.4.1's source [S38]. No report of this mod running under GameNative or Winlator was found.
+- **Question**: Does Overlord V3's `dinput8.dll` hook load under Proton on the Steam Deck with the launch option `WINEDLLOVERRIDES="dinput8=n,b" %command%`?
+- **Tried**: device-compat.md SD-11. The same override is documented on the Deck for another `dinput8` mod of this game, Lyall's Disgaea5Fix [S92]. No report of Overlord itself on Proton was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
 ### 000-setup-cd5e (device test only)
-- **Question**: Does CD5E's modified `disgaea5.exe` run under GameNative on the Odin 3 Portal?
-- **Tried**: the file replacement is confirmed from GameNative's source [S38]. No report of CD5E under GameNative was found.
-- **Blocked**: none. Only a run on the device can answer this.
-
-### 000-setup-container (device test only)
-- **Question**: Does the Portal report an Adreno 83x renderer (so GameNative applies its 8 Elite defaults), and does the game reach the title screen with proton-9.0-x86_64, Turnip Gen8 V30 and DXVK?
-- **Tried**: GameNative compatibility list [S84] (Odin 3 only; no Portal or 1.3/1.4 rows) and GameNative v1.4.2 source [S85].
+- **Question**: Does CD5E's modified `disgaea5.exe` run under Proton on the Steam Deck?
+- **Tried**: device-compat.md SD-12; the CD5E thread [S18] has no Linux notes, and no Proton report was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
 ### 000-setup-switching (device test only)
-- **Question**: With Suspend Behavior set to Suspend and auto-resume, does the game resume cleanly (picture, sound, controller) after switching to the guide and back?
-- **Tried**: GameNative pause/resume code [S85]; no report of switching apps mid-game for this title on any device.
-- **Blocked**: none. Only a run on the device can answer this.
+- **Question**: Does the game keep its picture, sound and controls after the Steam menu or a guide tab is brought up over it, and after the Deck sleeps and wakes?
+- **Tried**: Valve's Deck report [S88], ProtonDB summary [S89] and the 2022 Deck thread [S90]; none covers overlays or sleep for this title.
+- **Blocked**: ProtonDB report text and PCGamingWiki were not fetchable (JS-rendered / 403). Only a run on the device can settle it.
 
 ### 095-records-2-index (finite 100%?)
 - **Question**: Does the Netherworld index have a finite 100%, and how does the Data Shop show it?
@@ -83,6 +78,9 @@ Low priority: the owner parked these. They won't be chased by research or relay;
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ## Resolved
+
+### 000-setup-container — retired 2026-12-13
+- The step was GameNative-only (Odin 3 Portal). The Steam Deck uses Steam's default Proton (device-compat.md SD-02); the step is deprecated.
 
 ### hb:25-overlord-edition, 028-postgame-setup-overlord-recruits — 2026-12-07
 Overlord's own `custom_wishes.txt` gates plus the PC flag database [S76]: 399 = Episode 3 cleared, so Stella/Rutile open at the start of Episode 4. 17127 = Dark Knight rank 1 unlocked, so Battle Suit opens after completing Black Knight (Wrestler, Lady Samurai and Ninja each Rank 2). It has no fixed episode gate. Handbook and step corrected; verify removed, along with the unsupported Carnage/Baal checks.

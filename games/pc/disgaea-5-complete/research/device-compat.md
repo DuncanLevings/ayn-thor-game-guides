@@ -1,50 +1,35 @@
-# Device compatibility — Disgaea 5 Complete on the AYN Odin 3 Portal
+# Device compatibility — Disgaea 5 Complete on the Steam Deck
 
-Researched 2026-12-08 after the target device changed from the Ayn Thor to the Odin 3 Portal (single 7" 1080p screen; the guide is reached by switching apps). Supersedes `thor-compat.md` for the target device; that file and `phase-notes/000-setup.md` stay as evidence about the same runtime on the older chip (Snapdragon 8 Gen 2, Adreno 740). `device.verified` stays `false`.
+Researched 2026-12-13, when the target device changed to the Steam Deck (LCD or OLED, SteamOS, Gaming Mode). The Odin 3 Portal and Ayn Thor research is kept in `odin-compat.md` and `thor-compat.md` as history only. `device.verified` stays `false` until the owner confirms on the Deck. Source IDs are in `sources.md`; private captures are in `source-notes/cap/steamdeck/` (git-ignored, summaries of the fetched pages).
 
-## Evidence
+## Runtime
 
-- **[S84]** GameNative compatibility list, Odin 3 rows (Adreno 830, Android 15). Two 5/5 (one at 62 FPS on GameNative 1.2.0), two 4/5 (63 FPS with graphics glitches; audio glitches on 0.8.0), one 3/5 with graphics glitches. About 30 "does not open" rows on 0.8–1.0 (April–June 2026), before GameNative shipped the Gen8 Turnip driver as the 8 Elite default. No rows yet at 1.3 or 1.4, and none tagged Odin 3 Portal. Private capture: `source-notes/S84-gamenative-odin3-reports.md`.
-- **[S85]** GameNative source at v1.4.2 (released 2026-12-07), read through the GitHub API:
-  - `ContainerUtils.kt`: on an Adreno 83x GPU, new containers default to bionic, `proton-11.0-3-arm64ec-2`, the Wrapper driver with **Turnip Gen8 V30**, DXVK 2.4.1-gplasync and VKD3D 2.14.1. `BestConfigService.kt` also swaps community configs to Gen8 V30 on 83x GPUs.
-  - `GPUInformation.java`: "8 Elite" is detected from the renderer name (`Adreno … 83x/84x/85x`).
-  - `arrays.xml`: `proton-9.0-x86_64` is still offered for bionic containers.
-  - `GeneralTab.kt` / `strings.xml` / `MainActivity.kt`: **Suspend Behavior** has three options. *Suspend until Resume button* (default) pauses the game when GameNative loses focus and waits for a Resume tap. *Suspend and auto-resume* pauses and resumes on return. *Never suspend* keeps the game running in the background.
-- **[S86]** Odin 3 button layout: Notebookcheck's Odin 3 first look says AYN chose a Nintendo-style ABXY layout, as on the Thor. RetroHandhelds' Portal pre-order article lists an "ABXY Buttons (NS Layout)" accessory. No source says the Portal differs from the Odin 3. https://www.notebookcheck.net/AYN-reveals-first-look-at-the-Odin-3-and-it-has-a-familiar-design.1099749.0.html ; https://retrohandhelds.gg/ayn-odin-3-portal-now-available-for-pre-order-shipping-begins-in-early-november/
-- **[S87]** Turnip on the Adreno 830: Held Games says maintained community Gen8 builds exist (one developed on an Odin 3), while upstream Mesa support covers the Adreno 840 first. A Handheld Hideout Portal review Q&A says DXVK titles run well on the 830 but the 8 Elite Turnip drivers can still glitch or freeze. https://heldgames.com/guides/turnip-drivers-guide ; https://handheldhideout.neocities.org/articles/odin-3-portal-developer-qa
-
-## Chip
-
-The Portal uses the Qualcomm Dragonwing Q8, reported as Snapdragon 8 Elite class. The Odin 3 reports [S84] show `Adreno (TM) 830`. Whether the Portal reports the same renderer name, which triggers GameNative's 8 Elite defaults, isn't confirmed: **to be confirmed while playing** (GameNative's graphics-driver default on a fresh container shows it).
-
-## Recommended setup (for 000-setup)
-
-1. GameNative **1.4.1 or newer** (menu names in `000-setup` come from 1.4.1 [S38]). Its 8 Elite defaults already select Turnip Gen8 V30 and DXVK 2.4.1-gplasync [S85].
-2. Container settings matching the working Odin 3 reports [S84]:
-   - **Wine Version**: `proton-9.0-x86_64`. Both 60+ FPS Odin 3 reports used it with Box64; no Odin 3 report used the arm64ec builds. If it won't start, try the default arm64ec build as the alternative.
-   - **Graphics driver**: Wrapper with **Turnip Gen8 V30**.
-   - **DX Wrapper**: DXVK (2.4.1-gplasync).
-   - **Steam Input**: off (unchanged from the Thor setup).
-   - **Processor affinity**: all 8 cores (the 4/5 report; the 5/5 used 7).
-   - **Exec arguments** `-windowed -noborder` (Thor finding [S31]; no Odin 3 report contradicts it).
-3. **Intro movie off** (`SkipMovie=1`). Both 5/5 Thor configs needed it [S31]. The Odin 3 reports don't say whether the movie plays, and many Odin 3 failures are "does not open". Skipping it is cheap insurance.
-4. **Suspend Behavior → Suspend and auto-resume** [S85]. Switching to the guide pauses the game and returning resumes it without an extra tap. Disgaea is turn-based, so nothing is lost while it's paused. Whether the game resumes cleanly after being paused under Wine isn't reported anywhere: **to be confirmed while playing**. The fallback is *Suspend until Resume button* (the default).
-
-## Known issues
-
-- "Graphics glitches" tags on two of the 1.2.1 reports, unspecified [S84]. Turnip on the 830 is still maturing [S87].
-- Most Odin 3 failures predate the Gen8 default (0.8–1.0) [S84]. No 1.3/1.4 reports exist yet.
-
-## Mods
-
-- Overlord Edition V3 loads through `dinput8.dll` and needs the `WINEDLLOVERRIDES` override; CD5E replaces two game files. The install method is runtime-level (GameNative import/export [S36][S38]) and doesn't depend on the chip. No Odin 3 report covers either mod: unchanged `verify`.
+- **SD-01 Steam Deck Verified.** Valve's Deck compatibility report for app 803600 passes all four checks: the default controller configuration works, on-screen glyphs match the Deck's buttons, interface text is legible at the Deck's resolution, and the default configuration performs well [S88]. The report's category value (3) is read as Verified; the store HTML fetched without the badge, so the label is inferred from the value, not seen.
+- **SD-02 Proton.** ProtonDB summary: Gold overall, best reported Platinum, trending Platinum, 61 reports [S89]. A 2022 Steam Deck thread reports it running well on stock Proton with some frame dips; only the intro movie failed. A user there advised stock Proton over Proton-GE [S90]. **Recommendation:** Steam's default compatibility tool for a Verified game (no forced Proton version, no launch options) for vanilla. One ProtonDB snippet used an older Proton with `PROTON_NO_ESYNC=1`; treated as an outlier and not routed.
+- **SD-03 Intro movie.** On Proton the intro movie can show a black screen with audio, so the game looks hung. `SkipMovie=1` in `config.ini` fixes it in several reports, and the movie is the game's only video, so nothing else is lost [S91][S90]. `MovieType` changes work for some users only [S91]. **00-setup keeps the movie off from the start**, as it already did on the older targets.
+- **SD-04 Display.** Text legible per Valve [S88]. A 2019 report ties the black movie to changing the resolution [S91]. 00-setup tells the player to leave display settings as the game starts them on the Deck. No Deck report of a windowed/fullscreen freeze was found; the earlier Wine-era warning stays as a precaution.
+- **SD-05 Performance.** The game runs at its 60 FPS target on the Deck with occasional dips [S90]. An aggregator claims some players cap CPU cores to avoid crashes [S94]; low confidence, mostly Windows 11 reports, not routed.
 
 ## Controls
 
-Nintendo-style ABXY by position [S86], the same as the Thor. With Steam Input off the game sees an Xbox pad, so the game's **X** (Xbox left button) is the button printed **Y** on the device, as the handbook already explains for the Thor.
+- **SD-06** Valve's glyph check passes [S88], and the Deck's face buttons are Xbox-layout: **A** bottom, **B** right, **X** left, **Y** top. The handbook's Xbox button names therefore match both the prompts and the printed letters. The Odin-specific "printed Y" notes are removed. Unchecked: the name of Valve's default template (not needed by any step).
 
-## Remaining gaps (to-confirm)
+## Saves, cloud and quitting
 
-- The Portal's GPU renderer name and whether GameNative applies its 8 Elite defaults.
-- A clean pause and resume under Suspend and auto-resume.
-- Whether the intro movie works on the Odin with these settings (only matters if the owner wants it).
+- **SD-07 Save location.** Windows: `%AppData%/Nippon Ichi Software, Inc/Disgaea 5 Complete/<Steam account number>/` with `SaveData` and `keysettings.bin` [S93]; `config.ini` sits in the same numbered folder [S91]. Under Proton that maps to `steamapps/compatdata/803600/pfx/drive_c/users/steamuser/AppData/Roaming/Nippon Ichi Software, Inc/Disgaea 5 Complete/<number>/` inside the Steam library that holds the game (internal: `~/.local/share/Steam/`; microSD: the card's `steamapps` folder). The Proton path follows Proton's standard prefix layout; not observed on a Deck listing.
+- **SD-08 Steam Cloud** is supported [S93]. Data-safety backup only (owner rule, handbook 21).
+- **SD-09 Quitting.** No report of lost saves after Steam's Exit Game or after sleep was found. The general rule applies anyway: Exit Game force-closes the process, so 00-setup and handbook 21 tell the player to quit from the game's own menu after saving.
+- **SD-10 Sleep and the Steam menu.** No Disgaea 5 report on suspend/resume or on bringing up the Steam menu or a guide tab over it. Disgaea is turn-based and battles wait for input, so the game running behind the overlay costs nothing. Sleep with an unsaved base visit is the risk: 00-setup says save first. **Device test** (to-confirm.md).
+
+## Mods
+
+- **SD-11 Overlord Edition V3** loads through `dinput8.dll`. Proton loads the game's own `dinput8.dll` only with the DLL override; the standard Steam launch option is `WINEDLLOVERRIDES="dinput8=n,b" %command%`. This exact method is documented for another `dinput8` mod of this game on the Deck/Linux (Lyall's Disgaea5Fix) [S92]. No report of Overlord itself on Proton was found. Files go next to `disgaea5.exe` in `steamapps/common/Disgaea 5 Complete/` [S92] (folder name confirmed there). **Device test.**
+- **SD-12 Classic Disgaea 5 Enhanced** replaces `disgaea5.exe` and `Data/Database/database_0.dat` [S18]. Plain file replacement, so Proton should run the replaced exe like the original; no Linux report exists. **Device test.**
+- File access on the Deck: Desktop Mode, Steam → the game → Manage → Browse local files opens the install folder in Dolphin. The Proton prefix sits under a hidden folder (`.local`); Dolphin shows hidden files with Ctrl+H. Edits use any text editor (KDE's Kate ships with SteamOS).
+
+## Remaining gaps (to-confirm.md, device tests only)
+
+- 000-setup-switching: the game survives the Steam menu or a guide tab over it, and sleep, with picture, sound and controller intact.
+- 000-setup-overlord: Overlord's hook loads under Proton with the override.
+- 000-setup-cd5e: CD5E's exe runs under Proton.
+- Not checked (blocked fetches): ProtonDB report text, PCGamingWiki (403), SteamDB depot size (403). Install size uses the store's 20 GB requirement.

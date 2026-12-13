@@ -1,14 +1,14 @@
 ---
 id: 21-saves-and-retries
 title: "Saves, retries and quitting"
-summary: "In-game saves only, when Retry or Give Up is allowed, and the clean exit in GameNative."
+summary: "In-game saves only, when Retry or Give Up is allowed, and the clean exit on the Steam Deck."
 ---
 
 This guide plays by one rule: **progress lives only in the game's own saves**, and a bad result is kept unless a battle is outright lost. It keeps the run honest and the guide's numbers meaningful.
 
 ## Saving
 
-- Disgaea 5 has **99 save slots** (`Save_001` to `Save_099`) plus a system file. Steam Cloud syncs them, and GameNative uploads them when the game closes.
+- Disgaea 5 has **99 save slots** (`Save_001` to `Save_099`) plus a system file. Steam Cloud syncs them when the game closes.
 - Save from the main menu at the base (**Y**). Use **one main slot** and overwrite it as you go.
 - The **Autosave** option (Options) saves when you return to the base. Leaving it on is fine; still save manually in your main slot.
 - Use a **second slot** only where a step tells you to: before the final boss, before a big irreversible choice. The step names the slot.
@@ -38,9 +38,9 @@ Then change something before trying again: levels, gear, the deployment, or one 
 
 ## Quitting cleanly
 
-Windows games on Android can lose the last save if the app is killed mid-write.
+Steam's **Exit Game** force-closes the game, so a save still being written can be lost.
 
 1. Save at the base.
 2. Quit from the game's own menu (return to the title, then exit).
-3. Wait for GameNative to finish closing the game and syncing the cloud save before you leave the app.
-4. Switching to this guide through Recents is fine: GameNative pauses the game. Never **swipe GameNative away** from Recents while the game is running; that kills it before it saves and syncs.
+3. Let Steam finish syncing the cloud save before you power the Deck off.
+4. Bringing this guide up over the game is fine: Disgaea waits for your input. Do it at the base, in a menu or on your turn, not mid-animation. Save before putting the Deck to sleep, and never close the running game with **Exit Game**.
