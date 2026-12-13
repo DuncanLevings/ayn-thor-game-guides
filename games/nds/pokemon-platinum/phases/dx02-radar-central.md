@@ -8,11 +8,60 @@ est: 75m
 
 Same method.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Catch Baltoy on Route 206 — `dx02-radar-central-baltoy` · collect / optional · dex: Baltoy · Poké Radar (RT-21)
-- Catch Stantler on Route 207 — `dx02-radar-central-stantler` · collect / optional · dex: Stantler · Poké Radar (RT-21)
-- Catch Smeargle on Route 208 — `dx02-radar-central-smeargle` · collect / optional · dex: Smeargle · Poké Radar (RT-21)
-- Catch Tyrogue on Route 211 west — `dx02-radar-central-tyrogue` · collect / optional · dex: Tyrogue · Poké Radar (RT-21)
-- Catch Miltank on Route 210 south — `dx02-radar-central-miltank` · collect / optional · dex: Miltank · Poké Radar (RT-21)
-- Catch Tauros on Route 210 south — `dx02-radar-central-tauros` · collect / optional · dex: Tauros · Poké Radar (RT-21)
--->
+:::step{#dx02-radar-central-baltoy kind=collect priority=optional est=10m collects="dex-343-baltoy" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+### Catch Baltoy on Route 206
+1. Use the Poké Radar in the grass on **Route 206**.
+2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Baltoy** (level 16 or 17 or 18 or 19).
+3. Catch one.
+
+Done when: Baltoy shows as caught in the Pokédex.
+:::
+
+:::step{#dx02-radar-central-stantler kind=collect priority=optional est=10m collects="dex-234-stantler" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+### Catch Stantler on Route 207
+1. Use the Poké Radar in the grass on **Route 207**.
+2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Stantler** (level 5 or 6 or 7).
+3. Catch one.
+
+Done when: Stantler shows as caught in the Pokédex.
+:::
+
+:::step{#dx02-radar-central-smeargle kind=collect priority=optional est=10m collects="dex-235-smeargle" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+### Catch Smeargle on Route 208
+1. Use the Poké Radar in the grass on **Route 208**.
+2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Smeargle** (level 18 or 19 or 20).
+3. Catch one.
+
+Worth keeping an eye on: **Smeargle** can copy almost any move with Sketch.
+
+Done when: Smeargle shows as caught in the Pokédex.
+:::
+
+:::step{#dx02-radar-central-tyrogue kind=collect priority=optional est=10m collects="dex-236-tyrogue" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+### Catch Tyrogue on Route 211 west
+1. Use the Poké Radar in the grass on **Route 211 west**.
+2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Tyrogue** (level 14 or 15 or 16).
+3. Catch one.
+
+Worth keeping an eye on: **Tyrogue** becomes Hitmonlee, Hitmonchan or Hitmontop at 20, depending on its Attack and Defense.
+
+Done when: Tyrogue shows as caught in the Pokédex.
+:::
+
+:::step{#dx02-radar-central-miltank kind=collect priority=optional est=10m collects="dex-241-miltank" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+### Catch Miltank on Route 210 south
+1. Use the Poké Radar in the grass on **Route 210 south**.
+2. Walk into a patch that shakes **hard**: about 1 in 10 is a **Miltank** (level 20 or 21).
+3. Catch one.
+
+Done when: Miltank shows as caught in the Pokédex.
+:::
+
+:::step{#dx02-radar-central-tauros kind=collect priority=optional est=10m collects="dex-128-tauros" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+### Catch Tauros on Route 210 south
+1. Use the Poké Radar in the grass on **Route 210 south**.
+2. Walk into a patch that shakes **hard**: about 1 in 10 is a **Tauros** (level 19 or 21).
+3. Catch one.
+
+Done when: Tauros shows as caught in the Pokédex.
+:::
