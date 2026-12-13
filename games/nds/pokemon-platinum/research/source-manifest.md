@@ -72,6 +72,19 @@ This pack owns the shared research for `pokemon-platinum`, `pokemon-platinum-ren
 - Shared origins / independence: independent reference
 - Next action: coverage sweep (exclusives, missing Pokémon, gifts, legendaries, Battle Frontier) and system pages
 
+### S070 — RetroAchievements, Pokémon Platinum base set
+
+- URL: https://retroachievements.org (game page for Pokémon Platinum, base set)
+- Author / underlying source: set authors on RetroAchievements
+- Game edition, platform and patch: Platinum (US ROM hash supported by the set; not checked, per the owner rule)
+- Accessed: 2026-12-13 (owner paste; the site blocks the agent)
+- Capture status: raw
+- Capture path: `source-notes/raw/S070-retroachievements-platinum-p01.md`
+- Capture completeness / missing material: the whole base set, 101 achievements with descriptions. Subsets (Oak Challenge, Shiny) not captured: outside the base set.
+- Reviewed sections: all 101
+- Original research files and claim IDs: coverage.json achievements (original paraphrases)
+- Next action: classify each achievement against the scope at the research gate (e.g. ribbons, seals, shiny, birthday, weather); settle "374 obtainable" against coverage-research.md (377)
+
 ### Other candidates (not yet assigned)
 
 - GameFAQs Platinum guide index: https://gamefaqs.gamespot.com/ds/946308-pokemon-platinum-version/faqs (curl reads the index; individual guides need the built-in browser). Notable: howellgames walkthrough 54062 (3.6 MB), Drayano Legendary FAQ 47678, Battle Frontier FAQ by _nza 56174, Boss Guides 48918 and 57389, Underground FAQ 48281, Sidequest FAQ 48198, EV Training Hotspot Guide 48969.

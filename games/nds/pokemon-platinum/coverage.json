@@ -1,5 +1,511 @@
 {
-  "achievements": [],
+  "achievements": [
+    {
+      "id": "mine-diamonds",
+      "name": "Mine Diamonds",
+      "desc": "Win the gym battle against Roark (Coal Badge, Oreburgh)"
+    },
+    {
+      "id": "like-clockwork",
+      "name": "Like Clockwork",
+      "desc": "Win the gym battle against Gardenia (Forest Badge, Eterna)"
+    },
+    {
+      "id": "gone-to-the-gym",
+      "name": "Gone to the Gym",
+      "desc": "Win the gym battle against Maylene (Cobble Badge, Veilstone)"
+    },
+    {
+      "id": "wrangling-with-wake",
+      "name": "Wrangling with Wake",
+      "desc": "Win the gym battle against Crasher Wake (Fen Badge, Pastoria)"
+    },
+    {
+      "id": "fear-of-the-dark",
+      "name": "Fear of the Dark",
+      "desc": "Win the gym battle against Fantina (Relic Badge, Hearthome)"
+    },
+    {
+      "id": "mine-all-day",
+      "name": "Mine All Day",
+      "desc": "Win the gym battle against Byron (Mine Badge, Canalave)"
+    },
+    {
+      "id": "candice-what",
+      "name": "Candice What?!",
+      "desc": "Win the gym battle against Candice (Icicle Badge, Snowpoint)"
+    },
+    {
+      "id": "high-voltage",
+      "name": "High Voltage",
+      "desc": "Win the gym battle against Volkner (Beacon Badge, Sunyshore)"
+    },
+    {
+      "id": "and-the-winner-is",
+      "name": "And the Winner is...",
+      "desc": "Beat the Elite Four and Champion Cynthia"
+    },
+    {
+      "id": "killing-two-rocks-with-one-bird",
+      "name": "Killing Two Rocks with One Bird",
+      "desc": "Beat Roark in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "the-grass-is-greener-on-the-other-side",
+      "name": "The Grass Is Greener on the Other Side",
+      "desc": "Beat Gardenia in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "barefoot-fighting-face-off",
+      "name": "Barefoot Fighting Face Off",
+      "desc": "Beat Maylene in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "masked-master-matchup",
+      "name": "Masked Master Matchup",
+      "desc": "Beat Crasher Wake in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "not-a-ghost-of-a-chance",
+      "name": "Not a Ghost of a Chance",
+      "desc": "Beat Fantina in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "diamond-pickaxe",
+      "name": "Diamond Pickaxe",
+      "desc": "Beat Byron in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "let-it-go",
+      "name": "Let It Go",
+      "desc": "Beat Candice in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "riding-the-lightning",
+      "name": "Riding the Lightning",
+      "desc": "Beat Volkner in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "a-natural-cure-to-your-problems",
+      "name": "A Natural Cure to Your Problems",
+      "desc": "Beat Cheryl in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "buck-bumble",
+      "name": "Buck Bumble",
+      "desc": "Beat Buck in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "marley-and-me",
+      "name": "Marley and Me",
+      "desc": "Beat Marley in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "all-riled-up",
+      "name": "All Riled Up",
+      "desc": "Beat Riley in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "mira-match",
+      "name": "Mira Match",
+      "desc": "Beat Mira in a Battleground rematch (Fight Area)"
+    },
+    {
+      "id": "let-s-show-the-world-how-good-we-are",
+      "name": "Let's Show the World How Good We Are",
+      "desc": "Beat the rival in the Survival Area"
+    },
+    {
+      "id": "rematch-of-the-century",
+      "name": "Rematch of the Century",
+      "desc": "Become Champion a second time (post-game league)"
+    },
+    {
+      "id": "thanks-for-playing-i-guess",
+      "name": "Thanks for Playing, I Guess...",
+      "desc": "Beat the rival in the Survival Area when he uses his final team"
+    },
+    {
+      "id": "catch-these-palms",
+      "name": "Catch These Palms!",
+      "desc": "Beat Tower Tycoon Palmer for the Battle Tower Silver Print"
+    },
+    {
+      "id": "competitive-champ",
+      "name": "Competitive Champ",
+      "desc": "Beat Palmer again for the Battle Tower Gold Print"
+    },
+    {
+      "id": "your-future-holds-infinite-promise",
+      "name": "Your Future Holds Infinite Promise",
+      "desc": "Reach a 100-win streak in Battle Tower single battles"
+    },
+    {
+      "id": "luck-and-skill",
+      "name": "Luck and Skill",
+      "desc": "Beat Factory Head Thorton for the Battle Factory Silver Print"
+    },
+    {
+      "id": "save-me-rngsus",
+      "name": "Save Me RNGsus",
+      "desc": "Beat Thorton again for the Battle Factory Gold Print"
+    },
+    {
+      "id": "stop-n-swap",
+      "name": "Stop 'n Swap",
+      "desc": "Reach 30 swaps in one Battle Factory streak"
+    },
+    {
+      "id": "hall-of-fame-contender",
+      "name": "Hall of Fame Contender",
+      "desc": "Beat Hall Matron Argenta for the Battle Hall Silver Print"
+    },
+    {
+      "id": "conquered-the-gauntlet",
+      "name": "Conquered the Gauntlet",
+      "desc": "Beat Argenta again for the Battle Hall Gold Print"
+    },
+    {
+      "id": "battle-royal",
+      "name": "Battle Royal",
+      "desc": "Beat Castle Valet Darach for the Battle Castle Silver Print"
+    },
+    {
+      "id": "king-for-a-day",
+      "name": "King for a Day",
+      "desc": "Beat Darach again for the Battle Castle Gold Print"
+    },
+    {
+      "id": "gold-rush",
+      "name": "Gold Rush",
+      "desc": "Hold at least 1,500 Castle Points at once in the Battle Castle"
+    },
+    {
+      "id": "let-the-games-begin",
+      "name": "Let the Games Begin",
+      "desc": "Beat Arcade Star Dahlia for the Battle Arcade Silver Print"
+    },
+    {
+      "id": "1cc-clear",
+      "name": "1CC Clear",
+      "desc": "Beat Dahlia again for the Battle Arcade Gold Print"
+    },
+    {
+      "id": "the-embodiment-of-antimatter",
+      "name": "The Embodiment of Antimatter",
+      "desc": "Catch Giratina (Distortion World, or Turnback Cave)"
+    },
+    {
+      "id": "time-lord",
+      "name": "Time Lord",
+      "desc": "Catch Dialga at Spear Pillar (post-game)"
+    },
+    {
+      "id": "infinite-space",
+      "name": "Infinite Space",
+      "desc": "Catch Palkia at Spear Pillar (post-game)"
+    },
+    {
+      "id": "throwdown-with-the-lava-dome",
+      "name": "Throwdown with the Lava Dome!",
+      "desc": "Catch Heatran deep in Stark Mountain"
+    },
+    {
+      "id": "knowledge-is-power",
+      "name": "Knowledge Is Power",
+      "desc": "Catch Uxie at Lake Acuity"
+    },
+    {
+      "id": "emotional-support",
+      "name": "Emotional Support",
+      "desc": "Catch the roaming Mesprit"
+    },
+    {
+      "id": "filled-with-determination",
+      "name": "Filled with Determination",
+      "desc": "Catch Azelf at Lake Valor"
+    },
+    {
+      "id": "sweet-dreams",
+      "name": "Sweet Dreams",
+      "desc": "Catch the roaming Cresselia"
+    },
+    {
+      "id": "cold-turkey",
+      "name": "Cold Turkey",
+      "desc": "Catch the roaming Articuno"
+    },
+    {
+      "id": "an-electrifying-encounter",
+      "name": "An Electrifying Encounter",
+      "desc": "Catch the roaming Zapdos"
+    },
+    {
+      "id": "kanto-fried-chicken",
+      "name": "Kanto Fried Chicken",
+      "desc": "Catch the roaming Moltres"
+    },
+    {
+      "id": "balloon-boy",
+      "name": "Balloon Boy",
+      "desc": "Catch Drifloon outside Valley Windworks on a Friday"
+    },
+    {
+      "id": "totally-not-a-virus-exe",
+      "name": "totally_not_a_virus.exe",
+      "desc": "Catch Rotom from the TV in the Old Chateau"
+    },
+    {
+      "id": "royal-reel-in",
+      "name": "Royal Reel-In",
+      "desc": "Catch a level 100 Magikarp by fishing in the Resort Area"
+    },
+    {
+      "id": "not-you-again",
+      "name": "Not You Again!",
+      "desc": "Catch a Feebas by fishing in Mt. Coronet"
+    },
+    {
+      "id": "glutton-for-honey",
+      "name": "Glutton for Honey",
+      "desc": "Catch a Munchlax from a honey tree"
+    },
+    {
+      "id": "shiny-hunter",
+      "name": "Shiny Hunter",
+      "desc": "Catch any shiny Pokémon"
+    },
+    {
+      "id": "learning-to-interrobang",
+      "name": "Learning to Interrobang",
+      "desc": "Catch an Unown in its ! or ? form"
+    },
+    {
+      "id": "wait-a-few-more-levels",
+      "name": "Wait a Few More Levels!",
+      "desc": "Trade Machop for the Abra in Oreburgh"
+    },
+    {
+      "id": "the-pitch-perfect-bird",
+      "name": "The Pitch Perfect Bird",
+      "desc": "Trade Buizel for the Chatot in the Eterna condominiums"
+    },
+    {
+      "id": "can-t-wait-to-have-a-gengar-right",
+      "name": "Can't Wait to Have a Gengar... Right?",
+      "desc": "Trade Medicham for the Haunter in Snowpoint"
+    },
+    {
+      "id": "omelette-du-fromage",
+      "name": "Omelette du Fromage",
+      "desc": "Trade Finneon for the foreign Magikarp on Route 226"
+    },
+    {
+      "id": "evolution-methods-not-included",
+      "name": "Evolution Methods Not Included!",
+      "desc": "Receive the Eevee from Bebe in Hearthome"
+    },
+    {
+      "id": "no-gambling-required",
+      "name": "No Gambling Required",
+      "desc": "Receive the free Porygon in Veilstone"
+    },
+    {
+      "id": "an-aura-is-emanating",
+      "name": "An Aura is Emanating",
+      "desc": "Receive the Riolu egg from Riley on Iron Island"
+    },
+    {
+      "id": "memory-of-regirock",
+      "name": "Memory of Regirock",
+      "desc": "Examine the Regirock puzzle in its Route 228 cave"
+    },
+    {
+      "id": "memory-of-regice",
+      "name": "Memory of Regice",
+      "desc": "Examine the Regice puzzle in its Mt. Coronet cave"
+    },
+    {
+      "id": "memory-of-registeel",
+      "name": "Memory of Registeel",
+      "desc": "Examine the Registeel puzzle in its Iron Island cave"
+    },
+    {
+      "id": "memory-of-regigigas",
+      "name": "Memory of Regigigas",
+      "desc": "Examine the statue in Snowpoint Temple"
+    },
+    {
+      "id": "memory-of-shaymin",
+      "name": "Memory of Shaymin",
+      "desc": "Examine the stone tablet tied to Shaymin"
+    },
+    {
+      "id": "memory-of-darkrai",
+      "name": "Memory of Darkrai",
+      "desc": "Try the locked door tied to Darkrai"
+    },
+    {
+      "id": "memory-of-arceus",
+      "name": "Memory of Arceus",
+      "desc": "Try the flute event tied to Arceus"
+    },
+    {
+      "id": "memory-of-spiritomb",
+      "name": "Memory of Spiritomb",
+      "desc": "Inspect the broken tower spot where the Odd Keystone fits"
+    },
+    {
+      "id": "memories-of-hoenn-and-kanto",
+      "name": "Memories of Hoenn and Kanto",
+      "desc": "Visit Pal Park"
+    },
+    {
+      "id": "luck-of-the-draw",
+      "name": "Luck of the Draw",
+      "desc": "Win any Jubilife TV lottery prize"
+    },
+    {
+      "id": "getting-the-scoop",
+      "name": "Getting the Scoop",
+      "desc": "Show a Pokémon at the newspaper office in Solaceon"
+    },
+    {
+      "id": "the-starlys-and-the-combees",
+      "name": "The Starlys and the Combees",
+      "desc": "Receive the Macho Brace from the Pastoria house"
+    },
+    {
+      "id": "friendship-is-great",
+      "name": "Friendship Is Great",
+      "desc": "Receive the Great Ball in Celestic for a high-happiness Pokémon"
+    },
+    {
+      "id": "lucky-number",
+      "name": "Lucky Number",
+      "desc": "Show the Route 221 man a Pokémon of the right level for a Black Belt"
+    },
+    {
+      "id": "mysterious-plates",
+      "name": "Mysterious Plates",
+      "desc": "Collect every Plate at least once"
+    },
+    {
+      "id": "an-explosion-of-luck",
+      "name": "An Explosion of Luck",
+      "desc": "Buy TM64 Explosion at the Game Corner"
+    },
+    {
+      "id": "seven-star-special",
+      "name": "Seven Star Special",
+      "desc": "Win five battles in one visit to the Seven Stars Restaurant"
+    },
+    {
+      "id": "clefairy-used-protect",
+      "name": "Clefairy Used Protect!",
+      "desc": "Beat Rich Boy Liam or Rich Girl Celeste in the Trophy Garden mansion"
+    },
+    {
+      "id": "footprints-in-the-sand",
+      "name": "Footprints in the Sand",
+      "desc": "Receive the Footprint Ribbon from Dr. Footstep"
+    },
+    {
+      "id": "smogon-approved",
+      "name": "Smogon Approved",
+      "desc": "Receive the Effort Ribbon at the Sunyshore seal shop"
+    },
+    {
+      "id": "mood-swings",
+      "name": "Mood Swings",
+      "desc": "Put every daily ribbon from Julia on one Pokémon and view them on its summary"
+    },
+    {
+      "id": "sinnoh-s-got-talent",
+      "name": "Sinnoh's Got Talent",
+      "desc": "Put every contest ribbon on one Pokémon and view them on its summary"
+    },
+    {
+      "id": "jack-of-all-trades",
+      "name": "Jack of All Trades",
+      "desc": "Put every Battle Tower ribbon on one Pokémon and view them on its summary"
+    },
+    {
+      "id": "top-percent",
+      "name": "Top Percent",
+      "desc": "Buy the Gorgeous Royal Ribbon at the Ribbon Syndicate and view it there"
+    },
+    {
+      "id": "fortune-iv",
+      "name": "Fortune IV",
+      "desc": "Dig four items from one Underground wall"
+    },
+    {
+      "id": "home-away-from-home",
+      "name": "Home Away from Home",
+      "desc": "Fully furnish your Underground secret base"
+    },
+    {
+      "id": "secret-squares",
+      "name": "Secret Squares",
+      "desc": "Hold one of every single-player Underground trap (not the Digger Drill)"
+    },
+    {
+      "id": "millions-well-spent",
+      "name": "Millions Well Spent",
+      "desc": "Buy every furniture item for the Resort Area villa"
+    },
+    {
+      "id": "beauty-queen",
+      "name": "Beauty Queen",
+      "desc": "Own every accessory available with your starter"
+    },
+    {
+      "id": "app-enthusiast",
+      "name": "App Enthusiast",
+      "desc": "Collect every Pokétch app"
+    },
+    {
+      "id": "gotta-customize-em-all",
+      "name": "Gotta Customize 'Em All!",
+      "desc": "Own one of every seal except the Liquid, Burst and Twinkle seals"
+    },
+    {
+      "id": "gotta-catch-em-all-platinum",
+      "name": "Gotta Catch 'Em All - Platinum",
+      "desc": "Catch all 374 Pokémon obtainable without external devices"
+    },
+    {
+      "id": "running-for-the-hills",
+      "name": "Running for the Hills",
+      "desc": "Reach 99,999 on the Pokétch step counter"
+    },
+    {
+      "id": "cleanliness-is-next-to-champion-ess",
+      "name": "Cleanliness Is Next to Champion-ess",
+      "desc": "Polish all eight gym badges to full shine"
+    },
+    {
+      "id": "you-ve-met-a-terrible-fate",
+      "name": "You've Met a Terrible Fate...",
+      "desc": "See the ghost in the Old Chateau"
+    },
+    {
+      "id": "swamp-advertising",
+      "name": "Swamp Advertising",
+      "desc": "Get laughed at by a Croagunk"
+    },
+    {
+      "id": "where-s-my-cake-at",
+      "name": "Where's My Cake At?",
+      "desc": "After the Elite Four, talk to Lucas or Dawn in Sandgem on your birthday"
+    },
+    {
+      "id": "a-special-occasion",
+      "name": "A Special Occasion",
+      "desc": "Stay in Snowpoint for two minutes during Diamond Dust"
+    }
+  ],
   "collectibles": [
     {
       "id": "dex-001-bulbasaur",
