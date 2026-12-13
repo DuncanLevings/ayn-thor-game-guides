@@ -1,4 +1,6 @@
-# Device compatibility — Reforged v1.0.4 on the AYN Odin 3 Portal
+# Device compatibility — Reforged v1.0.4 on the Steam Deck
+
+> **Retargeted 2026-12-13 to the Steam Deck.** The emulator setup (RetroArch on Steam with the mGBA DLC core, menu on L3, reset on R3, save lockdown including keyboard keys, clean exit, bringing the guide up) is shared and lives in `../../fire-emblem-sacred-stones/research/device-compat.md` (SD-01 to SD-14). Base IDs DC-01 to DC-14 cited below now map to those SD findings; the Odin-era wording is in that pack's `odin-compat.md`. The hack-specific findings here (ROM, patch, saves, game buttons) do not depend on the device.
 
 The base pack owns the device setup (`../../fire-emblem-sacred-stones/research/device-compat.md`, DC-01 to DC-14: RetroArch + mGBA, lockdown of save states and rewind, Reset Content hotkey, clean exit, UPS soft-patching). Everything there carries over. This file records only what Reforged changes or adds. Evidence is in `delta.md`.
 

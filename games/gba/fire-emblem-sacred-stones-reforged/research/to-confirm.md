@@ -11,6 +11,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: pages that refused access (with relay request, if any)
 -->
 
+### 00-setup-app-switching (device test only)
+- **Question**: In Gaming Mode on the Steam Deck, does bringing up the Steam menu or a guide tab over RetroArch pause the game (`pause_nonactive`), and does the game come back with picture, sound and buttons after that and after sleep?
+- **Tried**: RetroArch source (`pause_nonactive` defaults to true on every platform); Steam and libretro forum threads. See the Sacred Stones pack's research/device-compat.md SD-12. No report covers the Steam overlay or a Decky tab over RetroArch.
+- **Blocked**: none. Only a run on the device can answer this.
+
 ### e28-ch21-southwest and p16-ch21-southwest (same trigger on both routes)
 - **Question**: do the three Summoners (one drops a Speedwing) ever appear in Eirika's Darkling Woods, and what makes them appear?
 - **Tried**: chapter event group 94, area list entry 7 (flag 0x20, script 0x966B3E0): it loads the Summoners (0x166B2E8) and an Entombed for player units only, but its rectangle bytes are (15,20)-(0,4), with x1 > x2. The other area entries in the chapter use x1 ≤ x2, and vanilla's area check needs the unit inside x1..x2. Probably meant (0,15)-(4,20), the south-west corner.

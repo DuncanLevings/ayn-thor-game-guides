@@ -33,7 +33,7 @@ The moment a unit dies (its death message appears), do this:
 3. The chapter starts over from its beginning, with everything as it was when you last saved.
 4. Before you replay, read the step's risk note again and change the plan that failed (who stands where, who attacks first).
 
-Never quit by swiping RetroArch away; use **Close Content** (see the Setup phase).
+Never close RetroArch with Steam's **Exit Game**; use **Close Content** (see the Setup phase).
 
 Expect this to cost a whole chapter on a long map. That's the point: the plans aim to keep every unit out of reach of a lethal hit, so a reset should be rare.
 

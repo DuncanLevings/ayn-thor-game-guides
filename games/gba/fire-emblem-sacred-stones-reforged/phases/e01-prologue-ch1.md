@@ -74,7 +74,7 @@ A one-time test on your own file, right after the first chapter-end save.
 2. **Resume Chapter** is absent because the Prologue's chapter-end save cleared it. If you let the opening and first phase events finish before resetting, Resume instead points to a fresh **Chapter 1** checkpoint.
 3. Choose **Restart Chapter** → slot 1. Chapter 1 should start from its opening.
 4. On the Chapter 1 map, open the map menu → **Suspend**, then **Resume Chapter** from the title screen. It should take a second or two, with no stall.
-5. **Back** → **Close Content**, wait 10 seconds, load the game again, and check that slot 1 still shows Chapter 1.
+5. **L3** → **Close Content**, wait 10 seconds, load the game again, and check that slot 1 still shows Chapter 1.
 
 If the save is missing after step 5, stop and re-check the clean-exit step in Setup before playing on.
 
