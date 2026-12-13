@@ -2823,7 +2823,8 @@
     {
       "id": "dex-442-spiritomb",
       "group": "National Pokédex",
-      "name": "#442 Spiritomb"
+      "name": "#442 Spiritomb",
+      "excluded": "Its encounter needs 32 conversations with other players in the Underground (local wireless); impossible on one cartridge"
     },
     {
       "id": "dex-443-gible",
