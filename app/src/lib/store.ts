@@ -1,6 +1,6 @@
 // Persistent state: global settings + per-game progress, in IndexedDB (idb-keyval).
 import { signal } from '@preact/signals';
-import { get, set, keys, del } from 'idb-keyval';
+import { get, set, setMany, keys, del } from 'idb-keyval';
 
 export const PROGRESS_SCHEMA = 1;
 
@@ -77,29 +77,24 @@ export async function initStore() {
   } catch { /* ignore */ }
 }
 
-// ---- debounced write-through
-const pending = new Map<string, ReturnType<typeof setTimeout>>();
-function schedule(key: string, value: () => unknown) {
-  clearTimeout(pending.get(key));
-  pending.set(key, setTimeout(() => {
-    pending.delete(key);
-    set(key, value()).catch((e) => console.warn('save failed', e));
-  }, 300));
+// Coalesce synchronous changes from one action. Start writing before the next
+// event, since closing the guide can interrupt a timer or a write begun on hide.
+const pending = new Map<string, Settings | GameProgress>();
+function flushPending() {
+  if (!pending.size) return;
+  const entries = [...pending];
+  pending.clear();
+  void setMany(entries).catch((e) => console.warn('save failed', e));
 }
-// Flush on hide so nothing is lost if the app is killed.
-document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState !== 'hidden') return;
-  for (const [key, t] of pending) {
-    clearTimeout(t);
-    pending.delete(key);
-    if (key === 'settings') set(key, settings.value);
-    else set(key, progress.value[key.slice('progress:'.length)]);
-  }
-});
+
+function schedule(key: string, value: Settings | GameProgress) {
+  if (!pending.size) queueMicrotask(flushPending);
+  pending.set(key, value);
+}
 
 export function updateSettings(patch: Partial<Settings>) {
   settings.value = { ...settings.value, ...patch };
-  schedule('settings', () => settings.value);
+  schedule('settings', settings.value);
 }
 
 export function getProgress(gameId: string): GameProgress {
@@ -109,7 +104,7 @@ export function getProgress(gameId: string): GameProgress {
 export function updateProgress(gameId: string, fn: (p: GameProgress) => GameProgress) {
   const next = fn(getProgress(gameId));
   progress.value = { ...progress.value, [gameId]: next };
-  schedule(`progress:${gameId}`, () => progress.value[gameId]);
+  schedule(`progress:${gameId}`, next);
 }
 
 export function setStepStatus(gameId: string, stepId: string, status: StepState['status'] | null, phaseId?: string) {
@@ -136,7 +131,7 @@ export function revealSpoilers(gameId: string, keys: string[]) {
 export async function resetGame(gameId: string) {
   const { [gameId]: _, ...rest } = progress.value;
   progress.value = rest;
-  clearTimeout(pending.get(`progress:${gameId}`));
+  pending.delete(`progress:${gameId}`);
   await del(`progress:${gameId}`);
 }
 
@@ -167,6 +162,7 @@ export function parseBackup(text: string): Backup {
 
 /** Merges a backup into current progress. Newest status per step wins; differing notes are appended. */
 export async function mergeBackup(b: Backup) {
+  flushPending();
   const games = { ...progress.value };
   for (const [id, raw] of Object.entries(b.games)) {
     const incoming = { ...emptyProgress(id), ...raw };

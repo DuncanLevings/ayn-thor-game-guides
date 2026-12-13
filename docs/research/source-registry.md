@@ -18,6 +18,16 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **Nexus Mods** — https://www.nexusmods.com — mod pages, changelogs and compatibility notes — WebFetch gets 403
 - **YouTube transcripts** — https://www.youtube-transcript.io — fallback for reading video transcripts
 
+## Steam Deck delivery
+
+- **Chromium profile paths and Flatpak conventions** — https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md and https://docs.flatpak.org/en/latest/conventions.html — compare the actual Chrome profile directory and Flatpak application ID across launches. Verify shared writes in both modes on hardware (last used: Steam Deck delivery, 2026-12).
+
+- **Valve SteamOS news** — https://store.steampowered.com/news/app/1675200 — compare stable release notes with beta and preview. Record the Steam client separately (last used: Steam Deck delivery, 2026-12).
+- **Steam for Linux issues** — https://github.com/ValveSoftware/steam-for-linux/issues — focused input and overlay regressions. Check duplicate closures and the reporter's session and client channel (last used: Steam Deck delivery, 2026-12).
+- **KDE KWin scripting API** — https://develop.kde.org/docs/plasma/kwin/api/ — compositor shortcuts and window focus. Verify Steam Input separately on the device (last used: Steam Deck delivery, 2026-12).
+- **Deckcord and Decktation** — https://github.com/marios8543/Deckcord and https://github.com/nukeador/decktation — examples of browser view focus and grip detection respectively. The web reader could not open these repositories or Panel de Control PR 1096. The GitHub connector read all three directly (last used: Steam Deck delivery, 2026-12).
+- **Chrome for Developers and MDN** — https://developer.chrome.com/docs/workbox/ and https://developer.mozilla.org/en-US/docs/Web/API/Storage_API — worker caching, storage scope and eviction. Check the embedded browser separately (last used: Steam Deck delivery, 2026-12).
+
 ## Android handheld compatibility (Odin 3 Portal; Ayn Thor alternate)
 
 - **Odin 3 Portal Android density search (2026-12-08)** — https://handheldsarena.com/devices/ayn-technologies/odin-3-portal/ lists physical panel density (314.7 PPI), not Android logical density. Searches for the exact model with `densityDpi`, `ro.sf.lcd_density`, `wm density`, `Physical density`, DPI and smallest width found no confirmed stock Android density value. https://www.joeysretrohandhelds.com/guides/ayn-odin-3-portal-setup-guide/ did not expose a density value in readable text either. Gap remains: obtain stock-device `adb shell wm density` output, recording firmware and any override. Android's command implementation prints initial density and an override if present: https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/services/core/java/com/android/server/wm/WindowManagerShellCommand.java . Do not substitute panel PPI or another Odin model's density.

@@ -19,11 +19,12 @@ No source reports what a Chromium browser reports on the Deck. The presets assum
 
 ### How it's used: switching between game and guide
 
-The game runs full screen. The player brings the guide up with the Steam button (a Steam client tab in Gaming Mode) or with a window toggle mapped to a back paddle (Desktop Mode), reads, maybe marks a step, then goes back. Which wrapper is used is not decided yet; see `docs/research/steam-deck-delivery.md`. Design for **many short visits**:
+The game runs full screen. The player brings the guide up from Steam in Gaming Mode or with a window toggle in Desktop Mode, reads, maybe marks a step, then goes back. Both modes must use the same progress offline. The wrapper is still open; see [Steam Deck delivery](../research/steam-deck-delivery.md). Design for **many short visits**:
 
 - **Reopen exactly where it was**: same route, scroll position and expanded step. Never reload or reset state when the app becomes visible again. If the app was closed, cold start shows the library, whose **Continue** card is one tap from the game's last route (`lastRoute`).
 - **The current step is visible without scrolling or tapping** on reopen whenever possible. Next must always be one tap away from any page other than the current step's phase.
-- Save on hide (`visibilitychange`), as the store already does, so nothing is lost if the app is closed in the background.
+- Start saving on each edit. Verify that the last edit survives a mode change and that **Continue** opens the same game and route from either mode.
+- Aim for a single action each way in every game. Keep one guide window running. Hide it and return control immediately without relaunching, reloading or waiting for a network request. Test both directions with the actual game in focus, including after sleep.
 - No "are you still there" state, timers or animations on resume. Showing the app must be instant.
 
 ### Deprecated targets: AYN Odin 3 Portal and Ayn Thor

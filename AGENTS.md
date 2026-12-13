@@ -24,7 +24,7 @@ The guides are **not** generic wikis. Each game has:
 | Delivery | Installable **PWA**, hosted on **GitHub Pages** (public repo), fully offline after first load |
 | Architecture | **One shared app** + **per-game content packs** (data only, no per-game code) |
 | Stack | **Preact + TypeScript + Vite**, `vite-plugin-pwa`, **Fuse.js**, Markdown compiled to JSON **at build time** |
-| Persistence | IndexedDB on device + **JSON export/import** backup. No cloud sync, no accounts |
+| Persistence | **Desktop Mode and Gaming Mode must share guide progress automatically on the same Deck, including offline.** IndexedDB on device + **JSON export/import** for backup and recovery. No cloud sync, no accounts |
 | Content source | Agent **researches**, writes **original** text, cites sources, flags uncertainty; owner verifies while playing |
 | Guide shape | **Handbook + walkthrough first**, databases second |
 | Default goal | **Full 100%**: every grind, collectible, boss, achievement, strongest possible state. Every *optional* grind is **skippable**, and skipping **adapts downstream** |

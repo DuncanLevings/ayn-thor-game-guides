@@ -72,6 +72,8 @@ Navigation history persists across restarts (the last route per game is stored).
 
 ## Persistence
 
+Desktop Mode and Gaming Mode on the same Steam Deck must read and update the same guide progress offline. Changing modes must carry over edits and deletions automatically, including the last game and resumable route. JSON export/import is for backup and recovery. Prefer a single browser profile and origin for both entry points. Verify the [offline round trip](../research/steam-deck-delivery.md#required-offline-round-trip) before accepting a wrapper.
+
 IndexedDB, one record per game plus a global settings record:
 
 ```ts
@@ -90,7 +92,8 @@ interface GameProgress {
 
 - Call `navigator.storage.persist()` on first run, and show the result in Settings.
 - **Export**: one JSON file with settings plus all games' progress (`game-guides-backup-YYYY-MM-DD.json`; the file's internal `app` id stays `thor-game-guides` so older backups still import). **Import**: validate the schema version, show a summary of the games and steps affected, confirm, then merge (newest status per step wins; notes are appended if they differ). Merging into an empty device is a full restore.
-- Write-through on every change (debounced ~300 ms), so nothing is lost if the app is killed.
+- Batch synchronous changes by key in a microtask and start one IndexedDB transaction before the next input event. Never depend on a timer or a visibility event for the last edit. Transaction completion is asynchronous. Test immediate closure separately from hiding a live window.
+- The GitHub Pages tab and the installed offline PWA must use the same origin and browser profile. Progress lives in IndexedDB independently of cached app files. Never clear progress during a worker update.
 
 ## Behaviour that matters
 

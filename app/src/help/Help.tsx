@@ -97,7 +97,9 @@ export function HelpView() {
 
         <section>
           <h2>Backups and offline use</h2>
-          <p>Everything works offline once loaded, and progress is saved on the device as you go. Use <strong>Settings → Backup → Export</strong> now and then. <strong>Import</strong> merges a backup in, keeping the newest status for each step.</p>
+          <p>Keep one guide window open during play. Switch back to the game to keep your place. After a restart, tap <strong>Continue</strong> to reopen your last guide.</p>
+          <p>Install from the guide site and use the same browser profile in both modes. The site and installed app share progress there, even offline. Finish the first download online and test reopening offline before you travel. For maps, use <strong>More → Game settings → Save images now</strong> while online.</p>
+          <p>Progress stays on this device. Clearing site data can erase it. Use <strong>Settings → Backup → Export</strong> regularly. <strong>Import</strong> merges a backup, keeping the newest status for each step.</p>
           <p>When an update is available, a bar appears at the bottom. Tap <strong>Reload</strong> when convenient. It never reloads by itself.</p>
         </section>
 
