@@ -12,8 +12,9 @@ Check what a species learns before letting it evolve: a few learn a move earlier
 
 ## Stones and held items
 
-- **Evolution stones**: use one from the Bag on the Pokémon (Bag → Items → the stone → the Pokémon), and it evolves at once. Platinum has the Fire, Water, Thunder, Leaf, Moon, Sun, Shiny, Dusk, Dawn and Oval Stones. Most come from digging in the Underground and from hidden items.
+- **Evolution stones**: use one from the Bag on the Pokémon (Bag → Items → the stone → the Pokémon), and it evolves at once. Platinum has the Fire, Water, Thunder, Leaf, Moon, Sun, Shiny, Dusk and Dawn Stones. All are found lying around, often as hidden items. The first six also turn up when you dig in the Underground, so you can get more of those; the Shiny, Dusk and Dawn Stones are limited to the ones you find.
 - **Held items at night**: Sneasel holding a **Razor Claw** and Gligar holding a **Razor Fang** evolve when they level up between 20:00 and 3:59.
+- **Oval Stone**: Happiny holding one evolves when it levels up between 4:00 and 19:59.
 - **Dawn Stone** works only on a male Kirlia (into Gallade) or a female Snorunt (into Froslass).
 
 ## Happiness, places and moves
