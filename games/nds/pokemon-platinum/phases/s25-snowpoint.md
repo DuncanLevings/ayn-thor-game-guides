@@ -67,7 +67,7 @@ Done when: two of your Pokémon have Fire, Steel or Rock moves, and your best is
 1. Lead with a Fighting or Fire attacker for **Sneasel**: Fighting moves hit it four times as hard.
 2. Use Fire, Fighting, Steel or Water moves on **Piloswine**.
 3. Burn **Abomasnow** down with Fire: four times damage.
-4. Hit **Froslass** with Fire, Steel, Rock, Ghost or Dark moves. Hail and Double Team make it slippery: use moves that never miss (Shadow Punch, Aerial Ace) or keep attacking.
+4. Hit **Froslass** with Fire, Steel, Rock, Ghost or Dark moves. Hail and Double Team make it slippery: use moves that never miss, like Aerial Ace, Shock Wave or Magical Leaf, or keep attacking.
 5. If you lose, train on Routes 216 and 217 and come back.
 :::
 
