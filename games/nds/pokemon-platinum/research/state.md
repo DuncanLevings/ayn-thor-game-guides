@@ -1,7 +1,7 @@
 # Research state
 
 - Scope / edition / patch / active mods: see ../intake.md. This pack owns the shared research for the Platinum group (vanilla, Renegade Platinum, Platinum Redux).
-- Current stage: **Stage 4 in progress**: written through s35-pokemon-league (notes per phase in research/phase-notes/). Next: p01-national-dex
+- Current stage: **Stage 4 in progress**: written through d03-sunyshore-dailies (notes per phase in research/phase-notes/). Next: p01-national-dex
 - Last updated: 2026-12-13
 - Completed:
   - Source library: S001 decompilation + digest; S002 Bulbapedia and S003 Drayano walkthroughs read in full (notes in `source-notes/notes/`); S040–S069 coverage sources; S070 RetroAchievements base set (owner paste); S071–S089 system sources
