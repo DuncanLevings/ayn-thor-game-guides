@@ -8,6 +8,12 @@
   "status": "complete",
   "writtenThrough": "cc28-strongest-check",
   "goal": "full-100",
+  "device": {
+    "runsVia": "RetroArch on Steam with the mGBA core (free DLC)",
+    "compat": "great",
+    "notes": "GBA is light work for the Deck. The Setup phase locks out save states (buttons and keyboard keys), puts the RetroArch menu on L3 and the reset on R3, and covers the clean exit.",
+    "verified": false
+  },
   "odin": {
     "runsVia": "RetroArch (Android) with the mGBA core",
     "compat": "great",
@@ -43,6 +49,7 @@
         "bugfix",
         "difficulty"
       ],
+      "deviceCompat": "great",
       "odinCompat": "unknown"
     }
   ],

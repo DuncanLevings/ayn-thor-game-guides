@@ -24,3 +24,12 @@ Full source records (capture status, reviewed sections, evidence locations) are 
 - Plus Danger Radius button: not stated in S008b. Handbook 01 tells the player to look for it; no step depends on it.
 - Chapter-level conflicts X-01 to X-10: `research/stages.md` → Conflicts and resolutions.
 - S004's Tana recruitment advice cannot support a turn5 Eirika–Cormag talk. Earliest reachable talk turn remains optional relay R03; the route does not depend on it, because turn9 loot already requires a separate full clear and timed copy (STG-13A-06).
+
+## Steam Deck retarget (2026-12-13)
+
+- [S020] RetroArch on Steam store pages (app 1118310; mGBA DLC 1227448), Steam news, libretro Steam launch post — SD-01. See research/source-manifest.md.
+- [S021] EmuDeck RetroArch and hotkey docs — SD-01 (EmuDeck's defaults collide with the reset combo).
+- [S022] RetroArch source (`config.def.h`, `config.def.keybinds.h`, `platform_unix.c`) and joypad autoconfig profiles — SD-02, SD-09 to SD-12.
+- [S023] Steam Community and libretro forum threads on RetroArch on the Steam Deck — anecdotal; SD-02, SD-09, SD-11 to SD-13.
+- [S024] Arch wiki and EmuDeck docs on config locations — SD-09.
+- Conflict: none. Open: Steam build's config path and file-browser start (found on device instead).

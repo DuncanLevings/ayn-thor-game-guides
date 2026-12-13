@@ -178,3 +178,26 @@ A full capture is not proof of full review. Different URLs that repeat the same 
 
 - URL: https://almarsguides.com/retro/walkthroughs/GBA/games/FireEmblemTheSacredStones/Misc/Controls/ (search snippet only, 2026-12-09)
 - Use: conflict X-11 only (its L-button claim is contradicted by S014).
+
+## Steam Deck retarget (2026-12-13)
+
+All read 2026-12-13. Captures in `source-notes/cap/steamdeck/` (private). Web pages came through a summarising fetch tool, so those captures are summaries; the source files are raw.
+
+### S020 — RetroArch on Steam: store pages, DLC, news, libretro launch post
+- https://store.steampowered.com/app/1118310/ , https://store.steampowered.com/app/1227448/ (RetroArch - mGBA, free DLC), Steam news API for app 1118310 (newest: 1.21.0), https://www.libretro.com/?p=49891 (Linux build on the Steam runtime; no Core Downloader on Steam)
+- Capture: `2026-12-13_steam-store-and-news.md` (summary). Claims: SD-01
+
+### S021 — EmuDeck RetroArch and hotkey docs
+- https://emudeck.github.io/emulators/steamos/retroarch , https://emudeck.github.io/controls-and-hotkeys/steamos/hotkeys
+- Capture: `2026-12-13_emudeck-hotkeys-and-retroarch-page.md` (summary). Claims: SD-01 (why not EmuDeck)
+
+### S022 — RetroArch source (master) and joypad autoconfig profiles
+- raw.githubusercontent.com/libretro/RetroArch/master/ `config.def.h`, `config.def.keybinds.h`, `frontend/drivers/platform_unix.c`; libretro/retroarch-joypad-autoconfig `udev/Steam Input x-box`, `udev/Microsoft X-Box 360 pad`, `sdl2/Steam Virtual Gamepad`
+- Capture: raw files (`config.def.h.txt`, `config.def.keybinds.h.txt`, `platform_unix.c.txt`, `autoconfig_*.cfg.txt`). Claims: SD-02, SD-09, SD-10, SD-11, SD-12
+
+### S023 — Steam Community and libretro forum threads (Steam Deck)
+- https://steamcommunity.com/app/1118310/discussions/0/7735567974669846016 (Steam Cloud), https://forums.libretro.com/t/changes-to-retroarch-cfg-reverting-to-default-settings-on-steam-deck/47365 , https://forums.libretro.com/t/steam-deck-xmb-ui-freezes-when-opening-while-playing/46085 , https://steamcommunity.com/app/1118310/discussions/0/2965019884828867826 (Steam Input), https://steamcommunity.com/app/1675200/discussions/2/6126609705328646719 (Decky pausing before a Steam menu)
+- Capture: `2026-12-13_steamcommunity-and-forum-notes.md` (summary). Anecdotal. Claims: SD-02, SD-09, SD-11, SD-12, SD-13
+
+### S024 — Config location searches
+- Arch wiki (https://wiki.archlinux.org/title/RetroArch): `~/.config/retroarch/retroarch.cfg` for a standard Linux install; EmuDeck Flatpak path under `~/.var/app/org.libretro.RetroArch/`. No source states the Steam build's path. Claims: SD-09
