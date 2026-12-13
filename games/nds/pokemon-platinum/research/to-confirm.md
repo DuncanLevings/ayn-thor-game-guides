@@ -56,11 +56,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 `pastoria_city/scripts.s` and `events.json` (coordinates only; the in-game tile was not mapped). Bulbapedia not searched for the tile.
 - **Left**: read the town map or a short walk-through to locate the tile.
 
-### AC-100 (birthday talk, DS firmware profile)
-- **Question**: whether the owner wants the birthday on June 23 (the DeSmuME libretro core's built-in firmware fixes it), or a custom birthday via external firmware or another emulator.
-- **Tried**: S001 (`system_data.c`, `game_start.c`, `scrcmd.c:6061`), libretro desmume `firmware.cpp` default 6/23 and `libretro.cpp` (nickname and language only). The console clock is never changed; this is a profile setting, set before the new game.
-- **Left**: the owner's choice and a check that external firmware does not hang Platinum (PD-03 notes a hang report for Black).
-
 ## Resolved
 
 <!-- Move entries here when settled: answer, source, date. -->
+
+### AC-100 (birthday talk, DS firmware profile)
+- **Answer**: keep the built-in firmware default birthday, June 23; no external firmware. The talk is done on June 23 after the Hall of Fame (earliest June 23, 2027). Owner decision, 2026-12-13.
