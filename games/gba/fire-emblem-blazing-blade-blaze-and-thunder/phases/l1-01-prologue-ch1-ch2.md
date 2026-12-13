@@ -56,7 +56,7 @@ Done when: the options match the list.
 :::step{#l1-01-prologue-ch1-ch2-save-check at="Turn 1, after the options" kind=prep priority=required est=3m learn="hb:04-permadeath-and-resets#suspend-and-saves"}
 ### Check that the game's saves survive a restart
 1. Map menu (**A** on an empty tile) → **Suspend**. The game returns to the title screen.
-2. Wait 10 seconds, then **Back** → **Close Content**.
+2. Wait 10 seconds, then **L3** → **Close Content**.
 3. **Load Content** → the ROM again.
 4. On the title screen choose **Resume Chapter**. You should be back on turn 1 of the Prologue.
 5. If **Resume Chapter** is missing, recheck the setup: the ROM must still be named `Fire Emblem 7 Blaze and Thunder.gba`, and Auto Save State must be off.

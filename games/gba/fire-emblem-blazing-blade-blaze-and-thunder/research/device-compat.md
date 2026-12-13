@@ -1,4 +1,6 @@
-# Device compatibility — Blaze and Thunder v2.3 on the AYN Odin 3 Portal
+# Device compatibility — Blaze and Thunder v2.3 on the Steam Deck
+
+> **Retargeted 2026-12-13 to the Steam Deck.** The emulator setup (RetroArch on Steam with the mGBA DLC core, menu on L3, reset on R3, save lockdown including keyboard keys, clean exit, bringing the guide up) is shared and lives in `../../fire-emblem-sacred-stones/research/device-compat.md` (SD-01 to SD-14). Base IDs DC-01 to DC-14 cited below now map to those SD findings; the Odin-era wording is in that pack's `odin-compat.md`. The hack-specific findings here (ROM, patch, saves, game buttons) do not depend on the device.
 
 The vanilla pack owns the device setup (`../../fire-emblem-blazing-blade/research/device-compat.md`, DC-01 to DC-15). Those findings reuse the Sacred Stones research: RetroArch with the mGBA core, the save-state and rewind lockdown, Reset Content on R3, and clean exits. Everything there carries over. This file records only what Blaze and Thunder changes or adds. Evidence: `delta.md` BT-01 to BT-05, with private detail in `source-notes/rom-code.md`.
 
