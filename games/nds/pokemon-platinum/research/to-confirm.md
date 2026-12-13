@@ -46,17 +46,15 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 `traps.c`, `vendors.c`, `trap_prices.c`; Bulbapedia and Serebii Underground pages name no multiplayer-only trap.
 - **Left**: the set's definition.
 
-### AC-099 (Croagunk laugh)
-- **Question**: the exact trigger tile on Pastoria City's map (the event is a step trigger with a 10 percent roll per map entry).
-- **Tried**: S001 `pastoria_city/scripts.s` and `events.json` (coordinates only; the in-game tile was not mapped). Bulbapedia not searched for the tile.
-- **Left**: read the town map or a short walk-through to locate the tile.
-
 ### 00-setup-app-switching (PD-19)
 - **Question**: whether bringing up the Steam menu or the guide over RetroArch in Gaming Mode pauses the game cleanly (pause_nonactive is on by default) and returns with sound and controls.
 - **Tried**: RetroArch defaults (GBA SD-12), libretro/desmume issues (none about focus), Steam Deck searches (nothing for this core).
 - **Left**: a test on the Deck.
 
 ## Resolved
+
+### AC-099 (Croagunk laugh) — resolved 2026-12-13 (s14)
+- The trigger is a one-tile coord event at x 608, z 814 on Pastoria City (S001 `pastoria_city/events.json` `PastoriaCity_CoordEvent_FaceBoard`). The Great Marsh gate door is at x 610–611, z 809, so the tile is 5 south and 2 west of the door. Written into `s14-pastoria-great-marsh-croagunk`.
 
 ### AC-092 (accessories) — resolved 2026-12-13 (d02)
 - The route collects all 95 accessories a Chimchar save can get (`d02-accessories`). If the achievement counts a smaller set it unlocks earlier; either way the steps are the same, so nothing is left to confirm.
