@@ -9,7 +9,29 @@ recommendedLevel: "rentals"
 
 The streak continues from the silver run.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Win rounds 4 to 7 and beat Thorton again — `f02-factory-gold-streak` · boss / optional · covers: save-me-rngsus, print-factory-gold · RT-20
-- Swap 30 times in one streak — `f02-factory-gold-swaps` · achievement / optional · covers: stop-n-swap · One swap per won battle
--->
+::::step{#f02-factory-gold-streak kind=boss priority=optional est=70m achievement="save-me-rngsus" collects="print-factory-gold" grants="The Factory gold print and about 40 more BP" ifSkipped="No Factory gold print; the Factory still works as a BP source"}
+### Win rounds 4 to 7 and beat Thorton again
+**Prep:** carry on from the silver run, or start a new streak and go all the way.
+
+:::threats
+- Rentals in rounds 4 to 7 are stronger, with better moves and items.
+- **Thorton** again at the **49th** battle.
+:::
+
+:::plan
+1. Keep swapping whenever an opponent's Pokémon is better than your weakest. More swaps mean better Pokémon to pick from in later rounds.
+2. Beat Thorton at the 49th battle for the **gold print**.
+3. If you lose, start a new streak. The silver print stays yours.
+:::
+
+Done when: you have the Factory gold print.
+::::
+
+:::step{#f02-factory-gold-swaps kind=achievement priority=optional est=0m achievement="stop-n-swap"}
+### Swap 30 times in one streak
+1. You can swap after each win in a round.
+2. Swap after nearly every win from the start of a streak, and you reach 30 swaps well before the 49th battle.
+3. The counter resets when the streak ends. The Factory's record board shows your swaps.
+
+Done when: you've made 30 swaps in one streak.
+:::

@@ -23,7 +23,7 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ### AC-064 to AC-066 (Regirock, Regice, Registeel "solve" achievements)
 - **Question**: what exactly triggers the "Memory of" achievement: stepping on all eight lit tiles, or examining the statue (any message), or only the statue message after all tiles are lit.
-- **Tried**: S001 `rock_peak_ruins`, `iceberg_ruins`, `iron_ruins` scripts: after the game is completed, the dots set a state; the statue shows a "something spoke out" text without a fateful-encounter Regigigas. No Braille or item check was found.
+- **Tried**: S001 `rock_peak_ruins`, `iceberg_ruins`, `iron_ruins` scripts and `src/overlay005/ov5_021F6454.c:863-910` (ScrCmd_ActivateRegiRuinsDot): seven dot tiles per room, any order, one visit (map entry resets the state); after the game is completed the seventh dot plays a sound and shows "something changed in the air" (state 270); the statue then shows "something spoke out" without a fateful-encounter Regigigas. No Braille or item check. p06 step written to do both (verify flag).
 - **Left**: the RetroAchievements trigger logic (retroachievements.org is blocked; only the owner paste exists). Plan covers both actions in one visit.
 
 ### AC-068 and AC-070 (Shaymin tablet, Arceus flute)
