@@ -2,7 +2,7 @@
 
 Recorded 2026-12-12 (Stage 1). One of three version packs grouped under `pokemon-platinum`: vanilla Platinum (base), Renegade Platinum and Platinum Redux. Each has its own intake; the shared answers are the same in all three. The versions survey is in `games/nds/pokemon-platinum/research/versions.md`.
 
-- **Edition / version / DLC:** Nintendo DS, North American (US) English release, unpatched. No DLC. The ROM is fingerprinted (SHA-1) and recorded in `research/source-manifest.md` in Stage 2.
+- **Edition / version / DLC:** Nintendo DS, North American (US) English release, unpatched. No DLC. **Owner ROM checked 2026-12-13: US Rev 1** (game code CPUE, ROM version 1), SHA-1 `0862ec35b24de5c7e2dcb88c9eea0873110d755c`, CRC32 `69d628e8`. It matches the decompilation's Rev 1 hash exactly (S001 `platinum.us/rom_rev1.sha1`). See `research/source-manifest.md` S005.
 - **Mods planned:** none chosen yet. Stage 2 lists the notable quality-of-life patches for plain Platinum, with what each changes, and the owner picks.
 - **Already tested on the Steam Deck?:** no (agent researches the DS emulator, its settings and the single-screen layout in Stage 2). Target changed from the Odin 3 Portal to the Steam Deck on 2026-12-13.
 - **Difficulty:** the hardest settings the game itself offers, and nothing else (owner, 2026-12-12). Pokémon has no difficulty menu, so "max" is the in-game options: **Battle Style: Set** (no free switch after a knockout), plus any difficulty option the version adds (checked in Stage 2). **No self-imposed rules:** no level caps, no item bans, no Nuzlocke-style limits.

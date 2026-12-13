@@ -104,6 +104,12 @@ This pack owns the shared research for `pokemon-platinum`, `pokemon-platinum-ren
 - Accessed: 2026-12-13
 - Capture status: extraction (read once for named gaps)
 
+### S005 — Owner ROM: Pokémon Platinum (USA) (Rev 1)
+
+- Capture path: `source-notes/rom/` (git-ignored; never committed or shared)
+- Checked 2026-12-13: 134,217,728 bytes; header title POKEMON PL, game code CPUE, ROM version 1; SHA-1 `0862ec35b24de5c7e2dcb88c9eea0873110d755c` = S001 `platinum.us/rom_rev1.sha1` (Rev 0 would be `ce81046e…dec7`); CRC32 `69d628e8`
+- Use: confirms the revision (Rev 1 bugs and patches that require Rev 1); the clean base for checking hack patch CRCs and for comparing hack data against vanilla
+
 ### Other candidates (not yet assigned)
 
 - GameFAQs Platinum guide index: https://gamefaqs.gamespot.com/ds/946308-pokemon-platinum-version/faqs (curl reads the index; individual guides need the built-in browser). Notable: howellgames walkthrough 54062 (3.6 MB), Drayano Legendary FAQ 47678, Battle Frontier FAQ by _nza 56174, Boss Guides 48918 and 57389, Underground FAQ 48281, Sidequest FAQ 48198, EV Training Hotspot Guide 48969.
