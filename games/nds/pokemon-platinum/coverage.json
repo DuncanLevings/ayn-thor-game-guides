@@ -319,17 +319,20 @@
     {
       "id": "memory-of-regirock",
       "name": "Memory of Regirock",
-      "desc": "Examine the Regirock puzzle in its Route 228 cave"
+      "desc": "Examine the Regirock puzzle in its Route 228 cave",
+      "excluded": "The puzzle room only opens with the event-only Regigigas in the party; otherwise the cave leads to a plain item room (S001 route_228/scripts.s:12-34); impossible on one cartridge"
     },
     {
       "id": "memory-of-regice",
       "name": "Memory of Regice",
-      "desc": "Examine the Regice puzzle in its Mt. Coronet cave"
+      "desc": "Examine the Regice puzzle in its Mt. Coronet cave",
+      "excluded": "The puzzle room only opens with the event-only Regigigas in the party; otherwise the cave leads to a plain item room (S001 mt_coronet_1f_north_room_2/scripts.s:10-32); impossible on one cartridge"
     },
     {
       "id": "memory-of-registeel",
       "name": "Memory of Registeel",
-      "desc": "Examine the Registeel puzzle in its Iron Island cave"
+      "desc": "Examine the Registeel puzzle in its Iron Island cave",
+      "excluded": "The puzzle room only opens with the event-only Regigigas in the party; otherwise the cave leads to a plain item room (S001 iron_island_b3f/scripts.s:11-30); impossible on one cartridge"
     },
     {
       "id": "memory-of-regigigas",

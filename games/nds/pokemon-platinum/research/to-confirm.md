@@ -21,11 +21,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 route_209 script, system_vars.c, underground/player.c (no other writer); device-compat.md has no wireless note.
 - **Left**: emulator wireless support (device research), not game data.
 
-### AC-064 to AC-066 (Regirock, Regice, Registeel "solve" achievements)
-- **Question**: what exactly triggers the "Memory of" achievement: stepping on all eight lit tiles, or examining the statue (any message), or only the statue message after all tiles are lit.
-- **Tried**: S001 `rock_peak_ruins`, `iceberg_ruins`, `iron_ruins` scripts and `src/overlay005/ov5_021F6454.c:863-910` (ScrCmd_ActivateRegiRuinsDot): seven dot tiles per room, any order, one visit (map entry resets the state); after the game is completed the seventh dot plays a sound and shows "something changed in the air" (state 270); the statue then shows "something spoke out" without a fateful-encounter Regigigas. No Braille or item check. p06 step written to do both (verify flag).
-- **Left**: the RetroAchievements trigger logic (retroachievements.org is blocked; only the owner paste exists). Plan covers both actions in one visit.
-
 ### AC-068 and AC-070 (Shaymin tablet, Arceus flute)
 - **Question**: confirm exclusion in `coverage.json`. Both need Mystery Gift items (Oak's Letter via a Shaymin distribution check; Azure Flute via an Arceus distribution check).
 - **Tried**: S001 `route_224/scripts.s:12-24`, `common.s:1536-1548`, `main_menu_util.c:554`; no in-game source for either item.
@@ -52,6 +47,10 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Left**: a test on the Deck.
 
 ## Resolved
+
+### AC-064 to AC-066 (Regirock, Regice, Registeel) — resolved 2026-12-13: impossible on one cartridge
+- The cave entrances (Route 228, Mt. Coronet 1F north room 2, Iron Island B3F) check for a fateful-encounter Regigigas in the party on map load and move the warp to the puzzle room off the map when there is none, so the player only ever reaches the plain item rooms (route_228_rock_peak_ruins, mt_coronet_iceberg_ruins, iron_island_iron_ruins) with no dots or statue [S001 route_228/scripts.s:12-34, mt_coronet_1f_north_room_2/scripts.s:10-32, iron_island_b3f/scripts.s:11-30]. Marked excluded in coverage.json; p06 step turned into an item step; p13 ruin steps dropped (items already taken in s20 and s23).
+
 
 ### AC-099 (Croagunk laugh) — resolved 2026-12-13 (s14)
 - The trigger is a one-tile coord event at x 608, z 814 on Pastoria City (S001 `pastoria_city/events.json` `PastoriaCity_CoordEvent_FaceBoard`). The Great Marsh gate door is at x 610–611, z 809, so the tile is 5 south and 2 west of the door. Written into `s14-pastoria-great-marsh-croagunk`.

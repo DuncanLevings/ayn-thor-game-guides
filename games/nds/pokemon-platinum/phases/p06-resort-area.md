@@ -20,15 +20,13 @@ The southern routes of the Fight Area region.
 Done when: you've crossed Route 228.
 :::
 
-:::step{#p06-resort-area-regirock-ruins kind=achievement priority=optional est=10m achievement="memory-of-regirock" verify="The achievement may trigger on the seventh dot or on examining the statue; the game code shows both happen, but not which one the achievement checks. This step does both. To be confirmed while playing"}
-### Light the dots in the Rock Peak Ruins
-1. On Route 228, enter the small cave, the **Rock Peak Ruins**. Pick up the **Hard Stone** and the hidden **Nugget**.
-2. Seven dots are marked on the floor: three down the left side, three down the right side, and one in the middle. **Step on all seven** in one visit, in any order. Each one makes a sound.
-3. When the last one lights, a message says something changed in the air.
-4. Then examine the statue at the top. Regirock only wakes up for a special Regigigas from an event, so you'll just get a message. That's expected.
-5. Leaving the room resets the dots.
+:::step{#p06-resort-area-regirock-ruins kind=collect priority=optional est=5m}
+### Collect the items in the Rock Peak Ruins
+1. On Route 228, enter the small cave, the **Rock Peak Ruins**.
+2. Pick up the **Hard Stone** and the hidden **Nugget**.
+3. The legendary Regirock's chamber only opens for a special Regigigas from an event, so this plain room is all there is.
 
-Done when: you've lit all seven dots and examined the statue.
+Done when: you have the Hard Stone and the Nugget.
 :::
 
 :::step{#p06-resort-area-resort kind=collect priority=recommended est=15m learn="hb:24-ribbons-villa-trainer-card#the-villa"}
