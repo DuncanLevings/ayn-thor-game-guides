@@ -62,7 +62,7 @@ Everything else in this file is session-time work. These three are "check once a
 
 - **Source.** S074, S003 WE020, S001 `bosses.md`. Three or four of the 13 leaders and partners appear each day, one fight each per day, five Pokémon at levels 61 to 66; the rival fights on Saturday and Sunday (his top level 65, later 85 as E4 rematches are won; S001 shows "Survival Area 1" max 65 and "Survival Area 2" max 85).
 - **EXP (SOURCED).** Two sample teams (Buck and Cheryl) give about 25,000 EXP for 10 Pokémon at one participant: roughly 2,500 per fight-Pokémon.
-- **Budget.** 10 to 15 minutes per daily visit for 3 to 4 fights. **Done when:** 50 Café trainers beaten (Resort House Reception Set, optional context only).
+- **Budget.** 10 to 15 minutes per daily visit for 3 to 4 fights. **Done when:** 50 Battleground battles won (Resort House Reception Set, optional context only).
 
 ## RT-07 Resort House and other side goals (context only)
 

@@ -98,6 +98,12 @@ This pack owns the shared research for `pokemon-platinum`, `pokemon-platinum-ren
 - Underlying source: S001 (same commit); not independent of S001
 - Capture path: `source-notes/cap/pokeplatinum`
 
+### S100, S110–S112 — Serebii and Bulbapedia contest pages (batch 3)
+
+- URLs: listed at the end of `stages.md` (S100) and `systems.md` (S110–S112)
+- Accessed: 2026-12-13
+- Capture status: extraction (read once for named gaps)
+
 ### Other candidates (not yet assigned)
 
 - GameFAQs Platinum guide index: https://gamefaqs.gamespot.com/ds/946308-pokemon-platinum-version/faqs (curl reads the index; individual guides need the built-in browser). Notable: howellgames walkthrough 54062 (3.6 MB), Drayano Legendary FAQ 47678, Battle Frontier FAQ by _nza 56174, Boss Guides 48918 and 57389, Underground FAQ 48281, Sidequest FAQ 48198, EV Training Hotspot Guide 48969.

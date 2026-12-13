@@ -1,6 +1,6 @@
 # Systems — Pokémon Platinum (US)
 
-Handbook outline for the Platinum group (vanilla, Renegade Platinum, Platinum Redux share this file; hacks record differences in their own `delta.md`). Written 2026-12-13 in original wording. Source IDs: S001 to S069 are in `source-manifest.md` and `coverage-research.md`; S071 to S087 are listed at the end of this file. S001 paths are inside the private decompilation capture (commit 518e406).
+Handbook outline for the Platinum group (vanilla, Renegade Platinum, Platinum Redux share this file; hacks record differences in their own `delta.md`). Written 2026-12-13 in original wording. Source IDs: S001 to S069 are in `source-manifest.md` and `coverage-research.md`; S071 to S087 and S110 to S112 are listed at the end of this file. S001 paths are inside the private decompilation capture (commit 518e406).
 
 Reading guide: the player has never played a Pokémon game, so SY-01 to SY-08 teach the basics first. Each section gives what the system is, when it unlocks (stage names from `stages.md` / the walkthrough notes), the numbers, how to use it efficiently, and its evidence. Efficiency advice is a recommendation unless a rate is cited. Nothing here recommends emulator save states or rewind.
 
@@ -140,7 +140,7 @@ Legend for "Dedicated source": the source read for that system beyond the walkth
 
 ## SY-12 Poké Radar
 
-- **What it is.** A key item that makes a patch of grass shake; walking into it starts a guaranteed encounter with that area's Radar species, including **Radar-exclusive species** that only appear this way (S047: about 31 species).
+- **What it is.** A key item that makes a patch of grass shake; walking into it starts a guaranteed encounter with that area's Radar species, including **Radar-exclusive species** that only appear this way (S001 tables: exactly 31 species by wild encounter: Nidoran♀, Nidoran♂, Nidorina, Nidorino, Sentret, Sunkern, Hoppip, Slowpoke, Baltoy, Stantler, Smeargle, Bagon, Miltank, Tauros, Tyrogue, Grimer, Swellow, Poochyena, Piloswine, Flaaffy, Mareep, Mankey, Primeape, Torkoal, Venonat, Venomoth, Togepi, Wobbuffet, Aron, Nincada, Loudred; several of these also arrive by evolution, breeding or gift).
 - **Unlock.** From Professor Rowan in Sandgem after you have the **National Pokédex** (all 210 Sinnoh species seen), i.e. after the Hall of Fame (S002 Part 21, S003 WE000, S058).
 - **Rules.** Cannot be used on the bicycle; needs **50 steps** to recharge after use. Using it on the same species again and again builds a chain. Use Repels to avoid unrelated encounters that break chains. A gently shaking patch is a common species, a hard shake a rarer one in the area table, and a sparkling patch is a shiny. [S003 WE023]
 - **Chain odds (S001 `src/pokeradar.c`).** Four patches spawn each time, one in each of four rings around you. A patch continues the chain with a chance that depends on its ring: **88 percent in the outermost ring, 68, 48, and 28 percent in the innermost ring** after knocking the Pokémon out; +10 points (98/78/58/38) after catching it. Choose the outer patches. The shiny chance of each continuing patch is 1 in (8200 - 200 x chain length), bottoming at 1 in 200 from a chain of 40. The chain counter caps at 999. A non-Radar encounter, running or fleeing, or a different species breaks the chain.
@@ -149,46 +149,58 @@ Legend for "Dedicated source": the source read for that system beyond the walkth
 
 ## SY-13 Swarms and daily events
 
-- **Swarms.** After the National Dex, your rival's sister in the south-east house in Sandgem names one swarm each day; one species flooding one route at about 40 percent; 22 species (S046, S003 WE022). They are the only way to catch those species (Doduo, Zigzagoon, Cubone, Larvitar, Phanpy, Dunsparce, Snubbull, Spoink, Drowzee, Delibird, Voltorb, Farfetch'd, Skitty, Natu, Makuhita, Krabby, Spinda, Beldum, Pinsir, Corsola, Electrike, Slakoth). The day rolls with the clock (midnight). Changing the clock is the same as waiting; the guide treats it as outside scope.
-- **Other daily/weekly events (S075).** Jubilife TV lottery (Master Ball top prize); free berries (Floaroma girl, Route 208 Berry Master, Pastoria west house, Great Marsh shard boy); Solaceon Reporter (Heart Scale + 3 Balls); Veilstone massage (happiness + accessories); Great Marsh binoculars (today's species); Trophy Garden butler; Celestic Great Ball; Snowpoint trendy saying; Sunyshore seal market and Julia's ribbons; Grand Lake Hotel double battles; weekday Pokémon Center trainers (SY-23); Rival fight on Saturday/Sunday at the Café (SY-22); Mansion maid battles (5 maids); Resort Area massage and Ribbon Society.
-- **Efficient use.** Plan swarm species for the Pokédex phases; check the sister each day while doing something else. Daily gifts are small; only the shard/Heart Scale ones and the Great Marsh give goal progress.
-- **Dedicated source.** S046, S075.
+- **Switching swarms on.** Needs the Hall of Fame and the National Dex. Talk to your rival's little sibling in the south-east house in Sandgem: the first talk turns swarms on for good (a flag), later talks name today's swarm and route. S001 `res/field/maps/sandgem_town_counterpart_house_1f/scripts.s:29-75`, `src/special_encounter.c:123`. Until you have done that first talk, no swarm appears anywhere.
+- **The 22 swarms (S001 `src/overlay006/swarm.c`; species from each map's `encounters.json` "swarms").** Index: 0 Route 201 Doduo, 1 R202 Zigzagoon, 2 R203 Cubone, 3 R206 Larvitar, 4 R207 Phanpy, 5 R208 Dunsparce, 6 R209 Snubbull, 7 R214 Spoink, 8 R215 Drowzee, 9 R217 Delibird, 10 R218 Voltorb, 11 R221 Farfetch'd, 12 R222 Skitty, 13 R224 Natu, 14 R225 Makuhita, 15 R226 Krabby, 16 R227 Spinda, 17 R228 Beldum, 18 R229 Pinsir, 19 R230 Corsola, 20 Valley Windworks (outside) Electrike, 21 Eterna Forest Slakoth. All 22 species appear in no other wild table, so a swarm is the only wild source (checked against every map's tables, GBA-slot tables left out). Spinda (R227) and Beldum (R228) sit on routes with a lower grass encounter rate (10, the others 30), so budget more steps there.
+- **What a swarm does.** The swarm species replaces land slots 0 and 1 on that one route: 20 percent each, 40 percent of grass encounters (S001 `src/overlay006/wild_encounters.c:195-205`, slot table `:820-849`). Grass only; surf and fishing are untouched. Levels are those of slots 0 and 1 on that route.
+- **How the day's swarm is chosen.** The game keeps one saved 32-bit number and steps it once for every day that passed on the console clock (`src/unk_020559DC.c` daily handler, `src/record_mixed_rng.c`). Swarm index = that number mod 22; the Great Marsh species (SY-15) are read from other bits of the same number. Nothing the player does feeds it, so the swarm cannot be planned, only read from the sibling or the Jubilife TV news flash (`src/tv_segment.c:2245`). Any one swarm is a 1 in 22 draw per day (about 4.5 percent); waiting for one given species averages 22 days, waiting to have seen all 22 about 80 (coupon-collector arithmetic, a budget not a fact). The clock is the Deck's (PD-05); the guide never advises changing it.
+- **Other daily/weekly events (S075).** Jubilife TV lottery (Master Ball top prize); free berries (Floaroma girl, Route 208 Berry Master, Pastoria west house, Great Marsh shard boy); Solaceon Reporter (Heart Scale + 3 Balls); Veilstone massage (happiness + accessories); Great Marsh binoculars (today's species); Trophy Garden butler (SY-16); Celestic Great Ball; Snowpoint trendy saying; Sunyshore seal market and Julia's ribbons; Grand Lake Hotel double battles; weekday Pokémon Center trainers (SY-23); Rival fight on Saturday/Sunday at the Café (SY-22); Mansion maid battles (5 maids); Resort Area massage and Ribbon Society.
+- **Efficient use.** Plan swarm species for the Pokédex phases; check the sibling each day while doing something else. Daily gifts are small; only the shard/Heart Scale ones and the Great Marsh give goal progress.
+- **Dedicated source.** S001, S046, S075.
 
 ## SY-14 Honey trees
 
-- **What it is.** 21 honey trees: Routes 205 (south and north), 206, 207, 208, 209, 210 (south and north), 211 (east), 212 (north and south), 213, 214, 215, 218, 221, 222, plus Valley Windworks, Eterna Forest, Fuego Ironworks and Floaroma Meadow outside areas (S001 `src/overlay005/honey_tree.c` `sHoneyTreeMapHeaderIDs`; the notes S003 list a few extra routes, the code list is used). You slather one Honey on a tree.
-- **Mechanics (S001 `src/overlay005/honey_tree.c`).** A slathered tree has a Pokémon ready from **6 hours to 24 hours** after slathering (status "encounter" when the 6 hours have passed; bare again after 24 hours). The roll is made when you slather: normal trees give 70 percent the **common** table, 20 percent the **uncommon** table, 10 percent nothing. Slathering the same tree twice in a row has a 90 percent chance of keeping the same roll. Within a table the six slots are weighted 40/20/20/10/5/5. **Four trees are "Munchlax trees"**, chosen by the bytes of your Trainer ID (so the owner's own save decides which); there it is 1 percent Munchlax, 9 percent nothing, 20 percent common, 70 percent uncommon. A bigger shake tells you the table. Honey: 10 from the Floaroma Meadow grunt event, then ₽100 each from the Floaroma Meadow stall; Combee with Honey Gather can also produce it.
+- **What it is.** 21 honey trees. Numbering in S001 (`src/overlay005/honey_tree.c` `sHoneyTreeMapHeaderIDs`; the notes S003 list a few extra routes, the code list is used): 0 Route 205 south, 1 R205 north, 2 R206, 3 R207, 4 R208, 5 R209, 6 R210 south, 7 R210 north, 8 R211 east, 9 R212 north, 10 R212 south, 11 R213, 12 R214, 13 R215, 14 R218, 15 R221, 16 R222, 17 Valley Windworks (outside), 18 Eterna Forest (outside), 19 Fuego Ironworks (outside), 20 Floaroma Meadow. You slather one Honey on a bare tree, standing below it and facing north.
+- **Mechanics (same file).** A slathered tree has a Pokémon ready from **6 hours to 24 hours** after slathering (the tree shows "encounter" once 6 hours have passed; bare again after 24 hours). The roll is made when you slather: normal trees give 70 percent the **common** table, 20 percent the **uncommon** table, 10 percent nothing. Slathering the same tree twice in a row has a 90 percent chance of keeping the same table. Within a table the six slots are weighted 40/20/20/10/5/5. The shake you see when you slather hints at the table: a Munchlax roll shakes 3 times 93 percent of the time, an uncommon roll shakes twice 75 percent of the time, a common roll shakes once 60 percent of the time, and a "nothing" roll does not shake 80 percent of the time (S001 `GetShakesFromGroup`, `honey_tree.c:228-290`).
+- **Munchlax trees.** Exactly **four trees** are Munchlax trees; there the odds are 1 percent Munchlax, 9 percent nothing, 20 percent common, 70 percent uncommon. Which four: take the four bytes of the full 32-bit Trainer ID (the hidden Secret ID is the top half, so the owner cannot compute it from the Trainer Card), reduce each modulo 21, and bump any repeat by one (21 wraps to 0) until all four differ (S001 `honey_tree.c:385-410`). In play they show themselves by 3-shake slatherings (a Munchlax roll is rare, so many slatherings are needed). Honey: 10 from the Floaroma Meadow grunt event, then ₽100 each from the Floaroma Meadow stall; Combee with Honey Gather can also produce it.
 - **Species (S001 `res/field/maps/encounters_honey_tree.json`).** Common table (slots 40/20/20/10/5/5): Combee, Wurmple, Burmy, Cherubi, Aipom, Aipom. Uncommon table: Burmy, Cherubi, Combee, Aipom, Aipom, **Heracross** (5 percent of that table: 1 percent per slather on a normal tree, 3.5 percent on a Munchlax tree). Rare table: Munchlax only. Combee (male and female) is the Macho Brace item chain (SY-04).
 - **Efficient use.** Slather several trees on one pass (a Honey costs ₽100), then return after 6 hours of real time (do other steps meanwhile) and harvest the ones you pass. Munchlax trees double as the best Heracross trees. See `rates.md` RT-24.
 - **Dedicated source.** S051, S001, S003 WE017.
 
 ## SY-15 Great Marsh (Safari)
 
-- **What it is.** A Safari-style zone in Pastoria: ₽500 for 30 Safari Balls and a 500-step limit (S002, S003). Throw balls, Bait and Mud to catch, no battling.
-- **Unlock.** Reached from Pastoria City (story). Some species only appear after the National Dex and each day the binoculars show today's rare species (S049, S075).
-- **Efficient use.** 27 species across 6 areas; some are only here (Kecleon, Kangaskhan, Carvanha, Gulpin, Paras, Exeggcute, Shroomish, Drapion, Toxicroak). Use Bait for harder catches. Catching 5 in one session gives the Matchup Checker (SY-11). A boy gives a shard each day.
-- **Dedicated source.** S049.
+- **What it is.** A Safari-style zone behind Pastoria City. Pay ₽500 at the gate house (Pastoria observatory gate 1F) for 30 Safari Balls; the game ends when the balls run out or after 500 steps (S001 `res/field/maps/pastoria_city_observatory_gate_1f/scripts.s:39-47`, `src/overlay005/field_control.c:925-945`). No battling: throw balls, Bait or Mud, or run. Catching 5 in one visit earns the Matchup Checker (SY-11) from the gate guard (same script, `:156-172`).
+- **Unlock.** Reached from Pastoria City (story order in `stages.md`). Six areas (maps `great_marsh_1` to `great_marsh_6`); the lookout binoculars show what can appear in an area today, daily species included (`src/overlay006/great_marsh_binoculars.c`).
+- **Fixed grass slots (S001 `great_marsh_N/encounters.json`, rate 35).** Wooper, Bibarel, Tropius, Quagsire, Yanma and Tangela in set slots, Lv 26 to 31 by area (areas 1 and 2 highest). Surf: Wooper and Quagsire only.
+- **The daily species.** In every area, land slots 6 and 7 (5 percent each, 10 percent of encounters) are replaced by one species chosen per area for the day. The day's saved number (shared with the swarm choice, SY-13) is cut into 5-bit chunks, one per area, each indexing a 32-entry list (S001 `src/overlay006/great_marsh_daily_encounters.c`, list in `res/field/maps/encounters_great_marsh_lookout.json`). Before the National Dex the list is Wooper 15, Skorupi 5, Croagunk 4, Carnivine 3, Quagsire 2, Yanma 1, Tropius 1, Tangela 1 (out of 32). After the National Dex: Skorupi 5, Croagunk 4, Carnivine 3, Kecleon 2, Quagsire 2, Drapion 2, Kangaskhan 2, Paras 2, Exeggcute 2, Shroomish 2, Gulpin 2, Toxicroak 1, Yanma 1, Tropius 1, Tangela 1. Species found nowhere else in the Marsh: Carnivine, Skorupi, Toxicroak, Kecleon, Drapion, Kangaskhan, Paras, Exeggcute, Shroomish, Gulpin (Croagunk is also a wild-route species).
+- **Efficient use.** Each area is its own draw on the same day, so check the binoculars first and spend your 30 balls in an area that shows the species you want (a visit costs ₽500 and ends at 500 steps, so do not wander). Use Bait for skittish species. A boy gives a shard each day.
+- **Dedicated source.** S001, S049.
 
 ## SY-16 Trophy Garden and Mr. Backlot's mansion (Route 212)
 
-- **What it is.** A garden behind the Route 212 mansion. After the National Dex, talking to the butler/Mr. Backlot picks **today's** rare Pokémon (two stay available at once): Clefairy, Jigglypuff, Meowth, Chansey, **Ditto**, Eevee, Cleffa, Igglybuff, Marill, Azurill, Plusle, Minun, Castform, Bonsly, Mime Jr., Happiny (S048; S001 `trophy_garden` digest lists 16 daily species). Encounter chance is low (about 5 percent per walk in the grass) and the species are level 16 to 18 (S003).
-- **Why it matters.** The **only** Ditto source in Platinum (needed for Ditto breeding), plus a Pokédex mini-hunt. The mansion's picture book shows Manaphy for the Sinnoh "seen" count (S058, S003).
-- **Dedicated source.** S048.
+- **What it is.** A garden behind the Route 212 mansion. The grass holds fixed species (Pichu Lv 21 to 22, Roselia 22 to 23, Staravia 22 to 24, Kricketune 23 at night, Pikachu 22 to 24; low encounter rate 10; S001 `res/field/maps/trophy_garden/encounters.json`). After the National Dex, **two** extra species can also appear, 5 percent each per encounter, at Lv 22 (the level of the two slots they replace; S003's 16 to 18 disagrees, S001 is used): `wild_encounters.c:209-228`.
+- **How the two are chosen.** Speak to Mr. Backlot in the mansion office **once per day** and answer Yes twice. The game then draws one of 16 species (Clefairy, Jigglypuff, Meowth, Chansey, **Ditto**, Eevee, Cleffa, Igglybuff, Marill, Azurill, Plusle, Minun, Castform, Bonsly, Mime Jr., Happiny) that is not either of the two currently active; it becomes the first one and the old first one moves to second place (S001 `res/field/maps/pokemon_mansion_office/scripts.s:33-93`, `src/overlay006/trophy_garden_daily_encounters.c`). A new pair needs a fresh visit; skipping days leaves the old pair in place. Each draw picks one of the 14 species that are not already active, so a given species such as Ditto averages about 14 daily visits to come up (it then stays active for the next visit too).
+- **Why it matters.** The **only** Ditto source in Platinum (needed for Ditto breeding), plus a Pokédex mini-hunt. The mansion's picture book shows Manaphy for the Sinnoh "seen" count (S058, S003; `pokemon_mansion_office/scripts.s:295-320`).
+- **Dedicated source.** S001, S048.
 
 ## SY-17 Underground
 
-- **What it is.** A DS-wireless feature that also works alone: Explorer Kit from the Eterna City Underground man (before Eterna Gym). You dig for items (spheres, shards, stones, fossils, plates) in the walls by touch, with a limited wall stress budget (S073, S061).
-- **Solo-useful content.** Evolution stones, Everstone, Heart Scales, shards for tutors, plates (Platinum can use them to power moves; only Arceus uses them), fossils. **After the National Dex**, Dome Fossil (Kabuto), Helix (Omanyte), Old Amber (Aerodactyl), Claw (Anorith) and Root (Lileep) fossils appear too; Armor (Shieldon) appears if the Trainer ID is even, Skull (Cranidos) if odd (S073). You can hold unlimited fossils. Fossil revival is done at the Oreburgh Mining Museum (S002, S003).
+- **What it is.** A DS-wireless feature that also works alone: Explorer Kit from the Eterna City Underground man (house in Eterna; S001 `eterna_city_underground_man_house/scripts.s:18-30`). You dig for items in the wall by touch (S073, S061).
+- **Dig rules (S001 `src/underground/mining.c`).** A 13 by 10 grid; each session starts with a wall of 196 points: the pickaxe costs 4, the hammer 8 (so about 49 pickaxe taps or 24 hammer taps before the wall is gone and the dig ends). Each dig buries 2 to 4 treasures (exactly 3 on the very first dig) drawn by weight from the table below, plus rocks. Spheres are the commonest drops.
+- **Weights.** Total weight is about 1,030 (before the National Dex) or about 1,000 to 1,033 (after). Per treasure drawn: spheres (all colours) 82 percent before the Dex, 63 to 64 after; shards and Heart Scales 8 to 10 percent; each plate about 0.1 percent (16 plates, each can only be dug once); Odd Keystone 0 before and 0.2 percent after. Evolution stones lean on the Trainer ID parity: odd IDs favour Sun, Thunder and Fire stones, even IDs favour Water, Leaf and Moon stones (weights in `mining.c:612-700`).
+- **Fossils: parity of the visible Trainer ID decides one of them.** Before the National Dex the only fossil that can appear is the **Armor Fossil (Shieldon) if the ID No. on the Trainer Card is even, or the Skull Fossil (Cranidos) if it is odd**, at about 2.4 percent per treasure; the other of the two **cannot be dug at all**. After the National Dex, Helix, Dome, Claw, Root and Old Amber also appear (about 4.6 to 4.8 percent for all fossils together) and your parity fossil drops to about 1.2 percent per treasure. Arithmetic (mine, 3 treasures a dig): the parity fossil turns up in about 7 percent of digs before the Dex and about 3.5 percent after, so budget about 14 digs versus about 29. Revive them at the Oreburgh Mining Museum (needs the Explorer Kit; `mining_museum/scripts.s:28-80`; fossil-to-species table `src/scrcmd_fossil.c`). You may hold any number.
 - **Needs another player.** Capture-the-Flag and the Platinum flag (50 flags), and the Spiritomb counter (**32 first-time talks with other connected players**): S001 `src/underground/player.c:237`, `res/field/maps/route_209/scripts.s:63`. So **Spiritomb and Trainer Card star 4 cannot be obtained on one cartridge**.
-- **Efficient use.** Dig a bit when you need shards or stones; the best shard sources are the daily Great Marsh boy and digging sessions after the Dex. A dedicated shard plan is `rates.md` RT-18.
+- **Efficient use.** Dig when you need shards or stones; the best shard sources are the daily Great Marsh boy and digging sessions after the Dex. A dedicated shard plan is `rates.md` RT-18. For the fossil, dig after the National Dex only if you already want the other fossils; otherwise the parity fossil is cheaper before it.
 - **Dedicated source.** S073 (Serebii Underground), S061 (Bulbapedia Underground), S001.
 
-## SY-18 Berries, Poffins and Pokémon contests prep
+## SY-18 Berries, Poffins and contest conditions
 
-- **Berries.** Soft soil patches (in Floaroma Town, Fuego Ironworks, Pastoria City, the Resort Area, Solaceon Town and elsewhere; counts per place in S084) grow berries after watering with the Psyduck Pail (Floaroma Town, Sprayduck from S003 items). Mulch (200 each, Berry Master house on Route 208): Growth (faster, dries sooner), Damp (slower), Gooey (more regrowths), Stable (stays on the tree longer) (S084). Berries heal, cure status, reduce type damage, or (Pomeg, Kelpsy, Qualot, Hondew, Grepa, Tamato) lower EVs and raise happiness; Hondew/Pomeg are found in the Fight Area (S003 WE001).
-- **Poffins.** Cooked from berries in the Hearthome Poffin House (Case from the Hearthome fan club chairman). A smooth Poffin raises contest conditions without calories; Veilstone Department Store sells ready-made ones (₽6,400, Lv32 smoothness). They are the source of Beauty for **Feebas to Milotic**: Feebas lives only on one of four fishing tiles in Mt. Coronet B1F's lake, reshuffled daily; evolve at Beauty 170+ and level up (S003 OI005; Feebas detail in S002). [S084]
-- **Efficient use.** Berries and Poffins are optional comfort items; plant a few EV-lowering berries and Sitrus on the way, only if the route already passes the patches. Milotic is the only 100% evolution that needs them.
-- **Dedicated source.** S084 (berries), S003 notes for Poffins. Poffin cooking numbers are not captured in S001 (`src/poffin.c` exists but was not read).
+- **Berries.** Soft soil patches (in Floaroma Town, Fuego Ironworks, Pastoria City, the Resort Area, Solaceon Town and elsewhere; counts per place in S084) grow berries after watering with the Psyduck Pail (Floaroma Town, Sprayduck from S003 items). Mulch (200 each, Berry Master house on Route 208): Growth (faster, dries sooner), Damp (slower), Gooey (more regrowths), Stable (stays on the tree longer) (S084). Berries heal, cure status, reduce type damage, or (Pomeg, Kelpsy, Qualot, Hondew, Grepa, Tamato) lower EVs and raise happiness; Hondew/Pomeg are found in the Fight Area (S003 WE001). 50 berries planted is also the Wall Clock requirement for the Villa (SY-29).
+- **Poffin Case and where Poffins come from.** The Case is free from the Pokémon Fan Club chairman in Hearthome (S001 `hearthome_city_pokemon_fan_club/scripts.s:24-40`, no condition in the script); it holds up to 100 Poffins. Cooking is at the Hearthome Poffin House. Ready-made: the Rich Boy at the Super Contest Hall lobby gives one free Mild Poffin (60/30/30/30/30, smoothness 40) once you hold the Case (`contest_hall_lobby/scripts.s:271-336`); the Veilstone Department Store B1F vendor sells ten two-flavour Poffins (Spicy-Dry, Spicy-Sweet, Spicy-Bitter, Spicy-Sour, Dry-Sweet, Dry-Bitter, Dry-Sour, Sweet-Bitter, Sweet-Sour, Bitter-Sour), each 32 and 32 in its two flavours and smoothness 20, **₽6,400 each**, one per purchase (`veilstone_store_b1f/scripts.s:155-391`).
+- **Cooking rules (S001 `src/overlay083/ov83_0223F7F4.c:690-775`, `src/poffin.c`).** Each berry has five flavour numbers (Spicy, Dry, Sweet, Bitter, Sour) and a smoothness. The pot adds each flavour across the berries, subtracts the next flavour in that ring (Spicy minus Dry, Dry minus Sweet, Sweet minus Bitter, Bitter minus Sour, Sour minus Spicy), takes off the number of negative results from every flavour, then scales by how quickly you stirred and takes off the spill and burn counts. The Poffin is **Foul** if the same berry is used twice in a multi-berry pot, if four or more flavours came out negative, or if nothing is left. Otherwise: one flavour left is a single-flavour Poffin, two make a "X-Y" type (stronger first), three make Rich, four or five make Overripe, and any flavour of 50 or more tags it Mild. Smoothness is the berries' average minus the berry count, minus a stirring reduction of at most 10 on multi-berry pots, never below 15. Level shown is the strongest flavour, capped at 99.
+- **What a Poffin does (S001 `src/applications/poffin_case/main.c:468-503`).** Flavours add to contest conditions: Spicy to Cool, Dry to Beauty, Sweet to Cute, Bitter to Smart, Sour to Tough. Smoothness adds to the Pokémon's **sheen**, friendship goes up by 1 if below 255, and every value stops at 255. The Pokémon's nature changes the flavours: the flavour matching its raised stat is x1.1 and the one matching its lowered stat x0.9 (Attack = Spicy, Defense = Sour, Speed = Sweet, Sp. Atk = Dry, Sp. Def = Bitter; Hardy, Docile, Serious, Bashful and Quirky are neutral). **A Pokémon with sheen 255 refuses more Poffins** (`pokemon_summary_screen/main.c:2163-2176`), and sheen cannot be lowered in the code read, so sheen is the budget: 13 vendor Poffins (13 x 20), 17 at the smoothness floor of 15.
+- **Feebas to Milotic.** Feebas lives only on one of four fishing tiles in Mt. Coronet B1F's lake, reshuffled daily; it evolves by levelling up with the Beauty condition at 170 or more (S001 `res/pokemon/feebas/data.json`, `EVO_LEVEL_BEAUTY 170`; S003 OI005; Feebas detail in S002). The Beauty stat is the contest one, so Dry (and Spicy-Dry/Dry-Sweet) Poffins raise it. [S084]
+- **Efficient use.** Berries and Poffins are optional comfort items; plant a few EV-lowering berries and Sitrus on the way, only if the route already passes the patches. Milotic is the only 100% evolution that needs conditions; a Master contest win (SY-27) is the other reason to cook.
+- **Dedicated source.** S001 (cooking math, effects, vendors), S084 (berries), S110 (contest use).
 
 ## SY-19 Money and items (Amulet Coin, Pickup, Honey Gather, Game Corner, shops)
 
@@ -210,8 +222,8 @@ Legend for "Dedicated source": the source read for that system beyond the walkth
   | Battle Factory | 21 | 49 | Thorton |
   | Battle Arcade | 21 | 49 | Dahlia |
   | Battle Castle | 21 | 49 | Darach |
-  | Battle Hall | **50 total wins** | **170 total wins** (all 17 types, ranks 1 to 10) | Argenta |
-  Streak numbers are fixed in the code (`include/constants/battle_frontier.h`: FACTORY/CASTLE/ARCADE silver 21, gold 49; HALL silver 50, gold 170). The Drayano note says 60 for Hall silver; the code and Bulbapedia say 50, so 50 is used. [S001; S063; S003 WE011-016]
+  | Battle Hall | **50 wins in a row** | **170 wins in a row** (Singles only; a loss resets it) | Argenta |
+  Streak numbers are fixed in the code (`include/constants/battle_frontier.h`: FACTORY/CASTLE/ARCADE silver 21, gold 49; HALL silver 50, gold 170). The Drayano note says 60 for Hall silver; the code says 50. Only the Singles challenge awards Hall prints (S001 `src/overlay104/frscrcmd_battle_hall.c:262-270`). [S001; S063; S003 WE011-016]
 - **Rounds.** 7 battles per round (Hall: 10). A challenge can be saved and resumed (the code stores the streak). The Tower heals your team between battles; the Castle does not (use Castle Points, S003 WE011-016). Single mode is 3v3 (Hall: 1v1; Tower doubles 4v4), and **Brains appear only in Single mode** at the 21st and 49th battle (Hall: the 50th and 170th).
 - **Rules (S001 `src/pokemon.c:4986`, `src/battle_regulation_validation.c`, S078).**
   - Level 50 mode: every Pokémon is scaled to level 50; Open Level mode: the opponents match your highest level (Tower, Factory, Hall; the Castle and Arcade are fixed at Level 50 in the code `CASTLE_MAX_LEVEL`/`ARCADE_MAX_LEVEL` 50).
@@ -248,9 +260,21 @@ Legend for "Dedicated source": the source read for that system beyond the walkth
 - **Vs. Seeker.** Key item from the rival/Dawn on Route 207 (S001 `route_207/scripts.s`, flag level 1). Uses a 100-step battery: charge by walking 100 steps, then use it to make trainers in a 7-tile radius rematch-ready for the next 100 steps; each trainer has a 50 percent chance to be ready (S001 `src/overlay005/vs_seeker.c`: `VS_SEEKER_REMATCH_CHANCE 50`, `VS_SEEKER_MAX_NUM_ACTIVE_STEPS 100`). Rematch tiers unlock as you progress: 1 (item), 2 (Celestic Town), 3 (Spear Pillar), 4 (Hall of Fame), 5 (Stark Mountain). Higher tiers = stronger rematch teams, up to 6 rematches per trainer.
 - **Gym leaders' rematches.** After the National Dex, each gym leader (Roark 65, Gardenia 65, Fantina 65, Maylene 66, Wake 65, Byron 65, Candice 65, Volkner 65 top level) can be rematched; Volkner and Flint are forced in the Fight Area first (S001 `bosses.md`; S003 WE019).
 - **Elite Four rematch.** After the National Dex and the Volkner/Flint scene, rematch the Elite Four and Cynthia any time: same teams at +16 levels (Aaron 69, Bertha 71, Flint 73, Lucian 75, Cynthia 78). Better EXP and money (E4 class multiplier 30, Champion 50: about 8,300 to 9,000 each and 15,600 for Cynthia before an Amulet Coin) (S001 `bosses.md`, `trainer_class_prize_mul.h`; S003 WE019). 10 victories unlock the Piano in the Resort House.
-- **Pokémon Center battles.** A trainer sits at a counter in a Pokémon Center each day, depending on the weekday (Reporter/Cameraman, Idol, Guitarist, Poké Kid, Clown); their level scales with badges (L53 to 59 after the story) (S075, S003 WE021).
+- **Pokémon Center daily trainers (S001 `res/field/scripts/pokemon_center_daily_trainers.s`).** They appear only once you hold the Vs. Seeker (tier 1). Each trainer fights once per day (flag cleared at midnight, no item reward in the script, only prize money) and their team is the rematch tier of the highest Vs. Seeker level you have. Weekday (the Deck clock) decides the town:
+
+  | Day | Grace (6 Clefairy) | Kinsey and Tevin (single each) | Lee | Roxy and Oli (double) | Ariel | Arturo |
+  |---|---|---|---|---|---|---|
+  | Sun | Snowpoint | Fight Area | Hearthome | Eterna | Resort Area | Pastoria |
+  | Mon | Pastoria | Jubilife | Celestic | Eterna | Floaroma | Canalave |
+  | Tue | Oreburgh | Hearthome | Pastoria | Eterna | Solaceon | Canalave |
+  | Wed | none | Jubilife | Celestic | Veilstone | Resort Area | Pastoria |
+  | Thu | Oreburgh | Jubilife | Pastoria | Veilstone | Floaroma | Sunyshore |
+  | Fri | Pastoria | Hearthome | Celestic | Veilstone | Solaceon | Sunyshore |
+  | Sat | Snowpoint | Fight Area | Hearthome | Eterna | Resort Area | Pastoria |
+
+  First-tier and top-tier teams (levels from the S001 trainer data): Grace Clefairy x2 Lv 21 to x6 Lv 53; Kinsey Shinx and Drifloon 22 to Drifblim and Luxray 57; Tevin Mime Jr. and Machop 20/22 to Magneton x2, Mr. Mime and Machamp 54 to 57; Lee Mime Jr. 23 to Mr. Mime, Alakazam and Ambipom 56; Roxy and Oli Magnemite and Ralts 23 to Magnezone and Gardevoir 59 (a double battle: two able Pokémon needed, otherwise they refuse); Ariel Pichu and 2 Pikachu 19 to Pichu, Pikachu, Raichu 55; Arturo Kricketune 23 to 59. Because none gives items, they are only a money/EXP side loop.
 - **Efficient use.** The E4 rematch is the single best money and EXP loop in the game after the story: one run is 5 fights. See `rates.md` RT-19. Gym leader rematches are 5-Pokémon teams at about Lv 65.
-- **Dedicated source.** S001 (VS Seeker code), S075.
+- **Dedicated source.** S001 (VS Seeker code, daily-trainer script), S075.
 
 ## SY-24 Pokédex, Pal Park, GBA slot and what one cartridge cannot do
 
@@ -274,12 +298,16 @@ Legend for "Dedicated source": the source read for that system beyond the walkth
 - **Efficient use.** The guide's step texts give a time-of-day or weekday plainly; the Deck's clock decides (PD-05).
 - **Dedicated source.** S001 (rtc.c), S075.
 
-## SY-27 Contests (context)
+## SY-27 Super Contests (Hearthome Contest Hall)
 
-- **What they are.** Hearthome Super Contests: Normal, Great, Ultra and Master ranks across five categories (Cool, Beautiful, Cute, Smart, Tough). Three rounds: visual (accessories on a themed theme), dance (touch-screen rhythm) and acting (appeal with moves of the category) (S079). A **Master Rank win** is one of the Trainer Card stars (EG-12).
-- **What you need.** A well-conditioned Pokémon (fed Poffins, SY-18) and appealing moves. Condition in the relevant category only needs to be high; details beyond S079 were not captured.
-- **Efficient use.** Optional. Its only 100% value is one star; plan it late (post-game) once the strongest Pokémon and berries exist. Treat as context here; RT-27 gives a planning budget.
-- **Dedicated source.** S079 (Serebii Super Contests); S001 `src/trainer_case.c:104` shows the star only needs a Master win in any one category.
+- **What they are.** Super Contests in the Hearthome Super Contest Hall: four ranks (Normal, Great, Ultra, Master) times five categories (Cool, Beauty, Cute, Smart, Tough), official contests with three computer opponents plus you and three judges. No badge or Hall of Fame check turned up in the receptionist and lobby scripts (S001 `res/field/scripts/contests.s`, `contest_hall_lobby`); a Hearthome resident walks you to the Hall on your first visit. Practice rooms and link contests give no ribbon progress; only the official receptionist counts for the Trainer Card star.
+- **Entry rule.** The entrant must not be an Egg, must have HP, and must know at least 2 moves. For a rank, it needs at least as many ribbons **in that same category** as the rank's index: Normal 0, Great 1, Ultra 2, Master 3 (S001 `src/applications/party_menu/main.c:1127-1160`). So one Pokémon must win Normal, Great, Ultra, then Master in one category: four wins in a row of ranks, with a win needed in each.
+- **Three rounds (S110, S111).** Visual: score in hearts = condition hearts (0 to 8) plus dress-up hearts (0 to 4). Dance: touch the four-button rhythm for 1 point per Good and 2 per Excellent (max 48, or 64 with four steps). Acting: four rounds of moves, each aimed at one of three judges; judge voltage rises one star for a move of the contest's type and falls for a wrong type; the fifth star pays +5 hearts (+8 from the head judge); spare hearts +3, +2, +1 or 0 by how many entrants chose the same judge; the same move cannot be repeated in a row (a few moves allow two uses). Each round's scores are rescaled so the best entrant gets 33, then added; the highest sum wins and a tie is broken at random (S110).
+- **Condition hearts (S001 `src/overlay017/ov17_0223F118.c:285-300`, thresholds `src/unk_02094EDC.c:933-960`).** Score = primary condition + (the two neighbouring conditions + sheen) / 2, times 1.10 if the Pokémon holds the primary colour's scarf or 1.05 for a neighbour colour. The wheel: Cool (neighbours Beauty and Tough), Beauty (Cool, Cute), Cute (Beauty, Smart), Smart (Cute, Tough), Tough (Smart, Cool); scarves Red Cool, Blue Beauty, Pink Cute, Green Smart, Yellow Tough. Minimum score for 1 to 8 hearts: Normal 10 to 80 in steps of 10; Great 90 and 110 up to 230; Ultra 170, 200 up to 380; Master 320, 360, 400, 440, 480, 520, 560, 600. Dress-up (S111): the 60-second theme dress-up allows 5, 10, 15, 20 accessories by rank, for 0 to 4 pink hearts per rank (Master: 1 to 9 points = 1 heart, 10 to 19 = 2, 20 to 29 = 3, 30 to 40 = 4); accessories won on a first victory in each category and rank feed the next rank.
+- **How strong the opponents are (S112).** Across the 20 Master Rank opponents the best condition result in a category is 6 hearts (5 for Smart); after the Hall of Fame one of Fantina, Johanna or Jasmine is added to every Master contest and the last five opponents of each rank join. Worked reference (arithmetic mine): with neutral nature and 13 vendor Poffins, 8 Spicy-Dry and 5 Spicy-Sour give Cool 255, Beauty 255, Tough 160, sheen 255 (cost ₽83,200, SY-18); a Master Cool contest scores 255 + (255 + 160 + 255) / 2 = 590, 7 hearts, and 649 with the Red Scarf, 8 hearts, ahead of every opponent in the visual round. Getting the dance and acting rounds right then decides the win. Hearts of all five conditions all at once cannot be done with vendor Poffins because sheen runs out first; cooked Poffins (flavour up to 99, smoothness floor 15) are the route for that.
+- **What it feeds.** (1) **Trainer Card star 4 of 5:** a win in an official Master Rank contest in any one category sets the star flag (S001 `src/contest.c:1553-1557`, `src/trainer_case.c:128`; EG-12). (2) Contest ribbons: 5 categories x 4 ranks = 20 Super Contest ribbons per Pokémon. The RetroAchievements base set has "Obtain every Contest Ribbon on a single Pokémon" (S070, 3.55 percent unlock rate), which needs all 20 on one Pokémon; it is optional and not part of the star.
+- **Efficient use.** Optional. Do the star late (post-game) once a strong Pokémon, scarf and Poffins exist; one category reaches the star in four contests. The 20-ribbon version is a long extra: add it only if the owner wants that achievement. RT-27 gives a planning budget.
+- **Dedicated source.** S001, S110 (Bulbapedia Super Contest), S111 (Visual Competition), S112 (opponents), S079 (Serebii overview).
 
 ## SY-28 Legendary and one-time encounters (soft-reset handling)
 
@@ -288,15 +316,42 @@ Legend for "Dedicated source": the source read for that system beyond the walkth
 - **Roamers.** Mesprit, Cresselia, Articuno, Zapdos and Moltres roam after you meet them; the Pokétch **Marking Map** shows where. Use Mean Look/False Swipe/Sleep and Dusk/Quick Balls; Master Ball (Galactic HQ, lottery) can be used (S003, S044, S045). **Reset before the encounter that starts the roaming** (talking to Oak in Eterna for the three birds; the sailor on Fullmoon Island for Cresselia) because their stats are rolled at release (S003 WE027/WE028).
 - **Heatran.** Needs the Café sequence first (SY-22) then the dark Back Room of Stark Mountain; bring Dusk Balls (S003 WE010, S044).
 - **Dialga/Palkia.** National Dex not needed per S003 (but the Orbs and elder are); requires the Hall of Fame, both Orbs from Mt. Coronet (found in the water area on 4F), and Strength and Rock Climb; Dialga then Palkia are caught in sequence, both Lv 70 (S003 WE030, S002).
+- **Respawn after each Hall of Fame (S001 `res/field/maps/pokemon_league_hall_of_fame/scripts.s:123-144`).** Every new Hall of Fame entry resets, if not yet caught: Dialga and Palkia (Spear Pillar), Azelf (Valor), Uxie (Acuity), Giratina (Turnback Cave), Heatran (only after you spoke to Buck at the Battleground) and Regigigas (only with the National Dex on; still excluded). Mesprit, Cresselia, Articuno, Zapdos and Moltres return only if they were knocked out (state 'defeated'), not if they fled and are still roaming. So a missed or fainted static is never lost, at the cost of another Elite Four run.
 - **Efficient use.** Ten to thirty soft resets for a decent nature is plenty; RT-26 sets the budget. Catch rates (S003 OI006): birds 3, Heatran 3, Cresselia ~3, Uxie/Mesprit/Azelf 3, Dialga/Palkia 30, Giratina 3.
 - **Dedicated source.** S044, S045 (Serebii legends and roamers), S001.
 
-## SY-29 Resort Area, Ribbon Society and the Resort House (context)
+## SY-29 Resort Area villa (Resort House) and Ribbon Society
 
-- **What it is.** The Resort Area is the Survival Area's neighbour in the post-game; the Ribbon Society mansion needs one Pokémon with 10 ribbons; a house given to you can be furnished by mail order (S003 WE007/WE033, S002).
-- **Furniture gating (decorative; outside the 100% scope).** Statue 1 (any silver print), Statue 2 (all five facilities), Piano (E4 beaten 10 times), Reception Set (50 Café trainers), Wall Clock (plant 50 berries), Great Painting (hatch 30 eggs), Chandelier (300,000 steps) [S003, Serebii resorthouse page].
-- **Use.** Visiting characters (Cynthia with the Piano, etc.) are cosmetic; nothing here is in the owner's scope. The listed side goals (hatch 30 eggs, 300,000 steps) fall out of the breeding and walking grinds if those are done anyway.
-- **Dedicated source.** S003 notes; Serebii Resort House page (read, not given its own ID: see `rates.md` for nothing needed).
+- **What it is.** The Resort Area is the post-game beach town past the Fight Area (routes 225 to 230, `stages.md` ST-49/ST-50). At the villa door a schoolboy gives you the house for free (S001 `res/field/maps/resort_area/scripts.s:105-140`) and the first entry gives the Table at ₽0. After that you order furniture from the schoolboy or the order form inside (`res/field/maps/villa/scripts.s:1558-1600`); delivery is immediate and there is no daily limit. The Ribbon Society mansion needs one Pokémon with 10 ribbons (S003 WE007).
+- **Prices and conditions (S001 `villa/scripts.s:1687-1820` and `2070-2150`; conditions `src/overlay005/ov5_021F6454.c:741-820`).**
+
+  | Furniture | Price | Needs |
+  |---|---|---|
+  | Table | free | first entry |
+  | Big Sofa | 120,000 | none |
+  | Small Sofa | 90,000 | none |
+  | Bed | 187,000 | none |
+  | Night Table | 58,000 | none |
+  | TV | 220,000 | none |
+  | Audio System | 160,000 | none |
+  | Bookshelf | 150,000 | none |
+  | Rack | 127,000 | none |
+  | Houseplant | 120,000 | none |
+  | PC Desk | 168,000 | none |
+  | Music Box | 25,300 | Rack owned |
+  | Pokémon Bust | 150,000 | at least 1 win in each of Battle Tower, Factory, Castle, Hall and Arcade |
+  | Pokémon Bust (silver) | 150,000 | one silver print received from any Frontier Brain (print state at least 2) |
+  | Piano | 146,700 | Hall of Fame entered 10 times |
+  | Guest Set | 208,000 | 50 Battleground trainer battles started |
+  | Wall Clock | 52,000 | 50 berries planted |
+  | Masterpiece | 140,000 | 30 Eggs hatched |
+  | Tea Set | 108,000 | Guest Set owned |
+  | Chandelier | 120,000 | 300,000 steps |
+
+  The earlier note that Statue 1 needs a silver print and Statue 2 all five facilities had them the wrong way round; the code above is used. The 20 pieces total **₽2,500,000**.
+- **The achievement.** The RetroAchievements base set has "Buy every piece of furniture for your Resort Area Villa" (S070, 2.40 percent unlock rate); the script also counts it for the trainer score (`villa/scripts.s:1515-1519`). It needs the money plus the five count conditions: 10 Hall of Fame entries (the E4 rematch loop, SY-23), 50 Battleground battles, 50 berries planted, 30 Eggs hatched, 300,000 steps (the steps and Eggs come from the breeding walk, SY-06), one win in each Frontier facility and one silver print. Two of those (10 Hall of Fame entries, 300,000 steps) are the long poles.
+- **Use.** Visitors are cosmetic (the rival, gym leaders, Cynthia with the Piano and so on arrive at random and are more likely as you own more furniture; `src/system_vars.c:376-417`). Nothing here is in the 100 percent scope except that achievement.
+- **Dedicated source.** S001, S070, S003 notes (WE033).
 
 ## SY-30 Trainer Card, stars and diplomas
 
@@ -307,19 +362,24 @@ Legend for "Dedicated source": the source read for that system beyond the walkth
 
 ## SY-31 Game options and menus
 
-- Options: text speed, sound, **Battle Style (Set/Shift)**, Battle Scene, button mode, window frame. Platinum has no difficulty setting (`difficulty.md` DF-01/DF-02). The Set recommendation stays.
+- **Options (S001 `src/game_options.c`, `include/constants/game_options.h`, menu `src/applications/options_menu.c`).** Six settings, default first:
+  - Text speed: Normal (4 frames per letter), Slow (8), Fast (1). Link battles always use Fast.
+  - Sound: Stereo or Mono.
+  - Battle scene: On or Off. Off skips the move animations; link battles ignore it (`src/battle/battle_system.c:880-890`). Does not change rules or catching.
+  - Battle style: Shift or Set. Set removes the free "change Pokémon?" prompt after you KO a trainer's Pokémon. The guide uses **Set**.
+  - Button mode: Normal; Start = X; L = A.
+  - Window frame: 20 frames, frame 1 default.
+- **Not here:** Platinum has no difficulty setting (`difficulty.md` DF-01/DF-02).
+- **Efficient use.** Set text speed to Fast, Battle scene to Off and Battle style to Set on day one; they save thousands of button presses over a 100 percent run and change no outcome.
 - **Dedicated source.** S001.
 
 ---
 
 ## Systems without a dedicated source beyond the walkthroughs and code
 
-- SY-18 Poffin cooking numbers (only a brief read; data exists in `src/poffin.c`).
-- SY-27 Contest condition thresholds (only the Serebii overview).
-- SY-29 Resort House (single Serebii page, no mechanics).
-- SY-31 (code only).
+- None open. SY-18, SY-27, SY-29 and SY-31 were brought to the level of the others from S001 data and S110 to S112 on 2026-12-13. Remaining gaps: the Dance and Acting scores a Master-rank win typically needs (sources describe them qualitatively; the opponents sit in S001 `src/unk_02094EDC.c` and its data, not decoded), and the exact berry flavour and smoothness numbers (S001 `src/berry_data.c`, not read; cooking use only needs the rules above).
 
-## Sources added in this file (S071 to S087)
+## Sources added in this file (S071 to S087, S110 to S112)
 
 | ID | URL | Title | Accessed | Covers |
 |---|---|---|---|---|
@@ -340,5 +400,8 @@ Legend for "Dedicated source": the source read for that system beyond the walkth
 | S085 | https://www.serebii.net/games/damage.shtml | Damage calculation | 2026-12-13 | Damage formula, STAB |
 | S086 | https://www.serebii.net/games/pokerus.shtml | Pokérus | 2026-12-13 | Pokérus basics |
 | S087 | https://www.serebii.net/games/breed.shtml ; https://www.serebii.net/games/natures.shtml | Breeding; Natures | 2026-12-13 | Egg groups, compatibility rates, nature rule |
+| S110 | https://bulbapedia.bulbagarden.net/wiki/Super_Contest | Pokémon Super Contest | 2026-12-13 | Rounds, scoring, rewards, post-game opponents (built-in browser) |
+| S111 | https://bulbapedia.bulbagarden.net/wiki/Visual_Competition | Visual Competition | 2026-12-13 | Condition formula, hearts table, accessory counts (condition table cross-checked against S001) |
+| S112 | https://bulbapedia.bulbagarden.net/wiki/List_of_Contest_opponents_(Generation_IV) | List of Contest opponents (Generation IV) | 2026-12-13 | Opponent condition hearts per rank (maximum read per category) |
 
 Page-level evidence for S071 to S087 is the page itself (single-page captures kept privately under `source-notes/` only as extracted text during the session; not preserved). The Serebii "mechanics" pages describe later generations in places; every number used for Gen IV was checked against the decompilation (S001), and where they differ the code is used. Serebii fetched with curl and a browser User-Agent; no blocking was met.

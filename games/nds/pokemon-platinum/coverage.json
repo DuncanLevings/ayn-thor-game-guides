@@ -2647,22 +2647,26 @@
     {
       "id": "dex-408-cranidos",
       "group": "National Pokédex",
-      "name": "#408 Cranidos"
+      "name": "#408 Cranidos",
+      "desc": "Fossil line: the Underground gives only one of the two Sinnoh fossils, set by Trainer ID (odd ID: Skull Fossil → Cranidos; even ID: Armor Fossil → Shieldon). The other line gets excluded once the save's Trainer ID is known (S001 src/underground/mining.c:647-648)"
     },
     {
       "id": "dex-409-rampardos",
       "group": "National Pokédex",
-      "name": "#409 Rampardos"
+      "name": "#409 Rampardos",
+      "desc": "Fossil line: the Underground gives only one of the two Sinnoh fossils, set by Trainer ID (odd ID: Skull Fossil → Cranidos; even ID: Armor Fossil → Shieldon). The other line gets excluded once the save's Trainer ID is known (S001 src/underground/mining.c:647-648)"
     },
     {
       "id": "dex-410-shieldon",
       "group": "National Pokédex",
-      "name": "#410 Shieldon"
+      "name": "#410 Shieldon",
+      "desc": "Fossil line: the Underground gives only one of the two Sinnoh fossils, set by Trainer ID (odd ID: Skull Fossil → Cranidos; even ID: Armor Fossil → Shieldon). The other line gets excluded once the save's Trainer ID is known (S001 src/underground/mining.c:647-648)"
     },
     {
       "id": "dex-411-bastiodon",
       "group": "National Pokédex",
-      "name": "#411 Bastiodon"
+      "name": "#411 Bastiodon",
+      "desc": "Fossil line: the Underground gives only one of the two Sinnoh fossils, set by Trainer ID (odd ID: Skull Fossil → Cranidos; even ID: Armor Fossil → Shieldon). The other line gets excluded once the save's Trainer ID is known (S001 src/underground/mining.c:647-648)"
     },
     {
       "id": "dex-412-burmy",
