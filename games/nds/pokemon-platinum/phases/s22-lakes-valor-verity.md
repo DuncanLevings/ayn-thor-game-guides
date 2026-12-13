@@ -17,7 +17,7 @@ Two Galactic Commanders, each with a **Golbat** and a **Bronzor**, then an ace: 
 
 Roles that help, with Pokémon you can have by now:
 
-- **Fire attacker** for Bronzor: **Infernape**, **Rapidash**, **Houndoom**, **Magmar**.
+- **Fire, Ghost or Dark attacker** for Bronzor (some Bronzor halve Fire damage): **Infernape**, **Houndoom**, **Rapidash**, **Haunter**, **Drifblim**.
 - **Electric attacker** for Golbat: **Luxray**, **Magneton**, **Rotom**.
 - **Psychic attacker** for Toxicroak: **Gardevoir** or **Kirlia**, **Kadabra**, **Mr. Mime**, **Girafarig**. Flying and Ground moves work too.
 - **Fighting attacker** for Purugly: **Infernape**, **Machoke**, **Gallade**, **Lucario**.
@@ -44,13 +44,13 @@ Done when: you have the HP Up from the lake bed.
 
 :::threats
 - **Golbat**, level 38: **Air Cutter**, **Bite**, **Toxic** (bad poison) and **Supersonic**.
-- **Bronzor**, level 38: **Gyro Ball**, **Shadow Ball**, **Rock Tomb** and **Iron Defense**. Its **Levitate** makes it immune to Ground moves.
+- **Bronzor**, level 38: **Gyro Ball**, **Shadow Ball**, **Rock Tomb** and **Iron Defense**. Its ability is either **Levitate** (immune to Ground moves) or **Heatproof** (halves Fire damage).
 - **Toxicroak**, level 40, his ace: **Poison Jab**, **Revenge**, **Mud Bomb** and **Faint Attack**. Holds a **Sitrus Berry**.
 :::
 
 :::plan
 1. Use Electric on **Golbat**; switch out if it badly poisons a Pokémon you need later.
-2. Use Fire on **Bronzor**.
+2. Use Fire, Ghost or Dark moves on **Bronzor**. If Fire seems weak, it has Heatproof; switch to Ghost or Dark, or just hit hard.
 3. Finish **Toxicroak** with a Psychic move; Flying or Ground moves also do double damage.
 4. If you lose, heal at Pastoria and come back.
 :::
