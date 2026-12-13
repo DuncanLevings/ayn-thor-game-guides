@@ -90,7 +90,7 @@ Done when: your rival is beaten.
 :::step{#s09-fantina-route-209-good-rod kind=collect priority=recommended est=3m collects="dex-118-goldeen"}
 ### Get the Good Rod
 1. Just past the gate, a Fisherman by the water gives you the **Good Rod**.
-2. Register it to a button and fish from the bank: about 1 bite in 3 is a **Goldeen** here.
+2. Register it to a button and fish from the bank: nearly half the bites here are **Goldeen**.
 
 Done when: the Good Rod is in your Bag.
 :::

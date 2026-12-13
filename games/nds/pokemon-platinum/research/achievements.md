@@ -6,7 +6,7 @@ Owner rules applied: starter Chimchar; the console clock is never changed; daily
 
 ## Verdict summary
 
-- **Method written, doable on one cartridge, no clock change:** 98 of 101 (AC-055 excluded by the owner; AC-068 and AC-070 impossible). Of the 98, nine carry a flagged open point or a definition risk (AC-064 to AC-066, AC-086, AC-089, AC-090, AC-092, AC-099, AC-100), all listed in `to-confirm.md`.
+- **Method written, doable on one cartridge, no clock change:** 95 of 101 (AC-055 excluded by the owner; AC-064 to AC-066, AC-068 and AC-070 impossible, settled 2026-12-13 for the Regis). Of the earlier 98, nine carried a flagged open point or a definition risk (AC-064 to AC-066, AC-086, AC-089, AC-090, AC-092, AC-099, AC-100), all listed in `to-confirm.md`.
 - **Impossible on one cartridge (recommend `excluded` in coverage.json):** AC-068 (Shaymin tablet) and AC-070 (Arceus flute); both need a Mystery Gift item. See their entries.
 - **Impossible only as worded, partial otherwise:** AC-089 (fully furnish the Underground base) depends on what "fully" means: 10 slots are reachable alone, 15 are not. AC-090 depends on which traps the set calls multiplayer. Both are flagged in `to-confirm.md`.
 - **Needs a firmware setting, not a clock change:** AC-100 (birthday). The console owner birthday is a normal DS profile setting, not the clock; the DeSmuME core's built-in firmware fixes it at June 23 with no option. See AC-100.

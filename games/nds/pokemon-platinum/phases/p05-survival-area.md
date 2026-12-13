@@ -53,7 +53,7 @@ New for the National Pokédex here:
 3. **Rattata**: grass on both routes, rare (about 1 in 20).
 4. **Spearow**: grass on **Route 225** only, rare (about 1 in 20).
 5. **Banette**: grass on either route, **night only** (20:00 to 3:59), about 1 in 5.
-6. **Horsea**: Good Rod on Route 226, about 1 bite in 3. It becomes **Seadra** at 32; trading Seadra with a Dragon Scale makes Kingdra, which needs a second game.
+6. **Horsea**: Good Rod on Route 226, nearly half the bites. It becomes **Seadra** at 32; trading Seadra with a Dragon Scale makes Kingdra, which needs a second game.
 
 Done when: all six show as caught in the Pokédex.
 :::

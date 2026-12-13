@@ -63,7 +63,7 @@ Done when: the Link Searcher is on your Pokétch.
 ### Surf and fish for the new Pokémon
 1. **Fuego Ironworks** grass: **Magnemite** (about 1 in 3), **Magmar** (1 in 3, 1 in 5 at night), **Floatzel** (1 in 4), **Gastrodon** (1 in 7, 1 in 4 at night).
 2. **Surfing** around the Ironworks: **Tentacool** (common) and **Tentacruel** (about 1 in 10).
-3. **Finneon**: Good Rod at the Ironworks, the Valley Windworks or Route 205 (about 1 bite in 3).
+3. **Finneon**: Good Rod at the Ironworks, the Valley Windworks or Route 205 (nearly half the bites).
 4. **Seaking**: Good Rod at **Lake Verity** near Twinleaf Town, rare (about 1 bite in 20).
 
 Worth keeping an eye on for your team:

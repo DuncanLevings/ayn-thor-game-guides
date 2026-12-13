@@ -50,7 +50,7 @@ Done when: you have the Matchup Checker and the Toxic Plate.
 ### Optional: catch the new Pokémon in the Great Marsh
 1. Always here: **Wooper**, **Quagsire**, **Yanma**, **Tangela**, and **Tropius** (areas 1 and 2 only).
 2. Daily species: **Skorupi**, **Croagunk** and **Carnivine** appear only as an area's daily species. Check the binoculars each day you're in Pastoria and come back when one shows.
-3. **Barboach** isn't in the marsh: fish with the Good Rod on Route 205 north or in Eterna City (about 1 bite in 3).
+3. **Barboach**: fish with the Good Rod in the marsh, or on Route 205 north or in Eterna City (nearly half the bites).
 
 Worth keeping an eye on for your team:
 
