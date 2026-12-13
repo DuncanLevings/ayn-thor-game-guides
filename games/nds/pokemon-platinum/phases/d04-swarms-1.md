@@ -8,11 +8,68 @@ est: 90m
 
 Ask the rival's sibling in Sandgem each day. When today's swarm is in this list, go catch it.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Catch Doduo on Route 201 — `d04-swarms-1-doduo` · collect / optional · dex: Doduo · swarm day only (RT-22)
-- Catch Zigzagoon on Route 202 — `d04-swarms-1-zigzagoon` · collect / optional · dex: Zigzagoon · swarm day only (RT-22)
-- Catch Cubone on Route 203 — `d04-swarms-1-cubone` · collect / optional · dex: Cubone · swarm day only (RT-22)
-- Catch Electrike on Valley Windworks — `d04-swarms-1-electrike` · collect / optional · dex: Electrike · swarm day only (RT-22)
-- Catch Slakoth on Eterna Forest — `d04-swarms-1-slakoth` · collect / optional · dex: Slakoth · swarm day only (RT-22)
-- Catch Larvitar on Route 206 — `d04-swarms-1-larvitar` · collect / optional · dex: Larvitar · swarm day only (RT-22)
--->
+:::step{#d04-swarms-1-doduo kind=collect priority=optional est=15m collects="dex-084-doduo" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Doduo on Route 201
+1. On a day when the sister in Sandgem says **Doduo** is swarming, go to **Route 201** (between Twinleaf and Sandgem).
+2. Walk in the tall grass. About **4 in 10** encounters are Doduo (level 2).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Doduo** becomes **Dodrio**, a fast Normal and Flying attacker, at 31.
+
+Done when: Doduo shows as caught in the Pokédex.
+:::
+
+:::step{#d04-swarms-1-zigzagoon kind=collect priority=optional est=15m collects="dex-263-zigzagoon" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Zigzagoon on Route 202
+1. On a day when the sister in Sandgem says **Zigzagoon** is swarming, go to **Route 202** (between Sandgem and Jubilife).
+2. Walk in the tall grass. About **4 in 10** encounters are Zigzagoon (level 3).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Zigzagoon** becomes **Linoone** at 20. Many have the **Pickup** ability, which finds items after battles.
+
+Done when: Zigzagoon shows as caught in the Pokédex.
+:::
+
+:::step{#d04-swarms-1-cubone kind=collect priority=optional est=15m collects="dex-104-cubone" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Cubone on Route 203
+1. On a day when the sister in Sandgem says **Cubone** is swarming, go to **Route 203** (between Jubilife and Oreburgh Gate).
+2. Walk in the tall grass. About **4 in 10** encounters are Cubone (level 4).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Cubone** becomes **Marowak** at 28.
+
+Done when: Cubone shows as caught in the Pokédex.
+:::
+
+:::step{#d04-swarms-1-electrike kind=collect priority=optional est=15m collects="dex-309-electrike" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Electrike on the Valley Windworks
+1. On a day when the sister in Sandgem says **Electrike** is swarming, go to **the Valley Windworks** (east of Floaroma Town).
+2. Walk in the tall grass. About **4 in 10** encounters are Electrike (level 9 to 10).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Electrike** becomes **Manectric**, a fast Electric type, at 26.
+
+Done when: Electrike shows as caught in the Pokédex.
+:::
+
+:::step{#d04-swarms-1-slakoth kind=collect priority=optional est=15m collects="dex-287-slakoth" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Slakoth on Eterna Forest
+1. On a day when the sister in Sandgem says **Slakoth** is swarming, go to **Eterna Forest** (between Floaroma and Eterna).
+2. Walk in the tall grass. About **4 in 10** encounters are Slakoth (level 10 to 11).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Slakoth** becomes **Vigoroth** at 18 and **Slaking**, with huge stats but a lazy ability, at 36.
+
+Done when: Slakoth shows as caught in the Pokédex.
+:::
+
+:::step{#d04-swarms-1-larvitar kind=collect priority=optional est=15m collects="dex-246-larvitar" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Larvitar on Route 206
+1. On a day when the sister in Sandgem says **Larvitar** is swarming, go to **Route 206** (the Cycling Road south of Eterna; walk in the grass below it).
+2. Walk in the tall grass. About **4 in 10** encounters are Larvitar (level 16).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Larvitar** becomes **Pupitar** at 30 and **Tyranitar** at 55, one of the strongest Pokémon in the game.
+
+Done when: Larvitar shows as caught in the Pokédex.
+:::

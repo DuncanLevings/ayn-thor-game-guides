@@ -8,11 +8,64 @@ est: 90m
 
 Same daily check as the first list.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Catch Phanpy on Route 207 — `d05-swarms-2-phanpy` · collect / optional · dex: Phanpy · swarm day only (RT-22)
-- Catch Dunsparce on Route 208 — `d05-swarms-2-dunsparce` · collect / optional · dex: Dunsparce · swarm day only (RT-22)
-- Catch Snubbull on Route 209 — `d05-swarms-2-snubbull` · collect / optional · dex: Snubbull · swarm day only (RT-22)
-- Catch Spoink on Route 214 — `d05-swarms-2-spoink` · collect / optional · dex: Spoink · swarm day only (RT-22)
-- Catch Drowzee on Route 215 — `d05-swarms-2-drowzee` · collect / optional · dex: Drowzee · swarm day only (RT-22)
-- Catch Delibird on Route 217 — `d05-swarms-2-delibird` · collect / optional · dex: Delibird · swarm day only (RT-22)
--->
+:::step{#d05-swarms-2-phanpy kind=collect priority=optional est=15m collects="dex-231-phanpy" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Phanpy on Route 207
+1. On a day when the sister in Sandgem says **Phanpy** is swarming, go to **Route 207** (between Oreburgh and Mt. Coronet).
+2. Walk in the tall grass. About **4 in 10** encounters are Phanpy (level 5 to 7).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Phanpy** becomes **Donphan**, a tough Ground type, at 25.
+
+Done when: Phanpy shows as caught in the Pokédex.
+:::
+
+:::step{#d05-swarms-2-dunsparce kind=collect priority=optional est=15m collects="dex-206-dunsparce" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Dunsparce on Route 208
+1. On a day when the sister in Sandgem says **Dunsparce** is swarming, go to **Route 208** (between Mt. Coronet and Hearthome).
+2. Walk in the tall grass. About **4 in 10** encounters are Dunsparce (level 18).
+3. Catch one.
+
+Done when: Dunsparce shows as caught in the Pokédex.
+:::
+
+:::step{#d05-swarms-2-snubbull kind=collect priority=optional est=15m collects="dex-209-snubbull" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Snubbull on Route 209
+1. On a day when the sister in Sandgem says **Snubbull** is swarming, go to **Route 209** (between Hearthome and Solaceon).
+2. Walk in the tall grass. About **4 in 10** encounters are Snubbull (level 18 to 19).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Snubbull** becomes **Granbull** at 23.
+
+Done when: Snubbull shows as caught in the Pokédex.
+:::
+
+:::step{#d05-swarms-2-spoink kind=collect priority=optional est=15m collects="dex-325-spoink" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Spoink on Route 214
+1. On a day when the sister in Sandgem says **Spoink** is swarming, go to **Route 214** (south of Veilstone).
+2. Walk in the tall grass. About **4 in 10** encounters are Spoink (level 21 to 23).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Spoink** becomes **Grumpig** at 32.
+
+Done when: Spoink shows as caught in the Pokédex.
+:::
+
+:::step{#d05-swarms-2-drowzee kind=collect priority=optional est=15m collects="dex-096-drowzee" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Drowzee on Route 215
+1. On a day when the sister in Sandgem says **Drowzee** is swarming, go to **Route 215** (west of Veilstone).
+2. Walk in the tall grass. About **4 in 10** encounters are Drowzee (level 19 to 20).
+3. Catch one.
+
+Worth keeping an eye on for your team: **Drowzee** becomes **Hypno** at 26.
+
+Done when: Drowzee shows as caught in the Pokédex.
+:::
+
+:::step{#d05-swarms-2-delibird kind=collect priority=optional est=15m collects="dex-225-delibird" learn="hb:17-radar-and-swarms#daily-swarms"}
+### Catch Delibird on Route 217
+1. On a day when the sister in Sandgem says **Delibird** is swarming, go to **Route 217** (the snowfield south of Acuity Lakefront).
+2. Walk in the tall grass. About **4 in 10** encounters are Delibird (level 32 to 33).
+3. Catch one.
+
+Done when: Delibird shows as caught in the Pokédex.
+:::
