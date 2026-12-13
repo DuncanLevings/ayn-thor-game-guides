@@ -23,7 +23,9 @@ Every Pokémon has one or two of 17 types, and every move has one type. A move's
 
 With two types the multipliers combine, so a move can be ×4, ×2, ×1, ×½, ×¼ or ×0.
 
-What each attacking type is super effective against (→), and what resists it (✗) or ignores it (∅):
+![Type chart for this game. Rows are the attacking move's type, columns the defending Pokémon's type. Green 2 means double damage, orange ½ means half damage, black 0 means no effect, and blank means normal damage. The same information is written out in the list below.](media/type-chart.svg "Type chart (this game's rules: Steel resists Ghost and Dark)")
+
+The same chart in words: what each attacking type is super effective against (→), and what resists it (✗) or ignores it (∅):
 
 - **Normal**: → nothing. ✗ Rock, Steel. ∅ Ghost.
 - **Fire**: → Grass, Ice, Bug, Steel. ✗ Fire, Water, Rock, Dragon.
