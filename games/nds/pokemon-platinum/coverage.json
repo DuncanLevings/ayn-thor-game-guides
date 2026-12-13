@@ -1,4 +1,2666 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "dex-001-bulbasaur",
+      "group": "National Pokédex",
+      "name": "#001 Bulbasaur",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-002-ivysaur",
+      "group": "National Pokédex",
+      "name": "#002 Ivysaur",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-003-venusaur",
+      "group": "National Pokédex",
+      "name": "#003 Venusaur",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-004-charmander",
+      "group": "National Pokédex",
+      "name": "#004 Charmander",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-005-charmeleon",
+      "group": "National Pokédex",
+      "name": "#005 Charmeleon",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-006-charizard",
+      "group": "National Pokédex",
+      "name": "#006 Charizard",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-007-squirtle",
+      "group": "National Pokédex",
+      "name": "#007 Squirtle",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-008-wartortle",
+      "group": "National Pokédex",
+      "name": "#008 Wartortle",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-009-blastoise",
+      "group": "National Pokédex",
+      "name": "#009 Blastoise",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-010-caterpie",
+      "group": "National Pokédex",
+      "name": "#010 Caterpie",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-011-metapod",
+      "group": "National Pokédex",
+      "name": "#011 Metapod",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-012-butterfree",
+      "group": "National Pokédex",
+      "name": "#012 Butterfree",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-013-weedle",
+      "group": "National Pokédex",
+      "name": "#013 Weedle",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-014-kakuna",
+      "group": "National Pokédex",
+      "name": "#014 Kakuna",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-015-beedrill",
+      "group": "National Pokédex",
+      "name": "#015 Beedrill",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-016-pidgey",
+      "group": "National Pokédex",
+      "name": "#016 Pidgey"
+    },
+    {
+      "id": "dex-017-pidgeotto",
+      "group": "National Pokédex",
+      "name": "#017 Pidgeotto"
+    },
+    {
+      "id": "dex-018-pidgeot",
+      "group": "National Pokédex",
+      "name": "#018 Pidgeot"
+    },
+    {
+      "id": "dex-019-rattata",
+      "group": "National Pokédex",
+      "name": "#019 Rattata"
+    },
+    {
+      "id": "dex-020-raticate",
+      "group": "National Pokédex",
+      "name": "#020 Raticate"
+    },
+    {
+      "id": "dex-021-spearow",
+      "group": "National Pokédex",
+      "name": "#021 Spearow"
+    },
+    {
+      "id": "dex-022-fearow",
+      "group": "National Pokédex",
+      "name": "#022 Fearow"
+    },
+    {
+      "id": "dex-023-ekans",
+      "group": "National Pokédex",
+      "name": "#023 Ekans",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-024-arbok",
+      "group": "National Pokédex",
+      "name": "#024 Arbok",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-025-pikachu",
+      "group": "National Pokédex",
+      "name": "#025 Pikachu"
+    },
+    {
+      "id": "dex-026-raichu",
+      "group": "National Pokédex",
+      "name": "#026 Raichu"
+    },
+    {
+      "id": "dex-027-sandshrew",
+      "group": "National Pokédex",
+      "name": "#027 Sandshrew",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-028-sandslash",
+      "group": "National Pokédex",
+      "name": "#028 Sandslash",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-029-nidoranf",
+      "group": "National Pokédex",
+      "name": "#029 Nidoran♀"
+    },
+    {
+      "id": "dex-030-nidorina",
+      "group": "National Pokédex",
+      "name": "#030 Nidorina"
+    },
+    {
+      "id": "dex-031-nidoqueen",
+      "group": "National Pokédex",
+      "name": "#031 Nidoqueen"
+    },
+    {
+      "id": "dex-032-nidoranm",
+      "group": "National Pokédex",
+      "name": "#032 Nidoran♂"
+    },
+    {
+      "id": "dex-033-nidorino",
+      "group": "National Pokédex",
+      "name": "#033 Nidorino"
+    },
+    {
+      "id": "dex-034-nidoking",
+      "group": "National Pokédex",
+      "name": "#034 Nidoking"
+    },
+    {
+      "id": "dex-035-clefairy",
+      "group": "National Pokédex",
+      "name": "#035 Clefairy"
+    },
+    {
+      "id": "dex-036-clefable",
+      "group": "National Pokédex",
+      "name": "#036 Clefable"
+    },
+    {
+      "id": "dex-037-vulpix",
+      "group": "National Pokédex",
+      "name": "#037 Vulpix",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-038-ninetales",
+      "group": "National Pokédex",
+      "name": "#038 Ninetales",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-039-jigglypuff",
+      "group": "National Pokédex",
+      "name": "#039 Jigglypuff"
+    },
+    {
+      "id": "dex-040-wigglytuff",
+      "group": "National Pokédex",
+      "name": "#040 Wigglytuff"
+    },
+    {
+      "id": "dex-041-zubat",
+      "group": "National Pokédex",
+      "name": "#041 Zubat"
+    },
+    {
+      "id": "dex-042-golbat",
+      "group": "National Pokédex",
+      "name": "#042 Golbat"
+    },
+    {
+      "id": "dex-043-oddish",
+      "group": "National Pokédex",
+      "name": "#043 Oddish"
+    },
+    {
+      "id": "dex-044-gloom",
+      "group": "National Pokédex",
+      "name": "#044 Gloom"
+    },
+    {
+      "id": "dex-045-vileplume",
+      "group": "National Pokédex",
+      "name": "#045 Vileplume"
+    },
+    {
+      "id": "dex-046-paras",
+      "group": "National Pokédex",
+      "name": "#046 Paras"
+    },
+    {
+      "id": "dex-047-parasect",
+      "group": "National Pokédex",
+      "name": "#047 Parasect"
+    },
+    {
+      "id": "dex-048-venonat",
+      "group": "National Pokédex",
+      "name": "#048 Venonat"
+    },
+    {
+      "id": "dex-049-venomoth",
+      "group": "National Pokédex",
+      "name": "#049 Venomoth"
+    },
+    {
+      "id": "dex-050-diglett",
+      "group": "National Pokédex",
+      "name": "#050 Diglett"
+    },
+    {
+      "id": "dex-051-dugtrio",
+      "group": "National Pokédex",
+      "name": "#051 Dugtrio"
+    },
+    {
+      "id": "dex-052-meowth",
+      "group": "National Pokédex",
+      "name": "#052 Meowth"
+    },
+    {
+      "id": "dex-053-persian",
+      "group": "National Pokédex",
+      "name": "#053 Persian"
+    },
+    {
+      "id": "dex-054-psyduck",
+      "group": "National Pokédex",
+      "name": "#054 Psyduck"
+    },
+    {
+      "id": "dex-055-golduck",
+      "group": "National Pokédex",
+      "name": "#055 Golduck"
+    },
+    {
+      "id": "dex-056-mankey",
+      "group": "National Pokédex",
+      "name": "#056 Mankey"
+    },
+    {
+      "id": "dex-057-primeape",
+      "group": "National Pokédex",
+      "name": "#057 Primeape"
+    },
+    {
+      "id": "dex-058-growlithe",
+      "group": "National Pokédex",
+      "name": "#058 Growlithe",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-059-arcanine",
+      "group": "National Pokédex",
+      "name": "#059 Arcanine",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-060-poliwag",
+      "group": "National Pokédex",
+      "name": "#060 Poliwag"
+    },
+    {
+      "id": "dex-061-poliwhirl",
+      "group": "National Pokédex",
+      "name": "#061 Poliwhirl"
+    },
+    {
+      "id": "dex-062-poliwrath",
+      "group": "National Pokédex",
+      "name": "#062 Poliwrath"
+    },
+    {
+      "id": "dex-063-abra",
+      "group": "National Pokédex",
+      "name": "#063 Abra"
+    },
+    {
+      "id": "dex-064-kadabra",
+      "group": "National Pokédex",
+      "name": "#064 Kadabra"
+    },
+    {
+      "id": "dex-065-alakazam",
+      "group": "National Pokédex",
+      "name": "#065 Alakazam",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-066-machop",
+      "group": "National Pokédex",
+      "name": "#066 Machop"
+    },
+    {
+      "id": "dex-067-machoke",
+      "group": "National Pokédex",
+      "name": "#067 Machoke"
+    },
+    {
+      "id": "dex-068-machamp",
+      "group": "National Pokédex",
+      "name": "#068 Machamp",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-069-bellsprout",
+      "group": "National Pokédex",
+      "name": "#069 Bellsprout"
+    },
+    {
+      "id": "dex-070-weepinbell",
+      "group": "National Pokédex",
+      "name": "#070 Weepinbell"
+    },
+    {
+      "id": "dex-071-victreebel",
+      "group": "National Pokédex",
+      "name": "#071 Victreebel"
+    },
+    {
+      "id": "dex-072-tentacool",
+      "group": "National Pokédex",
+      "name": "#072 Tentacool"
+    },
+    {
+      "id": "dex-073-tentacruel",
+      "group": "National Pokédex",
+      "name": "#073 Tentacruel"
+    },
+    {
+      "id": "dex-074-geodude",
+      "group": "National Pokédex",
+      "name": "#074 Geodude"
+    },
+    {
+      "id": "dex-075-graveler",
+      "group": "National Pokédex",
+      "name": "#075 Graveler"
+    },
+    {
+      "id": "dex-076-golem",
+      "group": "National Pokédex",
+      "name": "#076 Golem",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-077-ponyta",
+      "group": "National Pokédex",
+      "name": "#077 Ponyta"
+    },
+    {
+      "id": "dex-078-rapidash",
+      "group": "National Pokédex",
+      "name": "#078 Rapidash"
+    },
+    {
+      "id": "dex-079-slowpoke",
+      "group": "National Pokédex",
+      "name": "#079 Slowpoke"
+    },
+    {
+      "id": "dex-080-slowbro",
+      "group": "National Pokédex",
+      "name": "#080 Slowbro"
+    },
+    {
+      "id": "dex-081-magnemite",
+      "group": "National Pokédex",
+      "name": "#081 Magnemite"
+    },
+    {
+      "id": "dex-082-magneton",
+      "group": "National Pokédex",
+      "name": "#082 Magneton"
+    },
+    {
+      "id": "dex-083-farfetchd",
+      "group": "National Pokédex",
+      "name": "#083 Farfetch'd"
+    },
+    {
+      "id": "dex-084-doduo",
+      "group": "National Pokédex",
+      "name": "#084 Doduo"
+    },
+    {
+      "id": "dex-085-dodrio",
+      "group": "National Pokédex",
+      "name": "#085 Dodrio"
+    },
+    {
+      "id": "dex-086-seel",
+      "group": "National Pokédex",
+      "name": "#086 Seel"
+    },
+    {
+      "id": "dex-087-dewgong",
+      "group": "National Pokédex",
+      "name": "#087 Dewgong"
+    },
+    {
+      "id": "dex-088-grimer",
+      "group": "National Pokédex",
+      "name": "#088 Grimer"
+    },
+    {
+      "id": "dex-089-muk",
+      "group": "National Pokédex",
+      "name": "#089 Muk"
+    },
+    {
+      "id": "dex-090-shellder",
+      "group": "National Pokédex",
+      "name": "#090 Shellder"
+    },
+    {
+      "id": "dex-091-cloyster",
+      "group": "National Pokédex",
+      "name": "#091 Cloyster"
+    },
+    {
+      "id": "dex-092-gastly",
+      "group": "National Pokédex",
+      "name": "#092 Gastly"
+    },
+    {
+      "id": "dex-093-haunter",
+      "group": "National Pokédex",
+      "name": "#093 Haunter"
+    },
+    {
+      "id": "dex-094-gengar",
+      "group": "National Pokédex",
+      "name": "#094 Gengar",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-095-onix",
+      "group": "National Pokédex",
+      "name": "#095 Onix"
+    },
+    {
+      "id": "dex-096-drowzee",
+      "group": "National Pokédex",
+      "name": "#096 Drowzee"
+    },
+    {
+      "id": "dex-097-hypno",
+      "group": "National Pokédex",
+      "name": "#097 Hypno"
+    },
+    {
+      "id": "dex-098-krabby",
+      "group": "National Pokédex",
+      "name": "#098 Krabby"
+    },
+    {
+      "id": "dex-099-kingler",
+      "group": "National Pokédex",
+      "name": "#099 Kingler"
+    },
+    {
+      "id": "dex-100-voltorb",
+      "group": "National Pokédex",
+      "name": "#100 Voltorb"
+    },
+    {
+      "id": "dex-101-electrode",
+      "group": "National Pokédex",
+      "name": "#101 Electrode"
+    },
+    {
+      "id": "dex-102-exeggcute",
+      "group": "National Pokédex",
+      "name": "#102 Exeggcute"
+    },
+    {
+      "id": "dex-103-exeggutor",
+      "group": "National Pokédex",
+      "name": "#103 Exeggutor"
+    },
+    {
+      "id": "dex-104-cubone",
+      "group": "National Pokédex",
+      "name": "#104 Cubone"
+    },
+    {
+      "id": "dex-105-marowak",
+      "group": "National Pokédex",
+      "name": "#105 Marowak"
+    },
+    {
+      "id": "dex-106-hitmonlee",
+      "group": "National Pokédex",
+      "name": "#106 Hitmonlee"
+    },
+    {
+      "id": "dex-107-hitmonchan",
+      "group": "National Pokédex",
+      "name": "#107 Hitmonchan"
+    },
+    {
+      "id": "dex-108-lickitung",
+      "group": "National Pokédex",
+      "name": "#108 Lickitung"
+    },
+    {
+      "id": "dex-109-koffing",
+      "group": "National Pokédex",
+      "name": "#109 Koffing"
+    },
+    {
+      "id": "dex-110-weezing",
+      "group": "National Pokédex",
+      "name": "#110 Weezing"
+    },
+    {
+      "id": "dex-111-rhyhorn",
+      "group": "National Pokédex",
+      "name": "#111 Rhyhorn"
+    },
+    {
+      "id": "dex-112-rhydon",
+      "group": "National Pokédex",
+      "name": "#112 Rhydon"
+    },
+    {
+      "id": "dex-113-chansey",
+      "group": "National Pokédex",
+      "name": "#113 Chansey"
+    },
+    {
+      "id": "dex-114-tangela",
+      "group": "National Pokédex",
+      "name": "#114 Tangela"
+    },
+    {
+      "id": "dex-115-kangaskhan",
+      "group": "National Pokédex",
+      "name": "#115 Kangaskhan"
+    },
+    {
+      "id": "dex-116-horsea",
+      "group": "National Pokédex",
+      "name": "#116 Horsea"
+    },
+    {
+      "id": "dex-117-seadra",
+      "group": "National Pokédex",
+      "name": "#117 Seadra"
+    },
+    {
+      "id": "dex-118-goldeen",
+      "group": "National Pokédex",
+      "name": "#118 Goldeen"
+    },
+    {
+      "id": "dex-119-seaking",
+      "group": "National Pokédex",
+      "name": "#119 Seaking"
+    },
+    {
+      "id": "dex-120-staryu",
+      "group": "National Pokédex",
+      "name": "#120 Staryu"
+    },
+    {
+      "id": "dex-121-starmie",
+      "group": "National Pokédex",
+      "name": "#121 Starmie"
+    },
+    {
+      "id": "dex-122-mrmime",
+      "group": "National Pokédex",
+      "name": "#122 Mr. Mime"
+    },
+    {
+      "id": "dex-123-scyther",
+      "group": "National Pokédex",
+      "name": "#123 Scyther"
+    },
+    {
+      "id": "dex-124-jynx",
+      "group": "National Pokédex",
+      "name": "#124 Jynx"
+    },
+    {
+      "id": "dex-125-electabuzz",
+      "group": "National Pokédex",
+      "name": "#125 Electabuzz"
+    },
+    {
+      "id": "dex-126-magmar",
+      "group": "National Pokédex",
+      "name": "#126 Magmar"
+    },
+    {
+      "id": "dex-127-pinsir",
+      "group": "National Pokédex",
+      "name": "#127 Pinsir"
+    },
+    {
+      "id": "dex-128-tauros",
+      "group": "National Pokédex",
+      "name": "#128 Tauros"
+    },
+    {
+      "id": "dex-129-magikarp",
+      "group": "National Pokédex",
+      "name": "#129 Magikarp"
+    },
+    {
+      "id": "dex-130-gyarados",
+      "group": "National Pokédex",
+      "name": "#130 Gyarados"
+    },
+    {
+      "id": "dex-131-lapras",
+      "group": "National Pokédex",
+      "name": "#131 Lapras"
+    },
+    {
+      "id": "dex-132-ditto",
+      "group": "National Pokédex",
+      "name": "#132 Ditto"
+    },
+    {
+      "id": "dex-133-eevee",
+      "group": "National Pokédex",
+      "name": "#133 Eevee"
+    },
+    {
+      "id": "dex-134-vaporeon",
+      "group": "National Pokédex",
+      "name": "#134 Vaporeon"
+    },
+    {
+      "id": "dex-135-jolteon",
+      "group": "National Pokédex",
+      "name": "#135 Jolteon"
+    },
+    {
+      "id": "dex-136-flareon",
+      "group": "National Pokédex",
+      "name": "#136 Flareon"
+    },
+    {
+      "id": "dex-137-porygon",
+      "group": "National Pokédex",
+      "name": "#137 Porygon"
+    },
+    {
+      "id": "dex-138-omanyte",
+      "group": "National Pokédex",
+      "name": "#138 Omanyte"
+    },
+    {
+      "id": "dex-139-omastar",
+      "group": "National Pokédex",
+      "name": "#139 Omastar"
+    },
+    {
+      "id": "dex-140-kabuto",
+      "group": "National Pokédex",
+      "name": "#140 Kabuto"
+    },
+    {
+      "id": "dex-141-kabutops",
+      "group": "National Pokédex",
+      "name": "#141 Kabutops"
+    },
+    {
+      "id": "dex-142-aerodactyl",
+      "group": "National Pokédex",
+      "name": "#142 Aerodactyl"
+    },
+    {
+      "id": "dex-143-snorlax",
+      "group": "National Pokédex",
+      "name": "#143 Snorlax"
+    },
+    {
+      "id": "dex-144-articuno",
+      "group": "National Pokédex",
+      "name": "#144 Articuno"
+    },
+    {
+      "id": "dex-145-zapdos",
+      "group": "National Pokédex",
+      "name": "#145 Zapdos"
+    },
+    {
+      "id": "dex-146-moltres",
+      "group": "National Pokédex",
+      "name": "#146 Moltres"
+    },
+    {
+      "id": "dex-147-dratini",
+      "group": "National Pokédex",
+      "name": "#147 Dratini"
+    },
+    {
+      "id": "dex-148-dragonair",
+      "group": "National Pokédex",
+      "name": "#148 Dragonair"
+    },
+    {
+      "id": "dex-149-dragonite",
+      "group": "National Pokédex",
+      "name": "#149 Dragonite"
+    },
+    {
+      "id": "dex-150-mewtwo",
+      "group": "National Pokédex",
+      "name": "#150 Mewtwo",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-151-mew",
+      "group": "National Pokédex",
+      "name": "#151 Mew",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-152-chikorita",
+      "group": "National Pokédex",
+      "name": "#152 Chikorita",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-153-bayleef",
+      "group": "National Pokédex",
+      "name": "#153 Bayleef",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-154-meganium",
+      "group": "National Pokédex",
+      "name": "#154 Meganium",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-155-cyndaquil",
+      "group": "National Pokédex",
+      "name": "#155 Cyndaquil",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-156-quilava",
+      "group": "National Pokédex",
+      "name": "#156 Quilava",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-157-typhlosion",
+      "group": "National Pokédex",
+      "name": "#157 Typhlosion",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-158-totodile",
+      "group": "National Pokédex",
+      "name": "#158 Totodile",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-159-croconaw",
+      "group": "National Pokédex",
+      "name": "#159 Croconaw",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-160-feraligatr",
+      "group": "National Pokédex",
+      "name": "#160 Feraligatr",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-161-sentret",
+      "group": "National Pokédex",
+      "name": "#161 Sentret"
+    },
+    {
+      "id": "dex-162-furret",
+      "group": "National Pokédex",
+      "name": "#162 Furret"
+    },
+    {
+      "id": "dex-163-hoothoot",
+      "group": "National Pokédex",
+      "name": "#163 Hoothoot"
+    },
+    {
+      "id": "dex-164-noctowl",
+      "group": "National Pokédex",
+      "name": "#164 Noctowl"
+    },
+    {
+      "id": "dex-165-ledyba",
+      "group": "National Pokédex",
+      "name": "#165 Ledyba"
+    },
+    {
+      "id": "dex-166-ledian",
+      "group": "National Pokédex",
+      "name": "#166 Ledian"
+    },
+    {
+      "id": "dex-167-spinarak",
+      "group": "National Pokédex",
+      "name": "#167 Spinarak"
+    },
+    {
+      "id": "dex-168-ariados",
+      "group": "National Pokédex",
+      "name": "#168 Ariados"
+    },
+    {
+      "id": "dex-169-crobat",
+      "group": "National Pokédex",
+      "name": "#169 Crobat"
+    },
+    {
+      "id": "dex-170-chinchou",
+      "group": "National Pokédex",
+      "name": "#170 Chinchou"
+    },
+    {
+      "id": "dex-171-lanturn",
+      "group": "National Pokédex",
+      "name": "#171 Lanturn"
+    },
+    {
+      "id": "dex-172-pichu",
+      "group": "National Pokédex",
+      "name": "#172 Pichu"
+    },
+    {
+      "id": "dex-173-cleffa",
+      "group": "National Pokédex",
+      "name": "#173 Cleffa"
+    },
+    {
+      "id": "dex-174-igglybuff",
+      "group": "National Pokédex",
+      "name": "#174 Igglybuff"
+    },
+    {
+      "id": "dex-175-togepi",
+      "group": "National Pokédex",
+      "name": "#175 Togepi"
+    },
+    {
+      "id": "dex-176-togetic",
+      "group": "National Pokédex",
+      "name": "#176 Togetic"
+    },
+    {
+      "id": "dex-177-natu",
+      "group": "National Pokédex",
+      "name": "#177 Natu"
+    },
+    {
+      "id": "dex-178-xatu",
+      "group": "National Pokédex",
+      "name": "#178 Xatu"
+    },
+    {
+      "id": "dex-179-mareep",
+      "group": "National Pokédex",
+      "name": "#179 Mareep"
+    },
+    {
+      "id": "dex-180-flaaffy",
+      "group": "National Pokédex",
+      "name": "#180 Flaaffy"
+    },
+    {
+      "id": "dex-181-ampharos",
+      "group": "National Pokédex",
+      "name": "#181 Ampharos"
+    },
+    {
+      "id": "dex-182-bellossom",
+      "group": "National Pokédex",
+      "name": "#182 Bellossom"
+    },
+    {
+      "id": "dex-183-marill",
+      "group": "National Pokédex",
+      "name": "#183 Marill"
+    },
+    {
+      "id": "dex-184-azumarill",
+      "group": "National Pokédex",
+      "name": "#184 Azumarill"
+    },
+    {
+      "id": "dex-185-sudowoodo",
+      "group": "National Pokédex",
+      "name": "#185 Sudowoodo"
+    },
+    {
+      "id": "dex-186-politoed",
+      "group": "National Pokédex",
+      "name": "#186 Politoed",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-187-hoppip",
+      "group": "National Pokédex",
+      "name": "#187 Hoppip"
+    },
+    {
+      "id": "dex-188-skiploom",
+      "group": "National Pokédex",
+      "name": "#188 Skiploom"
+    },
+    {
+      "id": "dex-189-jumpluff",
+      "group": "National Pokédex",
+      "name": "#189 Jumpluff"
+    },
+    {
+      "id": "dex-190-aipom",
+      "group": "National Pokédex",
+      "name": "#190 Aipom"
+    },
+    {
+      "id": "dex-191-sunkern",
+      "group": "National Pokédex",
+      "name": "#191 Sunkern"
+    },
+    {
+      "id": "dex-192-sunflora",
+      "group": "National Pokédex",
+      "name": "#192 Sunflora"
+    },
+    {
+      "id": "dex-193-yanma",
+      "group": "National Pokédex",
+      "name": "#193 Yanma"
+    },
+    {
+      "id": "dex-194-wooper",
+      "group": "National Pokédex",
+      "name": "#194 Wooper"
+    },
+    {
+      "id": "dex-195-quagsire",
+      "group": "National Pokédex",
+      "name": "#195 Quagsire"
+    },
+    {
+      "id": "dex-196-espeon",
+      "group": "National Pokédex",
+      "name": "#196 Espeon"
+    },
+    {
+      "id": "dex-197-umbreon",
+      "group": "National Pokédex",
+      "name": "#197 Umbreon"
+    },
+    {
+      "id": "dex-198-murkrow",
+      "group": "National Pokédex",
+      "name": "#198 Murkrow",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-199-slowking",
+      "group": "National Pokédex",
+      "name": "#199 Slowking",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-200-misdreavus",
+      "group": "National Pokédex",
+      "name": "#200 Misdreavus",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-201-unown",
+      "group": "National Pokédex",
+      "name": "#201 Unown"
+    },
+    {
+      "id": "dex-202-wobbuffet",
+      "group": "National Pokédex",
+      "name": "#202 Wobbuffet"
+    },
+    {
+      "id": "dex-203-girafarig",
+      "group": "National Pokédex",
+      "name": "#203 Girafarig"
+    },
+    {
+      "id": "dex-204-pineco",
+      "group": "National Pokédex",
+      "name": "#204 Pineco",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-205-forretress",
+      "group": "National Pokédex",
+      "name": "#205 Forretress",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-206-dunsparce",
+      "group": "National Pokédex",
+      "name": "#206 Dunsparce"
+    },
+    {
+      "id": "dex-207-gligar",
+      "group": "National Pokédex",
+      "name": "#207 Gligar"
+    },
+    {
+      "id": "dex-208-steelix",
+      "group": "National Pokédex",
+      "name": "#208 Steelix"
+    },
+    {
+      "id": "dex-209-snubbull",
+      "group": "National Pokédex",
+      "name": "#209 Snubbull"
+    },
+    {
+      "id": "dex-210-granbull",
+      "group": "National Pokédex",
+      "name": "#210 Granbull"
+    },
+    {
+      "id": "dex-211-qwilfish",
+      "group": "National Pokédex",
+      "name": "#211 Qwilfish"
+    },
+    {
+      "id": "dex-212-scizor",
+      "group": "National Pokédex",
+      "name": "#212 Scizor",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-213-shuckle",
+      "group": "National Pokédex",
+      "name": "#213 Shuckle",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-214-heracross",
+      "group": "National Pokédex",
+      "name": "#214 Heracross"
+    },
+    {
+      "id": "dex-215-sneasel",
+      "group": "National Pokédex",
+      "name": "#215 Sneasel"
+    },
+    {
+      "id": "dex-216-teddiursa",
+      "group": "National Pokédex",
+      "name": "#216 Teddiursa",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-217-ursaring",
+      "group": "National Pokédex",
+      "name": "#217 Ursaring",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-218-slugma",
+      "group": "National Pokédex",
+      "name": "#218 Slugma"
+    },
+    {
+      "id": "dex-219-magcargo",
+      "group": "National Pokédex",
+      "name": "#219 Magcargo"
+    },
+    {
+      "id": "dex-220-swinub",
+      "group": "National Pokédex",
+      "name": "#220 Swinub"
+    },
+    {
+      "id": "dex-221-piloswine",
+      "group": "National Pokédex",
+      "name": "#221 Piloswine"
+    },
+    {
+      "id": "dex-222-corsola",
+      "group": "National Pokédex",
+      "name": "#222 Corsola"
+    },
+    {
+      "id": "dex-223-remoraid",
+      "group": "National Pokédex",
+      "name": "#223 Remoraid"
+    },
+    {
+      "id": "dex-224-octillery",
+      "group": "National Pokédex",
+      "name": "#224 Octillery"
+    },
+    {
+      "id": "dex-225-delibird",
+      "group": "National Pokédex",
+      "name": "#225 Delibird"
+    },
+    {
+      "id": "dex-226-mantine",
+      "group": "National Pokédex",
+      "name": "#226 Mantine"
+    },
+    {
+      "id": "dex-227-skarmory",
+      "group": "National Pokédex",
+      "name": "#227 Skarmory"
+    },
+    {
+      "id": "dex-228-houndour",
+      "group": "National Pokédex",
+      "name": "#228 Houndour"
+    },
+    {
+      "id": "dex-229-houndoom",
+      "group": "National Pokédex",
+      "name": "#229 Houndoom"
+    },
+    {
+      "id": "dex-230-kingdra",
+      "group": "National Pokédex",
+      "name": "#230 Kingdra",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-231-phanpy",
+      "group": "National Pokédex",
+      "name": "#231 Phanpy"
+    },
+    {
+      "id": "dex-232-donphan",
+      "group": "National Pokédex",
+      "name": "#232 Donphan"
+    },
+    {
+      "id": "dex-233-porygon2",
+      "group": "National Pokédex",
+      "name": "#233 Porygon2",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-234-stantler",
+      "group": "National Pokédex",
+      "name": "#234 Stantler"
+    },
+    {
+      "id": "dex-235-smeargle",
+      "group": "National Pokédex",
+      "name": "#235 Smeargle"
+    },
+    {
+      "id": "dex-236-tyrogue",
+      "group": "National Pokédex",
+      "name": "#236 Tyrogue"
+    },
+    {
+      "id": "dex-237-hitmontop",
+      "group": "National Pokédex",
+      "name": "#237 Hitmontop"
+    },
+    {
+      "id": "dex-238-smoochum",
+      "group": "National Pokédex",
+      "name": "#238 Smoochum"
+    },
+    {
+      "id": "dex-239-elekid",
+      "group": "National Pokédex",
+      "name": "#239 Elekid"
+    },
+    {
+      "id": "dex-240-magby",
+      "group": "National Pokédex",
+      "name": "#240 Magby"
+    },
+    {
+      "id": "dex-241-miltank",
+      "group": "National Pokédex",
+      "name": "#241 Miltank"
+    },
+    {
+      "id": "dex-242-blissey",
+      "group": "National Pokédex",
+      "name": "#242 Blissey"
+    },
+    {
+      "id": "dex-243-raikou",
+      "group": "National Pokédex",
+      "name": "#243 Raikou",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-244-entei",
+      "group": "National Pokédex",
+      "name": "#244 Entei",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-245-suicune",
+      "group": "National Pokédex",
+      "name": "#245 Suicune",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-246-larvitar",
+      "group": "National Pokédex",
+      "name": "#246 Larvitar"
+    },
+    {
+      "id": "dex-247-pupitar",
+      "group": "National Pokédex",
+      "name": "#247 Pupitar"
+    },
+    {
+      "id": "dex-248-tyranitar",
+      "group": "National Pokédex",
+      "name": "#248 Tyranitar"
+    },
+    {
+      "id": "dex-249-lugia",
+      "group": "National Pokédex",
+      "name": "#249 Lugia",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-250-hooh",
+      "group": "National Pokédex",
+      "name": "#250 Ho-Oh",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-251-celebi",
+      "group": "National Pokédex",
+      "name": "#251 Celebi",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-252-treecko",
+      "group": "National Pokédex",
+      "name": "#252 Treecko",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-253-grovyle",
+      "group": "National Pokédex",
+      "name": "#253 Grovyle",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-254-sceptile",
+      "group": "National Pokédex",
+      "name": "#254 Sceptile",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-255-torchic",
+      "group": "National Pokédex",
+      "name": "#255 Torchic",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-256-combusken",
+      "group": "National Pokédex",
+      "name": "#256 Combusken",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-257-blaziken",
+      "group": "National Pokédex",
+      "name": "#257 Blaziken",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-258-mudkip",
+      "group": "National Pokédex",
+      "name": "#258 Mudkip",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-259-marshtomp",
+      "group": "National Pokédex",
+      "name": "#259 Marshtomp",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-260-swampert",
+      "group": "National Pokédex",
+      "name": "#260 Swampert",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-261-poochyena",
+      "group": "National Pokédex",
+      "name": "#261 Poochyena"
+    },
+    {
+      "id": "dex-262-mightyena",
+      "group": "National Pokédex",
+      "name": "#262 Mightyena"
+    },
+    {
+      "id": "dex-263-zigzagoon",
+      "group": "National Pokédex",
+      "name": "#263 Zigzagoon"
+    },
+    {
+      "id": "dex-264-linoone",
+      "group": "National Pokédex",
+      "name": "#264 Linoone"
+    },
+    {
+      "id": "dex-265-wurmple",
+      "group": "National Pokédex",
+      "name": "#265 Wurmple"
+    },
+    {
+      "id": "dex-266-silcoon",
+      "group": "National Pokédex",
+      "name": "#266 Silcoon"
+    },
+    {
+      "id": "dex-267-beautifly",
+      "group": "National Pokédex",
+      "name": "#267 Beautifly"
+    },
+    {
+      "id": "dex-268-cascoon",
+      "group": "National Pokédex",
+      "name": "#268 Cascoon"
+    },
+    {
+      "id": "dex-269-dustox",
+      "group": "National Pokédex",
+      "name": "#269 Dustox"
+    },
+    {
+      "id": "dex-270-lotad",
+      "group": "National Pokédex",
+      "name": "#270 Lotad",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-271-lombre",
+      "group": "National Pokédex",
+      "name": "#271 Lombre",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-272-ludicolo",
+      "group": "National Pokédex",
+      "name": "#272 Ludicolo",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-273-seedot",
+      "group": "National Pokédex",
+      "name": "#273 Seedot",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-274-nuzleaf",
+      "group": "National Pokédex",
+      "name": "#274 Nuzleaf",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-275-shiftry",
+      "group": "National Pokédex",
+      "name": "#275 Shiftry",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-276-taillow",
+      "group": "National Pokédex",
+      "name": "#276 Taillow"
+    },
+    {
+      "id": "dex-277-swellow",
+      "group": "National Pokédex",
+      "name": "#277 Swellow"
+    },
+    {
+      "id": "dex-278-wingull",
+      "group": "National Pokédex",
+      "name": "#278 Wingull"
+    },
+    {
+      "id": "dex-279-pelipper",
+      "group": "National Pokédex",
+      "name": "#279 Pelipper"
+    },
+    {
+      "id": "dex-280-ralts",
+      "group": "National Pokédex",
+      "name": "#280 Ralts"
+    },
+    {
+      "id": "dex-281-kirlia",
+      "group": "National Pokédex",
+      "name": "#281 Kirlia"
+    },
+    {
+      "id": "dex-282-gardevoir",
+      "group": "National Pokédex",
+      "name": "#282 Gardevoir"
+    },
+    {
+      "id": "dex-283-surskit",
+      "group": "National Pokédex",
+      "name": "#283 Surskit"
+    },
+    {
+      "id": "dex-284-masquerain",
+      "group": "National Pokédex",
+      "name": "#284 Masquerain"
+    },
+    {
+      "id": "dex-285-shroomish",
+      "group": "National Pokédex",
+      "name": "#285 Shroomish"
+    },
+    {
+      "id": "dex-286-breloom",
+      "group": "National Pokédex",
+      "name": "#286 Breloom"
+    },
+    {
+      "id": "dex-287-slakoth",
+      "group": "National Pokédex",
+      "name": "#287 Slakoth"
+    },
+    {
+      "id": "dex-288-vigoroth",
+      "group": "National Pokédex",
+      "name": "#288 Vigoroth"
+    },
+    {
+      "id": "dex-289-slaking",
+      "group": "National Pokédex",
+      "name": "#289 Slaking"
+    },
+    {
+      "id": "dex-290-nincada",
+      "group": "National Pokédex",
+      "name": "#290 Nincada"
+    },
+    {
+      "id": "dex-291-ninjask",
+      "group": "National Pokédex",
+      "name": "#291 Ninjask"
+    },
+    {
+      "id": "dex-292-shedinja",
+      "group": "National Pokédex",
+      "name": "#292 Shedinja"
+    },
+    {
+      "id": "dex-293-whismur",
+      "group": "National Pokédex",
+      "name": "#293 Whismur"
+    },
+    {
+      "id": "dex-294-loudred",
+      "group": "National Pokédex",
+      "name": "#294 Loudred"
+    },
+    {
+      "id": "dex-295-exploud",
+      "group": "National Pokédex",
+      "name": "#295 Exploud"
+    },
+    {
+      "id": "dex-296-makuhita",
+      "group": "National Pokédex",
+      "name": "#296 Makuhita"
+    },
+    {
+      "id": "dex-297-hariyama",
+      "group": "National Pokédex",
+      "name": "#297 Hariyama"
+    },
+    {
+      "id": "dex-298-azurill",
+      "group": "National Pokédex",
+      "name": "#298 Azurill"
+    },
+    {
+      "id": "dex-299-nosepass",
+      "group": "National Pokédex",
+      "name": "#299 Nosepass"
+    },
+    {
+      "id": "dex-300-skitty",
+      "group": "National Pokédex",
+      "name": "#300 Skitty"
+    },
+    {
+      "id": "dex-301-delcatty",
+      "group": "National Pokédex",
+      "name": "#301 Delcatty"
+    },
+    {
+      "id": "dex-302-sableye",
+      "group": "National Pokédex",
+      "name": "#302 Sableye",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-303-mawile",
+      "group": "National Pokédex",
+      "name": "#303 Mawile",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-304-aron",
+      "group": "National Pokédex",
+      "name": "#304 Aron"
+    },
+    {
+      "id": "dex-305-lairon",
+      "group": "National Pokédex",
+      "name": "#305 Lairon"
+    },
+    {
+      "id": "dex-306-aggron",
+      "group": "National Pokédex",
+      "name": "#306 Aggron"
+    },
+    {
+      "id": "dex-307-meditite",
+      "group": "National Pokédex",
+      "name": "#307 Meditite"
+    },
+    {
+      "id": "dex-308-medicham",
+      "group": "National Pokédex",
+      "name": "#308 Medicham"
+    },
+    {
+      "id": "dex-309-electrike",
+      "group": "National Pokédex",
+      "name": "#309 Electrike"
+    },
+    {
+      "id": "dex-310-manectric",
+      "group": "National Pokédex",
+      "name": "#310 Manectric"
+    },
+    {
+      "id": "dex-311-plusle",
+      "group": "National Pokédex",
+      "name": "#311 Plusle"
+    },
+    {
+      "id": "dex-312-minun",
+      "group": "National Pokédex",
+      "name": "#312 Minun"
+    },
+    {
+      "id": "dex-313-volbeat",
+      "group": "National Pokédex",
+      "name": "#313 Volbeat"
+    },
+    {
+      "id": "dex-314-illumise",
+      "group": "National Pokédex",
+      "name": "#314 Illumise"
+    },
+    {
+      "id": "dex-315-roselia",
+      "group": "National Pokédex",
+      "name": "#315 Roselia"
+    },
+    {
+      "id": "dex-316-gulpin",
+      "group": "National Pokédex",
+      "name": "#316 Gulpin"
+    },
+    {
+      "id": "dex-317-swalot",
+      "group": "National Pokédex",
+      "name": "#317 Swalot"
+    },
+    {
+      "id": "dex-318-carvanha",
+      "group": "National Pokédex",
+      "name": "#318 Carvanha"
+    },
+    {
+      "id": "dex-319-sharpedo",
+      "group": "National Pokédex",
+      "name": "#319 Sharpedo"
+    },
+    {
+      "id": "dex-320-wailmer",
+      "group": "National Pokédex",
+      "name": "#320 Wailmer"
+    },
+    {
+      "id": "dex-321-wailord",
+      "group": "National Pokédex",
+      "name": "#321 Wailord"
+    },
+    {
+      "id": "dex-322-numel",
+      "group": "National Pokédex",
+      "name": "#322 Numel"
+    },
+    {
+      "id": "dex-323-camerupt",
+      "group": "National Pokédex",
+      "name": "#323 Camerupt"
+    },
+    {
+      "id": "dex-324-torkoal",
+      "group": "National Pokédex",
+      "name": "#324 Torkoal"
+    },
+    {
+      "id": "dex-325-spoink",
+      "group": "National Pokédex",
+      "name": "#325 Spoink"
+    },
+    {
+      "id": "dex-326-grumpig",
+      "group": "National Pokédex",
+      "name": "#326 Grumpig"
+    },
+    {
+      "id": "dex-327-spinda",
+      "group": "National Pokédex",
+      "name": "#327 Spinda"
+    },
+    {
+      "id": "dex-328-trapinch",
+      "group": "National Pokédex",
+      "name": "#328 Trapinch",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-329-vibrava",
+      "group": "National Pokédex",
+      "name": "#329 Vibrava",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-330-flygon",
+      "group": "National Pokédex",
+      "name": "#330 Flygon",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-331-cacnea",
+      "group": "National Pokédex",
+      "name": "#331 Cacnea"
+    },
+    {
+      "id": "dex-332-cacturne",
+      "group": "National Pokédex",
+      "name": "#332 Cacturne"
+    },
+    {
+      "id": "dex-333-swablu",
+      "group": "National Pokédex",
+      "name": "#333 Swablu"
+    },
+    {
+      "id": "dex-334-altaria",
+      "group": "National Pokédex",
+      "name": "#334 Altaria"
+    },
+    {
+      "id": "dex-335-zangoose",
+      "group": "National Pokédex",
+      "name": "#335 Zangoose",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-336-seviper",
+      "group": "National Pokédex",
+      "name": "#336 Seviper",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-337-lunatone",
+      "group": "National Pokédex",
+      "name": "#337 Lunatone",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-338-solrock",
+      "group": "National Pokédex",
+      "name": "#338 Solrock",
+      "excluded": "Needs a GBA cartridge in the DS second slot (not available in this setup)"
+    },
+    {
+      "id": "dex-339-barboach",
+      "group": "National Pokédex",
+      "name": "#339 Barboach"
+    },
+    {
+      "id": "dex-340-whiscash",
+      "group": "National Pokédex",
+      "name": "#340 Whiscash"
+    },
+    {
+      "id": "dex-341-corphish",
+      "group": "National Pokédex",
+      "name": "#341 Corphish"
+    },
+    {
+      "id": "dex-342-crawdaunt",
+      "group": "National Pokédex",
+      "name": "#342 Crawdaunt"
+    },
+    {
+      "id": "dex-343-baltoy",
+      "group": "National Pokédex",
+      "name": "#343 Baltoy"
+    },
+    {
+      "id": "dex-344-claydol",
+      "group": "National Pokédex",
+      "name": "#344 Claydol"
+    },
+    {
+      "id": "dex-345-lileep",
+      "group": "National Pokédex",
+      "name": "#345 Lileep"
+    },
+    {
+      "id": "dex-346-cradily",
+      "group": "National Pokédex",
+      "name": "#346 Cradily"
+    },
+    {
+      "id": "dex-347-anorith",
+      "group": "National Pokédex",
+      "name": "#347 Anorith"
+    },
+    {
+      "id": "dex-348-armaldo",
+      "group": "National Pokédex",
+      "name": "#348 Armaldo"
+    },
+    {
+      "id": "dex-349-feebas",
+      "group": "National Pokédex",
+      "name": "#349 Feebas"
+    },
+    {
+      "id": "dex-350-milotic",
+      "group": "National Pokédex",
+      "name": "#350 Milotic"
+    },
+    {
+      "id": "dex-351-castform",
+      "group": "National Pokédex",
+      "name": "#351 Castform"
+    },
+    {
+      "id": "dex-352-kecleon",
+      "group": "National Pokédex",
+      "name": "#352 Kecleon"
+    },
+    {
+      "id": "dex-353-shuppet",
+      "group": "National Pokédex",
+      "name": "#353 Shuppet"
+    },
+    {
+      "id": "dex-354-banette",
+      "group": "National Pokédex",
+      "name": "#354 Banette"
+    },
+    {
+      "id": "dex-355-duskull",
+      "group": "National Pokédex",
+      "name": "#355 Duskull"
+    },
+    {
+      "id": "dex-356-dusclops",
+      "group": "National Pokédex",
+      "name": "#356 Dusclops"
+    },
+    {
+      "id": "dex-357-tropius",
+      "group": "National Pokédex",
+      "name": "#357 Tropius"
+    },
+    {
+      "id": "dex-358-chimecho",
+      "group": "National Pokédex",
+      "name": "#358 Chimecho"
+    },
+    {
+      "id": "dex-359-absol",
+      "group": "National Pokédex",
+      "name": "#359 Absol"
+    },
+    {
+      "id": "dex-360-wynaut",
+      "group": "National Pokédex",
+      "name": "#360 Wynaut"
+    },
+    {
+      "id": "dex-361-snorunt",
+      "group": "National Pokédex",
+      "name": "#361 Snorunt"
+    },
+    {
+      "id": "dex-362-glalie",
+      "group": "National Pokédex",
+      "name": "#362 Glalie"
+    },
+    {
+      "id": "dex-363-spheal",
+      "group": "National Pokédex",
+      "name": "#363 Spheal"
+    },
+    {
+      "id": "dex-364-sealeo",
+      "group": "National Pokédex",
+      "name": "#364 Sealeo"
+    },
+    {
+      "id": "dex-365-walrein",
+      "group": "National Pokédex",
+      "name": "#365 Walrein"
+    },
+    {
+      "id": "dex-366-clamperl",
+      "group": "National Pokédex",
+      "name": "#366 Clamperl",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-367-huntail",
+      "group": "National Pokédex",
+      "name": "#367 Huntail",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-368-gorebyss",
+      "group": "National Pokédex",
+      "name": "#368 Gorebyss",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-369-relicanth",
+      "group": "National Pokédex",
+      "name": "#369 Relicanth"
+    },
+    {
+      "id": "dex-370-luvdisc",
+      "group": "National Pokédex",
+      "name": "#370 Luvdisc"
+    },
+    {
+      "id": "dex-371-bagon",
+      "group": "National Pokédex",
+      "name": "#371 Bagon"
+    },
+    {
+      "id": "dex-372-shelgon",
+      "group": "National Pokédex",
+      "name": "#372 Shelgon"
+    },
+    {
+      "id": "dex-373-salamence",
+      "group": "National Pokédex",
+      "name": "#373 Salamence"
+    },
+    {
+      "id": "dex-374-beldum",
+      "group": "National Pokédex",
+      "name": "#374 Beldum"
+    },
+    {
+      "id": "dex-375-metang",
+      "group": "National Pokédex",
+      "name": "#375 Metang"
+    },
+    {
+      "id": "dex-376-metagross",
+      "group": "National Pokédex",
+      "name": "#376 Metagross"
+    },
+    {
+      "id": "dex-377-regirock",
+      "group": "National Pokédex",
+      "name": "#377 Regirock",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "dex-378-regice",
+      "group": "National Pokédex",
+      "name": "#378 Regice",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "dex-379-registeel",
+      "group": "National Pokédex",
+      "name": "#379 Registeel",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "dex-380-latias",
+      "group": "National Pokédex",
+      "name": "#380 Latias",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-381-latios",
+      "group": "National Pokédex",
+      "name": "#381 Latios",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-382-kyogre",
+      "group": "National Pokédex",
+      "name": "#382 Kyogre",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-383-groudon",
+      "group": "National Pokédex",
+      "name": "#383 Groudon",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-384-rayquaza",
+      "group": "National Pokédex",
+      "name": "#384 Rayquaza",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-385-jirachi",
+      "group": "National Pokédex",
+      "name": "#385 Jirachi",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-386-deoxys",
+      "group": "National Pokédex",
+      "name": "#386 Deoxys",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-387-turtwig",
+      "group": "National Pokédex",
+      "name": "#387 Turtwig",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-388-grotle",
+      "group": "National Pokédex",
+      "name": "#388 Grotle",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-389-torterra",
+      "group": "National Pokédex",
+      "name": "#389 Torterra",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-390-chimchar",
+      "group": "National Pokédex",
+      "name": "#390 Chimchar",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-391-monferno",
+      "group": "National Pokédex",
+      "name": "#391 Monferno",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-392-infernape",
+      "group": "National Pokédex",
+      "name": "#392 Infernape",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-393-piplup",
+      "group": "National Pokédex",
+      "name": "#393 Piplup",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-394-prinplup",
+      "group": "National Pokédex",
+      "name": "#394 Prinplup",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-395-empoleon",
+      "group": "National Pokédex",
+      "name": "#395 Empoleon",
+      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+    },
+    {
+      "id": "dex-396-starly",
+      "group": "National Pokédex",
+      "name": "#396 Starly"
+    },
+    {
+      "id": "dex-397-staravia",
+      "group": "National Pokédex",
+      "name": "#397 Staravia"
+    },
+    {
+      "id": "dex-398-staraptor",
+      "group": "National Pokédex",
+      "name": "#398 Staraptor"
+    },
+    {
+      "id": "dex-399-bidoof",
+      "group": "National Pokédex",
+      "name": "#399 Bidoof"
+    },
+    {
+      "id": "dex-400-bibarel",
+      "group": "National Pokédex",
+      "name": "#400 Bibarel"
+    },
+    {
+      "id": "dex-401-kricketot",
+      "group": "National Pokédex",
+      "name": "#401 Kricketot"
+    },
+    {
+      "id": "dex-402-kricketune",
+      "group": "National Pokédex",
+      "name": "#402 Kricketune"
+    },
+    {
+      "id": "dex-403-shinx",
+      "group": "National Pokédex",
+      "name": "#403 Shinx"
+    },
+    {
+      "id": "dex-404-luxio",
+      "group": "National Pokédex",
+      "name": "#404 Luxio"
+    },
+    {
+      "id": "dex-405-luxray",
+      "group": "National Pokédex",
+      "name": "#405 Luxray"
+    },
+    {
+      "id": "dex-406-budew",
+      "group": "National Pokédex",
+      "name": "#406 Budew"
+    },
+    {
+      "id": "dex-407-roserade",
+      "group": "National Pokédex",
+      "name": "#407 Roserade"
+    },
+    {
+      "id": "dex-408-cranidos",
+      "group": "National Pokédex",
+      "name": "#408 Cranidos"
+    },
+    {
+      "id": "dex-409-rampardos",
+      "group": "National Pokédex",
+      "name": "#409 Rampardos"
+    },
+    {
+      "id": "dex-410-shieldon",
+      "group": "National Pokédex",
+      "name": "#410 Shieldon"
+    },
+    {
+      "id": "dex-411-bastiodon",
+      "group": "National Pokédex",
+      "name": "#411 Bastiodon"
+    },
+    {
+      "id": "dex-412-burmy",
+      "group": "National Pokédex",
+      "name": "#412 Burmy"
+    },
+    {
+      "id": "dex-413-wormadam",
+      "group": "National Pokédex",
+      "name": "#413 Wormadam"
+    },
+    {
+      "id": "dex-414-mothim",
+      "group": "National Pokédex",
+      "name": "#414 Mothim"
+    },
+    {
+      "id": "dex-415-combee",
+      "group": "National Pokédex",
+      "name": "#415 Combee"
+    },
+    {
+      "id": "dex-416-vespiquen",
+      "group": "National Pokédex",
+      "name": "#416 Vespiquen"
+    },
+    {
+      "id": "dex-417-pachirisu",
+      "group": "National Pokédex",
+      "name": "#417 Pachirisu"
+    },
+    {
+      "id": "dex-418-buizel",
+      "group": "National Pokédex",
+      "name": "#418 Buizel"
+    },
+    {
+      "id": "dex-419-floatzel",
+      "group": "National Pokédex",
+      "name": "#419 Floatzel"
+    },
+    {
+      "id": "dex-420-cherubi",
+      "group": "National Pokédex",
+      "name": "#420 Cherubi"
+    },
+    {
+      "id": "dex-421-cherrim",
+      "group": "National Pokédex",
+      "name": "#421 Cherrim"
+    },
+    {
+      "id": "dex-422-shellos",
+      "group": "National Pokédex",
+      "name": "#422 Shellos"
+    },
+    {
+      "id": "dex-423-gastrodon",
+      "group": "National Pokédex",
+      "name": "#423 Gastrodon"
+    },
+    {
+      "id": "dex-424-ambipom",
+      "group": "National Pokédex",
+      "name": "#424 Ambipom"
+    },
+    {
+      "id": "dex-425-drifloon",
+      "group": "National Pokédex",
+      "name": "#425 Drifloon"
+    },
+    {
+      "id": "dex-426-drifblim",
+      "group": "National Pokédex",
+      "name": "#426 Drifblim"
+    },
+    {
+      "id": "dex-427-buneary",
+      "group": "National Pokédex",
+      "name": "#427 Buneary"
+    },
+    {
+      "id": "dex-428-lopunny",
+      "group": "National Pokédex",
+      "name": "#428 Lopunny"
+    },
+    {
+      "id": "dex-429-mismagius",
+      "group": "National Pokédex",
+      "name": "#429 Mismagius",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-430-honchkrow",
+      "group": "National Pokédex",
+      "name": "#430 Honchkrow",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-431-glameow",
+      "group": "National Pokédex",
+      "name": "#431 Glameow",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-432-purugly",
+      "group": "National Pokédex",
+      "name": "#432 Purugly",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-433-chingling",
+      "group": "National Pokédex",
+      "name": "#433 Chingling"
+    },
+    {
+      "id": "dex-434-stunky",
+      "group": "National Pokédex",
+      "name": "#434 Stunky",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-435-skuntank",
+      "group": "National Pokédex",
+      "name": "#435 Skuntank",
+      "excluded": "Not in Platinum: needs a GBA game via Pal Park, or a trade from another game"
+    },
+    {
+      "id": "dex-436-bronzor",
+      "group": "National Pokédex",
+      "name": "#436 Bronzor"
+    },
+    {
+      "id": "dex-437-bronzong",
+      "group": "National Pokédex",
+      "name": "#437 Bronzong"
+    },
+    {
+      "id": "dex-438-bonsly",
+      "group": "National Pokédex",
+      "name": "#438 Bonsly"
+    },
+    {
+      "id": "dex-439-mimejr",
+      "group": "National Pokédex",
+      "name": "#439 Mime Jr."
+    },
+    {
+      "id": "dex-440-happiny",
+      "group": "National Pokédex",
+      "name": "#440 Happiny"
+    },
+    {
+      "id": "dex-441-chatot",
+      "group": "National Pokédex",
+      "name": "#441 Chatot"
+    },
+    {
+      "id": "dex-442-spiritomb",
+      "group": "National Pokédex",
+      "name": "#442 Spiritomb"
+    },
+    {
+      "id": "dex-443-gible",
+      "group": "National Pokédex",
+      "name": "#443 Gible"
+    },
+    {
+      "id": "dex-444-gabite",
+      "group": "National Pokédex",
+      "name": "#444 Gabite"
+    },
+    {
+      "id": "dex-445-garchomp",
+      "group": "National Pokédex",
+      "name": "#445 Garchomp"
+    },
+    {
+      "id": "dex-446-munchlax",
+      "group": "National Pokédex",
+      "name": "#446 Munchlax"
+    },
+    {
+      "id": "dex-447-riolu",
+      "group": "National Pokédex",
+      "name": "#447 Riolu"
+    },
+    {
+      "id": "dex-448-lucario",
+      "group": "National Pokédex",
+      "name": "#448 Lucario"
+    },
+    {
+      "id": "dex-449-hippopotas",
+      "group": "National Pokédex",
+      "name": "#449 Hippopotas"
+    },
+    {
+      "id": "dex-450-hippowdon",
+      "group": "National Pokédex",
+      "name": "#450 Hippowdon"
+    },
+    {
+      "id": "dex-451-skorupi",
+      "group": "National Pokédex",
+      "name": "#451 Skorupi"
+    },
+    {
+      "id": "dex-452-drapion",
+      "group": "National Pokédex",
+      "name": "#452 Drapion"
+    },
+    {
+      "id": "dex-453-croagunk",
+      "group": "National Pokédex",
+      "name": "#453 Croagunk"
+    },
+    {
+      "id": "dex-454-toxicroak",
+      "group": "National Pokédex",
+      "name": "#454 Toxicroak"
+    },
+    {
+      "id": "dex-455-carnivine",
+      "group": "National Pokédex",
+      "name": "#455 Carnivine"
+    },
+    {
+      "id": "dex-456-finneon",
+      "group": "National Pokédex",
+      "name": "#456 Finneon"
+    },
+    {
+      "id": "dex-457-lumineon",
+      "group": "National Pokédex",
+      "name": "#457 Lumineon"
+    },
+    {
+      "id": "dex-458-mantyke",
+      "group": "National Pokédex",
+      "name": "#458 Mantyke"
+    },
+    {
+      "id": "dex-459-snover",
+      "group": "National Pokédex",
+      "name": "#459 Snover"
+    },
+    {
+      "id": "dex-460-abomasnow",
+      "group": "National Pokédex",
+      "name": "#460 Abomasnow"
+    },
+    {
+      "id": "dex-461-weavile",
+      "group": "National Pokédex",
+      "name": "#461 Weavile"
+    },
+    {
+      "id": "dex-462-magnezone",
+      "group": "National Pokédex",
+      "name": "#462 Magnezone"
+    },
+    {
+      "id": "dex-463-lickilicky",
+      "group": "National Pokédex",
+      "name": "#463 Lickilicky"
+    },
+    {
+      "id": "dex-464-rhyperior",
+      "group": "National Pokédex",
+      "name": "#464 Rhyperior",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-465-tangrowth",
+      "group": "National Pokédex",
+      "name": "#465 Tangrowth"
+    },
+    {
+      "id": "dex-466-electivire",
+      "group": "National Pokédex",
+      "name": "#466 Electivire",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-467-magmortar",
+      "group": "National Pokédex",
+      "name": "#467 Magmortar",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-468-togekiss",
+      "group": "National Pokédex",
+      "name": "#468 Togekiss"
+    },
+    {
+      "id": "dex-469-yanmega",
+      "group": "National Pokédex",
+      "name": "#469 Yanmega"
+    },
+    {
+      "id": "dex-470-leafeon",
+      "group": "National Pokédex",
+      "name": "#470 Leafeon"
+    },
+    {
+      "id": "dex-471-glaceon",
+      "group": "National Pokédex",
+      "name": "#471 Glaceon"
+    },
+    {
+      "id": "dex-472-gliscor",
+      "group": "National Pokédex",
+      "name": "#472 Gliscor"
+    },
+    {
+      "id": "dex-473-mamoswine",
+      "group": "National Pokédex",
+      "name": "#473 Mamoswine"
+    },
+    {
+      "id": "dex-474-porygonz",
+      "group": "National Pokédex",
+      "name": "#474 Porygon-Z",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-475-gallade",
+      "group": "National Pokédex",
+      "name": "#475 Gallade"
+    },
+    {
+      "id": "dex-476-probopass",
+      "group": "National Pokédex",
+      "name": "#476 Probopass"
+    },
+    {
+      "id": "dex-477-dusknoir",
+      "group": "National Pokédex",
+      "name": "#477 Dusknoir",
+      "excluded": "Needs a trade evolution with no in-game alternative"
+    },
+    {
+      "id": "dex-478-froslass",
+      "group": "National Pokédex",
+      "name": "#478 Froslass"
+    },
+    {
+      "id": "dex-479-rotom",
+      "group": "National Pokédex",
+      "name": "#479 Rotom"
+    },
+    {
+      "id": "dex-480-uxie",
+      "group": "National Pokédex",
+      "name": "#480 Uxie"
+    },
+    {
+      "id": "dex-481-mesprit",
+      "group": "National Pokédex",
+      "name": "#481 Mesprit"
+    },
+    {
+      "id": "dex-482-azelf",
+      "group": "National Pokédex",
+      "name": "#482 Azelf"
+    },
+    {
+      "id": "dex-483-dialga",
+      "group": "National Pokédex",
+      "name": "#483 Dialga"
+    },
+    {
+      "id": "dex-484-palkia",
+      "group": "National Pokédex",
+      "name": "#484 Palkia"
+    },
+    {
+      "id": "dex-485-heatran",
+      "group": "National Pokédex",
+      "name": "#485 Heatran"
+    },
+    {
+      "id": "dex-486-regigigas",
+      "group": "National Pokédex",
+      "name": "#486 Regigigas",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "dex-487-giratina",
+      "group": "National Pokédex",
+      "name": "#487 Giratina"
+    },
+    {
+      "id": "dex-488-cresselia",
+      "group": "National Pokédex",
+      "name": "#488 Cresselia"
+    },
+    {
+      "id": "dex-489-phione",
+      "group": "National Pokédex",
+      "name": "#489 Phione",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "dex-490-manaphy",
+      "group": "National Pokédex",
+      "name": "#490 Manaphy",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "dex-491-darkrai",
+      "group": "National Pokédex",
+      "name": "#491 Darkrai",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "dex-492-shaymin",
+      "group": "National Pokédex",
+      "name": "#492 Shaymin",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "dex-493-arceus",
+      "group": "National Pokédex",
+      "name": "#493 Arceus",
+      "excluded": "Event-only or gated behind a past distribution item"
+    },
+    {
+      "id": "print-tower-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Tower Silver Print (Palmer)"
+    },
+    {
+      "id": "print-tower-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Tower Gold Print (Palmer)"
+    },
+    {
+      "id": "print-factory-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Factory Silver Print (Thorton)"
+    },
+    {
+      "id": "print-factory-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Factory Gold Print (Thorton)"
+    },
+    {
+      "id": "print-arcade-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Arcade Silver Print (Dahlia)"
+    },
+    {
+      "id": "print-arcade-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Arcade Gold Print (Dahlia)"
+    },
+    {
+      "id": "print-castle-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Castle Silver Print (Darach)"
+    },
+    {
+      "id": "print-castle-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Castle Gold Print (Darach)"
+    },
+    {
+      "id": "print-hall-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Hall Silver Print (Argenta)"
+    },
+    {
+      "id": "print-hall-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Hall Gold Print (Argenta)"
+    },
+    {
+      "id": "star-hall-of-fame",
+      "group": "Trainer Card stars",
+      "name": "Enter the Hall of Fame"
+    },
+    {
+      "id": "star-national-dex",
+      "group": "Trainer Card stars",
+      "name": "Complete the National Pokédex",
+      "excluded": "Needs all 482 non-mythical National Pokédex entries; only 377 are obtainable on one cartridge without trading, other games or events"
+    },
+    {
+      "id": "star-super-contest",
+      "group": "Trainer Card stars",
+      "name": "Win a Master Rank Super Contest"
+    },
+    {
+      "id": "star-underground-flag",
+      "group": "Trainer Card stars",
+      "name": "Raise the Underground flag to Platinum",
+      "excluded": "Needs flags captured from other players over local wireless; impossible on one cartridge"
+    },
+    {
+      "id": "star-battle-tower",
+      "group": "Trainer Card stars",
+      "name": "Win 100 Battle Tower battles in a row"
+    }
+  ]
 }
