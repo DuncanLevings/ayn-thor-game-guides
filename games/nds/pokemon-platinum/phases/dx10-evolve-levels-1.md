@@ -57,7 +57,7 @@ These four have a condition on top of the level.
 Done when: all eight show as caught.
 :::
 
-:::step{#dx10-evolve-levels-1-lv-21-25 kind=collect priority=optional est=20m collects="dex-210-granbull,dex-286-breloom,dex-047-parasect,dex-229-houndoom,dex-297-hariyama,dex-178-xatu,dex-232-donphan,dex-421-cherrim" learn="hb:09-evolution#levels"}
+:::step{#dx10-evolve-levels-1-lv-21-25 kind=collect priority=optional est=20m collects="dex-210-granbull,dex-286-breloom,dex-047-parasect,dex-229-houndoom,dex-297-hariyama,dex-178-xatu,dex-232-donphan,dex-421-cherrim,dex-093-haunter" learn="hb:09-evolution#levels"}
 ### Level up to evolve at levels 23 to 25
 | Level up | At level | Becomes | Where you got it |
 |---|---|---|---|
@@ -69,8 +69,9 @@ Done when: all eight show as caught.
 | Natu | 25 | **Xatu** | [Catch Natu on Route 224](step:d10-swarms-3-natu) |
 | Phanpy | 25 | **Donphan** | [Catch Phanpy on Route 207](step:d05-swarms-2-phanpy) |
 | Cherubi | 25 | **Cherrim** | [Catch the honey-tree Pokémon](step:d01-story-dailies-honey-common) |
+| Gastly | 25 | **Haunter** | [Catch in Eterna Forest](step:s04-eterna-forest-catch); or trade for [Gaspar](step:s25-snowpoint-haunter-trade) |
 
-Done when: all 8 show as caught.
+Done when: all 9 show as caught.
 :::
 
 :::step{#dx10-evolve-levels-1-lv-25-27 kind=collect priority=optional est=20m collects="dex-097-hypno,dex-310-manectric,dex-317-swalot,dex-171-lanturn,dex-189-jumpluff,dex-053-persian,dex-099-kingler,dex-105-marowak,dex-426-drifblim" learn="hb:09-evolution#levels"}
