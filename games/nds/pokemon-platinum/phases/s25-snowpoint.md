@@ -2,14 +2,76 @@
 id: s25-snowpoint
 title: "Snowpoint City and Candice"
 spoilerTitle: "The Icicle Badge"
-summary: "Earn the Icicle Badge and trade a Medicham for Gaspar the Haunter."
+summary: "Reach Snowpoint City, defeat Candice's Ice types for the Icicle Badge and trade for Gaspar the Haunter."
 est: 50m
-recommendedLevel: "41–44"
+recommendedLevel: "42–45"
 ---
 
 The northern city and its Ice Gym.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Defeat Candice for the Icicle Badge — `s25-snowpoint-candice` · boss / required · covers: candice-what · ST-32
-- Trade a Medicham for Gaspar the Haunter — `s25-snowpoint-haunter-trade` · collect / optional · covers: can-t-wait-to-have-a-gengar-right · dex: Haunter · MS-08; Meditite evolves at Lv 37
--->
+::area[Snowpoint City]{ends="you're ready for the Gym"}
+
+:::step{#s25-snowpoint-town kind=collect priority=optional est=5m}
+### Look around Snowpoint City
+1. Pick up the **Ultra Ball** and dowse for a hidden **Rare Candy**.
+2. A **move tutor** in the top-right house teaches moves in exchange for shards, like the one on Route 212.
+3. **Snowpoint Temple** in the north is closed for now.
+4. Maylene is in the Pokémon Center.
+
+Done when: you've picked up the Rare Candy.
+:::
+
+:::step{#s25-snowpoint-haunter-trade kind=collect priority=optional est=5m achievement="can-t-wait-to-have-a-gengar-right" missable="One trade only"}
+### Trade a Medicham for Gaspar the Haunter
+In the west house, a girl trades her **Haunter**, Gaspar, for a **Medicham**.
+
+1. **Meditite** (from Mt. Coronet or Route 211) evolves into **Medicham** at level 37.
+2. Talk to her with Medicham in your party and accept.
+3. Gaspar holds an **Everstone**, which stops evolution. As a traded Pokémon, he earns 1.5 times experience.
+
+She only trades once. If you don't have a Medicham yet, come back any time.
+
+Done when: Gaspar is in your party or PC.
+:::
+
+::area[Snowpoint Gym]{ends="you have the Icicle Badge"}
+
+:::step{#s25-snowpoint-team-check kind=prep priority=recommended est=5m at="Before the gym" learn="hb:26-team-building#how-the-guide-s-team-checks-work"}
+### Check your team for Candice
+Candice uses Ice types, and her **Abomasnow** brings Hail with it. **Fire** moves hit everything she has; **Fighting**, **Rock** and **Steel** moves hit three of her four. Her ace **Froslass** is part Ghost: Fighting and Normal moves don't touch it, but Fire, Ghost, Dark, Rock and Steel moves do double damage.
+
+Roles that help, with Pokémon you can have by now:
+
+- **Fire attacker**: **Infernape**, **Houndoom**, **Rapidash**, **Magmar**.
+- **Steel or Rock attacker**: **Lucario**, **Magnezone**, **Steelix**, **Bronzong**, **Rhydon**, **Probopass**.
+- **Ghost or Dark attacker** for Froslass: **Haunter**, **Drifblim**, **Honchkrow**, **Houndoom**.
+
+A popular walkthrough calls Fire the best answer, names **Houndoom** as ideal, and warns that Fighting does nothing to Froslass.
+
+Done when: two of your Pokémon have Fire, Steel or Rock moves, and your best is level 43 or more.
+:::
+
+::::step{#s25-snowpoint-candice kind=boss priority=required est=25m achievement="candice-what"}
+### Defeat Candice for the Icicle Badge
+**Prep:** the Gym floor is ice; you slide until something stops you. Find the route to Candice; six Ace Trainers (levels 39 to 44) wait on the way. Heal before her.
+
+:::threats
+- **Sneasel**, level 40: fast. **Ice Shard** (always first), **Slash**, **Aerial Ace** and **Faint Attack**.
+- **Piloswine**, level 40: **Avalanche** (stronger if you hit it first that turn), **Earthquake**, **Stone Edge** and **Hail**.
+- **Abomasnow**, level 42: summons **Hail** as it enters. **Wood Hammer**, **Avalanche**, **Water Pulse** and **Focus Blast**.
+- **Froslass**, level 44, her ace: very fast. **Blizzard** (never misses in Hail), **Shadow Ball**, **Psychic** and **Double Team**. Its **Snow Cloak** makes it harder to hit in Hail. Holds a **Sitrus Berry**.
+- Candice carries a Hyper Potion and a Full Restore.
+:::
+
+:::plan
+1. Lead with a Fighting or Fire attacker for **Sneasel**: Fighting moves hit it four times as hard.
+2. Use Fire, Fighting, Steel or Water moves on **Piloswine**.
+3. Burn **Abomasnow** down with Fire: four times damage.
+4. Hit **Froslass** with Fire, Steel, Rock, Ghost or Dark moves. Hail and Double Team make it slippery: use moves that never miss (Shadow Punch, Aerial Ace) or keep attacking.
+5. If you lose, train on Routes 216 and 217 and come back.
+:::
+
+Candice gives the **Icicle Badge** and **TM72 Avalanche**. Rock Climb now works outside battle.
+
+Done when: you have the Icicle Badge.
+::::
