@@ -1,30 +1,79 @@
-# Source manifest
+# Source manifest — Pokémon Platinum (base pack for the Platinum group)
+
+This pack owns the shared research for `pokemon-platinum`, `pokemon-platinum-renegade-platinum` and `pokemon-platinum-redux` (`research-and-sourcing.md` → Version groups). The hack packs cite these IDs by path.
 
 ## Private library
 
-- Location: source-notes/ (git-ignored)
-- Backup/restore: not configured
-- Availability: not checked
-
-Keep credentials and private access links out of this file. If captures are unavailable, record the limit and use existing original research summaries before re-fetching.
+- Location: `source-notes/` (git-ignored)
+  - `cap/pokeplatinum/`: sparse clone of the decompilation (S001)
+  - `decomp-digest/`: generated digests of S001 (`maps.md` per-map encounters, items, hidden items and trainer parties; `bosses.md` full story and boss parties; `trainers-not-on-maps.md`)
+  - `tools/digest.js`: the generator (`node tools/digest.js cap/pokeplatinum decomp-digest`)
+  - `notes/`: reader extraction notes, one file per source
+  - `raw/`: owner pastes (none yet)
+- Restore: `git clone --depth 1 --filter=blob:none --sparse https://github.com/pret/pokeplatinum.git cap/pokeplatinum`, then `git sparse-checkout set res/trainers res/field res/items res/npc_trades res/pokemon/species include/data src/data src`, check out commit `518e4067ae03e4ebf92da7682b238d1e5be8cbd5`, and rerun the digest. Reader notes have no backup; if lost, re-read only the sections a task needs.
+- Availability: present (2026-12-13)
 
 ## Sources
 
-Add one entry per stable source ID:
+### S001 — pret/pokeplatinum decompilation
 
-### S001 — <title>
+- URL: https://github.com/pret/pokeplatinum (commit 518e406, 2026-12-10)
+- Author / underlying source: pret community; the game's own data and code
+- Game edition, platform and patch: Platinum US (`platinum.us`)
+- Accessed: 2026-12-13
+- Capture status: raw (sparse clone of data folders and `src`)
+- Capture path: `source-notes/cap/pokeplatinum`
+- Capture completeness / missing material: maps (597), trainers (928), items, NPC trades, species, `src`. Not captured: graphics, sound, text banks (`res/text`).
+- Reviewed sections: `src/main.c` (soft reset); map events, encounters and trainer data via the digest
+- Shared origins / independence: primary game data; independent of every walkthrough
+- Original research files and claim IDs: device-compat.md (reset combo), stages.md (levels, items, trainers)
+- Evidence locators: file paths in the repo
+- Next action: use as the authority for levels, parties, encounters and item placement; walkthroughs supply order and context
 
-- URL:
-- Author / underlying source:
-- Game edition, platform and patch:
-- Accessed:
-- Capture status: not captured
-- Capture path:
-- Capture completeness / missing material:
-- Reviewed sections:
-- Shared origins / independence:
-- Original research files and claim IDs:
-- Evidence locators: headings, pages, comment permalinks or timestamps
-- Next action:
+### S002 — Bulbapedia, Walkthrough:Pokémon Platinum (all parts)
+
+- URL: https://bulbapedia.bulbagarden.net/wiki/Walkthrough:Pok%C3%A9mon_Platinum
+- Author / underlying source: Bulbapedia editors
+- Game edition, platform and patch: Platinum (all regions)
+- Accessed: 2026-12-13
+- Capture status: extraction (read in the built-in browser; curl and the fetch tool get 403)
+- Capture path: `source-notes/notes/S002-bulbapedia-walkthrough.md`
+- Capture completeness / missing material: see the notes file header
+- Reviewed sections: see the notes file header
+- Shared origins / independence: independent of S003
+- Original research files and claim IDs: stages.md
+- Evidence locators: part number and section heading
+- Next action: full map-by-map review (walkthrough 1 of 2)
+
+### S003 — GameFAQs, Guide and Walkthrough by Drayano (v1.60, 2022)
+
+- URL: https://gamefaqs.gamespot.com/ds/946308-pokemon-platinum-version/faqs/55950
+- Author / underlying source: Drayano (also the author of Renegade Platinum)
+- Game edition, platform and patch: Platinum US
+- Accessed: 2026-12-13
+- Capture status: extraction (one ~837k-character page, read in the built-in browser in chunks; curl gets a Cloudflare 403)
+- Capture path: `source-notes/notes/S003-gamefaqs-drayano.md`
+- Capture completeness / missing material: see the notes file header
+- Reviewed sections: see the notes file header
+- Shared origins / independence: independent of S002
+- Original research files and claim IDs: stages.md, systems.md, missables.md, endgame.md
+- Evidence locators: the guide's section codes and headings
+- Next action: full map-by-map review (walkthrough 2 of 2)
+
+### S004 — Serebii, Platinum section and Pokéarth (Sinnoh)
+
+- URL: https://www.serebii.net/platinum/ and https://www.serebii.net/pokearth/sinnoh/
+- Author / underlying source: Serebii.net
+- Game edition, platform and patch: Platinum
+- Accessed: 2026-12-13
+- Capture status: not captured (curl works)
+- Capture path: —
+- Reviewed sections: none yet
+- Shared origins / independence: independent reference
+- Next action: coverage sweep (exclusives, missing Pokémon, gifts, legendaries, Battle Frontier) and system pages
+
+### Other candidates (not yet assigned)
+
+- GameFAQs Platinum guide index: https://gamefaqs.gamespot.com/ds/946308-pokemon-platinum-version/faqs (curl reads the index; individual guides need the built-in browser). Notable: howellgames walkthrough 54062 (3.6 MB), Drayano Legendary FAQ 47678, Battle Frontier FAQ by _nza 56174, Boss Guides 48918 and 57389, Underground FAQ 48281, Sidequest FAQ 48198, EV Training Hotspot Guide 48969.
 
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.
