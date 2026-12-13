@@ -146,5 +146,12 @@ These five are easy now and each counts toward the Pokédex. Buy more **Poké Ba
 3. **Magikarp**: walk out of Jubilife's west gate onto Route 218, face the water right by the gate and use the **Old Rod** from the Bag (**Key Items**). Press **A** when the line tugs. Stay by the gate: the trainers further along have Pokémon near level 30.
 4. Weaken each to about half HP with **Scratch** before throwing a ball.
 
+Worth keeping an eye on for your team (none is required):
+
+- **Shinx**: evolves at 15 and 30 into an Electric attacker with high Attack; a good Electric candidate for the Water-type gym later.
+- **Starly**: evolves at 14 and 34; the evolutions get **Intimidate** and become fast, hard-hitting Flying types, strong against the Grass and Fighting gyms.
+- **Magikarp**: can only Splash until level 15, but at 20 it becomes **Gyarados**, a powerful Water and Flying type with Intimidate. Raise it once you have the Exp. Share.
+- **Bidoof**: not much of a fighter, but its evolution can learn most field moves, so it makes a handy extra member for Cut, Rock Smash and later Surf and Strength.
+
 Done when: all five show as caught in the Pokédex, or you leave the rest for later.
 :::

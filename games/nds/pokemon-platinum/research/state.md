@@ -10,6 +10,7 @@
   - coverage.json: 493 Pokédex entries (376 obtainable + 6 unchosen-starter entries pending the starter pick; 111 excluded with reasons), 10 Frontier prints, 5 Trainer Card stars (2 excluded), 101 RetroAchievements
 - Open gaps and consequences: see `gate.md` (stages gap 9 and 18; contest scores and berry yields; methods for side achievements pending Q4; on-device items in device-compat.md and to-confirm.md)
 - Owner decisions: see gate.md (all five recommendations approved) and intake.md
+- Team suggestions (owner, 2026-12-13, every Pokémon guide): no locked team; before each gym, rival or major boss a recommended `<phase>-team-check` prep step names a core by role with 2–4 candidates already catchable; catch steps flag candidates; boss plans by role; full suggested team only at the endgame (t01). Rules in docs/agents/writing-style.md → Pokémon games: team suggestions. The gym-phase stubs don't list team-check steps yet; add one when each is written
 - Sources or private captures unavailable: PokéCommunity and Reddit (blocked); retroachievements.org (owner paste done)
 - Next bounded investigation: phase research pass for s02-oreburgh (ST-04, ST-05; Roark party in bosses.md), then write it with the handbook topics it introduces
 - Search/time budget and stopping condition: batch 3 ≤ 10 web reads; stop when every gap is settled, flagged verify with what was tried, or listed for the owner

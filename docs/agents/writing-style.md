@@ -105,6 +105,18 @@ Boss steps use the **help ladder** (`content-schema.md` → Help ladder), so the
 - **Permadeath games**: name which units are at risk and how to protect them (`risk=`), and when to make a manual in-game save to a separate slot.
 - **Fallback = reset, not rewind.** When a fight can go wrong, say how to recover with the game's own tools only: "soft reset (L + R + Start + Select) and load the save from [step]" or "Restart Chapter". Link the handbook's reset section.
 
+## Pokémon games: team suggestions
+
+Owner rule (2026-12-13), every Pokémon guide and version pack. The player picks their own team; the guide never locks one in, so that every strong new catch can still matter.
+
+- **No fixed team** before the endgame. Only the obvious is fixed: the starter.
+- **A core by role, per stretch of play.** Before each gym, rival or major boss, a recommended `prep` step titled like "Check your team for Roark" lists the roles that stretch rewards (for example "your starter, a strong Water type, a strong Electric type") and fills the rest of the team with flexible roles ("anything with a Fighting or Grass move"). Its `Done when:` is checkable: "your party has two Pokémon with super-effective moves against Rock, within about 3 levels of the leader's strongest Pokémon".
+- **Candidates, never one answer.** Each role names two to four species the player **can already have** at that point, with where they come from (a link to the catch step) and one line on why (type, ability, the level it evolves). Include the occasional surprising pick, not only the obvious one. A candidate only catchable later is left out until then. Gifts and legendaries not yet reached go in `:spoiler[]`.
+- **Catch steps flag team candidates.** When a catch step lists a species worth using, add one line: what it becomes and which upcoming fights it helps ("Shinx: evolves at 15 and 30; a strong Electric attacker for the Water-type gym").
+- **Boss plans by role.** `:::threats` names the boss's Pokémon, types and dangerous moves, so any team can adapt. `:::plan` is written by role ("lead with your Water type") with a note for the starter's line, never as a script for one exact party.
+- **Utility is not a team slot.** Field-move helpers (HM users) are suggested as a sixth slot or a box swap, never as a core member.
+- **Endgame**: once most species are owned (post-game, the Battle Frontier), a full suggested core team is fine, still with alternatives per slot.
+
 ## Spoilers
 
 - Phase titles past the current phase show `spoilerTitle` — keep it neutral ("Chapter 6").
