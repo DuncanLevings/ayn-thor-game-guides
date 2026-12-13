@@ -273,7 +273,8 @@
     {
       "id": "shiny-hunter",
       "name": "Shiny Hunter",
-      "desc": "Catch any shiny Pokémon"
+      "desc": "Catch any shiny Pokémon",
+      "excluded": "Owner decision (research gate Q4): no shiny hunting; pure luck with no done condition"
     },
     {
       "id": "learning-to-interrobang",
@@ -2534,55 +2535,52 @@
       "id": "dex-387-turtwig",
       "group": "National Pokédex",
       "name": "#387 Turtwig",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "excluded": "Starter line not chosen (owner picked Chimchar); needs a trade or a second save"
     },
     {
       "id": "dex-388-grotle",
       "group": "National Pokédex",
       "name": "#388 Grotle",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "excluded": "Starter line not chosen (owner picked Chimchar); needs a trade or a second save"
     },
     {
       "id": "dex-389-torterra",
       "group": "National Pokédex",
       "name": "#389 Torterra",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "excluded": "Starter line not chosen (owner picked Chimchar); needs a trade or a second save"
     },
     {
       "id": "dex-390-chimchar",
       "group": "National Pokédex",
-      "name": "#390 Chimchar",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "name": "#390 Chimchar"
     },
     {
       "id": "dex-391-monferno",
       "group": "National Pokédex",
-      "name": "#391 Monferno",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "name": "#391 Monferno"
     },
     {
       "id": "dex-392-infernape",
       "group": "National Pokédex",
-      "name": "#392 Infernape",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "name": "#392 Infernape"
     },
     {
       "id": "dex-393-piplup",
       "group": "National Pokédex",
       "name": "#393 Piplup",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "excluded": "Starter line not chosen (owner picked Chimchar); needs a trade or a second save"
     },
     {
       "id": "dex-394-prinplup",
       "group": "National Pokédex",
       "name": "#394 Prinplup",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "excluded": "Starter line not chosen (owner picked Chimchar); needs a trade or a second save"
     },
     {
       "id": "dex-395-empoleon",
       "group": "National Pokédex",
       "name": "#395 Empoleon",
-      "desc": "Starter line: one of the three Sinnoh starter lines is obtainable, chosen in Stage 3; the other two get excluded then"
+      "excluded": "Starter line not chosen (owner picked Chimchar); needs a trade or a second save"
     },
     {
       "id": "dex-396-starly",

@@ -1,6 +1,8 @@
 # Research gate: Pokémon Platinum (vanilla, base pack for the Platinum group)
 
-Written 2026-12-13, end of Stage 2 (batches 1–3). **Awaiting owner approval** of the checklist, its gaps and Q1–Q5. Stage 3 starts only after that.
+Written 2026-12-13, end of Stage 2 (batches 1–3). **Approved by the owner 2026-12-13 with every recommended answer (Q1–Q5) and the gaps listed in the checklist.** Stage 3 may start once the side-achievement methods (Q4) are researched.
+
+Decisions: Q1 Chimchar; Q2 calendar-gated content kept as daily, skippable post-game steps; Q3 the console clock is never changed (treated as an exploit); Q4 every single-cartridge achievement kept as optional, skippable, except "Shiny Hunter" (excluded); Q5 vanilla is played unpatched (no quality-of-life patch).
 
 ## Checklist
 
