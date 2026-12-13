@@ -1,7 +1,7 @@
 # Research state
 
 - Scope / edition / patch / active mods: see ../intake.md. This pack owns the shared research for the Platinum group (vanilla, Renegade Platinum, Platinum Redux).
-- Current stage: **Stage 4 in progress**: written through s01-twinleaf-to-jubilife (00-setup, s01; handbook 01-basics, 03-battles, 08-catching, 11-poketch). Next: s02-oreburgh
+- Current stage: **Stage 4 in progress**: written through s02-oreburgh (00-setup, s01, s02; handbook 01, 03, 05, 07, 08, 09, 10, 11, 26). Next: s03-floaroma-windworks
 - Last updated: 2026-12-13
 - Completed:
   - Source library: S001 decompilation + digest; S002 Bulbapedia and S003 Drayano walkthroughs read in full (notes in `source-notes/notes/`); S040–S069 coverage sources; S070 RetroAchievements base set (owner paste); S071–S089 system sources
@@ -12,6 +12,6 @@
 - Owner decisions: see gate.md (all five recommendations approved) and intake.md
 - Team suggestions (owner, 2026-12-13, every Pokémon guide): no locked team; before each gym, rival or major boss a recommended `<phase>-team-check` prep step names a core by role with 2–4 candidates already catchable; catch steps flag candidates; boss plans by role; full suggested team only at the endgame (t01). Rules in docs/agents/writing-style.md → Pokémon games: team suggestions. The gym-phase stubs don't list team-check steps yet; add one when each is written
 - Sources or private captures unavailable: PokéCommunity and Reddit (blocked); retroachievements.org (owner paste done)
-- Next bounded investigation: phase research pass for s02-oreburgh (ST-04, ST-05; Roark party in bosses.md), then write it with the handbook topics it introduces
+- Next bounded investigation: phase research pass for s03-floaroma-windworks (ST-06 onwards: Jubilife tag battle, Route 204, Floaroma, Valley Windworks; 16-honey-trees topic)
 - Search/time budget and stopping condition: batch 3 ≤ 10 web reads; stop when every gap is settled, flagged verify with what was tried, or listed for the owner
 - Gate / owner checkpoint status: intake ✅ (2026-12-12); research gate ✅ (2026-12-13); route skeleton ✅ (2026-12-13, approved as presented: fossil line follows the Trainer ID, money loop l11–l17 kept optional, Tower 100 fresh streak near the end). AC-100 uses the built-in firmware birthday, June 23 (owner, 2026-12-13). To-confirm achievements AC-064–066, 086, 089, 090, 092, 099: settle each in the per-phase research pass of the phase that holds it during Stage 4 (owner, 2026-12-13)

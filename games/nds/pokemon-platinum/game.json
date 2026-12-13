@@ -6,7 +6,7 @@
   "platform": "nds",
   "edition": "DS, North American (US) English release, unpatched",
   "status": "in-progress",
-  "writtenThrough": "s01-twinleaf-to-jubilife",
+  "writtenThrough": "s02-oreburgh",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Steam) with the free DeSmuME core DLC",
@@ -176,6 +176,7 @@
     "01-basics",
     "02-playthrough-plan",
     "03-battles",
+    "26-team-building",
     "04-stats-natures-ivs",
     "05-experience",
     "06-evs",
