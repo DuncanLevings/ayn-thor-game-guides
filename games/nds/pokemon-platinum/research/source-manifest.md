@@ -85,6 +85,19 @@ This pack owns the shared research for `pokemon-platinum`, `pokemon-platinum-ren
 - Original research files and claim IDs: coverage.json achievements (original paraphrases)
 - Next action: classify each achievement against the scope at the research gate (e.g. ribbons, seals, shiny, birthday, weather); settle "374 obtainable" against coverage-research.md (377)
 
+### S071–S087 — Serebii system pages (per-system sweep)
+
+- URLs: listed with titles and coverage in `systems.md` → "Sources added in this file"
+- Accessed: 2026-12-13 (curl, readable)
+- Capture status: extraction (read once; findings in systems.md, endgame.md, rates.md)
+- Shared origins / independence: one site; independent of S002/S003. Gen-wide mechanics pages (S081–S087) may describe later generations: Platinum-specific numbers were checked against S001 where it mattered.
+- Next action: none unless a named gap needs a section
+
+### S088–S089 — decompilation extracts (species data, Frontier sets)
+
+- Underlying source: S001 (same commit); not independent of S001
+- Capture path: `source-notes/cap/pokeplatinum`
+
 ### Other candidates (not yet assigned)
 
 - GameFAQs Platinum guide index: https://gamefaqs.gamespot.com/ds/946308-pokemon-platinum-version/faqs (curl reads the index; individual guides need the built-in browser). Notable: howellgames walkthrough 54062 (3.6 MB), Drayano Legendary FAQ 47678, Battle Frontier FAQ by _nza 56174, Boss Guides 48918 and 57389, Underground FAQ 48281, Sidequest FAQ 48198, EV Training Hotspot Guide 48969.

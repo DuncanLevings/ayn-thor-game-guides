@@ -1,16 +1,22 @@
 # Research state
 
 - Scope / edition / patch / active mods: see ../intake.md. This pack owns the shared research for the Platinum group (vanilla, Renegade Platinum, Platinum Redux).
-- Current stage: **Stage 2 (research), batch 1 in progress** (started 2026-12-13)
+- Current stage: **Stage 2 (research), batch 2 done** (2026-12-13); next is the gap clean-up and the research gate
 - Last updated: 2026-12-13
 - Completed:
-  - Versions survey (versions.md); intake
-  - S001 decompilation captured privately; per-map digest generated (encounters, visible and hidden items, placed trainers; full boss parties; off-map trainers) — see source-manifest.md
-  - Soft reset settled: L + R + Start + Select (S001 `src/main.c:36`)
-- Current task (batch 1): device-compat.md (DS on the Steam Deck); S002 Bulbapedia walkthrough notes; S003 Drayano walkthrough notes (two halves); coverage-research.md (RetroAchievements, obtainable Pokédex, Frontier prints, Trainer Card stars, legendaries)
-- Relevant research files / claim IDs: source-manifest.md; device-compat.md (PD-nn, pending)
-- Open gaps and consequences: exact in-game difficulty levers beyond Battle Style (Platinum has none known; confirm); stages.md, systems.md, missables.md, endgame.md, rates.md, difficulty.md not started
-- Sources or private captures unavailable: PokéCommunity and Reddit (blocked); Bulbapedia and GameFAQs FAQ pages give curl 403 but open in the built-in browser
-- Next bounded investigation (batch 2): build stages.md from S002 + S003 cross-checked against the S001 digest; systems.md with one dedicated source per system; missables.md; endgame.md; rates.md; fill coverage.json
-- Search/time budget and stopping condition: batch 1 ≈ 25 reads for device, one full pass per walkthrough, ≈ 35 reads for coverage. Batch 2: no new walkthrough fetches; web reads only for named gaps.
+  - Source library: S001 decompilation + digest; S002 Bulbapedia and S003 Drayano walkthroughs read in full (notes in `source-notes/notes/`); S040–S069 coverage sources; S070 RetroAchievements base set (owner paste); S071–S089 system sources
+  - Research files: device-compat.md (PD-01–PD-20), difficulty.md, coverage-research.md, stages.md (ST-01–ST-57), systems.md (SY-01–SY-31), endgame.md, rates.md, missables.md (MS-01–MS-28)
+  - coverage.json: 493 Pokédex entries (376 obtainable + 6 unchosen-starter entries pending the starter pick; 111 excluded with reasons), 10 Frontier prints, 5 Trainer Card stars (2 excluded), 101 RetroAchievements
+- Open gaps and consequences (batch 3):
+  - stages.md "Gaps" (20): Turnback Cave room cut-offs, Lake Verity grunt doubles, Eterna Gym trainer count, one-source NPC gifts, Lost Tower fog, Maniac Tunnel trigger, Griseous Orb placement, Battle Hall print counting (systems.md says silver = 50 wins; coverage-research.md says 50 total / gold 170)
+  - Pokédex: RetroAchievements says 374 obtainable, research says 376: find the 2
+  - Thin systems: Poffin numbers, contest thresholds, Resort House, options (SY-18, SY-27, SY-29, SY-31)
+  - to-confirm.md: Uxie/Azelf after a blackout; emulator wireless and Spiritomb
+- Owner decisions for the gate:
+  - Which RetroAchievements stay in scope (ribbon sets, seals, accessories, villa furniture, any shiny, birthday NPC, Diamond Dust weather)
+  - Calendar-gated content (all swarms ≈ 81 days, Trophy Garden ≈ 34 days, Munchlax honey trees): play in real time or not
+  - Starter choice (decides which two starter lines are excluded)
+- Sources or private captures unavailable: PokéCommunity and Reddit (blocked); retroachievements.org (owner paste done)
+- Next bounded investigation: settle the batch-3 gaps from S001 first (no web unless S001 can't answer), then write gate.md
+- Search/time budget and stopping condition: batch 3 ≤ 10 web reads; stop when every gap is settled, flagged verify with what was tried, or listed for the owner
 - Gate / owner checkpoint status: intake ✅ (2026-12-12); research gate pending
