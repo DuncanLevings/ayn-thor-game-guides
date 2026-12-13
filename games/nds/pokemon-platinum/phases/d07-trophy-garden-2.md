@@ -8,8 +8,34 @@ est: 75m
 
 Same daily draw.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Catch Plusle in the Trophy Garden — `d07-trophy-garden-2-plusle` · collect / optional · dex: Plusle · when drawn (RT-25)
-- Catch Minun in the Trophy Garden — `d07-trophy-garden-2-minun` · collect / optional · dex: Minun · when drawn (RT-25)
-- Catch Castform in the Trophy Garden — `d07-trophy-garden-2-castform` · collect / optional · dex: Castform · when drawn (RT-25)
--->
+:::step{#d07-trophy-garden-2-plusle kind=collect priority=optional est=20m collects="dex-311-plusle" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+### Catch Plusle in the Trophy Garden
+1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
+2. The garden holds the **two** most recently named Pokémon. Once **Plusle** is one of them, go out into the **Trophy Garden** behind the mansion.
+3. Walk in the grass. Wild Pokémon are rare here, and each of the two extra species is about **1 encounter in 20**, so a Repel won't help: just keep walking. A first Pokémon with the ability **Illuminate**, **Arena Trap** or **No Guard** doubles the encounter rate, and the White Flute raises it too.
+4. Catch one.
+
+Done when: Plusle shows as caught in the Pokédex.
+:::
+
+:::step{#d07-trophy-garden-2-minun kind=collect priority=optional est=20m collects="dex-312-minun" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+### Catch Minun in the Trophy Garden
+1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
+2. The garden holds the **two** most recently named Pokémon. Once **Minun** is one of them, go out into the **Trophy Garden** behind the mansion.
+3. Walk in the grass. Wild Pokémon are rare here, and each of the two extra species is about **1 encounter in 20**, so a Repel won't help: just keep walking. A first Pokémon with the ability **Illuminate**, **Arena Trap** or **No Guard** doubles the encounter rate, and the White Flute raises it too.
+4. Catch one.
+
+Done when: Minun shows as caught in the Pokédex.
+:::
+
+:::step{#d07-trophy-garden-2-castform kind=collect priority=optional est=20m collects="dex-351-castform" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+### Catch Castform in the Trophy Garden
+1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
+2. The garden holds the **two** most recently named Pokémon. Once **Castform** is one of them, go out into the **Trophy Garden** behind the mansion.
+3. Walk in the grass. Wild Pokémon are rare here, and each of the two extra species is about **1 encounter in 20**, so a Repel won't help: just keep walking. A first Pokémon with the ability **Illuminate**, **Arena Trap** or **No Guard** doubles the encounter rate, and the White Flute raises it too.
+4. Catch one.
+
+Worth keeping an eye on: **Castform** changes type with the weather.
+
+Done when: Castform shows as caught in the Pokédex.
+:::

@@ -8,8 +8,38 @@ est: 75m
 
 Talk to Mr. Backlot once a day; catch in the garden when a wanted species is on show.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Catch Ditto in the Trophy Garden — `d06-trophy-garden-1-ditto` · collect / optional · dex: Ditto · when drawn (RT-25)
-- Catch Jigglypuff in the Trophy Garden — `d06-trophy-garden-1-jigglypuff` · collect / optional · dex: Jigglypuff · when drawn (RT-25)
-- Catch Meowth in the Trophy Garden — `d06-trophy-garden-1-meowth` · collect / optional · dex: Meowth · when drawn (RT-25)
--->
+:::step{#d06-trophy-garden-1-ditto kind=collect priority=optional est=20m collects="dex-132-ditto" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+### Catch Ditto in the Trophy Garden
+1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
+2. The garden holds the **two** most recently named Pokémon. Once **Ditto** is one of them, go out into the **Trophy Garden** behind the mansion.
+3. Walk in the grass. Wild Pokémon are rare here, and each of the two extra species is about **1 encounter in 20**, so a Repel won't help: just keep walking. A first Pokémon with the ability **Illuminate**, **Arena Trap** or **No Guard** doubles the encounter rate, and the White Flute raises it too.
+4. Catch one.
+
+Worth keeping an eye on: **Ditto** can breed with almost any Pokémon, which makes it the key to the breeding phases. Catch two or three if you can.
+
+Done when: Ditto shows as caught in the Pokédex.
+:::
+
+:::step{#d06-trophy-garden-1-jigglypuff kind=collect priority=optional est=20m collects="dex-039-jigglypuff" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+### Catch Jigglypuff in the Trophy Garden
+1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
+2. The garden holds the **two** most recently named Pokémon. Once **Jigglypuff** is one of them, go out into the **Trophy Garden** behind the mansion.
+3. Walk in the grass. Wild Pokémon are rare here, and each of the two extra species is about **1 encounter in 20**, so a Repel won't help: just keep walking. A first Pokémon with the ability **Illuminate**, **Arena Trap** or **No Guard** doubles the encounter rate, and the White Flute raises it too.
+4. Catch one.
+
+Worth keeping an eye on: **Jigglypuff** becomes **Wigglytuff** with a Moon Stone.
+
+Done when: Jigglypuff shows as caught in the Pokédex.
+:::
+
+:::step{#d06-trophy-garden-1-meowth kind=collect priority=optional est=20m collects="dex-052-meowth" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+### Catch Meowth in the Trophy Garden
+1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
+2. The garden holds the **two** most recently named Pokémon. Once **Meowth** is one of them, go out into the **Trophy Garden** behind the mansion.
+3. Walk in the grass. Wild Pokémon are rare here, and each of the two extra species is about **1 encounter in 20**, so a Repel won't help: just keep walking. A first Pokémon with the ability **Illuminate**, **Arena Trap** or **No Guard** doubles the encounter rate, and the White Flute raises it too.
+4. Catch one.
+
+Worth keeping an eye on: **Meowth** becomes **Persian** at 28. It can have the **Pickup** ability.
+
+Done when: Meowth shows as caught in the Pokédex.
+:::
