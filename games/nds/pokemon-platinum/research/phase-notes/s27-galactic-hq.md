@@ -6,5 +6,5 @@ Research pass 2026-12-13. Built from `stages.md` ST-34, `missables.md` MS-09, S0
 - **Saturn:** Golbat 42, Bronzor 42, Toxicroak 44 (Poison Jab, Brick Break, X-Scissor, Faint Attack; Sitrus).
 - **Items:** per ST-34 with the S001 map placement; Galactic Key from the warehouse basement (S002).
 - **Walkthrough pick:** S003 recommends Empoleon and Rock types; avoid Ghost/Psychic against Honchkrow. Noted.
-- **Master Ball:** pocket-room check; the Bag pocket in Gen 4 is effectively unlimited for different items, so the failure only happens with an unusual full pocket. Wording kept cautious.
+- **Master Ball:** the Poké Ball pocket holds 15 kinds (S001 `include/bag.h:15`); the step says to keep 14 kinds or fewer.
 - **Verify:** none.

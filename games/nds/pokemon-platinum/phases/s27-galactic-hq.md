@@ -32,9 +32,9 @@ Done when: you're outside Cyrus's office on 4F.
 After the battle, Cyrus gives you a **Master Ball**: it catches any wild Pokémon without fail. He gives it only once, and **only if your Bag has room for it**.
 
 1. Open the Bag and check the Poké Balls pocket.
-2. Your Bag can hold far more than you'll carry, so this only fails if the pocket is completely full. If it is, sell or use a ball until there's a free spot.
+2. The pocket holds **15 different kinds** of ball. If you already carry 15 kinds, sell or use up every ball of one kind so a slot is free.
 
-Done when: the Poké Balls pocket has room for one more kind of ball.
+Done when: you carry 14 kinds of ball or fewer.
 :::
 
 :::step{#s27-galactic-hq-team-check kind=prep priority=recommended est=5m at="Before Cyrus" learn="hb:26-team-building#how-the-guide-s-team-checks-work"}
