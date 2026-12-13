@@ -47,11 +47,11 @@
 - Gym: Roark — Geodude 12, Onix 12, Cranidos 14 (ace) [S001 leader_roark]. Gym trainers Lv 9–11 (2). Reward TM76 Stealth Rock.
 - Trainers: Mine B2F Lv 6–9 (2). Wild: Mine B1F 4–8, B2F 5–9; Route 207 land 5–8 (Machop, Ponyta, Geodude).
 - Trade: Abra (nicknamed, holds Oran Berry) for a Machop, girl in the north house [S001 npc_trades/kazza_abra; S002 P2, S003 MW008]. Machop is catchable on Route 207 or in the Mine.
-- Gifts: Dusk Ball, Great Ball (needs a friendly lead per S003), Heal Ball (show a Geodude, per S002), Super Potion from a worker [S002 P2, S003 MW008].
+- Gifts: Dusk Ball (northwest house 2F, free), Great Ball (east house 2F, youngster, free: no friendship check), Heal Ball (north house 2F collector: only needs a Geodude in the party), Super Potion from a worker [S001 oreburgh_city_northwest_house_2f/scripts.s:23; east_house_2f:21; north_house_2f:22; S002 P2, S003 MW008].
 - Items: Dire Hit, Yellow Shard; hidden Pearl and Heart Scale on the slag heap [S001 oreburgh_city]; Mine Poké Ball (B1F), Escape Rope + Potion (B2F) [S001].
 - Fossils: Mining Museum revives fossils at Lv 20 [S001 mining_museum `GivePokemon` Lv 20]; fossils come from the Underground (Explorer Kit, ST-09).
 - Conflict: S003 says the Mine has 1F/B1F; S001 names the floors B1F/B2F. Naming only; S001 wins.
-- Conflict: S002 says the Heal Ball needs a Geodude shown; S003 does not mention the Heal Ball but lists a Pearl from a man in a house. Not checked in S001 scripts; low stakes (gap list).
+- Settled: the Heal Ball is real and S002 is right (Geodude in the party); the Great Ball needs nothing. S003's Pearl man is not in these scripts and is unconfirmed (low stakes).
 - Sources: [S002 P2, P3] [S003 MW008–MW011] [S001 oreburgh_city, oreburgh_mine_b1f/b2f, oreburgh_city_gym, leader_roark]
 
 ### ST-06 — Oreburgh Gate B1F, Jubilife (Galactic), Route 204, Ravaged Path
@@ -62,7 +62,7 @@
 - Jubilife TV: lottery, Mystery Gift phrase, starter mask accessory [both].
 - Trainers: Route 204 south Lv 7–8 (3); Route 204 north Lv 9–11 (4, 2 are doubles, the Twins). Wild: Route 204 S land 3–6, N land 8–11; Ravaged Path 3–6 (Zubat, Psyduck).
 - Items: Gate B1F (Rock Smash): TM70 Flash, Big Pearl [S001 oreburgh_gate_b1f]; Route 204 S Parlyz Heal; Ravaged Path TM39 Rock Tomb, Potion; Route 204 N Awakening, TM09 Bullet Seed [S001].
-- Later: Surf → Route 204 S Sea Incense, HP Up; Ravaged Path TM03 Water Pulse, Luck Incense [S001 route_204_south, ravaged_path; S002 P11, S003 MW049]. Cut → TM78 Captivate on Route 204 [S002 P5]; S001 does not list a TM78 ball on either Route 204 map (gap list).
+- Later: Surf → Route 204 S Sea Incense, HP Up; Ravaged Path TM03 Water Pulse, Luck Incense [S001 route_204_south, ravaged_path; S002 P11, S003 MW049]. Cut → TM78 Captivate on Route 204 [S002 P5]; TM78 is an NPC gift, not a ball: the Ace Trainer on Route 204 north (x 191, z 676, east of the Cut tree at x 181) gives it for free, so Cut is needed to reach her [S001 route_204_north/scripts.s:15-24, events.json].
 - Sources: [S002 P3] [S003 MW012–MW014] [S001 jubilife_city scripts, route_204_*, ravaged_path, oreburgh_gate_b1f]
 
 ### ST-07 — Floaroma Town, Floaroma Meadow, Valley Windworks
@@ -87,9 +87,9 @@
 ### ST-09 — Eterna City and Eterna Gym
 - Maps: `eterna_city`, `eterna_city_gym`, `eterna_city_condominiums_1f`, `eterna_city_underground_man_house`, `eterna_city_herb_shop`, `cycle_shop`
 - Do: rival leads you to the statue (Cyrus scene); Cynthia gives HM01 Cut. Beat Gardenia → Forest Badge (Cut in the field). Galactic Building is next.
-- Gym: Gardenia — Turtwig 20, Cherrim 20, Roserade 22 (ace) [S001 leader_gardenia]. Gym trainers: four scripted (Aroma Lady Jenna Budew 15–17, Lass Caroline Cherubi/Roselia 17, Aroma Lady Angela Roselia 19, Beauty Lindsay Roselia 19) [S001 eterna_city_gym scripts; trainers-not-on-maps]. Reward TM86 Grass Knot.
-- Conflict: S002 and S003 both say three gym trainers; S001's gym script references four. Four wins on the data; one may sit at the entrance (confirm while playing).
-- Gifts: Explorer Kit (Underground; fossil type by Trainer ID) [S002 P4, S003 MW020]; Friendship Checker app (Pokémon Center woman); Old lady TM67 Recycle (Condominiums, S002 only); Name Rater.
+- Gym: Gardenia — Turtwig 20, Cherrim 20, Roserade 22 (ace) [S001 leader_gardenia]. Gym trainers: three (Aroma Lady Jenna Budew 15–17, Lass Caroline Cherubi/Roselia 17, Aroma Lady Angela Roselia 19; a fourth, Beauty Lindsay, is not placed) [S001 eterna_city_gym scripts; trainers-not-on-maps]. Reward TM86 Grass Knot.
+- Gym trainers (settled): three, as both walkthroughs say. The map holds only Lass Caroline, Aroma Lady Jenna and Aroma Lady Angela; Beauty Lindsay is a leftover trainer flag set on the Gardenia win and has no person in the gym [S001 eterna_city_gym/events.json; scripts.s:80]. Fix the line above: ignore Lindsay.
+- Gifts: Explorer Kit (Underground; fossil type by Trainer ID) [S002 P4, S003 MW020]; Friendship Checker app (Pokémon Center woman); TM67 Recycle from the woman on Condominiums 2F, unconditional [S001 eterna_city_condominiums_2f/scripts.s:10]; Name Rater.
 - Trade: Chatot (holds Leppa Berry) for a Buizel [S001 npc_trades/charap_chatot].
 - Items: hidden Draco Plate (north of statue); Super Potion; TM46 Thief (behind the Galactic building, Cut) [S001 eterna_city]. Moon Stone hidden on the water edge (Surf) [S001 eterna_city hidden MOON_STONE; S002 P11, S003 MW024].
 - Sources: [S002 P4] [S003 MW020, MW021] [S001 eterna_city, leader_gardenia]
@@ -118,7 +118,7 @@
 - Conflict: S002 says 35 seen; S003 says "around 30" and is unsure. S001 wins: 35.
 - Wayward Cave main (entrance off Route 206, needs Flash optional and Rock Smash): Mira joins near the NE corner (her Kadabra Lv 26) — doubles, full heal after battles, no reward [S001 mira_wayward_cave; both]. Trainers Lv 17–22 (10). Items: TM32 Double Team, Revive, Escape Rope, hidden Yellow/Green/Blue/Red Shards, Great Ball, Super Potion [S001 wayward_cave_1f].
 - Wayward Cave hidden entrance (under the Cycling Road, no Strength): only wild Gible (17–20); items TM26 Earthquake, Grip Claw, Max Ether, Rare Candy, hidden Stardust and Dusk Stone [S001 wayward_cave_b1f]. Bike ramps needed.
-- Conflict: S001 files TM26 under `wayward_cave_1f`, not B1F. Both walkthroughs put TM26 in the hidden section, at the end past the bike ramps. The digest groups by map folder, and the hidden section likely spans both folders; treat both walkthroughs as right on location (confirm while playing).
+- TM26 location (settled): the ball is on the `wayward_cave_1f` map at x 56, z 55, one tile from the stairs (x 55, z 54) that lead up from the B1F hidden section. So it is the first thing you see after climbing back out of B1F, which matches the walkthroughs' "end of the hidden part" [S001 wayward_cave_1f/events.json LOCALID_ITEM_TM26 and warp WARP_WAYWARD_CAVE_B1F_2; wayward_cave_b1f warp 1F_1].
 - Route 206: trainers Lv 17–21 (9). Wild land 16–19 (Gligar, Ponyta, Machop, Geodude). Items: Poison Barb, PP Up (Cut), Burn Heal, Super Repel; hidden Ether, TinyMushroom [S001 route_206].
 - Sources: [S002 P5] [S003 MW025, MW026] [S001 route_206*, wayward_cave_*]
 
@@ -137,7 +137,7 @@
 - Do: Fantina is at the Contest Hall, then goes to the Gym. Beat her → Relic Badge (Defog in the field; HM05 comes in ST-16).
 - Gym: Fantina — Duskull 24, Haunter 24, Mismagius 26 (ace, Sitrus) [S001 leader_fantina]. Gym trainers Lv 20–24 (6). Reward TM65 Shadow Claw.
 - Conflict: S003 MW031 describes her team as "Drifblim/Duskull/Mismagius-style". S001 wins: no Drifblim; Haunter instead (S002 lists Duskull, Haunter, Mismagius correctly).
-- Gifts: Eevee Lv 20 from Bebe, any time, needs a free slot [S001 `GivePokemon` Eevee 20]; Poffin Case (Fan Club chairman); Glitter Powder and Tuxedo/Dress at the Contest Hall; Shell Bell (Hotel 2F, S002 only).
+- Gifts: Eevee Lv 20 from Bebe, any time, needs a free slot [S001 `GivePokemon` Eevee 20]; Poffin Case (Fan Club chairman); Glitter Powder and Tuxedo/Dress at the Contest Hall; Shell Bell from the Ace Trainer on the 2F of the southeast Hearthome house, free and unconditional [S001 hearthome_city_southeast_house_2f/scripts.s:14].
 - Amity Square (lead must be an allowed "cute" Pokémon; your first-stage starter line qualifies): TM45 Attract, TM43 Secret Power, Spooky Plate, Amulet Coin [S001 amity_square]; daily accessory/Berry from the walker [both].
 - Items: hidden Big Mushroom [S001 hearthome_city].
 - Sources: [S002 P6] [S003 MW030, MW031] [S001 hearthome_city*, amity_square, leader_fantina]
@@ -151,7 +151,7 @@
 - Static: Spiritomb Lv 25 at the Hallowed Tower after placing the Odd Keystone and talking to 32 people in the Underground [S001 route_209 `StartWildBattle` Spiritomb 25; both on the conditions]. Odd Keystone sources: Route 208 Black Belt, hidden in Twinleaf pond, Underground [S002 P6].
 - Items: Great Ball, Hyper Potion, Calcium, Ether, TM47 Steel Wing (Cut), TM19 Giga Drain (Surf); hidden Stardust, Great Ball, Revive, Super Repel [S001 route_209].
 - Lost Tower (optional): trainers 2F Lv 19–21, 3F Lv 19–23, 4F Lv 23 (4 double); wild Gastly/Zubat/Golbat 17–22. Items 2F Oval Stone, hidden Honey; 3F Revive; 4F TM27 Return (second copy), hidden Great Ball [S001]. 5F ladies give Cleanse Tag and Spell Tag; upper floors need Defog (ST-16) [S002 P7, S003 MW033].
-- Conflict: S002 says floors 3–5 need Defog; S003 says only the 5F ladies need it. Not settled from S001 here (fog is a map property); bring Defog either way.
+- Fog (settled): floors 3F, 4F and 5F have fog weather (1F and 2F do not). Only the two 5F ladies are gated: they give nothing until Defog has been used while standing on the 5F map itself (a flag set only there), so Defog used on 3F or 4F does not count. Fog on 3F–4F is only a visibility penalty [S001 route_209_lost_tower_*/header.json weather; res/field/scripts/field_moves.s:371; route_209_lost_tower_5f/scripts.s:13,42].
 - Sources: [S002 P6, P7] [S003 MW031–MW033] [S001 route_209*, rival_route_209_*]
 
 ### ST-16 — Solaceon Town and Solaceon Ruins
@@ -186,7 +186,7 @@
 - Gifts: TM92 Trick Room (clown, Route 213 house); White Flute for returning the Suite Key (hidden near the hotel gate, Dowsing) [S001 route_213 hidden SUITE_KEY; both]. Footprint Ribbon at Dr. Footstep's house for a max-friendship lead [S003 MW040].
 - Items: 214 Rare Candy (Surf), Max Repel, Red Shard, Big Root, Magmarizer; hidden Carbos, Big Mushroom, Razor Fang [S001]. Maniac cave TM28 Dig. Valor Lakefront Ultra Ball, TM85 Dream Eater and Iron (Rock Climb), hidden Sun Stone, PP Up, Big Mushroom [S001]. 213: TM40 Aerial Ace (Rock Smash), Yellow Shard, Max Revive, Water Stone, TM05 Roar, PP Up, Protein; hidden HP Up, Pearls ×4, Big Pearls ×2, Heart Scales ×2, Hyper Potion, Max Revive [S001].
 - Conflict: S002 puts the Magmarizer "north of the Ruin Maniac"; S003 says on the floor. Both agree it's on Route 214 [S001 route_214]; no conflict on substance.
-- Maniac Tunnel: grows as you see more Unown forms; links to Solaceon Ruins for ! and ? Unown [S002 P9]. S003 MW039 says it opens when 26 Unown are "caught". Conflict: seen vs caught; not settled from S001 here (gap list).
+- Maniac Tunnel: grows as you see more Unown forms; links to Solaceon Ruins for ! and ? Unown [S002 P9]. Settled: it counts Unown forms seen (not caught), and Route 214's warps are chosen by that count: under 10 seen → the short Ruin Maniac cave, 10–25 → the long cave, 26 or more → Maniac Tunnel (the 26 forms needed for the long Unown chain). Seeing a form in the wild is enough [S001 route_214/scripts.s:11-17; src/pokedex.c:150; ruin_maniac_cave_long/scripts.s:17].
 - Sources: [S002 P9] [S003 MW039, MW040] [S001 route_214, route_213, valor_lakefront, ruin_maniac_cave_*, maniac_tunnel]
 
 ### ST-20 — Pastoria City, Great Marsh, Pastoria Gym, Galactic chase
@@ -224,10 +224,10 @@
 
 ### ST-23 — Surf backtracking, Fuego Ironworks, Floaroma Meadow (north)
 - Maps: `fuego_ironworks_outside`, `fuego_ironworks_building`, `floaroma_meadow`, plus the Surf spots listed under ST-01, ST-06, ST-07, ST-09, ST-13, ST-15, ST-19, ST-21
-- Do: optional. Fuego Ironworks is reached by surfing up from the Route 205 south bridge/Windworks river. Spin-tile puzzle to Mr. Fuego: a Star Piece on first meeting, then repeatable Star Piece ↔ Shard swaps [S002 P11; S003 MW050 calls the swap a rumour].
+- Do: optional. Fuego Ironworks is reached by surfing up from the Route 205 south bridge/Windworks river. Spin-tile puzzle to Mr. Fuego: a Star Piece on first meeting, then repeatable Star Piece → four-shard swaps [S002 P11; S001].
 - Trainers: Ironworks Lv 32–35 (3). Wild outside: land 28–31 (Magmar, Magnemite, Floatzel, Gastrodon); Surf 20–40.
 - Items: Ironworks TM35 Flamethrower, Calcium, Rock Incense, Fire Stone, all four Shards, hidden Star Piece and Protein; outside hidden Ultra Ball, Big Mushroom [S001]. Floaroma Meadow Miracle Seed, Leaf Stone, Ultra Ball, Rare Candy; hidden Honey ×6, Max Revive, PP Up, Hyper Potion, Revive, Full Heal [S001 floaroma_meadow].
-- Conflict: S002 says the Star Piece gift and swap are both real; S003 says the swap is a rumour. Not settled from S001 here (gap list).
+- Star Piece swap (settled, real): Mr. Fuego gives one free Star Piece on the first talk. After that, each Star Piece you hand over returns one Red, one Blue, one Yellow and one Green Shard, repeatable, one at a time or ten at once [S001 fuego_ironworks_building/scripts.s:15-110].
 - Sources: [S002 P11] [S003 MW049, MW050] [S001 fuego_ironworks_*, floaroma_meadow]
 
 ### ST-24 — Routes 219, 220, 221 (optional Surf trip south of Sandgem)
@@ -253,8 +253,8 @@
 - Do: ferry from Canalave. Riley gives HM04 Strength on arrival. He partners you in B2F (his Lucario Lv 41; doubles; full heal). Beat two grunts together, then he gives a Riolu Egg if you have a free slot [S001 iron_island_b2f_left_room `GiveEgg` Riolu; both].
 - Battles: DOUBLE vs grunts Zubat/Houndour/Golbat 34 and Glameow/Stunky/Croagunk 34, Riley as partner [S001 two-trainer battle; galactic_grunt_iron_island_1/2].
 - Trainers: B1F Lv 34–37 (2); B2F left Lv 33–38 (8, doubles while Riley is with you); B2F right Lv 34–37 (2). Wild 30–35 (Graveler, Onix, Steelix in the lower floors).
-- Items: B1F left Protector, Yellow Shard; B1F right Max Repel, Escape Rope, Revive, hidden Star Piece; B2F left Ultra Ball, Dusk Ball, Max Potion, HP Up, Red Shard, Nugget, hidden Iron Plate and Star Pieces ×2; B2F right Elixir, TM23 Iron Tail, hidden Star Piece; B3F Shiny Stone; Iron Ruins Metal Coat, hidden Nugget; outside hidden Star Piece [S001].
-- Conflict: S003 lists a Magnet among Iron Island items; S001 has no Magnet ball here. S001 wins (gap list in case it is an NPC gift).
+- Items: B1F left Protector, Yellow Shard; B1F right Max Repel, Escape Rope, Revive, hidden Star Piece; B2F left Ultra Ball, Dusk Ball, Max Potion, HP Up, Red Shard, Magnet (labelled Nugget in the files), hidden Iron Plate and Star Pieces ×2; B2F right Elixir, TM23 Iron Tail, hidden Star Piece; B3F Shiny Stone; Iron Ruins Metal Coat, hidden Nugget; outside hidden Star Piece [S001].
+- Magnet (settled): the B2F left-room ball listed above as "Nugget" is a Magnet. The digest read it from the script label `IronIslandB2FLeftRoom_Nugget`, but the script sets ITEM_MAGNET; so replace "Nugget" with "Magnet" in the B2F left list [S001 res/field/scripts/visible_items.s:2063; iron_island_b2f_left_room/events.json:288].
 - Excluded: Registeel in the Iron Ruins needs an event Regigigas (ST-55).
 - Sources: [S002 P13] [S003 MW053] [S001 iron_island*, riley_iron_island]
 
@@ -264,7 +264,7 @@
 - Conflict: S003 lists Bronzor in Byron's team. S001 wins: no Bronzor (S002 matches S001).
 - Then: rival takes you to the Library; the lake explosion sends you to Lake Valor (ST-28) [both].
 - Strength backtracking: Oreburgh Gate B1F TM01 Focus Punch, Earth Plate, TM31 Brick Break (Rock Smash + Strength; Surf for the B1F trainer Lv 34) [S001 oreburgh_gate_b1f; S002 P13, S003 MW063].
-- Conflict: S002 P5 says TM31 Brick Break is a Cut/Bike/Rock Smash revisit; S003 MW049 says the B1F boulder needs Strength. Same map [S001 oreburgh_gate_b1f]; access gate not settled from S001 (gap list). Plan it with Strength.
+- Conflict: S002 P5 says TM31 Brick Break is a Cut/Bike/Rock Smash revisit; S003 MW049 says the B1F boulder needs Strength. Same map [S001 oreburgh_gate_b1f]. Not settled (gap 9: the repo has no collision data, and Serebii's page lists only that Surf, Strength and Rock Smash all appear in the gate). Harmless: you carry both by then, so plan it as a Strength and Rock Smash revisit.
 - Sources: [S002 P13] [S003 MW054] [S001 canalave_city_gym, leader_byron]
 
 ### ST-28 — Lake Valor (drained) and Valor Cavern (Saturn)
@@ -277,7 +277,7 @@
 ### ST-29 — Lake Verity (Mars)
 - Maps: `lake_verity`
 - Battles: four grunts Lv 33–37 on the map [S001 lake_verity trainers]. Both walkthroughs say two double battles with the counterpart's help (S003: the first is forced). Commander Mars: Golbat 38, Bronzor 38, Purugly 40 (ace, Sitrus) [S001 commander_mars_lake_verity]. Mars is single.
-- Conflict: the grunt fights are not two-trainer script battles in S001; they are four placed grunts (Croagunk 37; Glameow 33, Golbat 33, Murkrow 36; Stunky 35, Houndour 35; Houndour 34, Glameow 36). Whether they pair up as doubles is not settled from the digest (gap list).
+- Grunts (settled): four single-battle grunts (Croagunk 37; Glameow 33, Golbat 33, Murkrow 36; Stunky 35, Houndour 35; Houndour 34, Glameow 36), none flagged double. The game turns two single trainers into one 2-vs-2 double battle whenever both have you in sight at once and you have two Pokémon able to fight. Grunts 1 and 2 face each other on one row (sight 6 each; both see you between them), and grunts 3 and 4 on a row to the north (sight 4 each). Walk between a facing pair and you fight both at once; approach from outside the overlap and you fight one [S001 src/trainer_encounter.c:84-108; lake_verity/events.json grunt positions and sight; res/trainers/data/galactic_grunt_lake_verity_*.json double_battle false].
 - Items: TM38 Fire Blast in the west grass (Surf) [S001 lake_verity; S002 P14].
 - Sources: [S002 P14] [S003 MW056] [S001 lake_verity, commander_mars_lake_verity]
 
@@ -310,7 +310,7 @@
 - Do: climb the Lakefront ledge; Jupiter has already beaten the rival and taken Uxie (cutscene, no battle).
 - Items: TM14 Blizzard (Surf, NE grass) [S001]. Wild: lake 38–41 once refilled.
 - Rock Climb pick-ups (optional): Route 208 Star Piece; Veilstone Full Incense; Valor Lakefront TM85, Iron, Sun Stone; Route 213 TM05, HP Up, Protein, Coin Toss app (Rich Boy, S002) ; Route 210 N Zinc, Shiny Stone; Route 211 E TM29, Calcium; Route 216 TM13, Mental Herb, HP Up, Max Potion; Acuity Reaper Cloth; Draco Meteor tutor on 210 N [S002 P15; S003 MW063; items confirmed in S001 per stage].
-- Conflict: S003 MW063 says the Pokétch president gives all three later apps "after three talks"; S003 WE031 and S002 P3 tie them to badge counts 3/5/7. The badge rule is the consistent one (gap: not checked in S001 scripts).
+- Pokétch president (settled): by badges, one app per talk: Memo Pad at 1 badge, Marking Map at 3, Link Searcher at 5, Move Tester at 7. "Three talks" in S003 MW063 is wrong [S001 poketch_co_1f/scripts.s:24-61].
 - Sources: [S002 P15] [S003 MW063] [S001 lake_acuity*]
 
 ### ST-34 — Veilstone Galactic Warehouse and Galactic HQ
@@ -327,7 +327,7 @@
 - Battles: grunts Lv 38–43 (3F Murkrow 43, Stunky 43; 4F, tunnel room ×3, 5F ×2, 6F) [S001 galactic_grunt_mt_coronet_*]. Single.
 - Wild: 2F–6F 36–41 (Bronzong, Graveler, Medicham, Machoke, Chimecho, Clefairy); outside 36–40 (Absol, Abomasnow).
 - Items: 1F south Protein, Dawn Stone (Surf); 2F Max Revive, Max Repel, TM80 Rock Slide, Escape Rope, hidden Star Piece, Red Shard; Route 207 ledge Iron, Timer Ball; 3F hidden Max Repel; outside hidden Star Pieces ×2, Stardust or Blue Shard, Max Potion/Full Restore, Moon Stone, Revival Herb, Energy Root; 4F hidden Sun Stone, Full Heal, Max Revive, Heal Powder, Yellow Shard, Stardust, Ultra Ball; 4F room 3 hidden Max Elixir; tunnel room hidden Green Shards ×2, Stardust, Heal Powder, Max Potion, Rare Candy; 5F hidden Full Restore, Rare Candy; 6F none in S001 [S001].
-- Conflict: S002 and S003 place a hidden Rare Candy and a Full Restore on 6F; S001 has no items in `mt_coronet_6f` and lists hidden Full Restore and Rare Candy on 5F. S001 wins on map; floor numbering in the walkthroughs may count differently.
+- Floor naming (settled): the hidden Full Restore (x 27, z 16) and Rare Candy (x 27, z 23) are on the map `mt_coronet_5f`; `mt_coronet_6f` has none. Every Coronet map carries the same location name "Mt. Coronet" with no floor number, so the walkthroughs' "6F" is their own numbering of the same room [S001 mt_coronet_5f/events.json hidden_item entries; mt_coronet_*/header.json locationName].
 - Later: Adamant Orb, Lustrous Orb, Stone Plate on 4F need Waterfall (ST-39/ST-43).
 - Sources: [S002 P16] [S003 MW066, part 2 top] [S001 mt_coronet_*]
 
@@ -403,7 +403,7 @@ Unlock chain at a glance (each line needs the one above unless noted):
 - Do: with all 210 Sinnoh entries seen, visit Rowan; Oak upgrades to the National Dex and Rowan gives the Poké Radar [S001 sandgem lab `SetNationalDexEnabled`; both]. Hard-to-see entries: Rotom (ST-10), Unown (ST-16), Manaphy (Mansion book, ST-21), Dialga/Palkia (seen at ST-36), Mesprit/Azelf/Uxie (ST-38), Giratina (ST-37).
 - Swarms: daily, announced by the counterpart's sister in Sandgem [both]. Trophy Garden: daily rare species after talking to Mr. Backlot [both]. Great Marsh adds National-Dex species [S002 P21].
 - Pal Park (Route 221, Surf): Trainer Counter app; Kitchen Timer (show Snorlax), Color Changer (then show Kecleon) [both]. GBA migration needs a GBA slot (not on the owner's setup; see coverage-research).
-- Conflict: S002 says Pal Park opens after the Elite Four; S003 FAQ and S001 tie it to the National Dex. S001's Pal Park Oak scene sets the Eterna-Oak flag; National Dex is the practical gate (gap: the Pal Park entrance check itself not read).
+- Pal Park gate (settled): two workers block the Route 221 entrance until the National Dex is on; no other check at the door. S002's "after the Elite Four" is the same event in practice, since the National Dex comes after the Hall of Fame [S001 route_221/scripts.s:11-16].
 - Sources: [S002 P21, P22] [S003 WE000, WE022–WE025, WE034] [S001 sandgem_town_pokemon_research_lab, pal_park_lobby]
 
 ### ST-43 — Dialga and Palkia (Spear Pillar)
@@ -423,13 +423,13 @@ Unlock chain at a glance (each line needs the one above unless noted):
 - Static: Giratina Altered Forme Lv 47 if it was not caught in ST-37 [S001 turnback_cave_giratina_room]; it reappears after each Hall of Fame until caught.
 - Reward item in the last room, by the rooms-visited counter [S001 turnback_cave_giratina_room script]: exactly 3 → Reaper Cloth; fewer than 15 → Rare Bone; otherwise Stardust.
 - Conflict (Turnback item): S003 WE036 prints "Spirit Cloth" for the 3-room prize and flags its own list as disagreeing; S002 says Reaper Cloth. S001 wins: `ITEM_REAPER_CLOTH`. "Spirit Cloth" is not an item.
-- Conflict (thresholds): S002 says 4–15 rooms → Rare Bone and 16–30 → Stardust; S003 the same. S001's test is "< 15" on its counter, so 15 already gives Stardust if the counter counts the same rooms the walkthroughs count. Off-by-one is unresolved (gap list).
-- Distortion World return (portal in the Giratina room): Griseous Orb at the end [both]. S001 holds no item ball for it in the map events (placed by the Distortion World field code); both walkthroughs agree on it.
+- Thresholds (settled): the counter starts at 0 on the entrance and gains 1 for every pillar room and ordinary room entered; the entrance and the Giratina room add nothing, and the pillar sign shows it. The item is chosen by that value when you take it: 3 → Reaper Cloth, 4–14 → Rare Bone, 15 or more → Stardust. The walkthroughs' "16–30" is one too high at the lower edge [S001 src/scrcmd.c:6085 InitTurnbackCave; res/field/maps/turnback_cave_entrance/scripts.s:15; turnback_cave_pillar_room/scripts.s; turnback_cave_giratina_room/scripts.s:66]. Only exactly three rooms (every room a pillar room) gives the Reaper Cloth, so it needs luck; reaching the 3rd pillar always leads to the Giratina room, and a counter of 30 before that sends you back to the entrance and resets it.
+- Distortion World return (portal in the Giratina room): the Griseous Orb is a visible ball in `distortion_world_turnback_cave_room` at tile x 89, z 55, about 27 tiles west and 19 north of where you arrive (portal x 116, z 74); it is defined in the Distortion World field code, not the map events [S001 src/overlay009/ov9_02249960.c:13888; res/field/scripts/visible_items.s entry 321, ITEM_GRISEOUS_ORB].
 - Sources: [S002 P22, P23] [S003 WE036] [S001 turnback_cave_*, distortion_world_turnback_cave_room]
 
 ### ST-45 — Victory Road east section (Marley) and Route 224
 - Maps: `victory_road_1f_room_1`, `victory_road_1f_room_2`, `victory_road_1f_room_3`, `route_224`, `seabreak_path` (event only)
-- Do: the 1F east door opens after the Hall of Fame (S002 says with the National Dex as well; S001's Victory Road script reads both flags but only to hide a collector) — gap list. Marley partners you (her Arcanine Lv 59; doubles; full heal) and leaves at the exit [S001 marley_victory_road; both].
+- Do: the 1F east door opens after the Hall of Fame (settled: both are needed. A Collector NPC stands on the east door tile (x 45, z 33) until the game is completed and the National Dex is on, then disappears [S001 victory_road_1f/scripts.s:11-14; events.json]). Marley partners you (her Arcanine Lv 59; doubles; full heal) and leaves at the exit [S001 marley_victory_road; both].
 - Trainers: room 2 Lv 51–57 (14; Ace Trainers Arthur and Clarice only after Marley leaves, per S002). Route 224 Lv 53–60 (8). Wild: VR rooms 47–50 (Gabite, Steelix, Dewgong, Azumarill); Route 224 land 49–52.
 - Items: VR room 2 Nugget, Full Restore, Dusk Stone, Leftovers (Surf), hidden Heart Scale, HP Up, Ultra Balls ×2, Rare Candy; Route 224 Razor Claw, Rare Candy, Destiny Knot, Repeat Ball, PP Max (Surf), Ultra Ball, Up-Grade, hidden Rare Candy, Pearls ×2, Heart Scale, Big Pearl, Zinc, Ultra Ball [S001].
 - Excluded: Shaymin (Oak's Letter event; Route 224 tablet, Seabreak Path, Flower Paradise) [S001 route_224 checks the item].
@@ -467,7 +467,7 @@ Unlock chain at a glance (each line needs the one above unless noted):
 ### ST-50 — Routes 228, 229, 230 and the Resort Area
 - Maps: `route_228`, `route_228_north_house`, `route_228_rock_peak_ruins`, `route_229`, `resort_area`, `villa`, `resort_area_ribbon_syndicate_1f`, `route_230`
 - Trainers: 228 Lv 54–58 (8); 229 Lv 54–56 (4); 230 Lv 51–54 (6). Wild: 228 land 49–52 (constant sandstorm; Hippowdon, Cacnea, Dugtrio); 229 47–50 (Ledian, Volbeat, Illumise); 230 47–50; Resort Area Super Rod up to Lv 100 per S001 table.
-- Gifts: starter ultimate moves tutor (228 north house, max friendship) [both]; two Nuggets from a man on 229 (S002: talk twice); Villa (free; furniture purchases) [both]; Ribbon Syndicate entry with a ten-ribbon Pokémon [S002 P26: "10 different Ribbons on party"; S003 WE007: "one Pokémon with 10 ribbons"].
+- Gifts: starter ultimate moves tutor (228 north house, max friendship) [both]; two Nuggets from the man on 229, both on one talk (the second only if the bag has room; otherwise he says no more) [S001 route_229/scripts.s:13-26]; Villa (free; furniture purchases) [both]; Ribbon Syndicate entry with a ten-ribbon Pokémon [S002 P26: "10 different Ribbons on party"; S003 WE007: "one Pokémon with 10 ribbons"].
 - Conflict: Ribbon Syndicate requirement wording differs (party vs one Pokémon). S001 counts distinct ribbon types held by anyone in the party (`ScrCmd_CountPartyRibbons`), entry at 10. S002 wins.
 - Items: 228 Protector, Iron, Shiny Stone, Shed Shell, TM37 Sandstorm, hidden Calcium, Full Restore, Star Piece, Rare Candy, Max Repel, PP Max; Rock Peak Ruins Hard Stone, hidden Nugget; 229 Reaper Cloth (Cut), Full Restore, Protein, hidden Thunderstone; Resort Area Nugget, hidden Nugget; 230 Rare Candy, Blue Shard, hidden Ultra Ball, Water Stone [S001].
 - Excluded: Regirock (Rock Peak Ruins) needs an event Regigigas (ST-55).
@@ -511,7 +511,8 @@ Unlock chain at a glance (each line needs the one above unless noted):
 ### ST-56 — Battle Frontier (Fight Area)
 - Maps: `battle_frontier`, `battle_tower*`, `battle_factory`, `battle_arcade`, `battle_castle`, `battle_hall`
 - Open from the first Fight Area visit. Five facilities, silver and gold print per Brain; streak targets Tower/Factory/Arcade/Castle 21 and 49, Hall 50 and 170 [S003 WE011–WE016; coverage-research §3].
-- Conflict: S003 calls the second print "Coloured Print" and gives the Hall's silver at 60; coverage-research (Bulbapedia S063) gives 50. Not settled from S001 here (gap list; S001 Frontier scripts not read).
+- Battle Hall print rule (settled): only the Singles challenge counts. The streak is the number of consecutive Singles wins in the saved active streak, not per Pokémon or per type (you may pick a different Pokémon when you continue); a loss or deleting the saved streak resets it. Hall Matron Argenta is the 50th battle (silver) and the 170th (gold), each the last fight of a 10-battle round, and the print is handed over when that round ends. So silver = 50 consecutive Singles wins, gold = 170; S003's 60 is wrong. Doubles and Multi never produce prints. Argenta's Pokémon are at the highest level in your party with max IVs, and the win is worth 20 BP [S001 include/constants/battle_frontier.h:56-57; src/overlay104/frscrcmd_battle_hall.c:262-270; src/overlay104/battle_hall_helpers.c:1171-1181; res/field/maps/battle_hall/scripts.s:596-623; res/field/frontier_scripts/frontier_scripts_battle_hall.s:803-804,1411-1437; src/overlay104/battle_hall.c:360].
+- Conflict: S003 calls the second print "Coloured Print" (it is the gold print, `GoldPrintAdded`); the other facilities' streaks were not re-read here.
 - Sources: [S002 P24] [S003 WE011–WE016] [coverage-research §3]
 
 ### ST-57 — Completion and leftovers
@@ -526,23 +527,25 @@ Unlock chain at a glance (each line needs the one above unless noted):
 
 Things only one walkthrough states that S001 could not confirm (data not in the digest or scripts not read), locations without data, and open conflicts. None blocks route design; each goes to the phase that uses it.
 
-1. Turnback Cave room-count thresholds (ST-44): S001 tests "exactly 3" and "< 15" on its rooms-visited counter; the walkthroughs say 4–15 and 16–30. Whether the counter includes the entrance or Giratina room is unread (`InitTurnbackCave` in src). The Reaper Cloth vs "Spirit Cloth" question is settled (Reaper Cloth).
-2. Lake Verity grunts (ST-29): both walkthroughs say two double battles with the counterpart; S001 shows four placed grunts, no two-trainer script battle found. Pairing unconfirmed.
-3. Eterna Gym trainer count (ST-09): S001 script references four, both walkthroughs say three.
-4. Wayward Cave TM26 map folder (ST-12): S001 files it under 1F; both walkthroughs place it at the end of the hidden B1F section.
-5. Mt. Coronet 5F vs 6F hidden Full Restore and Rare Candy (ST-35): floor naming differs between walkthroughs and S001.
-6. Maniac Tunnel growth (ST-19): S002 says Unown seen; S003 says caught.
-7. Lost Tower fog floors (ST-15): S002 says 3F–5F; S003 says only 5F matters.
-8. Fuego Ironworks Star Piece ↔ Shard trade (ST-23): S002 states it; S003 calls it a rumour.
-9. Oreburgh Gate B1F access for TM31 Brick Break (ST-27): S002 implies Rock Smash only; S003 says Strength.
-10. Route 204 TM78 Captivate (ST-06): S002 only; no TM78 ball in either S001 Route 204 map. Could be on another map folder or an NPC gift; not found.
-11. Iron Island Magnet (ST-26): S003 only; no Magnet ball in S001 Iron Island maps.
-12. Oreburgh Heal Ball (show Geodude) and the friendly-lead Great Ball (ST-05); Hearthome Hotel Shell Bell (ST-14); Eterna TM67 Recycle (ST-09); Route 229 two Nuggets (ST-50): NPC gifts from one walkthrough only; NPC scripts not read.
-13. Pokétch president app timing (ST-33): badge counts 3/5/7 (S002, S003 WE031) vs "three talks" (S003 MW063). Script not read.
-14. Victory Road east door gate (ST-45): Hall of Fame alone or also National Dex. S001 Victory Road script reads both flags; the door object itself not checked.
-15. Pal Park entry gate (ST-42): National Dex assumed from S003 FAQ and Oak's scene; entrance script not read.
-16. Battle Hall silver print streak (ST-56): 50 (coverage-research) vs 60 (S003). Frontier scripts not read in this batch; Frontier Brain parties not digested.
-17. Griseous Orb placement (ST-44): both walkthroughs agree; S001 does not hold it in map events (Distortion World field code), so the exact spot is walkthrough-only.
+1. Settled: Turnback Cave counts every pillar and ordinary room, not the entrance or Giratina room; 3 → Reaper Cloth, 4–14 → Rare Bone, 15+ → Stardust (ST-44) [S001 src/scrcmd.c:6085; turnback_cave_giratina_room/scripts.s:66].
+2. Settled: the four grunts are singles that merge into a double when two facing grunts both see you with two usable Pokémon; pairs are 1+2 and 3+4 (ST-29) [S001 src/trainer_encounter.c:84; lake_verity/events.json].
+3. Settled: three gym trainers (Caroline, Jenna, Angela); Lindsay is an unplaced leftover (ST-09) [S001 eterna_city_gym/events.json].
+4. Settled: TM26 is on the `wayward_cave_1f` map beside the stairs up from the hidden B1F section (ST-12) [S001 wayward_cave_1f/events.json].
+5. Settled: the hidden Full Restore and Rare Candy are on `mt_coronet_5f`; the walkthroughs' 6F is their own naming (ST-35) [S001 mt_coronet_5f/events.json].
+6. Settled: Unown forms seen, not caught; <10 short cave, 10–25 long cave, 26+ Maniac Tunnel (ST-19) [S001 route_214/scripts.s:11].
+7. Settled: fog on 3F–5F; only the 5F ladies need Defog, used on 5F itself (ST-15) [S001 field_moves.s:371; route_209_lost_tower_5f/scripts.s:13].
+8. Settled: real. One free Star Piece, then each Star Piece → one of each of the four Shards, repeatable (ST-23) [S001 fuego_ironworks_building/scripts.s:60-110].
+9. Not settled: whether TM31 Brick Break (ST-27) is reachable with Rock Smash alone or needs Strength. Tried: S001 oreburgh_gate_b1f events (TM31 at x 23, z 10; Strength boulders only at x 8, so far west; Rock Smash rocks at x 28 and 38 along the route), digest, Serebii pokearth Oreburgh Gate page [S100] (lists the three moves but not which item needs which). Left: no collision map in the repo to trace the route. No effect on the plan: carry Strength and Rock Smash anyway.
+10. Settled: TM78 is a free gift from the Ace Trainer on Route 204 north, behind the Cut tree (ST-06) [S001 route_204_north/scripts.s:15].
+11. Settled: the "Nugget" ball in Iron Island B2F left room is actually a Magnet, the digest read the script label (ST-26) [S001 res/field/scripts/visible_items.s:2063]. Side finding: Galactic HQ 2F's "Revive" ball is a Max Revive (same file).
+12. Settled: Heal Ball needs a Geodude in the party; Great Ball (Oreburgh east house), Shell Bell (Hearthome southeast house 2F), TM67 (Eterna Condominiums 2F) are unconditional; Route 229 gives two Nuggets on one talk (ST-05, ST-14, ST-09, ST-50) [S001 the five scripts named in those entries].
+13. Settled: one app per talk by badges: Memo Pad 1, Marking Map 3, Link Searcher 5, Move Tester 7 (ST-33) [S001 poketch_co_1f/scripts.s:24].
+14. Settled: needs both the Hall of Fame and the National Dex; a Collector blocks the east door until both (ST-45) [S001 victory_road_1f/scripts.s:11].
+15. Settled: the Route 221 workers block Pal Park until the National Dex is on (ST-42) [S001 route_221/scripts.s:11].
+16. Settled: Hall silver print = 50th consecutive Singles win (Argenta), gold = 170th (ST-56) [S001 include/constants/battle_frontier.h:56-57; src/overlay104/frscrcmd_battle_hall.c:262].
+17. Settled: a visible ball in `distortion_world_turnback_cave_room` at x 89, z 55 from the field code (ST-44) [S001 src/overlay009/ov9_02249960.c:13888].
 18. Locations with no S001 digest data (no encounters, items or placed trainers): Sandgem, Floaroma Town, Spear Pillar, Distortion World floors, the lake caverns, Spring Path, Fight Area, Vista Lighthouse, Battleground, Stark Mountain room 3, Fullmoon Island (outside the forest), Seabreak Path. Their events come from scripts cited per stage.
 19. Systems the walkthroughs mention but this file does not map room by room: Underground (S003 WE037 is empty; S002 covers fossils and Spiritomb talk count only), honey trees (S003 WE017; tree list in S001 `encounters_honey_tree.json`, not digested), Great Marsh daily lookout species, swarms, Poké Radar, Trophy Garden species, Pokémon Center weekday battles (S003 WE021, two days unknown), Contest ranks. These belong in `systems.md`.
 20. Coverage-research disagreements found while checking S001 (for whoever next edits that file; not changed here): Dialga/Palkia need no National Dex (ST-43); static legendaries and roamers do respawn after each Hall of Fame for all of Giratina, Uxie, Azelf, Dialga, Palkia, Heatran, Regigigas, Mesprit, Cresselia and the birds (ST-38); Rotom is Lv 20, Spiritomb Lv 25, Drifloon Lv 15; the Day Care is in Solaceon, not on Route 209.
+
+Sources added in this pass: S100 = Serebii Sinnoh Pokéarth, Oreburgh Gate page (`www.serebii.net/pokearth/sinnoh/4th/oreburghgate.shtml`, read once, no gating detail). All other answers are S001 (commit 518e406).
