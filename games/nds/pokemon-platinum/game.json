@@ -6,7 +6,7 @@
   "platform": "nds",
   "edition": "DS, North American (US) English release, unpatched",
   "status": "in-progress",
-  "writtenThrough": "d02-accessories",
+  "writtenThrough": "s13-routes-214-213",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Steam) with the free DeSmuME core DLC",
