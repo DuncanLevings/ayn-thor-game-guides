@@ -20,8 +20,8 @@ Done when: Porygon is in your party or box.
 :::
 
 :::step{#s12-veilstone-store kind=collect priority=optional est=10m}
-### Collect the Department Store gifts and the starter mask
-1. **Department Store, first floor**: you're given a starter **mask** accessory for your Fashion Case.
+### Collect the Department Store gifts and the Turtwig Mask
+1. **Department Store, first floor**: you're given the **Turtwig Mask**, an accessory for your Fashion Case.
 2. **Second floor**: a man adds the **Counter** app to your Pokétch.
 3. **Third floor** sells TMs worth noting for later: **TM54 False Swipe** (always leaves the target at 1 HP, ideal for catching), and strong moves such as Fire Blast, Thunder and Focus Blast.
 4. **Basement**: Poffins, Berries and **Lava Cookies** (cure any status).

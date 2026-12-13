@@ -46,11 +46,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 `traps.c`, `vendors.c`, `trap_prices.c`; Bulbapedia and Serebii Underground pages name no multiplayer-only trap.
 - **Left**: the set's definition.
 
-### AC-092 (accessories)
-- **Question**: whether the set counts 95 accessories (all but Crown, Tiara, Comet, Narrow Scale, Narrow Leaf) or a smaller starter-specific subset.
-- **Tried**: S001 `accessories.h`, every accessory source (Amity Square pools by species, massage, flower shop, contests, masks, Jubilife).
-- **Left**: the set's definition.
-
 ### AC-099 (Croagunk laugh)
 - **Question**: the exact trigger tile on Pastoria City's map (the event is a step trigger with a 10 percent roll per map entry).
 - **Tried**: S001 `pastoria_city/scripts.s` and `events.json` (coordinates only; the in-game tile was not mapped). Bulbapedia not searched for the tile.
@@ -62,6 +57,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Left**: a test on the Deck.
 
 ## Resolved
+
+### AC-092 (accessories) — resolved 2026-12-13 (d02)
+- The route collects all 95 accessories a Chimchar save can get (`d02-accessories`). If the achievement counts a smaller set it unlocks earlier; either way the steps are the same, so nothing is left to confirm.
 
 <!-- Move entries here when settled: answer, source, date. -->
 

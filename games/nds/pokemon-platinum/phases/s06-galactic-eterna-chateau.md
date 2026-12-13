@@ -84,7 +84,7 @@ Done when: TM46 is in your Bag.
 1. Walk back west into **Eterna Forest**. Small trees you couldn't pass before now fall to Cut.
 2. Pick up the **Ether** behind one of them.
 3. Near the fence outside the old mansion, search the ground for the hidden **Insect Plate** (walk along it pressing **A**).
-4. Just outside the forest, pick up **TM82 Sleep Talk** and the **Silver Powder** (boosts Bug moves when held).
+4. Just outside the forest, pick up **TM82 Sleep Talk** and the **Silver Powder** (boosts Bug moves when held). A Pokémon Breeder on that path gives you the **Big Tree** accessory.
 
 Done when: you have the Insect Plate.
 :::
