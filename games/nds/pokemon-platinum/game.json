@@ -6,7 +6,7 @@
   "platform": "nds",
   "edition": "DS, North American (US) English release, unpatched",
   "status": "in-progress",
-  "writtenThrough": "s14-pastoria-great-marsh",
+  "writtenThrough": "s15-route-212-mansion",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Steam) with the free DeSmuME core DLC",

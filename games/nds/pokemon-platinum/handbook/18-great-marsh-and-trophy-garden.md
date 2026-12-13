@@ -28,4 +28,11 @@ Marsh Pokémon can run away after any throw. You can throw **Bait** or **Mud** t
 
 ## Trophy Garden draws
 
-Covered when the guide reaches the Trophy Garden on Route 212.
+The **Trophy Garden** behind the Pokémon Mansion on Route 212 always holds Pichu, Pikachu, Roselia, Staravia and, at night, Kricketune.
+
+After the National Pokédex, it can also hold **two extra species**:
+
+- Talk to **Mr. Backlot** in the mansion office once a day and answer **Yes** twice. He names a new Pokémon, which joins the garden; the older of the two leaves.
+- Each extra species is about **1 encounter in 20**.
+- The pool has 16 species, among them **Ditto** (the only one in the game), Eevee, Chansey, Marill, Plusle, Minun, Castform, Bonsly, Mime Jr. and Happiny.
+- A specific species takes about two weeks of daily visits on average to come up. Skipping days doesn't help: the pair only changes when you talk to him.
