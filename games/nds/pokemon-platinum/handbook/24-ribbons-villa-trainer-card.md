@@ -20,7 +20,7 @@ Where they come from:
 
 ## The Ribbon Syndicate
 
-In the **Resort Area** (after the credits), a mansion lets you in only if your party holds at least **ten different ribbons**. Inside, a cashier sells three more ribbons to your first Pokémon, one after another: the **Gorgeous Ribbon** (₽10,000), the **Royal Ribbon** (₽100,000) and the **Gorgeous Royal Ribbon** (₽999,999). Staff there also give massages.
+In the **Resort Area** (after the credits), a mansion lets you in only if your party holds at least **ten different ribbons**. Inside, a cashier sells three more ribbons to your first Pokémon, one after another: the **Gorgeous Ribbon** (₽10,000), the **Royal Ribbon** (₽100,000) and the **Gorgeous Royal Ribbon** (₽999,999).
 
 ## The villa
 
