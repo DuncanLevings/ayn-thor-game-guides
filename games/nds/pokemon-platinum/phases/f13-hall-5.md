@@ -9,6 +9,13 @@ recommendedLevel: "50"
 
 Pick the opponent type each battle; face the types your Pokémon beats first.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Win rounds 12 to 14 — `f13-hall-5-rounds` · grind / optional · RT-28
--->
+:::step{#f13-hall-5-rounds kind=grind priority=optional est=70m grants="Progress toward the Hall's 170-win gold print" ifSkipped="No Hall gold print" learn="hb:21-battle-frontier#battle-hall"}
+### Win Hall rounds 12 to 14
+**Prep:** you use the same single Pokémon for the whole Hall streak ([choose it](step:f09-hall-1-rounds)). Rounds are ten battles; save between battles.
+
+1. Pick the types your Pokémon beats easily first; each pick raises that type's rank, and higher ranks are tougher.
+2. Leave its bad match-ups until the end, when the easy types are used up.
+3. Win 30 more battles in a row.
+
+Done when: you've won round 14 (140 wins in a row).
+:::

@@ -9,6 +9,20 @@ recommendedLevel: "50"
 
 No free healing between battles: Castle Points buy it.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Win rounds 1 to 3 and beat Darach — `f07-castle-silver-streak` · boss / optional · covers: battle-royal, print-castle-silver
--->
+::::step{#f07-castle-silver-streak kind=boss priority=optional est=60m achievement="battle-royal" collects="print-castle-silver" grants="The Castle silver print" ifSkipped="No Castle print; gold continues the same streak, so it waits too" learn="hb:21-battle-frontier#battle-castle"}
+### Win 21 in the Battle Castle and beat Darach
+**Prep:** register **three** bulky Pokémon, ideally with a healing move or Leftovers: here they **aren't healed** between battles. Castle Points (CP) pay for healing, item rentals and a look at the next opponent. Save first.
+
+:::threats
+- Damage and lost PP carry over between battles.
+- **Darach** at the **21st** battle: **Empoleon** (Water and Steel), **Staraptor** (Normal and Flying), **Houndoom** (Dark and Fire).
+:::
+
+:::plan
+1. After each win, heal with CP only when a Pokémon is below half HP or out of PP for its main attack. Keep at least 100 CP for emergencies.
+2. **Empoleon** takes double from Electric, Fighting and Ground. **Staraptor** takes double from Electric, Ice and Rock. **Houndoom** takes double from Water, Fighting, Ground and Rock.
+3. An Electric attacker covers two of Darach's three. Keep going after him: gold is at the 49th ([next](step:f08-castle-gold-streak)).
+:::
+
+Done when: you have the Castle silver print.
+::::

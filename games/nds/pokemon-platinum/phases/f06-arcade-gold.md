@@ -9,6 +9,19 @@ recommendedLevel: "50"
 
 The streak continues.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Win rounds 4 to 7 and beat Dahlia again — `f06-arcade-gold-streak` · boss / optional · covers: 1cc-clear, print-arcade-gold
--->
+::::step{#f06-arcade-gold-streak kind=boss priority=optional est=75m achievement="1cc-clear" collects="print-arcade-gold" grants="The Arcade gold print" ifSkipped="No Arcade gold print" learn="hb:21-battle-frontier#battle-arcade"}
+### Continue to 49 and beat Dahlia again
+**Prep:** carry on with the streak from [the silver print](step:f05-arcade-silver-streak). Save between battles.
+
+:::threats
+- **Dahlia** at the **49th** battle: **Blaziken** (Fire and Fighting), **Togekiss** (Normal and Flying), **Zapdos** (Electric and Flying).
+:::
+
+:::plan
+1. **Blaziken** takes double from Water, Ground, Flying and Psychic.
+2. **Togekiss** and **Zapdos** both take double from Ice and Rock: a Rock or Ice attacker handles two of the three. Zapdos also hits Water and Flying types hard with Electric moves.
+3. Aim the roulette at red squares as before.
+:::
+
+Done when: you have the Arcade gold print.
+::::
