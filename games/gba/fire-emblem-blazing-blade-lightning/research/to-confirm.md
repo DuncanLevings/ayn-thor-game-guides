@@ -6,6 +6,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Open
 
+### 00-setup-app-switching (device test only)
+- **Question**: In Gaming Mode on the Steam Deck, does bringing up the Steam menu or a guide tab over RetroArch pause the game (`pause_nonactive`), and does the game come back with picture, sound and buttons after that and after sleep?
+- **Tried**: RetroArch source (`pause_nonactive` defaults to true on every platform); Steam and libretro forum threads. See the Sacred Stones pack's research/device-compat.md SD-12. No report covers the Steam overlay or a Decky tab over RetroArch.
+- **Blocked**: none. Only a run on the device can answer this.
+
 None. The three items below were settled from the game's own data on 2026-12-12; a play report that disagrees reopens them.
 
 ## Resolved
