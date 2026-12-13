@@ -114,6 +114,18 @@ export interface CoverageItem {
   when?: string;
 }
 
+/** A matchup lookup: which attacking type beats which defending type, and by how much. */
+export interface MatchupChart {
+  id: string;
+  title: string;
+  /** In listed order. color (#rrggbb) tints the type's chip. */
+  types: { id: string; name: string; color?: string }[];
+  /** chart[attacker][defender] = multiplier; pairs left out are ×1. */
+  chart: Record<string, Record<string, number>>;
+  /** How many types a defender can combine (2 for Pokémon). Default 1. */
+  maxDefenders?: number;
+}
+
 export interface GameManifest {
   schemaVersion: 1;
   id: string;
@@ -134,6 +146,8 @@ export interface GameManifest {
   mods: ModDef[];
   glossary: Record<string, string>;
   databases: DbDef[];
+  /** Interactive matchup lookups (e.g. a type chart), placed in content with ::matchup{id=…}. */
+  matchups?: MatchupChart[];
   phases: PhaseMeta[];
   handbook: HandbookMeta[];
   steps: Record<string, StepMeta>;

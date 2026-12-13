@@ -26,6 +26,8 @@ export interface RenderContext {
   images: string[];
   videos: string[];
   callouts: string[];
+  /** ::matchup chart ids used; checked against game.json matchups. */
+  matchups: string[];
   /** Help-ladder tiers (:::threats / :::plan) found, in order. Only allowed in steps. */
   tiers: string[];
   inStep: boolean;
@@ -38,7 +40,7 @@ const TIER_LABEL: Record<string, string> = { threats: 'Threats', plan: 'Full pla
 
 const parser = unified().use(remarkParse).use(remarkGfm).use(remarkDirective);
 const KNOWN_TEXT = new Set(['spoiler']);
-const KNOWN_LEAF = new Set(['skipnote', 'callout', 'video']);
+const KNOWN_LEAF = new Set(['skipnote', 'callout', 'video', 'matchup']);
 const KNOWN_CONTAINER = new Set(['variant', 'step', ...HELP_TIERS]);
 const CALLOUT_TYPES = new Set(['tip', 'warn', 'missable', 'danger']);
 
@@ -93,6 +95,10 @@ function transform(tree: Root, ctx: RenderContext): void {
         if (!CALLOUT_TYPES.has(type)) ctx.errors.push(`${ctx.file}: callout type "${type}" invalid`);
         ctx.callouts.push(type);
         n.data = { hName: 'div', hProperties: { className: ['callout', `callout-${type}`] } };
+      } else if (n.name === 'matchup') {
+        if (!attrs.id) ctx.errors.push(`${ctx.file}: ::matchup missing id=`);
+        ctx.matchups.push(attrs.id ?? '');
+        n.data = { hName: 'div', hProperties: { className: ['matchup'], 'data-matchup': attrs.id ?? '' } };
       } else if (n.name === 'video') {
         const url = attrs.url ?? '';
         if (!/^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(url)) ctx.errors.push(`${ctx.file}: ::video url must be a YouTube https URL (${url})`);

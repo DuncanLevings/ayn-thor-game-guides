@@ -6,7 +6,7 @@ import YAML from 'yaml';
 import type { RootContent, Heading } from 'mdast';
 import {
   STEP_KINDS, PRIORITIES, COMPAT, DEATH_RISK,
-  type GameManifest, type StepMeta, type PhaseMeta, type HandbookMeta, type CompiledPhase,
+  type GameManifest, type MatchupChart, type StepMeta, type PhaseMeta, type HandbookMeta, type CompiledPhase,
   type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock,
 } from '../../app/src/content-types.ts';
 import { parseWhen, modsInWhen } from '../../app/src/lib/when.ts';
@@ -69,7 +69,7 @@ function splitFrontmatter(src: string): { fm: Record<string, unknown>; body: str
 const list = (v: string | undefined) => (v ? v.split(',').map((s) => s.trim()).filter(Boolean) : undefined);
 
 function newCtx(gameId: string, file: string, prefix: string, errors: string[], inStep = false): RenderContext {
-  return { gameId, file, spoilerPrefix: prefix, errors, links: [], skipnotes: [], whens: [], images: [], videos: [], callouts: [], tiers: [], inStep, spoilerCount: 0 };
+  return { gameId, file, spoilerPrefix: prefix, errors, links: [], skipnotes: [], whens: [], images: [], videos: [], callouts: [], matchups: [], tiers: [], inStep, spoilerCount: 0 };
 }
 
 export function compilePack(dir: string): CompiledPack {
@@ -397,6 +397,10 @@ export function compilePack(dir: string): CompiledPack {
   }
   if (g.writtenThrough && !phaseIds.includes(g.writtenThrough)) errors.push(`${P('game.json')}: writtenThrough "${g.writtenThrough}" is not a phase`);
 
+  // ---- matchup charts (game.json matchups, used by ::matchup)
+  const matchups = validateMatchups(g.matchups, errors, P('game.json'));
+  for (const r of allRefs) for (const id of r.ctx.matchups) if (!matchups.some((c) => c.id === id)) errors.push(`${r.file}: ::matchup id "${id}" is not in game.json matchups`);
+
   // ---- media
   const mediaDir = path.join(dir, 'media');
   const media = fs.existsSync(mediaDir) ? fs.readdirSync(mediaDir).filter((f) => !f.startsWith('.')) : [];
@@ -458,10 +462,36 @@ export function compilePack(dir: string): CompiledPack {
     theme: g.theme ?? { family: 'default' }, variant: g.variant,
     // odin/thor fields are deprecated research records: validated above, never shipped to the app.
     mods: mods.map(({ odinCompat, thorCompat, ...m }) => m), glossary: g.glossary ?? {},
-    databases: g.databases ?? [], phases, handbook, steps, coverage, media,
+    databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, phases, handbook, steps, coverage, media,
     builtAt: new Date().toISOString(),
   };
   return { dir, manifest, phases: compiledPhases, handbook: compiledHb, dbs, search, errors, warnings, publishedStepIds };
+}
+
+/** Checks game.json matchups: each chart lists its types and only multipliers between them. */
+function validateMatchups(raw: unknown, errors: string[], where: string): MatchupChart[] {
+  if (raw === undefined) return [];
+  if (!Array.isArray(raw)) { errors.push(`${where}: matchups must be a list`); return []; }
+  for (const c of raw as MatchupChart[]) {
+    const w = `${where}: matchup "${c?.id}"`;
+    if (!c?.id || !ID_RE.test(c.id)) errors.push(`${w}: id must be kebab-case`);
+    if (!c?.title) errors.push(`${w}: title required`);
+    if (!Array.isArray(c?.types) || c.types.length < 2) { errors.push(`${w}: types must list at least two entries`); continue; }
+    const ids = new Set(c.types.map((t) => t.id));
+    for (const t of c.types) {
+      if (!t.id || !t.name) errors.push(`${w}: every type needs id and name`);
+      if (t.color && !/^#[0-9a-f]{6}$/i.test(t.color)) errors.push(`${w}: type ${t.id} color must be #rrggbb`);
+    }
+    if (c.maxDefenders !== undefined && !(Number.isInteger(c.maxDefenders) && c.maxDefenders >= 1)) errors.push(`${w}: maxDefenders must be a whole number of 1 or more`);
+    for (const [a, row] of Object.entries(c.chart ?? {})) {
+      if (!ids.has(a)) errors.push(`${w}: chart attacker "${a}" is not a listed type`);
+      for (const [d, v] of Object.entries(row)) {
+        if (!ids.has(d)) errors.push(`${w}: chart defender "${d}" is not a listed type`);
+        if (typeof v !== 'number' || v < 0 || v === 1) errors.push(`${w}: ${a}>${d} must be a number other than 1 (leave neutral pairs out)`);
+      }
+    }
+  }
+  return raw as MatchupChart[];
 }
 
 function addStep(items: CoverageItem[], id: string, step: string) {

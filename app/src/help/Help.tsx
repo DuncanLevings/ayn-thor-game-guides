@@ -88,6 +88,7 @@ export function HelpView() {
           <h2>Links and lookups</h2>
           <p><span class="ref-sample">Underlined links</span> open handbook topics or data entries in a panel without leaving the step. Drag the panel's handle down, tap outside, or tap <Icon name="close" size={14} /> to close it. <strong>Read first</strong> links (with a <Icon name="book" size={14} />) open the mechanics a step relies on. Long-press a data entry to pin it to the top of the Data tab.</p>
           <p>Video links (<Icon name="play" size={14} />) need internet and open in YouTube. Images open full screen. Pinch to zoom.</p>
+          <p>Some guides have a <strong>type lookup</strong>. Tap <strong>My move's type</strong> and pick a type to see what it hits hard, or <strong>Their Pokémon's types</strong> and pick one or two to see what to hit them with. Tap a type again to clear it.</p>
         </section>
 
         <section>

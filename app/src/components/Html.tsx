@@ -1,5 +1,7 @@
 // Renders pre-compiled content HTML and wires up its interactive bits:
-// mod variants, skip notes, spoilers, help-ladder tiers, cross-links (open in sheets), images, offline video state.
+// mod variants, skip notes, spoilers, help-ladder tiers, cross-links (open in sheets), images, offline video state,
+// and ::matchup lookups (rendered as live components into their placeholder divs).
+import { render } from 'preact';
 import { useLayoutEffect, useRef } from 'preact/hooks';
 import type { GameManifest } from '../content-types';
 import { evalWhen } from '../lib/when';
@@ -7,6 +9,7 @@ import { modLabel } from './Badges';
 import { revealSpoilers, settings, type GameProgress, type HelpLevel } from '../lib/store';
 import { navigate } from '../lib/router';
 import { openSheet, online, haptic } from '../lib/ui';
+import { Matchup } from './Matchup';
 
 const TIER_RANK: Record<string, number> = { threats: 1, plan: 2 };
 const LEVEL_RANK: Record<HelpLevel, number> = { prep: 0, threats: 1, all: 2 };
@@ -39,6 +42,10 @@ export function Html({ html, m, prog, class: cls, inline }: Props) {
     });
     el.querySelectorAll<HTMLElement>('.spoiler').forEach((s) => {
       s.classList.toggle('revealed', prog.revealedSpoilers.includes(s.dataset.sp ?? ''));
+    });
+    el.querySelectorAll<HTMLElement>('.matchup').forEach((box) => {
+      const chart = m.matchups?.find((c) => c.id === box.dataset.matchup);
+      if (chart) render(<Matchup chart={chart} />, box);
     });
     el.querySelectorAll<HTMLElement>('a.video').forEach((a) => a.classList.toggle('offline', !isOnline));
     // Help ladder: a tier is open if the help level covers it or it was revealed. A tier only shows its

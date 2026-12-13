@@ -1,0 +1,26 @@
+/* ::matchup lookup block. Chips wrap in a grid so nothing scrolls sideways. */
+.mu { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: 10px; margin: 12px 0; }
+.mu-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.mu-modes button {
+  min-height: var(--tap); border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--surface-alt); color: var(--text); font: inherit; font-weight: 600;
+}
+.mu-modes button.is-on { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+.mu-hint, .mu-note { color: var(--text-muted); margin: 8px 0; font-size: 0.9em; }
+.mu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5em, 1fr)); gap: 8px; }
+.mu-chip {
+  --chip: var(--text-muted);
+  min-height: var(--tap); padding: 0 6px; border-radius: var(--radius);
+  border: 2px solid var(--chip); background: var(--surface); color: var(--text);
+  font: inherit; font-weight: 600; text-align: center;
+}
+.mu-chip.is-on { background: var(--chip); color: #fff; text-shadow: 0 1px 1px rgb(0 0 0 / 0.5); }
+.mu-small {
+  display: inline-flex; align-items: center; min-height: 0; padding: 2px 8px; margin: 2px 4px 2px 0;
+  background: var(--chip); color: #fff; border-color: var(--chip); text-shadow: 0 1px 1px rgb(0 0 0 / 0.5); font-size: 0.9em;
+}
+.mu-results { margin-top: 10px; border-top: 1px solid var(--border); padding-top: 6px; }
+.mu-subject { font-weight: 700; margin: 4px 0; }
+.mu-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin: 6px 0; }
+.mu-label { font-weight: 600; min-width: 12em; }
+.mu-list { display: flex; flex-wrap: wrap; flex: 1; }

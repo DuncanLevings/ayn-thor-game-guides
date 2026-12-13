@@ -249,6 +249,7 @@ Rules:
 | `:::variant{when="mod:x"}` … `:::` | Mod-specific text inside a step or handbook topic. Needs a 4-colon parent. |
 | `:::threats` … `:::` / `:::plan` … `:::` | Help-ladder tiers in a step. See "Help ladder". |
 | `::video{url="https://youtu.be/ID?t=95" title="…" creator="…" length="6m"}` | Video link (online only). See "Video". |
+| `::matchup{id="types"}` | Interactive "what beats what" lookup from `game.json` `matchups`. See "Matchup lookups". |
 | `![alt](media/file.webp "caption")` | Image. See "Media". |
 | `[label](db:<db-id>/<entry-id>)` or `(db:<db-id>)` | Link to a database entry, or to a whole database. |
 | `[label](step:<step-id>)` | Link to another step. |
@@ -295,13 +296,29 @@ When `permadeath.enabled` is true:
 
 ### Media
 
-Images only where words genuinely fail: a map position, a puzzle layout, a menu that's hard to describe. Budget-conscious, because everything ships to GitHub Pages and the device cache.
+Images only where words genuinely fail: a map position, a puzzle layout, a menu that's hard to describe, a reference chart (e.g. a type chart generated from the game's own data, with the same facts also written out as text). Budget-conscious, because everything ships to GitHub Pages and the device cache.
 
 - Prefer **hand-made SVG diagrams** (tiny, crisp at any size), then **WebP** screenshots.
 - Raster images: max **1000 px** wide, target **≤ 120 KB**, hard cap **250 KB**.
 - Pack budget: warn at **3 MB** total media, fail at **5 MB**.
 - **Originality**: only diagrams made for this project or screenshots taken by the owner. Never copy images from other sites.
 - Alt text MUST describe the image well enough to be useful without it.
+
+### Matchup lookups
+
+For games with a type or element system (Pokémon types, elemental weaknesses), give the player a tap-to-look-up block instead of making them read a grid. Define the chart once in `game.json` and place it with `::matchup{id="…"}` in any handbook topic or step.
+
+```jsonc
+"matchups": [{
+  "id": "types",
+  "title": "Type matchups",
+  "maxDefenders": 2,                       // a defender can have up to 2 types; multipliers combine
+  "types": [{ "id": "fire", "name": "Fire", "color": "#e0702a" }, …],
+  "chart": { "fire": { "grass": 2, "water": 0.5 }, … }  // attacker → defender → multiplier; leave ×1 pairs out
+}]
+```
+
+The block has two modes: **My move's type** (pick one attacking type: super effective, not very effective, no effect) and **Their types** (pick up to `maxDefenders` types: 4×, 2×, ½, ¼, immune). Generate the chart from the game's files or a decomp where possible, cite the source in the pack's research notes, and cross-check it against any written list. The validator checks ids, colours and that every multiplier names a listed type.
 
 ### Video
 
