@@ -2,38 +2,21 @@
 id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "Get the game running well on the Steam Deck and set options before starting."
-est: 15m
+summary: "Get Platinum running on the Steam Deck with saves locked to the game's own save."
+est: 45m
 ---
 
-Configure the game and device so nothing needs changing mid-run.
+Install the emulator, lock out save states and rewind, and check the clock and touch screen before the first new game. Everything here is from research and still unconfirmed on the Deck.
 
-<!-- Steps go in play order. Story and map phases group them under ::area lines (content-schema.md → Areas); device setup has no in-game place, so it has none. -->
-
-:::step{#00-setup-settings kind=prep priority=recommended est=5m}
-### Set recommended game options
-1. Open **Options**.
-2. REPLACE with concrete settings and one-line reasons.
-
-Done when: options match the list above.
-:::
-
-<!-- Emulated games only (delete for native games). See guide-authoring.md → Save discipline. -->
-:::step{#00-setup-save-lockdown kind=prep priority=required est=10m}
-### Lock out save states and rewind
-1. REPLACE with the exact emulator settings: unbind every Save State / Load State / State Slot / Rewind hotkey.
-2. REPLACE: turn off rewind and auto save/load state.
-3. REPLACE: hide the save/load state entries from the emulator's menus, if it allows.
-4. REPLACE: set the menu hotkey to a combo that doesn't use Start + Select or the game's reset combo.
-
-Done when: no button combo or menu shortcut can save or load a state.
-:::
-
-<!-- Emulated games only. -->
-:::step{#00-setup-reset-and-exit kind=prep priority=required est=2m}
-### Learn how to reset and quit cleanly
-1. REPLACE: the game's soft-reset combo, and the emulator's Restart path as a fallback.
-2. Always quit through the emulator's **Close Content / Quit**, never by force-closing it (Steam's Exit Game), or the last in-game save may not be written.
-
-Done when: you've soft reset once to the title screen and quit cleanly once.
-:::
+<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
+- Install RetroArch and the free DeSmuME core — `00-setup-install` · prep / required · PD-01, PD-03 (no BIOS, external firmware off)
+- Set the DeSmuME core options — `00-setup-core-options` · prep / required · PD-06 language, PD-08 left/right layout, PD-09 pointer type, PD-20 native resolution
+- Put the menu on L3 and reset on R3 — `00-setup-controls` · prep / required · PD-12, PD-13: clear the core's L3/R3, combos None
+- Lock out save states and rewind — `00-setup-save-lockdown` · prep / required · PD-15 (existing ID)
+- Check the Deck's date, time and time zone — `00-setup-clock` · prep / required · PD-05; the clock is never changed (owner, Q3)
+- Test the touch screen and the stylus fallbacks — `00-setup-touch` · prep / required · PD-09, PD-10, PD-11
+- Set the in-game options on the first screen you can — `00-setup-settings` · prep / required · Battle Style Set, text Fast, Battle Scene Off (DF-01 to DF-04). Existing ID
+- Make the first in-game save and find the .dsv file — `00-setup-save-file` · prep / required · PD-16, PD-18
+- Learn how to reset and quit cleanly — `00-setup-reset-and-exit` · prep / required · PD-12, PD-14, PD-17 (existing ID)
+- Bring the guide up over the game safely — `00-setup-app-switching` · prep / recommended · PD-19
+-->

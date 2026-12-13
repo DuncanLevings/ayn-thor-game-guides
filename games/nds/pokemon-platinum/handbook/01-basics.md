@@ -1,13 +1,19 @@
 ---
 id: 01-basics
 title: "Basics"
-summary: "Controls, UI, the core gameplay loop, and how difficulty works in this game."
+summary: "Controls on the Deck, the two screens, the core loop, saving, and how difficulty works in this game."
 ---
 
-## Controls & UI
+<!-- Stage 3 stub: planned sections. -->
+
+## Controls on the Steam Deck
+
+## The two screens and the menus
 
 ## The core loop
 
-## Difficulty
+## Difficulty: Battle Style Set
 
-## Key stats & attributes
+## Saving, soft reset and the clock
+
+## Key stats at a glance

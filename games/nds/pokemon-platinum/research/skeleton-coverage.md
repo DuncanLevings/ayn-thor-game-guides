@@ -1,0 +1,288 @@
+# Skeleton coverage map — Pokémon Platinum (vanilla)
+
+Generated at Stage 3 (2026-12-13). Maps every `coverage.json` item to its **planned** step IDs. `coverage.json` gets the real `steps` as each phase is written in Stage 4; until then the validator warns that items are unmapped. Excluded items keep their reasons in `coverage.json`. Pokédex entries are placed at their earliest source by a script over the decompilation digest (`source-notes/decomp-digest/maps.md`, species evolution data): land, day/night and Old Rod from the phase that first visits the map, Surf and Good Rod from when they are held (earlier maps go to the Surf backtrack), Super Rod, Poké Radar, swarms, Trophy Garden, honey trees, Great Marsh daily slots, fossils, breeding and evolutions to their own phases.
+
+## Time totals (budgets; rates.md for grinds, story stops are planning budgets)
+
+- Setup: 0h45
+- Story: 35h15
+- Daily / calendar checklists: 20h00
+- Post-game story: 14h15
+- Battle Frontier: 24h50
+- Pokédex fills: 14h15
+- Frontier team build: 9h30
+- Elite Four rematch loop: 19h50
+- Super Contests: 14h50
+- Wrap-up: 1h45
+- **Total: 155h15** across 135 phases; phases made only of optional steps: 109h00
+- Phases over 90 minutes: none
+- Calendar time (not play time): swarms about 81 days, Trophy Garden about 34 days, honey trees weeks, Julia 8 days, seals 7 weekdays, Diamond Dust next 2027-01-12, birthday once a year (rates.md RT-22, RT-24, RT-25; achievements.md).
+
+## Achievements
+
+- `mine-diamonds` → `s02-oreburgh-roark`
+- `like-clockwork` → `s05-eterna-gym-gardenia`
+- `gone-to-the-gym` → `s12-veilstone-maylene`
+- `wrangling-with-wake` → `s14-pastoria-great-marsh-wake`
+- `fear-of-the-dark` → `s09-fantina-route-209-fantina`
+- `mine-all-day` → `s21-byron-byron`
+- `candice-what` → `s25-snowpoint-candice`
+- `high-voltage` → `s31-sunyshore-volkner`
+- `and-the-winner-is` → `s35-pokemon-league-champion`
+- `killing-two-rocks-with-one-bird` → `d12-battleground-1-roark`
+- `the-grass-is-greener-on-the-other-side` → `d12-battleground-1-gardenia`
+- `barefoot-fighting-face-off` → `d12-battleground-1-maylene`
+- `masked-master-matchup` → `d12-battleground-1-wake`
+- `not-a-ghost-of-a-chance` → `d12-battleground-1-fantina`
+- `diamond-pickaxe` → `d12-battleground-1-byron`
+- `let-it-go` → `d12-battleground-1-candice`
+- `riding-the-lightning` → `d12-battleground-1-volkner`
+- `a-natural-cure-to-your-problems` → `d13-battleground-2-cheryl`
+- `buck-bumble` → `d13-battleground-2-buck`
+- `marley-and-me` → `d13-battleground-2-marley`
+- `all-riled-up` → `d13-battleground-2-riley`
+- `mira-match` → `d13-battleground-2-mira`
+- `let-s-show-the-world-how-good-we-are` → `d13-battleground-2-rival`
+- `rematch-of-the-century` → `l01-league-loop-1-second-win`
+- `thanks-for-playing-i-guess` → `l10-league-loop-10-rival-final`
+- `catch-these-palms` → `f03-tower-silver-streak`
+- `competitive-champ` → `f04-tower-gold-streak`
+- `your-future-holds-infinite-promise` → `f17-tower-100-3-battles`
+- `luck-and-skill` → `f01-factory-silver-streak`
+- `save-me-rngsus` → `f02-factory-gold-streak`
+- `stop-n-swap` → `f02-factory-gold-swaps`
+- `hall-of-fame-contender` → `f10-hall-2-rounds`
+- `conquered-the-gauntlet` → `f14-hall-6-rounds`
+- `battle-royal` → `f07-castle-silver-streak`
+- `king-for-a-day` → `f08-castle-gold-streak`
+- `gold-rush` → `f08-castle-gold-cp`
+- `let-the-games-begin` → `f05-arcade-silver-streak`
+- `1cc-clear` → `f06-arcade-gold-streak`
+- `the-embodiment-of-antimatter` → `s29-distortion-world-giratina`
+- `time-lord` → `p02-dialga-palkia-dialga`
+- `infinite-space` → `p02-dialga-palkia-palkia`
+- `throwdown-with-the-lava-dome` → `p09-heatran-battleground-heatran`
+- `knowledge-is-power` → `s30-lake-trio-uxie`
+- `emotional-support` → `s30-lake-trio-mesprit-catch`
+- `filled-with-determination` → `s30-lake-trio-azelf`
+- `sweet-dreams` → `p10-cresselia-cresselia`
+- `cold-turkey` → `p11-birds-articuno-articuno`
+- `an-electrifying-encounter` → `p12-birds-zapdos-moltres-zapdos`
+- `kanto-fried-chicken` → `p12-birds-zapdos-moltres-moltres`
+- `balloon-boy` → `d01-story-dailies-drifloon`
+- `totally-not-a-virus-exe` → `d01-story-dailies-rotom`
+- `royal-reel-in` → `p14-super-rod-tour-magikarp-100`
+- `not-you-again` → `s23-coronet-north-feebas`
+- `glutton-for-honey` → `d01-story-dailies-munchlax`
+- `shiny-hunter` → **excluded**: Owner decision (research gate Q4): no shiny hunting; pure luck with no done condition
+- `learning-to-interrobang` → `d09-unown-seals-interrobang`
+- `wait-a-few-more-levels` → `s02-oreburgh-abra-trade`
+- `the-pitch-perfect-bird` → `s05-eterna-gym-chatot-trade`
+- `can-t-wait-to-have-a-gengar-right` → `s25-snowpoint-haunter-trade`
+- `omelette-du-fromage` → `p05-survival-area-magikarp-trade`
+- `evolution-methods-not-included` → `s08-route-208-hearthome-eevee`
+- `no-gambling-required` → `s12-veilstone-porygon`
+- `an-aura-is-emanating` → `s20-iron-island-riolu`
+- `memory-of-regirock` → `p06-resort-area-regirock-ruins`
+- `memory-of-regice` → `p13-regi-ruins-temple-iceberg-ruins`
+- `memory-of-registeel` → `p13-regi-ruins-temple-iron-ruins`
+- `memory-of-regigigas` → `p13-regi-ruins-temple-temple`
+- `memory-of-shaymin` → **excluded**: Needs Oak's Letter, a Mystery Gift item (S001 route_224/scripts.s:12-24); impossible on one cartridge
+- `memory-of-darkrai` → `s19-canalave-darkrai-door`
+- `memory-of-arceus` → **excluded**: Needs the Azure Flute, a Mystery Gift item (S001 src/main_menu/main_menu_util.c:554); impossible on one cartridge
+- `memory-of-spiritomb` → `s09-fantina-route-209-hallowed-tower`
+- `memories-of-hoenn-and-kanto` → `p01-national-dex-pal-park`
+- `luck-of-the-draw` → `d01-story-dailies-lottery`
+- `getting-the-scoop` → `s10-solaceon-newspaper`
+- `the-starlys-and-the-combees` → `d01-story-dailies-macho-brace`
+- `friendship-is-great` → `s16-celestic-surf-great-ball`
+- `lucky-number` → `d03-sunyshore-dailies-level-house`
+- `mysterious-plates` → `p08-stark-mountain-flame-plate`
+- `an-explosion-of-luck` → `s12-veilstone-explosion`
+- `seven-star-special` → `s13-routes-214-213-restaurant`
+- `clefairy-used-protect` → `s15-route-212-mansion-maids`
+- `footprints-in-the-sand` → `w01-ribbons-villa-footprint`
+- `smogon-approved` → `t05-ev-training-3-effort-ribbon`
+- `mood-swings` → `d03-sunyshore-dailies-julia`
+- `sinnoh-s-got-talent` → `c11-tough-ultra-master-all-ribbons`
+- `jack-of-all-trades` → `f21-tower-multi-2-ribbons`
+- `top-percent` → `w01-ribbons-villa-syndicate`
+- `fortune-iv` → `d14-underground-1-fortune`
+- `home-away-from-home` → `d14-underground-1-base`
+- `secret-squares` → `d15-underground-2-traps`
+- `millions-well-spent` → `w01-ribbons-villa-villa`
+- `beauty-queen` → `d02-accessories-all`
+- `app-enthusiast` → `w02-final-checklist-apps`
+- `gotta-customize-em-all` → `d09-unown-seals-seals`
+- `gotta-catch-em-all-platinum` → `w02-final-checklist-dex`
+- `running-for-the-hills` → `w02-final-checklist-pedometer`
+- `cleanliness-is-next-to-champion-ess` → `w02-final-checklist-badges`
+- `you-ve-met-a-terrible-fate` → `s06-galactic-eterna-chateau-ghost`
+- `swamp-advertising` → `s14-pastoria-great-marsh-croagunk`
+- `where-s-my-cake-at` → `w02-final-checklist-birthday`
+- `a-special-occasion` → `d03-sunyshore-dailies-diamond-dust`
+
+## Battle Frontier prints and Trainer Card stars
+
+- `print-tower-silver` → `f03-tower-silver-streak`
+- `print-tower-gold` → `f04-tower-gold-streak`
+- `print-factory-silver` → `f01-factory-silver-streak`
+- `print-factory-gold` → `f02-factory-gold-streak`
+- `print-arcade-silver` → `f05-arcade-silver-streak`
+- `print-arcade-gold` → `f06-arcade-gold-streak`
+- `print-castle-silver` → `f07-castle-silver-streak`
+- `print-castle-gold` → `f08-castle-gold-streak`
+- `print-hall-silver` → `f10-hall-2-rounds`
+- `print-hall-gold` → `f14-hall-6-rounds`
+- `star-hall-of-fame` → `s35-pokemon-league-champion`
+- `star-national-dex` → **excluded**: Needs all 482 non-mythical National Pokédex entries; only 377 are obtainable on one cartridge without trading, other games or events
+- `star-super-contest` → `c03-cool-ultra-master-rank-b`
+- `star-underground-flag` → **excluded**: Needs flags captured from other players over local wireless; impossible on one cartridge
+- `star-battle-tower` → `f17-tower-100-3-battles`
+
+## National Pokédex (376 kept; 117 excluded with reasons in coverage.json)
+
+Fossil lines: only one of Cranidos/Rampardos (odd Trainer ID) or Shieldon/Bastiodon (even) can be dug. Both stay mapped to `dx05-fossils-revive` until the owner reads the Trainer ID in `s01-twinleaf-to-jubilife-trainer-id`; then the other line is excluded in coverage.json (coverage-research.md Correction 2).
+
+- `s01-twinleaf-to-jubilife-starter` (1): #390 Chimchar
+- `s01-twinleaf-to-jubilife-catch` (5): #129 Magikarp, #396 Starly, #399 Bidoof, #401 Kricketot, #403 Shinx
+- `s02-oreburgh-abra-trade` (1): #063 Abra
+- `s02-oreburgh-monferno` (1): #391 Monferno
+- `s02-oreburgh-catch` (6): #041 Zubat, #054 Psyduck, #066 Machop, #074 Geodude, #077 Ponyta, #095 Onix
+- `s03-floaroma-windworks-catch` (6): #042 Golbat, #265 Wurmple, #406 Budew, #417 Pachirisu, #418 Buizel, #422 Shellos
+- `s04-eterna-forest-catch` (7): #092 Gastly, #163 Hoothoot, #266 Silcoon, #267 Beautifly, #268 Cascoon, #269 Dustox, #427 Buneary
+- `s05-eterna-gym-chatot-trade` (1): #441 Chatot
+- `s06-galactic-eterna-chateau-togepi` (1): #175 Togepi
+- `d01-story-dailies-rotom` (1): #479 Rotom
+- `d01-story-dailies-drifloon` (1): #425 Drifloon
+- `d01-story-dailies-honey-common` (4): #190 Aipom, #412 Burmy, #415 Combee, #420 Cherubi
+- `d01-story-dailies-munchlax` (1): #446 Munchlax
+- `d01-story-dailies-heracross` (1): #214 Heracross
+- `s07-cycling-road-wayward-hidden-cave` (1): #443 Gible
+- `s07-cycling-road-wayward-catch` (7): #173 Cleffa, #207 Gligar, #299 Nosepass, #307 Meditite, #402 Kricketune, #433 Chingling, #436 Bronzor
+- `s08-route-208-hearthome-eevee` (1): #133 Eevee
+- `s08-route-208-hearthome-catch` (4): #035 Clefairy, #280 Ralts, #315 Roselia, #400 Bibarel
+- `s09-fantina-route-209-catch` (4): #113 Chansey, #118 Goldeen, #355 Duskull, #397 Staravia
+- `s10-solaceon-catch` (1): #201 Unown
+- `s11-routes-210-215-catch` (5): #064 Kadabra, #108 Lickitung, #123 Scyther, #164 Noctowl, #183 Marill
+- `s12-veilstone-porygon` (1): #137 Porygon
+- `s13-routes-214-213-catch` (7): #075 Graveler, #111 Rhyhorn, #203 Girafarig, #223 Remoraid, #228 Houndour, #278 Wingull, #449 Hippopotas
+- `s14-pastoria-great-marsh-catch` (9): #114 Tangela, #193 Yanma, #194 Wooper, #195 Quagsire, #339 Barboach, #357 Tropius, #451 Skorupi, #453 Croagunk, #455 Carnivine
+- `s15-route-212-mansion-catch` (3): #025 Pikachu, #172 Pichu, #281 Kirlia
+- `s16-celestic-surf-catch` (4): #055 Golduck, #067 Machoke, #333 Swablu, #340 Whiscash
+- `s17-surf-backtrack-catch` (8): #072 Tentacool, #073 Tentacruel, #081 Magnemite, #119 Seaking, #126 Magmar, #419 Floatzel, #423 Gastrodon, #456 Finneon
+- `s18-routes-219-221-catch` (3): #185 Sudowoodo, #279 Pelipper, #457 Lumineon
+- `s19-canalave-infernape` (1): #392 Infernape
+- `s19-canalave-catch` (1): #122 Mr. Mime
+- `s20-iron-island-riolu` (1): #447 Riolu
+- `s20-iron-island-catch` (1): #208 Steelix
+- `s23-coronet-north-feebas` (1): #349 Feebas
+- `s24-routes-216-217-catch` (4): #215 Sneasel, #220 Swinub, #361 Snorunt, #459 Snover
+- `s25-snowpoint-haunter-trade` (1): #093 Haunter
+- `s28-mt-coronet-spear-pillar-catch` (5): #308 Medicham, #358 Chimecho, #359 Absol, #437 Bronzong, #460 Abomasnow
+- `s29-distortion-world-giratina` (1): #487 Giratina
+- `s30-lake-trio-uxie` (1): #480 Uxie
+- `s30-lake-trio-azelf` (1): #482 Azelf
+- `s30-lake-trio-mesprit-catch` (1): #481 Mesprit
+- `s30-lake-trio-catch` (1): #356 Dusclops
+- `s31-sunyshore-catch` (3): #082 Magneton, #125 Electabuzz, #404 Luxio
+- `s33-victory-road-catch` (5): #112 Rhydon, #184 Azumarill, #224 Octillery, #444 Gabite, #458 Mantyke
+- `d04-swarms-1-doduo` (1): #084 Doduo
+- `d04-swarms-1-zigzagoon` (1): #263 Zigzagoon
+- `d04-swarms-1-cubone` (1): #104 Cubone
+- `d04-swarms-1-electrike` (1): #309 Electrike
+- `d04-swarms-1-slakoth` (1): #287 Slakoth
+- `d04-swarms-1-larvitar` (1): #246 Larvitar
+- `d05-swarms-2-phanpy` (1): #231 Phanpy
+- `d05-swarms-2-dunsparce` (1): #206 Dunsparce
+- `d05-swarms-2-snubbull` (1): #209 Snubbull
+- `d05-swarms-2-spoink` (1): #325 Spoink
+- `d05-swarms-2-drowzee` (1): #096 Drowzee
+- `d05-swarms-2-delibird` (1): #225 Delibird
+- `d06-trophy-garden-1-ditto` (1): #132 Ditto
+- `d06-trophy-garden-1-jigglypuff` (1): #039 Jigglypuff
+- `d06-trophy-garden-1-meowth` (1): #052 Meowth
+- `d07-trophy-garden-2-plusle` (1): #311 Plusle
+- `d07-trophy-garden-2-minun` (1): #312 Minun
+- `d07-trophy-garden-2-castform` (1): #351 Castform
+- `d08-great-marsh-national-catch` (8): #046 Paras, #102 Exeggcute, #115 Kangaskhan, #285 Shroomish, #316 Gulpin, #352 Kecleon, #452 Drapion, #454 Toxicroak
+- `p02-dialga-palkia-dialga` (1): #483 Dialga
+- `p02-dialga-palkia-palkia` (1): #484 Palkia
+- `p05-survival-area-catch` (6): #019 Rattata, #020 Raticate, #021 Spearow, #022 Fearow, #116 Horsea, #354 Banette
+- `p06-resort-area-catch` (19): #016 Pidgey, #043 Oddish, #044 Gloom, #050 Diglett, #051 Dugtrio, #060 Poliwag, #061 Poliwhirl, #069 Bellsprout, #070 Weepinbell, #166 Ledian, #168 Ariados, #283 Surskit, #284 Masquerain, #313 Volbeat, #314 Illumise, #331 Cacnea, #332 Cacturne, #364 Sealeo, #450 Hippowdon
+- `p07-victory-road-east-catch` (2): #087 Dewgong, #131 Lapras
+- `p08-stark-mountain-catch` (7): #109 Koffing, #110 Weezing, #218 Slugma, #219 Magcargo, #227 Skarmory, #322 Numel, #323 Camerupt
+- `d10-swarms-3-voltorb` (1): #100 Voltorb
+- `d10-swarms-3-farfetchd` (1): #083 Farfetch'd
+- `d10-swarms-3-skitty` (1): #300 Skitty
+- `d10-swarms-3-natu` (1): #177 Natu
+- `d10-swarms-3-makuhita` (1): #296 Makuhita
+- `d11-swarms-4-krabby` (1): #098 Krabby
+- `d11-swarms-4-spinda` (1): #327 Spinda
+- `d11-swarms-4-beldum` (1): #374 Beldum
+- `d11-swarms-4-pinsir` (1): #127 Pinsir
+- `d11-swarms-4-corsola` (1): #222 Corsola
+- `p09-heatran-battleground-heatran` (1): #485 Heatran
+- `p10-cresselia-cresselia` (1): #488 Cresselia
+- `p11-birds-articuno-articuno` (1): #144 Articuno
+- `p12-birds-zapdos-moltres-zapdos` (1): #145 Zapdos
+- `p12-birds-zapdos-moltres-moltres` (1): #146 Moltres
+- `p13-regi-ruins-temple-catch` (2): #124 Jynx, #238 Smoochum
+- `p14-super-rod-tour-catch` (15): #090 Shellder, #117 Seadra, #120 Staryu, #130 Gyarados, #147 Dratini, #148 Dragonair, #170 Chinchou, #211 Qwilfish, #318 Carvanha, #320 Wailmer, #321 Wailord, #341 Corphish, #342 Crawdaunt, #369 Relicanth, #370 Luvdisc
+- `dx01-radar-south-nidoranf` (1): #029 Nidoran♀
+- `dx01-radar-south-nidoranm` (1): #032 Nidoran♂
+- `dx01-radar-south-sentret` (1): #161 Sentret
+- `dx01-radar-south-sunkern` (1): #191 Sunkern
+- `dx01-radar-south-hoppip` (1): #187 Hoppip
+- `dx01-radar-south-slowpoke` (1): #079 Slowpoke
+- `dx01-radar-south-nincada` (1): #290 Nincada
+- `dx01-radar-south-mareep` (1): #179 Mareep
+- `dx01-radar-south-aron` (1): #304 Aron
+- `dx01-radar-south-wobbuffet` (1): #202 Wobbuffet
+- `dx02-radar-central-baltoy` (1): #343 Baltoy
+- `dx02-radar-central-stantler` (1): #234 Stantler
+- `dx02-radar-central-smeargle` (1): #235 Smeargle
+- `dx02-radar-central-tyrogue` (1): #236 Tyrogue
+- `dx02-radar-central-miltank` (1): #241 Miltank
+- `dx02-radar-central-tauros` (1): #128 Tauros
+- `dx03-radar-east-bagon` (1): #371 Bagon
+- `dx03-radar-east-grimer` (1): #088 Grimer
+- `dx03-radar-east-swellow` (1): #277 Swellow
+- `dx03-radar-east-poochyena` (1): #261 Poochyena
+- `dx03-radar-east-nidorina` (1): #030 Nidorina
+- `dx03-radar-east-nidorino` (1): #033 Nidorino
+- `dx04-radar-north-piloswine` (1): #221 Piloswine
+- `dx04-radar-north-loudred` (1): #294 Loudred
+- `dx04-radar-north-flaaffy` (1): #180 Flaaffy
+- `dx04-radar-north-mankey` (1): #056 Mankey
+- `dx04-radar-north-primeape` (1): #057 Primeape
+- `dx04-radar-north-torkoal` (1): #324 Torkoal
+- `dx04-radar-north-venonat` (1): #048 Venonat
+- `dx04-radar-north-venomoth` (1): #049 Venomoth
+- `dx05-fossils-revive` (7): #138 Omanyte, #140 Kabuto, #142 Aerodactyl, #345 Lileep, #347 Anorith, #408 Cranidos, #410 Shieldon
+- `dx06-breeding-1-plain` (9): #086 Seel, #165 Ledyba, #167 Spinarak, #239 Elekid, #240 Magby, #276 Taillow, #293 Whismur, #353 Shuppet, #363 Spheal
+- `dx07-breeding-2-incense` (5): #298 Azurill, #360 Wynaut, #438 Bonsly, #439 Mime Jr., #440 Happiny
+- `dx07-breeding-2-igglybuff` (1): #174 Igglybuff
+- `dx08-evolve-stones-items-thunderstone` (2): #026 Raichu, #135 Jolteon
+- `dx08-evolve-stones-items-moon-stone` (5): #031 Nidoqueen, #034 Nidoking, #036 Clefable, #040 Wigglytuff, #301 Delcatty
+- `dx08-evolve-stones-items-leaf-stone` (3): #045 Vileplume, #071 Victreebel, #103 Exeggutor
+- `dx08-evolve-stones-items-water-stone` (4): #062 Poliwrath, #091 Cloyster, #121 Starmie, #134 Vaporeon
+- `dx08-evolve-stones-items-fire-stone` (1): #136 Flareon
+- `dx08-evolve-stones-items-sun-stone` (2): #182 Bellossom, #192 Sunflora
+- `dx08-evolve-stones-items-shiny-stone` (2): #407 Roserade, #468 Togekiss
+- `dx08-evolve-stones-items-held-items` (2): #461 Weavile, #472 Gliscor
+- `dx08-evolve-stones-items-dawn-stone` (2): #475 Gallade, #478 Froslass
+- `dx09-evolve-special-happiness` (8): #143 Snorlax, #169 Crobat, #176 Togetic, #196 Espeon, #197 Umbreon, #242 Blissey, #428 Lopunny, #448 Lucario
+- `dx09-evolve-special-moves` (6): #226 Mantine, #424 Ambipom, #463 Lickilicky, #465 Tangrowth, #469 Yanmega, #473 Mamoswine
+- `dx09-evolve-special-places` (4): #462 Magnezone, #470 Leafeon, #471 Glaceon, #476 Probopass
+- `dx10-evolve-levels-1-lv-15-20` (7): #017 Pidgeotto, #106 Hitmonlee, #107 Hitmonchan, #162 Furret, #188 Skiploom, #262 Mightyena, #288 Vigoroth
+- `dx10-evolve-levels-1-lv-20` (7): #237 Hitmontop, #264 Linoone, #291 Ninjask, #292 Shedinja, #375 Metang, #413 Wormadam, #414 Mothim
+- `dx10-evolve-levels-1-lv-21-25` (7): #047 Parasect, #178 Xatu, #210 Granbull, #229 Houndoom, #286 Breloom, #297 Hariyama, #416 Vespiquen
+- `dx10-evolve-levels-1-lv-25-27` (7): #097 Hypno, #171 Lanturn, #189 Jumpluff, #232 Donphan, #310 Manectric, #317 Swalot, #421 Cherrim
+- `dx10-evolve-levels-1-lv-28-30` (7): #053 Persian, #099 Kingler, #101 Electrode, #105 Marowak, #181 Ampharos, #247 Pupitar, #426 Drifblim
+- `dx10-evolve-levels-1-lv-30` (6): #282 Gardevoir, #319 Sharpedo, #372 Shelgon, #405 Luxray, #409 Rampardos, #411 Bastiodon
+- `dx11-evolve-levels-2-lv-31-36` (7): #018 Pidgeot, #085 Dodrio, #289 Slaking, #305 Lairon, #326 Grumpig, #334 Altaria, #398 Staraptor
+- `dx11-evolve-levels-2-lv-36-40` (7): #078 Rapidash, #080 Slowbro, #089 Muk, #139 Omastar, #141 Kabutops, #295 Exploud, #344 Claydol
+- `dx11-evolve-levels-2-lv-40-48` (7): #306 Aggron, #346 Cradily, #348 Armaldo, #362 Glalie, #365 Walrein, #376 Metagross, #445 Garchomp
+- `dx11-evolve-levels-2-lv-50-55` (3): #149 Dragonite, #248 Tyranitar, #373 Salamence
+- `c01-contest-prep-milotic` (1): #350 Milotic
