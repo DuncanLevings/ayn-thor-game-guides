@@ -34,7 +34,7 @@ Done when: you have six names and a nature for each.
 Done when: all six are in your boxes.
 :::
 
-:::step{#t01-frontier-team-level kind=grind priority=optional est=25m grants="Every member at level 50 or higher and fully evolved" ifSkipped="Pokémon below 50 fight at their own level in the Frontier and fall behind; train them during the Elite Four loop instead" learn="hb:05-experience#exp-share-and-lucky-egg"}
+:::step{#t01-frontier-team-level kind=grind priority=optional est=25m deprecated="Levelling in battles before EV training wastes training points; levelling moved after training, see t05-ev-training-3-level" grants="Every member at level 50 or higher and fully evolved" ifSkipped="Pokémon below 50 fight at their own level in the Frontier and fall behind; train them during the Elite Four loop instead" learn="hb:05-experience#exp-share-and-lucky-egg"}
 ### Level each member to 50
 1. In the Frontier, Pokémon above level 50 count as 50, but Pokémon below 50 stay at their own level. Get every member to **50 or higher**.
 2. Some evolve late: **Garchomp** at 48, **Metagross** at 45, **Salamence** at 50, **Tyranitar** and **Dragonite** at 55. Get those members to their evolution level.

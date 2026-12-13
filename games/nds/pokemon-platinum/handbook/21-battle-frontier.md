@@ -74,6 +74,6 @@ Each round you finish pays **Battle Points (BP)**. Later rounds and the Brain ba
 What BP buys, at the counters by the entrance:
 
 - **Vitamins** (HP Up, Protein, Iron, Calcium, Zinc, Carbos): 1 BP each. The best deal in the game.
-- **Power items** (they double the effort values your Pokémon earn): 16 BP each.
+- **Power items** (each adds 4 effort points in one stat for every Pokémon its holder beats): 16 BP each.
 - **Held items** such as Choice Band, Choice Scarf, Focus Sash, Focus Band and Muscle Band: 48 BP.
 - **TMs** such as Earthquake, Stone Edge, Shadow Ball, Calm Mind and Thunder Wave: 32 to 80 BP.

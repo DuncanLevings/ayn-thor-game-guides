@@ -106,6 +106,8 @@ This pack owns the shared research for `pokemon-platinum`, `pokemon-platinum-ren
 
 ### S005 — Owner ROM: Pokémon Platinum (USA) (Rev 1)
 
+- Extracts (2026-12-13): `source-notes/decomp-digest/rom-evolutions.json` (evo.narc, tool `tools/evo.js`) and `rom-learnsets.json` (wotbl.narc, tool `tools/learn.js`); both cross-checked against S001 species data where present.
+
 - Capture path: `source-notes/rom/` (git-ignored; never committed or shared)
 - Checked 2026-12-13: 134,217,728 bytes; header title POKEMON PL, game code CPUE, ROM version 1; SHA-1 `0862ec35b24de5c7e2dcb88c9eea0873110d755c` = S001 `platinum.us/rom_rev1.sha1` (Rev 0 would be `ce81046e…dec7`); CRC32 `69d628e8`
 - Use: confirms the revision (Rev 1 bugs and patches that require Rev 1); the clean base for checking hack patch CRCs and for comparing hack data against vanilla
