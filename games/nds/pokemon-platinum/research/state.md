@@ -1,7 +1,7 @@
 # Research state
 
 - Scope / edition / patch / active mods: see ../intake.md. This pack owns the shared research for the Platinum group (vanilla, Renegade Platinum, Platinum Redux).
-- Current stage: **Stage 3 route skeleton written 2026-12-13, awaiting owner approval** (no steps written yet)
+- Current stage: **Stage 3 route skeleton approved 2026-12-13**; next is Stage 4 (write phases, starting with 00-setup and s01)
 - Last updated: 2026-12-13
 - Completed:
   - Source library: S001 decompilation + digest; S002 Bulbapedia and S003 Drayano walkthroughs read in full (notes in `source-notes/notes/`); S040–S069 coverage sources; S070 RetroAchievements base set (owner paste); S071–S089 system sources
@@ -13,4 +13,4 @@
 - Sources or private captures unavailable: PokéCommunity and Reddit (blocked); retroachievements.org (owner paste done)
 - Next bounded investigation: after skeleton approval, Stage 4 phase by phase (per-phase research pass first), starting with 00-setup and s01; fill coverage.json steps as each phase is written
 - Search/time budget and stopping condition: batch 3 ≤ 10 web reads; stop when every gap is settled, flagged verify with what was tried, or listed for the owner
-- Gate / owner checkpoint status: intake ✅ (2026-12-12); research gate ✅ (2026-12-13); route skeleton ⛔ awaiting owner (presented 2026-12-13). Open owner questions: fossil line once the Trainer ID is known; money loop l11–l17 (optional); AC-100 birthday date; to-confirm achievements AC-064–066, 086, 089, 090, 092, 099
+- Gate / owner checkpoint status: intake ✅ (2026-12-12); research gate ✅ (2026-12-13); route skeleton ✅ (2026-12-13, approved as presented: fossil line follows the Trainer ID, money loop l11–l17 kept optional, Tower 100 fresh streak near the end). Still open: AC-100 birthday date; to-confirm achievements AC-064–066, 086, 089, 090, 092, 099
