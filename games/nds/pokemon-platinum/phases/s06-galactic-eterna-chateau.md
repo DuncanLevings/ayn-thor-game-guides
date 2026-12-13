@@ -100,12 +100,12 @@ The **Old Chateau** is the haunted mansion behind the small trees at the forest'
 Done when: you have the Dread Plate and TM90.
 :::
 
-:::step{#s06-galactic-eterna-chateau-rotom kind=collect priority=recommended est=10m collects="dex-479-rotom" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s06-galactic-eterna-chateau-rotom kind=collect priority=recommended est=10m collects="dex-479-rotom" achievement="totally-not-a-virus-exe" learn="hb:08-catching#which-ball-to-throw"}
 ### Catch Rotom from the Chateau's TV
 In one of the upstairs back rooms there's an old **TV**. Between **20:00 and 3:59**, press **A** on it and agree to thump it: **Rotom** (Electric and Ghost, level 20) jumps out.
 
-1. You get **one try per day**. If it faints or you run, it's back the next night.
-2. Save before you thump the TV.
+1. Save before you thump the TV.
+2. You get **one try per day**. If it faints or flees, soft reset (L+R+Start+Select) and try again from your save.
 3. Normal and Fighting moves can't touch it. Weaken it with other moves, then put it to sleep or paralyse it.
 4. Throw **Dusk Balls**: at night they work three and a half times as well as a Poké Ball.
 
