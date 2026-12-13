@@ -137,6 +137,8 @@ The roles that help here, with Pokémon you can have by now:
 - **Water attacker**: **Psyduck** with Water Gun (from level 9), from Oreburgh Gate.
 - **Back-up**: anything sturdy that can soak a hit while your attackers heal: **Geodude** or **Onix** from the mine take Normal and Rock moves well.
 
+A popular walkthrough also suggests Psyduck here, or a Budew (Grass). Budew lives on Route 204, but the man in a coat blocks Jubilife's north exit until you have a badge, so it has to wait.
+
 Two good attackers are enough; fill the rest of the party with whoever you like training. Heal and save before you go in.
 
 Done when: two of your Pokémon have a Water, Grass or Fighting move, and your best one is level 13 or more.
