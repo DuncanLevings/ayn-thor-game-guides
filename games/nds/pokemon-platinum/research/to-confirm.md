@@ -21,6 +21,46 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 route_209 script, system_vars.c, underground/player.c (no other writer); device-compat.md has no wireless note.
 - **Left**: emulator wireless support (device research), not game data.
 
+### AC-064 to AC-066 (Regirock, Regice, Registeel "solve" achievements)
+- **Question**: what exactly triggers the "Memory of" achievement: stepping on all eight lit tiles, or examining the statue (any message), or only the statue message after all tiles are lit.
+- **Tried**: S001 `rock_peak_ruins`, `iceberg_ruins`, `iron_ruins` scripts: after the game is completed, the dots set a state; the statue shows a "something spoke out" text without a fateful-encounter Regigigas. No Braille or item check was found.
+- **Left**: the RetroAchievements trigger logic (retroachievements.org is blocked; only the owner paste exists). Plan covers both actions in one visit.
+
+### AC-068 and AC-070 (Shaymin tablet, Arceus flute)
+- **Question**: confirm exclusion in `coverage.json`. Both need Mystery Gift items (Oak's Letter via a Shaymin distribution check; Azure Flute via an Arceus distribution check).
+- **Tried**: S001 `route_224/scripts.s:12-24`, `common.s:1536-1548`, `main_menu_util.c:554`; no in-game source for either item.
+- **Left**: nothing in game data; only the owner's choice to mark them excluded.
+
+### AC-086 (Battle Tower ribbons)
+- **Question**: which ribbons the set counts as "possible". Four are reachable alone (Ability, Great Ability, Double Ability, Multi Ability); Pair Ability (link) and World Ability (Wi-Fi) are not.
+- **Tried**: S001 `src/ribbon.c`, `src/battle_tower.c:813-861`.
+- **Left**: the set's own definition.
+
+### AC-089 (fully furnish the secret base)
+- **Question**: whether "fully furnish" means the current slot limit (10 with no flags) or 15 (needs 3 captured flags, other players).
+- **Tried**: S001 `src/underground.c:1112-1125`, `base_decoration.c:327-340`.
+- **Left**: the set's definition; if it needs 15, mark the achievement excluded.
+
+### AC-090 (Underground traps)
+- **Question**: which traps the set calls multiplayer. All 26 spawnable traps can be held alone; the likeliest multiplayer ones are Alert 1 to 4.
+- **Tried**: S001 `traps.c`, `vendors.c`, `trap_prices.c`; Bulbapedia and Serebii Underground pages name no multiplayer-only trap.
+- **Left**: the set's definition.
+
+### AC-092 (accessories)
+- **Question**: whether the set counts 95 accessories (all but Crown, Tiara, Comet, Narrow Scale, Narrow Leaf) or a smaller starter-specific subset.
+- **Tried**: S001 `accessories.h`, every accessory source (Amity Square pools by species, massage, flower shop, contests, masks, Jubilife).
+- **Left**: the set's definition.
+
+### AC-099 (Croagunk laugh)
+- **Question**: the exact trigger tile on Pastoria City's map (the event is a step trigger with a 10 percent roll per map entry).
+- **Tried**: S001 `pastoria_city/scripts.s` and `events.json` (coordinates only; the in-game tile was not mapped). Bulbapedia not searched for the tile.
+- **Left**: read the town map or a short walk-through to locate the tile.
+
+### AC-100 (birthday talk, DS firmware profile)
+- **Question**: whether the owner wants the birthday on June 23 (the DeSmuME libretro core's built-in firmware fixes it), or a custom birthday via external firmware or another emulator.
+- **Tried**: S001 (`system_data.c`, `game_start.c`, `scrcmd.c:6061`), libretro desmume `firmware.cpp` default 6/23 and `libretro.cpp` (nickname and language only). The console clock is never changed; this is a profile setting, set before the new game.
+- **Left**: the owner's choice and a check that external firmware does not hang Platinum (PD-03 notes a hang report for Black).
+
 ## Resolved
 
 <!-- Move entries here when settled: answer, source, date. -->

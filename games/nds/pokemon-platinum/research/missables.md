@@ -68,7 +68,7 @@ Practical rules for the route:
 
 ### MS-09 Master Ball — Permanent if the pocket is full
 - What: Cyrus gives one Master Ball after the Galactic HQ fight, **only if the Poké Ball pocket can hold it, with no retry** [S001 galactic_hq_4f/scripts.s:36-46, :60-62].
-- Deadline: that moment. Have room before the fight. A Master Ball is also the top Jubilife TV lottery prize (six-digit match, practically never) [S001 jubilife_tv_1f/scripts.s:147]. [S002 Part 15; S003 §MW065]
+- Deadline: that moment. Have room before the fight. A Master Ball is also the top Jubilife TV lottery prize (all five digits of a Pokémon's ID number match, practically never) [S001 jubilife_tv_1f/scripts.s:116-146]. [S002 Part 15; S003 §MW065]
 
 ## Legendaries and one-time Pokémon
 

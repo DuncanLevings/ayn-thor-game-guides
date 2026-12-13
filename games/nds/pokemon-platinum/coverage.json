@@ -339,7 +339,8 @@
     {
       "id": "memory-of-shaymin",
       "name": "Memory of Shaymin",
-      "desc": "Examine the stone tablet tied to Shaymin"
+      "desc": "Examine the stone tablet tied to Shaymin",
+      "excluded": "Needs Oak's Letter, a Mystery Gift item (S001 route_224/scripts.s:12-24); impossible on one cartridge"
     },
     {
       "id": "memory-of-darkrai",
@@ -349,7 +350,8 @@
     {
       "id": "memory-of-arceus",
       "name": "Memory of Arceus",
-      "desc": "Try the flute event tied to Arceus"
+      "desc": "Try the flute event tied to Arceus",
+      "excluded": "Needs the Azure Flute, a Mystery Gift item (S001 src/main_menu/main_menu_util.c:554); impossible on one cartridge"
     },
     {
       "id": "memory-of-spiritomb",
