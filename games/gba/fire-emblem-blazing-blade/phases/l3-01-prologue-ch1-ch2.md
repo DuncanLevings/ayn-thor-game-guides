@@ -21,7 +21,7 @@ Run 3 lives on **file 3**. Files 1 and 2 stay exactly as they are.
 This run lives on **file 2**. File 1 (the first Lyn Hard run) stays as it is.
 :::
 
-1. Optional, for the Prologue's fixed sequence: start fresh with **Back** → **Close Content**, then **Load Content** and the game again. Go straight to the menu without letting the title screen sit.
+1. Optional, for the Prologue's fixed sequence: start fresh with **L3** → **Close Content**, then **Load Content** and the game again. Go straight to the menu without letting the title screen sit.
 2. **Start** → **New Game** → pick this run's file (above). Confirm an overwrite only if it's the right file number.
 3. On the mode screen pick **Lyn** and the **Hard** line.
 4. Make the tactician: any **name**; birth month **April**, which gives the **Thunder** affinity, shared with **Hector** and :spoiler[**Serra**], so they get a small hit and avoid bonus as your tactician stars grow; either **gender**. The tactician must be on this file: it's needed for an item at the end of Chapter 23 of Hector's tale.

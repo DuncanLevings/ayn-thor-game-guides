@@ -3,6 +3,7 @@
 Keep this short. Link to evidence and detailed task lists instead of repeating them.
 
 - Scope / edition / patch / active mods: see ../intake.md (unpatched US ROM; FE7 Plus as an optional mod)
+- **Steam Deck retarget (2026-12-13):** target is now the Steam Deck; Odin research kept in odin-compat.md (vanilla packs) or the device-compat.md history. 00-setup rewritten for RetroArch on Steam + mGBA DLC: Menu Toggle on L3, Reset Content on R3, new step 00-setup-keyboard-lockdown (keyboard keys cleared in retroarch.cfg), clean exit via Close Content + Quit RetroArch (never Exit Game), app-switching rewritten (verify; to-confirm.md). Shared findings SD-01 to SD-14 in ../../fire-emblem-sacred-stones/research/device-compat.md. game.json device filled, unverified.
 - Current stage: Stage 4 (writing). Skeleton approved by the owner 2026-12-10, including the FE7 Plus run split (l2 standalone, eh required under Plus)
 - Last updated: 2026-12-10 (batch 5: systems SYS-22–35, collectibles, endgame, rates, enemy levels, gate)
 - Completed: versions survey (versions.md; owner chose all four proposed packs, 2026-12-10); Stage 0 scaffold of all four packs

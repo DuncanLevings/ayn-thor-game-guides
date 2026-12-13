@@ -11,6 +11,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: pages that refused access (with relay request, if any)
 -->
 
+### 00-setup-app-switching (device test only)
+- **Question**: In Gaming Mode on the Steam Deck, does bringing up the Steam menu or a guide tab over RetroArch pause the game (`pause_nonactive`), and does the game come back with picture, sound and buttons after that and after sleep?
+- **Tried**: RetroArch source (`pause_nonactive` defaults to true on every platform); Steam and libretro forum threads. See the Sacred Stones pack's research/device-compat.md SD-12. No report covers the Steam overlay or a Decky tab over RetroArch.
+- **Blocked**: none. Only a run on the device can answer this.
+
 ### h1-16-final-1-final-2-check-the-sound-room, hh-32-final-2-check-the-sound-room-including-the-exten, e1-15-final-1-final-2-check-the-sound-room
 - **Question**: whether the lord's fall in the safe Game Over attempt also unlocks Sound Room track 90, Within Sadness (the Sound Room table lists it as "Character dies"), or whether another unit's death is needed.
 - **Tried**: sf Sound Room table (90 = character dies; 91 = Game Over music); decomp message constants (name only) and include/constants/songs.h (song IDs unnamed); phase notes hh-32 and e1-15.

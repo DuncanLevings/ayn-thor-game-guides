@@ -21,7 +21,7 @@ Run 2 lives on **file 2**. Making it doesn't touch file 1: Run 1's save stays ex
 This run lives on **file 1**. Every tale and difficulty is already open, so Hard is there from the start.
 :::
 
-1. Start fresh: **Back** → **Close Content**, then **Load Content** and the game again. This is a true power-on, which the Prologue step can use. Then go straight to the menu without letting the title screen sit.
+1. Start fresh: **L3** → **Close Content**, then **Load Content** and the game again. This is a true power-on, which the Prologue step can use. Then go straight to the menu without letting the title screen sit.
 2. **Start** → **New Game** → pick this run's file (above). If the file has old data, confirm the overwrite only if it's the right file number.
 3. On the mode screen pick **Lyn** and the **Hard** line.
 4. Make the tactician: any **name**; birth month **March**, which gives the **Wind** affinity like Lyn and :spoiler[Matthew], so they get a small hit and avoid bonus as your tactician stars grow; either **gender**.

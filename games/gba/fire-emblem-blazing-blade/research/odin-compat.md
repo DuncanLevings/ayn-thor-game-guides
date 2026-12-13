@@ -1,4 +1,6 @@
-# Device compatibility — Fire Emblem: The Blazing Blade (GBA) on the AYN Odin 3 Portal
+# Device compatibility (deprecated target) — Fire Emblem: The Blazing Blade (GBA) on the AYN Odin 3 Portal
+
+> Deprecated 2026-12-13: the Steam Deck is the only target. Kept as evidence; the current file is `device-compat.md`.
 
 Stage 2 batch 1, 2026-12-10. Original summary; source IDs are in `source-manifest.md`. Everything here stays unverified on the device (`game.json` `device.verified: false`) until the owner confirms it.
 
