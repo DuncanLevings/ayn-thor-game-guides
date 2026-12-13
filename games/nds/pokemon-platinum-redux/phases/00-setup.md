@@ -2,7 +2,7 @@
 id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "Get the game running well on the Odin 3 Portal and set options before starting."
+summary: "Get the game running well on the Steam Deck and set options before starting."
 est: 15m
 ---
 
@@ -33,7 +33,7 @@ Done when: no button combo or menu shortcut can save or load a state.
 :::step{#00-setup-reset-and-exit kind=prep priority=required est=2m}
 ### Learn how to reset and quit cleanly
 1. REPLACE: the game's soft-reset combo, and the emulator's Restart path as a fallback.
-2. Always quit through the emulator's **Close Content / Quit**, never by swiping it away from Recents, or the last in-game save may not be written.
+2. Always quit through the emulator's **Close Content / Quit**, never by force-closing it (Steam's Exit Game), or the last in-game save may not be written.
 
 Done when: you've soft reset once to the title screen and quit cleanly once.
 :::

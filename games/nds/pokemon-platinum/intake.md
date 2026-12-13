@@ -4,7 +4,7 @@ Recorded 2026-12-12 (Stage 1). One of three version packs grouped under `pokemon
 
 - **Edition / version / DLC:** Nintendo DS, North American (US) English release, unpatched. No DLC. The ROM is fingerprinted (SHA-1) and recorded in `research/source-manifest.md` in Stage 2.
 - **Mods planned:** none chosen yet. Stage 2 lists the notable quality-of-life patches for plain Platinum, with what each changes, and the owner picks.
-- **Already tested on the Odin 3 Portal?:** no (agent researches the DS emulator and its settings in Stage 2)
+- **Already tested on the Steam Deck?:** no (agent researches the DS emulator, its settings and the single-screen layout in Stage 2). Target changed from the Odin 3 Portal to the Steam Deck on 2026-12-13.
 - **Difficulty:** the hardest settings the game itself offers, and nothing else (owner, 2026-12-12). Pokémon has no difficulty menu, so "max" is the in-game options: **Battle Style: Set** (no free switch after a knockout), plus any difficulty option the version adds (checked in Stage 2). **No self-imposed rules:** no level caps, no item bans, no Nuzlocke-style limits.
   - **Training stays sensible:** recommended levels and grinds are what's efficient for the whole run, never brute-force overlevelling (no "level to 80 for a level 30 gym"). Strategy, team building and type matchups do the work; grinding is only as much as the next fights and the 100% goal actually need.
 - **Permadeath policy:** n/a. **No zero-loss rule** (owner, 2026-12-12): fainted Pokémon and lost battles are fine and follow the game's own rules (blackout to the last Pokémon Center), then retry. No resets after a loss.

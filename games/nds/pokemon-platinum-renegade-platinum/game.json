@@ -8,6 +8,12 @@
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
+  "device": {
+    "runsVia": "DS emulator on SteamOS (researched in Stage 2)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
   "odin": {
     "runsVia": "DS emulator on Android (researched in Stage 2)",
     "compat": "unknown",
