@@ -40,11 +40,11 @@ Done when: Chimchar is in your party.
 Done when: the battle is over and the rival says to go home.
 ::::
 
-:::step{#s01-twinleaf-to-jubilife-starter-reset kind=prep priority=optional est=15m at="After the battle, before you go home" learn="hb:01-basics#key-stats-at-a-glance"}
+:::step{#s01-twinleaf-to-jubilife-starter-reset kind=prep priority=optional est=15m at="After the battle, before you go home" learn="hb:04-stats-natures-ivs#natures"}
 ### Optional: soft reset Chimchar for its nature
 Chimchar's nature is fixed the moment you pick it, and a good one makes Infernape stronger all game. Each try takes a few minutes.
 
-1. Press **X** → **Pokémon** → **Chimchar** → **Summary**. The first page names its **nature**.
+1. Press **X** → **Pokémon** → **Chimchar** → **Summary**, then press right once. The second page (the trainer memo) names its **nature**.
 2. Keep it if the nature is one of: **Hasty, Naive, Jolly, Timid, Adamant, Modest, Lonely, Naughty, Mild** or **Rash**. These raise Speed, Attack or Sp. Atk without lowering Attack or Sp. Atk. About 2 tries in 5 succeed.
 3. Otherwise press **R3**, choose **Continue**, and replay from the save before Route 201: pick Chimchar, battle the rival, check again.
 4. On the 15th try, keep whatever you get.
