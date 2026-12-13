@@ -11,6 +11,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: pages that refused access (with relay request, if any)
 -->
 
+### 00-setup-app-switching (device test only)
+- **Question**: In Gaming Mode on the Steam Deck, does bringing up the Steam menu or a guide tab over RetroArch pause the game (`pause_nonactive`), and does the game come back with picture, sound and buttons after that and after sleep?
+- **Tried**: RetroArch source (`pause_nonactive` defaults to true on every platform); Steam and libretro forum threads. See the Sacred Stones pack's research/device-compat.md SD-12. No report covers the Steam overlay or a Decky tab over RetroArch.
+- **Blocked**: none. Only a run on the device can answer this.
+
 ### e21-ch16-lord-promotion
 - **Question**: the ending's promote prompt (Yes/No) for Eirika then Ephraim, and whether the Lunar/Solar Brace needs level 10 to use.
 - **Tried**: ROM event code at 0x9F7400–0x9F7540 (Yes branch promotes; otherwise GIVE item 0x98 Lunar Brace to Eirika / 0x99 Solar Brace to Ephraim); the author's release notes (decline, then use the Brace); item descriptions. Level requirement not found in the item data read so far.

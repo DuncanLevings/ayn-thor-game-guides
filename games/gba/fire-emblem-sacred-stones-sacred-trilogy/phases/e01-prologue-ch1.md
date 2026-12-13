@@ -92,7 +92,7 @@ Sacred Trilogy changed parts of the game's save code, so test it once on your ow
 1. Start Chapter 1 from slot 1. On the map, open the map menu → **Suspend**. The game returns to the title screen.
 2. Choose **Resume Chapter**: you should be back on the same turn.
 3. Press **R3**. At the title screen choose **Restart Chapter** → slot 1: Chapter 1 starts from its beginning.
-4. **Back** → **Close Content**, wait a few seconds, load the game again: the title screen still offers slot 1.
+4. **L3** → **Close Content**, wait a few seconds, load the game again: the title screen still offers slot 1.
 
 If any of these fails, stop and re-check the Setup phase before going on.
 

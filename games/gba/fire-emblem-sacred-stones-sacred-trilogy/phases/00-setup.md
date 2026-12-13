@@ -2,12 +2,12 @@
 id: 00-setup
 title: "Setup"
 spoilerTitle: "Setup"
-summary: "RetroArch and mGBA on the Odin 3 Portal, the Sacred Trilogy 2.1.3 Full patch, save states locked out, and reset on R3."
+summary: "RetroArch and mGBA on the Steam Deck, the Sacred Trilogy 2.1.3 Full patch, save states locked out, and reset on R3."
 est: 40m
 deathRisk: low
 ---
 
-Do this once before the first file. Afterwards the patched game boots, no button or menu can save or load a state, R3 resets the game, and you know how to quit without losing a save. Menu names are from RetroArch 1.22.2; a newer version may move an item slightly.
+Do this once before the first file. Afterwards the patched game boots, no button or menu can save or load a state, R3 resets the game, and you know how to quit without losing a save. Menu names are from RetroArch 1.22.2; Steam's build may put an item slightly elsewhere.
 
 :::step{#00-setup-rom-check kind=prep priority=required est=3m}
 ### Check the ROM is the unpatched US release
@@ -23,12 +23,12 @@ Done when: the SHA-1 matches.
 
 :::step{#00-setup-install kind=prep priority=required est=5m}
 ### Install RetroArch and the mGBA core
-1. On the Odin 3 Portal, open **retroarch.com** → **Download** → **Android**, and install the stable 64-bit (aarch64) build, 1.22.2 or newer.
-2. Copy the checked ROM to the device, for example into a `ROMs/GBA` folder in internal storage.
-3. Open RetroArch → **Main Menu** → **Online Updater** → **Core Downloader** → **Nintendo - Game Boy Advance (mGBA)**.
+1. In Gaming Mode, open the **Store**, find **RetroArch** (free) and install it. On its store page, also add the free DLC **RetroArch - mGBA**: that's the GBA core, and Steam installs it with RetroArch.
+2. Copy the checked ROM to the Deck, for example into a `ROMs/GBA` folder in your home folder (`/home/deck/ROMs/GBA`). In Desktop Mode, a USB stick and the **Dolphin** file manager do it.
+3. Launch RetroArch from your Library; it opens in its own menu. Set its menu button before loading anything: **Settings** → **Input** → **Hotkeys** → **Menu Toggle**, then press **L3** (click the left stick) when asked. GBA games never read the stick buttons, and Steam keeps the Steam and Quick Access buttons for itself. Then **Main Menu** → **Configuration File** → **Save Current Configuration**.
 4. Go back to **Main Menu** → **Load Content**, open your ROM folder and pick the ROM. If asked, choose the **mGBA** core.
-5. When the game boots, note the message at the bottom of the screen saying which controller was configured (for example "Odin Controller"). Write it down; it matters if a button ever stops working.
-6. Open the RetroArch menu with the Android **Back** button and choose **Close Content**.
+5. When the game boots, note the message at the bottom of the screen saying which controller was configured. Write it down; it matters if a button ever stops working.
+6. Press **L3** to open the RetroArch menu and choose **Close Content**.
 
 This plain ROM is only a test. The next step makes the patched copy you'll actually play.
 
@@ -43,7 +43,7 @@ RetroArch applies a UPS patch automatically when it sits next to the ROM with th
 2. In your ROM folder on the device, make a **copy** of the checked US ROM and rename the copy to **`FE8 Trilogy.gba`**.
 3. Put the patch in the same folder and rename it to **`FE8 Trilogy.ups`**.
 4. **Load Content** → `FE8 Trilogy.gba` (mGBA core). The patched game is about twice the original's size, so the first boot can take a few seconds longer.
-5. Wait for the title screen, then **Back** → **Close Content**. You'll start the real file in the first story phase.
+5. Wait for the title screen, then **L3** → **Close Content**. You'll start the real file in the first story phase.
 6. Play the whole guide on this copy. Its save file (`FE8 Trilogy.srm`) is separate from the plain ROM's.
 
 The hack's author recommends mGBA, so keep the mGBA core.
@@ -57,18 +57,35 @@ Done when: the patched copy boots to the title screen.
 ### Lock out save states, rewind and replays
 Progress lives only in the game's own saves. This step removes every shortcut around them.
 
-1. Open the RetroArch menu (**Back**) → **Settings** → **Input** → **Hotkeys**.
+1. Open the RetroArch menu (**L3**) → **Settings** → **Input** → **Hotkeys**.
 2. For each of these, highlight it and press **Start**. Start clears the controller button, so the entry shows no button afterwards:
    - **Load State**, **Save State**, **Next Save State Slot**, **Previous Save State Slot**
    - **Rewind**
-   - **Play Replay**, **Record Replay**, **Halt Record/Replay**, **Save Replay Checkpoint**, **Prev Replay Checkpoint**, **Next Replay Checkpoint**, **Next Replay Slot**, **Previous Replay Slot**
+   - **Play Replay**, **Record Replay**, **Halt Record/Replay**, **Save Replay Checkpoint**, **Prev Replay Checkpoint**, **Next Replay Checkpoint**, **Next Replay Slot**, **Previous Replay Slot** (skip any your version doesn't list)
 3. In the same list, check that **Menu Toggle (Controller Combo)** and **Quit (Controller Combo)** are **None**. Never set either to Start + Select: that's part of the game's own reset combo.
 4. **Settings** → **Frame Throttle** → **Rewind**: **Rewind Support** off.
 5. **Settings** → **Saving**: **Auto Save State** off and **Auto Load State** off.
 6. **Settings** → **User Interface** → **Menu Item Visibility** → **Quick Menu**: turn off **Show 'Save States' Submenu**, **Show 'Save/Load State'**, **Show 'Undo Save/Load State'** and **Show 'Replay Controls'**.
 7. **Main Menu** → **Configuration File** → **Save Current Configuration**.
 
-Done when: Load Content → the game → Back opens a Quick Menu with no save-state, undo or replay entries, and no hotkey in the list from step 2 shows a button.
+Done when: Load Content → the game → **L3** opens a Quick Menu with no save-state, undo or replay entries, and no hotkey in the list from step 2 shows a button.
+:::
+
+:::step{#00-setup-keyboard-lockdown kind=prep priority=required est=8m}
+### Clear the keyboard keys for save states
+RetroArch also answers keyboard keys (F2 saves a state, F4 loads one, R rewinds), and the Steam Deck can send keys through Steam Input or its on-screen keyboard. Clearing the buttons didn't touch these, so clear them in RetroArch's settings file.
+
+1. Quit cleanly: **L3** → **Close Content** (if a game is loaded), then **Main Menu** → **Quit RetroArch**. RetroArch rewrites its settings file when it quits, so edit only while it's closed.
+2. Switch to **Desktop Mode** (**Steam button** → **Power** → **Switch to Desktop**) and open the **Dolphin** file manager. Press **Ctrl+H** to show hidden folders.
+3. Search your home folder for `retroarch.cfg`. If more than one turns up, use the one changed most recently: RetroArch just saved it.
+4. Open it in **Kate** (right-click → **Open With**). Find these five lines and change each value to `"nul"`, so they read like `input_save_state = "nul"`:
+   - `input_save_state`, `input_load_state`
+   - `input_state_slot_increase`, `input_state_slot_decrease`
+   - `input_rewind`
+5. Save the file and go back to Gaming Mode (the **Return to Gaming Mode** icon on the desktop).
+6. In Steam's controller settings for RetroArch, never map a button or back paddle to **F2**, **F4**, **F6**, **F7** or **R**.
+
+Done when: in RetroArch, **Settings** → **Input** → **Hotkeys** shows neither a key nor a button for Save State, Load State, the two slot entries and Rewind.
 :::
 
 :::step{#00-setup-reset-button kind=prep priority=required est=3m}
@@ -77,7 +94,7 @@ This is your reset after a death: one press, straight back to the title screen.
 
 1. **Settings** → **Input** → **Hotkeys** → **Reset Content**.
 2. When it asks for input, press **R3** (click the right stick). GBA games never read the stick buttons.
-3. Leave **Hotkey Enable** empty. If you'd rather need two buttons for a reset, set Hotkey Enable to **L2**, but then every hotkey needs L2 held, and you must check that **Back** still opens the menu.
+3. Leave **Hotkey Enable** empty. If you'd rather need two buttons for a reset, set Hotkey Enable to **L2**, but then every hotkey needs L2 held, so the menu becomes **L2 + L3**.
 4. **Main Menu** → **Configuration File** → **Save Current Configuration**.
 
 Done when: Reset Content shows R3.
@@ -88,20 +105,21 @@ Done when: Reset Content shows R3.
 1. Load `FE8 Trilogy.gba` and wait for the title screen.
 2. Press **R3**. The game restarts from the boot logos. That's the reset you'll use.
 3. The game's own reset is the fallback: hold exactly **A + B + Start + Select** (or **L + R + A + B**) together, nothing else. Sacred Trilogy keeps the original combo. Try it once from the title screen.
-4. To quit: **Back** → **Close Content**, then leave RetroArch from its **Main Menu** → **Quit**. Never swipe RetroArch away from Android's recent apps while a game is loaded; the last in-game save can be lost.
+4. To quit: **L3** → **Close Content**, then **Main Menu** → **Quit RetroArch**. Never close it with the **Steam button** → **Exit Game** while a game is loaded: that force-closes RetroArch, and the last in-game save can be lost.
 5. After every in-game save, wait about 10 seconds before leaving RetroArch. RetroArch writes the game's save to storage every 10 seconds.
 
 Done when: you've reset once with R3, once with the button combo, and quit once through Close Content.
 :::
 
-:::step{#00-setup-app-switching kind=prep priority=recommended est=4m}
-### Keep RetroArch alive while you read the guide
-You'll switch between the game and this guide many times per session.
+:::step{#00-setup-app-switching kind=prep priority=recommended est=4m verify="RetroArch pauses content that loses focus by default (pause_nonactive), but no report says whether bringing up the Steam menu or a guide tab over it in Gaming Mode counts as losing focus. To be confirmed while playing"}
+### Bring this guide up safely
+You'll bring this guide up over the game many times a session. On your own turn the map waits for you, so that's the time to do it.
 
-1. Android **Settings** → **Apps** → **RetroArch** → **Battery** (on some versions **App battery usage**) → **Unrestricted**.
-2. Load the game, wait for the title screen, then switch to this guide through recent apps and back again.
-3. The game should be paused while you're away and continue from the same screen.
-4. If RetroArch reloads or the game restarts instead, from then on make an in-game save (or a Suspend in a chapter) before long reads.
+1. Load the game and wait for the title screen. Bring this guide up, then go back to the game.
+2. The game should carry on from the same screen, with sound and buttons working.
+3. In a chapter, bring the guide up only during your own turn, never during the enemy phase or a battle animation. If RetroArch keeps running behind the guide, the enemy phase would play out unseen.
+4. Before putting the Deck to sleep, save or choose **Suspend** on the map menu, then wait about 10 seconds so RetroArch writes it to storage.
+5. If the game ever comes back frozen or silent, press **R3** and continue from the suspend or your last save.
 
-Done when: you've switched away and back once and the game continued where it was.
+Done when: you've brought the guide up once and gone back, and the game carried on where it was.
 :::

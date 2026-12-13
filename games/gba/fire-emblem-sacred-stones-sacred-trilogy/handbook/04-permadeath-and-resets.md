@@ -30,7 +30,7 @@ The moment a unit dies (its death message appears), do this:
 3. The chapter starts over from its beginning, with everything as it was when you last saved.
 4. Before you replay, read the step's risk note again and change the plan that failed (who stands where, who attacks first).
 
-Never quit by swiping RetroArch away; use **Close Content** (see the Setup phase).
+Never close RetroArch with Steam's **Exit Game**; use **Close Content** (see the Setup phase).
 
 Reset **only** after a death or a game over. Never to re-roll a missed attack, a critical hit, an item drop, a chance chest or a Survey result, and never to retry a turn that merely went badly. Steps that can go wrong in those ways say what to do instead. (With fixed growths, level-ups have nothing to re-roll.)
 
