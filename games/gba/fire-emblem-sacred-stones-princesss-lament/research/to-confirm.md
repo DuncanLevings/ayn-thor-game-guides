@@ -11,6 +11,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: pages that refused access (with relay request, if any)
 -->
 
+### 00-setup-app-switching (device test only)
+- **Question**: In Gaming Mode on the Steam Deck, does bringing up the Steam menu or a guide tab over RetroArch pause the game (`pause_nonactive`), and does the game come back with picture, sound and buttons after that and after sleep?
+- **Tried**: RetroArch source (`pause_nonactive` defaults to true on every platform); Steam and libretro forum threads. See the Sacred Stones pack's research/device-compat.md SD-12. No report covers the Steam overlay or a Decky tab over RetroArch.
+- **Blocked**: none. Only a run on the device can answer this.
+
 ### l24-ch21x-clear
 - **Question**: which unit gets the Seize command in Chapter 21x (Margaret, Na'amah, or both). Neither has the lord attribute; the hack uses the "multiple seize units" patch (L-S01 #1 patch list).
 - **Tried**: character and class attribute words for Margaret, Na'amah, Eirika, Ephraim (patched ROM); byte and halfword searches of the ROM for a unit-ID list holding Eirika, Ephraim and Margaret/Na'amah (no list found); vanilla decomp (seize usability code not in the saved files); FEU thread (a 1.6 report describes "the shaman" going to the throne at the end of 21x).

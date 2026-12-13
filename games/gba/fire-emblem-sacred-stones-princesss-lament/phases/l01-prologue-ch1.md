@@ -96,7 +96,7 @@ Lament changed the game's save code, so test it once on your own file before rel
 1. Let the Chapter 1 opening play until you control Eirika on the map.
 2. Map menu → **Suspend**. On the title screen choose **Resume Chapter**: you should be back on the same turn.
 3. Press **R3**. On the title screen choose **Restart Chapter** → slot 1. Chapter 1 should start again from its opening.
-4. **Back** → **Close Content**, wait 10 seconds, load the game again, and check that slot 1 shows Chapter 1.
+4. **L3** → **Close Content**, wait 10 seconds, load the game again, and check that slot 1 shows Chapter 1.
 
 If anything fails (Resume missing, a stall, slot 1 not showing Chapter 1), stop and re-check the clean-exit step in Setup before playing on.
 
