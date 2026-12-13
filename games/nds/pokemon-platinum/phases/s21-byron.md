@@ -53,7 +53,7 @@ Done when: you have the Mine Badge.
 
 :::step{#s21-byron-library kind=story priority=required est=10m}
 ### Go to the Library with your rival
-1. Your rival meets you outside the Gym. He won't let you leave Canalave until you've followed him, so go to the **Canalave Library** north of the Gym.
+1. Your rival meets you outside the Gym and leads you to the **Canalave Library**.
 2. Climb to the top floor. **Professor Rowan** and your friends talk about the three lakes' legendary Pokémon.
 3. An explosion shakes the city. Everyone splits up: your job is **Lake Valor**, east of Pastoria City.
 

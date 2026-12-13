@@ -167,6 +167,11 @@
     "s21-byron-byron",
     "s21-byron-gate-strength",
     "s21-byron-library",
-    "s21-byron-team-check"
+    "s21-byron-team-check",
+    "s22-lakes-valor-verity-fire-blast",
+    "s22-lakes-valor-verity-hp-up",
+    "s22-lakes-valor-verity-saturn",
+    "s22-lakes-valor-verity-team-check",
+    "s22-lakes-valor-verity-verity"
   ]
 }
