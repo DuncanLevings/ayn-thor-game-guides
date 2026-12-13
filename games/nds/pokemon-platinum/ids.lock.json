@@ -103,6 +103,15 @@
     "s10-solaceon-unown-letters",
     "s11-routes-210-215-catch",
     "s11-routes-210-215-route-210-south",
-    "s11-routes-210-215-route-215"
+    "s11-routes-210-215-route-215",
+    "s12-veilstone-coin-case",
+    "s12-veilstone-explosion",
+    "s12-veilstone-fly",
+    "s12-veilstone-maylene",
+    "s12-veilstone-poketch-apps",
+    "s12-veilstone-porygon",
+    "s12-veilstone-store",
+    "s12-veilstone-tag-battle",
+    "s12-veilstone-team-check"
   ]
 }
