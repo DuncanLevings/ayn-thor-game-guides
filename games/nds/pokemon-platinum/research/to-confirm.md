@@ -56,6 +56,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 `pastoria_city/scripts.s` and `events.json` (coordinates only; the in-game tile was not mapped). Bulbapedia not searched for the tile.
 - **Left**: read the town map or a short walk-through to locate the tile.
 
+### 00-setup-app-switching (PD-19)
+- **Question**: whether bringing up the Steam menu or the guide over RetroArch in Gaming Mode pauses the game cleanly (pause_nonactive is on by default) and returns with sound and controls.
+- **Tried**: RetroArch defaults (GBA SD-12), libretro/desmume issues (none about focus), Steam Deck searches (nothing for this core).
+- **Left**: a test on the Deck.
+
 ## Resolved
 
 <!-- Move entries here when settled: answer, source, date. -->
