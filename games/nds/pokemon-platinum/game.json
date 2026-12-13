@@ -6,7 +6,7 @@
   "platform": "nds",
   "edition": "DS, North American (US) English release, unpatched",
   "status": "in-progress",
-  "writtenThrough": "s08-route-208-hearthome",
+  "writtenThrough": "s09-fantina-route-209",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Steam) with the free DeSmuME core DLC",
