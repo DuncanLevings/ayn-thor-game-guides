@@ -8,8 +8,33 @@ est: 80m
 
 Raise the condition with Poffins first, then dance and act to win.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Raise Tough condition with Poffins — `c10-tough-normal-great-poffins` · prep / optional · SY-18
-- Win the Tough Normal Rank contest — `c10-tough-normal-great-rank-a` · collect / optional · SY-27
-- Win the Tough Great Rank contest — `c10-tough-normal-great-rank-b` · collect / optional
--->
+:::step{#c10-tough-normal-great-poffins kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
+### Get ready for Tough contests
+1. Give your contest Pokémon the **Yellow Scarf**.
+2. Teach it two **Tough** moves. For Milotic: **Wrap** and **Rain Dance** (both relearnable). Any Pokémon: check each move's category on its Summary contest page.
+3. The **Move Relearner** in Pastoria City brings back moves it learned by level for one **Heart Scale** each (dig them in the Underground). HMs can be taught again freely.
+
+Done when: it holds the Yellow Scarf and knows two Tough moves.
+:::
+
+:::step{#c10-tough-normal-great-rank-a kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
+### Win the Tough Normal Rank contest
+1. At the Contest Hall reception, enter **Tough**, **Normal Rank** with your contest Pokémon. It must hold the **Yellow Scarf** and know two Tough moves ([set up](step:c10-tough-normal-great-poffins)).
+2. **Visual:** fit the theme with as many matching accessories as you're allowed.
+3. **Dance:** match the leader's taps; when you lead, keep a steady rhythm.
+4. **Acting:** alternate your two Tough moves. Aim each at the judge whose meter is closest to full, unless another entrant is likely to reach five stars there first.
+5. If you lose, just enter again: nothing is lost.
+
+Done when: you've won Tough Normal Rank.
+:::
+
+:::step{#c10-tough-normal-great-rank-b kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
+### Win the Tough Great Rank contest
+1. At the Contest Hall reception, enter **Tough**, **Great Rank** with your contest Pokémon. It must hold the **Yellow Scarf** and know two Tough moves ([set up](step:c10-tough-normal-great-poffins)).
+2. **Visual:** fit the theme with as many matching accessories as you're allowed.
+3. **Dance:** match the leader's taps; when you lead, keep a steady rhythm.
+4. **Acting:** alternate your two Tough moves. Aim each at the judge whose meter is closest to full, unless another entrant is likely to reach five stars there first.
+5. If you lose, just enter again: nothing is lost.
+
+Done when: you've won Tough Great Rank.
+:::

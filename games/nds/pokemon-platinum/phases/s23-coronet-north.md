@@ -40,7 +40,7 @@ Done when: you have the items you want.
 3. When a Feebas bites, stay on that tile: the same tile works all day.
 4. Save first, and soft reset if it runs away.
 
-Feebas evolves into **Milotic**, one of the strongest Water types, once its Beauty is high enough. The guide covers that with the contest preparation; until then, it's a weak Pokémon.
+Feebas evolves into **Milotic**, one of the strongest Water types, once its Beauty is high enough. Want it on your team now? Six Poffins from the Veilstone Department Store do it ([how](step:c01-contest-prep-milotic)). Otherwise keep it unfed: an unevolved Feebas is the best contest Pokémon later.
 
 If this takes too long, skip it: the lake is open any day, and the Pokédex step comes back to it.
 

@@ -75,7 +75,7 @@ Done when: you have the Amulet Coin, the Spooky Plate and both TMs.
 :::step{#s08-route-208-hearthome-hearthome-gifts kind=collect priority=optional est=10m}
 ### Collect the Poffin Case, Shell Bell and Glitter Powder
 1. **Pokémon Fan Club** (house right of the Pokémon Center, with a contest sign): the chairman gives you the **Poffin Case**.
-2. **Contest Hall**: a girl named Keira gives **Glitter Powder**, and Johanna, Professor Rowan's assistant's mother, gives you a **Tuxedo** or **Dress** for contests. With the Poffin Case, the judge gives you a **Mild Poffin**.
+2. **Contest Hall**: a girl named Keira gives **Glitter Powder**, and Johanna, Professor Rowan's assistant's mother, gives you a **Tuxedo** or **Dress** for contests. With the Poffin Case, a rich boy in the lobby gives you a **Mild Poffin**: keep it for contest preparation.
 3. **South-east house, second floor**: an Ace Trainer gives you the **Shell Bell** (its holder heals a little each time it deals damage).
 4. Dowse near Amity Square's west gate for a hidden **Big Mushroom** (sells for a lot).
 
