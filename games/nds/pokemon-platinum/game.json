@@ -6,7 +6,7 @@
   "platform": "nds",
   "edition": "DS, North American (US) English release, unpatched",
   "status": "in-progress",
-  "writtenThrough": "s26-lake-acuity-rock-climb",
+  "writtenThrough": "s27-galactic-hq",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Steam) with the free DeSmuME core DLC",
