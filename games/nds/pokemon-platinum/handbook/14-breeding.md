@@ -24,7 +24,7 @@ The **Day Care** in Solaceon Town looks after up to two Pokémon.
 
 - **Species**: the first stage of the mother's line (or of the parent that isn't Ditto).
 - **Nature**: if the mother (or the Ditto) holds an **Everstone**, there's a 50 percent chance the baby gets her nature.
-- **IVs**: three of its six IVs are copied from the parents; the rest are random.
+- **IVs**: three of its six IVs are copied from the parents, picked at random; the rest are random. No held item changes which three. To improve a line, breed your best baby back in as a parent.
 - **Moves**: some moves the parents know can pass down, including moves the baby couldn't learn otherwise.
 
 ## Hatching faster

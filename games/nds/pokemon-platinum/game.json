@@ -5,7 +5,7 @@
   "series": "pokemon",
   "platform": "nds",
   "edition": "DS, North American (US) English release, unpatched",
-  "status": "in-progress",
+  "status": "complete",
   "writtenThrough": "w02-final-checklist",
   "goal": "full-100",
   "device": {
@@ -117,6 +117,7 @@
     "dx11-evolve-levels-2",
     "t07-ivs-breeding-1",
     "t08-ivs-breeding-2",
+    "t09-ivs-breeding-3",
     "l01-league-loop-1",
     "t02-vitamins-power-items",
     "t03-ev-training-1",

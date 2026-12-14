@@ -1,6 +1,3 @@
 # Phase notes — t07-ivs-breeding-1
 
-Research pass 2026-12-13.
-
-- Moved before l01 and t02 (2026-12-13): breeding after training wastes it; skeleton order changed, no published step affected.
-- Sources: `rates.md` RT-13 to RT-15, S001 `daycare.c` (Everstone nature 1 in 2), IV judge S001 `res/field/maps/battle_tower/scripts.s:1226-1290` + `src/overlay005/ov5_021F6454.c:407-447` (total IV tiers ≤90 / ≤120 / ≤150 / ≥151; best stat ≤15 / ≤25 / ≤30 / 31).
+Rewritten 2026-12-13 on owner request: middle-ground IV breeding for every member that can breed (right nature, 31 in the two main stats). Inheritance: 3 IVs copied, stat picks random with the Gen IV removal quirk, parent per pick random; no Power item or other held-item effect (S001 src/overlay005/daycare.c:376-445, no item check). Everstone nature 50% (SY-06). IV judge: total and highest stat, ties broken at random per ask, "can't be better" = 31, "fantastic" = 26 to 30 (S001 src/scrcmd*.c ScrCmd_JudgeStats, res/field/maps/battle_tower/scripts.s:1226-1265, res/text/battle_tower.json). Budget: about 40 Eggs per member (stop condition), Gible-class Eggs 40 cycles halved by Flame Body.

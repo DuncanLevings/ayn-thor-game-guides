@@ -21,7 +21,7 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 `route_224/scripts.s:12-24`, `common.s:1536-1548`, `main_menu_util.c:554`; no in-game source for either item.
 - **Left**: nothing in game data; only the owner's choice to mark them excluded.
 
-### AC-089 (fully furnish the secret base)
+### d14-underground-1-base — AC-089 (fully furnish the secret base)
 - **Question**: whether "fully furnish" means the current slot limit (10 with no flags) or 15 (needs 3 captured flags, other players).
 - **Tried**: S001 `src/underground.c:1112-1125`, `base_decoration.c:327-340`.
 - **Left**: the set's definition; if it needs 15, mark the achievement excluded.
