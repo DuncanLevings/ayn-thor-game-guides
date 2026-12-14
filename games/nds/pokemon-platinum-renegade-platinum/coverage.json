@@ -67,12 +67,18 @@
     {
       "id": "marshy-fen",
       "name": "Marshy Fen",
-      "desc": "Win the Fen Badge from Crasher Wake"
+      "desc": "Win the Fen Badge from Crasher Wake",
+      "steps": [
+        "s15-pastoria-wake"
+      ]
     },
     {
       "id": "crashing-waves",
       "name": "Crashing Waves",
-      "desc": "Beat Crasher Wake with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 44 afterwards"
+      "desc": "Beat Crasher Wake with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 44 afterwards",
+      "steps": [
+        "s15-pastoria-wake"
+      ]
     },
     {
       "id": "back-to-the-mines",
@@ -277,7 +283,10 @@
     {
       "id": "marine-reptilian",
       "name": "Marine Reptilian",
-      "desc": "Receive Lapras from the old lady in Pastoria"
+      "desc": "Receive Lapras from the old lady in Pastoria",
+      "steps": [
+        "s15-pastoria-lapras"
+      ]
     },
     {
       "id": "uneven-genes",
@@ -937,7 +946,10 @@
     {
       "id": "dex-047-parasect",
       "group": "National Pokédex",
-      "name": "#047 Parasect"
+      "name": "#047 Parasect",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-048-venonat",
@@ -1385,7 +1397,10 @@
     {
       "id": "dex-115-kangaskhan",
       "group": "National Pokédex",
-      "name": "#115 Kangaskhan"
+      "name": "#115 Kangaskhan",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-116-horsea",
@@ -1483,7 +1498,10 @@
     {
       "id": "dex-131-lapras",
       "group": "National Pokédex",
-      "name": "#131 Lapras"
+      "name": "#131 Lapras",
+      "steps": [
+        "s15-pastoria-lapras"
+      ]
     },
     {
       "id": "dex-132-ditto",
@@ -1888,7 +1906,10 @@
     {
       "id": "dex-195-quagsire",
       "group": "National Pokédex",
-      "name": "#195 Quagsire"
+      "name": "#195 Quagsire",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-196-espeon",
@@ -2493,7 +2514,10 @@
     {
       "id": "dex-286-breloom",
       "group": "National Pokédex",
-      "name": "#286 Breloom"
+      "name": "#286 Breloom",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-287-slakoth",
@@ -2700,17 +2724,26 @@
     {
       "id": "dex-316-gulpin",
       "group": "National Pokédex",
-      "name": "#316 Gulpin"
+      "name": "#316 Gulpin",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-317-swalot",
       "group": "National Pokédex",
-      "name": "#317 Swalot"
+      "name": "#317 Swalot",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-318-carvanha",
       "group": "National Pokédex",
-      "name": "#318 Carvanha"
+      "name": "#318 Carvanha",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-319-sharpedo",
@@ -2974,7 +3007,10 @@
     {
       "id": "dex-357-tropius",
       "group": "National Pokédex",
-      "name": "#357 Tropius"
+      "name": "#357 Tropius",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-358-chimecho",
@@ -3592,13 +3628,17 @@
       "group": "National Pokédex",
       "name": "#451 Skorupi",
       "steps": [
-        "s03-floaroma-windworks-skorupi-trade"
+        "s03-floaroma-windworks-skorupi-trade",
+        "s15-pastoria-catch"
       ]
     },
     {
       "id": "dex-452-drapion",
       "group": "National Pokédex",
-      "name": "#452 Drapion"
+      "name": "#452 Drapion",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-453-croagunk",
@@ -3611,12 +3651,18 @@
     {
       "id": "dex-454-toxicroak",
       "group": "National Pokédex",
-      "name": "#454 Toxicroak"
+      "name": "#454 Toxicroak",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-455-carnivine",
       "group": "National Pokédex",
-      "name": "#455 Carnivine"
+      "name": "#455 Carnivine",
+      "steps": [
+        "s15-pastoria-catch"
+      ]
     },
     {
       "id": "dex-456-finneon",
