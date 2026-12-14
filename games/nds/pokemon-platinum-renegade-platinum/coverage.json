@@ -645,7 +645,10 @@
     {
       "id": "take-heart",
       "name": "Take Heart",
-      "desc": "Hatch a Phione Egg (Manaphy + Ditto)"
+      "desc": "Hatch a Phione Egg (Manaphy + Ditto)",
+      "steps": [
+        "dx05-phione-dex-check-phione"
+      ]
     },
     {
       "id": "prince-of-the-sea",
@@ -694,7 +697,10 @@
     {
       "id": "signature-items",
       "name": "Signature Items",
-      "desc": "Get every item from the Item Fanatic in Floaroma"
+      "desc": "Get every item from the Item Fanatic in Floaroma",
+      "steps": [
+        "dx05-phione-dex-check-item-fanatic"
+      ]
     },
     {
       "id": "tower-tycoon",
@@ -4736,7 +4742,10 @@
     {
       "id": "dex-489-phione",
       "group": "National Pokédex",
-      "name": "#489 Phione"
+      "name": "#489 Phione",
+      "steps": [
+        "dx05-phione-dex-check-phione"
+      ]
     },
     {
       "id": "dex-490-manaphy",
@@ -4858,7 +4867,10 @@
     {
       "id": "star-national-dex",
       "group": "Trainer Card stars",
-      "name": "Complete the National Pokédex (all 493 are obtainable in Renegade Platinum)"
+      "name": "Complete the National Pokédex (all 493 are obtainable in Renegade Platinum)",
+      "steps": [
+        "dx05-phione-dex-check-dex-check"
+      ]
     },
     {
       "id": "star-super-contest",

@@ -1,0 +1,3 @@
+# Phase notes — dx05-phione-dex-check
+
+Research pass 2026-12-14. Sources: SE:505-511 (Phione: Manaphy + Ditto at the Solaceon Day Care), NPC:25-36 (Item Fanatic, Floaroma house right of the Pokémon Center, eight items for six species), SE:580-583 (the Azure Flute needs the diploma-level Pokédex: everything but the eleven mythicals), vanilla stages.md:519 and systems SY-30 (diploma in the Valor Lakefront hotel; the star follows the 482-caught count). Wild index: Ditto Maniac Tunnel 10%, Pikachu Trophy Garden, Farfetch'd honey/radar, Cubone Route 203, Chansey Route 209, Clamperl Routes 219/221 rods. Skeleton change: gotta-catch-em-all-renegade-platinum moves to a03-arceus-arceus, because 493 needs Arceus.

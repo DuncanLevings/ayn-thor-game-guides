@@ -116,7 +116,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 - `pitch-black-nightmare` → `p10-cresselia-darkrai-darkrai`
 - `the-sky-warrior` → `p02-route-224-shaymin-shaymin`
 - `the-original-one` → `a03-arceus-arceus`
-- `gotta-catch-em-all-renegade-platinum` → `dx05-phione-dex-check-dex-check`
+- `gotta-catch-em-all-renegade-platinum` → `a03-arceus-arceus`
 - `1-512` → `x09-shiny-legendary-1-resets`
 - `berry-nice` → `x08-berries-berries`
 - `signature-items` → `dx05-phione-dex-check-item-fanatic`
