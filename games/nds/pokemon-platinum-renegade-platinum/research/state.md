@@ -13,3 +13,4 @@
 - Next bounded investigation: after approval, Stage 4 starts with the handbook (02 changes topic first), then s01. Open for phase research: where the Dawn/Lucas and Barry rematches for `hisui-region` and `adventure-companions` happen; Saturn's Route 212 event order (s10); the RD-32 starter variant; level-100 and shiny budgets are planning budgets (RD-41/42).
 - Search/time budget and stopping condition: Stage 2 used ~8 web searches and 18 fetches; RD-90 is file work only
 - Gate / owner checkpoint status: intake ✅ (2026-12-12); research gate ✅ (2026-12-13); route skeleton pending
+- 2026-12-14 type audit: the ROM's personal data has 49 changed types (20 Gen 6 Fairy + 29 custom); handbook 02 matches. `Pokemon Changes.txt` lacks type blocks for some custom typings (e.g. Altaria), so check types against handbook 02 or pl_personal, not that file. Fixed Sceptile (p02), Flygon and Altaria (p05), and Gardevoir and Mr. Mime (s31, s32).

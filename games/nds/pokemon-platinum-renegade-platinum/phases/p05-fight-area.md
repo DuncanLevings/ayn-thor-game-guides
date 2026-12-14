@@ -66,7 +66,7 @@ Done when: you have the Scope Lens.
 
 :::plan
 1. For Heather, **Electric**, **Rock** and **Ice** moves knock out most of her team; use **Ice** on Dragonite (four times damage), and Steel or Poison on Togekiss.
-2. For Wyver, **Ice** moves hit four times as hard on **Flygon**, **Altaria**, **Garchomp**, **Salamence** and **Dragonite**. Use **Fairy** or **Dragon** moves on **Kingdra**.
+2. For Wyver, **Ice** moves hit four times as hard on **Garchomp**, **Salamence** and **Dragonite**, and twice on **Flygon** (Bug and Dragon in this game). **Altaria** is Dragon and Fairy here: use **Steel**, **Poison** or **Ice** on it. Use **Fairy** or **Dragon** moves on **Kingdra**.
 3. Hit **Salamence** twice to break its Focus Sash before it sets up.
 4. If you lose, reset to your save and try again.
 :::

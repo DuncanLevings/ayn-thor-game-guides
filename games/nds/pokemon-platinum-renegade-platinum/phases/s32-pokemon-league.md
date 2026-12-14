@@ -106,7 +106,7 @@ Done when: Flint is beaten.
 :::
 
 :::plan
-1. A **Dark** type takes no damage from Psychic moves; **Dark**, **Ghost** and **Bug** moves hit most of his team hard.
+1. **Dark**, **Ghost** and **Bug** moves hit most of his team hard. **Gardevoir** and **Mr. Mime** are Psychic and Fairy here: use **Ghost**, **Steel** or **Poison** on them, and keep your Dark types away from their Fairy moves.
 2. Knock out the screen setters first.
 3. Use **Fire** or **Ground** moves on **Metagross** and **Bronzong**, and **Flying**, **Ghost** or **Fairy** moves on **Gallade**.
 :::

@@ -27,7 +27,7 @@ A man at Victory Road's exit won't let you reach the League until you've been to
 
 :::plan
 1. **Fighting** moves knock out **Weavile** (four times damage). Knock **Electrode** out fast, before its Light Screen and Explosion; **Ground** moves hit it hard.
-2. Finish **Sceptile** in one hit if you can, before its berry and Unburden kick in. **Ice**, **Fire**, **Flying** and **Bug** moves hit it hard.
+2. Finish **Sceptile** in one hit if you can, before its berry and Unburden kick in. It is Grass and Dragon in this game: **Ice** moves hit it four times as hard, and **Flying**, **Bug**, **Poison**, **Dragon** and **Fairy** moves twice.
 3. Use **Electric** or **Rock** moves on **Crobat**, and **Water**, **Ground** or **Rock** moves on **Arcanine**.
 4. If you lose, reset to your save and try again.
 :::
