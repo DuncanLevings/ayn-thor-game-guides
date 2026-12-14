@@ -414,7 +414,10 @@
     {
       "id": "ancestor-of-all",
       "name": "Ancestor of All",
-      "desc": "Catch Mew in Route 201 without using the Master Ball"
+      "desc": "Catch Mew in Route 201 without using the Master Ball",
+      "steps": [
+        "x04-mythicals-mew-jirachi-mew"
+      ]
     },
     {
       "id": "bolt-of-lightning",
@@ -498,7 +501,10 @@
     {
       "id": "wish-maker",
       "name": "Wish Maker",
-      "desc": "Catch Jirachi in the Solaceon Ruins without using the Master Ball"
+      "desc": "Catch Jirachi in the Solaceon Ruins without using the Master Ball",
+      "steps": [
+        "x04-mythicals-mew-jirachi-jirachi"
+      ]
     },
     {
       "id": "space-virus",
@@ -1751,7 +1757,10 @@
     {
       "id": "dex-151-mew",
       "group": "National Pokédex",
-      "name": "#151 Mew"
+      "name": "#151 Mew",
+      "steps": [
+        "x04-mythicals-mew-jirachi-mew"
+      ]
     },
     {
       "id": "dex-152-chikorita",
@@ -3388,7 +3397,10 @@
     {
       "id": "dex-385-jirachi",
       "group": "National Pokédex",
-      "name": "#385 Jirachi"
+      "name": "#385 Jirachi",
+      "steps": [
+        "x04-mythicals-mew-jirachi-jirachi"
+      ]
     },
     {
       "id": "dex-386-deoxys",
