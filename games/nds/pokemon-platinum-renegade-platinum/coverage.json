@@ -2348,7 +2348,10 @@
     {
       "id": "dex-219-magcargo",
       "group": "National Pokédex",
-      "name": "#219 Magcargo"
+      "name": "#219 Magcargo",
+      "steps": [
+        "p07-stark-mountain-catch"
+      ]
     },
     {
       "id": "dex-220-swinub",

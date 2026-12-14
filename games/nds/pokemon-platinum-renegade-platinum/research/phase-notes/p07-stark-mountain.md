@@ -1,0 +1,3 @@
+# Phase notes — p07-stark-mountain
+
+Research pass 2026-12-14. Sources: TP:1596-1640 (Mars and Jupiter Lv 77-78 with full sets; 16 interior trainers Lv 78; Dragon Tamer Darien outside) and the ROM: STARK_MOUNTAIN_ROOM_1 text 262 (Mars then Jupiter; both quit; Charon t8-9), ROOM_2 text 263 (Buck partner, heals), ROOM_3 text 264 (Charon, Looker's arrest, Heatran escapes). Ball changes: room 2 TM50 → Rare Candy (TM50 comes from Flint in s29); room 1 Full Heal moved. Hidden items unchanged. The room 1 rift with Red Chain/Red Orb text (t10-15) belongs to the Groudon event (p11). The room 3 Magma Stone gift is given after catching Heatran (SE:473), so it goes in p08. Wild: Magcargo 20% interior, 10% entrance.
