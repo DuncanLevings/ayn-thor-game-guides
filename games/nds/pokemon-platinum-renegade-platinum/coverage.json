@@ -509,27 +509,42 @@
     {
       "id": "refracting-light",
       "name": "Refracting Light",
-      "desc": "Catch Latias in Fullmoon Island without using the Master Ball"
+      "desc": "Catch Latias in Fullmoon Island without using the Master Ball",
+      "steps": [
+        "p11-latis-weather-trio-latias"
+      ]
     },
     {
       "id": "jet-plane",
       "name": "Jet Plane",
-      "desc": "Catch Latios in Fullmoon Island without using the Master Ball"
+      "desc": "Catch Latios in Fullmoon Island without using the Master Ball",
+      "steps": [
+        "p11-latis-weather-trio-latios"
+      ]
     },
     {
       "id": "primordial-sea",
       "name": "Primordial Sea",
-      "desc": "Catch Kyogre in Mt. Coronet without using the Master Ball"
+      "desc": "Catch Kyogre in Mt. Coronet without using the Master Ball",
+      "steps": [
+        "p11-latis-weather-trio-kyogre"
+      ]
     },
     {
       "id": "desolate-land",
       "name": "Desolate Land",
-      "desc": "Catch Groudon in Stark Mountain without using the Master Ball"
+      "desc": "Catch Groudon in Stark Mountain without using the Master Ball",
+      "steps": [
+        "p11-latis-weather-trio-groudon"
+      ]
     },
     {
       "id": "dragon-ascent",
       "name": "Dragon Ascent",
-      "desc": "Catch Rayquaza in the Pokémon League without using the Master Ball"
+      "desc": "Catch Rayquaza in the Pokémon League without using the Master Ball",
+      "steps": [
+        "p11-latis-weather-trio-rayquaza"
+      ]
     },
     {
       "id": "wish-maker",
@@ -3568,27 +3583,42 @@
     {
       "id": "dex-380-latias",
       "group": "National Pokédex",
-      "name": "#380 Latias"
+      "name": "#380 Latias",
+      "steps": [
+        "p11-latis-weather-trio-latias"
+      ]
     },
     {
       "id": "dex-381-latios",
       "group": "National Pokédex",
-      "name": "#381 Latios"
+      "name": "#381 Latios",
+      "steps": [
+        "p11-latis-weather-trio-latios"
+      ]
     },
     {
       "id": "dex-382-kyogre",
       "group": "National Pokédex",
-      "name": "#382 Kyogre"
+      "name": "#382 Kyogre",
+      "steps": [
+        "p11-latis-weather-trio-kyogre"
+      ]
     },
     {
       "id": "dex-383-groudon",
       "group": "National Pokédex",
-      "name": "#383 Groudon"
+      "name": "#383 Groudon",
+      "steps": [
+        "p11-latis-weather-trio-groudon"
+      ]
     },
     {
       "id": "dex-384-rayquaza",
       "group": "National Pokédex",
-      "name": "#384 Rayquaza"
+      "name": "#384 Rayquaza",
+      "steps": [
+        "p11-latis-weather-trio-rayquaza"
+      ]
     },
     {
       "id": "dex-385-jirachi",
