@@ -678,7 +678,10 @@
     {
       "id": "dex-011-metapod",
       "group": "National Pokédex",
-      "name": "#011 Metapod"
+      "name": "#011 Metapod",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-012-butterfree",
@@ -696,7 +699,10 @@
     {
       "id": "dex-014-kakuna",
       "group": "National Pokédex",
-      "name": "#014 Kakuna"
+      "name": "#014 Kakuna",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-015-beedrill",
@@ -1025,7 +1031,10 @@
     {
       "id": "dex-064-kadabra",
       "group": "National Pokédex",
-      "name": "#064 Kadabra"
+      "name": "#064 Kadabra",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-065-alakazam",
@@ -1110,7 +1119,10 @@
     {
       "id": "dex-078-rapidash",
       "group": "National Pokédex",
-      "name": "#078 Rapidash"
+      "name": "#078 Rapidash",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-079-slowpoke",
@@ -1227,12 +1239,18 @@
     {
       "id": "dex-096-drowzee",
       "group": "National Pokédex",
-      "name": "#096 Drowzee"
+      "name": "#096 Drowzee",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-097-hypno",
       "group": "National Pokédex",
-      "name": "#097 Hypno"
+      "name": "#097 Hypno",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-098-krabby",
@@ -1296,7 +1314,10 @@
     {
       "id": "dex-108-lickitung",
       "group": "National Pokédex",
-      "name": "#108 Lickitung"
+      "name": "#108 Lickitung",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-109-koffing",
@@ -1386,7 +1407,10 @@
     {
       "id": "dex-123-scyther",
       "group": "National Pokédex",
-      "name": "#123 Scyther"
+      "name": "#123 Scyther",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-124-jynx",
@@ -1406,12 +1430,18 @@
     {
       "id": "dex-127-pinsir",
       "group": "National Pokédex",
-      "name": "#127 Pinsir"
+      "name": "#127 Pinsir",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-128-tauros",
       "group": "National Pokédex",
-      "name": "#128 Tauros"
+      "name": "#128 Tauros",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-129-magikarp",
@@ -2130,7 +2160,10 @@
     {
       "id": "dex-241-miltank",
       "group": "National Pokédex",
-      "name": "#241 Miltank"
+      "name": "#241 Miltank",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-242-blissey",
@@ -2250,7 +2283,10 @@
     {
       "id": "dex-262-mightyena",
       "group": "National Pokédex",
-      "name": "#262 Mightyena"
+      "name": "#262 Mightyena",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-263-zigzagoon",
@@ -2263,7 +2299,10 @@
     {
       "id": "dex-264-linoone",
       "group": "National Pokédex",
-      "name": "#264 Linoone"
+      "name": "#264 Linoone",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-265-wurmple",
@@ -2431,7 +2470,10 @@
     {
       "id": "dex-288-vigoroth",
       "group": "National Pokédex",
-      "name": "#288 Vigoroth"
+      "name": "#288 Vigoroth",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-289-slaking",
@@ -2844,7 +2886,10 @@
     {
       "id": "dex-352-kecleon",
       "group": "National Pokédex",
-      "name": "#352 Kecleon"
+      "name": "#352 Kecleon",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-353-shuppet",
@@ -2894,7 +2939,10 @@
     {
       "id": "dex-359-absol",
       "group": "National Pokédex",
-      "name": "#359 Absol"
+      "name": "#359 Absol",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-360-wynaut",
@@ -3151,7 +3199,10 @@
     {
       "id": "dex-402-kricketune",
       "group": "National Pokédex",
-      "name": "#402 Kricketune"
+      "name": "#402 Kricketune",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-403-shinx",
@@ -3222,12 +3273,18 @@
     {
       "id": "dex-413-wormadam",
       "group": "National Pokédex",
-      "name": "#413 Wormadam"
+      "name": "#413 Wormadam",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-414-mothim",
       "group": "National Pokédex",
-      "name": "#414 Mothim"
+      "name": "#414 Mothim",
+      "steps": [
+        "s12-veilstone-catch"
+      ]
     },
     {
       "id": "dex-415-combee",
@@ -3602,7 +3659,10 @@
     {
       "id": "dex-474-porygonz",
       "group": "National Pokédex",
-      "name": "#474 Porygon-Z"
+      "name": "#474 Porygon-Z",
+      "steps": [
+        "s12-veilstone-veilstone"
+      ]
     },
     {
       "id": "dex-475-gallade",

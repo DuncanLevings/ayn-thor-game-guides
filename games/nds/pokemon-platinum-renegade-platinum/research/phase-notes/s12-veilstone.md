@@ -1,0 +1,8 @@
+# Phase notes — s12-veilstone
+
+Research pass 2026-12-13. Vanilla order from `pokemon-platinum/phases/s11-routes-210-215*` and `s12-veilstone*`; RP from S200 (TP:503-547, WP Route 210 South/215, IC:14-264, EC:13-60, PC:6346) and the ROM (`mapcheck.cjs`, hidden-item table).
+
+- **Route 210 south (script 447):** Psyduck block + Secret Potion (Cynthia, later) unchanged. Balls Max Repel, Life Orb (was Super Repel), TM22 SolarBeam (was Nest Ball), Hyper Potion; TM51 Roost gift. Hidden Full Heal, two Ultra Balls, Rare Candy, Hyper Potion. Trainers TP Lv 31-33 (Collectors Fernando/Edwin with Dratini/Dragonair, Bagon/Shelgon; Waitress Kati in the café).
+- **Route 215 (script 468):** balls Razor Fang (was Hyper Potion), Full Heal, Max Ether, TM83 Hyper Voice (was TM34; IC:41 renames Natural Gift), BlackGlasses (was Fist Plate), Razor Claw (was HP Up); TM66 gift. Hidden Revive, Ultra Ball, Iron. Trainers Lv 33-35.
+- **Veilstone (script 136):** balls Full Incense, TM79 Dark Pulse (was Rare Candy), Star Piece; TM63 gift; hidden PP Up, Calcium, Star Piece. Store 3F stone counter (RD-90: all ten stones + Oval Stone, Everstone, Hard Stone). Store 5F Bertha gives TM26 Earthquake (text 152 lines 11-12). North-east house Dubious Disc (text 159 lines 9-11); Porygon2 evolves by using it (PC:6346). South-east house Coin Case; Game Corner TM64 (IC:245). South-west house Fighting-type Master (post-game). Veilstone grunts and Dragon Tamer Nils (TP:547-551) belong with the warehouse event (s13).
+- **Evolutions used in text:** Scyther → Scizor by using a Metal Coat (EC:16); Kadabra → Alakazam at 36 (EC:57).

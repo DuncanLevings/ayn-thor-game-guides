@@ -9,8 +9,50 @@ recommendedLevel: "33–37"
 
 Veilstone's Dept. Store sells every evolution stone.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Route 210 south and Route 215 — `s12-veilstone-routes` · story / required
-- Veilstone: Dept. Store, Game Corner, Dubious Disc — `s12-veilstone-veilstone` · collect / recommended · RD-18
-- Catch the new Pokémon on Routes 210 and 215 — `s12-veilstone-catch` · collect / optional · dex: Metapod, Kakuna, Kadabra, Rapidash, Drowzee, Hypno, Lickitung, Scyther, Pinsir, Tauros, Miltank, Mightyena, Linoone, Vigoroth, Kecleon, Absol, Kricketune, Wormadam, Mothim
--->
+::area[Routes 210 and 215]{ends="you reach Veilstone City"}
+
+:::step{#s12-veilstone-routes kind=story priority=required est=25m}
+### Cross Route 210 south and Route 215
+1. North of Solaceon, **Route 210** climbs through tall grass. A crowd of **Psyduck** blocks the way north for now; you'll come back later.
+2. Ten trainers here have Pokémon at levels 31 to 33, including two Collectors with Dratini, Dragonair, Bagon and Shelgon.
+3. A girl on the hill gives you **TM51 Roost** (heals half your HP). Pick up the **Life Orb** (its holder hits harder but loses a little HP each attack), **TM22 SolarBeam**, a **Max Repel** and a **Hyper Potion**, and search for the hidden **Ultra Balls**, **Rare Candy**, **Full Heal** and **Hyper Potion**.
+4. The **Café Cabin** sells **Moomoo Milk** (heals 100 HP).
+5. Turn east onto **Route 215**. Rain falls here all the time: Water moves are stronger and Fire moves weaker. Eight trainers have Pokémon at levels 33 to 35.
+6. A Black Belt on the ramps gives you **TM66 Payback**. Pick up **TM83 Hyper Voice**, the **BlackGlasses** (boost Dark moves), the **Razor Fang**, the **Razor Claw**, a **Max Ether** and a **Full Heal**, and search for the hidden **Revive**, **Ultra Ball** and **Iron**.
+7. Walk east into **Veilstone City**.
+
+Done when: you're in Veilstone City.
+:::
+
+::area[Veilstone City]{ends="you head for the Veilstone Gym"}
+
+:::step{#s12-veilstone-veilstone kind=collect priority=recommended est=25m collects="dex-474-porygonz" learn="hb:12-evolution#stones-and-held-items"}
+### Collect Veilstone's gifts and stock up
+1. **Dept. Store**:
+   - **3rd floor**: the Stone Corner sells all the evolution stones, plus the **Oval Stone**, **Everstone** and **Hard Stone**.
+   - **Rooftop (5th floor)**: **Bertha** of the Elite Four gives you **TM26 Earthquake**.
+   - Talk to the staff and shoppers on each floor: several hand out small gifts.
+2. **North-east house**: a man gives you the **Dubious Disc**. Use it on your **Porygon2** from the Bag: it evolves into **Porygon-Z** straight away.
+3. **South-east house**: a woman gives you the **Coin Case** for the **Game Corner**. The Game Corner's prize counter sells held items such as the **Life Orb** and **Wise Glasses** for coins. A man there gives **TM64 Explosion** if you win ten bonus rounds in a row: optional.
+4. Around town, pick up **TM79 Dark Pulse**, the **Full Incense** and a **Star Piece**, and search for the hidden **PP Up**, **Calcium** and **Star Piece**. A townsperson gives **TM63 Embargo**.
+5. A trainer in the south-west house wants a Fighting-type battle: that's for after the story.
+
+Done when: you have TM26 and the Coin Case, and Porygon-Z if you want it.
+:::
+
+:::step{#s12-veilstone-catch kind=collect priority=optional est=20m collects="dex-011-metapod,dex-014-kakuna,dex-064-kadabra,dex-078-rapidash,dex-096-drowzee,dex-097-hypno,dex-108-lickitung,dex-123-scyther,dex-127-pinsir,dex-128-tauros,dex-241-miltank,dex-262-mightyena,dex-264-linoone,dex-288-vigoroth,dex-352-kecleon,dex-359-absol,dex-402-kricketune,dex-413-wormadam,dex-414-mothim" learn="hb:11-catching#honey-trees"}
+### Optional: catch the new Pokémon on Routes 210 and 215
+Times of day don't matter here.
+
+1. **Route 210 south** grass: **Kricketune** and **Nuzleaf** (common), **Scyther** (about 1 in 7), **Pinsir**, **Miltank** and **Tauros** (about 1 in 10 each), **Rapidash** (about 1 in 20). Use the **Poké Radar** for **Kecleon**.
+2. **Route 210 honey tree**: **Wormadam** and **Mothim** (about 1 in 10 each).
+3. **Route 215** grass: **Drowzee** (common), **Lickitung** and **Kadabra** (about 1 in 7 each), **Mightyena** and **Linoone** (about 1 in 10 each), **Hypno** (about 1 in 20). Use the **Poké Radar** for **Absol**.
+4. **Route 215 honey tree**: **Vigoroth**, **Metapod** and **Kakuna** (about 1 in 5 each).
+
+Worth considering for your team:
+- **Scyther**: Bug and Flying, fast and strong; becomes **Scizor** when you use a **Metal Coat** (Route 207) on it.
+- **Absol**: a hard-hitting Dark type.
+- **Kadabra**: a fast special attacker, strong against the Fighting-type Gym here; becomes **Alakazam** at 36 in this game.
+
+Done when: the ones you want show as caught in the Pokédex.
+:::
