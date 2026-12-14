@@ -115,12 +115,18 @@
     {
       "id": "beacon-in-sight",
       "name": "Beacon in Sight",
-      "desc": "Win the Beacon Badge from Volkner"
+      "desc": "Win the Beacon Badge from Volkner",
+      "steps": [
+        "s29-sunyshore-volkner"
+      ]
     },
     {
       "id": "do-you-know-thunderbolt",
       "name": "Do You Know Thunderbolt?",
-      "desc": "Beat Volkner with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 62 afterwards"
+      "desc": "Beat Volkner with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 62 afterwards",
+      "steps": [
+        "s29-sunyshore-volkner"
+      ]
     },
     {
       "id": "menacing-piano",
@@ -1392,7 +1398,10 @@
     {
       "id": "dex-099-kingler",
       "group": "National Pokédex",
-      "name": "#099 Kingler"
+      "name": "#099 Kingler",
+      "steps": [
+        "s29-sunyshore-catch"
+      ]
     },
     {
       "id": "dex-100-voltorb",
@@ -1550,7 +1559,10 @@
     {
       "id": "dex-121-starmie",
       "group": "National Pokédex",
-      "name": "#121 Starmie"
+      "name": "#121 Starmie",
+      "steps": [
+        "s29-sunyshore-catch"
+      ]
     },
     {
       "id": "dex-122-mrmime",
@@ -1708,7 +1720,10 @@
     {
       "id": "dex-143-snorlax",
       "group": "National Pokédex",
-      "name": "#143 Snorlax"
+      "name": "#143 Snorlax",
+      "steps": [
+        "s29-sunyshore-catch"
+      ]
     },
     {
       "id": "dex-144-articuno",
@@ -1954,7 +1969,10 @@
     {
       "id": "dex-180-flaaffy",
       "group": "National Pokédex",
-      "name": "#180 Flaaffy"
+      "name": "#180 Flaaffy",
+      "steps": [
+        "s29-sunyshore-catch"
+      ]
     },
     {
       "id": "dex-181-ampharos",
@@ -2267,7 +2285,10 @@
     {
       "id": "dex-224-octillery",
       "group": "National Pokédex",
-      "name": "#224 Octillery"
+      "name": "#224 Octillery",
+      "steps": [
+        "s29-sunyshore-catch"
+      ]
     },
     {
       "id": "dex-225-delibird",
@@ -2814,7 +2835,10 @@
     {
       "id": "dex-301-delcatty",
       "group": "National Pokédex",
-      "name": "#301 Delcatty"
+      "name": "#301 Delcatty",
+      "steps": [
+        "s29-sunyshore-catch"
+      ]
     },
     {
       "id": "dex-302-sableye",
@@ -2965,7 +2989,10 @@
     {
       "id": "dex-321-wailord",
       "group": "National Pokédex",
-      "name": "#321 Wailord"
+      "name": "#321 Wailord",
+      "steps": [
+        "s29-sunyshore-catch"
+      ]
     },
     {
       "id": "dex-322-numel",
@@ -3534,7 +3561,10 @@
     {
       "id": "dex-404-luxio",
       "group": "National Pokédex",
-      "name": "#404 Luxio"
+      "name": "#404 Luxio",
+      "steps": [
+        "s29-sunyshore-catch"
+      ]
     },
     {
       "id": "dex-405-luxray",
