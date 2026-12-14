@@ -5,7 +5,7 @@ Facts research couldn't settle yet. Stage 2 items are settled by the ROM check (
 ## Open
 
 ### RD-90 leftovers (script-driven, settle in phase research)
-- **Question**: Contest Hall pass check, villa/Ribbon Society sales, order and triggers of the new story events (Master Ball settled in s26: Cyrus still gives it, GALACTIC_HQ_4F script unchanged)
+- **Question**: villa/Ribbon Society sales, order and triggers of the new story events (Master Ball settled in s26: Cyrus still gives it, GALACTIC_HQ_4F script unchanged)
 - **Tried**: all S200 files; file diff of the patched ROM (contest, Underground, Frontier, Safari and shop data settled; the script archive changed, so these need the scripts)
 - **Next**: decode the relevant map scripts in the phase that holds each, else in play
 

@@ -4935,7 +4935,10 @@
     {
       "id": "star-super-contest",
       "group": "Trainer Card stars",
-      "name": "Win a Master Rank Super Contest"
+      "name": "Win a Master Rank Super Contest",
+      "steps": [
+        "c03-contest-ultra-master-master"
+      ]
     },
     {
       "id": "star-underground-flag",
