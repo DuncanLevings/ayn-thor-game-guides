@@ -1257,7 +1257,10 @@
     {
       "id": "dex-087-dewgong",
       "group": "National Pokédex",
-      "name": "#087 Dewgong"
+      "name": "#087 Dewgong",
+      "steps": [
+        "s26-galactic-hq-catch"
+      ]
     },
     {
       "id": "dex-088-grimer",
@@ -1571,7 +1574,10 @@
     {
       "id": "dex-130-gyarados",
       "group": "National Pokédex",
-      "name": "#130 Gyarados"
+      "name": "#130 Gyarados",
+      "steps": [
+        "s26-galactic-hq-catch"
+      ]
     },
     {
       "id": "dex-131-lapras",
@@ -2037,7 +2043,10 @@
     {
       "id": "dex-202-wobbuffet",
       "group": "National Pokédex",
-      "name": "#202 Wobbuffet"
+      "name": "#202 Wobbuffet",
+      "steps": [
+        "s26-galactic-hq-catch"
+      ]
     },
     {
       "id": "dex-203-girafarig",
@@ -3183,7 +3192,10 @@
     {
       "id": "dex-364-sealeo",
       "group": "National Pokédex",
-      "name": "#364 Sealeo"
+      "name": "#364 Sealeo",
+      "steps": [
+        "s26-galactic-hq-catch"
+      ]
     },
     {
       "id": "dex-365-walrein",
