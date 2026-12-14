@@ -83,12 +83,18 @@
     {
       "id": "back-to-the-mines",
       "name": "Back to the Mines",
-      "desc": "Win the Mine Badge from Byron"
+      "desc": "Win the Mine Badge from Byron",
+      "steps": [
+        "s22-byron-byron"
+      ]
     },
     {
       "id": "netherite-pickaxe",
       "name": "Netherite Pickaxe",
-      "desc": "Beat Byron with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 53 afterwards"
+      "desc": "Beat Byron with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 53 afterwards",
+      "steps": [
+        "s22-byron-byron"
+      ]
     },
     {
       "id": "frosty-icicles",
