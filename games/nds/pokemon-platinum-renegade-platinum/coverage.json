@@ -482,17 +482,26 @@
     {
       "id": "rock-golem",
       "name": "Rock Golem",
-      "desc": "Catch Regirock in Route 228 without using the Master Ball"
+      "desc": "Catch Regirock in Route 228 without using the Master Ball",
+      "steps": [
+        "x07-regis-regirock"
+      ]
     },
     {
       "id": "ice-golem",
       "name": "Ice Golem",
-      "desc": "Catch Regice in Mt. Coronet without using the Master Ball"
+      "desc": "Catch Regice in Mt. Coronet without using the Master Ball",
+      "steps": [
+        "x07-regis-regice"
+      ]
     },
     {
       "id": "steel-golem",
       "name": "Steel Golem",
-      "desc": "Catch Registeel in Iron Island without using the Master Ball"
+      "desc": "Catch Registeel in Iron Island without using the Master Ball",
+      "steps": [
+        "x07-regis-registeel"
+      ]
     },
     {
       "id": "refracting-light",
@@ -3514,17 +3523,26 @@
     {
       "id": "dex-377-regirock",
       "group": "National Pokédex",
-      "name": "#377 Regirock"
+      "name": "#377 Regirock",
+      "steps": [
+        "x07-regis-regirock"
+      ]
     },
     {
       "id": "dex-378-regice",
       "group": "National Pokédex",
-      "name": "#378 Regice"
+      "name": "#378 Regice",
+      "steps": [
+        "x07-regis-regice"
+      ]
     },
     {
       "id": "dex-379-registeel",
       "group": "National Pokédex",
-      "name": "#379 Registeel"
+      "name": "#379 Registeel",
+      "steps": [
+        "x07-regis-registeel"
+      ]
     },
     {
       "id": "dex-380-latias",

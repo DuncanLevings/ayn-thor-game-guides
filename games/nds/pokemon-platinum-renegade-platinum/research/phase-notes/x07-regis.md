@@ -1,0 +1,3 @@
+# Phase notes — x07-regis
+
+Research pass 2026-12-14. Sources: SE:290-321 (Regirock Route 228, Regice in Mt. Coronet's Route 216 room, Registeel on Iron Island B3F, all Lv 60; Relicanth and Wailord in the party; glowing tiles, then the statue; leave and re-enter to respawn; available after the Distortion World). RD-06 / CL:191 Wailmer evolution bug. PC learnsets give Lv 60 moves: Regirock Sandstorm, Stone Edge, Superpower, Hyper Beam; Regice Hail, Ice Beam, Superpower, Hyper Beam; Registeel's list is long at the top, so the step names only the certain ones. Wailord: WP Route 230 Super Rod 10%, Route 222 5%. Relicanth: Celestic pond (s17). The cave rooms' exact maps weren't traced in the ROM; the steps use the documentation's landmarks.
