@@ -11,7 +11,7 @@ The achievement needs all five battles in one run with Ground types only, Battle
 
 ::area[Building the team]{ends="your team is ready"}
 
-:::step{#n02-league-ground-team kind=grind priority=optional est=1h grants="A team of Ground types at up to level 89" ifSkipped="The Ground League achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="n02-league-ground-run"}
+:::step{#n02-league-ground-team kind=grind priority=optional est=1h grants="A team of Ground types at up to level 87" ifSkipped="The Ground League achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="n02-league-ground-run"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Garchomp**, **Rhyperior** (Stone Edge), **Mamoswine** (Avalanche, TM72), **Swampert** (Waterfall), **Gliscor**, **Camerupt** (Fire Blast), **Torterra** (Wood Hammer), **Nidoking** (Poison Jab), **Hippowdon**, **Groudon**.
 2. Teach the moves named in the plan. Train with Traynee's level 85 battles at the Solaceon Day Care and stop at **87**, two under the cap: the run's own experience can add levels before Cynthia falls.

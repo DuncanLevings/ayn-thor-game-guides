@@ -11,7 +11,7 @@ Each Battleground day shows only a few trainers: check who is there first. The a
 
 ::area[Building the team]{ends="your team is ready"}
 
-:::step{#m10-battleground-poison-team kind=grind priority=optional est=40m grants="A team of Poison types at up to level 82" ifSkipped="The Mira achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="m10-battleground-poison-fight"}
+:::step{#m10-battleground-poison-team kind=grind priority=optional est=40m grants="A team of Poison types at up to level 80" ifSkipped="The Mira achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="m10-battleground-poison-fight"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Drapion**, **Skuntank** and **Seviper** (Poison and Dark here), **Nidoking** and **Nidoqueen** (Poison and Ground), **Crobat**, **Roserade**, **Toxicroak**.
 2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **80**, two under the cap: the challenge counts levels after the battle, and the fight's own experience can add a level. The level 85 tier can overshoot, so use the level 75 tier near the top.
