@@ -11,7 +11,7 @@ Riley battles you before he teams up with you.
 
 ::area[Iron Island]{ends="you've met Byron"}
 
-::::step{#s21-iron-island-riley kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s21-iron-island-riley at="On arrival" kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Riley
 **Prep:** go to Canalave's harbour and talk to the sailor to take the ferry to **Iron Island**. Heal and save before you go. **Riley** meets you on arrival and asks for a battle. His Pokémon are at levels 49 and 50.
 
@@ -37,7 +37,7 @@ After the battle Riley heals your team and heads into the mine to train.
 Done when: Riley is beaten.
 ::::
 
-::::step{#s21-iron-island-iron-island kind=story priority=required est=30m}
+::::step{#s21-iron-island-iron-island at="Inside the island" kind=story priority=required est=30m}
 ### Team up with Riley and get HM04 Strength
 **Prep:** search outside for a hidden **Star Piece**, then go into the cave. Trainers inside have Pokémon at levels 46 to 48. On the way down, collect what you pass:
 - **B1F left room**: the **Protector** (evolves Rhydon when used in this game) and a **Yellow Shard**.
@@ -64,7 +64,7 @@ Riley thanks you and gives you **HM04 Strength**. It moves boulders once you hav
 Done when: you have HM04 Strength.
 ::::
 
-:::step{#s21-iron-island-byron kind=story priority=required est=5m}
+:::step{#s21-iron-island-byron at="At the end" kind=story priority=required est=5m}
 ### Meet Byron on the island
 1. Leave the mine and enter the small house on the island.
 2. **Byron**, Canalave's Gym Leader, is staying here. Talk to him: now that you've explored the mine, he heads back to his Gym.
@@ -74,7 +74,7 @@ Done when: you have HM04 Strength.
 Done when: Byron has gone back to Canalave.
 :::
 
-:::step{#s21-iron-island-catch kind=collect priority=optional est=15m collects="dex-112-rhydon,dex-208-steelix,dex-211-qwilfish,dex-305-lairon" learn="hb:12-evolution#stones-and-held-items"}
+:::step{#s21-iron-island-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-112-rhydon,dex-208-steelix,dex-211-qwilfish,dex-305-lairon" learn="hb:12-evolution#stones-and-held-items"}
 ### Optional: catch the Iron Island Pokémon
 Times of day don't matter here.
 

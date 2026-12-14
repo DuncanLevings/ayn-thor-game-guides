@@ -1,0 +1,2 @@
+# Phase notes — l02-league-rematch-2
+Research 2026-12-14. Prize formula from the decomp (battle_script.c: last Pokémon's level x 4 x class multiplier x prizeMoneyMul); Elite Four class 30, Champion 50 (trainer_class_prize_mul.h). Rematch last levels from ROM trainers 866-870: 84, 85, 86, 87, 89 -> 10,080 + 10,200 + 10,320 + 10,440 + 17,800 = 58,840 per run. Amulet Coin and Luck Incense both set prizeMoneyMul to 2 (battle_lib.c), so they don't stack. Lucky Egg: Pokémon Mansion (s10).

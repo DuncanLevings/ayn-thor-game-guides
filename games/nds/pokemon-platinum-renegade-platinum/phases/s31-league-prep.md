@@ -11,7 +11,7 @@ Raise six Pokémon to the mid-70s, without going past 78 if you want the challen
 
 ::area[Getting ready]{ends="your team and Bag are ready for the League"}
 
-:::step{#s31-league-prep-team-check kind=prep priority=recommended est=15m learn="hb:06-team-building#late-game-and-post-game-teams"}
+:::step{#s31-league-prep-team-check at="First" kind=prep priority=recommended est=15m learn="hb:06-team-building#late-game-and-post-game-teams"}
 ### Build the League team
 The Elite Four and Cynthia each bring one of four teams, picked at random when you walk in. Plan for every type each might use:
 - **Aaron** (Bug, levels 71 and 72): **Fire**, **Flying** and **Rock** moves. Every team ends with **Drapion** (Poison and Dark: only weak to Ground).
@@ -25,7 +25,7 @@ Candidates you can have by now: **Garchomp**, **Gyarados**, **Milotic**, **Mamos
 Done when: your six cover Fire, Water, Ice, Dark or Ghost, and Flying or Rock between them.
 :::
 
-:::step{#s31-league-prep-training kind=grind priority=recommended est=50m grants="A team at levels 74 to 78 for the League" ifSkipped="The League is harder: expect more resets, and use Rare Candies to make up levels." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+:::step{#s31-league-prep-training at="After the team check" kind=grind priority=recommended est=50m grants="A team at levels 74 to 78 for the League" ifSkipped="The League is harder: expect more resets, and use Rare Candies to make up levels." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
 ### Train at the level 65 tier
 1. Finishing Victory Road opened Traynee's **level 65** experience battles at the **Solaceon Day Care**. Each battle is a team of Chansey or Blissey that give large amounts of experience.
 2. Train your six League Pokémon to **74 to 78**. Use your Rare Candies on the stragglers.
@@ -35,7 +35,7 @@ Done when: your six cover Fire, Water, Ice, Dark or Ghost, and Flying or Rock be
 Done when: your six League Pokémon are level 74 to 78.
 :::
 
-:::step{#s31-league-prep-supplies kind=prep priority=recommended est=10m}
+:::step{#s31-league-prep-supplies at="Before leaving" kind=prep priority=recommended est=10m}
 ### Buy supplies
 1. Stock up at a Poké Mart: **Full Restores**, **Max Potions**, **Revives** or **Max Revives**, **Full Heals** and **Max Ethers**. You can't leave the League between members.
 2. Give each Pokémon a useful held item (Leftovers, Life Orb, Choice items, type-boosting items, or a Lum or Sitrus Berry).

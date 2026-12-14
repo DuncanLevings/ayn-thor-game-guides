@@ -11,7 +11,7 @@ Cheryl now battles you before she walks the forest with you.
 
 ::area[Route 205, south]{ends="you reach Eterna Forest"}
 
-:::step{#s04-eterna-forest-route-205 kind=story priority=required est=15m}
+:::step{#s04-eterna-forest-route-205 at="On the way north" kind=story priority=required est=15m}
 ### Cross Route 205
 1. From the Valley Windworks, cross the bridge north onto **Route 205**.
 2. Eight trainers here have Pokémon from level 15 to 17, including a Picnicker with a Piplup and a Chimchar, and a Battle Girl with Machop, Mankey and Meditite. Beat them all for experience.
@@ -22,7 +22,7 @@ Cheryl now battles you before she walks the forest with you.
 Done when: you're at the entrance of Eterna Forest.
 :::
 
-:::step{#s04-eterna-forest-honey kind=collect priority=optional est=5m collects="dex-214-heracross,dex-412-burmy,dex-415-combee" learn="hb:11-catching#honey-trees"}
+:::step{#s04-eterna-forest-honey at="Any time on the route" kind=collect priority=optional est=5m collects="dex-214-heracross,dex-412-burmy,dex-415-combee" learn="hb:11-catching#honey-trees"}
 ### Optional: the Route 205 honey tree
 Spread Honey on the honey tree on the southern part of Route 205. A battle starts at once (level 12): **Combee** (common), **Burmy**, **Pineco**, **Wurmple** and the rarer **Heracross**.
 
@@ -55,7 +55,7 @@ Done when: you have the ones you want.
 Done when: you've beaten Cheryl and she's asked to travel with you.
 ::::
 
-:::step{#s04-eterna-forest-forest kind=story priority=required est=15m learn="hb:04-battles#double-battles"}
+:::step{#s04-eterna-forest-forest at="Once Cheryl joins you" kind=story priority=required est=15m learn="hb:04-battles#double-battles"}
 ### Travel through Eterna Forest with Cheryl
 **Cheryl** walks with you until the north exit.
 
@@ -78,7 +78,7 @@ Done when: Cheryl has left and TM27 is in your Bag.
 Done when: you have TM65 and the Leaf Stone.
 :::
 
-:::step{#s04-eterna-forest-outside kind=collect priority=optional est=8m collects="dex-015-beedrill" requires="s04-eterna-forest-forest"}
+:::step{#s04-eterna-forest-outside at="After the forest" kind=collect priority=optional est=8m collects="dex-015-beedrill" requires="s04-eterna-forest-forest"}
 ### Optional: the path round the outside of the forest
 Now you've walked the forest with Cheryl, the woman and the kids who blocked the outside path on Route 205 have gone.
 
@@ -91,7 +91,7 @@ Done when: you have both items and a Beedrill.
 
 ::area[Route 205, north]{ends="you reach Eterna City"}
 
-:::step{#s04-eterna-forest-route-205-north kind=story priority=required est=8m}
+:::step{#s04-eterna-forest-route-205-north at="On leaving the forest" kind=story priority=required est=8m}
 ### Follow Route 205 to Eterna City
 1. Leave the forest by its north exit onto the northern part of **Route 205**.
 2. Three Fishermen stand along the water, with Pokémon at levels 18 to 19. One of them has a **Feebas**.
@@ -102,7 +102,7 @@ Done when: you have both items and a Beedrill.
 Done when: you're in Eterna City.
 :::
 
-:::step{#s04-eterna-forest-catch kind=collect priority=optional est=15m collects="dex-016-pidgey,dex-046-paras,dex-048-venonat,dex-079-slowpoke,dex-083-farfetchd,dex-163-hoothoot,dex-179-mareep,dex-183-marill,dex-187-hoppip,dex-193-yanma,dex-198-murkrow,dex-200-misdreavus,dex-267-beautifly,dex-269-dustox,dex-276-taillow,dex-290-nincada,dex-313-volbeat,dex-314-illumise,dex-418-buizel,dex-422-shellos,dex-427-buneary,dex-453-croagunk" learn="hb:11-catching#time-of-day"}
+:::step{#s04-eterna-forest-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-016-pidgey,dex-046-paras,dex-048-venonat,dex-079-slowpoke,dex-083-farfetchd,dex-163-hoothoot,dex-179-mareep,dex-183-marill,dex-187-hoppip,dex-193-yanma,dex-198-murkrow,dex-200-misdreavus,dex-267-beautifly,dex-269-dustox,dex-276-taillow,dex-290-nincada,dex-313-volbeat,dex-314-illumise,dex-418-buizel,dex-422-shellos,dex-427-buneary,dex-453-croagunk" learn="hb:11-catching#time-of-day"}
 ### Optional: catch the new Pokémon of Route 205 and Eterna Forest
 Battles in the forest are single again now Cheryl has gone.
 

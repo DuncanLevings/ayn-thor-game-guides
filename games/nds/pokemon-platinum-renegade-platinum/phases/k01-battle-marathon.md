@@ -11,7 +11,7 @@ The Battle Marathon is 24 trainer battles in a row at the Battleground. Your tea
 
 ::area[The Battleground]{ends="you've finished the marathon under the challenge rules"}
 
-::::step{#k01-battle-marathon-marathon kind=boss priority=optional est=1h30m achievement="endurance-run" grants="The Battle Marathon achievement and a Master Ball" ifSkipped="The marathon achievements stay open." learn="hb:20-battleground-and-rematches#the-battleground"}
+::::step{#k01-battle-marathon-marathon at="First run" kind=boss priority=optional est=1h30m achievement="endurance-run" grants="The Battle Marathon achievement and a Master Ball" ifSkipped="The marathon achievements stay open." learn="hb:20-battleground-and-rematches#the-battleground"}
 ### Finish the Battle Marathon
 **Prep:** your strongest six, at any level, with items allowed. **Save** in the Battleground. Talk to the marathon host (he calls you "Champ") and accept.
 
@@ -40,7 +40,7 @@ The Battle Marathon is 24 trainer battles in a row at the Battleground. Your tea
 Done when: you've won all 24 battles.
 ::::
 
-::::step{#k01-battle-marathon-challenge kind=boss priority=optional est=1h30m achievement="the-true-renegade" grants="The challenge achievement and another Master Ball" ifSkipped="The challenge achievement stays open."}
+::::step{#k01-battle-marathon-challenge at="Second run" kind=boss priority=optional est=1h30m achievement="the-true-renegade" grants="The challenge achievement and another Master Ball" ifSkipped="The challenge achievement stays open."}
 ### Finish it again under the challenge rules
 **Prep:** Battle Style **Set**, nobody above **level 89**, and **no items used in battle**. Healing every third win from the host still happens. **Save** before you start.
 

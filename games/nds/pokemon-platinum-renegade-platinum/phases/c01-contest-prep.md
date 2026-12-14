@@ -10,7 +10,7 @@ The Trainer Card star needs one Master Rank win in any category. This plan uses 
 
 ::area[Getting ready]{ends="your contest Milotic holds the Blue Scarf"}
 
-:::step{#c01-contest-prep-pick kind=prep priority=optional est=15m learn="hb:12-evolution#stones-and-held-items"}
+:::step{#c01-contest-prep-pick at="Start here" kind=prep priority=optional est=15m learn="hb:12-evolution#stones-and-held-items"}
 ### Catch a contest Feebas
 1. Fish with any rod in the lake on **Mt. Coronet B1F** (below the first floor): a **Feebas** bites every time.
 2. A nature that likes and dislikes nothing (**Hardy**, **Docile**, **Serious**, **Bashful**, **Quirky**) is best. Any other nature still works, a little lower.
@@ -19,7 +19,7 @@ The Trainer Card star needs one Master Rank win in any category. This plan uses 
 Done when: you have a Feebas that has never eaten a Poffin.
 :::
 
-:::step{#c01-contest-prep-berries kind=grind priority=optional est=25m grants="A Beauty condition near 190 with full sheen" ifSkipped="No contest wins or contest star." learn="hb:12-evolution#stones-and-held-items"}
+:::step{#c01-contest-prep-berries at="Once you have Feebas" kind=grind priority=optional est=25m grants="A Beauty condition near 190 with full sheen" ifSkipped="No contest wins or contest star." learn="hb:12-evolution#stones-and-held-items"}
 ### Buy the Poffins and feed them
 1. In the **Veilstone Dept. Store** basement, buy these from the Poffin seller (₽6,400 each, ₽83,200 in all):
    - 4 **Spicy-Sour**
@@ -33,7 +33,7 @@ Done when: you have a Feebas that has never eaten a Poffin.
 Done when: it has eaten all 13, refuses more, and is a Milotic.
 :::
 
-:::step{#c01-contest-prep-scarves kind=grind priority=optional est=20m grants="The Blue Scarf (more visual score in Beauty contests)" ifSkipped="Beauty contests are harder; Master Rank is a heart lower." learn="hb:12-evolution#stones-and-held-items"}
+:::step{#c01-contest-prep-scarves at="After the Poffins" kind=grind priority=optional est=20m grants="The Blue Scarf (more visual score in Beauty contests)" ifSkipped="Beauty contests are harder; Master Rank is a heart lower." learn="hb:12-evolution#stones-and-held-items"}
 ### Get the Blue Scarf
 An Ace Trainer in the **north-east house of Pastoria City** gives the **Blue Scarf** to the Pokémon at the front of your party if its Beauty is **200** or more. Milotic stops just short, so use a helper.
 
@@ -44,7 +44,7 @@ An Ace Trainer in the **north-east house of Pastoria City** gives the **Blue Sca
 Done when: you have the Blue Scarf.
 :::
 
-:::step{#c01-contest-prep-moves kind=prep priority=optional est=15m learn="hb:13-moves-and-tms#move-tutors"}
+:::step{#c01-contest-prep-moves at="Once it's evolved" kind=prep priority=optional est=15m learn="hb:13-moves-and-tms#move-tutors"}
 ### Teach two Beauty moves
 1. Give Milotic the **Blue Scarf**.
 2. Teach it two Beauty moves: **Surf** (HM03), **Ice Beam** (TM13), or **Water Pulse** (it learns this at level 13; the Pastoria Move Relearner brings it back for free).

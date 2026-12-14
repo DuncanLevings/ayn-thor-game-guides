@@ -1,0 +1,2 @@
+# Phase notes — x09-shiny-legendary-1 to 6
+Research 2026-12-14. Shiny rate 1/512 in the default build (delta RD-02). No legendary appears in any wild table (RP-wild-index.json), so the hunt needs an uncaught static legendary. Mewtwo (p09) is chosen: the Oreburgh Gate portal re-offers it until caught, you can save in front, and nothing later depends on catching it earlier. p09 tells shiny hunters to stop at the portal. Achievement id 1-512 sits on x09-shiny-legendary-1-resets.

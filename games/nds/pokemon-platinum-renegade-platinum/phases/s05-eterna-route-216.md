@@ -28,7 +28,7 @@ Done when: you have HM01, the Draco Plate and the fossils.
 
 ::area[Route 211 and Mt. Coronet]{ends="you reach Route 216"}
 
-:::step{#s05-eterna-route-216-route-211-216 kind=story priority=required est=25m}
+:::step{#s05-eterna-route-216-route-211-216 at="On the way through" kind=story priority=required est=25m}
 ### Cross Route 211 and Mt. Coronet to Route 216
 1. Leave Eterna City east onto **Route 211**. Three trainers here have Pokémon at levels 19 to 20. Pick up **TM12 Taunt**.
 2. Enter **Mt. Coronet**. The boulders and cracked rocks from the original game are gone, so you can walk through. Head north through the cave rooms towards Route 216.
@@ -40,7 +40,7 @@ Done when: you have HM01, the Draco Plate and the fossils.
 Done when: you've spoken to Gardenia in the lodge and you're back in Eterna City.
 :::
 
-:::step{#s05-eterna-route-216-snorunt kind=collect priority=optional est=8m achievement="ice-for-a-parrot" collects="dex-361-snorunt,dex-441-chatot"}
+:::step{#s05-eterna-route-216-snorunt at="Once on Route 216" kind=collect priority=optional est=8m achievement="ice-for-a-parrot" collects="dex-361-snorunt,dex-441-chatot"}
 ### Optional: trade a Snorunt for Macaw the Chatot
 1. On **Route 216**, catch a **Snorunt** (about 1 encounter in 7).
 2. Back in Eterna, go to the first floor of the **condominiums**. A man there offers his **Chatot** for a Snorunt.
@@ -51,7 +51,7 @@ Chatot is a Normal and Flying type, so it's a useful Flying attacker against Gar
 Done when: Macaw is in your party or PC.
 :::
 
-:::step{#s05-eterna-route-216-catch kind=collect priority=optional est=15m collects="dex-035-clefairy,dex-147-dratini,dex-173-cleffa,dex-177-natu,dex-215-sneasel,dex-216-teddiursa,dex-220-swinub,dex-225-delibird,dex-236-tyrogue,dex-238-smoochum,dex-299-nosepass,dex-307-meditite,dex-333-swablu,dex-337-lunatone,dex-338-solrock,dex-358-chimecho,dex-433-chingling,dex-436-bronzor,dex-459-snover" learn="hb:11-catching#fishing-rods"}
+:::step{#s05-eterna-route-216-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-035-clefairy,dex-147-dratini,dex-173-cleffa,dex-177-natu,dex-215-sneasel,dex-216-teddiursa,dex-220-swinub,dex-225-delibird,dex-236-tyrogue,dex-238-smoochum,dex-299-nosepass,dex-307-meditite,dex-333-swablu,dex-337-lunatone,dex-338-solrock,dex-358-chimecho,dex-433-chingling,dex-436-bronzor,dex-459-snover" learn="hb:11-catching#fishing-rods"}
 ### Optional: catch the new Pokémon around Eterna and Mt. Coronet
 Times of day don't matter here.
 
@@ -82,7 +82,7 @@ For **Burning the Garden**, no Pokémon in your party may be above level 26 afte
 Done when: two attackers with Fire, Flying or Ice moves are level 24 to 26.
 :::
 
-::::step{#s05-eterna-route-216-gardenia kind=boss priority=required est=12m achievement="lush-forest,burning-the-garden" learn="hb:05-boss-ai#hazards-setup-and-priority"}
+::::step{#s05-eterna-route-216-gardenia at="After the team check" kind=boss priority=required est=12m achievement="lush-forest,burning-the-garden" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Gardenia for the Forest Badge
 **Prep:** heal and save in front of the Gym. Three trainers inside have Grass Pokémon at levels 22 to 23. For **Burning the Garden**, use no items from the Bag during Gardenia's battle and go in with everyone at level 25 or below, so the fight's experience can't push anyone past 26.
 

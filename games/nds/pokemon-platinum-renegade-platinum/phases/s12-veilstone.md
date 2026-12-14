@@ -26,7 +26,7 @@ Done when: you're in Veilstone City.
 
 ::area[Veilstone City]{ends="you head for the Veilstone Gym"}
 
-:::step{#s12-veilstone-veilstone kind=collect priority=recommended est=25m collects="dex-474-porygonz" learn="hb:12-evolution#stones-and-held-items"}
+:::step{#s12-veilstone-veilstone at="On arrival" kind=collect priority=recommended est=25m collects="dex-474-porygonz" learn="hb:12-evolution#stones-and-held-items"}
 ### Collect Veilstone's gifts and stock up
 1. **Dept. Store**:
    - **3rd floor**: the Stone Corner sells all the evolution stones, plus the **Oval Stone**, **Everstone** and **Hard Stone**.
@@ -40,7 +40,7 @@ Done when: you're in Veilstone City.
 Done when: you have TM26 and the Coin Case, and Porygon-Z if you want it.
 :::
 
-:::step{#s12-veilstone-catch kind=collect priority=optional est=20m collects="dex-011-metapod,dex-014-kakuna,dex-064-kadabra,dex-078-rapidash,dex-096-drowzee,dex-097-hypno,dex-108-lickitung,dex-123-scyther,dex-127-pinsir,dex-128-tauros,dex-241-miltank,dex-262-mightyena,dex-264-linoone,dex-288-vigoroth,dex-352-kecleon,dex-359-absol,dex-402-kricketune,dex-413-wormadam,dex-414-mothim" learn="hb:11-catching#honey-trees"}
+:::step{#s12-veilstone-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-011-metapod,dex-014-kakuna,dex-064-kadabra,dex-078-rapidash,dex-096-drowzee,dex-097-hypno,dex-108-lickitung,dex-123-scyther,dex-127-pinsir,dex-128-tauros,dex-241-miltank,dex-262-mightyena,dex-264-linoone,dex-288-vigoroth,dex-352-kecleon,dex-359-absol,dex-402-kricketune,dex-413-wormadam,dex-414-mothim" learn="hb:11-catching#honey-trees"}
 ### Optional: catch the new Pokémon on Routes 210 and 215
 Times of day don't matter here.
 

@@ -11,7 +11,7 @@ Steven, in his house in Oreburgh City, opens three quests in turn under the **Qu
 
 ::area[Steven and Fullmoon Island]{ends="Latias and Latios are caught"}
 
-:::step{#p11-latis-weather-trio-soul-dew kind=unlock priority=optional est=10m grants="The Soul Dew, which calls Latias and Latios" ifSkipped="No Lati twins, and no orbs for Kyogre, Groudon and Rayquaza."}
+:::step{#p11-latis-weather-trio-soul-dew at="On arrival" kind=unlock priority=optional est=10m grants="The Soul Dew, which calls Latias and Latios" ifSkipped="No Lati twins, and no orbs for Kyogre, Groudon and Rayquaza."}
 ### Show Steven the Magma Stone
 1. Fly to **Oreburgh City** and enter **Steven's house**, where he gave you Beldum.
 2. Talk to him, choose **Quests**, and hand over the **Magma Stone** from Heatran.
@@ -20,7 +20,7 @@ Steven, in his house in Oreburgh City, opens three quests in turn under the **Qu
 Done when: you have the Soul Dew.
 :::
 
-::::step{#p11-latis-weather-trio-latias kind=collect priority=optional est=25m achievement="refracting-light" collects="dex-380-latias" grants="Latias and its achievement" ifSkipped="Steven won't give you the orbs." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p11-latis-weather-trio-latias at="First encounter" kind=collect priority=optional est=25m achievement="refracting-light" collects="dex-380-latias" grants="Latias and its achievement" ifSkipped="Steven won't give you the orbs." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Latias
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
 1. Sail to **Fullmoon Island** from Canalave's harbour and walk into the grove where Cresselia was. A glowing **rock** stands there now.
@@ -39,7 +39,7 @@ Done when: you have the Soul Dew.
 Done when: Latias shows as caught in the Pokédex.
 ::::
 
-::::step{#p11-latis-weather-trio-latios kind=collect priority=optional est=25m achievement="jet-plane" collects="dex-381-latios" grants="Latios and its achievement" ifSkipped="Steven won't give you the orbs." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p11-latis-weather-trio-latios at="Second encounter" kind=collect priority=optional est=25m achievement="jet-plane" collects="dex-381-latios" grants="Latios and its achievement" ifSkipped="Steven won't give you the orbs." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Latios
 1. Talk to the same rock, **save**, and choose **Blue**.
 
@@ -57,7 +57,7 @@ Done when: Latios shows as caught in the Pokédex.
 
 ::area[The three orbs]{ends="Kyogre, Groudon and Rayquaza are caught"}
 
-:::step{#p11-latis-weather-trio-orbs kind=unlock priority=optional est=10m grants="The Blue, Red and Jade Orbs, which call Kyogre, Groudon and Rayquaza" ifSkipped="None of the three can be caught."}
+:::step{#p11-latis-weather-trio-orbs at="Back with Steven" kind=unlock priority=optional est=10m grants="The Blue, Red and Jade Orbs, which call Kyogre, Groudon and Rayquaza" ifSkipped="None of the three can be caught."}
 ### Get the three orbs from Steven
 1. Put **Latias** and **Latios** in your party, go back to Steven and choose **Quests**. He asks about Regirock, Regice and Registeel next.
 2. Swap **Regirock**, **Regice** and **Registeel** into your party (from the Regi caves phase) and talk to him again under **Quests**.
@@ -66,7 +66,7 @@ Done when: Latios shows as caught in the Pokédex.
 Done when: you have all three orbs.
 :::
 
-::::step{#p11-latis-weather-trio-kyogre kind=collect priority=optional est=25m achievement="primordial-sea" collects="dex-382-kyogre" grants="Kyogre and its achievement" ifSkipped="Kyogre waits in Mt. Coronet for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p11-latis-weather-trio-kyogre at="First orb" kind=collect priority=optional est=25m achievement="primordial-sea" collects="dex-382-kyogre" grants="Kyogre and its achievement" ifSkipped="Kyogre waits in Mt. Coronet for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Kyogre
 **Prep:** the same supplies as before, plus a Pokémon that knows **Surf**. Don't use the Master Ball.
 1. Go down to **Mt. Coronet**'s basement, the big room full of water. Surf to the island in the middle: a **portal** waits there.
@@ -85,7 +85,7 @@ Done when: you have all three orbs.
 Done when: Kyogre shows as caught in the Pokédex.
 ::::
 
-::::step{#p11-latis-weather-trio-groudon kind=collect priority=optional est=25m achievement="desolate-land" collects="dex-383-groudon" grants="Groudon and its achievement" ifSkipped="Groudon waits in Stark Mountain for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p11-latis-weather-trio-groudon at="Second orb" kind=collect priority=optional est=25m achievement="desolate-land" collects="dex-383-groudon" grants="Groudon and its achievement" ifSkipped="Groudon waits in Stark Mountain for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Groudon
 1. Go to the first room inside **Stark Mountain**. The **portal** is left of the steps that lead to the next room.
 2. **Save**, then talk to the portal with the Red Orb in your Bag.
@@ -103,7 +103,7 @@ Done when: Kyogre shows as caught in the Pokédex.
 Done when: Groudon shows as caught in the Pokédex.
 ::::
 
-::::step{#p11-latis-weather-trio-rayquaza kind=collect priority=optional est=25m achievement="dragon-ascent" collects="dex-384-rayquaza" grants="Rayquaza and its achievement" ifSkipped="Rayquaza waits at the Pokémon League for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p11-latis-weather-trio-rayquaza at="Third orb" kind=collect priority=optional est=25m achievement="dragon-ascent" collects="dex-384-rayquaza" grants="Rayquaza and its achievement" ifSkipped="Rayquaza waits at the Pokémon League for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Rayquaza
 1. Fly to the **Pokémon League** and walk to the area outside, above Victory Road. Below the waterfall, a **portal** waits on a small piece of land sticking out into the water.
 2. **Save**, then talk to the portal with the Jade Orb in your Bag.

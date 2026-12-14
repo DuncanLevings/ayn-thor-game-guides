@@ -26,7 +26,7 @@ For **No Scares from Phantoms**, no Pokémon in your party may be above level 33
 Done when: two Pokémon have Dark or Ghost moves, one has a Fairy move, and your main attackers are level 31 to 33.
 :::
 
-::::step{#s09-fantina-fantina kind=boss priority=required est=20m achievement="platinum-relic,no-scares-from-phantoms" learn="hb:05-boss-ai#hazards-setup-and-priority"}
+::::step{#s09-fantina-fantina at="After the team check" kind=boss priority=required est=20m achievement="platinum-relic,no-scares-from-phantoms" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Fantina for the Relic Badge
 **Prep:** the Gym is a set of dark rooms. In each room, step onto a lit tile: the door ahead only opens if the shape you stand on matches the shape on the door. Six trainers have Ghost Pokémon at levels 26 to 29. Heal and save before Fantina. For **No Scares from Phantoms**, use no items from the Bag during her battle.
 

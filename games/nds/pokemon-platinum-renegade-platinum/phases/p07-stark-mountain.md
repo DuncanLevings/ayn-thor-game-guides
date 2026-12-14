@@ -11,7 +11,7 @@ Mars and Jupiter fight you one after the other with no healing between, so carry
 
 ::area[Stark Mountain]{ends="Looker has taken Charon away"}
 
-::::step{#p07-stark-mountain-commanders kind=boss priority=required est=25m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#p07-stark-mountain-commanders at="On arrival" kind=boss priority=required est=25m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Mars and Jupiter back to back
 **Prep:** from Route 227, climb to **Stark Mountain** (a Dragon Tamer with a level 78 Dragonite waits outside; a **Life Orb** needs Rock Climb and a **Max Elixir** lies nearby). Heal at the Route 227 house and **save**. Just inside, Mars battles you, then Jupiter straight after.
 
@@ -31,7 +31,7 @@ Mars and Jupiter fight you one after the other with no healing between, so carry
 Done when: both Commanders are beaten.
 ::::
 
-:::step{#p07-stark-mountain-stark kind=story priority=required est=30m}
+:::step{#p07-stark-mountain-stark at="Deeper inside" kind=story priority=required est=30m}
 ### Escort Buck through the mountain
 1. In the next large room, **Buck** joins you. Until you reach the innermost room, trainers fight you both in **double battles** (16 trainers at level 78), and Buck heals your team after each one.
 2. While he follows you, you can't use Rock Climb. Come back for the climbing items afterwards.
@@ -41,7 +41,7 @@ Done when: both Commanders are beaten.
 Done when: Looker has taken Charon away.
 :::
 
-:::step{#p07-stark-mountain-catch kind=collect priority=optional est=10m collects="dex-219-magcargo" grants="A new Pokédex entry" ifSkipped="Catch it on a later visit."}
+:::step{#p07-stark-mountain-catch at="Any time here" kind=collect priority=optional est=10m collects="dex-219-magcargo" grants="A new Pokédex entry" ifSkipped="Catch it on a later visit."}
 ### Optional: catch Magcargo
 **Magcargo** lives inside Stark Mountain: about 1 in 5 in the inner rooms, 1 in 10 near the entrance.
 

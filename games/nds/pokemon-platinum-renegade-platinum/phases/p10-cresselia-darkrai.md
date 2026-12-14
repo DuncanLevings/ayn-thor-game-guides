@@ -35,7 +35,7 @@ Done when: Cresselia shows as caught in the Pokédex.
 
 ::area[Newmoon Island]{ends="Darkrai is caught"}
 
-:::step{#p10-cresselia-darkrai-member-card kind=unlock priority=optional est=10m grants="The Member Card, which leads to Darkrai" ifSkipped="Darkrai can't be reached."}
+:::step{#p10-cresselia-darkrai-member-card at="Back in Canalave" kind=unlock priority=optional est=10m grants="The Member Card, which leads to Darkrai" ifSkipped="Darkrai can't be reached."}
 ### Heal the boy and get the Member Card
 1. Back in **Canalave City**, talk to the boy in bed again with the **Lunar Wing**: it wakes him from his nightmares.
 2. Fly to **Snowpoint City** and walk down **Route 217** to the dark house. Talk to the woman inside: she gives you the **Member Card**.
@@ -43,7 +43,7 @@ Done when: Cresselia shows as caught in the Pokédex.
 Done when: you have the Member Card.
 :::
 
-::::step{#p10-cresselia-darkrai-darkrai kind=collect priority=optional est=25m achievement="pitch-black-nightmare" collects="dex-491-darkrai" grants="Darkrai and its achievement" ifSkipped="Darkrai waits on Newmoon Island for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p10-cresselia-darkrai-darkrai at="On the island" kind=collect priority=optional est=25m achievement="pitch-black-nightmare" collects="dex-491-darkrai" grants="Darkrai and its achievement" ifSkipped="Darkrai waits on Newmoon Island for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Darkrai
 **Prep:** the same supplies as for Cresselia. Bring a Pokémon that can't fall asleep, or carry **Awakenings**. Don't use the Master Ball.
 1. In **Canalave City**, enter the house at the top of the town with the Member Card. It sends you to **Newmoon Island**.

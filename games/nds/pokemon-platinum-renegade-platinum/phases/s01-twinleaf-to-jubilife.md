@@ -11,7 +11,7 @@ Renegade Platinum hands out a lot in its first hour: take everything, because th
 
 ::area[Route 201]{ends="you head home after the battle"}
 
-:::step{#s01-twinleaf-to-jubilife-starter kind=story priority=required est=10m collects="dex-390-chimchar" missable="The starter you pick stays your only Chimchar; the other two come from the briefcase later" learn="hb:01-basics#the-core-loop"}
+:::step{#s01-twinleaf-to-jubilife-starter at="At the very start" kind=story priority=required est=10m collects="dex-390-chimchar" missable="The starter you pick stays your only Chimchar; the other two come from the briefcase later" learn="hb:01-basics#the-core-loop"}
 ### Choose Chimchar
 1. Follow the story: Barry visits your room, then talk to your mother downstairs and visit Barry's house (the house to the north-west).
 2. Head for the north exit of Twinleaf Town. Just before you step onto **Route 201**, press **X** → **Save**. This is the save you come back to if you lose the next battle or reset for Chimchar's nature.
@@ -53,7 +53,7 @@ Done when: Chimchar has one of the natures above, or you've made 15 tries.
 
 ::area[Twinleaf Town and Lake Verity]{ends="you set off for Sandgem Town"}
 
-:::step{#s01-twinleaf-to-jubilife-running-shoes kind=story priority=required est=3m}
+:::step{#s01-twinleaf-to-jubilife-running-shoes at="First stop" kind=story priority=required est=3m}
 ### Go home for the Running Shoes
 1. Walk back south to Twinleaf Town and into your house.
 2. Your mother gives you the **Bag**, a **Potion** and the **Running Shoes**.
@@ -62,7 +62,7 @@ Done when: Chimchar has one of the natures above, or you've made 15 tries.
 Done when: holding B makes you run.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-lake-verity kind=story priority=required est=5m}
+:::step{#s01-twinleaf-to-jubilife-lake-verity at="After the Running Shoes" kind=story priority=required est=5m}
 ### Follow Barry to Lake Verity
 1. Go north to Route 201 again. Barry waits and leads you west to **Lake Verity**.
 2. Watch the scene at the lake. You have no Poké Balls yet.
@@ -73,7 +73,7 @@ Done when: you reach Sandgem Town.
 
 ::area[Sandgem Town]{ends="you go back home to Twinleaf Town"}
 
-:::step{#s01-twinleaf-to-jubilife-pokedex kind=story priority=required est=8m}
+:::step{#s01-twinleaf-to-jubilife-pokedex at="On arrival" kind=story priority=required est=8m}
 ### Get the Pokédex
 1. In **Sandgem Town**, go into Professor Rowan's lab (the large building) and receive the **Pokédex**.
 2. Follow Dawn (or Lucas, if you play as Dawn) around the Pokémon Center and Poké Mart when they show you.
@@ -81,7 +81,7 @@ Done when: you reach Sandgem Town.
 Done when: the Pokédex is in your menu.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-radar-briefcase kind=collect priority=recommended est=5m achievement="new-sprouts" collects="dex-387-turtwig,dex-393-piplup" learn="hb:11-catching#the-pok-radar"}
+:::step{#s01-twinleaf-to-jubilife-radar-briefcase at="After the Pokédex" kind=collect priority=recommended est=5m achievement="new-sprouts" collects="dex-387-turtwig,dex-393-piplup" learn="hb:11-catching#the-pok-radar"}
 ### Take the other two starters and the Poké Radar
 Take the starters now: the briefcase can misbehave if you leave it until late in the story.
 
@@ -153,7 +153,7 @@ Done when: you reach Jubilife City.
 Done when: you have the Town Map, the Egg and the Pokétch.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-kanto-starters kind=collect priority=recommended est=8m achievement="rgb-palette" collects="dex-001-bulbasaur,dex-004-charmander,dex-007-squirtle"}
+:::step{#s01-twinleaf-to-jubilife-kanto-starters at="Once in town" kind=collect priority=recommended est=8m achievement="rgb-palette" collects="dex-001-bulbasaur,dex-004-charmander,dex-007-squirtle"}
 ### Win Bulbasaur, Charmander and Squirtle
 1. In the **Pokémon Center**, deposit Pokémon at the PC until you have three or fewer in your party. Keep Chimchar.
 2. Talk to the **interviewer** at the top left and agree to her quiz. Answer: **Yes**, **No**, **No**, **Yes**, then **Yes** when she asks if you can beat her. A wrong answer only lets you try again.
@@ -163,7 +163,7 @@ Done when: you have the Town Map, the Egg and the Pokétch.
 Done when: Bulbasaur, Charmander and Squirtle are yours.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-old-rod kind=unlock priority=recommended est=3m}
+:::step{#s01-twinleaf-to-jubilife-old-rod at="On the west side" kind=unlock priority=recommended est=3m}
 ### Get the Old Rod
 1. Leave Jubilife by its west gate, toward Route 218.
 2. In the gatehouse, the fisherman gives you the **Old Rod** and ten **Dive Balls** (better than Poké Balls on Pokémon you fish up or meet while surfing).
@@ -172,7 +172,7 @@ Done when: Bulbasaur, Charmander and Squirtle are yours.
 Done when: the Old Rod is in your Key Items.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-catch kind=collect priority=optional est=15m collects="dex-016-pidgey,dex-019-rattata,dex-029-nidoranf,dex-032-nidoranm,dex-054-psyduck,dex-058-growlithe,dex-161-sentret,dex-163-hoothoot,dex-261-poochyena,dex-263-zigzagoon,dex-278-wingull,dex-283-surskit,dex-298-azurill,dex-396-starly,dex-399-bidoof,dex-401-kricketot,dex-403-shinx,dex-412-burmy" learn="hb:11-catching#time-of-day"}
+:::step{#s01-twinleaf-to-jubilife-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-016-pidgey,dex-019-rattata,dex-029-nidoranf,dex-032-nidoranm,dex-054-psyduck,dex-058-growlithe,dex-161-sentret,dex-163-hoothoot,dex-261-poochyena,dex-263-zigzagoon,dex-278-wingull,dex-283-surskit,dex-298-azurill,dex-396-starly,dex-399-bidoof,dex-401-kricketot,dex-403-shinx,dex-412-burmy" learn="hb:11-catching#time-of-day"}
 ### Optional: catch the wild Pokémon of Routes 201 and 202 and Lake Verity
 Buy **Poké Balls** at the Jubilife Poké Mart (₽50 each). Weaken each Pokémon to about half its HP first.
 
@@ -185,7 +185,7 @@ Any species that doesn't fit the time now can wait: these routes are a short rid
 Done when: every species above shows as caught in the Pokédex, or you leave the rest for later.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-radar kind=collect priority=optional est=10m collects="dex-084-doduo,dex-228-houndour,dex-360-wynaut" learn="hb:11-catching#the-pok-radar"}
+:::step{#s01-twinleaf-to-jubilife-radar at="Once you have the Radar" kind=collect priority=optional est=10m collects="dex-084-doduo,dex-228-houndour,dex-360-wynaut" learn="hb:11-catching#the-pok-radar"}
 ### Optional: find Doduo, Houndour and Wynaut with the Poké Radar
 These three appear only with the Radar.
 
@@ -197,7 +197,7 @@ These three appear only with the Radar.
 Done when: all three are caught, or you leave them for later.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-fishing kind=collect priority=optional est=8m collects="dex-060-poliwag,dex-120-staryu,dex-129-magikarp,dex-456-finneon"}
+:::step{#s01-twinleaf-to-jubilife-fishing at="Once you have the rod" kind=collect priority=optional est=8m collects="dex-060-poliwag,dex-120-staryu,dex-129-magikarp,dex-456-finneon"}
 ### Optional: fish for Magikarp, Poliwag, Finneon and Staryu
 1. **Route 218**: walk out of the gatehouse where you got the Old Rod, face the water right by the gate and use the rod. Press **A** when the line tugs. **Magikarp**, **Finneon** and, rarely (1 bite in 10), **Staryu**. Stay by the gate: the trainers further along are far stronger than you.
 2. **Twinleaf Town**: fish from the shore of the pond for **Poliwag** (about 1 bite in 3).

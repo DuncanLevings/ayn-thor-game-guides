@@ -23,7 +23,7 @@ Done when: you're in Canalave City.
 
 ::area[Canalave City]{ends="Barry is beaten"}
 
-::::step{#s20-canalave-barry kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s20-canalave-barry at="On arrival" kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Barry in Canalave
 **Prep:** heal at the Pokémon Center and save. Barry stops you at the bridge over the canal. His Pokémon are at levels 48 and 49.
 
@@ -47,7 +47,7 @@ Done when: you're in Canalave City.
 Done when: Barry is beaten.
 ::::
 
-:::step{#s20-canalave-town kind=collect priority=optional est=5m}
+:::step{#s20-canalave-town at="After Barry" kind=collect priority=optional est=5m}
 ### Collect TM48 and TM89
 1. In the south-east house, a woman gives you **TM48 Skill Swap**.
 2. Surf south from the harbour for **TM89 U-turn**.
@@ -56,7 +56,7 @@ Done when: Barry is beaten.
 Done when: you have TM48 and TM89.
 :::
 
-:::step{#s20-canalave-catch kind=collect priority=optional est=15m collects="dex-101-electrode,dex-122-mrmime,dex-125-electabuzz" learn="hb:12-evolution#stones-and-held-items"}
+:::step{#s20-canalave-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-101-electrode,dex-122-mrmime,dex-125-electabuzz" learn="hb:12-evolution#stones-and-held-items"}
 ### Optional: catch the new Pokémon on Route 218
 1. **Route 218** grass: **Mr. Mime**, **Electrode** and **Electabuzz** (about 1 in 10 each). **Floatzel**, **Gastrodon**, **Purugly**, **Ditto** and **Chatot** live here too.
 2. Fish here or in Canalave for **Staryu** (about 1 in 10).

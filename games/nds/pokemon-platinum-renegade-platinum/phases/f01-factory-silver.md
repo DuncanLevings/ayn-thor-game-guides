@@ -11,7 +11,7 @@ The Factory needs no team of your own, so it comes first and earns the first BP.
 
 ::area[Battle Factory]{ends="you end the streak"}
 
-:::step{#f01-factory-silver-rules kind=info priority=recommended est=5m learn="hb:22-battle-frontier#battle-factory"}
+:::step{#f01-factory-silver-rules at="Before you start" kind=info priority=recommended est=5m learn="hb:22-battle-frontier#battle-factory"}
 ### Learn the Factory's rental rules
 1. In the **Battle Factory**, choose the **Level 50** single-battle challenge. Your own Pokémon stay outside.
 2. You're shown **six rental Pokémon**. Pick **three**. Read each one's moves and held item before choosing.
@@ -28,7 +28,7 @@ How to pick:
 Done when: you've read the rules.
 :::
 
-::::step{#f01-factory-silver-streak kind=boss priority=optional est=55m achievement="factory-head" collects="print-factory-silver" grants="The Factory silver print and 30 BP" ifSkipped="No silver print or BP from the Factory; the Factory gold print comes later in the same streak, so skipping this skips both"}
+::::step{#f01-factory-silver-streak at="Once you're in" kind=boss priority=optional est=55m achievement="factory-head" collects="print-factory-silver" grants="The Factory silver print and 30 BP" ifSkipped="No silver print or BP from the Factory; the Factory gold print comes later in the same streak, so skipping this skips both"}
 ### Win rounds 1 to 3 and beat Thorton
 **Prep:** save before you start. Each battle is three against three.
 

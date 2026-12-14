@@ -41,7 +41,7 @@ Done when: Shade, Gene and Luna are beaten.
 
 ::area[Route 227]{ends="you've beaten Buck"}
 
-::::step{#p06-resort-routes-buck kind=boss priority=required est=40m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#p06-resort-routes-buck at="After Route 230" kind=boss priority=required est=40m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Beat Slythe, then Buck, on Route 227
 **Prep:** from Route 226, head north onto **Route 227**. Volcanic ash falls here, and the route's house heals your team. Items: **Charcoal**, **Zinc** and a **Yellow Shard**; hidden **Star Piece** and **Max Repel**.
 1. **Slythe**, the sixth expert, waits on this route. Save, then answer **Yes**.
@@ -70,7 +70,7 @@ After the battle, Buck heals your team and asks you to help him patrol **Stark M
 Done when: Buck is beaten.
 ::::
 
-:::step{#p06-resort-routes-catch kind=collect priority=optional est=30m collects="dex-166-ledian,dex-168-ariados,dex-176-togetic,dex-323-camerupt,dex-329-vibrava,dex-332-cacturne,dex-344-claydol,dex-450-hippowdon" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit."}
+:::step{#p06-resort-routes-catch at="Any time here" kind=collect priority=optional est=30m collects="dex-166-ledian,dex-168-ariados,dex-176-togetic,dex-323-camerupt,dex-329-vibrava,dex-332-cacturne,dex-344-claydol,dex-450-hippowdon" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit."}
 ### Optional: catch the new Pokémon on Routes 227 to 230
 1. **Route 228**: **Cacturne** (about 1 in 5), **Vibrava**, **Claydol** and **Hippowdon** (about 1 in 10 each).
 2. **Route 229**: **Ledian** **in the morning** (4:00 to 9:59) and **Ariados** **at night** (20:00 to 3:59), about 1 in 5 each.

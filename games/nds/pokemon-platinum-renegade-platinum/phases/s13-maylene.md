@@ -25,7 +25,7 @@ For **Black Belt**, no Pokémon in your party may be above level 39 after the ba
 Done when: two Pokémon have Flying, Psychic or Fairy moves and your main attackers are level 37 to 39.
 :::
 
-::::step{#s13-maylene-maylene kind=boss priority=required est=20m achievement="lumps-of-cobble,black-belt" learn="hb:05-boss-ai#hazards-setup-and-priority"}
+::::step{#s13-maylene-maylene at="After the team check" kind=boss priority=required est=20m achievement="lumps-of-cobble,black-belt" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Maylene for the Cobble Badge
 **Prep:** push the punching bags to knock over the stacks of tyres and open the way. Four Black Belts have Fighting Pokémon at levels 33 to 36. Heal and save before Maylene. For **Black Belt**, use no items from the Bag during her battle.
 
@@ -54,7 +54,7 @@ Done when: the Cobble Badge is in your Trainer Case.
 
 ::area[Galactic Warehouse]{ends="you have HM02 Fly"}
 
-::::step{#s13-maylene-warehouse kind=story priority=required est=12m learn="hb:04-battles#double-battles"}
+::::step{#s13-maylene-warehouse at="After leaving the Gym" kind=story priority=required est=12m learn="hb:04-battles#double-battles"}
 ### Win the tag battle and get HM02 Fly
 **Prep:** as you leave the Gym, Dawn (or Lucas) tells you Team Galactic took their Pokédex. Heal first, then meet them in front of the **Galactic Warehouse** in the north-east of town. Two grunts battle you both at once: one of your Pokémon and one of your friend's are out together.
 
@@ -73,7 +73,7 @@ After the battle, go into the warehouse and pick up **HM02 Fly** and a **Dusk St
 Done when: HM02 Fly is in your Bag.
 ::::
 
-:::step{#s13-maylene-fly kind=unlock priority=required est=3m}
+:::step{#s13-maylene-fly at="After the warehouse" kind=unlock priority=required est=3m}
 ### Teach Fly
 Teach **HM02 Fly** to a Flying type you keep in the party, such as Staravia or Golbat. Fly takes you to any town or city you've visited: choose it from the Pokémon menu, then pick a place on the map.
 

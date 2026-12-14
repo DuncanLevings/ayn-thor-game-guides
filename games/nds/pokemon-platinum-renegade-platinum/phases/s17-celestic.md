@@ -52,7 +52,7 @@ The leader of Team Galactic waits in Celestic's ruins with four Pokémon at leve
 Done when: one Pokémon has a Rock move and one a Fighting or Ground move, both at level 44 or more.
 :::
 
-::::step{#s17-celestic-cyrus kind=boss priority=required est=15m}
+::::step{#s17-celestic-cyrus at="At the ruins" kind=boss priority=required est=15m}
 ### Defeat Cyrus in the Celestic ruins
 **Prep:** a Team Galactic grunt blocks the cave in the middle of town: beat him (**Houndoom**, **Golbat** and **Beedrill**, all level 43). Give the **Old Charm** to the elder, Cynthia's grandmother. Heal at the Pokémon Center and save, then go into the cave.
 
@@ -73,7 +73,7 @@ Done when: one Pokémon has a Rock move and one a Fighting or Ground move, both 
 Done when: Cyrus is beaten.
 ::::
 
-:::step{#s17-celestic-surf kind=unlock priority=required est=5m}
+:::step{#s17-celestic-surf at="After Cyrus" kind=unlock priority=required est=5m}
 ### Get HM03 Surf
 1. After the battle, Cynthia's grandmother gives you **HM03 Surf**.
 2. Teach Surf to a Water type in your party (Lapras learns it) or to a field-move helper. With the Fen Badge you can now travel across water.
@@ -81,7 +81,7 @@ Done when: Cyrus is beaten.
 Done when: a party Pokémon knows Surf.
 :::
 
-:::step{#s17-celestic-celestic kind=collect priority=recommended est=10m}
+:::step{#s17-celestic-celestic at="After Surf" kind=collect priority=recommended est=10m}
 ### Collect Celestic's items and the GS Ball
 1. **GS Ball:** examine the small shrine in town and take the gold-and-silver ball from it. It's for **Celebi**, much later.
 2. In the north-west house, a man gives you a pair of glasses depending on the time: **Choice Specs** from 4:00 to 9:59, **BlackGlasses** from 10:00 to 19:59, **Wise Glasses** from 20:00 to 3:59. Come back at another time for the Choice Specs if you missed them.

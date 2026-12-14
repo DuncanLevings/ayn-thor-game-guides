@@ -11,7 +11,7 @@ Candice isn't in her Gym: she's deep in Snowpoint Temple, and you get one chance
 
 ::area[Route 216 and Route 217]{ends="you reach Snowpoint City"}
 
-:::step{#s24-snowpoint-ice-beam kind=collect priority=recommended est=10m grants="TM13 Ice Beam" ifSkipped="You can still pick it up on any later visit to the lodge."}
+:::step{#s24-snowpoint-ice-beam at="On Route 216" kind=collect priority=recommended est=10m grants="TM13 Ice Beam" ifSkipped="You can still pick it up on any later visit to the lodge."}
 ### Get TM13 Ice Beam at the Route 216 lodge
 1. Go back to **Route 216** the way you went to find Gardenia: east from Eterna City along Route 211, then north through **Mt. Coronet**.
 2. Enter the lodge on Route 216. The young trainer inside was waiting for someone with five badges: talk to him for **TM13 Ice Beam**.
@@ -20,7 +20,7 @@ Candice isn't in her Gym: she's deep in Snowpoint Temple, and you get one chance
 Done when: you have TM13.
 :::
 
-:::step{#s24-snowpoint-route-217 kind=story priority=required est=25m}
+:::step{#s24-snowpoint-route-217 at="On Route 217" kind=story priority=required est=25m}
 ### Cross Route 217 to Snowpoint City
 1. The blizzard guards on the east side of Route 216 have gone. Walk east, then north onto **Route 217**. Deep snow slows you, and battles here start in Hail.
 2. **Maylene** meets you on the way and gives you **TM52 Focus Blast**.
@@ -35,7 +35,7 @@ Done when: you're in Snowpoint City.
 
 ::area[Snowpoint City]{ends="the temple guards let you in"}
 
-:::step{#s24-snowpoint-snowpoint kind=collect priority=recommended est=10m grants="Super Rod" ifSkipped="Super Rod catches wait until you come back for it." learn="hb:11-catching#fishing-rods"}
+:::step{#s24-snowpoint-snowpoint at="On arrival" kind=collect priority=recommended est=10m grants="Super Rod" ifSkipped="Super Rod catches wait until you come back for it." learn="hb:11-catching#fishing-rods"}
 ### Get the Super Rod and see the evolution item seller
 1. In the **east house**, a fisherman gives you the **Super Rod**. (All move tutors are in one house on Route 212: [move tutors](hb:13-moves-and-tms#move-tutors).)
 2. In the **top-left house**, a woman sells evolution items you can't buy anywhere else, at ₽10,000 each: Dragon Scale, Dubious Disc, Electirizer, Magmarizer, Prism Scale, Protector, Razor Claw, Razor Fang, Reaper Cloth and Up-Grade.
@@ -45,7 +45,7 @@ Done when: you're in Snowpoint City.
 Done when: you have the Super Rod.
 :::
 
-::::step{#s24-snowpoint-guards kind=boss priority=required est=15m learn="hb:04-battles#double-battles"}
+::::step{#s24-snowpoint-guards at="At the temple door" kind=boss priority=required est=15m learn="hb:04-battles#double-battles"}
 ### Beat the Snowpoint Temple guards
 **Prep:** you need at least two Pokémon able to fight. Heal and save, then talk to the two guards at the temple door. They fight you together as a double battle.
 
@@ -68,7 +68,7 @@ Done when: both guards are beaten and step aside.
 
 ::area[Snowpoint Temple]{ends="Candice has given you HM08"}
 
-:::step{#s24-snowpoint-temple kind=story priority=required est=20m}
+:::step{#s24-snowpoint-temple at="Inside the temple" kind=story priority=required est=20m}
 ### Go down Snowpoint Temple
 1. The temple's wild Pokémon are levels 47 to 50.
 2. Head down floor by floor. On the icy floors you slide until you hit something, so line up with the stairs before you move.
@@ -78,7 +78,7 @@ Done when: both guards are beaten and step aside.
 Done when: you've reached Candice and Maylene on the bottom floor.
 :::
 
-::::step{#s24-snowpoint-regigigas kind=boss priority=recommended est=30m achievement="master-of-the-titans" collects="dex-486-regigigas" grants="Regigigas (level 70) and the Master of the Titans achievement" ifSkipped="Regigigas only comes back after the Elite Four, and only with Regirock, Regice and Registeel in your party." learn="hb:11-catching#catch-rates-and-balls"}
+::::step{#s24-snowpoint-regigigas at="Deep inside" kind=boss priority=recommended est=30m achievement="master-of-the-titans" collects="dex-486-regigigas" grants="Regigigas (level 70) and the Master of the Titans achievement" ifSkipped="Regigigas only comes back after the Elite Four, and only with Regirock, Regice and Registeel in your party." learn="hb:11-catching#catch-rates-and-balls"}
 ### Catch Regigigas
 **Prep:** this is your **one chance** to catch Regigigas in the story. Heal, and **save** on the floor before you talk to Candice. Bring at least 30 **Ultra Balls**, a Pokémon with **False Swipe** (it always leaves the target at 1 HP or more), and a Pokémon that can cause sleep or paralysis. Don't use the Master Ball: the achievement forbids it.
 
@@ -102,7 +102,7 @@ After the battle, Candice gives you **HM08 Rock Climb**. You can use it outside 
 Done when: Regigigas shows as caught in the Pokédex and you have HM08.
 ::::
 
-:::step{#s24-snowpoint-catch kind=collect priority=optional est=20m collects="dex-124-jynx,dex-221-piloswine,dex-362-glalie,dex-460-abomasnow,dex-461-weavile,dex-478-froslass" grants="Six new Pokédex entries" ifSkipped="Catch them on a later visit; they stay here." learn="hb:11-catching#the-pok-radar"}
+:::step{#s24-snowpoint-catch at="After the temple" kind=collect priority=optional est=20m collects="dex-124-jynx,dex-221-piloswine,dex-362-glalie,dex-460-abomasnow,dex-461-weavile,dex-478-froslass" grants="Six new Pokédex entries" ifSkipped="Catch them on a later visit; they stay here." learn="hb:11-catching#the-pok-radar"}
 ### Optional: catch the new Pokémon of the north
 1. **Route 217** and **Acuity Lakefront**: **Piloswine** (about 3 in 10), **Glalie**, **Jynx** and **Abomasnow** (each about 1 in 10).
 2. **Froslass**: use the **Poké Radar** on Route 217 or Acuity Lakefront.

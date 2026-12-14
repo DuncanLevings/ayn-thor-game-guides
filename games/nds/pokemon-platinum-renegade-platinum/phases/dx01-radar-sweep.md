@@ -26,7 +26,7 @@ Done when: every species in this step shows as caught.
 
 ::area[Eastern and northern routes]{ends="you've caught every Radar species"}
 
-:::step{#dx01-radar-sweep-east kind=collect priority=optional est=25m collects="dex-352-kecleon,dex-334-altaria,dex-351-castform,dex-301-delcatty" grants="Up to four Pokédex entries" ifSkipped="Those entries stay missing, and the full Pokédex waits." learn="hb:11-catching#the-pok-radar"}
+:::step{#dx01-radar-sweep-east at="On the eastern routes" kind=collect priority=optional est=25m collects="dex-352-kecleon,dex-334-altaria,dex-351-castform,dex-301-delcatty" grants="Up to four Pokédex entries" ifSkipped="Those entries stay missing, and the full Pokédex waits." learn="hb:11-catching#the-pok-radar"}
 ### Catch the eastern Radar species
 1. **Route 210**, south of Celestic, below the fog: **Kecleon**.
 2. **Route 210**, in the fog north of Celestic: **Altaria**.
@@ -36,7 +36,7 @@ Done when: every species in this step shows as caught.
 Done when: every species in this step shows as caught.
 :::
 
-:::step{#dx01-radar-sweep-north kind=collect priority=optional est=20m collects="dex-036-clefable,dex-202-wobbuffet" grants="Up to two Pokédex entries" ifSkipped="Those entries stay missing, and the full Pokédex waits." learn="hb:11-catching#the-pok-radar"}
+:::step{#dx01-radar-sweep-north at="Further north" kind=collect priority=optional est=20m collects="dex-036-clefable,dex-202-wobbuffet" grants="Up to two Pokédex entries" ifSkipped="Those entries stay missing, and the full Pokédex waits." learn="hb:11-catching#the-pok-radar"}
 ### Catch the northern Radar species
 1. **Mt. Coronet**, in the snowy rooms near the summit: **Clefable**.
 2. **Lake Acuity**, **Lake Valor** or **Sendoff Spring**: **Wobbuffet**.

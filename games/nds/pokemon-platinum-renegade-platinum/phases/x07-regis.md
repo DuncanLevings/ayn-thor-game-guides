@@ -23,7 +23,7 @@ Done when: Relicanth and Wailord are both in your party.
 
 ::area[The three caves]{ends="all three Regis are caught"}
 
-::::step{#x07-regis-regirock kind=collect priority=optional est=20m achievement="rock-golem" collects="dex-377-regirock" grants="Regirock and its achievement" ifSkipped="Regirock waits in its cave for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#x07-regis-regirock at="First cave" kind=collect priority=optional est=20m achievement="rock-golem" collects="dex-377-regirock" grants="Regirock and its achievement" ifSkipped="Regirock waits in its cave for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Regirock on Route 228
 1. On **Route 228**, enter the cave near the top of the route, below the muddy slopes.
 2. Walk over each **glowing tile** in the room, then talk to the statue. **Save** first.
@@ -41,7 +41,7 @@ Done when: Relicanth and Wailord are both in your party.
 Done when: Regirock shows as caught in the Pokédex.
 ::::
 
-::::step{#x07-regis-regice kind=collect priority=optional est=20m achievement="ice-golem" collects="dex-378-regice" grants="Regice and its achievement" ifSkipped="Regice waits in its cave for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#x07-regis-regice at="Second cave" kind=collect priority=optional est=20m achievement="ice-golem" collects="dex-378-regice" grants="Regice and its achievement" ifSkipped="Regice waits in its cave for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Regice in Mt. Coronet
 1. In **Mt. Coronet**, go to the room that leads out to **Route 216**.
 2. Enter the cave entrance at the top right of that room, walk over each **glowing tile**, then talk to the statue. **Save** first.
@@ -59,7 +59,7 @@ Done when: Regirock shows as caught in the Pokédex.
 Done when: Regice shows as caught in the Pokédex.
 ::::
 
-::::step{#x07-regis-registeel kind=collect priority=optional est=20m achievement="steel-golem" collects="dex-379-registeel" grants="Registeel and its achievement" ifSkipped="Registeel waits in its cave for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#x07-regis-registeel at="Third cave" kind=collect priority=optional est=20m achievement="steel-golem" collects="dex-379-registeel" grants="Registeel and its achievement" ifSkipped="Registeel waits in its cave for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Registeel on Iron Island
 1. On **Iron Island**, go down to the room on the bottom floor (B3F) that leads to the exit above the ledge.
 2. Enter the cave entrance at the top right of that room, walk over each **glowing tile**, then talk to the statue. **Save** first.

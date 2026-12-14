@@ -11,7 +11,7 @@ The Battle Frontier tests teams at level 50, so training and natures matter more
 
 ::area[Planning]{ends="all six members are in your boxes"}
 
-:::step{#t01-frontier-team-team kind=prep priority=optional est=15m grants="A planned six with a nature for each" ifSkipped="Train whichever Pokémon you like; Frontier streaks get harder." learn="hb:23-frontier-team#the-suggested-team"}
+:::step{#t01-frontier-team-team at="First" kind=prep priority=optional est=15m grants="A planned six with a nature for each" ifSkipped="Train whichever Pokémon you like; Frontier streaks get harder." learn="hb:23-frontier-team#the-suggested-team"}
 ### Pick six Frontier Pokémon
 1. Fill these roles, one Pokémon each. The Frontier's opponents are the same as in Platinum, but your options are stronger in this game.
    - **Fast physical attacker**: **Garchomp** (from the [Gabite](step:s07-cycling-road-wayward-gabite) in Wayward Cave, evolves at 48). Or Tyranitar, Salamence or Dragonite.
@@ -27,7 +27,7 @@ The Battle Frontier tests teams at level 50, so training and natures matter more
 Done when: you have six names and a nature for each.
 :::
 
-:::step{#t01-frontier-team-gather kind=collect priority=optional est=25m grants="All six members in your boxes, ready to breed and train" ifSkipped="Use the Pokémon you already have in each role." learn="hb:07-stats-natures-ivs#natures-shown-on-the-summary-screen"}
+:::step{#t01-frontier-team-gather at="Once the team is planned" kind=collect priority=optional est=25m grants="All six members in your boxes, ready to breed and train" ifSkipped="Use the Pokémon you already have in each role." learn="hb:07-stats-natures-ivs#natures-shown-on-the-summary-screen"}
 ### Gather the members
 1. Catch or evolve any member you don't own yet, using the steps linked above.
 2. Members that can breed (Garchomp, Metagross, Milotic, Tyranitar and most others) get their nature and IVs from breeding in the next two phases, so any copy will do as a parent.

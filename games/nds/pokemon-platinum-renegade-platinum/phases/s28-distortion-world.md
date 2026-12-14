@@ -11,7 +11,7 @@ Three hard fights at the bottom of another world; save before each.
 
 ::area[Distortion World]{ends="Cyrus is beaten"}
 
-:::step{#s28-distortion-world-puzzles kind=story priority=required est=30m learn="hb:19-distortion-world#moving-in-the-distortion-world"}
+:::step{#s28-distortion-world-puzzles at="On arrival" kind=story priority=required est=30m learn="hb:19-distortion-world#moving-in-the-distortion-world"}
 ### Cross the Distortion World
 1. Follow **Cynthia** through the portal at Spear Pillar.
 2. Walk across the floating platforms. Walking off some edges flips you onto the side of a rock: that's how you go down.
@@ -33,7 +33,7 @@ You fight **Dialga and Palkia together** (a double battle, both level 70), then 
 Done when: your team has Dragon, Fairy, Fighting, Electric and Ground moves between them, with your main attackers at level 59 or 60.
 :::
 
-::::step{#s28-distortion-world-cyrus-legends kind=boss priority=required est=15m learn="hb:04-battles#double-battles"}
+::::step{#s28-distortion-world-cyrus-legends at="Deep inside" kind=boss priority=required est=15m learn="hb:04-battles#double-battles"}
 ### Defeat Cyrus's Dialga and Palkia
 **Prep:** Cynthia warns you that Cyrus still controls Dialga and Palkia. Put your two strongest Dragon or Fairy attackers first in your party.
 
@@ -54,7 +54,7 @@ Done when: your team has Dragon, Fairy, Fighting, Electric and Ground moves betw
 Done when: Dialga and Palkia are both beaten.
 ::::
 
-::::step{#s28-distortion-world-cyrus kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s28-distortion-world-cyrus at="After the legendaries" kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Cyrus
 **Prep:** this follows at once. Heal with items between his Pokémon as needed.
 

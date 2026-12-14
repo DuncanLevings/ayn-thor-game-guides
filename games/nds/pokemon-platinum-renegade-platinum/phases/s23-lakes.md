@@ -21,7 +21,7 @@ Both Commanders bring five Pokémon at levels 52 and 53, with no shared weakness
 Done when: your team covers Dark or Ghost, Electric or Rock, and Fighting, with your main attackers at level 51 or more.
 :::
 
-:::step{#s23-lakes-hp-up kind=collect priority=optional est=5m missable="Lost once the lake refills after the Distortion World"}
+:::step{#s23-lakes-hp-up at="Before Saturn" kind=collect priority=optional est=5m missable="Lost once the lake refills after the Distortion World"}
 ### Pick up the hidden HP Up on the drained lake
 1. Fly to **Pastoria City** and walk east through Route 213 to **Valor Lakefront**, then north to **Lake Valor**. Team Galactic has drained it with a bomb.
 2. Three grunts block the way, each with one level 50 Pokémon (**Purugly**, **Houndoom**, **Skuntank**).
@@ -32,7 +32,7 @@ This item disappears once the lake refills, much later. Get it now.
 Done when: you have the HP Up from the lake bed.
 :::
 
-::::step{#s23-lakes-saturn kind=boss priority=required est=15m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s23-lakes-saturn at="At the lake" kind=boss priority=required est=15m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Saturn in Valor Cavern
 **Prep:** heal and save, then go into the cave in the middle of the dry lake, **Valor Cavern**. Commander Saturn is inside; the lake's Pokémon, Azelf, has already been taken.
 
@@ -59,7 +59,7 @@ Done when: Saturn is beaten.
 
 ::area[Lake Verity]{ends="Mars is beaten"}
 
-::::step{#s23-lakes-mars kind=boss priority=required est=20m}
+::::step{#s23-lakes-mars at="At the lake" kind=boss priority=required est=20m}
 ### Beat the Lake Verity grunts and Mars
 **Prep:** fly to **Twinleaf Town** and walk north to **Lake Verity**. Four grunts (levels 49 and 50) stand in pairs facing each other. If you walk between a pair, both see you and you fight them together as a double battle; come at one from the side to fight it alone. Commander Mars waits at the water's edge. Heal and save before her.
 
@@ -81,7 +81,7 @@ Done when: Saturn is beaten.
 Done when: Mars is beaten.
 ::::
 
-:::step{#s23-lakes-fire-blast kind=collect priority=optional est=5m}
+:::step{#s23-lakes-fire-blast at="After the fight" kind=collect priority=optional est=5m}
 ### Surf for TM38 Fire Blast
 At Lake Verity, surf to the grass on the west side of the lake and pick up **TM38 Fire Blast**.
 

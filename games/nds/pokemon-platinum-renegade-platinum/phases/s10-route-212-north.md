@@ -23,7 +23,7 @@ Done when: you're at the Mansion's front door with the outside grunts beaten.
 
 ::area[Pokémon Mansion]{ends="Saturn has left the Mansion"}
 
-:::step{#s10-route-212-north-mansion kind=story priority=required est=20m verify="What opens the way past the grunt who sets the six-turn challenge. The game text shows he breaks his promise, a Clefairy escapes, and the maid's Happiny later has the Clefairy use Teleport, but the script order couldn't be fully followed. Checked the Mansion's event objects, its script messages, battles and item gifts. To be confirmed while playing"}
+:::step{#s10-route-212-north-mansion at="On arrival" kind=story priority=required est=20m verify="What opens the way past the grunt who sets the six-turn challenge. The game text shows he breaks his promise, a Clefairy escapes, and the maid's Happiny later has the Clefairy use Teleport, but the script order couldn't be fully followed. Checked the Mansion's event objects, its script messages, battles and item gifts. To be confirmed while playing"}
 ### Clear the grunts out of the Mansion
 1. Inside, the halls are full of grunts. Beat each one you meet: several stand in front of the maids' doors.
 2. One grunt dares you to beat **three grunts in a row in exactly six turns**. Whatever you do, he refuses to let you through.
@@ -34,7 +34,7 @@ Done when: you're at the Mansion's front door with the outside grunts beaten.
 Done when: the grunts are beaten and Barry has caught up with you.
 :::
 
-::::step{#s10-route-212-north-saturn kind=boss priority=required est=12m learn="hb:04-battles#double-battles"}
+::::step{#s10-route-212-north-saturn at="After the grunts" kind=boss priority=required est=12m learn="hb:04-battles#double-battles"}
 ### Defeat Saturn and Mr. Backlot with Barry
 **Prep:** **Saturn** makes the Mansion's owner, **Mr. Backlot**, battle beside him. Barry teams up with you: it's a double battle, two against two, with one of your Pokémon and one of Barry's out at a time.
 
@@ -58,7 +58,7 @@ Saturn leaves with what he came for. Barry heads off to Solaceon Town, and Mr. B
 Done when: Saturn has left.
 ::::
 
-:::step{#s10-route-212-north-manaphy-egg kind=collect priority=recommended est=5m achievement="prince-of-the-sea" collects="dex-490-manaphy" learn="hb:16-breeding"}
+:::step{#s10-route-212-north-manaphy-egg at="After Saturn" kind=collect priority=recommended est=5m achievement="prince-of-the-sea" collects="dex-490-manaphy" learn="hb:16-breeding"}
 ### Take the Manaphy Egg
 1. Make sure you have **five or fewer** Pokémon in your party.
 2. Go into Mr. Backlot's **office**. His assistant gives you a blue **Egg**: it hatches into **Manaphy**.

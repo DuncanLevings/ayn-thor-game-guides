@@ -22,7 +22,7 @@ Done when: you've arrived in the Fight Area.
 
 ::area[The Fight Area]{ends="you leave the Fight Area"}
 
-::::step{#p05-fight-area-fight-area kind=boss priority=recommended est=20m learn="hb:04-battles#double-battles"}
+::::step{#p05-fight-area-fight-area at="On arrival" kind=boss priority=recommended est=20m learn="hb:04-battles#double-battles"}
 ### Beat Volkner and Flint with Barry
 **Prep:** at the Frontier gate, **Volkner** and **Flint** challenge you and Barry to a double battle. If you need to get ready, answer **No** when Barry asks to team up, then talk to him again. Save first.
 
@@ -45,7 +45,7 @@ After the battle, Barry's father **Palmer** arrives, and a man called **Buck** t
 Done when: Volkner and Flint are beaten.
 ::::
 
-:::step{#p05-fight-area-gifts kind=collect priority=optional est=5m grants="A Scope Lens" ifSkipped="Nothing: it waits for a later visit."}
+:::step{#p05-fight-area-gifts at="Before you leave" kind=collect priority=optional est=5m grants="A Scope Lens" ifSkipped="Nothing: it waits for a later visit."}
 ### Get the Scope Lens
 1. In the Fight Area's **Poké Mart**, a woman gives you a **Scope Lens** (a held item that raises the holder's critical-hit chance).
 2. A fisherman near the north exit hands out another **Super Rod**; you already have one.
@@ -55,7 +55,7 @@ Done when: you have the Scope Lens.
 
 ::area[Routes 225 and 226]{ends="you've beaten Heather and Wyver"}
 
-::::step{#p05-fight-area-route-225-226 kind=boss priority=required est=40m}
+::::step{#p05-fight-area-route-225-226 at="On the way out" kind=boss priority=required est=40m}
 ### Beat Heather on Route 225 and Wyver on Route 226
 **Prep:** take **Route 225**, the land route out of the Fight Area, to the **Survival Area**; Route 226 runs on from there (you need **Surf** and **Rock Climb**). Each route has a handful of trainers at levels 73 to 76. Heal at the Survival Area's Pokémon Center and save before each expert. Each one asks first; answer **Yes**.
 
@@ -78,7 +78,7 @@ Items on the way: Route 225 has a **Rare Candy**, **HP Up**, **Dawn Stone**, **R
 Done when: Heather and Wyver are beaten.
 ::::
 
-:::step{#p05-fight-area-foppa-trade kind=collect priority=optional est=10m achievement="fish-for-a-german-fish" grants="Foppa, an Adamant Magikarp with perfect IVs holding a Starf Berry, and the achievement" ifSkipped="The trade waits for a later visit."}
+:::step{#p05-fight-area-foppa-trade at="After the battles" kind=collect priority=optional est=10m achievement="fish-for-a-german-fish" grants="Foppa, an Adamant Magikarp with perfect IVs holding a Starf Berry, and the achievement" ifSkipped="The trade waits for a later visit."}
 ### Trade a Magikarp for Foppa
 1. Bring any **Magikarp** (the Old Rod on Route 225 or 226 finds them easily).
 2. In the house on **Route 226** (across the water), the Meister offers his foreign **Magikarp**, Foppa, for yours. Say **Yes**.
@@ -87,7 +87,7 @@ Done when: Heather and Wyver are beaten.
 Done when: you've traded for Foppa.
 :::
 
-:::step{#p05-fight-area-catch kind=collect priority=optional est=15m collects="dex-028-sandslash,dex-057-primeape,dex-326-grumpig" grants="Three new Pokédex entries" ifSkipped="Catch them on a later visit."}
+:::step{#p05-fight-area-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-028-sandslash,dex-057-primeape,dex-326-grumpig" grants="Three new Pokédex entries" ifSkipped="Catch them on a later visit."}
 ### Optional: catch the new Pokémon on Routes 225 and 226
 1. **Primeape**: Route 225, about 1 in 7.
 2. **Grumpig**: Route 225, rare (about 1 in 20).

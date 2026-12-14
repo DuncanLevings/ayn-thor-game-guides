@@ -11,7 +11,7 @@ Solaceon's Day Care now trains your Pokémon.
 
 ::area[Route 209]{ends="you reach Solaceon Town"}
 
-:::step{#s11-route-209-solaceon-good-rod kind=collect priority=recommended est=3m learn="hb:11-catching#fishing-rods"}
+:::step{#s11-route-209-solaceon-good-rod at="On leaving Hearthome" kind=collect priority=recommended est=3m learn="hb:11-catching#fishing-rods"}
 ### Get the Good Rod
 1. Leave Hearthome through the east gatehouse onto **Route 209**. The police who closed the road during the Mansion trouble have gone.
 2. Just past the gate, a Fisherman by the water gives you the **Good Rod**. In this game every cast gets a bite.
@@ -19,7 +19,7 @@ Solaceon's Day Care now trains your Pokémon.
 Done when: the Good Rod is in your Bag.
 :::
 
-:::step{#s11-route-209-solaceon-route-209 kind=story priority=required est=15m}
+:::step{#s11-route-209-solaceon-route-209 at="After the rod" kind=story priority=required est=15m}
 ### Cross Route 209
 1. Eight trainers line the route, with Pokémon at levels 26 to 31. The **Twins** and the **Young Couple** fight as pairs.
 2. Pick up **TM19 Giga Drain**, **TM47 Steel Wing**, the **TwistedSpoon** (boosts Psychic moves), a **Rare Candy** and an **Ether**, and search for the hidden **Great Ball**, **Stardust**, **Revive** and **Super Repel**.
@@ -29,7 +29,7 @@ Done when: the Good Rod is in your Bag.
 Done when: you're in Solaceon Town.
 :::
 
-:::step{#s11-route-209-solaceon-spiritomb kind=collect priority=recommended est=10m achievement="tomb-of-the-spirits" collects="dex-442-spiritomb"}
+:::step{#s11-route-209-solaceon-spiritomb at="Along the route" kind=collect priority=recommended est=10m missable=true achievement="tomb-of-the-spirits" collects="dex-442-spiritomb"}
 ### Catch Spiritomb at the Hallowed Tower
 A small broken tower of stones, the **Hallowed Tower**, stands along Route 209.
 1. **Save** in front of it.
@@ -40,7 +40,7 @@ A small broken tower of stones, the **Hallowed Tower**, stands along Route 209.
 Done when: Spiritomb shows as caught in the Pokédex.
 :::
 
-:::step{#s11-route-209-solaceon-lost-tower kind=collect priority=optional est=12m}
+:::step{#s11-route-209-solaceon-lost-tower at="Along the route" kind=collect priority=optional est=12m}
 ### Climb the Lost Tower
 The **Lost Tower** is the tall building on Route 209. In this game its fog is gone, so you can see on every floor. Six trainers inside have Pokémon at levels 30 to 33.
 1. **Second floor**: an **Oval Stone** and hidden **Honey**.
@@ -53,7 +53,7 @@ Done when: you have TM61 and the Cleanse Tag.
 
 ::area[Solaceon Town]{ends="you leave Solaceon Town north"}
 
-:::step{#s11-route-209-solaceon-solaceon kind=collect priority=recommended est=15m learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+:::step{#s11-route-209-solaceon-solaceon at="On arrival" kind=collect priority=recommended est=15m learn="hb:08-experience-and-training#training-levels-and-unlocks"}
 ### Meet Solaceon's trainers and collect the town's gifts
 1. **Day Care**: the cowgirl on the right, **Traynee**, gives you all six **Power items** (each one adds stat points for one stat when its holder battles). From now on she offers training battles:
    - **Experience**: a team of Chansey at a level you choose. Level 25 is open now; higher levels open as the story goes on.
@@ -67,7 +67,7 @@ Done when: you have TM61 and the Cleanse Tag.
 Done when: you have the Power items, the Seal Case and TM29.
 :::
 
-:::step{#s11-route-209-solaceon-ruins kind=collect priority=optional est=15m verify="Where the Choice Scarf is in the ruins. The hack's item list places one here, but it isn't one of the item balls or hidden items the game files list for the ruins' rooms. To be confirmed while playing"}
+:::step{#s11-route-209-solaceon-ruins at="After the town visit" kind=collect priority=optional est=15m verify="Where the Choice Scarf is in the ruins. The hack's item list places one here, but it isn't one of the item balls or hidden items the game files list for the ruins' rooms. To be confirmed while playing"}
 ### Explore the Solaceon Ruins
 The **Solaceon Ruins** are north of town. Rooms connect by stairs; only one route reaches the last room. A Ruin Maniac at the entrance has level 31 Pokémon, and wild **Unown** live in every room.
 1. In the last room, pick up **HM05 Defog**, **TM04 Calm Mind**, the **Odd Incense** and a **Nugget**.
@@ -78,7 +78,7 @@ The **Solaceon Ruins** are north of town. Rooms connect by stairs; only one rout
 Done when: you have HM05 and TM04.
 :::
 
-:::step{#s11-route-209-solaceon-catch kind=collect priority=optional est=20m collects="dex-017-pidgeotto,dex-037-vulpix,dex-052-meowth,dex-113-chansey,dex-164-noctowl,dex-201-unown,dex-209-snubbull,dex-277-swellow,dex-354-banette,dex-356-dusclops,dex-431-glameow,dex-432-purugly,dex-438-bonsly,dex-439-mimejr" learn="hb:11-catching#honey-trees"}
+:::step{#s11-route-209-solaceon-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-017-pidgeotto,dex-037-vulpix,dex-052-meowth,dex-113-chansey,dex-164-noctowl,dex-201-unown,dex-209-snubbull,dex-277-swellow,dex-354-banette,dex-356-dusclops,dex-431-glameow,dex-432-purugly,dex-438-bonsly,dex-439-mimejr" learn="hb:11-catching#honey-trees"}
 ### Optional: catch the new Pokémon on Route 209, in the Lost Tower and the Ruins
 Times of day don't matter here.
 

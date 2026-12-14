@@ -11,7 +11,7 @@ Eggs hatch almost as soon as you pick them up in this game, so breeding for the 
 
 ::area[Solaceon Day Care]{ends="the first three members are bred"}
 
-:::step{#t02-ivs-breeding-1-setup kind=prep priority=optional est=15m grants="A breeding pair that passes on the nature you want" ifSkipped="Your Frontier Pokémon keep the natures and IVs they were caught with." learn="hb:16-breeding#passing-natures-everstone"}
+:::step{#t02-ivs-breeding-1-setup at="Before breeding" kind=prep priority=optional est=15m grants="A breeding pair that passes on the nature you want" ifSkipped="Your Frontier Pokémon keep the natures and IVs they were caught with." learn="hb:16-breeding#passing-natures-everstone"}
 ### Set up breeding and find the IV judge
 Breed before any stat training: a hatched Pokémon starts from zero.
 1. **Nature parent**: a **Ditto**, or a female of the line, with the nature you want, holding an **Everstone**. About half the Eggs then get its nature.
@@ -22,7 +22,7 @@ Breed before any stat training: a hatched Pokémon starts from zero.
 Done when: the pair is at the Day Care and the nature parent holds an Everstone.
 :::
 
-:::step{#t02-ivs-breeding-1-breed kind=grind priority=optional est=1h45m grants="Members 1 to 3 with the right nature and perfect IVs in their two main stats" ifSkipped="Keep the members you have; Frontier streaks are a little harder." learn="hb:16-breeding#passing-ivs"}
+:::step{#t02-ivs-breeding-1-breed at="Once it's set up" kind=grind priority=optional est=1h45m grants="Members 1 to 3 with the right nature and perfect IVs in their two main stats" ifSkipped="Keep the members you have; Frontier streaks are a little harder." learn="hb:16-breeding#passing-ivs"}
 ### Breed members 1 to 3
 For each of the first three breedable members, in turn:
 1. Collect Eggs from the Day Care man; each hatches almost at once.

@@ -23,7 +23,7 @@ Done when: you're at the Victory Road entrance.
 
 ::area[Victory Road]{ends="a man at the north exit sends you to Route 224"}
 
-:::step{#s30-victory-road-victory-road kind=story priority=required est=40m}
+:::step{#s30-victory-road-victory-road at="On the way through" kind=story priority=required est=40m}
 ### Cross Victory Road
 Victory Road uses **Surf**, **Strength**, **Rock Smash**, **Rock Climb**, **Waterfall** and the **Bicycle**. Bring a field-move helper that knows the ones your team doesn't.
 1. **1F**: climb the rock walls and push boulders to reach the stairs up. A passage leads east from this floor: that is the way to Route 224, next phase.
@@ -36,7 +36,7 @@ Fourteen trainers have Pokémon at levels 63 and 64, including two **Double Team
 Done when: the man at the north exit has sent you to Route 224.
 :::
 
-:::step{#s30-victory-road-items kind=collect priority=optional est=15m grants="TM68 Giga Impact, a Dragon Scale and healing items" ifSkipped="Nothing: the items stay for a later visit."}
+:::step{#s30-victory-road-items at="While exploring" kind=collect priority=optional est=15m grants="TM68 Giga Impact, a Dragon Scale and healing items" ifSkipped="Nothing: the items stay for a later visit."}
 ### Collect Victory Road's items
 1. **1F**: **TM68 Giga Impact**, a **Razor Claw**, a **Rare Candy**, **Max Repel** and **Zinc**, and hidden **Ultra Ball**, **Max Revive** and **Nugget**.
 2. **2F**: a **Rare Candy**, a **Max Elixir** (over the bike ramp, slowly), a **Full Restore** (over the ramp at speed), and hidden **Full Restore** and **Rare Candy**.
@@ -45,7 +45,7 @@ Done when: the man at the north exit has sent you to Route 224.
 Done when: you have TM68.
 :::
 
-::::step{#s30-victory-road-moltres kind=collect priority=optional est=25m achievement="flaming-wings" collects="dex-146-moltres" grants="Moltres and the Flaming Wings achievement" ifSkipped="Moltres waits at its portal for any later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#s30-victory-road-moltres at="Deep inside" kind=collect priority=optional est=25m achievement="flaming-wings" collects="dex-146-moltres" grants="Moltres and the Flaming Wings achievement" ifSkipped="Moltres waits at its portal for any later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Moltres at the Victory Road portal
 **Prep:** you need to have spoken to Rowan after the Distortion World, and a Pokémon with **Rock Climb**. Bring 20 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that can cause sleep or paralysis. Don't use the Master Ball.
 1. In Victory Road, find the small room reached from the last big area. A **portal** stands inside: talk to it to fight Moltres.
@@ -63,7 +63,7 @@ Done when: you have TM68.
 Done when: Moltres shows as caught in the Pokédex.
 ::::
 
-:::step{#s30-victory-road-catch kind=collect priority=optional est=15m collects="dex-105-marowak,dex-297-hariyama,dex-444-gabite" grants="Three new Pokédex entries" ifSkipped="Catch them on a later visit; Victory Road doesn't change."}
+:::step{#s30-victory-road-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-105-marowak,dex-297-hariyama,dex-444-gabite" grants="Three new Pokédex entries" ifSkipped="Catch them on a later visit; Victory Road doesn't change."}
 ### Optional: catch the new Pokémon in Victory Road
 1. **Hariyama**: 1F, about 1 in 10.
 2. **Marowak**: 2F, about 1 in 10.

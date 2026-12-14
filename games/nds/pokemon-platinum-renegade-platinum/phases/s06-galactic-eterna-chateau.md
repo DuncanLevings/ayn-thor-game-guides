@@ -23,7 +23,7 @@ Roles that help, with Pokémon you can have by now:
 Done when: one Pokémon has a Ground move and your main attackers are level 25 or more.
 :::
 
-::::step{#s06-galactic-eterna-chateau-galactic-building kind=story priority=required est=20m}
+::::step{#s06-galactic-eterna-chateau-galactic-building at="Once inside" kind=story priority=required est=20m}
 ### Clear the Galactic Eterna Building
 **Prep:** with the Forest Badge, the grunt at the door of the big building in the north of Eterna now lets you in. Six grunts and a Scientist inside have Pokémon at levels 23 to 24. The Scientist's Metang and Kadabra are the strongest.
 
@@ -35,7 +35,7 @@ Done when: one Pokémon has a Ground move and your main attackers are level 25 o
 Done when: you're standing in front of Jupiter on the fourth floor, healed and saved.
 ::::
 
-::::step{#s06-galactic-eterna-chateau-jupiter kind=boss priority=required est=10m learn="hb:04-battles#abilities-and-held-items"}
+::::step{#s06-galactic-eterna-chateau-jupiter at="After the grunts" kind=boss priority=required est=10m learn="hb:04-battles#abilities-and-held-items"}
 ### Defeat Commander Jupiter
 
 :::threats
@@ -56,7 +56,7 @@ Done when: you're standing in front of Jupiter on the fourth floor, healed and s
 Done when: Jupiter is beaten and Team Galactic has left the building.
 ::::
 
-:::step{#s06-galactic-eterna-chateau-porygon kind=collect priority=recommended est=2m achievement="porygon-did-nothing-wrong" collects="dex-137-porygon" learn="hb:12-evolution#stones-and-held-items"}
+:::step{#s06-galactic-eterna-chateau-porygon at="After Jupiter" kind=collect priority=recommended est=2m achievement="porygon-did-nothing-wrong" collects="dex-137-porygon" learn="hb:12-evolution#stones-and-held-items"}
 ### Take Porygon
 1. Walk behind where Jupiter stood: a **Poké Ball** holds an abandoned **Porygon** (level 22).
 2. Answer **Yes** to take it. If your party is full it goes nowhere, so make room first.
@@ -68,7 +68,7 @@ Done when: Porygon is in your party or PC.
 
 ::area[Eterna City]{ends="you've spoken to the Cycle Shop owner"}
 
-:::step{#s06-galactic-eterna-chateau-bike-shop kind=story priority=required est=3m}
+:::step{#s06-galactic-eterna-chateau-bike-shop at="On returning" kind=story priority=required est=3m}
 ### Talk to the Cycle Shop owner
 1. Go to the **Cycle Shop** in Eterna. The owner is back from the Galactic building.
 2. You already have the Bicycle from your mom, so he gives you a **Dawn Stone** instead.
@@ -78,7 +78,7 @@ Talking to him is what opens the way south past Route 206. If you can't go on la
 Done when: the Dawn Stone is in your Bag.
 :::
 
-:::step{#s06-galactic-eterna-chateau-thief kind=collect priority=optional est=3m}
+:::step{#s06-galactic-eterna-chateau-thief at="Any time here" kind=collect priority=optional est=3m}
 ### Optional: collect TM46 Thief
 On the high ground behind the Galactic building, pick up **TM46 Thief**.
 
@@ -87,7 +87,7 @@ Done when: TM46 is in your Bag.
 
 ::area[Old Chateau]{ends="you've finished the Old Chateau"}
 
-:::step{#s06-galactic-eterna-chateau-chateau-items kind=collect priority=optional est=10m}
+:::step{#s06-galactic-eterna-chateau-chateau-items at="On arrival" kind=collect priority=optional est=10m}
 ### Collect the Old Chateau items
 The **Old Chateau** is the mansion in the north-east of **Eterna Forest**: leave Eterna west onto Route 205, enter the forest, and head for the gate on its north-east side.
 
@@ -99,7 +99,7 @@ The **Old Chateau** is the mansion in the north-east of **Eterna Forest**: leave
 Done when: you have TM90.
 :::
 
-:::step{#s06-galactic-eterna-chateau-gengar kind=collect priority=recommended est=8m missable=true achievement="glowing-painting" collects="dex-094-gengar"}
+:::step{#s06-galactic-eterna-chateau-gengar at="After the items" kind=collect priority=recommended est=8m missable=true achievement="glowing-painting" collects="dex-094-gengar"}
 ### Catch Gengar from the glowing painting (one time only)
 1. Upstairs, go into the back room that holds **TM90**. The **painting** on its back wall has glowing red eyes.
 2. **Save** in the corridor before you go in.
@@ -110,7 +110,7 @@ Done when: you have TM90.
 Done when: Gengar shows as caught in the Pokédex.
 :::
 
-:::step{#s06-galactic-eterna-chateau-rotom kind=collect priority=recommended est=10m collects="dex-479-rotom"}
+:::step{#s06-galactic-eterna-chateau-rotom at="After the painting" kind=collect priority=recommended est=10m collects="dex-479-rotom"}
 ### Catch Rotom from the TV
 1. Go into the back room **second from the left** upstairs. There's an old **TV** on the back wall.
 2. Press **A** on it and agree to **thump** it: **Rotom** (Electric and Ghost, level 20) jumps out. You can do this at any time of day.
@@ -122,7 +122,7 @@ Rotom is worth a team slot: fast, and its forms (next step) give it strong secon
 Done when: Rotom shows as caught in the Pokédex.
 :::
 
-:::step{#s06-galactic-eterna-chateau-rotom-room kind=collect priority=optional est=5m requires="s06-galactic-eterna-chateau-rotom"}
+:::step{#s06-galactic-eterna-chateau-rotom-room at="Once you have Rotom" kind=collect priority=optional est=5m requires="s06-galactic-eterna-chateau-rotom"}
 ### Optional: change Rotom's form in the secret room
 1. With Rotom in your party and the **Secret Key** in your Bag, go back to the **first floor** of the Galactic Eterna Building.
 2. Walk to the **far left of the back wall** and press **A**: you use the Secret Key and a hidden room opens.
@@ -139,7 +139,7 @@ Wash Rotom is a strong all-round choice: with Levitate, Water and Electric leave
 Done when: Rotom is in the form you want.
 :::
 
-:::step{#s06-galactic-eterna-chateau-catch kind=collect priority=optional est=10m collects="dex-020-raticate,dex-092-gastly,dex-093-haunter,dex-353-shuppet,dex-355-duskull" learn="hb:11-catching#catch-rates-and-balls"}
+:::step{#s06-galactic-eterna-chateau-catch at="Any time here" kind=collect priority=optional est=10m collects="dex-020-raticate,dex-092-gastly,dex-093-haunter,dex-353-shuppet,dex-355-duskull" learn="hb:11-catching#catch-rates-and-balls"}
 ### Optional: catch the Old Chateau Pokémon
 Walk around inside the Chateau, at any time of day:
 - **Gastly** (common), **Duskull** and **Shuppet** (about 1 in 10 each)

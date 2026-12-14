@@ -11,7 +11,7 @@ Each Elite Four member and Cynthia picks one of four teams; the threat lists nam
 
 ::area[Pokémon League]{ends="you've beaten Barry"}
 
-::::step{#s32-pokemon-league-barry kind=boss priority=required est=15m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s32-pokemon-league-barry at="On arrival" kind=boss priority=required est=15m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Barry at the League
 **Prep:** Barry challenges you outside the League building. Heal and save first.
 
@@ -36,7 +36,7 @@ Done when: Barry is beaten.
 
 ::area[The Elite Four]{ends="you're Champion"}
 
-::::step{#s32-pokemon-league-aaron kind=boss priority=required est=15m}
+::::step{#s32-pokemon-league-aaron at="First fight" kind=boss priority=required est=15m}
 ### Defeat Aaron
 **Prep:** inside the League, heal at the Pokémon Center and **save** before you step through the first door: once inside you can't leave until you win or lose. For **Fear the Garchomp**, use no Bag items during any of the five battles from here on (healing between battles is allowed).
 
@@ -56,7 +56,7 @@ Done when: Barry is beaten.
 Done when: Aaron is beaten.
 ::::
 
-::::step{#s32-pokemon-league-bertha kind=boss priority=required est=15m}
+::::step{#s32-pokemon-league-bertha at="Second fight" kind=boss priority=required est=15m}
 ### Defeat Bertha
 **Prep:** heal with items between rooms, then walk through.
 
@@ -76,7 +76,7 @@ Done when: Aaron is beaten.
 Done when: Bertha is beaten.
 ::::
 
-::::step{#s32-pokemon-league-flint kind=boss priority=required est=15m}
+::::step{#s32-pokemon-league-flint at="Third fight" kind=boss priority=required est=15m}
 ### Defeat Flint
 **Prep:** heal with items between rooms, then walk through.
 
@@ -95,7 +95,7 @@ Done when: Bertha is beaten.
 Done when: Flint is beaten.
 ::::
 
-::::step{#s32-pokemon-league-lucian kind=boss priority=required est=15m}
+::::step{#s32-pokemon-league-lucian at="Fourth fight" kind=boss priority=required est=15m}
 ### Defeat Lucian
 **Prep:** heal with items between rooms, then walk through.
 
@@ -114,7 +114,7 @@ Done when: Flint is beaten.
 Done when: Lucian is beaten.
 ::::
 
-::::step{#s32-pokemon-league-cynthia kind=boss priority=required est=25m achievement="menacing-piano,fear-the-garchomp" collects="star-hall-of-fame" learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s32-pokemon-league-cynthia at="Final fight" kind=boss priority=required est=25m achievement="menacing-piano,fear-the-garchomp" collects="star-hall-of-fame" learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Cynthia
 **Prep:** heal with items, then walk through to the Champion.
 

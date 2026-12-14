@@ -11,7 +11,7 @@ Every move tutor now lives in one house here, and they're all free.
 
 ::area[Route 212 south]{ends="you've finished on Route 212"}
 
-:::step{#s16-route-212-south-route kind=collect priority=optional est=20m}
+:::step{#s16-route-212-south-route at="On arrival" kind=collect priority=optional est=20m}
 ### Walk Route 212 south for its items and trainers
 Fly to **Pastoria City** and walk west onto **Route 212**. It rains here all the time, and the boggy ground can trap you for a few steps.
 1. Twelve trainers here have Pokémon at levels 36 to 39.
@@ -23,7 +23,7 @@ A male **Kirlia** with the Dawn Stone becomes **Gallade** (Psychic and Fighting)
 Done when: you have TM62, TM06 and the Dawn Stone.
 :::
 
-:::step{#s16-route-212-south-tutors kind=info priority=recommended est=10m learn="hb:13-moves-and-tms#move-tutors"}
+:::step{#s16-route-212-south-tutors at="After the route" kind=info priority=recommended est=10m learn="hb:13-moves-and-tms#move-tutors"}
 ### Meet the move tutors
 The **tutor house** on Route 212 south holds every move tutor in the game. In this hack they ask for nothing: no shards, no payment.
 1. Talk to each tutor in turn. Each one teaches a different set of moves: one for attacking moves, one for moves with special effects, one for support moves.
@@ -33,7 +33,7 @@ The **tutor house** on Route 212 south holds every move tutor in the game. In th
 Done when: you've checked each tutor's moves against your team.
 :::
 
-:::step{#s16-route-212-south-catch kind=collect priority=optional est=15m collects="dex-023-ekans,dex-024-arbok,dex-088-grimer,dex-089-muk,dex-109-koffing,dex-110-weezing,dex-271-lombre,dex-421-cherrim" learn="hb:11-catching#the-pok-radar"}
+:::step{#s16-route-212-south-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-023-ekans,dex-024-arbok,dex-088-grimer,dex-089-muk,dex-109-koffing,dex-110-weezing,dex-271-lombre,dex-421-cherrim" learn="hb:11-catching#the-pok-radar"}
 ### Optional: catch the new Pokémon on Route 212 south
 Times of day don't matter here.
 

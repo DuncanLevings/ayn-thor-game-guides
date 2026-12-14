@@ -38,7 +38,7 @@ Done when: you've reached the Pal Park building.
 
 ::area[Oreburgh Gate and Ravaged Path]{ends="you've collected both caves' items"}
 
-:::step{#s18-surf-backtrack-oreburgh-gate-b1f kind=collect priority=optional est=15m}
+:::step{#s18-surf-backtrack-oreburgh-gate-b1f at="In Oreburgh Gate" kind=collect priority=optional est=15m}
 ### Explore Oreburgh Gate's lower floor
 1. Fly to **Oreburgh City** and walk west into **Oreburgh Gate**. Take the stairs down.
 2. Surf across the lower floor's water. Pick up **TM01 Focus Punch**, **TM31 Brick Break**, **TM70 Flash**, the **Light Clay** (makes Reflect and Light Screen last longer) and a **Big Pearl**.
@@ -47,7 +47,7 @@ Done when: you've reached the Pal Park building.
 Done when: you have TM31 and the Light Clay.
 :::
 
-:::step{#s18-surf-backtrack-ravaged-path kind=collect priority=optional est=10m}
+:::step{#s18-surf-backtrack-ravaged-path at="In Ravaged Path" kind=collect priority=optional est=10m}
 ### Cross the Ravaged Path's water
 1. Fly to **Floaroma Town**, walk south onto Route 204 and into the **Ravaged Path**.
 2. Surf across its pool for **TM71 Stone Edge** and the **Luck Incense** (doubles prize money while held).
@@ -57,7 +57,7 @@ Done when: you have TM71.
 
 ::area[Earlier routes]{ends="you've collected what you want"}
 
-:::step{#s18-surf-backtrack-surf-items kind=collect priority=optional est=25m}
+:::step{#s18-surf-backtrack-surf-items at="Along the water" kind=collect priority=optional est=25m}
 ### Surf for the items on earlier routes
 Fly to each place and surf to the item. Use the Pokétch Dowsing app for the hidden ones.
 1. **Twinleaf Town**: a hidden **Odd Keystone** by the tree in the pond.
@@ -73,7 +73,7 @@ Fly to each place and surf to the item. Use the Pokétch Dowsing app for the hid
 Done when: you've collected the items you want.
 :::
 
-:::step{#s18-surf-backtrack-catch kind=collect priority=optional est=25m collects="dex-072-tentacool,dex-073-tentacruel,dex-082-magneton,dex-085-dodrio,dex-098-krabby,dex-126-magmar,dex-184-azumarill,dex-185-sudowoodo,dex-205-forretress,dex-222-corsola,dex-226-mantine,dex-284-masquerain,dex-310-manectric,dex-366-clamperl,dex-370-luvdisc,dex-416-vespiquen,dex-435-skuntank,dex-458-mantyke" learn="hb:11-catching#fishing-rods"}
+:::step{#s18-surf-backtrack-catch at="Any time here" kind=collect priority=optional est=25m collects="dex-072-tentacool,dex-073-tentacruel,dex-082-magneton,dex-085-dodrio,dex-098-krabby,dex-126-magmar,dex-184-azumarill,dex-185-sudowoodo,dex-205-forretress,dex-222-corsola,dex-226-mantine,dex-284-masquerain,dex-310-manectric,dex-366-clamperl,dex-370-luvdisc,dex-416-vespiquen,dex-435-skuntank,dex-458-mantyke" learn="hb:11-catching#fishing-rods"}
 ### Optional: surf and fish for the new Pokémon
 Times of day don't matter here.
 

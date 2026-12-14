@@ -11,7 +11,7 @@ Wake's team sets up fast: bring Grass or Electric.
 
 ::area[Pastoria City]{ends="you enter the Great Marsh"}
 
-::::step{#s15-pastoria-barry kind=boss priority=required est=12m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s15-pastoria-barry at="On arrival" kind=boss priority=required est=12m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Barry in Pastoria
 **Prep:** heal at the Pokémon Center first. Barry stops you near the Gym and battles you. His Pokémon are at levels 41 and 42.
 
@@ -34,7 +34,7 @@ Wake's team sets up fast: bring Grass or Electric.
 Done when: Barry is beaten.
 ::::
 
-:::step{#s15-pastoria-lapras kind=collect priority=recommended est=5m achievement="marine-reptilian" collects="dex-131-lapras"}
+:::step{#s15-pastoria-lapras at="After Barry" kind=collect priority=recommended est=5m achievement="marine-reptilian" collects="dex-131-lapras"}
 ### Hear the old lady's story and take Lapras
 1. Make sure your party has a free slot.
 2. In the house in the north of town, an old lady asks if you'll listen to her story. Say **Yes**.
@@ -49,7 +49,7 @@ Done when: Lapras is in your party or Box.
 
 ::area[Great Marsh]{ends="your Great Marsh visit is over"}
 
-:::step{#s15-pastoria-great-marsh kind=collect priority=optional est=20m learn="hb:11-catching#catch-rates-and-balls"}
+:::step{#s15-pastoria-great-marsh at="On entering" kind=collect priority=optional est=20m learn="hb:11-catching#catch-rates-and-balls"}
 ### Catch five in one Great Marsh visit
 1. In the **Great Marsh** gate building in the north of town, pay **₽500** for 30 Safari Balls and go in. Each area always has the same Pokémon in this game, so you don't need the binoculars upstairs.
 2. Throw a Safari Ball at everything new. Pick up the **Shed Shell**, **Black Sludge**, **TM36 Sludge Bomb** and the shards you pass.
@@ -60,7 +60,7 @@ Done when: Lapras is in your party or Box.
 Done when: you have TM17.
 :::
 
-:::step{#s15-pastoria-catch kind=collect priority=optional est=25m collects="dex-047-parasect,dex-115-kangaskhan,dex-195-quagsire,dex-286-breloom,dex-316-gulpin,dex-317-swalot,dex-318-carvanha,dex-357-tropius,dex-451-skorupi,dex-452-drapion,dex-454-toxicroak,dex-455-carnivine"}
+:::step{#s15-pastoria-catch at="Any time here" kind=collect priority=optional est=25m collects="dex-047-parasect,dex-115-kangaskhan,dex-195-quagsire,dex-286-breloom,dex-316-gulpin,dex-317-swalot,dex-318-carvanha,dex-357-tropius,dex-451-skorupi,dex-452-drapion,dex-454-toxicroak,dex-455-carnivine"}
 ### Optional: catch the Great Marsh Pokémon
 Times of day don't matter here. The marsh's areas come in pairs, numbered from the entrance.
 
@@ -105,7 +105,7 @@ For **Crashing Waves**, no Pokémon in your party may be above level 44 after th
 Done when: two Pokémon have Electric or Grass moves and your main attackers are level 42 to 44.
 :::
 
-::::step{#s15-pastoria-wake kind=boss priority=required est=20m achievement="marshy-fen,crashing-waves" learn="hb:05-boss-ai#hazards-setup-and-priority"}
+::::step{#s15-pastoria-wake at="After the team check" kind=boss priority=required est=20m achievement="marshy-fen,crashing-waves" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Crasher Wake for the Fen Badge
 **Prep:** the Gym floods and drains when you press the coloured switches; the six trainers have Pokémon at level 39. Heal and save before Wake. For **Crashing Waves**, use no items from the Bag during his battle.
 

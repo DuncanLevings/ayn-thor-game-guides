@@ -26,7 +26,7 @@ For **Candice Who?**, no Pokémon in your party may be above level 56 after the 
 Done when: two Pokémon have Fire, Fighting or Steel moves and your main attackers are level 54 to 56.
 :::
 
-::::step{#s25-candice-candice kind=boss priority=required est=25m achievement="frosty-icicles,candice-who" learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s25-candice-candice at="In the Gym" kind=boss priority=required est=25m achievement="frosty-icicles,candice-who" learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Candice for the Icicle Badge
 **Prep:** the Gym floor is ice. Slide into the big snowballs with enough run-up to smash them and open the way. Six Ace Trainers have Pokémon at levels 51 to 55. Heal and save before Candice. For **Candice Who?**, use no items from the Bag during her battle.
 

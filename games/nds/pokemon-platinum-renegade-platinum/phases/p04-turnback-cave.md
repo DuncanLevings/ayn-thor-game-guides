@@ -11,7 +11,7 @@ Only needed if Giratina fainted or fled in the Distortion World; the Griseous Or
 
 ::area[Turnback Cave]{ends="you leave Turnback Cave"}
 
-:::step{#p04-turnback-cave-cave kind=story priority=optional est=20m learn="hb:19-distortion-world#moving-in-the-distortion-world"}
+:::step{#p04-turnback-cave-cave at="On arrival" kind=story priority=optional est=20m learn="hb:19-distortion-world#moving-in-the-distortion-world"}
 ### Reach the third pillar in Turnback Cave
 1. Fly to Veilstone City, walk south onto Route 214 and take **Spring Path** east to **Sendoff Spring**. The way into **Turnback Cave** is open.
 2. Each room has doors on several sides, and each door leads to a random room. Some rooms hold a **pillar**.
@@ -22,7 +22,7 @@ Only needed if Giratina fainted or fled in the Distortion World; the Griseous Or
 Done when: you reach the room past the third pillar.
 :::
 
-::::step{#p04-turnback-cave-giratina kind=collect priority=optional est=20m achievement="draconic-antimatter" collects="dex-487-giratina" grants="Giratina and the Draconic Antimatter achievement, if it got away in the Distortion World" ifSkipped="Skip it if you caught Giratina in the story." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p04-turnback-cave-giratina at="If it escaped" kind=collect priority=optional est=20m achievement="draconic-antimatter" collects="dex-487-giratina" grants="Giratina and the Draconic Antimatter achievement, if it got away in the Distortion World" ifSkipped="Skip it if you caught Giratina in the story." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Giratina if it escaped
 Only if Giratina fainted or fled in the Distortion World.
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon that causes sleep or paralysis, and don't use the Master Ball. **Save** in front of Giratina.
@@ -40,7 +40,7 @@ Only if Giratina fainted or fled in the Distortion World.
 Done when: Giratina shows as caught in the Pokédex.
 ::::
 
-:::step{#p04-turnback-cave-griseous-orb kind=collect priority=optional est=10m grants="The Griseous Orb: Giratina holding it keeps its Origin Forme and its Ghost and Dragon moves hit harder" ifSkipped="Giratina stays in its Altered Forme." verify="Where the Griseous Orb lies. The hack's notes put it in the Distortion World, and the original game leaves it in a corner of the Distortion World reached through a portal in Giratina's chamber, but I couldn't find it among the game's item lists. To be confirmed while playing."}
+:::step{#p04-turnback-cave-griseous-orb at="After the catch" kind=collect priority=optional est=10m grants="The Griseous Orb: Giratina holding it keeps its Origin Forme and its Ghost and Dragon moves hit harder" ifSkipped="Giratina stays in its Altered Forme." verify="Where the Griseous Orb lies. The hack's notes put it in the Distortion World, and the original game leaves it in a corner of the Distortion World reached through a portal in Giratina's chamber, but I couldn't find it among the game's item lists. To be confirmed while playing."}
 ### Collect the Griseous Orb
 1. With Giratina caught, look for a portal in its chamber that leads back into a corner of the **Distortion World**.
 2. Walk through and search that corner for the **Griseous Orb**.

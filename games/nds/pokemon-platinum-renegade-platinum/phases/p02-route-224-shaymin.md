@@ -39,7 +39,7 @@ Done when: Marley has left you at the exit to Route 224.
 
 ::area[Route 224]{ends="you've beaten Dawn/Lucas"}
 
-::::step{#p02-route-224-shaymin-dawn kind=boss priority=required est=30m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#p02-route-224-shaymin-dawn at="On Route 224" kind=boss priority=required est=30m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Beat Dawn or Lucas on Route 224
 **Prep:** eight trainers line **Route 224** (levels 66 to 68). A healer on the route restores your team. Dawn (or Lucas, if you play as Dawn) waits at the large stone tablet at the far end. Heal and save, then talk to them and answer **Yes**.
 
@@ -66,7 +66,7 @@ Beating them clears the man at Victory Road's League exit. Go back through the e
 Done when: Dawn/Lucas is beaten.
 ::::
 
-:::step{#p02-route-224-shaymin-items kind=collect priority=optional est=15m grants="Healing items, Leftovers, a Destiny Knot and an Up-Grade" ifSkipped="Nothing: the items wait for a later visit."}
+:::step{#p02-route-224-shaymin-items at="While you're here" kind=collect priority=optional est=15m grants="Healing items, Leftovers, a Destiny Knot and an Up-Grade" ifSkipped="Nothing: the items wait for a later visit."}
 ### Collect the east wing's and Route 224's items
 1. **East wing**: a **Nugget**, **Full Restore**, **Dusk Stone** and **Leftovers** (Surf). Hidden: a **Heart Scale**, **HP Up**, two **Ultra Balls** and a **Rare Candy**.
 2. **Route 224**: a **Razor Claw**, **Rare Candy**, **Destiny Knot**, **Repeat Ball**, **PP Max** (Surf), **Ultra Ball** and **Up-Grade**. Hidden: a **Rare Candy**, two **Pearls**, a **Heart Scale**, a **Big Pearl**, **Zinc** and an **Ultra Ball**.
@@ -74,7 +74,7 @@ Done when: Dawn/Lucas is beaten.
 Done when: you have the Leftovers and the Destiny Knot.
 :::
 
-::::step{#p02-route-224-shaymin-shaymin kind=collect priority=optional est=20m achievement="the-sky-warrior" collects="dex-492-shaymin" grants="Shaymin and The Sky Warrior achievement" ifSkipped="Shaymin waits in Flower Paradise for any later visit." learn="hb:17-legendaries#the-quest-chains"}
+::::step{#p02-route-224-shaymin-shaymin at="After the battle" kind=collect priority=optional est=20m achievement="the-sky-warrior" collects="dex-492-shaymin" grants="Shaymin and The Sky Warrior achievement" ifSkipped="Shaymin waits in Flower Paradise for any later visit." learn="hb:17-legendaries#the-quest-chains"}
 ### Catch Shaymin in Flower Paradise
 **Prep:** bring a Pokémon with **False Swipe**, a few **Ultra Balls**, and don't use the Master Ball.
 1. Fly to **Eterna City** and talk to **Professor Oak** in his house. Now that you've beaten Dawn/Lucas, he gives you **Oak's Letter** and asks you to meet him on Route 224.
@@ -94,7 +94,7 @@ Done when: you have the Leftovers and the Destiny Knot.
 Done when: Shaymin shows as caught in the Pokédex.
 ::::
 
-:::step{#p02-route-224-shaymin-catch kind=collect priority=optional est=10m collects="dex-178-xatu" grants="A new Pokédex entry" ifSkipped="Catch it on a later visit."}
+:::step{#p02-route-224-shaymin-catch at="Any time here" kind=collect priority=optional est=10m collects="dex-178-xatu" grants="A new Pokédex entry" ifSkipped="Catch it on a later visit."}
 ### Optional: catch Xatu on Route 224
 **Xatu** lives in Route 224's grass, about 1 in 10.
 

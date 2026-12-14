@@ -24,7 +24,7 @@ Done when: you're in Sunyshore City.
 
 ::area[Sunyshore City]{ends="you have the Beacon Badge"}
 
-:::step{#s29-sunyshore-town kind=story priority=required est=15m}
+:::step{#s29-sunyshore-town at="On arrival" kind=story priority=required est=15m}
 ### Find Volkner and collect the town's items
 1. **Flint**, an Elite Four member, waits by the Gym. He says Volkner has lost interest in battling, and gives you **TM50 Overheat**.
 2. Climb the **Vista Lighthouse** at the south end of town and talk to **Volkner** at the top. He heads back to the Gym.
@@ -49,7 +49,7 @@ For **Do You Know Thunderbolt?**, no Pokémon in your party may be above level 6
 Done when: two Pokémon have Ground moves, one has Dark or Ghost moves, and your main attackers are level 60 to 62.
 :::
 
-::::step{#s29-sunyshore-volkner kind=boss priority=required est=25m achievement="beacon-in-sight,do-you-know-thunderbolt" learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s29-sunyshore-volkner at="In the Gym" kind=boss priority=required est=25m achievement="beacon-in-sight,do-you-know-thunderbolt" learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Volkner for the Beacon Badge
 **Prep:** the Gym's floor is a set of rotating walkways: press the buttons to turn them and open the way. Eight trainers have Pokémon at levels 56 to 60. If you leave to heal, the walkways reset, but the trainers stay beaten. Heal and save before Volkner. For **Do You Know Thunderbolt?**, use no items from the Bag during his battle.
 
@@ -75,7 +75,7 @@ Volkner gives you the **Beacon Badge** and **TM57 Wild Charge**. As you leave, B
 Done when: the Beacon Badge is in your Trainer Case.
 ::::
 
-::::step{#s29-sunyshore-dahlia kind=boss priority=optional est=15m grants="Experience from a strong level 63 team" ifSkipped="Nothing: she stays by the sea for a later visit."}
+::::step{#s29-sunyshore-dahlia at="After the Gym" kind=boss priority=optional est=15m grants="Experience from a strong level 63 team" ifSkipped="Nothing: she stays by the sea for a later visit."}
 ### Optional: battle Dahlia
 **Prep:** with all eight badges, **Dahlia**, the Battle Arcade's leader, offers a battle where she watches the sea in Sunyshore. Her team is level 63, so if you're still keeping to the challenge level caps, check your party first: the next cap is 78, at the Elite Four.
 
@@ -98,7 +98,7 @@ Done when: the Beacon Badge is in your Trainer Case.
 Done when: Dahlia is beaten.
 ::::
 
-:::step{#s29-sunyshore-catch kind=collect priority=optional est=25m collects="dex-099-kingler,dex-121-starmie,dex-143-snorlax,dex-180-flaaffy,dex-224-octillery,dex-301-delcatty,dex-321-wailord,dex-404-luxio" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit; these spots don't change." learn="hb:11-catching#fishing-rods"}
+:::step{#s29-sunyshore-catch at="Any time here" kind=collect priority=optional est=25m collects="dex-099-kingler,dex-121-starmie,dex-143-snorlax,dex-180-flaaffy,dex-224-octillery,dex-301-delcatty,dex-321-wailord,dex-404-luxio" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit; these spots don't change." learn="hb:11-catching#fishing-rods"}
 ### Optional: catch the new Pokémon around Sunyshore
 1. **Route 222 grass**: **Luxio** and **Flaaffy** (each about 1 in 10). Use the **Poké Radar** for **Delcatty**.
 2. **Route 222 honey trees**: **Snorlax** (about 1 in 10 per honeyed tree; [honey trees](hb:11-catching#honey-trees)).

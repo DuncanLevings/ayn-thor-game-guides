@@ -22,7 +22,7 @@ Done when: your six are at 85 to 87 (the run's own experience can add levels bef
 
 ::area[Pokémon League]{ends="Cynthia is beaten"}
 
-::::step{#l01-league-rematch-1-aaron kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
+::::step{#l01-league-rematch-1-aaron at="First battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
 ### Defeat Aaron
 :::threats
 - Levels 83 and 84: **Yanmega** (Speed Boost), **Scizor** (Bullet Punch), **Heracross** (Guts; Close Combat, Stone Edge), **Scyther**, **Armaldo** (Earthquake, Stone Edge) and **Drapion** (Sniper with Scope Lens: frequent critical hits).
@@ -36,7 +36,7 @@ Done when: your six are at 85 to 87 (the run's own experience can add levels bef
 Done when: Aaron is beaten.
 ::::
 
-::::step{#l01-league-rematch-1-bertha kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
+::::step{#l01-league-rematch-1-bertha at="Second battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
 ### Defeat Bertha
 :::threats
 - Levels 84 and 85, in sandstorm: **Hippowdon** (Stealth Rock, Slack Off), **Swampert** (Mirror Coat), **Gliscor** (Double Team, Guillotine), **Tyranitar**, **Dugtrio** (Arena Trap: you can't switch out) and **Rhyperior** (Focus Sash; Rock Wrecker).
@@ -50,7 +50,7 @@ Done when: Aaron is beaten.
 Done when: Bertha is beaten.
 ::::
 
-::::step{#l01-league-rematch-1-flint kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
+::::step{#l01-league-rematch-1-flint at="Third battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
 ### Defeat Flint
 :::threats
 - Levels 85 and 86: **Ninetales** (Drought brings sun; Fire Blast, Solar Beam, Hypnosis), **Houndoom**, **Magmortar**, **Infernape** (Close Combat, Mach Punch), **Rapidash** and **Moltres** (Choice Scarf; Fire Blast, Hurricane).
@@ -64,7 +64,7 @@ Done when: Bertha is beaten.
 Done when: Flint is beaten.
 ::::
 
-::::step{#l01-league-rematch-1-lucian kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
+::::step{#l01-league-rematch-1-lucian at="Fourth battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
 ### Defeat Lucian
 :::threats
 - Levels 86 and 87: **Mr. Mime** (Psychic and Fairy; screens), **Espeon** (Calm Mind, Baton Pass), **Gallade** (Swords Dance), **Metagross** (Explosion), **Alakazam** and **Latios** (Choice Specs; Draco Meteor).
@@ -78,7 +78,7 @@ Done when: Flint is beaten.
 Done when: Lucian is beaten.
 ::::
 
-::::step{#l01-league-rematch-1-run kind=boss priority=optional est=20m achievement="now-featuring-rayquaza" grants="The Now Featuring Rayquaza achievement" ifSkipped="The achievement waits for another run." learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#l01-league-rematch-1-run at="Final battle" kind=boss priority=optional est=20m achievement="now-featuring-rayquaza" grants="The Now Featuring Rayquaza achievement" ifSkipped="The achievement waits for another run." learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Cynthia
 :::threats
 - Levels 88 and 89: **Spiritomb** (Calm Mind, Rest, Sleep Talk), **Togekiss** (Thunder Wave, Air Slash), **Lucario** (Adaptability; Meteor Mash, High Jump Kick), **Garchomp** (Choice Scarf; Outrage, Earthquake, Extreme Speed), **Milotic** (Water and Fairy; Recover) and **Rayquaza** (Focus Sash; Dragon Dance, Outrage).

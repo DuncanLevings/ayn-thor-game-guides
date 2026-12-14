@@ -11,7 +11,7 @@ Three level 60 beasts wait at portals on Rock Climb ledges.
 
 ::area[Portals]{ends="all three beasts are caught"}
 
-:::step{#x03-legendary-beasts-prep kind=prep priority=recommended est=5m learn="hb:17-legendaries#how-legendary-encounters-work"}
+:::step{#x03-legendary-beasts-prep at="Before the hunt" kind=prep priority=recommended est=5m learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Get ready to catch the beasts
 You need to have spoken to Rowan after the Distortion World, and a Pokémon that knows **Rock Climb**.
 1. Bring 20 or more **Ultra Balls** for each, a Pokémon with **False Swipe**, and one that can cause sleep or paralysis.
@@ -22,7 +22,7 @@ You need to have spoken to Rowan after the Distortion World, and a Pokémon that
 Done when: you have the balls and the two support Pokémon.
 :::
 
-::::step{#x03-legendary-beasts-raikou kind=collect priority=optional est=15m achievement="bolt-of-lightning" collects="dex-243-raikou" grants="Raikou and the Bolt of Lightning achievement" ifSkipped="Raikou waits at its portal for any later visit."}
+::::step{#x03-legendary-beasts-raikou at="First beast" kind=collect priority=optional est=15m achievement="bolt-of-lightning" collects="dex-243-raikou" grants="Raikou and the Bolt of Lightning achievement" ifSkipped="Raikou waits at its portal for any later visit."}
 ### Catch Raikou on Route 208
 **Prep:** fly to Hearthome City and walk west onto **Route 208**. Rock Climb up to the platform on the left (west) side of the route and talk to the **portal**.
 
@@ -38,7 +38,7 @@ Done when: you have the balls and the two support Pokémon.
 Done when: Raikou shows as caught in the Pokédex.
 ::::
 
-::::step{#x03-legendary-beasts-entei kind=collect priority=optional est=15m achievement="passion-of-magma" collects="dex-244-entei" grants="Entei and the Passion of Magma achievement" ifSkipped="Entei waits at its portal for any later visit."}
+::::step{#x03-legendary-beasts-entei at="Second beast" kind=collect priority=optional est=15m achievement="passion-of-magma" collects="dex-244-entei" grants="Entei and the Passion of Magma achievement" ifSkipped="Entei waits at its portal for any later visit."}
 ### Catch Entei on Route 211 east
 **Prep:** fly to Celestic Town and walk west onto **Route 211**. Rock Climb up to the platform at the top of the route and talk to the **portal**.
 
@@ -55,7 +55,7 @@ Done when: Raikou shows as caught in the Pokédex.
 Done when: Entei shows as caught in the Pokédex.
 ::::
 
-::::step{#x03-legendary-beasts-suicune kind=collect priority=optional est=15m achievement="embodiment-of-the-north-winds" collects="dex-245-suicune" grants="Suicune and the Embodiment of the North Winds achievement" ifSkipped="Suicune waits at its portal for any later visit."}
+::::step{#x03-legendary-beasts-suicune at="Third beast" kind=collect priority=optional est=15m achievement="embodiment-of-the-north-winds" collects="dex-245-suicune" grants="Suicune and the Embodiment of the North Winds achievement" ifSkipped="Suicune waits at its portal for any later visit."}
 ### Catch Suicune on Route 213
 **Prep:** fly to Pastoria City and walk east onto **Route 213**. Rock Climb up to the platform in the middle of the route; the **portal** is at the bottom of it.
 

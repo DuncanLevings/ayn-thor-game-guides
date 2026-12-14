@@ -11,7 +11,7 @@ A long climb with no Pokémon Center, then two double battles at the summit.
 
 ::area[Mt. Coronet]{ends="you step out onto Spear Pillar"}
 
-:::step{#s27-spear-pillar-coronet kind=story priority=required est=35m}
+:::step{#s27-spear-pillar-coronet at="On the climb" kind=story priority=required est=35m}
 ### Climb Mt. Coronet to the summit
 **Prep:** there's no Pokémon Center from here to the end of the next phase. Stock up on Hyper Potions, Full Restores, Full Heals, Revives and Ethers, and **save before you enter**.
 1. Fly to Oreburgh City, walk up **Route 207** and enter **Mt. Coronet**.
@@ -23,7 +23,7 @@ A long climb with no Pokémon Center, then two double battles at the summit.
 Done when: you're on Spear Pillar.
 :::
 
-:::step{#s27-spear-pillar-items kind=collect priority=optional est=20m grants="Healing items, evolution stones and shards" ifSkipped="Nothing: the items stay for a later visit."}
+:::step{#s27-spear-pillar-items at="While climbing" kind=collect priority=optional est=20m grants="Healing items, evolution stones and shards" ifSkipped="Nothing: the items stay for a later visit."}
 ### Collect the mountain's items
 Most of these are hidden: run the Pokétch Dowsing app in each room.
 1. **2F**: **BrightPowder** (makes the holder harder to hit), a **Max Revive**, **Max Repel**, **Escape Rope**, and hidden **Star Piece** and **Red Shard**.
@@ -36,7 +36,7 @@ Most of these are hidden: run the Pokétch Dowsing app in each room.
 Done when: you have the items you want.
 :::
 
-:::step{#s27-spear-pillar-catch kind=collect priority=optional est=20m collects="dex-036-clefable,dex-086-seel,dex-117-seadra,dex-148-dragonair,dex-217-ursaring,dex-232-donphan,dex-308-medicham,dex-349-feebas,dex-363-spheal,dex-437-bronzong" grants="Ten new Pokédex entries" ifSkipped="Catch them on a later visit; Mt. Coronet doesn't change." learn="hb:11-catching#fishing-rods"}
+:::step{#s27-spear-pillar-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-036-clefable,dex-086-seel,dex-117-seadra,dex-148-dragonair,dex-217-ursaring,dex-232-donphan,dex-308-medicham,dex-349-feebas,dex-363-spheal,dex-437-bronzong" grants="Ten new Pokédex entries" ifSkipped="Catch them on a later visit; Mt. Coronet doesn't change." learn="hb:11-catching#fishing-rods"}
 ### Optional: catch the new Pokémon on Mt. Coronet
 1. **Inside the mountain** (2F to 6F): **Bronzong** (about 1 in 5).
 2. **Snowy slopes and summit**: **Medicham** (about 1 in 5), **Donphan** and **Ursaring** (each about 1 in 10). Use the **Poké Radar** there for **Clefable**.
@@ -64,7 +64,7 @@ Spear Pillar is two double battles in a row, with no healing between except your
 Done when: your team covers Electric, Fire, Fighting, Ground and Grass, with your main attackers at level 57 or more.
 :::
 
-::::step{#s27-spear-pillar-grunts kind=boss priority=required est=10m}
+::::step{#s27-spear-pillar-grunts at="On arrival" kind=boss priority=required est=10m}
 ### Win the double battle against two grunts
 **Prep:** at the top, two grunts block the way and fight you together, two Pokémon against two. Put the two Pokémon you want to lead with first in your party.
 
@@ -82,7 +82,7 @@ Done when: your team covers Electric, Fire, Fighting, Ground and Grass, with you
 Done when: both grunts are beaten.
 ::::
 
-::::step{#s27-spear-pillar-pillar kind=boss priority=required est=20m learn="hb:05-boss-ai#hazards-setup-and-priority"}
+::::step{#s27-spear-pillar-pillar at="At the top" kind=boss priority=required est=20m learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Beat Mars and Jupiter with Barry
 **Prep:** Barry arrives and fights beside you against both Commanders at once. He uses his own team, with **Empoleon** as his ace.
 

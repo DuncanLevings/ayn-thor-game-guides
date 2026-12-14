@@ -24,7 +24,7 @@ Done when: you're on Route 206's ground level with the items.
 
 ::area[Wayward Cave]{ends="you're back on Route 206"}
 
-::::step{#s07-cycling-road-wayward-mira kind=boss priority=required est=25m learn="hb:04-battles#double-battles" verify="Where the Crimson Ribbon lies. The game files show Mira now waits mid-cave and the ribbon is found by a script, but no map event points to its spot; probably the far north-east corner, where Mira waited in the original game. Searched the cave event data and scripts and one web search; the trigger itself is unchecked. To be confirmed while playing"}
+::::step{#s07-cycling-road-wayward-mira at="On entering the cave" kind=boss priority=required est=25m learn="hb:04-battles#double-battles" verify="Where the Crimson Ribbon lies. The game files show Mira now waits mid-cave and the ribbon is found by a script, but no map event points to its spot; probably the far north-east corner, where Mira waited in the original game. Searched the cave event data and scripts and one web search; the trigger itself is unchecked. To be confirmed while playing"}
 ### Beat Mira and find her ribbon
 **Prep:** the cave's main entrance is on Route 206's ground level, just west of the bridge. It's dark inside, but you can see enough to walk. Ten trainers here have Pokémon at levels 24 to 26, including a Collector with Gible, Bagon and Gabite. Heal and save before you go deep in.
 
@@ -53,7 +53,7 @@ After the battle:
 Done when: Mira has given you TM85 and left.
 ::::
 
-:::step{#s07-cycling-road-wayward-gabite kind=collect priority=recommended est=12m missable=true achievement="it-doesn-t-bite" collects="dex-443-gible,dex-444-gabite"}
+:::step{#s07-cycling-road-wayward-gabite at="After Mira" kind=collect priority=recommended est=12m missable=true achievement="it-doesn-t-bite" collects="dex-443-gible,dex-444-gabite"}
 ### Take the hidden entrance to meet Gabite (one time only)
 1. Back on Route 206's ground level, look for a second cave entrance hidden in the rock wall under the Cycling Road, a little west of the bridge's pillar.
 2. Inside, ride your Bicycle over the ramps and mud slopes. The **B** button switches gears: if a slope won't let you up, switch gear and try again.
@@ -69,7 +69,7 @@ Done when: Gabite is caught, or at least you've seen it.
 
 ::area[Oreburgh City]{ends="you've revived the fossils"}
 
-:::step{#s07-cycling-road-wayward-fossils kind=collect priority=recommended est=15m collects="dex-138-omanyte,dex-140-kabuto,dex-142-aerodactyl,dex-345-lileep,dex-347-anorith,dex-408-cranidos,dex-410-shieldon"}
+:::step{#s07-cycling-road-wayward-fossils at="On arrival" kind=collect priority=recommended est=15m collects="dex-138-omanyte,dex-140-kabuto,dex-142-aerodactyl,dex-345-lileep,dex-347-anorith,dex-408-cranidos,dex-410-shieldon"}
 ### Revive the fossils in Oreburgh
 1. From Route 206's south end, walk west along **Route 207** to Oreburgh City. Pick up the **Hard Stone** on the way. Leave the rest of Route 207, to the east, for the next phase.
 2. Go into the **Mining Museum**. Give a fossil to the scientist at the counter, leave the building and come back in: it's now a level 20 Pokémon.
@@ -81,7 +81,7 @@ Showing an **Aerodactyl** to the scientist at the Underground Man's house in Ete
 Done when: all seven fossil Pokémon show as caught in the Pokédex.
 :::
 
-:::step{#s07-cycling-road-wayward-catch kind=collect priority=optional est=20m collects="dex-056-mankey,dex-207-gligar,dex-218-slugma,dex-240-magby,dex-266-silcoon,dex-268-cascoon,dex-302-sableye,dex-303-mawile,dex-322-numel,dex-324-torkoal,dex-325-spoink,dex-343-baltoy,dex-434-stunky" learn="hb:11-catching#honey-trees"}
+:::step{#s07-cycling-road-wayward-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-056-mankey,dex-207-gligar,dex-218-slugma,dex-240-magby,dex-266-silcoon,dex-268-cascoon,dex-302-sableye,dex-303-mawile,dex-322-numel,dex-324-torkoal,dex-325-spoink,dex-343-baltoy,dex-434-stunky" learn="hb:11-catching#honey-trees"}
 ### Optional: catch the new Pokémon of Route 206 and Wayward Cave
 Times of day don't matter here.
 

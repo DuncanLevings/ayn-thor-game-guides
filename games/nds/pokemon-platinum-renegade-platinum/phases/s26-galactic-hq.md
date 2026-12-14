@@ -11,7 +11,7 @@ Jupiter takes Uxie at Lake Acuity; Cyrus and Saturn wait in Veilstone.
 
 ::area[Lake Acuity]{ends="you've seen what happened at Lake Acuity"}
 
-:::step{#s26-galactic-hq-acuity kind=story priority=required est=10m}
+:::step{#s26-galactic-hq-acuity at="On arrival" kind=story priority=required est=10m}
 ### Climb to Lake Acuity
 1. From Snowpoint, walk back to **Acuity Lakefront**. Use **Rock Climb** on the rocky ledge and walk north to **Lake Acuity**.
 2. You arrive too late. Commander Jupiter has beaten Barry and taken the lake's Pokémon, **Uxie**. There's no battle.
@@ -21,7 +21,7 @@ Jupiter takes Uxie at Lake Acuity; Cyrus and Saturn wait in Veilstone.
 Done when: the Lake Acuity scene has ended.
 :::
 
-:::step{#s26-galactic-hq-catch kind=collect priority=optional est=15m collects="dex-087-dewgong,dex-130-gyarados,dex-202-wobbuffet,dex-364-sealeo" grants="Four new Pokédex entries" ifSkipped="Catch them on a later visit; Lake Acuity doesn't change." learn="hb:11-catching#the-pok-radar"}
+:::step{#s26-galactic-hq-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-087-dewgong,dex-130-gyarados,dex-202-wobbuffet,dex-364-sealeo" grants="Four new Pokédex entries" ifSkipped="Catch them on a later visit; Lake Acuity doesn't change." learn="hb:11-catching#the-pok-radar"}
 ### Optional: catch the Lake Acuity Pokémon
 1. **Surf** on the lake: **Sealeo** (about 3 in 5) and **Dewgong** (about 1 in 3).
 2. **Super Rod**: **Gyarados** every time.
@@ -32,7 +32,7 @@ Done when: all four show as caught in the Pokédex.
 
 ::area[Galactic HQ]{ends="Cyrus is beaten"}
 
-:::step{#s26-galactic-hq-warehouse kind=story priority=required est=25m}
+:::step{#s26-galactic-hq-warehouse at="Inside the HQ" kind=story priority=required est=25m}
 ### Enter the warehouse and find the Galactic Key
 1. Fly to **Veilstone City**. **Looker** waits by Team Galactic's buildings and opens the **warehouse** for you.
 2. Go down to the second basement floor and pick up the **Galactic Key**: it opens the headquarters' doors.
@@ -48,7 +48,7 @@ Done when: all four show as caught in the Pokédex.
 Done when: you're outside Cyrus's office on 4F.
 :::
 
-:::step{#s26-galactic-hq-master-ball kind=prep priority=recommended est=2m missable="One chance only"}
+:::step{#s26-galactic-hq-master-ball at="Along the way" kind=prep priority=recommended est=2m missable="One chance only"}
 ### Make room for the Master Ball
 After the battle, Cyrus gives you a **Master Ball**: it catches any wild Pokémon without fail. He gives it only once, and **only if your Bag has room for it**.
 1. Open the Bag and check the Poké Balls pocket.
@@ -70,7 +70,7 @@ You fight **Cyrus** (five Pokémon, levels 57 and 58) and then **Saturn** (six P
 Done when: your team covers those types and your main attackers are level 56 or more.
 :::
 
-::::step{#s26-galactic-hq-cyrus kind=boss priority=required est=15m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s26-galactic-hq-cyrus at="At the top" kind=boss priority=required est=15m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Cyrus
 **Prep:** heal with items and save before you enter his office on 4F.
 

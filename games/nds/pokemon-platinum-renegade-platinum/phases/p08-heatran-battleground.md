@@ -11,7 +11,7 @@ The Battleground in the Survival Area opens after Stark Mountain, and a visit th
 
 ::area[Survival Area]{ends="you've talked to Buck's grandfather and the nurse"}
 
-:::step{#p08-heatran-battleground-battleground kind=unlock priority=required est=10m learn="hb:20-battleground-and-rematches"}
+:::step{#p08-heatran-battleground-battleground at="On arrival" kind=unlock priority=required est=10m learn="hb:20-battleground-and-rematches"}
 ### Enter the Battleground
 1. Fly to the **Survival Area**. The house that was locked is now the **Battleground**.
 2. Go in. **Buck's grandfather** talks to you about Stark Mountain. That visit is what lets **Heatran** appear.
@@ -20,7 +20,7 @@ The Battleground in the Survival Area opens after Stark Mountain, and a visit th
 Done when: Buck's grandfather has spoken to you.
 :::
 
-:::step{#p08-heatran-battleground-invitation kind=collect priority=recommended est=5m grants="The Odd Invitation, which calls Mewtwo" ifSkipped="Mewtwo can't be caught."}
+:::step{#p08-heatran-battleground-invitation at="Inside the Battleground" kind=collect priority=recommended est=5m grants="The Odd Invitation, which calls Mewtwo" ifSkipped="Mewtwo can't be caught."}
 ### Get the Odd Invitation
 1. In the Battleground, talk to the **nurse**.
 2. She gives you the **Odd Invitation**. Mewtwo's phase uses it.
@@ -30,7 +30,7 @@ Done when: you have the Odd Invitation.
 
 ::area[Stark Mountain]{ends="Heatran is caught"}
 
-::::step{#p08-heatran-battleground-heatran kind=collect priority=recommended est=30m achievement="magma-storm" collects="dex-485-heatran" grants="Heatran, the Magma Stone and the Magma Storm achievement" ifSkipped="No Heatran, and no Magma Stone for Steven's quest later." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p08-heatran-battleground-heatran at="On arrival" kind=collect priority=recommended est=30m achievement="magma-storm" collects="dex-485-heatran" grants="Heatran, the Magma Stone and the Magma Storm achievement" ifSkipped="No Heatran, and no Magma Stone for Steven's quest later." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Heatran
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
 1. Go back through **Stark Mountain** to the innermost room, where Charon was arrested. **Heatran** is there now.
@@ -51,7 +51,7 @@ After the catch you receive the **Magma Stone**. Keep it: Steven asks to see it 
 Done when: Heatran shows as caught in the Pokédex.
 ::::
 
-:::step{#p08-heatran-battleground-training-85 kind=info priority=optional est=1m learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+:::step{#p08-heatran-battleground-training-85 at="Once Heatran is caught" kind=info priority=optional est=1m learn="hb:08-experience-and-training#training-levels-and-unlocks"}
 ### Note: the level 85 training tier is open
 Finishing the Stark Mountain events opens Traynee's **level 85** experience battles at the Solaceon Day Care (the **level 75** tier opened when you became Champion). Use them when your team needs levels for the post-game.
 

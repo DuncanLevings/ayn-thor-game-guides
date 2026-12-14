@@ -10,7 +10,7 @@ Same Milotic, same scarf, same two moves. Practice mode in the Contest Hall cost
 
 ::area[Hearthome Contest Hall]{ends="you've won Master Rank"}
 
-:::step{#c03-contest-ultra-master-ultra kind=grind priority=optional est=20m grants="The Beauty Ultra Rank win" ifSkipped="Master Rank stays locked."}
+:::step{#c03-contest-ultra-master-ultra at="First contest" kind=grind priority=optional est=20m grants="The Beauty Ultra Rank win" ifSkipped="Master Rank stays locked."}
 ### Win Beauty Ultra Rank
 1. Enter **Beauty**, **Ultra Rank** with Milotic holding the **Blue Scarf**.
 2. Dress for the theme, match the dance, and alternate your two Beauty moves at the judge closest to full.
@@ -18,7 +18,7 @@ Same Milotic, same scarf, same two moves. Practice mode in the Contest Hall cost
 Done when: you've won Beauty Ultra Rank.
 :::
 
-:::step{#c03-contest-ultra-master-master kind=grind priority=optional est=30m collects="star-super-contest" grants="The Master Rank win and the Trainer Card star" ifSkipped="The Trainer Card's contest star stays missing." learn="hb:24-trainer-card"}
+:::step{#c03-contest-ultra-master-master at="After Ultra Rank" kind=grind priority=optional est=30m collects="star-super-contest" grants="The Master Rank win and the Trainer Card star" ifSkipped="The Trainer Card's contest star stays missing." learn="hb:24-trainer-card"}
 ### Win Beauty Master Rank
 1. Enter **Beauty**, **Master Rank** the same way.
 2. Opponents are much stronger, and after the Hall of Fame **Fantina**, **Johanna** or **Jasmine** may enter. Your visual score is about level with theirs, so the dance and acting decide it.

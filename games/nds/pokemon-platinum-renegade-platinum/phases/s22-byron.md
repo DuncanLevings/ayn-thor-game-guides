@@ -28,7 +28,7 @@ For **Netherite Pickaxe**, no Pokémon in your party may be above level 53 after
 Done when: two Pokémon have Fire, Fighting or Ground moves and your main attackers are level 51 to 53.
 :::
 
-::::step{#s22-byron-byron kind=boss priority=required est=20m achievement="back-to-the-mines,netherite-pickaxe" learn="hb:05-boss-ai#hazards-setup-and-priority"}
+::::step{#s22-byron-byron at="In the Gym" kind=boss priority=required est=20m achievement="back-to-the-mines,netherite-pickaxe" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Byron for the Mine Badge
 **Prep:** ride the Gym's lifts up and down to reach Byron. Seven trainers have Pokémon at levels 46 to 51. Heal and save before Byron. For **Netherite Pickaxe**, use no items from the Bag during his battle.
 

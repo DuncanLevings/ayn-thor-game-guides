@@ -73,7 +73,7 @@ Done when: HM06 is in your Bag and you're in Oreburgh City.
 Done when: you have the Oval Stone, Dusk Ball, Great Ball and Super Potion (and the Heal Ball once you've shown a Geodude).
 :::
 
-:::step{#s02-oreburgh-steven kind=collect priority=recommended est=3m achievement="champion-s-favorite" collects="dex-374-beldum"}
+:::step{#s02-oreburgh-steven at="After the town gifts" kind=collect priority=recommended est=3m achievement="champion-s-favorite" collects="dex-374-beldum"}
 ### Get Beldum from Steven
 1. Go into the house near the entrance to **Oreburgh Mine**, at the south of town. **Steven** is inside.
 2. After he introduces himself, say **Yes** when he offers his **Beldum**. You need a free party slot.
@@ -83,7 +83,7 @@ Beldum arrives at level 10 knowing **Iron Head**, **Zen Headbutt**, **Take Down*
 Done when: Beldum is in your party.
 :::
 
-:::step{#s02-oreburgh-hoenn-starters kind=collect priority=recommended est=8m achievement="back-to-your-roots" collects="dex-252-treecko,dex-255-torchic,dex-258-mudkip"}
+:::step{#s02-oreburgh-hoenn-starters at="Any time in town" kind=collect priority=recommended est=8m achievement="back-to-your-roots" collects="dex-252-treecko,dex-255-torchic,dex-258-mudkip"}
 ### Win the Hoenn starters from the interviewer
 **Prep:** put spare Pokémon in the PC so you have **three free party slots**. Save first.
 
@@ -97,7 +97,7 @@ Done when: Beldum is in your party.
 Done when: Treecko, Torchic and Mudkip are yours.
 :::
 
-:::step{#s02-oreburgh-spheal-trade kind=collect priority=optional est=6m achievement="horse-for-a-seal" collects="dex-077-ponyta,dex-363-spheal"}
+:::step{#s02-oreburgh-spheal-trade at="Once you have a Ponyta" kind=collect priority=optional est=6m achievement="horse-for-a-seal" collects="dex-077-ponyta,dex-363-spheal"}
 ### Optional: trade a Ponyta for Gaia the Spheal
 1. Leave Oreburgh north onto **Route 207** and catch a **Ponyta** in the grass (1 encounter in 5). You can only explore the lower part of the route for now.
 2. Go into the house north of the **Poké Mart**. The person on the ground floor offers a **Spheal** for a Ponyta.
@@ -137,7 +137,7 @@ Done when: Roark has left for his Gym and the stone is in your Bag.
 
 ::area[Oreburgh Gym]{ends="you leave with the Coal Badge"}
 
-:::step{#s02-oreburgh-monferno kind=collect priority=optional est=3m collects="dex-391-monferno" learn="hb:12-evolution#level-evolutions"}
+:::step{#s02-oreburgh-monferno at="Once Chimchar reaches level 14" kind=collect priority=optional est=3m collects="dex-391-monferno" learn="hb:12-evolution#level-evolutions"}
 ### Evolve Chimchar into Monferno
 At level 14 Chimchar evolves into **Monferno**, a Fire and Fighting type, and learns **Mach Punch**: a Fighting move that always goes first and hits Rock types twice as hard. If Monferno's ability is **Iron Fist** (check its Summary), punching moves get stronger still.
 
@@ -162,7 +162,7 @@ If you want the **The Strongest Ore** achievement, no Pokémon in your party may
 Done when: your Water lead and your finisher are both level 15 or 16.
 :::
 
-::::step{#s02-oreburgh-roark kind=boss priority=required est=10m achievement="coal-it-a-day,the-strongest-ore" learn="hb:05-boss-ai#hazards-setup-and-priority"}
+::::step{#s02-oreburgh-roark at="After the team check" kind=boss priority=required est=10m achievement="coal-it-a-day,the-strongest-ore" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Roark for the Coal Badge
 **Prep:** heal, then save in front of the Gym. Two trainers inside have level 13 fossil and Rock Pokémon. For **The Strongest Ore**, use no items from the Bag during Roark's battle and go in with everyone at level 15 or below, so the fight's experience can't push anyone past 16.
 

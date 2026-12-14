@@ -23,7 +23,7 @@ Done when: you've picked a Pokémon for each fight.
 
 ::area[The Type Masters]{ends="you have all eight Plates"}
 
-::::step{#a01-type-masters-1-bug kind=boss priority=optional est=12m grants="The Insect Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
+::::step{#a01-type-masters-1-bug at="First Master" kind=boss priority=optional est=12m grants="The Insect Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
 ### Beat the Bug Type Master
 **Prep:** the Bug Type Master stands on **Route 202**, just above the entrance from Sandgem Town. Put one **Bug** type alone in your party, heal and **save**.
 
@@ -39,7 +39,7 @@ Done when: you've picked a Pokémon for each fight.
 Done when: you have the **Insect Plate**.
 ::::
 
-::::step{#a01-type-masters-1-water kind=boss priority=optional est=12m grants="The Splash Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
+::::step{#a01-type-masters-1-water at="Second Master" kind=boss priority=optional est=12m grants="The Splash Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
 ### Beat the Water Type Master
 **Prep:** the Water Type Master stands on **Route 219**, just south of Sandgem Town. Put one **Water** type alone in your party, heal and **save**.
 
@@ -55,7 +55,7 @@ Done when: you have the **Insect Plate**.
 Done when: you have the **Splash Plate**.
 ::::
 
-::::step{#a01-type-masters-1-ground kind=boss priority=optional est=12m grants="The Earth Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
+::::step{#a01-type-masters-1-ground at="Third Master" kind=boss priority=optional est=12m grants="The Earth Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
 ### Beat the Ground Type Master
 **Prep:** the Ground Type Master stands on the upper floor of **Oreburgh Gate**, north of the entrances. Put one **Ground** type alone in your party, heal and **save**.
 
@@ -71,7 +71,7 @@ Done when: you have the **Splash Plate**.
 Done when: you have the **Earth Plate**.
 ::::
 
-::::step{#a01-type-masters-1-rock kind=boss priority=optional est=12m grants="The Stone Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
+::::step{#a01-type-masters-1-rock at="Fourth Master" kind=boss priority=optional est=12m grants="The Stone Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
 ### Beat the Rock Type Master
 **Prep:** the Rock Type Master stands on **Route 207**, to the right of the muddy slope. Put one **Rock** type alone in your party, heal and **save**.
 
@@ -87,7 +87,7 @@ Done when: you have the **Earth Plate**.
 Done when: you have the **Stone Plate**.
 ::::
 
-::::step{#a01-type-masters-1-grass kind=boss priority=optional est=12m grants="The Meadow Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
+::::step{#a01-type-masters-1-grass at="Fifth Master" kind=boss priority=optional est=12m grants="The Meadow Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
 ### Beat the Grass Type Master
 **Prep:** the Grass Type Master stands in **Floaroma Meadow**, just right of the Honey seller's house. Put one **Grass** type alone in your party, heal and **save**.
 
@@ -103,7 +103,7 @@ Done when: you have the **Stone Plate**.
 Done when: you have the **Meadow Plate**.
 ::::
 
-::::step{#a01-type-masters-1-ghost kind=boss priority=optional est=12m grants="The Spooky Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
+::::step{#a01-type-masters-1-ghost at="Sixth Master" kind=boss priority=optional est=12m grants="The Spooky Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
 ### Beat the Ghost Type Master
 **Prep:** the Ghost Type Master stands on the ground floor of the **Lost Tower**. Put one **Ghost** type alone in your party, heal and **save**.
 
@@ -119,7 +119,7 @@ Done when: you have the **Meadow Plate**.
 Done when: you have the **Spooky Plate**.
 ::::
 
-::::step{#a01-type-masters-1-psychic kind=boss priority=optional est=12m grants="The Mind Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
+::::step{#a01-type-masters-1-psychic at="Seventh Master" kind=boss priority=optional est=12m grants="The Mind Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
 ### Beat the Psychic Type Master
 **Prep:** the Psychic Type Master stands just inside the entrance of the **Solaceon Ruins**. Put one **Psychic** type alone in your party, heal and **save**.
 
@@ -135,7 +135,7 @@ Done when: you have the **Spooky Plate**.
 Done when: you have the **Mind Plate**.
 ::::
 
-::::step{#a01-type-masters-1-fighting kind=boss priority=optional est=12m grants="The Fist Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
+::::step{#a01-type-masters-1-fighting at="Eighth Master" kind=boss priority=optional est=12m grants="The Fist Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work"}
 ### Beat the Fighting Type Master
 **Prep:** the Fighting Type Master stands in **Veilstone City**, in the house just south of the Gym. Put one **Fighting** type alone in your party, heal and **save**.
 

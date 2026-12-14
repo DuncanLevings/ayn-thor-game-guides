@@ -11,7 +11,7 @@ An Elite Four member waits on Route 208.
 
 ::area[Route 207 and Mt. Coronet]{ends="you come out onto Route 208"}
 
-::::step{#s08-route-208-hearthome-dawn-207 kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s08-route-208-hearthome-dawn-207 at="On Route 207" kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Beat Dawn or Lucas on Route 207 for the Vs. Seeker
 **Prep:** walk east along **Route 207** from where Route 206 comes down. Six trainers here have Pokémon at levels 24 to 26. Pick up the **Metal Coat**, **Iron**, **Super Potion** and **Timer Ball**, and search for the hidden **Rare Candy**, **Revive**, **Great Ball**, **Poké Ball** and **Red Shard**. Heal and save before the east end of the route, near Mt. Coronet: your friend (Dawn if you play as the boy, Lucas if you play as the girl) stops you there for a battle.
 
@@ -35,7 +35,7 @@ After the battle you get the **Vs. Seeker**. Use it from your key items on a rou
 Done when: the Vs. Seeker is in your Bag.
 ::::
 
-:::step{#s08-route-208-hearthome-route-208 kind=story priority=required est=15m}
+:::step{#s08-route-208-hearthome-route-208 at="After the battle" kind=story priority=required est=15m}
 ### Cross Mt. Coronet and Route 208
 1. Enter **Mt. Coronet** at the end of Route 207. Walk east through the cave and search for the hidden **Stardust**, **Energypowder** and **Revive**. The Protein and Dawn Stone on the water need Surf later.
 2. Leave by the east exit onto **Route 208**. Six trainers you can reach have Pokémon at levels 26 to 29. A Fisherman out on the water and a Hiker up a rock face wait until much later.
@@ -47,7 +47,7 @@ Done when: the Vs. Seeker is in your Bag.
 Done when: you've reached the gatehouse to Hearthome City.
 :::
 
-::::step{#s08-route-208-hearthome-aaron kind=boss priority=optional est=10m}
+::::step{#s08-route-208-hearthome-aaron at="At the gatehouse" kind=boss priority=optional est=10m}
 ### Optional: battle Aaron in the gatehouse
 **Prep:** Aaron of the **Elite Four** waits in the gatehouse between Route 208 and Hearthome. He offers an unofficial battle with a team close to your level. Losing costs nothing. Heal at the nurse in the same gatehouse first.
 
@@ -71,7 +71,7 @@ Done when: you've spoken to Aaron and have the TM.
 
 ::area[Hearthome City]{ends="you head to the Hearthome Gym"}
 
-:::step{#s08-route-208-hearthome-hearthome kind=collect priority=recommended est=15m collects="dex-233-porygon2" learn="hb:12-evolution#stones-and-held-items"}
+:::step{#s08-route-208-hearthome-hearthome at="On arrival" kind=collect priority=recommended est=15m collects="dex-233-porygon2" learn="hb:12-evolution#stones-and-held-items"}
 ### Collect Hearthome's gifts
 1. **Bebe**, in the house north-west of the Pokémon Center, gives you an **Up-Grade**. Use it on your **Porygon** from the Bag: in this game it evolves into **Porygon2** straight away.
 2. **Contest Hall**: **Keira** gives you a **Shiny Stone** and an accessory, and your mom is here too. The Shiny Stone evolves **Roselia** into **Roserade** and **Togetic** into **Togekiss**: keep it until you've decided.
@@ -82,7 +82,7 @@ Done when: you've spoken to Aaron and have the TM.
 Done when: you have the Up-Grade, the Shiny Stone and the Shell Bell.
 :::
 
-:::step{#s08-route-208-hearthome-amity-square kind=collect priority=recommended est=15m}
+:::step{#s08-route-208-hearthome-amity-square at="After the town gifts" kind=collect priority=recommended est=15m}
 ### Walk Amity Square for the Amulet Coin
 **Amity Square** is Hearthome's park. You may only go in with certain small or cute Pokémon at the front of your party, and it walks with you. Allowed ones you may have: the **Chimchar** line, **Pikachu**, **Clefairy**, **Jigglypuff**, **Skitty**, **Shroomish**, **Psyduck**, **Pachirisu**, **Drifloon**, **Buneary** and **Happiny**.
 
@@ -94,7 +94,7 @@ Done when: you have the Up-Grade, the Shiny Stone and the Shell Bell.
 Done when: you have the Amulet Coin and both TMs.
 :::
 
-:::step{#s08-route-208-hearthome-catch kind=collect priority=optional est=20m collects="dex-039-jigglypuff,dex-042-golbat,dex-206-dunsparce,dex-223-remoraid,dex-235-smeargle,dex-281-kirlia,dex-300-skitty,dex-335-zangoose,dex-336-seviper,dex-375-metang,dex-400-bibarel" learn="hb:11-catching#the-pok-radar"}
+:::step{#s08-route-208-hearthome-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-039-jigglypuff,dex-042-golbat,dex-206-dunsparce,dex-223-remoraid,dex-235-smeargle,dex-281-kirlia,dex-300-skitty,dex-335-zangoose,dex-336-seviper,dex-375-metang,dex-400-bibarel" learn="hb:11-catching#the-pok-radar"}
 ### Optional: catch the new Pokémon on Route 208 and in Mt. Coronet
 Times of day don't matter here.
 

@@ -11,7 +11,7 @@ The road to Canalave now goes through Pal Park.
 
 ::area[Pal Park]{ends="you have the Tea"}
 
-::::step{#s19-pal-park-darach kind=boss priority=required est=25m learn="hb:05-boss-ai#reading-a-boss-team"}
+::::step{#s19-pal-park-darach at="On arrival" kind=boss priority=required est=25m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Darach
 **Prep:** Pal Park is the big building at the west end of **Route 221**. Fly to **Sandgem Town** and surf there if you aren't already on the route. Inside, Barry and **Professor Oak** are watching a Catching Show. Talk to Oak, then to the two people by the window: **Darach** asks for a battle on behalf of his employer, Lady Caitlin. Heal and save first. His six Pokémon are all level 48, one of them a legendary.
 
@@ -35,7 +35,7 @@ The road to Canalave now goes through Pal Park.
 Done when: Darach is beaten.
 ::::
 
-:::step{#s19-pal-park-tea kind=unlock priority=required est=5m}
+:::step{#s19-pal-park-tea at="After the fight" kind=unlock priority=required est=5m}
 ### Get the Tea for the Canalave guard
 1. After the battle, Lady Caitlin's psychic power flares up. Darach calms her with fresh **Tea** and gives you some too.
 2. Keep the Tea: the guard blocking the way into **Canalave City** lets you through for it.
