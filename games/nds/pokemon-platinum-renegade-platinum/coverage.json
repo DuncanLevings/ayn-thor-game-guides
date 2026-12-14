@@ -1345,7 +1345,10 @@
     {
       "id": "dex-101-electrode",
       "group": "National Pokédex",
-      "name": "#101 Electrode"
+      "name": "#101 Electrode",
+      "steps": [
+        "s20-canalave-catch"
+      ]
     },
     {
       "id": "dex-102-exeggcute",
@@ -1486,7 +1489,10 @@
     {
       "id": "dex-122-mrmime",
       "group": "National Pokédex",
-      "name": "#122 Mr. Mime"
+      "name": "#122 Mr. Mime",
+      "steps": [
+        "s20-canalave-catch"
+      ]
     },
     {
       "id": "dex-123-scyther",
@@ -1504,7 +1510,10 @@
     {
       "id": "dex-125-electabuzz",
       "group": "National Pokédex",
-      "name": "#125 Electabuzz"
+      "name": "#125 Electabuzz",
+      "steps": [
+        "s20-canalave-catch"
+      ]
     },
     {
       "id": "dex-126-magmar",

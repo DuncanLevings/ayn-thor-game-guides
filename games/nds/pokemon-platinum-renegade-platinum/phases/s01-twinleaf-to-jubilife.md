@@ -166,7 +166,7 @@ Done when: Bulbasaur, Charmander and Squirtle are yours.
 :::step{#s01-twinleaf-to-jubilife-old-rod kind=unlock priority=recommended est=3m}
 ### Get the Old Rod
 1. Leave Jubilife by its west gate, toward Route 218.
-2. In the gatehouse, the fisherman gives you the **Old Rod**.
+2. In the gatehouse, the fisherman gives you the **Old Rod** and ten **Dive Balls** (better than Poké Balls on Pokémon you fish up or meet while surfing).
 3. Register it too if you like (**Key Items** → **Old Rod** → **Register**). Fishing in this game always hooks a Pokémon, at level 10 with the Old Rod.
 
 Done when: the Old Rod is in your Key Items.
