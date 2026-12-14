@@ -1,13 +1,17 @@
 ---
 id: 01-basics
 title: "Basics"
-summary: "Controls, UI, the core gameplay loop, and how difficulty works in this game."
+summary: "Controls, menus, the save file and how this guide handles Renegade Platinum's difficulty."
 ---
 
-## Controls & UI
+<!-- Stage 3 stub: planned sections. -->
 
-## The core loop
+## Controls and the two screens
 
-## Difficulty
+## Menus you will use
 
-## Key stats & attributes
+## Saving and soft resets
+
+## Difficulty in this hack
+
+## How this guide is organised
