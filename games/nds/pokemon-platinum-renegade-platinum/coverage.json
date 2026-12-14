@@ -419,17 +419,26 @@
     {
       "id": "bolt-of-lightning",
       "name": "Bolt of Lightning",
-      "desc": "Catch Raikou in Route 208 without using the Master Ball"
+      "desc": "Catch Raikou in Route 208 without using the Master Ball",
+      "steps": [
+        "x03-legendary-beasts-raikou"
+      ]
     },
     {
       "id": "passion-of-magma",
       "name": "Passion of Magma",
-      "desc": "Catch Entei in Route 211 (East) without using the Master Ball"
+      "desc": "Catch Entei in Route 211 (East) without using the Master Ball",
+      "steps": [
+        "x03-legendary-beasts-entei"
+      ]
     },
     {
       "id": "embodiment-of-the-north-winds",
       "name": "Embodiment of the North Winds",
-      "desc": "Catch Suicune in Route 213 without using the Master Ball"
+      "desc": "Catch Suicune in Route 213 without using the Master Ball",
+      "steps": [
+        "x03-legendary-beasts-suicune"
+      ]
     },
     {
       "id": "guardian-of-the-seas",
@@ -2383,17 +2392,26 @@
     {
       "id": "dex-243-raikou",
       "group": "National Pokédex",
-      "name": "#243 Raikou"
+      "name": "#243 Raikou",
+      "steps": [
+        "x03-legendary-beasts-raikou"
+      ]
     },
     {
       "id": "dex-244-entei",
       "group": "National Pokédex",
-      "name": "#244 Entei"
+      "name": "#244 Entei",
+      "steps": [
+        "x03-legendary-beasts-entei"
+      ]
     },
     {
       "id": "dex-245-suicune",
       "group": "National Pokédex",
-      "name": "#245 Suicune"
+      "name": "#245 Suicune",
+      "steps": [
+        "x03-legendary-beasts-suicune"
+      ]
     },
     {
       "id": "dex-246-larvitar",
