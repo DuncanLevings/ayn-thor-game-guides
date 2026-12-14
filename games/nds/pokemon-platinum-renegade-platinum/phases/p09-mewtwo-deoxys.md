@@ -14,6 +14,9 @@ Both are level 70 Psychic types that come back until caught, so take your time.
 ::::step{#p09-mewtwo-deoxys-mewtwo kind=collect priority=optional est=30m achievement="recombined-genes" collects="dex-150-mewtwo" grants="Mewtwo and its achievement" ifSkipped="Mewtwo waits in Oreburgh Gate for a later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
 ### Catch Mewtwo
 **Prep:** you need the **Odd Invitation** from the Battleground nurse and a Pokémon that knows **Surf**. Bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
+
+Going for the shiny legendary achievement? Stop at the portal and save there: the shiny hunt later in the route uses Mewtwo, and this catch happens then.
+
 1. Fly to **Oreburgh City** and walk west into **Oreburgh Gate**. Take the stairs down.
 2. Surf as far into the lower floor as the water goes. A **portal** waits at the end.
 3. **Save**, then talk to the portal with the Odd Invitation in your Bag.
