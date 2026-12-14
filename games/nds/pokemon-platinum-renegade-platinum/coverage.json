@@ -853,6 +853,7 @@
       "group": "National Pokédex",
       "name": "#011 Metapod",
       "steps": [
+        "dx02-honey-trees-catch",
         "s12-veilstone-catch"
       ]
     },
@@ -861,6 +862,7 @@
       "group": "National Pokédex",
       "name": "#012 Butterfree",
       "steps": [
+        "dx02-honey-trees-catch",
         "s14-routes-214-213-catch"
       ]
     },
@@ -877,6 +879,7 @@
       "group": "National Pokédex",
       "name": "#014 Kakuna",
       "steps": [
+        "dx02-honey-trees-catch",
         "s12-veilstone-catch"
       ]
     },
@@ -885,6 +888,7 @@
       "group": "National Pokédex",
       "name": "#015 Beedrill",
       "steps": [
+        "dx02-honey-trees-catch",
         "s04-eterna-forest-outside"
       ]
     },
@@ -1042,6 +1046,7 @@
       "group": "National Pokédex",
       "name": "#036 Clefable",
       "steps": [
+        "dx01-radar-sweep-north",
         "s27-spear-pillar-catch"
       ]
     },
@@ -1393,6 +1398,7 @@
       "group": "National Pokédex",
       "name": "#084 Doduo",
       "steps": [
+        "dx01-radar-sweep-catch",
         "s01-twinleaf-to-jubilife-radar"
       ]
     },
@@ -1841,6 +1847,7 @@
       "group": "National Pokédex",
       "name": "#143 Snorlax",
       "steps": [
+        "dx02-honey-trees-catch",
         "s29-sunyshore-catch"
       ]
     },
@@ -2176,6 +2183,7 @@
       "group": "National Pokédex",
       "name": "#190 Aipom",
       "steps": [
+        "dx02-honey-trees-catch",
         "s03-floaroma-windworks-honey"
       ]
     },
@@ -2260,6 +2268,7 @@
       "group": "National Pokédex",
       "name": "#202 Wobbuffet",
       "steps": [
+        "dx01-radar-sweep-north",
         "s26-galactic-hq-catch"
       ]
     },
@@ -2292,6 +2301,7 @@
       "group": "National Pokédex",
       "name": "#206 Dunsparce",
       "steps": [
+        "dx01-radar-sweep-catch",
         "s08-route-208-hearthome-catch"
       ]
     },
@@ -2350,6 +2360,7 @@
       "group": "National Pokédex",
       "name": "#214 Heracross",
       "steps": [
+        "dx02-honey-trees-catch",
         "s04-eterna-forest-honey"
       ]
     },
@@ -2504,6 +2515,7 @@
       "group": "National Pokédex",
       "name": "#234 Stantler",
       "steps": [
+        "dx01-radar-sweep-catch",
         "s02-oreburgh-catch"
       ]
     },
@@ -2520,6 +2532,7 @@
       "group": "National Pokédex",
       "name": "#236 Tyrogue",
       "steps": [
+        "dx01-radar-sweep-catch",
         "s05-eterna-route-216-catch"
       ]
     },
@@ -2730,6 +2743,7 @@
       "group": "National Pokédex",
       "name": "#266 Silcoon",
       "steps": [
+        "dx02-honey-trees-catch",
         "s07-cycling-road-wayward-catch"
       ]
     },
@@ -2746,6 +2760,7 @@
       "group": "National Pokédex",
       "name": "#268 Cascoon",
       "steps": [
+        "dx02-honey-trees-catch",
         "s07-cycling-road-wayward-catch"
       ]
     },
@@ -2897,6 +2912,7 @@
       "group": "National Pokédex",
       "name": "#288 Vigoroth",
       "steps": [
+        "dx02-honey-trees-catch",
         "s12-veilstone-catch"
       ]
     },
@@ -2989,6 +3005,7 @@
       "group": "National Pokédex",
       "name": "#301 Delcatty",
       "steps": [
+        "dx01-radar-sweep-east",
         "s29-sunyshore-catch"
       ]
     },
@@ -3066,6 +3083,7 @@
       "group": "National Pokédex",
       "name": "#311 Plusle",
       "steps": [
+        "dx01-radar-sweep-catch",
         "s03-floaroma-windworks-catch"
       ]
     },
@@ -3074,6 +3092,7 @@
       "group": "National Pokédex",
       "name": "#312 Minun",
       "steps": [
+        "dx01-radar-sweep-catch",
         "s03-floaroma-windworks-catch"
       ]
     },
@@ -3247,6 +3266,7 @@
       "group": "National Pokédex",
       "name": "#334 Altaria",
       "steps": [
+        "dx01-radar-sweep-east",
         "s17-celestic-catch"
       ]
     },
@@ -3374,6 +3394,7 @@
       "group": "National Pokédex",
       "name": "#351 Castform",
       "steps": [
+        "dx01-radar-sweep-east",
         "s10-route-212-north-catch"
       ]
     },
@@ -3382,6 +3403,7 @@
       "group": "National Pokédex",
       "name": "#352 Kecleon",
       "steps": [
+        "dx01-radar-sweep-east",
         "s12-veilstone-catch"
       ]
     },
@@ -3446,6 +3468,7 @@
       "group": "National Pokédex",
       "name": "#360 Wynaut",
       "steps": [
+        "dx01-radar-sweep-catch",
         "s01-twinleaf-to-jubilife-radar"
       ]
     },
@@ -3833,6 +3856,7 @@
       "group": "National Pokédex",
       "name": "#413 Wormadam",
       "steps": [
+        "dx02-honey-trees-catch",
         "s12-veilstone-catch"
       ]
     },
@@ -3841,6 +3865,7 @@
       "group": "National Pokédex",
       "name": "#414 Mothim",
       "steps": [
+        "dx02-honey-trees-catch",
         "s12-veilstone-catch"
       ]
     },
@@ -3849,6 +3874,7 @@
       "group": "National Pokédex",
       "name": "#415 Combee",
       "steps": [
+        "dx02-honey-trees-catch",
         "s04-eterna-forest-honey"
       ]
     },
@@ -3857,6 +3883,7 @@
       "group": "National Pokédex",
       "name": "#416 Vespiquen",
       "steps": [
+        "dx02-honey-trees-catch",
         "s18-surf-backtrack-catch"
       ]
     },
@@ -3889,6 +3916,7 @@
       "group": "National Pokédex",
       "name": "#420 Cherubi",
       "steps": [
+        "dx02-honey-trees-catch",
         "s03-floaroma-windworks-honey"
       ]
     },
@@ -3897,6 +3925,7 @@
       "group": "National Pokédex",
       "name": "#421 Cherrim",
       "steps": [
+        "dx02-honey-trees-catch",
         "s16-route-212-south-catch"
       ]
     },
@@ -4084,6 +4113,7 @@
       "group": "National Pokédex",
       "name": "#446 Munchlax",
       "steps": [
+        "dx02-honey-trees-catch",
         "s03-floaroma-windworks-honey"
       ]
     },
