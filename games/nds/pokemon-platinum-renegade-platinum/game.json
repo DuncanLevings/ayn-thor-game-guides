@@ -34,7 +34,25 @@
     "summary": "Hard rebalance by Drayano: Fairy type, modern stats and typings, and much tougher trainers.",
     "order": 1
   },
-  "mods": [],
+  "mods": [
+    {
+      "id": "speed-up",
+      "name": "Speed-up patch",
+      "aliases": [
+        "SpeedUpPatch"
+      ],
+      "version": "1.3.0",
+      "url": "https://drive.google.com/drive/folders/1gM7nse4qGKJMkcvlQwf5wPVbXwPcC4XV",
+      "summary": "Official optional patch: instant text, no HP/EXP bar animation, frame cap raised from 30 to 60 FPS.",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [],
+      "requires": [],
+      "deviceCompat": "unknown",
+      "achievements": "No known effect (the achievement set is checklist content only)"
+    }
+  ],
   "phases": [
     "00-setup"
   ],

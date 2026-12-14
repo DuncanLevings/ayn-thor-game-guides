@@ -23,7 +23,7 @@ Version pack of `pokemon-platinum` (vanilla Platinum owns the shared research: s
 - Capture status: raw (all 16 files, byte-for-byte)
 - Capture path: `source-notes/docs/<Document Name>.txt`
 - Files: Action Replay Codes, Changelog, Evolution Changes, Forum Post, Frequently Asked Questions, Item Changes, Move Changes, NPC Changes, Patching Guide, Pokemon Changes, Randomise Guide, Special Events, Trade Changes, Trainer Pokemon, Type Changes, Wild Pokemon
-- Capture completeness: complete. The zip's per-patch README files are summarised inside Patching Guide.txt; the patch files themselves are not captured (see S202).
+- Capture completeness: complete. Checked against the zip's own copies (S202): same content apart from formatting, typo fixes and one added line (Giratina's Griseous Orb, PC:18).
 - Reviewed sections: read in full by the main session: Forum Post, FAQ, Patching Guide, Changelog v1.3.0 + v1.2.1, Evolution, Move, Trade, NPC, Type Changes, Item Changes (head). Read in full by bounded readers with digests: Special Events + Item Changes (`notes/RP-events-items.md`), Trainer Pokemon (`notes/RP-bosses.md`), Pokemon Changes (`notes/RP-pokemon-changes.md`). Parsed by script: Wild Pokemon (`notes/RP-wild-index.json`, every area row).
 - Not reviewed: Changelog entries before v1.2.1 (superseded; save-fix NPC only matters for saves from v1.0.x), Randomise Guide (out of scope), Action Replay Codes (cheats, out of scope).
 - Original research files and claim IDs: `delta.md` (RD-nn), `gate.md`
@@ -31,15 +31,19 @@ Version pack of `pokemon-platinum` (vanilla Platinum owns the shared research: s
 
 ### S201 — RetroAchievements "~Hack~ Pokémon Renegade Platinum" set
 
-- URL: https://retroachievements.org/game/16196 (109 achievements, by Brylefi, created 2023-01-24, per search snippets; supported hash: v1.3.0 patch on the US Platinum ROM)
-- Capture status: **blocked** (Cloudflare "Just a moment", HTTP 403, 2026-12-13). Owner paste file created: `source-notes/raw/S201-retroachievements-renegade-p01.md`
-- Next action: owner paste, then `npm run raw-map -- games/nds/pokemon-platinum-renegade-platinum` and fill `coverage.json`
+- URL: https://retroachievements.org/game/16196 (109 achievements, 1,777 points, by Brylefi)
+- Capture status: raw (owner paste, 2026-12-13); the site blocks the agent (Cloudflare)
+- Capture path: `source-notes/raw/S201-retroachievements-renegade-p01.md`; parsed to `notes/RP-ra.json` by `tools/ra.cjs`
+- Reviewed sections: all 109 entries
+- Original research files: `coverage.json` achievements (own-words descriptions, `tools/ra-cov.cjs`), gate.md Stage 3 notes
 
 ### S202 — Renegade Platinum v1.3.0 patch download (RenegadePlatinumV130.zip)
 
-- URL: Drayano's Google Drive (link in Forum Post.txt; not fetched)
-- Capture status: not captured. A download needs the owner's OK; the owner needs the patch to play anyway.
-- Use: fingerprint the patched ROM (SHA-1) and run the base pack's ROM tools on it to check areas the documentation does not cover (see `delta.md` → Checked against files).
+- URL: https://drive.google.com/drive/folders/1gM7nse4qGKJMkcvlQwf5wPVbXwPcC4XV (Drayano's folder, via the forum post's short link)
+- Accessed: 2026-12-13, downloaded with the owner's OK to the owner's Downloads folder; zip SHA-1 `3cc7f834fdf1dea6f020e9f24af9b9294a8e23c6` (no executables inside; the old patcher was dropped from the pack)
+- Contents: two base patches, four optional patches with README, the 13 documentation files, changelog, patching PDF
+- Capture: documentation copied to `source-notes/docs-official/`; the patched ROM (applied with the pack's own `tools/vcdiff.cjs`) is `source-notes/rom/RenegadePlatinum-v130.nds`; the play ROM with the Speed-up patch is in the owner's Downloads folder. Hashes in `delta.md` RD-01
+- Reviewed: file-level diff against vanilla, shops, prices, species data, type chart (`delta.md` RD-90)
 
 ### S203 — Nuzlocke University: "The definitive guide to a Renegade Platinum Nuzlocke" (2020)
 

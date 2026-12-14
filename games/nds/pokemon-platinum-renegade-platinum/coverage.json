@@ -1,5 +1,551 @@
 {
-  "achievements": [],
+  "achievements": [
+    {
+      "id": "coal-it-a-day",
+      "name": "Coal It a Day",
+      "desc": "Win the Coal Badge from Roark"
+    },
+    {
+      "id": "the-strongest-ore",
+      "name": "The Strongest Ore",
+      "desc": "Beat Roark with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 16 afterwards"
+    },
+    {
+      "id": "lush-forest",
+      "name": "Lush Forest",
+      "desc": "Win the Forest Badge from Gardenia"
+    },
+    {
+      "id": "burning-the-garden",
+      "name": "Burning the Garden",
+      "desc": "Beat Gardenia with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 26 afterwards"
+    },
+    {
+      "id": "platinum-relic",
+      "name": "Platinum Relic",
+      "desc": "Win the Relic Badge from Fantina"
+    },
+    {
+      "id": "no-scares-from-phantoms",
+      "name": "No Scares from Phantoms",
+      "desc": "Beat Fantina with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 33 afterwards"
+    },
+    {
+      "id": "lumps-of-cobble",
+      "name": "Lumps of Cobble",
+      "desc": "Win the Cobble Badge from Maylene"
+    },
+    {
+      "id": "black-belt",
+      "name": "Black Belt",
+      "desc": "Beat Maylene with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 39 afterwards"
+    },
+    {
+      "id": "marshy-fen",
+      "name": "Marshy Fen",
+      "desc": "Win the Fen Badge from Crasher Wake"
+    },
+    {
+      "id": "crashing-waves",
+      "name": "Crashing Waves",
+      "desc": "Beat Crasher Wake with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 44 afterwards"
+    },
+    {
+      "id": "back-to-the-mines",
+      "name": "Back to the Mines",
+      "desc": "Win the Mine Badge from Byron"
+    },
+    {
+      "id": "netherite-pickaxe",
+      "name": "Netherite Pickaxe",
+      "desc": "Beat Byron with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 53 afterwards"
+    },
+    {
+      "id": "frosty-icicles",
+      "name": "Frosty Icicles",
+      "desc": "Win the Icicle Badge from Candice"
+    },
+    {
+      "id": "candice-who",
+      "name": "Candice Who?",
+      "desc": "Beat Candice with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 56 afterwards"
+    },
+    {
+      "id": "beacon-in-sight",
+      "name": "Beacon in Sight",
+      "desc": "Win the Beacon Badge from Volkner"
+    },
+    {
+      "id": "do-you-know-thunderbolt",
+      "name": "Do You Know Thunderbolt?",
+      "desc": "Beat Volkner with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 62 afterwards"
+    },
+    {
+      "id": "menacing-piano",
+      "name": "Menacing Piano",
+      "desc": "Become Champion (beat the Elite Four and Cynthia)"
+    },
+    {
+      "id": "fear-the-garchomp",
+      "name": "Fear the Garchomp",
+      "desc": "Beat the Elite Four and Cynthia (first round) in one go: Battle Style: Set, no items in battle, no party Pokémon above Lv 78"
+    },
+    {
+      "id": "rocking-out",
+      "name": "Rocking Out",
+      "desc": "Beat Roark's Battleground rematch with only Rock-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "that-grass-looks-greeneer",
+      "name": "That Grass Looks Greeneer",
+      "desc": "Beat Gardenia's Battleground rematch with only Grass-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "ghost-and-ghouls",
+      "name": "Ghost and Ghouls",
+      "desc": "Beat Fantina's Battleground rematch with only Ghost-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "fighting-to-the-death",
+      "name": "Fighting to the Death",
+      "desc": "Beat Maylene's Battleground rematch with only Fighting-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "water-is-life",
+      "name": "Water is Life",
+      "desc": "Beat Wake's Battleground rematch with only Water-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "made-of-steel",
+      "name": "Made of Steel",
+      "desc": "Beat Byron's Battleground rematch with only Steel-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "iced-out",
+      "name": "Iced Out",
+      "desc": "Beat Candice's Battleground rematch with only Ice-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "electric-sensation",
+      "name": "Electric Sensation",
+      "desc": "Beat Volkner's Battleground rematch with only Electric-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "totally-normal",
+      "name": "Totally Normal",
+      "desc": "Beat Cheryl's Battleground rematch with only Normal-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "poisonous-relationship",
+      "name": "Poisonous Relationship",
+      "desc": "Beat Mira's Battleground rematch with only Poison-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "sky-flight",
+      "name": "Sky Flight",
+      "desc": "Beat Riley's Battleground rematch with only Flying-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "edgy-and-dark",
+      "name": "Edgy and Dark",
+      "desc": "Beat Marley's Battleground rematch with only Dark-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "charizard-is-now-a-dragon",
+      "name": "Charizard Is Now a Dragon",
+      "desc": "Beat Buck's Battleground rematch with only Dragon-type Pokémon: Set, no items in battle, max Lv 82"
+    },
+    {
+      "id": "hisui-region",
+      "name": "Hisui Region",
+      "desc": "Beat Lucas/Dawn's Battleground rematch with only Sinnoh Pokémon: Set, no items in battle, max Lv 84"
+    },
+    {
+      "id": "adventure-companions",
+      "name": "Adventure Companions",
+      "desc": "Beat Barry's Battleground rematch with only fully evolved starter Pokémon: Set, no items in battle, max Lv 85"
+    },
+    {
+      "id": "endurance-run",
+      "name": "Endurance Run",
+      "desc": "Finish the 24-battle Battle Marathon at the Battleground"
+    },
+    {
+      "id": "the-true-renegade",
+      "name": "The True Renegade",
+      "desc": "Finish the 24-battle Battle Marathon with Set, no items in battle, max Lv 89"
+    },
+    {
+      "id": "now-featuring-rayquaza",
+      "name": "Now Featuring: Rayquaza",
+      "desc": "Beat the Elite Four and Cynthia (rematch round) in one go: Battle Style: Set, no items in battle, no party Pokémon above Lv 89"
+    },
+    {
+      "id": "don-t-bug-me",
+      "name": "Don't Bug Me",
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Bug-type Pokémon: Set, no items in battle, max Lv 89"
+    },
+    {
+      "id": "feet-on-the-ground",
+      "name": "Feet on the Ground",
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Ground-type Pokémon: Set, no items in battle, max Lv 89"
+    },
+    {
+      "id": "that-s-fire-bro",
+      "name": "That's Fire, Bro",
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Fire-type Pokémon: Set, no items in battle, max Lv 89"
+    },
+    {
+      "id": "mob-psychic-100",
+      "name": "Mob Psychic 100",
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Psychic-type Pokémon: Set, no items in battle, max Lv 89"
+    },
+    {
+      "id": "fairy-dust",
+      "name": "Fairy Dust",
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Fairy-type Pokémon: Set, no items in battle, max Lv 89"
+    },
+    {
+      "id": "bring-your-legendary-to-work-day",
+      "name": "Bring Your Legendary to Work Day",
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only legendary Pokémon: Set, no items in battle, max Lv 89"
+    },
+    {
+      "id": "this-is-where-babies-come-from",
+      "name": "This Is Where Babies Come From",
+      "desc": "Receive the baby Egg at the Jubilife Trainers' School"
+    },
+    {
+      "id": "rgb-palette",
+      "name": "RGB Palette",
+      "desc": "Get all three Kanto starters"
+    },
+    {
+      "id": "souls-and-hearts",
+      "name": "Souls and Hearts",
+      "desc": "Get all three Johto starters"
+    },
+    {
+      "id": "back-to-your-roots",
+      "name": "Back to your Roots",
+      "desc": "Get all three Hoenn starters"
+    },
+    {
+      "id": "new-sprouts",
+      "name": "New Sprouts",
+      "desc": "Get all three Sinnoh starters"
+    },
+    {
+      "id": "marine-reptilian",
+      "name": "Marine Reptilian",
+      "desc": "Receive Lapras from the old lady in Pastoria"
+    },
+    {
+      "id": "uneven-genes",
+      "name": "Uneven Genes",
+      "desc": "Receive Eevee from Mom in Twinleaf"
+    },
+    {
+      "id": "porygon-did-nothing-wrong",
+      "name": "Porygon Did Nothing Wrong",
+      "desc": "Receive Porygon in the Eterna Galactic Building"
+    },
+    {
+      "id": "prehistoric-treasures",
+      "name": "Prehistoric Treasures",
+      "desc": "Receive the fossils at the Underground Man's house in Eterna"
+    },
+    {
+      "id": "champion-s-favorite",
+      "name": "Champion's Favorite",
+      "desc": "Receive Beldum from Steven in Oreburgh"
+    },
+    {
+      "id": "horse-for-a-seal",
+      "name": "Horse for a Seal",
+      "desc": "Trade Ponyta for Spheal (Oreburgh City)"
+    },
+    {
+      "id": "cherry-for-a-scorpion",
+      "name": "Cherry for a Scorpion",
+      "desc": "Trade Cherubi for Skorupi (Floaroma Town)"
+    },
+    {
+      "id": "ice-for-a-parrot",
+      "name": "Ice for a Parrot",
+      "desc": "Trade Snorunt for Chatot (Eterna City)"
+    },
+    {
+      "id": "fish-for-a-german-fish",
+      "name": "Fish for a German... Fish",
+      "desc": "Trade Magikarp for German Magikarp (Route 226)"
+    },
+    {
+      "id": "glowing-painting",
+      "name": "Glowing Painting",
+      "desc": "Trigger the Gengar encounter in the Old Chateau (one-time)"
+    },
+    {
+      "id": "tomb-of-the-spirits",
+      "name": "Tomb of the Spirits",
+      "desc": "Catch Spiritomb at the Hallowed Tower (Route 209)"
+    },
+    {
+      "id": "it-doesn-t-bite",
+      "name": "It Doesn't Bite",
+      "desc": "Trigger the Gabite encounter in Wayward Cave (one-time)"
+    },
+    {
+      "id": "permafrost-plumage",
+      "name": "Permafrost Plumage",
+      "desc": "Catch Articuno in Mt. Coronet without using the Master Ball"
+    },
+    {
+      "id": "thunderstorm-flap",
+      "name": "Thunderstorm Flap",
+      "desc": "Catch Zapdos in Valley Windworks without using the Master Ball"
+    },
+    {
+      "id": "flaming-wings",
+      "name": "Flaming Wings",
+      "desc": "Catch Moltres in Victory Road without using the Master Ball"
+    },
+    {
+      "id": "recombined-genes",
+      "name": "Recombined Genes",
+      "desc": "Catch Mewtwo in Oreburgh Gate without using the Master Ball"
+    },
+    {
+      "id": "ancestor-of-all",
+      "name": "Ancestor of All",
+      "desc": "Catch Mew in Route 201 without using the Master Ball"
+    },
+    {
+      "id": "bolt-of-lightning",
+      "name": "Bolt of Lightning",
+      "desc": "Catch Raikou in Route 208 without using the Master Ball"
+    },
+    {
+      "id": "passion-of-magma",
+      "name": "Passion of Magma",
+      "desc": "Catch Entei in Route 211 (East) without using the Master Ball"
+    },
+    {
+      "id": "embodiment-of-the-north-winds",
+      "name": "Embodiment of the North Winds",
+      "desc": "Catch Suicune in Route 213 without using the Master Ball"
+    },
+    {
+      "id": "guardian-of-the-seas",
+      "name": "Guardian of the Seas",
+      "desc": "Catch Lugia in Route 220 without using the Master Ball"
+    },
+    {
+      "id": "sacred-flame",
+      "name": "Sacred Flame",
+      "desc": "Catch Ho-oh in the Lost Tower without using the Master Ball"
+    },
+    {
+      "id": "forest-guardian",
+      "name": "Forest Guardian",
+      "desc": "Catch Celebi in Eterna Forest without using the Master Ball"
+    },
+    {
+      "id": "rock-golem",
+      "name": "Rock Golem",
+      "desc": "Catch Regirock in Route 228 without using the Master Ball"
+    },
+    {
+      "id": "ice-golem",
+      "name": "Ice Golem",
+      "desc": "Catch Regice in Mt. Coronet without using the Master Ball"
+    },
+    {
+      "id": "steel-golem",
+      "name": "Steel Golem",
+      "desc": "Catch Registeel in Iron Island without using the Master Ball"
+    },
+    {
+      "id": "refracting-light",
+      "name": "Refracting Light",
+      "desc": "Catch Latias in Fullmoon Island without using the Master Ball"
+    },
+    {
+      "id": "jet-plane",
+      "name": "Jet Plane",
+      "desc": "Catch Latios in Fullmoon Island without using the Master Ball"
+    },
+    {
+      "id": "primordial-sea",
+      "name": "Primordial Sea",
+      "desc": "Catch Kyogre in Mt. Coronet without using the Master Ball"
+    },
+    {
+      "id": "desolate-land",
+      "name": "Desolate Land",
+      "desc": "Catch Groudon in Stark Mountain without using the Master Ball"
+    },
+    {
+      "id": "dragon-ascent",
+      "name": "Dragon Ascent",
+      "desc": "Catch Rayquaza in the Pokémon League without using the Master Ball"
+    },
+    {
+      "id": "wish-maker",
+      "name": "Wish Maker",
+      "desc": "Catch Jirachi in the Solaceon Ruins without using the Master Ball"
+    },
+    {
+      "id": "space-virus",
+      "name": "Space Virus",
+      "desc": "Catch Deoxys in Veilstone City without using the Master Ball"
+    },
+    {
+      "id": "bringer-of-knowledge",
+      "name": "Bringer of Knowledge",
+      "desc": "Catch Uxie in Acuity Cavern without using the Master Ball"
+    },
+    {
+      "id": "bringer-of-emotion",
+      "name": "Bringer of Emotion",
+      "desc": "Catch Mesprit in Verity Cavern without using the Master Ball"
+    },
+    {
+      "id": "bringer-of-willpower",
+      "name": "Bringer of Willpower",
+      "desc": "Catch Azelf in Valor Cavern without using the Master Ball"
+    },
+    {
+      "id": "time-controller",
+      "name": "Time Controller",
+      "desc": "Catch Dialga in the Spear Pillar without using the Master Ball"
+    },
+    {
+      "id": "parallel-world",
+      "name": "Parallel World",
+      "desc": "Catch Palkia in the Spear Pillar without using the Master Ball"
+    },
+    {
+      "id": "magma-storm",
+      "name": "Magma Storm",
+      "desc": "Catch Heatran in Stark Mountain without using the Master Ball"
+    },
+    {
+      "id": "master-of-the-titans",
+      "name": "Master of the Titans",
+      "desc": "Catch Regigigas in Snowpoint Temple without using the Master Ball"
+    },
+    {
+      "id": "draconic-antimatter",
+      "name": "Draconic Antimatter",
+      "desc": "Catch Giratina in the Distortion World/Turnback Cave without using the Master Ball"
+    },
+    {
+      "id": "lunar-blessing",
+      "name": "Lunar Blessing",
+      "desc": "Catch Cresselia in Fullmoon Island without using the Master Ball"
+    },
+    {
+      "id": "take-heart",
+      "name": "Take Heart",
+      "desc": "Hatch a Phione Egg (Manaphy + Ditto)"
+    },
+    {
+      "id": "prince-of-the-sea",
+      "name": "Prince of the Sea",
+      "desc": "Hatch the Manaphy Egg from the Pokémon Mansion"
+    },
+    {
+      "id": "pitch-black-nightmare",
+      "name": "Pitch-Black Nightmare",
+      "desc": "Catch Darkrai in Newmoon Island without using the Master Ball"
+    },
+    {
+      "id": "the-sky-warrior",
+      "name": "The Sky Warrior",
+      "desc": "Catch Shaymin in Flower Paradise without using the Master Ball"
+    },
+    {
+      "id": "the-original-one",
+      "name": "The Original One",
+      "desc": "Catch Arceus in the Hall of Origin without using the Master Ball"
+    },
+    {
+      "id": "gotta-catch-em-all-renegade-platinum",
+      "name": "Gotta Catch 'Em All! - Renegade Platinum",
+      "desc": "Catch all 493 Pokémon"
+    },
+    {
+      "id": "1-512",
+      "name": "1/512",
+      "desc": "Catch a shiny legendary Pokémon"
+    },
+    {
+      "id": "berry-nice",
+      "name": "Berry Nice",
+      "desc": "Own one of every kind of Berry"
+    },
+    {
+      "id": "signature-items",
+      "name": "Signature Items",
+      "desc": "Get every item from the Item Fanatic in Floaroma"
+    },
+    {
+      "id": "tower-tycoon",
+      "name": "Tower Tycoon",
+      "desc": "Earn the Battle Tower Silver Print"
+    },
+    {
+      "id": "no-gimmicks-champ",
+      "name": "No Gimmicks Champ",
+      "desc": "Earn the Battle Tower Gold Print"
+    },
+    {
+      "id": "no-missing-content",
+      "name": "No Missing Content",
+      "desc": "Win 100 Battle Tower battles in a row"
+    },
+    {
+      "id": "factory-head",
+      "name": "Factory Head",
+      "desc": "Earn the Battle Factory Silver Print"
+    },
+    {
+      "id": "save-me-rngoddess",
+      "name": "Save Me RNGoddess",
+      "desc": "Earn the Battle Factory Gold Print"
+    },
+    {
+      "id": "hall-matron",
+      "name": "Hall Matron",
+      "desc": "Earn the Battle Hall Silver Print"
+    },
+    {
+      "id": "fame-conqueror",
+      "name": "Fame Conqueror",
+      "desc": "Earn the Battle Hall Gold Print"
+    },
+    {
+      "id": "castle-valet",
+      "name": "Castle Valet",
+      "desc": "Earn the Battle Castle Silver Print"
+    },
+    {
+      "id": "royal-king",
+      "name": "Royal King",
+      "desc": "Earn the Battle Castle Gold Print"
+    },
+    {
+      "id": "arcade-star",
+      "name": "Arcade Star",
+      "desc": "Earn the Battle Arcade Silver Print"
+    },
+    {
+      "id": "we-gaming",
+      "name": "We Gaming",
+      "desc": "Earn the Battle Arcade Gold Print"
+    }
+  ],
   "collectibles": [
     {
       "id": "dex-001-bulbasaur",

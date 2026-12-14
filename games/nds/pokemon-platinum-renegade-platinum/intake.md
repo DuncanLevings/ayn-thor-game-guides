@@ -2,8 +2,8 @@
 
 Recorded 2026-12-12 (Stage 1). One of three version packs grouped under `pokemon-platinum`: vanilla Platinum (base), Renegade Platinum and Platinum Redux. Each has its own intake; the shared answers are the same in all three. The versions survey is in `games/nds/pokemon-platinum/research/versions.md`.
 
-- **Edition / version / DLC:** Renegade Platinum (by Drayano), latest official version, patched on the US Platinum ROM. The exact version and patch file are pinned in Stage 2. No DLC. The ROM is fingerprinted (SHA-1) and recorded in `research/source-manifest.md` in Stage 2.
-- **Mods planned:** none chosen yet. Stage 2 lists Renegade Platinum's optional add-on patches (shiny-rate patches, speed-up patch and others in its official documentation), with what each changes, and the owner picks.
+- **Edition / version / DLC:** Renegade Platinum v1.3.0 (Drayano, final release), `RenegadePlatinum4997.xdelta` on the US Platinum Rev 1 ROM. SHA-1s in `research/delta.md` RD-01. No DLC.
+- **Mods planned:** the official **Speed-up patch** (mod `speed-up`: instant text, no bar animation, 60 FPS), on the default "Complete" build with the 1/512 shiny rate. Classic and the shiny-rate patches not used (owner, 2026-12-13, gate Q1).
 - **Already tested on the Steam Deck?:** no (agent researches the DS emulator, its settings and the single-screen layout in Stage 2). Target changed from the Odin 3 Portal to the Steam Deck on 2026-12-13.
 - **Difficulty:** the hardest settings the game itself offers, and nothing else (owner, 2026-12-12). Pokémon has no difficulty menu, so "max" is the in-game options: **Battle Style: Set** (no free switch after a knockout), plus any difficulty option the version adds (checked in Stage 2). **No self-imposed rules:** no level caps, no item bans, no Nuzlocke-style limits.
   - **Training stays sensible:** recommended levels and grinds are what's efficient for the whole run, never brute-force overlevelling (no "level to 80 for a level 30 gym"). Strategy, team building and type matchups do the work; grinding is only as much as the next fights and the 100% goal actually need.
@@ -19,3 +19,6 @@ Recorded 2026-12-12 (Stage 1). One of three version packs grouped under `pokemon
 - **Starting point:** new game (fresh file)
 - **Writing order:** vanilla Platinum first (its handbook is the base the hacks build on), then Renegade Platinum, then Platinum Redux. Research is shared across the group, not repeated.
 - **Extra spoiler notes:** default progressive reveal
+- **Starter:** Chimchar (owner, 2026-12-13, gate Q2). The other starters come from gifts.
+- **Carried over from vanilla (owner, 2026-12-13, gate Q3):** the clock is never changed; daily content as skippable steps; Battle Style: Set; an optional level-100 grind phase; IV breeding as an optional judge-based loop.
+- **Achievements (gate Q4):** all 109 of the hack's RetroAchievements kept as optional checklist content; challenge conditions are routed where they cost nothing.
