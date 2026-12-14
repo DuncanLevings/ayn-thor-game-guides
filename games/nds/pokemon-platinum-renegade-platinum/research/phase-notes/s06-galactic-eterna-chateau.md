@@ -1,0 +1,13 @@
+# Phase notes — s06-galactic-eterna-chateau
+
+Research pass 2026-12-13. Vanilla order from `pokemon-platinum/phases/s06-galactic-eterna-chateau.md`; RP from S200 (TP:291-302, WP:186-191, SE:54-60, 117-124, 143-149, IC, CL:142, FAQ:72-75, PC Sableye/Rotom/Porygon) and the ROM (`mapcheck.cjs`, `trainer.cjs`, new `evdump.cjs`, hidden-item table).
+
+- **Galactic Eterna Building:** entry after the Forest Badge (Eterna text 85 lines 43-45). Balls: 2F TM73 Thunder Wave (was X Speed), 3F Wise Glasses (was X Special), 4F TM33 Reflect, TM16 Light Screen, Secret Key (were Revive, Blue Shard, Up-Grade). 1F text 92 lines 0-2: Looker's trap-stairs advice. Trainers TP:293-299 (grunts Lv 23-24, Scientist Travon Lv 24).
+- **Jupiter (trainer 406):** Golbat L26 Wing Attack, Giga Drain, Leech Life, Confuse Ray; Sableye L26 @Sitrus Fake Out, Shadow Claw, Knock Off, Shadow Sneak (Magic Guard, PC:8100); Tangela L26 Giga Drain, Shock Wave, Leech Seed, Sleep Powder; Skuntank L27 @Sitrus Poison Jab, Night Slash, Focus Energy, Torment (Aftermath).
+- **Porygon:** text 95 lines 7-11, Lv 22 (SE:54-60). Evolves with Up-Grade by use (PC:3593). Up-Grade no longer in this building.
+- **Cycle Shop (script 78, text 91 line 7):** owner gives a Dawn Stone because you already have the Bicycle. FAQ:72-75: talking to him is what lets you progress past Route 206.
+- **Route 206 north gate:** gift is now TM54 False Swipe (was Exp. Share) → s07.
+- **Secret Key / Rotom's Room:** 1F object at the far west end of the back wall (x1, z5, gfx 262) runs text 92 lines 6-7 ("used the Secret Key ... entrance to a secret room"). Rotom's Room text 96: five appliances, forms change and a move is learned. Form second types follow Gen 5+ (TyC:11); Fan Rotom gets Motor Drive (PC:13191). The exact form moves were not checked in the ROM, so the step doesn't name them.
+- **Old Chateau:** dining room balls Rare Candy, Spell Tag (was Big Pearl), hidden Honey; a maid gives an Old Gateau only if you have none (CL:142); side room Old Gateau; back room Old Gateau (was Dread Plate; Dread Plate moved to Sendoff Spring, IC:293); back middle-east room TM90 Substitute. The painting is in the TM90 room (script 339 uses text 23 lines 110-111). Gengar Lv 20, one time (SE:117-124). TV in the back middle-west room (script 337, text 281); Rotom Lv 20, repeatable, any time of day (SE:143-149).
+- **Wild (WP:186-191):** Gastly 40, Rattata 30, Duskull 10, Shuppet 10, Raticate 5, Haunter 5, Lv 15-18.
+- **Togepi Egg** from Cynthia is gone in RP (replaced by the random baby egg, RD-20). Vanilla's dining-room ghost has no RP achievement and is skipped.

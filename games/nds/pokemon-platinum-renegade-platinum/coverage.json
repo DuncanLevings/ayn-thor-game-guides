@@ -278,7 +278,10 @@
     {
       "id": "porygon-did-nothing-wrong",
       "name": "Porygon Did Nothing Wrong",
-      "desc": "Receive Porygon in the Eterna Galactic Building"
+      "desc": "Receive Porygon in the Eterna Galactic Building",
+      "steps": [
+        "s06-galactic-eterna-chateau-porygon"
+      ]
     },
     {
       "id": "prehistoric-treasures",
@@ -328,7 +331,10 @@
     {
       "id": "glowing-painting",
       "name": "Glowing Painting",
-      "desc": "Trigger the Gengar encounter in the Old Chateau (one-time)"
+      "desc": "Trigger the Gengar encounter in the Old Chateau (one-time)",
+      "steps": [
+        "s06-galactic-eterna-chateau-gengar"
+      ]
     },
     {
       "id": "tomb-of-the-spirits",
@@ -715,7 +721,10 @@
     {
       "id": "dex-020-raticate",
       "group": "National Pokédex",
-      "name": "#020 Raticate"
+      "name": "#020 Raticate",
+      "steps": [
+        "s06-galactic-eterna-chateau-catch"
+      ]
     },
     {
       "id": "dex-021-spearow",
@@ -1144,17 +1153,26 @@
     {
       "id": "dex-092-gastly",
       "group": "National Pokédex",
-      "name": "#092 Gastly"
+      "name": "#092 Gastly",
+      "steps": [
+        "s06-galactic-eterna-chateau-catch"
+      ]
     },
     {
       "id": "dex-093-haunter",
       "group": "National Pokédex",
-      "name": "#093 Haunter"
+      "name": "#093 Haunter",
+      "steps": [
+        "s06-galactic-eterna-chateau-catch"
+      ]
     },
     {
       "id": "dex-094-gengar",
       "group": "National Pokédex",
-      "name": "#094 Gengar"
+      "name": "#094 Gengar",
+      "steps": [
+        "s06-galactic-eterna-chateau-gengar"
+      ]
     },
     {
       "id": "dex-095-onix",
@@ -1399,7 +1417,10 @@
     {
       "id": "dex-137-porygon",
       "group": "National Pokédex",
-      "name": "#137 Porygon"
+      "name": "#137 Porygon",
+      "steps": [
+        "s06-galactic-eterna-chateau-porygon"
+      ]
     },
     {
       "id": "dex-138-omanyte",
@@ -2684,7 +2705,10 @@
     {
       "id": "dex-353-shuppet",
       "group": "National Pokédex",
-      "name": "#353 Shuppet"
+      "name": "#353 Shuppet",
+      "steps": [
+        "s06-galactic-eterna-chateau-catch"
+      ]
     },
     {
       "id": "dex-354-banette",
@@ -2694,7 +2718,10 @@
     {
       "id": "dex-355-duskull",
       "group": "National Pokédex",
-      "name": "#355 Duskull"
+      "name": "#355 Duskull",
+      "steps": [
+        "s06-galactic-eterna-chateau-catch"
+      ]
     },
     {
       "id": "dex-356-dusclops",
@@ -3408,7 +3435,10 @@
     {
       "id": "dex-479-rotom",
       "group": "National Pokédex",
-      "name": "#479 Rotom"
+      "name": "#479 Rotom",
+      "steps": [
+        "s06-galactic-eterna-chateau-rotom"
+      ]
     },
     {
       "id": "dex-480-uxie",
