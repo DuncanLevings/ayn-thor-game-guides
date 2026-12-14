@@ -531,7 +531,10 @@
     {
       "id": "draconic-antimatter",
       "name": "Draconic Antimatter",
-      "desc": "Catch Giratina in the Distortion World/Turnback Cave without using the Master Ball"
+      "desc": "Catch Giratina in the Distortion World/Turnback Cave without using the Master Ball",
+      "steps": [
+        "s28-distortion-world-giratina"
+      ]
     },
     {
       "id": "lunar-blessing",
@@ -4039,7 +4042,10 @@
     {
       "id": "dex-487-giratina",
       "group": "National Pokédex",
-      "name": "#487 Giratina"
+      "name": "#487 Giratina",
+      "steps": [
+        "s28-distortion-world-giratina"
+      ]
     },
     {
       "id": "dex-488-cresselia",
