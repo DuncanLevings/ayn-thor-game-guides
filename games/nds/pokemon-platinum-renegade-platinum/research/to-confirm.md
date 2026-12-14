@@ -28,3 +28,4 @@ Facts research couldn't settle yet. Stage 2 items are settled by the ROM check (
 
 - Steven battle unlock: after beating the Pokémon League (CL:16), 2026-12-13.
 - Underground on the DeSmuME core: needs bus-level timing (PG:56-58); the core option defaults to on (base device capture), 2026-12-13.
+- **s07 Crimson Ribbon spot (Wayward Cave).** Mira now stands mid-cave (object at x38 z42; vanilla x72 z13) and script 8 of scr_seq 318 gives "found a Crimson Ribbon", but no bg, object or coord event on WAYWARD_CAVE_1F calls script 8. Tried: evdump of 1F events and coord triggers, level script 815, script byte decode, one web search. Unchecked: what calls script 8 (possibly a frame/step trigger). Guide says to start at the north-east corner. To be confirmed while playing.

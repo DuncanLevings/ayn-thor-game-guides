@@ -344,7 +344,10 @@
     {
       "id": "it-doesn-t-bite",
       "name": "It Doesn't Bite",
-      "desc": "Trigger the Gabite encounter in Wayward Cave (one-time)"
+      "desc": "Trigger the Gabite encounter in Wayward Cave (one-time)",
+      "steps": [
+        "s07-cycling-road-wayward-gabite"
+      ]
     },
     {
       "id": "permafrost-plumage",
@@ -937,7 +940,10 @@
     {
       "id": "dex-056-mankey",
       "group": "National Pokédex",
-      "name": "#056 Mankey"
+      "name": "#056 Mankey",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-057-primeape",
@@ -1425,7 +1431,10 @@
     {
       "id": "dex-138-omanyte",
       "group": "National Pokédex",
-      "name": "#138 Omanyte"
+      "name": "#138 Omanyte",
+      "steps": [
+        "s07-cycling-road-wayward-fossils"
+      ]
     },
     {
       "id": "dex-139-omastar",
@@ -1435,7 +1444,10 @@
     {
       "id": "dex-140-kabuto",
       "group": "National Pokédex",
-      "name": "#140 Kabuto"
+      "name": "#140 Kabuto",
+      "steps": [
+        "s07-cycling-road-wayward-fossils"
+      ]
     },
     {
       "id": "dex-141-kabutops",
@@ -1445,7 +1457,10 @@
     {
       "id": "dex-142-aerodactyl",
       "group": "National Pokédex",
-      "name": "#142 Aerodactyl"
+      "name": "#142 Aerodactyl",
+      "steps": [
+        "s07-cycling-road-wayward-fossils"
+      ]
     },
     {
       "id": "dex-143-snorlax",
@@ -1834,7 +1849,10 @@
     {
       "id": "dex-207-gligar",
       "group": "National Pokédex",
-      "name": "#207 Gligar"
+      "name": "#207 Gligar",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-208-steelix",
@@ -1898,7 +1916,10 @@
     {
       "id": "dex-218-slugma",
       "group": "National Pokédex",
-      "name": "#218 Slugma"
+      "name": "#218 Slugma",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-219-magcargo",
@@ -2032,7 +2053,10 @@
     {
       "id": "dex-240-magby",
       "group": "National Pokédex",
-      "name": "#240 Magby"
+      "name": "#240 Magby",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-241-miltank",
@@ -2183,7 +2207,10 @@
     {
       "id": "dex-266-silcoon",
       "group": "National Pokédex",
-      "name": "#266 Silcoon"
+      "name": "#266 Silcoon",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-267-beautifly",
@@ -2196,7 +2223,10 @@
     {
       "id": "dex-268-cascoon",
       "group": "National Pokédex",
-      "name": "#268 Cascoon"
+      "name": "#268 Cascoon",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-269-dustox",
@@ -2408,12 +2438,18 @@
     {
       "id": "dex-302-sableye",
       "group": "National Pokédex",
-      "name": "#302 Sableye"
+      "name": "#302 Sableye",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-303-mawile",
       "group": "National Pokédex",
-      "name": "#303 Mawile"
+      "name": "#303 Mawile",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-304-aron",
@@ -2532,7 +2568,10 @@
     {
       "id": "dex-322-numel",
       "group": "National Pokédex",
-      "name": "#322 Numel"
+      "name": "#322 Numel",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-323-camerupt",
@@ -2542,12 +2581,18 @@
     {
       "id": "dex-324-torkoal",
       "group": "National Pokédex",
-      "name": "#324 Torkoal"
+      "name": "#324 Torkoal",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-325-spoink",
       "group": "National Pokédex",
-      "name": "#325 Spoink"
+      "name": "#325 Spoink",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-326-grumpig",
@@ -2655,7 +2700,10 @@
     {
       "id": "dex-343-baltoy",
       "group": "National Pokédex",
-      "name": "#343 Baltoy"
+      "name": "#343 Baltoy",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-344-claydol",
@@ -2665,7 +2713,10 @@
     {
       "id": "dex-345-lileep",
       "group": "National Pokédex",
-      "name": "#345 Lileep"
+      "name": "#345 Lileep",
+      "steps": [
+        "s07-cycling-road-wayward-fossils"
+      ]
     },
     {
       "id": "dex-346-cradily",
@@ -2675,7 +2726,10 @@
     {
       "id": "dex-347-anorith",
       "group": "National Pokédex",
-      "name": "#347 Anorith"
+      "name": "#347 Anorith",
+      "steps": [
+        "s07-cycling-road-wayward-fossils"
+      ]
     },
     {
       "id": "dex-348-armaldo",
@@ -3028,7 +3082,10 @@
     {
       "id": "dex-408-cranidos",
       "group": "National Pokédex",
-      "name": "#408 Cranidos"
+      "name": "#408 Cranidos",
+      "steps": [
+        "s07-cycling-road-wayward-fossils"
+      ]
     },
     {
       "id": "dex-409-rampardos",
@@ -3038,7 +3095,10 @@
     {
       "id": "dex-410-shieldon",
       "group": "National Pokédex",
-      "name": "#410 Shieldon"
+      "name": "#410 Shieldon",
+      "steps": [
+        "s07-cycling-road-wayward-fossils"
+      ]
     },
     {
       "id": "dex-411-bastiodon",
@@ -3186,7 +3246,10 @@
     {
       "id": "dex-434-stunky",
       "group": "National Pokédex",
-      "name": "#434 Stunky"
+      "name": "#434 Stunky",
+      "steps": [
+        "s07-cycling-road-wayward-catch"
+      ]
     },
     {
       "id": "dex-435-skuntank",
@@ -3237,12 +3300,18 @@
     {
       "id": "dex-443-gible",
       "group": "National Pokédex",
-      "name": "#443 Gible"
+      "name": "#443 Gible",
+      "steps": [
+        "s07-cycling-road-wayward-gabite"
+      ]
     },
     {
       "id": "dex-444-gabite",
       "group": "National Pokédex",
-      "name": "#444 Gabite"
+      "name": "#444 Gabite",
+      "steps": [
+        "s07-cycling-road-wayward-gabite"
+      ]
     },
     {
       "id": "dex-445-garchomp",

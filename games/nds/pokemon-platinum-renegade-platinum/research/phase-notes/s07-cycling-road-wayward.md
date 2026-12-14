@@ -1,0 +1,13 @@
+# Phase notes — s07-cycling-road-wayward
+
+Research pass 2026-12-13. Vanilla order from `pokemon-platinum/phases/s07-*`; RP from S200 (TP:236-247, 308-356, WP:111, 271-285, SE:134-141, IC:85-112, 207, 255, 266) and the ROM (`mapcheck.cjs`, `evdump.cjs`, `trainer.cjs`, hidden-item table, coord-event dump).
+
+- **North gate (script 88, text 101):** your dad gives TM54 False Swipe (was the Exp. Share) at **150** Pokémon seen (script compares 0x8004 with 150; vanilla 35).
+- **Route 206 (script 435):** balls Poison Barb, PP Up (no Cut tree now), TM74 Gyro Ball (was Burn Heal), Thunderstone (was Super Repel); hidden Ether, TinyMushroom. Eight cyclist objects; TP:236-247 Cyclists Lv 19-21, Hiker Theodore Torkoal Lv 26. South gate still gives the Flag (text 475 line 3).
+- **Wayward Cave 1F (script 318, text 272):** balls King's Rock (was TM26 Earthquake, now Bertha's gift in Veilstone, IC:207), TM32, Focus Band (was Revive), Dusk Stone (was Escape Rope); hidden Great Ball, Super Potion, four shards. Mira (object gfx 145) moved from x72 z13 to x38 z42. Script 8 flow: msg 13 "Stay away from Mira!" → StartTrainerBattle 1065 → msg 0 apology, asks to find her lost item; escort (msg 1-2, heals); msg 16 found Crimson Ribbon; msg 17-18 back at the exit she gives TM85 Dazzling Gleam (IC:266). Ribbon spot unresolved → `verify` and to-confirm.
+- **Mira (trainer 1065):** Togetic L27 @Sitrus Dazzling Gleam, Air Cutter, Soft-Boiled, Sweet Kiss (Serene Grace); Haunter L27 @Spell Tag Shadow Ball, Double Team, Hypnosis, Curse; Porygon2 L27 @Expert Belt Tri Attack, Charge Beam, Signal Beam, Recover (Trace); Kadabra L28 @Life Orb Psybeam, Grass Knot, Dazzling Gleam, Recover (Magic Guard). Other cave trainers Lv 24-26 (TP:345-356).
+- **B1F (hidden entrance):** balls unchanged (Grip Claw, Max Ether, Rare Candy); hidden Dusk Stone, Stardust. Gabite Lv 25 one-time in the small room up the stairs (SE:134-141). Route 206 text 474 line 0 hints at the second cave.
+- **Route 207 (script 438):** Dawn/Lucas trigger is a coord event at the east end (x340), so the walk west from Route 206 to Oreburgh doesn't start it. Balls Hard Stone (west end, was Poké Ball), Metal Coat (east, was Revive). A Rock-type Master (Type Master) and a biker blocking the slope are east → s08 / Type Masters phase.
+- **Mining Museum (script 65):** unchanged; fossils revive at Lv 20 (SE:62-69).
+- **Wild:** Route 206 Stunky, Slugma, Mankey 20 each; Magby, Spoink, Numel, Gligar 10; Radar Torkoal; honey Silcoon, Cascoon 10. Wayward Cave Zubat, Geodude, Gible 20; Baltoy, Sandshrew, Onix 10; Sableye, Mawile 5.
+- **Skeleton change:** Mt. Coronet Route 207 entrance (Golbat, Metang) moved to s08, past the Dawn trigger.

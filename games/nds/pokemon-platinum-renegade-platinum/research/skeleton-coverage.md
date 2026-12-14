@@ -192,7 +192,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 39 | Jigglypuff | `s08-route-208-hearthome-catch` | wild |
 | 40 | Wigglytuff | `dx03-evolutions-1-catch` | evolve Jigglypuff (use_item) |
 | 41 | Zubat | `s02-oreburgh-catch` | wild |
-| 42 | Golbat | `s07-cycling-road-wayward-catch` | wild |
+| 42 | Golbat | `s08-route-208-hearthome-catch` | wild |
 | 43 | Oddish | `s03-floaroma-windworks-catch` | wild |
 | 44 | Gloom | `s10-route-212-north-catch` | wild |
 | 45 | Vileplume | `dx03-evolutions-1-catch` | evolve Gloom (use_item) |
@@ -525,7 +525,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 372 | Shelgon | `s17-celestic-catch` | wild |
 | 373 | Salamence | `dx04-evolutions-2-catch` | evolve Shelgon (level) |
 | 374 | Beldum | `s02-oreburgh-steven` | event |
-| 375 | Metang | `s07-cycling-road-wayward-catch` | wild |
+| 375 | Metang | `s08-route-208-hearthome-catch` | wild |
 | 376 | Metagross | `dx04-evolutions-2-catch` | evolve Metang (level) |
 | 377 | Regirock | `x07-regis-regirock` | event |
 | 378 | Regice | `x07-regis-regice` | event |
