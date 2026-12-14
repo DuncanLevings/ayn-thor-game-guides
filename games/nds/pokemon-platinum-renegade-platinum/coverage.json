@@ -131,12 +131,18 @@
     {
       "id": "menacing-piano",
       "name": "Menacing Piano",
-      "desc": "Become Champion (beat the Elite Four and Cynthia)"
+      "desc": "Become Champion (beat the Elite Four and Cynthia)",
+      "steps": [
+        "s32-pokemon-league-cynthia"
+      ]
     },
     {
       "id": "fear-the-garchomp",
       "name": "Fear the Garchomp",
-      "desc": "Beat the Elite Four and Cynthia (first round) in one go: Battle Style: Set, no items in battle, no party Pokémon above Lv 78"
+      "desc": "Beat the Elite Four and Cynthia (first round) in one go: Battle Style: Set, no items in battle, no party Pokémon above Lv 78",
+      "steps": [
+        "s32-pokemon-league-cynthia"
+      ]
     },
     {
       "id": "rocking-out",
@@ -4272,7 +4278,10 @@
     {
       "id": "star-hall-of-fame",
       "group": "Trainer Card stars",
-      "name": "Enter the Hall of Fame"
+      "name": "Enter the Hall of Fame",
+      "steps": [
+        "s32-pokemon-league-cynthia"
+      ]
     },
     {
       "id": "star-national-dex",
