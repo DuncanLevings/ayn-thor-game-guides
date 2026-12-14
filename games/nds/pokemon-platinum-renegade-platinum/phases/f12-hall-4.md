@@ -1,14 +1,23 @@
 ---
 id: f12-hall-4
 title: "Battle Hall rounds 9 to 11"
-spoilerTitle: "Battle Hall rounds 9 to 11"
-summary: "Battle Hall rounds 9 to 11."
+spoilerTitle: "Hall 4"
+summary: "One Pokémon through Battle Hall rounds 9 to 11."
 est: 70m
-recommendedLevel: "50 (Frontier)"
+recommendedLevel: "50"
 ---
 
-Battle Hall rounds 9 to 11.
+Pick the opponent type each battle; face the types your Pokémon beats first.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Battle Hall rounds 9 to 11 — `f12-hall-4-streak` · grind / optional · base pack phase of the same id
--->
+::area[Battle Hall]{ends="you end the streak"}
+
+:::step{#f12-hall-4-rounds kind=grind priority=optional est=70m grants="Progress toward the Hall's 170-win gold print" ifSkipped="No Hall gold print" learn="hb:22-battle-frontier#battle-hall"}
+### Win Hall rounds 9 to 11
+**Prep:** you use the same single Pokémon for the whole Hall streak ([choose it](step:f09-hall-1-rounds)). Rounds are ten battles; save between battles.
+
+1. Pick the types your Pokémon beats easily first; each pick raises that type's rank, and higher ranks are tougher.
+2. Leave its bad match-ups until the end, when the easy types are used up.
+3. Win 30 more battles in a row.
+
+Done when: you've won round 11 (110 wins in a row).
+:::

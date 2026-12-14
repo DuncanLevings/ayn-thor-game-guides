@@ -653,57 +653,90 @@
     {
       "id": "tower-tycoon",
       "name": "Tower Tycoon",
-      "desc": "Earn the Battle Tower Silver Print"
+      "desc": "Earn the Battle Tower Silver Print",
+      "steps": [
+        "f03-tower-silver-streak"
+      ]
     },
     {
       "id": "no-gimmicks-champ",
       "name": "No Gimmicks Champ",
-      "desc": "Earn the Battle Tower Gold Print"
+      "desc": "Earn the Battle Tower Gold Print",
+      "steps": [
+        "f04-tower-gold-streak"
+      ]
     },
     {
       "id": "no-missing-content",
       "name": "No Missing Content",
-      "desc": "Win 100 Battle Tower battles in a row"
+      "desc": "Win 100 Battle Tower battles in a row",
+      "steps": [
+        "f17-tower-100-3-battles"
+      ]
     },
     {
       "id": "factory-head",
       "name": "Factory Head",
-      "desc": "Earn the Battle Factory Silver Print"
+      "desc": "Earn the Battle Factory Silver Print",
+      "steps": [
+        "f01-factory-silver-streak"
+      ]
     },
     {
       "id": "save-me-rngoddess",
       "name": "Save Me RNGoddess",
-      "desc": "Earn the Battle Factory Gold Print"
+      "desc": "Earn the Battle Factory Gold Print",
+      "steps": [
+        "f02-factory-gold-streak"
+      ]
     },
     {
       "id": "hall-matron",
       "name": "Hall Matron",
-      "desc": "Earn the Battle Hall Silver Print"
+      "desc": "Earn the Battle Hall Silver Print",
+      "steps": [
+        "f10-hall-2-rounds"
+      ]
     },
     {
       "id": "fame-conqueror",
       "name": "Fame Conqueror",
-      "desc": "Earn the Battle Hall Gold Print"
+      "desc": "Earn the Battle Hall Gold Print",
+      "steps": [
+        "f14-hall-6-rounds"
+      ]
     },
     {
       "id": "castle-valet",
       "name": "Castle Valet",
-      "desc": "Earn the Battle Castle Silver Print"
+      "desc": "Earn the Battle Castle Silver Print",
+      "steps": [
+        "f07-castle-silver-streak"
+      ]
     },
     {
       "id": "royal-king",
       "name": "Royal King",
-      "desc": "Earn the Battle Castle Gold Print"
+      "desc": "Earn the Battle Castle Gold Print",
+      "steps": [
+        "f08-castle-gold-streak"
+      ]
     },
     {
       "id": "arcade-star",
       "name": "Arcade Star",
-      "desc": "Earn the Battle Arcade Silver Print"
+      "desc": "Earn the Battle Arcade Silver Print",
+      "steps": [
+        "f05-arcade-silver-streak"
+      ]
     },
     {
       "id": "we-gaming",
       "name": "We Gaming",
-      "desc": "Earn the Battle Arcade Gold Print"
+      "desc": "Earn the Battle Arcade Gold Print",
+      "steps": [
+        "f06-arcade-gold-streak"
+      ]
     }
   ],
   "collectibles": [
@@ -4263,52 +4296,82 @@
     {
       "id": "print-tower-silver",
       "group": "Battle Frontier prints",
-      "name": "Battle Tower Silver Print (Palmer)"
+      "name": "Battle Tower Silver Print (Palmer)",
+      "steps": [
+        "f03-tower-silver-streak"
+      ]
     },
     {
       "id": "print-tower-gold",
       "group": "Battle Frontier prints",
-      "name": "Battle Tower Gold Print (Palmer)"
+      "name": "Battle Tower Gold Print (Palmer)",
+      "steps": [
+        "f04-tower-gold-streak"
+      ]
     },
     {
       "id": "print-factory-silver",
       "group": "Battle Frontier prints",
-      "name": "Battle Factory Silver Print (Thorton)"
+      "name": "Battle Factory Silver Print (Thorton)",
+      "steps": [
+        "f01-factory-silver-streak"
+      ]
     },
     {
       "id": "print-factory-gold",
       "group": "Battle Frontier prints",
-      "name": "Battle Factory Gold Print (Thorton)"
+      "name": "Battle Factory Gold Print (Thorton)",
+      "steps": [
+        "f02-factory-gold-streak"
+      ]
     },
     {
       "id": "print-arcade-silver",
       "group": "Battle Frontier prints",
-      "name": "Battle Arcade Silver Print (Dahlia)"
+      "name": "Battle Arcade Silver Print (Dahlia)",
+      "steps": [
+        "f05-arcade-silver-streak"
+      ]
     },
     {
       "id": "print-arcade-gold",
       "group": "Battle Frontier prints",
-      "name": "Battle Arcade Gold Print (Dahlia)"
+      "name": "Battle Arcade Gold Print (Dahlia)",
+      "steps": [
+        "f06-arcade-gold-streak"
+      ]
     },
     {
       "id": "print-castle-silver",
       "group": "Battle Frontier prints",
-      "name": "Battle Castle Silver Print (Darach)"
+      "name": "Battle Castle Silver Print (Darach)",
+      "steps": [
+        "f07-castle-silver-streak"
+      ]
     },
     {
       "id": "print-castle-gold",
       "group": "Battle Frontier prints",
-      "name": "Battle Castle Gold Print (Darach)"
+      "name": "Battle Castle Gold Print (Darach)",
+      "steps": [
+        "f08-castle-gold-streak"
+      ]
     },
     {
       "id": "print-hall-silver",
       "group": "Battle Frontier prints",
-      "name": "Battle Hall Silver Print (Argenta)"
+      "name": "Battle Hall Silver Print (Argenta)",
+      "steps": [
+        "f10-hall-2-rounds"
+      ]
     },
     {
       "id": "print-hall-gold",
       "group": "Battle Frontier prints",
-      "name": "Battle Hall Gold Print (Argenta)"
+      "name": "Battle Hall Gold Print (Argenta)",
+      "steps": [
+        "f14-hall-6-rounds"
+      ]
     },
     {
       "id": "star-hall-of-fame",
@@ -4337,7 +4400,10 @@
     {
       "id": "star-battle-tower",
       "group": "Trainer Card stars",
-      "name": "Win 100 Battle Tower battles in a row"
+      "name": "Win 100 Battle Tower battles in a row",
+      "steps": [
+        "f17-tower-100-3-battles"
+      ]
     }
   ]
 }

@@ -1,14 +1,28 @@
 ---
 id: f10-hall-2
 title: "Battle Hall rounds 4 and 5"
-spoilerTitle: "Battle Hall rounds 4 and 5"
-summary: "Battle Hall rounds 4 and 5."
+spoilerTitle: "Hall 2"
+summary: "One Pokémon through Battle Hall rounds 4 and 5. Argenta is the 50th battle."
 est: 70m
-recommendedLevel: "50 (Frontier)"
+recommendedLevel: "50"
 ---
 
-Battle Hall rounds 4 and 5.
+Pick the opponent type each battle; face the types your Pokémon beats first.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Battle Hall rounds 4 and 5 — `f10-hall-2-streak` · grind / optional · covers: hall-matron, print-hall-silver · base pack phase of the same id
--->
+::area[Battle Hall]{ends="you end the streak"}
+
+::::step{#f10-hall-2-rounds kind=boss priority=optional est=70m achievement="hall-matron" collects="print-hall-silver" grants="The Hall silver print" ifSkipped="No Hall prints" learn="hb:22-battle-frontier#battle-hall"}
+### Win Hall rounds 4 and 5 and beat Argenta
+**Prep:** keep the same Pokémon and streak from [rounds 1 to 3](step:f09-hall-1-rounds).
+
+:::threats
+- **Argenta** at the **50th** battle. She draws a Pokémon from the Hall's pool, so you don't know it in advance.
+:::
+
+:::plan
+1. Before the 50th battle, check your Pokémon's PP and moves: you face Argenta with whatever it has.
+2. Win as usual. Keep going: the gold print is at the 170th.
+:::
+
+Done when: you have the Hall silver print.
+::::
