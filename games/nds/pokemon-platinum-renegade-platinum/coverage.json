@@ -837,7 +837,10 @@
     {
       "id": "dex-039-jigglypuff",
       "group": "National Pokédex",
-      "name": "#039 Jigglypuff"
+      "name": "#039 Jigglypuff",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-040-wigglytuff",
@@ -855,7 +858,10 @@
     {
       "id": "dex-042-golbat",
       "group": "National Pokédex",
-      "name": "#042 Golbat"
+      "name": "#042 Golbat",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-043-oddish",
@@ -1844,7 +1850,10 @@
     {
       "id": "dex-206-dunsparce",
       "group": "National Pokédex",
-      "name": "#206 Dunsparce"
+      "name": "#206 Dunsparce",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-207-gligar",
@@ -1947,7 +1956,10 @@
     {
       "id": "dex-223-remoraid",
       "group": "National Pokédex",
-      "name": "#223 Remoraid"
+      "name": "#223 Remoraid",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-224-octillery",
@@ -2006,7 +2018,10 @@
     {
       "id": "dex-233-porygon2",
       "group": "National Pokédex",
-      "name": "#233 Porygon2"
+      "name": "#233 Porygon2",
+      "steps": [
+        "s08-route-208-hearthome-hearthome"
+      ]
     },
     {
       "id": "dex-234-stantler",
@@ -2019,7 +2034,10 @@
     {
       "id": "dex-235-smeargle",
       "group": "National Pokédex",
-      "name": "#235 Smeargle"
+      "name": "#235 Smeargle",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-236-tyrogue",
@@ -2309,7 +2327,10 @@
     {
       "id": "dex-281-kirlia",
       "group": "National Pokédex",
-      "name": "#281 Kirlia"
+      "name": "#281 Kirlia",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-282-gardevoir",
@@ -2428,7 +2449,10 @@
     {
       "id": "dex-300-skitty",
       "group": "National Pokédex",
-      "name": "#300 Skitty"
+      "name": "#300 Skitty",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-301-delcatty",
@@ -2648,12 +2672,18 @@
     {
       "id": "dex-335-zangoose",
       "group": "National Pokédex",
-      "name": "#335 Zangoose"
+      "name": "#335 Zangoose",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-336-seviper",
       "group": "National Pokédex",
-      "name": "#336 Seviper"
+      "name": "#336 Seviper",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-337-lunatone",
@@ -2890,7 +2920,10 @@
     {
       "id": "dex-375-metang",
       "group": "National Pokédex",
-      "name": "#375 Metang"
+      "name": "#375 Metang",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-376-metagross",
@@ -3033,7 +3066,10 @@
     {
       "id": "dex-400-bibarel",
       "group": "National Pokédex",
-      "name": "#400 Bibarel"
+      "name": "#400 Bibarel",
+      "steps": [
+        "s08-route-208-hearthome-catch"
+      ]
     },
     {
       "id": "dex-401-kricketot",
