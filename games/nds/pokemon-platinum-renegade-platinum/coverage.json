@@ -615,7 +615,10 @@
     {
       "id": "lunar-blessing",
       "name": "Lunar Blessing",
-      "desc": "Catch Cresselia in Fullmoon Island without using the Master Ball"
+      "desc": "Catch Cresselia in Fullmoon Island without using the Master Ball",
+      "steps": [
+        "p10-cresselia-darkrai-cresselia"
+      ]
     },
     {
       "id": "take-heart",
@@ -633,7 +636,10 @@
     {
       "id": "pitch-black-nightmare",
       "name": "Pitch-Black Nightmare",
-      "desc": "Catch Darkrai in Newmoon Island without using the Master Ball"
+      "desc": "Catch Darkrai in Newmoon Island without using the Master Ball",
+      "steps": [
+        "p10-cresselia-darkrai-darkrai"
+      ]
     },
     {
       "id": "the-sky-warrior",
@@ -4323,7 +4329,10 @@
     {
       "id": "dex-488-cresselia",
       "group": "National Pokédex",
-      "name": "#488 Cresselia"
+      "name": "#488 Cresselia",
+      "steps": [
+        "p10-cresselia-darkrai-cresselia"
+      ]
     },
     {
       "id": "dex-489-phione",
@@ -4341,7 +4350,10 @@
     {
       "id": "dex-491-darkrai",
       "group": "National Pokédex",
-      "name": "#491 Darkrai"
+      "name": "#491 Darkrai",
+      "steps": [
+        "p10-cresselia-darkrai-darkrai"
+      ]
     },
     {
       "id": "dex-492-shaymin",
