@@ -19,3 +19,4 @@
 - 2026-12-14 l02, c01-c03 written. Contest Pass question settled (no check exists).
 - 2026-12-14 n01-n06 written.
 - 2026-12-14 k01, l11-l14, w01 written: every phase is written (writtenThrough w01). Next: handbook topics 03-24 are still heading stubs (validator warnings), then Stage 5 review.
+- 2026-12-14 handbook 03-24 written (4 writers, reviewed). Money standardised to ₽ (in-game sign). Challenge steps now advise staying two levels under each cap (levels counted after the battle). Fixed: s27 boulder/Rock Smash line, c01 relearner cost (free in RP), s24 tutor location (all tutors on Route 212), 01-basics reset wording. Stage 4 content complete; next: Stage 5 owner review.

@@ -14,10 +14,10 @@ Each Battleground day shows only a few trainers: check who is there first. The a
 :::step{#m13-battleground-dragon-team kind=grind priority=optional est=40m grants="A team of Dragon types at up to level 82" ifSkipped="The Buck achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Kingdra** (Water and Dragon), **Altaria** (Dragon and Fairy here), **Flygon** (Bug and Dragon here), **Ampharos** (Electric and Dragon here), **Sceptile** (Grass and Dragon here), **Charizard** (Fire and Dragon here), **Garchomp**, **Salamence**.
-2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **82**: the level 85 tier can carry them past it, so use the level 75 tier near the top.
+2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **80**, two under the cap: the challenge counts levels after the battle, and the fight's own experience can add a level. The level 85 tier can overshoot, so use the level 75 tier near the top.
 3. Held items are allowed; only items used from the Bag in battle break the challenge.
 
-Done when: six Dragon types are at or just under level 82, none above.
+Done when: six Dragon types are at level 80 or just under.
 :::
 
 ::area[The rematch]{ends="Buck is beaten"}

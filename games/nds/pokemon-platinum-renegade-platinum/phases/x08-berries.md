@@ -20,15 +20,15 @@ Patches of soft soil start out holding a ripe Berry; pick each one once. Check t
 4. **Route 210**, south part: Aspear; north part: Wiki and Aguav. **Route 211**, east side: Iapapa. **Route 212**, north part: Lum and Tamato. **Route 215**: Mago.
 5. **Pastoria City**: Persim and Nanab. **Fuego Ironworks**, outside: Sitrus, Wepear and Kelpsy.
 6. **Fight Area**: Pomeg and Hondew. **Resort Area**: Qualot and Grepa.
-7. Missing a few? The **Veilstone Dept. Store** basement sells Figy, Wiki, Mago, Aguav and Iapapa, and the farmer at the **Solaceon Day Care** sells 15 each of Pomeg, Kelpsy, Qualot, Hondew, Grepa and Tamato for $5,000.
+7. Missing a few? The **Veilstone Dept. Store** basement sells Figy, Wiki, Mago, Aguav and Iapapa, and the farmer at the **Solaceon Day Care** sells 15 each of Pomeg, Kelpsy, Qualot, Hondew, Grepa and Tamato for ₽5,000.
 
 Done when: Berries 1 to 26 are all in the Berry Pouch.
 :::
 
 :::step{#x08-berries-rare kind=collect priority=optional est=10m grants="The twelve rare Berries (Liechi to Rowap)" ifSkipped="The Berry achievement waits."}
 ### Buy the rare Berries
-1. On **Route 208**, enter the **Berry Master's house** (west of the Hearthome gate). A scientist there sells rare Berries for **$10,000** each.
-2. Buy one each of **Liechi**, **Ganlon**, **Salac**, **Petaya**, **Apicot**, **Lansat**, **Starf**, **Enigma**, **Micle**, **Custap**, **Jaboca** and **Rowap**: $120,000 in all.
+1. On **Route 208**, enter the **Berry Master's house** (west of the Hearthome gate). A scientist there sells rare Berries for **₽10,000** each.
+2. Buy one each of **Liechi**, **Ganlon**, **Salac**, **Petaya**, **Apicot**, **Lansat**, **Starf**, **Enigma**, **Micle**, **Custap**, **Jaboca** and **Rowap**: ₽120,000 in all.
 
 Done when: you own all twelve.
 :::

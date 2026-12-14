@@ -37,8 +37,8 @@ Done when: you're in Snowpoint City.
 
 :::step{#s24-snowpoint-snowpoint kind=collect priority=recommended est=10m grants="Super Rod" ifSkipped="Super Rod catches wait until you come back for it." learn="hb:11-catching#fishing-rods"}
 ### Get the Super Rod and see the evolution item seller
-1. In the **east house**, a fisherman gives you the **Super Rod**. A move tutor lives in the same house ([move tutors](hb:13-moves-and-tms#move-tutors)).
-2. In the **top-left house**, a woman sells evolution items you can't buy anywhere else, at $10,000 each: Dragon Scale, Dubious Disc, Electirizer, Magmarizer, Prism Scale, Protector, Razor Claw, Razor Fang, Reaper Cloth and Up-Grade.
+1. In the **east house**, a fisherman gives you the **Super Rod**. (All move tutors are in one house on Route 212: [move tutors](hb:13-moves-and-tms#move-tutors).)
+2. In the **top-left house**, a woman sells evolution items you can't buy anywhere else, at ₽10,000 each: Dragon Scale, Dubious Disc, Electirizer, Magmarizer, Prism Scale, Protector, Razor Claw, Razor Fang, Reaper Cloth and Up-Grade.
 3. Pick up the town's **Ultra Ball** and dowse for a hidden **Rare Candy**.
 4. A man in town says **Candice** has gone to **Snowpoint Temple**, at the north end of the city.
 

@@ -14,7 +14,7 @@ In this game every evolution item is used from the Bag like a stone, so no tradi
 :::step{#dx03-evolutions-1-shopping kind=prep priority=optional est=20m grants="Every stone and item the evolutions below need" ifSkipped="Evolve only the Pokémon whose items you already hold."}
 ### Buy the stones and items
 1. **Veilstone Dept. Store**: every evolution stone, including the **Ice Stone**, **Shiny Stone**, **Dusk Stone** and **Dawn Stone**.
-2. **Snowpoint City**, top-left house: **Dragon Scale**, **Dubious Disc**, **Electirizer**, **Magmarizer**, **Protector**, **Razor Fang**, **Reaper Cloth** and **Up-Grade**, at $10,000 each.
+2. **Snowpoint City**, top-left house: **Dragon Scale**, **Dubious Disc**, **Electirizer**, **Magmarizer**, **Protector**, **Razor Fang**, **Reaper Cloth** and **Up-Grade**, at ₽10,000 each.
 3. **Veilstone Game Corner** prizes: **King's Rock** and **Metal Coat**. You may already have both: King's Rock from Wayward Cave and a Metal Coat from Byron.
 4. Count your Pokémon below first, then buy one item per evolution.
 

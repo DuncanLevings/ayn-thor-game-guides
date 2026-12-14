@@ -14,10 +14,10 @@ Each Battleground day shows only a few trainers: check who is there first. The a
 :::step{#m11-battleground-flying-team kind=grind priority=optional est=40m grants="A team of Flying types at up to level 82" ifSkipped="The Riley achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Togekiss** (Fairy and Flying), **Gliscor** (Ground and Flying), **Honchkrow**, **Articuno**, **Moltres**, **Staraptor**, **Farfetch'd** (Fighting and Flying here), **Crobat**.
-2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **82**: the level 85 tier can carry them past it, so use the level 75 tier near the top.
+2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **80**, two under the cap: the challenge counts levels after the battle, and the fight's own experience can add a level. The level 85 tier can overshoot, so use the level 75 tier near the top.
 3. Held items are allowed; only items used from the Bag in battle break the challenge.
 
-Done when: six Flying types are at or just under level 82, none above.
+Done when: six Flying types are at level 80 or just under.
 :::
 
 ::area[The rematch]{ends="Riley is beaten"}

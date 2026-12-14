@@ -16,7 +16,7 @@ A long climb with no Pokémon Center, then two double battles at the summit.
 **Prep:** there's no Pokémon Center from here to the end of the next phase. Stock up on Hyper Potions, Full Restores, Full Heals, Revives and Ethers, and **save before you enter**.
 1. Fly to Oreburgh City, walk up **Route 207** and enter **Mt. Coronet**.
 2. On 2F, **Looker** gives you the **Black Flute**: play it to make wild Pokémon appear less often. A Repel works too.
-3. Climb using every field move: **Surf** across water, **Strength** for boulders, **Rock Smash** for cracked rocks and **Rock Climb** for rock walls.
+3. Climb using **Surf** across water and **Rock Climb** for rock walls. There are no boulders or cracked rocks to clear in this game.
 4. Galactic grunts (levels 54 to 56) guard several floors. Partway up you go outside onto the snowy slope, where battles start in Hail.
 5. At the top, walk out onto **Spear Pillar**.
 

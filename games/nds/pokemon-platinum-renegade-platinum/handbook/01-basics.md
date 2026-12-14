@@ -59,7 +59,7 @@ You travel across the Sinnoh region from town to town along **routes**.
 - **Trainers** standing on routes challenge you when they see you. Each can be beaten once; they pay money.
 - **Pokémon Centers** (red roof) heal your whole party for free: talk to the nurse at the counter. **Poké Marts** (blue roof) sell items.
 - **Gyms**: eight Gym Leaders, each with a badge. Badges let you use field moves such as Surf outside battle. In this game, Pokémon you trade for or are given always obey, whatever your badges. After eight badges comes the **Pokémon League**.
-- **Losing**: if every Pokémon in your party faints, you lose some money and wake up at the last Pokémon Center you used. Nothing else is lost; you just try again. The guide never resets after a lost battle.
+- **Losing**: if every Pokémon in your party faints, you lose some money and wake up at the last Pokémon Center you used. Nothing else is lost; you just try again. The exception is a challenge or one-time battle: there the step says to reset to the save you made just before, so the attempt costs nothing.
 - **The 100% goal** also covers all 493 Pokédex entries, the legendaries, the Battle Frontier, a Super Contest and the hack's own achievement set. [The playthrough plan](hb:03-playthrough-plan#the-shape-of-the-route) explains how the route fits it all in.
 
 ## Difficulty: Battle Style Set
@@ -75,7 +75,7 @@ Double battles and the Battle Frontier always play as Set. The guide's level adv
 
 - **Saving**: X → **Save**, almost anywhere outside battle. There is one save file. Save before every gym, before anything the guide marks as one-time, and before you stop playing.
 - **Soft reset**: press **R3**, or hold **L + R + Start + Select**. The game restarts and **Continue** takes you back to your last save. Anything after that save is gone.
-- **When to reset**: only in the optional steps that ask for it, to get a better nature on a one-time Pokémon such as your starter or a legendary. Never to undo a lost battle.
+- **When to reset**: only in the optional steps that ask for it, to get a better nature on a one-time Pokémon such as your starter or a legendary, to hunt a shiny, or to retry a challenge or one-time battle that went wrong.
 - **Quitting**: save in game, wait about 10 seconds, then **L3** → **Close Content** → **Quit RetroArch**. Never Steam's **Exit Game** while a game is loaded ([Setup](step:00-setup-reset-and-exit)).
 - **The clock**: the game reads the Deck's date and time. The hour decides which wild Pokémon appear and some events:
   - Morning: 4:00 to 9:59

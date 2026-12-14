@@ -84,7 +84,7 @@ Done when: two attackers with Fire, Flying or Ice moves are level 24 to 26.
 
 ::::step{#s05-eterna-route-216-gardenia kind=boss priority=required est=12m achievement="lush-forest,burning-the-garden" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Gardenia for the Forest Badge
-**Prep:** heal and save in front of the Gym. Three trainers inside have Grass Pokémon at levels 22 to 23. For **Burning the Garden**, use no items from the Bag during Gardenia's battle and keep the party at level 26 or below.
+**Prep:** heal and save in front of the Gym. Three trainers inside have Grass Pokémon at levels 22 to 23. For **Burning the Garden**, use no items from the Bag during Gardenia's battle and go in with everyone at level 25 or below, so the fight's experience can't push anyone past 26.
 
 :::threats
 - **Bellossom**, level 25: **Grass Knot**, **Dazzling Gleam**, **Stun Spore** (paralysis) and **Teeter Dance** (confuses everyone). Its **Wide Lens** makes its moves miss less.

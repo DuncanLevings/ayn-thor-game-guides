@@ -157,14 +157,14 @@ Pick about four attackers from these roles, then train them with the Exp. Share 
 - **Steel or Fighting finisher** for Roark's last Pokémon: **Beldum** (Iron Head), **Monferno** (Mach Punch) or **Riolu** (Force Palm).
 - **Grass back-up:** **Turtwig** (Razor Leaf), **Bulbasaur** or **Treecko** (Mega Drain).
 
-If you want the **The Strongest Ore** achievement, no Pokémon in your party may be above level 16 after the battle. Keep everyone at 16 or below ([level caps](hb:03-playthrough-plan#level-caps-for-the-challenge-achievements)).
+If you want the **The Strongest Ore** achievement, no Pokémon in your party may be above level 16 after the battle. Go in with everyone a level or two below 16 ([level caps](hb:03-playthrough-plan#level-caps-for-the-challenge-achievements)).
 
 Done when: your Water lead and your finisher are both level 15 or 16.
 :::
 
 ::::step{#s02-oreburgh-roark kind=boss priority=required est=10m achievement="coal-it-a-day,the-strongest-ore" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Roark for the Coal Badge
-**Prep:** heal, then save in front of the Gym. Two trainers inside have level 13 fossil and Rock Pokémon. For **The Strongest Ore**, use no items from the Bag during Roark's battle and keep the party at level 16 or below.
+**Prep:** heal, then save in front of the Gym. Two trainers inside have level 13 fossil and Rock Pokémon. For **The Strongest Ore**, use no items from the Bag during Roark's battle and go in with everyone at level 15 or below, so the fight's experience can't push anyone past 16.
 
 :::threats
 - **Nosepass** (lead): **Sturdy** means it always survives one hit from full HP. It sets **Stealth Rock** (damages each Pokémon you send in afterwards), **Sandstorm** (damages everything that isn't Rock, Ground or Steel each turn) and **Thunder Wave** (paralysis). It also has **Shock Wave**.

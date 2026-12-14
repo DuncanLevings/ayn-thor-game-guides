@@ -15,9 +15,9 @@ After Stark Mountain the Elite Four and Cynthia use fixed, much stronger teams a
 ### Prepare for the rematch run
 1. For the **Now Featuring Rayquaza** achievement, beat all five in one go with Battle Style **Set**, **no items used in battle**, and no Pokémon above **level 89**. Healing with items between battles is allowed.
 2. Bring answers to **Bug**, **Ground**, **Fire**, **Psychic** and a mixed final team: Rock, Water, Ice, Fairy and Ghost moves cover most of it.
-3. Level your team to 85 to 89 with Traynee's level 85 battles. **Save** before Aaron's door.
+3. Level your team to 85 to 87 with Traynee's level 85 battles. **Save** before Aaron's door.
 
-Done when: your six are at 85 or more, none above 89, and you've saved.
+Done when: your six are at 85 to 87 (the run's own experience can add levels before Cynthia falls), and you've saved.
 :::
 
 ::area[Pokémon League]{ends="Cynthia is beaten"}

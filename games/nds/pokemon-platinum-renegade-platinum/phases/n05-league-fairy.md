@@ -14,10 +14,10 @@ The achievement needs all five battles in one run with Fairy types only, Battle 
 :::step{#n05-league-fairy-team kind=grind priority=optional est=1h grants="A team of Fairy types at up to level 89" ifSkipped="The Fairy League achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Togekiss** (Air Slash), **Gardevoir**, **Clefable**, **Milotic** (Water and Fairy here; Surf, Ice Beam), **Mismagius** (Ghost and Fairy here; Shadow Ball, Thunderbolt), **Ninetales** (Fire and Fairy here; Fire Blast, Solar Beam), **Mawile** (Steel and Fairy; Iron Head), **Altaria** (Dragon and Fairy here), **Meganium** (Grass and Fairy here), **Azumarill** (Waterfall).
-2. Teach the moves named in the plan. Train with Traynee's level 85 battles at the Solaceon Day Care and stop at **89**.
+2. Teach the moves named in the plan. Train with Traynee's level 85 battles at the Solaceon Day Care and stop at **87**, two under the cap: the run's own experience can add levels before Cynthia falls.
 3. Held items are allowed; only items used from the Bag in battle break the challenge.
 
-Done when: six Fairy types are at 85 to 89, none above.
+Done when: six Fairy types are at 85 to 87.
 :::
 
 ::area[Pokémon League]{ends="Cynthia is beaten"}

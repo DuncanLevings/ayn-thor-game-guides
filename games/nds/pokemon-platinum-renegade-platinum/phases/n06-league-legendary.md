@@ -14,10 +14,10 @@ The achievement needs all five battles in one run with legendary Pokémon only, 
 :::step{#n06-league-legendary-team kind=grind priority=optional est=1h grants="A team of legendary Pokémon at up to level 89" ifSkipped="The legendary League achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Darkrai** (Dark Pulse), **Groudon** (Earthquake), **Kyogre** (Surf, Ice Beam), **Dialga** (Flash Cannon, Draco Meteor), **Heatran**, **Ho-Oh**, **Giratina**, **Regice** (Ice Beam, Thunderbolt), **Latios**, **Arceus** (level 80).
-2. Teach the moves named in the plan. Train with Traynee's level 85 battles at the Solaceon Day Care and stop at **89**.
+2. Teach the moves named in the plan. Train with Traynee's level 85 battles at the Solaceon Day Care and stop at **87**, two under the cap: the run's own experience can add levels before Cynthia falls.
 3. Held items are allowed; only items used from the Bag in battle break the challenge.
 
-Done when: six legendary Pokémon are at 85 to 89, none above.
+Done when: six legendary Pokémon are at 85 to 87.
 :::
 
 ::area[Pokémon League]{ends="Cynthia is beaten"}

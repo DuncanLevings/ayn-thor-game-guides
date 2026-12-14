@@ -40,7 +40,7 @@ Done when: you've won all 24 battles.
 :::
 
 :::plan
-1. Bring six that cover each other: the [rematch League team](step:l01-league-rematch-1-prep) at 85 to 89 is a good base.
+1. Bring six that cover each other: the [rematch League team](step:l01-league-rematch-1-prep) at 85 to 87 is a good base.
 2. Give each Pokémon a held item that heals on its own: **Leftovers**, or a **Sitrus** or **Lum Berry**.
 3. With no switching after knockouts on Set, lead with a fast Pokémon that can hit hard, and swap out early when a matchup is bad.
 4. If you lose, reset to your save and start again.

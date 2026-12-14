@@ -21,7 +21,7 @@ Done when: you have a Feebas that has never eaten a Poffin.
 
 :::step{#c01-contest-prep-berries kind=grind priority=optional est=25m grants="A Beauty condition near 190 with full sheen" ifSkipped="No contest wins or contest star." learn="hb:12-evolution#stones-and-held-items"}
 ### Buy the Poffins and feed them
-1. In the **Veilstone Dept. Store** basement, buy these from the Poffin seller ($6,400 each, $83,200 in all):
+1. In the **Veilstone Dept. Store** basement, buy these from the Poffin seller (₽6,400 each, ₽83,200 in all):
    - 4 **Spicy-Sour**
    - 3 **Sweet-Bitter**
    - 2 **Dry-Sweet**
@@ -38,7 +38,7 @@ Done when: it has eaten all 13, refuses more, and is a Milotic.
 An Ace Trainer in the **north-east house of Pastoria City** gives the **Blue Scarf** to the Pokémon at the front of your party if its Beauty is **200** or more. Milotic stops just short, so use a helper.
 
 1. Pick a spare Pokémon with a neutral nature that has never eaten a Poffin.
-2. Buy and feed it 4 **Spicy-Dry**, 4 **Spicy-Sour** and 3 **Dry-Sour** ($70,400). Its Beauty passes 200.
+2. Buy and feed it 4 **Spicy-Dry**, 4 **Spicy-Sour** and 3 **Dry-Sour** (₽70,400). Its Beauty passes 200.
 3. Put it first in your party and talk to her.
 
 Done when: you have the Blue Scarf.
@@ -47,7 +47,7 @@ Done when: you have the Blue Scarf.
 :::step{#c01-contest-prep-moves kind=prep priority=optional est=15m learn="hb:13-moves-and-tms#move-tutors"}
 ### Teach two Beauty moves
 1. Give Milotic the **Blue Scarf**.
-2. Teach it two Beauty moves: **Surf** (HM03), **Ice Beam** (TM13), or **Water Pulse** (it knows this from level 13; the Pastoria Move Relearner brings it back for a Heart Scale).
+2. Teach it two Beauty moves: **Surf** (HM03), **Ice Beam** (TM13), or **Water Pulse** (it learns this at level 13; the Pastoria Move Relearner brings it back for free).
 3. Check each move's category on the Summary's contest page.
 
 Done when: Milotic holds the Blue Scarf and knows two Beauty moves.
