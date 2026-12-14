@@ -668,14 +668,18 @@
     {
       "id": "dex-015-beedrill",
       "group": "National Pokédex",
-      "name": "#015 Beedrill"
+      "name": "#015 Beedrill",
+      "steps": [
+        "s04-eterna-forest-outside"
+      ]
     },
     {
       "id": "dex-016-pidgey",
       "group": "National Pokédex",
       "name": "#016 Pidgey",
       "steps": [
-        "s01-twinleaf-to-jubilife-catch"
+        "s01-twinleaf-to-jubilife-catch",
+        "s04-eterna-forest-catch"
       ]
     },
     {
@@ -847,7 +851,10 @@
     {
       "id": "dex-046-paras",
       "group": "National Pokédex",
-      "name": "#046 Paras"
+      "name": "#046 Paras",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-047-parasect",
@@ -857,7 +864,10 @@
     {
       "id": "dex-048-venonat",
       "group": "National Pokédex",
-      "name": "#048 Venonat"
+      "name": "#048 Venonat",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-049-venomoth",
@@ -1039,7 +1049,10 @@
     {
       "id": "dex-079-slowpoke",
       "group": "National Pokédex",
-      "name": "#079 Slowpoke"
+      "name": "#079 Slowpoke",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-080-slowbro",
@@ -1062,7 +1075,10 @@
     {
       "id": "dex-083-farfetchd",
       "group": "National Pokédex",
-      "name": "#083 Farfetch'd"
+      "name": "#083 Farfetch'd",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-084-doduo",
@@ -1512,7 +1528,8 @@
       "group": "National Pokédex",
       "name": "#163 Hoothoot",
       "steps": [
-        "s01-twinleaf-to-jubilife-catch"
+        "s01-twinleaf-to-jubilife-catch",
+        "s04-eterna-forest-catch"
       ]
     },
     {
@@ -1602,7 +1619,10 @@
     {
       "id": "dex-179-mareep",
       "group": "National Pokédex",
-      "name": "#179 Mareep"
+      "name": "#179 Mareep",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-180-flaaffy",
@@ -1622,7 +1642,10 @@
     {
       "id": "dex-183-marill",
       "group": "National Pokédex",
-      "name": "#183 Marill"
+      "name": "#183 Marill",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-184-azumarill",
@@ -1642,7 +1665,10 @@
     {
       "id": "dex-187-hoppip",
       "group": "National Pokédex",
-      "name": "#187 Hoppip"
+      "name": "#187 Hoppip",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-188-skiploom",
@@ -1678,7 +1704,10 @@
     {
       "id": "dex-193-yanma",
       "group": "National Pokédex",
-      "name": "#193 Yanma"
+      "name": "#193 Yanma",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-194-wooper",
@@ -1706,7 +1735,10 @@
     {
       "id": "dex-198-murkrow",
       "group": "National Pokédex",
-      "name": "#198 Murkrow"
+      "name": "#198 Murkrow",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-199-slowking",
@@ -1716,7 +1748,10 @@
     {
       "id": "dex-200-misdreavus",
       "group": "National Pokédex",
-      "name": "#200 Misdreavus"
+      "name": "#200 Misdreavus",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-201-unown",
@@ -1789,7 +1824,10 @@
     {
       "id": "dex-214-heracross",
       "group": "National Pokédex",
-      "name": "#214 Heracross"
+      "name": "#214 Heracross",
+      "steps": [
+        "s04-eterna-forest-honey"
+      ]
     },
     {
       "id": "dex-215-sneasel",
@@ -2087,7 +2125,10 @@
     {
       "id": "dex-267-beautifly",
       "group": "National Pokédex",
-      "name": "#267 Beautifly"
+      "name": "#267 Beautifly",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-268-cascoon",
@@ -2097,7 +2138,10 @@
     {
       "id": "dex-269-dustox",
       "group": "National Pokédex",
-      "name": "#269 Dustox"
+      "name": "#269 Dustox",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-270-lotad",
@@ -2138,7 +2182,10 @@
     {
       "id": "dex-276-taillow",
       "group": "National Pokédex",
-      "name": "#276 Taillow"
+      "name": "#276 Taillow",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-277-swellow",
@@ -2223,7 +2270,10 @@
     {
       "id": "dex-290-nincada",
       "group": "National Pokédex",
-      "name": "#290 Nincada"
+      "name": "#290 Nincada",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-291-ninjask",
@@ -2359,12 +2409,18 @@
     {
       "id": "dex-313-volbeat",
       "group": "National Pokédex",
-      "name": "#313 Volbeat"
+      "name": "#313 Volbeat",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-314-illumise",
       "group": "National Pokédex",
-      "name": "#314 Illumise"
+      "name": "#314 Illumise",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-315-roselia",
@@ -2904,7 +2960,8 @@
       "group": "National Pokédex",
       "name": "#412 Burmy",
       "steps": [
-        "s01-twinleaf-to-jubilife-catch"
+        "s01-twinleaf-to-jubilife-catch",
+        "s04-eterna-forest-honey"
       ]
     },
     {
@@ -2920,7 +2977,10 @@
     {
       "id": "dex-415-combee",
       "group": "National Pokédex",
-      "name": "#415 Combee"
+      "name": "#415 Combee",
+      "steps": [
+        "s04-eterna-forest-honey"
+      ]
     },
     {
       "id": "dex-416-vespiquen",
@@ -2938,7 +2998,10 @@
     {
       "id": "dex-418-buizel",
       "group": "National Pokédex",
-      "name": "#418 Buizel"
+      "name": "#418 Buizel",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-419-floatzel",
@@ -2961,7 +3024,10 @@
     {
       "id": "dex-422-shellos",
       "group": "National Pokédex",
-      "name": "#422 Shellos"
+      "name": "#422 Shellos",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-423-gastrodon",
@@ -2989,7 +3055,10 @@
     {
       "id": "dex-427-buneary",
       "group": "National Pokédex",
-      "name": "#427 Buneary"
+      "name": "#427 Buneary",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-428-lopunny",
@@ -3128,7 +3197,10 @@
     {
       "id": "dex-453-croagunk",
       "group": "National Pokédex",
-      "name": "#453 Croagunk"
+      "name": "#453 Croagunk",
+      "steps": [
+        "s04-eterna-forest-catch"
+      ]
     },
     {
       "id": "dex-454-toxicroak",
