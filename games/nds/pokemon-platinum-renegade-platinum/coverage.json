@@ -493,17 +493,26 @@
     {
       "id": "bringer-of-knowledge",
       "name": "Bringer of Knowledge",
-      "desc": "Catch Uxie in Acuity Cavern without using the Master Ball"
+      "desc": "Catch Uxie in Acuity Cavern without using the Master Ball",
+      "steps": [
+        "x01-lake-trio-uxie"
+      ]
     },
     {
       "id": "bringer-of-emotion",
       "name": "Bringer of Emotion",
-      "desc": "Catch Mesprit in Verity Cavern without using the Master Ball"
+      "desc": "Catch Mesprit in Verity Cavern without using the Master Ball",
+      "steps": [
+        "x01-lake-trio-mesprit"
+      ]
     },
     {
       "id": "bringer-of-willpower",
       "name": "Bringer of Willpower",
-      "desc": "Catch Azelf in Valor Cavern without using the Master Ball"
+      "desc": "Catch Azelf in Valor Cavern without using the Master Ball",
+      "steps": [
+        "x01-lake-trio-azelf"
+      ]
     },
     {
       "id": "time-controller",
@@ -4004,17 +4013,26 @@
     {
       "id": "dex-480-uxie",
       "group": "National Pokédex",
-      "name": "#480 Uxie"
+      "name": "#480 Uxie",
+      "steps": [
+        "x01-lake-trio-uxie"
+      ]
     },
     {
       "id": "dex-481-mesprit",
       "group": "National Pokédex",
-      "name": "#481 Mesprit"
+      "name": "#481 Mesprit",
+      "steps": [
+        "x01-lake-trio-mesprit"
+      ]
     },
     {
       "id": "dex-482-azelf",
       "group": "National Pokédex",
-      "name": "#482 Azelf"
+      "name": "#482 Azelf",
+      "steps": [
+        "x01-lake-trio-azelf"
+      ]
     },
     {
       "id": "dex-483-dialga",
