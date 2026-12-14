@@ -285,32 +285,50 @@
     {
       "id": "don-t-bug-me",
       "name": "Don't Bug Me",
-      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Bug-type Pokémon: Set, no items in battle, max Lv 89"
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Bug-type Pokémon: Set, no items in battle, max Lv 89",
+      "steps": [
+        "n01-league-bug-run"
+      ]
     },
     {
       "id": "feet-on-the-ground",
       "name": "Feet on the Ground",
-      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Ground-type Pokémon: Set, no items in battle, max Lv 89"
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Ground-type Pokémon: Set, no items in battle, max Lv 89",
+      "steps": [
+        "n02-league-ground-run"
+      ]
     },
     {
       "id": "that-s-fire-bro",
       "name": "That's Fire, Bro",
-      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Fire-type Pokémon: Set, no items in battle, max Lv 89"
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Fire-type Pokémon: Set, no items in battle, max Lv 89",
+      "steps": [
+        "n03-league-fire-run"
+      ]
     },
     {
       "id": "mob-psychic-100",
       "name": "Mob Psychic 100",
-      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Psychic-type Pokémon: Set, no items in battle, max Lv 89"
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Psychic-type Pokémon: Set, no items in battle, max Lv 89",
+      "steps": [
+        "n04-league-psychic-run"
+      ]
     },
     {
       "id": "fairy-dust",
       "name": "Fairy Dust",
-      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Fairy-type Pokémon: Set, no items in battle, max Lv 89"
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only Fairy-type Pokémon: Set, no items in battle, max Lv 89",
+      "steps": [
+        "n05-league-fairy-run"
+      ]
     },
     {
       "id": "bring-your-legendary-to-work-day",
       "name": "Bring Your Legendary to Work Day",
-      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only legendary Pokémon: Set, no items in battle, max Lv 89"
+      "desc": "Beat the rematch Elite Four and Cynthia in one go with a team of only legendary Pokémon: Set, no items in battle, max Lv 89",
+      "steps": [
+        "n06-league-legendary-run"
+      ]
     },
     {
       "id": "this-is-where-babies-come-from",

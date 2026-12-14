@@ -17,3 +17,4 @@
 - 2026-12-14 move-name audit: the ROM keeps Platinum's internal names for the 11 replaced moves (Move Changes.txt:14-31). trainer.cjs now prints the new names. Fixed a01 (Gengar Dazzling Gleam, Tropius Hurricane; Ghost pick changed from Spiritomb to Dusknoir), p05 (Wild Charge, Play Rough), s24 (Dazzling Gleam).
 - 2026-12-14 x08 written (berry sources: notes/RP-berry-sources.md; Pastoria daily type-resist gift and Amity Square man unchanged from vanilla per mapcheck). m01-m15 written. writtenThrough f07 (next stub: l02).
 - 2026-12-14 l02, c01-c03 written. Contest Pass question settled (no check exists).
+- 2026-12-14 n01-n06 written.
