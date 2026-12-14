@@ -232,7 +232,10 @@
     {
       "id": "now-featuring-rayquaza",
       "name": "Now Featuring: Rayquaza",
-      "desc": "Beat the Elite Four and Cynthia (rematch round) in one go: Battle Style: Set, no items in battle, no party Pokémon above Lv 89"
+      "desc": "Beat the Elite Four and Cynthia (rematch round) in one go: Battle Style: Set, no items in battle, no party Pokémon above Lv 89",
+      "steps": [
+        "l01-league-rematch-1-run"
+      ]
     },
     {
       "id": "don-t-bug-me",

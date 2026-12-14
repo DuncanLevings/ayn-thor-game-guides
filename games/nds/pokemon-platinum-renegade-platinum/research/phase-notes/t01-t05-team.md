@@ -1,0 +1,3 @@
+# Phase notes — t01-t05 (Frontier team, breeding, EV training, moves)
+
+Research pass 2026-12-14. Adapted from the base pack's t01, t06-t09 and handbook 22 with RP changes: eggs hatch at once (RD-13); Gen 4 breeding rules otherwise (Everstone 50% nature; three IVs inherited); IV judge in the Battle Tower lobby (Frontier unchanged, RD-40). Traynee's stat training (NPC:73-95): ROM trainers 996-1013 are 18 teams of six Lv 10 Pokémon (6 stats x Low/Medium/High), so High gives 18 EVs per battle, 42 with a Power item; 252 EVs = six battles. EV-lowering berry bundle from the farmer. Move tutors are free (NPC:60). Frontier banned list follows Platinum. Team suggestions mirror the base pack with RP options (Milotic Water/Fairy, Latios).
