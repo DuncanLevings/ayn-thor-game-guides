@@ -80,7 +80,6 @@ Done when: Chikorita, Cyndaquil and Totodile are yours.
 1. Leave Floaroma Town by its north-west exit into **Floaroma Meadow**.
 2. Two Team Galactic grunts are bullying a man. They battle you as a **double battle**: **Zubat** and **Spinarak** on one side, **Croagunk** and **Ledyba** on the other, all level 15. Electric and Rock moves hit Zubat and Ledyba hard (Rock four times as hard on Ledyba). Psychic moves hit Croagunk four times as hard.
 3. The man thanks you with the **Works Key** and some **Honey**. From now on he sells Honey in his house.
-4. Pick up the **White Herb**, **Leaf Stone**, **Ultra Ball** and **Rare Candy** around the meadow.
 
 A **Grass-type Master** also stands in the meadow, by the house. Leave him for later ([Type Masters](hb:18-type-masters-and-arceus)).
 

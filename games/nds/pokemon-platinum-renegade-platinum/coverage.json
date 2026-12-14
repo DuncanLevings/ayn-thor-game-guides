@@ -1131,12 +1131,18 @@
     {
       "id": "dex-072-tentacool",
       "group": "National Pokédex",
-      "name": "#072 Tentacool"
+      "name": "#072 Tentacool",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-073-tentacruel",
       "group": "National Pokédex",
-      "name": "#073 Tentacruel"
+      "name": "#073 Tentacruel",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-074-geodude",
@@ -1199,7 +1205,10 @@
     {
       "id": "dex-082-magneton",
       "group": "National Pokédex",
-      "name": "#082 Magneton"
+      "name": "#082 Magneton",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-083-farfetchd",
@@ -1220,7 +1229,10 @@
     {
       "id": "dex-085-dodrio",
       "group": "National Pokédex",
-      "name": "#085 Dodrio"
+      "name": "#085 Dodrio",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-086-seel",
@@ -1312,7 +1324,10 @@
     {
       "id": "dex-098-krabby",
       "group": "National Pokédex",
-      "name": "#098 Krabby"
+      "name": "#098 Krabby",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-099-kingler",
@@ -1494,7 +1509,10 @@
     {
       "id": "dex-126-magmar",
       "group": "National Pokédex",
-      "name": "#126 Magmar"
+      "name": "#126 Magmar",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-127-pinsir",
@@ -1866,12 +1884,18 @@
     {
       "id": "dex-184-azumarill",
       "group": "National Pokédex",
-      "name": "#184 Azumarill"
+      "name": "#184 Azumarill",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-185-sudowoodo",
       "group": "National Pokédex",
-      "name": "#185 Sudowoodo"
+      "name": "#185 Sudowoodo",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-186-politoed",
@@ -2004,7 +2028,10 @@
     {
       "id": "dex-205-forretress",
       "group": "National Pokédex",
-      "name": "#205 Forretress"
+      "name": "#205 Forretress",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-206-dunsparce",
@@ -2116,7 +2143,10 @@
     {
       "id": "dex-222-corsola",
       "group": "National Pokédex",
-      "name": "#222 Corsola"
+      "name": "#222 Corsola",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-223-remoraid",
@@ -2142,7 +2172,10 @@
     {
       "id": "dex-226-mantine",
       "group": "National Pokédex",
-      "name": "#226 Mantine"
+      "name": "#226 Mantine",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-227-skarmory",
@@ -2537,7 +2570,10 @@
     {
       "id": "dex-284-masquerain",
       "group": "National Pokédex",
-      "name": "#284 Masquerain"
+      "name": "#284 Masquerain",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-285-shroomish",
@@ -2715,7 +2751,10 @@
     {
       "id": "dex-310-manectric",
       "group": "National Pokédex",
-      "name": "#310 Manectric"
+      "name": "#310 Manectric",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-311-plusle",
@@ -3109,7 +3148,10 @@
     {
       "id": "dex-366-clamperl",
       "group": "National Pokédex",
-      "name": "#366 Clamperl"
+      "name": "#366 Clamperl",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-367-huntail",
@@ -3132,7 +3174,10 @@
     {
       "id": "dex-370-luvdisc",
       "group": "National Pokédex",
-      "name": "#370 Luvdisc"
+      "name": "#370 Luvdisc",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-371-bagon",
@@ -3429,7 +3474,10 @@
     {
       "id": "dex-416-vespiquen",
       "group": "National Pokédex",
-      "name": "#416 Vespiquen"
+      "name": "#416 Vespiquen",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-417-pachirisu",
@@ -3566,7 +3614,10 @@
     {
       "id": "dex-435-skuntank",
       "group": "National Pokédex",
-      "name": "#435 Skuntank"
+      "name": "#435 Skuntank",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-436-bronzor",
@@ -3734,7 +3785,10 @@
     {
       "id": "dex-458-mantyke",
       "group": "National Pokédex",
-      "name": "#458 Mantyke"
+      "name": "#458 Mantyke",
+      "steps": [
+        "s18-surf-backtrack-catch"
+      ]
     },
     {
       "id": "dex-459-snover",

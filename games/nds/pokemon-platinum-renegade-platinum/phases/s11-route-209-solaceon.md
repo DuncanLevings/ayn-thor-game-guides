@@ -22,7 +22,7 @@ Done when: the Good Rod is in your Bag.
 :::step{#s11-route-209-solaceon-route-209 kind=story priority=required est=15m}
 ### Cross Route 209
 1. Eight trainers line the route, with Pokémon at levels 26 to 31. The **Twins** and the **Young Couple** fight as pairs.
-2. Pick up **TM19 Giga Drain**, **TM47 Steel Wing**, the **TwistedSpoon** (boosts Psychic moves), a **Rare Candy**, a **Hyper Potion** and an **Ether**, and search for the hidden **Great Ball**, **Stardust**, **Revive** and **Super Repel**.
+2. Pick up **TM19 Giga Drain**, **TM47 Steel Wing**, the **TwistedSpoon** (boosts Psychic moves), a **Rare Candy** and an **Ether**, and search for the hidden **Great Ball**, **Stardust**, **Revive** and **Super Repel**.
 3. A hungry **Buneary** sits by the route. It's part of a later event: leave it for now.
 4. Carry on north to **Solaceon Town**.
 

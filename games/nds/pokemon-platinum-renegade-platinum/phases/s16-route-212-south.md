@@ -15,12 +15,12 @@ Every move tutor now lives in one house here, and they're all free.
 ### Walk Route 212 south for its items and trainers
 Fly to **Pastoria City** and walk west onto **Route 212**. It rains here all the time, and the boggy ground can trap you for a few steps.
 1. Twelve trainers here have Pokémon at levels 36 to 39.
-2. Pick up **TM62 Bug Buzz** (on the island), **TM84 Poison Jab**, **TM06 Toxic** (in the south-east mud), a **Zinc**, **Revive**, **Elixir**, **Hyper Potion**, **Full Heal** and **Blue Shard**.
+2. Pick up **TM62 Bug Buzz** (on the island), **TM06 Toxic** (in the south-east mud), a **Zinc**, **Revive**, **Elixir**, **Hyper Potion**, **Full Heal** and **Blue Shard**.
 3. Search the mud for a hidden **Dawn Stone** (top-left of the mud), **Rare Candy**, **Max Ether**, **Full Heal**, **Hyper Potion**, **Max Repel**, **Ultra Ball** and **Big Mushroom**.
 
 A male **Kirlia** with the Dawn Stone becomes **Gallade** (Psychic and Fighting).
 
-Done when: you have the three TMs and the Dawn Stone.
+Done when: you have TM62, TM06 and the Dawn Stone.
 :::
 
 :::step{#s16-route-212-south-tutors kind=info priority=recommended est=10m learn="hb:13-moves-and-tms#move-tutors"}

@@ -39,7 +39,7 @@ Done when: Barry is beaten.
 1. Make sure your party has a free slot.
 2. In the house in the north of town, an old lady asks if you'll listen to her story. Say **Yes**.
 3. At the end, she asks you to take her **Lapras** (level 35) so it can cross the seas again. Say **Yes**.
-4. Around town, pick up the **Mystic Water** and search for a hidden **Zinc**. A man in the middle house gives you the **Macho Brace**.
+4. Around town, search for a hidden **Zinc**. A man in the middle house gives you the **Macho Brace**.
 5. The **Move Tutor** in the east house teaches any move a Pokémon learns by levelling up, for free.
 
 Lapras is a sturdy Water and Ice type: strong against Wake's Gyarados and future Dragons.

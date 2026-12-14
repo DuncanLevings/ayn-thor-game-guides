@@ -1,0 +1,11 @@
+# Phase notes — s18-surf-backtrack
+
+Research pass 2026-12-13. Vanilla from `pokemon-platinum/phases/s17-surf-backtrack.md` and `s18-routes-219-221.md` (which items need Surf); RP from S200 (WP Fuego, Routes 219-221, Oreburgh Gate B1F, Route 204 South, Route 212 North, Lake Verity; TP Fuego, Routes 219-221, Oreburgh Gate; IC:70, 86, 103, 128, 182, 212, 251, 303) and the ROM (`mapcheck.cjs`, hidden-item table).
+
+- **Fuego (scripts 220-221):** building balls unchanged (TM35, Calcium, Rock Incense, Fire Stone, four shards); Star Piece gift; hidden Protein, Star Piece; outside hidden Ultra Ball, Big Mushroom; RP adds a honey tree. Workers Lv 42-45.
+- **Floaroma Meadow far side:** White Herb (was Miracle Seed), Leaf Stone, Ultra Ball, Rare Candy at vanilla's far-side spots → **s03 corrected** (it listed them as meadow pickups at s03).
+- **Routes 219-221:** Route 219 Antidote, hidden Zinc, Water-type Master (post-game, Splash Plate). Route 220 Damp Rock (was Splash Plate), Carbos, Max Repel, hidden Big Pearl. Route 221 Power Herb (was TM81), Protein, Ultra Ball, Pure Incense; hidden Hyper Potion, Big Mushroom, Ultra Ball, Carbos, Max Revive; house daily level gift unchanged (Black Belt, Expert Belt, Focus Sash; IC:86).
+- **Oreburgh Gate B1F (script 280):** TM01 Focus Punch (moved), Light Clay (was Earth Plate), TM31 Brick Break, TM70 Flash, Big Pearl. Veteran Grant Lucario/Golem/Staraptor Lv 45 (TP:84).
+- **Ravaged Path:** TM71 Stone Edge (was TM03), Luck Incense across water.
+- **Surf items on earlier routes:** taken from vanilla's Surf list and matched by coordinate to RP balls. Corrections to written phases: **s11** Route 209 Hyper Potion sits at vanilla's Surf-only TM19 spot (TM19 moved to the reachable Hyper Potion spot) → removed from s11; **s15** Pastoria Mystic Water (vanilla Surf-only, RP moved 2 tiles) → moved here; **s16** TM84 (vanilla Surf-only, RP moved 4 tiles) → moved here with "if you couldn't reach it before".
+- **Reachability tool:** `tools/tile.cjs` reads overworld tile behaviour and collision from the ROM. The 7×7 view suggests the moved Valley Windworks TM24 and TM34 are on land, as s03 says. The `--reach` flood fill is inconclusive (it treats ledges, buildings and bridges as walls), so it wasn't used for any claim.
