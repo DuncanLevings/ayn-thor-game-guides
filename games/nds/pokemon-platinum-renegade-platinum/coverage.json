@@ -1421,7 +1421,10 @@
     {
       "id": "dex-112-rhydon",
       "group": "National Pokédex",
-      "name": "#112 Rhydon"
+      "name": "#112 Rhydon",
+      "steps": [
+        "s21-iron-island-catch"
+      ]
     },
     {
       "id": "dex-113-chansey",
@@ -2061,7 +2064,10 @@
     {
       "id": "dex-208-steelix",
       "group": "National Pokédex",
-      "name": "#208 Steelix"
+      "name": "#208 Steelix",
+      "steps": [
+        "s21-iron-island-catch"
+      ]
     },
     {
       "id": "dex-209-snubbull",
@@ -2079,7 +2085,10 @@
     {
       "id": "dex-211-qwilfish",
       "group": "National Pokédex",
-      "name": "#211 Qwilfish"
+      "name": "#211 Qwilfish",
+      "steps": [
+        "s21-iron-island-catch"
+      ]
     },
     {
       "id": "dex-212-scizor",
@@ -2729,7 +2738,10 @@
     {
       "id": "dex-305-lairon",
       "group": "National Pokédex",
-      "name": "#305 Lairon"
+      "name": "#305 Lairon",
+      "steps": [
+        "s21-iron-island-catch"
+      ]
     },
     {
       "id": "dex-306-aggron",
