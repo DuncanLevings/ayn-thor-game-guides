@@ -410,7 +410,10 @@
     {
       "id": "flaming-wings",
       "name": "Flaming Wings",
-      "desc": "Catch Moltres in Victory Road without using the Master Ball"
+      "desc": "Catch Moltres in Victory Road without using the Master Ball",
+      "steps": [
+        "s30-victory-road-moltres"
+      ]
     },
     {
       "id": "recombined-genes",
@@ -1449,7 +1452,10 @@
     {
       "id": "dex-105-marowak",
       "group": "National Pokédex",
-      "name": "#105 Marowak"
+      "name": "#105 Marowak",
+      "steps": [
+        "s30-victory-road-catch"
+      ]
     },
     {
       "id": "dex-106-hitmonlee",
@@ -1753,7 +1759,10 @@
     {
       "id": "dex-146-moltres",
       "group": "National Pokédex",
-      "name": "#146 Moltres"
+      "name": "#146 Moltres",
+      "steps": [
+        "s30-victory-road-moltres"
+      ]
     },
     {
       "id": "dex-147-dratini",
@@ -2818,7 +2827,10 @@
     {
       "id": "dex-297-hariyama",
       "group": "National Pokédex",
-      "name": "#297 Hariyama"
+      "name": "#297 Hariyama",
+      "steps": [
+        "s30-victory-road-catch"
+      ]
     },
     {
       "id": "dex-298-azurill",
@@ -3888,7 +3900,8 @@
       "group": "National Pokédex",
       "name": "#444 Gabite",
       "steps": [
-        "s07-cycling-road-wayward-gabite"
+        "s07-cycling-road-wayward-gabite",
+        "s30-victory-road-catch"
       ]
     },
     {

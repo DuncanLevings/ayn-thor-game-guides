@@ -6,7 +6,7 @@
   "platform": "nds",
   "edition": "Renegade Platinum v1.3.0 (Drayano, final release), RenegadePlatinum4997 patch on the US Platinum Rev 1 ROM",
   "status": "in-progress",
-  "writtenThrough": "x06-rod-tour",
+  "writtenThrough": "s30-victory-road",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Steam) with the DeSmuME core, as in the vanilla Platinum pack",
