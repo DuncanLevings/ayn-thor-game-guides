@@ -30,7 +30,11 @@ export function TopBar({ title, back, actions, meta }: TopBarProps) {
       </div>
       <div class="topbar-actions">
         {enabled.value && <button class="sync-chip" aria-label={'Cloud sync · ' + status.value}
-          onClick={() => navigate('/settings?sync=1')}>{status.value}</button>}
+          title={status.value} onClick={() => navigate('/settings?sync=1')}>
+          {['Pending', 'Syncing', 'Synced'].includes(status.value)
+            ? <span aria-hidden="true">Sync {status.value === 'Synced' ? '✓' : '·'}</span>
+            : status.value}
+        </button>}
         {actions}</div>
     </header>
   );

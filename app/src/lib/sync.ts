@@ -2,7 +2,7 @@ import { signal, computed } from '@preact/signals';
 import { acceptLastGame, acknowledge, applySave, bases, changed, checkpoint, lastCloudGame,
   localSave, persistChanges, progress, saveFailed, saving, settings, storageReady } from './store';
 import { equal, initial, reconcile, type Choices, type Conflict, type Save, type Version } from './reconcile';
-import { online, showToast } from './ui';
+import { online } from './ui';
 import { navigate, route } from './router';
 
 export interface Head {
@@ -53,7 +53,7 @@ let loading = false;
 let unsubscribe: (() => void) | undefined;
 let timer: ReturnType<typeof setTimeout>;
 let generation = 0, revision = -1, requested = -1;
-let attempts = 0;
+let attempts = 0, lastCheck = 0;
 let rerun = false;
 // A returning window may contain queued edits from an earlier session. Never
 // attribute a delayed upload to the session that just regained connectivity.
@@ -62,18 +62,30 @@ let active = false;
 const checked = signal(false);
 const acknowledged = signal(0);
 const ids = () => new Set([...bases.keys(), ...Object.keys(progress.value)]);
-export const pendingCount = computed(() => {
+const pending = computed(() => {
   changed.value;
   acknowledged.value;
-  return [...ids()].filter(id => !equal(localSave(id), bases.get(id)?.save ?? initial(id))).length;
+  let count = 0, progressEdit = false;
+  for (const id of ids()) {
+    const local = localSave(id);
+    const base = bases.get(id)?.save ?? initial(id);
+    if (equal(local, base)) continue;
+    count++;
+    // Scrolling, expanding sections and following links can wait longer than edits.
+    if (local.epoch !== base.epoch || !equal(local.game, { ...base.game, lastRoute: local.game.lastRoute })) {
+      progressEdit = true;
+    }
+  }
+  return { count, progressEdit, dirty: count > 0 || settings.value.lastGame !== (lastCloudGame || undefined) };
 });
+export const pendingCount = computed(() => pending.value.count);
 export const status = computed(() => {
   if (saveFailed.value) return 'Save failed';
   if (!online.value) return 'Offline';
   if (problem.value) return 'Sync failed';
   if (conflicts.value.length) return 'Conflict';
   if (busy.value || !checked.value) return 'Syncing';
-  if (pendingCount.value || settings.value.lastGame !== (lastCloudGame || undefined)) return 'Pending';
+  if (pending.value.dirty) return 'Pending';
   return 'Synced';
 });
 
@@ -106,6 +118,7 @@ export async function signOut() {
 }
 function stop() {
   generation++;
+  cancelBatch();
   checked.value = false;
   active = false;
   clearTimeout(timer);
@@ -149,7 +162,7 @@ function message(e: unknown) {
   if (code === 'permission-denied') return 'Access denied. Check your UID and Firestore rules (Step 5C).';
   return code || (e instanceof Error ? e.message : 'Connection failed');
 }
-export function schedule(delay = 1200) {
+export function schedule(delay: number) {
   if (!enabled.value) return;
   clearTimeout(timer);
   timer = setTimeout(sync, delay);
@@ -165,6 +178,7 @@ async function sync() {
   if (saving.value || !storageReady.value) { schedule(200); return; }
   const session = generation;
   const id = uid.value;
+  cancelBatch();
   busy.value = true;
   rerun = false;
   try {
@@ -176,6 +190,7 @@ async function sync() {
     const result = await sdk.exchange(id, input);
     if (session !== generation || saveFailed.value) return;
     remember('owner', id);
+    lastCheck = performance.now();
     checked.value = true;
     if (!document.hidden) { active = true; returning = false; }
     revision = result.head.revision;
@@ -203,7 +218,6 @@ async function sync() {
         if (route.peek().params.game === game && move && ['phase', 'hbTopic','dbEntry'].includes(route.peek().name)) {
           viewRevision.value++;
           navigate(merged.save.game.lastRoute || '/g/' + game + '/route', { replace: true });
-          showToast('Resumed from cloud');
         }
       }
       if (entry.write && !equal(remote, input.bases.get(game)?.save ?? initial(game))) {
@@ -225,32 +239,74 @@ async function sync() {
     if (!unsubscribe) unsubscribe = sdk.listen(id, rev => {
       if (generation !== session) return;
       requested = rev;
-      if (rev > revision) schedule(0);
+      if (rev > revision && !busy.value && !document.hidden) schedule(0);
     }, e => {
       if (generation !== session) return;
       unsubscribe = undefined;
       retry(e);
     });
-    if (requested > revision) rerun = true;
   } catch (e) {
     if (session === generation) retry(e);
   } finally {
     busy.value = false;
-    if (rerun || session !== generation) schedule(100);
+    if (rerun || session !== generation || (!problem.value && !document.hidden && requested > revision)) schedule(100);
+    else if (!conflicts.value.length) queueBatch();
   }
+}
+
+// Local batches keep their first deadline. Scrolling cannot postpone a note
+// indefinitely, and an incoming server revision can still preempt either timer.
+let batchTimer: ReturnType<typeof setTimeout> | undefined;
+let batchDue = Infinity;
+function cancelBatch() {
+  clearTimeout(batchTimer);
+  batchTimer = undefined;
+  batchDue = Infinity;
+}
+function queueBatch() {
+  if (!enabled.value || busy.value || !online.value || problem.value || saveFailed.value) return;
+  const { dirty, progressEdit } = pending.value;
+  if (!dirty) { cancelBatch(); return; }
+  const delay = document.hidden ? 0 : progressEdit ? 4000 : 30000;
+  const due = performance.now() + delay;
+  if (due >= batchDue) return;
+  cancelBatch();
+  batchDue = due;
+  batchTimer = setTimeout(() => {
+    cancelBatch();
+    if (pending.value.dirty && !busy.value) schedule(0);
+  }, delay);
 }
 
 export function initSync() {
   if (read('auth')) void prepareAuth();
-  changed.subscribe(() => schedule());
-  saveFailed.subscribe(failed => { if (!failed) schedule(); });
-  for (const event of ['online', 'focus', 'pageshow']) window.addEventListener(event, () => schedule(0));
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) { returning = true; active = false; checked.value = false; }
-    schedule(0);
+  // Changes may include several fields in a single store action. Inspect the
+  // finished state, including any cloud acknowledgement, before scheduling.
+  let queued = false;
+  changed.subscribe(() => {
+    if (queued || !enabled.value) return;
+    queued = true;
+    queueMicrotask(() => { queued = false; queueBatch(); });
   });
-  window.addEventListener('online', () => { returning = true; });
-  window.addEventListener('offline', () => { active = false; checked.value = false; });
+  saveFailed.subscribe(failed => { if (!failed && enabled.value) schedule(0); });
+  function resume() {
+    returning = true;
+    active = false;
+    if (!enabled.value || busy.value) return;
+    if (!checked.value || requested > revision || performance.now() - lastCheck > 60000) {
+      schedule(0);
+    } else {
+      active = true;
+      queueBatch();
+    }
+  }
+  window.addEventListener('pageshow', event => { if (event.persisted) resume(); });
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) resume();
+    else if (pending.value.dirty && !problem.value && !busy.value && !conflicts.value.length) schedule(0);
+  });
+  window.addEventListener('online', resume);
+  window.addEventListener('offline', () => { active = false; checked.value = false; cancelBatch(); });
   for (const event of ['pointerdown', 'keydown', 'wheel']) {
     window.addEventListener(event, () => { returning = false; }, { passive: true });
   }

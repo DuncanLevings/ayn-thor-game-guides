@@ -571,7 +571,7 @@ label.btn { position: relative; }
 .learn-link .icon { color: var(--text-muted); }
 
 .sync-chip { min-height: 44px; font-size: 14px; color: var(--warn); background: transparent; border: 0; cursor: pointer; }
-.sync-chip[aria-label$="Synced"] { color: var(--accent); }
+.sync-chip span { display: inline-block; width: 52px; color: var(--text-muted); }
 .sync-panel, .sync-panel .btn { overflow-wrap: anywhere; white-space: normal; max-width: 100%; }
 .sync-panel details { margin-block: .6rem; }
 .sync-panel input { max-width: 100%; font: inherit; box-sizing: border-box; }

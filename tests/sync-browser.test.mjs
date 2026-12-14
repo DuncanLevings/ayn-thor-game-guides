@@ -10,6 +10,7 @@ test('two Chrome profiles merge after disconnection, reload and reset', { timeou
     server: { host: '127.0.0.1', port: 0, hmr: false },
     plugins: [{ name: 'isolated-firebase', enforce: 'pre', transform(source, id) {
       if (!id.endsWith('/lib/firebase.ts')) return;
+      source = source.replace('  return runTransaction(db,', '  window.exchanges = (window.exchanges || 0) + 1; return runTransaction(db,');
       const begin = source.indexOf('const app =');
       const end = source.indexOf('const headRef');
       assert.ok(begin > 0 && end > begin);
@@ -62,10 +63,30 @@ test('two Chrome profiles merge after disconnection, reload and reset', { timeou
     store.setStepStatus('demo', id, 'done');
   }, id);
   const sees = (page, id) => page.waitForFunction(id => !!window.testStore.getProgress('demo').steps[id], id);
+  const calls = page => page.evaluate(() => window.exchanges);
+  const before = await calls(deck);
+  await deck.evaluate(() => {
+    const store = window.testStore;
+    for (let i = 0; i < 10; i++) {
+      window.dispatchEvent(new Event('focus'));
+      document.dispatchEvent(new Event('visibilitychange'));
+      store.updateSettings({ fontSize: 16 + i % 2 });
+    }
+  });
+  await deck.waitForTimeout(1800);
+  assert.equal(await calls(deck), before, 'clean returns and display settings stay local');
+  await position(deck, 'reading');
+  await deck.waitForTimeout(5000);
+  await position(deck, 'reading-again');
+  assert.equal(await calls(deck), before, 'reading avoids the short progress timer');
+  await pc.waitForFunction(() => window.testStore.getProgress('demo').lastRoute === '/g/demo/p/reading-again', null, { timeout: 35000 });
+  await deck.waitForTimeout(1600);
+  assert.equal(await calls(deck), before + 1, 'one reading batch and no listener echo');
   await position(deck, '20');
   await edit(deck, '20');
   await sees(pc, '20');
   await deck.getByText(/Synced · 0 pending/).waitFor();
+  assert.equal(await calls(deck), before + 2, 'a progress edit accelerates a reading batch');
   await deck.context().setOffline(true);
   await position(deck, '40');
   await edit(deck, '40');
