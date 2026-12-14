@@ -1951,7 +1951,10 @@
     {
       "id": "dex-166-ledian",
       "group": "National Pokédex",
-      "name": "#166 Ledian"
+      "name": "#166 Ledian",
+      "steps": [
+        "p06-resort-routes-catch"
+      ]
     },
     {
       "id": "dex-167-spinarak",
@@ -1964,7 +1967,10 @@
     {
       "id": "dex-168-ariados",
       "group": "National Pokédex",
-      "name": "#168 Ariados"
+      "name": "#168 Ariados",
+      "steps": [
+        "p06-resort-routes-catch"
+      ]
     },
     {
       "id": "dex-169-crobat",
@@ -2022,7 +2028,10 @@
     {
       "id": "dex-176-togetic",
       "group": "National Pokédex",
-      "name": "#176 Togetic"
+      "name": "#176 Togetic",
+      "steps": [
+        "p06-resort-routes-catch"
+      ]
     },
     {
       "id": "dex-177-natu",
@@ -3093,7 +3102,10 @@
     {
       "id": "dex-323-camerupt",
       "group": "National Pokédex",
-      "name": "#323 Camerupt"
+      "name": "#323 Camerupt",
+      "steps": [
+        "p06-resort-routes-catch"
+      ]
     },
     {
       "id": "dex-324-torkoal",
@@ -3138,7 +3150,10 @@
     {
       "id": "dex-329-vibrava",
       "group": "National Pokédex",
-      "name": "#329 Vibrava"
+      "name": "#329 Vibrava",
+      "steps": [
+        "p06-resort-routes-catch"
+      ]
     },
     {
       "id": "dex-330-flygon",
@@ -3156,7 +3171,10 @@
     {
       "id": "dex-332-cacturne",
       "group": "National Pokédex",
-      "name": "#332 Cacturne"
+      "name": "#332 Cacturne",
+      "steps": [
+        "p06-resort-routes-catch"
+      ]
     },
     {
       "id": "dex-333-swablu",
@@ -3249,7 +3267,10 @@
     {
       "id": "dex-344-claydol",
       "group": "National Pokédex",
-      "name": "#344 Claydol"
+      "name": "#344 Claydol",
+      "steps": [
+        "p06-resort-routes-catch"
+      ]
     },
     {
       "id": "dex-345-lileep",
@@ -4005,7 +4026,10 @@
     {
       "id": "dex-450-hippowdon",
       "group": "National Pokédex",
-      "name": "#450 Hippowdon"
+      "name": "#450 Hippowdon",
+      "steps": [
+        "p06-resort-routes-catch"
+      ]
     },
     {
       "id": "dex-451-skorupi",
