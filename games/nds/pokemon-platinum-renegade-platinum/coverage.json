@@ -456,7 +456,10 @@
     {
       "id": "forest-guardian",
       "name": "Forest Guardian",
-      "desc": "Catch Celebi in Eterna Forest without using the Master Ball"
+      "desc": "Catch Celebi in Eterna Forest without using the Master Ball",
+      "steps": [
+        "x05-celebi-celebi"
+      ]
     },
     {
       "id": "rock-golem",
@@ -2453,7 +2456,10 @@
     {
       "id": "dex-251-celebi",
       "group": "National Pokédex",
-      "name": "#251 Celebi"
+      "name": "#251 Celebi",
+      "steps": [
+        "x05-celebi-celebi"
+      ]
     },
     {
       "id": "dex-252-treecko",
