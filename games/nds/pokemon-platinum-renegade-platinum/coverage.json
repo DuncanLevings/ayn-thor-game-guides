@@ -517,7 +517,10 @@
     {
       "id": "master-of-the-titans",
       "name": "Master of the Titans",
-      "desc": "Catch Regigigas in Snowpoint Temple without using the Master Ball"
+      "desc": "Catch Regigigas in Snowpoint Temple without using the Master Ball",
+      "steps": [
+        "s24-snowpoint-regigigas"
+      ]
     },
     {
       "id": "draconic-antimatter",
@@ -1514,7 +1517,10 @@
     {
       "id": "dex-124-jynx",
       "group": "National Pokédex",
-      "name": "#124 Jynx"
+      "name": "#124 Jynx",
+      "steps": [
+        "s24-snowpoint-catch"
+      ]
     },
     {
       "id": "dex-125-electabuzz",
@@ -2162,7 +2168,10 @@
     {
       "id": "dex-221-piloswine",
       "group": "National Pokédex",
-      "name": "#221 Piloswine"
+      "name": "#221 Piloswine",
+      "steps": [
+        "s24-snowpoint-catch"
+      ]
     },
     {
       "id": "dex-222-corsola",
@@ -3152,7 +3161,10 @@
     {
       "id": "dex-362-glalie",
       "group": "National Pokédex",
-      "name": "#362 Glalie"
+      "name": "#362 Glalie",
+      "steps": [
+        "s24-snowpoint-catch"
+      ]
     },
     {
       "id": "dex-363-spheal",
@@ -3828,12 +3840,18 @@
     {
       "id": "dex-460-abomasnow",
       "group": "National Pokédex",
-      "name": "#460 Abomasnow"
+      "name": "#460 Abomasnow",
+      "steps": [
+        "s24-snowpoint-catch"
+      ]
     },
     {
       "id": "dex-461-weavile",
       "group": "National Pokédex",
-      "name": "#461 Weavile"
+      "name": "#461 Weavile",
+      "steps": [
+        "s24-snowpoint-catch"
+      ]
     },
     {
       "id": "dex-462-magnezone",
@@ -3921,7 +3939,10 @@
     {
       "id": "dex-478-froslass",
       "group": "National Pokédex",
-      "name": "#478 Froslass"
+      "name": "#478 Froslass",
+      "steps": [
+        "s24-snowpoint-catch"
+      ]
     },
     {
       "id": "dex-479-rotom",
@@ -3964,7 +3985,10 @@
     {
       "id": "dex-486-regigigas",
       "group": "National Pokédex",
-      "name": "#486 Regigigas"
+      "name": "#486 Regigigas",
+      "steps": [
+        "s24-snowpoint-regigigas"
+      ]
     },
     {
       "id": "dex-487-giratina",

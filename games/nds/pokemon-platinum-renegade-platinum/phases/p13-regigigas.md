@@ -1,16 +1,14 @@
 ---
 id: p13-regigigas
-title: "Snowpoint Temple and Regigigas"
+title: "Regigigas again"
 spoilerTitle: "The temple"
-summary: "Clear Snowpoint Temple and catch Regigigas."
-est: 50m
+summary: "Catch Regigigas if it got away in the story."
+est: 20m
 recommendedLevel: "78–80"
 ---
 
-Clear Snowpoint Temple and catch Regigigas.
+Catch Regigigas if it got away in the story.
 
 <!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Snowpoint Temple — `p13-regigigas-temple` · story / optional
-- Catch Regigigas — `p13-regigigas-regigigas` · collect / optional · covers: master-of-the-titans · dex: Regigigas
-- Catch the Snowpoint Temple Pokémon — `p13-regigigas-catch` · collect / optional · dex: Weavile
+- Catch Regigigas with the three Regis — `p13-regigigas-regigigas` · collect / optional · only if not caught in s24
 -->

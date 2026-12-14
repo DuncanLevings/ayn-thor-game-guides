@@ -5,9 +5,9 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 ## Time totals (budgets; see rates notes in the gate presentation)
 
 - Setup: 50m
-- Story: 36h00
+- Story: 37h00
 - Mid-game legendaries and side trips: 6h15
-- Post-game story and legendaries: 15h55
+- Post-game story and legendaries: 15h25
 - Pokédex fills and Arceus: 9h15
 - Berries: 1h00
 - Shiny legendary: 9h00
@@ -17,8 +17,8 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 - Challenge achievements (Battleground, League, Marathon): 30h30
 - Level 100: 6h00
 - Wrap-up: 1h00
-- **Total: 148h35** across 123 phases; phases made only of optional steps: 106h15
-- Phases over 90 minutes: none
+- **Total: 149h05** across 123 phases; phases made only of optional steps: 105h45
+- Phases over 90 minutes: s24-snowpoint
 
 ## Achievements and collectibles
 
@@ -108,7 +108,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 - `time-controller` → `p03-dialga-palkia-dialga`
 - `parallel-world` → `p03-dialga-palkia-palkia`
 - `magma-storm` → `p08-heatran-battleground-heatran`
-- `master-of-the-titans` → `p13-regigigas-regigigas`
+- `master-of-the-titans` → `s24-snowpoint-regigigas`
 - `draconic-antimatter` → `s28-distortion-world-giratina`
 - `lunar-blessing` → `p10-cresselia-darkrai-cresselia`
 - `take-heart` → `dx05-phione-dex-check-phione`
@@ -611,7 +611,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 458 | Mantyke | `s18-surf-backtrack-catch` | Surf |
 | 459 | Snover | `s05-eterna-route-216-catch` | wild |
 | 460 | Abomasnow | `s24-snowpoint-catch` | wild |
-| 461 | Weavile | `p13-regigigas-catch` | wild |
+| 461 | Weavile | `s24-snowpoint-catch` | wild |
 | 462 | Magnezone | `dx04-evolutions-2-catch` | evolve Magneton (level_magnetic_field) |
 | 463 | Lickilicky | `dx04-evolutions-2-catch` | evolve Lickitung (level_know_move) |
 | 464 | Rhyperior | `dx03-evolutions-1-catch` | evolve Rhydon (trade_with_held_item) |
@@ -636,7 +636,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 483 | Dialga | `p03-dialga-palkia-dialga` | event |
 | 484 | Palkia | `p03-dialga-palkia-palkia` | event |
 | 485 | Heatran | `p08-heatran-battleground-heatran` | event |
-| 486 | Regigigas | `p13-regigigas-regigigas` | event |
+| 486 | Regigigas | `s24-snowpoint-regigigas` | event |
 | 487 | Giratina | `s28-distortion-world-giratina` | event |
 | 488 | Cresselia | `p10-cresselia-darkrai-cresselia` | event |
 | 489 | Phione | `dx05-phione-dex-check-phione` | event |

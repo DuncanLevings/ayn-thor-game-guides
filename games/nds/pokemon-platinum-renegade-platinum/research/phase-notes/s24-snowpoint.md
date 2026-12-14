@@ -1,4 +1,4 @@
-# Phase notes — s24-snowpoint (research in progress, phase not written)
+# Phase notes — s24-snowpoint
 
 Research pass 2026-12-13, paused before writing. Sources: S200 (TP Route 216/217/Snowpoint, IC:62, 93-94, 119, 156, 233, 253, 281, 297, 348, NPC:6-14, SE:475-484, PC:13375), ROM (`mapcheck.cjs`, `evdump.cjs`, script 174/317 bytes, text 176/270/271).
 
@@ -13,7 +13,7 @@ Research pass 2026-12-13, paused before writing. Sources: S200 (TP Route 216/217
 - **Regigigas:** vanilla stats and Slow Start. Lv 70 moves = Nature Power, Crush Grip, Superpower, Giga Impact (PC:13375). If you beat it or run, it only returns post-game with Regirock, Regice and Registeel in the party, after beating the Elite Four (SE:480-484). Achievement `master-of-the-titans` (no Master Ball) can be earned here. Level 70 exceeds the Candice cap (56): box it before her Gym.
 - **Wobbuffet** dex moved to s26 (Lake Acuity Radar) in the s23 pass.
 
-**To do when resuming:**
+**Done 2026-12-14:** phase written; skeleton moved Snowpoint Temple, Regigigas and master-of-the-titans to s24, p13 is the fallback. Route 216 blizzard guards (flag 2574) are cleared by the Lake Verity script (352), so Route 217 is open after s23. Snowpoint east house also has the move tutor (text 181). Superseded plan:
 - Write s24 with areas Route 217 → Snowpoint → Temple. Steps: route-217, snowpoint (Super Rod, seller), ice-beam (TM13), temple guards (boss, double), temple descent, regigigas (one-shot catch, save first, fallback p13), catch.
 - Update the skeleton: move `master-of-the-titans` and Regigigas dex to s24 with p13 as the fallback, and add the temple's wild species.
 - Check the HM08 dependency for the Acuity Reaper Cloth.
