@@ -427,7 +427,10 @@
     {
       "id": "recombined-genes",
       "name": "Recombined Genes",
-      "desc": "Catch Mewtwo in Oreburgh Gate without using the Master Ball"
+      "desc": "Catch Mewtwo in Oreburgh Gate without using the Master Ball",
+      "steps": [
+        "p09-mewtwo-deoxys-mewtwo"
+      ]
     },
     {
       "id": "ancestor-of-all",
@@ -539,7 +542,10 @@
     {
       "id": "space-virus",
       "name": "Space Virus",
-      "desc": "Catch Deoxys in Veilstone City without using the Master Ball"
+      "desc": "Catch Deoxys in Veilstone City without using the Master Ball",
+      "steps": [
+        "p09-mewtwo-deoxys-deoxys"
+      ]
     },
     {
       "id": "bringer-of-knowledge",
@@ -1858,7 +1864,10 @@
     {
       "id": "dex-150-mewtwo",
       "group": "National Pokédex",
-      "name": "#150 Mewtwo"
+      "name": "#150 Mewtwo",
+      "steps": [
+        "p09-mewtwo-deoxys-mewtwo"
+      ]
     },
     {
       "id": "dex-151-mew",
@@ -3586,7 +3595,10 @@
     {
       "id": "dex-386-deoxys",
       "group": "National Pokédex",
-      "name": "#386 Deoxys"
+      "name": "#386 Deoxys",
+      "steps": [
+        "p09-mewtwo-deoxys-deoxys"
+      ]
     },
     {
       "id": "dex-387-turtwig",
