@@ -556,12 +556,18 @@
     {
       "id": "time-controller",
       "name": "Time Controller",
-      "desc": "Catch Dialga in the Spear Pillar without using the Master Ball"
+      "desc": "Catch Dialga in the Spear Pillar without using the Master Ball",
+      "steps": [
+        "p03-dialga-palkia-dialga"
+      ]
     },
     {
       "id": "parallel-world",
       "name": "Parallel World",
-      "desc": "Catch Palkia in the Spear Pillar without using the Master Ball"
+      "desc": "Catch Palkia in the Spear Pillar without using the Master Ball",
+      "steps": [
+        "p03-dialga-palkia-palkia"
+      ]
     },
     {
       "id": "magma-storm",
@@ -581,6 +587,7 @@
       "name": "Draconic Antimatter",
       "desc": "Catch Giratina in the Distortion World/Turnback Cave without using the Master Ball",
       "steps": [
+        "p04-turnback-cave-giratina",
         "s28-distortion-world-giratina"
       ]
     },
@@ -4170,12 +4177,18 @@
     {
       "id": "dex-483-dialga",
       "group": "National Pokédex",
-      "name": "#483 Dialga"
+      "name": "#483 Dialga",
+      "steps": [
+        "p03-dialga-palkia-dialga"
+      ]
     },
     {
       "id": "dex-484-palkia",
       "group": "National Pokédex",
-      "name": "#484 Palkia"
+      "name": "#484 Palkia",
+      "steps": [
+        "p03-dialga-palkia-palkia"
+      ]
     },
     {
       "id": "dex-485-heatran",
@@ -4195,6 +4208,7 @@
       "group": "National Pokédex",
       "name": "#487 Giratina",
       "steps": [
+        "p04-turnback-cave-giratina",
         "s28-distortion-world-giratina"
       ]
     },
