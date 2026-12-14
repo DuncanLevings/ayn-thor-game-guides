@@ -11,7 +11,7 @@ Raise the condition with Poffins first, then dance and act to win.
 :::step{#c04-beauty-normal-great-poffins kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
 ### Get ready for Beauty contests
 1. Give your contest Pokémon the **Blue Scarf**.
-2. Teach it two **Beauty** moves. For Milotic: **Water Pulse** and **Hydro Pump** (both relearnable), or **Surf**. Any Pokémon: check each move's category on its Summary contest page.
+2. Teach it two **Beauty** moves. For Milotic: **Water Pulse** and **Hydro Pump** (both relearnable), or **Surf** (HM03) or **Ice Beam** (TM13). Any Pokémon: check each move's category on its Summary contest page.
 3. The **Move Relearner** in Pastoria City brings back moves it learned by level for one **Heart Scale** each (dig them in the Underground). HMs can be taught again freely.
 
 Done when: it holds the Blue Scarf and knows two Beauty moves.

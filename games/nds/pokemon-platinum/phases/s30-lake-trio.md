@@ -27,7 +27,7 @@ Done when: you've spoken to Rowan.
 1. Fly to Snowpoint City and walk to **Lake Acuity**. Surf to the cave in the middle of the lake.
 2. **Save** in front of **Uxie** (level 50, Psychic). It uses **Swift**, **Yawn** (puts you to sleep next turn), **Future Sight** and **Amnesia**, and barely attacks.
 3. Bring Dusk Balls: they're much better in caves. Weaken it, put it to sleep, and throw.
-4. If it faints, **soft reset** and try again. Optional: soft reset after catching for a better nature.
+4. If it faints or your team is beaten, **soft reset** and try again: either way it would vanish until your next Hall of Fame. Optional: soft reset after catching for a better nature.
 
 Done when: Uxie is caught.
 :::
@@ -37,7 +37,7 @@ Done when: Uxie is caught.
 1. Fly to Pastoria City and walk to **Lake Valor**, now full of water again. Pick up **TM25 Thunder** on the south-east platform. Surf to the cave in the middle.
 2. **Save** in front of **Azelf** (level 50, Psychic). It hits harder than Uxie: **Swift**, **Uproar**, **Future Sight** and **Nasty Plot** (raises its Special Attack sharply). It's also frail, so be careful not to knock it out.
 3. Use Dusk Balls after weakening it.
-4. If it faints, **soft reset** and try again.
+4. If it faints or your team is beaten, **soft reset** and try again: either way it would vanish until your next Hall of Fame.
 
 Done when: Azelf is caught.
 :::

@@ -11,7 +11,7 @@ Raise the condition with Poffins first, then dance and act to win.
 :::step{#c08-smart-normal-great-poffins kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
 ### Get ready for Smart contests
 1. Give your contest Pokémon the **Green Scarf**.
-2. Teach it two **Smart** moves. For Milotic: **Recover** (relearnable), plus a second Smart move from a TM if it can learn one. With only Recover, alternate it with a Cute or Tough move: those neither add nor take away a star. Any Pokémon: check each move's category on its Summary contest page.
+2. Teach it two **Smart** moves. For Milotic: **Recover** (relearnable), plus one of these TMs it can learn: **Toxic** (TM06), **Hidden Power** (TM10), **Substitute** (TM90) or **Dragon Pulse** (TM59). With only Recover, alternate it with a Cute or Tough move: those neither add nor take away a star. Any Pokémon: check each move's category on its Summary contest page.
 3. The **Move Relearner** in Pastoria City brings back moves it learned by level for one **Heart Scale** each (dig them in the Underground). HMs can be taught again freely.
 
 Done when: it holds the Green Scarf and knows two Smart moves.

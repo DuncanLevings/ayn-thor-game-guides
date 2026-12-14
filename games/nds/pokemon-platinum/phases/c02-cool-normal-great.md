@@ -11,7 +11,7 @@ Raise the condition with Poffins first, then dance and act to win.
 :::step{#c02-cool-normal-great-poffins kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
 ### Get ready for Cool contests
 1. Give your contest Pokémon the **Red Scarf**.
-2. Teach it two **Cool** moves. For Milotic: **Twister** (relearnable), plus a second Cool move from a TM if it can learn one. With only Twister, alternate it with a Beauty or Tough move: those neither add nor take away a star. Any Pokémon: check each move's category on its Summary contest page.
+2. Teach it two **Cool** moves. For Milotic: **Twister** (relearnable), plus one of these TMs it can learn: **Double Team** (TM32), **Iron Tail** (TM23), **Natural Gift** (TM83), **Avalanche** (TM72) or **Hyper Beam** (TM15). With only Twister, alternate it with a Beauty or Tough move: those neither add nor take away a star. Any Pokémon: check each move's category on its Summary contest page.
 3. The **Move Relearner** in Pastoria City brings back moves it learned by level for one **Heart Scale** each (dig them in the Underground). HMs can be taught again freely.
 4. Its conditions are already set from [the feeding](step:c01-contest-prep-berries): no more Poffins.
 

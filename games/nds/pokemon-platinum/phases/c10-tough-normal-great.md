@@ -11,7 +11,7 @@ Raise the condition with Poffins first, then dance and act to win.
 :::step{#c10-tough-normal-great-poffins kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
 ### Get ready for Tough contests
 1. Give your contest Pokémon the **Yellow Scarf**.
-2. Teach it two **Tough** moves. For Milotic: **Wrap** and **Rain Dance** (both relearnable). Any Pokémon: check each move's category on its Summary contest page.
+2. Teach it two **Tough** moves. For Milotic: **Wrap** and **Rain Dance** (both relearnable), or **Waterfall** (HM07). Any Pokémon: check each move's category on its Summary contest page.
 3. The **Move Relearner** in Pastoria City brings back moves it learned by level for one **Heart Scale** each (dig them in the Underground). HMs can be taught again freely.
 
 Done when: it holds the Yellow Scarf and knows two Tough moves.

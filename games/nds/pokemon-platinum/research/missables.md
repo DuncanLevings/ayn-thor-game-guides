@@ -23,7 +23,7 @@ Every Hall of Fame entry (first win and every later Champion win; the Champion c
 Practical rules for the route:
 - A reset costs a full Elite Four run. **After Charon is arrested at Stark Mountain the League uses its rematch teams** (Aaron Lv 65-69 instead of 49-53; Cynthia Lv 74-78 instead of 58-62) for every later run [S001 pokemon_league_aaron_room/scripts.s:26-38, pokemon_league_champion_room/scripts.s:22-23; decomp-digest bosses.md]. Do the resets for Giratina, Uxie, Azelf, Dialga and Palkia before Stark Mountain; Heatran can only come after.
 - Prefer soft reset before the fight over a failed fight (owner rule, `intake.md`); the Hall of Fame route is the safety net, not the plan.
-- Losing a legendary battle (blackout) is retried on the spot for Heatran (`VAR_STARK_MOUNTAIN_ROOM_3_STATE` back to 1) [S001 stark_mountain_room_3/scripts.s:85-88] and for Dialga/Palkia (state only advances on a non-loss) [S001 spear_pillar_dialga/scripts.s:44-46]. Uxie and Azelf after a blackout is unclear (to-confirm.md, MS-13).
+- Losing a legendary battle (blackout) is retried on the spot for Heatran (`VAR_STARK_MOUNTAIN_ROOM_3_STATE` back to 1) [S001 stark_mountain_room_3/scripts.s:85-88] and for Dialga/Palkia (state only advances on a non-loss) [S001 spear_pillar_dialga/scripts.s:44-46]. Uxie and Azelf after a blackout: gone until the next Hall of Fame, the same as a knock-out (MS-13).
 
 ## Choices and gifts
 
@@ -88,7 +88,7 @@ Practical rules for the route:
 ### MS-13 Uxie and Azelf — Resettable
 - What: Lv 50 statics in Lake Acuity and Lake Valor caverns. They exist only after Giratina (the Sandgem lab scene arms them) [S001 sandgem_town_pokemon_research_lab/scripts.s:111-115; acuity_cavern/scripts.s:20-45; valor_cavern/scripts.s:34-60].
 - Non-capture: "disappeared" message; hidden until the Hall of Fame. Never caught: soft reset before the fight (statics keep the same personality per reset). Both are required for the National Dex "seen" count either way [S003 §069].
-- Blackout: see `to-confirm.md` (MS-13). [S002 Part 18; S003 §MW055, §069]
+- Blackout: same as a knock-out. The script sets the map-local remove flag before the battle; the map reloads on return from battle while it is still set, so OnLoad sets the hide flag whatever the result (the knock-out path has no removal of its own, which shows OnLoad runs on battle return). The Hall of Fame clears the hide flag if not caught [S001 acuity_cavern/scripts.s:15-45, pokemon_league_hall_of_fame/scripts.s:131-177]. [S002 Part 18; S003 §MW055, §069]
 
 ### MS-14 Mesprit — Resettable (only if KO'd)
 - What: Lv 50. Talk to it in Verity Cavern once; it flees and becomes a roamer (`ActivateRoamingPokemon`) [S001 verity_cavern/scripts.s:44]. Roamers also leave the map after any encounter and 30% of the time otherwise [S001 src/overlay006/roamer_after_battle.c:51-61].
