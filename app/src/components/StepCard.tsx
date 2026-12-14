@@ -2,7 +2,7 @@
 // swipe left = done, swipe right = skip. Every gesture also has a visible button.
 import { useEffect, useRef } from 'preact/hooks';
 import type { GameManifest, StepMeta } from '../content-types';
-import type { GameProgress } from '../lib/store';
+import { received, type GameProgress } from '../lib/store';
 import { activeVerify, skipImpacts, unmetRequires } from '../lib/content';
 import { changeStepStatus, stepPath } from '../lib/actions';
 import { useGestures, SWIPE_THRESHOLD } from '../lib/gestures';
@@ -41,7 +41,7 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
 
   const prevStatus = useRef(status);
   useEffect(() => {
-    if (status && status !== prevStatus.current) onFinished();
+    if (!received.has(prog) && status && status !== prevStatus.current) onFinished();
     prevStatus.current = status;
   }, [status]);
 

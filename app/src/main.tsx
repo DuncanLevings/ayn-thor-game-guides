@@ -1,5 +1,6 @@
 // Entry point: desktop preview frame, or the app itself.
 import { render } from 'preact';
+import { initSync } from './lib/sync';
 import { App } from './App';
 import { Preview } from './Preview';
 import { initStore } from './lib/store';
@@ -12,5 +13,6 @@ if (new URLSearchParams(location.search).has('preview') && window.top === window
   render(<Preview />, root);
 } else {
   void initStore();
+  initSync();
   render(<App />, root);
 }

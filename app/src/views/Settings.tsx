@@ -1,5 +1,6 @@
 // Global settings: text size, theme variant, haptics, demo visibility, boss help level, backup, storage and device info.
 import { useEffect, useState } from 'preact/hooks';
+import { SyncPanel } from '../components/SyncPanel';
 import { TopBar } from '../components/Chrome';
 import { Icon } from '../components/Icon';
 import { HelpLevelPicker } from '../components/HelpLevelPicker';
@@ -30,6 +31,7 @@ export function SettingsView() {
         <p class="muted">How much of a boss or tough fight's strategy shows by default. Each game can override this in its Game settings.</p>
         <HelpLevelPicker value={s.helpLevel} onChange={(v) => v && updateSettings({ helpLevel: v })} />
 
+        <SyncPanel />
         <h2 class="section-title">Backup</h2>
         <p class="muted small">Progress is saved on this device. Export a backup now and then, especially before resetting the browser or device.</p>
         <div class="row-buttons">

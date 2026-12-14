@@ -115,7 +115,7 @@ interface GameProgress {
 
 ## Non-goals
 
-- No backend, accounts, analytics or telemetry.
+- Local play requires no account. Optional Google sign-in and Firestore sync are documented in [Cloud sync](../cloud-sync.md). No analytics or telemetry.
 - No per-game code paths. If a game needs something special, generalise it into the schema.
 - No runtime fetches outside the app's own origin (video links open externally, so they don't count).
 

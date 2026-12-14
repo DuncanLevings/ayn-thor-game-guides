@@ -55,7 +55,7 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
 
   const confirmReset = () => openSheet({
     kind: 'confirm', title: `Reset ${m.title}?`, danger: true, confirmLabel: 'Reset progress',
-    body: 'Clears all steps, notes, pins and revealed spoilers for this game on this device. Export a backup first if unsure.',
+    body: 'Clears all steps, notes, pins and revealed spoilers for this game on this device and all synced devices. A local recovery snapshot will be saved.',
     onConfirm: async () => {
       try { await resetGame(m.id); }
       catch { showToast('Reset failed. Check storage and retry.'); return; }

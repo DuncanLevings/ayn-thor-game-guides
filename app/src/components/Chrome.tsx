@@ -8,6 +8,7 @@ import { nextStep } from '../lib/content';
 import { stepPath } from '../lib/actions';
 import { useEffect, useMemo } from 'preact/hooks';
 import { toast, dismissToast, celebration } from '../lib/ui';
+import { enabled, status } from '../lib/sync';
 import { Icon } from './Icon';
 
 interface TopBarProps {
@@ -27,7 +28,10 @@ export function TopBar({ title, back, actions, meta }: TopBarProps) {
         <h1 class="topbar-title">{title}</h1>
         {meta && <div class="topbar-meta">{meta}</div>}
       </div>
-      <div class="topbar-actions">{actions}</div>
+      <div class="topbar-actions">
+        {enabled.value && <button class="sync-chip" aria-label={'Cloud sync · ' + status.value}
+          onClick={() => navigate('/settings?sync=1')}>{status.value}</button>}
+        {actions}</div>
     </header>
   );
 }

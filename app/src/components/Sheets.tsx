@@ -2,9 +2,9 @@
 // Sheets keep context (no page change) and are dismissed by the close button, backdrop or swipe down.
 import { useEffect, useRef } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
-import { sheet, closeSheet, type Sheet } from '../lib/ui';
-import { progress, getProgress, updateProgress } from '../lib/store';
-import { loadManifest, loadHandbook, loadDb, useAsync } from '../lib/content';
+import { openSheet, sheet, closeSheet, type Sheet } from '../lib/ui';
+import { checkpoint, setStepStatus, progress, getProgress, updateProgress } from '../lib/store';
+import { visibleSteps, stepVisible, loadManifest, loadHandbook, loadDb, useAsync } from '../lib/content';
 import { changeStepStatus, copyLink, stepPath } from '../lib/actions';
 import { navigate } from '../lib/router';
 import { Html } from './Html';
@@ -122,12 +122,29 @@ function StepActionsSheet({ game, step }: { game: string; step: string }) {
   const m = res.data;
   const s = m.steps[step];
   const status = (progress.value[game] ?? getProgress(game)).steps[step]?.status;
+  const previous = m.phases.flatMap(phase => visibleSteps(m, phase, getProgress(game).activeMods));
+  const eligible = previous.slice(0, Math.max(0, previous.findIndex(item => item.id === step)))
+    .filter(item => item.priority === 'required' && !item.missable && !getProgress(game).steps[item.id]);
+  function catchUp() {
+    openSheet({ kind: 'confirm', title: 'Mark previous steps complete?',
+      body: 'Mark ' + eligible.length + ' untouched required steps done. Check your game save first. Skips, deferred tasks, missables and optional or recommended steps stay unchanged.',
+      confirmLabel: 'Mark ' + eligible.length + ' done',
+      onConfirm: () => {
+        checkpoint(game, 'Before catch-up');
+        const current = getProgress(game);
+        for (const item of eligible) {
+          if (!current.steps[item.id] && stepVisible(m, item, current.activeMods)) setStepStatus(game, item.id, 'done', item.phase);
+        }
+      },
+    });
+  }
   const act = (fn: () => void) => () => { closeSheet(); fn(); };
   return (
     <div class="sheet-pad">
       <p class="eyebrow">Step</p>
       <h2>{s.title}</h2>
       <div class="action-list">
+        {eligible.length > 0 && <button class="action" onClick={catchUp}>Mark previous steps complete</button>}
         {status !== 'done' && <button class="action" onClick={act(() => changeStepStatus(m, s, 'done'))}><Icon name="check" /> Mark done</button>}
         {status !== 'skipped' && <button class="action" onClick={act(() => changeStepStatus(m, s, 'skipped'))}><Icon name="skip" /> Skip</button>}
         {!status && <button class="action" onClick={act(() => changeStepStatus(m, s, 'later'))}><Icon name="clock" /> Save for later</button>}

@@ -1,6 +1,7 @@
 // Persistent state: global settings + per-game progress, in IndexedDB (idb-keyval).
 import { signal } from '@preact/signals';
-import { entries, setMany, delMany } from 'idb-keyval';
+import { entries, setMany } from 'idb-keyval';
+import type { Save, Version } from './reconcile';
 
 export const PROGRESS_SCHEMA = 1;
 
@@ -40,6 +41,9 @@ export interface GameProgress {
 export interface ReadingPlace {
   path: string;
   y: number;
+  anchor?: string;
+  paragraph?: number;
+  fraction?: number;
   expanded?: string[];
   areas?: [string, boolean][];
 }
@@ -73,8 +77,12 @@ export async function initStore() {
     const all: Record<string, GameProgress> = {};
     for (const [k, value] of await entries()) {
       if (typeof k !== 'string') continue;
+      if (k === 'recovery') history.value = value;
+      if (k === 'lastCloudGame') lastCloudGame = value;
+      if (k.startsWith('epoch:')) epochs.set(k.slice(6), value);
+      if (k.startsWith('base:')) bases.set(k.slice(5), value);
       if (k === 'settings') settings.value = { ...defaultSettings, ...value };
-      if (k.startsWith('reading:')) places.set(k.slice(8), value);
+      if (k.startsWith('reading:') && value) places.set(k.slice(8), value);
       if (k.startsWith('progress:')) {
         const p = value as GameProgress;
         if (p) all[p.gameId] = { ...emptyProgress(p.gameId), ...p };
@@ -94,9 +102,67 @@ export async function initStore() {
 
 // Coalesce synchronous changes from one action. Start writing before the next
 // event, since closing the guide can interrupt a timer or a write begun on hide.
-type RecordValue = Settings | GameProgress | ReadingPlace;
+type RecordValue = Settings | GameProgress | ReadingPlace | Version | Snapshot[] | string | null;
+export const changed = signal(0);
+export const bases = new Map<string, Version>();
+export let lastCloudGame = '';
+const epochs = new Map<string, string>();
+interface Snapshot { id: string; reason: string; at: string; save: Save }
+export const history = signal<Snapshot[]>([]);
+
+export function localSave(id: string): Save {
+  const game = getProgress(id);
+  const reading = places.get(id);
+  const save: Save = { epoch: epochs.get(id) ?? '', game };
+  if (reading && reading.path === game.lastRoute) {
+    const { y, ...place } = reading;
+    save.place = place;
+  }
+  return save;
+}
+
+export function checkpoint(id: string, reason: string, save = localSave(id)) {
+  const item = { id, reason, at: new Date().toISOString(), save };
+  const next = [item, ...history.value].slice(0, 20);
+  while (next.length > 1 && JSON.stringify(next).length > 2000000) next.pop();
+  history.value = next;
+  schedule('recovery', next);
+}
+
+export function acceptLastGame(id: string) {
+  lastCloudGame = id;
+  schedule('lastCloudGame', id);
+  if (id && settings.peek().lastGame !== id) updateSettings({ lastGame: id });
+}
+
+export const received = new WeakSet<GameProgress>();
+export function applySave(id: string, save: Save) {
+  received.add(save.game);
+  epochs.set(id, save.epoch);
+  schedule('epoch:' + id, save.epoch);
+  if (save.place) rememberPlace(id, { ...save.place, y: -1 });
+  else {
+    places.delete(id);
+    schedule('reading:' + id, null);
+  }
+  updateProgress(id, () => save.game);
+}
+
+export function acknowledge(id: string, version: Version) {
+  bases.set(id, version);
+  schedule('base:' + id, version);
+}
+
+export function restore(item: Snapshot) {
+  checkpoint(item.id, 'Before restore');
+  applySave(item.id, { ...item.save, epoch: crypto.randomUUID() });
+}
+
+export async function persistChanges() {
+  return flushPending();
+}
 const pending = new Map<string, RecordValue>();
-const failed = new Set<string>();
+const failed = new Map<string, RecordValue>();
 let writes = 0;
 async function flushPending() {
   if (!pending.size) return true;
@@ -110,7 +176,7 @@ async function flushPending() {
     return true;
   } catch (error) {
     console.warn('Guide save failed', error);
-    for (const [key] of batch) failed.add(key);
+    for (const [key, value] of batch) failed.set(key, value);
     return false;
   } finally {
     saving.value = --writes > 0;
@@ -121,6 +187,7 @@ async function flushPending() {
 function schedule(key: string, value: RecordValue) {
   if (!pending.size) queueMicrotask(flushPending);
   pending.set(key, value);
+  if (key === 'settings' || key.startsWith('progress:') || key.startsWith('reading:')) changed.value++;
 }
 
 export function rememberPlace(gameId: string, place: ReadingPlace) {
@@ -129,11 +196,7 @@ export function rememberPlace(gameId: string, place: ReadingPlace) {
 }
 
 export function retrySave() {
-  for (const key of failed) {
-    const value = key === 'settings' ? settings.value : key.startsWith('reading:')
-      ? places.get(key.slice(8)) : progress.value[key.slice(9)];
-    if (value) schedule(key, value);
-  }
+  for (const [key, value] of failed) if (!pending.has(key)) schedule(key, value);
 }
 
 export function updateSettings(patch: Partial<Settings>) {
@@ -173,14 +236,9 @@ export function revealSpoilers(gameId: string, keys: string[]) {
 }
 
 export async function resetGame(gameId: string) {
-  const keys = ['progress:' + gameId, 'reading:' + gameId];
-  await flushPending();
-  await delMany(keys);
-  for (const key of keys) failed.delete(key);
-  saveFailed.value = failed.size > 0;
-  places.delete(gameId);
-  const { [gameId]: _, ...rest } = progress.value;
-  progress.value = rest;
+  checkpoint(gameId, 'Before reset');
+  applySave(gameId, { epoch: crypto.randomUUID(), game: emptyProgress(gameId) });
+  if (!await flushPending()) throw new Error('Reset could not be saved');
 }
 
 // ---- export / import
@@ -215,6 +273,7 @@ export async function mergeBackup(b: Backup) {
     const incoming = { ...emptyProgress(id), ...raw };
     const cur = games[id];
     if (!cur) { games[id] = incoming; continue; }
+    checkpoint(id, 'Before import');
     const steps = { ...cur.steps };
     for (const [sid, st] of Object.entries(incoming.steps)) if (!steps[sid] || steps[sid].at < st.at) steps[sid] = st;
     const union = (a: string[], b: string[]) => [...new Set([...a, ...b])];

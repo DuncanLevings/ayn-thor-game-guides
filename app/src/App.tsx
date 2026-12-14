@@ -3,6 +3,7 @@ import { useEffect } from 'preact/hooks';
 import type { VNode } from 'preact';
 import { useRegisterSW } from 'virtual:pwa-register/preact';
 import type { GameManifest } from './content-types';
+import { viewRevision } from './lib/sync';
 import { route, navigate } from './lib/router';
 import {
   settings, storageReady, getProgress, updateProgress, updateSettings, type GameProgress,
@@ -48,7 +49,7 @@ export function App() {
 
   return (
     <>
-      {r.params.game ? <GameRoute key={r.params.game} id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} group={r.params.group} />}
+      {r.params.game ? <GameRoute key={r.params.game + viewRevision.value} id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} group={r.params.group} />}
       {saveFailed.value && (
         <div class="save-warning" role="alert">
           <span>Changes unsaved. Free space or export before closing.</span>
