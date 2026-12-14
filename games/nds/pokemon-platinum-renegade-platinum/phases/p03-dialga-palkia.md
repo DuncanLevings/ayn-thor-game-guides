@@ -11,7 +11,7 @@ Fleeing or a knockout means another League win before a retry, so save before ea
 
 ::area[Celestic Town and Mt. Coronet]{ends="you carry both orbs"}
 
-:::step{#p03-dialga-palkia-elder at="On arrival" kind=unlock priority=optional est=10m}
+:::step{#p03-dialga-palkia-elder at="On arrival" kind=unlock priority=optional est=10m affects="p03-dialga-palkia-dialga,p03-dialga-palkia-palkia" ifSkipped="Dialga and Palkia don't appear at Spear Pillar until you've spoken to the elder."}
 ### Talk to the Celestic elder
 1. Fly to **Celestic Town** and visit the elder (Cynthia's grandmother) in the big house at the top of town.
 2. Talking to her after the credits is what lets Dialga and Palkia appear at Spear Pillar.
@@ -19,7 +19,7 @@ Fleeing or a knockout means another League win before a retry, so save before ea
 Done when: you've spoken to the elder.
 :::
 
-:::step{#p03-dialga-palkia-orbs at="After the elder" kind=collect priority=optional est=20m grants="The Adamant Orb and Lustrous Orb, which call Dialga and Palkia and power up their attacks when held" ifSkipped="Dialga and Palkia can't be caught."}
+:::step{#p03-dialga-palkia-orbs at="After the elder" kind=collect priority=optional est=20m grants="The Adamant Orb and Lustrous Orb, which call Dialga and Palkia and power up their attacks when held" ifSkipped="Dialga and Palkia can't be caught." affects="p03-dialga-palkia-dialga,p03-dialga-palkia-palkia"}
 ### Fetch both orbs in Mt. Coronet
 You need **Surf**, **Waterfall** and **Rock Climb**. **Repels** save time.
 1. Climb **Mt. Coronet** from Route 207 as you did on the way to Spear Pillar.
@@ -31,7 +31,7 @@ Done when: you have both orbs.
 
 ::area[Spear Pillar]{ends="Dialga and Palkia are caught"}
 
-::::step{#p03-dialga-palkia-dialga at="First encounter" kind=collect priority=optional est=20m achievement="time-controller" collects="dex-483-dialga" grants="Dialga and the Time Controller achievement" ifSkipped="Palkia can't appear either: it needs the Dialga encounter first." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p03-dialga-palkia-dialga at="First encounter" kind=collect priority=optional est=20m achievement="time-controller" collects="dex-483-dialga" grants="Dialga and the Time Controller achievement" ifSkipped="Palkia can't appear either: it needs the Dialga encounter first." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p03-dialga-palkia-palkia"}
 ### Catch Dialga
 **Prep:** bring 20 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
 1. Go on up to **Spear Pillar** with the Adamant Orb in your Bag.

@@ -11,7 +11,7 @@ Pick the opponent type each battle; face the types your Pokémon beats first.
 
 ::area[Battle Hall]{ends="you end the streak"}
 
-:::step{#f13-hall-5-rounds kind=grind priority=optional est=70m grants="Progress toward the Hall's 170-win gold print" ifSkipped="No Hall gold print" learn="hb:22-battle-frontier#battle-hall"}
+:::step{#f13-hall-5-rounds kind=grind priority=optional est=70m grants="Progress toward the Hall's 170-win gold print" ifSkipped="No Hall gold print" learn="hb:22-battle-frontier#battle-hall" affects="f14-hall-6-rounds"}
 ### Win Hall rounds 12 to 14
 **Prep:** you use the same single Pokémon for the whole Hall streak ([choose it](step:f09-hall-1-rounds)). Rounds are ten battles; save between battles.
 

@@ -36,7 +36,7 @@ Most of these are hidden: run the Pokétch Dowsing app in each room.
 Done when: you have the items you want.
 :::
 
-:::step{#s27-spear-pillar-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-036-clefable,dex-086-seel,dex-117-seadra,dex-148-dragonair,dex-217-ursaring,dex-232-donphan,dex-308-medicham,dex-349-feebas,dex-363-spheal,dex-437-bronzong" grants="Ten new Pokédex entries" ifSkipped="Catch them on a later visit; Mt. Coronet doesn't change." learn="hb:11-catching#fishing-rods"}
+:::step{#s27-spear-pillar-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-036-clefable,dex-086-seel,dex-117-seadra,dex-148-dragonair,dex-217-ursaring,dex-232-donphan,dex-308-medicham,dex-349-feebas,dex-363-spheal,dex-437-bronzong" grants="Ten new Pokédex entries" ifSkipped="Catch them on a later visit; Mt. Coronet doesn't change." learn="hb:11-catching#fishing-rods" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch,dx04-evolutions-2-special"}
 ### Optional: catch the new Pokémon on Mt. Coronet
 1. **Inside the mountain** (2F to 6F): **Bronzong** (about 1 in 5).
 2. **Snowy slopes and summit**: **Medicham** (about 1 in 5), **Donphan** and **Ursaring** (each about 1 in 10). Use the **Poké Radar** there for **Clefable**.

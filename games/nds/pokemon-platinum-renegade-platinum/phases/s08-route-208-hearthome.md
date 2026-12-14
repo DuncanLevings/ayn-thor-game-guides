@@ -94,7 +94,7 @@ Done when: you have the Up-Grade, the Shiny Stone and the Shell Bell.
 Done when: you have the Amulet Coin and both TMs.
 :::
 
-:::step{#s08-route-208-hearthome-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-039-jigglypuff,dex-042-golbat,dex-206-dunsparce,dex-223-remoraid,dex-235-smeargle,dex-281-kirlia,dex-300-skitty,dex-335-zangoose,dex-336-seviper,dex-375-metang,dex-400-bibarel" learn="hb:11-catching#the-pok-radar"}
+:::step{#s08-route-208-hearthome-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-039-jigglypuff,dex-042-golbat,dex-206-dunsparce,dex-223-remoraid,dex-235-smeargle,dex-281-kirlia,dex-300-skitty,dex-335-zangoose,dex-336-seviper,dex-375-metang,dex-400-bibarel" learn="hb:11-catching#the-pok-radar" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch,dx04-evolutions-2-special" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon on Route 208 and in Mt. Coronet
 Times of day don't matter here.
 

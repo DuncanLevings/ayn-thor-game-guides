@@ -11,7 +11,7 @@ With all sixteen Plates and a complete Pokédex, the old woman in Hearthome give
 
 ::area[Hearthome City]{ends="you have the Azure Flute"}
 
-:::step{#a03-arceus-flute kind=unlock priority=optional est=10m grants="The Azure Flute, which calls Arceus" ifSkipped="Arceus can't be caught, and the full Pokédex stays one short." learn="hb:18-type-masters-and-arceus#the-azure-flute"}
+:::step{#a03-arceus-flute kind=unlock priority=optional est=10m grants="The Azure Flute, which calls Arceus" ifSkipped="Arceus can't be caught, and the full Pokédex stays one short." learn="hb:18-type-masters-and-arceus#the-azure-flute" affects="a03-arceus-arceus"}
 ### Get the Azure Flute
 1. Fly to **Hearthome City** and enter the **Foreign Building**. Talk to the **old woman** with all sixteen **Plates** in your Bag.
 2. She sets her second task: complete the Pokédex. If you finished the Pokédex check, talk to her again straight away.

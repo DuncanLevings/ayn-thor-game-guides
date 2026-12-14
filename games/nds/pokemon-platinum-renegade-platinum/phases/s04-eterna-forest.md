@@ -102,7 +102,7 @@ Done when: you have both items and a Beedrill.
 Done when: you're in Eterna City.
 :::
 
-:::step{#s04-eterna-forest-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-016-pidgey,dex-046-paras,dex-048-venonat,dex-079-slowpoke,dex-083-farfetchd,dex-163-hoothoot,dex-179-mareep,dex-183-marill,dex-187-hoppip,dex-193-yanma,dex-198-murkrow,dex-200-misdreavus,dex-267-beautifly,dex-269-dustox,dex-276-taillow,dex-290-nincada,dex-313-volbeat,dex-314-illumise,dex-418-buizel,dex-422-shellos,dex-427-buneary,dex-453-croagunk" learn="hb:11-catching#time-of-day"}
+:::step{#s04-eterna-forest-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-016-pidgey,dex-046-paras,dex-048-venonat,dex-079-slowpoke,dex-083-farfetchd,dex-163-hoothoot,dex-179-mareep,dex-183-marill,dex-187-hoppip,dex-193-yanma,dex-198-murkrow,dex-200-misdreavus,dex-267-beautifly,dex-269-dustox,dex-276-taillow,dex-290-nincada,dex-313-volbeat,dex-314-illumise,dex-418-buizel,dex-422-shellos,dex-427-buneary,dex-453-croagunk" learn="hb:11-catching#time-of-day" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch,dx04-evolutions-2-special" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon of Route 205 and Eterna Forest
 Battles in the forest are single again now Cheryl has gone.
 

@@ -10,7 +10,7 @@ The Trainer Card star needs one Master Rank win in any category. This plan uses 
 
 ::area[Getting ready]{ends="your contest Milotic holds the Blue Scarf"}
 
-:::step{#c01-contest-prep-pick at="Start here" kind=prep priority=optional est=15m learn="hb:12-evolution#stones-and-held-items"}
+:::step{#c01-contest-prep-pick at="Start here" kind=prep priority=optional est=15m learn="hb:12-evolution#stones-and-held-items" affects="c01-contest-prep-berries,c01-contest-prep-moves,c02-contest-normal-great-ranks,c03-contest-ultra-master-ultra,c03-contest-ultra-master-master" ifSkipped="No contest Milotic, so the Beauty contest steps can't follow."}
 ### Catch a contest Feebas
 1. Fish with any rod in the lake on **Mt. Coronet B1F** (below the first floor): a **Feebas** bites every time.
 2. A nature that likes and dislikes nothing (**Hardy**, **Docile**, **Serious**, **Bashful**, **Quirky**) is best. Any other nature still works, a little lower.
@@ -19,7 +19,7 @@ The Trainer Card star needs one Master Rank win in any category. This plan uses 
 Done when: you have a Feebas that has never eaten a Poffin.
 :::
 
-:::step{#c01-contest-prep-berries at="Once you have Feebas" kind=grind priority=optional est=25m grants="A Beauty condition near 190 with full sheen" ifSkipped="No contest wins or contest star." learn="hb:12-evolution#stones-and-held-items"}
+:::step{#c01-contest-prep-berries at="Once you have Feebas" kind=grind priority=optional est=25m grants="A Beauty condition near 190 with full sheen" ifSkipped="No contest wins or contest star." learn="hb:12-evolution#stones-and-held-items" affects="c01-contest-prep-moves,c02-contest-normal-great-ranks,c03-contest-ultra-master-ultra,c03-contest-ultra-master-master"}
 ### Buy the Poffins and feed them
 1. In the **Veilstone Dept. Store** basement, buy these from the Poffin seller (₽6,400 each, ₽83,200 in all):
    - 4 **Spicy-Sour**

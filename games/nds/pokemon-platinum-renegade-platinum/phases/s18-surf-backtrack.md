@@ -73,7 +73,7 @@ Fly to each place and surf to the item. Use the Pokétch Dowsing app for the hid
 Done when: you've collected the items you want.
 :::
 
-:::step{#s18-surf-backtrack-catch at="Any time here" kind=collect priority=optional est=25m collects="dex-072-tentacool,dex-073-tentacruel,dex-082-magneton,dex-085-dodrio,dex-098-krabby,dex-126-magmar,dex-184-azumarill,dex-185-sudowoodo,dex-205-forretress,dex-222-corsola,dex-226-mantine,dex-284-masquerain,dex-310-manectric,dex-366-clamperl,dex-370-luvdisc,dex-416-vespiquen,dex-435-skuntank,dex-458-mantyke" learn="hb:11-catching#fishing-rods"}
+:::step{#s18-surf-backtrack-catch at="Any time here" kind=collect priority=optional est=25m collects="dex-072-tentacool,dex-073-tentacruel,dex-082-magneton,dex-085-dodrio,dex-098-krabby,dex-126-magmar,dex-184-azumarill,dex-185-sudowoodo,dex-205-forretress,dex-222-corsola,dex-226-mantine,dex-284-masquerain,dex-310-manectric,dex-366-clamperl,dex-370-luvdisc,dex-416-vespiquen,dex-435-skuntank,dex-458-mantyke" learn="hb:11-catching#fishing-rods" affects="dx03-evolutions-1-catch,dx04-evolutions-2-special" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: surf and fish for the new Pokémon
 Times of day don't matter here.
 

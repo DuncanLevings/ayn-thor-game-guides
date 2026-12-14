@@ -11,7 +11,7 @@ A sick boy in Canalave City leads you to both islands: Cresselia first, then Dar
 
 ::area[Fullmoon Island]{ends="Cresselia is caught"}
 
-::::step{#p10-cresselia-darkrai-cresselia kind=collect priority=optional est=25m achievement="lunar-blessing" collects="dex-488-cresselia" grants="Cresselia, the Lunar Wing and its achievement" ifSkipped="No Cresselia, and Darkrai stays out of reach." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p10-cresselia-darkrai-cresselia kind=collect priority=optional est=25m achievement="lunar-blessing" collects="dex-488-cresselia" grants="Cresselia, the Lunar Wing and its achievement" ifSkipped="No Cresselia, and Darkrai stays out of reach." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p10-cresselia-darkrai-member-card,p10-cresselia-darkrai-darkrai"}
 ### Catch Cresselia
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
 1. Fly to **Canalave City** and enter the house next to the harbour. Talk to the boy lying in bed.
@@ -35,7 +35,7 @@ Done when: Cresselia shows as caught in the Pokédex.
 
 ::area[Newmoon Island]{ends="Darkrai is caught"}
 
-:::step{#p10-cresselia-darkrai-member-card at="Back in Canalave" kind=unlock priority=optional est=10m grants="The Member Card, which leads to Darkrai" ifSkipped="Darkrai can't be reached."}
+:::step{#p10-cresselia-darkrai-member-card at="Back in Canalave" kind=unlock priority=optional est=10m grants="The Member Card, which leads to Darkrai" ifSkipped="Darkrai can't be reached." affects="p10-cresselia-darkrai-darkrai"}
 ### Heal the boy and get the Member Card
 1. Back in **Canalave City**, talk to the boy in bed again with the **Lunar Wing**: it wakes him from his nightmares.
 2. Fly to **Snowpoint City** and walk down **Route 217** to the dark house. Talk to the woman inside: she gives you the **Member Card**.

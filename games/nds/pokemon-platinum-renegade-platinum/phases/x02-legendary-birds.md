@@ -11,7 +11,7 @@ Two level 60 birds behind portals; Moltres waits in Victory Road, later.
 
 ::area[Portals]{ends="both birds are caught"}
 
-::::step{#x02-legendary-birds-articuno at="First bird" kind=collect priority=optional est=25m achievement="permafrost-plumage" collects="dex-144-articuno" grants="Articuno and the Permafrost Plumage achievement" ifSkipped="Articuno waits at its portal for any later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#x02-legendary-birds-articuno at="First bird" kind=collect priority=optional est=25m achievement="permafrost-plumage" collects="dex-144-articuno" grants="Articuno and the Permafrost Plumage achievement" ifSkipped="Articuno waits at its portal for any later visit." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p12-lugia-ho-oh-lugia,p12-lugia-ho-oh-ho-oh"}
 ### Catch Articuno on the Mt. Coronet summit
 **Prep:** you need to have spoken to Rowan after the Distortion World. Bring 20 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that can cause sleep or paralysis. Don't use the Master Ball.
 1. Go up Mt. Coronet to the snowy slopes outside, with a Pokémon that knows Rock Climb.
@@ -33,7 +33,7 @@ Two level 60 birds behind portals; Moltres waits in Victory Road, later.
 Done when: Articuno shows as caught in the Pokédex.
 ::::
 
-::::step{#x02-legendary-birds-zapdos at="Second bird" kind=collect priority=optional est=25m achievement="thunderstorm-flap" collects="dex-145-zapdos" grants="Zapdos and the Thunderstorm Flap achievement" ifSkipped="Zapdos waits at its portal for any later visit."}
+::::step{#x02-legendary-birds-zapdos at="Second bird" kind=collect priority=optional est=25m achievement="thunderstorm-flap" collects="dex-145-zapdos" grants="Zapdos and the Thunderstorm Flap achievement" ifSkipped="Zapdos waits at its portal for any later visit." affects="p12-lugia-ho-oh-lugia,p12-lugia-ho-oh-ho-oh"}
 ### Catch Zapdos at Valley Windworks
 **Prep:** the same supplies as for Articuno. Don't use the Master Ball.
 1. Fly to Floaroma Town and walk to **Valley Windworks**.

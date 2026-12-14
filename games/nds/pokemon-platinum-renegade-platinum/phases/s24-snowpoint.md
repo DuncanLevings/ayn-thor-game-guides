@@ -35,7 +35,7 @@ Done when: you're in Snowpoint City.
 
 ::area[Snowpoint City]{ends="the temple guards let you in"}
 
-:::step{#s24-snowpoint-snowpoint at="On arrival" kind=collect priority=recommended est=10m grants="Super Rod" ifSkipped="Super Rod catches wait until you come back for it." learn="hb:11-catching#fishing-rods"}
+:::step{#s24-snowpoint-snowpoint at="On arrival" kind=collect priority=recommended est=10m grants="Super Rod" ifSkipped="Super Rod catches wait until you come back for it." learn="hb:11-catching#fishing-rods" affects="s26-galactic-hq-catch,s27-spear-pillar-catch,s29-sunyshore-catch,x06-rod-tour-catch"}
 ### Get the Super Rod and see the evolution item seller
 1. In the **east house**, a fisherman gives you the **Super Rod**. (All move tutors are in one house on Route 212: [move tutors](hb:13-moves-and-tms#move-tutors).)
 2. In the **top-left house**, a woman sells evolution items you can't buy anywhere else, at ₽10,000 each: Dragon Scale, Dubious Disc, Electirizer, Magmarizer, Prism Scale, Protector, Razor Claw, Razor Fang, Reaper Cloth and Up-Grade.
@@ -102,7 +102,7 @@ After the battle, Candice gives you **HM08 Rock Climb**. You can use it outside 
 Done when: Regigigas shows as caught in the Pokédex and you have HM08.
 ::::
 
-:::step{#s24-snowpoint-catch at="After the temple" kind=collect priority=optional est=20m collects="dex-124-jynx,dex-221-piloswine,dex-362-glalie,dex-460-abomasnow,dex-461-weavile,dex-478-froslass" grants="Six new Pokédex entries" ifSkipped="Catch them on a later visit; they stay here." learn="hb:11-catching#the-pok-radar"}
+:::step{#s24-snowpoint-catch at="After the temple" kind=collect priority=optional est=20m collects="dex-124-jynx,dex-221-piloswine,dex-362-glalie,dex-460-abomasnow,dex-461-weavile,dex-478-froslass" grants="Six new Pokédex entries" ifSkipped="Catch them on a later visit; they stay here." learn="hb:11-catching#the-pok-radar" affects="dx04-evolutions-2-special"}
 ### Optional: catch the new Pokémon of the north
 1. **Route 217** and **Acuity Lakefront**: **Piloswine** (about 3 in 10), **Glalie**, **Jynx** and **Abomasnow** (each about 1 in 10).
 2. **Froslass**: use the **Poké Radar** on Route 217 or Acuity Lakefront.

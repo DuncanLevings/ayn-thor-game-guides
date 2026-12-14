@@ -11,7 +11,7 @@ Steven, in his house in Oreburgh City, opens three quests in turn under the **Qu
 
 ::area[Steven and Fullmoon Island]{ends="Latias and Latios are caught"}
 
-:::step{#p11-latis-weather-trio-soul-dew at="On arrival" kind=unlock priority=optional est=10m grants="The Soul Dew, which calls Latias and Latios" ifSkipped="No Lati twins, and no orbs for Kyogre, Groudon and Rayquaza."}
+:::step{#p11-latis-weather-trio-soul-dew at="On arrival" kind=unlock priority=optional est=10m grants="The Soul Dew, which calls Latias and Latios" ifSkipped="No Lati twins, and no orbs for Kyogre, Groudon and Rayquaza." affects="p11-latis-weather-trio-latias,p11-latis-weather-trio-latios,p11-latis-weather-trio-orbs,p11-latis-weather-trio-kyogre,p11-latis-weather-trio-groudon,p11-latis-weather-trio-rayquaza"}
 ### Show Steven the Magma Stone
 1. Fly to **Oreburgh City** and enter **Steven's house**, where he gave you Beldum.
 2. Talk to him, choose **Quests**, and hand over the **Magma Stone** from Heatran.
@@ -20,7 +20,7 @@ Steven, in his house in Oreburgh City, opens three quests in turn under the **Qu
 Done when: you have the Soul Dew.
 :::
 
-::::step{#p11-latis-weather-trio-latias at="First encounter" kind=collect priority=optional est=25m achievement="refracting-light" collects="dex-380-latias" grants="Latias and its achievement" ifSkipped="Steven won't give you the orbs." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p11-latis-weather-trio-latias at="First encounter" kind=collect priority=optional est=25m achievement="refracting-light" collects="dex-380-latias" grants="Latias and its achievement" ifSkipped="Steven won't give you the orbs." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p11-latis-weather-trio-orbs,p11-latis-weather-trio-kyogre,p11-latis-weather-trio-groudon,p11-latis-weather-trio-rayquaza"}
 ### Catch Latias
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
 1. Sail to **Fullmoon Island** from Canalave's harbour and walk into the grove where Cresselia was. A glowing **rock** stands there now.
@@ -39,7 +39,7 @@ Done when: you have the Soul Dew.
 Done when: Latias shows as caught in the Pokédex.
 ::::
 
-::::step{#p11-latis-weather-trio-latios at="Second encounter" kind=collect priority=optional est=25m achievement="jet-plane" collects="dex-381-latios" grants="Latios and its achievement" ifSkipped="Steven won't give you the orbs." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p11-latis-weather-trio-latios at="Second encounter" kind=collect priority=optional est=25m achievement="jet-plane" collects="dex-381-latios" grants="Latios and its achievement" ifSkipped="Steven won't give you the orbs." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p11-latis-weather-trio-orbs,p11-latis-weather-trio-kyogre,p11-latis-weather-trio-groudon,p11-latis-weather-trio-rayquaza"}
 ### Catch Latios
 1. Talk to the same rock, **save**, and choose **Blue**.
 
@@ -57,7 +57,7 @@ Done when: Latios shows as caught in the Pokédex.
 
 ::area[The three orbs]{ends="Kyogre, Groudon and Rayquaza are caught"}
 
-:::step{#p11-latis-weather-trio-orbs at="Back with Steven" kind=unlock priority=optional est=10m grants="The Blue, Red and Jade Orbs, which call Kyogre, Groudon and Rayquaza" ifSkipped="None of the three can be caught."}
+:::step{#p11-latis-weather-trio-orbs at="Back with Steven" kind=unlock priority=optional est=10m grants="The Blue, Red and Jade Orbs, which call Kyogre, Groudon and Rayquaza" ifSkipped="None of the three can be caught." affects="p11-latis-weather-trio-kyogre,p11-latis-weather-trio-groudon,p11-latis-weather-trio-rayquaza"}
 ### Get the three orbs from Steven
 1. Put **Latias** and **Latios** in your party, go back to Steven and choose **Quests**. He asks about Regirock, Regice and Registeel next.
 2. Swap **Regirock**, **Regice** and **Registeel** into your party (from the Regi caves phase) and talk to him again under **Quests**.

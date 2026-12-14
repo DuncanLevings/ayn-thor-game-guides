@@ -11,7 +11,7 @@ Ten species only bite on the Super Rod in waters you passed earlier.
 
 ::area[Sinnoh's waters]{ends="all ten are caught"}
 
-:::step{#x06-rod-tour-catch kind=collect priority=optional est=70m collects="dex-061-poliwhirl,dex-091-cloyster,dex-119-seaking,dex-171-lanturn,dex-319-sharpedo,dex-340-whiscash,dex-342-crawdaunt,dex-367-huntail,dex-368-gorebyss,dex-457-lumineon" grants="Ten new Pokédex entries" ifSkipped="Nothing: these waters don't change." learn="hb:11-catching#fishing-rods"}
+:::step{#x06-rod-tour-catch kind=collect priority=optional est=70m collects="dex-061-poliwhirl,dex-091-cloyster,dex-119-seaking,dex-171-lanturn,dex-319-sharpedo,dex-340-whiscash,dex-342-crawdaunt,dex-367-huntail,dex-368-gorebyss,dex-457-lumineon" grants="Ten new Pokédex entries" ifSkipped="Nothing: these waters don't change." learn="hb:11-catching#fishing-rods" affects="dx03-evolutions-1-catch"}
 ### Fish for the Super Rod species
 Fly to each place and fish with the **Super Rod**. Gyarados makes up most of the other bites. One stop per species is enough; the rates are per bite.
 1. **Twinleaf Town**: **Poliwhirl** (about 1 in 3).

@@ -81,7 +81,7 @@ Done when: you reach Sandgem Town.
 Done when: the Pokédex is in your menu.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-radar-briefcase at="After the Pokédex" kind=collect priority=recommended est=5m achievement="new-sprouts" collects="dex-387-turtwig,dex-393-piplup" learn="hb:11-catching#the-pok-radar"}
+:::step{#s01-twinleaf-to-jubilife-radar-briefcase at="After the Pokédex" kind=collect priority=recommended est=5m achievement="new-sprouts" collects="dex-387-turtwig,dex-393-piplup" learn="hb:11-catching#the-pok-radar" affects="dx04-evolutions-2-catch,s01-twinleaf-to-jubilife-radar,s02-oreburgh-catch,s03-floaroma-windworks-catch,s04-eterna-forest-catch,s05-eterna-route-216-catch,s07-cycling-road-wayward-catch,s08-route-208-hearthome-catch,s10-route-212-north-catch,s11-route-209-solaceon-catch,s12-veilstone-catch,s14-routes-214-213-catch,s16-route-212-south-catch,s17-celestic-catch,s24-snowpoint-catch,s26-galactic-hq-catch,s27-spear-pillar-catch,s29-sunyshore-catch,dx01-radar-sweep-catch,dx01-radar-sweep-east,dx01-radar-sweep-north" ifSkipped="No Poké Radar for the Radar catches, and no Turtwig or Piplup to evolve later, until you come back to Sandgem."}
 ### Take the other two starters and the Poké Radar
 Take the starters now: the briefcase can misbehave if you leave it until late in the story.
 
@@ -153,7 +153,7 @@ Done when: you reach Jubilife City.
 Done when: you have the Town Map, the Egg and the Pokétch.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-kanto-starters at="Once in town" kind=collect priority=recommended est=8m achievement="rgb-palette" collects="dex-001-bulbasaur,dex-004-charmander,dex-007-squirtle"}
+:::step{#s01-twinleaf-to-jubilife-kanto-starters at="Once in town" kind=collect priority=recommended est=8m achievement="rgb-palette" collects="dex-001-bulbasaur,dex-004-charmander,dex-007-squirtle" affects="dx04-evolutions-2-catch" ifSkipped="Those starters can't be evolved later, so their evolved forms stay missing."}
 ### Win Bulbasaur, Charmander and Squirtle
 1. In the **Pokémon Center**, deposit Pokémon at the PC until you have three or fewer in your party. Keep Chimchar.
 2. Talk to the **interviewer** at the top left and agree to her quiz. Answer: **Yes**, **No**, **No**, **Yes**, then **Yes** when she asks if you can beat her. A wrong answer only lets you try again.
@@ -163,7 +163,7 @@ Done when: you have the Town Map, the Egg and the Pokétch.
 Done when: Bulbasaur, Charmander and Squirtle are yours.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-old-rod at="On the west side" kind=unlock priority=recommended est=3m}
+:::step{#s01-twinleaf-to-jubilife-old-rod at="On the west side" kind=unlock priority=recommended est=3m affects="s01-twinleaf-to-jubilife-fishing,s02-oreburgh-catch,s03-floaroma-windworks-catch,s05-eterna-route-216-catch,s08-route-208-hearthome-catch" ifSkipped="Fishing catches wait until you come back to Route 218 for the rod."}
 ### Get the Old Rod
 1. Leave Jubilife by its west gate, toward Route 218.
 2. In the gatehouse, the fisherman gives you the **Old Rod** and ten **Dive Balls** (better than Poké Balls on Pokémon you fish up or meet while surfing).
@@ -172,7 +172,7 @@ Done when: Bulbasaur, Charmander and Squirtle are yours.
 Done when: the Old Rod is in your Key Items.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-016-pidgey,dex-019-rattata,dex-029-nidoranf,dex-032-nidoranm,dex-054-psyduck,dex-058-growlithe,dex-161-sentret,dex-163-hoothoot,dex-261-poochyena,dex-263-zigzagoon,dex-278-wingull,dex-283-surskit,dex-298-azurill,dex-396-starly,dex-399-bidoof,dex-401-kricketot,dex-403-shinx,dex-412-burmy" learn="hb:11-catching#time-of-day"}
+:::step{#s01-twinleaf-to-jubilife-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-016-pidgey,dex-019-rattata,dex-029-nidoranf,dex-032-nidoranm,dex-054-psyduck,dex-058-growlithe,dex-161-sentret,dex-163-hoothoot,dex-261-poochyena,dex-263-zigzagoon,dex-278-wingull,dex-283-surskit,dex-298-azurill,dex-396-starly,dex-399-bidoof,dex-401-kricketot,dex-403-shinx,dex-412-burmy" learn="hb:11-catching#time-of-day" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the wild Pokémon of Routes 201 and 202 and Lake Verity
 Buy **Poké Balls** at the Jubilife Poké Mart (₽50 each). Weaken each Pokémon to about half its HP first.
 
@@ -185,7 +185,7 @@ Any species that doesn't fit the time now can wait: these routes are a short rid
 Done when: every species above shows as caught in the Pokédex, or you leave the rest for later.
 :::
 
-:::step{#s01-twinleaf-to-jubilife-radar at="Once you have the Radar" kind=collect priority=optional est=10m collects="dex-084-doduo,dex-228-houndour,dex-360-wynaut" learn="hb:11-catching#the-pok-radar"}
+:::step{#s01-twinleaf-to-jubilife-radar at="Once you have the Radar" kind=collect priority=optional est=10m collects="dex-084-doduo,dex-228-houndour,dex-360-wynaut" learn="hb:11-catching#the-pok-radar" affects="dx04-evolutions-2-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: find Doduo, Houndour and Wynaut with the Poké Radar
 These three appear only with the Radar.
 

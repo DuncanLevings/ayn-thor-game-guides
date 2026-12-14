@@ -11,7 +11,7 @@ Only needed if Giratina fainted or fled in the Distortion World; the Griseous Or
 
 ::area[Turnback Cave]{ends="you leave Turnback Cave"}
 
-:::step{#p04-turnback-cave-cave at="On arrival" kind=story priority=optional est=20m learn="hb:19-distortion-world#moving-in-the-distortion-world"}
+:::step{#p04-turnback-cave-cave at="On arrival" kind=story priority=optional est=20m learn="hb:19-distortion-world#moving-in-the-distortion-world" affects="p04-turnback-cave-giratina,p04-turnback-cave-griseous-orb" ifSkipped="Giratina's chamber and the Griseous Orb stay out of reach."}
 ### Reach the third pillar in Turnback Cave
 1. Fly to Veilstone City, walk south onto Route 214 and take **Spring Path** east to **Sendoff Spring**. The way into **Turnback Cave** is open.
 2. Each room has doors on several sides, and each door leads to a random room. Some rooms hold a **pillar**.

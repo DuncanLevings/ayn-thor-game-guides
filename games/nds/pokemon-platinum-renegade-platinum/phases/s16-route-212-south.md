@@ -33,7 +33,7 @@ The **tutor house** on Route 212 south holds every move tutor in the game. In th
 Done when: you've checked each tutor's moves against your team.
 :::
 
-:::step{#s16-route-212-south-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-023-ekans,dex-024-arbok,dex-088-grimer,dex-089-muk,dex-109-koffing,dex-110-weezing,dex-271-lombre,dex-421-cherrim" learn="hb:11-catching#the-pok-radar"}
+:::step{#s16-route-212-south-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-023-ekans,dex-024-arbok,dex-088-grimer,dex-089-muk,dex-109-koffing,dex-110-weezing,dex-271-lombre,dex-421-cherrim" learn="hb:11-catching#the-pok-radar" affects="dx03-evolutions-1-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon on Route 212 south
 Times of day don't matter here.
 

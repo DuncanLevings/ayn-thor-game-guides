@@ -74,7 +74,7 @@ Done when: you have HM04 Strength.
 Done when: Byron has gone back to Canalave.
 :::
 
-:::step{#s21-iron-island-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-112-rhydon,dex-208-steelix,dex-211-qwilfish,dex-305-lairon" learn="hb:12-evolution#stones-and-held-items"}
+:::step{#s21-iron-island-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-112-rhydon,dex-208-steelix,dex-211-qwilfish,dex-305-lairon" learn="hb:12-evolution#stones-and-held-items" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the Iron Island Pokémon
 Times of day don't matter here.
 

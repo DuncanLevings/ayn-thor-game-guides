@@ -45,7 +45,7 @@ Done when: the man at the north exit has sent you to Route 224.
 Done when: you have TM68.
 :::
 
-::::step{#s30-victory-road-moltres at="Deep inside" kind=collect priority=optional est=25m achievement="flaming-wings" collects="dex-146-moltres" grants="Moltres and the Flaming Wings achievement" ifSkipped="Moltres waits at its portal for any later visit." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#s30-victory-road-moltres at="Deep inside" kind=collect priority=optional est=25m achievement="flaming-wings" collects="dex-146-moltres" grants="Moltres and the Flaming Wings achievement" ifSkipped="Moltres waits at its portal for any later visit." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p12-lugia-ho-oh-lugia,p12-lugia-ho-oh-ho-oh"}
 ### Catch Moltres at the Victory Road portal
 **Prep:** you need to have spoken to Rowan after the Distortion World, and a Pokémon with **Rock Climb**. Bring 20 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that can cause sleep or paralysis. Don't use the Master Ball.
 1. In Victory Road, find the small room reached from the last big area. A **portal** stands inside: talk to it to fight Moltres.

@@ -10,7 +10,7 @@ Enter at the Hearthome Contest Hall reception. Losing costs nothing: just enter 
 
 ::area[Hearthome Contest Hall]{ends="you've won Great Rank"}
 
-:::step{#c02-contest-normal-great-ranks kind=grind priority=optional est=40m grants="Beauty Normal and Great Rank wins" ifSkipped="Ultra and Master Rank stay locked."}
+:::step{#c02-contest-normal-great-ranks kind=grind priority=optional est=40m grants="Beauty Normal and Great Rank wins" ifSkipped="Ultra and Master Rank stay locked." affects="c03-contest-ultra-master-ultra,c03-contest-ultra-master-master"}
 ### Win Beauty Normal and Great Rank
 1. Enter **Beauty**, **Normal Rank** with Milotic holding the **Blue Scarf**.
 2. **Visual:** dress it to fit the theme with as many matching accessories as allowed.

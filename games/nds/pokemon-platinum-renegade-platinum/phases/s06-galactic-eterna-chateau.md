@@ -87,7 +87,7 @@ Done when: TM46 is in your Bag.
 
 ::area[Old Chateau]{ends="you've finished the Old Chateau"}
 
-:::step{#s06-galactic-eterna-chateau-chateau-items at="On arrival" kind=collect priority=optional est=10m}
+:::step{#s06-galactic-eterna-chateau-chateau-items at="On arrival" kind=collect priority=optional est=10m affects="x04-mythicals-mew-jirachi-mew" ifSkipped="No Old Gateau, so the Mew chain stalls until you fetch one."}
 ### Collect the Old Chateau items
 The **Old Chateau** is the mansion in the north-east of **Eterna Forest**: leave Eterna west onto Route 205, enter the forest, and head for the gate on its north-east side.
 
@@ -139,7 +139,7 @@ Wash Rotom is a strong all-round choice: with Levitate, Water and Electric leave
 Done when: Rotom is in the form you want.
 :::
 
-:::step{#s06-galactic-eterna-chateau-catch at="Any time here" kind=collect priority=optional est=10m collects="dex-020-raticate,dex-092-gastly,dex-093-haunter,dex-353-shuppet,dex-355-duskull" learn="hb:11-catching#catch-rates-and-balls"}
+:::step{#s06-galactic-eterna-chateau-catch at="Any time here" kind=collect priority=optional est=10m collects="dex-020-raticate,dex-092-gastly,dex-093-haunter,dex-353-shuppet,dex-355-duskull" learn="hb:11-catching#catch-rates-and-balls" affects="dx03-evolutions-1-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the Old Chateau Pokémon
 Walk around inside the Chateau, at any time of day:
 - **Gastly** (common), **Duskull** and **Shuppet** (about 1 in 10 each)

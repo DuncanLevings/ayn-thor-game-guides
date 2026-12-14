@@ -78,7 +78,7 @@ The **Solaceon Ruins** are north of town. Rooms connect by stairs; only one rout
 Done when: you have HM05 and TM04.
 :::
 
-:::step{#s11-route-209-solaceon-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-017-pidgeotto,dex-037-vulpix,dex-052-meowth,dex-113-chansey,dex-164-noctowl,dex-201-unown,dex-209-snubbull,dex-277-swellow,dex-354-banette,dex-356-dusclops,dex-431-glameow,dex-432-purugly,dex-438-bonsly,dex-439-mimejr" learn="hb:11-catching#honey-trees"}
+:::step{#s11-route-209-solaceon-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-017-pidgeotto,dex-037-vulpix,dex-052-meowth,dex-113-chansey,dex-164-noctowl,dex-201-unown,dex-209-snubbull,dex-277-swellow,dex-354-banette,dex-356-dusclops,dex-431-glameow,dex-432-purugly,dex-438-bonsly,dex-439-mimejr" learn="hb:11-catching#honey-trees" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch,dx04-evolutions-2-special" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon on Route 209, in the Lost Tower and the Ruins
 Times of day don't matter here.
 

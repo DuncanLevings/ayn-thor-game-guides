@@ -22,7 +22,7 @@ Done when: your six are at 85 to 87 (the run's own experience can add levels bef
 
 ::area[Pokémon League]{ends="Cynthia is beaten"}
 
-::::step{#l01-league-rematch-1-aaron at="First battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
+::::step{#l01-league-rematch-1-aaron at="First battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here." affects="l01-league-rematch-1-bertha,l01-league-rematch-1-flint,l01-league-rematch-1-lucian,l01-league-rematch-1-run"}
 ### Defeat Aaron
 :::threats
 - Levels 83 and 84: **Yanmega** (Speed Boost), **Scizor** (Bullet Punch), **Heracross** (Guts; Close Combat, Stone Edge), **Scyther**, **Armaldo** (Earthquake, Stone Edge) and **Drapion** (Sniper with Scope Lens: frequent critical hits).
@@ -36,7 +36,7 @@ Done when: your six are at 85 to 87 (the run's own experience can add levels bef
 Done when: Aaron is beaten.
 ::::
 
-::::step{#l01-league-rematch-1-bertha at="Second battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
+::::step{#l01-league-rematch-1-bertha at="Second battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here." affects="l01-league-rematch-1-flint,l01-league-rematch-1-lucian,l01-league-rematch-1-run"}
 ### Defeat Bertha
 :::threats
 - Levels 84 and 85, in sandstorm: **Hippowdon** (Stealth Rock, Slack Off), **Swampert** (Mirror Coat), **Gliscor** (Double Team, Guillotine), **Tyranitar**, **Dugtrio** (Arena Trap: you can't switch out) and **Rhyperior** (Focus Sash; Rock Wrecker).
@@ -50,7 +50,7 @@ Done when: Aaron is beaten.
 Done when: Bertha is beaten.
 ::::
 
-::::step{#l01-league-rematch-1-flint at="Third battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
+::::step{#l01-league-rematch-1-flint at="Third battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here." affects="l01-league-rematch-1-lucian,l01-league-rematch-1-run"}
 ### Defeat Flint
 :::threats
 - Levels 85 and 86: **Ninetales** (Drought brings sun; Fire Blast, Solar Beam, Hypnosis), **Houndoom**, **Magmortar**, **Infernape** (Close Combat, Mach Punch), **Rapidash** and **Moltres** (Choice Scarf; Fire Blast, Hurricane).
@@ -64,7 +64,7 @@ Done when: Bertha is beaten.
 Done when: Flint is beaten.
 ::::
 
-::::step{#l01-league-rematch-1-lucian at="Fourth battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here."}
+::::step{#l01-league-rematch-1-lucian at="Fourth battle" kind=boss priority=optional est=12m grants="Progress through the rematch run" ifSkipped="The run ends here." affects="l01-league-rematch-1-run"}
 ### Defeat Lucian
 :::threats
 - Levels 86 and 87: **Mr. Mime** (Psychic and Fairy; screens), **Espeon** (Calm Mind, Baton Pass), **Gallade** (Swords Dance), **Metagross** (Explosion), **Alakazam** and **Latios** (Choice Specs; Draco Meteor).

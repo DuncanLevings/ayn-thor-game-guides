@@ -10,7 +10,7 @@ Same Milotic, same scarf, same two moves. Practice mode in the Contest Hall cost
 
 ::area[Hearthome Contest Hall]{ends="you've won Master Rank"}
 
-:::step{#c03-contest-ultra-master-ultra at="First contest" kind=grind priority=optional est=20m grants="The Beauty Ultra Rank win" ifSkipped="Master Rank stays locked."}
+:::step{#c03-contest-ultra-master-ultra at="First contest" kind=grind priority=optional est=20m grants="The Beauty Ultra Rank win" ifSkipped="Master Rank stays locked." affects="c03-contest-ultra-master-master"}
 ### Win Beauty Ultra Rank
 1. Enter **Beauty**, **Ultra Rank** with Milotic holding the **Blue Scarf**.
 2. Dress for the theme, match the dance, and alternate your two Beauty moves at the judge closest to full.

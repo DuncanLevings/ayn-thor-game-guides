@@ -11,7 +11,7 @@ Each Battleground day shows only a few trainers: check who is there first. The a
 
 ::area[Building the team]{ends="your team is ready"}
 
-:::step{#m03-battleground-ghost-team kind=grind priority=optional est=40m grants="A team of Ghost types at up to level 82" ifSkipped="The Fantina achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+:::step{#m03-battleground-ghost-team kind=grind priority=optional est=40m grants="A team of Ghost types at up to level 82" ifSkipped="The Fantina achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="m03-battleground-ghost-fight"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Gengar**, **Mismagius** (Ghost and Fairy here), **Dusknoir**, **Froslass**, **Rotom**, **Drifblim**, **Spiritomb**.
 2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **80**, two under the cap: the challenge counts levels after the battle, and the fight's own experience can add a level. The level 85 tier can overshoot, so use the level 75 tier near the top.

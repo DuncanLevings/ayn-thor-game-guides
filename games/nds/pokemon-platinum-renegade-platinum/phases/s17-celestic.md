@@ -81,7 +81,7 @@ Done when: Cyrus is beaten.
 Done when: a party Pokémon knows Surf.
 :::
 
-:::step{#s17-celestic-celestic at="After Surf" kind=collect priority=recommended est=10m}
+:::step{#s17-celestic-celestic at="After Surf" kind=collect priority=recommended est=10m affects="x05-celebi-celebi" ifSkipped="No GS Ball, so Celebi can't be called until you come back for it."}
 ### Collect Celestic's items and the GS Ball
 1. **GS Ball:** examine the small shrine in town and take the gold-and-silver ball from it. It's for **Celebi**, much later.
 2. In the north-west house, a man gives you a pair of glasses depending on the time: **Choice Specs** from 4:00 to 9:59, **BlackGlasses** from 10:00 to 19:59, **Wise Glasses** from 20:00 to 3:59. Come back at another time for the Choice Specs if you missed them.
@@ -94,7 +94,7 @@ Done when: you have the GS Ball and the Choice Specs.
 
 ::area[Route 211 east]{ends="you've finished catching"}
 
-:::step{#s17-celestic-catch kind=collect priority=optional est=20m collects="dex-022-fearow,dex-055-golduck,dex-067-machoke,dex-116-horsea,dex-227-skarmory,dex-334-altaria,dex-369-relicanth,dex-371-bagon,dex-372-shelgon,dex-426-drifblim" learn="hb:11-catching#fishing-rods"}
+:::step{#s17-celestic-catch kind=collect priority=optional est=20m collects="dex-022-fearow,dex-055-golduck,dex-067-machoke,dex-116-horsea,dex-227-skarmory,dex-334-altaria,dex-369-relicanth,dex-371-bagon,dex-372-shelgon,dex-426-drifblim" learn="hb:11-catching#fishing-rods" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon on Routes 210 north and 211 east
 Times of day don't matter here.
 

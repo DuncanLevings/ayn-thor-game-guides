@@ -20,7 +20,7 @@ The Battleground in the Survival Area opens after Stark Mountain, and a visit th
 Done when: Buck's grandfather has spoken to you.
 :::
 
-:::step{#p08-heatran-battleground-invitation at="Inside the Battleground" kind=collect priority=recommended est=5m grants="The Odd Invitation, which calls Mewtwo" ifSkipped="Mewtwo can't be caught."}
+:::step{#p08-heatran-battleground-invitation at="Inside the Battleground" kind=collect priority=recommended est=5m grants="The Odd Invitation, which calls Mewtwo" ifSkipped="Mewtwo can't be caught." affects="p09-mewtwo-deoxys-mewtwo,x09-shiny-legendary-1-resets,x09-shiny-legendary-2-resets,x09-shiny-legendary-3-resets,x09-shiny-legendary-4-resets,x09-shiny-legendary-5-resets,x09-shiny-legendary-6-resets"}
 ### Get the Odd Invitation
 1. In the Battleground, talk to the **nurse**.
 2. She gives you the **Odd Invitation**. Mewtwo's phase uses it.
@@ -30,7 +30,7 @@ Done when: you have the Odd Invitation.
 
 ::area[Stark Mountain]{ends="Heatran is caught"}
 
-::::step{#p08-heatran-battleground-heatran at="On arrival" kind=collect priority=recommended est=30m achievement="magma-storm" collects="dex-485-heatran" grants="Heatran, the Magma Stone and the Magma Storm achievement" ifSkipped="No Heatran, and no Magma Stone for Steven's quest later." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p08-heatran-battleground-heatran at="On arrival" kind=collect priority=recommended est=30m achievement="magma-storm" collects="dex-485-heatran" grants="Heatran, the Magma Stone and the Magma Storm achievement" ifSkipped="No Heatran, and no Magma Stone for Steven's quest later." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p11-latis-weather-trio-soul-dew,p11-latis-weather-trio-latias,p11-latis-weather-trio-latios,p11-latis-weather-trio-orbs,p11-latis-weather-trio-kyogre,p11-latis-weather-trio-groudon,p11-latis-weather-trio-rayquaza"}
 ### Catch Heatran
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
 1. Go back through **Stark Mountain** to the innermost room, where Charon was arrested. **Heatran** is there now.

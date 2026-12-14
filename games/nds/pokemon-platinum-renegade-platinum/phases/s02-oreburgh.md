@@ -83,7 +83,7 @@ Beldum arrives at level 10 knowing **Iron Head**, **Zen Headbutt**, **Take Down*
 Done when: Beldum is in your party.
 :::
 
-:::step{#s02-oreburgh-hoenn-starters at="Any time in town" kind=collect priority=recommended est=8m achievement="back-to-your-roots" collects="dex-252-treecko,dex-255-torchic,dex-258-mudkip"}
+:::step{#s02-oreburgh-hoenn-starters at="Any time in town" kind=collect priority=recommended est=8m achievement="back-to-your-roots" collects="dex-252-treecko,dex-255-torchic,dex-258-mudkip" affects="dx04-evolutions-2-catch" ifSkipped="Those starters can't be evolved later, so their evolved forms stay missing."}
 ### Win the Hoenn starters from the interviewer
 **Prep:** put spare Pokémon in the PC so you have **three free party slots**. Save first.
 
@@ -108,7 +108,7 @@ Spheal is an Ice and Water type with **Water Gun**, so it's another good attacke
 Done when: Gaia is in your party or PC.
 :::
 
-:::step{#s02-oreburgh-catch kind=collect priority=optional est=12m at="Before the mine" collects="dex-021-spearow,dex-041-zubat,dex-050-diglett,dex-063-abra,dex-066-machop,dex-074-geodude,dex-095-onix,dex-104-cubone,dex-111-rhyhorn,dex-204-pineco,dex-231-phanpy,dex-234-stantler,dex-246-larvitar,dex-270-lotad,dex-273-seedot,dex-293-whismur,dex-304-aron,dex-328-trapinch,dex-341-corphish,dex-447-riolu" learn="hb:11-catching#catch-rates-and-balls"}
+:::step{#s02-oreburgh-catch kind=collect priority=optional est=12m at="Before the mine" collects="dex-021-spearow,dex-041-zubat,dex-050-diglett,dex-063-abra,dex-066-machop,dex-074-geodude,dex-095-onix,dex-104-cubone,dex-111-rhyhorn,dex-204-pineco,dex-231-phanpy,dex-234-stantler,dex-246-larvitar,dex-270-lotad,dex-273-seedot,dex-293-whismur,dex-304-aron,dex-328-trapinch,dex-341-corphish,dex-447-riolu" learn="hb:11-catching#catch-rates-and-balls" affects="dx04-evolutions-2-catch,dx04-evolutions-2-special" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon around Oreburgh
 Times of day don't matter here.
 

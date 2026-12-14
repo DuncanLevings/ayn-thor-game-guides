@@ -11,7 +11,7 @@ Professor Oak in Eterna City hands out each wing when he sees the right three le
 
 ::area[Route 220]{ends="Lugia is caught"}
 
-::::step{#p12-lugia-ho-oh-lugia kind=collect priority=optional est=30m achievement="guardian-of-the-seas" collects="dex-249-lugia" grants="Lugia and its achievement" ifSkipped="Lugia waits on Route 220, and Oak won't give you the Rainbow Wing." learn="hb:17-legendaries#how-legendary-encounters-work"}
+::::step{#p12-lugia-ho-oh-lugia kind=collect priority=optional est=30m achievement="guardian-of-the-seas" collects="dex-249-lugia" grants="Lugia and its achievement" ifSkipped="Lugia waits on Route 220, and Oak won't give you the Rainbow Wing." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p12-lugia-ho-oh-ho-oh"}
 ### Catch Lugia
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, one that causes sleep or paralysis, and one that knows **Surf**. Don't use the Master Ball.
 1. Put **Articuno**, **Zapdos** and **Moltres** in your party.

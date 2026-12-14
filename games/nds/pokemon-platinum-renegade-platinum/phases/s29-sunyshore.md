@@ -98,7 +98,7 @@ Done when: the Beacon Badge is in your Trainer Case.
 Done when: Dahlia is beaten.
 ::::
 
-:::step{#s29-sunyshore-catch at="Any time here" kind=collect priority=optional est=25m collects="dex-099-kingler,dex-121-starmie,dex-143-snorlax,dex-180-flaaffy,dex-224-octillery,dex-301-delcatty,dex-321-wailord,dex-404-luxio" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit; these spots don't change." learn="hb:11-catching#fishing-rods"}
+:::step{#s29-sunyshore-catch at="Any time here" kind=collect priority=optional est=25m collects="dex-099-kingler,dex-121-starmie,dex-143-snorlax,dex-180-flaaffy,dex-224-octillery,dex-301-delcatty,dex-321-wailord,dex-404-luxio" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit; these spots don't change." learn="hb:11-catching#fishing-rods" affects="dx04-evolutions-2-catch"}
 ### Optional: catch the new Pokémon around Sunyshore
 1. **Route 222 grass**: **Luxio** and **Flaaffy** (each about 1 in 10). Use the **Poké Radar** for **Delcatty**.
 2. **Route 222 honey trees**: **Snorlax** (about 1 in 10 per honeyed tree; [honey trees](hb:11-catching#honey-trees)).

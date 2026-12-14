@@ -69,7 +69,7 @@ Done when: Gabite is caught, or at least you've seen it.
 
 ::area[Oreburgh City]{ends="you've revived the fossils"}
 
-:::step{#s07-cycling-road-wayward-fossils at="On arrival" kind=collect priority=recommended est=15m collects="dex-138-omanyte,dex-140-kabuto,dex-142-aerodactyl,dex-345-lileep,dex-347-anorith,dex-408-cranidos,dex-410-shieldon"}
+:::step{#s07-cycling-road-wayward-fossils at="On arrival" kind=collect priority=recommended est=15m collects="dex-138-omanyte,dex-140-kabuto,dex-142-aerodactyl,dex-345-lileep,dex-347-anorith,dex-408-cranidos,dex-410-shieldon" affects="dx04-evolutions-2-catch" ifSkipped="The fossil Pokémon and their evolutions stay missing until you revive them."}
 ### Revive the fossils in Oreburgh
 1. From Route 206's south end, walk west along **Route 207** to Oreburgh City. Pick up the **Hard Stone** on the way. Leave the rest of Route 207, to the east, for the next phase.
 2. Go into the **Mining Museum**. Give a fossil to the scientist at the counter, leave the building and come back in: it's now a level 20 Pokémon.
@@ -81,7 +81,7 @@ Showing an **Aerodactyl** to the scientist at the Underground Man's house in Ete
 Done when: all seven fossil Pokémon show as caught in the Pokédex.
 :::
 
-:::step{#s07-cycling-road-wayward-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-056-mankey,dex-207-gligar,dex-218-slugma,dex-240-magby,dex-266-silcoon,dex-268-cascoon,dex-302-sableye,dex-303-mawile,dex-322-numel,dex-324-torkoal,dex-325-spoink,dex-343-baltoy,dex-434-stunky" learn="hb:11-catching#honey-trees"}
+:::step{#s07-cycling-road-wayward-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-056-mankey,dex-207-gligar,dex-218-slugma,dex-240-magby,dex-266-silcoon,dex-268-cascoon,dex-302-sableye,dex-303-mawile,dex-322-numel,dex-324-torkoal,dex-325-spoink,dex-343-baltoy,dex-434-stunky" learn="hb:11-catching#honey-trees" affects="dx03-evolutions-1-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon of Route 206 and Wayward Cave
 Times of day don't matter here.
 

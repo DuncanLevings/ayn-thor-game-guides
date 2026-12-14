@@ -11,7 +11,7 @@ Each Battleground day shows only a few trainers: check who is there first. The a
 
 ::area[Building the team]{ends="your team is ready"}
 
-:::step{#m13-battleground-dragon-team kind=grind priority=optional est=40m grants="A team of Dragon types at up to level 82" ifSkipped="The Buck achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+:::step{#m13-battleground-dragon-team kind=grind priority=optional est=40m grants="A team of Dragon types at up to level 82" ifSkipped="The Buck achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="m13-battleground-dragon-fight"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Kingdra** (Water and Dragon), **Altaria** (Dragon and Fairy here), **Flygon** (Bug and Dragon here), **Ampharos** (Electric and Dragon here), **Sceptile** (Grass and Dragon here), **Charizard** (Fire and Dragon here), **Garchomp**, **Salamence**.
 2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **80**, two under the cap: the challenge counts levels after the battle, and the fight's own experience can add a level. The level 85 tier can overshoot, so use the level 75 tier near the top.

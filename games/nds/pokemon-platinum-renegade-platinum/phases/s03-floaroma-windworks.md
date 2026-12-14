@@ -57,7 +57,7 @@ Done when: you're in Floaroma Town.
 Done when: you have TM40 and the Sprayduck.
 :::
 
-:::step{#s03-floaroma-windworks-johto-starters at="After the town gifts" kind=collect priority=recommended est=8m achievement="souls-and-hearts" collects="dex-152-chikorita,dex-155-cyndaquil,dex-158-totodile"}
+:::step{#s03-floaroma-windworks-johto-starters at="After the town gifts" kind=collect priority=recommended est=8m achievement="souls-and-hearts" collects="dex-152-chikorita,dex-155-cyndaquil,dex-158-totodile" affects="dx04-evolutions-2-catch" ifSkipped="Those starters can't be evolved later, so their evolved forms stay missing."}
 ### Win the Johto starters from the interviewer
 **Prep:** put spare Pokémon in the PC so you have **three free party slots**, then save.
 
@@ -86,7 +86,7 @@ A **Grass-type Master** also stands in the meadow, by the house. Leave him for l
 Done when: the Works Key is in your Bag.
 :::
 
-:::step{#s03-floaroma-windworks-honey at="After the rescue" kind=collect priority=optional est=6m collects="dex-102-exeggcute,dex-114-tangela,dex-190-aipom,dex-285-shroomish,dex-287-slakoth,dex-420-cherubi,dex-446-munchlax" learn="hb:11-catching#honey-trees"}
+:::step{#s03-floaroma-windworks-honey at="After the rescue" kind=collect priority=optional est=6m collects="dex-102-exeggcute,dex-114-tangela,dex-190-aipom,dex-285-shroomish,dex-287-slakoth,dex-420-cherubi,dex-446-munchlax" learn="hb:11-catching#honey-trees" affects="dx03-evolutions-1-catch,dx04-evolutions-2-special" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch Pokémon from the honey trees
 In this game a honey tree gives you a Pokémon straight away. Spread Honey on the bark (stand at the tree and press **A**) and a battle starts at once.
 
@@ -147,7 +147,7 @@ Done when: your attackers are level 17 or more and you have Awakenings.
 Done when: Mars is beaten and the Windworks is free.
 ::::
 
-:::step{#s03-floaroma-windworks-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-010-caterpie,dex-013-weedle,dex-027-sandshrew,dex-043-oddish,dex-069-bellsprout,dex-081-magnemite,dex-090-shellder,dex-100-voltorb,dex-118-goldeen,dex-165-ledyba,dex-167-spinarak,dex-170-chinchou,dex-191-sunkern,dex-194-wooper,dex-239-elekid,dex-265-wurmple,dex-280-ralts,dex-296-makuhita,dex-309-electrike,dex-311-plusle,dex-312-minun,dex-315-roselia,dex-339-barboach,dex-406-budew,dex-417-pachirisu,dex-425-drifloon" learn="hb:11-catching#time-of-day"}
+:::step{#s03-floaroma-windworks-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-010-caterpie,dex-013-weedle,dex-027-sandshrew,dex-043-oddish,dex-069-bellsprout,dex-081-magnemite,dex-090-shellder,dex-100-voltorb,dex-118-goldeen,dex-165-ledyba,dex-167-spinarak,dex-170-chinchou,dex-191-sunkern,dex-194-wooper,dex-239-elekid,dex-265-wurmple,dex-280-ralts,dex-296-makuhita,dex-309-electrike,dex-311-plusle,dex-312-minun,dex-315-roselia,dex-339-barboach,dex-406-budew,dex-417-pachirisu,dex-425-drifloon" learn="hb:11-catching#time-of-day" affects="dx03-evolutions-1-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon of Routes 204 and the Windworks
 1. **Route 204**, any time: **Budew**, **Bellsprout**, **Ralts**, **Caterpie** and **Weedle**. Morning only (4:00 to 9:59): **Ledyba**. Day only (10:00 to 19:59): **Sunkern**. Night only (20:00 to 3:59): **Oddish** and **Spinarak**. **Wurmple** in the morning and daytime. Use the **Poké Radar** for **Roselia**.
 2. **Ravaged Path**: **Wooper**, **Sandshrew** and **Makuhita**. Fish with the Old Rod for **Barboach**.

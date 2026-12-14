@@ -11,7 +11,7 @@ No free healing between battles: Castle Points buy it.
 
 ::area[Battle Castle]{ends="you end the streak"}
 
-::::step{#f07-castle-silver-streak kind=boss priority=optional est=60m achievement="castle-valet" collects="print-castle-silver" grants="The Castle silver print" ifSkipped="No Castle print; gold continues the same streak, so it waits too" learn="hb:22-battle-frontier#battle-castle"}
+::::step{#f07-castle-silver-streak kind=boss priority=optional est=60m achievement="castle-valet" collects="print-castle-silver" grants="The Castle silver print" ifSkipped="No Castle print; gold continues the same streak, so it waits too" learn="hb:22-battle-frontier#battle-castle" affects="f08-castle-gold-streak"}
 ### Win 21 in the Battle Castle and beat Darach
 **Prep:** register **three** bulky Pokémon, ideally with a healing move or Leftovers: here they **aren't healed** between battles. Castle Points (CP) pay for healing, item rentals and a look at the next opponent. Save first.
 

@@ -56,7 +56,7 @@ Done when: Barry is beaten.
 Done when: you have TM48 and TM89.
 :::
 
-:::step{#s20-canalave-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-101-electrode,dex-122-mrmime,dex-125-electabuzz" learn="hb:12-evolution#stones-and-held-items"}
+:::step{#s20-canalave-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-101-electrode,dex-122-mrmime,dex-125-electabuzz" learn="hb:12-evolution#stones-and-held-items" affects="dx03-evolutions-1-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon on Route 218
 1. **Route 218** grass: **Mr. Mime**, **Electrode** and **Electabuzz** (about 1 in 10 each). **Floatzel**, **Gastrodon**, **Purugly**, **Ditto** and **Chatot** live here too.
 2. Fish here or in Canalave for **Staryu** (about 1 in 10).

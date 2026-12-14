@@ -11,7 +11,7 @@ Gardenia is not in her Gym: the road to Route 216 opens early.
 
 ::area[Eterna City]{ends="you leave Eterna east for Route 211"}
 
-:::step{#s05-eterna-route-216-eterna kind=collect priority=recommended est=15m achievement="prehistoric-treasures" learn="hb:12-evolution#stones-and-held-items"}
+:::step{#s05-eterna-route-216-eterna kind=collect priority=recommended est=15m achievement="prehistoric-treasures" learn="hb:12-evolution#stones-and-held-items" affects="s07-cycling-road-wayward-fossils,dx04-evolutions-2-catch" ifSkipped="No fossils to revive, so the fossil Pokémon and their evolutions stay missing."}
 ### Collect Eterna's gifts and the fossils
 1. Barry meets you and leads you to the old **statue** in the north of the city. **Cynthia** joins you there and gives you **HM01 Cut**. There are no small trees to cut in this game, so it's just a move you can teach.
 2. Stand directly **north of the statue**, facing it, and press **A** for the hidden **Draco Plate** (it boosts Dragon moves when held).
@@ -51,7 +51,7 @@ Chatot is a Normal and Flying type, so it's a useful Flying attacker against Gar
 Done when: Macaw is in your party or PC.
 :::
 
-:::step{#s05-eterna-route-216-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-035-clefairy,dex-147-dratini,dex-173-cleffa,dex-177-natu,dex-215-sneasel,dex-216-teddiursa,dex-220-swinub,dex-225-delibird,dex-236-tyrogue,dex-238-smoochum,dex-299-nosepass,dex-307-meditite,dex-333-swablu,dex-337-lunatone,dex-338-solrock,dex-358-chimecho,dex-433-chingling,dex-436-bronzor,dex-459-snover" learn="hb:11-catching#fishing-rods"}
+:::step{#s05-eterna-route-216-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-035-clefairy,dex-147-dratini,dex-173-cleffa,dex-177-natu,dex-215-sneasel,dex-216-teddiursa,dex-220-swinub,dex-225-delibird,dex-236-tyrogue,dex-238-smoochum,dex-299-nosepass,dex-307-meditite,dex-333-swablu,dex-337-lunatone,dex-338-solrock,dex-358-chimecho,dex-433-chingling,dex-436-bronzor,dex-459-snover" learn="hb:11-catching#fishing-rods" affects="dx04-evolutions-2-catch,dx04-evolutions-2-special" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon around Eterna and Mt. Coronet
 Times of day don't matter here.
 

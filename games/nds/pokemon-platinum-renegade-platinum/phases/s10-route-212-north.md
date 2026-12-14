@@ -58,7 +58,7 @@ Saturn leaves with what he came for. Barry heads off to Solaceon Town, and Mr. B
 Done when: Saturn has left.
 ::::
 
-:::step{#s10-route-212-north-manaphy-egg at="After Saturn" kind=collect priority=recommended est=5m achievement="prince-of-the-sea" collects="dex-490-manaphy" learn="hb:16-breeding"}
+:::step{#s10-route-212-north-manaphy-egg at="After Saturn" kind=collect priority=recommended est=5m achievement="prince-of-the-sea" collects="dex-490-manaphy" learn="hb:16-breeding" affects="dx05-phione-dex-check-phione" ifSkipped="No Manaphy, so Phione can't be bred."}
 ### Take the Manaphy Egg
 1. Make sure you have **five or fewer** Pokémon in your party.
 2. Go into Mr. Backlot's **office**. His assistant gives you a blue **Egg**: it hatches into **Manaphy**.
@@ -70,7 +70,7 @@ Done when: Manaphy has hatched.
 
 ::area[Trophy Garden]{ends="you leave the Trophy Garden"}
 
-:::step{#s10-route-212-north-catch kind=collect priority=optional est=15m collects="dex-025-pikachu,dex-044-gloom,dex-070-weepinbell,dex-172-pichu,dex-174-igglybuff,dex-175-togepi,dex-274-nuzleaf,dex-351-castform,dex-397-staravia,dex-440-happiny" learn="hb:11-catching#the-pok-radar"}
+:::step{#s10-route-212-north-catch kind=collect priority=optional est=15m collects="dex-025-pikachu,dex-044-gloom,dex-070-weepinbell,dex-172-pichu,dex-174-igglybuff,dex-175-togepi,dex-274-nuzleaf,dex-351-castform,dex-397-staravia,dex-440-happiny" learn="hb:11-catching#the-pok-radar" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the Trophy Garden and Route 212 Pokémon
 The **Trophy Garden** is the garden behind the Mansion. Every Pokémon here appears at any time of day.
 

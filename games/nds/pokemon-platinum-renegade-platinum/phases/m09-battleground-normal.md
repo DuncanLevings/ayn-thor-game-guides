@@ -11,7 +11,7 @@ Each Battleground day shows only a few trainers: check who is there first. The a
 
 ::area[Building the team]{ends="your team is ready"}
 
-:::step{#m09-battleground-normal-team kind=grind priority=optional est=40m grants="A team of Normal types at up to level 82" ifSkipped="The Cheryl achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+:::step{#m09-battleground-normal-team kind=grind priority=optional est=40m grants="A team of Normal types at up to level 82" ifSkipped="The Cheryl achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="m09-battleground-normal-fight"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Lopunny** (Normal and Fighting here), **Porygon-Z**, **Staraptor**, **Snorlax**, **Kangaskhan**, **Slaking**, **Ambipom**.
 2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **80**, two under the cap: the challenge counts levels after the battle, and the fight's own experience can add a level. The level 85 tier can overshoot, so use the level 75 tier near the top.

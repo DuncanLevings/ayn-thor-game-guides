@@ -11,7 +11,7 @@ The achievement needs all five battles in one run with Psychic types only, Battl
 
 ::area[Building the team]{ends="your team is ready"}
 
-:::step{#n04-league-psychic-team kind=grind priority=optional est=1h grants="A team of Psychic types at up to level 89" ifSkipped="The Psychic League achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+:::step{#n04-league-psychic-team kind=grind priority=optional est=1h grants="A team of Psychic types at up to level 89" ifSkipped="The Psychic League achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="n04-league-psychic-run"}
 ### Build and train the team
 1. Pick six from these, or others that fit: **Metagross** (Meteor Mash, Earthquake), **Latios** and **Latias** (Surf, Ice Beam, Draco Meteor), **Mewtwo** (Ice Beam, Flamethrower, Shadow Ball), **Gallade** (Close Combat), **Gardevoir** (Psychic and Fairy here; Moonblast), **Starmie** (Surf, Ice Beam, Thunderbolt), **Celebi** (Giga Drain), **Espeon**, **Bronzong**.
 2. Teach the moves named in the plan. Train with Traynee's level 85 battles at the Solaceon Day Care and stop at **87**, two under the cap: the run's own experience can add levels before Cynthia falls.

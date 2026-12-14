@@ -11,7 +11,7 @@ Items are removed; the roulette sets each battle's effect.
 
 ::area[Battle Arcade]{ends="you end the streak"}
 
-::::step{#f05-arcade-silver-streak kind=boss priority=optional est=60m achievement="arcade-star" collects="print-arcade-silver" grants="The Arcade silver print and its Battle Points" ifSkipped="No Arcade print; gold continues the same streak, so it waits too" learn="hb:22-battle-frontier#battle-arcade"}
+::::step{#f05-arcade-silver-streak kind=boss priority=optional est=60m achievement="arcade-star" collects="print-arcade-silver" grants="The Arcade silver print and its Battle Points" ifSkipped="No Arcade print; gold continues the same streak, so it waits too" learn="hb:22-battle-frontier#battle-arcade" affects="f06-arcade-gold-streak"}
 ### Win 21 in the Battle Arcade and beat Dahlia
 **Prep:** register **three** Pokémon for **Single Battle** in the Battle Arcade. Held items are taken away here, so pick Pokémon that don't depend on their item. Save first; you can save and quit between battles.
 

@@ -21,7 +21,7 @@ Jupiter takes Uxie at Lake Acuity; Cyrus and Saturn wait in Veilstone.
 Done when: the Lake Acuity scene has ended.
 :::
 
-:::step{#s26-galactic-hq-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-087-dewgong,dex-130-gyarados,dex-202-wobbuffet,dex-364-sealeo" grants="Four new Pokédex entries" ifSkipped="Catch them on a later visit; Lake Acuity doesn't change." learn="hb:11-catching#the-pok-radar"}
+:::step{#s26-galactic-hq-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-087-dewgong,dex-130-gyarados,dex-202-wobbuffet,dex-364-sealeo" grants="Four new Pokédex entries" ifSkipped="Catch them on a later visit; Lake Acuity doesn't change." learn="hb:11-catching#the-pok-radar" affects="dx04-evolutions-2-catch"}
 ### Optional: catch the Lake Acuity Pokémon
 1. **Surf** on the lake: **Sealeo** (about 3 in 5) and **Dewgong** (about 1 in 3).
 2. **Super Rod**: **Gyarados** every time.

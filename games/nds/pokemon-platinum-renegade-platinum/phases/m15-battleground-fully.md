@@ -11,7 +11,7 @@ Barry battles outside the Battleground on weekends. The achievement needs a team
 
 ::area[Building the team]{ends="your team is ready"}
 
-:::step{#m15-battleground-fully-team kind=grind priority=optional est=40m grants="A team of fully evolved starters at up to level 85" ifSkipped="The Barry achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+:::step{#m15-battleground-fully-team kind=grind priority=optional est=40m grants="A team of fully evolved starters at up to level 85" ifSkipped="The Barry achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks" affects="m15-battleground-fully-fight"}
 ### Build and train the team
 1. Pick six from these, or others that fit: the twelve fully evolved starters: **Venusaur**, **Charizard** (Fire and Dragon here), **Blastoise**, **Meganium** (Grass and Fairy here), **Typhlosion**, **Feraligatr** (Water and Dark here), **Sceptile** (Grass and Dragon here), **Blaziken**, **Swampert**, **Torterra**, **Infernape** and **Empoleon**.
 2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **83**, two under the cap: the challenge counts levels after the battle, and the fight's own experience can add a level. The level 85 tier can overshoot, so use the level 75 tier near the top.

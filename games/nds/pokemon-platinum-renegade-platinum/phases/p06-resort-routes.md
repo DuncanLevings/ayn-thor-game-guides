@@ -70,7 +70,7 @@ After the battle, Buck heals your team and asks you to help him patrol **Stark M
 Done when: Buck is beaten.
 ::::
 
-:::step{#p06-resort-routes-catch at="Any time here" kind=collect priority=optional est=30m collects="dex-166-ledian,dex-168-ariados,dex-176-togetic,dex-323-camerupt,dex-329-vibrava,dex-332-cacturne,dex-344-claydol,dex-450-hippowdon" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit."}
+:::step{#p06-resort-routes-catch at="Any time here" kind=collect priority=optional est=30m collects="dex-166-ledian,dex-168-ariados,dex-176-togetic,dex-323-camerupt,dex-329-vibrava,dex-332-cacturne,dex-344-claydol,dex-450-hippowdon" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit." affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch"}
 ### Optional: catch the new Pokémon on Routes 227 to 230
 1. **Route 228**: **Cacturne** (about 1 in 5), **Vibrava**, **Claydol** and **Hippowdon** (about 1 in 10 each).
 2. **Route 229**: **Ledian** **in the morning** (4:00 to 9:59) and **Ariados** **at night** (20:00 to 3:59), about 1 in 5 each.
