@@ -19,5 +19,5 @@ Roark brings six Pokémon and Stealth Rock: the gift Water and Grass starters do
 - Catch a Ponyta on Route 207 and trade it for Spheal — `s02-oreburgh-spheal-trade` · collect / optional · covers: horse-for-a-seal · RD-25
 - Find Roark in Oreburgh Mine — `s02-oreburgh-mine` · story / required · ST-05
 - Defeat Roark for the Coal Badge — `s02-oreburgh-roark` · boss / required · covers: coal-it-a-day, the-strongest-ore · cap 16
-- Catch the new Pokémon around Oreburgh — `s02-oreburgh-catch` · collect / optional · dex: Spearow, Zubat, Diglett, Abra, Machop, Geodude, Ponyta, Onix, Cubone, Rhyhorn, Pineco, Phanpy, Stantler, Larvitar, Lotad, Seedot, Whismur, Aron, Trapinch, Riolu
+- Catch the new Pokémon around Oreburgh — `s02-oreburgh-catch` · collect / optional · dex: Spearow, Zubat, Diglett, Abra, Machop, Geodude, Ponyta, Onix, Cubone, Rhyhorn, Pineco, Phanpy, Stantler, Larvitar, Lotad, Seedot, Whismur, Aron, Trapinch, Barboach, Corphish, Riolu
 -->

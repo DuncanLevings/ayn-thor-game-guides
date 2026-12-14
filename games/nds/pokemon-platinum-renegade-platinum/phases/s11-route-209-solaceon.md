@@ -15,5 +15,5 @@ Solaceon's Day Care now trains your Pokémon.
 - Lost Tower — `s11-route-209-solaceon-lost-tower` · collect / optional
 - Solaceon: training NPC, Power items, Seal Case — `s11-route-209-solaceon-solaceon` · collect / recommended · NPC:69-91
 - Solaceon Ruins: Choice Scarf, TM04 — `s11-route-209-solaceon-ruins` · collect / optional
-- Catch the new Pokémon on Route 209, the Lost Tower and the Ruins — `s11-route-209-solaceon-catch` · collect / optional · dex: Pidgeotto, Vulpix, Meowth, Chansey, Goldeen, Magikarp, Noctowl, Unown, Snubbull, Swellow, Banette, Dusclops, Glameow, Purugly, Bonsly, Mime Jr.
+- Catch the new Pokémon on Route 209, the Lost Tower and the Ruins — `s11-route-209-solaceon-catch` · collect / optional · dex: Pidgeotto, Vulpix, Meowth, Chansey, Noctowl, Unown, Snubbull, Swellow, Banette, Dusclops, Glameow, Purugly, Bonsly, Mime Jr.
 -->

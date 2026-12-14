@@ -17,5 +17,5 @@ Commander Mars is the first Galactic boss: bring something for sleep.
 - Trade a Cherubi for Skorupi — `s03-floaroma-windworks-skorupi-trade` · collect / optional · covers: cherry-for-a-scorpion · RD-25
 - Slather the nearby honey trees — `s03-floaroma-windworks-honey` · collect / optional · instant encounters
 - Defeat Mars at Valley Windworks — `s03-floaroma-windworks-mars` · boss / required · TP:155-161
-- Catch the new Pokémon on Route 204, Floaroma Meadow and the Windworks — `s03-floaroma-windworks-catch` · collect / optional · dex: Caterpie, Weedle, Sandshrew, Oddish, Bellsprout, Magnemite, Voltorb, Exeggcute, Tangela, Ledyba, Spinarak, Aipom, Sunkern, Wooper, Elekid, Wurmple, Ralts, Shroomish, Slakoth, Makuhita, Electrike, Plusle, Minun, Roselia, Budew, Pachirisu, Cherubi, Drifloon, Munchlax
+- Catch the new Pokémon on Route 204, Floaroma Meadow and the Windworks — `s03-floaroma-windworks-catch` · collect / optional · dex: Caterpie, Weedle, Sandshrew, Oddish, Bellsprout, Magnemite, Shellder, Voltorb, Exeggcute, Tangela, Goldeen, Ledyba, Spinarak, Chinchou, Aipom, Sunkern, Wooper, Elekid, Wurmple, Ralts, Shroomish, Slakoth, Makuhita, Electrike, Plusle, Minun, Roselia, Budew, Pachirisu, Cherubi, Drifloon, Munchlax
 -->

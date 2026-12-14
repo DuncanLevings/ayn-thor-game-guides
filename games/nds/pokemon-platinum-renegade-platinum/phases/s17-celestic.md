@@ -14,5 +14,5 @@ Cyrus fights you for the first time.
 - Defeat Cyrus at the Celestic ruins — `s17-celestic-cyrus` · boss / required · TP:736-742
 - Get HM03 Surf — `s17-celestic-surf` · unlock / required · IC:194
 - Celestic: GS Ball shrine, Choice Specs (morning), glasses — `s17-celestic-celestic` · collect / recommended · SE:281, IC:68
-- Catch the new Pokémon on Route 210 north and Route 211 east — `s17-celestic-catch` · collect / optional · dex: Fearow, Golduck, Machoke, Tentacool, Tentacruel, Krabby, Horsea, Dratini, Corsola, Mantine, Skarmory, Altaria, Clamperl, Relicanth, Luvdisc, Bagon, Shelgon, Drifblim, Mantyke
+- Catch the new Pokémon on Route 210 north and Route 211 east — `s17-celestic-catch` · collect / optional · dex: Fearow, Golduck, Machoke, Tentacool, Tentacruel, Krabby, Horsea, Corsola, Mantine, Skarmory, Altaria, Clamperl, Relicanth, Luvdisc, Bagon, Shelgon, Drifblim, Mantyke
 -->

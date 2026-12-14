@@ -5,7 +5,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 ## Time totals (budgets; see rates notes in the gate presentation)
 
 - Setup: 50m
-- Story: 36h05
+- Story: 36h00
 - Mid-game legendaries and side trips: 6h15
 - Post-game story and legendaries: 15h55
 - Pokédex fills and Arceus: 9h15
@@ -17,7 +17,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 - Challenge achievements (Battleground, League, Marathon): 30h30
 - Level 100: 6h00
 - Wrap-up: 1h00
-- **Total: 148h40** across 123 phases; phases made only of optional steps: 106h15
+- **Total: 148h35** across 123 phases; phases made only of optional steps: 106h15
 - Phases over 90 minutes: none
 
 ## Achievements and collectibles
@@ -210,7 +210,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 57 | Primeape | `p05-fight-area-catch` | wild |
 | 58 | Growlithe | `s01-twinleaf-to-jubilife-catch` | wild |
 | 59 | Arcanine | `dx03-evolutions-1-catch` | evolve Growlithe (use_item) |
-| 60 | Poliwag | `s15-pastoria-catch` | Good Rod |
+| 60 | Poliwag | `s01-twinleaf-to-jubilife-catch` | Old Rod |
 | 61 | Poliwhirl | `x06-rod-tour-catch` | Super Rod |
 | 62 | Poliwrath | `dx03-evolutions-1-catch` | evolve Poliwhirl (use_item) |
 | 63 | Abra | `s02-oreburgh-catch` | wild |
@@ -240,7 +240,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 87 | Dewgong | `s26-galactic-hq-catch` | Surf |
 | 88 | Grimer | `s16-route-212-south-catch` | wild |
 | 89 | Muk | `s16-route-212-south-catch` | radar |
-| 90 | Shellder | `s18-surf-backtrack-catch` | Good Rod |
+| 90 | Shellder | `s03-floaroma-windworks-catch` | Old Rod |
 | 91 | Cloyster | `x06-rod-tour-catch` | Super Rod |
 | 92 | Gastly | `s06-galactic-eterna-chateau-catch` | wild |
 | 93 | Haunter | `s06-galactic-eterna-chateau-catch` | wild |
@@ -248,7 +248,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 95 | Onix | `s02-oreburgh-catch` | wild |
 | 96 | Drowzee | `s12-veilstone-catch` | wild |
 | 97 | Hypno | `s12-veilstone-catch` | wild |
-| 98 | Krabby | `s17-celestic-catch` | Good Rod |
+| 98 | Krabby | `s17-celestic-catch` | Old Rod |
 | 99 | Kingler | `s29-sunyshore-catch` | Super Rod |
 | 100 | Voltorb | `s03-floaroma-windworks-catch` | wild |
 | 101 | Electrode | `s20-canalave-catch` | wild |
@@ -266,11 +266,11 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 113 | Chansey | `s11-route-209-solaceon-catch` | wild |
 | 114 | Tangela | `s03-floaroma-windworks-catch` | honey |
 | 115 | Kangaskhan | `s15-pastoria-catch` | wild |
-| 116 | Horsea | `s17-celestic-catch` | Good Rod |
+| 116 | Horsea | `s17-celestic-catch` | Old Rod |
 | 117 | Seadra | `s27-spear-pillar-catch` | Super Rod |
-| 118 | Goldeen | `s11-route-209-solaceon-catch` | Good Rod |
+| 118 | Goldeen | `s03-floaroma-windworks-catch` | Old Rod |
 | 119 | Seaking | `x06-rod-tour-catch` | Super Rod |
-| 120 | Staryu | `s20-canalave-catch` | Old Rod |
+| 120 | Staryu | `s01-twinleaf-to-jubilife-catch` | Old Rod |
 | 121 | Starmie | `s29-sunyshore-catch` | Super Rod |
 | 122 | Mr. Mime | `s20-canalave-catch` | wild |
 | 123 | Scyther | `s12-veilstone-catch` | wild |
@@ -279,7 +279,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 126 | Magmar | `s18-surf-backtrack-catch` | wild |
 | 127 | Pinsir | `s12-veilstone-catch` | wild |
 | 128 | Tauros | `s12-veilstone-catch` | wild |
-| 129 | Magikarp | `s11-route-209-solaceon-catch` | Good Rod |
+| 129 | Magikarp | `s01-twinleaf-to-jubilife-catch` | Old Rod |
 | 130 | Gyarados | `s26-galactic-hq-catch` | Super Rod |
 | 131 | Lapras | `s15-pastoria-lapras` | event |
 | 132 | Ditto | `s14-routes-214-213-catch` | wild |
@@ -297,7 +297,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 144 | Articuno | `x02-legendary-birds-articuno` | event |
 | 145 | Zapdos | `x02-legendary-birds-zapdos` | event |
 | 146 | Moltres | `s30-victory-road-moltres` | event |
-| 147 | Dratini | `s17-celestic-catch` | Good Rod |
+| 147 | Dratini | `s05-eterna-route-216-catch` | Old Rod |
 | 148 | Dragonair | `s27-spear-pillar-catch` | Super Rod |
 | 149 | Dragonite | `dx04-evolutions-2-catch` | evolve Dragonair (level) |
 | 150 | Mewtwo | `p09-mewtwo-deoxys-mewtwo` | event |
@@ -320,7 +320,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 167 | Spinarak | `s03-floaroma-windworks-catch` | wild |
 | 168 | Ariados | `p06-resort-routes-catch` | wild |
 | 169 | Crobat | `dx04-evolutions-2-catch` | evolve Golbat (level_happiness) |
-| 170 | Chinchou | `s18-surf-backtrack-catch` | Good Rod |
+| 170 | Chinchou | `s03-floaroma-windworks-catch` | Old Rod |
 | 171 | Lanturn | `x06-rod-tour-catch` | Super Rod |
 | 172 | Pichu | `s10-route-212-north-catch` | wild |
 | 173 | Cleffa | `s05-eterna-route-216-catch` | wild |
@@ -372,8 +372,8 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 219 | Magcargo | `p07-stark-mountain-catch` | wild |
 | 220 | Swinub | `s05-eterna-route-216-catch` | wild |
 | 221 | Piloswine | `s24-snowpoint-catch` | wild |
-| 222 | Corsola | `s17-celestic-catch` | Good Rod |
-| 223 | Remoraid | `s14-routes-214-213-catch` | Good Rod |
+| 222 | Corsola | `s17-celestic-catch` | Old Rod |
+| 223 | Remoraid | `s08-route-208-hearthome-catch` | Old Rod |
 | 224 | Octillery | `s29-sunyshore-catch` | Super Rod |
 | 225 | Delibird | `s05-eterna-route-216-catch` | radar |
 | 226 | Mantine | `s17-celestic-catch` | Surf |
@@ -468,9 +468,9 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 315 | Roselia | `s03-floaroma-windworks-catch` | radar |
 | 316 | Gulpin | `s15-pastoria-catch` | wild |
 | 317 | Swalot | `s15-pastoria-catch` | wild |
-| 318 | Carvanha | `s15-pastoria-catch` | Good Rod |
+| 318 | Carvanha | `s15-pastoria-catch` | Old Rod |
 | 319 | Sharpedo | `x06-rod-tour-catch` | Super Rod |
-| 320 | Wailmer | `s14-routes-214-213-catch` | Good Rod |
+| 320 | Wailmer | `s14-routes-214-213-catch` | Old Rod |
 | 321 | Wailord | `s29-sunyshore-catch` | Super Rod |
 | 322 | Numel | `s07-cycling-road-wayward-catch` | wild |
 | 323 | Camerupt | `p06-resort-routes-catch` | wild |
@@ -489,9 +489,9 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 336 | Seviper | `s08-route-208-hearthome-catch` | wild |
 | 337 | Lunatone | `s05-eterna-route-216-catch` | wild |
 | 338 | Solrock | `s05-eterna-route-216-catch` | wild |
-| 339 | Barboach | `s15-pastoria-catch` | Good Rod |
+| 339 | Barboach | `s02-oreburgh-catch` | Old Rod |
 | 340 | Whiscash | `x06-rod-tour-catch` | Super Rod |
-| 341 | Corphish | `s18-surf-backtrack-catch` | Good Rod |
+| 341 | Corphish | `s02-oreburgh-catch` | Old Rod |
 | 342 | Crawdaunt | `x06-rod-tour-catch` | Super Rod |
 | 343 | Baltoy | `s07-cycling-road-wayward-catch` | wild |
 | 344 | Claydol | `p06-resort-routes-catch` | wild |
@@ -516,11 +516,11 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 363 | Spheal | `s27-spear-pillar-catch` | Surf |
 | 364 | Sealeo | `s26-galactic-hq-catch` | Surf |
 | 365 | Walrein | `dx04-evolutions-2-catch` | evolve Sealeo (level) |
-| 366 | Clamperl | `s17-celestic-catch` | Good Rod |
+| 366 | Clamperl | `s17-celestic-catch` | Old Rod |
 | 367 | Huntail | `x06-rod-tour-catch` | Super Rod |
 | 368 | Gorebyss | `x06-rod-tour-catch` | Super Rod |
-| 369 | Relicanth | `s17-celestic-catch` | Good Rod |
-| 370 | Luvdisc | `s17-celestic-catch` | Good Rod |
+| 369 | Relicanth | `s17-celestic-catch` | Old Rod |
+| 370 | Luvdisc | `s17-celestic-catch` | Old Rod |
 | 371 | Bagon | `s17-celestic-catch` | wild |
 | 372 | Shelgon | `s17-celestic-catch` | wild |
 | 373 | Salamence | `dx04-evolutions-2-catch` | evolve Shelgon (level) |
@@ -606,7 +606,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 453 | Croagunk | `s04-eterna-forest-catch` | wild |
 | 454 | Toxicroak | `s15-pastoria-catch` | wild |
 | 455 | Carnivine | `s15-pastoria-catch` | wild |
-| 456 | Finneon | `s18-surf-backtrack-catch` | Good Rod |
+| 456 | Finneon | `s01-twinleaf-to-jubilife-catch` | Old Rod |
 | 457 | Lumineon | `x06-rod-tour-catch` | Super Rod |
 | 458 | Mantyke | `s17-celestic-catch` | Surf |
 | 459 | Snover | `s05-eterna-route-216-catch` | wild |

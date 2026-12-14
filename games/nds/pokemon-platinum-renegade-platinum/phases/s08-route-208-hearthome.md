@@ -15,5 +15,5 @@ An Elite Four member waits on Route 208.
 - Defeat Aaron on Route 208 — `s08-route-208-hearthome-aaron` · boss / required · TP:380-385
 - Defeat Barry in Hearthome — `s08-route-208-hearthome-barry` · boss / required · TP:408-414
 - Hearthome: Amulet Coin, Poffin Case, Shadow Ball — `s08-route-208-hearthome-hearthome` · collect / recommended · IC
-- Catch the new Pokémon on Route 208 — `s08-route-208-hearthome-catch` · collect / optional · dex: Jigglypuff, Dunsparce, Smeargle, Kirlia, Skitty, Zangoose, Seviper, Bibarel
+- Catch the new Pokémon on Route 208 — `s08-route-208-hearthome-catch` · collect / optional · dex: Jigglypuff, Dunsparce, Remoraid, Smeargle, Kirlia, Skitty, Zangoose, Seviper, Bibarel
 -->

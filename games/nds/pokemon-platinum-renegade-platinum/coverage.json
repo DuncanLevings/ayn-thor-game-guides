@@ -213,12 +213,18 @@
     {
       "id": "this-is-where-babies-come-from",
       "name": "This Is Where Babies Come From",
-      "desc": "Receive the baby Egg at the Jubilife Trainers' School"
+      "desc": "Receive the baby Egg at the Jubilife Trainers' School",
+      "steps": [
+        "s01-twinleaf-to-jubilife-jubilife"
+      ]
     },
     {
       "id": "rgb-palette",
       "name": "RGB Palette",
-      "desc": "Get all three Kanto starters"
+      "desc": "Get all three Kanto starters",
+      "steps": [
+        "s01-twinleaf-to-jubilife-kanto-starters"
+      ]
     },
     {
       "id": "souls-and-hearts",
@@ -233,7 +239,10 @@
     {
       "id": "new-sprouts",
       "name": "New Sprouts",
-      "desc": "Get all three Sinnoh starters"
+      "desc": "Get all three Sinnoh starters",
+      "steps": [
+        "s01-twinleaf-to-jubilife-radar-briefcase"
+      ]
     },
     {
       "id": "marine-reptilian",
@@ -243,7 +252,10 @@
     {
       "id": "uneven-genes",
       "name": "Uneven Genes",
-      "desc": "Receive Eevee from Mom in Twinleaf"
+      "desc": "Receive Eevee from Mom in Twinleaf",
+      "steps": [
+        "s01-twinleaf-to-jubilife-eevee-bike"
+      ]
     },
     {
       "id": "porygon-did-nothing-wrong",
@@ -550,7 +562,10 @@
     {
       "id": "dex-001-bulbasaur",
       "group": "National Pokédex",
-      "name": "#001 Bulbasaur"
+      "name": "#001 Bulbasaur",
+      "steps": [
+        "s01-twinleaf-to-jubilife-kanto-starters"
+      ]
     },
     {
       "id": "dex-002-ivysaur",
@@ -565,7 +580,10 @@
     {
       "id": "dex-004-charmander",
       "group": "National Pokédex",
-      "name": "#004 Charmander"
+      "name": "#004 Charmander",
+      "steps": [
+        "s01-twinleaf-to-jubilife-kanto-starters"
+      ]
     },
     {
       "id": "dex-005-charmeleon",
@@ -580,7 +598,10 @@
     {
       "id": "dex-007-squirtle",
       "group": "National Pokédex",
-      "name": "#007 Squirtle"
+      "name": "#007 Squirtle",
+      "steps": [
+        "s01-twinleaf-to-jubilife-kanto-starters"
+      ]
     },
     {
       "id": "dex-008-wartortle",
@@ -625,7 +646,10 @@
     {
       "id": "dex-016-pidgey",
       "group": "National Pokédex",
-      "name": "#016 Pidgey"
+      "name": "#016 Pidgey",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-017-pidgeotto",
@@ -640,7 +664,10 @@
     {
       "id": "dex-019-rattata",
       "group": "National Pokédex",
-      "name": "#019 Rattata"
+      "name": "#019 Rattata",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-020-raticate",
@@ -690,7 +717,10 @@
     {
       "id": "dex-029-nidoranf",
       "group": "National Pokédex",
-      "name": "#029 Nidoran♀"
+      "name": "#029 Nidoran♀",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-030-nidorina",
@@ -705,7 +735,10 @@
     {
       "id": "dex-032-nidoranm",
       "group": "National Pokédex",
-      "name": "#032 Nidoran♂"
+      "name": "#032 Nidoran♂",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-033-nidorino",
@@ -815,7 +848,10 @@
     {
       "id": "dex-054-psyduck",
       "group": "National Pokédex",
-      "name": "#054 Psyduck"
+      "name": "#054 Psyduck",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-055-golduck",
@@ -835,7 +871,10 @@
     {
       "id": "dex-058-growlithe",
       "group": "National Pokédex",
-      "name": "#058 Growlithe"
+      "name": "#058 Growlithe",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-059-arcanine",
@@ -845,7 +884,10 @@
     {
       "id": "dex-060-poliwag",
       "group": "National Pokédex",
-      "name": "#060 Poliwag"
+      "name": "#060 Poliwag",
+      "steps": [
+        "s01-twinleaf-to-jubilife-fishing"
+      ]
     },
     {
       "id": "dex-061-poliwhirl",
@@ -965,7 +1007,10 @@
     {
       "id": "dex-084-doduo",
       "group": "National Pokédex",
-      "name": "#084 Doduo"
+      "name": "#084 Doduo",
+      "steps": [
+        "s01-twinleaf-to-jubilife-radar"
+      ]
     },
     {
       "id": "dex-085-dodrio",
@@ -1145,7 +1190,10 @@
     {
       "id": "dex-120-staryu",
       "group": "National Pokédex",
-      "name": "#120 Staryu"
+      "name": "#120 Staryu",
+      "steps": [
+        "s01-twinleaf-to-jubilife-fishing"
+      ]
     },
     {
       "id": "dex-121-starmie",
@@ -1190,7 +1238,10 @@
     {
       "id": "dex-129-magikarp",
       "group": "National Pokédex",
-      "name": "#129 Magikarp"
+      "name": "#129 Magikarp",
+      "steps": [
+        "s01-twinleaf-to-jubilife-fishing"
+      ]
     },
     {
       "id": "dex-130-gyarados",
@@ -1210,7 +1261,10 @@
     {
       "id": "dex-133-eevee",
       "group": "National Pokédex",
-      "name": "#133 Eevee"
+      "name": "#133 Eevee",
+      "steps": [
+        "s01-twinleaf-to-jubilife-eevee-bike"
+      ]
     },
     {
       "id": "dex-134-vaporeon",
@@ -1350,7 +1404,10 @@
     {
       "id": "dex-161-sentret",
       "group": "National Pokédex",
-      "name": "#161 Sentret"
+      "name": "#161 Sentret",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-162-furret",
@@ -1360,7 +1417,10 @@
     {
       "id": "dex-163-hoothoot",
       "group": "National Pokédex",
-      "name": "#163 Hoothoot"
+      "name": "#163 Hoothoot",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-164-noctowl",
@@ -1685,7 +1745,10 @@
     {
       "id": "dex-228-houndour",
       "group": "National Pokédex",
-      "name": "#228 Houndour"
+      "name": "#228 Houndour",
+      "steps": [
+        "s01-twinleaf-to-jubilife-radar"
+      ]
     },
     {
       "id": "dex-229-houndoom",
@@ -1850,7 +1913,10 @@
     {
       "id": "dex-261-poochyena",
       "group": "National Pokédex",
-      "name": "#261 Poochyena"
+      "name": "#261 Poochyena",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-262-mightyena",
@@ -1860,7 +1926,10 @@
     {
       "id": "dex-263-zigzagoon",
       "group": "National Pokédex",
-      "name": "#263 Zigzagoon"
+      "name": "#263 Zigzagoon",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-264-linoone",
@@ -1935,7 +2004,10 @@
     {
       "id": "dex-278-wingull",
       "group": "National Pokédex",
-      "name": "#278 Wingull"
+      "name": "#278 Wingull",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-279-pelipper",
@@ -1960,7 +2032,10 @@
     {
       "id": "dex-283-surskit",
       "group": "National Pokédex",
-      "name": "#283 Surskit"
+      "name": "#283 Surskit",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-284-masquerain",
@@ -2035,7 +2110,10 @@
     {
       "id": "dex-298-azurill",
       "group": "National Pokédex",
-      "name": "#298 Azurill"
+      "name": "#298 Azurill",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-299-nosepass",
@@ -2345,7 +2423,10 @@
     {
       "id": "dex-360-wynaut",
       "group": "National Pokédex",
-      "name": "#360 Wynaut"
+      "name": "#360 Wynaut",
+      "steps": [
+        "s01-twinleaf-to-jubilife-radar"
+      ]
     },
     {
       "id": "dex-361-snorunt",
@@ -2480,7 +2561,10 @@
     {
       "id": "dex-387-turtwig",
       "group": "National Pokédex",
-      "name": "#387 Turtwig"
+      "name": "#387 Turtwig",
+      "steps": [
+        "s01-twinleaf-to-jubilife-radar-briefcase"
+      ]
     },
     {
       "id": "dex-388-grotle",
@@ -2495,7 +2579,10 @@
     {
       "id": "dex-390-chimchar",
       "group": "National Pokédex",
-      "name": "#390 Chimchar"
+      "name": "#390 Chimchar",
+      "steps": [
+        "s01-twinleaf-to-jubilife-starter"
+      ]
     },
     {
       "id": "dex-391-monferno",
@@ -2510,7 +2597,10 @@
     {
       "id": "dex-393-piplup",
       "group": "National Pokédex",
-      "name": "#393 Piplup"
+      "name": "#393 Piplup",
+      "steps": [
+        "s01-twinleaf-to-jubilife-radar-briefcase"
+      ]
     },
     {
       "id": "dex-394-prinplup",
@@ -2525,7 +2615,10 @@
     {
       "id": "dex-396-starly",
       "group": "National Pokédex",
-      "name": "#396 Starly"
+      "name": "#396 Starly",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-397-staravia",
@@ -2540,7 +2633,10 @@
     {
       "id": "dex-399-bidoof",
       "group": "National Pokédex",
-      "name": "#399 Bidoof"
+      "name": "#399 Bidoof",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-400-bibarel",
@@ -2550,7 +2646,10 @@
     {
       "id": "dex-401-kricketot",
       "group": "National Pokédex",
-      "name": "#401 Kricketot"
+      "name": "#401 Kricketot",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-402-kricketune",
@@ -2560,7 +2659,10 @@
     {
       "id": "dex-403-shinx",
       "group": "National Pokédex",
-      "name": "#403 Shinx"
+      "name": "#403 Shinx",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-404-luxio",
@@ -2605,7 +2707,10 @@
     {
       "id": "dex-412-burmy",
       "group": "National Pokédex",
-      "name": "#412 Burmy"
+      "name": "#412 Burmy",
+      "steps": [
+        "s01-twinleaf-to-jubilife-catch"
+      ]
     },
     {
       "id": "dex-413-wormadam",
@@ -2825,7 +2930,10 @@
     {
       "id": "dex-456-finneon",
       "group": "National Pokédex",
-      "name": "#456 Finneon"
+      "name": "#456 Finneon",
+      "steps": [
+        "s01-twinleaf-to-jubilife-fishing"
+      ]
     },
     {
       "id": "dex-457-lumineon",

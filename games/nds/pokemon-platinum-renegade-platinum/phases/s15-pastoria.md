@@ -15,5 +15,5 @@ Wake's team sets up fast: bring Grass or Electric.
 - Great Marsh — `s15-pastoria-great-marsh` · collect / optional
 - Team check before Wake — `s15-pastoria-team-check` · prep / recommended
 - Defeat Crasher Wake for the Fen Badge — `s15-pastoria-wake` · boss / required · covers: marshy-fen, crashing-waves · cap 44
-- Catch the Great Marsh Pokémon — `s15-pastoria-catch` · collect / optional · dex: Parasect, Poliwag, Kangaskhan, Quagsire, Breloom, Gulpin, Swalot, Carvanha, Barboach, Tropius, Skorupi, Drapion, Toxicroak, Carnivine
+- Catch the Great Marsh Pokémon — `s15-pastoria-catch` · collect / optional · dex: Parasect, Kangaskhan, Quagsire, Breloom, Gulpin, Swalot, Carvanha, Tropius, Skorupi, Drapion, Toxicroak, Carnivine
 -->

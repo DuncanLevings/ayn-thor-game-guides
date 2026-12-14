@@ -14,5 +14,5 @@ Gardenia is not in her Gym: the road to Route 216 opens early.
 - Route 211 west, Mt. Coronet and Route 216 — `s05-eterna-route-216-route-211-216` · story / required · RD-30
 - Catch Snorunt on Route 216 for the Chatot trade — `s05-eterna-route-216-snorunt` · collect / optional · RD-25
 - Defeat Gardenia for the Forest Badge — `s05-eterna-route-216-gardenia` · boss / required · covers: lush-forest, burning-the-garden · cap 26
-- Catch the new Pokémon on Route 211 and Route 216 — `s05-eterna-route-216-catch` · collect / optional · dex: Clefairy, Cleffa, Natu, Sneasel, Teddiursa, Swinub, Delibird, Tyrogue, Smoochum, Nosepass, Meditite, Swablu, Lunatone, Solrock, Chimecho, Snorunt, Chingling, Bronzor, Snover
+- Catch the new Pokémon on Route 211 and Route 216 — `s05-eterna-route-216-catch` · collect / optional · dex: Clefairy, Dratini, Cleffa, Natu, Sneasel, Teddiursa, Swinub, Delibird, Tyrogue, Smoochum, Nosepass, Meditite, Swablu, Lunatone, Solrock, Chimecho, Snorunt, Chingling, Bronzor, Snover
 -->
