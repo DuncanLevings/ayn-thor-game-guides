@@ -22,6 +22,7 @@ The **Pokétch** is a watch that fills the lower (touch) screen while you walk a
 - **Day-Care Checker**: shows the Pokémon you left at the Day Care ([Breeding](hb:16-breeding#how-breeding-works)).
 - **Counter**: a tally you tap. Handy for counting soft resets during a shiny hunt.
 - **Digital Watch**: the in-game time. A few things still depend on the hour, such as the Choice Specs gift in the morning.
+- **Berry Searcher**: marks every soft-soil patch holding a Berry in the area you're in ([every Berry](step:x08-berries-patches)).
 - **Memo Pad**: draw quick notes with your finger.
 
 The **Marking Map** tracks roaming Pokémon. In this game no legendary roams, so you don't need it.

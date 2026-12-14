@@ -13,7 +13,7 @@ There are 64 kinds of Berry. Most come from soft-soil patches and shops in an af
 
 :::step{#x08-berries-patches kind=collect priority=optional est=50m grants="Berries 1 to 26 (Cheri to Tamato)" ifSkipped="The Berry achievement waits."}
 ### Pick the common Berries
-Patches of soft soil start out holding a ripe Berry; pick each one once. Check the Berry Pouch as you go and skip any you own.
+Patches of soft soil start out holding a ripe Berry; pick each one once. The Pokétch's **Berry Searcher** app marks every patch with a Berry on the area you're in, so open it on each route below. Check the Berry Pouch as you go and skip any you own.
 1. **Floaroma Town**: Cheri and Oran. The flower-shop girl also gives one random Cheri, Chesto, Pecha, Rawst or Aspear each day.
 2. **Route 205**: Chesto south of Floaroma, Pecha north of the Windworks. **Route 206**: Rawst. **Eterna Forest**, the outside path: Razz and Bluk.
 3. **Route 208**: Pinap (and Razz, Bluk, Nanab). **Route 209**: Leppa. **Solaceon Town**: Figy.

@@ -39,7 +39,7 @@ After Stark Mountain, the Elite Four and Cynthia use **new, fixed teams** at lev
 A Battleground challenge of **24 trainer battles in a row**. Talk to the host (he calls you "Champ") to start ([the marathon](step:k01-battle-marathon-marathon)).
 
 - Your team is **healed after every third win**. Between heals, only your own items help.
-- Opponents come from the Battleground trainers, plus **Mars**, **Jupiter**, **Saturn** and **Cyrus**, who appear only here.
+- The order never changes: the Gym Leaders and partners, with **Mars**, **Jupiter**, **Saturn** and **Cyrus** (only here) mixed in, then Dawn or Lucas and Barry, and finally the rematch **Elite Four** and **Cynthia**.
 - Each full run earns a **Master Ball**. A loss ends the run; save first and reset to try again.
 - The plain run allows any team, any level and items. A second run under the challenge rules (level 89 cap) earns another achievement.
 
