@@ -27,7 +27,7 @@ Done when: six Fighting types are at or just under level 82, none above.
 **Prep:** Maylene waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
 :::threats
-- Level 81 unless noted: **Medicham** (High Jump Kick, Zen Headbutt, Ice Punch, Thunder Punch), **Machamp** (Flame Orb; Cross Chop, Counter, Stone Edge, Protect), **Infernape** (Overheat, Close Combat, Mach Punch, Thunder Punch), **Toxicroak** (Gunk Shot, Drain Punch, Ice Punch, Sucker Punch), **Gallade** (Swords Dance, Close Combat, Psycho Cut, Leaf Blade), **Lucario**, level 83 (Close Combat, Meteor Mash, Bone Rush, Extreme Speed).
+- Level 82 unless noted: **Medicham** (High Jump Kick, Zen Headbutt, Ice Punch, Thunder Punch), **Machamp** (Flame Orb; Cross Chop, Counter, Stone Edge, Protect), **Infernape** (Overheat, Close Combat, Mach Punch, Thunder Punch), **Toxicroak** (Gunk Shot, Drain Punch, Ice Punch, Sucker Punch), **Gallade** (Swords Dance, Close Combat, Psycho Cut, Leaf Blade), **Lucario**, level 83 (Close Combat, Meteor Mash, Bone Rush, Extreme Speed).
 :::
 
 :::plan

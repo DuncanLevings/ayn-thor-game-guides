@@ -746,7 +746,10 @@
     {
       "id": "berry-nice",
       "name": "Berry Nice",
-      "desc": "Own one of every kind of Berry"
+      "desc": "Own one of every kind of Berry",
+      "steps": [
+        "x08-berries-berries"
+      ]
     },
     {
       "id": "signature-items",

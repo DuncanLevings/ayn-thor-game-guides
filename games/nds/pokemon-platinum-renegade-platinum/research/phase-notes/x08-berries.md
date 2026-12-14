@@ -1,0 +1,2 @@
+# Phase notes — x08-berries
+Research 2026-12-14 (sonnet agent + checks). Sources in notes/RP-berry-sources.md. Patches from vanilla berry_init.h (RP map patch moves not checked: step names maps, player looks for soft soil). Route 208 seller: 12 rare berries, $10,000 each (ROM-confirmed). Amity Square man and Pastoria SW house scripts are byte-identical to vanilla (mapcheck 'script same'). Pastoria gift rolled at talk time, so save-then-reset works.

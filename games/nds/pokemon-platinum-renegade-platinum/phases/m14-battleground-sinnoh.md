@@ -27,7 +27,7 @@ Done when: six Sinnoh Pokémon are at or just under level 84, none above.
 **Prep:** Dawn or Lucas waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
 :::threats
-- Level 81 unless noted: **Alakazam** (Psychic, Shadow Ball, Aura Sphere, Dazzling Gleam), **Mamoswine** (Choice Band; Earthquake, Icicle Crash, Stone Edge, Superpower), **Dawn**: **Clefable** (Moonblast, Soft-Boiled, Calm Mind, Flamethrower) and **Lopunny** (Focus Sash; Mega Kick, High Jump Kick, Fake Out, Agility). **Lucas**: **Granbull** (Play Rough, Close Combat, Crunch, Earthquake) and **Lickilicky** (Double-Edge, Earthquake, Hammer Arm, Swords Dance), **Vaporeon** (Muddy Water, Ice Beam, Rest, Sleep Talk), **Torterra**, level 84, as you chose Chimchar (Frenzy Plant, Earthquake, Stone Edge, Iron Head).
+- Level 83 unless noted: **Alakazam** (Psychic, Shadow Ball, Aura Sphere, Dazzling Gleam), **Mamoswine** (Choice Band; Earthquake, Icicle Crash, Stone Edge, Superpower), **Dawn**: **Clefable** (Moonblast, Soft-Boiled, Calm Mind, Flamethrower) and **Lopunny** (Focus Sash; Mega Kick, High Jump Kick, Fake Out, Agility). **Lucas**: **Granbull** (Play Rough, Close Combat, Crunch, Earthquake) and **Lickilicky** (Double-Edge, Earthquake, Hammer Arm, Swords Dance), **Vaporeon** (Muddy Water, Ice Beam, Rest, Sleep Talk), **Torterra**, level 84, as you chose Chimchar (Frenzy Plant, Earthquake, Stone Edge, Iron Head).
 :::
 
 :::plan
