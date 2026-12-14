@@ -1118,7 +1118,10 @@
     {
       "id": "dex-061-poliwhirl",
       "group": "National Pokédex",
-      "name": "#061 Poliwhirl"
+      "name": "#061 Poliwhirl",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-062-poliwrath",
@@ -1337,7 +1340,10 @@
     {
       "id": "dex-091-cloyster",
       "group": "National Pokédex",
-      "name": "#091 Cloyster"
+      "name": "#091 Cloyster",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-092-gastly",
@@ -1546,7 +1552,10 @@
     {
       "id": "dex-119-seaking",
       "group": "National Pokédex",
-      "name": "#119 Seaking"
+      "name": "#119 Seaking",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-120-staryu",
@@ -1906,7 +1915,10 @@
     {
       "id": "dex-171-lanturn",
       "group": "National Pokédex",
-      "name": "#171 Lanturn"
+      "name": "#171 Lanturn",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-172-pichu",
@@ -2976,7 +2988,10 @@
     {
       "id": "dex-319-sharpedo",
       "group": "National Pokédex",
-      "name": "#319 Sharpedo"
+      "name": "#319 Sharpedo",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-320-wailmer",
@@ -3126,7 +3141,10 @@
     {
       "id": "dex-340-whiscash",
       "group": "National Pokédex",
-      "name": "#340 Whiscash"
+      "name": "#340 Whiscash",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-341-corphish",
@@ -3139,7 +3157,10 @@
     {
       "id": "dex-342-crawdaunt",
       "group": "National Pokédex",
-      "name": "#342 Crawdaunt"
+      "name": "#342 Crawdaunt",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-343-baltoy",
@@ -3322,12 +3343,18 @@
     {
       "id": "dex-367-huntail",
       "group": "National Pokédex",
-      "name": "#367 Huntail"
+      "name": "#367 Huntail",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-368-gorebyss",
       "group": "National Pokédex",
-      "name": "#368 Gorebyss"
+      "name": "#368 Gorebyss",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-369-relicanth",
@@ -3955,7 +3982,10 @@
     {
       "id": "dex-457-lumineon",
       "group": "National Pokédex",
-      "name": "#457 Lumineon"
+      "name": "#457 Lumineon",
+      "steps": [
+        "x06-rod-tour-catch"
+      ]
     },
     {
       "id": "dex-458-mantyke",
