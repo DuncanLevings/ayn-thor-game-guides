@@ -894,7 +894,10 @@
     {
       "id": "dex-036-clefable",
       "group": "National Pokédex",
-      "name": "#036 Clefable"
+      "name": "#036 Clefable",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-037-vulpix",
@@ -1252,7 +1255,10 @@
     {
       "id": "dex-086-seel",
       "group": "National Pokédex",
-      "name": "#086 Seel"
+      "name": "#086 Seel",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-087-dewgong",
@@ -1479,7 +1485,10 @@
     {
       "id": "dex-117-seadra",
       "group": "National Pokédex",
-      "name": "#117 Seadra"
+      "name": "#117 Seadra",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-118-goldeen",
@@ -1691,7 +1700,10 @@
     {
       "id": "dex-148-dragonair",
       "group": "National Pokédex",
-      "name": "#148 Dragonair"
+      "name": "#148 Dragonair",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-149-dragonite",
@@ -2157,7 +2169,10 @@
     {
       "id": "dex-217-ursaring",
       "group": "National Pokédex",
-      "name": "#217 Ursaring"
+      "name": "#217 Ursaring",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-218-slugma",
@@ -2262,7 +2277,10 @@
     {
       "id": "dex-232-donphan",
       "group": "National Pokédex",
-      "name": "#232 Donphan"
+      "name": "#232 Donphan",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-233-porygon2",
@@ -2789,7 +2807,10 @@
     {
       "id": "dex-308-medicham",
       "group": "National Pokédex",
-      "name": "#308 Medicham"
+      "name": "#308 Medicham",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-309-electrike",
@@ -3078,7 +3099,10 @@
     {
       "id": "dex-349-feebas",
       "group": "National Pokédex",
-      "name": "#349 Feebas"
+      "name": "#349 Feebas",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-350-milotic",
@@ -3186,7 +3210,8 @@
       "group": "National Pokédex",
       "name": "#363 Spheal",
       "steps": [
-        "s02-oreburgh-spheal-trade"
+        "s02-oreburgh-spheal-trade",
+        "s27-spear-pillar-catch"
       ]
     },
     {
@@ -3687,7 +3712,10 @@
     {
       "id": "dex-437-bronzong",
       "group": "National Pokédex",
-      "name": "#437 Bronzong"
+      "name": "#437 Bronzong",
+      "steps": [
+        "s27-spear-pillar-catch"
+      ]
     },
     {
       "id": "dex-438-bonsly",
