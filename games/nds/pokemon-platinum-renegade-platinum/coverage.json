@@ -35,12 +35,18 @@
     {
       "id": "platinum-relic",
       "name": "Platinum Relic",
-      "desc": "Win the Relic Badge from Fantina"
+      "desc": "Win the Relic Badge from Fantina",
+      "steps": [
+        "s09-fantina-fantina"
+      ]
     },
     {
       "id": "no-scares-from-phantoms",
       "name": "No Scares from Phantoms",
-      "desc": "Beat Fantina with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 33 afterwards"
+      "desc": "Beat Fantina with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 33 afterwards",
+      "steps": [
+        "s09-fantina-fantina"
+      ]
     },
     {
       "id": "lumps-of-cobble",

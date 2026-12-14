@@ -1,0 +1,7 @@
+# Phase notes — s09-fantina
+
+Research pass 2026-12-13. Vanilla order from `pokemon-platinum/phases/s09-fantina-route-209.md`; RP from S200 (TP:384-407, IC:211, CL:140) and the ROM (`mapcheck.cjs`, `trainer.cjs`, `coords.cjs`).
+
+- **Gym:** entrance and trainer-room scripts identical to vanilla (same lit-tile shape puzzle). Gym trainers Lv 26-29 (TP:386-391). Leader room script changed: gift TM30 Shadow Ball (was TM65; IC:211).
+- **Fantina (trainer 318):** Drifblim L32 @Starf Unburden Shadow Ball, Air Slash, Baton Pass, Calm Mind; Dusclops L32 @Leftovers Shadow Punch, Will-O-Wisp, Protect, Pain Split; Banette L32 @Muscle Band Shadow Claw, Will-O-Wisp, Sucker Punch, Disable; Spiritomb L32 @Zoom Lens Shadow Ball, Will-O-Wisp, Dark Pulse, Disable; Gengar L32 @Wise Glasses Shadow Ball, Will-O-Wisp, Sludge Bomb, Dazzling Gleam; Mismagius L33 @Sitrus Shadow Ball, Power Gem, Calm Mind, Dazzling Gleam. Challenge cap 33.
+- **Barry (trainer 472, Chimchar start):** Staravia L32 @Muscle Band Facade, Aerial Ace, Double Team, Endeavor; Heracross L32 @Coba Bug Bite, Brick Break, Aerial Ace, Knock Off; Snorlax L32 @Leftovers Body Slam, Yawn, Amnesia, Rock Slide; Prinplup L33 @Sitrus Scald (ROM id Brine), Icy Wind, Grass Knot, Aerial Ace. Gate coord trigger var 0x407b = 1, same as vanilla (after Fantina). After the battle the Pokémon Mansion alarm (text 121 lines 3-6) sends you to Route 212 (s10).
