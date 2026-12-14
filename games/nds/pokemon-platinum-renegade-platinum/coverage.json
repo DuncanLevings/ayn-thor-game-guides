@@ -467,12 +467,18 @@
     {
       "id": "guardian-of-the-seas",
       "name": "Guardian of the Seas",
-      "desc": "Catch Lugia in Route 220 without using the Master Ball"
+      "desc": "Catch Lugia in Route 220 without using the Master Ball",
+      "steps": [
+        "p12-lugia-ho-oh-lugia"
+      ]
     },
     {
       "id": "sacred-flame",
       "name": "Sacred Flame",
-      "desc": "Catch Ho-oh in the Lost Tower without using the Master Ball"
+      "desc": "Catch Ho-oh in the Lost Tower without using the Master Ball",
+      "steps": [
+        "p12-lugia-ho-oh-ho-oh"
+      ]
     },
     {
       "id": "forest-guardian",
@@ -2603,12 +2609,18 @@
     {
       "id": "dex-249-lugia",
       "group": "National Pokédex",
-      "name": "#249 Lugia"
+      "name": "#249 Lugia",
+      "steps": [
+        "p12-lugia-ho-oh-lugia"
+      ]
     },
     {
       "id": "dex-250-hooh",
       "group": "National Pokédex",
-      "name": "#250 Ho-Oh"
+      "name": "#250 Ho-Oh",
+      "steps": [
+        "p12-lugia-ho-oh-ho-oh"
+      ]
     },
     {
       "id": "dex-251-celebi",
