@@ -513,7 +513,10 @@
     {
       "id": "prince-of-the-sea",
       "name": "Prince of the Sea",
-      "desc": "Hatch the Manaphy Egg from the Pokémon Mansion"
+      "desc": "Hatch the Manaphy Egg from the Pokémon Mansion",
+      "steps": [
+        "s10-route-212-north-manaphy-egg"
+      ]
     },
     {
       "id": "pitch-black-nightmare",
@@ -761,7 +764,10 @@
     {
       "id": "dex-025-pikachu",
       "group": "National Pokédex",
-      "name": "#025 Pikachu"
+      "name": "#025 Pikachu",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-026-raichu",
@@ -880,7 +886,10 @@
     {
       "id": "dex-044-gloom",
       "group": "National Pokédex",
-      "name": "#044 Gloom"
+      "name": "#044 Gloom",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-045-vileplume",
@@ -1040,7 +1049,10 @@
     {
       "id": "dex-070-weepinbell",
       "group": "National Pokédex",
-      "name": "#070 Weepinbell"
+      "name": "#070 Weepinbell",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-071-victreebel",
@@ -1650,7 +1662,10 @@
     {
       "id": "dex-172-pichu",
       "group": "National Pokédex",
-      "name": "#172 Pichu"
+      "name": "#172 Pichu",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-173-cleffa",
@@ -1663,12 +1678,18 @@
     {
       "id": "dex-174-igglybuff",
       "group": "National Pokédex",
-      "name": "#174 Igglybuff"
+      "name": "#174 Igglybuff",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-175-togepi",
       "group": "National Pokédex",
-      "name": "#175 Togepi"
+      "name": "#175 Togepi",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-176-togetic",
@@ -2289,7 +2310,10 @@
     {
       "id": "dex-274-nuzleaf",
       "group": "National Pokédex",
-      "name": "#274 Nuzleaf"
+      "name": "#274 Nuzleaf",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-275-shiftry",
@@ -2785,7 +2809,10 @@
     {
       "id": "dex-351-castform",
       "group": "National Pokédex",
-      "name": "#351 Castform"
+      "name": "#351 Castform",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-352-kecleon",
@@ -3054,7 +3081,10 @@
     {
       "id": "dex-397-staravia",
       "group": "National Pokédex",
-      "name": "#397 Staravia"
+      "name": "#397 Staravia",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-398-staraptor",
@@ -3324,7 +3354,10 @@
     {
       "id": "dex-440-happiny",
       "group": "National Pokédex",
-      "name": "#440 Happiny"
+      "name": "#440 Happiny",
+      "steps": [
+        "s10-route-212-north-catch"
+      ]
     },
     {
       "id": "dex-441-chatot",
@@ -3604,7 +3637,10 @@
     {
       "id": "dex-490-manaphy",
       "group": "National Pokédex",
-      "name": "#490 Manaphy"
+      "name": "#490 Manaphy",
+      "steps": [
+        "s10-route-212-north-manaphy-egg"
+      ]
     },
     {
       "id": "dex-491-darkrai",
