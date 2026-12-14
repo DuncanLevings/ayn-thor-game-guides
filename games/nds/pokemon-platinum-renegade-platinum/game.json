@@ -4,14 +4,14 @@
   "title": "Pokémon Renegade Platinum",
   "series": "pokemon",
   "platform": "nds",
-  "edition": "Renegade Platinum (Drayano), latest official version, patched on the US Platinum ROM (exact version pinned in Stage 2)",
+  "edition": "Renegade Platinum v1.3.0 (Drayano, final release), RenegadePlatinum4997 patch on the US Platinum Rev 1 ROM",
   "status": "draft",
   "writtenThrough": null,
   "goal": "full-100",
   "device": {
-    "runsVia": "DS emulator on SteamOS (researched in Stage 2)",
+    "runsVia": "RetroArch (Steam) with the DeSmuME core, as in the vanilla Platinum pack",
     "compat": "unknown",
-    "notes": "",
+    "notes": "Same setup as Pokémon Platinum; keep the core's bus-level timing on for the Underground. Own .dsv save file.",
     "verified": false
   },
   "odin": {
