@@ -621,6 +621,7 @@
       "name": "Master of the Titans",
       "desc": "Catch Regigigas in Snowpoint Temple without using the Master Ball",
       "steps": [
+        "p13-regigigas-regigigas",
         "s24-snowpoint-regigigas"
       ]
     },
@@ -4356,6 +4357,7 @@
       "group": "National Pokédex",
       "name": "#486 Regigigas",
       "steps": [
+        "p13-regigigas-regigigas",
         "s24-snowpoint-regigigas"
       ]
     },
