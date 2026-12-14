@@ -19,12 +19,18 @@
     {
       "id": "lush-forest",
       "name": "Lush Forest",
-      "desc": "Win the Forest Badge from Gardenia"
+      "desc": "Win the Forest Badge from Gardenia",
+      "steps": [
+        "s05-eterna-route-216-gardenia"
+      ]
     },
     {
       "id": "burning-the-garden",
       "name": "Burning the Garden",
-      "desc": "Beat Gardenia with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 26 afterwards"
+      "desc": "Beat Gardenia with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 26 afterwards",
+      "steps": [
+        "s05-eterna-route-216-gardenia"
+      ]
     },
     {
       "id": "platinum-relic",
@@ -277,7 +283,10 @@
     {
       "id": "prehistoric-treasures",
       "name": "Prehistoric Treasures",
-      "desc": "Receive the fossils at the Underground Man's house in Eterna"
+      "desc": "Receive the fossils at the Underground Man's house in Eterna",
+      "steps": [
+        "s05-eterna-route-216-eterna"
+      ]
     },
     {
       "id": "champion-s-favorite",
@@ -306,7 +315,10 @@
     {
       "id": "ice-for-a-parrot",
       "name": "Ice for a Parrot",
-      "desc": "Trade Snorunt for Chatot (Eterna City)"
+      "desc": "Trade Snorunt for Chatot (Eterna City)",
+      "steps": [
+        "s05-eterna-route-216-snorunt"
+      ]
     },
     {
       "id": "fish-for-a-german-fish",
@@ -790,7 +802,10 @@
     {
       "id": "dex-035-clefairy",
       "group": "National Pokédex",
-      "name": "#035 Clefairy"
+      "name": "#035 Clefairy",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-036-clefable",
@@ -1434,7 +1449,10 @@
     {
       "id": "dex-147-dratini",
       "group": "National Pokédex",
-      "name": "#147 Dratini"
+      "name": "#147 Dratini",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-148-dragonair",
@@ -1589,7 +1607,10 @@
     {
       "id": "dex-173-cleffa",
       "group": "National Pokédex",
-      "name": "#173 Cleffa"
+      "name": "#173 Cleffa",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-174-igglybuff",
@@ -1609,7 +1630,10 @@
     {
       "id": "dex-177-natu",
       "group": "National Pokédex",
-      "name": "#177 Natu"
+      "name": "#177 Natu",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-178-xatu",
@@ -1832,12 +1856,18 @@
     {
       "id": "dex-215-sneasel",
       "group": "National Pokédex",
-      "name": "#215 Sneasel"
+      "name": "#215 Sneasel",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-216-teddiursa",
       "group": "National Pokédex",
-      "name": "#216 Teddiursa"
+      "name": "#216 Teddiursa",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-217-ursaring",
@@ -1857,7 +1887,10 @@
     {
       "id": "dex-220-swinub",
       "group": "National Pokédex",
-      "name": "#220 Swinub"
+      "name": "#220 Swinub",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-221-piloswine",
@@ -1882,7 +1915,10 @@
     {
       "id": "dex-225-delibird",
       "group": "National Pokédex",
-      "name": "#225 Delibird"
+      "name": "#225 Delibird",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-226-mantine",
@@ -1946,7 +1982,10 @@
     {
       "id": "dex-236-tyrogue",
       "group": "National Pokédex",
-      "name": "#236 Tyrogue"
+      "name": "#236 Tyrogue",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-237-hitmontop",
@@ -1956,7 +1995,10 @@
     {
       "id": "dex-238-smoochum",
       "group": "National Pokédex",
-      "name": "#238 Smoochum"
+      "name": "#238 Smoochum",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-239-elekid",
@@ -2327,7 +2369,10 @@
     {
       "id": "dex-299-nosepass",
       "group": "National Pokédex",
-      "name": "#299 Nosepass"
+      "name": "#299 Nosepass",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-300-skitty",
@@ -2370,7 +2415,10 @@
     {
       "id": "dex-307-meditite",
       "group": "National Pokédex",
-      "name": "#307 Meditite"
+      "name": "#307 Meditite",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-308-medicham",
@@ -2521,7 +2569,10 @@
     {
       "id": "dex-333-swablu",
       "group": "National Pokédex",
-      "name": "#333 Swablu"
+      "name": "#333 Swablu",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-334-altaria",
@@ -2541,12 +2592,18 @@
     {
       "id": "dex-337-lunatone",
       "group": "National Pokédex",
-      "name": "#337 Lunatone"
+      "name": "#337 Lunatone",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-338-solrock",
       "group": "National Pokédex",
-      "name": "#338 Solrock"
+      "name": "#338 Solrock",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-339-barboach",
@@ -2652,7 +2709,10 @@
     {
       "id": "dex-358-chimecho",
       "group": "National Pokédex",
-      "name": "#358 Chimecho"
+      "name": "#358 Chimecho",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-359-absol",
@@ -2670,7 +2730,10 @@
     {
       "id": "dex-361-snorunt",
       "group": "National Pokédex",
-      "name": "#361 Snorunt"
+      "name": "#361 Snorunt",
+      "steps": [
+        "s05-eterna-route-216-snorunt"
+      ]
     },
     {
       "id": "dex-362-glalie",
@@ -3088,7 +3151,10 @@
     {
       "id": "dex-433-chingling",
       "group": "National Pokédex",
-      "name": "#433 Chingling"
+      "name": "#433 Chingling",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-434-stunky",
@@ -3103,7 +3169,10 @@
     {
       "id": "dex-436-bronzor",
       "group": "National Pokédex",
-      "name": "#436 Bronzor"
+      "name": "#436 Bronzor",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-437-bronzong",
@@ -3128,7 +3197,10 @@
     {
       "id": "dex-441-chatot",
       "group": "National Pokédex",
-      "name": "#441 Chatot"
+      "name": "#441 Chatot",
+      "steps": [
+        "s05-eterna-route-216-snorunt"
+      ]
     },
     {
       "id": "dex-442-spiritomb",
@@ -3233,7 +3305,10 @@
     {
       "id": "dex-459-snover",
       "group": "National Pokédex",
-      "name": "#459 Snover"
+      "name": "#459 Snover",
+      "steps": [
+        "s05-eterna-route-216-catch"
+      ]
     },
     {
       "id": "dex-460-abomasnow",
