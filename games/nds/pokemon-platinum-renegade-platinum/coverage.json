@@ -371,7 +371,10 @@
     {
       "id": "fish-for-a-german-fish",
       "name": "Fish for a German... Fish",
-      "desc": "Trade Magikarp for German Magikarp (Route 226)"
+      "desc": "Trade Magikarp for German Magikarp (Route 226)",
+      "steps": [
+        "p05-fight-area-foppa-trade"
+      ]
     },
     {
       "id": "glowing-painting",
@@ -900,7 +903,10 @@
     {
       "id": "dex-028-sandslash",
       "group": "National Pokédex",
-      "name": "#028 Sandslash"
+      "name": "#028 Sandslash",
+      "steps": [
+        "p05-fight-area-catch"
+      ]
     },
     {
       "id": "dex-029-nidoranf",
@@ -1111,7 +1117,10 @@
     {
       "id": "dex-057-primeape",
       "group": "National Pokédex",
-      "name": "#057 Primeape"
+      "name": "#057 Primeape",
+      "steps": [
+        "p05-fight-area-catch"
+      ]
     },
     {
       "id": "dex-058-growlithe",
@@ -3072,7 +3081,10 @@
     {
       "id": "dex-326-grumpig",
       "group": "National Pokédex",
-      "name": "#326 Grumpig"
+      "name": "#326 Grumpig",
+      "steps": [
+        "p05-fight-area-catch"
+      ]
     },
     {
       "id": "dex-327-spinda",
