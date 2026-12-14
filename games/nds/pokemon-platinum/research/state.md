@@ -1,7 +1,7 @@
 # Research state
 
 - Scope / edition / patch / active mods: see ../intake.md. This pack owns the shared research for the Platinum group (vanilla, Renegade Platinum, Platinum Redux).
-- Current stage: **Stage 4 complete** (2026-12-13): all 135 phases and 25 handbook topics written; validator 0 errors, 0 Platinum warnings. Next: owner play-through (Stage 5 verification).
+- Current stage: **Stage 4 complete** (2026-12-13): all 136 phases (l18-level-100 added on owner request 2026-12-13) and 25 handbook topics written; validator 0 errors, 0 Platinum warnings. Next: owner play-through (Stage 5 verification).
 - Last updated: 2026-12-13
 - Completed:
   - Source library: S001 decompilation + digest; S002 Bulbapedia and S003 Drayano walkthroughs read in full (notes in `source-notes/notes/`); S040–S069 coverage sources; S070 RetroAchievements base set (owner paste); S071–S089 system sources

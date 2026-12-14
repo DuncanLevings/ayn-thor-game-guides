@@ -12,7 +12,7 @@ The route has five kinds of phase. Each phase is a short session of play, mostly
 2. **Post-game** (p01 to p14): the National Pokédex, the Battle Zone, the legendaries and the Super Rod.
 3. **Pokédex** (dx01 to dx11): the Poké Radar, fossils, breeding and evolutions.
 4. **Frontier and training** (t01 to t08, f01 to f21): building a level 50 team, then the five Frontier facilities, the 100-win Tower streak and the Tower ribbons.
-5. **Long goals** (l01 to l17, c01 to c11, w01 and w02): Elite Four rematches for money and Hall of Fame entries, the Super Contests, ribbons, the villa and the final checklist.
+5. **Long goals** (l01 to l18, c01 to c11, w01 and w02): Elite Four rematches for money and Hall of Fame entries, an optional grind to level 100 (l18), the Super Contests, ribbons, the villa and the final checklist.
 
 The rematch phases sit between Frontier and contest phases so the long grinds are spread out.
 
