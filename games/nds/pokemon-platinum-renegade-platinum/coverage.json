@@ -677,12 +677,18 @@
     {
       "id": "the-original-one",
       "name": "The Original One",
-      "desc": "Catch Arceus in the Hall of Origin without using the Master Ball"
+      "desc": "Catch Arceus in the Hall of Origin without using the Master Ball",
+      "steps": [
+        "a03-arceus-arceus"
+      ]
     },
     {
       "id": "gotta-catch-em-all-renegade-platinum",
       "name": "Gotta Catch 'Em All! - Renegade Platinum",
-      "desc": "Catch all 493 Pokémon"
+      "desc": "Catch all 493 Pokémon",
+      "steps": [
+        "a03-arceus-arceus"
+      ]
     },
     {
       "id": "1-512",
@@ -4774,7 +4780,10 @@
     {
       "id": "dex-493-arceus",
       "group": "National Pokédex",
-      "name": "#493 Arceus"
+      "name": "#493 Arceus",
+      "steps": [
+        "a03-arceus-arceus"
+      ]
     },
     {
       "id": "print-tower-silver",
