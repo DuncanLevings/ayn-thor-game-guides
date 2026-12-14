@@ -99,12 +99,18 @@
     {
       "id": "frosty-icicles",
       "name": "Frosty Icicles",
-      "desc": "Win the Icicle Badge from Candice"
+      "desc": "Win the Icicle Badge from Candice",
+      "steps": [
+        "s25-candice-candice"
+      ]
     },
     {
       "id": "candice-who",
       "name": "Candice Who?",
-      "desc": "Beat Candice with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 56 afterwards"
+      "desc": "Beat Candice with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 56 afterwards",
+      "steps": [
+        "s25-candice-candice"
+      ]
     },
     {
       "id": "beacon-in-sight",

@@ -39,7 +39,7 @@ Done when: the Vs. Seeker is in your Bag.
 ### Cross Mt. Coronet and Route 208
 1. Enter **Mt. Coronet** at the end of Route 207. Walk east through the cave and search for the hidden **Stardust**, **Energypowder** and **Revive**. The Protein and Dawn Stone on the water need Surf later.
 2. Leave by the east exit onto **Route 208**. Six trainers you can reach have Pokémon at levels 26 to 29. A Fisherman out on the water and a Hiker up a rock face wait until much later.
-3. Pick up **TM75 Swords Dance**, the **Ether** and the **Carbos**, and search for the hidden **Star Piece** and **TinyMushroom**.
+3. Pick up **TM75 Swords Dance**, the **Ether** and the **Carbos**, and search for the hidden **TinyMushroom**. A hidden **Star Piece** up a rock face needs Rock Climb later.
 4. A man near the east end of the route hands you an **Odd Keystone** without a word. Keep it: it's used at a tower on Route 209.
 5. Slather the **honey tree** while you're here.
 6. Visit the **Berry Master**'s house, just left of the gatehouse to Hearthome. He gives a Berry every day, his wife sells Mulch, and a scientist sells rare Berries such as **Liechi** and **Salac** at ₽10,000 each. Nothing here is needed now.

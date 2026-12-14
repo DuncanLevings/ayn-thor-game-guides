@@ -15,7 +15,7 @@ Cyrus fights you for the first time.
 ### Cross Route 210 north and beat Dawn or Lucas
 **Prep:** fly to **Solaceon Town** and walk north onto **Route 210**. Use the **SecretPotion** on the Psyduck: they clear the path. **Cynthia** meets you and asks you to take an **Old Charm** to her grandmother in Celestic Town. In this game the fog is gone.
 
-Fourteen trainers here have Pokémon at levels 39 to 43, including the **Double Team** pair. Pick up **TM88 Hurricane** (across the narrow bridges), the **Smoke Ball**, **Wave Incense**, **Yellow Flute** and **Red Shard**, and search for the hidden **Meadow Plate** and **Shiny Stone**.
+Fourteen trainers here have Pokémon at levels 39 to 43, including the **Double Team** pair. Pick up **TM88 Hurricane** (across the narrow bridges), the **Smoke Ball**, **Wave Incense** and **Red Shard**, and search for the hidden **Meadow Plate**. The **Yellow Flute** and a hidden **Shiny Stone** need Rock Climb later.
 
 Partway along, **Dawn** (or **Lucas**, if you play as Dawn) heals your party, then battles you. Levels 44 and 45.
 
@@ -101,7 +101,7 @@ Times of day don't matter here.
 1. **Route 210 north** grass: **Fearow** (about 1 in 5), **Machoke**, **Drifblim**, **Skarmory** and **Shelgon** (about 1 in 10 each). **Zangoose** and **Seviper** live here too. Use the **Poké Radar** for **Altaria**.
 2. **Route 210 north** water: fish for **Horsea** (about 1 in 3); Surf for **Golduck** (about 1 in 10).
 3. **Celestic Town** pond: fish for **Relicanth** (about 1 in 10).
-4. **Route 211 east**, west of Celestic: **Bagon** (about 1 in 10). Its four trainers (levels 20 to 22) are easy. Pick up the **Red Flute** and **Fire Stone**, search for a hidden **Calcium**, and a man gives **TM77 Psych Up**.
+4. **Route 211 east**, west of Celestic: **Bagon** (about 1 in 10). Its four trainers (levels 20 to 22) are easy. Pick up the **Fire Stone** (the **Red Flute** and a hidden **Calcium** need Rock Climb later), and a man gives **TM77 Psych Up**.
 
 Worth considering for your team:
 - **Shelgon** or **Bagon**: becomes **Salamence** at 50, a top Dragon and Flying attacker.

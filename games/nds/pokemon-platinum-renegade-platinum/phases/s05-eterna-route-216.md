@@ -33,7 +33,7 @@ Done when: you have HM01, the Draco Plate and the fossils.
 1. Leave Eterna City east onto **Route 211**. Three trainers here have Pokémon at levels 19 to 20. Pick up **TM12 Taunt**.
 2. Enter **Mt. Coronet**. The boulders and cracked rocks from the original game are gone, so you can walk through. Head north through the cave rooms towards Route 216.
 3. Along the way pick up **TM02 Dragon Claw**, a **Rare Candy**, **TM69 Rock Polish**, an **Escape Rope** and a **Moon Stone**. Someone inside the mountain heals your party for free.
-4. Leave the mountain onto snowy **Route 216**. Five trainers here have Pokémon at levels 20 to 23; beat them for experience. Pick up the **Blue Flute**, **Ice Stone**, **Mental Herb**, **HP Up**, **Max Potion** and **Revive**.
+4. Leave the mountain onto snowy **Route 216**. Five trainers here have Pokémon at levels 20 to 23; beat them for experience. Pick up the **Ice Stone** and **Revive**. The **Blue Flute**, **Mental Herb**, **HP Up** and **Max Potion** sit up rock faces and need Rock Climb later.
 5. Go into the **lodge** on the route. **Gardenia** is inside. Talk to her: she heads back to her Gym. The lodge owner heals your party, and you can come back here any time.
 6. The way east to Route 217 is closed by a blizzard. Walk back to **Eterna City** the way you came.
 

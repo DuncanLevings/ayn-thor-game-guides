@@ -34,7 +34,7 @@ Done when: you're in Veilstone City.
    - Talk to the staff and shoppers on each floor: several hand out small gifts.
 2. **North-east house**: a man gives you the **Dubious Disc**. Use it on your **Porygon2** from the Bag: it evolves into **Porygon-Z** straight away.
 3. **South-east house**: a woman gives you the **Coin Case** for the **Game Corner**. The Game Corner's prize counter sells held items such as the **Life Orb** and **Wise Glasses** for coins. A man there gives **TM64 Explosion** if you win ten bonus rounds in a row: optional.
-4. Around town, pick up **TM79 Dark Pulse**, the **Full Incense** and a **Star Piece**, and search for the hidden **PP Up**, **Calcium** and **Star Piece**. A townsperson gives **TM63 Embargo**.
+4. Around town, pick up **TM79 Dark Pulse** and a **Star Piece** (the **Full Incense** needs Rock Climb later), and search for the hidden **PP Up**, **Calcium** and **Star Piece**. A townsperson gives **TM63 Embargo**.
 5. A trainer in the south-west house wants a Fighting-type battle: that's for after the story.
 
 Done when: you have TM26 and the Coin Case, and Porygon-Z if you want it.
