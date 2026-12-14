@@ -584,7 +584,10 @@
     {
       "id": "magma-storm",
       "name": "Magma Storm",
-      "desc": "Catch Heatran in Stark Mountain without using the Master Ball"
+      "desc": "Catch Heatran in Stark Mountain without using the Master Ball",
+      "steps": [
+        "p08-heatran-battleground-heatran"
+      ]
     },
     {
       "id": "master-of-the-titans",
@@ -4283,7 +4286,10 @@
     {
       "id": "dex-485-heatran",
       "group": "National Pokédex",
-      "name": "#485 Heatran"
+      "name": "#485 Heatran",
+      "steps": [
+        "p08-heatran-battleground-heatran"
+      ]
     },
     {
       "id": "dex-486-regigigas",
