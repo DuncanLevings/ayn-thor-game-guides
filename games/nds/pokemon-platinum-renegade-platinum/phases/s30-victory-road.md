@@ -21,19 +21,19 @@ A long cave of strong trainers before the League, with Moltres hidden inside.
 Done when: you're at the Victory Road entrance.
 :::
 
-::area[Victory Road]{ends="you come out at the Pokémon League"}
+::area[Victory Road]{ends="a man at the north exit sends you to Route 224"}
 
 :::step{#s30-victory-road-victory-road kind=story priority=required est=40m}
 ### Cross Victory Road
 Victory Road uses **Surf**, **Strength**, **Rock Smash**, **Rock Climb**, **Waterfall** and the **Bicycle**. Bring a field-move helper that knows the ones your team doesn't.
-1. **1F**: climb the rock walls and push boulders to reach the stairs up. A sealed door on the east side stays shut until after the League.
+1. **1F**: climb the rock walls and push boulders to reach the stairs up. A passage leads east from this floor: that is the way to Route 224, next phase.
 2. **2F**: Strength puzzles and bike ramps.
 3. Come back down to **1F** further along and continue to **B1F**: a large lake. Surf across it.
-4. Climb back to **1F** and leave by the north exit. You come out at the **Pokémon League**.
+4. Climb back to **1F** and head for the north exit. A man stops you there: he won't let you through to the **Pokémon League** until you've been to **Route 224**. Two healers in the cave restore your team for free.
 
 Fourteen trainers have Pokémon at levels 63 and 64, including two **Double Team** pairs who fight you as double battles, with four or five each and strong, fully evolved teams. Heal with items as you go; it's a long cave. Finishing Victory Road opens Traynee's **level 65** experience battles in Solaceon ([training](hb:08-experience-and-training#training-levels-and-unlocks)).
 
-Done when: you're at the Pokémon League.
+Done when: the man at the north exit has sent you to Route 224.
 :::
 
 :::step{#s30-victory-road-items kind=collect priority=optional est=15m grants="TM68 Giga Impact, a Dragon Scale and healing items" ifSkipped="Nothing: the items stay for a later visit."}

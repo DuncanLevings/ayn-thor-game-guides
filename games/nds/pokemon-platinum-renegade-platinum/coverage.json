@@ -610,7 +610,10 @@
     {
       "id": "the-sky-warrior",
       "name": "The Sky Warrior",
-      "desc": "Catch Shaymin in Flower Paradise without using the Master Ball"
+      "desc": "Catch Shaymin in Flower Paradise without using the Master Ball",
+      "steps": [
+        "p02-route-224-shaymin-shaymin"
+      ]
     },
     {
       "id": "the-original-one",
@@ -1983,7 +1986,10 @@
     {
       "id": "dex-178-xatu",
       "group": "National Pokédex",
-      "name": "#178 Xatu"
+      "name": "#178 Xatu",
+      "steps": [
+        "p02-route-224-shaymin-catch"
+      ]
     },
     {
       "id": "dex-179-mareep",
@@ -4218,7 +4224,10 @@
     {
       "id": "dex-492-shaymin",
       "group": "National Pokédex",
-      "name": "#492 Shaymin"
+      "name": "#492 Shaymin",
+      "steps": [
+        "p02-route-224-shaymin-shaymin"
+      ]
     },
     {
       "id": "dex-493-arceus",
