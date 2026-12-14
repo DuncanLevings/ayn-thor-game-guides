@@ -9,6 +9,8 @@ recommendedLevel: "rentals"
 
 The Factory needs no team of your own, so it comes first and earns the first BP.
 
+::area[Battle Factory]{ends="you end the streak"}
+
 :::step{#f01-factory-silver-rules kind=info priority=recommended est=5m learn="hb:21-battle-frontier#battle-factory"}
 ### Learn the Factory's rental rules
 1. In the **Battle Factory**, choose the **Level 50** single-battle challenge. Your own Pokémon stay outside.

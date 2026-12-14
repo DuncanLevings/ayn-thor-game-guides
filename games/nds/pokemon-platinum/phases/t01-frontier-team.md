@@ -25,7 +25,7 @@ By now you own most species, so this is the first place the guide suggests a ful
 Done when: you have six names and a nature for each.
 :::
 
-:::step{#t01-frontier-team-gather kind=collect priority=optional est=20m grants="All six Frontier Pokémon in your boxes, ready to train" ifSkipped="Use the Pokémon you already have in each role; streaks get harder, and the Factory still needs no team" learn="hb:22-frontier-team#natures-and-ivs"}
+:::step{#t01-frontier-team-gather kind=collect priority=optional est=20m grants="All six Frontier Pokémon in your boxes, ready to train" ifSkipped="Use the Pokémon you already have in each role; streaks get harder, and the Factory still needs no team" learn="hb:22-frontier-team#natures-and-ivs" affects="t07-ivs-breeding-1-ditto"}
 ### Catch or hatch the members you're missing
 1. For each of the six you don't own yet, go to the step linked in **Pick six Frontier Pokémon** and catch it.
 2. For a wild catch (Gible, Beldum, Bagon, Larvitar, Dratini), catch two or three and keep the one with the best nature. A lead Pokémon with the ability **Synchronize** (some Abra, Ralts and Natu have it: check the Summary) passes its nature to a wild Pokémon half the time.

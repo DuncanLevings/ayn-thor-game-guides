@@ -9,6 +9,8 @@ recommendedLevel: "50"
 
 Pick the partner whose team covers yours.
 
+::area[Battle Tower]{ends="you end the streak"}
+
 :::step{#f20-tower-multi-1-battles kind=grind priority=optional est=70m grants="Progress to the Multi Ability Ribbon" ifSkipped="No Multi Ability Ribbon; the four-ribbon achievement stays open" learn="hb:21-battle-frontier#battle-tower"}
 ### Win Multi battles 1 to 25
 1. In the Battle Tower, choose **Multi Battle** with a computer partner. Partners you can pick: **Cheryl**, **Riley**, **Marley**, **Buck** and **Mira**, the trainers who travelled with you.

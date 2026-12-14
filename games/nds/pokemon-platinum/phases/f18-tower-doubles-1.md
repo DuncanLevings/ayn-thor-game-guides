@@ -9,6 +9,8 @@ recommendedLevel: "50"
 
 Four Pokémon, two at a time.
 
+::area[Battle Tower]{ends="you end the streak"}
+
 :::step{#f18-tower-doubles-1-battles kind=grind priority=optional est=70m grants="Progress to the Double Ability Ribbon" ifSkipped="No Double Ability Ribbon; the four-ribbon achievement stays open" learn="hb:21-battle-frontier#battle-tower"}
 ### Win Double battles 1 to 25
 1. In the Battle Tower, choose **Double Battle** and register **four** Pokémon. Two fight at once on each side.

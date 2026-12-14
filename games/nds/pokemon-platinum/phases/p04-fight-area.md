@@ -9,6 +9,8 @@ recommendedLevel: "55–60"
 
 The post-game region north of Sinnoh.
 
+::area[Snowpoint harbour]{ends="you board the ship"}
+
 :::step{#p04-fight-area-ship kind=story priority=required est=5m}
 ### Take the ship from Snowpoint
 1. Fly to **Snowpoint City** and go to the harbour at the south end.
@@ -18,7 +20,9 @@ The post-game region north of Sinnoh.
 Done when: you've arrived in the Fight Area.
 :::
 
-:::step{#p04-fight-area-team-check kind=prep priority=recommended est=10m learn="hb:26-team-building"}
+::area[The Fight Area]{ends="you leave the Fight Area"}
+
+:::step{#p04-fight-area-team-check at="On arrival" kind=prep priority=recommended est=10m learn="hb:26-team-building"}
 ### Check your team for Volkner and Flint
 Before the Frontier gate, **Volkner** (Electric) and **Flint** (Fire) challenge you and your rival to a double battle. You can answer **No** when your rival asks to team up, prepare, and talk to him again.
 
@@ -51,13 +55,15 @@ Done when: you have a Ground attacker and a Water attacker, with your best Poké
 Done when: Volkner and Flint are beaten.
 ::::
 
-:::step{#p04-fight-area-gifts kind=collect priority=recommended est=5m}
+:::step{#p04-fight-area-gifts at="Near the north exit" kind=collect priority=recommended est=5m}
 ### Get the Super Rod and Scope Lens
 1. Near the north exit of the Fight Area, a **fisherman** gives you the **Super Rod**. It hooks the strongest Pokémon in the water, including some you can't find any other way.
 2. In the **Poké Mart**, a woman gives you a **Scope Lens** (a held item that raises the holder's critical-hit chance).
 
 Done when: you have both.
 :::
+
+::area[The Battle Frontier]{ends="you leave the Battle Frontier"}
 
 :::step{#p04-fight-area-frontier kind=info priority=recommended est=10m learn="hb:21-battle-frontier"}
 ### Tour the Battle Frontier

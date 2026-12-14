@@ -8,7 +8,9 @@ est: 90m
 
 A fishing loop across Sinnoh and the Fight Area region.
 
-:::step{#p14-super-rod-tour-catch kind=collect priority=optional est=75m collects="dex-090-shellder,dex-117-seadra,dex-120-staryu,dex-130-gyarados,dex-147-dratini,dex-148-dragonair,dex-170-chinchou,dex-211-qwilfish,dex-318-carvanha,dex-320-wailmer,dex-321-wailord,dex-341-corphish,dex-342-crawdaunt,dex-369-relicanth,dex-370-luvdisc"}
+::area[Super Rod stops]{ends="you have fished every species"}
+
+:::step{#p14-super-rod-tour-catch kind=collect priority=optional est=75m collects="dex-090-shellder,dex-117-seadra,dex-120-staryu,dex-130-gyarados,dex-147-dratini,dex-148-dragonair,dex-170-chinchou,dex-211-qwilfish,dex-318-carvanha,dex-320-wailmer,dex-321-wailord,dex-341-corphish,dex-342-crawdaunt,dex-369-relicanth,dex-370-luvdisc" affects="dx08-evolve-stones-items-water-stone,dx10-evolve-levels-1-lv-25-27,dx10-evolve-levels-1-lv-28-30,dx11-evolve-levels-2-lv-50-55" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Fish up the Super Rod species
 Register the **Super Rod** to a button and keep Ultra Balls handy. Each stop below takes one or two species.
 
@@ -28,6 +30,8 @@ Worth keeping an eye on: **Dratini** becomes **Dragonite** at 55, one of the str
 
 Done when: all fifteen show as caught in the Pokédex.
 :::
+
+::area[Resort Area water]{ends="you hook a level 100 Magikarp"}
 
 :::step{#p14-super-rod-tour-magikarp-100 kind=achievement priority=optional est=60m achievement="royal-reel-in"}
 ### Fish a level 100 Magikarp in the Resort Area

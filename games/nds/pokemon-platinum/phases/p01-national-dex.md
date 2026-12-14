@@ -8,6 +8,8 @@ est: 45m
 
 The post-game opens up once the Sinnoh Pokédex is seen in full.
 
+::area[Missing Pokédex entries]{ends="the Pokédex shows 210 seen"}
+
 :::step{#p01-national-dex-seen-check kind=collect priority=required est=20m learn="hb:08-catching#the-national-pok-dex"}
 ### Fill any gaps in the 210 seen
 After the credits, you wake up at home in Twinleaf Town. To get the National Pokédex, you need all **210** Sinnoh Pokédex entries **seen**. Caught isn't needed.
@@ -24,7 +26,9 @@ After the credits, you wake up at home in Twinleaf Town. To get the National Pok
 Done when: the Pokédex shows 210 seen.
 :::
 
-:::step{#p01-national-dex-national-dex kind=unlock priority=required est=5m}
+::area[Sandgem Town]{ends="you leave Sandgem Town"}
+
+:::step{#p01-national-dex-national-dex at="At Professor Rowan's lab" kind=unlock priority=required est=5m}
 ### Get the National Pokédex and Poké Radar
 1. Fly to **Sandgem Town** and visit **Professor Rowan**'s lab.
 2. **Professor Oak** is there. With all 210 seen, he upgrades your Pokédex to the **National Pokédex**.
@@ -34,13 +38,15 @@ Done when: the Pokédex shows 210 seen.
 Done when: you have the National Pokédex and the Poké Radar.
 :::
 
-:::step{#p01-national-dex-swarms-on kind=unlock priority=recommended est=5m learn="hb:17-radar-and-swarms#daily-swarms"}
+:::step{#p01-national-dex-swarms-on at="At your rival's house" kind=unlock priority=recommended est=5m learn="hb:17-radar-and-swarms#daily-swarms"}
 ### Switch on swarms in Sandgem
 1. In Sandgem, visit your rival's house (south-east). Talk to his younger sister.
 2. The first talk switches daily **swarms** on. From now on she tells you each day's swarm.
 
 Done when: she's told you today's swarm.
 :::
+
+::area[Pokémon Mansion]{ends="you leave the Pokémon Mansion"}
 
 :::step{#p01-national-dex-garden-on kind=unlock priority=recommended est=5m learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
 ### Start the Trophy Garden draws
@@ -50,6 +56,8 @@ Done when: she's told you today's swarm.
 
 Done when: Mr. Backlot has named a Pokémon.
 :::
+
+::area[Pal Park lobby]{ends="you leave the Pal Park lobby"}
 
 :::step{#p01-national-dex-pal-park kind=achievement priority=optional est=10m achievement="memories-of-hoenn-and-kanto"}
 ### Visit the Pal Park lobby

@@ -8,7 +8,9 @@ est: 80m
 
 Raise the condition with Poffins first, then dance and act to win.
 
-:::step{#c11-tough-ultra-master-poffins kind=prep priority=optional est=5m learn="hb:20-contests#ranks-and-ribbons"}
+::area[Hearthome Contest Hall]{ends="you leave the Contest Hall"}
+
+:::step{#c11-tough-ultra-master-poffins at="Before entering" kind=prep priority=optional est=5m learn="hb:20-contests#ranks-and-ribbons"}
 ### Check your Tough set-up
 1. Same Pokémon, same **Yellow Scarf**, same two Tough moves as [before](step:c10-tough-normal-great-poffins).
 2. Practise the dance in the Contest Hall's practice mode if the timing was shaky; it costs nothing and gives no ribbon.
@@ -16,7 +18,7 @@ Raise the condition with Poffins first, then dance and act to win.
 Done when: you're ready to enter Ultra Rank.
 :::
 
-:::step{#c11-tough-ultra-master-rank-a kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
+:::step{#c11-tough-ultra-master-rank-a at="First contest" kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
 ### Win the Tough Ultra Rank contest
 1. At the Contest Hall reception, enter **Tough**, **Ultra Rank** with your contest Pokémon. It must hold the **Yellow Scarf** and know two Tough moves ([set up](step:c10-tough-normal-great-poffins)).
 2. **Visual:** fit the theme with as many matching accessories as you're allowed.
@@ -27,7 +29,7 @@ Done when: you're ready to enter Ultra Rank.
 Done when: you've won Tough Ultra Rank.
 :::
 
-:::step{#c11-tough-ultra-master-rank-b kind=collect priority=optional est=25m learn="hb:20-contests#how-a-contest-works"}
+:::step{#c11-tough-ultra-master-rank-b at="Second contest" kind=collect priority=optional est=25m learn="hb:20-contests#how-a-contest-works"}
 ### Win the Tough Master Rank contest
 1. At the Contest Hall reception, enter **Tough**, **Master Rank** with your contest Pokémon. It must hold the **Yellow Scarf** and know two Tough moves ([set up](step:c10-tough-normal-great-poffins)).
 2. **Visual:** fit the theme with as many matching accessories as you're allowed.
@@ -39,7 +41,7 @@ Done when: you've won Tough Ultra Rank.
 Done when: you've won Tough Master Rank.
 :::
 
-:::step{#c11-tough-ultra-master-all-ribbons kind=achievement priority=optional est=2m achievement="sinnoh-s-got-talent" learn="hb:24-ribbons-villa-trainer-card#ribbons"}
+:::step{#c11-tough-ultra-master-all-ribbons at="After the last contest" kind=achievement priority=optional est=2m achievement="sinnoh-s-got-talent" learn="hb:24-ribbons-villa-trainer-card#ribbons"}
 ### View all 20 contest ribbons
 1. Open your contest Pokémon's **Summary** and go to its ribbon page.
 2. Check the five categories each show all four ranks.

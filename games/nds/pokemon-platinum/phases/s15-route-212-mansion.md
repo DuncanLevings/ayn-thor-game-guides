@@ -50,7 +50,7 @@ Once a day, the maid on the west side offers a challenge: battle five maids in a
 Done when: you've hit the exact turn count once.
 :::
 
-:::step{#s15-route-212-mansion-garden kind=collect priority=optional est=15m collects="dex-025-pikachu,dex-172-pichu" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+:::step{#s15-route-212-mansion-garden kind=collect priority=optional est=15m collects="dex-025-pikachu,dex-172-pichu" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws" affects="dx08-evolve-stones-items-thunderstone" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Pikachu and Pichu in the Trophy Garden
 The **Trophy Garden** behind the mansion holds Pokémon found nowhere else yet. Wild encounters are rare here, so be patient.
 
@@ -60,7 +60,7 @@ The **Trophy Garden** behind the mansion holds Pokémon found nowhere else yet. 
 Done when: Pikachu and Pichu show as caught.
 :::
 
-:::step{#s15-route-212-mansion-catch kind=collect priority=optional est=10m collects="dex-281-kirlia" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s15-route-212-mansion-catch kind=collect priority=optional est=10m collects="dex-281-kirlia" learn="hb:08-catching#which-ball-to-throw" affects="dx08-evolve-stones-items-dawn-stone,dx10-evolve-levels-1-lv-28-30" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 212
 1. **Kirlia** on Route 212's north half: about 1 in 5 in the morning and at night, 1 in 10 by day.
 2. **Croagunk** on the south half: about 1 in 10.

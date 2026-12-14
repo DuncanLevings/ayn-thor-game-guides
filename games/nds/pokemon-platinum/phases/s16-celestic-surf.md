@@ -85,7 +85,7 @@ Done when: you have all three glasses and the Analog Watch.
 Done when: you've received his Great Ball.
 :::
 
-:::step{#s16-celestic-surf-catch kind=collect priority=optional est=15m collects="dex-055-golduck,dex-067-machoke,dex-333-swablu,dex-340-whiscash" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s16-celestic-surf-catch kind=collect priority=optional est=15m collects="dex-055-golduck,dex-067-machoke,dex-333-swablu,dex-340-whiscash" learn="hb:08-catching#which-ball-to-throw" affects="dx11-evolve-levels-2-lv-31-36" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Routes 210 north and 211
 1. **Route 210 north**: **Swablu** (about 1 in 5, more by day) and **Machoke** (about 1 in 4).
 2. **Golduck**: Surf on Route 210 north's water (about 1 in 10).

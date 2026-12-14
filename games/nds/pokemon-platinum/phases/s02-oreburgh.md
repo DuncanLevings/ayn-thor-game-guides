@@ -86,7 +86,7 @@ Done when: you have the Machop you want.
 Done when: Kazza is in your party.
 :::
 
-:::step{#s02-oreburgh-catch kind=collect priority=optional est=15m at="Before the mine" collects="dex-041-zubat,dex-054-psyduck,dex-063-abra,dex-074-geodude,dex-077-ponyta,dex-095-onix" learn="hb:08-catching#how-catching-works"}
+:::step{#s02-oreburgh-catch kind=collect priority=optional est=15m at="Before the mine" collects="dex-041-zubat,dex-054-psyduck,dex-063-abra,dex-074-geodude,dex-077-ponyta,dex-095-onix" learn="hb:08-catching#how-catching-works" affects="dx11-evolve-levels-2-lv-36-40" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon around Oreburgh
 1. **Oreburgh Gate**: **Zubat**, **Psyduck**, **Geodude**.
 2. **Route 207** (lower part): **Geodude**, **Ponyta**.

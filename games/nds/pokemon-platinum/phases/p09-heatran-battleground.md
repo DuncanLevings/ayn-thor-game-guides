@@ -9,6 +9,8 @@ recommendedLevel: "58–62"
 
 The Battleground gives daily rematches with the Gym Leaders.
 
+::area[Survival Area]{ends="you leave the Survival Area"}
+
 :::step{#p09-heatran-battleground-battleground kind=unlock priority=required est=10m learn="hb:23-rematches#the-battleground"}
 ### Enter the Battleground and talk to Buck
 1. Fly to the **Survival Area**. The house that was locked is now the **Battleground**.
@@ -18,6 +20,8 @@ The Battleground gives daily rematches with the Gym Leaders.
 
 Done when: you've spoken to Buck in the Battleground.
 :::
+
+::area[Stark Mountain depths]{ends="you catch Heatran"}
 
 :::step{#p09-heatran-battleground-heatran kind=collect priority=recommended est=30m achievement="throwdown-with-the-lava-dome" collects="dex-485-heatran" learn="hb:19-legendaries#catching-a-legendary"}
 ### Catch Heatran
@@ -30,6 +34,8 @@ Done when: you've spoken to Buck in the Battleground.
 
 Done when: Heatran is caught.
 :::
+
+::area[The Battleground]{ends="you leave the Battleground"}
 
 :::step{#p09-heatran-battleground-first-fights kind=grind priority=optional est=20m grants="Experience, money and progress on the Battleground achievements" ifSkipped="The trainers wait for later visits"}
 ### Win today's Battleground fights

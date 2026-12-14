@@ -9,7 +9,9 @@ recommendedLevel: "50"
 
 The streak continues.
 
-::::step{#f08-castle-gold-streak kind=boss priority=optional est=75m achievement="king-for-a-day" collects="print-castle-gold" grants="The Castle gold print" ifSkipped="No Castle gold print" learn="hb:21-battle-frontier#battle-castle"}
+::area[Battle Castle]{ends="you end the streak"}
+
+::::step{#f08-castle-gold-streak at="Battles 22 to 49" kind=boss priority=optional est=75m achievement="king-for-a-day" collects="print-castle-gold" grants="The Castle gold print" ifSkipped="No Castle gold print" learn="hb:21-battle-frontier#battle-castle"}
 ### Continue to 49 and beat Darach again
 **Prep:** carry on with the streak from [the silver print](step:f07-castle-silver-streak). Spend as few CP as you can from here: the next step wants 1,500 at once.
 
@@ -25,7 +27,7 @@ The streak continues.
 Done when: you have the Castle gold print.
 ::::
 
-:::step{#f08-castle-gold-cp kind=achievement priority=optional est=15m achievement="gold-rush" learn="hb:21-battle-frontier#battle-castle"}
+:::step{#f08-castle-gold-cp at="During and after the streak" kind=achievement priority=optional est=15m achievement="gold-rush" learn="hb:21-battle-frontier#battle-castle"}
 ### Hold 1,500 Castle Points at once
 1. Each win earns up to about 50 CP: more for Pokémon still standing, at full HP, with no status, and for using little PP. A clean win is about 30.
 2. Choosing to face an opponent at **5 levels higher** earns 7 more CP each, when your team can handle it.

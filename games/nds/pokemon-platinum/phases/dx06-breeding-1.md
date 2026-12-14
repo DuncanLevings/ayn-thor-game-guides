@@ -8,7 +8,9 @@ est: 75m
 
 Leave pairs at the Solaceon Day Care and hatch eggs while you ride. Steps also count toward the 99,999 Pedometer goal.
 
-:::step{#dx06-breeding-1-setup kind=prep priority=optional est=10m grants="A Ditto at the Day Care and a Pokémon that halves hatching time" ifSkipped="The baby Pokémon in this phase and the next stay missing from the Pokédex" learn="hb:14-breeding#the-day-care"}
+::area[Solaceon Day Care]{ends="you have hatched the babies"}
+
+:::step{#dx06-breeding-1-setup at="Setting up" kind=prep priority=optional est=10m grants="A Ditto at the Day Care and a Pokémon that halves hatching time" ifSkipped="The baby Pokémon in this phase and the next stay missing from the Pokédex" learn="hb:14-breeding#the-day-care" affects="dx08-evolve-stones-items-prep,t07-ivs-breeding-1-ditto"}
 ### Set up the Day Care
 1. Bring a **Ditto** ([Trophy Garden](step:d06-trophy-garden-1-ditto)). Ditto breeds with almost anything, so you never need a male and a female of the same species.
 2. Put a Pokémon with **Flame Body** in your party: **Magmar** ([caught here](step:s17-surf-backtrack-catch)) always has it; some **Slugma** and **Magcargo** ([Stark Mountain](step:p08-stark-mountain-catch)) do. Flame Body halves the steps an Egg needs, as long as the Pokémon is in your party.
@@ -19,7 +21,7 @@ Leave pairs at the Solaceon Day Care and hatch eggs while you ride. Steps also c
 Done when: Ditto is at the Day Care and a Flame Body Pokémon is in your party.
 :::
 
-:::step{#dx06-breeding-1-plain kind=collect priority=optional est=65m collects="dex-086-seel,dex-165-ledyba,dex-167-spinarak,dex-276-taillow,dex-293-whismur,dex-353-shuppet,dex-363-spheal,dex-239-elekid,dex-240-magby" learn="hb:14-breeding#which-pairs-make-eggs"}
+:::step{#dx06-breeding-1-plain at="While hatching" kind=collect priority=optional est=65m collects="dex-086-seel,dex-165-ledyba,dex-167-spinarak,dex-276-taillow,dex-293-whismur,dex-353-shuppet,dex-363-spheal,dex-239-elekid,dex-240-magby" learn="hb:14-breeding#which-pairs-make-eggs"}
 ### Hatch the baby forms of Pokémon you already own
 None of these first forms live in the wild in this game, but you already own an evolved form. Leave it with Ditto, and the Egg hatches into the first form.
 

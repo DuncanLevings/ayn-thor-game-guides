@@ -46,7 +46,7 @@ Done when: you have the Piplup Mask.
 Done when: you have the Matchup Checker and the Toxic Plate.
 :::
 
-:::step{#s14-pastoria-great-marsh-catch kind=collect priority=optional est=30m collects="dex-114-tangela,dex-193-yanma,dex-194-wooper,dex-195-quagsire,dex-339-barboach,dex-357-tropius,dex-451-skorupi,dex-453-croagunk,dex-455-carnivine"}
+:::step{#s14-pastoria-great-marsh-catch kind=collect priority=optional est=30m collects="dex-114-tangela,dex-193-yanma,dex-194-wooper,dex-195-quagsire,dex-339-barboach,dex-357-tropius,dex-451-skorupi,dex-453-croagunk,dex-455-carnivine" affects="dx09-evolve-special-moves" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon in the Great Marsh
 1. Always here: **Wooper**, **Quagsire**, **Yanma**, **Tangela**, and **Tropius** (areas 1 and 2 only).
 2. Daily species: **Skorupi**, **Croagunk** and **Carnivine** appear only as an area's daily species. Check the binoculars each day you're in Pastoria and come back when one shows.

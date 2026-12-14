@@ -9,6 +9,8 @@ recommendedLevel: "50"
 
 Pick the opponent type each battle; face the types your Pokémon beats first.
 
+::area[Battle Hall]{ends="you end the streak"}
+
 ::::step{#f10-hall-2-rounds kind=boss priority=optional est=70m achievement="hall-of-fame-contender" collects="print-hall-silver" grants="The Hall silver print" ifSkipped="No Hall prints" learn="hb:21-battle-frontier#battle-hall"}
 ### Win Hall rounds 4 and 5 and beat Argenta
 **Prep:** keep the same Pokémon and streak from [rounds 1 to 3](step:f09-hall-1-rounds).

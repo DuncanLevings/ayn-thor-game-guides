@@ -9,7 +9,9 @@ recommendedLevel: "60–66"
 
 Partners show up only if you travelled with them earlier.
 
-::::step{#d13-battleground-2-cheryl kind=boss priority=optional est=10m achievement="a-natural-cure-to-your-problems" learn="hb:23-rematches#the-battleground"}
+::area[Battleground]{ends="you leave the Battleground"}
+
+::::step{#d13-battleground-2-cheryl at="On a day Cheryl is in the draw" kind=boss priority=optional est=10m achievement="a-natural-cure-to-your-problems" learn="hb:23-rematches#the-battleground"}
 ### Beat Cheryl at the Battleground
 **Prep:** only on a day Cheryl is in the Battleground. Each trainer fights once a day.
 
@@ -26,7 +28,7 @@ Partners show up only if you travelled with them earlier.
 Done when: you've beaten Cheryl at the Battleground.
 ::::
 
-::::step{#d13-battleground-2-buck kind=boss priority=optional est=10m achievement="buck-bumble" learn="hb:23-rematches#the-battleground"}
+::::step{#d13-battleground-2-buck at="On a day Buck is in the draw" kind=boss priority=optional est=10m achievement="buck-bumble" learn="hb:23-rematches#the-battleground"}
 ### Beat Buck at the Battleground
 **Prep:** only on a day Buck is in the Battleground. Each trainer fights once a day.
 
@@ -43,7 +45,7 @@ Done when: you've beaten Cheryl at the Battleground.
 Done when: you've beaten Buck at the Battleground.
 ::::
 
-::::step{#d13-battleground-2-marley kind=boss priority=optional est=10m achievement="marley-and-me" learn="hb:23-rematches#the-battleground"}
+::::step{#d13-battleground-2-marley at="On a day Marley is in the draw" kind=boss priority=optional est=10m achievement="marley-and-me" learn="hb:23-rematches#the-battleground"}
 ### Beat Marley at the Battleground
 **Prep:** only on a day Marley is in the Battleground. Each trainer fights once a day.
 
@@ -60,7 +62,7 @@ Done when: you've beaten Buck at the Battleground.
 Done when: you've beaten Marley at the Battleground.
 ::::
 
-::::step{#d13-battleground-2-riley kind=boss priority=optional est=10m achievement="all-riled-up" learn="hb:23-rematches#the-battleground"}
+::::step{#d13-battleground-2-riley at="On a day Riley is in the draw" kind=boss priority=optional est=10m achievement="all-riled-up" learn="hb:23-rematches#the-battleground"}
 ### Beat Riley at the Battleground
 **Prep:** only on a day Riley is in the Battleground. Each trainer fights once a day.
 
@@ -77,7 +79,7 @@ Done when: you've beaten Marley at the Battleground.
 Done when: you've beaten Riley at the Battleground.
 ::::
 
-::::step{#d13-battleground-2-mira kind=boss priority=optional est=10m achievement="mira-match" learn="hb:23-rematches#the-battleground"}
+::::step{#d13-battleground-2-mira at="On a day Mira is in the draw" kind=boss priority=optional est=10m achievement="mira-match" learn="hb:23-rematches#the-battleground"}
 ### Beat Mira at the Battleground
 **Prep:** only on a day Mira is in the Battleground. Each trainer fights once a day.
 
@@ -94,7 +96,7 @@ Done when: you've beaten Riley at the Battleground.
 Done when: you've beaten Mira at the Battleground.
 ::::
 
-::::step{#d13-battleground-2-rival kind=boss priority=optional est=10m achievement="let-s-show-the-world-how-good-we-are" learn="hb:23-rematches#the-weekend-rival"}
+::::step{#d13-battleground-2-rival at="Weekends, outside the Café" kind=boss priority=optional est=10m achievement="let-s-show-the-world-how-good-we-are" learn="hb:23-rematches#the-weekend-rival"}
 ### Beat the rival outside the Café on a weekend
 **Prep:** on a **Saturday or Sunday**, your rival waits outside the Battleground in the Survival Area. One battle a day.
 

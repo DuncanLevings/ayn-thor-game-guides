@@ -9,6 +9,8 @@ recommendedLevel: "58–62"
 
 Save before Fullmoon Island: Cresselia's nature is set when you meet it.
 
+::area[Canalave City and Fullmoon Island]{ends="you leave Fullmoon Island"}
+
 :::step{#p10-cresselia-island kind=story priority=recommended est=20m}
 ### Visit Fullmoon Island and take the Lunar Wing
 1. Fly to **Canalave City**. In the sailor's house (by the harbour), his little boy is having nightmares.
@@ -20,7 +22,9 @@ Save before Fullmoon Island: Cresselia's nature is set when you meet it.
 Done when: the boy has woken up and Cresselia is roaming.
 :::
 
-:::step{#p10-cresselia-cresselia kind=collect priority=optional est=40m achievement="sweet-dreams" collects="dex-488-cresselia" learn="hb:19-legendaries#roaming-pok-mon" grants="Cresselia, a very bulky Psychic type that's allowed at the Battle Frontier" ifSkipped="Cresselia keeps roaming; you can catch it any time later"}
+::area[Roaming across Sinnoh]{ends="you catch the roamers"}
+
+:::step{#p10-cresselia-cresselia at="Once Cresselia roams" kind=collect priority=optional est=40m achievement="sweet-dreams" collects="dex-488-cresselia" learn="hb:19-legendaries#roaming-pok-mon" grants="Cresselia, a very bulky Psychic type that's allowed at the Battle Frontier" ifSkipped="Cresselia keeps roaming; you can catch it any time later"}
 ### Catch the roaming Cresselia
 1. Open the **Marking Map** on your Pokétch. Cresselia's face shows on the route it's on. It moves every time you change area.
 2. Go to a route next to it, then step onto its route and walk in the grass or surf.
@@ -32,7 +36,7 @@ Done when: the boy has woken up and Cresselia is roaming.
 Done when: Cresselia is caught.
 :::
 
-:::step{#p10-cresselia-mesprit kind=collect priority=optional est=30m achievement="emotional-support" collects="dex-481-mesprit" learn="hb:19-legendaries#roaming-pok-mon"}
+:::step{#p10-cresselia-mesprit at="If Mesprit still roams" kind=collect priority=optional est=30m achievement="emotional-support" collects="dex-481-mesprit" learn="hb:19-legendaries#roaming-pok-mon"}
 ### Catch Mesprit if it is still roaming
 Only if you didn't catch **Mesprit** after the lake events.
 

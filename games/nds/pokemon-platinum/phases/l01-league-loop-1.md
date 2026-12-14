@@ -9,7 +9,9 @@ recommendedLevel: "65–78"
 
 Each win adds a Hall of Fame entry. Hold the Amulet Coin on a Pokémon that battles.
 
-:::step{#l01-league-loop-1-team kind=prep priority=optional est=10m grants="A team ready for the stronger rematch teams (levels 65 to 78)" ifSkipped="The runs in these phases are optional; skip them and the money and Hall of Fame goals come slower" learn="hb:23-rematches#elite-four-rematches"}
+::area[Pokémon League]{ends="you leave the Pokémon League"}
+
+:::step{#l01-league-loop-1-team at="Before the first run" kind=prep priority=optional est=10m grants="A team ready for the stronger rematch teams (levels 65 to 78)" ifSkipped="The runs in these phases are optional; skip them and the money and Hall of Fame goals come slower" learn="hb:23-rematches#elite-four-rematches"}
 ### Check your team for the Elite Four rematches
 After Stark Mountain the Elite Four and Cynthia use stronger teams, levels **65 to 78**. You own most species now, so pick from your boxes. Aim for these roles:
 
@@ -24,7 +26,7 @@ Keep your **Frontier six out** of these runs until their training is done (later
 Done when: you have six Pokémon at level 65 or higher covering these roles, with Full Restores or Revives in the Bag.
 :::
 
-::::step{#l01-league-loop-1-run-a kind=boss priority=optional est=35m grants="About ₽50,000 (₽100,000 with the Amulet Coin), lots of experience and a Hall of Fame entry" ifSkipped="Money and Hall of Fame entries come slower; nothing else depends on it" learn="hb:23-rematches#elite-four-rematches"}
+::::step{#l01-league-loop-1-run-a at="First run" kind=boss priority=optional est=35m grants="About ₽50,000 (₽100,000 with the Amulet Coin), lots of experience and a Hall of Fame entry" ifSkipped="Money and Hall of Fame entries come slower; nothing else depends on it" learn="hb:23-rematches#elite-four-rematches"}
 ### Win a rematch run
 **Prep:** heal and save in the Pokémon League lobby. You face Aaron, Bertha, Flint, Lucian and Cynthia in a row; you can use items between battles but can't leave. Each win pays about **₽50,000**, or about **₽100,000** if a Pokémon that battles holds the **Amulet Coin** ([Amity Square](step:s08-route-208-hearthome-amity-square)). Each win also adds one **Hall of Fame** entry.
 
@@ -51,14 +53,14 @@ Done when: you have six Pokémon at level 65 or higher covering these roles, wit
 Done when: Cynthia is beaten and the Hall of Fame entry is saved.
 ::::
 
-:::step{#l01-league-loop-1-second-win kind=achievement priority=optional est=1m achievement="rematch-of-the-century" learn="hb:23-rematches#elite-four-rematches"}
+:::step{#l01-league-loop-1-second-win at="After the first run" kind=achievement priority=optional est=1m achievement="rematch-of-the-century" learn="hb:23-rematches#elite-four-rematches"}
 ### Become Champion a second time
 The run you just won counts: it's your first win against the rematch teams.
 
 Done when: you've beaten the rematch Cynthia once.
 :::
 
-:::step{#l01-league-loop-1-run-b kind=grind priority=optional est=30m grants="Another ₽50,000 to ₽100,000, more experience and a Hall of Fame entry" ifSkipped="Money and Hall of Fame entries come slower" learn="hb:23-rematches#elite-four-rematches"}
+:::step{#l01-league-loop-1-run-b at="Second run" kind=grind priority=optional est=30m grants="Another ₽50,000 to ₽100,000, more experience and a Hall of Fame entry" ifSkipped="Money and Hall of Fame entries come slower" learn="hb:23-rematches#elite-four-rematches"}
 ### Win a second rematch run
 Run the League again with the [same plan](step:l01-league-loop-1-run-a). Each win pays about **₽50,000**, or about **₽100,000** if a Pokémon that battles holds the **Amulet Coin** ([Amity Square](step:s08-route-208-hearthome-amity-square)). Each win also adds one **Hall of Fame** entry.
 

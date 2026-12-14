@@ -82,7 +82,7 @@ North of the Pokémon Center stands the **Harbor Inn**. Face its door and press 
 Done when: you've read the "tightly shut" message.
 :::
 
-:::step{#s19-canalave-catch kind=collect priority=optional est=10m collects="dex-122-mrmime" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s19-canalave-catch kind=collect priority=optional est=10m collects="dex-122-mrmime" learn="hb:08-catching#which-ball-to-throw" affects="dx07-breeding-2-incense" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 218
 **Mr. Mime** lives only in Route 218's grass: about 1 in 4.
 

@@ -8,7 +8,9 @@ est: 75m
 
 Incense babies need the parent to hold the right incense.
 
-:::step{#dx07-breeding-2-incense kind=collect priority=optional est=60m collects="dex-360-wynaut,dex-298-azurill,dex-438-bonsly,dex-439-mimejr,dex-440-happiny" learn="hb:14-breeding#incense-babies"}
+::area[Solaceon Day Care]{ends="you have hatched the babies"}
+
+:::step{#dx07-breeding-2-incense at="Incense pairs" kind=collect priority=optional est=60m collects="dex-360-wynaut,dex-298-azurill,dex-438-bonsly,dex-439-mimejr,dex-440-happiny" learn="hb:14-breeding#incense-babies"}
 ### Hatch the incense babies
 These five babies only come from an Egg when the parent **or Ditto holds the right incense**. Without it, the Egg hatches into the parent's species instead.
 
@@ -27,7 +29,7 @@ These five babies only come from an Egg when the parent **or Ditto holds the rig
 Done when: all five show as caught in the Pokédex.
 :::
 
-:::step{#dx07-breeding-2-igglybuff kind=collect priority=optional est=15m collects="dex-174-igglybuff" learn="hb:14-breeding#which-pairs-make-eggs"}
+:::step{#dx07-breeding-2-igglybuff at="Igglybuff pair" kind=collect priority=optional est=15m collects="dex-174-igglybuff" learn="hb:14-breeding#which-pairs-make-eggs"}
 ### Hatch Igglybuff
 1. Leave a **Jigglypuff** ([Trophy Garden](step:d06-trophy-garden-1-jigglypuff)) or Wigglytuff with Ditto. No incense is needed.
 2. Hatch the Egg.

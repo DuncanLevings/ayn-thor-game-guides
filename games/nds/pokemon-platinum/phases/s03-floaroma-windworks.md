@@ -11,7 +11,7 @@ Team Galactic appears. Back through Jubilife, north to Floaroma Town and the Val
 
 ::area[Oreburgh Gate]{ends="you reach Jubilife City"}
 
-:::step{#s03-floaroma-windworks-gate-b1f kind=collect priority=optional est=8m collects="dex-042-golbat"}
+:::step{#s03-floaroma-windworks-gate-b1f kind=collect priority=optional est=8m collects="dex-042-golbat" affects="dx09-evolve-special-happiness" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: smash into Oreburgh Gate's lower floor
 With the Coal Badge, Rock Smash breaks the cracked rocks in Oreburgh Gate.
 

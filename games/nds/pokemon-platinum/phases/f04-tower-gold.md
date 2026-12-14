@@ -9,6 +9,8 @@ recommendedLevel: "50 (scaled)"
 
 The streak continues.
 
+::area[Battle Tower]{ends="you end the streak"}
+
 ::::step{#f04-tower-gold-streak kind=boss priority=optional est=75m achievement="competitive-champ" collects="print-tower-gold" grants="The Tower gold print, the Great Ability Ribbon and 34 more BP" ifSkipped="No Tower gold print" learn="hb:21-battle-frontier#battle-tower"}
 ### Continue to 49 wins and beat Palmer again
 **Prep:** carry on with the streak from [the silver print](step:f03-tower-silver-streak). From round 5, opponents have strong natures and items. Save between battles.

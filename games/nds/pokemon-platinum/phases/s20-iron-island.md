@@ -55,7 +55,7 @@ Done when: you have the Iron Plate and the Shiny Stone.
 Done when: both grunts are beaten.
 ::::
 
-:::step{#s20-iron-island-riolu kind=collect priority=recommended est=5m achievement="an-aura-is-emanating" collects="dex-447-riolu" learn="hb:14-breeding#hatching-faster"}
+:::step{#s20-iron-island-riolu kind=collect priority=recommended est=5m achievement="an-aura-is-emanating" collects="dex-447-riolu" learn="hb:14-breeding#hatching-faster" affects="dx09-evolve-special-happiness" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Take the Riolu Egg
 1. After the grunts, Riley offers you an **Egg**. Take it. If your party is full, he waits: store a Pokémon in the PC and come back.
 2. Keep it in your party; it hatches after about 6,400 steps (Bicycle rides count).

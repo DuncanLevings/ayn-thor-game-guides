@@ -9,7 +9,9 @@ recommendedLevel: "58–62"
 
 Opens only with both the Hall of Fame and the National Dex.
 
-:::step{#p07-victory-road-east-marley kind=story priority=optional est=25m}
+::area[Victory Road east wing]{ends="you leave Victory Road"}
+
+:::step{#p07-victory-road-east-marley at="With Marley" kind=story priority=optional est=25m}
 ### Travel with Marley through the east wing
 1. Fly to the **Pokémon League** and go back into **Victory Road** from the south.
 2. On the first floor, the man who stood in front of the **east door** has gone (he leaves once you have the National Pokédex). Go through.
@@ -20,6 +22,17 @@ Opens only with both the Hall of Fame and the National Dex.
 Done when: Marley has left you at the exit to Route 224.
 :::
 
+:::step{#p07-victory-road-east-catch at="Once Marley leaves" kind=collect priority=optional est=15m collects="dex-087-dewgong,dex-131-lapras" affects="dx06-breeding-1-plain" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
+### Catch Dewgong and Lapras in Victory Road
+1. In the **east-wing room** you crossed with Marley, wild Pokémon are rare.
+2. **Dewgong**: in the cave (about 1 in 7) or on the water (about 1 in 3).
+3. **Lapras**: on the water only, rare (about 1 in 10). It's strong and bulky, with Water and Ice moves.
+
+Done when: both show as caught in the Pokédex.
+:::
+
+::area[Route 224]{ends="you leave Route 224"}
+
 :::step{#p07-victory-road-east-route-224 kind=collect priority=optional est=20m}
 ### Explore Route 224
 1. **Route 224** runs along the coast beyond Victory Road's east exit. Eight trainers (levels 53 to 60), including an Ace Trainer with a lone **Metagross** (60).
@@ -29,6 +42,8 @@ Done when: Marley has left you at the exit to Route 224.
 
 Done when: you've collected Route 224's items.
 :::
+
+::area[Pokémon League]{ends="you leave the Pokémon League"}
 
 ::::step{#p07-victory-road-east-league-safety kind=boss priority=optional est=45m grants="Re-arms any of Giratina, Uxie, Azelf, Dialga and Palkia that you knocked out or ran from, plus more experience and money" ifSkipped="A missed legendary waits until your next League run, which uses much stronger teams after Stark Mountain"}
 ### Re-run the League if a legendary got away
@@ -47,12 +62,3 @@ Only if a legendary fainted or fled earlier: **Giratina**, **Uxie**, **Azelf**, 
 
 Done when: you're in the Hall of Fame again, or no legendary is missing.
 ::::
-
-:::step{#p07-victory-road-east-catch kind=collect priority=optional est=15m collects="dex-087-dewgong,dex-131-lapras"}
-### Catch Dewgong and Lapras in Victory Road
-1. In the **east-wing room** you crossed with Marley, wild Pokémon are rare.
-2. **Dewgong**: in the cave (about 1 in 7) or on the water (about 1 in 3).
-3. **Lapras**: on the water only, rare (about 1 in 10). It's strong and bulky, with Water and Ice moves.
-
-Done when: both show as caught in the Pokédex.
-:::

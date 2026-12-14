@@ -68,6 +68,8 @@ Done when: Aaron is beaten.
 
 ::::step{#s35-pokemon-league-bertha kind=boss priority=required est=15m}
 ### Defeat Bertha
+**Prep:** heal, revive and save before you step into Bertha's room.
+
 :::threats
 - **Whiscash**, level 50: **Earth Power**, **Aqua Tail**, **Zen Headbutt** and **Sandstorm**. Takes four times damage from **Grass**.
 - **Gliscor**, level 53: **Earthquake**, **Ice Fang**, **Fire Fang** and **Thunder Fang**. Takes four times damage from **Ice**.
@@ -88,6 +90,8 @@ Done when: Bertha is beaten.
 
 ::::step{#s35-pokemon-league-flint kind=boss priority=required est=15m}
 ### Defeat Flint
+**Prep:** heal, revive and save before you step into Flint's room.
+
 :::threats
 - **Houndoom**, level 52: **Flamethrower**, **Sludge Bomb**, **Dark Pulse** and **Sunny Day**.
 - **Flareon**, level 55: **Overheat**, **Giga Impact**, **Quick Attack** and **Will-O-Wisp**.
@@ -109,6 +113,8 @@ Done when: Flint is beaten.
 
 ::::step{#s35-pokemon-league-lucian kind=boss priority=required est=15m}
 ### Defeat Lucian
+**Prep:** heal, revive and save before you step into Lucian's room.
+
 :::threats
 - **Mr. Mime**, level 53: **Psychic**, **Thunderbolt**, **Reflect** and **Light Screen** (these halve your damage for five turns).
 - **Espeon**, level 55: **Psychic**, **Shadow Ball**, **Signal Beam** and **Quick Attack**.

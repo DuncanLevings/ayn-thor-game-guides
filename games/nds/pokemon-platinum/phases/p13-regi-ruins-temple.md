@@ -9,7 +9,9 @@ recommendedLevel: "58–62"
 
 The temple opens with the National Pokédex. Regigigas sleeps at the bottom, but waking it needs event Pokémon.
 
-:::step{#p13-regi-ruins-temple-temple kind=achievement priority=optional est=30m achievement="memory-of-regigigas"}
+::area[Snowpoint Temple]{ends="you leave Snowpoint Temple"}
+
+:::step{#p13-regi-ruins-temple-temple at="On arrival" kind=achievement priority=optional est=30m achievement="memory-of-regigigas"}
 ### Explore Snowpoint Temple and read the statue
 1. Fly to **Snowpoint City**. With the National Pokédex, the guard at **Snowpoint Temple** in the north lets you in.
 2. On the first floor, examine the large **statue**.
@@ -19,7 +21,7 @@ The temple opens with the National Pokédex. Regigigas sleeps at the bottom, but
 Done when: you've examined the statue and collected the temple's items.
 :::
 
-:::step{#p13-regi-ruins-temple-catch kind=collect priority=optional est=20m collects="dex-124-jynx,dex-238-smoochum"}
+:::step{#p13-regi-ruins-temple-catch at="Across the temple floors" kind=collect priority=optional est=20m collects="dex-124-jynx,dex-238-smoochum"}
 ### Catch Jynx and Smoochum in Snowpoint Temple
 Wild Pokémon are very rare in the temple.
 

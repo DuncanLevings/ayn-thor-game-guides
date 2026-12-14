@@ -77,7 +77,7 @@ Gible (Dragon and Ground) becomes **Gabite** at 24 and **Garchomp** at 48, one o
 Done when: you have TM26 Earthquake, and Gible if you want it.
 :::
 
-:::step{#s07-cycling-road-wayward-catch kind=collect priority=optional est=20m collects="dex-173-cleffa,dex-207-gligar,dex-299-nosepass,dex-307-meditite,dex-402-kricketune,dex-433-chingling,dex-436-bronzor" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s07-cycling-road-wayward-catch kind=collect priority=optional est=20m collects="dex-173-cleffa,dex-207-gligar,dex-299-nosepass,dex-307-meditite,dex-402-kricketune,dex-433-chingling,dex-436-bronzor" learn="hb:08-catching#which-ball-to-throw" affects="dx08-evolve-stones-items-held-items,dx09-evolve-special-places" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon of Routes 206 and 211
 1. **Route 206** grass: **Gligar** (about 1 in 5, more by day) and **Kricketune** (morning and night only).
 2. **Route 211 west**: **Meditite** (common), **Chingling** and **Bronzor** (about 1 in 10 each).

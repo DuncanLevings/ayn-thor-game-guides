@@ -9,7 +9,9 @@ recommendedLevel: "55–60"
 
 The southern routes of the Fight Area region.
 
-:::step{#p06-resort-area-route-228 kind=story priority=required est=20m}
+::area[Route 228]{ends="you leave Route 228"}
+
+:::step{#p06-resort-area-route-228 at="Crossing the route" kind=story priority=required est=20m}
 ### Cross Route 228 through the sandstorm
 1. From the Survival Area, head south onto **Route 228**. A **sandstorm** blows all the time here: in battle it damages anything that isn't Rock, Ground or Steel.
 2. You need the **Bicycle** for the sand slopes and **Rock Smash** for boulders.
@@ -20,7 +22,7 @@ The southern routes of the Fight Area region.
 Done when: you've crossed Route 228.
 :::
 
-:::step{#p06-resort-area-regirock-ruins kind=collect priority=optional est=5m}
+:::step{#p06-resort-area-regirock-ruins at="At the Rock Peak Ruins" kind=collect priority=optional est=5m}
 ### Collect the items in the Rock Peak Ruins
 1. On Route 228, enter the small cave, the **Rock Peak Ruins**.
 2. Pick up the **Hard Stone** and the hidden **Nugget**.
@@ -28,6 +30,8 @@ Done when: you've crossed Route 228.
 
 Done when: you have the Hard Stone and the Nugget.
 :::
+
+::area[Resort Area]{ends="you leave the Resort Area"}
 
 :::step{#p06-resort-area-resort kind=collect priority=recommended est=15m learn="hb:24-ribbons-villa-trainer-card#the-villa"}
 ### Reach the Resort Area and claim the villa
@@ -40,7 +44,9 @@ Done when: you have the Hard Stone and the Nugget.
 Done when: you own the villa.
 :::
 
-:::step{#p06-resort-area-route-230 kind=collect priority=optional est=15m}
+::area[Route 230]{ends="you leave Route 230"}
+
+:::step{#p06-resort-area-route-230 at="Surfing the route" kind=collect priority=optional est=15m}
 ### Surf Route 230
 1. **Route 230** is the sea route from the Resort Area back towards the Fight Area. Six trainers (levels 51 to 54).
 2. Items: **Rare Candy** and **Blue Shard**. Hidden: an **Ultra Ball** and a **Water Stone**.
@@ -48,7 +54,7 @@ Done when: you own the villa.
 Done when: you've crossed Route 230.
 :::
 
-:::step{#p06-resort-area-catch kind=collect priority=optional est=40m collects="dex-016-pidgey,dex-043-oddish,dex-044-gloom,dex-050-diglett,dex-051-dugtrio,dex-060-poliwag,dex-061-poliwhirl,dex-069-bellsprout,dex-070-weepinbell,dex-166-ledian,dex-168-ariados,dex-283-surskit,dex-284-masquerain,dex-313-volbeat,dex-314-illumise,dex-331-cacnea,dex-332-cacturne,dex-364-sealeo,dex-450-hippowdon"}
+:::step{#p06-resort-area-catch at="After the routes" kind=collect priority=optional est=40m collects="dex-016-pidgey,dex-043-oddish,dex-044-gloom,dex-050-diglett,dex-051-dugtrio,dex-060-poliwag,dex-061-poliwhirl,dex-069-bellsprout,dex-070-weepinbell,dex-166-ledian,dex-168-ariados,dex-283-surskit,dex-284-masquerain,dex-313-volbeat,dex-314-illumise,dex-331-cacnea,dex-332-cacturne,dex-364-sealeo,dex-450-hippowdon" affects="dx06-breeding-1-plain,dx08-evolve-stones-items-leaf-stone,dx08-evolve-stones-items-water-stone,dx10-evolve-levels-1-lv-15-20,dx11-evolve-levels-2-lv-40-48" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch the new Pokémon on Routes 228 to 230
 Nineteen new species. Some only appear at certain times, so this may take two visits.
 

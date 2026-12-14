@@ -8,7 +8,9 @@ est: 75m
 
 Talk to Mr. Backlot once a day; catch in the garden when a wanted species is on show.
 
-:::step{#d06-trophy-garden-1-ditto kind=collect priority=optional est=20m collects="dex-132-ditto" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+::area[Trophy Garden]{ends="you leave the Trophy Garden"}
+
+:::step{#d06-trophy-garden-1-ditto at="First day's draw" kind=collect priority=optional est=20m collects="dex-132-ditto" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws" affects="dx06-breeding-1-setup" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Ditto in the Trophy Garden
 1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
 2. The garden holds the **two** most recently named Pokémon. Once **Ditto** is one of them, go out into the **Trophy Garden** behind the mansion.
@@ -20,7 +22,7 @@ Worth keeping an eye on: **Ditto** can breed with almost any Pokémon, which mak
 Done when: Ditto shows as caught in the Pokédex.
 :::
 
-:::step{#d06-trophy-garden-1-jigglypuff kind=collect priority=optional est=20m collects="dex-039-jigglypuff" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+:::step{#d06-trophy-garden-1-jigglypuff at="Second day's draw" kind=collect priority=optional est=20m collects="dex-039-jigglypuff" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws" affects="dx07-breeding-2-igglybuff,dx08-evolve-stones-items-moon-stone" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Jigglypuff in the Trophy Garden
 1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
 2. The garden holds the **two** most recently named Pokémon. Once **Jigglypuff** is one of them, go out into the **Trophy Garden** behind the mansion.
@@ -32,7 +34,7 @@ Worth keeping an eye on: **Jigglypuff** becomes **Wigglytuff** with a Moon Stone
 Done when: Jigglypuff shows as caught in the Pokédex.
 :::
 
-:::step{#d06-trophy-garden-1-meowth kind=collect priority=optional est=20m collects="dex-052-meowth" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws"}
+:::step{#d06-trophy-garden-1-meowth at="Third day's draw" kind=collect priority=optional est=20m collects="dex-052-meowth" learn="hb:18-great-marsh-and-trophy-garden#trophy-garden-draws" affects="dx10-evolve-levels-1-lv-25-27" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Meowth in the Trophy Garden
 1. Each day you play, fly to Hearthome City, walk to the **Pokémon Mansion** on Route 212, and talk to **Mr. Backlot** (answer **Yes** twice). He names a Pokémon that has just arrived in his garden.
 2. The garden holds the **two** most recently named Pokémon. Once **Meowth** is one of them, go out into the **Trophy Garden** behind the mansion.

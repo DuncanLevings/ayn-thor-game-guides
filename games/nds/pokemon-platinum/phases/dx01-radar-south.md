@@ -19,7 +19,9 @@ Each target lives on one route's Radar table.
 Done when: you know which patches to walk into.
 :::
 
-:::step{#dx01-radar-south-nidoranf kind=collect priority=optional est=10m collects="dex-029-nidoranf" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+::area[Route 201]{ends="you leave Route 201"}
+
+:::step{#dx01-radar-south-nidoranf at="Nidoran♀" kind=collect priority=optional est=10m collects="dex-029-nidoranf" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
 ### Catch Nidoran♀ on Route 201
 1. Use the Poké Radar in the grass on **Route 201**.
 2. Walk into a patch that shakes **hard**: about 1 in 10 is a **Nidoran♀** (level 2 or 3).
@@ -30,7 +32,7 @@ Worth keeping an eye on: **Nidoran♀** becomes **Nidorina** at 16 and **Nidoque
 Done when: Nidoran♀ shows as caught in the Pokédex.
 :::
 
-:::step{#dx01-radar-south-nidoranm kind=collect priority=optional est=10m collects="dex-032-nidoranm" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+:::step{#dx01-radar-south-nidoranm at="Nidoran♂" kind=collect priority=optional est=10m collects="dex-032-nidoranm" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
 ### Catch Nidoran♂ on Route 201
 1. Use the Poké Radar in the grass on **Route 201**.
 2. Walk into a patch that shakes **hard**: about 1 in 10 is a **Nidoran♂** (level 2 or 3).
@@ -41,7 +43,9 @@ Worth keeping an eye on: **Nidoran♂** becomes **Nidorino** at 16 and **Nidokin
 Done when: Nidoran♂ shows as caught in the Pokédex.
 :::
 
-:::step{#dx01-radar-south-sentret kind=collect priority=optional est=10m collects="dex-161-sentret" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+::area[Route 202]{ends="you leave Route 202"}
+
+:::step{#dx01-radar-south-sentret kind=collect priority=optional est=10m collects="dex-161-sentret" learn="hb:17-radar-and-swarms#using-the-pok-radar" affects="dx10-evolve-levels-1-lv-15-20" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Sentret on Route 202
 1. Use the Poké Radar in the grass on **Route 202**.
 2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Sentret** (level 2 or 3 or 4).
@@ -50,7 +54,9 @@ Done when: Nidoran♂ shows as caught in the Pokédex.
 Done when: Sentret shows as caught in the Pokédex.
 :::
 
-:::step{#dx01-radar-south-sunkern kind=collect priority=optional est=10m collects="dex-191-sunkern" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+::area[Route 204 north]{ends="you leave Route 204"}
+
+:::step{#dx01-radar-south-sunkern kind=collect priority=optional est=10m collects="dex-191-sunkern" learn="hb:17-radar-and-swarms#using-the-pok-radar" affects="dx08-evolve-stones-items-sun-stone" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Sunkern on Route 204 north
 1. Use the Poké Radar in the grass on **Route 204 north**.
 2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Sunkern** (level 9 or 11).
@@ -59,7 +65,9 @@ Done when: Sentret shows as caught in the Pokédex.
 Done when: Sunkern shows as caught in the Pokédex.
 :::
 
-:::step{#dx01-radar-south-hoppip kind=collect priority=optional est=10m collects="dex-187-hoppip" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+::area[Route 205]{ends="you leave Route 205"}
+
+:::step{#dx01-radar-south-hoppip at="South end" kind=collect priority=optional est=10m collects="dex-187-hoppip" learn="hb:17-radar-and-swarms#using-the-pok-radar" affects="dx10-evolve-levels-1-lv-15-20" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Hoppip on Route 205 south
 1. Use the Poké Radar in the grass on **Route 205 south**.
 2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Hoppip** (level 10 or 11 or 12).
@@ -68,7 +76,7 @@ Done when: Sunkern shows as caught in the Pokédex.
 Done when: Hoppip shows as caught in the Pokédex.
 :::
 
-:::step{#dx01-radar-south-slowpoke kind=collect priority=optional est=10m collects="dex-079-slowpoke" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+:::step{#dx01-radar-south-slowpoke at="North end" kind=collect priority=optional est=10m collects="dex-079-slowpoke" learn="hb:17-radar-and-swarms#using-the-pok-radar" affects="dx11-evolve-levels-2-lv-36-40" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Slowpoke on Route 205 north
 1. Use the Poké Radar in the grass on **Route 205 north**.
 2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Slowpoke** (level 14 or 15).
@@ -79,7 +87,9 @@ Worth keeping an eye on: **Slowpoke** becomes **Slowbro** at 37.
 Done when: Slowpoke shows as caught in the Pokédex.
 :::
 
-:::step{#dx01-radar-south-nincada kind=collect priority=optional est=10m collects="dex-290-nincada" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+::area[Eterna Forest]{ends="you leave Eterna Forest"}
+
+:::step{#dx01-radar-south-nincada kind=collect priority=optional est=10m collects="dex-290-nincada" learn="hb:17-radar-and-swarms#using-the-pok-radar" affects="dx10-evolve-levels-1-lv-20" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Nincada on Eterna Forest
 1. Use the Poké Radar in the grass on **Eterna Forest**.
 2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Nincada** (level 11 or 12 or 14).
@@ -87,6 +97,8 @@ Done when: Slowpoke shows as caught in the Pokédex.
 
 Done when: Nincada shows as caught in the Pokédex.
 :::
+
+::area[Valley Windworks]{ends="you leave the Valley Windworks"}
 
 :::step{#dx01-radar-south-mareep kind=collect priority=optional est=10m collects="dex-179-mareep" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
 ### Catch Mareep on Valley Windworks
@@ -99,7 +111,9 @@ Worth keeping an eye on: **Mareep** becomes **Flaaffy** at 15 and **Ampharos** a
 Done when: Mareep shows as caught in the Pokédex.
 :::
 
-:::step{#dx01-radar-south-aron kind=collect priority=optional est=10m collects="dex-304-aron" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+::area[Fuego Ironworks]{ends="you leave the Fuego Ironworks"}
+
+:::step{#dx01-radar-south-aron kind=collect priority=optional est=10m collects="dex-304-aron" learn="hb:17-radar-and-swarms#using-the-pok-radar" affects="dx11-evolve-levels-2-lv-31-36" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Aron on Fuego Ironworks
 1. Use the Poké Radar in the grass on **Fuego Ironworks**.
 2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Aron** (level 30 or 31).
@@ -110,7 +124,9 @@ Worth keeping an eye on: **Aron** becomes **Lairon** at 32 and **Aggron** at 42.
 Done when: Aron shows as caught in the Pokédex.
 :::
 
-:::step{#dx01-radar-south-wobbuffet kind=collect priority=optional est=10m collects="dex-202-wobbuffet" learn="hb:17-radar-and-swarms#using-the-pok-radar"}
+::area[Lake Verity]{ends="you leave Lake Verity"}
+
+:::step{#dx01-radar-south-wobbuffet kind=collect priority=optional est=10m collects="dex-202-wobbuffet" learn="hb:17-radar-and-swarms#using-the-pok-radar" affects="dx07-breeding-2-incense" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Wobbuffet on Lake Verity
 1. Use the Poké Radar in the grass on **Lake Verity**.
 2. Walk into a patch that shakes **hard**: about 1 in 5 is a **Wobbuffet** (level 3 or 4).

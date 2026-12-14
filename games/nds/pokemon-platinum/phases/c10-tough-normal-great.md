@@ -8,7 +8,9 @@ est: 80m
 
 Raise the condition with Poffins first, then dance and act to win.
 
-:::step{#c10-tough-normal-great-poffins kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
+::area[Hearthome Contest Hall]{ends="you leave the Contest Hall"}
+
+:::step{#c10-tough-normal-great-poffins at="Before entering" kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
 ### Get ready for Tough contests
 1. Give your contest Pokémon the **Yellow Scarf**.
 2. Teach it two **Tough** moves. For Milotic: **Wrap** and **Rain Dance** (both relearnable), or **Waterfall** (HM07). Any Pokémon: check each move's category on its Summary contest page.
@@ -17,7 +19,7 @@ Raise the condition with Poffins first, then dance and act to win.
 Done when: it holds the Yellow Scarf and knows two Tough moves.
 :::
 
-:::step{#c10-tough-normal-great-rank-a kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
+:::step{#c10-tough-normal-great-rank-a at="First contest" kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
 ### Win the Tough Normal Rank contest
 1. At the Contest Hall reception, enter **Tough**, **Normal Rank** with your contest Pokémon. It must hold the **Yellow Scarf** and know two Tough moves ([set up](step:c10-tough-normal-great-poffins)).
 2. **Visual:** fit the theme with as many matching accessories as you're allowed.
@@ -28,7 +30,7 @@ Done when: it holds the Yellow Scarf and knows two Tough moves.
 Done when: you've won Tough Normal Rank.
 :::
 
-:::step{#c10-tough-normal-great-rank-b kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
+:::step{#c10-tough-normal-great-rank-b at="Second contest" kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
 ### Win the Tough Great Rank contest
 1. At the Contest Hall reception, enter **Tough**, **Great Rank** with your contest Pokémon. It must hold the **Yellow Scarf** and know two Tough moves ([set up](step:c10-tough-normal-great-poffins)).
 2. **Visual:** fit the theme with as many matching accessories as you're allowed.

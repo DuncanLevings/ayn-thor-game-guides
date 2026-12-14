@@ -8,6 +8,8 @@ est: 75m
 
 Trap stock changes daily.
 
+::area[The Underground]{ends="you leave the Underground"}
+
 :::step{#d15-underground-2-traps kind=achievement priority=optional est=75m achievement="secret-squares" learn="hb:15-underground#traps"}
 ### Hold one of every trap
 There are 26 kinds of trap besides the Digger Drill, and the achievement needs every one, the Alert traps included. Collect one of each over several days.

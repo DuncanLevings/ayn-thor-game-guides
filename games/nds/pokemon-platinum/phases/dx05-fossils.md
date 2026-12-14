@@ -8,6 +8,8 @@ est: 75m
 
 With the National Dex, the Underground gives every fossil. Your Trainer ID decides which of Skull or Armor you can find.
 
+::area[The Underground]{ends="you leave the Underground"}
+
 :::step{#dx05-fossils-dig kind=grind priority=optional est=50m learn="hb:15-underground#fossils" grants="The fossils for six Pokémon lines, plus shards, spheres and evolution stones on the way" ifSkipped="Those six lines stay missing from the Pokédex"}
 ### Dig the fossils in the Underground
 With the National Pokédex, five more fossils can turn up when you dig:
@@ -22,7 +24,9 @@ With the National Pokédex, five more fossils can turn up when you dig:
 Done when: you have one of each of the six fossils you can get.
 :::
 
-:::step{#dx05-fossils-revive kind=collect priority=optional est=15m collects="dex-138-omanyte,dex-140-kabuto,dex-142-aerodactyl,dex-345-lileep,dex-347-anorith"}
+::area[Mining Museum]{ends="you leave the Mining Museum"}
+
+:::step{#dx05-fossils-revive at="Every fossil" kind=collect priority=optional est=15m collects="dex-138-omanyte,dex-140-kabuto,dex-142-aerodactyl,dex-345-lileep,dex-347-anorith" affects="dx11-evolve-levels-2-lv-36-40" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Revive each fossil at the Mining Museum
 1. Fly to **Oreburgh City** and go into the **Mining Museum**.
 2. Give a fossil to the scientist at the counter. Leave the building and come back in: it's now a level 20 Pokémon.
@@ -33,7 +37,7 @@ Worth keeping an eye on: **Aerodactyl** is very fast; **Omanyte**, **Kabuto**, *
 Done when: Omanyte, Kabuto, Aerodactyl, Lileep and Anorith show as caught in the Pokédex.
 :::
 
-:::step{#dx05-fossils-revive-skull kind=collect priority=optional est=5m collects="dex-408-cranidos"}
+:::step{#dx05-fossils-revive-skull at="Odd Trainer IDs" kind=collect priority=optional est=5m collects="dex-408-cranidos" affects="dx10-evolve-levels-1-rampardos" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Revive the Skull Fossil (odd Trainer IDs)
 Skip this step if your Trainer ID ends in an even number: the Skull Fossil can never be dug on your game.
 
@@ -42,7 +46,7 @@ Skip this step if your Trainer ID ends in an even number: the Skull Fossil can n
 Done when: Cranidos shows as caught, or your ID is even.
 :::
 
-:::step{#dx05-fossils-revive-armor kind=collect priority=optional est=5m collects="dex-410-shieldon"}
+:::step{#dx05-fossils-revive-armor at="Even Trainer IDs" kind=collect priority=optional est=5m collects="dex-410-shieldon" affects="dx10-evolve-levels-1-bastiodon" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Revive the Armor Fossil (even Trainer IDs)
 Skip this step if your Trainer ID ends in an odd number: the Armor Fossil can never be dug on your game.
 

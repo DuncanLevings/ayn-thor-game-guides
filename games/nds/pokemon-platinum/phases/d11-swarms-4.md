@@ -8,7 +8,7 @@ est: 90m
 
 Same daily check; Routes 227 and 228 have a low encounter rate.
 
-:::step{#d11-swarms-4-krabby kind=collect priority=optional est=15m collects="dex-098-krabby" learn="hb:17-radar-and-swarms#daily-swarms"}
+:::step{#d11-swarms-4-krabby kind=collect priority=optional est=15m collects="dex-098-krabby" learn="hb:17-radar-and-swarms#daily-swarms" affects="dx10-evolve-levels-1-lv-25-27" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Krabby on Route 226
 1. On a day when the sister in Sandgem says **Krabby** is swarming, go to **Route 226** (next to the Survival Area).
 2. Walk in the tall grass. About **4 in 10** encounters are Krabby (level 48 to 49).
@@ -28,7 +28,7 @@ Done when: Krabby shows as caught in the Pokédex.
 Done when: Spinda shows as caught in the Pokédex.
 :::
 
-:::step{#d11-swarms-4-beldum kind=collect priority=optional est=15m collects="dex-374-beldum" learn="hb:17-radar-and-swarms#daily-swarms"}
+:::step{#d11-swarms-4-beldum kind=collect priority=optional est=15m collects="dex-374-beldum" learn="hb:17-radar-and-swarms#daily-swarms" affects="dx10-evolve-levels-1-lv-15-20" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Beldum on Route 228
 1. On a day when the sister in Sandgem says **Beldum** is swarming, go to **Route 228** (the sandy route on the way to the Resort Area).
 2. Walk in the tall grass. About **4 in 10** encounters are Beldum (level 51 to 52). Wild Pokémon are rare on this route, so expect a lot of walking.

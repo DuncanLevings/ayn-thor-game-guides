@@ -60,7 +60,7 @@ Eevee evolves seven different ways ([Evolution](hb:09-evolution#stones-and-held-
 Done when: Eevee is in your party or box.
 :::
 
-:::step{#s08-route-208-hearthome-amity-square kind=collect priority=recommended est=15m}
+:::step{#s08-route-208-hearthome-amity-square kind=collect priority=recommended est=15m affects="l01-league-loop-1-run-a,l01-league-loop-1-run-b,l02-league-loop-2-run-a,l02-league-loop-2-run-b,l03-league-loop-3-run-a,l03-league-loop-3-run-b,l04-league-loop-4-run-a,l04-league-loop-4-run-b,l05-league-loop-5-run-a,l05-league-loop-5-run-b,l06-league-loop-6-run-a,l06-league-loop-6-run-b,l07-league-loop-7-run-a,l07-league-loop-7-run-b,l08-league-loop-8-run-a,l08-league-loop-8-run-b,l09-league-loop-9-run-a,l09-league-loop-9-run-b,l10-league-loop-10-run-a,l10-league-loop-10-run-b,l11-league-loop-11-run-a,l11-league-loop-11-run-b,l12-league-loop-12-run-a,l12-league-loop-12-run-b,l13-league-loop-13-run-a,l13-league-loop-13-run-b,l14-league-loop-14-run-a,l14-league-loop-14-run-b,l15-league-loop-15-run-a,l15-league-loop-15-run-b,l16-league-loop-16-run-a,l16-league-loop-16-run-b,l17-league-loop-17-run-a,l17-league-loop-17-run-b" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Walk Amity Square for the Amulet Coin and Spooky Plate
 **Amity Square** is Hearthome's park. You may only go in with a Pokémon the park allows, and it walks with you. Allowed ones you're likely to have: **Chimchar, Monferno, Infernape, Psyduck, Buneary, Drifloon, Pachirisu, Clefairy**.
 
@@ -84,7 +84,7 @@ Contests come later in the guide ([Contests](hb:20-contests)); keep these items 
 Done when: you have the Poffin Case and the Shell Bell.
 :::
 
-:::step{#s08-route-208-hearthome-catch kind=collect priority=optional est=15m collects="dex-035-clefairy,dex-280-ralts,dex-315-roselia,dex-400-bibarel" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s08-route-208-hearthome-catch kind=collect priority=optional est=15m collects="dex-035-clefairy,dex-280-ralts,dex-315-roselia,dex-400-bibarel" learn="hb:08-catching#which-ball-to-throw" affects="dx08-evolve-stones-items-moon-stone,dx08-evolve-stones-items-shiny-stone" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 208
 1. **Route 208** grass: **Bibarel** (about 1 in 5), **Roselia** and **Ralts** (about 1 in 7 each, at any time).
 2. **Mt. Coronet** (the path you came through): **Clefairy**, about 1 in 10, morning and night only (not 10:00 to 19:59).

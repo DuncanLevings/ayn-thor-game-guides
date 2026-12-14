@@ -103,7 +103,7 @@ Done when: you have the Beacon Badge.
 Done when: a party Pokémon knows Waterfall.
 :::
 
-:::step{#s31-sunyshore-catch kind=collect priority=optional est=10m collects="dex-082-magneton,dex-125-electabuzz,dex-404-luxio" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s31-sunyshore-catch kind=collect priority=optional est=10m collects="dex-082-magneton,dex-125-electabuzz,dex-404-luxio" learn="hb:08-catching#which-ball-to-throw" affects="dx06-breeding-1-plain,dx09-evolve-special-places,dx10-evolve-levels-1-lv-28-30" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 222
 1. **Electabuzz**: about 1 in 3 (1 in 5 at night). It lives only here.
 2. **Magneton**: about 1 in 7.

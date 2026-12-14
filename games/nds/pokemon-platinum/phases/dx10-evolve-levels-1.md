@@ -20,7 +20,7 @@ The next steps level dozens of Pokémon to their evolution level. Ways to do it 
 Done when: you've picked a method.
 :::
 
-:::step{#dx10-evolve-levels-1-lv-15-20 kind=collect priority=optional est=15m collects="dex-162-furret,dex-017-pidgeotto,dex-188-skiploom,dex-262-mightyena,dex-288-vigoroth,dex-264-linoone,dex-375-metang" learn="hb:09-evolution#levels"}
+:::step{#dx10-evolve-levels-1-lv-15-20 kind=collect priority=optional est=15m collects="dex-162-furret,dex-017-pidgeotto,dex-188-skiploom,dex-262-mightyena,dex-288-vigoroth,dex-264-linoone,dex-375-metang" learn="hb:09-evolution#levels" affects="dx11-evolve-levels-2-lv-31-36,dx11-evolve-levels-2-lv-40-48" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Level up to evolve at levels 15 to 20
 | Level up | At level | Becomes | Where you got it |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Done when: all 9 show as caught.
 Done when: all 9 show as caught.
 :::
 
-:::step{#dx10-evolve-levels-1-lv-28-30 kind=collect priority=optional est=15m collects="dex-101-electrode,dex-181-ampharos,dex-247-pupitar,dex-282-gardevoir,dex-319-sharpedo,dex-372-shelgon,dex-405-luxray" learn="hb:09-evolution#levels"}
+:::step{#dx10-evolve-levels-1-lv-28-30 kind=collect priority=optional est=15m collects="dex-101-electrode,dex-181-ampharos,dex-247-pupitar,dex-282-gardevoir,dex-319-sharpedo,dex-372-shelgon,dex-405-luxray" learn="hb:09-evolution#levels" affects="dx11-evolve-levels-2-lv-50-55" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Level up to evolve at level 30
 | Level up | At level | Becomes | Where you got it |
 |---|---|---|---|

@@ -67,6 +67,7 @@ Done when: one Pokémon has an Electric or Grass move at level 25 or more.
 
 ::::step{#s09-fantina-route-209-rival-3 kind=boss priority=required est=10m}
 ### Beat your rival at the Route 209 gate
+**Prep:** heal first, and set your team as in [the rival team check](step:s09-fantina-route-209-rival-team-check).
 
 :::threats
 - **Staravia**, level 25: **Wing Attack**, **Quick Attack**, **Endeavor** (cuts your HP to match its own) and **Double Team**.
@@ -127,7 +128,7 @@ The **Lost Tower** is the tall building on Route 209, a resting place for Pokém
 Done when: you have TM27 and the Oval Stone.
 :::
 
-:::step{#s09-fantina-route-209-catch kind=collect priority=optional est=15m collects="dex-113-chansey,dex-355-duskull,dex-397-staravia" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s09-fantina-route-209-catch kind=collect priority=optional est=15m collects="dex-113-chansey,dex-355-duskull,dex-397-staravia" learn="hb:08-catching#which-ball-to-throw" affects="dx07-breeding-2-incense,dx09-evolve-special-happiness,dx11-evolve-levels-2-lv-31-36" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 209
 1. **Staravia** (about 1 in 5) and **Ralts** (about 1 in 5).
 2. **Duskull**: night only (20:00 to 3:59), about 1 in 10.

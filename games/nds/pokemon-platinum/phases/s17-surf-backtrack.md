@@ -59,7 +59,7 @@ With five badges, the **Pokétch Company** president in Jubilife City adds the *
 Done when: the Link Searcher is on your Pokétch.
 :::
 
-:::step{#s17-surf-backtrack-catch kind=collect priority=optional est=20m collects="dex-072-tentacool,dex-073-tentacruel,dex-081-magnemite,dex-119-seaking,dex-126-magmar,dex-419-floatzel,dex-423-gastrodon,dex-456-finneon" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s17-surf-backtrack-catch kind=collect priority=optional est=20m collects="dex-072-tentacool,dex-073-tentacruel,dex-081-magnemite,dex-119-seaking,dex-126-magmar,dex-419-floatzel,dex-423-gastrodon,dex-456-finneon" learn="hb:08-catching#which-ball-to-throw" affects="dx06-breeding-1-setup,dx06-breeding-1-plain" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Surf and fish for the new Pokémon
 1. **Fuego Ironworks** grass: **Magnemite** (about 1 in 3), **Magmar** (1 in 3, 1 in 5 at night), **Floatzel** (1 in 4), **Gastrodon** (1 in 7, 1 in 4 at night).
 2. **Surfing** around the Ironworks: **Tentacool** (common) and **Tentacruel** (about 1 in 10).

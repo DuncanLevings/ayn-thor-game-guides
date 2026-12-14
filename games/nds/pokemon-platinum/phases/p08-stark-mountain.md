@@ -9,6 +9,8 @@ recommendedLevel: "58–62"
 
 The last Team Galactic story. After it, the League uses its stronger rematch teams.
 
+::area[Route 227]{ends="you leave Route 227"}
+
 :::step{#p08-stark-mountain-route-227 kind=story priority=required est=15m}
 ### Cross Route 227
 1. From Route 226, head north onto **Route 227**. Volcanic ash falls here.
@@ -21,7 +23,9 @@ The last Team Galactic story. After it, the League uses its stronger rematch tea
 Done when: you're at the entrance of Stark Mountain.
 :::
 
-:::step{#p08-stark-mountain-team-check kind=prep priority=recommended est=10m learn="hb:26-team-building"}
+::area[Stark Mountain]{ends="you leave Stark Mountain"}
+
+:::step{#p08-stark-mountain-team-check at="On arrival" kind=prep priority=recommended est=10m learn="hb:26-team-building"}
 ### Check your team for Mars and Jupiter
 Just inside, Mars and then Jupiter battle you one after the other, with **no healing between**. Their teams are like Spear Pillar's, twelve levels higher.
 
@@ -56,7 +60,7 @@ Done when: your best Pokémon are level 60 or more, and you carry Revives and he
 Done when: both Commanders are beaten.
 ::::
 
-:::step{#p08-stark-mountain-buck kind=story priority=required est=20m}
+:::step{#p08-stark-mountain-buck at="In the large room" kind=story priority=required est=20m}
 ### Escort Buck through the mountain
 1. In the large room, **Buck** joins you. Trainers here fight you both in **double battles**, and Buck heals your team after each one.
 2. While he follows you, you can't use Rock Climb. Come back for the climbing items afterwards.
@@ -66,7 +70,7 @@ Done when: both Commanders are beaten.
 Done when: you reach the innermost room with Buck.
 :::
 
-:::step{#p08-stark-mountain-flame-plate kind=collect priority=optional est=10m achievement="mysterious-plates"}
+:::step{#p08-stark-mountain-flame-plate at="After the escort" kind=collect priority=optional est=10m achievement="mysterious-plates"}
 ### Collect the Flame Plate, the last Plate
 1. The **Flame Plate** is hidden in the large room of Stark Mountain. Use the Dowsing Machine there.
 2. With it, you have all 16 Plates. Open the Bag to check.
@@ -74,7 +78,7 @@ Done when: you reach the innermost room with Buck.
 Done when: you have all 16 Plates.
 :::
 
-:::step{#p08-stark-mountain-charon kind=story priority=required est=10m}
+:::step{#p08-stark-mountain-charon at="In the innermost room" kind=story priority=required est=10m}
 ### Watch Charon's arrest
 1. In the innermost room, **Charon** of Team Galactic takes the **Magma Stone**.
 2. **Looker** steps in and arrests him. Team Galactic is finished.
@@ -83,7 +87,7 @@ Done when: you have all 16 Plates.
 Done when: Looker has taken Charon away.
 :::
 
-:::step{#p08-stark-mountain-catch kind=collect priority=optional est=25m collects="dex-109-koffing,dex-110-weezing,dex-218-slugma,dex-219-magcargo,dex-227-skarmory,dex-322-numel,dex-323-camerupt"}
+:::step{#p08-stark-mountain-catch at="After the arrest" kind=collect priority=optional est=25m collects="dex-109-koffing,dex-110-weezing,dex-218-slugma,dex-219-magcargo,dex-227-skarmory,dex-322-numel,dex-323-camerupt" affects="dx06-breeding-1-setup" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch the new Pokémon on Stark Mountain
 Wild Pokémon are rare everywhere here.
 

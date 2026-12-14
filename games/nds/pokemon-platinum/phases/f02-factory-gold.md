@@ -9,6 +9,8 @@ recommendedLevel: "rentals"
 
 The streak continues from the silver run.
 
+::area[Battle Factory]{ends="you end the streak"}
+
 ::::step{#f02-factory-gold-streak kind=boss priority=optional est=70m achievement="save-me-rngsus" collects="print-factory-gold" grants="The Factory gold print and about 40 more BP" ifSkipped="No Factory gold print; the Factory still works as a BP source"}
 ### Win rounds 4 to 7 and beat Thorton again
 **Prep:** carry on from the silver run, or start a new streak and go all the way.

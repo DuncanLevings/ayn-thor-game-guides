@@ -9,7 +9,9 @@ recommendedLevel: "60–66"
 
 Three or four trainers a day. Visit when you pass the Survival Area.
 
-:::step{#d12-battleground-1-team-check kind=prep priority=recommended est=10m learn="hb:26-team-building"}
+::area[Battleground]{ends="you leave the Battleground"}
+
+:::step{#d12-battleground-1-team-check at="On arrival" kind=prep priority=recommended est=10m learn="hb:26-team-building"}
 ### Check your team for the Battleground
 Each Battleground trainer brings five Pokémon at levels 61 to 66, so a varied team pays off. Each day's line-up is different; once you're in, you can see who's there before battling.
 
@@ -24,7 +26,7 @@ Roles that help, with Pokémon you can have by now:
 Done when: your team covers at least four of these roles, with your best Pokémon at level 62 or more.
 :::
 
-::::step{#d12-battleground-1-roark kind=boss priority=optional est=10m achievement="killing-two-rocks-with-one-bird" learn="hb:23-rematches#the-battleground"}
+::::step{#d12-battleground-1-roark at="On a day Roark is in the draw" kind=boss priority=optional est=10m achievement="killing-two-rocks-with-one-bird" learn="hb:23-rematches#the-battleground"}
 ### Beat Roark at the Battleground
 **Prep:** only on a day Roark is in the Battleground. Each trainer fights once a day.
 
@@ -41,7 +43,7 @@ Done when: your team covers at least four of these roles, with your best Pokémo
 Done when: you've beaten Roark at the Battleground.
 ::::
 
-::::step{#d12-battleground-1-gardenia kind=boss priority=optional est=10m achievement="the-grass-is-greener-on-the-other-side" learn="hb:23-rematches#the-battleground"}
+::::step{#d12-battleground-1-gardenia at="On a day Gardenia is in the draw" kind=boss priority=optional est=10m achievement="the-grass-is-greener-on-the-other-side" learn="hb:23-rematches#the-battleground"}
 ### Beat Gardenia at the Battleground
 **Prep:** only on a day Gardenia is in the Battleground. Each trainer fights once a day.
 
@@ -58,7 +60,7 @@ Done when: you've beaten Roark at the Battleground.
 Done when: you've beaten Gardenia at the Battleground.
 ::::
 
-::::step{#d12-battleground-1-maylene kind=boss priority=optional est=10m achievement="barefoot-fighting-face-off" learn="hb:23-rematches#the-battleground"}
+::::step{#d12-battleground-1-maylene at="On a day Maylene is in the draw" kind=boss priority=optional est=10m achievement="barefoot-fighting-face-off" learn="hb:23-rematches#the-battleground"}
 ### Beat Maylene at the Battleground
 **Prep:** only on a day Maylene is in the Battleground. Each trainer fights once a day.
 
@@ -75,7 +77,7 @@ Done when: you've beaten Gardenia at the Battleground.
 Done when: you've beaten Maylene at the Battleground.
 ::::
 
-::::step{#d12-battleground-1-wake kind=boss priority=optional est=10m achievement="masked-master-matchup" learn="hb:23-rematches#the-battleground"}
+::::step{#d12-battleground-1-wake at="On a day Wake is in the draw" kind=boss priority=optional est=10m achievement="masked-master-matchup" learn="hb:23-rematches#the-battleground"}
 ### Beat Crasher Wake at the Battleground
 **Prep:** only on a day Crasher Wake is in the Battleground. Each trainer fights once a day.
 
@@ -92,7 +94,7 @@ Done when: you've beaten Maylene at the Battleground.
 Done when: you've beaten Crasher Wake at the Battleground.
 ::::
 
-::::step{#d12-battleground-1-fantina kind=boss priority=optional est=10m achievement="not-a-ghost-of-a-chance" learn="hb:23-rematches#the-battleground"}
+::::step{#d12-battleground-1-fantina at="On a day Fantina is in the draw" kind=boss priority=optional est=10m achievement="not-a-ghost-of-a-chance" learn="hb:23-rematches#the-battleground"}
 ### Beat Fantina at the Battleground
 **Prep:** only on a day Fantina is in the Battleground. Each trainer fights once a day.
 
@@ -109,7 +111,7 @@ Done when: you've beaten Crasher Wake at the Battleground.
 Done when: you've beaten Fantina at the Battleground.
 ::::
 
-::::step{#d12-battleground-1-byron kind=boss priority=optional est=10m achievement="diamond-pickaxe" learn="hb:23-rematches#the-battleground"}
+::::step{#d12-battleground-1-byron at="On a day Byron is in the draw" kind=boss priority=optional est=10m achievement="diamond-pickaxe" learn="hb:23-rematches#the-battleground"}
 ### Beat Byron at the Battleground
 **Prep:** only on a day Byron is in the Battleground. Each trainer fights once a day.
 
@@ -126,7 +128,7 @@ Done when: you've beaten Fantina at the Battleground.
 Done when: you've beaten Byron at the Battleground.
 ::::
 
-::::step{#d12-battleground-1-candice kind=boss priority=optional est=10m achievement="let-it-go" learn="hb:23-rematches#the-battleground"}
+::::step{#d12-battleground-1-candice at="On a day Candice is in the draw" kind=boss priority=optional est=10m achievement="let-it-go" learn="hb:23-rematches#the-battleground"}
 ### Beat Candice at the Battleground
 **Prep:** only on a day Candice is in the Battleground. Each trainer fights once a day.
 
@@ -143,7 +145,7 @@ Done when: you've beaten Byron at the Battleground.
 Done when: you've beaten Candice at the Battleground.
 ::::
 
-::::step{#d12-battleground-1-volkner kind=boss priority=optional est=10m achievement="riding-the-lightning" learn="hb:23-rematches#the-battleground"}
+::::step{#d12-battleground-1-volkner at="On a day Volkner is in the draw" kind=boss priority=optional est=10m achievement="riding-the-lightning" learn="hb:23-rematches#the-battleground"}
 ### Beat Volkner at the Battleground
 **Prep:** only on a day Volkner is in the Battleground. Each trainer fights once a day.
 

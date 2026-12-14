@@ -46,7 +46,7 @@ Done when: you're at the Pokémon League.
 Done when: you have TM71 Stone Edge.
 :::
 
-:::step{#s33-victory-road-catch kind=collect priority=optional est=15m collects="dex-112-rhydon,dex-184-azumarill,dex-224-octillery,dex-444-gabite,dex-458-mantyke" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s33-victory-road-catch kind=collect priority=optional est=15m collects="dex-112-rhydon,dex-184-azumarill,dex-224-octillery,dex-444-gabite,dex-458-mantyke" learn="hb:08-catching#which-ball-to-throw" affects="dx11-evolve-levels-2-lv-40-48" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon in Victory Road
 1. **Rhydon**: Victory Road 1F, about 1 in 7.
 2. **Gabite**: any floor of Victory Road, rare (about 1 in 20).

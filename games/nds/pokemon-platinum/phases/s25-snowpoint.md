@@ -21,7 +21,7 @@ The northern city and its Ice Gym.
 Done when: you've picked up the Rare Candy.
 :::
 
-:::step{#s25-snowpoint-haunter-trade kind=collect priority=optional est=5m achievement="can-t-wait-to-have-a-gengar-right" missable="One trade only"}
+:::step{#s25-snowpoint-haunter-trade kind=collect priority=optional est=5m achievement="can-t-wait-to-have-a-gengar-right" missable="One trade only" affects="dx10-evolve-levels-1-lv-21-25" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Trade a Medicham for Gaspar the Haunter
 In the west house, a girl trades her **Haunter**, Gaspar, for a **Medicham**.
 

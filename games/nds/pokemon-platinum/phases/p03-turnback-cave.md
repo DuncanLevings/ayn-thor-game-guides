@@ -9,7 +9,9 @@ recommendedLevel: "55–60"
 
 A maze of random rooms behind Sendoff Spring.
 
-:::step{#p03-turnback-cave-cave kind=story priority=optional est=25m learn="hb:25-distortion-world#turnback-cave-rooms"}
+::area[Turnback Cave]{ends="you leave Turnback Cave"}
+
+:::step{#p03-turnback-cave-cave at="Through the rooms" kind=story priority=optional est=25m learn="hb:25-distortion-world#turnback-cave-rooms"}
 ### Reach the third pillar in Turnback Cave
 1. Fly to Veilstone City, walk south onto Route 214 and take **Spring Path** east to **Sendoff Spring**. Cynthia has gone, and the way into **Turnback Cave** is open.
 2. Each room has doors on several sides, and each door leads to a random room. Some rooms hold a **pillar**; the sign by it tells you how many rooms you've passed.
@@ -21,7 +23,7 @@ A maze of random rooms behind Sendoff Spring.
 Done when: you reach the room past the third pillar.
 :::
 
-:::step{#p03-turnback-cave-giratina kind=collect priority=optional est=20m collects="dex-487-giratina" learn="hb:19-legendaries#catching-a-legendary"}
+:::step{#p03-turnback-cave-giratina at="At the third pillar" kind=collect priority=optional est=20m collects="dex-487-giratina" learn="hb:19-legendaries#catching-a-legendary"}
 ### Catch Giratina if it escaped
 Only if Giratina fainted or fled in the Distortion World.
 
@@ -31,6 +33,8 @@ Only if Giratina fainted or fled in the Distortion World.
 
 Done when: Giratina is caught.
 :::
+
+::area[Distortion World corner]{ends="you leave the Distortion World"}
 
 :::step{#p03-turnback-cave-griseous-orb kind=collect priority=optional est=10m learn="hb:25-distortion-world#the-prize"}
 ### Collect the Griseous Orb

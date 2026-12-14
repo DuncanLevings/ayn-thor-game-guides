@@ -9,6 +9,8 @@ recommendedLevel: "58–62"
 
 Same chase as Articuno.
 
+::area[The Zapdos chase]{ends="you catch Zapdos"}
+
 :::step{#p12-birds-zapdos-moltres-zapdos kind=collect priority=optional est=40m achievement="an-electrifying-encounter" collects="dex-145-zapdos" learn="hb:19-legendaries#roaming-pok-mon"}
 ### Catch the roaming Zapdos
 1. Open the **Marking Map** on your Pokétch. Zapdos's face shows on the route it's on. It moves every time you change area.
@@ -22,6 +24,8 @@ If you knock it out, enter the Hall of Fame again, then talk to Oak in Eterna to
 
 Done when: Zapdos is caught.
 :::
+
+::area[The Moltres chase]{ends="you catch Moltres"}
 
 :::step{#p12-birds-zapdos-moltres-moltres kind=collect priority=optional est=40m achievement="kanto-fried-chicken" collects="dex-146-moltres" learn="hb:19-legendaries#roaming-pok-mon"}
 ### Catch the roaming Moltres

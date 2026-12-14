@@ -9,6 +9,8 @@ recommendedLevel: "58–62"
 
 Save before talking to Oak; the birds' natures are set then.
 
+::area[Eterna City]{ends="you leave Eterna City"}
+
 :::step{#p11-birds-articuno-oak kind=unlock priority=recommended est=10m}
 ### Talk to Professor Oak in Eterna
 1. You need to have visited the **Pal Park** lobby on Route 221: that's what sends Oak to Eterna ([Pal Park](step:p01-national-dex-pal-park)).
@@ -18,6 +20,8 @@ Save before talking to Oak; the birds' natures are set then.
 
 Done when: Oak has given you the Up-Grade.
 :::
+
+::area[Roaming across Sinnoh]{ends="you catch Articuno"}
 
 :::step{#p11-birds-articuno-articuno kind=collect priority=optional est=40m achievement="cold-turkey" collects="dex-144-articuno" learn="hb:19-legendaries#roaming-pok-mon"}
 ### Catch the roaming Articuno

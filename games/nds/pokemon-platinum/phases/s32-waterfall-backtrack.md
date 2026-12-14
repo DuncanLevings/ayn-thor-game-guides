@@ -11,7 +11,7 @@ The orbs are needed for Dialga and Palkia after the credits.
 
 ::area[Waterfall backtrack]{ends="you've collected what you want"}
 
-:::step{#s32-waterfall-backtrack-orbs kind=collect priority=recommended est=20m}
+:::step{#s32-waterfall-backtrack-orbs kind=collect priority=recommended est=20m affects="p02-dialga-palkia-elder" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Collect the Adamant Orb, Lustrous Orb and Stone Plate
 1. Fly to Oreburgh City and climb **Mt. Coronet** from Route 207 as you did on the way to Spear Pillar. **Repels** or the **Black Flute** save time.
 2. On the floor you reach from the snowy slope (the one before the summit cavern), a waterfall runs inside the cave. Surf to it and climb it with **Waterfall**.

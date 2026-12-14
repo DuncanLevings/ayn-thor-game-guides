@@ -9,6 +9,8 @@ recommendedLevel: "55–60"
 
 The western half of the Fight Area region.
 
+::area[Route 225]{ends="you leave Route 225"}
+
 :::step{#p05-survival-area-route-225 kind=story priority=required est=20m}
 ### Cross Route 225 to the Survival Area
 1. With the National Pokédex, the two trainers blocking the Fight Area's exits have moved. Take **Route 225**, the land route out of the Fight Area.
@@ -25,7 +27,9 @@ The western half of the Fight Area region.
 Done when: you've reached the Survival Area.
 :::
 
-:::step{#p05-survival-area-route-226 kind=collect priority=optional est=20m}
+::area[Route 226]{ends="you leave Route 226"}
+
+:::step{#p05-survival-area-route-226 at="On arrival" kind=collect priority=optional est=20m}
 ### Explore Route 226 and the Meister's house
 1. **Route 226** runs from the Survival Area, across ledges and water. You need **Surf** and **Rock Climb**.
 2. Items: **TM53 Energy Ball**, **Carbos** and a **Lagging Tail**. Hidden: a **Heart Scale**, **TinyMushroom**, **Big Mushroom**, **PP Max** and a **Rare Candy**.
@@ -35,7 +39,7 @@ Done when: you've reached the Survival Area.
 Done when: you've collected Route 226's items.
 :::
 
-:::step{#p05-survival-area-magikarp-trade kind=collect priority=optional est=10m achievement="omelette-du-fromage" missable}
+:::step{#p05-survival-area-magikarp-trade at="At the Meister's house" kind=collect priority=optional est=10m achievement="omelette-du-fromage" missable}
 ### Trade a Finneon for Foppa the Magikarp
 1. Bring a **Finneon** (Good Rod at the Fuego Ironworks, Valley Windworks or Route 205).
 2. In the **Meister's house**, the Meister offers his German **Magikarp**, Foppa, for it. Say **Yes**.
@@ -44,7 +48,7 @@ Done when: you've collected Route 226's items.
 Done when: you've traded for Foppa.
 :::
 
-:::step{#p05-survival-area-catch kind=collect priority=optional est=25m collects="dex-019-rattata,dex-020-raticate,dex-021-spearow,dex-022-fearow,dex-116-horsea,dex-354-banette"}
+:::step{#p05-survival-area-catch at="After exploring both routes" kind=collect priority=optional est=25m collects="dex-019-rattata,dex-020-raticate,dex-021-spearow,dex-022-fearow,dex-116-horsea,dex-354-banette" affects="dx06-breeding-1-plain" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch the new Pokémon on Routes 225 and 226
 New for the National Pokédex here:
 

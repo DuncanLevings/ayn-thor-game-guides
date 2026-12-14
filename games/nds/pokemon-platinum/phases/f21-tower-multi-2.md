@@ -9,7 +9,9 @@ recommendedLevel: "50"
 
 The streak continues.
 
-:::step{#f21-tower-multi-2-battles kind=grind priority=optional est=70m grants="Progress to the Multi Ability Ribbon" ifSkipped="No Multi Ability Ribbon; the four-ribbon achievement stays open" learn="hb:21-battle-frontier#battle-tower"}
+::area[Battle Tower]{ends="you end the streak"}
+
+:::step{#f21-tower-multi-2-battles at="Battles 26 to 50" kind=grind priority=optional est=70m grants="Progress to the Multi Ability Ribbon" ifSkipped="No Multi Ability Ribbon; the four-ribbon achievement stays open" learn="hb:21-battle-frontier#battle-tower"}
 ### Win Multi battles 26 to 50
 1. Carry on the Multi streak with the same partner.
 2. At **50 wins**, your two Pokémon get the **Multi Ability Ribbon**.
@@ -17,7 +19,7 @@ The streak continues.
 Done when: your Multi streak reaches 50.
 :::
 
-:::step{#f21-tower-multi-2-ribbons kind=achievement priority=optional est=2m achievement="jack-of-all-trades" learn="hb:24-ribbons-villa-trainer-card"}
+:::step{#f21-tower-multi-2-ribbons at="After the 50th win" kind=achievement priority=optional est=2m achievement="jack-of-all-trades" learn="hb:24-ribbons-villa-trainer-card"}
 ### View the four Tower ribbons on one Pokémon
 1. Open the Summary of the Pokémon you kept in every Tower run and go to its ribbon page.
 2. It should show the **Ability**, **Great Ability**, **Double Ability** and **Multi Ability** ribbons.

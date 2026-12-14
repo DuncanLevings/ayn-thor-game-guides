@@ -21,7 +21,7 @@ Parallel checklist again: each needs a weekday, a date or a lucky number.
 Done when: one Pokémon holds all seven of Julia's ribbons.
 :::
 
-:::step{#d03-sunyshore-dailies-seal-market kind=collect priority=optional est=10m learn="hb:13-time-and-calendar#weekdays"}
+:::step{#d03-sunyshore-dailies-seal-market kind=collect priority=optional est=10m learn="hb:13-time-and-calendar#weekdays" affects="d09-unown-seals-seals" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Buy the Sunyshore seals on each weekday
 The seal shop in the **Sunyshore Market** (the white building) sells a different set of seven seals each weekday, ₽50 each.
 

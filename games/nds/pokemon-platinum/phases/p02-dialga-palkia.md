@@ -9,6 +9,8 @@ recommendedLevel: "55–60"
 
 Two Lv 70 legendaries. They don't need the National Dex, only the orbs and the elder.
 
+::area[Celestic Town]{ends="you leave Celestic Town"}
+
 :::step{#p02-dialga-palkia-elder kind=unlock priority=required est=10m}
 ### Talk to the Celestic Town elder
 1. Fly to **Celestic Town** and visit the elder (Cynthia's grandmother) in the house at the top of town.
@@ -18,7 +20,9 @@ Two Lv 70 legendaries. They don't need the National Dex, only the orbs and the e
 Done when: you've spoken to the elder and carry both orbs.
 :::
 
-:::step{#p02-dialga-palkia-dialga kind=collect priority=recommended est=20m achievement="time-lord" collects="dex-483-dialga" learn="hb:19-legendaries#catching-a-legendary"}
+::area[Spear Pillar]{ends="you catch Dialga and Palkia"}
+
+:::step{#p02-dialga-palkia-dialga at="On arrival" kind=collect priority=recommended est=20m achievement="time-lord" collects="dex-483-dialga" learn="hb:19-legendaries#catching-a-legendary"}
 ### Catch Dialga with the Adamant Orb
 1. Climb **Mt. Coronet** to **Spear Pillar** again (from Route 207; use Repels).
 2. With the Adamant Orb in your Bag, a blue portal opens at the top. **Save** in front of it, then step through.
@@ -29,7 +33,7 @@ Done when: you've spoken to the elder and carry both orbs.
 Done when: Dialga is caught.
 :::
 
-:::step{#p02-dialga-palkia-palkia kind=collect priority=recommended est=20m achievement="infinite-space" collects="dex-484-palkia" learn="hb:19-legendaries#catching-a-legendary"}
+:::step{#p02-dialga-palkia-palkia at="After Dialga" kind=collect priority=recommended est=20m achievement="infinite-space" collects="dex-484-palkia" learn="hb:19-legendaries#catching-a-legendary"}
 ### Catch Palkia with the Lustrous Orb
 1. After Dialga, leave Spear Pillar and come back in. With the Lustrous Orb in your Bag, a purple portal opens. **Save** in front of it.
 2. **Palkia** (level 70, Water and Dragon) waits inside. It uses **Spacial Rend** (often a critical hit), **Heal Block**, **Earth Power** and **Slash**.
@@ -39,6 +43,8 @@ Done when: Dialga is caught.
 
 Done when: Palkia is caught.
 :::
+
+::area[Mt. Coronet tunnel]{ends="you leave Mt. Coronet"}
 
 :::step{#p02-dialga-palkia-tunnel kind=collect priority=optional est=10m}
 ### Collect TM02 in the reopened Coronet tunnel

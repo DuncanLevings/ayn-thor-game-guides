@@ -8,7 +8,9 @@ est: 90m
 
 The Marsh changes two slots per area every day. Spend a visit only when the binoculars show a wanted species.
 
-:::step{#d08-great-marsh-national-binoculars kind=prep priority=optional est=5m learn="hb:18-great-marsh-and-trophy-garden#the-daily-species"}
+::area[Great Marsh]{ends="you leave the Great Marsh"}
+
+:::step{#d08-great-marsh-national-binoculars at="On arrival, each visit" kind=prep priority=optional est=5m learn="hb:18-great-marsh-and-trophy-garden#the-daily-species"}
 ### Check the binoculars on each visit
 1. In Pastoria City, go upstairs in the **Great Marsh** gate building and use the **binoculars** (₽100).
 2. Look at each of the six areas. Each area has its own **daily species** today; with the National Pokédex, the list includes eight new Pokémon.
@@ -17,7 +19,7 @@ The Marsh changes two slots per area every day. Spend a visit only when the bino
 Done when: you know today's daily species in each area.
 :::
 
-:::step{#d08-great-marsh-national-catch kind=collect priority=optional est=30m collects="dex-046-paras,dex-102-exeggcute,dex-115-kangaskhan,dex-285-shroomish,dex-316-gulpin,dex-352-kecleon,dex-452-drapion,dex-454-toxicroak" learn="hb:18-great-marsh-and-trophy-garden#bait-mud-and-fleeing"}
+:::step{#d08-great-marsh-national-catch at="After the binoculars" kind=collect priority=optional est=30m collects="dex-046-paras,dex-102-exeggcute,dex-115-kangaskhan,dex-285-shroomish,dex-316-gulpin,dex-352-kecleon,dex-452-drapion,dex-454-toxicroak" learn="hb:18-great-marsh-and-trophy-garden#bait-mud-and-fleeing" affects="dx08-evolve-stones-items-leaf-stone,dx10-evolve-levels-1-lv-21-25,dx10-evolve-levels-1-lv-25-27" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch the National Dex marsh species
 These eight live only in the Great Marsh, and only as an area's daily species:
 

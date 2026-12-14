@@ -8,7 +8,9 @@ est: 80m
 
 Raise the condition with Poffins first, then dance and act to win.
 
-:::step{#c06-cute-normal-great-poffins kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
+::area[Hearthome Contest Hall]{ends="you leave the Contest Hall"}
+
+:::step{#c06-cute-normal-great-poffins at="Before entering" kind=prep priority=optional est=10m learn="hb:20-contests#dance-and-acting"}
 ### Get ready for Cute contests
 1. Give your contest Pokémon the **Pink Scarf**.
 2. Teach it two **Cute** moves. For Milotic: **Refresh** and **Aqua Tail** (both relearnable), or **Attract** (TM45), **Return** (TM27) or **Protect** (TM17). Any Pokémon: check each move's category on its Summary contest page.
@@ -17,7 +19,7 @@ Raise the condition with Poffins first, then dance and act to win.
 Done when: it holds the Pink Scarf and knows two Cute moves.
 :::
 
-:::step{#c06-cute-normal-great-rank-a kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
+:::step{#c06-cute-normal-great-rank-a at="First contest" kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
 ### Win the Cute Normal Rank contest
 1. At the Contest Hall reception, enter **Cute**, **Normal Rank** with your contest Pokémon. It must hold the **Pink Scarf** and know two Cute moves ([set up](step:c06-cute-normal-great-poffins)).
 2. **Visual:** fit the theme with as many matching accessories as you're allowed.
@@ -28,7 +30,7 @@ Done when: it holds the Pink Scarf and knows two Cute moves.
 Done when: you've won Cute Normal Rank.
 :::
 
-:::step{#c06-cute-normal-great-rank-b kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
+:::step{#c06-cute-normal-great-rank-b at="Second contest" kind=collect priority=optional est=15m learn="hb:20-contests#how-a-contest-works"}
 ### Win the Cute Great Rank contest
 1. At the Contest Hall reception, enter **Cute**, **Great Rank** with your contest Pokémon. It must hold the **Pink Scarf** and know two Cute moves ([set up](step:c06-cute-normal-great-poffins)).
 2. **Visual:** fit the theme with as many matching accessories as you're allowed.

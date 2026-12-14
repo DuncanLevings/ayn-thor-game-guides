@@ -8,6 +8,8 @@ est: 45m
 
 Money and count goals that the loops above have filled.
 
+::area[Route 213]{ends="you leave Dr. Footstep's house"}
+
 :::step{#w01-ribbons-villa-footprint kind=achievement priority=optional est=10m achievement="footprints-in-the-sand" learn="hb:07-happiness#checking-it"}
 ### Get the Footprint Ribbon
 1. Pick a Pokémon with **maximum happiness**. The Friendship Checker app shows it as the happiest reaction; to be sure, keep levelling and walking with it for a while after that.
@@ -17,7 +19,9 @@ Money and count goals that the loops above have filled.
 Done when: a Pokémon has the Footprint Ribbon.
 :::
 
-:::step{#w01-ribbons-villa-syndicate kind=achievement priority=optional est=10m achievement="top-percent" learn="hb:24-ribbons-villa-trainer-card#the-ribbon-syndicate"}
+::area[Resort Area]{ends="you leave the Resort Area"}
+
+:::step{#w01-ribbons-villa-syndicate at="On arrival" kind=achievement priority=optional est=10m achievement="top-percent" learn="hb:24-ribbons-villa-trainer-card#the-ribbon-syndicate"}
 ### Buy the Gorgeous Royal Ribbon
 1. The **Ribbon Syndicate** in the Resort Area only lets you in when your party holds at least **10 ribbons** in total. Your Frontier and contest Pokémon have plenty.
 2. Have **₽1,109,999**: the [Elite Four runs](step:l01-league-loop-1-run-a) pay about ₽100,000 each with the Amulet Coin.
@@ -26,7 +30,7 @@ Done when: a Pokémon has the Footprint Ribbon.
 Done when: one Pokémon has the Gorgeous Royal Ribbon.
 :::
 
-:::step{#w01-ribbons-villa-villa kind=achievement priority=optional est=20m achievement="millions-well-spent" learn="hb:24-ribbons-villa-trainer-card#the-villa"}
+:::step{#w01-ribbons-villa-villa at="After the Syndicate" kind=achievement priority=optional est=20m achievement="millions-well-spent" learn="hb:24-ribbons-villa-trainer-card#the-villa"}
 ### Buy every piece of villa furniture
 The 19 pieces you buy cost **₽2,500,000** in total. Order them from the schoolboy at the villa or the order form inside; each arrives at once. Most have no condition; these do:
 

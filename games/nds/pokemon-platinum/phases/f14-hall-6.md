@@ -9,6 +9,8 @@ recommendedLevel: "50"
 
 Pick the opponent type each battle; face the types your Pokémon beats first.
 
+::area[Battle Hall]{ends="you end the streak"}
+
 ::::step{#f14-hall-6-rounds kind=boss priority=optional est=70m achievement="conquered-the-gauntlet" collects="print-hall-gold" grants="The Hall gold print" ifSkipped="No Hall gold print" learn="hb:21-battle-frontier#battle-hall"}
 ### Win Hall rounds 15 to 17 and beat Argenta again
 **Prep:** the last types on the board are the ones your Pokémon handles worst. Save before every battle.

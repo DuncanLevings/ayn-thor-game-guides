@@ -57,7 +57,7 @@ Done when: Cheryl has left and the Soothe Bell is in your Bag.
 Done when: you have the five items.
 :::
 
-:::step{#s04-eterna-forest-catch kind=collect priority=optional est=20m at="After Cheryl leaves" collects="dex-092-gastly,dex-163-hoothoot,dex-266-silcoon,dex-267-beautifly,dex-268-cascoon,dex-269-dustox,dex-427-buneary" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s04-eterna-forest-catch kind=collect priority=optional est=20m at="After Cheryl leaves" collects="dex-092-gastly,dex-163-hoothoot,dex-266-silcoon,dex-267-beautifly,dex-268-cascoon,dex-269-dustox,dex-427-buneary" learn="hb:08-catching#which-ball-to-throw" affects="dx09-evolve-special-happiness,dx10-evolve-levels-1-lv-21-25" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon in Eterna Forest
 Walk back into the forest alone; battles are single again.
 

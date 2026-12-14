@@ -29,7 +29,7 @@ Only needed if Rotom fainted or fled in the [Old Chateau](step:s06-galactic-eter
 Done when: Rotom shows as caught in the Pokédex.
 :::
 
-:::step{#d01-story-dailies-drifloon kind=collect priority=optional est=10m collects="dex-425-drifloon" achievement="balloon-boy"}
+:::step{#d01-story-dailies-drifloon kind=collect priority=optional est=10m collects="dex-425-drifloon" achievement="balloon-boy" affects="dx10-evolve-levels-1-lv-25-27" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Drifloon at the Valley Windworks on a Friday
 After you've beaten Mars, a **Drifloon** (Ghost and Flying, level 15) floats outside the Valley Windworks building **on Fridays**.
 
@@ -52,7 +52,7 @@ Done when: Drifloon shows as caught in the Pokédex.
 Done when: every Pokémon in the next three steps is caught, or you've chosen to stop.
 :::
 
-:::step{#d01-story-dailies-honey-common kind=collect priority=optional est=20m collects="dex-190-aipom,dex-412-burmy,dex-415-combee,dex-420-cherubi"}
+:::step{#d01-story-dailies-honey-common kind=collect priority=optional est=20m collects="dex-190-aipom,dex-412-burmy,dex-415-combee,dex-420-cherubi" affects="dx09-evolve-special-moves,dx10-evolve-levels-1-lv-20,dx10-evolve-levels-1-lv-21-25" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch the honey-tree Pokémon
 1. **Combee** (Bug and Flying), **Burmy** (Bug), **Cherubi** (Grass) and **Aipom** (Normal) all come from honey trees. Combee is the most common; Cherubi and Aipom are the rarest.
 2. Catch one of each for the Pokédex.
@@ -79,7 +79,7 @@ Once the story has taken you to **Pastoria City**:
 Done when: the Macho Brace is in your Bag.
 :::
 
-:::step{#d01-story-dailies-munchlax kind=collect priority=optional est=30m collects="dex-446-munchlax" achievement="glutton-for-honey"}
+:::step{#d01-story-dailies-munchlax kind=collect priority=optional est=30m collects="dex-446-munchlax" achievement="glutton-for-honey" affects="dx09-evolve-special-happiness" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Munchlax from a honey tree
 Munchlax only appears on your four [Munchlax trees](hb:16-honey-trees#your-munchlax-trees), about once in 100 slatherings there. Expect this to take weeks of real time.
 

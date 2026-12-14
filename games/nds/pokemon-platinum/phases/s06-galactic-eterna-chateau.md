@@ -59,7 +59,7 @@ Done when: Jupiter is beaten and Team Galactic has left the building.
 Done when: the Bicycle is in your Bag.
 :::
 
-:::step{#s06-galactic-eterna-chateau-togepi kind=collect priority=recommended est=3m collects="dex-175-togepi"}
+:::step{#s06-galactic-eterna-chateau-togepi kind=collect priority=recommended est=3m collects="dex-175-togepi" affects="dx09-evolve-special-happiness" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Take the Togepi Egg from Cynthia
 1. Make sure you have **five or fewer** Pokémon in your party: deposit one at the Pokémon Center if needed.
 2. **Cynthia** waits outside the bike shop and gives you a **Togepi Egg**.
@@ -100,7 +100,7 @@ The **Old Chateau** is the haunted mansion behind the small trees at the forest'
 Done when: you have the Dread Plate and TM90.
 :::
 
-:::step{#s06-galactic-eterna-chateau-rotom kind=collect priority=recommended est=10m collects="dex-479-rotom" achievement="totally-not-a-virus-exe" learn="hb:08-catching#which-ball-to-throw"}
+:::step{#s06-galactic-eterna-chateau-rotom kind=collect priority=recommended est=10m collects="dex-479-rotom" achievement="totally-not-a-virus-exe" learn="hb:08-catching#which-ball-to-throw" affects="d01-story-dailies-rotom" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Rotom from the Chateau's TV
 In one of the upstairs back rooms there's an old **TV**. Between **20:00 and 3:59**, press **A** on it and agree to thump it: **Rotom** (Electric and Ghost, level 20) jumps out.
 
