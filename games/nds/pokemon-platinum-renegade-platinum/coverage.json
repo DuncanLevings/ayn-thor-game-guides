@@ -388,12 +388,18 @@
     {
       "id": "permafrost-plumage",
       "name": "Permafrost Plumage",
-      "desc": "Catch Articuno in Mt. Coronet without using the Master Ball"
+      "desc": "Catch Articuno in Mt. Coronet without using the Master Ball",
+      "steps": [
+        "x02-legendary-birds-articuno"
+      ]
     },
     {
       "id": "thunderstorm-flap",
       "name": "Thunderstorm Flap",
-      "desc": "Catch Zapdos in Valley Windworks without using the Master Ball"
+      "desc": "Catch Zapdos in Valley Windworks without using the Master Ball",
+      "steps": [
+        "x02-legendary-birds-zapdos"
+      ]
     },
     {
       "id": "flaming-wings",
@@ -1689,12 +1695,18 @@
     {
       "id": "dex-144-articuno",
       "group": "National Pokédex",
-      "name": "#144 Articuno"
+      "name": "#144 Articuno",
+      "steps": [
+        "x02-legendary-birds-articuno"
+      ]
     },
     {
       "id": "dex-145-zapdos",
       "group": "National Pokédex",
-      "name": "#145 Zapdos"
+      "name": "#145 Zapdos",
+      "steps": [
+        "x02-legendary-birds-zapdos"
+      ]
     },
     {
       "id": "dex-146-moltres",
