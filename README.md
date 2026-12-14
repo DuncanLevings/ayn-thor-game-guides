@@ -15,10 +15,15 @@ Offline, step-by-step game guides built for the **Steam Deck** (7" 1280×800 lan
 | `npm run typecheck` | TypeScript check for app and scripts |
 | `npm run build` | Validate → compile content → production build into `dist/` |
 | `npm run preview` | Serve the production build (http://localhost:4173) |
+| `npm run test:offline` | After building, run an isolated Chrome test of the installed PWA, offline content, state restoration and storage failures. Requires local Google Chrome. |
+| `npm ci --prefix deck/decky` | Install the separate Deck kit build tools |
+| `npm run build:deck` | Create `deck/dist/GameGuides-Deck.zip` with launch instructions, the KWin toggle and the optional Decky switcher |
+| `npm run test:deck` | Simulate focus transitions and window selection. Run `bash tests/launcher.sh` to check launcher arguments. |
 
 Desktop preview of the device screen: open the app with `?preview=deck`.
 
 ## On the Steam Deck
 
-1. Open the GitHub Pages URL once while online, so it is cached for offline use.
-2. How the guide is brought up over a running game (a Decky plugin tab or a Desktop Mode window toggle) is not decided yet; see [docs/research/steam-deck-delivery.md](docs/research/steam-deck-delivery.md).
+1. Install the [Pages app](https://duncanlevings.github.io/steam-deck-game-guides/) in Desktop Chrome. Check **Settings → Offline files** for **Ready offline** and test a cold launch without networking.
+2. Use the [Deck trial kit](deck/README.md) to launch the same Chrome profile in Desktop Mode and Gaming Mode. Keep one window running and switch focus during play.
+3. The hardware trial is still pending. Follow the [switching and recovery checklist](docs/research/steam-deck-delivery.md) before trusting a new setup with live progress.

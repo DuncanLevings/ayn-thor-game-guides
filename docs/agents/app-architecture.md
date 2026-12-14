@@ -43,7 +43,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 ## Offline & caching
 
 - **Precached** (available offline immediately): the app shell, library, help, and every game's text content (manifest, phases, handbook, data, search index).
-- **Media**: cached at runtime per game. The game's settings have a **"Make available offline"** toggle that pre-fetches all of its media. It's on by default for any game opened while online.
+- **Media**: the production Workbox worker (`app/sw.js`, `injectManifest`) precaches the full compiled content tree including all maps. The worker compares expected revision keys with Cache Storage on activation, startup and manual check. Settings reports readiness separately from IndexedDB. A successful fetch or a flag in an imported backup cannot establish readiness.
 - **Videos**: never cached. They open in the YouTube app/browser. When offline, the link shows "needs internet".
 
 ## Routing (hash-based for GitHub Pages)
@@ -91,20 +91,22 @@ interface GameProgress {
 ```
 
 - Call `navigator.storage.persist()` on first run, and show the result in Settings.
-- **Export**: one JSON file with settings plus all games' progress (`game-guides-backup-YYYY-MM-DD.json`; the file's internal `app` id stays `thor-game-guides` so older backups still import). **Import**: validate the schema version, show a summary of the games and steps affected, confirm, then merge (newest status per step wins; notes are appended if they differ). Merging into an empty device is a full restore.
+- **Export** includes settings and all games' progress (`game-guides-backup-YYYY-MM-DD.json`). The internal `app` id stays `thor-game-guides` so older backups still import. **Import** validates the schema version, shows a summary, then merges after confirmation. Newest status per step wins, different notes are appended and current global settings stay in place.
+- If IndexedDB cannot be read, block startup and offer a retry. Failed writes keep changes in memory, warn the player and allow retry or export. Retry the latest value for each failed key. Reset removes both the local reading position and progress.
+- A separate `reading:<gameId>` record stores the most recent reading path, vertical offset and optional step and area state. Debounce scroll recording by 150 ms and flush on hide or page exit. Only apply a matching path after content loads. Do not export device layout.
 - Batch synchronous changes by key in a microtask and start one IndexedDB transaction before the next input event. Never depend on a timer or a visibility event for the last edit. Transaction completion is asynchronous. Test immediate closure separately from hiding a live window.
 - The GitHub Pages tab and the installed offline PWA must use the same origin and browser profile. Progress lives in IndexedDB independently of cached app files. Never clear progress during a worker update.
 
 ## Behaviour that matters
 
-- **Resume**: opening a game lands on the first step with no status (and visible under the active mods) in the current phase.
+- **Resume**: after any required mod setup, opening a game restores the last meaningful route. Without one, use the first visible unfinished step or the route index. Never navigate or reload on a warm return.
 - **Save for later**: `later` parks a step the player can't or won't do yet. Resume, Next and auto-advance pass over it, like done and skipped. It still counts as unfinished: the phase isn't complete, a missable one stays in open missables, and steps that `requires` it stay blocked. Progress lists every later step as a link to its place in the route; Resume (clears the status) lives on the step itself.
 - **Progressive reveal**: a phase is *reached* when any of its steps is done/skipped, or the user taps "Start this phase". Phases beyond the next unreached one show only `spoilerTitle`. Database entries and handbook topics whose `firstSeen` is unreached are hidden from lists and search.
 - **Mods**: changing active mods re-evaluates every `when`. Progress is never deleted. Steps hidden by the new mod set keep their status and reappear if the mod set changes back. A game with mods asks for the mod setup on first open, defaulting to vanilla.
 - **Skip propagation**: when a step with `affects` is skipped, each affected step shows a banner ("You skipped *<title>* — <ifSkipped>") plus any matching `::skipnote`. Un-skipping removes them.
 - **Missables / risk**: steps with `missable` or `risk` show badges. The phase header counts open missables.
 - **Themes**: entering a game applies its family tokens (plus the accent override) via CSS custom properties on the root. The library uses each game's tile style.
-- **Updates**: when a new service worker is available, show a small "Update available — reload" bar. Never auto-reload mid-session.
+- **Updates**: hash routing never reloads the page, so the app calls `registration.update()` when the guide becomes visible or focused online (throttled to 10 minutes, plus a 10-minute interval). When a new service worker is waiting, show a small "Update available — reload" bar. Never auto-reload mid-session.
 - **Content updates must not break progress**: unknown step IDs in saved progress are kept, just not shown.
 
 ## Desktop preview mode

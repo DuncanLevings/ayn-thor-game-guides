@@ -6,6 +6,17 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 
 ## General (any game)
 
+- **PCSX2 issue tracker** — https://github.com/PCSX2/pcsx2/issues — game-specific rendering reports and patch caveats. Check Android compatibility separately (last used: Ratchet & Clank PS2, 2026-12)
+
+- **GBADuo companions** — https://github.com/khumam/gba-duo-companions — Thor second-screen features, game codes and device testing notes. Check pack releases and verify hacks separately (last used: Advance Wars and A Link to the Past, 2026-12)
+
+- **Zelda Dungeon** — https://www.zeldadungeon.net/wiki/ — edition differences and quest prerequisites. Check the GBA page for Four Swords requirements. The forums also host patch authors’ notes (last used: A Link to the Past GBA comparison, 2026-12)
+
+- **Wars World News** — https://www.warsworldnews.com/wp/category/hacks/ — Advance Wars hack releases, patch versions and base ROM requirements. Check the author's notes for changes to scoring and deployments (last used: Advance Wars comparison, 2026-12)
+
+- **Project Pokémon** — https://projectpokemon.org/home/forums/ — ROM hack author posts and patch information. Check the base game and patch variant before using encounter data (last used: Sinnoh guide comparison, 2026-12)
+- **Renegade Platinum Wiki** — https://fredericdlugi.github.io/platinum-renegade-wiki/ — indexed v1.3.0 documentation including trainer and NPC changes. Check Classic patch differences (last used: Sinnoh guide comparison, 2026-12)
+
 - **GameFAQs** — https://gamefaqs.gamespot.com — capture by owner paste: agents get 403, and ChatGPT/Codex refuse to reproduce FAQs because of their copyright notices (disgaea-5-complete, 2026-12) — long-form FAQs/walkthroughs per platform, often exhaustive for older games; per-platform pages list version differences — read for facts, never copy text; check which platform/version each FAQ covers; WebFetch gets 403 (try the in-app browser) (last used: disgaea-5-complete, 2026-12)
 - **StrategyWiki** — https://strategywiki.org — structured walkthroughs, community-edited — completeness varies by game
 - **Fandom series wikis** — https://<series>.fandom.com — databases (classes, items, skills) — data accuracy varies; cross-check numbers; WebFetch gets HTTP 402, but the in-app browser reads them (tabbed tables need DOM extraction) (last used: disgaea-5-complete, 2026-12)
@@ -19,6 +30,8 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **YouTube transcripts** — https://www.youtube-transcript.io — fallback for reading video transcripts
 
 ## Steam Deck delivery
+
+- **Decky frontend library** — https://github.com/SteamDeckHomebrew/decky-frontend-lib/tree/main/src/globals/steam-client — community definitions for focus events, application IDs and window activation. Compare with the installed `@decky/ui` types and verify against the actual Steam client (last used: Steam Deck switcher, 2026-12).
 
 - **Chromium profile paths and Flatpak conventions** — https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md and https://docs.flatpak.org/en/latest/conventions.html — compare the actual Chrome profile directory and Flatpak application ID across launches. Verify shared writes in both modes on hardware (last used: Steam Deck delivery, 2026-12).
 
@@ -93,5 +106,8 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **RetroAchievements (Pokémon)** — retroachievements.org and Exophase return 403; the RA guides wiki has no Platinum page. An owner paste of the set page works; the Platinum pack's private `source-notes/tools/ra.js` parses it (last used: pokemon-platinum, 2026-12-13)
 
 ### Emulators
+- **Libretro core documentation** — https://docs.libretro.com/guides/download-cores/ — RetroArch core installation, per-system file formats and BIOS requirements. Use the installed core’s system directory for paths (last used: Steam Deck OLED setup, 2026-12)
+- **EmuDeck Wiki** — https://emudeck.github.io/cheat-sheet/ — SteamOS ROM folders, firmware and emulator-specific save locations. Check current upstream formats, especially Azahar, against older tables (last used: Steam Deck OLED setup, 2026-12)
+- **Decky Loader** — https://github.com/SteamDeckHomebrew/decky-loader/releases — distinguish stable and prerelease fixes. Check each plugin separately for maintenance (last used: Steam Deck OLED setup, 2026-12)
 - **RetroArch source (libretro/RetroArch)** — https://github.com/libretro/RetroArch — authority for menu names (`intl/msg_hash_us.h`), defaults (`config.def.h`), what Hardcore blocks (`retroarch.c`, `cheevos/cheevos.c`) and Android background/save behaviour (`input/drivers/android_input.c`). Compare master with the latest release tag, since Android behaviour changed after v1.22.2. Read with `gh api` (last used: fire-emblem-sacred-stones, 2026-12)
 - **libretro/retroarch-joypad-autoconfig** — https://github.com/libretro/retroarch-joypad-autoconfig/tree/master/android — controller profiles incl. AYN Odin (`Odin_Controller.cfg` binds Menu Toggle to Back) (last used: fire-emblem-sacred-stones, 2026-12)

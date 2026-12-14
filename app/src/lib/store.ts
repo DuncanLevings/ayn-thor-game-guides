@@ -1,6 +1,6 @@
 // Persistent state: global settings + per-game progress, in IndexedDB (idb-keyval).
 import { signal } from '@preact/signals';
-import { get, set, setMany, keys, del } from 'idb-keyval';
+import { entries, setMany, delMany } from 'idb-keyval';
 
 export const PROGRESS_SCHEMA = 1;
 
@@ -34,8 +34,16 @@ export interface GameProgress {
   pinned: string[];
   lastRoute: string;
   notes: string;
-  mediaCachedFor?: string; // build time media was last pre-fetched for
 }
+
+/** Device-local layout snapshot, separate from portable progress. */
+export interface ReadingPlace {
+  path: string;
+  y: number;
+  expanded?: string[];
+  areas?: [string, boolean][];
+}
+export const places = new Map<string, ReadingPlace>();
 
 /** Root font sizes offered in Settings (px). Larger steps suit the 7" screen at arm's length. */
 export const FONT_SIZES = [14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28];
@@ -47,6 +55,9 @@ export const settings = signal<Settings>({ ...defaultSettings });
 /** Map of gameId → progress. Replaced immutably on every change so signals fire. */
 export const progress = signal<Record<string, GameProgress>>({});
 export const storageReady = signal(false);
+export const loadFailed = signal(false);
+export const saveFailed = signal(false);
+export const saving = signal(false);
 export const storagePersisted = signal<boolean | null>(null);
 
 export function emptyProgress(gameId: string): GameProgress {
@@ -57,19 +68,23 @@ export function emptyProgress(gameId: string): GameProgress {
 }
 
 export async function initStore() {
+  loadFailed.value = false;
   try {
-    const s = await get<Settings>('settings');
-    if (s) settings.value = { ...defaultSettings, ...s };
     const all: Record<string, GameProgress> = {};
-    for (const k of await keys()) {
-      if (typeof k === 'string' && k.startsWith('progress:')) {
-        const p = await get<GameProgress>(k);
+    for (const [k, value] of await entries()) {
+      if (typeof k !== 'string') continue;
+      if (k === 'settings') settings.value = { ...defaultSettings, ...value };
+      if (k.startsWith('reading:')) places.set(k.slice(8), value);
+      if (k.startsWith('progress:')) {
+        const p = value as GameProgress;
         if (p) all[p.gameId] = { ...emptyProgress(p.gameId), ...p };
       }
     }
     progress.value = all;
   } catch (e) {
-    console.warn('Storage unavailable, progress will not persist', e);
+    console.warn('Could not read guide progress', e);
+    loadFailed.value = true;
+    return;
   }
   storageReady.value = true;
   try {
@@ -79,17 +94,46 @@ export async function initStore() {
 
 // Coalesce synchronous changes from one action. Start writing before the next
 // event, since closing the guide can interrupt a timer or a write begun on hide.
-const pending = new Map<string, Settings | GameProgress>();
-function flushPending() {
-  if (!pending.size) return;
-  const entries = [...pending];
+type RecordValue = Settings | GameProgress | ReadingPlace;
+const pending = new Map<string, RecordValue>();
+const failed = new Set<string>();
+let writes = 0;
+async function flushPending() {
+  if (!pending.size) return true;
+  const batch = [...pending];
   pending.clear();
-  void setMany(entries).catch((e) => console.warn('save failed', e));
+  writes++;
+  saving.value = true;
+  try {
+    await setMany(batch);
+    for (const [key] of batch) failed.delete(key);
+    return true;
+  } catch (error) {
+    console.warn('Guide save failed', error);
+    for (const [key] of batch) failed.add(key);
+    return false;
+  } finally {
+    saving.value = --writes > 0;
+    saveFailed.value = failed.size > 0;
+  }
 }
 
-function schedule(key: string, value: Settings | GameProgress) {
+function schedule(key: string, value: RecordValue) {
   if (!pending.size) queueMicrotask(flushPending);
   pending.set(key, value);
+}
+
+export function rememberPlace(gameId: string, place: ReadingPlace) {
+  places.set(gameId, place);
+  schedule('reading:' + gameId, place);
+}
+
+export function retrySave() {
+  for (const key of failed) {
+    const value = key === 'settings' ? settings.value : key.startsWith('reading:')
+      ? places.get(key.slice(8)) : progress.value[key.slice(9)];
+    if (value) schedule(key, value);
+  }
 }
 
 export function updateSettings(patch: Partial<Settings>) {
@@ -129,10 +173,14 @@ export function revealSpoilers(gameId: string, keys: string[]) {
 }
 
 export async function resetGame(gameId: string) {
+  const keys = ['progress:' + gameId, 'reading:' + gameId];
+  await flushPending();
+  await delMany(keys);
+  for (const key of keys) failed.delete(key);
+  saveFailed.value = failed.size > 0;
+  places.delete(gameId);
   const { [gameId]: _, ...rest } = progress.value;
   progress.value = rest;
-  pending.delete(`progress:${gameId}`);
-  await del(`progress:${gameId}`);
 }
 
 // ---- export / import
@@ -162,7 +210,6 @@ export function parseBackup(text: string): Backup {
 
 /** Merges a backup into current progress. Newest status per step wins; differing notes are appended. */
 export async function mergeBackup(b: Backup) {
-  flushPending();
   const games = { ...progress.value };
   for (const [id, raw] of Object.entries(b.games)) {
     const incoming = { ...emptyProgress(id), ...raw };
@@ -182,5 +229,6 @@ export async function mergeBackup(b: Backup) {
     };
   }
   progress.value = games;
-  for (const [id, g] of Object.entries(games)) await set(`progress:${id}`, g);
+  for (const [id, g] of Object.entries(games)) schedule('progress:' + id, g);
+  return flushPending();
 }

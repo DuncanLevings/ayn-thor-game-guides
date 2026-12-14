@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "gameguidestoggle",
+    "Name": "Game Guides Toggle",
+    "Description": "Show the running guide or return to the previous window",
+    "Version": "0.1.0",
+    "Authors": [{ "Name": "Game Guides" }]
+  },
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js",
+  "KPackageStructure": "KWin/Script"
+}

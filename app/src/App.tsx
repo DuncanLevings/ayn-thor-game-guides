@@ -4,15 +4,18 @@ import type { VNode } from 'preact';
 import { useRegisterSW } from 'virtual:pwa-register/preact';
 import type { GameManifest } from './content-types';
 import { route, navigate } from './lib/router';
-import { settings, storageReady, getProgress, updateProgress, updateSettings, type GameProgress } from './lib/store';
+import {
+  settings, storageReady, getProgress, updateProgress, updateSettings, type GameProgress,
+  initStore, loadFailed, saveFailed, saving, retrySave,
+} from './lib/store';
 import { loadManifest, useAsync, nextStep } from './lib/content';
 import { applyTheme } from './lib/theme';
 import { stepPath } from './lib/actions';
-import { autoCacheMedia } from './lib/media';
+import { registrationFailed, watchInstallation } from './lib/device';
 import { SheetHost } from './components/Sheets';
 import { ToastHost, Celebration, Loading, ErrorView } from './components/Chrome';
 import { Library } from './views/Library';
-import { SettingsView } from './views/Settings';
+import { SettingsView, exportBackup } from './views/Settings';
 import { HelpView } from './help/Help';
 import { Intro } from './help/Intro';
 import { RouteIndex } from './views/RouteIndex';
@@ -33,12 +36,26 @@ export function App() {
     document.documentElement.dataset.variant = s.variant;
   }, [s.fontSize, s.variant]);
 
+  if (loadFailed.value) return (
+    <main class="page">
+      <h1>Couldn’t read saved progress</h1>
+      <p>Check site storage permissions and free space. Your existing data has not been replaced.</p>
+      <button class="btn primary" onClick={() => void initStore()}>Retry loading</button>
+    </main>
+  );
   if (!storageReady.value) return <Loading />;
   const r = route.value;
 
   return (
     <>
-      {r.params.game ? <GameRoute id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} group={r.params.group} />}
+      {r.params.game ? <GameRoute key={r.params.game} id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} group={r.params.group} />}
+      {saveFailed.value && (
+        <div class="save-warning" role="alert">
+          <span>Changes unsaved. Free space or export before closing.</span>
+          <button class="btn" disabled={saving.value} onClick={retrySave}>Retry save</button>
+          <button class="btn" onClick={exportBackup}>Export</button>
+        </div>
+      )}
       <SheetHost />
       <ToastHost />
       <Celebration />
@@ -73,7 +90,6 @@ function GameRoute({ id }: { id: string }) {
     if (!m) return;
     applyTheme(m.theme);
     if (settings.value.lastGame !== id) updateSettings({ lastGame: id });
-    autoCacheMedia(m);
   }, [m]);
 
   // Remember the last meaningful position for resume.
@@ -96,9 +112,9 @@ function renderGameView(m: GameManifest, prog: GameProgress): VNode {
       return <Redirect to={s ? stepPath(m, s) : `/g/${m.id}/route`} />;
     }
     case 'route': return <RouteIndex {...props} />;
-    case 'phase': return <PhaseView {...props} phaseId={params.phase} stepId={params.step} />;
+    case 'phase': return <PhaseView key={route.value.path} {...props} phaseId={params.phase} stepId={params.step} />;
     case 'hbIndex': return <HandbookIndex {...props} />;
-    case 'hbTopic': return <HandbookTopic {...props} topic={params.topic} anchor={params.anchor} />;
+    case 'hbTopic': return <HandbookTopic key={route.value.path} {...props} topic={params.topic} anchor={params.anchor} />;
     case 'dbIndex': return <DbIndex {...props} />;
     case 'dbList': return <DbList {...props} db={params.db} />;
     case 'dbEntry': return <DbEntryView {...props} db={params.db} entry={params.entry} />;
@@ -120,8 +136,10 @@ function resumeTarget(m: GameManifest, prog: GameProgress): string {
 }
 
 function UpdateBar() {
-  const { needRefresh: [needRefresh, setNeedRefresh], updateServiceWorker } = useRegisterSW();
-  if (!needRefresh) return null;
+  const { needRefresh: [needRefresh, setNeedRefresh], updateServiceWorker } = useRegisterSW({
+    onRegisteredSW: watchInstallation, onRegisterError: registrationFailed,
+  });
+  if (!needRefresh || saveFailed.value) return null;
   return (
     <div class="update-bar" role="status">
       <span>Update available</span>

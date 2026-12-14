@@ -1,6 +1,6 @@
 // A phase: sticky header with progress, intro, then step cards grouped into area bands.
 // Opens on the target step or the first incomplete one.
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { StepCard } from '../components/StepCard';
 import { AreaBand, AreaStrip } from '../components/AreaBand';
@@ -11,20 +11,27 @@ import { loadPhase, useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible,
 import type { PhaseBlock, StepMeta } from '../content-types';
 import { markPhaseReached, revealSpoilers } from '../lib/store';
 import { navigate } from '../lib/router';
+import { savedPlace, useReadingPlace } from '../lib/reading';
 
 export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseId: string; stepId?: string }) {
   const phase = m.phases.find((p) => p.id === phaseId);
   const res = useAsync(() => loadPhase(m.id, phaseId), [m.id, phaseId]);
-  const [expanded, setExpanded] = useState<Set<string>>(new Set());
+  const [expanded, setExpanded] = useState(() => new Set(savedPlace(m.id)?.expanded));
   // Areas the player opened or closed by hand; cleared when the route moves into another area.
-  const [areaOverride, setAreaOverride] = useState<Map<string, boolean>>(new Map());
+  const [areaOverride, setAreaOverride] = useState(() => new Map(savedPlace(m.id)?.areas));
 
   const visible = phase ? visibleSteps(m, phase, prog.activeMods) : [];
   const currentId = visible.find((s) => !prog.steps[s.id])?.id;
   const focusId = stepId ?? currentId;
   const groups = res.data ? groupAreas(m, prog, res.data.blocks, visible, currentId) : [];
   const currentArea = groups.find((g) => g.state === 'current')?.area?.id;
-  useEffect(() => setAreaOverride(new Map()), [currentArea, phaseId]);
+  const restored = useReadingPlace(m.id, !!res.data && !!phase && phaseOpen(m, prog, phaseId), expanded, areaOverride);
+  const previousArea = useRef<string | undefined | null>(null);
+  useEffect(() => {
+    if (!res.data) return;
+    if (previousArea.current !== null && previousArea.current !== currentArea) setAreaOverride(new Map());
+    previousArea.current = currentArea;
+  }, [res.data, currentArea]);
 
   // Next is hidden on the phase that holds the current step: you're already there.
   const nextHere = nextStep(m, prog)?.phase === phaseId;
@@ -40,7 +47,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
   // Expand + scroll to the focused step whenever the target changes (not on every progress change).
   // Only the current step gets its spoilers revealed, not a future step opened from a link or search.
   useEffect(() => {
-    if (!res.data || !focusId) return;
+    if (!res.data || !focusId || restored) return;
     setExpanded((prev) => new Set(prev).add(focusId));
     if (focusId === currentId) revealStep(focusId);
     // Starting a phase (its first step, nothing in it settled yet) stays at the top, so the intro is read first.

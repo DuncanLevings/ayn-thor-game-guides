@@ -6,6 +6,7 @@ import { Icon } from '../components/Icon';
 import { Loading, ErrorView } from '../components/Chrome';
 import { loadHandbook, useAsync, gateOpen } from '../lib/content';
 import { evalWhen } from '../lib/when';
+import { useReadingPlace } from '../lib/reading';
 
 export function HandbookIndex({ m, prog }: GameViewProps) {
   const topics = m.handbook.filter((h) => evalWhen(h.when, prog.activeMods));
@@ -31,9 +32,10 @@ export function HandbookIndex({ m, prog }: GameViewProps) {
 export function HandbookTopic({ m, prog, topic, anchor }: GameViewProps & { topic: string; anchor?: string }) {
   const meta = m.handbook.find((h) => h.id === topic);
   const res = useAsync(() => loadHandbook(m.id, topic), [m.id, topic]);
+  const restored = useReadingPlace(m.id, !!res.data && !!meta && gateOpen(m, prog, meta.firstSeen));
 
   useEffect(() => {
-    if (res.data && anchor) document.getElementById(anchor)?.scrollIntoView({ block: 'start' });
+    if (!restored && res.data && anchor) document.getElementById(anchor)?.scrollIntoView({ block: 'start' });
   }, [res.data, anchor]);
 
   if (!meta || !gateOpen(m, prog, meta.firstSeen)) {

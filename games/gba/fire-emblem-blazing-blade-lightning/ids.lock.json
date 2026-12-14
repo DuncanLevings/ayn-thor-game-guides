@@ -4,6 +4,7 @@
     "00-setup-app-switching",
     "00-setup-empty-save",
     "00-setup-install",
+    "00-setup-keyboard-lockdown",
     "00-setup-patch-rom",
     "00-setup-reset-and-exit",
     "00-setup-reset-button",

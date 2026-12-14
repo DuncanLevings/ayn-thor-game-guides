@@ -25,6 +25,8 @@ The game runs full screen. The player brings the guide up from Steam in Gaming M
 - **The current step is visible without scrolling or tapping** on reopen whenever possible. Next must always be one tap away from any page other than the current step's phase.
 - Start saving on each edit. Verify that the last edit survives a mode change and that **Continue** opens the same game and route from either mode.
 - Aim for a single action each way in every game. Keep one guide window running. Hide it and return control immediately without relaunching, reloading or waiting for a network request. Test both directions with the actual game in focus, including after sleep.
+- After a cold start, Continue restores the last reading position for a matching route list, phase or handbook topic. Preserve expanded steps and area overrides in phases. New links to another step must still focus that step.
+- Settings → Offline files verifies the installed cache. Device info → Switch diagnostics shows the last eight lifecycle events and up to 20 return-to-frame measurements in memory. These exclude Steam menu navigation and game input latency. Measure those on hardware.
 - No "are you still there" state, timers or animations on resume. Showing the app must be instant.
 
 ### Deprecated targets: AYN Odin 3 Portal and Ayn Thor

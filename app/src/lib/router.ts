@@ -9,7 +9,8 @@ function readHash(): string {
 export const routePath = signal(readHash());
 
 /** Depth counter so "back" knows whether there is in-app history to go back to. */
-let depth = Number(sessionStorage.getItem('navDepth') ?? '0') || 0;
+let depth = 0;
+try { depth = Number(sessionStorage.getItem('navDepth')) || 0; } catch { /* storage may be blocked */ }
 
 /** Set by navigate(): a new page starts at the top. Back and forward keep the browser's own scroll handling. */
 let freshPage = false;

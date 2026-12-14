@@ -5,7 +5,7 @@ Read this first. It is the entry point for any AI agent (Codex, Claude Code, etc
 ## What this project is
 
 A personal, offline-first **game guide web app** for the **Steam Deck** (LCD or OLED): a single-screen handheld with a 7" or 7.4" 1280×800 touchscreen, held in landscape.
-The game and the guide share that one screen. The player **brings the guide up over the game** (a Steam client tab from the Steam button in Gaming Mode, or a window toggle on a back paddle in Desktop Mode; the wrapper is not chosen yet, see `docs/research/steam-deck-delivery.md`), so the guide is opened many times per session for a few seconds at a time. It must reopen exactly where it was and show the current step at a glance. The CSS viewport is provisional until measured on the device (`ui-guidelines.md` → Target device). The AYN Odin 3 Portal and Ayn Thor are **deprecated** targets: don't design, research or write for them.
+The game and the guide share that one screen. The player **brings the guide up over the game** many times per session for a few seconds at a time. Keep a single guide window running and return immediately to the same step. Desktop and Gaming Mode both need the same offline progress. The [Deck trial kit](deck/README.md) uses one Chrome profile with a desktop toggle and a Steam shortcut. Hardware verification is pending, see `docs/research/steam-deck-delivery.md`. The CSS viewport is provisional until measured on the device (`ui-guidelines.md` → Target device). The AYN Odin 3 Portal and Ayn Thor are **deprecated** targets: don't design, research or write for them.
 
 The guides are **not** generic wikis. Each game has:
 

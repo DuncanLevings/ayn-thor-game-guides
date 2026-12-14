@@ -5,9 +5,10 @@ import { Icon } from '../components/Icon';
 import { HelpLevelPicker } from '../components/HelpLevelPicker';
 import { FontSizePicker } from '../components/FontSizePicker';
 import {
-  settings, updateSettings, makeBackup, parseBackup, mergeBackup, storagePersisted, type Backup,
+  settings, updateSettings, makeBackup, parseBackup, mergeBackup, storagePersisted, saveFailed, saving, type Backup,
 } from '../lib/store';
-import { openSheet, showToast } from '../lib/ui';
+import { online, openSheet, showToast } from '../lib/ui';
+import { checkOfflineFiles, lifecycle, offlineFiles, returns } from '../lib/device';
 
 declare const __BUILD_TIME__: string;
 
@@ -42,8 +43,18 @@ export function SettingsView() {
           Storage: {storagePersisted.value === null ? 'unknown' : storagePersisted.value ? 'persistent (won\'t be auto-cleared)' : 'best-effort (may be cleared under storage pressure — keep backups)'}
         </p>
 
+        <h2 class="section-title">Offline files</h2>
+        <p role="status">{offlineFiles.value}</p>
+        <button class="btn" onClick={checkOfflineFiles}>Check offline files</button>
         <h2 class="section-title">Device info</h2>
         <DeviceInfo />
+        <details>
+          <summary>Switch diagnostics</summary>
+          <p class="small muted">Time from the browser’s return event to its next animation frame. Time the Steam menu and game controls separately.</p>
+          <p>Last {returns.value.length} returns (ms) · {returns.value.join(', ') || 'Switch away and back to start'}</p>
+          <ol class="small">{lifecycle.value.map((event, i) => <li key={i}>{event}</li>)}</ol>
+          <button class="btn" onClick={() => { returns.value = []; lifecycle.value = []; }}>Clear measurements</button>
+        </details>
 
         <h2 class="section-title">Tools</h2>
         <a class="btn" href="?preview=deck">Device preview mode (desktop)</a>
@@ -78,12 +89,15 @@ function DeviceInfo() {
       <div class="field"><dt>Viewport</dt><dd>{info.w} × {info.h} CSS px</dd></div>
       <div class="field"><dt>Pixel ratio</dt><dd>{info.dpr} ({Math.round(info.w * info.dpr)} × {Math.round(info.h * info.dpr)} px)</dd></div>
       <div class="field"><dt>Display mode</dt><dd>{info.mode}</dd></div>
-      <div class="field"><dt>Expected (Steam Deck)</dt><dd>Not measured yet. Provisional: 1280 × 800 @ 1, fullscreen</dd></div>
+      <div class="field"><dt>Site</dt><dd>{location.origin}{location.pathname}</dd></div>
+      <div class="field"><dt>Connection</dt><dd>{online.value ? 'Online' : 'Offline'}</dd></div>
+      <div class="field"><dt>Service worker</dt><dd>{navigator.serviceWorker?.controller ? 'Controlling this page' : 'No controller'}</dd></div>
+      <div class="field"><dt>Progress</dt><dd>{saveFailed.value ? 'Unsaved changes' : saving.value ? 'Saving…' : 'No pending writes'}</dd></div>
     </dl>
   );
 }
 
-function exportBackup() {
+export function exportBackup() {
   const blob = new Blob([JSON.stringify(makeBackup(), null, 2)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
@@ -109,6 +123,6 @@ async function importBackup(input: HTMLInputElement) {
   openSheet({
     kind: 'confirm', title: 'Import backup?', confirmLabel: 'Merge',
     body: `${summary} Merge keeps the newest status per step and keeps your current settings.`,
-    onConfirm: () => mergeBackup(backup).then(() => showToast('Backup merged')),
+    onConfirm: () => mergeBackup(backup).then(ok => { if (ok) showToast('Backup merged'); }),
   });
 }

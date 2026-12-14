@@ -5,8 +5,7 @@ import { HelpLevelPicker } from '../components/HelpLevelPicker';
 import { FontSizePicker } from '../components/FontSizePicker';
 import { updateProgress, resetGame, settings } from '../lib/store';
 import { navigate, route } from '../lib/router';
-import { openSheet, showToast, online } from '../lib/ui';
-import { cacheGameMedia } from '../lib/media';
+import { openSheet, showToast } from '../lib/ui';
 
 export function NotesView({ m, prog }: GameViewProps) {
   return (
@@ -57,7 +56,12 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
   const confirmReset = () => openSheet({
     kind: 'confirm', title: `Reset ${m.title}?`, danger: true, confirmLabel: 'Reset progress',
     body: 'Clears all steps, notes, pins and revealed spoilers for this game on this device. Export a backup first if unsure.',
-    onConfirm: async () => { await resetGame(m.id); showToast('Progress reset'); navigate(`/g/${m.id}/route`, { replace: true }); },
+    onConfirm: async () => {
+      try { await resetGame(m.id); }
+      catch { showToast('Reset failed. Check storage and retry.'); return; }
+      showToast('Progress reset');
+      navigate(`/g/${m.id}/route`, { replace: true });
+    },
   });
 
   return (
@@ -115,8 +119,7 @@ export function GameSettingsView({ m, prog }: GameViewProps) {
       {m.media.length > 0 && (
         <section>
           <h2 class="section-title">Offline images</h2>
-          <p class="muted small">{prog.mediaCachedFor === m.builtAt ? 'All images are saved for offline use.' : 'Images are saved automatically when you open this game online.'}</p>
-          <button class="btn" disabled={!online.value} onClick={() => cacheGameMedia(m)}><Icon name="download" size={16} /> Save images now</button>
+          <p>Images download with the guide. <a href="#/settings">Check offline files in Settings</a>.</p>
         </section>
       )}
 

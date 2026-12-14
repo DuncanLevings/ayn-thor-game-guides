@@ -35,19 +35,13 @@ export default defineConfig({
           { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
         ],
       },
-      workbox: {
-        // App shell + all text content precached; media cached on demand.
-        globPatterns: ['**/*.{html,js,css,png,svg,woff2}', 'content/**/*.json'],
-        globIgnores: ['content/*/media/**'],
+      strategies: 'injectManifest',
+      srcDir: '.',
+      filename: 'sw.js',
+      injectManifest: {
+        // VitePWA adds the manifest and includeAssets icons separately.
+        globPatterns: ['index.html', 'assets/**/*', 'content/**/*'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
-        navigateFallback: 'index.html',
-        runtimeCaching: [
-          {
-            urlPattern: ({ url }) => /\/content\/[^/]+\/media\//.test(url.pathname),
-            handler: 'CacheFirst',
-            options: { cacheName: 'guide-media', expiration: { maxEntries: 2000 } },
-          },
-        ],
       },
     }),
   ],

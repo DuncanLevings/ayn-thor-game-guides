@@ -99,16 +99,17 @@ export function HelpView() {
         <section>
           <h2>Backups and offline use</h2>
           <p>Keep one guide window open during play. Switch back to the game to keep your place. After a restart, tap <strong>Continue</strong> to reopen your last guide.</p>
-          <p>Install from the guide site and use the same browser profile in both modes. The site and installed app share progress there, even offline. Finish the first download online and test reopening offline before you travel. For maps, use <strong>More → Game settings → Save images now</strong> while online.</p>
+          <p>Install from the guide site and use the same Chrome profile in both modes. The site and installed app share progress there, even offline. Stay online until <strong>Settings → Offline files</strong> reports Ready offline. This includes all guides and maps. Tap <strong>Check offline files</strong> to verify the cached build again. Test reopening offline before you travel.</p>
+          <p>If saving fails, keep the window open. <strong>Export</strong> a copy of your changes, free space and tap <strong>Retry save</strong>. If loading fails, check storage permissions and tap <strong>Retry loading</strong>. Avoid clearing site data.</p>
           <p>Progress stays on this device. Clearing site data can erase it. Use <strong>Settings → Backup → Export</strong> regularly. <strong>Import</strong> merges a backup, keeping the newest status for each step.</p>
-          <p>When an update is available, a bar appears at the bottom. Tap <strong>Reload</strong> when convenient. It never reloads by itself.</p>
+          <p>The guide checks for a new version when you open it and when you return to it online (at most every 10 minutes). When one is ready, a bar appears at the bottom. Tap <strong>Reload</strong> when convenient. It never reloads by itself.</p>
         </section>
 
         <section>
           <h2>Using it alongside a game</h2>
-          <p>Open the site in Chrome, then use <strong>⋮ → Add to Home screen / Install app</strong> so it runs full screen without the address bar.</p>
-          <p>While playing, switch to the guide with Android's <strong>recent apps</strong>, then switch back to the game. The guide stays exactly where you left it, and everything you mark is saved the moment you leave. If Android closes it in the background, tap <strong>Continue</strong> on the library to return to the last page you had open. <strong>Next</strong> always jumps to your current step.</p>
-          <p><strong>Settings → Device info</strong> shows the screen size the app sees.</p>
+          <p>Install the guide in Desktop Chrome with <strong>Cast, save, and share → Install page as app</strong>. In Gaming Mode, open the same app through its Steam shortcut. Keep it running and switch windows through Steam or your configured desktop shortcut. Pause first if the game keeps running in the background.</p>
+          <p><strong>Continue</strong> restores the last route, including scroll position on route lists, phases and handbook articles. Phases also remember expanded steps and area choices. <strong>Next</strong> takes you to the current step.</p>
+          <p><strong>Settings → Device info</strong> shows the screen size and storage status. <strong>Switch diagnostics</strong> keeps recent visibility and focus events and browser frame timings in memory. Clear them to start another trial. A restart clears them too.</p>
         </section>
       </main>
     </div>

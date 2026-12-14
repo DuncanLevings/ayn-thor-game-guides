@@ -489,6 +489,9 @@ label.btn { position: relative; }
 
 .update-bar { position: fixed; left: 0; right: 0; top: 0; z-index: 80; display: flex; align-items: center; gap: 0.5rem; padding: 0.25rem 0.75rem; background: var(--surface-alt); border-bottom: 1px solid var(--accent); }
 .update-bar span { flex: 1; }
+.save-warning { position: fixed; z-index: 85; inset: auto 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 10px 16px; background: var(--surface-alt); color: var(--warn); border-top: 2px solid currentColor; }
+.save-warning span { flex: 1 1 12rem; }
+.field dd { min-width: 0; overflow-wrap: anywhere; }
 
 .intro { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 1rem; background: rgb(0 0 0 / 0.85); }
 .intro-card { width: min(26rem, 100%); padding: 1.25rem; text-align: center; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); color: var(--accent); }
