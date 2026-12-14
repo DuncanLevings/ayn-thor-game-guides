@@ -7,9 +7,35 @@ est: 80m
 recommendedLevel: "≤ 84"
 ---
 
-Train a Sinnoh team and beat Dawn/Lucas's rematch team with it.
+Each Battleground day shows only a few trainers: check who is there first. The achievement needs a team of Sinnoh Pokémon only, Battle Style **Set**, no items used in battle, and nobody above level 84.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Build and train the Sinnoh team — `m14-battleground-sinnoh-team` · grind / optional · training NPC Lv 85 tier
-- Beat Dawn/Lucas with only Sinnoh Pokémon, no items — `m14-battleground-sinnoh-fight` · boss / optional · covers: hisui-region · Set, no items; where this rematch happens is settled in phase research
--->
+::area[Building the team]{ends="your team is ready"}
+
+:::step{#m14-battleground-sinnoh-team kind=grind priority=optional est=40m grants="A team of Sinnoh Pokémon at up to level 84" ifSkipped="The Dawn or Lucas achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+### Build and train the team
+1. Pick six from these, or others that fit: **Garchomp**, **Lucario**, **Infernape**, **Togekiss**, **Weavile**, **Luxray**, **Magnezone**, **Roserade**, **Gallade**, **Honchkrow**, **Mamoswine**.
+2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **84**: the level 85 tier can carry them past it, so use the level 75 tier near the top.
+3. Held items are allowed; only items used from the Bag in battle break the challenge.
+
+Done when: six Sinnoh Pokémon are at or just under level 84, none above.
+:::
+
+::area[The rematch]{ends="Dawn or Lucas is beaten"}
+
+::::step{#m14-battleground-sinnoh-fight kind=boss priority=optional est=20m achievement="hisui-region" grants="The achievement for beating Dawn or Lucas with Sinnoh Pokémon only" ifSkipped="The achievement waits for another day." learn="hb:20-battleground-and-rematches#the-battleground"}
+### Beat Dawn or Lucas with Sinnoh Pokémon only
+**Prep:** Dawn or Lucas waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
+
+:::threats
+- Level 81 unless noted: **Alakazam** (Psychic, Shadow Ball, Aura Sphere, Dazzling Gleam), **Mamoswine** (Choice Band; Earthquake, Icicle Crash, Stone Edge, Superpower), **Dawn**: **Clefable** (Moonblast, Soft-Boiled, Calm Mind, Flamethrower) and **Lopunny** (Focus Sash; Mega Kick, High Jump Kick, Fake Out, Agility). **Lucas**: **Granbull** (Play Rough, Close Combat, Crunch, Earthquake) and **Lickilicky** (Double-Edge, Earthquake, Hammer Arm, Swords Dance), **Vaporeon** (Muddy Water, Ice Beam, Rest, Sleep Talk), **Torterra**, level 84, as you chose Chimchar (Frenzy Plant, Earthquake, Stone Edge, Iron Head).
+:::
+
+:::plan
+1. The achievement counts Pokémon first found in Sinnoh. The suggestions are all new in this generation and in Sinnoh's own Pokédex, so they count however it is read.
+2. **Dark** moves (Weavile, Honchkrow) for Alakazam; **Fire**, **Fighting** or **Steel** (Infernape, Lucario) for Mamoswine; **Steel** or **Poison** (Lucario, Magnezone, Roserade) for Clefable and Granbull.
+3. **Electric** or **Grass** for Vaporeon, **Ice** for Torterra (four times damage), and **Fighting** moves for Lickilicky.
+4. Don't use items from the Bag. If you lose, reset to your save and try again on a day Dawn or Lucas is there.
+:::
+
+Done when: Dawn or Lucas is beaten with Sinnoh Pokémon only.
+::::

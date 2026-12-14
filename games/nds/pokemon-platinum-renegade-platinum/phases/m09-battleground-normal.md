@@ -7,9 +7,35 @@ est: 80m
 recommendedLevel: "≤ 82"
 ---
 
-Train a Normal team and beat Cheryl's rematch team with it.
+Each Battleground day shows only a few trainers: check who is there first. The achievement needs a team of Normal types only, Battle Style **Set**, no items used in battle, and nobody above level 82.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Build and train the Normal team — `m09-battleground-normal-team` · grind / optional · training NPC Lv 85 tier
-- Beat Cheryl with only Normal Pokémon, no items — `m09-battleground-normal-fight` · boss / optional · covers: totally-normal · Set, no items
--->
+::area[Building the team]{ends="your team is ready"}
+
+:::step{#m09-battleground-normal-team kind=grind priority=optional est=40m grants="A team of Normal types at up to level 82" ifSkipped="The Cheryl achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+### Build and train the team
+1. Pick six from these, or others that fit: **Lopunny** (Normal and Fighting here), **Porygon-Z**, **Staraptor**, **Snorlax**, **Kangaskhan**, **Slaking**, **Ambipom**.
+2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **82**: the level 85 tier can carry them past it, so use the level 75 tier near the top.
+3. Held items are allowed; only items used from the Bag in battle break the challenge.
+
+Done when: six Normal types are at or just under level 82, none above.
+:::
+
+::area[The rematch]{ends="Cheryl is beaten"}
+
+::::step{#m09-battleground-normal-fight kind=boss priority=optional est=20m achievement="totally-normal" grants="The achievement for beating Cheryl with Normal types only" ifSkipped="The achievement waits for another day." learn="hb:20-battleground-and-rematches#the-battleground"}
+### Beat Cheryl with Normal types only
+**Prep:** Cheryl waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
+
+:::threats
+- Level 81 unless noted: **Wobbuffet** (Counter, Mirror Coat, Safeguard, Encore), **Snorlax** (Rest, Sleep Talk, Body Slam, Earthquake), **Drifblim**, a Ghost type (Toxic, Shadow Ball, Double Team, Protect), **Hariyama** (Cross Chop, Counter, Knock Off, Bullet Punch), **Wailord** (Choice Scarf; Water Spout, Blizzard, Drill Run, Zen Headbutt), **Blissey**, level 82 (Seismic Toss, Soft-Boiled, Toxic, Counter).
+:::
+
+:::plan
+1. **Fighting** moves from Lopunny hit Snorlax and Blissey hard.
+2. Normal moves can't touch **Drifblim**: use **Shadow Ball** or a **Dark** move (Porygon-Z, Ambipom) on it.
+3. Wobbuffet returns double damage with Counter or Mirror Coat. Knock it out in one big hit, or wear it down with Toxic.
+4. Don't use items from the Bag. If you lose, reset to your save and try again on a day Cheryl is there.
+:::
+
+Done when: Cheryl is beaten with Normal types only.
+::::

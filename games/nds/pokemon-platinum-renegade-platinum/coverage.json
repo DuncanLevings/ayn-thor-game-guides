@@ -147,77 +147,122 @@
     {
       "id": "rocking-out",
       "name": "Rocking Out",
-      "desc": "Beat Roark's Battleground rematch with only Rock-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Roark's Battleground rematch with only Rock-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m01-battleground-rock-fight"
+      ]
     },
     {
       "id": "that-grass-looks-greeneer",
       "name": "That Grass Looks Greeneer",
-      "desc": "Beat Gardenia's Battleground rematch with only Grass-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Gardenia's Battleground rematch with only Grass-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m02-battleground-grass-fight"
+      ]
     },
     {
       "id": "ghost-and-ghouls",
       "name": "Ghost and Ghouls",
-      "desc": "Beat Fantina's Battleground rematch with only Ghost-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Fantina's Battleground rematch with only Ghost-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m03-battleground-ghost-fight"
+      ]
     },
     {
       "id": "fighting-to-the-death",
       "name": "Fighting to the Death",
-      "desc": "Beat Maylene's Battleground rematch with only Fighting-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Maylene's Battleground rematch with only Fighting-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m04-battleground-fighting-fight"
+      ]
     },
     {
       "id": "water-is-life",
       "name": "Water is Life",
-      "desc": "Beat Wake's Battleground rematch with only Water-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Wake's Battleground rematch with only Water-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m05-battleground-water-fight"
+      ]
     },
     {
       "id": "made-of-steel",
       "name": "Made of Steel",
-      "desc": "Beat Byron's Battleground rematch with only Steel-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Byron's Battleground rematch with only Steel-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m06-battleground-steel-fight"
+      ]
     },
     {
       "id": "iced-out",
       "name": "Iced Out",
-      "desc": "Beat Candice's Battleground rematch with only Ice-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Candice's Battleground rematch with only Ice-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m07-battleground-ice-fight"
+      ]
     },
     {
       "id": "electric-sensation",
       "name": "Electric Sensation",
-      "desc": "Beat Volkner's Battleground rematch with only Electric-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Volkner's Battleground rematch with only Electric-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m08-battleground-electric-fight"
+      ]
     },
     {
       "id": "totally-normal",
       "name": "Totally Normal",
-      "desc": "Beat Cheryl's Battleground rematch with only Normal-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Cheryl's Battleground rematch with only Normal-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m09-battleground-normal-fight"
+      ]
     },
     {
       "id": "poisonous-relationship",
       "name": "Poisonous Relationship",
-      "desc": "Beat Mira's Battleground rematch with only Poison-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Mira's Battleground rematch with only Poison-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m10-battleground-poison-fight"
+      ]
     },
     {
       "id": "sky-flight",
       "name": "Sky Flight",
-      "desc": "Beat Riley's Battleground rematch with only Flying-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Riley's Battleground rematch with only Flying-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m11-battleground-flying-fight"
+      ]
     },
     {
       "id": "edgy-and-dark",
       "name": "Edgy and Dark",
-      "desc": "Beat Marley's Battleground rematch with only Dark-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Marley's Battleground rematch with only Dark-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m12-battleground-dark-fight"
+      ]
     },
     {
       "id": "charizard-is-now-a-dragon",
       "name": "Charizard Is Now a Dragon",
-      "desc": "Beat Buck's Battleground rematch with only Dragon-type Pokémon: Set, no items in battle, max Lv 82"
+      "desc": "Beat Buck's Battleground rematch with only Dragon-type Pokémon: Set, no items in battle, max Lv 82",
+      "steps": [
+        "m13-battleground-dragon-fight"
+      ]
     },
     {
       "id": "hisui-region",
       "name": "Hisui Region",
-      "desc": "Beat Lucas/Dawn's Battleground rematch with only Sinnoh Pokémon: Set, no items in battle, max Lv 84"
+      "desc": "Beat Lucas/Dawn's Battleground rematch with only Sinnoh Pokémon: Set, no items in battle, max Lv 84",
+      "steps": [
+        "m14-battleground-sinnoh-fight"
+      ]
     },
     {
       "id": "adventure-companions",
       "name": "Adventure Companions",
-      "desc": "Beat Barry's Battleground rematch with only fully evolved starter Pokémon: Set, no items in battle, max Lv 85"
+      "desc": "Beat Barry's Battleground rematch with only fully evolved starter Pokémon: Set, no items in battle, max Lv 85",
+      "steps": [
+        "m15-battleground-fully-fight"
+      ]
     },
     {
       "id": "endurance-run",

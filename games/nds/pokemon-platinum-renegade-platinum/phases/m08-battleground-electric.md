@@ -7,9 +7,35 @@ est: 80m
 recommendedLevel: "≤ 82"
 ---
 
-Train a Electric team and beat Volkner's rematch team with it.
+Each Battleground day shows only a few trainers: check who is there first. The achievement needs a team of Electric types only, Battle Style **Set**, no items used in battle, and nobody above level 82.
 
-<!-- Stage 3 stub: planned steps (title — planned id · kind / priority · coverage · notes). Steps are written in Stage 4.
-- Build and train the Electric team — `m08-battleground-electric-team` · grind / optional · training NPC Lv 85 tier
-- Beat Volkner with only Electric Pokémon, no items — `m08-battleground-electric-fight` · boss / optional · covers: electric-sensation · Set, no items
--->
+::area[Building the team]{ends="your team is ready"}
+
+:::step{#m08-battleground-electric-team kind=grind priority=optional est=40m grants="A team of Electric types at up to level 82" ifSkipped="The Volkner achievement waits." learn="hb:08-experience-and-training#training-levels-and-unlocks"}
+### Build and train the team
+1. Pick six from these, or others that fit: **Ampharos** (Electric and Dragon here), **Electivire** (Electric and Fighting here), **Lanturn**, **Rotom** in its Mow and Wash forms, **Luxray**, **Magnezone**.
+2. Train them with Traynee's experience battles at the Solaceon Day Care. Check levels after each battle and stop at **82**: the level 85 tier can carry them past it, so use the level 75 tier near the top.
+3. Held items are allowed; only items used from the Bag in battle break the challenge.
+
+Done when: six Electric types are at or just under level 82, none above.
+:::
+
+::area[The rematch]{ends="Volkner is beaten"}
+
+::::step{#m08-battleground-electric-fight kind=boss priority=optional est=20m achievement="electric-sensation" grants="The achievement for beating Volkner with Electric types only" ifSkipped="The achievement waits for another day." learn="hb:20-battleground-and-rematches#the-battleground"}
+### Beat Volkner with Electric types only
+**Prep:** Volkner waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
+
+:::threats
+- Level 81 unless noted: **Jolteon** (Thunderbolt, Grass Knot, Baton Pass, Agility), **Raichu** (Thunderbolt, Surf, Focus Blast, Fake Out), **Rotom**, Heat form (Thunderbolt, Overheat, Shadow Ball, Will-O-Wisp), **Rotom**, Wash form (Thunderbolt, Hydro Pump, Shadow Ball, Thunder Wave), **Luxray**, Electric and Dark here (Wild Charge, Superpower, Sucker Punch, Swagger), **Electivire**, level 82, Electric and Fighting here (Close Combat, Wild Charge, Ice Punch, Earthquake).
+:::
+
+:::plan
+1. **Ampharos** takes little from his Electric, Water, Fire and Grass moves.
+2. **Earthquake** from Electivire hits Jolteon, Raichu, Luxray and Electivire hard. The two Rotom float over it: use **Water** (Lanturn) on Heat Rotom and **Grass** (Mow Rotom) on Wash Rotom.
+3. Never aim Electric moves at Electivire: they raise its Speed.
+4. Don't use items from the Bag. If you lose, reset to your save and try again on a day Volkner is there.
+:::
+
+Done when: Volkner is beaten with Electric types only.
+::::
