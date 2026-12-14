@@ -10,6 +10,6 @@ summary: "How EXP works, the Exp. Share and Lucky Egg, and the Solaceon trainer 
 
 ## Exp. Share and Lucky Egg
 
-## The training NPC's tiers
+## Training levels and unlocks
 
 ## Levelling efficiently

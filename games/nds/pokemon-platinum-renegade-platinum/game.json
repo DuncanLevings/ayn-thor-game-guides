@@ -5,8 +5,8 @@
   "series": "pokemon",
   "platform": "nds",
   "edition": "Renegade Platinum v1.3.0 (Drayano, final release), RenegadePlatinum4997 patch on the US Platinum Rev 1 ROM",
-  "status": "draft",
-  "writtenThrough": null,
+  "status": "in-progress",
+  "writtenThrough": "00-setup",
   "goal": "full-100",
   "device": {
     "runsVia": "RetroArch (Steam) with the DeSmuME core, as in the vanilla Platinum pack",
