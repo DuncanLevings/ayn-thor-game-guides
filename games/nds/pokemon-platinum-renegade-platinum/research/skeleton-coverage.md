@@ -489,7 +489,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 336 | Seviper | `s08-route-208-hearthome-catch` | wild |
 | 337 | Lunatone | `s05-eterna-route-216-catch` | wild |
 | 338 | Solrock | `s05-eterna-route-216-catch` | wild |
-| 339 | Barboach | `s02-oreburgh-catch` | Old Rod |
+| 339 | Barboach | `s03-floaroma-windworks-catch` | Old Rod |
 | 340 | Whiscash | `x06-rod-tour-catch` | Super Rod |
 | 341 | Corphish | `s02-oreburgh-catch` | Old Rod |
 | 342 | Crawdaunt | `x06-rod-tour-catch` | Super Rod |

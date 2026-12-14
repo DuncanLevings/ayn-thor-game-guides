@@ -3,12 +3,18 @@
     {
       "id": "coal-it-a-day",
       "name": "Coal It a Day",
-      "desc": "Win the Coal Badge from Roark"
+      "desc": "Win the Coal Badge from Roark",
+      "steps": [
+        "s02-oreburgh-roark"
+      ]
     },
     {
       "id": "the-strongest-ore",
       "name": "The Strongest Ore",
-      "desc": "Beat Roark with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 16 afterwards"
+      "desc": "Beat Roark with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 16 afterwards",
+      "steps": [
+        "s02-oreburgh-roark"
+      ]
     },
     {
       "id": "lush-forest",
@@ -234,7 +240,10 @@
     {
       "id": "back-to-your-roots",
       "name": "Back to your Roots",
-      "desc": "Get all three Hoenn starters"
+      "desc": "Get all three Hoenn starters",
+      "steps": [
+        "s02-oreburgh-hoenn-starters"
+      ]
     },
     {
       "id": "new-sprouts",
@@ -270,12 +279,18 @@
     {
       "id": "champion-s-favorite",
       "name": "Champion's Favorite",
-      "desc": "Receive Beldum from Steven in Oreburgh"
+      "desc": "Receive Beldum from Steven in Oreburgh",
+      "steps": [
+        "s02-oreburgh-steven"
+      ]
     },
     {
       "id": "horse-for-a-seal",
       "name": "Horse for a Seal",
-      "desc": "Trade Ponyta for Spheal (Oreburgh City)"
+      "desc": "Trade Ponyta for Spheal (Oreburgh City)",
+      "steps": [
+        "s02-oreburgh-spheal-trade"
+      ]
     },
     {
       "id": "cherry-for-a-scorpion",
@@ -677,7 +692,10 @@
     {
       "id": "dex-021-spearow",
       "group": "National Pokédex",
-      "name": "#021 Spearow"
+      "name": "#021 Spearow",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-022-fearow",
@@ -783,7 +801,10 @@
     {
       "id": "dex-041-zubat",
       "group": "National Pokédex",
-      "name": "#041 Zubat"
+      "name": "#041 Zubat",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-042-golbat",
@@ -828,7 +849,10 @@
     {
       "id": "dex-050-diglett",
       "group": "National Pokédex",
-      "name": "#050 Diglett"
+      "name": "#050 Diglett",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-051-dugtrio",
@@ -902,7 +926,10 @@
     {
       "id": "dex-063-abra",
       "group": "National Pokédex",
-      "name": "#063 Abra"
+      "name": "#063 Abra",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-064-kadabra",
@@ -917,7 +944,10 @@
     {
       "id": "dex-066-machop",
       "group": "National Pokédex",
-      "name": "#066 Machop"
+      "name": "#066 Machop",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-067-machoke",
@@ -957,7 +987,10 @@
     {
       "id": "dex-074-geodude",
       "group": "National Pokédex",
-      "name": "#074 Geodude"
+      "name": "#074 Geodude",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-075-graveler",
@@ -972,7 +1005,10 @@
     {
       "id": "dex-077-ponyta",
       "group": "National Pokédex",
-      "name": "#077 Ponyta"
+      "name": "#077 Ponyta",
+      "steps": [
+        "s02-oreburgh-spheal-trade"
+      ]
     },
     {
       "id": "dex-078-rapidash",
@@ -1065,7 +1101,10 @@
     {
       "id": "dex-095-onix",
       "group": "National Pokédex",
-      "name": "#095 Onix"
+      "name": "#095 Onix",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-096-drowzee",
@@ -1110,7 +1149,10 @@
     {
       "id": "dex-104-cubone",
       "group": "National Pokédex",
-      "name": "#104 Cubone"
+      "name": "#104 Cubone",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-105-marowak",
@@ -1145,7 +1187,10 @@
     {
       "id": "dex-111-rhyhorn",
       "group": "National Pokédex",
-      "name": "#111 Rhyhorn"
+      "name": "#111 Rhyhorn",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-112-rhydon",
@@ -1625,7 +1670,10 @@
     {
       "id": "dex-204-pineco",
       "group": "National Pokédex",
-      "name": "#204 Pineco"
+      "name": "#204 Pineco",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-205-forretress",
@@ -1763,7 +1811,10 @@
     {
       "id": "dex-231-phanpy",
       "group": "National Pokédex",
-      "name": "#231 Phanpy"
+      "name": "#231 Phanpy",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-232-donphan",
@@ -1778,7 +1829,10 @@
     {
       "id": "dex-234-stantler",
       "group": "National Pokédex",
-      "name": "#234 Stantler"
+      "name": "#234 Stantler",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-235-smeargle",
@@ -1838,7 +1892,10 @@
     {
       "id": "dex-246-larvitar",
       "group": "National Pokédex",
-      "name": "#246 Larvitar"
+      "name": "#246 Larvitar",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-247-pupitar",
@@ -1868,7 +1925,10 @@
     {
       "id": "dex-252-treecko",
       "group": "National Pokédex",
-      "name": "#252 Treecko"
+      "name": "#252 Treecko",
+      "steps": [
+        "s02-oreburgh-hoenn-starters"
+      ]
     },
     {
       "id": "dex-253-grovyle",
@@ -1883,7 +1943,10 @@
     {
       "id": "dex-255-torchic",
       "group": "National Pokédex",
-      "name": "#255 Torchic"
+      "name": "#255 Torchic",
+      "steps": [
+        "s02-oreburgh-hoenn-starters"
+      ]
     },
     {
       "id": "dex-256-combusken",
@@ -1898,7 +1961,10 @@
     {
       "id": "dex-258-mudkip",
       "group": "National Pokédex",
-      "name": "#258 Mudkip"
+      "name": "#258 Mudkip",
+      "steps": [
+        "s02-oreburgh-hoenn-starters"
+      ]
     },
     {
       "id": "dex-259-marshtomp",
@@ -1964,7 +2030,10 @@
     {
       "id": "dex-270-lotad",
       "group": "National Pokédex",
-      "name": "#270 Lotad"
+      "name": "#270 Lotad",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-271-lombre",
@@ -1979,7 +2048,10 @@
     {
       "id": "dex-273-seedot",
       "group": "National Pokédex",
-      "name": "#273 Seedot"
+      "name": "#273 Seedot",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-274-nuzleaf",
@@ -2085,7 +2157,10 @@
     {
       "id": "dex-293-whismur",
       "group": "National Pokédex",
-      "name": "#293 Whismur"
+      "name": "#293 Whismur",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-294-loudred",
@@ -2143,7 +2218,10 @@
     {
       "id": "dex-304-aron",
       "group": "National Pokédex",
-      "name": "#304 Aron"
+      "name": "#304 Aron",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-305-lairon",
@@ -2263,7 +2341,10 @@
     {
       "id": "dex-328-trapinch",
       "group": "National Pokédex",
-      "name": "#328 Trapinch"
+      "name": "#328 Trapinch",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-329-vibrava",
@@ -2328,7 +2409,10 @@
     {
       "id": "dex-341-corphish",
       "group": "National Pokédex",
-      "name": "#341 Corphish"
+      "name": "#341 Corphish",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-342-crawdaunt",
@@ -2441,7 +2525,10 @@
     {
       "id": "dex-363-spheal",
       "group": "National Pokédex",
-      "name": "#363 Spheal"
+      "name": "#363 Spheal",
+      "steps": [
+        "s02-oreburgh-spheal-trade"
+      ]
     },
     {
       "id": "dex-364-sealeo",
@@ -2496,7 +2583,10 @@
     {
       "id": "dex-374-beldum",
       "group": "National Pokédex",
-      "name": "#374 Beldum"
+      "name": "#374 Beldum",
+      "steps": [
+        "s02-oreburgh-steven"
+      ]
     },
     {
       "id": "dex-375-metang",
@@ -2587,7 +2677,10 @@
     {
       "id": "dex-391-monferno",
       "group": "National Pokédex",
-      "name": "#391 Monferno"
+      "name": "#391 Monferno",
+      "steps": [
+        "s02-oreburgh-monferno"
+      ]
     },
     {
       "id": "dex-392-infernape",
@@ -2885,7 +2978,10 @@
     {
       "id": "dex-447-riolu",
       "group": "National Pokédex",
-      "name": "#447 Riolu"
+      "name": "#447 Riolu",
+      "steps": [
+        "s02-oreburgh-catch"
+      ]
     },
     {
       "id": "dex-448-lucario",
