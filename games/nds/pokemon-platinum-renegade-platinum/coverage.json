@@ -797,12 +797,18 @@
     {
       "id": "dex-002-ivysaur",
       "group": "National Pokédex",
-      "name": "#002 Ivysaur"
+      "name": "#002 Ivysaur",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-003-venusaur",
       "group": "National Pokédex",
-      "name": "#003 Venusaur"
+      "name": "#003 Venusaur",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-004-charmander",
@@ -815,12 +821,18 @@
     {
       "id": "dex-005-charmeleon",
       "group": "National Pokédex",
-      "name": "#005 Charmeleon"
+      "name": "#005 Charmeleon",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-006-charizard",
       "group": "National Pokédex",
-      "name": "#006 Charizard"
+      "name": "#006 Charizard",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-007-squirtle",
@@ -833,12 +845,18 @@
     {
       "id": "dex-008-wartortle",
       "group": "National Pokédex",
-      "name": "#008 Wartortle"
+      "name": "#008 Wartortle",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-009-blastoise",
       "group": "National Pokédex",
-      "name": "#009 Blastoise"
+      "name": "#009 Blastoise",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-010-caterpie",
@@ -912,7 +930,10 @@
     {
       "id": "dex-018-pidgeot",
       "group": "National Pokédex",
-      "name": "#018 Pidgeot"
+      "name": "#018 Pidgeot",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-019-rattata",
@@ -973,7 +994,10 @@
     {
       "id": "dex-026-raichu",
       "group": "National Pokédex",
-      "name": "#026 Raichu"
+      "name": "#026 Raichu",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-027-sandshrew",
@@ -1010,7 +1034,10 @@
     {
       "id": "dex-031-nidoqueen",
       "group": "National Pokédex",
-      "name": "#031 Nidoqueen"
+      "name": "#031 Nidoqueen",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-032-nidoranm",
@@ -1031,7 +1058,10 @@
     {
       "id": "dex-034-nidoking",
       "group": "National Pokédex",
-      "name": "#034 Nidoking"
+      "name": "#034 Nidoking",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-035-clefairy",
@@ -1061,7 +1091,10 @@
     {
       "id": "dex-038-ninetales",
       "group": "National Pokédex",
-      "name": "#038 Ninetales"
+      "name": "#038 Ninetales",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-039-jigglypuff",
@@ -1074,7 +1107,10 @@
     {
       "id": "dex-040-wigglytuff",
       "group": "National Pokédex",
-      "name": "#040 Wigglytuff"
+      "name": "#040 Wigglytuff",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-041-zubat",
@@ -1111,7 +1147,10 @@
     {
       "id": "dex-045-vileplume",
       "group": "National Pokédex",
-      "name": "#045 Vileplume"
+      "name": "#045 Vileplume",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-046-paras",
@@ -1172,7 +1211,10 @@
     {
       "id": "dex-053-persian",
       "group": "National Pokédex",
-      "name": "#053 Persian"
+      "name": "#053 Persian",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-054-psyduck",
@@ -1217,7 +1259,10 @@
     {
       "id": "dex-059-arcanine",
       "group": "National Pokédex",
-      "name": "#059 Arcanine"
+      "name": "#059 Arcanine",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-060-poliwag",
@@ -1238,7 +1283,10 @@
     {
       "id": "dex-062-poliwrath",
       "group": "National Pokédex",
-      "name": "#062 Poliwrath"
+      "name": "#062 Poliwrath",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-063-abra",
@@ -1259,7 +1307,10 @@
     {
       "id": "dex-065-alakazam",
       "group": "National Pokédex",
-      "name": "#065 Alakazam"
+      "name": "#065 Alakazam",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-066-machop",
@@ -1280,7 +1331,10 @@
     {
       "id": "dex-068-machamp",
       "group": "National Pokédex",
-      "name": "#068 Machamp"
+      "name": "#068 Machamp",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-069-bellsprout",
@@ -1301,7 +1355,10 @@
     {
       "id": "dex-071-victreebel",
       "group": "National Pokédex",
-      "name": "#071 Victreebel"
+      "name": "#071 Victreebel",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-072-tentacool",
@@ -1338,7 +1395,10 @@
     {
       "id": "dex-076-golem",
       "group": "National Pokédex",
-      "name": "#076 Golem"
+      "name": "#076 Golem",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-077-ponyta",
@@ -1367,7 +1427,10 @@
     {
       "id": "dex-080-slowbro",
       "group": "National Pokédex",
-      "name": "#080 Slowbro"
+      "name": "#080 Slowbro",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-081-magnemite",
@@ -1479,6 +1542,7 @@
       "group": "National Pokédex",
       "name": "#094 Gengar",
       "steps": [
+        "dx03-evolutions-1-catch",
         "s06-galactic-eterna-chateau-gengar"
       ]
     },
@@ -1549,7 +1613,10 @@
     {
       "id": "dex-103-exeggutor",
       "group": "National Pokédex",
-      "name": "#103 Exeggutor"
+      "name": "#103 Exeggutor",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-104-cubone",
@@ -1570,12 +1637,18 @@
     {
       "id": "dex-106-hitmonlee",
       "group": "National Pokédex",
-      "name": "#106 Hitmonlee"
+      "name": "#106 Hitmonlee",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-107-hitmonchan",
       "group": "National Pokédex",
-      "name": "#107 Hitmonchan"
+      "name": "#107 Hitmonchan",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-108-lickitung",
@@ -1788,17 +1861,26 @@
     {
       "id": "dex-134-vaporeon",
       "group": "National Pokédex",
-      "name": "#134 Vaporeon"
+      "name": "#134 Vaporeon",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-135-jolteon",
       "group": "National Pokédex",
-      "name": "#135 Jolteon"
+      "name": "#135 Jolteon",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-136-flareon",
       "group": "National Pokédex",
-      "name": "#136 Flareon"
+      "name": "#136 Flareon",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-137-porygon",
@@ -1819,7 +1901,10 @@
     {
       "id": "dex-139-omastar",
       "group": "National Pokédex",
-      "name": "#139 Omastar"
+      "name": "#139 Omastar",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-140-kabuto",
@@ -1832,7 +1917,10 @@
     {
       "id": "dex-141-kabutops",
       "group": "National Pokédex",
-      "name": "#141 Kabutops"
+      "name": "#141 Kabutops",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-142-aerodactyl",
@@ -1894,7 +1982,10 @@
     {
       "id": "dex-149-dragonite",
       "group": "National Pokédex",
-      "name": "#149 Dragonite"
+      "name": "#149 Dragonite",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-150-mewtwo",
@@ -1923,12 +2014,18 @@
     {
       "id": "dex-153-bayleef",
       "group": "National Pokédex",
-      "name": "#153 Bayleef"
+      "name": "#153 Bayleef",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-154-meganium",
       "group": "National Pokédex",
-      "name": "#154 Meganium"
+      "name": "#154 Meganium",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-155-cyndaquil",
@@ -1941,12 +2038,18 @@
     {
       "id": "dex-156-quilava",
       "group": "National Pokédex",
-      "name": "#156 Quilava"
+      "name": "#156 Quilava",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-157-typhlosion",
       "group": "National Pokédex",
-      "name": "#157 Typhlosion"
+      "name": "#157 Typhlosion",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-158-totodile",
@@ -1959,12 +2062,18 @@
     {
       "id": "dex-159-croconaw",
       "group": "National Pokédex",
-      "name": "#159 Croconaw"
+      "name": "#159 Croconaw",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-160-feraligatr",
       "group": "National Pokédex",
-      "name": "#160 Feraligatr"
+      "name": "#160 Feraligatr",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-161-sentret",
@@ -1977,7 +2086,10 @@
     {
       "id": "dex-162-furret",
       "group": "National Pokédex",
-      "name": "#162 Furret"
+      "name": "#162 Furret",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-163-hoothoot",
@@ -2031,7 +2143,10 @@
     {
       "id": "dex-169-crobat",
       "group": "National Pokédex",
-      "name": "#169 Crobat"
+      "name": "#169 Crobat",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-170-chinchou",
@@ -2124,12 +2239,18 @@
     {
       "id": "dex-181-ampharos",
       "group": "National Pokédex",
-      "name": "#181 Ampharos"
+      "name": "#181 Ampharos",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-182-bellossom",
       "group": "National Pokédex",
-      "name": "#182 Bellossom"
+      "name": "#182 Bellossom",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-183-marill",
@@ -2158,7 +2279,10 @@
     {
       "id": "dex-186-politoed",
       "group": "National Pokédex",
-      "name": "#186 Politoed"
+      "name": "#186 Politoed",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-187-hoppip",
@@ -2171,12 +2295,18 @@
     {
       "id": "dex-188-skiploom",
       "group": "National Pokédex",
-      "name": "#188 Skiploom"
+      "name": "#188 Skiploom",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-189-jumpluff",
       "group": "National Pokédex",
-      "name": "#189 Jumpluff"
+      "name": "#189 Jumpluff",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-190-aipom",
@@ -2198,7 +2328,10 @@
     {
       "id": "dex-192-sunflora",
       "group": "National Pokédex",
-      "name": "#192 Sunflora"
+      "name": "#192 Sunflora",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-193-yanma",
@@ -2227,12 +2360,18 @@
     {
       "id": "dex-196-espeon",
       "group": "National Pokédex",
-      "name": "#196 Espeon"
+      "name": "#196 Espeon",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-197-umbreon",
       "group": "National Pokédex",
-      "name": "#197 Umbreon"
+      "name": "#197 Umbreon",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-198-murkrow",
@@ -2245,7 +2384,10 @@
     {
       "id": "dex-199-slowking",
       "group": "National Pokédex",
-      "name": "#199 Slowking"
+      "name": "#199 Slowking",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-200-misdreavus",
@@ -2332,7 +2474,10 @@
     {
       "id": "dex-210-granbull",
       "group": "National Pokédex",
-      "name": "#210 Granbull"
+      "name": "#210 Granbull",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-211-qwilfish",
@@ -2345,7 +2490,10 @@
     {
       "id": "dex-212-scizor",
       "group": "National Pokédex",
-      "name": "#212 Scizor"
+      "name": "#212 Scizor",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-213-shuckle",
@@ -2479,12 +2627,18 @@
     {
       "id": "dex-229-houndoom",
       "group": "National Pokédex",
-      "name": "#229 Houndoom"
+      "name": "#229 Houndoom",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-230-kingdra",
       "group": "National Pokédex",
-      "name": "#230 Kingdra"
+      "name": "#230 Kingdra",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-231-phanpy",
@@ -2507,6 +2661,7 @@
       "group": "National Pokédex",
       "name": "#233 Porygon2",
       "steps": [
+        "dx03-evolutions-1-catch",
         "s08-route-208-hearthome-hearthome"
       ]
     },
@@ -2539,7 +2694,10 @@
     {
       "id": "dex-237-hitmontop",
       "group": "National Pokédex",
-      "name": "#237 Hitmontop"
+      "name": "#237 Hitmontop",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-238-smoochum",
@@ -2576,7 +2734,10 @@
     {
       "id": "dex-242-blissey",
       "group": "National Pokédex",
-      "name": "#242 Blissey"
+      "name": "#242 Blissey",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-243-raikou",
@@ -2613,12 +2774,18 @@
     {
       "id": "dex-247-pupitar",
       "group": "National Pokédex",
-      "name": "#247 Pupitar"
+      "name": "#247 Pupitar",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-248-tyranitar",
       "group": "National Pokédex",
-      "name": "#248 Tyranitar"
+      "name": "#248 Tyranitar",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-249-lugia",
@@ -2655,12 +2822,18 @@
     {
       "id": "dex-253-grovyle",
       "group": "National Pokédex",
-      "name": "#253 Grovyle"
+      "name": "#253 Grovyle",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-254-sceptile",
       "group": "National Pokédex",
-      "name": "#254 Sceptile"
+      "name": "#254 Sceptile",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-255-torchic",
@@ -2673,12 +2846,18 @@
     {
       "id": "dex-256-combusken",
       "group": "National Pokédex",
-      "name": "#256 Combusken"
+      "name": "#256 Combusken",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-257-blaziken",
       "group": "National Pokédex",
-      "name": "#257 Blaziken"
+      "name": "#257 Blaziken",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-258-mudkip",
@@ -2691,12 +2870,18 @@
     {
       "id": "dex-259-marshtomp",
       "group": "National Pokédex",
-      "name": "#259 Marshtomp"
+      "name": "#259 Marshtomp",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-260-swampert",
       "group": "National Pokédex",
-      "name": "#260 Swampert"
+      "name": "#260 Swampert",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-261-poochyena",
@@ -2791,7 +2976,10 @@
     {
       "id": "dex-272-ludicolo",
       "group": "National Pokédex",
-      "name": "#272 Ludicolo"
+      "name": "#272 Ludicolo",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-273-seedot",
@@ -2812,7 +3000,10 @@
     {
       "id": "dex-275-shiftry",
       "group": "National Pokédex",
-      "name": "#275 Shiftry"
+      "name": "#275 Shiftry",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-276-taillow",
@@ -2865,7 +3056,10 @@
     {
       "id": "dex-282-gardevoir",
       "group": "National Pokédex",
-      "name": "#282 Gardevoir"
+      "name": "#282 Gardevoir",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-283-surskit",
@@ -2919,7 +3113,10 @@
     {
       "id": "dex-289-slaking",
       "group": "National Pokédex",
-      "name": "#289 Slaking"
+      "name": "#289 Slaking",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-290-nincada",
@@ -2932,12 +3129,18 @@
     {
       "id": "dex-291-ninjask",
       "group": "National Pokédex",
-      "name": "#291 Ninjask"
+      "name": "#291 Ninjask",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-292-shedinja",
       "group": "National Pokédex",
-      "name": "#292 Shedinja"
+      "name": "#292 Shedinja",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-293-whismur",
@@ -2958,7 +3161,10 @@
     {
       "id": "dex-295-exploud",
       "group": "National Pokédex",
-      "name": "#295 Exploud"
+      "name": "#295 Exploud",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-296-makuhita",
@@ -3044,7 +3250,10 @@
     {
       "id": "dex-306-aggron",
       "group": "National Pokédex",
-      "name": "#306 Aggron"
+      "name": "#306 Aggron",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-307-meditite",
@@ -3235,7 +3444,10 @@
     {
       "id": "dex-330-flygon",
       "group": "National Pokédex",
-      "name": "#330 Flygon"
+      "name": "#330 Flygon",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-331-cacnea",
@@ -3361,7 +3573,10 @@
     {
       "id": "dex-346-cradily",
       "group": "National Pokédex",
-      "name": "#346 Cradily"
+      "name": "#346 Cradily",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-347-anorith",
@@ -3374,7 +3589,10 @@
     {
       "id": "dex-348-armaldo",
       "group": "National Pokédex",
-      "name": "#348 Armaldo"
+      "name": "#348 Armaldo",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-349-feebas",
@@ -3387,7 +3605,10 @@
     {
       "id": "dex-350-milotic",
       "group": "National Pokédex",
-      "name": "#350 Milotic"
+      "name": "#350 Milotic",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-351-castform",
@@ -3508,7 +3729,10 @@
     {
       "id": "dex-365-walrein",
       "group": "National Pokédex",
-      "name": "#365 Walrein"
+      "name": "#365 Walrein",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-366-clamperl",
@@ -3569,7 +3793,10 @@
     {
       "id": "dex-373-salamence",
       "group": "National Pokédex",
-      "name": "#373 Salamence"
+      "name": "#373 Salamence",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-374-beldum",
@@ -3590,7 +3817,10 @@
     {
       "id": "dex-376-metagross",
       "group": "National Pokédex",
-      "name": "#376 Metagross"
+      "name": "#376 Metagross",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-377-regirock",
@@ -3683,12 +3913,18 @@
     {
       "id": "dex-388-grotle",
       "group": "National Pokédex",
-      "name": "#388 Grotle"
+      "name": "#388 Grotle",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-389-torterra",
       "group": "National Pokédex",
-      "name": "#389 Torterra"
+      "name": "#389 Torterra",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-390-chimchar",
@@ -3703,13 +3939,17 @@
       "group": "National Pokédex",
       "name": "#391 Monferno",
       "steps": [
+        "dx04-evolutions-2-catch",
         "s02-oreburgh-monferno"
       ]
     },
     {
       "id": "dex-392-infernape",
       "group": "National Pokédex",
-      "name": "#392 Infernape"
+      "name": "#392 Infernape",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-393-piplup",
@@ -3722,12 +3962,18 @@
     {
       "id": "dex-394-prinplup",
       "group": "National Pokédex",
-      "name": "#394 Prinplup"
+      "name": "#394 Prinplup",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-395-empoleon",
       "group": "National Pokédex",
-      "name": "#395 Empoleon"
+      "name": "#395 Empoleon",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-396-starly",
@@ -3748,7 +3994,10 @@
     {
       "id": "dex-398-staraptor",
       "group": "National Pokédex",
-      "name": "#398 Staraptor"
+      "name": "#398 Staraptor",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-399-bidoof",
@@ -3801,7 +4050,10 @@
     {
       "id": "dex-405-luxray",
       "group": "National Pokédex",
-      "name": "#405 Luxray"
+      "name": "#405 Luxray",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-406-budew",
@@ -3814,7 +4066,10 @@
     {
       "id": "dex-407-roserade",
       "group": "National Pokédex",
-      "name": "#407 Roserade"
+      "name": "#407 Roserade",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-408-cranidos",
@@ -3827,7 +4082,10 @@
     {
       "id": "dex-409-rampardos",
       "group": "National Pokédex",
-      "name": "#409 Rampardos"
+      "name": "#409 Rampardos",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-410-shieldon",
@@ -3840,7 +4098,10 @@
     {
       "id": "dex-411-bastiodon",
       "group": "National Pokédex",
-      "name": "#411 Bastiodon"
+      "name": "#411 Bastiodon",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-412-burmy",
@@ -3948,7 +4209,10 @@
     {
       "id": "dex-424-ambipom",
       "group": "National Pokédex",
-      "name": "#424 Ambipom"
+      "name": "#424 Ambipom",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-425-drifloon",
@@ -3977,17 +4241,26 @@
     {
       "id": "dex-428-lopunny",
       "group": "National Pokédex",
-      "name": "#428 Lopunny"
+      "name": "#428 Lopunny",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-429-mismagius",
       "group": "National Pokédex",
-      "name": "#429 Mismagius"
+      "name": "#429 Mismagius",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-430-honchkrow",
       "group": "National Pokédex",
-      "name": "#430 Honchkrow"
+      "name": "#430 Honchkrow",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-431-glameow",
@@ -4106,7 +4379,10 @@
     {
       "id": "dex-445-garchomp",
       "group": "National Pokédex",
-      "name": "#445 Garchomp"
+      "name": "#445 Garchomp",
+      "steps": [
+        "dx04-evolutions-2-catch"
+      ]
     },
     {
       "id": "dex-446-munchlax",
@@ -4128,7 +4404,10 @@
     {
       "id": "dex-448-lucario",
       "group": "National Pokédex",
-      "name": "#448 Lucario"
+      "name": "#448 Lucario",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-449-hippopotas",
@@ -4238,85 +4517,131 @@
     {
       "id": "dex-462-magnezone",
       "group": "National Pokédex",
-      "name": "#462 Magnezone"
+      "name": "#462 Magnezone",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-463-lickilicky",
       "group": "National Pokédex",
-      "name": "#463 Lickilicky"
+      "name": "#463 Lickilicky",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-464-rhyperior",
       "group": "National Pokédex",
-      "name": "#464 Rhyperior"
+      "name": "#464 Rhyperior",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-465-tangrowth",
       "group": "National Pokédex",
-      "name": "#465 Tangrowth"
+      "name": "#465 Tangrowth",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-466-electivire",
       "group": "National Pokédex",
-      "name": "#466 Electivire"
+      "name": "#466 Electivire",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-467-magmortar",
       "group": "National Pokédex",
-      "name": "#467 Magmortar"
+      "name": "#467 Magmortar",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-468-togekiss",
       "group": "National Pokédex",
-      "name": "#468 Togekiss"
+      "name": "#468 Togekiss",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-469-yanmega",
       "group": "National Pokédex",
-      "name": "#469 Yanmega"
+      "name": "#469 Yanmega",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-470-leafeon",
       "group": "National Pokédex",
-      "name": "#470 Leafeon"
+      "name": "#470 Leafeon",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-471-glaceon",
       "group": "National Pokédex",
-      "name": "#471 Glaceon"
+      "name": "#471 Glaceon",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-472-gliscor",
       "group": "National Pokédex",
-      "name": "#472 Gliscor"
+      "name": "#472 Gliscor",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-473-mamoswine",
       "group": "National Pokédex",
-      "name": "#473 Mamoswine"
+      "name": "#473 Mamoswine",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-474-porygonz",
       "group": "National Pokédex",
       "name": "#474 Porygon-Z",
       "steps": [
+        "dx03-evolutions-1-catch",
         "s12-veilstone-veilstone"
       ]
     },
     {
       "id": "dex-475-gallade",
       "group": "National Pokédex",
-      "name": "#475 Gallade"
+      "name": "#475 Gallade",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-476-probopass",
       "group": "National Pokédex",
-      "name": "#476 Probopass"
+      "name": "#476 Probopass",
+      "steps": [
+        "dx04-evolutions-2-special"
+      ]
     },
     {
       "id": "dex-477-dusknoir",
       "group": "National Pokédex",
-      "name": "#477 Dusknoir"
+      "name": "#477 Dusknoir",
+      "steps": [
+        "dx03-evolutions-1-catch"
+      ]
     },
     {
       "id": "dex-478-froslass",

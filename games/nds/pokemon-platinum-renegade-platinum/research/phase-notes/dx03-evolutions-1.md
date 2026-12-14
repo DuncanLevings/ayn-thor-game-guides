@@ -1,0 +1,3 @@
+# Phase notes — dx03-evolutions-1
+
+Research pass 2026-12-14. Evolution methods decoded from the RP ROM's poketool/personal/evo.narc with the new private tool research/source-notes/tools/evo.cjs (method table, item/move/species names from text banks 392/647/412). Every held-item trade evolution also has a Bag 'use' entry; Kadabra, Machoke, Graveler and Haunter also evolve at level 36; Espeon/Umbreon by Sun/Moon Stone; Leafeon/Glaceon by Leaf/Ice Stone; Gliscor by Razor Fang held at night; Gallade by Dawn Stone (male); Milotic by Prism Scale or beauty. Item sources: Item Changes.txt (Snowpoint seller $10,000 list from s24 ROM text; Veilstone Dept stones; Game Corner King's Rock and Metal Coat).
