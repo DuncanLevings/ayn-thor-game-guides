@@ -92,7 +92,7 @@ Done when: you have the **Stone Plate**.
 **Prep:** the Grass Type Master stands in **Floaroma Meadow**, just right of the Honey seller's house. Put one **Grass** type alone in your party, heal and **save**.
 
 :::threats
-- Level 85: **Tropius**, Grass and Flying: **Air Slash**, **Twister**, **Roost** and **Substitute**.
+- Level 85: **Tropius**, Grass and Flying: **Air Slash**, **Hurricane**, **Roost** and **Substitute**.
 :::
 
 :::plan
@@ -108,11 +108,11 @@ Done when: you have the **Meadow Plate**.
 **Prep:** the Ghost Type Master stands on the ground floor of the **Lost Tower**. Put one **Ghost** type alone in your party, heal and **save**.
 
 :::threats
-- Level 85: **Gengar**, Ghost and Poison: **Shadow Ball**, **Hypnosis** and **Luster Purge**.
+- Level 85: **Gengar**, Ghost and Poison: **Shadow Ball**, **Hypnosis** and **Dazzling Gleam**.
 :::
 
 :::plan
-1. Suggested: **Spiritomb** (Ghost and Dark) with **Dark Pulse**: Psychic moves can't touch it. Hold a **Chesto** or **Lum Berry** against Hypnosis.
+1. Suggested: **Dusknoir**, which is very bulky, with **Shadow Punch** or **Shadow Ball**. Hold a **Chesto** or **Lum Berry** against Hypnosis. Avoid Spiritomb here: Dazzling Gleam hits it hard.
 2. If you lose, reset to your save and try again.
 :::
 

@@ -14,3 +14,4 @@
 - Search/time budget and stopping condition: Stage 2 used ~8 web searches and 18 fetches; RD-90 is file work only
 - Gate / owner checkpoint status: intake ✅ (2026-12-12); research gate ✅ (2026-12-13); route skeleton pending
 - 2026-12-14 type audit: the ROM's personal data has 49 changed types (20 Gen 6 Fairy + 29 custom); handbook 02 matches. `Pokemon Changes.txt` lacks type blocks for some custom typings (e.g. Altaria), so check types against handbook 02 or pl_personal, not that file. Fixed Sceptile (p02), Flygon and Altaria (p05), and Gardevoir and Mr. Mime (s31, s32).
+- 2026-12-14 move-name audit: the ROM keeps Platinum's internal names for the 11 replaced moves (Move Changes.txt:14-31). trainer.cjs now prints the new names. Fixed a01 (Gengar Dazzling Gleam, Tropius Hurricane; Ghost pick changed from Spiritomb to Dusknoir), p05 (Wild Charge, Play Rough), s24 (Dazzling Gleam).

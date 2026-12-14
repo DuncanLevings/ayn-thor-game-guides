@@ -27,8 +27,8 @@ Done when: you've arrived in the Fight Area.
 **Prep:** at the Frontier gate, **Volkner** and **Flint** challenge you and Barry to a double battle. If you need to get ready, answer **No** when Barry asks to team up, then talk to him again. Save first.
 
 :::threats
-- **Volkner**: **Raichu**, level 74 (Wide Lens; Thunder, Focus Blast, Grass Knot), **Jolteon**, level 74 (Thunderbolt, Extrasensory, Grass Knot) and **Electivire**, level 75 (Volt Tackle, Ice Punch, Close Combat).
-- **Flint**: **Arcanine**, level 74 (Flare Blitz, Close Combat, Volt Tackle), **Flareon**, level 74 (Flare Blitz, Close Combat, Submission) and **Magmortar**, level 75 (Fire Blast, Thunderbolt, Aura Sphere).
+- **Volkner**: **Raichu**, level 74 (Wide Lens; Thunder, Focus Blast, Grass Knot), **Jolteon**, level 74 (Thunderbolt, Extrasensory, Grass Knot) and **Electivire**, level 75 (Wild Charge, Ice Punch, Close Combat).
+- **Flint**: **Arcanine**, level 74 (Flare Blitz, Close Combat, Wild Charge), **Flareon**, level 74 (Flare Blitz, Close Combat, Play Rough) and **Magmortar**, level 75 (Fire Blast, Thunderbolt, Aura Sphere).
 - All six know **Protect**: expect one of them to block your attack each turn.
 - **Barry** fights beside you with his League team at levels 74 and 75: Staraptor, Heracross, Snorlax, Breloom, Arcanine and Empoleon.
 :::

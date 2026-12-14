@@ -51,7 +51,7 @@ Done when: you have the Super Rod.
 
 :::threats
 - **Ace Trainer Aran**, all level 54: **Heracross** (Megahorn, Close Combat, Rock Slide), **Typhlosion** (Lava Plume, Earth Power, Extrasensory) and **Tyranitar** (Rock Slide, Crunch, Fire Blast). All three know **Protect**.
-- **Ace Trainer Nephenee**, all level 54: **Blissey** (Light Screen, Hyper Voice, Soft-Boiled, Luster Purge), **Meganium** (Petal Dance, Earth Power, Grass Whistle, Reflect) and **Feraligatr** (Aqua Tail, Crunch, Aqua Jet, Agility).
+- **Ace Trainer Nephenee**, all level 54: **Blissey** (Light Screen, Hyper Voice, Soft-Boiled, Dazzling Gleam), **Meganium** (Petal Dance, Earth Power, Grass Whistle, Reflect) and **Feraligatr** (Aqua Tail, Crunch, Aqua Jet, Agility).
 - **Rock Slide**, **Lava Plume** and **Hyper Voice** hit both your Pokémon at once.
 :::
 
