@@ -784,12 +784,18 @@
     {
       "id": "dex-023-ekans",
       "group": "National Pokédex",
-      "name": "#023 Ekans"
+      "name": "#023 Ekans",
+      "steps": [
+        "s16-route-212-south-catch"
+      ]
     },
     {
       "id": "dex-024-arbok",
       "group": "National Pokédex",
-      "name": "#024 Arbok"
+      "name": "#024 Arbok",
+      "steps": [
+        "s16-route-212-south-catch"
+      ]
     },
     {
       "id": "dex-025-pikachu",
@@ -1220,12 +1226,18 @@
     {
       "id": "dex-088-grimer",
       "group": "National Pokédex",
-      "name": "#088 Grimer"
+      "name": "#088 Grimer",
+      "steps": [
+        "s16-route-212-south-catch"
+      ]
     },
     {
       "id": "dex-089-muk",
       "group": "National Pokédex",
-      "name": "#089 Muk"
+      "name": "#089 Muk",
+      "steps": [
+        "s16-route-212-south-catch"
+      ]
     },
     {
       "id": "dex-090-shellder",
@@ -1358,12 +1370,18 @@
     {
       "id": "dex-109-koffing",
       "group": "National Pokédex",
-      "name": "#109 Koffing"
+      "name": "#109 Koffing",
+      "steps": [
+        "s16-route-212-south-catch"
+      ]
     },
     {
       "id": "dex-110-weezing",
       "group": "National Pokédex",
-      "name": "#110 Weezing"
+      "name": "#110 Weezing",
+      "steps": [
+        "s16-route-212-south-catch"
+      ]
     },
     {
       "id": "dex-111-rhyhorn",
@@ -2409,7 +2427,10 @@
     {
       "id": "dex-271-lombre",
       "group": "National Pokédex",
-      "name": "#271 Lombre"
+      "name": "#271 Lombre",
+      "steps": [
+        "s16-route-212-south-catch"
+      ]
     },
     {
       "id": "dex-272-ludicolo",
@@ -3418,7 +3439,10 @@
     {
       "id": "dex-421-cherrim",
       "group": "National Pokédex",
-      "name": "#421 Cherrim"
+      "name": "#421 Cherrim",
+      "steps": [
+        "s16-route-212-south-catch"
+      ]
     },
     {
       "id": "dex-422-shellos",
