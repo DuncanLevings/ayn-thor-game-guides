@@ -5,9 +5,14 @@ Facts research couldn't settle yet. Stage 2 items are settled by the ROM check (
 ## Open
 
 ### RD-90 leftovers (script-driven, settle in phase research)
-- **Question**: Contest Hall pass check, villa/Ribbon Society sales, Master Ball source, Valley Windworks Friday Drifloon, order and triggers of the new story events
+- **Question**: Contest Hall pass check, villa/Ribbon Society sales, Master Ball source, order and triggers of the new story events
 - **Tried**: all S200 files; file diff of the patched ROM (contest, Underground, Frontier, Safari and shop data settled; the script archive changed, so these need the scripts)
 - **Next**: decode the relevant map scripts in the phase that holds each, else in play
+
+### Jubilife TV opening (TM42 Facade, Chimchar Mask)
+- **Question**: when the "busy filming" guard leaves the Jubilife TV door, so TM42 Facade (TV 1F actor) and the Chimchar Mask (TV 2F) can be routed
+- **Tried**: Jubilife script decode (guard is object 27, hidden by flag 568); literal SetFlag 568 search across both ROMs found nothing (phase-notes/s03)
+- **Next**: look for the flag set by a variable or C code; else check the door on each later Jubilife visit while playing
 
 ### Distortion World legendary pair
 - **Question**: is Cyrus's Dialga/Palkia entry (TP:1022) a double battle or two singles in a row
@@ -16,6 +21,7 @@ Facts research couldn't settle yet. Stage 2 items are settled by the ROM check (
 
 ## Resolved
 
+- Valley Windworks Drifloon (2026-12-13): a normal 10% wild encounter at any time and day in RP (WP), no Friday event needed (phase-notes/s03).
 - RD-32 starter variant (2026-12-13): unchanged from Platinum. RP's main code matches vanilla except the shiny threshold, so the rival-starter functions are vanilla, and the Route 201 script still branches on the rival's starter: Chimchar start → Barry Piplup line, Dawn/Lucas Turtwig line (phase-notes/s01).
 - RD-90 file check (2026-12-13): contests, Underground, Frontier sets, Safari, shop stock and prices settled from the patched ROM (delta.md RD-90).
 - Type chart: vanilla table unchanged; Fairy matchups added by code; Gen 6+ chart per the author, confirmed at the first Fairy fight (no step flag needed).
