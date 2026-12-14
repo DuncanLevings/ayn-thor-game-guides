@@ -267,12 +267,18 @@
     {
       "id": "endurance-run",
       "name": "Endurance Run",
-      "desc": "Finish the 24-battle Battle Marathon at the Battleground"
+      "desc": "Finish the 24-battle Battle Marathon at the Battleground",
+      "steps": [
+        "k01-battle-marathon-marathon"
+      ]
     },
     {
       "id": "the-true-renegade",
       "name": "The True Renegade",
-      "desc": "Finish the 24-battle Battle Marathon with Set, no items in battle, max Lv 89"
+      "desc": "Finish the 24-battle Battle Marathon with Set, no items in battle, max Lv 89",
+      "steps": [
+        "k01-battle-marathon-challenge"
+      ]
     },
     {
       "id": "now-featuring-rayquaza",

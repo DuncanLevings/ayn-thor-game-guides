@@ -18,3 +18,4 @@
 - 2026-12-14 x08 written (berry sources: notes/RP-berry-sources.md; Pastoria daily type-resist gift and Amity Square man unchanged from vanilla per mapcheck). m01-m15 written. writtenThrough f07 (next stub: l02).
 - 2026-12-14 l02, c01-c03 written. Contest Pass question settled (no check exists).
 - 2026-12-14 n01-n06 written.
+- 2026-12-14 k01, l11-l14, w01 written: every phase is written (writtenThrough w01). Next: handbook topics 03-24 are still heading stubs (validator warnings), then Stage 5 review.
