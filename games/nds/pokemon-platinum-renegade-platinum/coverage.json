@@ -779,7 +779,10 @@
     {
       "id": "dex-022-fearow",
       "group": "National Pokédex",
-      "name": "#022 Fearow"
+      "name": "#022 Fearow",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-023-ekans",
@@ -1013,7 +1016,10 @@
     {
       "id": "dex-055-golduck",
       "group": "National Pokédex",
-      "name": "#055 Golduck"
+      "name": "#055 Golduck",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-056-mankey",
@@ -1091,7 +1097,10 @@
     {
       "id": "dex-067-machoke",
       "group": "National Pokédex",
-      "name": "#067 Machoke"
+      "name": "#067 Machoke",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-068-machamp",
@@ -1423,7 +1432,10 @@
     {
       "id": "dex-116-horsea",
       "group": "National Pokédex",
-      "name": "#116 Horsea"
+      "name": "#116 Horsea",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-117-seadra",
@@ -2135,7 +2147,10 @@
     {
       "id": "dex-227-skarmory",
       "group": "National Pokédex",
-      "name": "#227 Skarmory"
+      "name": "#227 Skarmory",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-228-houndour",
@@ -2868,7 +2883,10 @@
     {
       "id": "dex-334-altaria",
       "group": "National Pokédex",
-      "name": "#334 Altaria"
+      "name": "#334 Altaria",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-335-zangoose",
@@ -3106,7 +3124,10 @@
     {
       "id": "dex-369-relicanth",
       "group": "National Pokédex",
-      "name": "#369 Relicanth"
+      "name": "#369 Relicanth",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-370-luvdisc",
@@ -3116,12 +3137,18 @@
     {
       "id": "dex-371-bagon",
       "group": "National Pokédex",
-      "name": "#371 Bagon"
+      "name": "#371 Bagon",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-372-shelgon",
       "group": "National Pokédex",
-      "name": "#372 Shelgon"
+      "name": "#372 Shelgon",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-373-salamence",
@@ -3476,7 +3503,10 @@
     {
       "id": "dex-426-drifblim",
       "group": "National Pokédex",
-      "name": "#426 Drifblim"
+      "name": "#426 Drifblim",
+      "steps": [
+        "s17-celestic-catch"
+      ]
     },
     {
       "id": "dex-427-buneary",
