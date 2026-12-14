@@ -264,7 +264,7 @@ All 16 are one-time pickups; none is missable once reachable. The Underground ca
   - **Double Ability:** reach a streak of **50** in Tower **Double** mode (`startingStreak + currentBattle >= 50`).
   - **Multi Ability:** streak of 50 in **Multi** mode with an NPC partner (Riley, Marley, Cheryl, Buck, Mira, EG-04/S003).
   - **Pair Ability** (link multi, another player) and **World Ability** (Wi-Fi) are impossible on one cartridge.
-- **Method:** keep one Pokémon in every Tower run. The ribbon goes to each team member of the run that earned it. The achievement says "possible", so the four count; the exact definition is the set's own (see `to-confirm.md` AC-086). Needs Tower Single, Double and Multi runs of 50: about 150 battles at about 3.5 hours per 100 (RT-23).
+- **Method:** keep one Pokémon in every Tower run. The ribbon goes to each team member of the run that earned it. The achievement says "possible", so the four count; confirmed by S070 comments (owner paste 2026-12-13): players earned it with Single, Double and Multi runs. Needs Tower Single, Double and Multi runs of 50: about 150 battles at about 3.5 hours per 100 (RT-23).
 
 ### AC-087 Top Percent (Gorgeous Royal Ribbon)
 - **Earliest:** ST-50 (Resort Area, Ribbon Syndicate). **Entry (S001 `resort_area_ribbon_syndicate_1f/scripts.s:26-42`):** the party must hold at least **10 ribbons** in total (`CountPartyRibbons`; ST-50 note). Ribbons from AC-082 to AC-085 and the Sinnoh Champion Ribbon cover it (count distinct ribbon types in the party).
@@ -284,7 +284,7 @@ All 16 are one-time pickups; none is missable once reachable. The Underground ca
 ### AC-090 Secret Squares (one of every single-player trap)
 - **Traps in the code (S001 `generated/traps.txt`, `src/underground/traps.c:1238`):** 26 obtainable trap types (excluding unused dummy ids): Move Up, Right, Down, Left; Hurl Up, Right, Down, Left; Hole; Pit; Reverse; Confuse; Smoke; Big Smoke; Bubble; Flower; Alert 1, 2, 3, 4; Ember; Fire; Rock; Rockfall; Foam; Leaf. The Digger Drill is excluded by the achievement. All of them can be bought or dug alone.
 - **Sources:** (1) Underground wall and floor spots (traps appear as mining spots and buried traps, `traps.c:1238`); (2) the 8 trap vendors (each stocks the Digger Drill plus a daily-random set, paid in spheres; the Underground seed advances with real days, `underground.c:231`, `vendors.c:125`); (3) the Underground man's missions give Move Up, Bubble and Leaf. A trap carrying cap is 40 (S120).
-- **"Multiplayer traps":** the set excludes them but does not name them. The likeliest meaning is the four **Alert** traps, which broadcast a message to every connected player (`traps.c` alert task). All 26 can still be held alone, so the safest plan is to collect all 26 (22 non-Alert plus the 4 Alert). Flagged in `to-confirm.md`.
+- **"Multiplayer traps":** the set excludes them but does not name them. The likeliest meaning is the four **Alert** traps, which broadcast a message to every connected player (`traps.c` alert task). Settled 2026-12-13 (S070 comments, owner paste): the excluded ids are Warp, Hi-Warp, Run, Fade, Slow and Radar traps plus the Digger Drill, none of them obtainable alone, so all 26 obtainable traps including the four Alert traps are needed.
 - **Budget:** vendor stock and spot spawns change daily, so it is a calendar-days task (a few weeks of visits is typical; no rate decoded).
 
 ### AC-091 Millions Well Spent (every villa furniture)

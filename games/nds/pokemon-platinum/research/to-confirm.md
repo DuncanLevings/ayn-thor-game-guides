@@ -21,23 +21,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: S001 `route_224/scripts.s:12-24`, `common.s:1536-1548`, `main_menu_util.c:554`; no in-game source for either item.
 - **Left**: nothing in game data; only the owner's choice to mark them excluded.
 
-### AC-086 (Battle Tower ribbons)
-- **Question**: which ribbons the set counts as "possible". Four are reachable alone (Ability, Great Ability, Double Ability, Multi Ability); Pair Ability (link) and World Ability (Wi-Fi) are not.
-- **Tried**: S001 `src/ribbon.c`, `src/battle_tower.c:813-861`.
-- **Left**: the set's own definition.
-- **Re-tried 2026-12-13**: retroachievements.org still blocks the agent; web search found no published logic script or forum note for this achievement. Owner asked to paste the achievement page (description and comments).
-
 ### AC-089 (fully furnish the secret base)
 - **Question**: whether "fully furnish" means the current slot limit (10 with no flags) or 15 (needs 3 captured flags, other players).
 - **Tried**: S001 `src/underground.c:1112-1125`, `base_decoration.c:327-340`.
 - **Left**: the set's definition; if it needs 15, mark the achievement excluded.
-- **Re-tried 2026-12-13**: retroachievements.org still blocks the agent; web search found no published logic script or forum note for this achievement. Owner asked to paste the achievement page (description and comments).
-
-### AC-090 (Underground traps)
-- **Question**: which traps the set calls multiplayer. All 26 spawnable traps can be held alone; the likeliest multiplayer ones are Alert 1 to 4.
-- **Tried**: S001 `traps.c`, `vendors.c`, `trap_prices.c`; Bulbapedia and Serebii Underground pages name no multiplayer-only trap.
-- **Left**: the set's definition.
-- **Re-tried 2026-12-13**: retroachievements.org still blocks the agent; web search found no published logic script or forum note for this achievement. Owner asked to paste the achievement page (description and comments).
+- **Re-tried 2026-12-13**: retroachievements.org blocks the agent; the owner pasted the achievement page: description only ("Fully furnish your Secret Base"), no comments. Still open: the step places the most decorations the base allows alone.
 
 ### 00-setup-app-switching (PD-19)
 - **Question**: whether bringing up the Steam menu or the guide over RetroArch in Gaming Mode pauses the game cleanly (pause_nonactive is on by default) and returns with sound and controls.
@@ -57,6 +45,12 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - The route collects all 95 accessories a Chimchar save can get (`d02-accessories`). If the achievement counts a smaller set it unlocks earlier; either way the steps are the same, so nothing is left to confirm.
 
 <!-- Move entries here when settled: answer, source, date. -->
+
+### AC-086 (Battle Tower ribbons) — resolved 2026-12-13
+- **Answer**: the four ribbons a single player can earn (Ability, Great Ability, Double Ability, Multi Ability) are what the set counts. Players report earning it with Single, Double and Multi runs; one early report of it not firing on four ribbons led to a ticket and later players unlocked it (S070 comments, owner paste 2026-12-13). Verify flag removed from f21.
+
+### AC-090 (Underground traps) — resolved 2026-12-13
+- **Answer**: the excluded traps are the Digger Drill plus Warp, Hi-Warp, Run, Fade, Slow and Radar traps (S070 comment by a set author, owner paste 2026-12-13). None of those six are in the 26 obtainable trap types (they are unused or multiplayer-only ids), so all 26 obtainable traps, Alert 1 to 4 included, are needed. Verify flag removed from d15.
 
 ### MS-13 (Uxie / Azelf after a blackout) — resolved 2026-12-13
 - **Answer**: a loss hides it until the next Hall of Fame, like a knock-out. Both caverns set the map-local remove flag before the battle and the map reloads on return from battle with that flag still set, so OnLoad hides the Pokémon whatever the result; the Hall of Fame clears the hide flag if it was not caught [S001 acuity_cavern/scripts.s:15-45, valor_cavern/scripts.s, pokemon_league_hall_of_fame/scripts.s:131-177]. s30 steps say to soft reset on a loss too.

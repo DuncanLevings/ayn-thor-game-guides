@@ -17,7 +17,7 @@ The streak continues.
 Done when: your Multi streak reaches 50.
 :::
 
-:::step{#f21-tower-multi-2-ribbons kind=achievement priority=optional est=2m achievement="jack-of-all-trades" learn="hb:24-ribbons-villa-trainer-card" verify="The achievement asks for every Tower ribbon possible on one Pokémon. Four can be earned alone (Ability, Great Ability, Double Ability, Multi Ability); Pair Ability and World Ability need other players. Whether the four count as all possible is the achievement's own definition. To be confirmed while playing"}
+:::step{#f21-tower-multi-2-ribbons kind=achievement priority=optional est=2m achievement="jack-of-all-trades" learn="hb:24-ribbons-villa-trainer-card"}
 ### View the four Tower ribbons on one Pokémon
 1. Open the Summary of the Pokémon you kept in every Tower run and go to its ribbon page.
 2. It should show the **Ability**, **Great Ability**, **Double Ability** and **Multi Ability** ribbons.

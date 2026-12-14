@@ -8,9 +8,9 @@ est: 75m
 
 Trap stock changes daily.
 
-:::step{#d15-underground-2-traps kind=achievement priority=optional est=75m achievement="secret-squares" learn="hb:15-underground#traps" verify="The achievement excludes multiplayer traps but doesn't name them. The game has 26 trap types you can hold alone; the four Alert traps are the likeliest multiplayer ones. This step collects all 26 to be safe. To be confirmed while playing"}
+:::step{#d15-underground-2-traps kind=achievement priority=optional est=75m achievement="secret-squares" learn="hb:15-underground#traps"}
 ### Hold one of every trap
-There are 26 kinds of trap besides the Digger Drill. Collect one of each over several days.
+There are 26 kinds of trap besides the Digger Drill, and the achievement needs every one, the Alert traps included. Collect one of each over several days.
 
 1. **Moving traps** (8): Move Up, Down, Left and Right; Hurl Up, Down, Left and Right.
 2. **Hole traps** (2): Hole and Pit.

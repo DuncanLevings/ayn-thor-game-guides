@@ -79,7 +79,7 @@ This pack owns the shared research for `pokemon-platinum`, `pokemon-platinum-ren
 - Game edition, platform and patch: Platinum (US ROM hash supported by the set; not checked, per the owner rule)
 - Accessed: 2026-12-13 (owner paste; the site blocks the agent)
 - Capture status: raw
-- Capture path: `source-notes/raw/S070-retroachievements-platinum-p01.md`
+- Capture path: `source-notes/raw/S070-retroachievements-platinum-p01.md`; part 2 (comments on Jack of All Trades, Home Away from Home, Secret Squares; owner paste 2026-12-13): `source-notes/raw/S070-retroachievements-platinum-p02-comments.md`
 - Capture completeness / missing material: the whole base set, 101 achievements with descriptions. Subsets (Oak Challenge, Shiny) not captured: outside the base set.
 - Reviewed sections: all 101
 - Original research files and claim IDs: coverage.json achievements (original paraphrases)
