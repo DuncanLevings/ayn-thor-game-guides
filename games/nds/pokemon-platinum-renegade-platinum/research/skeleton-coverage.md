@@ -352,7 +352,7 @@ Generated at Stage 3 (2026-12-13) by `source-notes/tools/skeleton.cjs`. Maps eve
 | 199 | Slowking | `dx03-evolutions-1-catch` | evolve Slowpoke (trade_with_held_item) |
 | 200 | Misdreavus | `s04-eterna-forest-catch` | wild |
 | 201 | Unown | `s11-route-209-solaceon-catch` | wild |
-| 202 | Wobbuffet | `s23-lakes-catch` | radar |
+| 202 | Wobbuffet | `s26-galactic-hq-catch` | radar |
 | 203 | Girafarig | `s14-routes-214-213-catch` | wild |
 | 204 | Pineco | `s02-oreburgh-catch` | radar |
 | 205 | Forretress | `s18-surf-backtrack-catch` | wild |

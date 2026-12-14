@@ -13,4 +13,5 @@ Each is Lv 60 and waits until caught.
 - Catch Uxie — `x01-lake-trio-uxie` · collect / optional · covers: bringer-of-knowledge · dex: Uxie
 - Catch Mesprit — `x01-lake-trio-mesprit` · collect / optional · covers: bringer-of-emotion · dex: Mesprit
 - Catch Azelf — `x01-lake-trio-azelf` · collect / optional · covers: bringer-of-willpower · dex: Azelf
+- Catch the refilled Lake Valor Pokémon — `x01-lake-trio-catch` · collect / optional
 -->
