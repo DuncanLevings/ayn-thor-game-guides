@@ -692,7 +692,10 @@
     {
       "id": "dex-012-butterfree",
       "group": "National Pokédex",
-      "name": "#012 Butterfree"
+      "name": "#012 Butterfree",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-013-weedle",
@@ -816,7 +819,10 @@
     {
       "id": "dex-030-nidorina",
       "group": "National Pokédex",
-      "name": "#030 Nidorina"
+      "name": "#030 Nidorina",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-031-nidoqueen",
@@ -834,7 +840,10 @@
     {
       "id": "dex-033-nidorino",
       "group": "National Pokédex",
-      "name": "#033 Nidorino"
+      "name": "#033 Nidorino",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-034-nidoking",
@@ -941,7 +950,10 @@
     {
       "id": "dex-049-venomoth",
       "group": "National Pokédex",
-      "name": "#049 Venomoth"
+      "name": "#049 Venomoth",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-050-diglett",
@@ -954,7 +966,10 @@
     {
       "id": "dex-051-dugtrio",
       "group": "National Pokédex",
-      "name": "#051 Dugtrio"
+      "name": "#051 Dugtrio",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-052-meowth",
@@ -1107,7 +1122,10 @@
     {
       "id": "dex-075-graveler",
       "group": "National Pokédex",
-      "name": "#075 Graveler"
+      "name": "#075 Graveler",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-076-golem",
@@ -1470,7 +1488,10 @@
     {
       "id": "dex-132-ditto",
       "group": "National Pokédex",
-      "name": "#132 Ditto"
+      "name": "#132 Ditto",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-133-eevee",
@@ -1916,7 +1937,10 @@
     {
       "id": "dex-203-girafarig",
       "group": "National Pokédex",
-      "name": "#203 Girafarig"
+      "name": "#203 Girafarig",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-204-pineco",
@@ -1978,7 +2002,10 @@
     {
       "id": "dex-213-shuckle",
       "group": "National Pokédex",
-      "name": "#213 Shuckle"
+      "name": "#213 Shuckle",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-214-heracross",
@@ -2416,7 +2443,10 @@
     {
       "id": "dex-279-pelipper",
       "group": "National Pokédex",
-      "name": "#279 Pelipper"
+      "name": "#279 Pelipper",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-280-ralts",
@@ -2515,7 +2545,10 @@
     {
       "id": "dex-294-loudred",
       "group": "National Pokédex",
-      "name": "#294 Loudred"
+      "name": "#294 Loudred",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-295-exploud",
@@ -2687,7 +2720,10 @@
     {
       "id": "dex-320-wailmer",
       "group": "National Pokédex",
-      "name": "#320 Wailmer"
+      "name": "#320 Wailmer",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-321-wailord",
@@ -2731,7 +2767,10 @@
     {
       "id": "dex-327-spinda",
       "group": "National Pokédex",
-      "name": "#327 Spinda"
+      "name": "#327 Spinda",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-328-trapinch",
@@ -2754,7 +2793,10 @@
     {
       "id": "dex-331-cacnea",
       "group": "National Pokédex",
-      "name": "#331 Cacnea"
+      "name": "#331 Cacnea",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-332-cacturne",
@@ -3324,7 +3366,10 @@
     {
       "id": "dex-419-floatzel",
       "group": "National Pokédex",
-      "name": "#419 Floatzel"
+      "name": "#419 Floatzel",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-420-cherubi",
@@ -3350,7 +3395,10 @@
     {
       "id": "dex-423-gastrodon",
       "group": "National Pokédex",
-      "name": "#423 Gastrodon"
+      "name": "#423 Gastrodon",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-424-ambipom",
@@ -3472,7 +3520,8 @@
       "group": "National Pokédex",
       "name": "#441 Chatot",
       "steps": [
-        "s05-eterna-route-216-snorunt"
+        "s05-eterna-route-216-snorunt",
+        "s14-routes-214-213-catch"
       ]
     },
     {
@@ -3528,7 +3577,10 @@
     {
       "id": "dex-449-hippopotas",
       "group": "National Pokédex",
-      "name": "#449 Hippopotas"
+      "name": "#449 Hippopotas",
+      "steps": [
+        "s14-routes-214-213-catch"
+      ]
     },
     {
       "id": "dex-450-hippowdon",
