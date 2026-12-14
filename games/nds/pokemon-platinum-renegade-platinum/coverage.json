@@ -345,7 +345,10 @@
     {
       "id": "tomb-of-the-spirits",
       "name": "Tomb of the Spirits",
-      "desc": "Catch Spiritomb at the Hallowed Tower (Route 209)"
+      "desc": "Catch Spiritomb at the Hallowed Tower (Route 209)",
+      "steps": [
+        "s11-route-209-solaceon-spiritomb"
+      ]
     },
     {
       "id": "it-doesn-t-bite",
@@ -715,7 +718,10 @@
     {
       "id": "dex-017-pidgeotto",
       "group": "National Pokédex",
-      "name": "#017 Pidgeotto"
+      "name": "#017 Pidgeotto",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-018-pidgeot",
@@ -839,7 +845,10 @@
     {
       "id": "dex-037-vulpix",
       "group": "National Pokédex",
-      "name": "#037 Vulpix"
+      "name": "#037 Vulpix",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-038-ninetales",
@@ -938,7 +947,10 @@
     {
       "id": "dex-052-meowth",
       "group": "National Pokédex",
-      "name": "#052 Meowth"
+      "name": "#052 Meowth",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-053-persian",
@@ -1312,7 +1324,10 @@
     {
       "id": "dex-113-chansey",
       "group": "National Pokédex",
-      "name": "#113 Chansey"
+      "name": "#113 Chansey",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-114-tangela",
@@ -1613,7 +1628,10 @@
     {
       "id": "dex-164-noctowl",
       "group": "National Pokédex",
-      "name": "#164 Noctowl"
+      "name": "#164 Noctowl",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-165-ledyba",
@@ -1849,7 +1867,10 @@
     {
       "id": "dex-201-unown",
       "group": "National Pokédex",
-      "name": "#201 Unown"
+      "name": "#201 Unown",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-202-wobbuffet",
@@ -1898,7 +1919,10 @@
     {
       "id": "dex-209-snubbull",
       "group": "National Pokédex",
-      "name": "#209 Snubbull"
+      "name": "#209 Snubbull",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-210-granbull",
@@ -2331,7 +2355,10 @@
     {
       "id": "dex-277-swellow",
       "group": "National Pokédex",
-      "name": "#277 Swellow"
+      "name": "#277 Swellow",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-278-wingull",
@@ -2830,7 +2857,10 @@
     {
       "id": "dex-354-banette",
       "group": "National Pokédex",
-      "name": "#354 Banette"
+      "name": "#354 Banette",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-355-duskull",
@@ -2843,7 +2873,10 @@
     {
       "id": "dex-356-dusclops",
       "group": "National Pokédex",
-      "name": "#356 Dusclops"
+      "name": "#356 Dusclops",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-357-tropius",
@@ -3300,12 +3333,18 @@
     {
       "id": "dex-431-glameow",
       "group": "National Pokédex",
-      "name": "#431 Glameow"
+      "name": "#431 Glameow",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-432-purugly",
       "group": "National Pokédex",
-      "name": "#432 Purugly"
+      "name": "#432 Purugly",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-433-chingling",
@@ -3344,12 +3383,18 @@
     {
       "id": "dex-438-bonsly",
       "group": "National Pokédex",
-      "name": "#438 Bonsly"
+      "name": "#438 Bonsly",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-439-mimejr",
       "group": "National Pokédex",
-      "name": "#439 Mime Jr."
+      "name": "#439 Mime Jr.",
+      "steps": [
+        "s11-route-209-solaceon-catch"
+      ]
     },
     {
       "id": "dex-440-happiny",
@@ -3370,7 +3415,10 @@
     {
       "id": "dex-442-spiritomb",
       "group": "National Pokédex",
-      "name": "#442 Spiritomb"
+      "name": "#442 Spiritomb",
+      "steps": [
+        "s11-route-209-solaceon-spiritomb"
+      ]
     },
     {
       "id": "dex-443-gible",
