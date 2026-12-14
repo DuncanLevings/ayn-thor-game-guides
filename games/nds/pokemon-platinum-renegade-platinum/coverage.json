@@ -51,12 +51,18 @@
     {
       "id": "lumps-of-cobble",
       "name": "Lumps of Cobble",
-      "desc": "Win the Cobble Badge from Maylene"
+      "desc": "Win the Cobble Badge from Maylene",
+      "steps": [
+        "s13-maylene-maylene"
+      ]
     },
     {
       "id": "black-belt",
       "name": "Black Belt",
-      "desc": "Beat Maylene with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 39 afterwards"
+      "desc": "Beat Maylene with Battle Style: Set, no items used in the battle, and no party Pokémon above Lv 39 afterwards",
+      "steps": [
+        "s13-maylene-maylene"
+      ]
     },
     {
       "id": "marshy-fen",
