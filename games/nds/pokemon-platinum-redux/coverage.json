@@ -1,4 +1,4150 @@
 {
   "achievements": [],
-  "collectibles": []
+  "collectibles": [
+    {
+      "id": "dex-001-bulbasaur",
+      "group": "National Pokédex",
+      "name": "#001 Bulbasaur"
+    },
+    {
+      "id": "dex-002-ivysaur",
+      "group": "National Pokédex",
+      "name": "#002 Ivysaur"
+    },
+    {
+      "id": "dex-003-venusaur",
+      "group": "National Pokédex",
+      "name": "#003 Venusaur"
+    },
+    {
+      "id": "dex-004-charmander",
+      "group": "National Pokédex",
+      "name": "#004 Charmander"
+    },
+    {
+      "id": "dex-005-charmeleon",
+      "group": "National Pokédex",
+      "name": "#005 Charmeleon"
+    },
+    {
+      "id": "dex-006-charizard",
+      "group": "National Pokédex",
+      "name": "#006 Charizard"
+    },
+    {
+      "id": "dex-007-squirtle",
+      "group": "National Pokédex",
+      "name": "#007 Squirtle"
+    },
+    {
+      "id": "dex-008-wartortle",
+      "group": "National Pokédex",
+      "name": "#008 Wartortle"
+    },
+    {
+      "id": "dex-009-blastoise",
+      "group": "National Pokédex",
+      "name": "#009 Blastoise"
+    },
+    {
+      "id": "dex-010-caterpie",
+      "group": "National Pokédex",
+      "name": "#010 Caterpie"
+    },
+    {
+      "id": "dex-011-metapod",
+      "group": "National Pokédex",
+      "name": "#011 Metapod"
+    },
+    {
+      "id": "dex-012-butterfree",
+      "group": "National Pokédex",
+      "name": "#012 Butterfree"
+    },
+    {
+      "id": "dex-013-weedle",
+      "group": "National Pokédex",
+      "name": "#013 Weedle"
+    },
+    {
+      "id": "dex-014-kakuna",
+      "group": "National Pokédex",
+      "name": "#014 Kakuna"
+    },
+    {
+      "id": "dex-015-beedrill",
+      "group": "National Pokédex",
+      "name": "#015 Beedrill"
+    },
+    {
+      "id": "dex-016-pidgey",
+      "group": "National Pokédex",
+      "name": "#016 Pidgey"
+    },
+    {
+      "id": "dex-017-pidgeotto",
+      "group": "National Pokédex",
+      "name": "#017 Pidgeotto"
+    },
+    {
+      "id": "dex-018-pidgeot",
+      "group": "National Pokédex",
+      "name": "#018 Pidgeot"
+    },
+    {
+      "id": "dex-019-rattata",
+      "group": "National Pokédex",
+      "name": "#019 Rattata"
+    },
+    {
+      "id": "dex-020-raticate",
+      "group": "National Pokédex",
+      "name": "#020 Raticate"
+    },
+    {
+      "id": "dex-021-spearow",
+      "group": "National Pokédex",
+      "name": "#021 Spearow"
+    },
+    {
+      "id": "dex-022-fearow",
+      "group": "National Pokédex",
+      "name": "#022 Fearow"
+    },
+    {
+      "id": "dex-023-ekans",
+      "group": "National Pokédex",
+      "name": "#023 Ekans"
+    },
+    {
+      "id": "dex-024-arbok",
+      "group": "National Pokédex",
+      "name": "#024 Arbok"
+    },
+    {
+      "id": "dex-025-pikachu",
+      "group": "National Pokédex",
+      "name": "#025 Pikachu"
+    },
+    {
+      "id": "dex-026-raichu",
+      "group": "National Pokédex",
+      "name": "#026 Raichu"
+    },
+    {
+      "id": "dex-027-sandshrew",
+      "group": "National Pokédex",
+      "name": "#027 Sandshrew"
+    },
+    {
+      "id": "dex-028-sandslash",
+      "group": "National Pokédex",
+      "name": "#028 Sandslash"
+    },
+    {
+      "id": "dex-029-nidoranf",
+      "group": "National Pokédex",
+      "name": "#029 Nidoran♀"
+    },
+    {
+      "id": "dex-030-nidorina",
+      "group": "National Pokédex",
+      "name": "#030 Nidorina"
+    },
+    {
+      "id": "dex-031-nidoqueen",
+      "group": "National Pokédex",
+      "name": "#031 Nidoqueen"
+    },
+    {
+      "id": "dex-032-nidoranm",
+      "group": "National Pokédex",
+      "name": "#032 Nidoran♂"
+    },
+    {
+      "id": "dex-033-nidorino",
+      "group": "National Pokédex",
+      "name": "#033 Nidorino"
+    },
+    {
+      "id": "dex-034-nidoking",
+      "group": "National Pokédex",
+      "name": "#034 Nidoking"
+    },
+    {
+      "id": "dex-035-clefairy",
+      "group": "National Pokédex",
+      "name": "#035 Clefairy"
+    },
+    {
+      "id": "dex-036-clefable",
+      "group": "National Pokédex",
+      "name": "#036 Clefable"
+    },
+    {
+      "id": "dex-037-vulpix",
+      "group": "National Pokédex",
+      "name": "#037 Vulpix"
+    },
+    {
+      "id": "dex-038-ninetales",
+      "group": "National Pokédex",
+      "name": "#038 Ninetales"
+    },
+    {
+      "id": "dex-039-jigglypuff",
+      "group": "National Pokédex",
+      "name": "#039 Jigglypuff"
+    },
+    {
+      "id": "dex-040-wigglytuff",
+      "group": "National Pokédex",
+      "name": "#040 Wigglytuff"
+    },
+    {
+      "id": "dex-041-zubat",
+      "group": "National Pokédex",
+      "name": "#041 Zubat"
+    },
+    {
+      "id": "dex-042-golbat",
+      "group": "National Pokédex",
+      "name": "#042 Golbat"
+    },
+    {
+      "id": "dex-043-oddish",
+      "group": "National Pokédex",
+      "name": "#043 Oddish"
+    },
+    {
+      "id": "dex-044-gloom",
+      "group": "National Pokédex",
+      "name": "#044 Gloom"
+    },
+    {
+      "id": "dex-045-vileplume",
+      "group": "National Pokédex",
+      "name": "#045 Vileplume"
+    },
+    {
+      "id": "dex-046-paras",
+      "group": "National Pokédex",
+      "name": "#046 Paras"
+    },
+    {
+      "id": "dex-047-parasect",
+      "group": "National Pokédex",
+      "name": "#047 Parasect"
+    },
+    {
+      "id": "dex-048-venonat",
+      "group": "National Pokédex",
+      "name": "#048 Venonat"
+    },
+    {
+      "id": "dex-049-venomoth",
+      "group": "National Pokédex",
+      "name": "#049 Venomoth"
+    },
+    {
+      "id": "dex-050-diglett",
+      "group": "National Pokédex",
+      "name": "#050 Diglett"
+    },
+    {
+      "id": "dex-051-dugtrio",
+      "group": "National Pokédex",
+      "name": "#051 Dugtrio"
+    },
+    {
+      "id": "dex-052-meowth",
+      "group": "National Pokédex",
+      "name": "#052 Meowth"
+    },
+    {
+      "id": "dex-053-persian",
+      "group": "National Pokédex",
+      "name": "#053 Persian"
+    },
+    {
+      "id": "dex-054-psyduck",
+      "group": "National Pokédex",
+      "name": "#054 Psyduck"
+    },
+    {
+      "id": "dex-055-golduck",
+      "group": "National Pokédex",
+      "name": "#055 Golduck"
+    },
+    {
+      "id": "dex-056-mankey",
+      "group": "National Pokédex",
+      "name": "#056 Mankey"
+    },
+    {
+      "id": "dex-057-primeape",
+      "group": "National Pokédex",
+      "name": "#057 Primeape"
+    },
+    {
+      "id": "dex-058-growlithe",
+      "group": "National Pokédex",
+      "name": "#058 Growlithe"
+    },
+    {
+      "id": "dex-059-arcanine",
+      "group": "National Pokédex",
+      "name": "#059 Arcanine"
+    },
+    {
+      "id": "dex-060-poliwag",
+      "group": "National Pokédex",
+      "name": "#060 Poliwag"
+    },
+    {
+      "id": "dex-061-poliwhirl",
+      "group": "National Pokédex",
+      "name": "#061 Poliwhirl"
+    },
+    {
+      "id": "dex-062-poliwrath",
+      "group": "National Pokédex",
+      "name": "#062 Poliwrath"
+    },
+    {
+      "id": "dex-063-abra",
+      "group": "National Pokédex",
+      "name": "#063 Abra"
+    },
+    {
+      "id": "dex-064-kadabra",
+      "group": "National Pokédex",
+      "name": "#064 Kadabra"
+    },
+    {
+      "id": "dex-065-alakazam",
+      "group": "National Pokédex",
+      "name": "#065 Alakazam"
+    },
+    {
+      "id": "dex-066-machop",
+      "group": "National Pokédex",
+      "name": "#066 Machop"
+    },
+    {
+      "id": "dex-067-machoke",
+      "group": "National Pokédex",
+      "name": "#067 Machoke"
+    },
+    {
+      "id": "dex-068-machamp",
+      "group": "National Pokédex",
+      "name": "#068 Machamp"
+    },
+    {
+      "id": "dex-069-bellsprout",
+      "group": "National Pokédex",
+      "name": "#069 Bellsprout"
+    },
+    {
+      "id": "dex-070-weepinbell",
+      "group": "National Pokédex",
+      "name": "#070 Weepinbell"
+    },
+    {
+      "id": "dex-071-victreebel",
+      "group": "National Pokédex",
+      "name": "#071 Victreebel"
+    },
+    {
+      "id": "dex-072-tentacool",
+      "group": "National Pokédex",
+      "name": "#072 Tentacool"
+    },
+    {
+      "id": "dex-073-tentacruel",
+      "group": "National Pokédex",
+      "name": "#073 Tentacruel"
+    },
+    {
+      "id": "dex-074-geodude",
+      "group": "National Pokédex",
+      "name": "#074 Geodude"
+    },
+    {
+      "id": "dex-075-graveler",
+      "group": "National Pokédex",
+      "name": "#075 Graveler"
+    },
+    {
+      "id": "dex-076-golem",
+      "group": "National Pokédex",
+      "name": "#076 Golem"
+    },
+    {
+      "id": "dex-077-ponyta",
+      "group": "National Pokédex",
+      "name": "#077 Ponyta"
+    },
+    {
+      "id": "dex-078-rapidash",
+      "group": "National Pokédex",
+      "name": "#078 Rapidash"
+    },
+    {
+      "id": "dex-079-slowpoke",
+      "group": "National Pokédex",
+      "name": "#079 Slowpoke"
+    },
+    {
+      "id": "dex-080-slowbro",
+      "group": "National Pokédex",
+      "name": "#080 Slowbro"
+    },
+    {
+      "id": "dex-081-magnemite",
+      "group": "National Pokédex",
+      "name": "#081 Magnemite"
+    },
+    {
+      "id": "dex-082-magneton",
+      "group": "National Pokédex",
+      "name": "#082 Magneton"
+    },
+    {
+      "id": "dex-083-sirfetchd",
+      "group": "National Pokédex",
+      "name": "#083 Sirfetch’d"
+    },
+    {
+      "id": "dex-084-doduo",
+      "group": "National Pokédex",
+      "name": "#084 Doduo"
+    },
+    {
+      "id": "dex-085-dodrio",
+      "group": "National Pokédex",
+      "name": "#085 Dodrio"
+    },
+    {
+      "id": "dex-086-seel",
+      "group": "National Pokédex",
+      "name": "#086 Seel"
+    },
+    {
+      "id": "dex-087-dewgong",
+      "group": "National Pokédex",
+      "name": "#087 Dewgong"
+    },
+    {
+      "id": "dex-088-grimer",
+      "group": "National Pokédex",
+      "name": "#088 Grimer"
+    },
+    {
+      "id": "dex-089-muk",
+      "group": "National Pokédex",
+      "name": "#089 Muk"
+    },
+    {
+      "id": "dex-090-ferroseed",
+      "group": "National Pokédex",
+      "name": "#090 Ferroseed"
+    },
+    {
+      "id": "dex-091-ferrothorn",
+      "group": "National Pokédex",
+      "name": "#091 Ferrothorn"
+    },
+    {
+      "id": "dex-092-gastly",
+      "group": "National Pokédex",
+      "name": "#092 Gastly"
+    },
+    {
+      "id": "dex-093-haunter",
+      "group": "National Pokédex",
+      "name": "#093 Haunter"
+    },
+    {
+      "id": "dex-094-gengar",
+      "group": "National Pokédex",
+      "name": "#094 Gengar"
+    },
+    {
+      "id": "dex-095-onix",
+      "group": "National Pokédex",
+      "name": "#095 Onix"
+    },
+    {
+      "id": "dex-096-drowzee",
+      "group": "National Pokédex",
+      "name": "#096 Drowzee"
+    },
+    {
+      "id": "dex-097-hypno",
+      "group": "National Pokédex",
+      "name": "#097 Hypno"
+    },
+    {
+      "id": "dex-098-krabby",
+      "group": "National Pokédex",
+      "name": "#098 Krabby"
+    },
+    {
+      "id": "dex-099-kingler",
+      "group": "National Pokédex",
+      "name": "#099 Kingler"
+    },
+    {
+      "id": "dex-100-voltorb",
+      "group": "National Pokédex",
+      "name": "#100 Voltorb"
+    },
+    {
+      "id": "dex-101-electrode",
+      "group": "National Pokédex",
+      "name": "#101 Electrode"
+    },
+    {
+      "id": "dex-102-exeggcute",
+      "group": "National Pokédex",
+      "name": "#102 Exeggcute"
+    },
+    {
+      "id": "dex-103-exeggutor",
+      "group": "National Pokédex",
+      "name": "#103 Exeggutor"
+    },
+    {
+      "id": "dex-104-cubone",
+      "group": "National Pokédex",
+      "name": "#104 Cubone"
+    },
+    {
+      "id": "dex-105-marowak",
+      "group": "National Pokédex",
+      "name": "#105 Marowak"
+    },
+    {
+      "id": "dex-106-hitmonlee",
+      "group": "National Pokédex",
+      "name": "#106 Hitmonlee"
+    },
+    {
+      "id": "dex-107-hitmonchan",
+      "group": "National Pokédex",
+      "name": "#107 Hitmonchan"
+    },
+    {
+      "id": "dex-108-lickitung",
+      "group": "National Pokédex",
+      "name": "#108 Lickitung"
+    },
+    {
+      "id": "dex-109-koffing",
+      "group": "National Pokédex",
+      "name": "#109 Koffing"
+    },
+    {
+      "id": "dex-110-weezing",
+      "group": "National Pokédex",
+      "name": "#110 Weezing"
+    },
+    {
+      "id": "dex-111-rhyhorn",
+      "group": "National Pokédex",
+      "name": "#111 Rhyhorn"
+    },
+    {
+      "id": "dex-112-rhydon",
+      "group": "National Pokédex",
+      "name": "#112 Rhydon"
+    },
+    {
+      "id": "dex-113-chansey",
+      "group": "National Pokédex",
+      "name": "#113 Chansey"
+    },
+    {
+      "id": "dex-114-tangela",
+      "group": "National Pokédex",
+      "name": "#114 Tangela"
+    },
+    {
+      "id": "dex-115-kangaskhan",
+      "group": "National Pokédex",
+      "name": "#115 Kangaskhan"
+    },
+    {
+      "id": "dex-116-horsea",
+      "group": "National Pokédex",
+      "name": "#116 Horsea"
+    },
+    {
+      "id": "dex-117-seadra",
+      "group": "National Pokédex",
+      "name": "#117 Seadra"
+    },
+    {
+      "id": "dex-118-helioptile",
+      "group": "National Pokédex",
+      "name": "#118 Helioptile"
+    },
+    {
+      "id": "dex-119-heliolisk",
+      "group": "National Pokédex",
+      "name": "#119 Heliolisk"
+    },
+    {
+      "id": "dex-120-staryu",
+      "group": "National Pokédex",
+      "name": "#120 Staryu"
+    },
+    {
+      "id": "dex-121-starmie",
+      "group": "National Pokédex",
+      "name": "#121 Starmie"
+    },
+    {
+      "id": "dex-122-mrmime",
+      "group": "National Pokédex",
+      "name": "#122 Mr. Mime"
+    },
+    {
+      "id": "dex-123-scyther",
+      "group": "National Pokédex",
+      "name": "#123 Scyther"
+    },
+    {
+      "id": "dex-124-jynx",
+      "group": "National Pokédex",
+      "name": "#124 Jynx"
+    },
+    {
+      "id": "dex-125-electabuzz",
+      "group": "National Pokédex",
+      "name": "#125 Electabuzz"
+    },
+    {
+      "id": "dex-126-magmar",
+      "group": "National Pokédex",
+      "name": "#126 Magmar"
+    },
+    {
+      "id": "dex-127-pinsir",
+      "group": "National Pokédex",
+      "name": "#127 Pinsir"
+    },
+    {
+      "id": "dex-128-tauros",
+      "group": "National Pokédex",
+      "name": "#128 Tauros"
+    },
+    {
+      "id": "dex-129-magikarp",
+      "group": "National Pokédex",
+      "name": "#129 Magikarp"
+    },
+    {
+      "id": "dex-130-gyarados",
+      "group": "National Pokédex",
+      "name": "#130 Gyarados"
+    },
+    {
+      "id": "dex-131-lapras",
+      "group": "National Pokédex",
+      "name": "#131 Lapras"
+    },
+    {
+      "id": "dex-132-annihilape",
+      "group": "National Pokédex",
+      "name": "#132 Annihilape"
+    },
+    {
+      "id": "dex-133-eevee",
+      "group": "National Pokédex",
+      "name": "#133 Eevee"
+    },
+    {
+      "id": "dex-134-vaporeon",
+      "group": "National Pokédex",
+      "name": "#134 Vaporeon"
+    },
+    {
+      "id": "dex-135-jolteon",
+      "group": "National Pokédex",
+      "name": "#135 Jolteon"
+    },
+    {
+      "id": "dex-136-flareon",
+      "group": "National Pokédex",
+      "name": "#136 Flareon"
+    },
+    {
+      "id": "dex-137-porygon",
+      "group": "National Pokédex",
+      "name": "#137 Porygon"
+    },
+    {
+      "id": "dex-138-omanyte",
+      "group": "National Pokédex",
+      "name": "#138 Omanyte"
+    },
+    {
+      "id": "dex-139-omastar",
+      "group": "National Pokédex",
+      "name": "#139 Omastar"
+    },
+    {
+      "id": "dex-140-kabuto",
+      "group": "National Pokédex",
+      "name": "#140 Kabuto"
+    },
+    {
+      "id": "dex-141-kabutops",
+      "group": "National Pokédex",
+      "name": "#141 Kabutops"
+    },
+    {
+      "id": "dex-142-aerodactyl",
+      "group": "National Pokédex",
+      "name": "#142 Aerodactyl"
+    },
+    {
+      "id": "dex-143-snorlax",
+      "group": "National Pokédex",
+      "name": "#143 Snorlax"
+    },
+    {
+      "id": "dex-144-articuno",
+      "group": "National Pokédex",
+      "name": "#144 Articuno"
+    },
+    {
+      "id": "dex-145-zapdos",
+      "group": "National Pokédex",
+      "name": "#145 Zapdos"
+    },
+    {
+      "id": "dex-146-moltres",
+      "group": "National Pokédex",
+      "name": "#146 Moltres"
+    },
+    {
+      "id": "dex-147-dratini",
+      "group": "National Pokédex",
+      "name": "#147 Dratini"
+    },
+    {
+      "id": "dex-148-dragonair",
+      "group": "National Pokédex",
+      "name": "#148 Dragonair"
+    },
+    {
+      "id": "dex-149-dragonite",
+      "group": "National Pokédex",
+      "name": "#149 Dragonite"
+    },
+    {
+      "id": "dex-150-mewtwo",
+      "group": "National Pokédex",
+      "name": "#150 Mewtwo"
+    },
+    {
+      "id": "dex-151-mew",
+      "group": "National Pokédex",
+      "name": "#151 Mew"
+    },
+    {
+      "id": "dex-152-chikorita",
+      "group": "National Pokédex",
+      "name": "#152 Chikorita"
+    },
+    {
+      "id": "dex-153-bayleef",
+      "group": "National Pokédex",
+      "name": "#153 Bayleef"
+    },
+    {
+      "id": "dex-154-meganium",
+      "group": "National Pokédex",
+      "name": "#154 Meganium"
+    },
+    {
+      "id": "dex-155-cyndaquil",
+      "group": "National Pokédex",
+      "name": "#155 Cyndaquil"
+    },
+    {
+      "id": "dex-156-quilava",
+      "group": "National Pokédex",
+      "name": "#156 Quilava"
+    },
+    {
+      "id": "dex-157-typhlosion",
+      "group": "National Pokédex",
+      "name": "#157 Typhlosion"
+    },
+    {
+      "id": "dex-158-totodile",
+      "group": "National Pokédex",
+      "name": "#158 Totodile"
+    },
+    {
+      "id": "dex-159-croconaw",
+      "group": "National Pokédex",
+      "name": "#159 Croconaw"
+    },
+    {
+      "id": "dex-160-feraligatr",
+      "group": "National Pokédex",
+      "name": "#160 Feraligatr"
+    },
+    {
+      "id": "dex-161-sentret",
+      "group": "National Pokédex",
+      "name": "#161 Sentret"
+    },
+    {
+      "id": "dex-162-furret",
+      "group": "National Pokédex",
+      "name": "#162 Furret"
+    },
+    {
+      "id": "dex-163-hoothoot",
+      "group": "National Pokédex",
+      "name": "#163 Hoothoot"
+    },
+    {
+      "id": "dex-164-noctowl",
+      "group": "National Pokédex",
+      "name": "#164 Noctowl"
+    },
+    {
+      "id": "dex-165-ledyba",
+      "group": "National Pokédex",
+      "name": "#165 Ledyba"
+    },
+    {
+      "id": "dex-166-ledian",
+      "group": "National Pokédex",
+      "name": "#166 Ledian"
+    },
+    {
+      "id": "dex-167-spinarak",
+      "group": "National Pokédex",
+      "name": "#167 Spinarak"
+    },
+    {
+      "id": "dex-168-ariados",
+      "group": "National Pokédex",
+      "name": "#168 Ariados"
+    },
+    {
+      "id": "dex-169-crobat",
+      "group": "National Pokédex",
+      "name": "#169 Crobat"
+    },
+    {
+      "id": "dex-170-chinchou",
+      "group": "National Pokédex",
+      "name": "#170 Chinchou"
+    },
+    {
+      "id": "dex-171-lanturn",
+      "group": "National Pokédex",
+      "name": "#171 Lanturn"
+    },
+    {
+      "id": "dex-172-larvesta",
+      "group": "National Pokédex",
+      "name": "#172 Larvesta"
+    },
+    {
+      "id": "dex-173-burmy",
+      "group": "National Pokédex",
+      "name": "#173 Burmy"
+    },
+    {
+      "id": "dex-174-wormadam",
+      "group": "National Pokédex",
+      "name": "#174 Wormadam"
+    },
+    {
+      "id": "dex-175-togepi",
+      "group": "National Pokédex",
+      "name": "#175 Togepi"
+    },
+    {
+      "id": "dex-176-togetic",
+      "group": "National Pokédex",
+      "name": "#176 Togetic"
+    },
+    {
+      "id": "dex-177-natu",
+      "group": "National Pokédex",
+      "name": "#177 Natu"
+    },
+    {
+      "id": "dex-178-xatu",
+      "group": "National Pokédex",
+      "name": "#178 Xatu"
+    },
+    {
+      "id": "dex-179-mareep",
+      "group": "National Pokédex",
+      "name": "#179 Mareep"
+    },
+    {
+      "id": "dex-180-flaaffy",
+      "group": "National Pokédex",
+      "name": "#180 Flaaffy"
+    },
+    {
+      "id": "dex-181-ampharos",
+      "group": "National Pokédex",
+      "name": "#181 Ampharos"
+    },
+    {
+      "id": "dex-182-bellossom",
+      "group": "National Pokédex",
+      "name": "#182 Bellossom"
+    },
+    {
+      "id": "dex-183-marill",
+      "group": "National Pokédex",
+      "name": "#183 Marill"
+    },
+    {
+      "id": "dex-184-azumarill",
+      "group": "National Pokédex",
+      "name": "#184 Azumarill"
+    },
+    {
+      "id": "dex-185-sudowoodo",
+      "group": "National Pokédex",
+      "name": "#185 Sudowoodo"
+    },
+    {
+      "id": "dex-186-politoed",
+      "group": "National Pokédex",
+      "name": "#186 Politoed"
+    },
+    {
+      "id": "dex-187-hoppip",
+      "group": "National Pokédex",
+      "name": "#187 Hoppip"
+    },
+    {
+      "id": "dex-188-skiploom",
+      "group": "National Pokédex",
+      "name": "#188 Skiploom"
+    },
+    {
+      "id": "dex-189-jumpluff",
+      "group": "National Pokédex",
+      "name": "#189 Jumpluff"
+    },
+    {
+      "id": "dex-190-rockruff",
+      "group": "National Pokédex",
+      "name": "#190 Rockruff"
+    },
+    {
+      "id": "dex-191-sunkern",
+      "group": "National Pokédex",
+      "name": "#191 Sunkern"
+    },
+    {
+      "id": "dex-192-sunflora",
+      "group": "National Pokédex",
+      "name": "#192 Sunflora"
+    },
+    {
+      "id": "dex-193-yanma",
+      "group": "National Pokédex",
+      "name": "#193 Yanma"
+    },
+    {
+      "id": "dex-194-wooper",
+      "group": "National Pokédex",
+      "name": "#194 Wooper"
+    },
+    {
+      "id": "dex-195-quagsire",
+      "group": "National Pokédex",
+      "name": "#195 Quagsire"
+    },
+    {
+      "id": "dex-196-espeon",
+      "group": "National Pokédex",
+      "name": "#196 Espeon"
+    },
+    {
+      "id": "dex-197-umbreon",
+      "group": "National Pokédex",
+      "name": "#197 Umbreon"
+    },
+    {
+      "id": "dex-198-murkrow",
+      "group": "National Pokédex",
+      "name": "#198 Murkrow"
+    },
+    {
+      "id": "dex-199-slowking",
+      "group": "National Pokédex",
+      "name": "#199 Slowking"
+    },
+    {
+      "id": "dex-200-misdreavus",
+      "group": "National Pokédex",
+      "name": "#200 Misdreavus"
+    },
+    {
+      "id": "dex-201-phantump",
+      "group": "National Pokédex",
+      "name": "#201 Phantump"
+    },
+    {
+      "id": "dex-202-trevenant",
+      "group": "National Pokédex",
+      "name": "#202 Trevenant"
+    },
+    {
+      "id": "dex-203-girafarig",
+      "group": "National Pokédex",
+      "name": "#203 Girafarig"
+    },
+    {
+      "id": "dex-204-pineco",
+      "group": "National Pokédex",
+      "name": "#204 Pineco"
+    },
+    {
+      "id": "dex-205-forretress",
+      "group": "National Pokédex",
+      "name": "#205 Forretress"
+    },
+    {
+      "id": "dex-206-clodsire",
+      "group": "National Pokédex",
+      "name": "#206 Clodsire"
+    },
+    {
+      "id": "dex-207-gligar",
+      "group": "National Pokédex",
+      "name": "#207 Gligar"
+    },
+    {
+      "id": "dex-208-steelix",
+      "group": "National Pokédex",
+      "name": "#208 Steelix"
+    },
+    {
+      "id": "dex-209-rolycoly",
+      "group": "National Pokédex",
+      "name": "#209 Rolycoly"
+    },
+    {
+      "id": "dex-210-carkol",
+      "group": "National Pokédex",
+      "name": "#210 Carkol"
+    },
+    {
+      "id": "dex-211-noibat",
+      "group": "National Pokédex",
+      "name": "#211 Noibat"
+    },
+    {
+      "id": "dex-212-scizor",
+      "group": "National Pokédex",
+      "name": "#212 Scizor"
+    },
+    {
+      "id": "dex-213-shuckle",
+      "group": "National Pokédex",
+      "name": "#213 Shuckle"
+    },
+    {
+      "id": "dex-214-heracross",
+      "group": "National Pokédex",
+      "name": "#214 Heracross"
+    },
+    {
+      "id": "dex-215-sneasel",
+      "group": "National Pokédex",
+      "name": "#215 Sneasel"
+    },
+    {
+      "id": "dex-216-teddiursa",
+      "group": "National Pokédex",
+      "name": "#216 Teddiursa"
+    },
+    {
+      "id": "dex-217-ursaring",
+      "group": "National Pokédex",
+      "name": "#217 Ursaring"
+    },
+    {
+      "id": "dex-218-slugma",
+      "group": "National Pokédex",
+      "name": "#218 Slugma"
+    },
+    {
+      "id": "dex-219-magcargo",
+      "group": "National Pokédex",
+      "name": "#219 Magcargo"
+    },
+    {
+      "id": "dex-220-swinub",
+      "group": "National Pokédex",
+      "name": "#220 Swinub"
+    },
+    {
+      "id": "dex-221-piloswine",
+      "group": "National Pokédex",
+      "name": "#221 Piloswine"
+    },
+    {
+      "id": "dex-222-drilbur",
+      "group": "National Pokédex",
+      "name": "#222 Drilbur"
+    },
+    {
+      "id": "dex-223-remoraid",
+      "group": "National Pokédex",
+      "name": "#223 Remoraid"
+    },
+    {
+      "id": "dex-224-octillery",
+      "group": "National Pokédex",
+      "name": "#224 Octillery"
+    },
+    {
+      "id": "dex-225-delibird",
+      "group": "National Pokédex",
+      "name": "#225 Delibird"
+    },
+    {
+      "id": "dex-226-trubbish",
+      "group": "National Pokédex",
+      "name": "#226 Trubbish"
+    },
+    {
+      "id": "dex-227-skarmory",
+      "group": "National Pokédex",
+      "name": "#227 Skarmory"
+    },
+    {
+      "id": "dex-228-houndour",
+      "group": "National Pokédex",
+      "name": "#228 Houndour"
+    },
+    {
+      "id": "dex-229-houndoom",
+      "group": "National Pokédex",
+      "name": "#229 Houndoom"
+    },
+    {
+      "id": "dex-230-kingdra",
+      "group": "National Pokédex",
+      "name": "#230 Kingdra"
+    },
+    {
+      "id": "dex-231-phanpy",
+      "group": "National Pokédex",
+      "name": "#231 Phanpy"
+    },
+    {
+      "id": "dex-232-donphan",
+      "group": "National Pokédex",
+      "name": "#232 Donphan"
+    },
+    {
+      "id": "dex-233-porygon2",
+      "group": "National Pokédex",
+      "name": "#233 Porygon2"
+    },
+    {
+      "id": "dex-234-stantler",
+      "group": "National Pokédex",
+      "name": "#234 Stantler"
+    },
+    {
+      "id": "dex-235-dwebble",
+      "group": "National Pokédex",
+      "name": "#235 Dwebble"
+    },
+    {
+      "id": "dex-236-golett",
+      "group": "National Pokédex",
+      "name": "#236 Golett"
+    },
+    {
+      "id": "dex-237-ursaluna",
+      "group": "National Pokédex",
+      "name": "#237 Ursaluna"
+    },
+    {
+      "id": "dex-238-deino",
+      "group": "National Pokédex",
+      "name": "#238 Deino"
+    },
+    {
+      "id": "dex-239-zweilous",
+      "group": "National Pokédex",
+      "name": "#239 Zweilous"
+    },
+    {
+      "id": "dex-240-hydreigon",
+      "group": "National Pokédex",
+      "name": "#240 Hydreigon"
+    },
+    {
+      "id": "dex-241-miltank",
+      "group": "National Pokédex",
+      "name": "#241 Miltank"
+    },
+    {
+      "id": "dex-242-blissey",
+      "group": "National Pokédex",
+      "name": "#242 Blissey"
+    },
+    {
+      "id": "dex-243-raikou",
+      "group": "National Pokédex",
+      "name": "#243 Raikou"
+    },
+    {
+      "id": "dex-244-entei",
+      "group": "National Pokédex",
+      "name": "#244 Entei"
+    },
+    {
+      "id": "dex-245-suicune",
+      "group": "National Pokédex",
+      "name": "#245 Suicune"
+    },
+    {
+      "id": "dex-246-larvitar",
+      "group": "National Pokédex",
+      "name": "#246 Larvitar"
+    },
+    {
+      "id": "dex-247-pupitar",
+      "group": "National Pokédex",
+      "name": "#247 Pupitar"
+    },
+    {
+      "id": "dex-248-tyranitar",
+      "group": "National Pokédex",
+      "name": "#248 Tyranitar"
+    },
+    {
+      "id": "dex-249-lugia",
+      "group": "National Pokédex",
+      "name": "#249 Lugia"
+    },
+    {
+      "id": "dex-250-hooh",
+      "group": "National Pokédex",
+      "name": "#250 Ho-Oh"
+    },
+    {
+      "id": "dex-251-celebi",
+      "group": "National Pokédex",
+      "name": "#251 Celebi"
+    },
+    {
+      "id": "dex-252-treecko",
+      "group": "National Pokédex",
+      "name": "#252 Treecko"
+    },
+    {
+      "id": "dex-253-grovyle",
+      "group": "National Pokédex",
+      "name": "#253 Grovyle"
+    },
+    {
+      "id": "dex-254-sceptile",
+      "group": "National Pokédex",
+      "name": "#254 Sceptile"
+    },
+    {
+      "id": "dex-255-torchic",
+      "group": "National Pokédex",
+      "name": "#255 Torchic"
+    },
+    {
+      "id": "dex-256-combusken",
+      "group": "National Pokédex",
+      "name": "#256 Combusken"
+    },
+    {
+      "id": "dex-257-blaziken",
+      "group": "National Pokédex",
+      "name": "#257 Blaziken"
+    },
+    {
+      "id": "dex-258-mudkip",
+      "group": "National Pokédex",
+      "name": "#258 Mudkip"
+    },
+    {
+      "id": "dex-259-marshtomp",
+      "group": "National Pokédex",
+      "name": "#259 Marshtomp"
+    },
+    {
+      "id": "dex-260-swampert",
+      "group": "National Pokédex",
+      "name": "#260 Swampert"
+    },
+    {
+      "id": "dex-261-poochyena",
+      "group": "National Pokédex",
+      "name": "#261 Poochyena"
+    },
+    {
+      "id": "dex-262-mightyena",
+      "group": "National Pokédex",
+      "name": "#262 Mightyena"
+    },
+    {
+      "id": "dex-263-zigzagoon",
+      "group": "National Pokédex",
+      "name": "#263 Zigzagoon"
+    },
+    {
+      "id": "dex-264-linoone",
+      "group": "National Pokédex",
+      "name": "#264 Linoone"
+    },
+    {
+      "id": "dex-265-wurmple",
+      "group": "National Pokédex",
+      "name": "#265 Wurmple"
+    },
+    {
+      "id": "dex-266-silcoon",
+      "group": "National Pokédex",
+      "name": "#266 Silcoon"
+    },
+    {
+      "id": "dex-267-beautifly",
+      "group": "National Pokédex",
+      "name": "#267 Beautifly"
+    },
+    {
+      "id": "dex-268-cascoon",
+      "group": "National Pokédex",
+      "name": "#268 Cascoon"
+    },
+    {
+      "id": "dex-269-dustox",
+      "group": "National Pokédex",
+      "name": "#269 Dustox"
+    },
+    {
+      "id": "dex-270-lotad",
+      "group": "National Pokédex",
+      "name": "#270 Lotad"
+    },
+    {
+      "id": "dex-271-lombre",
+      "group": "National Pokédex",
+      "name": "#271 Lombre"
+    },
+    {
+      "id": "dex-272-ludicolo",
+      "group": "National Pokédex",
+      "name": "#272 Ludicolo"
+    },
+    {
+      "id": "dex-273-seedot",
+      "group": "National Pokédex",
+      "name": "#273 Seedot"
+    },
+    {
+      "id": "dex-274-nuzleaf",
+      "group": "National Pokédex",
+      "name": "#274 Nuzleaf"
+    },
+    {
+      "id": "dex-275-shiftry",
+      "group": "National Pokédex",
+      "name": "#275 Shiftry"
+    },
+    {
+      "id": "dex-276-taillow",
+      "group": "National Pokédex",
+      "name": "#276 Taillow"
+    },
+    {
+      "id": "dex-277-swellow",
+      "group": "National Pokédex",
+      "name": "#277 Swellow"
+    },
+    {
+      "id": "dex-278-wingull",
+      "group": "National Pokédex",
+      "name": "#278 Wingull"
+    },
+    {
+      "id": "dex-279-pelipper",
+      "group": "National Pokédex",
+      "name": "#279 Pelipper"
+    },
+    {
+      "id": "dex-280-ralts",
+      "group": "National Pokédex",
+      "name": "#280 Ralts"
+    },
+    {
+      "id": "dex-281-kirlia",
+      "group": "National Pokédex",
+      "name": "#281 Kirlia"
+    },
+    {
+      "id": "dex-282-gardevoir",
+      "group": "National Pokédex",
+      "name": "#282 Gardevoir"
+    },
+    {
+      "id": "dex-283-sandygast",
+      "group": "National Pokédex",
+      "name": "#283 Sandygast"
+    },
+    {
+      "id": "dex-284-palossand",
+      "group": "National Pokédex",
+      "name": "#284 Palossand"
+    },
+    {
+      "id": "dex-285-shroomish",
+      "group": "National Pokédex",
+      "name": "#285 Shroomish"
+    },
+    {
+      "id": "dex-286-breloom",
+      "group": "National Pokédex",
+      "name": "#286 Breloom"
+    },
+    {
+      "id": "dex-287-slakoth",
+      "group": "National Pokédex",
+      "name": "#287 Slakoth"
+    },
+    {
+      "id": "dex-288-vigoroth",
+      "group": "National Pokédex",
+      "name": "#288 Vigoroth"
+    },
+    {
+      "id": "dex-289-slaking",
+      "group": "National Pokédex",
+      "name": "#289 Slaking"
+    },
+    {
+      "id": "dex-290-tynamo",
+      "group": "National Pokédex",
+      "name": "#290 Tynamo"
+    },
+    {
+      "id": "dex-291-eelektrik",
+      "group": "National Pokédex",
+      "name": "#291 Eelektrik"
+    },
+    {
+      "id": "dex-292-eelektross",
+      "group": "National Pokédex",
+      "name": "#292 Eelektross"
+    },
+    {
+      "id": "dex-293-whismur",
+      "group": "National Pokédex",
+      "name": "#293 Whismur"
+    },
+    {
+      "id": "dex-294-loudred",
+      "group": "National Pokédex",
+      "name": "#294 Loudred"
+    },
+    {
+      "id": "dex-295-exploud",
+      "group": "National Pokédex",
+      "name": "#295 Exploud"
+    },
+    {
+      "id": "dex-296-makuhita",
+      "group": "National Pokédex",
+      "name": "#296 Makuhita"
+    },
+    {
+      "id": "dex-297-hariyama",
+      "group": "National Pokédex",
+      "name": "#297 Hariyama"
+    },
+    {
+      "id": "dex-298-golurk",
+      "group": "National Pokédex",
+      "name": "#298 Golurk"
+    },
+    {
+      "id": "dex-299-nosepass",
+      "group": "National Pokédex",
+      "name": "#299 Nosepass"
+    },
+    {
+      "id": "dex-300-sizzlipede",
+      "group": "National Pokédex",
+      "name": "#300 Sizzlipede"
+    },
+    {
+      "id": "dex-301-infernopod",
+      "group": "National Pokédex",
+      "name": "#301 Infernopod"
+    },
+    {
+      "id": "dex-302-sableye",
+      "group": "National Pokédex",
+      "name": "#302 Sableye"
+    },
+    {
+      "id": "dex-303-mawile",
+      "group": "National Pokédex",
+      "name": "#303 Mawile"
+    },
+    {
+      "id": "dex-304-aron",
+      "group": "National Pokédex",
+      "name": "#304 Aron"
+    },
+    {
+      "id": "dex-305-lairon",
+      "group": "National Pokédex",
+      "name": "#305 Lairon"
+    },
+    {
+      "id": "dex-306-aggron",
+      "group": "National Pokédex",
+      "name": "#306 Aggron"
+    },
+    {
+      "id": "dex-307-meditite",
+      "group": "National Pokédex",
+      "name": "#307 Meditite"
+    },
+    {
+      "id": "dex-308-medicham",
+      "group": "National Pokédex",
+      "name": "#308 Medicham"
+    },
+    {
+      "id": "dex-309-electrike",
+      "group": "National Pokédex",
+      "name": "#309 Electrike"
+    },
+    {
+      "id": "dex-310-manectric",
+      "group": "National Pokédex",
+      "name": "#310 Manectric"
+    },
+    {
+      "id": "dex-311-pawniard",
+      "group": "National Pokédex",
+      "name": "#311 Pawniard"
+    },
+    {
+      "id": "dex-312-bisharp",
+      "group": "National Pokédex",
+      "name": "#312 Bisharp"
+    },
+    {
+      "id": "dex-313-volbeat",
+      "group": "National Pokédex",
+      "name": "#313 Volbeat"
+    },
+    {
+      "id": "dex-314-illumise",
+      "group": "National Pokédex",
+      "name": "#314 Illumise"
+    },
+    {
+      "id": "dex-315-roselia",
+      "group": "National Pokédex",
+      "name": "#315 Roselia"
+    },
+    {
+      "id": "dex-316-gulpin",
+      "group": "National Pokédex",
+      "name": "#316 Gulpin"
+    },
+    {
+      "id": "dex-317-swalot",
+      "group": "National Pokédex",
+      "name": "#317 Swalot"
+    },
+    {
+      "id": "dex-318-carvanha",
+      "group": "National Pokédex",
+      "name": "#318 Carvanha"
+    },
+    {
+      "id": "dex-319-sharpedo",
+      "group": "National Pokédex",
+      "name": "#319 Sharpedo"
+    },
+    {
+      "id": "dex-320-salandit",
+      "group": "National Pokédex",
+      "name": "#320 Salandit"
+    },
+    {
+      "id": "dex-321-salazzle",
+      "group": "National Pokédex",
+      "name": "#321 Salazzle"
+    },
+    {
+      "id": "dex-322-numel",
+      "group": "National Pokédex",
+      "name": "#322 Numel"
+    },
+    {
+      "id": "dex-323-camerupt",
+      "group": "National Pokédex",
+      "name": "#323 Camerupt"
+    },
+    {
+      "id": "dex-324-torkoal",
+      "group": "National Pokédex",
+      "name": "#324 Torkoal"
+    },
+    {
+      "id": "dex-325-spoink",
+      "group": "National Pokédex",
+      "name": "#325 Spoink"
+    },
+    {
+      "id": "dex-326-grumpig",
+      "group": "National Pokédex",
+      "name": "#326 Grumpig"
+    },
+    {
+      "id": "dex-327-spinda",
+      "group": "National Pokédex",
+      "name": "#327 Spinda"
+    },
+    {
+      "id": "dex-328-trapinch",
+      "group": "National Pokédex",
+      "name": "#328 Trapinch"
+    },
+    {
+      "id": "dex-329-vibrava",
+      "group": "National Pokédex",
+      "name": "#329 Vibrava"
+    },
+    {
+      "id": "dex-330-flygon",
+      "group": "National Pokédex",
+      "name": "#330 Flygon"
+    },
+    {
+      "id": "dex-331-cacnea",
+      "group": "National Pokédex",
+      "name": "#331 Cacnea"
+    },
+    {
+      "id": "dex-332-cacturne",
+      "group": "National Pokédex",
+      "name": "#332 Cacturne"
+    },
+    {
+      "id": "dex-333-swablu",
+      "group": "National Pokédex",
+      "name": "#333 Swablu"
+    },
+    {
+      "id": "dex-334-altaria",
+      "group": "National Pokédex",
+      "name": "#334 Altaria"
+    },
+    {
+      "id": "dex-335-zangoose",
+      "group": "National Pokédex",
+      "name": "#335 Zangoose"
+    },
+    {
+      "id": "dex-336-seviper",
+      "group": "National Pokédex",
+      "name": "#336 Seviper"
+    },
+    {
+      "id": "dex-337-lunatone",
+      "group": "National Pokédex",
+      "name": "#337 Lunatone"
+    },
+    {
+      "id": "dex-338-solrock",
+      "group": "National Pokédex",
+      "name": "#338 Solrock"
+    },
+    {
+      "id": "dex-339-barboach",
+      "group": "National Pokédex",
+      "name": "#339 Barboach"
+    },
+    {
+      "id": "dex-340-whiscash",
+      "group": "National Pokédex",
+      "name": "#340 Whiscash"
+    },
+    {
+      "id": "dex-341-corphish",
+      "group": "National Pokédex",
+      "name": "#341 Corphish"
+    },
+    {
+      "id": "dex-342-crawdaunt",
+      "group": "National Pokédex",
+      "name": "#342 Crawdaunt"
+    },
+    {
+      "id": "dex-343-baltoy",
+      "group": "National Pokédex",
+      "name": "#343 Baltoy"
+    },
+    {
+      "id": "dex-344-claydol",
+      "group": "National Pokédex",
+      "name": "#344 Claydol"
+    },
+    {
+      "id": "dex-345-lileep",
+      "group": "National Pokédex",
+      "name": "#345 Lileep"
+    },
+    {
+      "id": "dex-346-cradily",
+      "group": "National Pokédex",
+      "name": "#346 Cradily"
+    },
+    {
+      "id": "dex-347-anorith",
+      "group": "National Pokédex",
+      "name": "#347 Anorith"
+    },
+    {
+      "id": "dex-348-armaldo",
+      "group": "National Pokédex",
+      "name": "#348 Armaldo"
+    },
+    {
+      "id": "dex-349-feebas",
+      "group": "National Pokédex",
+      "name": "#349 Feebas"
+    },
+    {
+      "id": "dex-350-milotic",
+      "group": "National Pokédex",
+      "name": "#350 Milotic"
+    },
+    {
+      "id": "dex-351-skrelp",
+      "group": "National Pokédex",
+      "name": "#351 Skrelp"
+    },
+    {
+      "id": "dex-352-dragalge",
+      "group": "National Pokédex",
+      "name": "#352 Dragalge"
+    },
+    {
+      "id": "dex-353-shuppet",
+      "group": "National Pokédex",
+      "name": "#353 Shuppet"
+    },
+    {
+      "id": "dex-354-banette",
+      "group": "National Pokédex",
+      "name": "#354 Banette"
+    },
+    {
+      "id": "dex-355-duskull",
+      "group": "National Pokédex",
+      "name": "#355 Duskull"
+    },
+    {
+      "id": "dex-356-dusclops",
+      "group": "National Pokédex",
+      "name": "#356 Dusclops"
+    },
+    {
+      "id": "dex-357-tropius",
+      "group": "National Pokédex",
+      "name": "#357 Tropius"
+    },
+    {
+      "id": "dex-358-obstagoon",
+      "group": "National Pokédex",
+      "name": "#358 Obstagoon"
+    },
+    {
+      "id": "dex-359-absol",
+      "group": "National Pokédex",
+      "name": "#359 Absol"
+    },
+    {
+      "id": "dex-360-frillish",
+      "group": "National Pokédex",
+      "name": "#360 Frillish"
+    },
+    {
+      "id": "dex-361-snorunt",
+      "group": "National Pokédex",
+      "name": "#361 Snorunt"
+    },
+    {
+      "id": "dex-362-glalie",
+      "group": "National Pokédex",
+      "name": "#362 Glalie"
+    },
+    {
+      "id": "dex-363-spheal",
+      "group": "National Pokédex",
+      "name": "#363 Spheal"
+    },
+    {
+      "id": "dex-364-sealeo",
+      "group": "National Pokédex",
+      "name": "#364 Sealeo"
+    },
+    {
+      "id": "dex-365-walrein",
+      "group": "National Pokédex",
+      "name": "#365 Walrein"
+    },
+    {
+      "id": "dex-366-jangmoo",
+      "group": "National Pokédex",
+      "name": "#366 Jangmo-o"
+    },
+    {
+      "id": "dex-367-hakamoo",
+      "group": "National Pokédex",
+      "name": "#367 Hakamo-o"
+    },
+    {
+      "id": "dex-368-kommoo",
+      "group": "National Pokédex",
+      "name": "#368 Kommo-o"
+    },
+    {
+      "id": "dex-369-relicanth",
+      "group": "National Pokédex",
+      "name": "#369 Relicanth"
+    },
+    {
+      "id": "dex-370-coalossal",
+      "group": "National Pokédex",
+      "name": "#370 Coalossal"
+    },
+    {
+      "id": "dex-371-bagon",
+      "group": "National Pokédex",
+      "name": "#371 Bagon"
+    },
+    {
+      "id": "dex-372-shelgon",
+      "group": "National Pokédex",
+      "name": "#372 Shelgon"
+    },
+    {
+      "id": "dex-373-salamence",
+      "group": "National Pokédex",
+      "name": "#373 Salamence"
+    },
+    {
+      "id": "dex-374-beldum",
+      "group": "National Pokédex",
+      "name": "#374 Beldum"
+    },
+    {
+      "id": "dex-375-metang",
+      "group": "National Pokédex",
+      "name": "#375 Metang"
+    },
+    {
+      "id": "dex-376-metagross",
+      "group": "National Pokédex",
+      "name": "#376 Metagross"
+    },
+    {
+      "id": "dex-377-regirock",
+      "group": "National Pokédex",
+      "name": "#377 Regirock"
+    },
+    {
+      "id": "dex-378-regice",
+      "group": "National Pokédex",
+      "name": "#378 Regice"
+    },
+    {
+      "id": "dex-379-registeel",
+      "group": "National Pokédex",
+      "name": "#379 Registeel"
+    },
+    {
+      "id": "dex-380-zekrom",
+      "group": "National Pokédex",
+      "name": "#380 Zekrom"
+    },
+    {
+      "id": "dex-381-latios",
+      "group": "National Pokédex",
+      "name": "#381 Latios"
+    },
+    {
+      "id": "dex-382-kyogre",
+      "group": "National Pokédex",
+      "name": "#382 Kyogre"
+    },
+    {
+      "id": "dex-383-groudon",
+      "group": "National Pokédex",
+      "name": "#383 Groudon"
+    },
+    {
+      "id": "dex-384-rayquaza",
+      "group": "National Pokédex",
+      "name": "#384 Rayquaza"
+    },
+    {
+      "id": "dex-385-jirachi",
+      "group": "National Pokédex",
+      "name": "#385 Jirachi"
+    },
+    {
+      "id": "dex-386-deoxys",
+      "group": "National Pokédex",
+      "name": "#386 Deoxys"
+    },
+    {
+      "id": "dex-387-turtwig",
+      "group": "National Pokédex",
+      "name": "#387 Turtwig"
+    },
+    {
+      "id": "dex-388-grotle",
+      "group": "National Pokédex",
+      "name": "#388 Grotle"
+    },
+    {
+      "id": "dex-389-torterra",
+      "group": "National Pokédex",
+      "name": "#389 Torterra"
+    },
+    {
+      "id": "dex-390-chimchar",
+      "group": "National Pokédex",
+      "name": "#390 Chimchar"
+    },
+    {
+      "id": "dex-391-monferno",
+      "group": "National Pokédex",
+      "name": "#391 Monferno"
+    },
+    {
+      "id": "dex-392-infernape",
+      "group": "National Pokédex",
+      "name": "#392 Infernape"
+    },
+    {
+      "id": "dex-393-piplup",
+      "group": "National Pokédex",
+      "name": "#393 Piplup"
+    },
+    {
+      "id": "dex-394-prinplup",
+      "group": "National Pokédex",
+      "name": "#394 Prinplup"
+    },
+    {
+      "id": "dex-395-empoleon",
+      "group": "National Pokédex",
+      "name": "#395 Empoleon"
+    },
+    {
+      "id": "dex-396-starly",
+      "group": "National Pokédex",
+      "name": "#396 Starly"
+    },
+    {
+      "id": "dex-397-staravia",
+      "group": "National Pokédex",
+      "name": "#397 Staravia"
+    },
+    {
+      "id": "dex-398-staraptor",
+      "group": "National Pokédex",
+      "name": "#398 Staraptor"
+    },
+    {
+      "id": "dex-399-bidoof",
+      "group": "National Pokédex",
+      "name": "#399 Bidoof"
+    },
+    {
+      "id": "dex-400-bibarel",
+      "group": "National Pokédex",
+      "name": "#400 Bibarel"
+    },
+    {
+      "id": "dex-401-nihilego",
+      "group": "National Pokédex",
+      "name": "#401 Nihilego"
+    },
+    {
+      "id": "dex-402-xurkitree",
+      "group": "National Pokédex",
+      "name": "#402 Xurkitree"
+    },
+    {
+      "id": "dex-403-shinx",
+      "group": "National Pokédex",
+      "name": "#403 Shinx"
+    },
+    {
+      "id": "dex-404-luxio",
+      "group": "National Pokédex",
+      "name": "#404 Luxio"
+    },
+    {
+      "id": "dex-405-luxray",
+      "group": "National Pokédex",
+      "name": "#405 Luxray"
+    },
+    {
+      "id": "dex-406-jellicent",
+      "group": "National Pokédex",
+      "name": "#406 Jellicent"
+    },
+    {
+      "id": "dex-407-roserade",
+      "group": "National Pokédex",
+      "name": "#407 Roserade"
+    },
+    {
+      "id": "dex-408-cranidos",
+      "group": "National Pokédex",
+      "name": "#408 Cranidos"
+    },
+    {
+      "id": "dex-409-rampardos",
+      "group": "National Pokédex",
+      "name": "#409 Rampardos"
+    },
+    {
+      "id": "dex-410-shieldon",
+      "group": "National Pokédex",
+      "name": "#410 Shieldon"
+    },
+    {
+      "id": "dex-411-bastiodon",
+      "group": "National Pokédex",
+      "name": "#411 Bastiodon"
+    },
+    {
+      "id": "dex-412-amaura",
+      "group": "National Pokédex",
+      "name": "#412 Amaura"
+    },
+    {
+      "id": "dex-413-aurorus",
+      "group": "National Pokédex",
+      "name": "#413 Aurorus"
+    },
+    {
+      "id": "dex-414-yamask",
+      "group": "National Pokédex",
+      "name": "#414 Yamask"
+    },
+    {
+      "id": "dex-415-combee",
+      "group": "National Pokédex",
+      "name": "#415 Combee"
+    },
+    {
+      "id": "dex-416-vespiquen",
+      "group": "National Pokédex",
+      "name": "#416 Vespiquen"
+    },
+    {
+      "id": "dex-417-rookidee",
+      "group": "National Pokédex",
+      "name": "#417 Rookidee"
+    },
+    {
+      "id": "dex-418-corvisqire",
+      "group": "National Pokédex",
+      "name": "#418 Corvisqire"
+    },
+    {
+      "id": "dex-419-corvinight",
+      "group": "National Pokédex",
+      "name": "#419 Corvinight"
+    },
+    {
+      "id": "dex-420-fletchling",
+      "group": "National Pokédex",
+      "name": "#420 Fletchling"
+    },
+    {
+      "id": "dex-421-flechinder",
+      "group": "National Pokédex",
+      "name": "#421 Flechinder"
+    },
+    {
+      "id": "dex-422-talonflame",
+      "group": "National Pokédex",
+      "name": "#422 Talonflame"
+    },
+    {
+      "id": "dex-423-crustle",
+      "group": "National Pokédex",
+      "name": "#423 Crustle"
+    },
+    {
+      "id": "dex-424-lycanroc",
+      "group": "National Pokédex",
+      "name": "#424 Lycanroc"
+    },
+    {
+      "id": "dex-425-drifloon",
+      "group": "National Pokédex",
+      "name": "#425 Drifloon"
+    },
+    {
+      "id": "dex-426-drifblim",
+      "group": "National Pokédex",
+      "name": "#426 Drifblim"
+    },
+    {
+      "id": "dex-427-buneary",
+      "group": "National Pokédex",
+      "name": "#427 Buneary"
+    },
+    {
+      "id": "dex-428-lopunny",
+      "group": "National Pokédex",
+      "name": "#428 Lopunny"
+    },
+    {
+      "id": "dex-429-mismagius",
+      "group": "National Pokédex",
+      "name": "#429 Mismagius"
+    },
+    {
+      "id": "dex-430-honchkrow",
+      "group": "National Pokédex",
+      "name": "#430 Honchkrow"
+    },
+    {
+      "id": "dex-431-grubbin",
+      "group": "National Pokédex",
+      "name": "#431 Grubbin"
+    },
+    {
+      "id": "dex-432-charjabug",
+      "group": "National Pokédex",
+      "name": "#432 Charjabug"
+    },
+    {
+      "id": "dex-433-vikavolt",
+      "group": "National Pokédex",
+      "name": "#433 Vikavolt"
+    },
+    {
+      "id": "dex-434-stunky",
+      "group": "National Pokédex",
+      "name": "#434 Stunky"
+    },
+    {
+      "id": "dex-435-skuntank",
+      "group": "National Pokédex",
+      "name": "#435 Skuntank"
+    },
+    {
+      "id": "dex-436-bronzor",
+      "group": "National Pokédex",
+      "name": "#436 Bronzor"
+    },
+    {
+      "id": "dex-437-bronzong",
+      "group": "National Pokédex",
+      "name": "#437 Bronzong"
+    },
+    {
+      "id": "dex-438-litwick",
+      "group": "National Pokédex",
+      "name": "#438 Litwick"
+    },
+    {
+      "id": "dex-439-lampent",
+      "group": "National Pokédex",
+      "name": "#439 Lampent"
+    },
+    {
+      "id": "dex-440-chandelure",
+      "group": "National Pokédex",
+      "name": "#440 Chandelure"
+    },
+    {
+      "id": "dex-441-cofagrigus",
+      "group": "National Pokédex",
+      "name": "#441 Cofagrigus"
+    },
+    {
+      "id": "dex-442-spiritomb",
+      "group": "National Pokédex",
+      "name": "#442 Spiritomb"
+    },
+    {
+      "id": "dex-443-gible",
+      "group": "National Pokédex",
+      "name": "#443 Gible"
+    },
+    {
+      "id": "dex-444-gabite",
+      "group": "National Pokédex",
+      "name": "#444 Gabite"
+    },
+    {
+      "id": "dex-445-garchomp",
+      "group": "National Pokédex",
+      "name": "#445 Garchomp"
+    },
+    {
+      "id": "dex-446-garbodor",
+      "group": "National Pokédex",
+      "name": "#446 Garbodor"
+    },
+    {
+      "id": "dex-447-riolu",
+      "group": "National Pokédex",
+      "name": "#447 Riolu"
+    },
+    {
+      "id": "dex-448-lucario",
+      "group": "National Pokédex",
+      "name": "#448 Lucario"
+    },
+    {
+      "id": "dex-449-hippopotas",
+      "group": "National Pokédex",
+      "name": "#449 Hippopotas"
+    },
+    {
+      "id": "dex-450-hippowdon",
+      "group": "National Pokédex",
+      "name": "#450 Hippowdon"
+    },
+    {
+      "id": "dex-451-skorupi",
+      "group": "National Pokédex",
+      "name": "#451 Skorupi"
+    },
+    {
+      "id": "dex-452-drapion",
+      "group": "National Pokédex",
+      "name": "#452 Drapion"
+    },
+    {
+      "id": "dex-453-croagunk",
+      "group": "National Pokédex",
+      "name": "#453 Croagunk"
+    },
+    {
+      "id": "dex-454-toxicroak",
+      "group": "National Pokédex",
+      "name": "#454 Toxicroak"
+    },
+    {
+      "id": "dex-455-chienpao",
+      "group": "National Pokédex",
+      "name": "#455 Chien-Pao"
+    },
+    {
+      "id": "dex-456-cubchoo",
+      "group": "National Pokédex",
+      "name": "#456 Cubchoo"
+    },
+    {
+      "id": "dex-457-beartic",
+      "group": "National Pokédex",
+      "name": "#457 Beartic"
+    },
+    {
+      "id": "dex-458-noivern",
+      "group": "National Pokédex",
+      "name": "#458 Noivern"
+    },
+    {
+      "id": "dex-459-snover",
+      "group": "National Pokédex",
+      "name": "#459 Snover"
+    },
+    {
+      "id": "dex-460-abomasnow",
+      "group": "National Pokédex",
+      "name": "#460 Abomasnow"
+    },
+    {
+      "id": "dex-461-weavile",
+      "group": "National Pokédex",
+      "name": "#461 Weavile"
+    },
+    {
+      "id": "dex-462-magnezone",
+      "group": "National Pokédex",
+      "name": "#462 Magnezone"
+    },
+    {
+      "id": "dex-463-lickilicky",
+      "group": "National Pokédex",
+      "name": "#463 Lickilicky"
+    },
+    {
+      "id": "dex-464-rhyperior",
+      "group": "National Pokédex",
+      "name": "#464 Rhyperior"
+    },
+    {
+      "id": "dex-465-tangrowth",
+      "group": "National Pokédex",
+      "name": "#465 Tangrowth"
+    },
+    {
+      "id": "dex-466-electivire",
+      "group": "National Pokédex",
+      "name": "#466 Electivire"
+    },
+    {
+      "id": "dex-467-magmortar",
+      "group": "National Pokédex",
+      "name": "#467 Magmortar"
+    },
+    {
+      "id": "dex-468-togekiss",
+      "group": "National Pokédex",
+      "name": "#468 Togekiss"
+    },
+    {
+      "id": "dex-469-yanmega",
+      "group": "National Pokédex",
+      "name": "#469 Yanmega"
+    },
+    {
+      "id": "dex-470-leafeon",
+      "group": "National Pokédex",
+      "name": "#470 Leafeon"
+    },
+    {
+      "id": "dex-471-glaceon",
+      "group": "National Pokédex",
+      "name": "#471 Glaceon"
+    },
+    {
+      "id": "dex-472-gliscor",
+      "group": "National Pokédex",
+      "name": "#472 Gliscor"
+    },
+    {
+      "id": "dex-473-mamoswine",
+      "group": "National Pokédex",
+      "name": "#473 Mamoswine"
+    },
+    {
+      "id": "dex-474-porygonz",
+      "group": "National Pokédex",
+      "name": "#474 Porygon-z"
+    },
+    {
+      "id": "dex-475-gallade",
+      "group": "National Pokédex",
+      "name": "#475 Gallade"
+    },
+    {
+      "id": "dex-476-probopass",
+      "group": "National Pokédex",
+      "name": "#476 Probopass"
+    },
+    {
+      "id": "dex-477-dusknoir",
+      "group": "National Pokédex",
+      "name": "#477 Dusknoir"
+    },
+    {
+      "id": "dex-478-volcarona",
+      "group": "National Pokédex",
+      "name": "#478 Volcarona"
+    },
+    {
+      "id": "dex-479-rotom",
+      "group": "National Pokédex",
+      "name": "#479 Rotom"
+    },
+    {
+      "id": "dex-480-sandile",
+      "group": "National Pokédex",
+      "name": "#480 Sandile"
+    },
+    {
+      "id": "dex-481-krokorok",
+      "group": "National Pokédex",
+      "name": "#481 Krokorok"
+    },
+    {
+      "id": "dex-482-krookodile",
+      "group": "National Pokédex",
+      "name": "#482 Krookodile"
+    },
+    {
+      "id": "dex-483-dialga",
+      "group": "National Pokédex",
+      "name": "#483 Dialga"
+    },
+    {
+      "id": "dex-484-palkia",
+      "group": "National Pokédex",
+      "name": "#484 Palkia"
+    },
+    {
+      "id": "dex-485-heatran",
+      "group": "National Pokédex",
+      "name": "#485 Heatran"
+    },
+    {
+      "id": "dex-486-genesect",
+      "group": "National Pokédex",
+      "name": "#486 Genesect"
+    },
+    {
+      "id": "dex-487-giratina",
+      "group": "National Pokédex",
+      "name": "#487 Giratina"
+    },
+    {
+      "id": "dex-488-marshadow",
+      "group": "National Pokédex",
+      "name": "#488 Marshadow"
+    },
+    {
+      "id": "dex-489-excadrill",
+      "group": "National Pokédex",
+      "name": "#489 Excadrill"
+    },
+    {
+      "id": "dex-490-diancie",
+      "group": "National Pokédex",
+      "name": "#490 Diancie"
+    },
+    {
+      "id": "dex-491-darkrai",
+      "group": "National Pokédex",
+      "name": "#491 Darkrai"
+    },
+    {
+      "id": "dex-492-shaymin",
+      "group": "National Pokédex",
+      "name": "#492 Shaymin"
+    },
+    {
+      "id": "dex-493-arceus",
+      "group": "National Pokédex",
+      "name": "#493 Arceus"
+    },
+    {
+      "id": "rematch-565",
+      "group": "Redux postgame",
+      "name": "Hennus · Charizard lead",
+      "steps": [
+        "p01-creator-win-565"
+      ]
+    },
+    {
+      "id": "rematch-785",
+      "group": "Redux postgame",
+      "name": "Hennus · Tyranitar lead",
+      "steps": [
+        "p01-creator-win-785"
+      ]
+    },
+    {
+      "id": "rematch-866",
+      "group": "Redux postgame",
+      "name": "Aaron · Armaldo lead",
+      "steps": [
+        "p02-league-win-866"
+      ]
+    },
+    {
+      "id": "rematch-791",
+      "group": "Redux postgame",
+      "name": "Aaron · Parasect lead",
+      "steps": [
+        "p02-league-win-791"
+      ]
+    },
+    {
+      "id": "rematch-867",
+      "group": "Redux postgame",
+      "name": "Bertha · Claydol lead",
+      "steps": [
+        "p02-league-win-867"
+      ]
+    },
+    {
+      "id": "rematch-787",
+      "group": "Redux postgame",
+      "name": "Bertha · Donphan lead",
+      "steps": [
+        "p02-league-win-787"
+      ]
+    },
+    {
+      "id": "rematch-868",
+      "group": "Redux postgame",
+      "name": "Flint · Torkoal lead",
+      "steps": [
+        "p02-league-win-868"
+      ]
+    },
+    {
+      "id": "rematch-788",
+      "group": "Redux postgame",
+      "name": "Flint · Tropius lead",
+      "steps": [
+        "p02-league-win-788"
+      ]
+    },
+    {
+      "id": "rematch-869",
+      "group": "Redux postgame",
+      "name": "Lucian · Xatu lead",
+      "steps": [
+        "p02-league-win-869"
+      ]
+    },
+    {
+      "id": "rematch-789",
+      "group": "Redux postgame",
+      "name": "Lucian · Espeon lead",
+      "steps": [
+        "p02-league-win-789"
+      ]
+    },
+    {
+      "id": "rematch-870",
+      "group": "Redux postgame",
+      "name": "Cynthia · Salamence lead",
+      "steps": [
+        "p02-league-win-870"
+      ]
+    },
+    {
+      "id": "rematch-790",
+      "group": "Redux postgame",
+      "name": "Cynthia · Garchomp lead",
+      "steps": [
+        "p02-league-win-790"
+      ]
+    },
+    {
+      "id": "rematch-792",
+      "group": "Redux postgame",
+      "name": "Roark · Electrode lead",
+      "steps": [
+        "p03-leaders-win-792"
+      ]
+    },
+    {
+      "id": "rematch-793",
+      "group": "Redux postgame",
+      "name": "Gardenia · Exeggutor lead",
+      "steps": [
+        "p03-leaders-win-793"
+      ]
+    },
+    {
+      "id": "rematch-794",
+      "group": "Redux postgame",
+      "name": "Fantina · Mismagius lead",
+      "steps": [
+        "p03-leaders-win-794"
+      ]
+    },
+    {
+      "id": "rematch-795",
+      "group": "Redux postgame",
+      "name": "Maylene · Machamp lead",
+      "steps": [
+        "p03-leaders-win-795"
+      ]
+    },
+    {
+      "id": "rematch-796",
+      "group": "Redux postgame",
+      "name": "Wake · Ludicolo lead",
+      "steps": [
+        "p03-leaders-win-796"
+      ]
+    },
+    {
+      "id": "rematch-797",
+      "group": "Redux postgame",
+      "name": "Byron · Bronzong lead",
+      "steps": [
+        "p03-leaders-win-797"
+      ]
+    },
+    {
+      "id": "rematch-798",
+      "group": "Redux postgame",
+      "name": "Candice · Mamoswine lead",
+      "steps": [
+        "p03-leaders-win-798"
+      ]
+    },
+    {
+      "id": "rematch-799",
+      "group": "Redux postgame",
+      "name": "Volkner · Camerupt lead",
+      "steps": [
+        "p03-leaders-win-799"
+      ]
+    },
+    {
+      "id": "rematch-800",
+      "group": "Redux postgame",
+      "name": "Mars · Shuckle lead",
+      "steps": [
+        "p04-galactic-win-800"
+      ]
+    },
+    {
+      "id": "rematch-801",
+      "group": "Redux postgame",
+      "name": "Jupiter · Kangaskhan lead",
+      "steps": [
+        "p04-galactic-win-801"
+      ]
+    },
+    {
+      "id": "rematch-802",
+      "group": "Redux postgame",
+      "name": "Saturn · Pelipper lead",
+      "steps": [
+        "p04-galactic-win-802"
+      ]
+    },
+    {
+      "id": "rematch-803",
+      "group": "Redux postgame",
+      "name": "Cyrus · Hippowdon lead",
+      "steps": [
+        "p04-galactic-win-803"
+      ]
+    },
+    {
+      "id": "contest-cool-normal",
+      "group": "Contest ribbons",
+      "name": "Cool · Normal",
+      "steps": [
+        "p05-contests-cool-normal"
+      ]
+    },
+    {
+      "id": "contest-cool-great",
+      "group": "Contest ribbons",
+      "name": "Cool · Great",
+      "steps": [
+        "p05-contests-cool-great"
+      ]
+    },
+    {
+      "id": "contest-cool-ultra",
+      "group": "Contest ribbons",
+      "name": "Cool · Ultra",
+      "steps": [
+        "p05-contests-cool-ultra"
+      ]
+    },
+    {
+      "id": "contest-cool-master",
+      "group": "Contest ribbons",
+      "name": "Cool · Master",
+      "steps": [
+        "p05-contests-cool"
+      ]
+    },
+    {
+      "id": "contest-beauty-normal",
+      "group": "Contest ribbons",
+      "name": "Beauty · Normal",
+      "steps": [
+        "p05-contests-beauty-normal"
+      ]
+    },
+    {
+      "id": "contest-beauty-great",
+      "group": "Contest ribbons",
+      "name": "Beauty · Great",
+      "steps": [
+        "p05-contests-beauty-great"
+      ]
+    },
+    {
+      "id": "contest-beauty-ultra",
+      "group": "Contest ribbons",
+      "name": "Beauty · Ultra",
+      "steps": [
+        "p05-contests-beauty-ultra"
+      ]
+    },
+    {
+      "id": "contest-beauty-master",
+      "group": "Contest ribbons",
+      "name": "Beauty · Master",
+      "steps": [
+        "p05-contests-beauty"
+      ]
+    },
+    {
+      "id": "contest-cute-normal",
+      "group": "Contest ribbons",
+      "name": "Cute · Normal",
+      "steps": [
+        "p05-contests-cute-normal"
+      ]
+    },
+    {
+      "id": "contest-cute-great",
+      "group": "Contest ribbons",
+      "name": "Cute · Great",
+      "steps": [
+        "p05-contests-cute-great"
+      ]
+    },
+    {
+      "id": "contest-cute-ultra",
+      "group": "Contest ribbons",
+      "name": "Cute · Ultra",
+      "steps": [
+        "p05-contests-cute-ultra"
+      ]
+    },
+    {
+      "id": "contest-cute-master",
+      "group": "Contest ribbons",
+      "name": "Cute · Master",
+      "steps": [
+        "p05-contests-cute"
+      ]
+    },
+    {
+      "id": "contest-smart-normal",
+      "group": "Contest ribbons",
+      "name": "Smart · Normal",
+      "steps": [
+        "p05-contests-smart-normal"
+      ]
+    },
+    {
+      "id": "contest-smart-great",
+      "group": "Contest ribbons",
+      "name": "Smart · Great",
+      "steps": [
+        "p05-contests-smart-great"
+      ]
+    },
+    {
+      "id": "contest-smart-ultra",
+      "group": "Contest ribbons",
+      "name": "Smart · Ultra",
+      "steps": [
+        "p05-contests-smart-ultra"
+      ]
+    },
+    {
+      "id": "contest-smart-master",
+      "group": "Contest ribbons",
+      "name": "Smart · Master",
+      "steps": [
+        "p05-contests-smart"
+      ]
+    },
+    {
+      "id": "contest-tough-normal",
+      "group": "Contest ribbons",
+      "name": "Tough · Normal",
+      "steps": [
+        "p05-contests-tough-normal"
+      ]
+    },
+    {
+      "id": "contest-tough-great",
+      "group": "Contest ribbons",
+      "name": "Tough · Great",
+      "steps": [
+        "p05-contests-tough-great"
+      ]
+    },
+    {
+      "id": "contest-tough-ultra",
+      "group": "Contest ribbons",
+      "name": "Tough · Ultra",
+      "steps": [
+        "p05-contests-tough-ultra"
+      ]
+    },
+    {
+      "id": "contest-tough-master",
+      "group": "Contest ribbons",
+      "name": "Tough · Master",
+      "steps": [
+        "p05-contests-tough"
+      ]
+    },
+    {
+      "id": "print-tower-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Tower Silver Print (Palmer)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-tower-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Tower Gold Print (Palmer)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-factory-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Factory Silver Print (Thorton)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-factory-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Factory Gold Print (Thorton)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-arcade-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Arcade Silver Print (Dahlia)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-arcade-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Arcade Gold Print (Dahlia)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-castle-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Castle Silver Print (Darach)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-castle-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Castle Gold Print (Darach)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-hall-silver",
+      "group": "Battle Frontier prints",
+      "name": "Battle Hall Silver Print (Argenta)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "print-hall-gold",
+      "group": "Battle Frontier prints",
+      "name": "Battle Hall Gold Print (Argenta)",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "star-hall-of-fame",
+      "group": "Trainer Card stars",
+      "name": "Enter the Hall of Fame",
+      "steps": [
+        "s41-redux-battle"
+      ]
+    },
+    {
+      "id": "star-national-dex",
+      "group": "Trainer Card stars",
+      "name": "Complete the National Pokédex",
+      "steps": [
+        "p06-records-dex"
+      ]
+    },
+    {
+      "id": "star-super-contest",
+      "group": "Trainer Card stars",
+      "name": "Win a Master Rank Super Contest",
+      "steps": [
+        "p05-contests-cool"
+      ]
+    },
+    {
+      "id": "star-underground-flag",
+      "group": "Trainer Card stars",
+      "name": "Raise the Underground flag to Platinum",
+      "excluded": "Requires other players for flag captures."
+    },
+    {
+      "id": "star-battle-tower",
+      "group": "Trainer Card stars",
+      "name": "Win 100 Battle Tower battles in a row",
+      "excluded": "The Snowpoint ferry NPC and its departure prompt are absent from the v4.0 HC town data. No supported path to the Battle Frontier was found."
+    },
+    {
+      "id": "fight-01",
+      "group": "Story battles",
+      "name": "First rival team · Lv. 10",
+      "steps": [
+        "s01-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-02",
+      "group": "Story battles",
+      "name": "Roark · Lv. 16",
+      "steps": [
+        "s02-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-03",
+      "group": "Story battles",
+      "name": "Byron’s first team · Lv. 18",
+      "steps": [
+        "s03-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-04",
+      "group": "Story battles",
+      "name": "Mars · Lv. 20",
+      "steps": [
+        "s04-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-05",
+      "group": "Story battles",
+      "name": "Aaron · Lv. 22",
+      "steps": [
+        "s05-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-06",
+      "group": "Story battles",
+      "name": "Gardenia · Lv. 25",
+      "steps": [
+        "s06-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-07",
+      "group": "Story battles",
+      "name": "Jupiter · Lv. 28",
+      "steps": [
+        "s07-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-08",
+      "group": "Story battles",
+      "name": "Bertha · Lv. 30",
+      "steps": [
+        "s08-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-09",
+      "group": "Story battles",
+      "name": "Fantina · Lv. 32",
+      "steps": [
+        "s09-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-10",
+      "group": "Story battles",
+      "name": "Second rival team · Lv. 34",
+      "steps": [
+        "s10-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-11",
+      "group": "Story battles",
+      "name": "Candice’s first team · Lv. 36",
+      "steps": [
+        "s11-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-12",
+      "group": "Story battles",
+      "name": "Flint · Lv. 38",
+      "steps": [
+        "s12-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-13",
+      "group": "Story battles",
+      "name": "Maylene · Lv. 40",
+      "steps": [
+        "s13-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-14",
+      "group": "Story battles",
+      "name": "Volkner’s first team · Lv. 42",
+      "steps": [
+        "s14-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-15",
+      "group": "Story battles",
+      "name": "Third rival team · Lv. 44",
+      "steps": [
+        "s15-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-16",
+      "group": "Story battles",
+      "name": "Crasher Wake · Lv. 46",
+      "steps": [
+        "s16-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-17",
+      "group": "Story battles",
+      "name": "Cynthia’s first team · Lv. 48",
+      "steps": [
+        "s17-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-18",
+      "group": "Story battles",
+      "name": "Lucian · Lv. 50",
+      "steps": [
+        "s18-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-19",
+      "group": "Story battles",
+      "name": "Cyrus · Lv. 52",
+      "steps": [
+        "s19-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-20",
+      "group": "Story battles",
+      "name": "Fourth rival team · Lv. 55",
+      "steps": [
+        "s20-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-21",
+      "group": "Story battles",
+      "name": "Fantina’s second team · Lv. 57",
+      "steps": [
+        "s21-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-22",
+      "group": "Story battles",
+      "name": "Byron’s second team · Lv. 59",
+      "steps": [
+        "s22-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-23",
+      "group": "Story battles",
+      "name": "Saturn · Lv. 61",
+      "steps": [
+        "s23-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-24",
+      "group": "Story battles",
+      "name": "Mars returns · Lv. 63",
+      "steps": [
+        "s24-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-25",
+      "group": "Story battles",
+      "name": "Maylene returns · Lv. 66",
+      "steps": [
+        "s25-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-26",
+      "group": "Story battles",
+      "name": "Candice · Lv. 68",
+      "steps": [
+        "s26-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-27",
+      "group": "Story battles",
+      "name": "Saturn returns · Lv. 71",
+      "steps": [
+        "s27-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-28",
+      "group": "Story battles",
+      "name": "Cyrus returns · Lv. 73",
+      "steps": [
+        "s28-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-29",
+      "group": "Story battles",
+      "name": "Roark returns · Lv. 75",
+      "steps": [
+        "s29-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-30",
+      "group": "Story battles",
+      "name": "Jupiter and Mars · Lv. 78",
+      "steps": [
+        "s30-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-31",
+      "group": "Story battles",
+      "name": "Cyrus at the portal · Lv. 81",
+      "steps": [
+        "s31-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-32",
+      "group": "Story battles",
+      "name": "Gardenia returns · Lv. 83",
+      "steps": [
+        "s32-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-33",
+      "group": "Story battles",
+      "name": "Volkner · Lv. 85",
+      "steps": [
+        "s33-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-34",
+      "group": "Story battles",
+      "name": "Wake at Victory Road · Lv. 88",
+      "steps": [
+        "s34-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-35",
+      "group": "Story battles",
+      "name": "The Professors · Lv. 95",
+      "steps": [
+        "s35-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-36",
+      "group": "Story battles",
+      "name": "Fifth rival team · Lv. 98",
+      "steps": [
+        "s36-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-37",
+      "group": "Story battles",
+      "name": "Aaron returns · Lv. 100",
+      "steps": [
+        "s37-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-38",
+      "group": "Story battles",
+      "name": "Bertha returns · Lv. 100",
+      "steps": [
+        "s38-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-39",
+      "group": "Story battles",
+      "name": "Flint returns · Lv. 100",
+      "steps": [
+        "s39-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-40",
+      "group": "Story battles",
+      "name": "Lucian returns · Lv. 100",
+      "steps": [
+        "s40-redux-battle"
+      ]
+    },
+    {
+      "id": "fight-41",
+      "group": "Story battles",
+      "name": "Cynthia’s final team · Lv. 100",
+      "steps": [
+        "s41-redux-battle"
+      ]
+    },
+    {
+      "id": "tm01",
+      "group": "Technical Machines",
+      "name": "TM01 Body Slam",
+      "steps": [
+        "s27-redux-return-rockclimb"
+      ]
+    },
+    {
+      "id": "tm02",
+      "group": "Technical Machines",
+      "name": "TM02 Giga Impact",
+      "steps": [
+        "s27-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm03",
+      "group": "Technical Machines",
+      "name": "TM03 Foul Water",
+      "steps": [
+        "s17-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm04",
+      "group": "Technical Machines",
+      "name": "TM04 Scam",
+      "steps": [
+        "s01-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm05",
+      "group": "Technical Machines",
+      "name": "TM05 Hyper Beam",
+      "steps": [
+        "s34-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm06",
+      "group": "Technical Machines",
+      "name": "TM06 Mud-Slap",
+      "steps": [
+        "s01-redux-catch-07"
+      ]
+    },
+    {
+      "id": "tm07",
+      "group": "Technical Machines",
+      "name": "TM07 Brave Bird",
+      "steps": [
+        "s27-redux-return-rockclimb"
+      ]
+    },
+    {
+      "id": "tm08",
+      "group": "Technical Machines",
+      "name": "TM08 Rapid Spin",
+      "steps": [
+        "s01-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm09",
+      "group": "Technical Machines",
+      "name": "TM09 Nasty Plot",
+      "steps": [
+        "s25-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm10",
+      "group": "Technical Machines",
+      "name": "TM10 Agility",
+      "steps": [
+        "s12-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm11",
+      "group": "Technical Machines",
+      "name": "TM11 H2O Absorption",
+      "steps": [
+        "s06-redux-reward"
+      ]
+    },
+    {
+      "id": "tm12",
+      "group": "Technical Machines",
+      "name": "TM12 Aurora Beam",
+      "steps": [
+        "s06-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm13",
+      "group": "Technical Machines",
+      "name": "TM13 Reflect",
+      "steps": [
+        "s05-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm14",
+      "group": "Technical Machines",
+      "name": "TM14 Cross Poison",
+      "steps": [
+        "s14-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm15",
+      "group": "Technical Machines",
+      "name": "TM15 Shock Wave",
+      "steps": [
+        "s11-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm16",
+      "group": "Technical Machines",
+      "name": "TM16 Shadow Punch",
+      "steps": [
+        "s11-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm17",
+      "group": "Technical Machines",
+      "name": "TM17 Toxic",
+      "steps": [
+        "s25-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm18",
+      "group": "Technical Machines",
+      "name": "TM18 Draco Meteor",
+      "steps": [
+        "s27-redux-return-rockclimb"
+      ]
+    },
+    {
+      "id": "tm19",
+      "group": "Technical Machines",
+      "name": "TM19 Slack Off",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm20",
+      "group": "Technical Machines",
+      "name": "TM20 Haze",
+      "steps": [
+        "s02-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm21",
+      "group": "Technical Machines",
+      "name": "TM21 Light Screen",
+      "steps": [
+        "s05-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm22",
+      "group": "Technical Machines",
+      "name": "TM22 Tailwind",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm23",
+      "group": "Technical Machines",
+      "name": "TM23 Dark Pulse",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm24",
+      "group": "Technical Machines",
+      "name": "TM24 Drill Run",
+      "steps": [
+        "s11-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm25",
+      "group": "Technical Machines",
+      "name": "TM25 Natural Gift",
+      "steps": [
+        "s14-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm26",
+      "group": "Technical Machines",
+      "name": "TM26 Braindrain",
+      "steps": [
+        "s06-redux-reward"
+      ]
+    },
+    {
+      "id": "tm27",
+      "group": "Technical Machines",
+      "name": "TM27 Seismic Toss",
+      "steps": [
+        "s01-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm28",
+      "group": "Technical Machines",
+      "name": "TM28 Swords Dance",
+      "steps": [
+        "s25-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm29",
+      "group": "Technical Machines",
+      "name": "TM29 Barrier",
+      "steps": [
+        "s11-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm30",
+      "group": "Technical Machines",
+      "name": "TM30 Zen Headbutt",
+      "steps": [
+        "s27-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm31",
+      "group": "Technical Machines",
+      "name": "TM31 Calm Mind",
+      "steps": [
+        "s12-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm32",
+      "group": "Technical Machines",
+      "name": "TM32 DragonBreath",
+      "steps": [
+        "s02-redux-catch-09"
+      ]
+    },
+    {
+      "id": "tm33",
+      "group": "Technical Machines",
+      "name": "TM33 Magical Leaf",
+      "steps": [
+        "s06-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm34",
+      "group": "Technical Machines",
+      "name": "TM34 Aerial Ace",
+      "steps": [
+        "s07-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm35",
+      "group": "Technical Machines",
+      "name": "TM35 Amnesia",
+      "steps": [
+        "s11-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm36",
+      "group": "Technical Machines",
+      "name": "TM36 Thunder Wave",
+      "steps": [
+        "s27-redux-return-rockclimb"
+      ]
+    },
+    {
+      "id": "tm37",
+      "group": "Technical Machines",
+      "name": "TM37 Hail",
+      "steps": [
+        "s01-redux-catch-07"
+      ]
+    },
+    {
+      "id": "tm38",
+      "group": "Technical Machines",
+      "name": "TM38 Signal Beam",
+      "steps": [
+        "s07-redux-reward"
+      ]
+    },
+    {
+      "id": "tm39",
+      "group": "Technical Machines",
+      "name": "TM39 Sludge",
+      "steps": [
+        "s03-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm40",
+      "group": "Technical Machines",
+      "name": "TM40 Bulk Up",
+      "steps": [
+        "s12-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm41",
+      "group": "Technical Machines",
+      "name": "TM41 Flare Blitz",
+      "steps": [
+        "s17-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm42",
+      "group": "Technical Machines",
+      "name": "TM42 Tectonic Shift",
+      "steps": [
+        "s27-redux-return-rockclimb"
+      ]
+    },
+    {
+      "id": "tm43",
+      "group": "Technical Machines",
+      "name": "TM43 Flame Charge",
+      "steps": [
+        "s08-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm44",
+      "group": "Technical Machines",
+      "name": "TM44 Will-O-Wisp",
+      "steps": [
+        "s27-redux-return-rockclimb"
+      ]
+    },
+    {
+      "id": "tm45",
+      "group": "Technical Machines",
+      "name": "TM45 U-turn",
+      "steps": [
+        "s08-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm46",
+      "group": "Technical Machines",
+      "name": "TM46 Sandstorm",
+      "steps": [
+        "s02-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm47",
+      "group": "Technical Machines",
+      "name": "TM47 Rock Tomb",
+      "steps": [
+        "s03-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm48",
+      "group": "Technical Machines",
+      "name": "TM48 Power Gem",
+      "steps": [
+        "s30-redux-catch-64"
+      ]
+    },
+    {
+      "id": "tm49",
+      "group": "Technical Machines",
+      "name": "TM49 Power Whip",
+      "steps": [
+        "s25-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm50",
+      "group": "Technical Machines",
+      "name": "TM50 Stone Edge",
+      "steps": [
+        "s34-redux-return-waterfall"
+      ]
+    },
+    {
+      "id": "tm51",
+      "group": "Technical Machines",
+      "name": "TM51 Knock Off",
+      "steps": [
+        "s16-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm52",
+      "group": "Technical Machines",
+      "name": "TM52 Brick Break",
+      "steps": [
+        "s16-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm53",
+      "group": "Technical Machines",
+      "name": "TM53 Blast Burn",
+      "steps": [
+        "s32-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm54",
+      "group": "Technical Machines",
+      "name": "TM54 Wish",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm55",
+      "group": "Technical Machines",
+      "name": "TM55 Scald",
+      "steps": [
+        "s16-redux-reward"
+      ]
+    },
+    {
+      "id": "tm56",
+      "group": "Technical Machines",
+      "name": "TM56 Hydro Cannon",
+      "steps": [
+        "s34-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm57",
+      "group": "Technical Machines",
+      "name": "TM57 Charge Beam",
+      "steps": [
+        "s33-redux-reward"
+      ]
+    },
+    {
+      "id": "tm58",
+      "group": "Technical Machines",
+      "name": "TM58 Bug Buzz",
+      "steps": [
+        "s27-redux-return-rockclimb"
+      ]
+    },
+    {
+      "id": "tm59",
+      "group": "Technical Machines",
+      "name": "TM59 Frenzy Plant",
+      "steps": [
+        "s32-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm60",
+      "group": "Technical Machines",
+      "name": "TM60 Drain Punch",
+      "steps": [
+        "s13-redux-reward"
+      ]
+    },
+    {
+      "id": "tm61",
+      "group": "Technical Machines",
+      "name": "TM61 Earthquake",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm62",
+      "group": "Technical Machines",
+      "name": "TM62 Ominous Wind",
+      "steps": [
+        "s09-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm63",
+      "group": "Technical Machines",
+      "name": "TM63 Shadow Ball",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm64",
+      "group": "Technical Machines",
+      "name": "TM64 Psychic",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm65",
+      "group": "Technical Machines",
+      "name": "TM65 Shadow Claw",
+      "steps": [
+        "s09-redux-reward"
+      ]
+    },
+    {
+      "id": "tm66",
+      "group": "Technical Machines",
+      "name": "TM66 Silver Wind",
+      "steps": [
+        "s09-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm67",
+      "group": "Technical Machines",
+      "name": "TM67 Rain Dance",
+      "steps": [
+        "s02-redux-catch-09"
+      ]
+    },
+    {
+      "id": "tm68",
+      "group": "Technical Machines",
+      "name": "TM68 Thunderbolt",
+      "steps": [
+        "s14-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm69",
+      "group": "Technical Machines",
+      "name": "TM69 Volt Tackle",
+      "steps": [
+        "s18-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm70",
+      "group": "Technical Machines",
+      "name": "TM70 AncientPower",
+      "steps": [
+        "s08-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm71",
+      "group": "Technical Machines",
+      "name": "TM71 Astonish",
+      "steps": [
+        "s01-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm72",
+      "group": "Technical Machines",
+      "name": "TM72 Ice Burn",
+      "steps": [
+        "s26-redux-reward"
+      ]
+    },
+    {
+      "id": "tm73",
+      "group": "Technical Machines",
+      "name": "TM73 Pluck",
+      "steps": [
+        "s01-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm74",
+      "group": "Technical Machines",
+      "name": "TM74 Ice Beam",
+      "steps": [
+        "s14-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm75",
+      "group": "Technical Machines",
+      "name": "TM75 Flamethrower",
+      "steps": [
+        "s14-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm76",
+      "group": "Technical Machines",
+      "name": "TM76 Stealth Rock",
+      "steps": [
+        "s02-redux-reward"
+      ]
+    },
+    {
+      "id": "tm77",
+      "group": "Technical Machines",
+      "name": "TM77 Volt Switch",
+      "steps": [
+        "s08-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm78",
+      "group": "Technical Machines",
+      "name": "TM78 Magnet Bomb",
+      "steps": [
+        "s18-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm79",
+      "group": "Technical Machines",
+      "name": "TM79 Focus Blast",
+      "steps": [
+        "s27-redux-return-rockclimb"
+      ]
+    },
+    {
+      "id": "tm80",
+      "group": "Technical Machines",
+      "name": "TM80 Iron Head",
+      "steps": [
+        "s11-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm81",
+      "group": "Technical Machines",
+      "name": "TM81 Giga Drain",
+      "steps": [
+        "s20-redux-coast-items"
+      ]
+    },
+    {
+      "id": "tm82",
+      "group": "Technical Machines",
+      "name": "TM82 Draconic Slam",
+      "steps": [
+        "s13-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm83",
+      "group": "Technical Machines",
+      "name": "TM83 Sludge Bomb",
+      "steps": [
+        "s17-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm84",
+      "group": "Technical Machines",
+      "name": "TM84 Heat Wave",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm85",
+      "group": "Technical Machines",
+      "name": "TM85 Freeze Strike",
+      "steps": [
+        "s21-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm86",
+      "group": "Technical Machines",
+      "name": "TM86 Grass Knot",
+      "steps": [
+        "s06-redux-reward"
+      ]
+    },
+    {
+      "id": "tm87",
+      "group": "Technical Machines",
+      "name": "TM87 Dragon Rage",
+      "steps": [
+        "s20-redux-return-surf"
+      ]
+    },
+    {
+      "id": "tm88",
+      "group": "Technical Machines",
+      "name": "TM88 Sunny Day",
+      "steps": [
+        "s02-redux-catch-09"
+      ]
+    },
+    {
+      "id": "tm89",
+      "group": "Technical Machines",
+      "name": "TM89 X-Scissor",
+      "steps": [
+        "s17-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm90",
+      "group": "Technical Machines",
+      "name": "TM90 Rest",
+      "steps": [
+        "s08-redux-supplies"
+      ]
+    },
+    {
+      "id": "tm91",
+      "group": "Technical Machines",
+      "name": "TM91 Flash Cannon",
+      "steps": [
+        "s22-redux-reward"
+      ]
+    },
+    {
+      "id": "tm92",
+      "group": "Technical Machines",
+      "name": "TM92 Mystical Mist",
+      "steps": [
+        "s20-redux-supplies"
+      ]
+    },
+    {
+      "id": "hm01",
+      "group": "Hidden Machines",
+      "name": "HM01 Cut",
+      "steps": [
+        "s06-redux-supplies"
+      ]
+    },
+    {
+      "id": "hm02",
+      "group": "Hidden Machines",
+      "name": "HM02 Fly",
+      "steps": [
+        "s14-redux-move-1"
+      ]
+    },
+    {
+      "id": "hm03",
+      "group": "Hidden Machines",
+      "name": "HM03 Surf",
+      "steps": [
+        "s19-redux-surf"
+      ]
+    },
+    {
+      "id": "hm04",
+      "group": "Hidden Machines",
+      "name": "HM04 Strength",
+      "steps": [
+        "s21-redux-supplies"
+      ]
+    },
+    {
+      "id": "hm05",
+      "group": "Hidden Machines",
+      "name": "HM05 Heavy Storm",
+      "steps": [
+        "s11-redux-supplies"
+      ]
+    },
+    {
+      "id": "hm06",
+      "group": "Hidden Machines",
+      "name": "HM06 Rock Smash",
+      "steps": [
+        "s02-redux-supplies"
+      ]
+    },
+    {
+      "id": "hm07",
+      "group": "Hidden Machines",
+      "name": "HM07 Waterfall",
+      "steps": [
+        "s34-redux-move-1"
+      ]
+    },
+    {
+      "id": "hm08",
+      "group": "Hidden Machines",
+      "name": "HM08 Rock Climb",
+      "steps": [
+        "s25-redux-supplies"
+      ]
+    },
+    {
+      "id": "gift-egg-1",
+      "group": "Gift Eggs",
+      "name": "Twinleaf • Jasmine in the northeast house",
+      "steps": [
+        "s01-redux-supplies"
+      ]
+    },
+    {
+      "id": "gift-egg-2",
+      "group": "Gift Eggs",
+      "name": "Sandgem • upstairs in the other player character’s house",
+      "steps": [
+        "s01-redux-supplies"
+      ]
+    },
+    {
+      "id": "gift-egg-3",
+      "group": "Gift Eggs",
+      "name": "Jubilife • Oak in the Trainers’ School",
+      "steps": [
+        "s01-redux-supplies"
+      ]
+    },
+    {
+      "id": "gift-egg-4",
+      "group": "Gift Eggs",
+      "name": "Oreburgh • the girl offering Oak’s Egg",
+      "steps": [
+        "s02-redux-supplies"
+      ]
+    },
+    {
+      "id": "gift-egg-5",
+      "group": "Gift Eggs",
+      "name": "Floaroma Meadow • inside the lodge",
+      "steps": [
+        "s04-redux-supplies"
+      ]
+    },
+    {
+      "id": "fossil-skull",
+      "group": "Fossils",
+      "name": "Skull Fossil",
+      "steps": [
+        "s05-redux-supplies"
+      ]
+    },
+    {
+      "id": "fossil-root",
+      "group": "Fossils",
+      "name": "Root Fossil",
+      "steps": [
+        "s06-redux-supplies"
+      ]
+    },
+    {
+      "id": "gift-egg-6",
+      "group": "Gift Eggs",
+      "name": "Eterna • Cynthia near the Bicycle Shop",
+      "steps": [
+        "s07-redux-reward"
+      ]
+    },
+    {
+      "id": "fossil-dome",
+      "group": "Fossils",
+      "name": "Dome Fossil",
+      "steps": [
+        "s08-redux-supplies"
+      ]
+    },
+    {
+      "id": "fossil-helix",
+      "group": "Fossils",
+      "name": "Helix Fossil",
+      "steps": [
+        "s08-redux-supplies"
+      ]
+    },
+    {
+      "id": "fossil-armor",
+      "group": "Fossils",
+      "name": "Armor Fossil",
+      "steps": [
+        "s09-redux-supplies"
+      ]
+    },
+    {
+      "id": "fossil-claw",
+      "group": "Fossils",
+      "name": "Claw Fossil",
+      "steps": [
+        "s11-redux-supplies"
+      ]
+    },
+    {
+      "id": "fossil-old",
+      "group": "Fossils",
+      "name": "Old Amber",
+      "steps": [
+        "s17-redux-supplies"
+      ]
+    }
+  ]
 }

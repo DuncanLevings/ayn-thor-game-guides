@@ -4,14 +4,14 @@
   "title": "Pokémon Platinum Redux",
   "series": "pokemon",
   "platform": "nds",
-  "edition": "Platinum Redux, latest official version (v2.9.3 or newer), patched on the US Platinum ROM (exact version pinned in Stage 2)",
-  "status": "draft",
-  "writtenThrough": null,
+  "edition": "Platinum Redux v4.0 Hardcore (US 3541)",
+  "status": "complete",
+  "writtenThrough": "p06-records",
   "goal": "full-100",
   "device": {
-    "runsVia": "DS emulator on SteamOS (researched in Stage 2)",
+    "runsVia": "Steam RetroArch with DeSmuME on SteamOS",
     "compat": "unknown",
-    "notes": "",
+    "notes": "Use a distinct Redux save. Test saving and reopening before starting the route.",
     "verified": false
   },
   "odin": {
@@ -21,8 +21,8 @@
     "verified": false
   },
   "difficulty": {
-    "setting": "No difficulty menu; Battle Style: Set (hardest in-game options, settled in Stage 2)",
-    "notes": "No self-imposed rules. See intake.md."
+    "setting": "Hardcore",
+    "notes": "The game enforces level caps and restricts item use in trainer battles."
   },
   "theme": {
     "family": "pokemon"
@@ -31,16 +31,506 @@
     "of": "pokemon-platinum",
     "ofTitle": "Pokémon Platinum",
     "label": "Redux",
-    "summary": "Rebalance with smarter trainers, regional forms, no EVs and all 493 Pokémon catchable.",
+    "summary": "Enforced level caps, no bag items in trainer battles and a revised type chart. Redux removes EV training.",
     "order": 2
   },
   "mods": [],
   "phases": [
-    "00-setup"
+    "00-setup",
+    "s01-redux",
+    "s02-redux",
+    "s03-redux",
+    "s04-redux",
+    "s05-redux",
+    "s06-redux",
+    "s07-redux",
+    "s08-redux",
+    "s09-redux",
+    "s10-redux",
+    "s11-redux",
+    "s12-redux",
+    "s13-redux",
+    "s14-redux",
+    "s15-redux",
+    "s16-redux",
+    "s17-redux",
+    "s18-redux",
+    "s19-redux",
+    "s20-redux",
+    "s21-redux",
+    "s22-redux",
+    "s23-redux",
+    "s24-redux",
+    "s25-redux",
+    "s26-redux",
+    "s27-redux",
+    "s28-redux",
+    "s29-redux",
+    "s30-redux",
+    "s31-redux",
+    "s32-redux",
+    "s33-redux",
+    "s34-redux",
+    "s35-redux",
+    "s36-redux",
+    "s37-redux",
+    "s38-redux",
+    "s39-redux",
+    "s40-redux",
+    "s41-redux",
+    "p01-creator",
+    "p02-league",
+    "p03-leaders",
+    "p04-galactic",
+    "p05-contests",
+    "p06-records"
   ],
   "handbook": [
-    "01-basics"
+    "01-basics",
+    "02-hardcore",
+    "03-team",
+    "04-catching",
+    "05-evolution",
+    "06-supplies",
+    "07-battles",
+    "08-contests",
+    "09-machine-index",
+    "10-cap-list",
+    "11-gifts",
+    "12-encounters",
+    "13-plan",
+    "14-training",
+    "15-moves",
+    "16-navigation"
   ],
-  "databases": [],
-  "glossary": {}
+  "databases": [
+    {
+      "id": "pokemon",
+      "title": "Pokémon by species and area",
+      "file": "data/pokemon.json",
+      "summaryFields": [
+        "typing",
+        "location"
+      ],
+      "searchFields": [
+        "name",
+        "typing",
+        "abilities",
+        "catch",
+        "weak",
+        "stats",
+        "evolution",
+        "level",
+        "machine",
+        "location"
+      ],
+      "fields": [
+        {
+          "key": "typing",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "abilities",
+          "label": "Abilities",
+          "kind": "text"
+        },
+        {
+          "key": "catch",
+          "label": "Catch",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Weaknesses",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "evolution",
+          "label": "Evolution",
+          "kind": "text"
+        },
+        {
+          "key": "level",
+          "label": "Level-up moves",
+          "kind": "text"
+        },
+        {
+          "key": "machine",
+          "label": "Compatible machines",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "teams",
+      "title": "Trainer teams and moves",
+      "file": "data/teams.json",
+      "summaryFields": [
+        "location",
+        "lead",
+        "levels"
+      ],
+      "searchFields": [
+        "name",
+        "location",
+        "group",
+        "slot0",
+        "slot1",
+        "slot2",
+        "slot3",
+        "slot4",
+        "slot5"
+      ],
+      "fields": [
+        {
+          "key": "location",
+          "label": "Area",
+          "kind": "text"
+        },
+        {
+          "key": "group",
+          "label": "Battle",
+          "kind": "text"
+        },
+        {
+          "key": "slot0",
+          "label": "Lead",
+          "kind": "text"
+        },
+        {
+          "key": "slot1",
+          "label": "Second",
+          "kind": "text"
+        },
+        {
+          "key": "slot2",
+          "label": "Third",
+          "kind": "text"
+        },
+        {
+          "key": "slot3",
+          "label": "Fourth",
+          "kind": "text"
+        },
+        {
+          "key": "slot4",
+          "label": "Fifth",
+          "kind": "text"
+        },
+        {
+          "key": "slot5",
+          "label": "Sixth",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "moves",
+      "title": "Moves and battle values",
+      "file": "data/moves.json",
+      "summaryFields": [
+        "typing",
+        "category"
+      ],
+      "searchFields": [
+        "name",
+        "typing",
+        "category",
+        "power",
+        "accuracy",
+        "pp",
+        "priority",
+        "machine",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "typing",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "category",
+          "label": "Category",
+          "kind": "text"
+        },
+        {
+          "key": "power",
+          "label": "Power",
+          "kind": "text"
+        },
+        {
+          "key": "accuracy",
+          "label": "Base accuracy",
+          "kind": "text"
+        },
+        {
+          "key": "pp",
+          "label": "Base PP",
+          "kind": "text"
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "kind": "text"
+        },
+        {
+          "key": "machine",
+          "label": "Machine",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "glossary": {},
+  "matchups": [
+    {
+      "id": "types",
+      "title": "Type matchups",
+      "maxDefenders": 2,
+      "types": [
+        {
+          "id": "normal",
+          "name": "Normal",
+          "color": "#9a9a78"
+        },
+        {
+          "id": "fire",
+          "name": "Fire",
+          "color": "#e0702a"
+        },
+        {
+          "id": "water",
+          "name": "Water",
+          "color": "#5a84e0"
+        },
+        {
+          "id": "electric",
+          "name": "Electric",
+          "color": "#c9a218"
+        },
+        {
+          "id": "grass",
+          "name": "Grass",
+          "color": "#5fa83a"
+        },
+        {
+          "id": "ice",
+          "name": "Ice",
+          "color": "#4fa8a8"
+        },
+        {
+          "id": "fighting",
+          "name": "Fighting",
+          "color": "#b03028"
+        },
+        {
+          "id": "poison",
+          "name": "Poison",
+          "color": "#9040a0"
+        },
+        {
+          "id": "ground",
+          "name": "Ground",
+          "color": "#b8903e"
+        },
+        {
+          "id": "flying",
+          "name": "Flying",
+          "color": "#8f7ad8"
+        },
+        {
+          "id": "psychic",
+          "name": "Psychic",
+          "color": "#e0507a"
+        },
+        {
+          "id": "bug",
+          "name": "Bug",
+          "color": "#90a020"
+        },
+        {
+          "id": "rock",
+          "name": "Rock",
+          "color": "#a89038"
+        },
+        {
+          "id": "ghost",
+          "name": "Ghost",
+          "color": "#6a5890"
+        },
+        {
+          "id": "dragon",
+          "name": "Dragon",
+          "color": "#6038e8"
+        },
+        {
+          "id": "dark",
+          "name": "Dark",
+          "color": "#6a5848"
+        },
+        {
+          "id": "steel",
+          "name": "Steel",
+          "color": "#8888a8"
+        }
+      ],
+      "chart": {
+        "normal": {
+          "rock": 0.5,
+          "steel": 0.5,
+          "ghost": 0.5,
+          "dark": 2
+        },
+        "fire": {
+          "fire": 0.5,
+          "water": 0.5,
+          "grass": 2,
+          "ice": 2,
+          "bug": 2,
+          "rock": 0.5,
+          "dragon": 0.5,
+          "steel": 2
+        },
+        "water": {
+          "fire": 2,
+          "water": 0.5,
+          "grass": 0.5,
+          "ground": 2,
+          "rock": 2,
+          "dragon": 0.5
+        },
+        "electric": {
+          "water": 2,
+          "electric": 0.5,
+          "grass": 0.5,
+          "ground": 0.5,
+          "flying": 2,
+          "dragon": 0.5
+        },
+        "grass": {
+          "fire": 0.5,
+          "water": 2,
+          "grass": 0.5,
+          "poison": 0.5,
+          "ground": 2,
+          "flying": 0.5,
+          "bug": 0.5,
+          "rock": 2,
+          "dragon": 0.5
+        },
+        "ice": {
+          "water": 0.5,
+          "grass": 2,
+          "ice": 0.5,
+          "ground": 2,
+          "flying": 2,
+          "dragon": 2,
+          "steel": 0.5,
+          "fire": 0.5
+        },
+        "fighting": {
+          "normal": 2,
+          "ice": 2,
+          "poison": 0.5,
+          "flying": 0.5,
+          "psychic": 0.5,
+          "bug": 0.5,
+          "rock": 2,
+          "dark": 2,
+          "steel": 2,
+          "ghost": 0.5
+        },
+        "poison": {
+          "grass": 2,
+          "poison": 0.5,
+          "ground": 0.5,
+          "rock": 0.5,
+          "ghost": 0.5,
+          "steel": 0.5,
+          "dragon": 2
+        },
+        "ground": {
+          "fire": 2,
+          "electric": 2,
+          "grass": 0.5,
+          "poison": 2,
+          "flying": 0.5,
+          "bug": 0.5,
+          "steel": 2
+        },
+        "flying": {
+          "electric": 0.5,
+          "fighting": 2,
+          "bug": 2,
+          "rock": 0.5,
+          "steel": 0.5
+        },
+        "psychic": {
+          "fighting": 2,
+          "poison": 2,
+          "psychic": 0.5,
+          "dark": 0.5,
+          "ghost": 2
+        },
+        "bug": {
+          "fire": 0.5,
+          "grass": 2,
+          "fighting": 0.5,
+          "poison": 0.5,
+          "flying": 0.5,
+          "psychic": 2,
+          "dark": 2,
+          "steel": 0.5
+        },
+        "rock": {
+          "fire": 2,
+          "ice": 2,
+          "fighting": 0.5,
+          "ground": 0.5,
+          "flying": 2,
+          "bug": 2,
+          "steel": 0.5
+        },
+        "ghost": {
+          "normal": 0.5,
+          "psychic": 2,
+          "dark": 0.5,
+          "fighting": 2
+        },
+        "dragon": {
+          "dragon": 2,
+          "steel": 0.5,
+          "normal": 2,
+          "ice": 0.5
+        },
+        "dark": {
+          "fighting": 0.5,
+          "psychic": 2,
+          "ghost": 2,
+          "dark": 0.5,
+          "normal": 0.5
+        },
+        "steel": {
+          "fire": 0.5,
+          "water": 0.5,
+          "electric": 0.5,
+          "ice": 2,
+          "rock": 2,
+          "steel": 0.5
+        }
+      }
+    }
+  ]
 }
