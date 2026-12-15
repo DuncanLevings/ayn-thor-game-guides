@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "advance-wars-dual-strike-plus",
+  "title": "Advance Wars: Dual Strike+",
+  "series": "advance-wars",
+  "platform": "nds",
+  "edition": "North American base with Dual Strike+",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "DS emulator on Steam Deck",
+    "compat": "unknown",
+    "notes": "Device setup is pending verification.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hard Campaign",
+    "notes": "Plan the normal campaign clear and Hard Campaign progression."
+  },
+  "theme": {
+    "family": "advance-wars"
+  },
+  "variant": {
+    "of": "advance-wars-dual-strike",
+    "ofTitle": "Advance Wars: Dual Strike",
+    "label": "Dual Strike+",
+    "summary": "Rebalanced units and officers with changed maps and unlocks.",
+    "order": 1
+  },
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-normal-campaign",
+    "02-hard-campaign",
+    "03-war-room",
+    "04-survival-combat",
+    "05-overhaul-content",
+    "06-records"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-units",
+    "03-commanders",
+    "04-modes",
+    "05-records",
+    "06-version-differences"
+  ],
+  "databases": [],
+  "glossary": {}
+}

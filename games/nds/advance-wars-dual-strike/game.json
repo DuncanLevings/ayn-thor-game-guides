@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "advance-wars-dual-strike",
+  "title": "Advance Wars: Dual Strike",
+  "series": "advance-wars",
+  "platform": "nds",
+  "edition": "North American release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "DS emulator on Steam Deck",
+    "compat": "unknown",
+    "notes": "Device setup is pending verification.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hard Campaign",
+    "notes": "Plan the normal campaign clear and Hard Campaign progression."
+  },
+  "theme": {
+    "family": "advance-wars"
+  },
+  "variant": {
+    "of": "advance-wars-dual-strike",
+    "ofTitle": "Advance Wars: Dual Strike",
+    "label": "Vanilla / enhancement",
+    "summary": "Original campaign and balance with an optional quality-of-life patch.",
+    "order": 0
+  },
+  "mods": [
+    {
+      "id": "sturm",
+      "name": "Dual Strike w/ Sturm",
+      "aliases": [
+        "w/ Sturm"
+      ],
+      "url": "https://github.com/EgalLau37/AWDS-w-Sturm",
+      "summary": "Adds unlocks and quality-of-life options while preserving vanilla balance.",
+      "changes": [
+        "qol",
+        "new-content"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup",
+    "01-normal-campaign",
+    "02-hard-campaign",
+    "03-war-room",
+    "04-survival-combat",
+    "05-sturm-unlocks",
+    "06-records"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-units",
+    "03-commanders",
+    "04-modes",
+    "05-records",
+    "06-sturm-changes"
+  ],
+  "databases": [],
+  "glossary": {}
+}

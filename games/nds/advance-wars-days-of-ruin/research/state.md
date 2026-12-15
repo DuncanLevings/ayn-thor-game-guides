@@ -1,0 +1,9 @@
+# Research state
+
+The owner approved a draft scaffold and deferred research. See [scope](../intake.md) and [starting links](source-manifest.md).
+
+## Next pass
+
+- Confirm the exact game or patch build and whether local game data can be read.
+- Verify Steam Deck setup and the in-game save and reset flow.
+- Map campaign missions, modes, ranks, and unlocks into coverage before writing steps.

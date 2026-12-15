@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "advance-wars-1-2-re-boot-camp",
+  "title": "Advance Wars 1+2: Re-Boot Camp",
+  "series": "advance-wars",
+  "platform": "switch",
+  "edition": "Switch English-language release",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Switch release",
+    "compat": "unknown",
+    "notes": "Device setup is pending verification.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Challenge",
+    "notes": "Plan a Classic clear of each campaign to unlock Challenge."
+  },
+  "theme": {
+    "family": "advance-wars"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-field-training",
+    "02-advance-wars-classic",
+    "03-black-hole-rising-classic",
+    "04-advance-wars-challenge",
+    "05-black-hole-rising-challenge",
+    "06-war-room",
+    "07-records"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-units",
+    "03-commanders",
+    "04-campaigns",
+    "05-records"
+  ],
+  "databases": [],
+  "glossary": {}
+}

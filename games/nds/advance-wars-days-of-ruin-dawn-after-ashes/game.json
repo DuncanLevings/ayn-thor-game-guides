@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "advance-wars-days-of-ruin-dawn-after-ashes",
+  "title": "Advance Wars: Days of Ruin+ ~ The Dawn After Ashes",
+  "series": "advance-wars",
+  "platform": "nds",
+  "edition": "North American base with The Dawn After Ashes",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "DS emulator on Steam Deck",
+    "compat": "unknown",
+    "notes": "Device setup is pending verification.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Replacement Hard Campaign",
+    "notes": ""
+  },
+  "theme": {
+    "family": "advance-wars"
+  },
+  "variant": {
+    "of": "advance-wars-days-of-ruin",
+    "ofTitle": "Advance Wars: Days of Ruin",
+    "label": "The Dawn After Ashes",
+    "summary": "Replacement Hard Campaign with new officers and unit changes.",
+    "order": 1
+  },
+  "mods": [],
+  "phases": [
+    "00-setup",
+    "01-campaign-arc-1",
+    "02-campaign-arc-2",
+    "03-campaign-arc-3",
+    "04-campaign-arc-4",
+    "05-trial-maps",
+    "06-records"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-units",
+    "03-commanders",
+    "04-trial-maps",
+    "05-records",
+    "06-version-differences"
+  ],
+  "databases": [],
+  "glossary": {}
+}

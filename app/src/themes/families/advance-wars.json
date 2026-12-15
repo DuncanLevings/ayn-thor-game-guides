@@ -1,0 +1,9 @@
+{
+  "name": "Advance Wars",
+  "accent": "#ffb66e",
+  "accentAlt": "#9ec4ff",
+  "surface": "#161819",
+  "surfaceAlt": "#212629",
+  "radius": "sharp",
+  "libraryTile": "linear-gradient(135deg, #53301c 0%, #262d32 60%, #111516 100%)"
+}
