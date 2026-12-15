@@ -126,6 +126,31 @@ const art: Record<Platform, JSX.Element> = {
     <path d="M75 25v27m8-24v24" stroke={ink} stroke-width="3" />
     <circle cx="72" cy="56" r="1.8" fill="#72e3ca" />
   </>,
+  ps3: <>
+    <path d="M18 43q4-19 20-24 25-8 54 1 12 4 18 22l-4 14H22Z" fill="#485773" />
+    <path d="M26 33q12-15 38-15 22 0 36 11" fill="none" stroke="#7889a9" stroke-width="2" stroke-linecap="round" />
+    <path d="M18 43h92l-4 14H22Z" fill="#7989a5" />
+    <path d="M20 50h88l-4 11H24Z" fill="#303c56" />
+    <path d="M49 47h41M32 56h4m4 0h4" stroke={ink} stroke-width="2" stroke-linecap="round" />
+    <circle cx="99" cy="47" r="1.7" fill="#8de5c1" />
+  </>,
+  xbox: <>
+    <path d="m24 27 13-9h54l13 9 10 20-8 15H22l-8-15Z" fill="#65758f" />
+    <path d="M36 20 64 31 92 20l12 7-24 12 28 9H20l28-9-24-12Z" fill="#34425d" />
+    <path d="M14 47h100l-8 15H22Z" fill="#34425d" />
+    <path d="M47 50h34m-47 5h.01m7 0h.01m46 0h.01m7 0h.01" stroke={ink} stroke-width="3" stroke-linecap="round" />
+    <circle cx="64" cy="34" r="6" fill="#a3d67a" stroke="#273a3b" stroke-width="2" />
+    <circle cx="64" cy="56" r="1.6" fill="#a3d67a" />
+  </>,
+  'xbox-360': <>
+    <path d="m45 11 36-5 13 8q-4 23 0 47l-14 8-35-5q7-26 0-53Z" fill="#9caec7" />
+    <path d="M45 11h35q-5 25 0 58l-35-5q7-26 0-53Z" fill="#dce3ee" />
+    <path d="m47 12 33 1m-33 49 31 5" stroke="#a9b7cc" stroke-width="2" stroke-linecap="round" />
+    <rect x="55" y="17" width="10" height="21" rx="2" fill="#8b9bb4" />
+    <path d="M60 20v14m10-16v5m-9 34v5" stroke="#52627f" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="62" cy="47" r="5" fill="#becbdc" stroke="#72ad51" stroke-width="2" />
+    <path d="M87 27v22" stroke="#7385a3" stroke-width="2" stroke-linecap="round" />
+  </>,
   gc: <>
     <path d="M52 20v-7q0-4 5-4h28q5 0 5 4v9" fill="none" stroke={lavender} stroke-width="4" />
     <path d="m31 27 17-11h39l16 11v29L86 69H31Z" fill="#6559a3" />

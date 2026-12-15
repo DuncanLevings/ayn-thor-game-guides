@@ -59,7 +59,7 @@ scripts/                   ← content compiler + validator (lib/pack.ts is the 
 games/<platform>/<slug>/   ← one content pack per game
 ```
 
-Platform folder slugs: `pc`, `switch`, `3ds`, `nds`, `gba`, `gbc`, `ps1`, `ps2`, `psp`, `vita`, `gc`, `wii`, `wiiu`, `n64`, `snes`, `dreamcast`, `saturn`, `android`. Add new ones in lowercase kebab-case.
+Platform folder slugs: `pc`, `switch`, `3ds`, `nds`, `gba`, `gbc`, `ps1`, `ps2`, `ps3`, `psp`, `vita`, `xbox`, `xbox-360`, `gc`, `wii`, `wiiu`, `n64`, `snes`, `dreamcast`, `saturn`, `android`. Add new ones in lowercase kebab-case.
 
 Game slug: lowercase kebab-case of the exact edition, e.g. `games/pc/disgaea-5-complete/`.
 
