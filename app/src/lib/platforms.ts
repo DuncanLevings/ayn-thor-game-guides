@@ -1,28 +1,32 @@
-// Platform labels and library icons. Folder slugs come from AGENTS.md; an unknown slug falls back to its upper-case name.
-type PlatformIcon = 'monitor' | 'handheld' | 'gamepad' | 'phone' | 'play';
-
-const PLATFORMS: Record<string, { label: string; icon: PlatformIcon }> = {
-  pc: { label: 'PC', icon: 'monitor' },
-  switch: { label: 'Switch', icon: 'handheld' },
-  '3ds': { label: '3DS', icon: 'handheld' },
-  nds: { label: 'DS', icon: 'handheld' },
-  gba: { label: 'Game Boy Advance', icon: 'handheld' },
-  gbc: { label: 'Game Boy Color', icon: 'handheld' },
-  psp: { label: 'PSP', icon: 'handheld' },
-  vita: { label: 'PS Vita', icon: 'handheld' },
-  ps1: { label: 'PlayStation', icon: 'gamepad' },
-  ps2: { label: 'PlayStation 2', icon: 'gamepad' },
-  gc: { label: 'GameCube', icon: 'gamepad' },
-  wii: { label: 'Wii', icon: 'gamepad' },
-  wiiu: { label: 'Wii U', icon: 'gamepad' },
-  n64: { label: 'Nintendo 64', icon: 'gamepad' },
-  snes: { label: 'SNES', icon: 'gamepad' },
-  dreamcast: { label: 'Dreamcast', icon: 'gamepad' },
-  saturn: { label: 'Saturn', icon: 'gamepad' },
-  android: { label: 'Android', icon: 'phone' },
-  demo: { label: 'Demo', icon: 'play' },
+// Library platform names keyed by content pack folder slug.
+const PLATFORM_LABELS = {
+  pc: 'PC',
+  switch: 'Switch',
+  '3ds': '3DS',
+  nds: 'DS',
+  gba: 'Game Boy Advance',
+  gbc: 'Game Boy Color',
+  psp: 'PSP',
+  vita: 'PS Vita',
+  ps1: 'PlayStation',
+  ps2: 'PlayStation 2',
+  gc: 'GameCube',
+  wii: 'Wii',
+  wiiu: 'Wii U',
+  n64: 'Nintendo 64',
+  snes: 'SNES',
+  dreamcast: 'Dreamcast',
+  saturn: 'Saturn',
+  android: 'Android',
+  demo: 'Demo',
 };
 
-export function platformInfo(slug: string): { label: string; icon: PlatformIcon } {
-  return PLATFORMS[slug] ?? { label: slug.toUpperCase(), icon: 'gamepad' };
+export type Platform = keyof typeof PLATFORM_LABELS;
+
+export function isPlatform(slug: string): slug is Platform {
+  return Object.hasOwn(PLATFORM_LABELS, slug);
+}
+
+export function platformLabel(slug: string): string {
+  return isPlatform(slug) ? PLATFORM_LABELS[slug] : slug.toUpperCase();
 }

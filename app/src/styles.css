@@ -141,8 +141,6 @@ p, li, dd { overflow-wrap: anywhere; }
 
 /* ---------- lists ---------- */
 .section-title { margin: 1.25rem 0 0.5rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); }
-.platform-tile { justify-content: center; align-items: center; text-align: center; background: var(--surface); }
-.platform-tile .icon { color: var(--accent); }
 .link-list, .card-list, .phase-list, .toggle-list, .cov-list { list-style: none; margin: 0; padding: 0; }
 .link-list li + li, .phase-list li + li, .card-list li + li { margin-top: 0.4rem; }
 .link-list a, .ll-button {
@@ -166,6 +164,17 @@ p, li, dd { overflow-wrap: anywhere; }
 .tile-title { font-family: var(--heading-font); font-weight: 700; font-size: 1.05rem; }
 .tile-meta { font-size: 0.75rem; color: var(--text-muted); }
 .tile-summary { font-size: 0.85rem; line-height: 1.3; }
+.platform-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr)); }
+.platform-tile { justify-content: flex-start; gap: 0; padding: 0; text-align: center; background: var(--surface); }
+.platform-tile:hover { border-color: var(--text-muted); }
+.platform-art {
+  display: grid; place-items: center; min-width: 0; height: 88px;
+  border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+  background: radial-gradient(ellipse at 50% 40%, var(--surface-alt), var(--surface) 78%);
+}
+.platform-art svg { display: block; width: 132px; height: auto; }
+:root[data-variant='dim'] .platform-art svg { opacity: 0.72; }
+.platform-caption { display: grid; gap: 0.12rem; padding: 0.25rem 0.65rem 0.7rem; overflow-wrap: anywhere; }
 
 /* ---------- progress ---------- */
 .hero { padding: 0.85rem; margin-bottom: 0.75rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); }

@@ -3,12 +3,13 @@
 import type { LibraryEntry } from '../content-types';
 import { TopBar, Loading, ErrorView } from '../components/Chrome';
 import { Icon } from '../components/Icon';
+import { PlatformArt } from '../components/PlatformArt';
 import { ProgressBar } from '../components/ProgressBar';
 import { loadLibrary, loadManifest, gameStats, useAsync } from '../lib/content';
 import { progress, settings, getProgress } from '../lib/store';
 import { navigate } from '../lib/router';
 import { tileStyle } from '../lib/theme';
-import { platformInfo } from '../lib/platforms';
+import { platformLabel } from '../lib/platforms';
 
 /** The guide's writing status (not the player's progress), so it's labelled as such. Complete guides show nothing. */
 const GUIDE_STATUS: Record<LibraryEntry['status'], string> = { draft: 'Guide draft', 'in-progress': 'Guide in progress', complete: '' };
@@ -44,7 +45,7 @@ export function Library({ platform, group }: { platform?: string; group?: string
   const games = (res.data?.games ?? []).filter((g) => settings.value.showDemo || !g.demo);
   const versions = group ? games.filter((g) => g.variant?.of === group).sort(byVersionOrder) : [];
   const title = group ? versions[0]?.variant?.ofTitle ?? 'Versions'
-    : platform ? platformInfo(platform).label : 'Game Guides';
+    : platform ? platformLabel(platform) : 'Game Guides';
   const back = group ? `/platform/${platform}` : platform ? '/' : undefined;
 
   return (
@@ -71,7 +72,7 @@ function PlatformGrid({ games }: { games: LibraryEntry[] }) {
     counts.set(p, (counts.get(p) ?? 0) + 1);
   }
   const platforms = [...counts.keys()].sort((a, b) =>
-    a === 'demo' ? 1 : b === 'demo' ? -1 : platformInfo(a).label.localeCompare(platformInfo(b).label));
+    a === 'demo' ? 1 : b === 'demo' ? -1 : platformLabel(a).localeCompare(platformLabel(b)));
 
   return (
     <>
@@ -84,13 +85,14 @@ function PlatformGrid({ games }: { games: LibraryEntry[] }) {
       {games.length === 0 && <p class="muted">No guides yet.</p>}
       <div class="tiles platform-tiles">
         {platforms.map((p) => {
-          const { label, icon } = platformInfo(p);
           const n = counts.get(p) ?? 0;
           return (
             <a key={p} class="tile platform-tile" href={`#/platform/${p}`}>
-              <Icon name={icon} size={36} />
-              <span class="tile-title">{label}</span>
-              <span class="tile-meta">{n} {n === 1 ? 'guide' : 'guides'}</span>
+              <span class="platform-art"><PlatformArt slug={p} /></span>
+              <span class="platform-caption">
+                <span class="tile-title">{platformLabel(p)}</span>
+                <span class="tile-meta">{n} {n === 1 ? 'guide' : 'guides'}</span>
+              </span>
             </a>
           );
         })}
