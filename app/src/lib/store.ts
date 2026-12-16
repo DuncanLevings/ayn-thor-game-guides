@@ -14,6 +14,7 @@ export interface Settings {
   variant: 'normal' | 'dim';
   haptics: boolean;
   showDemo: boolean;
+  showDrafts: boolean;
   seenIntro: boolean;
   lastGame?: string;
 }
@@ -53,7 +54,7 @@ export const places = new Map<string, ReadingPlace>();
 export const FONT_SIZES = [14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28];
 export const DEFAULT_FONT_SIZE = 17;
 
-const defaultSettings: Settings = { fontSize: DEFAULT_FONT_SIZE, helpLevel: 'prep', variant: 'normal', haptics: true, showDemo: true, seenIntro: false };
+const defaultSettings: Settings = { fontSize: DEFAULT_FONT_SIZE, helpLevel: 'prep', variant: 'normal', haptics: true, showDemo: true, showDrafts: true, seenIntro: false };
 
 export const settings = signal<Settings>({ ...defaultSettings });
 /** Map of gameId → progress. Replaced immutably on every change so signals fire. */

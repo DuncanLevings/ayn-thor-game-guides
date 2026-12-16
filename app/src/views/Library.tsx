@@ -60,7 +60,7 @@ export function Library({ platform, series, group }: { platform?: string; series
       <button class="icon-btn" aria-label="Settings" onClick={() => navigate('/settings')}><Icon name="gear" /></button>
     </>
   );
-  const games = (res.data?.games ?? []).filter((g) => settings.value.showDemo || !g.demo);
+  const games = (res.data?.games ?? []).filter((g) => (settings.value.showDemo || !g.demo) && (settings.value.showDrafts || g.status !== 'draft'));
   const platformGames = platform ? games.filter((g) => platformOf(g) === platform) : [];
   const tiles = toTiles(platformGames);
   const bySeries = tilesBySeries(tiles);

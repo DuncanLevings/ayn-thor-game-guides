@@ -25,6 +25,7 @@ export function SettingsView() {
         <Toggle label="Dim mode (night)" checked={s.variant === 'dim'} onChange={(v) => updateSettings({ variant: v ? 'dim' : 'normal' })} />
         <Toggle label="Haptic feedback" checked={s.haptics} onChange={(v) => updateSettings({ haptics: v })} />
         <Toggle label="Show demo guide" checked={s.showDemo} onChange={(v) => updateSettings({ showDemo: v })} />
+        <Toggle label="Show draft guides" checked={s.showDrafts} onChange={(v) => updateSettings({ showDrafts: v })} />
         <button class="btn" onClick={() => updateSettings({ seenIntro: false })}>Show intro cards again</button>
 
         <h2 class="section-title">Boss help</h2>
