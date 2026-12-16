@@ -2,6 +2,7 @@
 const PLATFORM_LABELS = {
   pc: 'PC',
   switch: 'Switch',
+  'switch-2': 'Switch 2',
   '3ds': '3DS',
   nds: 'DS',
   gba: 'Game Boy Advance',
@@ -11,6 +12,7 @@ const PLATFORM_LABELS = {
   ps1: 'PlayStation',
   ps2: 'PlayStation 2',
   ps3: 'PlayStation 3',
+  ps4: 'PlayStation 4',
   xbox: 'Xbox',
   'xbox-360': 'Xbox 360',
   gc: 'GameCube',

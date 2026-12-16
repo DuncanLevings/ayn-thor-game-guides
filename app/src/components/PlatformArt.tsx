@@ -50,6 +50,16 @@ const art: Record<Platform, JSX.Element> = {
     <Buttons x={108} y={30} />
     <path d="M23 21h4m74 0h4m-2-2v4" stroke={ink} stroke-width="1.5" />
   </>,
+  'switch-2': <>
+    <rect x="7" y="13" width="114" height="50" rx="16" fill="#414d67" />
+    <path d="M25 14h78v48H25Z" fill={ink} stroke={slate} stroke-width="1.5" />
+    <Screen x={29} y={18} width={70} height={40} tint="#465e8c" />
+    <circle cx="17" cy="28" r="5" fill={ink} stroke="#76c9fa" stroke-width="1.6" />
+    <circle cx="111" cy="44" r="5" fill={ink} stroke="#ff907c" stroke-width="1.6" />
+    <Buttons x={17} y={44} color={silver} />
+    <Buttons x={111} y={28} color={silver} />
+    <rect x="108" y="53" width="5" height="4" rx="1" fill="#ff907c" />
+  </>,
   '3ds': <>
     <rect x="28" y="5" width="72" height="34" rx="6" fill="#ba526e" />
     <rect x="34" y="8" width="60" height="28" rx="3" fill={ink} />
@@ -133,6 +143,15 @@ const art: Record<Platform, JSX.Element> = {
     <path d="M20 50h88l-4 11H24Z" fill="#303c56" />
     <path d="M49 47h41M32 56h4m4 0h4" stroke={ink} stroke-width="2" stroke-linecap="round" />
     <circle cx="99" cy="47" r="1.7" fill="#8de5c1" />
+  </>,
+  ps4: <>
+    <path d="m30 22 67-6 17 14-13 13-83 2 1-13Z" fill="#566886" />
+    <path d="m30 22 67-6 17 14-83 7-12-5Z" fill="#697e9f" />
+    <path d="m19 32 12 5 83-7-5 13-87 8-8-6Z" fill="#354360" />
+    <path d="m15 48 15-2 79-7-5 15-78 10-14-7Z" fill="#465671" />
+    <path d="m14 45 12 5 83-8" fill="none" stroke={ink} stroke-width="2" />
+    <path d="m71 19-10 16-4 12" fill="none" stroke="#89b5fa" stroke-width="1.6" stroke-linecap="round" />
+    <path d="m69 43 21-2m-17 10 5-.5m5-.5 5-.5" fill="none" stroke={ink} stroke-width="2" stroke-linecap="round" />
   </>,
   xbox: <>
     <path d="m24 27 13-9h54l13 9 10 20-8 15H22l-8-15Z" fill="#65758f" />
