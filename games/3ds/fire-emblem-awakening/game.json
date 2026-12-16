@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-awakening",
+  "title": "Fire Emblem Awakening",
+  "series": "fire-emblem",
+  "platform": "3ds",
+  "edition": "Nintendo 3DS original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Azahar",
+    "compat": "unknown",
+    "verified": false
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "mods": [
+    {
+      "id": "rebalanced-awakening",
+      "name": "Rebalanced Awakening",
+      "version": "4.2",
+      "summary": "Optional rebalance with a redesigned Lunatic difficulty.",
+      "url": "https://feuniverse.us/t/fe13-rebalanced-awakening-v4-2/11965",
+      "changes": [
+        "rebalance",
+        "difficulty"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

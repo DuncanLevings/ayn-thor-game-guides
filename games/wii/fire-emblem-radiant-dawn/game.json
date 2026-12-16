@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-radiant-dawn",
+  "title": "Fire Emblem: Radiant Dawn",
+  "series": "fire-emblem",
+  "platform": "wii",
+  "edition": "Wii original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Dolphin",
+    "compat": "unknown",
+    "verified": false
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "mods": [
+    {
+      "id": "reverse-recruitment",
+      "name": "Reverse Recruitment",
+      "summary": "Optional challenge with a different recruitment order.",
+      "url": "https://feuniverse.us/t/radiant-dawn-reverse-recruitment-complete/8261",
+      "changes": [
+        "rebalance"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

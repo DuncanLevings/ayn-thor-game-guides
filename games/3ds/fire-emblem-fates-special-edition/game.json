@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-fates-special-edition",
+  "title": "Fire Emblem Fates: Special Edition",
+  "series": "fire-emblem",
+  "platform": "3ds",
+  "edition": "Nintendo 3DS Special Edition",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Azahar or Haiku under Proton",
+    "compat": "unknown",
+    "verified": false
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "mods": [
+    {
+      "id": "abyssal-bloodline",
+      "name": "Abyssal Bloodline",
+      "version": "1.2.1",
+      "summary": "Optional challenge patch with public play reports for Birthright and Conquest. Revelation coverage needs verification.",
+      "url": "https://feuniverse.us/t/what-are-your-favorite-gameplay-or-story-romhacks-of-fe-fates/35050",
+      "changes": [
+        "difficulty"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-fortunes-weave",
+  "title": "Fire Emblem: Fortune’s Weave",
+  "series": "fire-emblem",
+  "platform": "switch-2",
+  "edition": "Nintendo Switch 2 original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "fefw-recomp Linux package",
+    "compat": "unknown",
+    "verified": false
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "mods": [
+    {
+      "id": "fw-but-less-annoying",
+      "name": "FW but less annoying",
+      "version": "0.1",
+      "summary": "Optional replay patch that changes recruitment, facility access, and progression. Steam Deck validation is pending.",
+      "url": "https://gamebanana.com/mods/740266",
+      "changes": [
+        "qol",
+        "rebalance"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

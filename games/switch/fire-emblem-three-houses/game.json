@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-three-houses",
+  "title": "Fire Emblem: Three Houses",
+  "series": "fire-emblem",
+  "platform": "switch",
+  "edition": "Nintendo Switch original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "FE3H Deck Recomp or Eden",
+    "compat": "unknown",
+    "verified": false
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "mods": [
+    {
+      "id": "no-monastery",
+      "name": "No Monastery",
+      "summary": "Optional replay mode with different training and recruitment requirements.",
+      "url": "https://gamebanana.com/mods/401129",
+      "changes": [
+        "removes-content",
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-engage",
+  "title": "Fire Emblem Engage",
+  "series": "fire-emblem",
+  "platform": "switch",
+  "edition": "Nintendo Switch original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Engage Recomp",
+    "compat": "unknown",
+    "verified": false
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "mods": [
+    {
+      "id": "astral-paralogues",
+      "name": "Astral Paralogues",
+      "summary": "Optional late-game map arc. Requires Cobalt and is designed for a save past Chapter 25 and Fell Xenologue 6.",
+      "url": "https://gamebanana.com/mods/654022",
+      "changes": [
+        "new-content"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

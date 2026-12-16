@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "fire-emblem-echoes-shadows-of-valentia",
+  "title": "Fire Emblem Echoes: Shadows of Valentia",
+  "series": "fire-emblem",
+  "platform": "3ds",
+  "edition": "Nintendo 3DS original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Azahar",
+    "compat": "unknown",
+    "verified": false
+  },
+  "theme": {
+    "family": "fire-emblem"
+  },
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}
