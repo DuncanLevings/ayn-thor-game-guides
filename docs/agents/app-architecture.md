@@ -51,8 +51,9 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | Route | View |
 |---|---|
 | `#/` | Library: "continue" on last played, then a grid of platform tiles (icon, label, guide count; demo last) |
-| `#/platform/:platform` | One platform's themed game tiles; versions of one game (`variant.of`) share a tile |
-| `#/platform/:platform/v/:group` | Version picker: one tile per version (label, summary, guide status, progress) |
+| `#/platform/:platform` | One tile per series with multiple distinct games on this platform. Lone games appear directly. |
+| `#/platform/:platform/series/:series` | Games in the selected platform and series. Versions of one game (`variant.of`) share a tile. |
+| `#/platform/:platform/v/:group` | Version picker with a tile per version. Its Back destination is the series list when present, otherwise the platform. |
 | `#/g/:game` | Resume: last position, or the first incomplete step |
 | `#/g/:game/p/:phase` | Phase view (step list) |
 | `#/g/:game/p/:phase/s/:step` | Phase view scrolled to a step |

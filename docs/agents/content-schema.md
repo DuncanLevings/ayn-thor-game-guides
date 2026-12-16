@@ -33,7 +33,7 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
   "schemaVersion": 1,
   "id": "disgaea-5-complete",          // = folder slug, MUST be unique across all platforms
   "title": "Disgaea 5 Complete",
-  "series": "disgaea",                  // used for theme family + library grouping
+  "series": "disgaea",                  // stable series slug for platform-local library grouping
   "platform": "pc",
   "edition": "Steam, includes all DLC", // exact version the guide targets
   "status": "draft",                    // draft | in-progress | complete
@@ -115,6 +115,8 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
 Field kinds: `text` (Markdown allowed), `number`, `enum`, `bool`, `ref` (id or array of ids in another database), `list` (array of strings).
 
 ## Versions vs mods
+
+Reuse the same `series` slug across all games and versions in a franchise, including games on other platforms. Use the matching theme family for its display name and styling. The library automatically adds a series tile on platforms with multiple distinct games in that series. Versions under one `variant.of` count as one game. Adding a pack to an existing series requires no navigation code.
 
 Use a **mod** when the change keeps the same chapters, maps and cast, so a step can carry a variant line (quality-of-life patches, small rebalances). Use a **separate pack with `variant`** when the version replaces the content: a ROM hack or overhaul that changes the chapter list, cast or maps, or any version that is its own ROM and can't be combined with the others. Each version pack has its own ID, step IDs, progress and 100% scope; the app groups packs with the same `variant.of` into one library tile that opens a version picker. The validator checks that versions in a group share `ofTitle` and platform and have distinct labels. Version packs may reuse step-ID names from each other, since IDs only need to be unique within a pack. Research is shared, not repeated: see `research-and-sourcing.md` → Version groups.
 

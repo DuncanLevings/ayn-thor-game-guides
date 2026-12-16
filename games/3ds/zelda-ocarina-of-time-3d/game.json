@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-ocarina-of-time-3d",
+  "title": "The Legend of Zelda: Ocarina of Time 3D",
+  "series": "zelda",
+  "platform": "3ds",
+  "edition": "Nintendo 3DS remake",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Azahar",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Master Quest after the first clear"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "ocarina-reframed",
+      "name": "Ocarina ReFramed",
+      "summary": "Single-screen controls and HUD.",
+      "url": "https://ocarinareframed.com/",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

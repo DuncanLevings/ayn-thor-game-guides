@@ -51,6 +51,7 @@ Steps and handbook text say exactly this: "soft reset (combo) and load the save 
 1. Copy `templates/game-pack/` to `games/<platform>/<slug>/`.
 2. Fill the obvious `game.json` fields (`id`, `title`, `series`, `platform`, `edition`, `theme.family`). Set `status: "draft"`.
 3. If no theme family exists for the series, add one to the app (see `ui-guidelines.md` → Themes). Same series = same family.
+4. Reuse the existing `series` slug across platforms and variants. The library groups distinct games with that slug on each platform as soon as there is more than one title.
 
 ## Stage 1 — Intake interview ⛔ checkpoint
 

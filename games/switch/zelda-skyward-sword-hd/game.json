@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-skyward-sword-hd",
+  "title": "The Legend of Zelda: Skyward Sword HD",
+  "series": "zelda",
+  "platform": "switch",
+  "edition": "Nintendo Switch HD remaster",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Eden",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hero Mode after the first clear"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "30-fps-patch",
+      "name": "30 FPS Patch",
+      "summary": "Full-speed 30 FPS fallback for supported updates.",
+      "url": "https://github.com/yuzulator/yuzu-mod-archive#the-legend-of-zelda-skyward-sword-hd",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

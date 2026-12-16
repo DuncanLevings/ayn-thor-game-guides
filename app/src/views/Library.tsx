@@ -1,5 +1,4 @@
-// Library: a grid of platforms ("continue" card for the last-played game on top); a platform opens its game tiles.
-// Guides that are versions of one game (variant.of) share a single tile, which opens a version picker.
+// Library: platforms group distinct games in a series, and games group their versions.
 import type { LibraryEntry } from '../content-types';
 import { TopBar, Loading, ErrorView } from '../components/Chrome';
 import { Icon } from '../components/Icon';
@@ -8,7 +7,7 @@ import { ProgressBar } from '../components/ProgressBar';
 import { loadLibrary, loadManifest, gameStats, useAsync } from '../lib/content';
 import { progress, settings, getProgress } from '../lib/store';
 import { navigate } from '../lib/router';
-import { tileStyle } from '../lib/theme';
+import { getFamily, tileStyle } from '../lib/theme';
 import { platformLabel } from '../lib/platforms';
 
 /** The guide's writing status (not the player's progress), so it's labelled as such. Complete guides show nothing. */
@@ -31,10 +30,29 @@ function toTiles(games: LibraryEntry[]): Tile[] {
   return [...tiles.values()];
 }
 
+function tilesBySeries(tiles: Tile[]): Map<string, Tile[]> {
+  const series = new Map<string, Tile[]>();
+  for (const tile of tiles) {
+    const id = tile.games[0].series;
+    const members = series.get(id);
+    if (members) members.push(tile);
+    else series.set(id, [tile]);
+  }
+  return series;
+}
+
+function seriesLabel(id: string): string {
+  const family = getFamily(id);
+  return family.name !== 'Default' ? family.name
+    : id.split('-').map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
+}
+
+const seriesPath = (platform: string, series: string) => `/platform/${platform}/series/${encodeURIComponent(series)}`;
+
 const byVersionOrder = (a: LibraryEntry, b: LibraryEntry) =>
   (a.variant?.order ?? Infinity) - (b.variant?.order ?? Infinity) || (a.variant?.label ?? '').localeCompare(b.variant?.label ?? '');
 
-export function Library({ platform, group }: { platform?: string; group?: string }) {
+export function Library({ platform, series, group }: { platform?: string; series?: string; group?: string }) {
   const res = useAsync(loadLibrary, []);
   const actions = (
     <>
@@ -43,10 +61,18 @@ export function Library({ platform, group }: { platform?: string; group?: string
     </>
   );
   const games = (res.data?.games ?? []).filter((g) => settings.value.showDemo || !g.demo);
-  const versions = group ? games.filter((g) => g.variant?.of === group).sort(byVersionOrder) : [];
+  const platformGames = platform ? games.filter((g) => platformOf(g) === platform) : [];
+  const tiles = toTiles(platformGames);
+  const bySeries = tilesBySeries(tiles);
+  const versions = group ? platformGames.filter((g) => g.variant?.of === group).sort(byVersionOrder) : [];
+  const parentSeries = versions[0]?.series;
   const title = group ? versions[0]?.variant?.ofTitle ?? 'Versions'
+    : series ? seriesLabel(series)
     : platform ? platformLabel(platform) : 'Game Guides';
-  const back = group ? `/platform/${platform}` : platform ? '/' : undefined;
+  const back = platform && parentSeries && (bySeries.get(parentSeries)?.length ?? 0) > 1
+    ? seriesPath(platform, parentSeries)
+    : platform && (series || group) ? `/platform/${platform}`
+    : platform ? '/' : undefined;
 
   return (
     <div class="screen">
@@ -56,9 +82,11 @@ export function Library({ platform, group }: { platform?: string; group?: string
         {!res.data && !res.error && <Loading />}
         {res.data && (group
           ? <VersionTiles games={versions} />
-          : platform
-            ? <GameTiles games={games.filter((g) => platformOf(g) === platform)} />
-            : <PlatformGrid games={games} />)}
+          : series
+            ? <GameTiles tiles={bySeries.get(series) ?? []} />
+            : platform
+              ? <GameTiles tiles={tiles} seriesGroups={bySeries} />
+              : <PlatformGrid games={games} />)}
       </main>
     </div>
   );
@@ -124,14 +152,28 @@ function TileProgress({ pct }: { pct: number }) {
   );
 }
 
-function GameTiles({ games }: { games: LibraryEntry[] }) {
-  const pctFor = usePercents(games);
-  if (!games.length) return <p class="muted">No guides for this platform.</p>;
+function GameTiles({ tiles, seriesGroups }: { tiles: Tile[]; seriesGroups?: Map<string, Tile[]> }) {
+  const visibleTiles = tiles.filter((tile) => {
+    const members = seriesGroups?.get(tile.games[0].series);
+    return !members || members[0] === tile;
+  });
+  const pctFor = usePercents(visibleTiles.flatMap((tile) =>
+    (seriesGroups?.get(tile.games[0].series)?.length ?? 0) > 1 ? [] : tile.games));
+  if (!visibleTiles.length) return <p class="muted">No guides found.</p>;
 
   return (
     <div class="tiles">
-      {toTiles(games).map(({ key, games: group }) => {
+      {visibleTiles.map(({ key, games: group }) => {
         const g = group[0];
+        const members = seriesGroups?.get(g.series);
+        if (members && members.length > 1) {
+          return (
+            <a key={key} class="tile" href={`#${seriesPath(platformOf(g), g.series)}`} style={{ background: tileStyle(g.theme) }}>
+              <span class="tile-title">{seriesLabel(g.series)}</span>
+              <span class="tile-meta">{members.length} games</span>
+            </a>
+          );
+        }
         if (!g.variant) {
           const meta = GUIDE_STATUS[g.status];
           return (

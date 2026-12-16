@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-echoes-of-wisdom",
+  "title": "The Legend of Zelda: Echoes of Wisdom",
+  "series": "zelda",
+  "platform": "switch",
+  "edition": "Original Nintendo Switch edition",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Eden",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hero Mode"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "remove-blur",
+      "name": "Remove Blur",
+      "summary": "Reduces blur on supported game updates.",
+      "url": "https://www.reddit.com/r/u_StevenssND/comments/1fpf2vp",
+      "changes": [
+        "visual"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

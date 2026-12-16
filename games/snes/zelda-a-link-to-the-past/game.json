@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-a-link-to-the-past",
+  "title": "The Legend of Zelda: A Link to the Past",
+  "series": "zelda",
+  "platform": "snes",
+  "edition": "SNES original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Snes9x",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hardest available"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "redux",
+      "name": "A Link to the Past Redux",
+      "summary": "Item shortcuts and revisions to the original adventure.",
+      "url": "https://github.com/ShadowOne333/A-Link-to-the-Past-Redux",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

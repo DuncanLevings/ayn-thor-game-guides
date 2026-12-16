@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-majoras-mask-3d",
+  "title": "The Legend of Zelda: Majora’s Mask 3D",
+  "series": "zelda",
+  "platform": "3ds",
+  "edition": "Nintendo 3DS remake",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Azahar",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hardest available"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "project-restoration",
+      "name": "Project Restoration",
+      "summary": "Restores movement mechanics and revises controls and fights.",
+      "url": "https://restoration.zora.re/",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

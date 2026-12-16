@@ -1,0 +1,10 @@
+{
+  "name": "The Legend of Zelda",
+  "accent": "#9fdfb2",
+  "accentAlt": "#f4cc7d",
+  "surface": "#0d1713",
+  "surfaceAlt": "#17271f",
+  "headingFont": "Georgia, 'Palatino Linotype', serif",
+  "radius": "soft",
+  "libraryTile": "linear-gradient(135deg, #264f3c 0%, #172f27 55%, #0a1210 100%)"
+}

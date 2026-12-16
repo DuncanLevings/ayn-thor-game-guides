@@ -49,7 +49,7 @@ export function App() {
 
   return (
     <>
-      {r.params.game ? <GameRoute key={r.params.game + viewRevision.value} id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} group={r.params.group} />}
+      {r.params.game ? <GameRoute key={r.params.game + viewRevision.value} id={r.params.game} /> : <TopLevel name={r.name} platform={r.params.platform} series={r.params.series} group={r.params.group} />}
       {saveFailed.value && (
         <div class="save-warning" role="alert">
           <span>Changes unsaved. Free space or export before closing.</span>
@@ -71,11 +71,12 @@ function Redirect({ to }: { to: string }) {
   return null;
 }
 
-function TopLevel({ name, platform, group }: { name: string; platform?: string; group?: string }) {
+function TopLevel({ name, platform, series, group }: { name: string; platform?: string; series?: string; group?: string }) {
   useEffect(() => applyTheme(), []);
   if (name === 'settings') return <SettingsView />;
   if (name === 'help') return <HelpView />;
   if (name === 'platform' && platform) return <Library platform={platform} />;
+  if (name === 'series' && platform && series) return <Library platform={platform} series={series} />;
   if (name === 'versions' && platform && group) return <Library platform={platform} group={group} />;
   if (name !== 'library') return <Redirect to="/" />;
   return <Library />;

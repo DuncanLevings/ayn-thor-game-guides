@@ -56,6 +56,7 @@ export interface Route {
 const patterns: [string, RegExp][] = [
   ['library', /^\/$/],
   ['platform', /^\/platform\/([^/]+)$/],
+  ['series', /^\/platform\/([^/]+)\/series\/([^/]+)$/],
   ['versions', /^\/platform\/([^/]+)\/v\/([^/]+)$/],
   ['settings', /^\/settings$/],
   ['help', /^\/help$/],
@@ -76,7 +77,7 @@ const patterns: [string, RegExp][] = [
 ];
 
 const paramNames: Record<string, string[]> = {
-  platform: ['platform'], versions: ['platform', 'group'], game: ['game'], route: ['game'], phase: ['game', 'phase', 'step'], step: ['game', 'step'],
+  platform: ['platform'], series: ['platform', 'series'], versions: ['platform', 'group'], game: ['game'], route: ['game'], phase: ['game', 'phase', 'step'], step: ['game', 'step'],
   hbIndex: ['game'], hbTopic: ['game', 'topic', 'anchor'], dbIndex: ['game'], dbList: ['game', 'db'],
   dbEntry: ['game', 'db', 'entry'], search: ['game'], progress: ['game'], notes: ['game'],
   gameSettings: ['game'], more: ['game'],

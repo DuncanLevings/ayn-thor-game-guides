@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-twilight-princess-hd",
+  "title": "The Legend of Zelda: Twilight Princess HD",
+  "series": "zelda",
+  "platform": "wiiu",
+  "edition": "Wii U HD remaster",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Cemu",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hero Mode"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "screen-mirroring",
+      "name": "Screen Mirroring",
+      "summary": "Changes the map orientation in Cemu.",
+      "url": "https://github.com/cemu-project/cemu_graphic_packs/tree/master/src/TwilightPrincessHD",
+      "changes": [
+        "visual"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

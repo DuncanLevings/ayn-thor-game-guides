@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-the-wind-waker-hd",
+  "title": "The Legend of Zelda: The Wind Waker HD",
+  "series": "zelda",
+  "platform": "wiiu",
+  "edition": "Wii U HD remaster",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Cemu",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hero Mode"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "minimap-hd",
+      "name": "Minimap HD",
+      "summary": "Shows the map on the main screen.",
+      "url": "https://github.com/Chironeyes/The.Wind.Waker.HD-Minimap.HD/releases",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

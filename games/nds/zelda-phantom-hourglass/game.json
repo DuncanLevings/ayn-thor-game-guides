@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-phantom-hourglass",
+  "title": "The Legend of Zelda: Phantom Hourglass",
+  "series": "zelda",
+  "platform": "nds",
+  "edition": "Nintendo DS original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "melonDS",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hardest available"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "button-controls",
+      "name": "Button Controls",
+      "summary": "Maps movement, menus and many touch actions to the controller.",
+      "url": "https://github.com/swyfter/phantom-hourglass-button-controls",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [
+        "d-pad-patch"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "d-pad-patch",
+      "name": "D-pad Patch",
+      "summary": "Adds directional movement and retains touch input for other actions.",
+      "url": "https://retrogamecorps.com/2020/09/24/guide-enable-d-pad-controls-on-the-legend-of-zelda-nintendo-ds-games/",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [
+        "button-controls"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

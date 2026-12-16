@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-a-link-between-worlds",
+  "title": "The Legend of Zelda: A Link Between Worlds",
+  "series": "zelda",
+  "platform": "3ds",
+  "edition": "Nintendo 3DS original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Azahar",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hero Mode after the first clear"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "henriko-texture-pack",
+      "name": "Henriko Magnifico’s Texture Pack",
+      "summary": "Sharpens textures and interface artwork.",
+      "url": "https://www.henrikomagnifico.com/zelda-a-link-between-worlds-4k",
+      "changes": [
+        "visual"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-tears-of-the-kingdom",
+  "title": "The Legend of Zelda: Tears of the Kingdom",
+  "series": "zelda",
+  "platform": "switch",
+  "edition": "Original Nintendo Switch edition",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Eden",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hardest available"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "streamlined-repetitive-events",
+      "name": "Streamlined Repetitive Events",
+      "summary": "Shortens repeated dialogue and animations.",
+      "url": "https://www.nexusmods.com/legendofzeldatearsofthekingdom/mods/86",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "nx-optimizer",
+      "name": "NX Optimizer / UltraCam",
+      "summary": "Frame pacing and display settings for supported updates.",
+      "url": "https://github.com/MaxLastBreath/nx-optimizer/releases",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-the-minish-cap",
+  "title": "The Legend of Zelda: The Minish Cap",
+  "series": "zelda",
+  "platform": "gba",
+  "edition": "Game Boy Advance original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "mGBA",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hardest available"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "reborn",
+      "name": "Minish Cap Reborn",
+      "summary": "Adds shortcuts, fixes and figurine adjustments.",
+      "url": "https://github.com/Admentus64/The-Minish-Cap-Reborn",
+      "changes": [
+        "qol"
+      ],
+      "conflictsWith": [
+        "definitive-edition"
+      ],
+      "deviceCompat": "unknown"
+    },
+    {
+      "id": "definitive-edition",
+      "name": "Minish Cap Definitive Edition",
+      "summary": "Adds item wheels, difficulty options and a shell and figurine rebalance.",
+      "url": "https://www.reddit.com/r/zelda/comments/1wa7v4s/mc_minish_cap_definitive_edition_rom_hack_quick/",
+      "changes": [
+        "rebalance"
+      ],
+      "conflictsWith": [
+        "reborn"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

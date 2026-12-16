@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "zelda-breath-of-the-wild",
+  "title": "The Legend of Zelda: Breath of the Wild",
+  "series": "zelda",
+  "platform": "wiiu",
+  "edition": "Wii U, targets the Expansion Pass",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Cemu",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Master Mode"
+  },
+  "theme": {
+    "family": "zelda"
+  },
+  "mods": [
+    {
+      "id": "hyrule-rebalance",
+      "name": "Hyrule Rebalance v8",
+      "summary": "Rebalances combat, equipment and the economy.",
+      "url": "https://gamebanana.com/mods/49532",
+      "changes": [
+        "rebalance"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}
