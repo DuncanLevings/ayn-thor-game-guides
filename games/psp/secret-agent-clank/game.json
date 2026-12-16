@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "secret-agent-clank",
+  "title": "Secret Agent Clank",
+  "series": "ratchet-and-clank",
+  "platform": "psp",
+  "edition": "PSP original",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "PPSSPP",
+    "compat": "good",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Highest available",
+    "notes": "Confirm the available difficulty settings for this edition during research."
+  },
+  "theme": {
+    "family": "default"
+  },
+  "mods": [
+    {
+      "id": "secret-agent-clank-hd-textures",
+      "name": "Secret Agent Clank HD texture pack",
+      "summary": "Uses replacement textures in PPSSPP.",
+      "url": "https://www.reddit.com/r/RatchetAndClank/comments/1j1c997/",
+      "changes": [
+        "visual"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

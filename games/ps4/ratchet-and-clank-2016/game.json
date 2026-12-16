@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "ratchet-and-clank-2016",
+  "title": "Ratchet & Clank (2016)",
+  "series": "ratchet-and-clank",
+  "platform": "ps4",
+  "edition": "PS4 reimagining, with v1.09 as the ReCasted target",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "ReCasted (experimental)",
+    "compat": "unknown",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Highest available",
+    "notes": "Confirm the available difficulty settings for this edition during research."
+  },
+  "theme": {
+    "family": "default"
+  },
+  "mods": [
+    {
+      "id": "ps4-framerate-unlock",
+      "name": "PS4 60 FPS Unlock",
+      "summary": "Targets supported PS4 game revisions through GoldHEN.",
+      "url": "https://github.com/GoldHEN/GoldHEN_Patch_Repository/blob/main/patches/xml/RatchetandClankRemakeOrbis.xml",
+      "changes": [
+        "qol"
+      ],
+      "deviceCompat": "unknown"
+    }
+  ],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-links"
+  ]
+}

@@ -31,6 +31,12 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 
 ## Steam Deck delivery
 
+- **Deck Wizard** — https://www.youtube.com/watch?v=50bhPanuJVg — timestamped Steam Deck OLED footage across the Ratchet & Clank series. Use short clips to establish that gameplay runs, and check full-playthrough reports for later sections and sustained performance (last used: Ratchet & Clank Steam Deck audit, 2026-12).
+
+- **RPCS3 issue tracker** — https://github.com/RPCS3/rpcs3/issues — check emulator regressions by game serial and build. Pull request #19606 covers the October 2026 freeze fix for the PS3 Ratchet & Clank games (last used: Ratchet & Clank Steam Deck audit, 2026-12).
+
+- **PPSSPP compatibility reports** — https://report.ppsspp.org/ — community results by release serial and emulator version. Check the platform and hardware behind each report before applying it to the Deck (last used: Ratchet & Clank Steam Deck audit, 2026-12).
+
 - **Decky frontend library** — https://github.com/SteamDeckHomebrew/decky-frontend-lib/tree/main/src/globals/steam-client — community definitions for focus events, application IDs and window activation. Compare with the installed `@decky/ui` types and verify against the actual Steam client (last used: Steam Deck switcher, 2026-12).
 
 - **Chromium profile paths and Flatpak conventions** — https://chromium.googlesource.com/chromium/src/+/HEAD/docs/user_data_dir.md and https://docs.flatpak.org/en/latest/conventions.html — compare the actual Chrome profile directory and Flatpak application ID across launches. Verify shared writes in both modes on hardware (last used: Steam Deck delivery, 2026-12).
@@ -53,6 +59,11 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **r/SBCGaming, r/EmulationOnAndroid, r/AYN** — https://www.reddit.com/r/SBCGaming — performance reports, settings — anecdotal; prefer multiple reports
 
 ## By series
+
+### Ratchet & Clank
+
+- **OpenRAC** — https://openrac.dev/mods — native-port mod catalog with release history, game and disc compatibility, and download counts. Verify SteamOS support against each mod's instructions (last used: Ratchet & Clank mod audit, 2026-12).
+- **RatchetModding resources** — https://github.com/RatchetModding/rac-modding-resources — links to series-specific editors, loaders, and community projects. Verify that a project has a player-ready release before recommending it (last used: Ratchet & Clank mod audit, 2026-12).
 
 <!-- Add a heading per series as it's researched, e.g.:
 ### Disgaea
