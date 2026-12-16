@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-emerald",
+  "title": "Pokémon Emerald",
+  "series": "pokemon",
+  "platform": "gba",
+  "edition": "Original GBA release, English revision pending",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "RetroArch with mGBA on SteamOS (candidate)",
+    "compat": "unknown",
+    "notes": "Verify in-game saving and switching to and from the guide on a Steam Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Standard game rules",
+    "notes": "Confirm the exact route settings for the selected build during intake and research."
+  },
+  "theme": {
+    "family": "pokemon"
+  },
+  "variant": {
+    "of": "pokemon-emerald",
+    "ofTitle": "Pokémon Emerald",
+    "label": "Vanilla",
+    "summary": "The original Emerald adventure through Hoenn and the Battle Frontier.",
+    "order": 0
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {}
+}

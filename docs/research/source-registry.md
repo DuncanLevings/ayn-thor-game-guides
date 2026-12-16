@@ -130,6 +130,11 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **PokéCommunity** — https://www.pokecommunity.com — home of most ROM hack threads (Platinum Redux, Timeless Diamond …). Its Cloudflare check blocks the fetch tool and the built-in browser: owner paste (last used: pokemon-platinum, 2026-12-13)
 - **RetroAchievements (Pokémon)** — retroachievements.org and Exophase return 403; the RA guides wiki has no Platinum page. An owner paste of the set page works; the Platinum pack's private `source-notes/tools/ra.js` parses it (last used: pokemon-platinum, 2026-12-13)
 
+- **FireRed and Emerald decompilations** — https://github.com/pret/pokefirered and https://github.com/pret/pokeemerald — candidate build-matched evidence for encounters, trainer parties and scripts. Match cartridge revisions before extracting data (2026-12-15).
+- **GBA Pokémon release threads** — https://www.pokecommunity.com/showthread.php?t=488536 (Odyssey), https://www.pokecommunity.com/showthread.php?t=382178 (Unbound), and https://www.pokecommunity.com/showthread.php?t=442592 (R.O.W.E.). The web reader opened all three first posts. Odyssey’s linked worksheets showed partial previews, and the R.O.W.E. source linked from the release thread is for v1.9.4 (2026-12-15).
+- **Pokémon Unbound Wiki** — https://unboundwiki.com/missions/ — mission index with requirements and rewards. Match individual entries to the main campaign patch before mapping completion (2026-12-15).
+- **Gamma Emerald Early Access** — https://undreamedpanic.itch.io/gamma-emerald-ea — creator’s Windows release page, feature list and system requirements. Check Steam Deck compatibility separately (2026-12-15).
+
 ### Emulators
 - **Libretro core documentation** — https://docs.libretro.com/guides/download-cores/ — RetroArch core installation, per-system file formats and BIOS requirements. Use the installed core’s system directory for paths (last used: Steam Deck OLED setup, 2026-12)
 - **EmuDeck Wiki** — https://emudeck.github.io/cheat-sheet/ — SteamOS ROM folders, firmware and emulator-specific save locations. Check current upstream formats, especially Azahar, against older tables (last used: Steam Deck OLED setup, 2026-12)

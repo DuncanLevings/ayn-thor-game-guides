@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "pokemon-gamma-emerald",
+  "title": "Pokémon Gamma Emerald",
+  "series": "pokemon",
+  "platform": "pc",
+  "edition": "Windows Early Access, build pending",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Windows build via Proton on SteamOS (candidate)",
+    "compat": "unknown",
+    "notes": "Verify in-game saving and switching to and from the guide on a Steam Deck.",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "Hardest available settings to confirm",
+    "notes": "Confirm the exact route settings for the selected build during intake and research."
+  },
+  "theme": {
+    "family": "pokemon"
+  },
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics",
+    "02-gamma-emerald-changes"
+  ],
+  "databases": [],
+  "glossary": {}
+}
