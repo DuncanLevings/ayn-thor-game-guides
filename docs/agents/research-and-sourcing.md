@@ -10,6 +10,30 @@ Keep full 100% coverage as the goal. Before a research batch, name the coverage 
 
 Use a cheaper model at low reasoning for bounded extraction and formatting when model selection is available. Use stronger reasoning for conflicting evidence, route decisions and consequential audits. Parallel readers still consume usage: give each a distinct source or question, a bounded brief and a small report. Avoid overlapping assignments.
 
+## Game data first
+
+The game's own data is the best source there is: it is complete, exact and specific to the build being played. A walkthrough tells you what its author noticed. So before reading guides in depth, find out what data can be read, and use it for everything it holds (owner rule, 2026-12-14, all games).
+
+**Find it (Stage 2, first).** Check, in this order: the owner's own ROM dump or install, plus any patch or mod files applied to it locally; a decompilation or disassembly of the game; community data tools and their documented formats; the hack or mod author's own data sheets. Record the result in `research/data.md`: what exists, the hash and revision of each file, the tools used, which tables were decoded, and which were not and why.
+
+- **Owner-supplied files only.** Never download a ROM or commercial game files. Ask the owner for the dump at intake. Patches and mods are applied locally.
+- **Match the build.** The decoded file must be the build the owner plays (same revision, same patch, same edition). If it isn't, say so in `data.md` and `state.md`, treat the affected tables as provisional, and list the recheck in `to-confirm.md`.
+- **No readable data** (encrypted, no tools, nothing found within the batch's budget): record what was tried in `data.md` and work from written sources. Community spreadsheets are written sources, not game data.
+
+**What it settles.** For facts the data holds (stats, growths, learnsets, enemy rosters and levels, encounter tables and slot weights, shop and item lists, costs, drop tables, type charts, evolution and class-change conditions, event script flags), a validated decode of the exact build outranks every written source and needs no second source. When a guide or the author's own sheet disagrees, the data wins for that build; record the disagreement in the research file.
+
+- **Validate the decoder before trusting it.** Check each decoded table against something independent: a decomp struct, the author's sheet, or values a written source documents. Record the check and its sample size next to the table's entry in `data.md`. An unvalidated decode is a lead, not evidence.
+- **What it doesn't settle.** Data says what exists, not how to get there or how it plays: route order, where to walk, how a fight unfolds, AI choices, anything decided at runtime. Those still need walkthroughs (Completeness, below), unless a decoded script answers the question directly. Say "listed" or "possible" where the data gives options and the game picks one at runtime.
+
+**Use it by script, not by hand.**
+
+- Keep small decoders in `source-notes/tools/`. In a version group the base pack owns them; other packs call them and diff their own files against the base. A table-level diff is the best evidence for `delta.md`, including its *unchanged* rows.
+- **Generate** the reference databases (`content-schema.md` → Databases) and the data-derived facts in steps and handbook topics: boss and trainer teams, encounter lists and odds, level targets, where each thing is obtained. Generated ids come from the game's own stable ids (`move-287`), never from list positions, so a re-run can't shift a published id.
+- **Write** instructions and strategy by hand around those facts. Generated text must still pass `writing-style.md`; a template repeated across forty boss steps does not.
+- **Audit the pack against the data** with a script before each review pass: every named move, item or unit exists and is obtainable by the step that names it, every level fits its cap, every roster entry maps to a coverage item. Record the counts in `research/audit.md` and re-run after edits.
+
+**What ships.** Facts and original wording only. ROMs, patches, decoded dumps, extracted text and sprites stay in `source-notes/` (git-ignored) and never enter the pack. Effect and description fields are written fresh from what the data shows the thing does, never copied from the game's text banks.
+
 ## Search strategy: cast a wide net
 
 Game info is published under many names, and a single phrasing misses a lot. For each game (and each major system, boss or post-game goal), search with several variants:
@@ -24,7 +48,7 @@ If a search returns thin results, rephrase before concluding the information doe
 
 ## Completeness: nothing missed
 
-- **Two complete sources minimum** for the story and post-game structure: two full walkthroughs (different authors, ideally one for the target version) read map by map and cross-checked into `stages.md`. A summary, a table of contents or a partly read page doesn't count.
+- **Two complete sources minimum** for the story and post-game structure: two full walkthroughs (different authors, ideally one for the target version) read map by map and cross-checked into `stages.md`. A summary, a table of contents or a partly read page doesn't count. Validated game data (Game data first, above) can stand in for the second walkthrough on the facts it holds, such as enemy levels and rosters, but not on route order.
 - **Preserve sources once; track what was read.** Keep full core-source captures privately when tools and permissions allow. A saved page is not a reviewed page: record capture completeness and reviewed sections separately. The two complete walkthroughs still need full map-by-map review; supplementary sources need detailed review of the relevant sections. Mark anything taken from a summary as such.
 - **Per-system sweep.** For each system in `systems.md`, search it by name (`<game> <system> guide`) and read at least one dedicated source, not just the walkthrough's mention of it.
 - **Coverage sweep.** Every achievement and collectible needs a known method from a source, not an inference.
@@ -102,7 +126,7 @@ Packs that share a `variant.of` (vanilla plus ROM hacks or overhauls of it) are 
 
 - **The base pack owns the shared research.** Usually the vanilla pack: its source library, systems, data, chapter and unit research. Its research passes the gate first, and it keeps stable claim IDs so other packs can cite them.
 - **Each other version records only its differences** in `research/delta.md`. List every system, chapter, unit, item and post-game area as *unchanged* (link the base pack's claim by path), *changed*, *new* or *removed*, with that version's own evidence for each change. Its other research files hold only version-specific findings.
-- **"Unchanged" needs evidence too.** The hack's own changelog, readme, thread or files must cover the area. "Not mentioned in the changelog" proves nothing. When the hack's documentation doesn't cover an area, check its files, or mark the area `verify` in `delta.md` and list what was tried.
+- **"Unchanged" needs evidence too.** The hack's own changelog, readme, thread or files must cover the area. "Not mentioned in the changelog" proves nothing. A table-level diff of its files against the base (Game data first) is the strongest evidence. When neither the documentation nor the files cover an area, mark the area `verify` in `delta.md` and list what was tried.
 - **Its own library holds only the version's own sources** (the hack's thread, readme, patch notes and files). Base sources are read from the base pack's library, never captured again.
 - **Content stays per pack.** Each version writes its own steps, handbook and coverage with its own step IDs. It may adapt the base pack's original text wherever the delta map shows the content is unchanged. The delta map also feeds the pack's version differences handbook topic (`content-schema.md` → Handbook), so record each change with its numbers.
 
@@ -137,7 +161,7 @@ For every game (and every mod the owner chose):
 
 `verify` sends the owner to check something while playing. Use it only when research really can't settle the fact. **Time-based unknowns never qualify** (how long a grind, search or clear takes, drop or spawn luck, rates per session): leave the estimate as a budget and don't flag it or list it in `to-confirm.md`. **Neither does readiness** (owner rule, all games): "untested with your party, settings or mod" is true of every fight, so don't flag it. Give a readiness target and a fallback (lower the difficulty, defer, get stronger) in the step instead. Flag only a factual question about the fight itself, such as a mod changing its rules. Before adding one, investigate the relevant routes below within the batch's stated budget. Prioritize missables, irreversible choices and route-blocking facts. Record untried routes and a proposed follow-up when the budget is exhausted; don't imply every route was checked:
 1. **The library, then more sources.** Grep the source library first. Then search further: other sites, other-version sources (marked as such), videos and their transcripts.
-2. **The game's own files.** Data tables, string lists, menus and config keys in the game's data or executable often settle names, menu order, costs and unlock text. Decode them if needed, and keep the decoded files out of the repo. Write original text; never copy data wholesale into a pack.
+2. **The game's own files.** Data tables, string lists, menus and config keys in the game's data or executable often settle names, menu order, costs and unlock text. If Stage 2 already decoded them, query that first; otherwise decode what the question needs and add it to `data.md` (Game data first, above). Keep the decoded files out of the repo.
 3. **Mod files.** Each chosen mod's readme, changelog, configs and data tables.
 4. **Runtime or tool sources.** The emulator's or Windows layer's docs, source code, issues and pull requests.
 
@@ -169,6 +193,6 @@ Steps don't cite inline, because it clutters a tiny screen. `sources.md` lists r
 
 - **Don't copy** text, tables or structure from FAQs, wikis, transcripts or published guides. Read, understand, then write original instructions in this project's format and voice.
 - Facts (numbers, names, requirements) are fine to state. The wording must be your own.
-- Database descriptions: paraphrase. Don't paste in-game descriptions wholesale.
+- Facts decoded from the game's data (numbers, names, lists, rosters) may be published as databases. Descriptions are written fresh; never paste in-game descriptions or dialogue.
 - No images from other sites. See the media rules in `content-schema.md`.
 - Video links are fine (linking is not copying). Credit the creator in the `::video` directive.

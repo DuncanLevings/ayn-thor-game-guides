@@ -179,7 +179,7 @@
       "accuracy": "No accuracy roll",
       "pp": "1",
       "priority": "0",
-      "machine": "[TM35](step:s11-redux-supplies)",
+      "machine": "[TM35](step:s11-redux-route-209-north)",
       "notes": "",
       "effect": "Raise Sp. Def two stages"
     },
@@ -192,7 +192,7 @@
       "accuracy": "90%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM70](step:s08-redux-supplies)",
+      "machine": "[TM70](step:s08-redux-route-207)",
       "notes": "",
       "effect": "Raise Sp. Def · 30% secondary effect"
     },
@@ -296,7 +296,7 @@
       "accuracy": "100%",
       "pp": "30",
       "priority": "0",
-      "machine": "[TM71](step:s01-redux-supplies)",
+      "machine": "[TM71](step:s01-redux-route-219)",
       "notes": "",
       "effect": "Flinch · 20% secondary effect"
     },
@@ -322,7 +322,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM12](step:s06-redux-supplies)",
+      "machine": "[TM12](step:s06-redux-cliff)",
       "notes": "",
       "effect": "Lower Speed · 50% secondary effect"
     },
@@ -348,7 +348,7 @@
       "accuracy": "No accuracy roll",
       "pp": "1",
       "priority": "0",
-      "machine": "[TM29](step:s11-redux-supplies)",
+      "machine": "[TM29](step:s11-redux-route-209-north)",
       "notes": "",
       "effect": "Gain two Defense stages"
     },
@@ -972,7 +972,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM14](step:s14-redux-supplies)",
+      "machine": "[TM14](step:s15-redux-move-1)",
       "notes": "",
       "effect": "Higher critical hit rate and a poison chance · 50% secondary effect"
     },
@@ -1024,7 +1024,7 @@
       "accuracy": "100%",
       "pp": "30",
       "priority": "0",
-      "machine": "[HM01](step:s06-redux-supplies)",
+      "machine": "[HM01](step:s06-redux-eterna-arrival)",
       "notes": "",
       "effect": "Lower Defense · 30% secondary effect"
     },
@@ -1063,7 +1063,7 @@
       "accuracy": "100%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM23](step:s20-redux-return-surf)",
+      "machine": "[TM23](step:s20-redux-surf-marsh)",
       "notes": "",
       "effect": "Confuse · 10% secondary effect"
     },
@@ -1310,7 +1310,7 @@
       "accuracy": "80%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM87](step:s20-redux-return-surf)",
+      "machine": "[TM87](step:s20-redux-surf-marsh)",
       "notes": "",
       "effect": "High critical hit rate and a burn chance · 30% secondary effect"
     },
@@ -1336,7 +1336,7 @@
       "accuracy": "85%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM32](step:s02-redux-catch-09)",
+      "machine": "[TM32](step:s02-redux-tunnel)",
       "notes": "",
       "effect": "Paralyze · 20% secondary effect"
     },
@@ -1388,7 +1388,7 @@
       "accuracy": "90%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM24](step:s11-redux-supplies)",
+      "machine": "[TM24](step:s11-redux-jungle-path)",
       "notes": "",
       "effect": "Raise Speed · 30% secondary effect"
     },
@@ -1427,7 +1427,7 @@
       "accuracy": "100%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM61](step:s20-redux-return-surf)",
+      "machine": "[TM61](step:s20-redux-surf-windworks)",
       "notes": "",
       "effect": "Lower Speed · 10% secondary effect"
     },
@@ -1674,7 +1674,7 @@
       "accuracy": "100%",
       "pp": "5",
       "priority": "0",
-      "machine": "[TM43](step:s08-redux-supplies)",
+      "machine": "[TM43](step:s08-redux-wayward)",
       "notes": "",
       "effect": "Raise Speed"
     },
@@ -1687,7 +1687,7 @@
       "accuracy": "100%",
       "pp": "15",
       "priority": "0",
-      "machine": "[TM75](step:s14-redux-supplies)",
+      "machine": "[TM75](step:s14-redux-maniac-cave)",
       "notes": "",
       "effect": "Burn · 10% secondary effect"
     },
@@ -1700,7 +1700,7 @@
       "accuracy": "100%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM41](step:s17-redux-supplies)",
+      "machine": "[TM41](step:s17-redux-route-212)",
       "notes": "",
       "effect": "Take ⅓ recoil and possibly burn · 10% secondary effect"
     },
@@ -2077,7 +2077,7 @@
       "accuracy": "No accuracy roll",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM37](step:s01-redux-catch-07)",
+      "machine": "[TM37](step:s01-redux-route-203)",
       "notes": "",
       "effect": "Start hail"
     },
@@ -2129,7 +2129,7 @@
       "accuracy": "100%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM20](step:s02-redux-supplies)",
+      "machine": "[TM20](step:s02-redux-mine)",
       "notes": "",
       "effect": "Clear stat changes"
     },
@@ -2207,7 +2207,7 @@
       "accuracy": "70%",
       "pp": "5",
       "priority": "0",
-      "machine": "[TM84](step:s20-redux-return-surf)",
+      "machine": "[TM84](step:s20-redux-surf-east)",
       "notes": "",
       "effect": "Burn"
     },
@@ -2233,7 +2233,7 @@
       "accuracy": "75%",
       "pp": "10",
       "priority": "0",
-      "machine": "[HM05](step:s11-redux-supplies)",
+      "machine": "[HM05](step:s11-redux-move-1)",
       "notes": "",
       "effect": "Confuse · 30% secondary effect"
     },
@@ -2402,7 +2402,7 @@
       "accuracy": "100%",
       "pp": "15",
       "priority": "0",
-      "machine": "[TM74](step:s14-redux-supplies)",
+      "machine": "[TM74](step:s14-redux-maniac-cave)",
       "notes": "",
       "effect": "Freeze · 10% secondary effect"
     },
@@ -2558,7 +2558,7 @@
       "accuracy": "100%",
       "pp": "15",
       "priority": "0",
-      "machine": "[TM80](step:s11-redux-supplies)",
+      "machine": "[TM80](step:s11-redux-move-1)",
       "notes": "",
       "effect": "Flinch · 25% secondary effect"
     },
@@ -2844,7 +2844,7 @@
       "accuracy": "No accuracy roll",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM33](step:s06-redux-supplies)",
+      "machine": "[TM33](step:s06-redux-forest-items)",
       "notes": "",
       "effect": "Bypass accuracy checks"
     },
@@ -2870,7 +2870,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM78](step:s18-redux-supplies)",
+      "machine": "[TM78](step:s18-redux-rails)",
       "notes": "",
       "effect": "Lower Speed · 10% secondary effect"
     },
@@ -3156,7 +3156,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM06](step:s01-redux-catch-07)",
+      "machine": "[TM06](step:s01-redux-route-203)",
       "notes": "",
       "effect": "Reduce accuracy · 30% secondary effect"
     },
@@ -3169,7 +3169,7 @@
       "accuracy": "No accuracy roll",
       "pp": "5",
       "priority": "-7",
-      "machine": "[TM92](step:s20-redux-supplies)",
+      "machine": "[TM92](step:s21-redux-move-1)",
       "notes": "",
       "effect": "Slower Pokémon act first within a priority bracket for five turns"
     },
@@ -3208,7 +3208,7 @@
       "accuracy": "No accuracy roll",
       "pp": "1",
       "priority": "0",
-      "machine": "[TM09](step:s25-redux-supplies)",
+      "machine": "[TM09](step:s25-redux-route-216)",
       "notes": "",
       "effect": "Raise Sp. Atk two stages"
     },
@@ -3338,7 +3338,7 @@
       "accuracy": "100%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM62](step:s09-redux-supplies)",
+      "machine": "[TM62](step:s09-redux-route-208)",
       "notes": "",
       "effect": "Put the target to sleep · 10% secondary effect"
     },
@@ -3507,7 +3507,7 @@
       "accuracy": "90%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM73](step:s01-redux-supplies)",
+      "machine": "[TM73](step:s01-redux-lake)",
       "notes": "",
       "effect": "Eat the opposing Berry"
     },
@@ -3650,7 +3650,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM48](step:s30-redux-catch-64)",
+      "machine": "[TM48](step:s30-redux-power-gem)",
       "notes": "",
       "effect": "Raise Defense · 20% secondary effect"
     },
@@ -3676,7 +3676,7 @@
       "accuracy": "85%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM49](step:s25-redux-supplies)",
+      "machine": "[TM49](step:s25-redux-route-211)",
       "notes": "",
       "effect": "Paralyze · 10% secondary effect"
     },
@@ -3702,7 +3702,7 @@
       "accuracy": "100%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM64](step:s20-redux-return-surf)",
+      "machine": "[TM64](step:s20-redux-surf-coronet)",
       "notes": "",
       "effect": "Confuse · 10% secondary effect"
     },
@@ -3806,7 +3806,7 @@
       "accuracy": "No accuracy roll",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM67](step:s02-redux-catch-09)",
+      "machine": "[TM67](step:s02-redux-tunnel)",
       "notes": "",
       "effect": "Start rain"
     },
@@ -3819,7 +3819,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM08](step:s01-redux-supplies)",
+      "machine": "[TM08](step:s01-redux-route-202)",
       "notes": "",
       "effect": "Clear hazards and binding effects on your side"
     },
@@ -3897,7 +3897,7 @@
       "accuracy": "No accuracy roll",
       "pp": "2",
       "priority": "0",
-      "machine": "[TM90](step:s08-redux-supplies)",
+      "machine": "[TM90](step:s08-redux-route-207)",
       "notes": "",
       "effect": "Sleep and restore full HP"
     },
@@ -3923,7 +3923,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[HM08](step:s25-redux-supplies)",
+      "machine": "[HM08](step:s25-redux-move-2)",
       "notes": "",
       "effect": "Lower Speed · 20% secondary effect"
     },
@@ -3962,7 +3962,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[HM06](step:s02-redux-supplies)",
+      "machine": "[HM06](step:s02-redux-gate)",
       "notes": "",
       "effect": "Lower Defense · 30% secondary effect"
     },
@@ -3988,7 +3988,7 @@
       "accuracy": "90%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM47](step:s03-redux-supplies)",
+      "machine": "[TM47](step:s03-redux-route-204)",
       "notes": "",
       "effect": "Lower Speed"
     },
@@ -4118,7 +4118,7 @@
       "accuracy": "No accuracy roll",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM46](step:s02-redux-supplies)",
+      "machine": "[TM46](step:s02-redux-route-207)",
       "notes": "",
       "effect": "Start a sandstorm"
     },
@@ -4157,7 +4157,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "1",
-      "machine": "[TM04](step:s01-redux-supplies)",
+      "machine": "[TM04](step:s01-redux-route-219)",
       "notes": "",
       "effect": "Act at +1 priority"
     },
@@ -4274,7 +4274,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM27](step:s01-redux-supplies)",
+      "machine": "[TM27](step:s01-redux-move-3)",
       "notes": "Check the move description for its damage rule.",
       "effect": "Damage equals your level"
     },
@@ -4287,7 +4287,7 @@
       "accuracy": "100%",
       "pp": "15",
       "priority": "0",
-      "machine": "[TM63](step:s20-redux-return-surf)",
+      "machine": "[TM63](step:s20-redux-surf-lakes)",
       "notes": "",
       "effect": "Reduce accuracy · 10% secondary effect"
     },
@@ -4456,7 +4456,7 @@
       "accuracy": "100%",
       "pp": "15",
       "priority": "0",
-      "machine": "[TM66](step:s09-redux-supplies)",
+      "machine": "[TM66](step:s09-redux-coronet)",
       "notes": "",
       "effect": "Clear hazards and binding effects on your side"
     },
@@ -4599,7 +4599,7 @@
       "accuracy": "100%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM83](step:s17-redux-supplies)",
+      "machine": "[TM83](step:s17-redux-mansion)",
       "notes": "",
       "effect": "Poison · 30% secondary effect"
     },
@@ -4859,7 +4859,7 @@
       "accuracy": "100%",
       "pp": "15",
       "priority": "0",
-      "machine": "[HM04](step:s21-redux-supplies)",
+      "machine": "[HM04](step:s21-redux-move-1)",
       "notes": "",
       "effect": "Lower Defense · 30% secondary effect"
     },
@@ -4950,7 +4950,7 @@
       "accuracy": "No accuracy roll",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM88](step:s02-redux-catch-09)",
+      "machine": "[TM88](step:s02-redux-tunnel)",
       "notes": "",
       "effect": "Start sun"
     },
@@ -5106,7 +5106,7 @@
       "accuracy": "100%",
       "pp": "30",
       "priority": "0",
-      "machine": "[TM22](step:s20-redux-return-surf)",
+      "machine": "[TM22](step:s20-redux-surf-pastoria)",
       "notes": "",
       "effect": "Double team Speed for three turns"
     },
@@ -5249,7 +5249,7 @@
       "accuracy": "100%",
       "pp": "15",
       "priority": "0",
-      "machine": "[TM68](step:s14-redux-supplies)",
+      "machine": "[TM68](step:s14-redux-maniac-cave)",
       "notes": "",
       "effect": "Paralyze · 10% secondary effect"
     },
@@ -5314,7 +5314,7 @@
       "accuracy": "80%",
       "pp": "10",
       "priority": "0",
-      "machine": "[TM17](step:s25-redux-supplies)",
+      "machine": "[TM17](step:s25-redux-route-217-north)",
       "notes": "",
       "effect": "Bad poison"
     },
@@ -5392,7 +5392,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM45](step:s08-redux-supplies)",
+      "machine": "[TM45](step:s08-redux-wayward-tms)",
       "notes": "",
       "effect": "Switch out after the hit"
     },
@@ -5483,7 +5483,7 @@
       "accuracy": "100%",
       "pp": "20",
       "priority": "0",
-      "machine": "[TM77](step:s08-redux-supplies)",
+      "machine": "[TM77](step:s08-redux-wayward-tms)",
       "notes": "",
       "effect": "Switch out after the hit"
     },
@@ -5626,7 +5626,7 @@
       "accuracy": "No accuracy roll",
       "pp": "2",
       "priority": "0",
-      "machine": "[TM54](step:s20-redux-return-surf)",
+      "machine": "[TM54](step:s20-redux-surf-lakes)",
       "notes": "",
       "effect": "Delayed healing at the end of the following turn"
     },
@@ -5691,7 +5691,7 @@
       "accuracy": "100%",
       "pp": "15",
       "priority": "0",
-      "machine": "[TM89](step:s17-redux-supplies)",
+      "machine": "[TM89](step:s17-redux-mansion)",
       "notes": "",
       "effect": "Higher critical hit rate"
     },
@@ -5730,7 +5730,7 @@
       "accuracy": "85%",
       "pp": "15",
       "priority": "0",
-      "machine": "[TM30](step:s27-redux-supplies)",
+      "machine": "[TM30](step:s27-redux-key)",
       "notes": "",
       "effect": "Raise Sp. Def · 20% secondary effect"
     }

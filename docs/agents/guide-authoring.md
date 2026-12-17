@@ -77,6 +77,7 @@ Research is the foundation. A route or step built on thin research gets rewritte
 Follow `research-and-sourcing.md`. **Build the source library and manifest first** (`research-and-sourcing.md` → The source library): pick core sources, preserve permitted captures privately, track reviewed and missing sections, run `npm run raw-map` after pastes, and write original evidence summaries. Use bounded, distinct parallel assignments where useful; full captures don't need model-written transcriptions. Start from `docs/research/source-registry.md`, and add any new useful sites to it when done. When a source blocks you, follow its **Blocked sources** rule: flag it to the owner and log it in `research/relay/requests.md`; never work around the block. Produce, in `research/` (not shipped):
 
 - `device-compat.md`: how the game (and each chosen mod) runs on the Steam Deck (SteamOS), including whether it survives bringing the guide up and going back. Covers the runtime/emulator, recommended settings, known issues and the source of each claim. For emulated games it also covers the **save lockdown** (exact settings to unbind/hide save states and rewind), a hotkey layout that avoids the reset combos, the game's soft-reset combo, and the clean-exit path. This feeds `game.json` `device` and the `00-setup` phase. Leave `verified: false` until the owner confirms on device.
+- `data.md`: **done first** (`research-and-sourcing.md` → Game data first). Whether the game's own data can be read, the hash and revision of each file and whether it matches the build the owner plays, the tools, each decoded table with its validation check, and what couldn't be decoded and why. The other research files take their numbers from it.
 - `systems.md`: every system that matters for 100% and for playing well: how it unlocks and when it becomes efficient. This becomes the **handbook outline**.
 - `difficulty.md`: what max difficulty means here and how it shifts the route (higher level targets, mandatory prep, harder bosses).
 - `missables.md`: everything permanently missable and its deadline. For permadeath games, also every character whose death locks content.
@@ -95,7 +96,8 @@ Follow `research-and-sourcing.md`. **Build the source library and manifest first
 Write `research/gate.md` with this checklist, each item ticked or listed as an open gap with the reason. Present it to the owner, with the open relay requests, and get approval before Stage 3. An open gap is acceptable only if the owner accepts it.
 
 - [ ] Every core source is listed in the committed manifest with capture status, reviewed sections and missing material; the required walkthroughs are fully reviewed, and remaining coverage gaps are explicit
-- [ ] Every story chapter and map is in `stages.md` with enemy levels and unlocks, from two sources that agree (or the conflict is noted)
+- [ ] `data.md` says what game data was read, from which build, with each decoded table validated; or records what was tried and why none is readable
+- [ ] Every story chapter and map is in `stages.md` with enemy levels and unlocks, from two sources that agree, or from validated game data plus one walkthrough (or the conflict is noted)
 - [ ] Every system in the 100% scope is in `systems.md` with its unlock point, caps and efficient use
 - [ ] Every recruitable character and unlockable class/job has a known condition and timing
 - [ ] Every coverage item (achievements, collectibles, records) has a known method and the phase it fits in
@@ -149,7 +151,7 @@ Get explicit approval. Adjust and re-present if asked.
 3. Write phases in order, **one or a few per session**. Update `writtenThrough`, set `status: "in-progress"`, and refresh `research/state.md`. Phase notes link to existing claim evidence and record new decisions or gaps; don't repeat the full research.
 4. Follow `writing-style.md` and `content-schema.md` exactly. Steps go in **play order** inside `::area` bands, each step with an `at=` (omit the bands only when the steps have no logical place in the game, such as device setup) (`writing-style.md` → Play order and areas). Split by stretches of play, not by topic.
 5. Fill the `coverage.json` step mappings as you go.
-6. Add database entries only when something links to them.
+6. Where `data.md` has decoded tables, generate the reference databases from them by script and link them from the steps and topics that use them (`content-schema.md` → Databases). Without game data, add database entries only when something links to them.
 7. Add a `::video` only for real-time or precision content where text can't carry the strategy alone. Add images only where the media rules allow.
 8. Run `npm run validate` after each phase. Fix all errors.
 
@@ -167,6 +169,7 @@ Before setting `status: "complete"`:
 - [ ] Every phase's steps sit in `::area` bands in play order (phases with no logical in-game place, such as device setup, may omit areas), each area has `ends=`, each step inside one has `at=`, and no step ends an area while a later step in it still has work
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
+- [ ] Where game data was decoded: databases are generated from it, and the data audit was re-run after the last edit with its counts in `research/audit.md`
 - [ ] Version packs and overhaul mods: the version differences topic covers every *changed*, *new* and *removed* row of `delta.md` (or `mods.md`), with spoilers hidden
 - [ ] Every `verify` flag records the investigation and its limits, is listed in `research/to-confirm.md`, and follows the research gate rules; none is about time or readiness alone
 - [ ] Media is within budget; every video has a text strategy alongside it
@@ -176,6 +179,7 @@ Before setting `status: "complete"`:
 
 ## Extending or correcting a guide later
 
+- Packs written before the game-data rule (2026-12-14) are brought up to it only when the owner asks: write `data.md`, generate the databases, link them from existing steps, run the data audit. Step IDs don't change.
 - Owner feedback from play ("step X was wrong") → fix the text, remove `verify` if now confirmed, keep the ID.
 - Another agent settles items in `research/to-confirm.md` → check its sources, update the steps, remove `verify`, and move the items to Resolved.
 - Owner confirms performance on the device → update `device.compat` and `device.verified`, then adjust `00-setup`.

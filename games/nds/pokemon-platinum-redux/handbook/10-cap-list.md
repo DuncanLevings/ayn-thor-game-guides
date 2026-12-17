@@ -34,8 +34,8 @@ Each line shows the target for that battle. Stay at 100 through the final five r
 - 24. [Mars returns](step:s24-redux-battle) · **63**
 - 25. [Maylene returns](step:s25-redux-battle) · **66**
 - 26. [Candice](step:s26-redux-battle) · **68**
-- 27. [Saturn returns](step:s27-redux-battle) · **71**
-- 28. [Cyrus returns](step:s28-redux-battle) · **73**
+- 27. [Cyrus in the HQ office](step:s27-redux-battle) · **71**
+- 28. [Saturn in the control room](step:s28-redux-battle) · **73**
 - 29. [Roark returns](step:s29-redux-battle) · **75**
 - 30. [Jupiter and Mars](step:s30-redux-battle) · **78**
 - 31. [Cyrus at the portal](step:s31-redux-battle) · **81**

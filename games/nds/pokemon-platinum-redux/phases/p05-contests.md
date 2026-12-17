@@ -9,9 +9,14 @@ recommendedLevel: "100"
 
 Visit the Contest Hall to check the five categories. Use a fresh contestant for each category.
 
-:::step{#p05-contests-condition verify="Check how Poffins affect condition and sheen before feeding the rest of the batch. To be confirmed while playing" kind=prep priority=required est=18m learn="hb:08-contests"}
+:::step{#p05-contests-condition kind=prep priority=required est=18m learn="hb:08-contests"}
 ### Prepare five contest entrants
-Visit the Pokémon Fan Club in Hearthome and get a Poffin Case from the chairman. Find five Pokémon with no sheen. Use the Poffin House in Hearthome or buy Poffins in the Veilstone department store basement. Match the flavor to the category below before feeding. Save before testing a flavor, since a full sheen bar prevents more feeding.
+Visit the Pokémon Fan Club in Hearthome and get a Poffin Case from the chairman. Find five Pokémon with no sheen. Use the Poffin House in Hearthome or buy Poffins in the Veilstone department store basement. Match the flavor to the category below before feeding.
+
+How feeding works (the same as Platinum):
+- Each Poffin adds its flavor values to the matching conditions. A flavor the nature likes gives a tenth more, a disliked one a tenth less. Each condition stops at 255.
+- Each Poffin also adds its smoothness to sheen: 20 for a bought Poffin, more for most cooked ones. Sheen stops at 255 and never goes down.
+- A Pokémon refuses Poffins only once its sheen is exactly 255. A bought Poffin (32 in each of its two flavors, ₽6,400) leaves room for 12, and a 13th is still accepted at sheen 240.
 
 Done when: you have one entrant per category and a source of Poffins.
 :::

@@ -4,6 +4,8 @@ title: "Basics"
 summary: "Deck buttons, catching Pokémon, Hardcore rules and the type lookup."
 ---
 
+New to this version? Start with [What Platinum Redux changes](hb:02-what-redux-changes) for the new starters, battle rules and field tools.
+
 ## Controls on the Steam Deck
 
 This guide names the **DS buttons**. With the default Nintendo layout, use the button positions below.

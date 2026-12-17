@@ -26,4 +26,4 @@ Put the two leads in the first two party slots. Target the opponent most likely 
 
 ## Between League rooms
 
-Use the Vial where available, replace consumed items and check PP. Use Ether on one depleted move or Elixir for several. If you lose the League run, rebuild at the Center before starting the sequence again.
+Each room closes behind you and has no healer, but the Portable PC works in every room. Use POKé VIAL after each fight: it restores HP, status and PP. Then swap held items or moves if the next room needs it. A loss sends you back to the Pokémon Center in the League lobby, and the run starts again from room one.

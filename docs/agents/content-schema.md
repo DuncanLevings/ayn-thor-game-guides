@@ -17,7 +17,7 @@ games/<platform>/<slug>/
     00-setup.md
     01-<name>.md
     ...
-  data/              OPT   databases (JSON), only those the steps/handbook actually need
+  data/              OPT   reference databases (JSON), generated from the game's data where it can be read
     <db-id>.json
   media/             OPT   images (sparingly — see "Media")
   research/          OPT   agent working notes; NOT shipped in the build
@@ -358,7 +358,11 @@ Never delete a published step. Keep it with `deprecated="reason; see <new-id>"`.
 }
 ```
 
-- Only build databases the walkthrough or handbook actually links to.
+- **Where the game's data was decoded, generate the databases from it by script** (`research-and-sourcing.md` → Game data first); don't type them. Build the ones the player looks things up in mid-play: the roster (species, units or classes: stats, abilities, how each is obtained), moves or skills, enemy and boss teams, items and equipment. Each must be reachable from steps or the handbook: a boss step links its team card, a catch or recruit step links the roster entry, an entry links back to the step that obtains it.
+- **Without game data**, only build databases the walkthrough or handbook actually links to, from written sources.
+- Entry ids are permanent and come from the game's own stable ids (`move-287`, `team-358`), never from list order.
+- Set `firstSeen` on every entry that would spoil, and keep it in step with the phase where the thing first appears.
+- Field text is short, original and readable on a card. Cross-link related entries with `db:` links instead of repeating their details. Facts only: no in-game description text.
 - Entries render as **cards**, never wide tables.
 
 ## `coverage.json`

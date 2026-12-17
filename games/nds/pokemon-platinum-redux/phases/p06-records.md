@@ -16,11 +16,17 @@ Open the National Pokédex and check **caught** rather than seen. Search this gu
 Done when: the caught total reads 493.
 :::
 
-:::step{#p06-records-card verify="Check which accomplishments actually change the Trainer Card in Hardcore. To be confirmed while playing" kind=collect priority=required est=4m learn="hb:08-contests"}
+:::step{#p06-records-card kind=collect priority=required est=4m learn="hb:08-contests"}
 ### Inspect the Trainer Card
-Check the card after the League, National Pokédex and a Master contest. Keep these three accomplishments as your record. The Snowpoint ferry is absent in the checked build. Leave the Battle Tower streak and other multiplayer flag tasks out of this run.
+The card gains one star, and changes colour, for each of five records. Redux uses Platinum's rules unchanged. Three are reachable in this run:
 
-Done when: you have checked the three solo accomplishments against your records.
+1. **Hall of Fame**: beat the Champion once.
+2. **National Pokédex**: catch every species except Mew, Lugia, Ho-Oh, Celebi, Jirachi, Deoxys, Phione, Manaphy, Darkrai, Shaymin and Arceus. That is 482 caught; seen doesn't count.
+3. **Master Rank contest**: win first place in a Master Rank Super Contest in any one category at the Hearthome counter. Practice contests and link contests don't count.
+
+The other two stay out of this run: a 100-win streak at the Battle Tower (the Snowpoint ferry is absent in this build) and the Underground's Platinum flag, which needs other players. Open the card by choosing your name in the menu, and count the stars.
+
+Done when: the card shows three stars.
 :::
 
 :::step{#p06-records-save kind=story priority=required est=5m}

@@ -87,6 +87,7 @@
   ],
   "handbook": [
     "01-basics",
+    "02-what-redux-changes",
     "02-hardcore",
     "03-team",
     "04-catching",

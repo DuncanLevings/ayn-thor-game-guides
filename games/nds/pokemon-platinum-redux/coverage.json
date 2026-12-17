@@ -2883,7 +2883,7 @@
       "group": "Trainer Card stars",
       "name": "Enter the Hall of Fame",
       "steps": [
-        "s41-redux-battle"
+        "s41-redux-hall"
       ]
     },
     {
@@ -3125,7 +3125,7 @@
     {
       "id": "fight-27",
       "group": "Story battles",
-      "name": "Saturn returns · Lv. 71",
+      "name": "Cyrus in the HQ office · Lv. 71",
       "steps": [
         "s27-redux-battle"
       ]
@@ -3133,7 +3133,7 @@
     {
       "id": "fight-28",
       "group": "Story battles",
-      "name": "Cyrus returns · Lv. 73",
+      "name": "Saturn in the control room · Lv. 73",
       "steps": [
         "s28-redux-battle"
       ]
@@ -3271,7 +3271,7 @@
       "group": "Technical Machines",
       "name": "TM04 Scam",
       "steps": [
-        "s01-redux-supplies"
+        "s01-redux-route-219"
       ]
     },
     {
@@ -3287,7 +3287,7 @@
       "group": "Technical Machines",
       "name": "TM06 Mud-Slap",
       "steps": [
-        "s01-redux-catch-07"
+        "s01-redux-route-203"
       ]
     },
     {
@@ -3303,7 +3303,7 @@
       "group": "Technical Machines",
       "name": "TM08 Rapid Spin",
       "steps": [
-        "s01-redux-supplies"
+        "s01-redux-route-202"
       ]
     },
     {
@@ -3311,7 +3311,7 @@
       "group": "Technical Machines",
       "name": "TM09 Nasty Plot",
       "steps": [
-        "s25-redux-supplies"
+        "s25-redux-route-216"
       ]
     },
     {
@@ -3335,7 +3335,7 @@
       "group": "Technical Machines",
       "name": "TM12 Aurora Beam",
       "steps": [
-        "s06-redux-supplies"
+        "s06-redux-cliff"
       ]
     },
     {
@@ -3351,7 +3351,7 @@
       "group": "Technical Machines",
       "name": "TM14 Cross Poison",
       "steps": [
-        "s14-redux-supplies"
+        "s15-redux-move-1"
       ]
     },
     {
@@ -3375,7 +3375,7 @@
       "group": "Technical Machines",
       "name": "TM17 Toxic",
       "steps": [
-        "s25-redux-supplies"
+        "s25-redux-route-217-north"
       ]
     },
     {
@@ -3399,7 +3399,7 @@
       "group": "Technical Machines",
       "name": "TM20 Haze",
       "steps": [
-        "s02-redux-supplies"
+        "s02-redux-mine"
       ]
     },
     {
@@ -3415,7 +3415,7 @@
       "group": "Technical Machines",
       "name": "TM22 Tailwind",
       "steps": [
-        "s20-redux-return-surf"
+        "s20-redux-surf-pastoria"
       ]
     },
     {
@@ -3423,7 +3423,7 @@
       "group": "Technical Machines",
       "name": "TM23 Dark Pulse",
       "steps": [
-        "s20-redux-return-surf"
+        "s20-redux-surf-marsh"
       ]
     },
     {
@@ -3431,7 +3431,7 @@
       "group": "Technical Machines",
       "name": "TM24 Drill Run",
       "steps": [
-        "s11-redux-supplies"
+        "s11-redux-jungle-path"
       ]
     },
     {
@@ -3455,7 +3455,7 @@
       "group": "Technical Machines",
       "name": "TM27 Seismic Toss",
       "steps": [
-        "s01-redux-supplies"
+        "s01-redux-move-3"
       ]
     },
     {
@@ -3471,7 +3471,7 @@
       "group": "Technical Machines",
       "name": "TM29 Barrier",
       "steps": [
-        "s11-redux-supplies"
+        "s11-redux-route-209-north"
       ]
     },
     {
@@ -3479,7 +3479,7 @@
       "group": "Technical Machines",
       "name": "TM30 Zen Headbutt",
       "steps": [
-        "s27-redux-supplies"
+        "s27-redux-key"
       ]
     },
     {
@@ -3495,7 +3495,7 @@
       "group": "Technical Machines",
       "name": "TM32 DragonBreath",
       "steps": [
-        "s02-redux-catch-09"
+        "s02-redux-tunnel"
       ]
     },
     {
@@ -3503,7 +3503,7 @@
       "group": "Technical Machines",
       "name": "TM33 Magical Leaf",
       "steps": [
-        "s06-redux-supplies"
+        "s06-redux-forest-items"
       ]
     },
     {
@@ -3519,7 +3519,7 @@
       "group": "Technical Machines",
       "name": "TM35 Amnesia",
       "steps": [
-        "s11-redux-supplies"
+        "s11-redux-route-209-north"
       ]
     },
     {
@@ -3535,7 +3535,7 @@
       "group": "Technical Machines",
       "name": "TM37 Hail",
       "steps": [
-        "s01-redux-catch-07"
+        "s01-redux-route-203"
       ]
     },
     {
@@ -3567,7 +3567,7 @@
       "group": "Technical Machines",
       "name": "TM41 Flare Blitz",
       "steps": [
-        "s17-redux-supplies"
+        "s17-redux-route-212"
       ]
     },
     {
@@ -3583,7 +3583,7 @@
       "group": "Technical Machines",
       "name": "TM43 Flame Charge",
       "steps": [
-        "s08-redux-supplies"
+        "s08-redux-wayward"
       ]
     },
     {
@@ -3599,7 +3599,7 @@
       "group": "Technical Machines",
       "name": "TM45 U-turn",
       "steps": [
-        "s08-redux-supplies"
+        "s08-redux-wayward-tms"
       ]
     },
     {
@@ -3607,7 +3607,7 @@
       "group": "Technical Machines",
       "name": "TM46 Sandstorm",
       "steps": [
-        "s02-redux-supplies"
+        "s02-redux-route-207"
       ]
     },
     {
@@ -3615,7 +3615,7 @@
       "group": "Technical Machines",
       "name": "TM47 Rock Tomb",
       "steps": [
-        "s03-redux-supplies"
+        "s03-redux-route-204"
       ]
     },
     {
@@ -3623,7 +3623,7 @@
       "group": "Technical Machines",
       "name": "TM48 Power Gem",
       "steps": [
-        "s30-redux-catch-64"
+        "s30-redux-power-gem"
       ]
     },
     {
@@ -3631,7 +3631,7 @@
       "group": "Technical Machines",
       "name": "TM49 Power Whip",
       "steps": [
-        "s25-redux-supplies"
+        "s25-redux-route-211"
       ]
     },
     {
@@ -3671,7 +3671,7 @@
       "group": "Technical Machines",
       "name": "TM54 Wish",
       "steps": [
-        "s20-redux-return-surf"
+        "s20-redux-surf-lakes"
       ]
     },
     {
@@ -3727,7 +3727,7 @@
       "group": "Technical Machines",
       "name": "TM61 Earthquake",
       "steps": [
-        "s20-redux-return-surf"
+        "s20-redux-surf-windworks"
       ]
     },
     {
@@ -3735,7 +3735,7 @@
       "group": "Technical Machines",
       "name": "TM62 Ominous Wind",
       "steps": [
-        "s09-redux-supplies"
+        "s09-redux-route-208"
       ]
     },
     {
@@ -3743,7 +3743,7 @@
       "group": "Technical Machines",
       "name": "TM63 Shadow Ball",
       "steps": [
-        "s20-redux-return-surf"
+        "s20-redux-surf-lakes"
       ]
     },
     {
@@ -3751,7 +3751,7 @@
       "group": "Technical Machines",
       "name": "TM64 Psychic",
       "steps": [
-        "s20-redux-return-surf"
+        "s20-redux-surf-coronet"
       ]
     },
     {
@@ -3767,7 +3767,7 @@
       "group": "Technical Machines",
       "name": "TM66 Silver Wind",
       "steps": [
-        "s09-redux-supplies"
+        "s09-redux-coronet"
       ]
     },
     {
@@ -3775,7 +3775,7 @@
       "group": "Technical Machines",
       "name": "TM67 Rain Dance",
       "steps": [
-        "s02-redux-catch-09"
+        "s02-redux-tunnel"
       ]
     },
     {
@@ -3783,7 +3783,7 @@
       "group": "Technical Machines",
       "name": "TM68 Thunderbolt",
       "steps": [
-        "s14-redux-supplies"
+        "s14-redux-maniac-cave"
       ]
     },
     {
@@ -3799,7 +3799,7 @@
       "group": "Technical Machines",
       "name": "TM70 AncientPower",
       "steps": [
-        "s08-redux-supplies"
+        "s08-redux-route-207"
       ]
     },
     {
@@ -3807,7 +3807,7 @@
       "group": "Technical Machines",
       "name": "TM71 Astonish",
       "steps": [
-        "s01-redux-supplies"
+        "s01-redux-route-219"
       ]
     },
     {
@@ -3823,7 +3823,7 @@
       "group": "Technical Machines",
       "name": "TM73 Pluck",
       "steps": [
-        "s01-redux-supplies"
+        "s01-redux-lake"
       ]
     },
     {
@@ -3831,7 +3831,7 @@
       "group": "Technical Machines",
       "name": "TM74 Ice Beam",
       "steps": [
-        "s14-redux-supplies"
+        "s14-redux-maniac-cave"
       ]
     },
     {
@@ -3839,7 +3839,7 @@
       "group": "Technical Machines",
       "name": "TM75 Flamethrower",
       "steps": [
-        "s14-redux-supplies"
+        "s14-redux-maniac-cave"
       ]
     },
     {
@@ -3855,7 +3855,7 @@
       "group": "Technical Machines",
       "name": "TM77 Volt Switch",
       "steps": [
-        "s08-redux-supplies"
+        "s08-redux-wayward-tms"
       ]
     },
     {
@@ -3863,7 +3863,7 @@
       "group": "Technical Machines",
       "name": "TM78 Magnet Bomb",
       "steps": [
-        "s18-redux-supplies"
+        "s18-redux-rails"
       ]
     },
     {
@@ -3879,7 +3879,7 @@
       "group": "Technical Machines",
       "name": "TM80 Iron Head",
       "steps": [
-        "s11-redux-supplies"
+        "s11-redux-move-1"
       ]
     },
     {
@@ -3903,7 +3903,7 @@
       "group": "Technical Machines",
       "name": "TM83 Sludge Bomb",
       "steps": [
-        "s17-redux-supplies"
+        "s17-redux-mansion"
       ]
     },
     {
@@ -3911,7 +3911,7 @@
       "group": "Technical Machines",
       "name": "TM84 Heat Wave",
       "steps": [
-        "s20-redux-return-surf"
+        "s20-redux-surf-east"
       ]
     },
     {
@@ -3935,7 +3935,7 @@
       "group": "Technical Machines",
       "name": "TM87 Dragon Rage",
       "steps": [
-        "s20-redux-return-surf"
+        "s20-redux-surf-marsh"
       ]
     },
     {
@@ -3943,7 +3943,7 @@
       "group": "Technical Machines",
       "name": "TM88 Sunny Day",
       "steps": [
-        "s02-redux-catch-09"
+        "s02-redux-tunnel"
       ]
     },
     {
@@ -3951,7 +3951,7 @@
       "group": "Technical Machines",
       "name": "TM89 X-Scissor",
       "steps": [
-        "s17-redux-supplies"
+        "s17-redux-mansion"
       ]
     },
     {
@@ -3959,7 +3959,7 @@
       "group": "Technical Machines",
       "name": "TM90 Rest",
       "steps": [
-        "s08-redux-supplies"
+        "s08-redux-route-207"
       ]
     },
     {
@@ -3975,7 +3975,7 @@
       "group": "Technical Machines",
       "name": "TM92 Mystical Mist",
       "steps": [
-        "s20-redux-supplies"
+        "s21-redux-move-1"
       ]
     },
     {
@@ -3983,7 +3983,7 @@
       "group": "Hidden Machines",
       "name": "HM01 Cut",
       "steps": [
-        "s06-redux-supplies"
+        "s06-redux-eterna-arrival"
       ]
     },
     {
@@ -4007,7 +4007,7 @@
       "group": "Hidden Machines",
       "name": "HM04 Strength",
       "steps": [
-        "s21-redux-supplies"
+        "s21-redux-move-1"
       ]
     },
     {
@@ -4015,7 +4015,7 @@
       "group": "Hidden Machines",
       "name": "HM05 Heavy Storm",
       "steps": [
-        "s11-redux-supplies"
+        "s11-redux-move-1"
       ]
     },
     {
@@ -4023,7 +4023,7 @@
       "group": "Hidden Machines",
       "name": "HM06 Rock Smash",
       "steps": [
-        "s02-redux-supplies"
+        "s02-redux-gate"
       ]
     },
     {
@@ -4039,7 +4039,7 @@
       "group": "Hidden Machines",
       "name": "HM08 Rock Climb",
       "steps": [
-        "s25-redux-supplies"
+        "s25-redux-move-2"
       ]
     },
     {
@@ -4055,7 +4055,7 @@
       "group": "Gift Eggs",
       "name": "Sandgem • upstairs in the other player character’s house",
       "steps": [
-        "s01-redux-supplies"
+        "s01-redux-sandgem-stops"
       ]
     },
     {
@@ -4063,7 +4063,7 @@
       "group": "Gift Eggs",
       "name": "Jubilife • Oak in the Trainers’ School",
       "steps": [
-        "s01-redux-supplies"
+        "s01-redux-jubilife-gifts"
       ]
     },
     {
@@ -4079,7 +4079,7 @@
       "group": "Gift Eggs",
       "name": "Floaroma Meadow • inside the lodge",
       "steps": [
-        "s04-redux-supplies"
+        "s04-redux-meadow-egg"
       ]
     },
     {
@@ -4087,7 +4087,7 @@
       "group": "Fossils",
       "name": "Skull Fossil",
       "steps": [
-        "s05-redux-supplies"
+        "s05-redux-house"
       ]
     },
     {
@@ -4119,7 +4119,7 @@
       "group": "Fossils",
       "name": "Helix Fossil",
       "steps": [
-        "s08-redux-supplies"
+        "s08-redux-helix"
       ]
     },
     {
@@ -4135,7 +4135,7 @@
       "group": "Fossils",
       "name": "Claw Fossil",
       "steps": [
-        "s11-redux-supplies"
+        "s11-redux-move-1"
       ]
     },
     {
@@ -4143,7 +4143,7 @@
       "group": "Fossils",
       "name": "Old Amber",
       "steps": [
-        "s17-redux-supplies"
+        "s17-redux-route-212"
       ]
     }
   ]

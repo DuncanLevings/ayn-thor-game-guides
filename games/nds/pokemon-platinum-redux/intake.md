@@ -2,10 +2,10 @@
 
 Recorded 2026-12-12 (Stage 1). One of three version packs grouped under `pokemon-platinum`: vanilla Platinum (base), Renegade Platinum and Platinum Redux. Each has its own intake; the shared answers are the same in all three. The versions survey is in `games/nds/pokemon-platinum/research/versions.md`.
 
-- **Edition / version / DLC:** Platinum Redux, latest official version (v2.9.3 or newer), patched on the US Platinum ROM. The exact version and patch file are pinned in Stage 2; the guide follows that version only. No DLC. The ROM is fingerprinted (SHA-1) and recorded in `research/source-manifest.md` in Stage 2.
-- **Mods planned:** none chosen yet. Stage 2 lists any optional patches the hack offers, with what each changes, and the owner picks.
+- **Edition / version / DLC:** Platinum Redux v4.0 Hardcore, US 3541 (Rev 0). No DLC. See research/delta.md RX-01 for the base mismatch.
+- **Mods planned:** owner selected Hardcore on 2026-12-14. No extra patches.
 - **Already tested on the Steam Deck?:** no (agent researches the DS emulator, its settings and the single-screen layout in Stage 2). Target changed from the Odin 3 Portal to the Steam Deck on 2026-12-13.
-- **Difficulty:** the hardest settings the game itself offers, and nothing else (owner, 2026-12-12). Pokémon has no difficulty menu, so "max" is the in-game options: **Battle Style: Set** (no free switch after a knockout), plus any difficulty option the version adds (checked in Stage 2). **No self-imposed rules:** no level caps, no item bans, no Nuzlocke-style limits.
+- **Difficulty:** Hardcore with Set if selectable. Level caps and the trainer battle item restriction are enforced by this edition. No self-imposed limits.
   - **Training stays sensible:** recommended levels and grinds are what's efficient for the whole run, never brute-force overlevelling (no "level to 80 for a level 30 gym"). Strategy, team building and type matchups do the work; grinding is only as much as the next fights and the 100% goal actually need.
 - **Permadeath policy:** n/a. **No zero-loss rule** (owner, 2026-12-12): fainted Pokémon and lost battles are fine and follow the game's own rules (blackout to the last Pokémon Center), then retry. No resets after a loss.
 - **Save discipline:** in-game saves only, no save states or rewind (fixed owner rule)

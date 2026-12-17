@@ -51,9 +51,9 @@ Berries matter for Poffin cooking and for the flower shop's accessories. You pla
 
 - Each win gives that Pokémon the category's ribbon for that rank: 20 ribbons in all.
 - Your **first** win in each category and rank also gives an accessory.
-- In Platinum, the first Master Rank win earns a card star. Check the card after winning to see whether Hardcore awards it here.
+- Your first Master Rank win, in any category, earns a Trainer Card star. Hardcore keeps this rule.
 
 
 ## Solo records
 
-Check the card after the Hall of Fame, National Pokédex and first Master win. The Snowpoint ferry is missing in this build, so the Frontier prints and Tower streak are excluded. Flag captures need other players. Keep a separate record of your Redux rematches at the Lodge, the restaurant and Eterna.
+Three stars are reachable: the Hall of Fame, the National Pokédex and your first Master Rank win. The Snowpoint ferry is missing in this build, so the Frontier prints and Tower streak are excluded. Flag captures need other players. Keep a separate record of your Redux rematches at the Lodge, the restaurant and Eterna.
