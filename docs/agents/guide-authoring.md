@@ -49,7 +49,7 @@ Steps and handbook text say exactly this: "soft reset (combo) and load the save 
 ## Stage 0 — Scaffold
 
 1. Copy `templates/game-pack/` to `games/<platform>/<slug>/`.
-2. Fill the obvious `game.json` fields (`id`, `title`, `series`, `platform`, `edition`, `theme.family`). Set `status: "draft"`.
+2. Fill the obvious `game.json` fields (`id`, `title`, `series`, `platform`, `edition`, `theme.family`). Set `status: "draft"`. Keep `"cover"` only once `media/cover.webp` exists (see Cover art below); delete the line until then.
 3. If no theme family exists for the series, add one to the app (see `ui-guidelines.md` → Themes). Same series = same family.
 4. Reuse the existing `series` slug across platforms and variants. The library groups distinct games with that slug on each platform as soon as there is more than one title.
 
@@ -67,6 +67,7 @@ Ask the owner (batch the questions, offer defaults) and record answers in `intak
 - **Exploit policy**: fixed by the owner, no need to ask. Only **actual exploits and bugs** are excluded (glitches, unintended behaviour the game was never meant to allow, things a patch fixed or would fix). Everything reached through intended systems is fair game, however extreme the result: formula quirks hit through normal settings, Evility/skill stacking, AFK or auto-battle loops. Route the fastest method that qualifies.
 - **Prior experience** with this game or series: for context only. It never reduces handbook depth (Owner defaults: the player has never played the game).
 - **Starting point**: new game, or already partway (where)?
+- **Cover art**: ask the owner for the game's primary cover image for its library tile. Never fetch one yourself. Save it as `media/cover.webp`, about 300 px tall and ≤ 40 KB, and set `"cover"` in `game.json` (`content-schema.md` → Media). For a version group, only vanilla needs one: ROM hacks and other versions without their own cover show vanilla's. Until a cover arrives, leave `"cover"` out of `game.json` (the validator fails on a missing file) and list it in `research/state.md` as outstanding. Existing guides without a cover get one the same way the next time they're worked on.
 
 Don't proceed until the answers are in `intake.md`.
 

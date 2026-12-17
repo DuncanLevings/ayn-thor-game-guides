@@ -161,6 +161,12 @@ p, li, dd { overflow-wrap: anywhere; }
   border: 1px solid var(--border); border-radius: var(--radius); color: var(--text); text-decoration: none; text-align: left;
 }
 .continue-card { width: 100%; min-height: 5rem; margin-bottom: 0.5rem; cursor: pointer; }
+.tile-body { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
+.has-cover { flex-direction: row; align-items: center; gap: 0.65rem; }
+.has-cover .tile-body { flex: 1; align-self: stretch; justify-content: flex-end; }
+.tile-cover { flex: none; width: 4.25rem; height: 5.25rem; object-fit: contain; object-position: center; filter: drop-shadow(0 2px 4px rgb(0 0 0 / 0.45)); }
+.continue-card .tile-cover { width: 3rem; height: 3.75rem; }
+.tiles.with-covers { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
 .tile-title { font-family: var(--heading-font); font-weight: 700; font-size: 1.05rem; }
 .tile-meta { font-size: 0.75rem; color: var(--text-muted); }
 .tile-summary { font-size: 0.85rem; line-height: 1.3; }

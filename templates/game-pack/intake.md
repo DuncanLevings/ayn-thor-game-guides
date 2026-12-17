@@ -12,4 +12,5 @@
 - **Exploit policy:** standard (actual exploits and bugs excluded; every intended system is fair game, see guide-authoring.md)
 - **Prior experience:** (context only; handbooks always assume the player has never played the game)
 - **Starting point:** new game / already at …
+- **Cover art:** supplied as media/cover.webp / pending (vanilla's cover covers ROM hacks)
 - **Extra spoiler notes:**

@@ -45,9 +45,18 @@ for (const dir of findPacks()) {
 
   library.games.push({
     id: m.id, title: m.title, series: m.series, platform: m.platform, status: m.status,
-    demo: m.demo, theme: m.theme, variant: m.variant,
+    demo: m.demo, theme: m.theme, variant: m.variant, cover: m.cover,
   });
   console.log(`✔ ${m.id}`);
+}
+
+// A version without its own cover (e.g. a ROM hack) borrows the art of the first version in picker order
+// that has one, normally vanilla.
+for (const g of library.games) {
+  if (g.cover || !g.variant) continue;
+  g.cover = library.games
+    .filter((x) => x.variant?.of === g.variant!.of && x.cover)
+    .sort((a, b) => (a.variant!.order ?? Infinity) - (b.variant!.order ?? Infinity))[0]?.cover;
 }
 
 write(path.join(OUT, 'library.json'), library);

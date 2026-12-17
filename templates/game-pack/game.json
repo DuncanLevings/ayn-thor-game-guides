@@ -19,6 +19,7 @@
     "notes": ""
   },
   "theme": { "family": "default" },
+  "cover": "media/cover.webp",
   "mods": [],
   "phases": ["00-setup"],
   "handbook": ["01-basics"],

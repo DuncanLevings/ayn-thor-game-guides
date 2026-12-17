@@ -24,7 +24,7 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
                                             ├─ data/<db-id>.json
                                             ├─ media/*                    (copied, size-checked)
                                             └─ search-index.json          (pre-built Fuse index)
-                                          app/public/content/library.json (all games: id, title, series, platform, status, theme, variant)
+                                          app/public/content/library.json (all games: id, title, series, platform, status, theme, variant, cover)
 ```
 
 - Markdown → HTML happens at build time. The device never parses Markdown.

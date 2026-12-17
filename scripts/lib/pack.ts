@@ -19,7 +19,7 @@ export const THEMES_DIR = path.join(ROOT, 'app/src/themes/families');
 
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const EST_RE = /^(\d+h)?(\d+m)?$/;
-const MEDIA_WARN = 120 * 1024, MEDIA_MAX = 250 * 1024, PACK_WARN = 3 * 1024 * 1024, PACK_MAX = 5 * 1024 * 1024;
+const COVER_WARN = 40 * 1024, MEDIA_WARN = 120 * 1024, MEDIA_MAX = 250 * 1024, PACK_WARN = 3 * 1024 * 1024, PACK_MAX = 5 * 1024 * 1024;
 
 export interface CompiledPack {
   dir: string;
@@ -421,6 +421,18 @@ export function compilePack(dir: string): CompiledPack {
   if (total > PACK_MAX) errors.push(`${P('media/')}: ${(total / 1048576).toFixed(1)} MB exceeds 5 MB pack budget`);
   else if (total > PACK_WARN) warnings.push(`${P('media/')}: ${(total / 1048576).toFixed(1)} MB exceeds 3 MB pack target`);
   const referenced = new Set(allRefs.flatMap((r) => r.ctx.images));
+  let cover: string | undefined;
+  if (g.cover !== undefined) {
+    const file = typeof g.cover === 'string' && g.cover.startsWith('media/') ? g.cover.slice('media/'.length) : '';
+    if (!file || file.includes('/')) errors.push(`${P('game.json')}: cover must be a file in media/, like "media/cover.webp"`);
+    else if (!media.includes(file)) errors.push(`${P('game.json')}: cover ${g.cover} is missing`);
+    else {
+      referenced.add(file);
+      cover = `content/${gameId}/media/${file}`;
+      const size = fs.statSync(path.join(mediaDir, file)).size;
+      if (!/\.svg$/i.test(file) && size > COVER_WARN) warnings.push(`${P(g.cover)}: ${(size / 1024) | 0} KB; covers show small, so aim for 300 px tall and ≤ 40 KB`);
+    }
+  }
   for (const r of referenced) if (!media.includes(r)) errors.push(`image media/${r} referenced but missing`);
   for (const m of media) if (!referenced.has(m)) warnings.push(`${P(`media/${m}`)}: not referenced anywhere`);
 
@@ -465,7 +477,7 @@ export function compilePack(dir: string): CompiledPack {
     id: gameId, title: g.title, series: g.series, platform, edition: g.edition,
     status: g.status, demo: g.demo || undefined, writtenThrough: g.writtenThrough ?? null, goal: g.goal,
     device: g.device, difficulty: g.difficulty, permadeath: g.permadeath,
-    theme: g.theme ?? { family: 'default' }, variant: g.variant,
+    theme: g.theme ?? { family: 'default' }, variant: g.variant, cover,
     // odin/thor fields are deprecated research records: validated above, never shipped to the app.
     mods: mods.map(({ odinCompat, thorCompat, ...m }) => m), glossary: g.glossary ?? {},
     databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, phases, handbook, steps, coverage, media,

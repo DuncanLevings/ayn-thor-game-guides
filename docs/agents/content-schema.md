@@ -74,6 +74,8 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
     "order": 0                          // optional picker order (lower first), then by label
   },
 
+  "cover": "media/cover.webp",          // OPTIONAL library card art: the game's primary cover, owner-supplied (see "Media")
+
   "mods": [                             // omit or [] if the game has no mods worth supporting
     {
       "id": "overlord-v3",              // kebab-case, permanent
@@ -305,6 +307,8 @@ Images only where words genuinely fail: a map position, a puzzle layout, a menu 
 - Pack budget: warn at **3 MB** total media, fail at **5 MB**.
 - **Originality**: only diagrams made for this project or screenshots taken by the owner. Never copy images from other sites.
 - Alt text MUST describe the image well enough to be useful without it.
+
+**Cover art** (`game.json` → `cover`): the game's primary cover, shown beside the title on its library tile, version picker and Continue card. It's decoration with no alt text, and it's the one image that isn't original: the owner supplies it, and agents never fetch it. Use WebP, about **300 px tall**, **≤ 40 KB** (the validator warns above that); it counts toward the pack budget. A version without its own cover uses the cover of the first version in picker order that has one (normally vanilla), so ROM hacks need none unless they have their own art.
 
 ### Matchup lookups
 

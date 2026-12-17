@@ -1,5 +1,6 @@
 // Library: platforms group distinct games in a series, and games group their versions.
-import type { LibraryEntry } from '../content-types';
+import type { ComponentChildren } from 'preact';
+import type { LibraryEntry, ThemeRef } from '../content-types';
 import { TopBar, Loading, ErrorView } from '../components/Chrome';
 import { Icon } from '../components/Icon';
 import { PlatformArt } from '../components/PlatformArt';
@@ -48,6 +49,21 @@ function seriesLabel(id: string): string {
 }
 
 const seriesPath = (platform: string, series: string) => `/platform/${platform}/series/${encodeURIComponent(series)}`;
+
+/** A guide tile: the game's cover art (if its pack has one) beside the text. */
+function GuideTile({ href, theme, cover, children }: { href: string; theme: ThemeRef; cover?: string; children: ComponentChildren }) {
+  return (
+    <a class={cover ? 'tile has-cover' : 'tile'} href={href} style={{ background: tileStyle(theme) }}>
+      {cover && <Cover src={cover} />}
+      <span class="tile-body">{children}</span>
+    </a>
+  );
+}
+
+const Cover = ({ src }: { src: string }) => <img class="tile-cover" src={src} alt="" decoding="async" />;
+
+/** Grid class: tiles with covers need wider columns so titles keep room beside the art. */
+const tilesClass = (covered: boolean) => (covered ? 'tiles with-covers' : 'tiles');
 
 const byVersionOrder = (a: LibraryEntry, b: LibraryEntry) =>
   (a.variant?.order ?? Infinity) - (b.variant?.order ?? Infinity) || (a.variant?.label ?? '').localeCompare(b.variant?.label ?? '');
@@ -105,9 +121,12 @@ function PlatformGrid({ games }: { games: LibraryEntry[] }) {
   return (
     <>
       {last && (
-        <button class="continue-card" style={{ background: tileStyle(last.theme) }} onClick={() => navigate(`/g/${last.id}`)}>
-          <span class="eyebrow">Continue</span>
-          <span class="tile-title">{last.title}</span>
+        <button class={last.cover ? 'continue-card has-cover' : 'continue-card'} style={{ background: tileStyle(last.theme) }} onClick={() => navigate(`/g/${last.id}`)}>
+          {last.cover && <Cover src={last.cover} />}
+          <span class="tile-body">
+            <span class="eyebrow">Continue</span>
+            <span class="tile-title">{last.title}</span>
+          </span>
         </button>
       )}
       {games.length === 0 && <p class="muted">No guides yet.</p>}
@@ -160,9 +179,10 @@ function GameTiles({ tiles, seriesGroups }: { tiles: Tile[]; seriesGroups?: Map<
   const pctFor = usePercents(visibleTiles.flatMap((tile) =>
     (seriesGroups?.get(tile.games[0].series)?.length ?? 0) > 1 ? [] : tile.games));
   if (!visibleTiles.length) return <p class="muted">No guides found.</p>;
+  const coverOf = (group: LibraryEntry[]) => [...group].sort(byVersionOrder).find((x) => x.cover)?.cover;
 
   return (
-    <div class="tiles">
+    <div class={tilesClass(visibleTiles.some((t) => coverOf(t.games)))}>
       {visibleTiles.map(({ key, games: group }) => {
         const g = group[0];
         const members = seriesGroups?.get(g.series);
@@ -177,23 +197,23 @@ function GameTiles({ tiles, seriesGroups }: { tiles: Tile[]; seriesGroups?: Map<
         if (!g.variant) {
           const meta = GUIDE_STATUS[g.status];
           return (
-            <a key={key} class="tile" href={`#/g/${g.id}`} style={{ background: tileStyle(g.theme) }}>
+            <GuideTile key={key} href={`#/g/${g.id}`} theme={g.theme} cover={g.cover}>
               <span class="tile-title">{g.title}</span>
               {meta && <span class="tile-meta">{meta}</span>}
               {progress.value[g.id] && <TileProgress pct={pctFor(g)} />}
-            </a>
+            </GuideTile>
           );
         }
         // A game with several versions: show the one being played (last opened, else any started).
         const playing = group.find((x) => x.id === settings.value.lastGame && progress.value[x.id])
           ?? group.find((x) => progress.value[x.id]);
         return (
-          <a key={key} class="tile" href={`#/platform/${g.platform}/v/${g.variant.of}`} style={{ background: tileStyle(g.theme) }}>
+          <GuideTile key={key} href={`#/platform/${g.platform}/v/${g.variant.of}`} theme={g.theme} cover={playing?.cover ?? coverOf(group)}>
             <span class="tile-title">{g.variant.ofTitle}</span>
             <span class="tile-meta">{group.length} {group.length === 1 ? 'version' : 'versions'}</span>
             {playing && <span class="tile-meta">Playing: {playing.variant?.label}</span>}
             {playing && <TileProgress pct={pctFor(playing)} />}
-          </a>
+          </GuideTile>
         );
       })}
     </div>
@@ -207,16 +227,16 @@ function VersionTiles({ games }: { games: LibraryEntry[] }) {
   return (
     <>
       <p class="muted">Each version is its own guide with separate progress. Pick the one you're playing.</p>
-      <div class="tiles">
+      <div class={tilesClass(games.some((g) => g.cover))}>
         {games.map((g) => {
           const meta = GUIDE_STATUS[g.status];
           return (
-            <a key={g.id} class="tile" href={`#/g/${g.id}`} style={{ background: tileStyle(g.theme) }}>
+            <GuideTile key={g.id} href={`#/g/${g.id}`} theme={g.theme} cover={g.cover}>
               <span class="tile-title">{g.variant?.label ?? g.title}</span>
               {g.variant?.summary && <span class="tile-summary">{g.variant.summary}</span>}
               {meta && <span class="tile-meta">{meta}</span>}
               {progress.value[g.id] && <TileProgress pct={pctFor(g)} />}
-            </a>
+            </GuideTile>
           );
         })}
       </div>

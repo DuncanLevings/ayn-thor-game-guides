@@ -143,6 +143,8 @@ export interface GameManifest {
   permadeath?: { enabled: boolean; policy?: string; rewind?: string };
   theme: ThemeRef;
   variant?: VariantRef;
+  /** Library card art: served path of a file in the pack's media/ folder (game.json gives "media/<file>"). */
+  cover?: string;
   mods: ModDef[];
   glossary: Record<string, string>;
   databases: DbDef[];
@@ -218,6 +220,7 @@ export interface LibraryEntry {
   demo?: boolean;
   theme: ThemeRef;
   variant?: VariantRef;
+  cover?: string;
 }
 
 export interface Library {
