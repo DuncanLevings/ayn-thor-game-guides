@@ -145,6 +145,11 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **Pokémon Unbound Wiki** — https://unboundwiki.com/missions/ — mission index with requirements and rewards. Match individual entries to the main campaign patch before mapping completion (2026-12-15).
 - **Gamma Emerald Early Access** — https://undreamedpanic.itch.io/gamma-emerald-ea — creator’s Windows release page, feature list and system requirements. Check Steam Deck compatibility separately (2026-12-15).
 
+### Grim Dawn
+- **Crate Entertainment forums** — https://forums.crateentertainment.com — build compendium, class subforums with levelling guides (most give 10-level brackets and named farm targets), patch notes index at /c/grimdawn/patch-notes/28, and the New Player Knowledge Compendium (/t/40322). Readable with the web reader; guides are tagged by patch, so check the version (last used: Grim Dawn build survey, 2026-12)
+- **Grim Dawn official guide** — https://www.grimdawn.com/guide/ — difficulties, Hardcore, factions, Devotion basics. Some pages are pre-release or outdated (last used: Grim Dawn build survey, 2026-12)
+- **Grim Dawn Fandom wiki** — https://grimdawn.fandom.com — returned HTTP 402 to the web reader on every page; use a relay request or the game's own data (last used: Grim Dawn build survey, 2026-12)
+
 ### Emulators
 - **Libretro core documentation** — https://docs.libretro.com/guides/download-cores/ — RetroArch core installation, per-system file formats and BIOS requirements. Use the installed core’s system directory for paths (last used: Steam Deck OLED setup, 2026-12)
 - **EmuDeck Wiki** — https://emudeck.github.io/cheat-sheet/ — SteamOS ROM folders, firmware and emulator-specific save locations. Check current upstream formats, especially Azahar, against older tables (last used: Steam Deck OLED setup, 2026-12)

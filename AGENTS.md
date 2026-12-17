@@ -24,9 +24,9 @@ The guides are **not** generic wikis. Each game has:
 | Delivery | Installable **PWA**, hosted on **GitHub Pages** (public repo), fully offline after first load |
 | Architecture | **One shared app** + **per-game content packs** (data only, no per-game code) |
 | Stack | **Preact + TypeScript + Vite**, `vite-plugin-pwa`, **Fuse.js**, Markdown compiled to JSON **at build time** |
-| Persistence | **Desktop Mode and Gaming Mode must share guide progress automatically on the same Deck, including offline.** IndexedDB on device + **JSON export/import** for backup and recovery. No cloud sync, no accounts |
+| Persistence | **Desktop Mode and Gaming Mode must share guide progress automatically on the same Deck, including offline.** IndexedDB on device + **JSON export/import** for backup and recovery. Replayable build-driven games store progress **per character** (mods and revealed spoilers stay per game). No cloud sync, no accounts |
 | Content source | Agent **researches**, writes **original** text, cites sources, flags uncertainty; owner verifies while playing |
-| Guide shape | **Handbook + walkthrough first.** Where the game's data can be read, **reference databases generated from it** back them up (roster, moves or skills, enemy teams, items) |
+| Guide shape | **Handbook + walkthrough first.** Where the game's data can be read, **reference databases generated from it** back them up (roster, moves or skills, enemy teams, items). Replayable build-driven games add **characters and builds**: one shared route per game, adjusted by build files (`content-schema.md` → Characters, passes and builds) |
 | Evidence | **Game data first.** The game's own files, decoded, are the primary evidence for every fact they hold; written guides supply the route and cross-check the data |
 | Default goal | **Full 100%**: every grind, collectible, boss, achievement, strongest possible state. Every *optional* grind is **skippable**, and skipping **adapts downstream** |
 | Difficulty | **Max difficulty** always. All targets and strategies calibrated for it |
@@ -46,7 +46,7 @@ AGENTS.md                  ← you are here
 CLAUDE.md                  ← pointer to this file for Claude Code
 docs/agents/               ← rules for agents (read the one matching your task)
   guide-authoring.md       ← workflow for creating/extending a game guide
-  content-schema.md        ← THE content format (manifest, mods, handbook, phases, steps, databases, media)
+  content-schema.md        ← THE content format (manifest, mods, handbook, phases, steps, databases, media, characters and builds)
   writing-style.md         ← how to write steps, handbook topics, boss strategies
   research-and-sourcing.md ← research, device compatibility, transcripts, verification, copyright
   app-architecture.md      ← shared app spec (stack, storage, routing, caching, build)

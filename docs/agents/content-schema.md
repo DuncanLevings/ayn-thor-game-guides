@@ -17,6 +17,7 @@ games/<platform>/<slug>/
     00-setup.md
     01-<name>.md
     ...
+  builds/            OPT   build files, one Markdown file per build (games with `characters` only; see "Characters, passes and builds")
   data/              OPT   reference databases (JSON), generated from the game's data where it can be read
     <db-id>.json
   media/             OPT   images (sparingly — see "Media")
@@ -92,6 +93,8 @@ The validator fails if a step ID listed in `ids.lock.json` disappears. That's ho
     }
   ],
 
+  "characters": { … },                 // OPTIONAL: passes, per-character options, choices and builds. See "Characters, passes and builds"
+
   "phases": [ "00-setup", "01-prologue", "02-chapter-1" ],  // MUST match files in phases/
   "handbook": [ "01-basics", "02-combat", "03-item-world" ], // MUST match files in handbook/
 
@@ -135,8 +138,9 @@ The owner selects **active mods per game** in the app (stored with their progres
 | `!mod:overlord-v3` | that mod is not active |
 | `a \| b` | either is true |
 | `a & b` | both are true |
+| `pass:elite` · `build:x` · `opt:x` · `pick:x` | Games with `characters` only. See "Characters, passes and builds" → Conditions |
 
-No `when` = always shown. `when` is allowed on: phase frontmatter, handbook frontmatter, steps, `:::variant` blocks, database entries, coverage items.
+No `when` = always shown. `when` is allowed on: phase frontmatter, handbook frontmatter, steps, `:::variant` blocks, database entries, coverage items, build brackets.
 
 ### Rules
 
@@ -147,6 +151,153 @@ No `when` = always shown. `when` is allowed on: phase frontmatter, handbook fron
 - Coverage items a mod changes or removes get `when` too; the coverage % is computed for the active setup.
 - **A mod is never named where it can show without that mod** (owner rule, all games). Any text that names a specific mod, or describes what it changes, sits inside a `when` that requires that mod: a mod-only phase, step or handbook topic, a `:::variant{when="mod:x"}`, or `verifyWhen` for a `verify`. This covers titles, summaries, step attributes and shorthand such as "vanilla/X" or "outside X". Shared text describes the shared behaviour without naming mods; a `!mod:x` variant must not name x or any other mod either. List each mod's other names (abbreviations) in its `aliases`; the validator fails any name or alias found outside its mod's scope. It can't catch a mod named by a common game word, so check those by hand. The app follows the same rule: variant boxes and Mod badges are labelled only with mods that are on (a `!mod:x` box shows the current setup, e.g. "Vanilla").
 - If a mod is a **total overhaul** (different story/route), raise it at the route checkpoint. It may deserve its own pack (`<slug>--<mod-id>`) rather than heavy conditionals.
+
+## Characters, passes and builds
+
+For replayable build-driven games (action RPGs such as Grim Dawn): several characters per game, each following a **build** that adjusts one shared route. Approved by the owner 2026-12-17; evidence in [the Grim Dawn build survey](../research/grim-dawn-build-survey.md). Every part is opt-in through `game.json` `characters`; packs without it work exactly as before.
+
+> **Status: specified, not yet implemented.** The app and validator don't support any of this yet. Don't write content that uses it until its rollout part has landed (`app-architecture.md` → Characters and builds rollout).
+
+| Concept | What it is |
+|---|---|
+| **Character** | One playthrough: name, build, options and its own progress. A game without `characters` has one hidden character. |
+| **Pass** | One run of the campaign at one difficulty (e.g. Normal, Elite, Ultimate). A phase can repeat once per pass. |
+| **Build** | A file in `builds/`: masteries, sources, stages, brackets, gear plan, goals, choices, inserted steps and a phase order. |
+| **Stage** | A part of a build with its own plan (levelling, transition, budget endgame, final). Starts at a level, or once a goal is done. |
+| **Bracket** | A level band of a stage (e.g. 30–40): skill points, devotion or talents, attributes, gear check. Checkable; the player ticks it, and the app never asks for the player's level. |
+| **Goal** | Something that builds up while the route goes on: a reputation tier, a currency count, an item. Has a target and a "by" point. Checkable. |
+| **Choice** | An exclusive decision, per pass or per character. Picked by the build or by the player at the choice step. Hides the other branch's steps. |
+
+### `game.json` → `characters`
+
+```jsonc
+"characters": {
+  "passes": [                            // campaign difficulty runs, in order
+    { "id": "normal",   "label": "Normal" },
+    { "id": "elite",    "label": "Elite" },
+    { "id": "ultimate", "label": "Ultimate" }
+  ],
+  "options": [                           // per-character toggles, usable as `opt:` in `when`
+    { "id": "fast", "label": "Fast route (bosses and main quests only)" }
+  ],
+  "choices": [
+    { "id": "witch-gods", "label": "Kymon's Chosen or the Order of Death's Vigil",
+      "per": "pass",                     // pass | character
+      "options": [ { "id": "kymon", "label": "Kymon's Chosen" },
+                   { "id": "order", "label": "Order of Death's Vigil" } ] }
+  ],
+  "builds": [ "bleed-reaver" ]           // MUST match files in builds/ (may be empty)
+}
+```
+
+Choice option IDs are unique across all choices in the pack, so `pick:` terms are unambiguous. An optional Hardcore/permadeath character mode is not supported for this owner (owner decision 2026-12-17): don't add a Hardcore option or Hardcore variant text; exclude Hardcore-only achievements in `coverage.json` with that reason.
+
+### Passes
+
+- `repeat: [normal, elite, ultimate]` in phase frontmatter compiles the phase once per listed pass. The compiler suffixes the phase ID and every step ID in it: `02-act-1@elite`, `02-act-1-krieg@elite`. Authors write bare IDs; progress and `ids.lock.json` use the suffixed ones. Phases without `repeat` aren't suffixed.
+- Links and anchors inside a repeated phase (`step:`, `requires`, `affects`, `opensAfter`) resolve within the same pass when written bare. Write the suffix to point at another pass.
+- Text that differs by pass goes in `:::variant{when="pass:elite"}`. A step that exists on one pass only gets `when="pass:ultimate"`.
+- `game.json` `phases` is the **default order** within one pass. Passes run in order unless a build says otherwise.
+- `opensAfter: <step-id>` says which step must be done before the phase can start. It is what makes a reorder legal (an expansion that opens after the first act's boss, not after the base game ends). Phases without it open after the previous phase in default order.
+
+### Conditions
+
+| Term | True when |
+|---|---|
+| `pass:elite` | the step's copy is in that pass |
+| `build:bleed-reaver` | the character follows that build |
+| `opt:fast` | the character has that option on |
+| `pick:kymon` | that option is picked (in this pass, for a per-pass choice) |
+
+They combine with mod terms (`opt:fast & mod:x`). Like mods (hard rule 15), **a build is never named where it can show without that build**: build-specific text lives in a build file or inside `build:x`.
+
+### Choice steps
+
+```markdown
+:::step{#03-act-3-witch-gods kind=choice choice=witch-gods priority=required}
+### Side with one of the witch gods
+What each side offers, and what you lose.
+:::
+```
+
+The app shows one button per option. Picking one marks the step done and records the pick for the character (and pass). A build's pick is pre-selected, and the step shows the build's reason. Steps of the unpicked branch carry `when="pick:<other>"` and are hidden.
+
+### Build files (`builds/<id>.md`)
+
+Frontmatter holds the structured parts; the body holds brackets and inserted steps.
+
+```markdown
+---
+id: bleed-reaver
+title: "Bleed Reaver"
+summary: "Bleed melee with a werewolf form. Strong from the start; peaks with a crafted set."
+masteries: [berserker, nightblade]         # entries in the pack's masteries (or classes) database
+sources:
+  - { title: "Bleed4me Bleeding Reaver", url: "https://forums.crateentertainment.com/t/…/158017", patch: "1.3.0.5" }
+online: "Level 50, with the Scarab Shell and Blade Spirit"
+order:                                     # phase order override; unlisted phases follow in default order
+  - 01-act-1@normal
+  - 10-fg-act-1@normal                     # the expansion straight after the first boss
+  - 11-fg-act-2@normal
+  - 02-act-2@normal
+picks: { witch-gods: { normal: kymon, elite: kymon, ultimate: order } }
+skip:                                      # shared steps this build doesn't need; shown as suggested skips
+  - { step: 05-act-5-crafting-intro, why: "No crafted gear before level 90" }
+stages:
+  - { id: levelling, title: "Levelling",      from: "level 1" }
+  - { id: budget,    title: "Budget endgame", from: "level 90" }
+  - { id: final,     title: "Bloodmane set",  from: "goal:bleed-reaver-bloodmane" }
+goals:
+  - id: bleed-reaver-legion-respected
+    kind: rep                              # rep | item | currency | other
+    target: "Black Legion: Respected"
+    by: "02-act-4@normal"                  # phase or step ID; the app warns once the route passes it
+    unlocks: "[Legion Cuirass](db:items/legion-cuirass)"
+  - id: bleed-reaver-bloodmane
+    kind: item
+    target: "[Bloodmane set](db:sets/bloodmane), upgraded"
+    steps: [bleed-reaver-bloodmane-blueprint, bleed-reaver-bloodmane-craft]
+gear:
+  - slot: shield
+    tiers:
+      - { stage: levelling, item: "db:items/scarab-shell", via: "step:bleed-reaver-scarab-shell", fallback: "Any shield with bleed damage" }
+      - { stage: final,     item: "db:items/…", via: "…" }
+---
+
+::::bracket{#bleed-reaver-l-01-10 stage=levelling levels="1–10"}
+**Skills:** …
+**Devotion:** …
+**Attributes:** …
+**Gear check:** …
+::::
+
+:::step{#bleed-reaver-scarab-shell kind=grind priority=recommended est=30m after=01-act-1-krieg@normal before=11-fg-act-2@normal grants="Scarab Shell, needed for Blade Spirit"}
+### Farm the Scarab Shell
+…
+Done when: the Scarab Shell drops, or you switch to the fallback shield.
+:::
+```
+
+Rules:
+- Every ID in a build (steps, brackets, goals) starts with `<build-id>-` and is **permanent**, like any step ID. Build steps don't repeat per pass; give the pass in their anchors.
+- Inserted steps MUST have `after=` and/or `before=`, each a full step or phase ID (with pass suffix where it has one). The step goes right after `after`; with only `before`, right before it. Several steps on one anchor keep file order. Build steps follow every step rule (kinds, `grants`, `Done when`, help ladder).
+- A grind for a random drop MUST accept the fallback in its `Done when`, so a bad drop never blocks the route.
+- `order` MUST be legal: every phase's `opensAfter` step comes earlier in the resulting order.
+- A build never hides a shared step. It lists ones it doesn't need under `skip` with a reason; skip propagation (`affects`, `ifSkipped`) works as usual once the player skips them.
+- Readiness checks before a new pass (resistances, gear) are ordinary inserted `prep` steps with `before=` the pass's first phase.
+- Brackets: one per level band per stage, in order. Sections are optional; keep each line short.
+- Copyright: builds hold facts (allocations, items, places) in original words, with every source in `sources`. Items, skills and masteries link to databases generated from the game's data.
+- Builds are written when the owner brings a build guide or planner link; don't invent builds.
+
+### How the app builds a character's route
+
+1. Start from the default phase order, repeated for each pass.
+2. Apply the build's `order`; unlisted phases follow in default order.
+3. Drop steps whose `when` is false for this character (mods, pass, build, options, picks).
+4. Insert the build's steps at their anchors.
+5. Mark the build's `skip` list as suggested skips.
+
+Brackets and goals aren't in the route list; they show beside it (`ui-guidelines.md` → Characters and builds). The current bracket is the first unchecked bracket of the current stage. A goal shows a warning once the route passes its `by` point unchecked. With no build, the route is the default order with no inserts.
 
 ## Handbook (`handbook/NN-topic.md`)
 
@@ -189,6 +340,8 @@ est: 60m
 recommendedLevel: "15–20"          # calibrated for MAX difficulty
 deathRisk: high                    # permadeath games only: low | medium | high
 when: vanilla                      # optional mod condition
+repeat: [normal, elite, ultimate]   # games with `characters` only: one copy per listed pass
+opensAfter: 02-act-1-krieg          # games with `characters` only: step that must be done before this phase can start
 ---
 
 Short intro (MUST be 1–3 sentences, no lists): what this phase achieves and why it's ordered here.
@@ -210,7 +363,7 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | Attribute | Req | Meaning |
 |---|---|---|
 | `#id` | MUST | Unique within the pack. Format: `<phase-id>-<kebab-slug>`. **Permanent.** |
-| `kind` | MUST | `story` · `prep` · `grind` · `collect` · `boss` · `recruit` · `unlock` · `achievement` · `info` |
+| `kind` | MUST | `story` · `prep` · `grind` · `collect` · `boss` · `recruit` · `unlock` · `achievement` · `info` · `choice` (games with `characters` only) |
 | `priority` | MUST | `required` · `recommended` · `optional` |
 | `est` | SHOULD | Time estimate: `5m`, `1h30m`. Required for `grind`. |
 | `missable` | — | `missable="Lost after you clear chapter 3"`. MUST on anything permanently missable. The app shows it as a "Missable:" box at the top of the step, so put the whole deadline here and don't repeat it in a `::callout{type=missable}` (the validator rejects that). |
@@ -226,6 +379,8 @@ Container directive `:::step{...}` … `:::` (remark-directive syntax). Body = M
 | `when` | — | Mod condition (see above). |
 | `risk` | — | Permadeath games: `risk="Unit X is targeted by the ambush on turn 3"`. Shows a danger badge and a "Risk:" box at the top of the step, so don't repeat it in a `danger` callout. |
 | `at` | — | When in the area's play the step happens: `at="Turns 1–5"`, `at="Turns 6–8, alongside the seize"`, `at="On arrival"`. Shown under the title. Use it on every step inside an area that isn't the whole area. The app flags an area's last step itself, so don't start `at` with "Last" (the app drops a leading "Last" there; a bare `at="Last"` shows no time line). |
+| `choice` | — | On `kind=choice` steps: the choice ID from `game.json` `characters.choices`. |
+| `after` · `before` | — | Build files only: where an inserted step goes. See "Characters, passes and builds". |
 | `deprecated` | — | See "Deprecating a step". |
 
 Rules:
@@ -385,8 +540,10 @@ The 100% checklist. Every item MUST map to at least one step or be excluded with
 }
 ```
 
+In games with `characters`, each item may set `"scope": "account"` (achievements, account-wide unlocks such as blueprints): it is tracked once per game and done when any character completes a linked step. The default, `"character"`, is tracked per character. The dashboard shows both totals.
+
 The validator fails if an item has neither `steps` nor `excluded`, or if a step references an unknown coverage ID.
 
 ## Progress data (app-owned, for reference)
 
-Stored per game, keyed by step ID: `{ status: "done" | "skipped" | "later", at }`, plus active mods, reached phases, last route, pinned items, notes, revealed spoilers and opened help tiers, and an optional per-game boss-help level. Export format is versioned. Content authors don't touch this. It's why IDs are permanent.
+Stored per game, keyed by step ID: `{ status: "done" | "skipped" | "later", at }`, plus active mods, reached phases, last route, pinned items, notes, revealed spoilers and opened help tiers, and an optional per-game boss-help level. In games with `characters`, step status, picks, brackets, goals, reached phases and last route are stored per character; mods, revealed spoilers, pinned items, notes and account-scope coverage stay per game. Export format is versioned. Content authors don't touch this. It's why IDs are permanent.

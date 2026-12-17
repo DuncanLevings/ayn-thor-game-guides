@@ -158,6 +158,18 @@ Every game has a theme. Games in the same series share a **theme family**, so al
 - Test every screen at the largest font setting on `deck-browser` (1280 × 712), and check the baseline `deck` (1280 × 800).
 
 
+## Characters and builds
+
+Planned (`app-architecture.md` → Characters and builds rollout). Only games with `characters` show any of this. Everything must fit the floor preset at the largest font (hard rule 7), so each element is one row or less until opened.
+
+- **Character chip** in the top bar: name · build · pass, truncated. Tapping it opens the character list. It replaces nothing; it sits beside the mods chip.
+- **Current bracket**: one collapsed row above the route ("Levels 30–40 · 3 skill changes · 1 devotion"), opening in place. Its check circle ticks the bracket.
+- **Goals**: a badge with the number of active goals, in the warning colour (with an icon, not colour alone) when one is overdue. It opens the build view.
+- **Build badge** on steps a build inserted, so build detours are distinguishable from the shared route. Suggested skips from the build show a "Build: skip" note with its reason and the usual Skip button.
+- **Choice steps** show one full-width button per option in the body; the build's pick is marked and comes first. Picking needs no confirmation; the undo toast reverts it.
+- **Build view** (`#/g/:game/build`): stages as sections, the current stage open; brackets as checkable rows; the gear plan as one card per slot with tiers stacked vertically (never a wide table); goals as checkable rows with their "by" point; a **Catch-up** section after a build change.
+- The in-app help covers characters, builds, brackets, goals, choices and the Build badge (hard rule 9).
+
 ## Progress dashboard
 
 Keep the phase list on Route. Progress leads with completed vs handled counts, then touch-sized attention filters for missables, later and skipped. A labelled native select switches the task review; collection groups are collapsed by default and offer unfinished/deferred/completed/all filters. Lists reveal ten more rows per Show more tap. Never equate skipping with earning a collection goal. Hide future names and inactive-mod tasks. Review links retain the player's route context; single-task Unskip/Resume uses the existing undo action.

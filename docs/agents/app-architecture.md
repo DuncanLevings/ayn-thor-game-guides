@@ -28,12 +28,14 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 ```
 
 - Markdown → HTML happens at build time. The device never parses Markdown.
-- `when` expressions are compiled to a small AST, evaluated at runtime against the active mods.
+- Repeated phases (`repeat:`) are expanded into one compiled phase per pass, with pass-suffixed IDs. Build files compile to `builds/<build-id>.json` (structured frontmatter plus pre-rendered brackets and inserted steps).
+- `when` expressions are compiled to a small AST, evaluated at runtime against the active mods and, in games with `characters`, the active character (pass, build, options, picks).
 - `scripts/validate-content.ts` (`npm run validate`) enforces every **MUST** in `content-schema.md`:
   - IDs are unique and permanent (compared against the previous build's ID list to catch renames)
   - required attributes are present
   - all link targets exist (`db:` / `step:` / `hb:` / `affects` / `requires` / `skipnote of=` / `learn`)
   - `when` expressions parse and reference declared mods
+  - games with `characters`: build IDs and `<build-id>-` prefixes, `after`/`before` anchors and goal `by` points exist, build `order` is legal under `opensAfter`, `picks` and `pick:` name real choices and options, `pass:` and `opt:` name real passes and options, `db:` links in builds resolve, and `ids.lock.json` covers pass-suffixed IDs, build steps, brackets and goals
   - coverage is complete for vanilla and each declared mod
   - the `phases`/`handbook` lists match the files
   - media budgets hold
@@ -65,11 +67,13 @@ games/**  ──(scripts/build-content.ts)──▶  app/public/content/<game-id
 | `#/g/:game/search?q=` | Search (steps, handbook, databases; spoiler- and mod-aware) |
 | `#/g/:game/progress` | Completion dashboard: done vs handled totals, attention/task filters and grouped collection goals |
 | `#/g/:game/notes` | Personal notes |
+| `#/g/:game/characters` | Games with `characters`: character list (create, switch, rename, retire; shows build and furthest pass) |
+| `#/g/:game/build` | Games with `characters`: the active build (stages, current bracket, gear plan, goals, catch-up list) |
 | `#/g/:game/settings` | Game settings: **active mods**, boss help override, offline media, reset progress |
 | `#/settings` | Global: font size, theme variant (normal/dim), haptics, **boss help level** (per-game override in game settings), export/import, storage status, **Device info**, preview presets |
 | `#/help` | How to use the app |
 
-Navigation history persists across restarts (the last route per game is stored).
+Navigation history persists across restarts (the last route per game is stored). In games with `characters`, existing routes act on the active character, and the last route is stored per character.
 
 ## Persistence
 
@@ -98,6 +102,43 @@ interface GameProgress {
 - Batch synchronous changes by key in a microtask and start one IndexedDB transaction before the next input event. Never depend on a timer or a visibility event for the last edit. Transaction completion is asynchronous. Test immediate closure separately from hiding a live window.
 - The GitHub Pages tab and the installed offline PWA must use the same origin and browser profile. Progress lives in IndexedDB independently of cached app files. Never clear progress during a worker update.
 
+### Characters (planned: progress schema v2)
+
+Games with `characters` (`content-schema.md` → Characters, passes and builds) store progress per character. Owner decisions 2026-12-17: mods and revealed spoilers stay per game; the player ticks brackets instead of entering a level.
+
+```ts
+interface GameProgress {                     // v2
+  progressSchemaVersion: 2;
+  gameId: string;
+  activeMods: string[];                      // per game
+  revealedSpoilers: string[];                // per game
+  account: { steps: Record<string, StepStatus> };   // completions behind account-scope coverage
+  characters: Record<string, CharacterProgress>;
+  activeCharacter: string;
+  pinned: string[];
+  notes: string;
+}
+
+interface CharacterProgress {
+  id: string;                                // generated, permanent
+  name: string;
+  build?: string;
+  options: string[];
+  picks: Record<string, string>;             // "witch-gods@elite" → "kymon"; per-character choices have no suffix
+  steps: Record<string, StepStatus>;         // shared steps, build steps and brackets
+  goals: Record<string, StepStatus>;
+  reachedPhases: string[];
+  lastRoute: string;
+  state: 'active' | 'retired';
+  createdAt: string;
+}
+```
+
+- **Migration:** every v1 record becomes v2 with one character, `id: "main"`. Games without `characters` never show any character UI.
+- **Progressive reveal** uses the union of all characters' `reachedPhases`, so a new character never re-hides what was already seen.
+- **Export, import and cloud sync** merge per character with the existing rules (newest status per step wins). Deleting a character leaves a tombstone so another device can't bring it back.
+- **Changing build** keeps every status. Steps of the old build are hidden, not deleted. The build view lists a **catch-up** set: the new build's steps, brackets and goals that sit before the current position and aren't done.
+
 ## Behaviour that matters
 
 - **Resume**: after any required mod setup, opening a game restores the last meaningful route. Without one, use the first visible unfinished step or the route index. Never navigate or reload on a warm return.
@@ -109,6 +150,16 @@ interface GameProgress {
 - **Themes**: entering a game applies its family tokens (plus the accent override) via CSS custom properties on the root. The library uses each game's tile style.
 - **Updates**: hash routing never reloads the page, so the app calls `registration.update()` when the guide becomes visible or focused online (throttled to 10 minutes, plus a 10-minute interval). **Settings → Check for updates** runs the same check immediately and reports the result (offline, up to date, downloading, downloaded or failed). A manual check that finds a downloaded update shows the bar again, even after Later. When a new service worker is waiting, show a small "Update available — reload" bar. Never auto-reload mid-session.
 - **Content updates must not break progress**: unknown step IDs in saved progress are kept, just not shown.
+
+## Characters and builds rollout
+
+Specified, not yet built. Each part is usable on its own and leaves packs without `characters` unchanged. Content may use a feature once its part has landed; update this list as parts land.
+
+1. **Characters and progress v2:** migration, character list, per-character progress, sync and export.
+2. **Passes:** `repeat`, pass-suffixed IDs, `opensAfter`, `pass:` terms.
+3. **Builds, part 1:** build files, `order`, inserted steps, `skip`, choice steps and picks, `build:`/`opt:`/`pick:` terms, Build badge.
+4. **Builds, part 2:** stages, brackets, goals, gear plan, build view, catch-up list.
+5. **Account coverage:** `scope`, dashboard totals.
 
 ## Desktop preview mode
 
