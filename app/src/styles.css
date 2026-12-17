@@ -413,7 +413,8 @@ p, li, dd { overflow-wrap: anywhere; }
 
 .spoiler { padding: 0 0.2rem; border-radius: 3px; background: var(--text-muted); color: transparent; cursor: pointer; user-select: none; }
 .spoiler.revealed { background: none; color: inherit; cursor: auto; user-select: auto; }
-.spoiler a { color: transparent; }
+/* Must outrank `.content a[data-ref]`, or handbook/data links show through the bar. */
+.spoiler:not(.revealed) a, .spoiler:not(.revealed) a[data-ref] { color: transparent; text-decoration-color: transparent; }
 .spoiler.revealed a { color: var(--accent); }
 
 a.video {
