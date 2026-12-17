@@ -4,9 +4,10 @@ Hardware trial kit for Steam Deck LCD and OLED. Chrome on Windows passed the off
 
 ## One installation, two launchers
 
-1. In Desktop Mode install Google Chrome from Discover. In a regular profile visit [Game Guides](https://duncanlevings.github.io/steam-deck-game-guides/). Install the app from Chrome's Cast, save, and share menu. Keep just one guide window. Check Settings → Offline files for **Ready offline** after the updated app has deployed. Save a distinctive note in Demo Quest. Export any important progress before changing profiles.
-2. In Chrome open `chrome://version`. Find **Profile Path**. The launcher supports the Chrome Flatpak with a profile under `~/.var/app/com.google.Chrome/config/google-chrome/`. Use the final folder name, for example `Default` or `Profile 1`. If your path differs, use the installed Chrome shortcut itself in both modes and compare the profile paths.
-3. Extract the kit to a permanent folder such as `/home/deck/GameGuides`. In Konsole from that folder, run the commands below. Substitute the profile you found. If the installed guide's launcher properties show `--app-id=`, append just its 32-letter value after the quoted profile on the configure line. Without that ID, the launcher opens the Pages URL as a Chrome app window.
+1. In Desktop Mode open System Settings → Display & Monitor and set **Scale** to 100%, then log out and back in. At other scales the Steam on-screen keyboard (Steam + X) is oversized and cut off, and the guide sees a smaller viewport than the 1280×800 it is designed for. Enlarge text with font settings or the guide's own text size instead.
+2. In Desktop Mode install Google Chrome from Discover. In a regular profile visit [Game Guides](https://duncanlevings.github.io/steam-deck-game-guides/). Install the app from Chrome's Cast, save, and share menu. Keep just one guide window. Check Settings → Offline files for **Ready offline** after the updated app has deployed. Save a distinctive note in Demo Quest. Export any important progress before changing profiles.
+3. In Chrome open `chrome://version`. Find **Profile Path**. The launcher supports the Chrome Flatpak with a profile under `~/.var/app/com.google.Chrome/config/google-chrome/`. Use the final folder name, for example `Default` or `Profile 1`. If your path differs, use the installed Chrome shortcut itself in both modes and compare the profile paths.
+4. Extract the kit to a permanent folder such as `/home/deck/GameGuides`. In Konsole from that folder, run the commands below. Substitute the profile you found. If the installed guide's launcher properties show `--app-id=`, append just its 32-letter value after the quoted profile on the configure line. Without that ID, the launcher opens the Pages URL as a Chrome app window.
 
 ```bash
 chmod +x game-guides.sh
@@ -14,8 +15,8 @@ chmod +x game-guides.sh
 ./game-guides.sh
 ```
 
-4. Confirm the demo note. Use this launcher once per play session. Repeated launches may open extra windows. Configuration is stored in `~/.config/game-guides/launcher` under a normal SteamOS user setup. Run configure again to change it. No guide data lives there.
-5. In Desktop Steam choose Games → Add a Non-Steam Game → Browse. Select the executable script (show all files). Name the shortcut exactly **Game Guides** and set Start In to its folder. Keep compatibility tools off. If Steam needs an explicit interpreter, use `/usr/bin/bash` as Target and the quoted absolute path of the script as Launch Options. Both shortcuts must use the same SteamOS user, Flatpak, profile and Pages origin.
+5. Confirm the demo note. Use this launcher once per play session. Repeated launches may open extra windows. Configuration is stored in `~/.config/game-guides/launcher` under a normal SteamOS user setup. Run configure again to change it. No guide data lives there.
+6. In Desktop Steam choose Games → Add a Non-Steam Game → Browse. Select the executable script (show all files). Name the shortcut exactly **Game Guides** and set Start In to its folder. Keep compatibility tools off. If Steam needs an explicit interpreter, use `/usr/bin/bash` as Target and the quoted absolute path of the script as Launch Options. Both shortcuts must use the same SteamOS user, Flatpak, profile and Pages origin.
 
 ## Desktop Mode
 
