@@ -205,6 +205,7 @@ export interface SearchDoc {
   text: string;
   context: string; // phase title / "Handbook" / db title
   gate?: string; // phase id that must be reached
+  gateWhen?: Record<string, string | undefined>; // per-mod gate overrides from db entry variants
   when?: string;
 }
 

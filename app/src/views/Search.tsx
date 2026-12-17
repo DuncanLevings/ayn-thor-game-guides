@@ -4,7 +4,7 @@ import Fuse from 'fuse.js';
 import type { SearchDoc } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Loading } from '../components/Chrome';
-import { loadSearch, useAsync, gateOpen } from '../lib/content';
+import { loadSearch, useAsync, gateOpen, modGate } from '../lib/content';
 import { evalWhen } from '../lib/when';
 import { navigate, route } from '../lib/router';
 
@@ -27,7 +27,7 @@ export function SearchView({ m, prog }: GameViewProps) {
     if (!fuse || q.trim().length < 2) return [];
     return fuse.search(q.trim(), { limit: 60 })
       .map((r) => r.item)
-      .filter((d) => evalWhen(d.when, prog.activeMods) && gateOpen(m, prog, d.gate));
+      .filter((d) => evalWhen(d.when, prog.activeMods) && gateOpen(m, prog, modGate(d.gate, d.gateWhen, prog.activeMods)));
   }, [fuse, q, prog]);
 
   const open = (d: SearchDoc) => {

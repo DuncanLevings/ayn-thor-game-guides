@@ -34,11 +34,15 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Unchecked**: event-script music commands (cutscene and boss themes) and the Extras → Map / world map after the credits.
 - **Blocked**: none.
 
-### data-audit: boss stats (owner decision, no verify flag)
-- **Question**: the phases state boss HP and damage from foe.js, which over-levels bosses. The decomp-based model (validated 4/4 on vanilla Hard bosses) puts 18 stated boss HPs 5–16 lower and Jude (Ch 28) 7 higher. Re-derive the boss numbers and kill plans, or confirm in play?
-- **Tried**: decomp bmunit.c/eventscr.c load path; vanilla check against Fire Emblem Wiki "Difficult" rows (research/data.md, audit.md).
-- **Unchecked**: on-map values in Lament (randomness of a few points either way).
-- **Blocked**: none.
+### data-audit: boss stats (narrowed 2026-12-17)
+- **Done**: stated boss HP (and Def/Res/Spd where written) corrected to the data's Hard average in l06, l07, l08, l09, l13, l17, l18, l20, l21, l22, l23, l24, l29 and l31 (Zonta 28, Novala 27, Einar 31, Murray 34, Pablo 33, Tarvos 41, Bartholomew 42, Cyclops 63, Selena 42, Carlyle 43, Vigarde 54, Valter 47/48, Caellach 46/47, Pratau 40, Jude Ch 28 51). Every kill plan still works on the lower HP; Jude (Ch 28) got harder (Def 21, Res 15).
+- **Still open**: (1) the "about N" damage figures beside bosses (damage dealt and taken) were not recomputed; damage dealt to bosses is understated and Str-based damage taken mostly overstated, so plans stay on the safe side. (2) Speed-doubling thresholds now look too high: Caellach Ch 26 is Spd 17 (text says "Speed 19 or less"), Jude Ch 28 is Spd 22 (text says "15 or less"), Valter Spd 21/22. Check the in-game forecast. (3) Stats written for bosses that passed the HP check were not re-audited. (4) A few points of variance either way on the map; Hard bonus on this ROM matches the vanilla model (4/4).
+- **Tried**: decomp load path; vanilla Hard check; gen-data's `enemyStats` output on all 34 chapter cards.
+
+### l28-ch25-clear: Riev, Brave Bow, Goddess Icon (owner decision, APPLIED 2026-12-17: steps l28-ch25-icon, l28-ch25-brave-bow, l28-ch25-riev, all optional)
+- **Data** (ROM reader, `source-notes/rom/ch-13.txt`, phase-notes/l28.md): Riev (Bishop Lv 16, Aura, drops it) is at (2,23), bottom-left, AI 03 03 (never moves), Hard avg HP 51, Def 16, Res 20. His death sets flag 0x24; the early win needs flag 0x24 and Jude's flag 0x26 (arrives turn 8), so killing Riev alone does not end the map. The Brave Bow is carried by the top-right Warrior at (27,3) and drops (last item). The Goddess Icon is the second item of the Archer at (18,3) in the top room; it is not a drop, so stealing is the only way. That Archer is Spd 14 against Rennac's Spd 18 (Rennac is deployed for the Mansel talk).
+- **Recommendation** (applied): add optional steps. (a) Rennac steals the Goddess Icon from the (18,3) Archer when it reaches the ring (turns 2-4; use the Steal command if it is offered: the Speed rule itself was not read from the decomp, so the in-game command list is the check). +4 Lck, one more copy for the 100% stat run. (b) Kill the Brave Bow Warrior during the top-right waves (turn 3-5; the Brave Bow, B bow, strikes twice). Aura (A-rank Light, Mt 14, 30 uses) needs an A-rank Light user (a promoted Artur); only worth it if that unit exists. Kill Riev between turns 10 and 13, after the bottom-left waves (which end on turn 9), with a fast group (fliers or cavalry; he is about 27 tiles from the throne) and a ranged non-counter hit if possible; do not kill Jude before turn 14. Skipping loses only these items.
+- **Unchecked** (still open; the Riev step avoids it by keeping Jude alive to turn 14; the Icon step falls back if Steal is absent): whether an early win (Riev and Jude both dead) still runs the turn-14 reward script (Ivaldi, Latona, Swiftsole); the Steal speed rule; Aura user readiness.
 
 ### data-audit: Dark Pearl (owner decision)
 - **Question**: the item data gives the Dark Pearl the Metis’s Tome use routine (growth boost) plus a stat-bonus list. Does using it raise growths in play, and should the route use it?

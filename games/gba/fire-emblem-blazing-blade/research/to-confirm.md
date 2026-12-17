@@ -32,16 +32,15 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 Found by checking the text against the decoded ROM (`audit.md`). Not changed, because they touch strategy or the data couldn't settle them.
 
-### eh-09-ch23-ch24-kill-vaida-and-clear, hh-21-ch26-clear-unfulfilled-heart (FE7 Plus)
-- **Question**: the Plus ROM doesn't raise Vaida's stats, so she doubles attack speed 18 or less on Eliwood Hard, not 21. The plans were written for the stronger figures; should they be relaxed? (Numbers already corrected.)
+### eh-09-ch23-ch24-kill-vaida-and-clear, hh-21-ch26-clear-unfulfilled-heart (FE7 Plus) - settled 2026-12-17
+- **Settled**: the ROM tables show Vaida identical in the Plus ROM and the vanilla one (Spd 13-15 + 9 from her Spear = 22-24 on Hard), so she is weaker than the first plans assumed. Both plans never attack her and only keep units out of her reach, so they stay valid and need no variant; the only wrong figure was hh-21's doubling threshold ("under about 21"), now "18 to 20 or less" (doubling needs 4 attack speed more than the target).
 
-### hh-29-ch32 (Limstella, Hector Hard)
-- **Question**: FEW shows Limstella in Hector Hard with no bonus levels (HP 68, Str 24); the ROM model gives HP 69–71, Mag 25–27. Which is right?
-- **Unchecked**: her stats in play on Hector Hard. To be confirmed while playing.
+### hh-29-ch32 (Limstella, Hector Hard) - settled 2026-12-17
+- **Settled**: the ROM model (chapter hard bonus 5 levels) gives HP 69-71, Mag 25-27, Spd 18-19, and the Victory or Death wiki's Hector Hard table agrees; only the FEW infobox shows the Normal figures (no bonus). Two sources agree against one that looks unmodified, so the steps' figures stand. Optional glance in play.
 
-### hh-23-ch28-clear-battle-before-dawn (FE7 Plus)
-- **Question**: Maxime's "Spd 19–22" under FE7 Plus. He is raised in the Plus ROM but has no boss flag and promoted enemies' hidden level bonus isn't modelled, so the range wasn't checked.
-- **Unchecked**: his Spd in play. To be confirmed while playing.
+### hh-23-ch28-clear-battle-before-dawn (FE7 Plus) - narrowed 2026-12-17
+- **Narrowed**: the ROM model (without his hidden promoted-enemy bonus) gives Maxime Spd 13-17 vanilla and 16-20 Plus on Hector Hard. The wiki's vanilla figure is 16-19, so the hidden bonus is about +3 low / +2 high; applying it to Plus gives 19-22, exactly the step's range. Inferred, not read in play.
+- **Unchecked**: his Spd in play under Plus. To be confirmed while playing.
 
 ### App limitation (database reveal)
-- A database entry's `firstSeen` can't vary by mod, so under FE7 Plus a few cards first seen in l1, e1 or h1 open earlier than the Plus route reaches them. Needs an app change if it matters.
+- Resolved 2026-12-17: the app now takes `firstSeen` from mod variants, and gen-data.cjs gives each card first seen in l1, e1 or h1 a Plus `firstSeen` at the first Plus-run phase covering the same chapters (188 entries).

@@ -34,6 +34,17 @@ She only trades once. If you don't have a Medicham yet, come back any time.
 Done when: Gaspar is in your party or PC.
 :::
 
+:::step{#s25-snowpoint-lucario kind=collect priority=optional est=30m at="Before the gym" collects="dex-448-lucario" learn="hb:07-happiness#what-raises-and-lowers-happiness" grants="Lucario (Fighting and Steel) for the rest of the story, and its Pokédex entry early" ifSkipped="Nothing is lost: Lucario is collected after the League in the happiness evolutions step, and Candice's team check doesn't count on it"}
+### Optional: hatch Riolu and evolve it into Lucario now
+Needs the Egg from [Riley](step:s20-iron-island-riolu). If you skip this, the same evolution happens post-game in [Evolve by happiness](step:dx09-evolve-special-happiness).
+
+1. **Hatch it.** Keep the Egg in your party and walk or ride the Bicycle until it hatches (about 6,400 steps). A **Magmar** (or any Pokémon with **Flame Body** or **Magma Armor**) in the party halves that; you can catch one at [Fuego Ironworks](step:s17-surf-backtrack-catch).
+2. **Raise its happiness to 220.** Give Riolu a **Soothe Bell** to hold (from [Eterna Forest](step:s04-eterna-forest-cheryl) or the Pokémon Mansion maid), keep it in the party and walk with it. Battle with it so it levels up, and don't let it faint. Check progress with the **Friendship Checker** Pokétch app: the happiest reaction means its next level-up evolves it.
+3. **Level it up in daytime.** Make that level-up happen between **4:00 and 19:59** on the game's clock, by battle or with a Rare Candy. Riolu becomes **Lucario**.
+
+Done when: Lucario is in your party.
+:::
+
 ::area[Snowpoint Gym]{ends="you have the Icicle Badge"}
 
 :::step{#s25-snowpoint-team-check kind=prep priority=recommended est=5m at="Before the gym" learn="hb:26-team-building#how-the-guide-s-team-checks-work"}
@@ -43,8 +54,9 @@ Candice uses Ice types, and her **Abomasnow** brings Hail with it. **Fire** move
 Roles that help, with Pokémon you can have by now:
 
 - **Fire attacker**: **Infernape**, **Houndoom**, **Rapidash**, **Magmar**.
-- **Steel or Rock attacker**: **Lucario**, **Magnezone**, **Steelix**, **Bronzong**, **Rhydon**, **Probopass**.
+- **Steel or Rock attacker**: **Magnezone**, **Steelix**, **Bronzong**, **Rhydon**, **Probopass**.
 - **Ghost or Dark attacker** for Froslass: **Haunter**, **Drifblim**, **Houndoom**.
+- If you did the optional [Lucario step](step:s25-snowpoint-lucario): **Lucario** hits three of Candice's four, but Fighting does nothing to Froslass, so keep another answer for her ace.
 
 A popular walkthrough calls Fire the best answer, names **Houndoom** as ideal, and warns that Fighting does nothing to Froslass.
 

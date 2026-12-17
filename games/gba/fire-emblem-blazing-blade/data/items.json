@@ -20,7 +20,12 @@
       "uses": "30",
       "price": "480 G (16 G a use)",
       "where": "Armory: [15/16](db:chapters/ch-0x13), [29x/31x](db:chapters/ch-0x2b)",
-      "firstSeen": "e1-03-ch14-ch15"
+      "firstSeen": "e1-03-ch14-ch15",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-05-ch14"
+        }
+      }
     },
     {
       "id": "item-0x03",
@@ -41,7 +46,12 @@
       "uses": "20",
       "price": "1500 G (75 G a use)",
       "where": "Armory: [27/29](db:chapters/ch-0x27), [29x/31x](db:chapters/ch-0x2b)<br>Chest: [16/17](db:chapters/ch-0x14)<br>Enemy drop: [22x/23x](db:chapters/ch-0x1e), [23/24](db:chapters/ch-0x20)<br>Comes with [Isadora](db:units/unit-0x34)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x05",
@@ -52,7 +62,12 @@
       "uses": "35",
       "price": "980 G (28 G a use)",
       "where": "Secret shop: [19/20](db:chapters/ch-0x1a)<br>Gift: [14](db:chapters/ch-0x11)",
-      "firstSeen": "e1-03-ch14-ch15"
+      "firstSeen": "e1-03-ch14-ch15",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-05-ch14"
+        }
+      }
     },
     {
       "id": "item-0x06",
@@ -63,7 +78,12 @@
       "uses": "25",
       "price": "1250 G (50 G a use)",
       "where": "Secret shop: [19/20](db:chapters/ch-0x1a)<br>Enemy drop: [30](db:chapters/ch-0x29)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x07",
@@ -74,7 +94,12 @@
       "uses": "15",
       "price": "1800 G (120 G a use)",
       "where": "Secret shop: [19/20](db:chapters/ch-0x1a)<br>Chest: [22x/23x](db:chapters/ch-0x1e)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x08",
@@ -85,7 +110,12 @@
       "uses": "40",
       "effect": "Poisons the target.",
       "where": "Enemy-only: [26x/28x](db:chapters/ch-0x26), [29/31](db:chapters/ch-0x2a)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x09",
@@ -97,7 +127,12 @@
       "price": "6000 G (150 G a use)",
       "effect": "Effective against Cavalier, Paladin, Knight, General, Nomad, Nmd Trooper, Troubadour, Valkyrie, Knight Lord, Great Lord. Only Eliwood can use it.",
       "where": "Enemy drop: [28](db:chapters/ch-0x28)<br>Comes with [Eliwood](db:units/unit-0x01)",
-      "firstSeen": "e1-01-ch11-ch12"
+      "firstSeen": "e1-01-ch11-ch12",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-02-ch12"
+        }
+      }
     },
     {
       "id": "item-0x0a",
@@ -120,7 +155,12 @@
       "price": "3000 G (100 G a use)",
       "effect": "Strikes twice each time it attacks.",
       "where": "Comes with [Harken](db:units/unit-0x38)",
-      "firstSeen": "e1-10-ch25"
+      "firstSeen": "e1-10-ch25",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-22-ch27"
+        }
+      }
     },
     {
       "id": "item-0x0c",
@@ -132,7 +172,12 @@
       "price": "1200 G (60 G a use)",
       "effect": "Only Lyn, Myrmidons, Swordmasters can use it.",
       "where": "Comes with [Karel](db:units/unit-0x07), [Karla](db:units/unit-0x37)",
-      "firstSeen": "e1-10-ch25"
+      "firstSeen": "e1-10-ch25",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-22-ch27"
+        }
+      }
     },
     {
       "id": "item-0x0d",
@@ -143,7 +188,12 @@
       "uses": "20",
       "price": "1300 G (65 G a use)",
       "where": "Armory: [24/26](db:chapters/ch-0x22), [29x/31x](db:chapters/ch-0x2b)<br>Secret shop: [19/20](db:chapters/ch-0x1a)<br>Comes with [Guy](db:units/unit-0x06), [Jaffar](db:units/unit-0x24)",
-      "firstSeen": "e1-02-ch13-ch13x"
+      "firstSeen": "e1-02-ch13-ch13x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-03-ch13"
+        }
+      }
     },
     {
       "id": "item-0x0e",
@@ -166,7 +216,12 @@
       "price": "3000 G (150 G a use)",
       "effect": "Effective against Fire Dragon, Wyvern Rider, Wyvern Lord.",
       "where": "Chest: [Final 2](db:chapters/ch-0x2f)<br>Gift: [20/21](db:chapters/ch-0x1b)",
-      "firstSeen": "e1-07-ch20-ch21"
+      "firstSeen": "e1-07-ch20-ch21",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "item-0x10",
@@ -178,7 +233,12 @@
       "price": "1250 G (50 G a use)",
       "effect": "Magic sword: at any range it hits Res, with half the user's Str.",
       "where": "Gift: [22/23](db:chapters/ch-0x1d)<br>Enemy drop: [25/27](db:chapters/ch-0x24)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x11",
@@ -190,7 +250,12 @@
       "price": "3300 G (220 G a use)",
       "effect": "Magic sword: at any range it hits Res, with half the user's Str. Heals the user by the damage dealt.",
       "where": "Chest: [32x](db:chapters/ch-0x2d)<br>Enemy drop: [32x](db:chapters/ch-0x2d)",
-      "firstSeen": "h1-15-ch32-ch32x"
+      "firstSeen": "h1-15-ch32-ch32x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-29-ch32"
+        }
+      }
     },
     {
       "id": "item-0x12",
@@ -213,7 +278,12 @@
       "price": "1260 G (70 G a use)",
       "effect": "Effective against Nomad, Nmd Trooper, Troubadour, Valkyrie, Cavalier, Paladin, Knight Lord.",
       "where": "Secret shop: [23/24](db:chapters/ch-0x1f), [23/24](db:chapters/ch-0x20)<br>Enemy drop: [17/18](db:chapters/ch-0x16)",
-      "firstSeen": "e1-05-ch17-ch18"
+      "firstSeen": "e1-05-ch17-ch18",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "item-0x14",
@@ -276,7 +346,12 @@
       "price": "7500 G (250 G a use)",
       "effect": "Strikes twice each time it attacks.",
       "where": "Chest: [26/28](db:chapters/ch-0x25)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x1a",
@@ -287,7 +362,12 @@
       "uses": "20",
       "price": "1200 G (60 G a use)",
       "where": "Armory: [24/26](db:chapters/ch-0x22), [29x/31x](db:chapters/ch-0x2b)<br>Secret shop: [19/20](db:chapters/ch-0x1a)<br>Comes with [Farina](db:units/unit-0x1f), [Heath](db:units/unit-0x20)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x1b",
@@ -299,7 +379,12 @@
       "price": "1040 G (65 G a use)",
       "effect": "Effective against Nomad, Nmd Trooper, Troubadour, Valkyrie, Cavalier, Paladin, Knight Lord.",
       "where": "Secret shop: [23/24](db:chapters/ch-0x1f), [23/24](db:chapters/ch-0x20)<br>Enemy drop: [14](db:chapters/ch-0x11), [15/16](db:chapters/ch-0x13)",
-      "firstSeen": "e1-03-ch14-ch15"
+      "firstSeen": "e1-03-ch14-ch15",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-05-ch14"
+        }
+      }
     },
     {
       "id": "item-0x1c",
@@ -320,7 +405,12 @@
       "uses": "15",
       "price": "9000 G (600 G a use)",
       "where": "Enemy drop: [21/22](db:chapters/ch-0x1c)<br>Comes with [Vaida](db:units/unit-0x21)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x1e",
@@ -362,7 +452,12 @@
       "uses": "20",
       "price": "1000 G (50 G a use)",
       "where": "Armory: [27/29](db:chapters/ch-0x27), [29x/31x](db:chapters/ch-0x2b)<br>Chest: [15](db:chapters/ch-0x12)<br>Enemy drop: [22x/23x](db:chapters/ch-0x1e)",
-      "firstSeen": "h1-03-ch14-ch15"
+      "firstSeen": "h1-03-ch14-ch15",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-05-ch14"
+        }
+      }
     },
     {
       "id": "item-0x22",
@@ -373,7 +468,12 @@
       "uses": "40",
       "effect": "Poisons the target.",
       "where": "Enemy-only: [20/21](db:chapters/ch-0x1b), [21/22](db:chapters/ch-0x1c), [23/24](db:chapters/ch-0x20), [25/27](db:chapters/ch-0x24) and 2 more",
-      "firstSeen": "e1-07-ch20-ch21"
+      "firstSeen": "e1-07-ch20-ch21",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "item-0x23",
@@ -385,7 +485,12 @@
       "price": "2250 G (75 G a use)",
       "effect": "Strikes twice each time it attacks.",
       "where": "Chest: [21/22](db:chapters/ch-0x1c)",
-      "firstSeen": "e1-07-ch20-ch21"
+      "firstSeen": "e1-07-ch20-ch21",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "item-0x24",
@@ -396,7 +501,12 @@
       "uses": "20",
       "price": "1000 G (50 G a use)",
       "where": "Armory: [24/26](db:chapters/ch-0x22), [29x/31x](db:chapters/ch-0x2b)<br>Secret shop: [19/20](db:chapters/ch-0x1a)<br>Comes with [Geitz](db:units/unit-0x05), [Hawkeye](db:units/unit-0x22)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x25",
@@ -408,7 +518,12 @@
       "price": "810 G (45 G a use)",
       "effect": "Effective against Nomad, Nmd Trooper, Troubadour, Valkyrie, Cavalier, Paladin, Knight Lord.",
       "where": "Secret shop: [23/24](db:chapters/ch-0x1f), [23/24](db:chapters/ch-0x20)<br>Enemy drop: [19/20](db:chapters/ch-0x1a), [24/26](db:chapters/ch-0x22)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x26",
@@ -431,7 +546,12 @@
       "price": "900 G (45 G a use)",
       "effect": "Sometimes hits the user instead.",
       "where": "Gift: [16x/17x](db:chapters/ch-0x15)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x28",
@@ -452,7 +572,12 @@
       "uses": "15",
       "price": "3000 G (200 G a use)",
       "where": "Enemy drop: [28](db:chapters/ch-0x28), [30](db:chapters/ch-0x29)",
-      "firstSeen": "e1-12-ch27-ch28"
+      "firstSeen": "e1-12-ch27-ch28",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-25-ch29"
+        }
+      }
     },
     {
       "id": "item-0x2a",
@@ -475,7 +600,12 @@
       "price": "2000 G (100 G a use)",
       "effect": "Reverses the weapon triangle (both ways). Effective against Myrmidon, Swordmaster, Mercenary, Hero, Blade Lord.",
       "where": "Enemy drop: [29/31](db:chapters/ch-0x2a), [32x](db:chapters/ch-0x2d)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x2c",
@@ -509,7 +639,12 @@
       "price": "1600 G (80 G a use)",
       "effect": "Effective against Peg Knight, Falcoknight, Wyvern Rider, Wyvern Lord.",
       "where": "Armory: [27/29](db:chapters/ch-0x27), [29x/31x](db:chapters/ch-0x2b)<br>Enemy drop: [22x/23x](db:chapters/ch-0x1e), [29/31](db:chapters/ch-0x2a)<br>Comes with [Louise](db:units/unit-0x0f)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x2f",
@@ -520,7 +655,12 @@
       "uses": "40",
       "effect": "Poisons the target. Effective against Peg Knight, Falcoknight, Wyvern Rider, Wyvern Lord.",
       "where": "Enemy-only: [20/21](db:chapters/ch-0x1b), [25/27](db:chapters/ch-0x24), [26x/28x](db:chapters/ch-0x26), [29/31](db:chapters/ch-0x2a)",
-      "firstSeen": "e1-07-ch20-ch21"
+      "firstSeen": "e1-07-ch20-ch21",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "item-0x30",
@@ -532,7 +672,12 @@
       "price": "1400 G (70 G a use)",
       "effect": "Effective against Peg Knight, Falcoknight, Wyvern Rider, Wyvern Lord.",
       "where": "Armory: [24/26](db:chapters/ch-0x22), [29x/31x](db:chapters/ch-0x2b)<br>Secret shop: [19/20](db:chapters/ch-0x1a)<br>Enemy drop: [19/20](db:chapters/ch-0x1a)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x31",
@@ -544,7 +689,12 @@
       "price": "7500 G (250 G a use)",
       "effect": "Strikes twice each time it attacks. Effective against Peg Knight, Falcoknight, Wyvern Rider, Wyvern Lord.",
       "where": "Chest: [19/20](db:chapters/ch-0x1a)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x32",
@@ -597,7 +747,12 @@
       "uses": "30",
       "price": "1200 G (40 G a use)",
       "where": "Vendor: [24/26](db:chapters/ch-0x22), [27/29](db:chapters/ch-0x27), [29x/31x](db:chapters/ch-0x2b)<br>Enemy drop: [22x/23x](db:chapters/ch-0x1e)<br>Comes with [Nino](db:units/unit-0x14), [Pent](db:units/unit-0x15)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x3a",
@@ -609,7 +764,12 @@
       "price": "2500 G (500 G a use)",
       "effect": "The target can't counter.",
       "where": "Chest: [25/27](db:chapters/ch-0x24)<br>Enemy drop: [23/24](db:chapters/ch-0x20), [25/27](db:chapters/ch-0x23)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x3b",
@@ -620,7 +780,12 @@
       "uses": "20",
       "price": "6000 G (300 G a use)",
       "where": "Enemy drop: [30/32](db:chapters/ch-0x2c)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x3c",
@@ -632,7 +797,12 @@
       "price": "Can't be sold",
       "effect": "Effective against Fire Dragon, Wyvern Rider, Wyvern Lord. Only Archsages can use it. Lck +5 while equipped.",
       "where": "Comes with [Athos](db:units/unit-0x27)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x3d",
@@ -643,7 +813,12 @@
       "uses": "25",
       "price": "25000 G (1000 G a use)",
       "where": "Enemy drop: [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x3e",
@@ -664,7 +839,12 @@
       "uses": "30",
       "price": "900 G (30 G a use)",
       "where": "Vendor: [24/26](db:chapters/ch-0x22), [27/29](db:chapters/ch-0x27), [29x/31x](db:chapters/ch-0x2b)<br>Enemy drop: [20/21](db:chapters/ch-0x1b), [22x/23x](db:chapters/ch-0x1e), [23/24](db:chapters/ch-0x1f)",
-      "firstSeen": "e1-07-ch20-ch21"
+      "firstSeen": "e1-07-ch20-ch21",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "item-0x40",
@@ -675,7 +855,12 @@
       "uses": "25",
       "price": "2500 G (100 G a use)",
       "where": "Vendor: [29x/31x](db:chapters/ch-0x2b)<br>Enemy drop: [25](db:chapters/ch-0x21)<br>Comes with [Renault](db:units/unit-0x12)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x41",
@@ -687,7 +872,12 @@
       "price": "3000 G (600 G a use)",
       "effect": "The target can't counter.",
       "where": "Enemy drop: [23/24](db:chapters/ch-0x1f), [25/27](db:chapters/ch-0x23)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x42",
@@ -698,7 +888,12 @@
       "uses": "20",
       "price": "8000 G (400 G a use)",
       "where": "Enemy drop: [25/27](db:chapters/ch-0x23)",
-      "firstSeen": "e1-10-ch25"
+      "firstSeen": "e1-10-ch25",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-22-ch27"
+        }
+      }
     },
     {
       "id": "item-0x43",
@@ -709,7 +904,12 @@
       "uses": "25",
       "price": "30000 G (1200 G a use)",
       "where": "Enemy drop: [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x44",
@@ -731,7 +931,12 @@
       "price": "5250 G (150 G a use)",
       "effect": "Ignores the target's Def or Res.",
       "where": "Chest: [19/20](db:chapters/ch-0x1a)<br>Enemy drop: [22/23](db:chapters/ch-0x1d), [24/26](db:chapters/ch-0x22)",
-      "firstSeen": "e1-05-ch17-ch18"
+      "firstSeen": "e1-05-ch17-ch18",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "item-0x46",
@@ -743,7 +948,12 @@
       "price": "3200 G (160 G a use)",
       "effect": "Heals the user by the damage dealt.",
       "where": "Enemy drop: [18/19](db:chapters/ch-0x17), [19/20](db:chapters/ch-0x1a), [22x/23x](db:chapters/ch-0x1e), [24/26](db:chapters/ch-0x22) and 1 more",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x47",
@@ -766,7 +976,12 @@
       "uses": "20",
       "price": "9000 G (450 G a use)",
       "where": "Chest: [26x/28x](db:chapters/ch-0x26)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x49",
@@ -777,7 +992,12 @@
       "uses": "25",
       "price": "35000 G (1400 G a use)",
       "where": "Enemy drop: [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x4a",
@@ -800,7 +1020,12 @@
       "price": "1000 G (50 G a use)",
       "effect": "Restores 20 + Mag HP to an adjacent ally.",
       "where": "Vendor: [16x/17x](db:chapters/ch-0x15), [17/18](db:chapters/ch-0x16), [20/21](db:chapters/ch-0x1b), [23/24](db:chapters/ch-0x1f) and 4 more<br>Chest: [15](db:chapters/ch-0x12)<br>Comes with [Priscilla](db:units/unit-0x1b)",
-      "firstSeen": "e1-03-ch14-ch15"
+      "firstSeen": "e1-03-ch14-ch15",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-05-ch14"
+        }
+      }
     },
     {
       "id": "item-0x4c",
@@ -812,7 +1037,12 @@
       "price": "2250 G (150 G a use)",
       "effect": "Fully restores an adjacent ally.",
       "where": "Vendor: [29x/31x](db:chapters/ch-0x2b)<br>Chest: [26x/28x](db:chapters/ch-0x26)<br>Enemy drop: [22x/23x](db:chapters/ch-0x1e)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x4d",
@@ -824,7 +1054,12 @@
       "price": "3750 G (250 G a use)",
       "effect": "Restores 10 + Mag HP to one ally within Mag ÷ 2 tiles.",
       "where": "Secret shop: [19/20](db:chapters/ch-0x1a), [21/22](db:chapters/ch-0x1c), [30/32](db:chapters/ch-0x2c)<br>Comes with [Pent](db:units/unit-0x15)",
-      "firstSeen": "e1-09-ch23-ch24"
+      "firstSeen": "e1-09-ch23-ch24",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-19-ch24"
+        }
+      }
     },
     {
       "id": "item-0x4e",
@@ -836,7 +1071,12 @@
       "price": "8000 G (1000 G a use)",
       "effect": "Restores 10 + Mag HP to every ally within Mag ÷ 2 tiles.",
       "where": "Chest: [32x](db:chapters/ch-0x2d), [Final 1](db:chapters/ch-0x2e)<br>Comes with [Renault](db:units/unit-0x12)",
-      "firstSeen": "e1-12-ch27-ch28"
+      "firstSeen": "e1-12-ch27-ch28",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-25-ch29"
+        }
+      }
     },
     {
       "id": "item-0x4f",
@@ -848,7 +1088,12 @@
       "price": "2000 G (200 G a use)",
       "effect": "Cures an adjacent ally of poison, sleep, silence or berserk.",
       "where": "Vendor: [23/24](db:chapters/ch-0x1f), [23/24](db:chapters/ch-0x20), [29x/31x](db:chapters/ch-0x2b)<br>Gift: [20/21](db:chapters/ch-0x1b)<br>Enemy drop: [29/31](db:chapters/ch-0x2a)",
-      "firstSeen": "e1-07-ch20-ch21"
+      "firstSeen": "e1-07-ch20-ch21",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "item-0x50",
@@ -872,7 +1117,12 @@
       "price": "1500 G (500 G a use)",
       "effect": "Puts an enemy within range to sleep for a few turns.",
       "where": "Gift: [16x/17x](db:chapters/ch-0x15)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x52",
@@ -884,7 +1134,12 @@
       "price": "1800 G (600 G a use)",
       "effect": "Makes an enemy within range attack its own side for a few turns.",
       "where": "Chest: [22x/23x](db:chapters/ch-0x1e)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x53",
@@ -896,7 +1151,12 @@
       "price": "7500 G (1500 G a use)",
       "effect": "Moves an adjacent ally to any tile within Mag × 2.",
       "where": "Gift: [27/29](db:chapters/ch-0x27)",
-      "firstSeen": "e1-12-ch27-ch28"
+      "firstSeen": "e1-12-ch27-ch28",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-25-ch29"
+        }
+      }
     },
     {
       "id": "item-0x54",
@@ -908,7 +1168,12 @@
       "price": "1800 G (600 G a use)",
       "effect": "Pulls an ally within range to a tile next to the user.",
       "where": "Chest: [26/28](db:chapters/ch-0x25)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x55",
@@ -920,7 +1185,12 @@
       "price": "1000 G (100 G a use)",
       "effect": "Lights an area in fog of war.",
       "where": "Secret shop: [21/22](db:chapters/ch-0x1c)<br>Enemy drop: [18/19](db:chapters/ch-0x17)",
-      "firstSeen": "e1-05-ch17-ch18"
+      "firstSeen": "e1-05-ch17-ch18",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "item-0x56",
@@ -932,7 +1202,12 @@
       "price": "1800 G (600 G a use)",
       "effect": "Restores an item of an adjacent ally to full uses (not legendary weapons).",
       "where": "Chest: [Final 2](db:chapters/ch-0x2f)<br>Gift: [24/26](db:chapters/ch-0x22)",
-      "firstSeen": "e1-09-ch23-ch24"
+      "firstSeen": "e1-09-ch23-ch24",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-19-ch24"
+        }
+      }
     },
     {
       "id": "item-0x57",
@@ -944,7 +1219,12 @@
       "price": "1500 G (150 G a use)",
       "effect": "Opens a door or chest within range.",
       "where": "Secret shop: [19/20](db:chapters/ch-0x1a), [21/22](db:chapters/ch-0x1c), [30/32](db:chapters/ch-0x2c)<br>Chest: [16/17](db:chapters/ch-0x14)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x58",
@@ -956,7 +1236,12 @@
       "price": "2250 G (150 G a use)",
       "effect": "Raises an adjacent ally's Res by 7; the bonus fades by 1 each turn..",
       "where": "Secret shop: [21/22](db:chapters/ch-0x1c), [30/32](db:chapters/ch-0x2c)<br>Chest: [19/20](db:chapters/ch-0x1a), [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x5a",
@@ -984,7 +1269,12 @@
       "price": "8000 G",
       "effect": "Permanently raises Skl +2.",
       "where": "Chest: [22x/23x](db:chapters/ch-0x1e)<br>Gift: [12](db:chapters/ch-0x0e)<br>Comes with [Canas](db:units/unit-0x16)",
-      "firstSeen": "e1-01-ch11-ch12"
+      "firstSeen": "e1-01-ch11-ch12",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-02-ch12"
+        }
+      }
     },
     {
       "id": "item-0x5d",
@@ -994,7 +1284,12 @@
       "price": "8000 G",
       "effect": "Permanently raises Spd +2.",
       "where": "Chest: [26x/28x](db:chapters/ch-0x26)<br>Enemy drop: [25/27](db:chapters/ch-0x23)<br>Steal: [17/18](db:chapters/ch-0x16), [25/27](db:chapters/ch-0x23), [30](db:chapters/ch-0x29)",
-      "firstSeen": "e1-05-ch17-ch18"
+      "firstSeen": "e1-05-ch17-ch18",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "item-0x5e",
@@ -1013,7 +1308,12 @@
       "price": "8000 G",
       "effect": "Permanently raises Def +2.",
       "where": "Chest: [19xx](db:chapters/ch-0x19), [29/31](db:chapters/ch-0x2a)<br>Gift: [11](db:chapters/ch-0x0c)<br>Enemy drop: [15](db:chapters/ch-0x12)<br>Steal: [15](db:chapters/ch-0x12)",
-      "firstSeen": "e1-01-ch11-ch12"
+      "firstSeen": "e1-01-ch11-ch12",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-02-ch12"
+        }
+      }
     },
     {
       "id": "item-0x60",
@@ -1033,7 +1333,12 @@
       "price": "8000 G",
       "effect": "Permanently raises Mov +2.",
       "where": "Chest: [26/28](db:chapters/ch-0x25), [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x62",
@@ -1043,7 +1348,12 @@
       "price": "8000 G",
       "effect": "Permanently raises Con +2.",
       "where": "Chest: [29/31](db:chapters/ch-0x2a)<br>Gift: [22/23](db:chapters/ch-0x1d)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x63",
@@ -1053,7 +1363,12 @@
       "price": "10000 G",
       "effect": "Promotes the classes listed below. Classes: [Mercenary](db:classes/class-0x0a), [Myrmidon](db:classes/class-0x0e), [Fighter](db:classes/class-0x12).",
       "where": "Secret shop: [29/31](db:chapters/ch-0x2a)<br>Chest: [16/17](db:chapters/ch-0x14), [25/27](db:chapters/ch-0x24)<br>Gift: [22/23](db:chapters/ch-0x1d)<br>Steal: [20/21](db:chapters/ch-0x1b)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x64",
@@ -1072,7 +1387,12 @@
       "price": "10000 G",
       "effect": "Promotes the classes listed below. Classes: [Archer](db:classes/class-0x18), [Nomad](db:classes/class-0x2e).",
       "where": "Secret shop: [29/31](db:chapters/ch-0x2a)<br>Gift: [23/24](db:chapters/ch-0x20)<br>Enemy drop: [18/19](db:chapters/ch-0x17), [23/24](db:chapters/ch-0x1f)<br>Steal: [18/19](db:chapters/ch-0x17), [23/24](db:chapters/ch-0x1f), [27/29](db:chapters/ch-0x27)",
-      "firstSeen": "e1-05-ch17-ch18"
+      "firstSeen": "e1-05-ch17-ch18",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "item-0x66",
@@ -1082,7 +1402,12 @@
       "price": "10000 G",
       "effect": "Promotes the classes listed below. Classes: [Peg Knight](db:classes/class-0x32), [Wyvern Rider](db:classes/class-0x34).",
       "where": "Secret shop: [29/31](db:chapters/ch-0x2a)<br>Gift: [20/21](db:chapters/ch-0x1b), [25](db:chapters/ch-0x21)<br>Enemy drop: [26/28](db:chapters/ch-0x25)<br>Steal: [17/18](db:chapters/ch-0x16), [18x/19x](db:chapters/ch-0x18), [26/28](db:chapters/ch-0x25)",
-      "firstSeen": "e1-05-ch17-ch18"
+      "firstSeen": "e1-05-ch17-ch18",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "item-0x67",
@@ -1092,7 +1417,12 @@
       "price": "10000 G",
       "effect": "Promotes the classes listed below. Classes: [Monk](db:classes/class-0x1c), [Cleric](db:classes/class-0x1d), [Mage](db:classes/class-0x20), [Shaman](db:classes/class-0x24), [Troubadour](db:classes/class-0x2c).",
       "where": "Secret shop: [29/31](db:chapters/ch-0x2a)<br>Chest: [19/20](db:chapters/ch-0x1a), [25/27](db:chapters/ch-0x23)<br>Enemy drop: [17/18](db:chapters/ch-0x16)<br>Steal: [17/18](db:chapters/ch-0x16), [22/23](db:chapters/ch-0x1d), [27/29](db:chapters/ch-0x27)",
-      "firstSeen": "e1-05-ch17-ch18"
+      "firstSeen": "e1-05-ch17-ch18",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "item-0x68",
@@ -1102,7 +1432,12 @@
       "price": "300 G",
       "effect": "Opens one chest.",
       "where": "Enemy drop: [25/27](db:chapters/ch-0x23), [30](db:chapters/ch-0x29)<br>Steal: [19xx](db:chapters/ch-0x19), [19/20](db:chapters/ch-0x1a), [25/27](db:chapters/ch-0x23), [26x/28x](db:chapters/ch-0x26) and 1 more<br>Comes with [Legault](db:units/unit-0x36)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x69",
@@ -1176,7 +1511,12 @@
       "price": "10000 G",
       "effect": "While carried, weapons effective against fliers lose that bonus against the holder.",
       "where": "Chest: [26/28](db:chapters/ch-0x25)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x71",
@@ -1186,7 +1526,12 @@
       "price": "6000 G",
       "effect": "Lets the holder enter secret shops.",
       "where": "Steal: [19/20](db:chapters/ch-0x1a)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x72",
@@ -1196,7 +1541,12 @@
       "price": "4000 G",
       "effect": "While carried, shop prices are halved.",
       "where": "Steal: [18x/19x](db:chapters/ch-0x18)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x73",
@@ -1206,7 +1556,12 @@
       "price": "20000 G",
       "effect": "Sells for gold.",
       "where": "Chest: [25/27](db:chapters/ch-0x24), [29/31](db:chapters/ch-0x2a)<br>Steal: [22/23](db:chapters/ch-0x1d)<br>Comes with [Louise](db:units/unit-0x0f)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x74",
@@ -1216,7 +1571,12 @@
       "price": "10000 G",
       "effect": "Sells for gold.",
       "where": "Chest: [19/20](db:chapters/ch-0x1a), [25/27](db:chapters/ch-0x23)<br>Steal: [26x/28x](db:chapters/ch-0x26), [27/29](db:chapters/ch-0x27)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x75",
@@ -1226,7 +1586,12 @@
       "price": "5000 G",
       "effect": "Sells for gold.",
       "where": "Chest: [11](db:chapters/ch-0x0d)<br>Gift: [15/16](db:chapters/ch-0x13), [16/17](db:chapters/ch-0x14)<br>Enemy drop: [17/18](db:chapters/ch-0x16)<br>Steal: [17/18](db:chapters/ch-0x16), [23/24](db:chapters/ch-0x1f), [23/24](db:chapters/ch-0x20), [26x/28x](db:chapters/ch-0x26)",
-      "firstSeen": "h1-01-ch11-ch12"
+      "firstSeen": "h1-01-ch11-ch12",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-01-ch11"
+        }
+      }
     },
     {
       "id": "item-0x77",
@@ -1237,7 +1602,12 @@
       "uses": "15",
       "price": "1500 G (100 G a use)",
       "where": "Enemy-only: [24/26](db:chapters/ch-0x22)",
-      "firstSeen": "e1-09-ch23-ch24"
+      "firstSeen": "e1-09-ch23-ch24",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-19-ch24"
+        }
+      }
     },
     {
       "id": "item-0x78",
@@ -1246,7 +1616,12 @@
       "uses": "5",
       "price": "1500 G (300 G a use)",
       "where": "Secret shop: [19/20](db:chapters/ch-0x1a), [21/22](db:chapters/ch-0x1c)<br>Enemy drop: [16/17](db:chapters/ch-0x14), [19/20](db:chapters/ch-0x1a), [25/27](db:chapters/ch-0x24)<br>Steal: [16/17](db:chapters/ch-0x14), [19/20](db:chapters/ch-0x1a), [25/27](db:chapters/ch-0x24)",
-      "firstSeen": "e1-04-ch16-ch16x"
+      "firstSeen": "e1-04-ch16-ch16x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "item-0x79",
@@ -1256,7 +1631,12 @@
       "price": "500 G",
       "effect": "Set on a nearby tile; it stops and deals 10 damage to whoever crosses it.",
       "where": "Gift: [13](db:chapters/ch-0x0f), [16/17](db:chapters/ch-0x14)<br>Steal: [18/19](db:chapters/ch-0x17), [21/22](db:chapters/ch-0x1c), [26x/28x](db:chapters/ch-0x26), [27/29](db:chapters/ch-0x27)",
-      "firstSeen": "e1-02-ch13-ch13x"
+      "firstSeen": "e1-02-ch13-ch13x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-03-ch13"
+        }
+      }
     },
     {
       "id": "item-0x7a",
@@ -1275,7 +1655,12 @@
       "price": "5000 G",
       "effect": "While carried, the holder can't take critical hits..",
       "where": "Enemy drop: [27/29](db:chapters/ch-0x27)<br>Steal: [27/29](db:chapters/ch-0x27)",
-      "firstSeen": "e1-12-ch27-ch28"
+      "firstSeen": "e1-12-ch27-ch28",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-25-ch29"
+        }
+      }
     },
     {
       "id": "item-0x7c",
@@ -1284,7 +1669,12 @@
       "uses": "15",
       "effect": "Dance or play item: the refreshed ally gets +10 attack for a turn.",
       "where": "Gift: [22/23](db:chapters/ch-0x1d)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x7d",
@@ -1293,7 +1683,12 @@
       "uses": "15",
       "effect": "Dance or play item: the refreshed ally gets +10 Def and Res for a turn.",
       "where": "Comes with [Ninian](db:units/unit-0x25)",
-      "firstSeen": "e1-07-ch20-ch21"
+      "firstSeen": "e1-07-ch20-ch21",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "item-0x7e",
@@ -1302,7 +1697,12 @@
       "uses": "15",
       "effect": "Dance or play item: the refreshed ally gets +10 critical rate for a turn.",
       "where": "Chest: [26x/28x](db:chapters/ch-0x26)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x7f",
@@ -1311,7 +1711,12 @@
       "uses": "15",
       "effect": "Dance or play item: the refreshed ally gets +10 avoid for a turn.",
       "where": "Gift: [30/32](db:chapters/ch-0x2c)",
-      "firstSeen": "e1-14-ch30"
+      "firstSeen": "e1-14-ch30",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-29-ch32"
+        }
+      }
     },
     {
       "id": "item-0x84",
@@ -1323,7 +1728,12 @@
       "price": "Can't be sold",
       "effect": "Effective against Fire Dragon, Wyvern Rider, Wyvern Lord. Only Eliwood can use it. Str +5 while equipped.",
       "where": "Comes with [Athos](db:units/unit-0x27)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x85",
@@ -1335,7 +1745,12 @@
       "price": "Can't be sold",
       "effect": "Effective against Fire Dragon, Wyvern Rider, Wyvern Lord. Only Hector can use it. Def +5 while equipped.",
       "where": "Comes with [Athos](db:units/unit-0x27)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x86",
@@ -1347,7 +1762,12 @@
       "price": "Can't be sold",
       "effect": "Effective against Fire Dragon, Wyvern Rider, Wyvern Lord, Dark Druid. Res +5 while equipped.",
       "where": "Comes with [Athos](db:units/unit-0x27)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x87",
@@ -1357,7 +1777,12 @@
       "price": "20000 G",
       "effect": "Promotes any class listed below. Classes: [Mercenary](db:classes/class-0x0a), [Myrmidon](db:classes/class-0x0e), [Fighter](db:classes/class-0x12), [Brigand](db:classes/class-0x39), [Cavalier](db:classes/class-0x28), [Knight](db:classes/class-0x14), [Archer](db:classes/class-0x18), [Nomad](db:classes/class-0x2e), [Peg Knight](db:classes/class-0x32), [Wyvern Rider](db:classes/class-0x34), [Monk](db:classes/class-0x1c), [Cleric](db:classes/class-0x1d), [Mage](db:classes/class-0x20), [Shaman](db:classes/class-0x24), [Troubadour](db:classes/class-0x2c).",
       "where": "Secret shop: [30/32](db:chapters/ch-0x2c)<br>Gift: [23/24](db:chapters/ch-0x1f), [23/24](db:chapters/ch-0x20), [30/32](db:chapters/ch-0x2c)<br>Steal: [26/28](db:chapters/ch-0x25)",
-      "firstSeen": "e1-09-ch23-ch24"
+      "firstSeen": "e1-09-ch23-ch24",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-19-ch24"
+        }
+      }
     },
     {
       "id": "item-0x88",
@@ -1366,7 +1791,12 @@
       "uses": "1",
       "effect": "Raises every growth rate of one unit by 5%.",
       "where": "Gift: [22/23](db:chapters/ch-0x1d), [22x/23x](db:chapters/ch-0x1e)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "item-0x89",
@@ -1376,7 +1806,12 @@
       "price": "20000 G",
       "effect": "Promotes the three lords. Classes: [Lord (Eliwood)](db:classes/class-0x01), [Lord (Lyn)](db:classes/class-0x02), [Lord (Hector)](db:classes/class-0x03).",
       "where": "Gift: [24/26](db:chapters/ch-0x22), [26/28](db:chapters/ch-0x25)",
-      "firstSeen": "e1-09-ch23-ch24"
+      "firstSeen": "e1-09-ch23-ch24",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-19-ch24"
+        }
+      }
     },
     {
       "id": "item-0x8b",
@@ -1386,7 +1821,12 @@
       "price": "50000 G",
       "effect": "Promotes a Thief. Classes: [Thief](db:classes/class-0x3c).",
       "where": "Secret shop: [30/32](db:chapters/ch-0x2c)<br>Enemy drop: [26x/28x](db:chapters/ch-0x26)<br>Steal: [26x/28x](db:chapters/ch-0x26)",
-      "firstSeen": "e1-11-ch26-ch26x"
+      "firstSeen": "e1-11-ch26-ch26x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "item-0x8d",
@@ -1398,7 +1838,12 @@
       "price": "6000 G (200 G a use)",
       "effect": "Effective against Cavalier, Paladin, Knight, General, Nomad, Nmd Trooper, Troubadour, Valkyrie, Knight Lord, Great Lord. Only Hector can use it.",
       "where": "Chest: [30](db:chapters/ch-0x29)<br>Enemy drop: [30](db:chapters/ch-0x29)<br>Comes with [Hector](db:units/unit-0x02)",
-      "firstSeen": "e1-01-ch11-ch12"
+      "firstSeen": "e1-01-ch11-ch12",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-02-ch12"
+        }
+      }
     },
     {
       "id": "item-0x8e",
@@ -1408,7 +1853,12 @@
       "stats": "Mt 20 · Hit 95 · Crit 0 · Wt 12 · Range 1–2",
       "uses": "Unbreakable",
       "where": "Enemy-only: [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x8f",
@@ -1419,7 +1869,12 @@
       "uses": "Unbreakable",
       "effect": "Ignores the target's Def or Res. Only Fire Dragons can use it. Str +10, Skl +10, Def +20, Res +10 while equipped.",
       "where": "Enemy-only: [Final 2](db:chapters/ch-0x2f)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x90",
@@ -1430,7 +1885,12 @@
       "uses": "25",
       "price": "15000 G (600 G a use)",
       "where": "Enemy drop: [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x91",
@@ -1441,7 +1901,12 @@
       "uses": "25",
       "price": "15000 G (600 G a use)",
       "where": "Enemy drop: [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x92",
@@ -1452,7 +1917,12 @@
       "uses": "25",
       "price": "15000 G (600 G a use)",
       "where": "Enemy drop: [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x93",
@@ -1464,7 +1934,12 @@
       "price": "15000 G (600 G a use)",
       "effect": "Effective against Peg Knight, Falcoknight, Wyvern Rider, Wyvern Lord.",
       "where": "Enemy drop: [Final 1](db:chapters/ch-0x2e)",
-      "firstSeen": "e1-15-final-1-final-2"
+      "firstSeen": "e1-15-final-1-final-2",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     },
     {
       "id": "item-0x94",
@@ -1486,7 +1961,12 @@
       "uses": "18",
       "price": "900 G (50 G a use)",
       "where": "Enemy drop: [19/20](db:chapters/ch-0x1a), [25/27](db:chapters/ch-0x24)<br>Comes with [Isadora](db:units/unit-0x34)",
-      "firstSeen": "e1-06-ch18x-ch19"
+      "firstSeen": "e1-06-ch18x-ch19",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "item-0x96",
@@ -1496,7 +1976,12 @@
       "price": "50000 G",
       "effect": "Promotes a Pirate. Classes: [Pirate](db:classes/class-0x3a).",
       "where": "Secret shop: [23/24](db:chapters/ch-0x20), [30/32](db:chapters/ch-0x2c)<br>Gift: [22/23](db:chapters/ch-0x1d)",
-      "firstSeen": "e1-08-ch22-ch22x"
+      "firstSeen": "e1-08-ch22-ch22x",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     }
   ]
 }

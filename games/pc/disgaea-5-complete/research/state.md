@@ -6,7 +6,11 @@ Updated 2026-12-08. Bootstrapped from existing research notes and sources.md bec
 
 Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 25 verify flags stay open for play-time confirmation (to-confirm.md; 2026-12-17 count after the data retrofit).
 
-## Latest batch: game data retrofit (2026-12-17)
+## Latest batch: base install decoded (2026-12-17)
+
+Owner installed the Steam base game (data.md D03). Its database decodes with nispack.cjs; gen.cjs now reads base values from it: 129 resolved fields corrected in data/, 0 provisional left, no step text affected. data-01 and data-02 resolved (Professional = critical damage). Next: none for data; enemy/stage/item tables still have no documented layout.
+
+## Earlier batch: game data retrofit (2026-12-17)
 
 See data.md and audit.md. Steam install not on the research PC; both mods' database tables decode (D01 Overlord loose tables, D02 CD5E NISPACK). Five databases generated (classes 50, characters 55, evilities 579, innocents 97, bills 178), base values partly provisional (to-confirm data-01). 60 steps and 4 handbook topics linked. Audit: 0 contradictions; fixed Love Therapist name, settled CD5E Chara World tiers in 055/057 (055 verify removed). For the owner: Professional crit wording (data-02). No enemy, item or quest database (no documented layouts). Next: rerun gen.cjs on the base install when available.
 

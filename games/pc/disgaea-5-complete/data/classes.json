@@ -339,7 +339,7 @@
    "kind": "Humanoid",
    "unique": "[Unstable Settings](db:evilities/evility-1230)",
    "stats": "HP 18 · SP 10 · ATK 10 · DEF 10 · INT 10 · RES 10 · HIT 12 · SPD 12",
-   "aptitudes": "HP 90% · SP 90% · ATK 90% · DEF 90% · INT 90% · RES 90% · HIT 100% · SPD 120%",
+   "aptitudes": "HP 90% · SP 90% · ATK 90% · DEF 90% · INT 90% · RES 90% · HIT 100% · SPD 100%",
    "weapons": "Fist 8 · Sword 8 · Spear 10 · Bow 12 · Gun 15 · Axe 8 · Staff 8 · Armour 10",
    "movement": "Move 5 · Jump 30 · Counter 2 · Throw 4",
    "resist": "Fire 0% · Wind 0% · Ice 0% · Star 25%",
@@ -347,8 +347,8 @@
    "obtained": "[Unlock the Asagi class](step:032-phantom-copies-asagi-class)",
    "evilities": "[Next Game's Main](db:evilities/evility-1231) (rank 1), [Mini](db:evilities/evility-1232) (rank 1), [Desperate](db:evilities/evility-1233) (rank 1), [Depression](db:evilities/evility-1234) (rank 1), [Idol](db:evilities/evility-1235) (rank 1), [Prinny](db:evilities/evility-1236) (rank 1), [Beetle Size](db:evilities/evility-1237) (rank 2), [Asagiri Power](db:evilities/evility-1238) (rank 3), [Nature Muscle](db:evilities/evility-1239) (rank 4), [8-Bit Giant](db:evilities/evility-1240) (rank 5), [Robot Doll Body](db:evilities/evility-1241) (rank 6), [Dark Song](db:evilities/evility-1242) (rank 7)",
    "variants": {
-    "mod:classic-enhanced": {
-     "aptitudes": "HP 90% · SP 90% · ATK 90% · DEF 90% · INT 90% · RES 90% · HIT 100% · SPD 100%"
+    "mod:overlord-v3": {
+     "aptitudes": "HP 90% · SP 90% · ATK 90% · DEF 90% · INT 90% · RES 90% · HIT 100% · SPD 120%"
     }
    }
   },
@@ -357,18 +357,18 @@
    "name": "Celestial Hostess",
    "kind": "Humanoid",
    "unique": "[Angel Protection](db:evilities/evility-6025)",
-   "stats": "HP 23 · SP 14 · ATK 18 · DEF 8 · INT 15 · RES 18 · HIT 16 · SPD 7",
+   "stats": "HP 23 · SP 14 · ATK 13 · DEF 8 · INT 15 · RES 18 · HIT 16 · SPD 7",
    "aptitudes": "HP 90% · SP 100% · ATK 100% · DEF 85% · INT 105% · RES 120% · HIT 100% · SPD 80%",
    "weapons": "Fist 6 · Sword 14 · Spear 10 · Bow 14 · Gun 10 · Axe 6 · Staff 14 · Armour 10",
    "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
    "resist": "Fire 0% · Wind 0% · Ice 50% · Star 0%",
-   "stats6": "HP 33 · SP 19 · ATK 28 · DEF 13 · INT 25 · RES 28 · HIT 26 · SPD 12",
+   "stats6": "HP 33 · SP 19 · ATK 18 · DEF 13 · INT 25 · RES 28 · HIT 26 · SPD 12",
    "obtained": "[Claim the three DLC classes](step:001-episode-1-dlc-classes)",
    "evilities": "[Angel Conciliation](db:evilities/evility-6026) (rank 2), [Angel Blessing](db:evilities/evility-6027) (rank 3), [Angel Cheering](db:evilities/evility-6029) (rank 4), [Angel Immunity](db:evilities/evility-6028) (rank 5), [Angel Flight](db:evilities/evility-6030) (rank 6)",
    "variants": {
-    "mod:classic-enhanced": {
-     "stats": "HP 23 · SP 14 · ATK 13 · DEF 8 · INT 15 · RES 18 · HIT 16 · SPD 7",
-     "stats6": "HP 33 · SP 19 · ATK 18 · DEF 13 · INT 25 · RES 28 · HIT 26 · SPD 12"
+    "mod:overlord-v3": {
+     "stats": "HP 23 · SP 14 · ATK 18 · DEF 8 · INT 15 · RES 18 · HIT 16 · SPD 7",
+     "stats6": "HP 33 · SP 19 · ATK 28 · DEF 13 · INT 25 · RES 28 · HIT 26 · SPD 12"
     }
    }
   },

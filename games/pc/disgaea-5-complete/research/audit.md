@@ -50,6 +50,6 @@ Validator: pass, no warnings for this pack.
 
 ## For the owner
 
-- **Professional Innocent**: handbook 11 and step 173-big-damage-prep say it adds critical **damage**; the record only says it causes critical hits, which reads like hit **chance**. 173's plan also uses a 100% crit-rate curry, so the step's build depends on the answer. Not changed. Check the Innocent's in-game description against a unit's crit stat (to-confirm data-02).
-- **Base-game values are provisional** (no unmodified database on this PC): 337 Evility fields, 42 class/character fields and 1 bill approval fell back to the Overlord value. No step text depends on any of them (the audit found no stated number in conflict). To-confirm data-01.
+- **Professional Innocent** (resolved 2026-12-17): critical damage, as handbook 11 and 173 say. The base record's wording reads like a chance, but CD5E corrected that description to "Increases damage of critical attacks" and every written source agrees (to-confirm data-02, Resolved).
+- **Base-game values** (resolved 2026-12-17): now read from the Steam install's own database; 129 fields corrected in data/, none quoted by a step (data.md → Base install check).
 - **CD5E unique-Innocent pool**: the CD5E table marks Caregiver's record removed and keeps the other 45 in the Item God block, which supports the expected 45. The live pool is a runtime question; 060/061 `verify` kept, evidence added to to-confirm.

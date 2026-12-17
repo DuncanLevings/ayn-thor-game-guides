@@ -32,15 +32,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: RetroArch defaults (GBA SD-12), libretro/desmume issues (none about focus), Steam Deck searches (nothing for this core).
 - **Left**: a test on the Deck.
 
-### d12-battleground-1-team-check — Cresselia suggested before it's caught (data audit, 2026-12-17)
-- **Question**: the Psychic/Flying candidates name **Cresselia**, which the route catches in p10, after d12. Keep it as a later swap-in, or move it out of the list?
-- **Tried**: audit.cjs (team-check candidates vs first collect step); audit.md → For the owner.
-- **Left**: an owner choice about route order; not changed.
-
-### s25-snowpoint-team-check — Lucario as a Steel candidate (data audit, 2026-12-17)
-- **Question**: Lucario's first collect step is the post-game happiness evolution (dx09). It's only on the team by Snowpoint if the Iron Island Riolu was hatched and befriended early. Keep the suggestion?
-- **Left**: an owner choice; not changed.
-
 ## Resolved
 
 ### AC-064 to AC-066 (Regirock, Regice, Registeel) — resolved 2026-12-13: impossible on one cartridge
@@ -66,3 +57,9 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ### AC-100 (birthday talk, DS firmware profile)
 - **Answer**: keep the built-in firmware default birthday, June 23; no external firmware. The talk is done on June 23 after the Hall of Fame (earliest June 23, 2027). Owner decision, 2026-12-13.
+
+### d12-battleground-1-team-check and s25-snowpoint-team-check — resolved 2026-12-17: unobtained Pokémon removed
+- d12 listed Cresselia (caught in p10, after d12 in game.json order) and s25 listed Lucario (first collected in dx09, post-game). Both removed from the suggestions; no step reordered, no IDs changed. The Riolu Egg comes in s20, before s25, so Lucario is possible by Snowpoint only if the player hatches and befriends it early; left as an unrouted option, not suggested.
+
+### s25-snowpoint-lucario — added 2026-12-17 (owner-approved optional step)
+- New optional step hatches the s20 Riolu Egg and evolves it by day (4:00 to 19:59, per hb 09/13) before Candice; dx09-evolve-special-happiness notes the Lucario row may already be done. Schema has no "step done" condition, so the team check uses a plain "if you did the optional step" line. No massage or haircut route is used (not accessible by Snowpoint). Hatch step count (about 6,400) and happiness figures come from existing handbook text.

@@ -5,7 +5,7 @@ import { GamePage, type GameViewProps } from '../components/GamePage';
 import { EntryCard, fieldText } from '../components/EntryCard';
 import { Icon } from '../components/Icon';
 import { Loading, ErrorView } from '../components/Chrome';
-import { loadDb, useAsync, gateOpen, resolveEntry } from '../lib/content';
+import { loadDb, useAsync, gateOpen, resolveEntry, entryGate } from '../lib/content';
 import { evalWhen } from '../lib/when';
 import { updateProgress, type GameProgress } from '../lib/store';
 import { useGestures } from '../lib/gestures';
@@ -24,7 +24,7 @@ function togglePin(gameId: string, key: string) {
 }
 
 function visibleEntries(m: GameManifest, prog: GameProgress, entries: DbEntry[]) {
-  return entries.filter((e) => evalWhen(e.when, prog.activeMods) && gateOpen(m, prog, e.firstSeen));
+  return entries.filter((e) => evalWhen(e.when, prog.activeMods) && gateOpen(m, prog, entryGate(e, prog.activeMods)));
 }
 
 export function DbIndex({ m, prog }: GameViewProps) {
@@ -119,7 +119,7 @@ export function DbEntryView({ m, prog, db, entry }: GameViewProps & { db: string
   const res = useAsync(() => loadDb(m.id, db), [m.id, db]);
   const e = res.data?.entries.find((x) => x.id === entry);
   const key = `${db}/${entry}`;
-  const locked = e && !gateOpen(m, prog, e.firstSeen);
+  const locked = e && !gateOpen(m, prog, entryGate(e, prog.activeMods));
 
   return (
     <GamePage m={m} prog={prog} title={def?.title ?? 'Data'} back={`/g/${m.id}/db/${db}`} fab>

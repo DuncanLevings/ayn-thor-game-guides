@@ -31,7 +31,7 @@
 
 ## For the owner
 
-- **Recover's range**: Legacy's item data gives Recover range 1–3 (vanilla 1). The guide still says it heals an adjacent ally, because the staff-targeting code wasn't traced. If it does reach three tiles, healer positioning in late maps could be looser. Listed in to-confirm.md.
+- **Recover's range**: settled 2026-12-17: item data 1-3 plus the "Staff range fix" patch; handbook 06 updated.
 - Nothing else in the data contradicts the route, a step's order, a missable deadline or a strategy.
 
 ## False positives kept in the report

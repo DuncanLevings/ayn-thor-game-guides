@@ -20,7 +20,7 @@ Roles that help, with Pokémon you can have by now:
 - **Ground attacker**: beats the Electric, Steel and Rock teams. **Garchomp**, **Hippowdon**, **Rhyperior**, **Mamoswine**.
 - **Fire attacker**: beats the Grass, Steel and Ice teams. **Infernape**, **Heatran**, **Houndoom**, **Rapidash**.
 - **Water or Grass attacker**: beats the Rock team. **Gyarados**, **Milotic**, **Roserade**.
-- **Psychic or Flying attacker**: beats the Fighting team. **Togekiss**, **Gallade**, **Staraptor**, **Cresselia**.
+- **Psychic or Flying attacker**: beats the Fighting team. **Togekiss**, **Gallade**, **Staraptor**.
 - **Ghost or Dark attacker**: beats the Ghost team. **Tyranitar**, **Weavile**.
 
 Done when: your team covers at least four of these roles, with your best Pokémon at level 62 or more.

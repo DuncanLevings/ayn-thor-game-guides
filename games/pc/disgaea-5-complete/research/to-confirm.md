@@ -48,16 +48,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: records.md sources, the 2026-12-08 records follow-up (45 named Carnage quest rewards from three guides). No source reports a finished list or compares the rewards against the game's item data.
 - **Blocked**: none. Record the final percentage and every entry still empty.
 
-### data-01 (base-game data values; not a step flag)
-- **Question**: Do the base-game Evility, class, character and bill values in data/ match the unmodified game?
-- **Tried**: the Steam install is not on the research PC; values were resolved from the two mods' decoded tables, both changelogs and written sources (data.md). 337 Evility fields, 42 class/character fields and 1 bill approval fell back to the Overlord value.
-- **Blocked**: none. Point a run of `source-notes/tools/gen.cjs` at the base install's `Data/Database/database_0.dat` and diff. No step text depends on a provisional value.
-
-### data-02 (Professional Innocent; hb:11-innocents, 173-big-damage-prep)
-- **Question**: Does Professional raise critical-hit chance or critical damage?
-- **Tried**: HABIT.dat record 28 (both mods): its description only says the item causes critical hits; the handbook and 173 say damage. 173 also uses a 100% crit-rate curry, so the build depends on the answer. Text not changed.
-- **Blocked**: none. Read the Innocent's in-game description and compare a unit's critical stat before and after equipping it.
-
 ## Parked (2026-12-07)
 
 Low priority: the owner parked these. They won't be chased by research or relay; note the answer if play happens to show it. Steps keep their `verify` flags.
@@ -88,6 +78,12 @@ Low priority: the owner parked these. They won't be chased by research or relay;
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ## Resolved
+
+### data-01 (base-game data values) — resolved 2026-12-17
+The owner installed the Steam base game (data.md D03). `nispack.cjs` unpacked its `Database_0.dat`; `gen.cjs` now takes base values from it. 129 resolved fields were corrected in data/ (data.md → Base install check); 0 provisional fields remain. No step text depended on a changed value.
+
+### data-02 (Professional Innocent; hb:11-innocents, 173-big-damage-prep) — resolved 2026-12-17
+Professional settled as critical **damage** (2026-12-17): the base `HABIT.dat` record 28 says only "Inflict Criticals upon attack" (the ailment-chance wording, cap 100), but CD5E's changelog lists "Fixed 'Professional' Innocent's discription", its own record 28 reads "Increases damage of critical attacks", and its Innocent notes say four 25-stacks reach "maximum critdamage"; [S10] (Celestial Hell curry build), [S67] and [S11e] all say critical damage. Handbook 11 and 173 already say damage; no text change. The Innocent card now states it.
 
 ### 000-setup-container — retired 2026-12-13
 - The step was GameNative-only (Odin 3 Portal). The Steam Deck uses Steam's default Proton (device-compat.md SD-02); the step is deprecated.

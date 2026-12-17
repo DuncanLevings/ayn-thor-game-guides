@@ -74,7 +74,7 @@ Done when: all four cells are open. Tick it once the Red Gem arrives.
 ### Defeat Einar
 Enemy data: [Ch 6x card](db:chapters/chapter-3b).
 
-**Einar** (Halberdier, Short Spear, 40 HP, very fast) never leaves his room. He drops a **Master Seal**. His defeat ends the chapter, so free the prisoners first.
+**Einar** (Halberdier, Short Spear, 31 HP, very fast) never leaves his room. He drops a **Master Seal**. His defeat ends the chapter, so free the prisoners first.
 
 :::threats
 - Einar hits **Eirika** for about 20 (she does nothing to him), **Novala** about 18, **Melville** 17 twice, **Seth** about 12, **Neimi** 20 twice.

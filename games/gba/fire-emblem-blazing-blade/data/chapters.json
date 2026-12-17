@@ -8,7 +8,12 @@
       "tale": "Lyn's tale",
       "boss": "**Batta** — Lv 2 Brigand · HP 21 · Str 5 · Skl 1 · Spd 3 · Def 3 · Res 0 · Lck 2 · Con 10 · Mov 5. Carries [Iron Axe](db:items/item-0x1f).",
       "ln": "2 at the start (Lv 1): Brigand.",
-      "lh": "2 at the start (Lv 1): Brigand."
+      "lh": "2 at the start (Lv 1): Brigand.",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-01-prologue-ch1-ch2"
+        }
+      }
     },
     {
       "id": "ch-0x01",
@@ -18,7 +23,12 @@
       "boss": "**Zugu** — Lv 4 Brigand · HP 23 · Str 6 · Skl 2 · Spd 4 · Def 4 · Res 0 · Lck 1 · Con 11 · Mov 5. Carries [Iron Axe](db:items/item-0x1f).",
       "ln": "5 at the start (Lv 1–2): 4 Brigand.",
       "lh": "5 at the start (Lv 1–2): 4 Brigand.",
-      "gets": "Gifts: [Iron Sword](db:items/item-0x01) (an event)"
+      "gets": "Gifts: [Iron Sword](db:items/item-0x01) (an event)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-01-prologue-ch1-ch2"
+        }
+      }
     },
     {
       "id": "ch-0x02",
@@ -29,7 +39,12 @@
       "ln": "6 at the start (Lv 1–2): 5 Brigand.",
       "lh": "6 at the start (Lv 1–2): 5 Brigand.",
       "drops": "[Vulnerary](db:items/item-0x6b) (Glass)",
-      "steal": "[Vulnerary](db:items/item-0x6b) (Glass)"
+      "steal": "[Vulnerary](db:items/item-0x6b) (Glass)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-01-prologue-ch1-ch2"
+        }
+      }
     },
     {
       "id": "ch-0x03",
@@ -40,7 +55,12 @@
       "ln": "9 at the start (Lv 1–2): 3 Brigand, 3 Mercenary, 2 Archer. Notable weapons and items: Steel Axe.",
       "lh": "9 at the start (Lv 1–2): 3 Brigand, 3 Mercenary, 2 Archer. Notable weapons and items: Steel Axe.",
       "gets": "Gifts: 2000 gold (a visit)",
-      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14)"
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-02-ch3-ch4-ch5"
+        }
+      }
     },
     {
       "id": "ch-0x04",
@@ -51,7 +71,12 @@
       "ln": "14 at the start (Lv 1–3): 8 Brigand, 2 Archer, 2 Mercenary, Fighter. Notable weapons and items: Steel Axe. Arrivals during the map: turn 2: Brigand (Lv 1); turn 3 or turns 4–7: Mercenary, Brigand (Lv 1–2).",
       "lh": "14 at the start (Lv 1–3): 8 Brigand, 2 Archer, 2 Mercenary, Fighter. Notable weapons and items: Steel Axe. Arrivals during the map: turn 2: Brigand (Lv 1); turn 3 or turns 4–7: Mercenary, Brigand (Lv 1–2).",
       "drops": "[Iron Axe](db:items/item-0x1f) (Brigand)",
-      "steal": "[Vulnerary](db:items/item-0x6b) (Fighter)"
+      "steal": "[Vulnerary](db:items/item-0x6b) (Fighter)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-02-ch3-ch4-ch5"
+        }
+      }
     },
     {
       "id": "ch-0x05",
@@ -62,7 +87,12 @@
       "ln": "5 at the start (Lv 1–2): 2 Brigand, 2 Archer. Notable weapons and items: Steel Axe. Arrivals during the map: turn 1: 2 Mercenary (Lv 2).",
       "lh": "5 at the start (Lv 1–2): 2 Brigand, 2 Archer. Notable weapons and items: Steel Axe. Arrivals during the map: turn 1: 2 Mercenary (Lv 2).",
       "drops": "[Iron Sword](db:items/item-0x01) (Brigand)",
-      "shops": "Armory: [Javelin](db:items/item-0x1c), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)"
+      "shops": "Armory: [Javelin](db:items/item-0x1c), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-02-ch3-ch4-ch5"
+        }
+      }
     },
     {
       "id": "ch-0x06",
@@ -74,7 +104,12 @@
       "lh": "8 at the start (Lv 1–2): 3 Mercenary, Archer, 3 Soldier. Notable weapons and items: Steel Lance, Door Key.",
       "drops": "[Door Key](db:items/item-0x69) (Soldier)",
       "steal": "[Door Key](db:items/item-0x69) (Soldier)",
-      "gets": "Chests: [Angelic Robe](db:items/item-0x5a), [Armorslayer](db:items/item-0x0e). Gifts: [Door Key](db:items/item-0x69) (a visit); 5000 gold (reaching an area)"
+      "gets": "Chests: [Angelic Robe](db:items/item-0x5a), [Armorslayer](db:items/item-0x0e). Gifts: [Door Key](db:items/item-0x69) (a visit); 5000 gold (reaching an area)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-03-ch6-ch7-ch7x"
+        }
+      }
     },
     {
       "id": "ch-0x07",
@@ -86,7 +121,12 @@
       "lh": "11 at the start (Lv 1–2): 3 Brigand, 2 Mercenary, Archer, 3 Shaman, Mage.",
       "drops": "[Iron Lance](db:items/item-0x14) (Brigand)",
       "gets": "Gifts: [Pure Water](db:items/item-0x6d) (a visit)",
-      "shops": "Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)"
+      "shops": "Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-03-ch6-ch7-ch7x"
+        }
+      }
     },
     {
       "id": "ch-0x08",
@@ -98,7 +138,12 @@
       "lh": "12 at the start (Lv 1–2): Thief, Archer, 3 Soldier, Cavalier, Mage, 2 Mercenary, 2 Brigand. Notable weapons and items: Steel Sword, Lockpick, Thunder, Door Key. Arrivals during the map: turn 3: Soldier (Lv 1); turn 4: Mage, Shaman (Lv 1).",
       "drops": "[Vulnerary](db:items/item-0x6b) (Soldier)",
       "steal": "[Lockpick](db:items/item-0x6a) (Thief); [Vulnerary](db:items/item-0x6b) (Archer); [Vulnerary](db:items/item-0x6b) (Cavalier); [Vulnerary](db:items/item-0x6b) (Soldier); [Door Key](db:items/item-0x69) (Mage); [Vulnerary](db:items/item-0x6b) (Mercenary)",
-      "gets": "Chests: [Hammer](db:items/item-0x26)"
+      "gets": "Chests: [Hammer](db:items/item-0x26)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-03-ch6-ch7-ch7x"
+        }
+      }
     },
     {
       "id": "ch-0x09",
@@ -109,7 +154,12 @@
       "ln": "14 at the start (Lv 1–2): 3 Soldier, 2 Archer, 2 Brigand, 2 Cavalier, 2 Mercenary, Mage, Shaman. Notable weapons and items: 2 Axereaver, Lancereaver, Swordreaver. Arrivals during the map: turns 3–4: 2 Soldier (Lv 2).",
       "lh": "14 at the start (Lv 1–2): 3 Soldier, 2 Archer, 2 Brigand, 2 Cavalier, 2 Mercenary, Mage, Shaman. Notable weapons and items: 2 Axereaver, Lancereaver, Swordreaver. Arrivals during the map: turns 3–4: 2 Soldier (Lv 2).",
       "gets": "Gifts: [Lancereaver](db:items/item-0x12) (a visit)",
-      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)"
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-04-ch8-ch9-ch10"
+        }
+      }
     },
     {
       "id": "ch-0x0a",
@@ -119,7 +169,12 @@
       "boss": "**Eagler** — Lv 1 Paladin · HP 30 · Str 10 · Skl 6 · Spd 7 · Def 10 · Res 5 · Lck 2 · Con 12 · Mov 8. Carries [Javelin](db:items/item-0x1c), [Hand Axe](db:items/item-0x28).",
       "ln": "5 at the start (Lv 2–3): 2 Soldier, Myrmidon, Mercenary. Arrivals during the map: turns 1–4: Brigand, Soldier (Lv 1–2); turns 1–3: Brigand, Cavalier (Lv 1); turns 1–2: Brigand, Archer (Lv 1–2).",
       "lh": "5 at the start (Lv 2–3): 2 Soldier, Myrmidon, Mercenary. Arrivals during the map: turns 1–4: Brigand, Soldier (Lv 1–2); turns 1–3: Brigand, Cavalier (Lv 1); turns 1–2: Brigand, Archer (Lv 1–2).",
-      "gets": "Gifts: [Torch (item)](db:items/item-0x6f) (a visit)"
+      "gets": "Gifts: [Torch (item)](db:items/item-0x6f) (a visit)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-04-ch8-ch9-ch10"
+        }
+      }
     },
     {
       "id": "ch-0x0b",
@@ -130,7 +185,12 @@
       "ln": "11 at the start (Lv 1–3): Brigand, Soldier, Mage, Shaman, 3 Archer, 2 Mercenary, Knight. Notable weapons and items: Silver Lance. Arrivals during the map: turns 5–7 or turns 8–9: Cavalier (Lv 1).",
       "lh": "11 at the start (Lv 1–3): Brigand, Soldier, Mage, Shaman, 3 Archer, 2 Mercenary, Knight. Notable weapons and items: Silver Lance. Arrivals during the map: turns 5–7 or turns 8–9: Cavalier (Lv 1).",
       "gets": "Gifts: [Energy Ring](db:items/item-0x5b) (a visit)",
-      "shops": "Armory: [Steel Bow](db:items/item-0x2d), [Armorslayer](db:items/item-0x0e), [Heavy Spear](db:items/item-0x94), [Hammer](db:items/item-0x26)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e)"
+      "shops": "Armory: [Steel Bow](db:items/item-0x2d), [Armorslayer](db:items/item-0x0e), [Heavy Spear](db:items/item-0x94), [Hammer](db:items/item-0x26)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "l2-04-ch8-ch9-ch10"
+        }
+      }
     },
     {
       "id": "ch-0x0c",
@@ -141,7 +201,12 @@
       "en": "10 at the start (Lv 1–3): 2 Archer, 7 Brigand.",
       "eh": "13 at the start (Lv 1–3): 2 Archer, 10 Brigand.",
       "gets": "Gifts: [Dragonshield](db:items/item-0x5f) (a visit)",
-      "shops": "Vendor: [Vulnerary](db:items/item-0x6b)"
+      "shops": "Vendor: [Vulnerary](db:items/item-0x6b)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-02-ch12"
+        }
+      }
     },
     {
       "id": "ch-0x0d",
@@ -153,7 +218,12 @@
       "hh": "10 at the start (Lv 1–5): 3 Soldier, Knight, 4 Archer, Thief. Notable weapons and items: Lockpick. Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Vulnerary](db:items/item-0x6b) (Knight); [Vulnerary](db:items/item-0x6b) (Archer)",
       "steal": "[Vulnerary](db:items/item-0x6b) (Wire); [Vulnerary](db:items/item-0x6b) (Knight); [Vulnerary](db:items/item-0x6b) (Archer); [Lockpick](db:items/item-0x6a) (Thief) — Hector Hard",
-      "gets": "Chests: [Red Gem](db:items/item-0x75)"
+      "gets": "Chests: [Red Gem](db:items/item-0x75)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-01-ch11"
+        }
+      }
     },
     {
       "id": "ch-0x0e",
@@ -166,7 +236,12 @@
       "hn": "12 at the start (Lv 1–5): 4 Brigand, 4 Peg Knight, Mercenary, 2 Archer. Notable weapons and items: Steel Axe.",
       "hh": "16 at the start (Lv 1–5): 5 Brigand, 7 Peg Knight, Mercenary, 2 Archer. Notable weapons and items: Steel Axe. Every enemy also gains 5 bonus levels when it appears.",
       "gets": "Gifts: [Secret Book](db:items/item-0x5c) (a visit)",
-      "shops": "Vendor: [Vulnerary](db:items/item-0x6b)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)"
+      "shops": "Vendor: [Vulnerary](db:items/item-0x6b)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-02-ch12"
+        }
+      }
     },
     {
       "id": "ch-0x0f",
@@ -180,7 +255,12 @@
       "hh": "19 at the start (Lv 1–5): 5 Archer, 4 Cavalier, 6 Peg Knight, Brigand, Myrmidon, Soldier. Notable weapons and items: 2 Steel Lance, Steel Bow, Killing Edge. Arrivals during the map: turns 2–4: Brigand (Lv 2); turns 5–6: Soldier, Archer (Lv 2); turn 6 or turn 8: Cavalier (Lv 6); turn 7: Peg Knight (Lv 6). Every enemy also gains 5 bonus levels when it appears.",
       "steal": "[Vulnerary](db:items/item-0x6b) (Archer); [Vulnerary](db:items/item-0x6b) (Myrmidon); [Vulnerary](db:items/item-0x6b) (Soldier); [Vulnerary](db:items/item-0x6b) (Brigand) — Eliwood Hard",
       "gets": "Gifts: [Mine](db:items/item-0x79) (a visit); [Torch (item)](db:items/item-0x6f) (a visit)",
-      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Javelin](db:items/item-0x1c), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a)"
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Javelin](db:items/item-0x1c), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-03-ch13"
+        }
+      }
     },
     {
       "id": "ch-0x10",
@@ -193,7 +273,12 @@
       "hn": "13 at the start (Lv 1–3): 7 Brigand, Mage, 2 Myrmidon, Mercenary, Archer. Notable weapons and items: Steel Sword, 2 Steel Axe. Arrivals during the map: turns 1–2 or turn 5: Myrmidon, Nomad (Lv 2–3); turn 3 or turn 4: Brigand, Nomad (Lv 2–3).",
       "hh": "21 at the start (Lv 1–3): 13 Brigand, Mage, 2 Myrmidon, Mercenary, 2 Archer, Nomad. Notable weapons and items: Steel Sword, 2 Steel Axe. Arrivals during the map: turn 2 or turn 5 or turn 1 or turn 6: Myrmidon, Nomad (Lv 2–3); turn 3 or turn 4: Brigand, Nomad (Lv 2–3); turn 4: Mercenary, Mage (Lv 2–3). Every enemy also gains 5 bonus levels when it appears.",
       "steal": "[Vulnerary](db:items/item-0x6b) (Puzon); [Vulnerary](db:items/item-0x6b) (Myrmidon); [Vulnerary](db:items/item-0x6b) (Archer); [Vulnerary](db:items/item-0x6b) (Brigand)",
-      "gets": "Gifts: 5000 gold (a visit)"
+      "gets": "Gifts: 5000 gold (a visit)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-03-ch13"
+        }
+      }
     },
     {
       "id": "ch-0x11",
@@ -208,7 +293,12 @@
       "drops": "[Silver Lance](db:items/item-0x17) (Erik) — Eliwood Normal, Hector Normal; [Horseslayer](db:items/item-0x1b) (Erik) — Eliwood Hard, Hector Hard",
       "steal": "[Vulnerary](db:items/item-0x6b) (Myrmidon); [Vulnerary](db:items/item-0x6b) (Archer) — Eliwood Normal, Hector Normal; [Vulnerary](db:items/item-0x6b) (Cavalier); [Vulnerary](db:items/item-0x6b) (Knight) — Eliwood Hard, Hector Hard",
       "gets": "Gifts: [Iron Blade](db:items/item-0x05) (a visit)",
-      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)"
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-05-ch14"
+        }
+      }
     },
     {
       "id": "ch-0x12",
@@ -220,7 +310,12 @@
       "hh": "16 at the start (Lv 3–6): 3 Nomad, 4 Knight, Thief, 2 Mage, Mercenary, 2 Soldier, 2 Archer. Notable weapons and items: Longbow, Steel Bow, Dragonshield, 4 Steel Lance, Lockpick, Door Key. Arrivals during the map: turns 2–4: Fighter (Lv 4); turns 4–7: 2 Cavalier (Lv 4); turns 3–4: Myrmidon, Mercenary (Lv 4); turn 3 or turn 5: 2 Fighter (Lv 4). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Steel Bow](db:items/item-0x2d) (Sealen) — Hector Normal; [Dragonshield](db:items/item-0x5f) (Sealen) — Hector Hard",
       "steal": "[Lockpick](db:items/item-0x6a) (Thief); [Vulnerary](db:items/item-0x6b) (Mage); [Door Key](db:items/item-0x69) (Mercenary); [Dragonshield](db:items/item-0x5f) (Sealen) — Hector Hard",
-      "gets": "Chests: [Silver Axe](db:items/item-0x21), [Mend](db:items/item-0x4b)"
+      "gets": "Chests: [Silver Axe](db:items/item-0x21), [Mend](db:items/item-0x4b)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-05-ch14"
+        }
+      }
     },
     {
       "id": "ch-0x13",
@@ -235,7 +330,12 @@
       "drops": "[Horseslayer](db:items/item-0x1b) (Mercenary) — Eliwood Normal; [Thunder](db:items/item-0x38) (Mage) — Eliwood Normal, Hector Normal; [Fire](db:items/item-0x37) (Mage) — Eliwood Hard, Hector Hard; [Horseslayer](db:items/item-0x1b) (Cavalier) — Hector Normal",
       "steal": "[Vulnerary](db:items/item-0x6b) (Mercenary); [Vulnerary](db:items/item-0x6b) (Myrmidon); [Lockpick](db:items/item-0x6a) (Thief); [Vulnerary](db:items/item-0x6b) (Cavalier)",
       "gets": "Gifts: [Red Gem](db:items/item-0x75) (a visit); [Heavy Spear](db:items/item-0x94) (a visit)",
-      "shops": "Armory: [Slim Sword](db:items/item-0x02), [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Iron Axe](db:items/item-0x1f), [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28)<br>Armory: [Slim Lance](db:items/item-0x15), [Iron Lance](db:items/item-0x14), [Steel Lance](db:items/item-0x16), [Javelin](db:items/item-0x1c), [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)"
+      "shops": "Armory: [Slim Sword](db:items/item-0x02), [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Iron Axe](db:items/item-0x1f), [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28)<br>Armory: [Slim Lance](db:items/item-0x15), [Iron Lance](db:items/item-0x14), [Steel Lance](db:items/item-0x16), [Javelin](db:items/item-0x1c), [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-05-ch14"
+        }
+      }
     },
     {
       "id": "ch-0x14",
@@ -249,7 +349,12 @@
       "hh": "28 at the start (Lv 3–10): 11 Archer, 6 Knight, 2 Cavalier, Shaman, 3 Nomad, Mage, Myrmidon, Mercenary, Fighter. Notable weapons and items: Steel Axe, 3 Steel Bow, 4 Door Key, Steel Sword, Short Bow, 2 Steel Lance, Thunder, Hammer. Arrivals during the map: opening or turn 1: Mercenary (Lv 5); turn 1: Soldier (Lv 1); turns 8–12: Archer (Lv 8); turn 4: Thief (Lv 8); turn 5: Thief (Lv 10); turns 7–10: Cavalier, Nomad (Lv 5). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Door Key](db:items/item-0x69) (Archer); [Chest Key (5 uses)](db:items/item-0x78) (Archer) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Knight) — Eliwood Normal, Hector Normal; [Hammer](db:items/item-0x26) (Fighter)",
       "steal": "[Door Key](db:items/item-0x69) (Archer); [Chest Key (5 uses)](db:items/item-0x78) (Archer) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Knight) — Eliwood Normal, Hector Normal; [Vulnerary](db:items/item-0x6b) (Archer) — Eliwood Normal; [Vulnerary](db:items/item-0x6b) (Knight) — Eliwood Normal, Hector Normal; [Vulnerary](db:items/item-0x6b) (Cavalier) — Eliwood Hard; [Vulnerary](db:items/item-0x6b) (Nomad) — Hector Normal; [Lockpick](db:items/item-0x6a) (Thief) — Hector Normal, Hector Hard",
-      "gets": "Chests: [Knight Crest](db:items/item-0x64), [Silver Sword](db:items/item-0x04), [Unlock](db:items/item-0x57), [Hero Crest](db:items/item-0x63)"
+      "gets": "Chests: [Knight Crest](db:items/item-0x64), [Silver Sword](db:items/item-0x04), [Unlock](db:items/item-0x57), [Hero Crest](db:items/item-0x63)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "ch-0x15",
@@ -263,7 +368,12 @@
       "hh": "21 at the start (Lv 4–17, promoted Lv 18): Berserker, 17 Pirate, Archer, Mage, Shaman. Notable weapons and items: Silver Axe, Killer Axe, Devil Axe, Killer Bow, Hammer, Swordslayer, Elfire, Nosferatu, Halberd, Steel Axe. Arrivals during the map: turn 2: Paladin, Cavalier, Troubadour, Nomad (Lv 5). Every enemy also gains 5 bonus levels when it appears.",
       "steal": "[Vulnerary](db:items/item-0x6b) (Pirate); [Vulnerary](db:items/item-0x6b) (Mage)",
       "gets": "Gifts: [Lancereaver](db:items/item-0x12) (a visit); [Sleep](db:items/item-0x51) (a visit); [Short Bow](db:items/item-0x32) (a visit); [Devil Axe](db:items/item-0x27) (a visit)",
-      "shops": "Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e)"
+      "shops": "Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-08-ch17"
+        }
+      }
     },
     {
       "id": "ch-0x16",
@@ -277,7 +387,12 @@
       "hh": "24 at the start (Lv 4–8): 6 Shaman, 6 Peg Knight, 8 Mercenary, 3 Archer. Notable weapons and items: Luna, Guiding Ring, 3 Nosferatu, 4 Pure Water, Longsword, Lancereaver, Elysian Whip, 6 Steel Sword, 3 Steel Bow, 4 Steel Lance. Arrivals during the map: turn 7 or turns 9–12: 2 Mercenary, Shaman, Myrmidon (Lv 5–6); turn 3 or turn 10 or turn 5: Mercenary, Myrmidon (Lv 4); turns 3–6 or turn 9: Shaman (Lv 4); turn 4 or turn 6 or turn 9: 5 Peg Knight (Lv 4–5); turn 10: 2 Shaman (Lv 5–6). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Guiding Ring](db:items/item-0x67) (Shaman) — Eliwood Normal, Hector Normal; [Longsword](db:items/item-0x13) (Mercenary); [Pure Water](db:items/item-0x6d) (Mercenary) — Eliwood Normal, Hector Normal; [Red Gem](db:items/item-0x75) (Archer) — Eliwood Normal, Hector Normal; [Flux](db:items/item-0x44) (Shaman) — Eliwood Hard, Hector Hard",
       "steal": "[Speedwings](db:items/item-0x5d) (Zoldam) — Eliwood Normal, Hector Normal; [Guiding Ring](db:items/item-0x67) (Shaman) — Eliwood Normal, Hector Normal; [Pure Water](db:items/item-0x6d) (Mercenary) — Eliwood Normal, Hector Normal; [Red Gem](db:items/item-0x75) (Archer) — Eliwood Normal, Hector Normal; [Pure Water](db:items/item-0x6d) (Shaman); [Vulnerary](db:items/item-0x6b) (Shaman) — Eliwood Normal, Eliwood Hard; [Vulnerary](db:items/item-0x6b) (Mercenary) — Eliwood Normal; [Guiding Ring](db:items/item-0x67) (Zoldam) — Eliwood Hard, Hector Hard; [Vulnerary](db:items/item-0x6b) (Peg Knight) — Hector Normal, Hector Hard; [Elysian Whip](db:items/item-0x66) (Peg Knight) — Hector Hard",
-      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16), [Javelin](db:items/item-0x1c), [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)"
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16), [Javelin](db:items/item-0x1c), [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "ch-0x17",
@@ -290,7 +405,12 @@
       "hn": "21 at the start (Lv 5–12): 6 Nomad, Thief, Shaman, 6 Cavalier, 2 Pirate, 2 Peg Knight, Monk, Myrmidon. Notable weapons and items: Killing Edge, 2 Longbow, 2 Short Bow, Orion's Bolt, 2 Torch (item), Torch, Nosferatu, Steel Sword, Light Rune, 2 Steel Axe, Mine, Steel Lance, Steel Bow. Arrivals during the map: turns 3–5: Peg Knight, Pirate (Lv 6).",
       "hh": "33 at the start (Lv 5–12): 9 Nomad, 8 Peg Knight, 7 Cavalier, 2 Monk, Myrmidon, 4 Pirate, Thief. Notable weapons and items: Killing Edge, 2 Longbow, 2 Short Bow, Orion's Bolt, 8 Steel Lance, Steel Sword, 3 Steel Axe, 3 Torch (item), Torch, 4 Steel Bow. Arrivals during the map: turns 2–6: Pirate (Lv 6); turns 3–6: Nomad, Peg Knight (Lv 6). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Orion's Bolt](db:items/item-0x65) (Uhai); [Torch (item)](db:items/item-0x6f) (Nomad); [Longbow](db:items/item-0x33) (Nomad) — Eliwood Normal, Hector Normal; [Torch](db:items/item-0x55) (Thief); [Nosferatu](db:items/item-0x46) (Shaman) — Eliwood Normal, Hector Normal; [Torch (item)](db:items/item-0x6f) (Pirate) — Eliwood Hard, Hector Hard; [Lightning](db:items/item-0x3e) (Monk) — Eliwood Hard, Hector Hard",
-      "steal": "[Orion's Bolt](db:items/item-0x65) (Uhai); [Torch (item)](db:items/item-0x6f) (Nomad); [Light Rune](db:items/item-0x7a) (Cavalier) — Eliwood Normal, Hector Normal; [Torch (item)](db:items/item-0x6f) (Pirate); [Mine](db:items/item-0x79) (Cavalier) — Eliwood Normal, Hector Normal"
+      "steal": "[Orion's Bolt](db:items/item-0x65) (Uhai); [Torch (item)](db:items/item-0x6f) (Nomad); [Light Rune](db:items/item-0x7a) (Cavalier) — Eliwood Normal, Hector Normal; [Torch (item)](db:items/item-0x6f) (Pirate); [Mine](db:items/item-0x79) (Cavalier) — Eliwood Normal, Hector Normal",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-10-ch18"
+        }
+      }
     },
     {
       "id": "ch-0x18",
@@ -304,7 +424,12 @@
       "hh": "29 at the start (Lv 5–10): 8 Knight, 12 Mage, Shaman, 6 Peg Knight, Brigand. Notable weapons and items: 2 Elfire, Bolting, Silver Card, 2 Steel Lance, 3 Thunder, Nosferatu, 6 Axereaver, Swordreaver. Arrivals during the map: turn 3 or an event: Magic Seal, 2 Knight, 2 Sniper (Lv 1–15); turns 1–2: Brigand (Lv 6); turns 8–9 or turns 10–12: 2 Mage (Lv 6). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Fire](db:items/item-0x37) (Mage) — Eliwood Hard, Hector Hard; [Swordreaver](db:items/item-0x2a) (Brigand) — Eliwood Hard, Hector Hard",
       "steal": "[Silver Card](db:items/item-0x72) (Aion) — Eliwood Hard, Hector Hard; [Elysian Whip](db:items/item-0x66) (Peg Knight) — Eliwood Hard",
-      "gets": "Gifts: [Goddess Icon](db:items/item-0x5e) (a visit)"
+      "gets": "Gifts: [Goddess Icon](db:items/item-0x5e) (a visit)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "ch-0x19",
@@ -330,7 +455,12 @@
       "drops": "[Halberd](db:items/item-0x25) (Cameron) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Archer) — Eliwood Normal, Hector Normal; [Short Spear](db:items/item-0x95) (Knight) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Cavalier) — Eliwood Normal, Hector Normal; [Chest Key (5 uses)](db:items/item-0x78) (Knight) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Sniper) — Eliwood Normal, Hector Normal; [Armorslayer](db:items/item-0x0e) (Cavalier) — Eliwood Normal, Hector Normal; [Elixir](db:items/item-0x6c) (Cameron) — Eliwood Hard, Hector Hard; [Longbow](db:items/item-0x33) (Archer) — Eliwood Hard, Hector Hard; [Steel Lance](db:items/item-0x16) (Cavalier) — Eliwood Hard, Hector Hard; [Killer Bow](db:items/item-0x30) (Archer) — Eliwood Hard, Hector Hard; [Nosferatu](db:items/item-0x46) (Shaman) — Hector Hard",
       "steal": "[Door Key](db:items/item-0x69) (Archer) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Cavalier) — Eliwood Normal, Hector Normal; [Chest Key (5 uses)](db:items/item-0x78) (Knight) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Sniper) — Eliwood Normal, Hector Normal; [Antitoxin](db:items/item-0x6e) (Knight); [Door Key](db:items/item-0x69) (Knight); [Lockpick](db:items/item-0x6a) (Thief) — Eliwood Normal, Eliwood Hard; [Light Rune](db:items/item-0x7a) (Thief) — Eliwood Normal, Eliwood Hard; [Chest Key](db:items/item-0x68) (Thief); [Member Card](db:items/item-0x71) (Thief); [Elixir](db:items/item-0x6c) (Cameron) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Myrmidon) — Hector Normal",
       "gets": "Chests: [Blue Gem](db:items/item-0x74), [Luna](db:items/item-0x45), [Brave Bow](db:items/item-0x31), [Barrier](db:items/item-0x58), [Guiding Ring](db:items/item-0x67)",
-      "shops": "Secret shop: [Killing Edge](db:items/item-0x0d), [Killer Lance](db:items/item-0x1a), [Killer Axe](db:items/item-0x24), [Killer Bow](db:items/item-0x30), [Elixir](db:items/item-0x6c), [Chest Key (5 uses)](db:items/item-0x78), [Lockpick](db:items/item-0x6a)<br>Secret shop: [Iron Blade](db:items/item-0x05), [Steel Blade](db:items/item-0x06), [Silver Blade](db:items/item-0x07), [Physic](db:items/item-0x4d), [Unlock](db:items/item-0x57)"
+      "shops": "Secret shop: [Killing Edge](db:items/item-0x0d), [Killer Lance](db:items/item-0x1a), [Killer Axe](db:items/item-0x24), [Killer Bow](db:items/item-0x30), [Elixir](db:items/item-0x6c), [Chest Key (5 uses)](db:items/item-0x78), [Lockpick](db:items/item-0x6a)<br>Secret shop: [Iron Blade](db:items/item-0x05), [Steel Blade](db:items/item-0x06), [Silver Blade](db:items/item-0x07), [Physic](db:items/item-0x4d), [Unlock](db:items/item-0x57)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-12-ch19x"
+        }
+      }
     },
     {
       "id": "ch-0x1b",
@@ -345,7 +475,12 @@
       "drops": "[Torch (item)](db:items/item-0x6f) (Cavalier) — Eliwood Normal; [Antitoxin](db:items/item-0x6e) (Archer) — Eliwood Normal, Hector Normal; [Shine](db:items/item-0x3f) (Monk); [Lightning](db:items/item-0x3e) (Monk) — Eliwood Hard, Hector Hard; [Torch (item)](db:items/item-0x6f) (Wyvern Rider) — Hector Normal",
       "steal": "[Hero Crest](db:items/item-0x63) (Oleg); [Torch (item)](db:items/item-0x6f) (Cavalier) — Eliwood Normal; [Antitoxin](db:items/item-0x6e) (Archer); [Antitoxin](db:items/item-0x6e) (Brigand) — Eliwood Normal, Hector Normal; [Torch (item)](db:items/item-0x6f) (Wyvern Rider) — Hector Normal",
       "gets": "Gifts: [Wyrmslayer](db:items/item-0x0f) (a visit); [Light Rune](db:items/item-0x7a) (a visit); [Elysian Whip](db:items/item-0x66) (a visit); [Restore](db:items/item-0x4f) (a visit)",
-      "shops": "Armory: [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16), [Steel Axe](db:items/item-0x20), [Steel Bow](db:items/item-0x2d)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Javelin](db:items/item-0x1c), [Iron Axe](db:items/item-0x1f), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Pure Water](db:items/item-0x6d), [Antitoxin](db:items/item-0x6e)<br>Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)"
+      "shops": "Armory: [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16), [Steel Axe](db:items/item-0x20), [Steel Bow](db:items/item-0x2d)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Javelin](db:items/item-0x1c), [Iron Axe](db:items/item-0x1f), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Pure Water](db:items/item-0x6d), [Antitoxin](db:items/item-0x6e)<br>Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "ch-0x1c",
@@ -360,7 +495,12 @@
       "drops": "[Spear](db:items/item-0x1d) (Eubans) — Eliwood Normal, Hector Normal; [Knight Crest](db:items/item-0x64) (Cavalier) — Eliwood Normal, Hector Normal; [Knight Crest](db:items/item-0x64) (Eubans) — Eliwood Hard, Hector Hard; [Armorslayer](db:items/item-0x0e) (Cavalier) — Eliwood Hard, Hector Hard",
       "steal": "[Knight Crest](db:items/item-0x64) (Cavalier) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Fighter); [Lockpick](db:items/item-0x6a) (Thief); [Mine](db:items/item-0x79) (Wyvern Rider); [Knight Crest](db:items/item-0x64) (Eubans) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Mage) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Peg Knight) — Eliwood Hard; [Door Key](db:items/item-0x69) (Wyvern Rider) — Eliwood Hard; [Door Key](db:items/item-0x69) (Archer) — Eliwood Hard, Hector Hard",
       "gets": "Chests: 10000 gold, [Brave Axe](db:items/item-0x23)",
-      "shops": "Secret shop: [Elixir](db:items/item-0x6c), [Chest Key (5 uses)](db:items/item-0x78), [Lockpick](db:items/item-0x6a), [Physic](db:items/item-0x4d), [Torch](db:items/item-0x55), [Unlock](db:items/item-0x57), [Barrier](db:items/item-0x58)"
+      "shops": "Secret shop: [Elixir](db:items/item-0x6c), [Chest Key (5 uses)](db:items/item-0x78), [Lockpick](db:items/item-0x6a), [Physic](db:items/item-0x4d), [Torch](db:items/item-0x55), [Unlock](db:items/item-0x57), [Barrier](db:items/item-0x58)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-15-ch21"
+        }
+      }
     },
     {
       "id": "ch-0x1d",
@@ -374,7 +514,12 @@
       "hh": "31 at the start (Lv 9–15): Brigand, 5 Archer, Shaman, 8 Mage, 2 Cavalier, 2 Nomad, 2 Knight, 2 Monk, 6 Wyvern Rider. Notable weapons and items: Killer Axe, Steel Axe, White Gem, Hammer, 6 Steel Bow, 7 Thunder, 2 Steel Sword, 8 Steel Lance, Elfire, Guiding Ring, 2 Shine, Longbow. Arrivals during the map: turns 2–3: 2 Wyvern Rider (Lv 9); turns 4–5: 2 Wyvern Rider (Lv 9); turns 4–6: Mage (Lv 9); turns 6–8: 2 Shaman (Lv 9). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Luna](db:items/item-0x45) (Shaman) — Eliwood Normal, Eliwood Hard, Hector Normal",
       "steal": "[Guiding Ring](db:items/item-0x67) (Jasmine) — Eliwood Normal, Hector Normal; [White Gem](db:items/item-0x73) (Paul) — Eliwood Hard; [Guiding Ring](db:items/item-0x67) (Monk) — Eliwood Hard; [White Gem](db:items/item-0x73) (Jasmine) — Hector Hard; [Guiding Ring](db:items/item-0x67) (Mage) — Hector Hard",
-      "gets": "Gifts: [Afa's Drops](db:items/item-0x88) (an event); [Hero Crest](db:items/item-0x63) (reaching an area); [Light Brand](db:items/item-0x10) (reaching an area); [Filla's Might](db:items/item-0x7c) (reaching an area); [Eclipse](db:items/item-0x47) (reaching an area); [Ocean Seal](db:items/item-0x96) (reaching an area); [Body Ring](db:items/item-0x62) (reaching an area)"
+      "gets": "Gifts: [Afa's Drops](db:items/item-0x88) (an event); [Hero Crest](db:items/item-0x63) (reaching an area); [Light Brand](db:items/item-0x10) (reaching an area); [Filla's Might](db:items/item-0x7c) (reaching an area); [Eclipse](db:items/item-0x47) (reaching an area); [Ocean Seal](db:items/item-0x96) (reaching an area); [Body Ring](db:items/item-0x62) (reaching an area)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "ch-0x1e",
@@ -388,7 +533,12 @@
       "hh": "21 at the start (promoted Lv 5): General, Hero, Swordmaster, Sniper, 5 Bishop, 5 Sage, 6 Druid. Notable weapons and items: Spear, Silver Axe, Light Brand, Silver Bow, 3 Shine, 2 Purge, Berserk, 2 Divine, 4 Door Key, 5 Elfire, 2 Bolting, Sleep, Silence, 4 Luna, 2 Nosferatu, 2 Eclipse. Arrivals during the map: turns 6–10: Mage, Shaman (Lv 12); an event: Mage, Shaman, Monk, Troubadour, Archer, Mercenary, Knight, Fighter (Lv 12). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Door Key](db:items/item-0x69) (General) — Eliwood Normal, Eliwood Hard, Hector Normal; [Door Key](db:items/item-0x69) (Druid); [Door Key](db:items/item-0x69) (Bishop); [Elfire](db:items/item-0x39) (Mage); [Nosferatu](db:items/item-0x46) (Shaman); [Shine](db:items/item-0x3f) (Monk); [Recover](db:items/item-0x4c) (Troubadour); [Silver Bow](db:items/item-0x2e) (Archer); [Silver Sword](db:items/item-0x04) (Mercenary); [Silver Lance](db:items/item-0x17) (Knight); [Silver Axe](db:items/item-0x21) (Fighter)",
       "steal": "[Door Key](db:items/item-0x69) (General) — Eliwood Normal, Eliwood Hard, Hector Normal; [Door Key](db:items/item-0x69) (Druid); [Door Key](db:items/item-0x69) (Bishop); [Door Key](db:items/item-0x69) (Sage) — Hector Hard",
-      "gets": "Chests: [Silver Blade](db:items/item-0x07), [Secret Book](db:items/item-0x5c), [Berserk](db:items/item-0x52). Gifts: [Afa's Drops](db:items/item-0x88) (an event)"
+      "gets": "Chests: [Silver Blade](db:items/item-0x07), [Secret Book](db:items/item-0x5c), [Berserk](db:items/item-0x52). Gifts: [Afa's Drops](db:items/item-0x88) (an event)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-17-ch23"
+        }
+      }
     },
     {
       "id": "ch-0x1f",
@@ -406,7 +556,8 @@
       "shops": "Armory: [Steel Sword](db:items/item-0x03), [Lancereaver](db:items/item-0x12), [Steel Lance](db:items/item-0x16), [Axereaver](db:items/item-0x1e), [Steel Axe](db:items/item-0x20), [Swordreaver](db:items/item-0x2a), [Steel Bow](db:items/item-0x2d)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Javelin](db:items/item-0x1c), [Iron Axe](db:items/item-0x1f), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Antitoxin](db:items/item-0x6e), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Restore](db:items/item-0x4f)<br>Vendor: [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)<br>Secret shop: [Armorslayer](db:items/item-0x0e), [Longsword](db:items/item-0x13), [Heavy Spear](db:items/item-0x94), [Horseslayer](db:items/item-0x1b), [Hammer](db:items/item-0x26), [Halberd](db:items/item-0x25)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Lloyd** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 12 Swordmaster · HP 41 · Str 19 · Skl 21 · Spd 22 · Def 9 · Res 16 · Lck 16 · Con 9 · Mov 6. Hector Hard: Lv 12 Swordmaster · HP 43–45 · Str 20–21 · Skl 22–23 · Spd 23–24 · Def 9–10 · Res 16–18 · Lck 16 · Con 9 · Mov 6. Eliwood Normal: [Silver Sword](db:items/item-0x04). Eliwood Hard: [Silver Sword](db:items/item-0x04), [Red Gem](db:items/item-0x75). Hector Normal, Hector Hard: [Light Brand](db:items/item-0x10)."
+          "boss": "**Lloyd** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 12 Swordmaster · HP 41 · Str 19 · Skl 21 · Spd 22 · Def 9 · Res 16 · Lck 16 · Con 9 · Mov 6. Hector Hard: Lv 12 Swordmaster · HP 43–45 · Str 20–21 · Skl 22–23 · Spd 23–24 · Def 9–10 · Res 16–18 · Lck 16 · Con 9 · Mov 6. Eliwood Normal: [Silver Sword](db:items/item-0x04). Eliwood Hard: [Silver Sword](db:items/item-0x04), [Red Gem](db:items/item-0x75). Hector Normal, Hector Hard: [Light Brand](db:items/item-0x10).",
+          "firstSeen": "hh-19-ch24"
         }
       }
     },
@@ -426,7 +577,8 @@
       "shops": "Armory: [Steel Sword](db:items/item-0x03), [Lancereaver](db:items/item-0x12), [Steel Lance](db:items/item-0x16), [Axereaver](db:items/item-0x1e), [Steel Axe](db:items/item-0x20), [Swordreaver](db:items/item-0x2a), [Steel Bow](db:items/item-0x2d)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Javelin](db:items/item-0x1c), [Iron Axe](db:items/item-0x1f), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Antitoxin](db:items/item-0x6e), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Restore](db:items/item-0x4f)<br>Secret shop: [Armorslayer](db:items/item-0x0e), [Longsword](db:items/item-0x13), [Heavy Spear](db:items/item-0x94), [Horseslayer](db:items/item-0x1b), [Hammer](db:items/item-0x26), [Halberd](db:items/item-0x25), [Ocean Seal](db:items/item-0x96)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Linus** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 12 Hero · HP 45 · Str 22 · Skl 20 · Spd 15 · Def 15 · Res 13 · Lck 14 · Con 14 · Mov 6. Hector Hard: Lv 12 Hero · HP 48–50 · Str 23–24 · Skl 21–22 · Spd 15–17 · Def 15–17 · Res 13–15 · Lck 14 · Con 14 · Mov 6. Carries [Silver Blade](db:items/item-0x07), [Hand Axe](db:items/item-0x28)."
+          "boss": "**Linus** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 12 Hero · HP 45 · Str 22 · Skl 20 · Spd 15 · Def 15 · Res 13 · Lck 14 · Con 14 · Mov 6. Hector Hard: Lv 12 Hero · HP 48–50 · Str 23–24 · Skl 21–22 · Spd 15–17 · Def 15–17 · Res 13–15 · Lck 14 · Con 14 · Mov 6. Carries [Silver Blade](db:items/item-0x07), [Hand Axe](db:items/item-0x28).",
+          "firstSeen": "hh-19-ch24"
         }
       }
     },
@@ -443,7 +595,8 @@
       "shops": "Armory: [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16), [Steel Axe](db:items/item-0x20), [Steel Bow](db:items/item-0x2d)<br>Vendor: [Mend](db:items/item-0x4b), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Pascal** — Hector Normal: Lv 14 Paladin · HP 48 · Str 18 · Skl 15 · Spd 13 · Def 14 · Res 9 · Lck 11 · Con 12 · Mov 8. Hector Hard: Lv 14 Paladin · HP 51–52 · Str 19–20 · Skl 16–17 · Spd 13–15 · Def 14–15 · Res 9–11 · Lck 11 · Con 12 · Mov 8. Carries [Spear](db:items/item-0x1d)."
+          "boss": "**Pascal** — Hector Normal: Lv 14 Paladin · HP 48 · Str 18 · Skl 15 · Spd 13 · Def 14 · Res 9 · Lck 11 · Con 12 · Mov 8. Hector Hard: Lv 14 Paladin · HP 51–52 · Str 19–20 · Skl 16–17 · Spd 13–15 · Def 14–15 · Res 9–11 · Lck 11 · Con 12 · Mov 8. Carries [Spear](db:items/item-0x1d).",
+          "firstSeen": "hh-20-ch25"
         }
       }
     },
@@ -460,7 +613,12 @@
       "drops": "[Luna](db:items/item-0x45) (Shaman) — Eliwood Normal, Hector Normal, Hector Hard; [Halberd](db:items/item-0x25) (Brigand) — Eliwood Hard, Hector Hard; [Nosferatu](db:items/item-0x46) (Shaman) — Eliwood Hard",
       "steal": "[Knight Crest](db:items/item-0x64) (Cavalier) — Eliwood Normal, Eliwood Hard, Hector Normal",
       "gets": "Gifts: [Heaven Seal](db:items/item-0x89) (turn 1); [Hammerne](db:items/item-0x56) (a visit)",
-      "shops": "Armory: [Killing Edge](db:items/item-0x0d), [Killer Lance](db:items/item-0x1a), [Javelin](db:items/item-0x1c), [Killer Axe](db:items/item-0x24), [Hand Axe](db:items/item-0x28), [Killer Bow](db:items/item-0x30)<br>Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Elfire](db:items/item-0x39), [Shine](db:items/item-0x3f), [Flux](db:items/item-0x44)"
+      "shops": "Armory: [Killing Edge](db:items/item-0x0d), [Killer Lance](db:items/item-0x1a), [Javelin](db:items/item-0x1c), [Killer Axe](db:items/item-0x24), [Hand Axe](db:items/item-0x28), [Killer Bow](db:items/item-0x30)<br>Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Elfire](db:items/item-0x39), [Shine](db:items/item-0x3f), [Flux](db:items/item-0x44)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-19-ch24"
+        }
+      }
     },
     {
       "id": "ch-0x23",
@@ -477,7 +635,8 @@
       "gets": "Chests: [Guiding Ring](db:items/item-0x67), [Blue Gem](db:items/item-0x74), [Talisman](db:items/item-0x60)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Kenneth** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Bishop · HP 41 · Str 20 · Skl 18 · Spd 16 · Def 10 · Res 22 · Lck 6 · Con 10 · Mov 6. Hector Hard: Lv 13 Bishop · HP 42–44 · Str 21–22 · Skl 19–20 · Spd 16–18 · Def 10–11 · Res 23–25 · Lck 6 · Con 10 · Mov 6. Eliwood Normal, Hector Normal: [Aura](db:items/item-0x42) (drops Aura). Eliwood Hard, Hector Hard: [Aura](db:items/item-0x42), [Purge](db:items/item-0x41) (drops Purge)."
+          "boss": "**Kenneth** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Bishop · HP 41 · Str 20 · Skl 18 · Spd 16 · Def 10 · Res 22 · Lck 6 · Con 10 · Mov 6. Hector Hard: Lv 13 Bishop · HP 42–44 · Str 21–22 · Skl 19–20 · Spd 16–18 · Def 10–11 · Res 23–25 · Lck 6 · Con 10 · Mov 6. Eliwood Normal, Hector Normal: [Aura](db:items/item-0x42) (drops Aura). Eliwood Hard, Hector Hard: [Aura](db:items/item-0x42), [Purge](db:items/item-0x41) (drops Purge).",
+          "firstSeen": "hh-22-ch27"
         }
       }
     },
@@ -496,7 +655,8 @@
       "gets": "Chests: [Talisman](db:items/item-0x60), [White Gem](db:items/item-0x73), [Hero Crest](db:items/item-0x63), [Bolting](db:items/item-0x3a)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Jerme** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Assassin · HP 46 · Str 19 · Skl 20 · Spd 20 · Def 11 · Res 15 · Lck 10 · Con 6 · Mov 6. Hector Hard: Lv 13 Assassin · HP 48–49 · Str 19–20 · Skl 21–23 · Spd 21–23 · Def 11–12 · Res 15–17 · Lck 10 · Con 6 · Mov 6. Carries [Light Brand](db:items/item-0x10) (drops Light Brand)."
+          "boss": "**Jerme** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Assassin · HP 46 · Str 19 · Skl 20 · Spd 20 · Def 11 · Res 15 · Lck 10 · Con 6 · Mov 6. Hector Hard: Lv 13 Assassin · HP 48–49 · Str 19–20 · Skl 21–23 · Spd 21–23 · Def 11–12 · Res 15–17 · Lck 10 · Con 6 · Mov 6. Carries [Light Brand](db:items/item-0x10) (drops Light Brand).",
+          "firstSeen": "hh-22-ch27"
         }
       }
     },
@@ -512,7 +672,12 @@
       "hh": "38 at the start (Lv 10–15, promoted Lv 6–13): Paladin, 15 Fighter, 6 Mage, Bishop, Monk, 3 Knight, 2 Archer, Hero, 7 Mercenary. Notable weapons and items: Bolting, Elfire, Silver Lance, 9 Swordreaver, 2 Steel Axe, 6 Thunder, Divine, Physic, Shine, 3 Steel Lance, 2 Steel Bow, Silver Sword, 7 Steel Sword, Hammer, Swordslayer, Door Key. Arrivals during the map: turn 1: Druid (Lv 8); turns 4–5: Shaman, Monk (Lv 13); turns 5–6: Hero, Mercenary (Lv 6–13); turn 5 or turns 8–9 or turns 11–14 or turns 6–7: Mage, Shaman (Lv 13); turns 7–8: Knight, General (Lv 5–13); turns 2–5: Thief (Lv 13); turn 4 or turn 7: Archer, Sniper (Lv 5–13). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Door Key](db:items/item-0x69) (Knight) — Eliwood Normal; [Lockpick](db:items/item-0x6a) (Hero) — Eliwood Normal, Hector Normal; [Elysian Whip](db:items/item-0x66) (Bishop) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Mage) — Hector Normal; [Door Key](db:items/item-0x69) (Fighter) — Hector Normal, Hector Hard",
       "steal": "[Door Key](db:items/item-0x69) (Knight) — Eliwood Normal, Eliwood Hard; [Lockpick](db:items/item-0x6a) (Hero) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Fighter); [Elysian Whip](db:items/item-0x66) (Bishop) — Eliwood Normal, Hector Normal; [Lockpick](db:items/item-0x6a) (Thief); [Earth Seal](db:items/item-0x87) (Druid) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Monk) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Mage) — Hector Normal",
-      "gets": "Chests: [Boots](db:items/item-0x61), [Brave Lance](db:items/item-0x19), [Rescue](db:items/item-0x54), [Delphi Shield](db:items/item-0x70). Gifts: [Heaven Seal](db:items/item-0x89) (turn 16)"
+      "gets": "Chests: [Boots](db:items/item-0x61), [Brave Lance](db:items/item-0x19), [Rescue](db:items/item-0x54), [Delphi Shield](db:items/item-0x70). Gifts: [Heaven Seal](db:items/item-0x89) (turn 16)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-23-ch28"
+        }
+      }
     },
     {
       "id": "ch-0x26",
@@ -529,7 +694,8 @@
       "gets": "Chests: [Fenrir](db:items/item-0x48), [Thor's Ire](db:items/item-0x7e), [Recover](db:items/item-0x4c), [Speedwings](db:items/item-0x5d)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Sonia** — Eliwood Normal, Hector Normal: Lv 17 Sage (second) · HP 44 · Str 20 · Skl 20 · Spd 21 · Def 20 · Res 24 · Lck 0 · Con 7 · Mov 6. Eliwood Hard: Lv 10 Sage · HP 44 · Str 20 · Skl 20 · Spd 21 · Def 20 · Res 24 · Lck 0 · Con 4 · Mov 6. Hector Hard: Lv 10 Sage · HP 45–47 · Str 21–23 · Skl 21–22 · Spd 22–23 · Def 20–21 · Res 25 · Lck 0 · Con 4 · Mov 6. Carries [Bolting](db:items/item-0x3a), [Fimbulvetr](db:items/item-0x3b), [Fell Contract](db:items/item-0x8b) (drops Fell Contract)."
+          "boss": "**Sonia** — Eliwood Normal, Hector Normal: Lv 17 Sage (second) · HP 44 · Str 20 · Skl 20 · Spd 21 · Def 20 · Res 24 · Lck 0 · Con 7 · Mov 6. Eliwood Hard: Lv 10 Sage · HP 44 · Str 20 · Skl 20 · Spd 21 · Def 20 · Res 24 · Lck 0 · Con 4 · Mov 6. Hector Hard: Lv 10 Sage · HP 45–47 · Str 21–23 · Skl 21–22 · Spd 22–23 · Def 20–21 · Res 25 · Lck 0 · Con 4 · Mov 6. Carries [Bolting](db:items/item-0x3a), [Fimbulvetr](db:items/item-0x3b), [Fell Contract](db:items/item-0x8b) (drops Fell Contract).",
+          "firstSeen": "hh-23-ch28"
         }
       }
     },
@@ -549,7 +715,8 @@
       "shops": "Armory: [Iron Sword](db:items/item-0x01), [Silver Sword](db:items/item-0x04), [Iron Lance](db:items/item-0x14), [Silver Lance](db:items/item-0x17), [Iron Axe](db:items/item-0x1f), [Silver Axe](db:items/item-0x21), [Iron Bow](db:items/item-0x2c), [Silver Bow](db:items/item-0x2e)<br>Vendor: [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Elfire](db:items/item-0x39), [Lightning](db:items/item-0x3e), [Shine](db:items/item-0x3f), [Flux](db:items/item-0x44)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Linus** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Hero · HP 58 · Str 25 · Skl 22 · Spd 18 · Def 20 · Res 16 · Lck 14 · Con 14 · Mov 6. Hector Hard: Lv 18 Hero · HP 61–63 · Str 25 · Skl 23–24 · Spd 18–20 · Def 20–22 · Res 16–18 · Lck 14 · Con 14 · Mov 6. Carries [Runesword](db:items/item-0x11), [Iron Rune](db:items/item-0x7b) (drops Iron Rune).<br>**Lloyd** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Swordmaster · HP 52 · Str 21 · Skl 25 · Spd 24 · Def 16 · Res 20 · Lck 16 · Con 9 · Mov 6. Hector Hard: Lv 18 Swordmaster · HP 54–56 · Str 22–23 · Skl 26–27 · Spd 25–26 · Def 16–17 · Res 20–22 · Lck 16 · Con 9 · Mov 6. Carries [Runesword](db:items/item-0x11), [Iron Rune](db:items/item-0x7b) (drops Iron Rune)."
+          "boss": "**Linus** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Hero · HP 58 · Str 25 · Skl 22 · Spd 18 · Def 20 · Res 16 · Lck 14 · Con 14 · Mov 6. Hector Hard: Lv 18 Hero · HP 61–63 · Str 25 · Skl 23–24 · Spd 18–20 · Def 20–22 · Res 16–18 · Lck 14 · Con 14 · Mov 6. Carries [Runesword](db:items/item-0x11), [Iron Rune](db:items/item-0x7b) (drops Iron Rune).<br>**Lloyd** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Swordmaster · HP 52 · Str 21 · Skl 25 · Spd 24 · Def 16 · Res 20 · Lck 16 · Con 9 · Mov 6. Hector Hard: Lv 18 Swordmaster · HP 54–56 · Str 22–23 · Skl 26–27 · Spd 25–26 · Def 16–17 · Res 20–22 · Lck 16 · Con 9 · Mov 6. Carries [Runesword](db:items/item-0x11), [Iron Rune](db:items/item-0x7b) (drops Iron Rune).",
+          "firstSeen": "hh-25-ch29"
         }
       }
     },
@@ -565,7 +732,8 @@
       "steal": "[Elixir](db:items/item-0x6c) (Warrior); [Elixir](db:items/item-0x6c) (Knight); [Elixir](db:items/item-0x6c) (Druid) — Eliwood Normal; [Pure Water](db:items/item-0x6d) (Mage); [Vulnerary](db:items/item-0x6b) (Fighter); [Vulnerary](db:items/item-0x6b) (Shaman) — Eliwood Hard",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Georg** — Eliwood Normal: Lv 15 Berserker · HP 60 · Str 28 · Skl 19 · Spd 16 · Def 19 · Res 21 · Lck 0 · Con 15 · Mov 6. Eliwood Hard: Lv 10 Berserker · HP 60 · Str 28 · Skl 19 · Spd 16 · Def 19 · Res 21 · Lck 0 · Con 15 · Mov 6. Carries [Tomahawk](db:items/item-0x29) (drops Tomahawk)."
+          "boss": "**Georg** — Eliwood Normal: Lv 15 Berserker · HP 60 · Str 28 · Skl 19 · Spd 16 · Def 19 · Res 21 · Lck 0 · Con 15 · Mov 6. Eliwood Hard: Lv 10 Berserker · HP 60 · Str 28 · Skl 19 · Spd 16 · Def 19 · Res 21 · Lck 0 · Con 15 · Mov 6. Carries [Tomahawk](db:items/item-0x29) (drops Tomahawk).",
+          "firstSeen": "hh-25-ch29"
         }
       }
     },
@@ -582,7 +750,8 @@
       "gets": "Chests: [Pure Water](db:items/item-0x6d), [Elixir](db:items/item-0x6c), [Wolf Beil](db:items/item-0x8d)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Kaim** — Hector Normal: Lv 16 Hero · HP 60 · Str 21 · Skl 20 · Spd 18 · Def 16 · Res 22 · Lck 0 · Con 13 · Mov 6. Hector Hard: Lv 16 Hero · HP 63–65 · Str 22–23 · Skl 21–22 · Spd 18–20 · Def 16–18 · Res 22 · Lck 0 · Con 13 · Mov 6. Carries [Tomahawk](db:items/item-0x29) (drops Tomahawk)."
+          "boss": "**Kaim** — Hector Normal: Lv 16 Hero · HP 60 · Str 21 · Skl 20 · Spd 18 · Def 16 · Res 22 · Lck 0 · Con 13 · Mov 6. Hector Hard: Lv 16 Hero · HP 63–65 · Str 22–23 · Skl 21–22 · Spd 18–20 · Def 16–18 · Res 22 · Lck 0 · Con 13 · Mov 6. Carries [Tomahawk](db:items/item-0x29) (drops Tomahawk).",
+          "firstSeen": "hh-25-ch29"
         }
       }
     },
@@ -602,7 +771,8 @@
       "shops": "Secret shop: [Hero Crest](db:items/item-0x63), [Knight Crest](db:items/item-0x64), [Elysian Whip](db:items/item-0x66), [Orion's Bolt](db:items/item-0x65), [Guiding Ring](db:items/item-0x67)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Denning** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 19 Sniper · HP 51 · Str 19 · Skl 20 · Spd 21 · Def 15 · Res 23 · Lck 0 · Con 8 · Mov 6. Hector Hard: Lv 19 Sniper · HP 53–55 · Str 20–21 · Skl 21–22 · Spd 21–23 · Def 15–16 · Res 23 · Lck 0 · Con 8 · Mov 6. Carries [Silver Bow](db:items/item-0x2e), [Longbow](db:items/item-0x33)."
+          "boss": "**Denning** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 19 Sniper · HP 51 · Str 19 · Skl 20 · Spd 21 · Def 15 · Res 23 · Lck 0 · Con 8 · Mov 6. Hector Hard: Lv 19 Sniper · HP 53–55 · Str 20–21 · Skl 21–22 · Spd 21–23 · Def 15–16 · Res 23 · Lck 0 · Con 8 · Mov 6. Carries [Silver Bow](db:items/item-0x2e), [Longbow](db:items/item-0x33).",
+          "firstSeen": "hh-27-ch31"
         }
       }
     },
@@ -616,7 +786,12 @@
       "hn": "0 at the start: boss only.",
       "hh": "0 at the start: boss only. Every enemy also gains 5 bonus levels when it appears.",
       "gets": "Gifts: 30000 gold (turn 1)",
-      "shops": "Armory: [Slim Sword](db:items/item-0x02), [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Silver Sword](db:items/item-0x04), [Killing Edge](db:items/item-0x0d), [Lancereaver](db:items/item-0x12)<br>Armory: [Slim Lance](db:items/item-0x15), [Iron Lance](db:items/item-0x14), [Steel Lance](db:items/item-0x16), [Silver Lance](db:items/item-0x17), [Killer Lance](db:items/item-0x1a), [Axereaver](db:items/item-0x1e), [Javelin](db:items/item-0x1c)<br>Armory: [Iron Axe](db:items/item-0x1f), [Steel Axe](db:items/item-0x20), [Silver Axe](db:items/item-0x21), [Killer Axe](db:items/item-0x24), [Swordreaver](db:items/item-0x2a), [Hand Axe](db:items/item-0x28)<br>Armory: [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d), [Silver Bow](db:items/item-0x2e), [Killer Bow](db:items/item-0x30), [Short Bow](db:items/item-0x32), [Longbow](db:items/item-0x33)<br>Vendor: [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Elfire](db:items/item-0x39), [Lightning](db:items/item-0x3e), [Shine](db:items/item-0x3f), [Divine](db:items/item-0x40), [Flux](db:items/item-0x44)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Elixir](db:items/item-0x6c), [Pure Water](db:items/item-0x6d), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Recover](db:items/item-0x4c), [Restore](db:items/item-0x4f)"
+      "shops": "Armory: [Slim Sword](db:items/item-0x02), [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Silver Sword](db:items/item-0x04), [Killing Edge](db:items/item-0x0d), [Lancereaver](db:items/item-0x12)<br>Armory: [Slim Lance](db:items/item-0x15), [Iron Lance](db:items/item-0x14), [Steel Lance](db:items/item-0x16), [Silver Lance](db:items/item-0x17), [Killer Lance](db:items/item-0x1a), [Axereaver](db:items/item-0x1e), [Javelin](db:items/item-0x1c)<br>Armory: [Iron Axe](db:items/item-0x1f), [Steel Axe](db:items/item-0x20), [Silver Axe](db:items/item-0x21), [Killer Axe](db:items/item-0x24), [Swordreaver](db:items/item-0x2a), [Hand Axe](db:items/item-0x28)<br>Armory: [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d), [Silver Bow](db:items/item-0x2e), [Killer Bow](db:items/item-0x30), [Short Bow](db:items/item-0x32), [Longbow](db:items/item-0x33)<br>Vendor: [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Elfire](db:items/item-0x39), [Lightning](db:items/item-0x3e), [Shine](db:items/item-0x3f), [Divine](db:items/item-0x40), [Flux](db:items/item-0x44)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Elixir](db:items/item-0x6c), [Pure Water](db:items/item-0x6d), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Recover](db:items/item-0x4c), [Restore](db:items/item-0x4f)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-27-ch31"
+        }
+      }
     },
     {
       "id": "ch-0x2c",
@@ -633,7 +808,8 @@
       "shops": "Secret shop: [Earth Seal](db:items/item-0x87), [Fell Contract](db:items/item-0x8b), [Ocean Seal](db:items/item-0x96), [Physic](db:items/item-0x4d), [Unlock](db:items/item-0x57), [Barrier](db:items/item-0x58)",
       "variants": {
         "mod:fe7-plus": {
-          "boss": "**Limstella** — Eliwood Normal, Hector Normal: Lv 20 Sage (second) · HP 68 · Str 25 · Skl 22 · Spd 20 · Def 25 · Res 28 · Lck 0 · Con 7 · Mov 6. Eliwood Hard: Lv 20 Sage · HP 68 · Str 25 · Skl 22 · Spd 20 · Def 21 · Res 25 · Lck 0 · Con 4 · Mov 6. Hector Hard: Lv 20 Sage · HP 69–71 · Str 26–28 · Skl 23–24 · Spd 21–22 · Def 21 · Res 25 · Lck 0 · Con 4 · Mov 6. Eliwood Normal: [Fimbulvetr](db:items/item-0x3b) (drops Fimbulvetr). Eliwood Hard, Hector Normal, Hector Hard: [Bolting](db:items/item-0x3a), [Fimbulvetr](db:items/item-0x3b) (drops Fimbulvetr)."
+          "boss": "**Limstella** — Eliwood Normal, Hector Normal: Lv 20 Sage (second) · HP 68 · Str 25 · Skl 22 · Spd 20 · Def 25 · Res 28 · Lck 0 · Con 7 · Mov 6. Eliwood Hard: Lv 20 Sage · HP 68 · Str 25 · Skl 22 · Spd 20 · Def 21 · Res 25 · Lck 0 · Con 4 · Mov 6. Hector Hard: Lv 20 Sage · HP 69–71 · Str 26–28 · Skl 23–24 · Spd 21–22 · Def 21 · Res 25 · Lck 0 · Con 4 · Mov 6. Eliwood Normal: [Fimbulvetr](db:items/item-0x3b) (drops Fimbulvetr). Eliwood Hard, Hector Normal, Hector Hard: [Bolting](db:items/item-0x3a), [Fimbulvetr](db:items/item-0x3b) (drops Fimbulvetr).",
+          "firstSeen": "hh-29-ch32"
         }
       }
     },
@@ -647,7 +823,12 @@
       "hh": "17 at the start (promoted Lv 12–20): 16 Berserker. Notable weapons and items: 8 Tomahawk, 6 Devil Axe, Door Key, 3 Swordslayer. Arrivals during the map: an event: 8 Berserker (Lv 14); turns 2–4 or turns 12–17: Berserker (Lv 14); turns 3–5 or turns 12–17: Berserker (Lv 14); turns 7–9 or turns 12–17: Berserker (Lv 14); turns 12–17: Berserker (Lv 14). Every enemy also gains 5 bonus levels when it appears.",
       "drops": "[Door Key](db:items/item-0x69) (General) — Hector Normal; [Runesword](db:items/item-0x11) (Swordmaster) — Hector Normal; [Door Key](db:items/item-0x69) (Berserker) — Hector Hard; [Swordslayer](db:items/item-0x2b) (Berserker) — Hector Hard",
       "steal": "[Door Key](db:items/item-0x69) (General) — Hector Normal; [Door Key](db:items/item-0x69) (Berserker) — Hector Hard",
-      "gets": "Chests: [Fortify](db:items/item-0x4e), [Runesword](db:items/item-0x11)"
+      "gets": "Chests: [Fortify](db:items/item-0x4e), [Runesword](db:items/item-0x11)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-29-ch32"
+        }
+      }
     },
     {
       "id": "ch-0x2e",
@@ -666,7 +847,8 @@
           "en": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
           "eh": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
           "hn": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
-          "hh": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19). Every enemy also gains 5 bonus levels when it appears."
+          "hh": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19). Every enemy also gains 5 bonus levels when it appears.",
+          "firstSeen": "hh-31-final-1"
         }
       }
     },
@@ -680,7 +862,12 @@
       "eh": "7 at the start (promoted Lv 10): 2 Druid, 2 Sage, 2 Bishop. Notable weapons and items: Flametongue, Fenrir, Sleep, Nosferatu, Berserk, 2 Bolting, Silence, 2 Purge.",
       "hn": "7 at the start (promoted Lv 10): 2 Druid, 2 Sage, 2 Bishop. Notable weapons and items: Flametongue, Fenrir, Sleep, Nosferatu, Berserk, 2 Bolting, Silence, 2 Purge.",
       "hh": "7 at the start (promoted Lv 10): 2 Druid, 2 Sage, 2 Bishop. Notable weapons and items: Flametongue, Fenrir, Sleep, Nosferatu, Berserk, 2 Bolting, Silence, 2 Purge. Every enemy also gains 5 bonus levels when it appears.",
-      "gets": "Chests: [Wyrmslayer](db:items/item-0x0f), [Hammerne](db:items/item-0x56)"
+      "gets": "Chests: [Wyrmslayer](db:items/item-0x0f), [Hammerne](db:items/item-0x56)",
+      "variants": {
+        "mod:fe7-plus": {
+          "firstSeen": "hh-31-final-1"
+        }
+      }
     }
   ]
 }

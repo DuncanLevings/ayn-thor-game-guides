@@ -351,7 +351,7 @@ Never delete a published step. Keep it with `deprecated="reason; see <new-id>"`.
       "effect": "Original paraphrased description…",
       "notes": "Optional guide commentary (Markdown).",
       "variants": {                   // optional per-mod field overrides
-        "mod:overlord-v3": { "effect": "Rebalanced: …" }
+        "mod:overlord-v3": { "effect": "Rebalanced: …", "firstSeen": "05-chapter-4" }
       }
     }
   ]
@@ -361,7 +361,7 @@ Never delete a published step. Keep it with `deprecated="reason; see <new-id>"`.
 - **Where the game's data was decoded, generate the databases from it by script** (`research-and-sourcing.md` → Game data first); don't type them. Build the ones the player looks things up in mid-play: the roster (species, units or classes: stats, abilities, how each is obtained), moves or skills, enemy and boss teams, items and equipment. Each must be reachable from steps or the handbook: a boss step links its team card, a catch or recruit step links the roster entry, an entry links back to the step that obtains it.
 - **Without game data**, only build databases the walkthrough or handbook actually links to, from written sources.
 - Entry ids are permanent and come from the game's own stable ids (`move-287`, `team-358`), never from list order.
-- Set `firstSeen` on every entry that would spoil, and keep it in step with the phase where the thing first appears.
+- Set `firstSeen` on every entry that would spoil, and keep it in step with the phase where the thing first appears. When a mod changes the route so the thing first appears in another phase, set `firstSeen` in that mod's `variants` too; it gates the card, the entry page and search. A variant that only moves `firstSeen` doesn't mark the card as adjusted.
 - Field text is short, original and readable on a card. Cross-link related entries with `db:` links instead of repeating their details. Facts only: no in-game description text.
 - Entries render as **cards**, never wide tables.
 

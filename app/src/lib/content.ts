@@ -210,6 +210,20 @@ export function resolveEntry(e: DbEntry, mods: string[]): DbEntry {
   return out;
 }
 
+/** Last matching mod override of a firstSeen gate, else the base gate. Same order as resolveEntry. */
+export function modGate(base: string | undefined, byMod: Record<string, string | undefined> | undefined, mods: string[]): string | undefined {
+  let gate = base;
+  for (const [when, g] of Object.entries(byMod ?? {})) if (evalWhen(when, mods)) gate = g;
+  return gate;
+}
+
+/** A db entry's firstSeen gate under the active mods (a variant may move it). */
+export function entryGate(e: DbEntry, mods: string[]): string | undefined {
+  const byMod: Record<string, string | undefined> = {};
+  for (const [when, patch] of Object.entries(e.variants ?? {})) if ('firstSeen' in patch) byMod[when] = patch.firstSeen as string | undefined;
+  return modGate(e.firstSeen, byMod, mods);
+}
+
 export function parseEst(est?: string): number {
   if (!est) return 0;
   const m = /^(?:(\d+)h)?(?:(\d+)m)?$/.exec(est);

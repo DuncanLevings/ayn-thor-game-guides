@@ -24,7 +24,7 @@ Done when: all three chests are empty.
 ::::step{#e29-final-lyon at="Last in part 1, the top of the temple" kind=boss priority=required est=30m risk="Lyon's Naglfar hits about 40+; two Draco Zombies ignore Defence"}
 ### Defeat Lyon
 :::threats
-- **Lyon** (Necromancer, top centre): about **85 HP (80 if the class cap applies), Speed 22, Defence 22, Resistance 23**, **Naglfar** and **Berserk**. He drops the **Royal Badge**.
+- **Lyon** (Necromancer, top centre): about **85 HP, Speed 22, Defence 22, Resistance 23**, **Naglfar** and **Berserk**. He drops the **Royal Badge**.
 - Two **Draco Zombies** (west and east): about **100 HP**, Wretched Air (1–3, ignores Defence). Each drops **1,000 G**, as do the **Elder Bael** and **Gwyllgi** near Lyon.
 :::
 
@@ -44,7 +44,7 @@ Done when: Lyon falls with all 12 alive.
 ::::step{#e29-final-fomortiis at="The whole battle" kind=boss priority=required est=30m collects="track-67-victory-and-the-future,track-68-fly-with-the-breeze,track-69-epilogue" risk="Ravager hits about 40; Nightmare puts nearby units to sleep"}
 ### Defeat the Demon King
 :::threats
-- **Fomortiis** (top centre): about **125 HP (120 if the class cap applies), Speed 21, Defence 31, Resistance 31**, **Ravager** (close range) and **Nightmare**.
+- **Fomortiis** (top centre): about **120 HP (the enemy HP cap), Speed 21, Defence 31, Resistance 31**, **Ravager** (close range) and **Nightmare**.
 - Two **Draco Zombies** stand right in front of him; two **Arch Mogalls** (1,000 G each) and two **Centaurs** with Recover guard the sides.
 :::
 

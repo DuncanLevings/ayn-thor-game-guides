@@ -387,7 +387,13 @@ export function compilePack(dir: string): CompiledPack {
     for (const t of [...(s.affects ?? []), ...(s.requires ?? [])]) if (!steps[t]) errors.push(`step "${s.id}": references unknown step "${t}"`);
   }
   for (const h of handbook) if (h.firstSeen && !phaseIds.includes(h.firstSeen)) errors.push(`handbook "${h.id}": firstSeen "${h.firstSeen}" is not a phase`);
-  for (const d of dbs) for (const e of d.entries) if (e.firstSeen && !phaseIds.includes(e.firstSeen)) errors.push(`db ${d.id}/${e.id}: firstSeen "${e.firstSeen}" is not a phase`);
+  for (const d of dbs) for (const e of d.entries) {
+    if (e.firstSeen && !phaseIds.includes(e.firstSeen)) errors.push(`db ${d.id}/${e.id}: firstSeen "${e.firstSeen}" is not a phase`);
+    for (const [when, v] of Object.entries(e.variants ?? {})) {
+      const fs = v.firstSeen;
+      if (fs !== undefined && (typeof fs !== 'string' || !phaseIds.includes(fs))) errors.push(`db ${d.id}/${e.id}: variant "${when}" firstSeen "${fs}" is not a phase`);
+    }
+  }
   for (const { when, where } of allWhens) {
     try {
       for (const m of modsInWhen(parseWhen(when))) if (!modIds.has(m)) errors.push(`${where}: when="${when}" references undeclared mod "${m}"`);
@@ -449,7 +455,7 @@ export function compilePack(dir: string): CompiledPack {
       search.push({
         type: 'db', id: `${def.id}/${e.id}`, title: e.name,
         text: fields.map((f) => stripHtml(String(e[f] ?? ''))).join(' · '),
-        context: def.title, gate: e.firstSeen, when: e.when,
+        context: def.title, gate: e.firstSeen, when: e.when, gateWhen: variantGates(e),
       });
     }
   }
@@ -530,6 +536,12 @@ function strayFences(node: any, where: string, errors: string[]): void {
     errors.push(`${where}: a "${node.value.match(/^:{3,}/m)[0]}" fence shows as text; a step holding a :::variant/:::threats/:::plan needs a 4-colon fence`);
   }
   for (const c of node.children ?? []) strayFences(c, where, errors);
+}
+
+/** Per-mod firstSeen overrides from an entry's variants, for search gating. */
+function variantGates(e: DbEntry): Record<string, string | undefined> | undefined {
+  const out = Object.fromEntries(Object.entries(e.variants ?? {}).filter(([, v]) => 'firstSeen' in v).map(([w, v]) => [w, v.firstSeen as string | undefined]));
+  return Object.keys(out).length ? out : undefined;
 }
 
 function stripHtml(html: string): string {

@@ -10,6 +10,7 @@ Private library: research/source-notes/ beside this file (git-ignored). This che
 
 - [D01] Overlord V3 zip (owner download), loose tables in mods/Overlord/Database/Database_0 + author editors. Extracted to source-notes/gamedata/overlord-v3/. Status: Skill, char, HABIT, WishDataBase decoded and validated (data.md).
 - [D02] CD5E 1.2 zip (owner download), Data/Database/database_0.dat (NISPACK). Unpacked to source-notes/gamedata/cd5e/db/ (90 tables). Status: same four tables decoded and validated.
+- [D03] Steam base install (owner, 2026-12-17), D:\SteamLibrary\steamapps\common\Disgaea 5 Complete\Data\Database\Database_0.dat (NISPACK, same obfuscation). Unpacked to source-notes/gamedata/base/db/ (90 tables). Status: Skill, char, HABIT, WishDataBase decoded; now the source of every base-game value in data/ (data.md → Base install check). HABIT record 28 text read for data-02. Script/talk.dat deobfuscated only to a scratch folder for a text search (no innocent help text found). Install not modified.
 - [D03] Generator and audit: source-notes/tools/ (nispack, tables, gen, link, audit). Output data/*.json, research/audit.md.
 
 ## Current reviewed evidence — Steam Deck (2026-12-13)

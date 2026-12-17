@@ -53,12 +53,9 @@ The Stage 2 boss estimate (`foe.js`) applied personal growths over every level p
 
 ## For the owner
 
-Not changed, because they can change a strategy. Also in `to-confirm.md`.
+Updated 2026-12-17: items 1-3 settled (see to-confirm.md Resolved → boss-stats-data-pass): the stat clamp in 2.1.3 keeps class caps for Str/Skl/Spd/Def/Res/Lck and gives enemies a fixed 120 HP cap, so the "if capped" HP brackets were wrong and are removed; damage figures recomputed; Morva's 33/32 replaced by the data. The audit script's "cap open" warnings for Fomortiis are stale.
 
-1. **Boss damage figures.** Per-hit numbers written beside the bosses above (e.g. Zonta "about 16 to Ephraim", Valter's Luna "about 25 a hit", Caellach's Tomahawk "about 28", Orson's Devil Lance "about 27", Lyon's Fenrir "41 minus your Resistance", the Ruins legends) came from the same overstated Strength/Magic. The data puts those bosses' attack lower, so the plans are on the safe side, but the "attack only from full HP" thresholds may be stricter than needed. Check the in-game forecast.
-2. **Stat caps on late bosses.** Riev, Morva, Lyon (final), Fomortiis, the Champion and the Ruins 2–10 bosses have bases at or above their class caps. If 2.1.3 still clamps after the Hard bonus, their HP is the lower figure now written in brackets (e.g. Uhai 60, Nergal 60). Check one boss's HP on its status screen.
-3. **Morva's Defence and Resistance** (Ch 20: text 33 / 32): the data gives 10 / 21 before any weapon bonus. Whether his weapon adds stats wasn't traced; the text is unchanged.
-4. **Chapter 19 extra steal.** The officer Sniper in the north (tile 18,3) carries a **Defense Phial** on Eirika's route and a **Spirit Draught** on Ephraim's, as a non-weapon item a thief can steal. The route steals only the Smite scroll; adding this steal is a route change.
+4. **Chapter 19 extra steal.** The officer Sniper in the north (tile 18,3) carries a **Defense Phial** on Eirika's route and a **Spirit Draught** on Ephraim's. Open: owner decision (to-confirm.md, e24-ch19-sniper-steal).
 
 ## Not checked by script
 

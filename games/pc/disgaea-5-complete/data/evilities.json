@@ -192,8 +192,11 @@
    "type": "Special",
    "slots": 3,
    "mana": 1000,
-   "effect": "Returns 15% of damage taken to the attacker.",
+   "effect": "Returns 10% of damage taken to the attacker.",
    "variants": {
+    "mod:overlord-v3": {
+     "effect": "Returns 15% of damage taken to the attacker."
+    },
     "mod:classic-enhanced": {
      "type": "Chara World",
      "learnedBy": "Chara World (Demon run or harder)",
@@ -514,12 +517,16 @@
    "learnedBy": "[Magician](db:classes/class-1030), class rank 4",
    "slots": 3,
    "mana": 1000,
-   "effect": "Spell range +2, but spells cost 25% more SP.",
+   "effect": "Spell range +2, but spells cost 50% more SP.",
    "variants": {
+    "mod:overlord-v3": {
+     "effect": "Spell range +2, but spells cost 25% more SP."
+    },
     "mod:classic-enhanced": {
      "type": "Chara World",
      "learnedBy": "Chara World (Demon run or harder)",
-     "slots": 2
+     "slots": 2,
+     "effect": "Spell range +2, but spells cost 25% more SP."
     }
    }
   },
@@ -2120,13 +2127,15 @@
    "learnedBy": "[Pirate](db:classes/class-1200), class rank 2",
    "slots": 4,
    "mana": 100,
-   "effect": "HIT and SPD aptitudes +35%.",
+   "effect": "HIT and SPD aptitudes +30%.",
    "variants": {
+    "mod:overlord-v3": {
+     "effect": "HIT and SPD aptitudes +35%."
+    },
     "mod:classic-enhanced": {
      "type": "Chara World",
      "learnedBy": "Chara World (Demon run or harder)",
-     "slots": 1,
-     "effect": "HIT and SPD aptitudes +30%."
+     "slots": 1
     }
    },
    "firstSeen": "015-growth-2"
@@ -2238,16 +2247,14 @@
    "name": "Magic Conversion",
    "type": "Class",
    "learnedBy": "[Sage](db:classes/class-1210), class rank 3",
-   "slots": 2,
+   "slots": 4,
    "mana": 250,
    "effect": "INT +1% for every 2% of SP remaining.",
    "variants": {
-    "mod:overlord-v3": {
-     "slots": 4
-    },
     "mod:classic-enhanced": {
      "type": "Chara World",
      "learnedBy": "Chara World (Overlord run or harder)",
+     "slots": 2,
      "effect": "INT +1% for every 4% of SP remaining."
     }
    },
@@ -2550,9 +2557,12 @@
    "name": "Robot Doll Body",
    "type": "Class",
    "learnedBy": "[Asagi (Fake)](db:classes/class-1230), class rank 6",
-   "slots": 4,
+   "slots": 5,
    "mana": 5000,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 4
+    },
     "mod:classic-enhanced": {
      "type": "Chara World",
      "learnedBy": "Chara World (Demon Lord run or harder)",
@@ -2750,10 +2760,11 @@
    "learnedBy": "[Imp](db:classes/class-2020), class rank 6",
    "slots": 4,
    "mana": 5000,
-   "effect": "Stats +30% with no units adjacent.",
+   "effect": "Stats +20% with no units adjacent.",
    "variants": {
     "mod:overlord-v3": {
-     "slots": 3
+     "slots": 3,
+     "effect": "Stats +30% with no units adjacent."
     },
     "mod:classic-enhanced": {
      "type": "Chara World",
@@ -2994,7 +3005,7 @@
    "name": "Staff Guard",
    "type": "Class",
    "learnedBy": "[Fairy](db:classes/class-2050), class rank 3",
-   "slots": 3,
+   "slots": 2,
    "mana": 250,
    "variants": {
     "mod:overlord-v3": {
@@ -3048,10 +3059,13 @@
    "name": "Mind Break",
    "type": "Class",
    "learnedBy": "[Fairy](db:classes/class-2050), class rank 6",
-   "slots": 4,
+   "slots": 5,
    "mana": 5000,
    "effect": "10% of attack damage is also dealt to the target's SP.",
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 4
+    },
     "mod:classic-enhanced": {
      "slots": 0,
      "mana": 10000,
@@ -3558,10 +3572,13 @@
    "name": "Eryngi Fluid",
    "type": "Class",
    "learnedBy": "[Shroom](db:classes/class-2100), class rank 6",
-   "slots": 1,
+   "slots": 4,
    "mana": 5000,
    "effect": "30% chance to gain an SP-restoring item when hit.",
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
      "slots": 6,
      "mana": 9999,
@@ -3730,8 +3747,11 @@
    "learnedBy": "[Felynn](db:classes/class-2120), class rank 4",
    "slots": 4,
    "mana": 1000,
-   "effect": "Attack power +50%, DEF −50%.",
+   "effect": "Attack power +50%, DEF −100%.",
    "variants": {
+    "mod:overlord-v3": {
+     "effect": "Attack power +50%, DEF −50%."
+    },
     "mod:classic-enhanced": {
      "type": "Chara World",
      "learnedBy": "Chara World (Overlord run or harder)",
@@ -3746,9 +3766,12 @@
    "name": "Vendetta",
    "type": "Class",
    "learnedBy": "[Felynn](db:classes/class-2120), class rank 5",
-   "slots": 3,
+   "slots": 4,
    "mana": 2500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 3
+    },
     "mod:classic-enhanced": {
      "slots": 6,
      "mana": 9999,
@@ -4057,14 +4080,14 @@
    "learnedBy": "[Chimera](db:classes/class-2150), class rank 5",
    "slots": 4,
    "mana": 2500,
-   "effect": "Each ailment on the target adds 20% chance of an instant kill.",
+   "effect": "Each ailment on the target adds 10% chance of an instant kill.",
    "variants": {
     "mod:overlord-v3": {
-     "slots": 3
+     "slots": 3,
+     "effect": "Each ailment on the target adds 20% chance of an instant kill."
     },
     "mod:classic-enhanced": {
      "mana": 9999,
-     "effect": "Each ailment on the target adds 10% chance of an instant kill.",
      "notes": "Not learnable in this setup."
     }
    },
@@ -4174,11 +4197,13 @@
    "name": "Money Is Power",
    "type": "Class",
    "learnedBy": "[Nether Noble](db:classes/class-2160), class rank 6",
-   "slots": 4,
+   "slots": 5,
    "mana": 5000,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 4
+    },
     "mod:classic-enhanced": {
-     "slots": 5,
      "notes": "Not learnable in this setup."
     }
    },
@@ -4272,9 +4297,12 @@
    "name": "Power of Adversity",
    "type": "Class",
    "learnedBy": "[Bear](db:classes/class-2170), class rank 6",
-   "slots": 3,
+   "slots": 4,
    "mana": 5000,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 3
+    },
     "mod:classic-enhanced": {
      "slots": 0,
      "mana": 10000
@@ -4357,9 +4385,12 @@
    "name": "Element Charge",
    "type": "Class",
    "learnedBy": "[Dragon King](db:classes/class-2180), class rank 5",
-   "slots": 3,
+   "slots": 4,
    "mana": 2500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 3
+    },
     "mod:classic-enhanced": {
      "slots": 6,
      "mana": 5000,
@@ -4459,9 +4490,12 @@
    "name": "Starlight",
    "type": "Class",
    "learnedBy": "[Nine-Tails](db:classes/class-2190), class rank 5",
-   "slots": 3,
+   "slots": 5,
    "mana": 2500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 3
+    },
     "mod:classic-enhanced": {
      "type": "Chara World",
      "learnedBy": "Chara World (Demon Lord run or harder)",
@@ -4572,9 +4606,12 @@
    "name": "Double Attack",
    "type": "Class",
    "learnedBy": "[Twin Dragon](db:classes/class-2200), class rank 6",
-   "slots": 3,
+   "slots": 4,
    "mana": 5000,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 3
+    },
     "mod:classic-enhanced": {
      "slots": 0,
      "mana": 10000
@@ -4613,12 +4650,16 @@
    "name": "Blood Insanity",
    "type": "Class",
    "learnedBy": "[Horseman](db:classes/class-2210), class rank 3",
-   "slots": 3,
+   "slots": 4,
    "mana": 250,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 3
+    },
     "mod:classic-enhanced": {
      "type": "Chara World",
      "learnedBy": "Chara World (Overlord run or harder)",
+     "slots": 3,
      "mana": 2500
     }
    },
@@ -5197,8 +5238,16 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Demon run or harder)",
-   "slots": 2,
-   "mana": 500
+   "slots": 3,
+   "mana": 500,
+   "variants": {
+    "mod:overlord-v3": {
+     "slots": 2
+    },
+    "mod:classic-enhanced": {
+     "slots": 2
+    }
+   }
   },
   {
    "id": "evility-4052",
@@ -5256,15 +5305,17 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Demon run or harder)",
-   "slots": 1,
+   "slots": 2,
    "mana": 500,
    "effect": "Attack power +20% on the turn the unit leaves the Base Panel.",
    "variants": {
     "mod:overlord-v3": {
+     "slots": 1,
      "effect": "Attack power +15% on the turn the unit leaves the Base Panel."
     },
     "mod:classic-enhanced": {
      "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1,
      "effect": "Attack power +15% on the turn the unit leaves the Base Panel."
     }
    }
@@ -5299,8 +5350,11 @@
    "type": "Generic",
    "learnedBy": "Skill Shop",
    "slots": 2,
-   "mana": 200,
+   "mana": 500,
    "variants": {
+    "mod:overlord-v3": {
+     "mana": 200
+    },
     "mod:classic-enhanced": {
      "slots": 0,
      "mana": 10000
@@ -5315,8 +5369,11 @@
    "learnedBy": "Chara World (Demon Lord run or harder)",
    "slots": 1,
    "mana": 1000,
-   "effect": "Stats +20%, falling by 10% each turn.",
+   "effect": "Stats +50%, falling by 20% each turn.",
    "variants": {
+    "mod:overlord-v3": {
+     "effect": "Stats +20%, falling by 10% each turn."
+    },
     "mod:classic-enhanced": {
      "effect": "Stats +1%, falling by 1% each turn.",
      "notes": "Not learnable in this setup."
@@ -5664,12 +5721,16 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Demon run or harder)",
-   "slots": 2,
+   "slots": 3,
    "mana": 500,
    "effect": "Ignores the target's evasion-boosting Evilities.",
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 2
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 2
     }
    }
   },
@@ -5873,10 +5934,12 @@
    "learnedBy": "Skill Shop",
    "slots": 1,
    "mana": 100,
-   "effect": "HP growth +15%.",
+   "effect": "HP growth +10%.",
    "variants": {
+    "mod:overlord-v3": {
+     "effect": "HP growth +15%."
+    },
     "mod:classic-enhanced": {
-     "effect": "HP growth +10%.",
      "notes": "Not learnable in this setup."
     }
    }
@@ -6693,10 +6756,12 @@
    "learnedBy": "Chara World (Demon run or harder)",
    "slots": 2,
    "mana": 500,
-   "effect": "All equipment aptitudes +10%.",
+   "effect": "All equipment aptitudes +5%.",
    "variants": {
+    "mod:overlord-v3": {
+     "effect": "All equipment aptitudes +10%."
+    },
     "mod:classic-enhanced": {
-     "effect": "All equipment aptitudes +5%.",
      "notes": "Not learnable in this setup."
     }
    }
@@ -6800,11 +6865,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -6866,11 +6935,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -6931,11 +7004,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -6997,11 +7074,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -7062,11 +7143,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -7127,11 +7212,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -7192,11 +7281,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -7257,11 +7350,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -7322,11 +7419,15 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Overlord run or harder)",
-   "slots": 1,
+   "slots": 4,
    "mana": 1500,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "learnedBy": "Chara World (Demon Lord run or harder)"
+     "learnedBy": "Chara World (Demon Lord run or harder)",
+     "slots": 1
     }
    }
   },
@@ -7384,9 +7485,12 @@
    "firstSeen": "012-chara-world-1",
    "type": "Chara World",
    "learnedBy": "Chara World (Super Overlord run)",
-   "slots": 2,
+   "slots": 4,
    "mana": 2000,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 2
+    },
     "mod:classic-enhanced": {
      "learnedBy": "Chara World (Overlord run or harder)",
      "slots": 1
@@ -7654,9 +7758,17 @@
    "name": "Cross Formation",
    "type": "Squad",
    "learnedBy": "Ability squad members, by battles fought",
-   "slots": 1,
+   "slots": 2,
    "mana": 100,
-   "effect": "Magichange range +2."
+   "effect": "Magichange range +2.",
+   "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
+    "mod:classic-enhanced": {
+     "slots": 1
+    }
+   }
   },
   {
    "id": "evility-4505",
@@ -7665,7 +7777,7 @@
    "learnedBy": "Ability squad members, by battles fought",
    "slots": 2,
    "mana": 100,
-   "effect": "Magichange lasts 2 more turns.",
+   "effect": "Magichange lasts 3 more turns.",
    "variants": {
     "mod:overlord-v3": {
      "effect": "Magichange lasts 99 more turns."
@@ -7888,11 +8000,13 @@
    "name": "Angel Conciliation",
    "type": "Class",
    "learnedBy": "[Celestial Hostess](db:classes/class-1240), class rank 2",
-   "slots": 1,
+   "slots": 3,
    "mana": 100,
    "variants": {
+    "mod:overlord-v3": {
+     "slots": 1
+    },
     "mod:classic-enhanced": {
-     "slots": 3,
      "notes": "Not learnable in this setup."
     }
    }
@@ -8050,8 +8164,11 @@
    "type": "Character unique",
    "learnedBy": "[Nisa](db:characters/char-630)",
    "slots": 0,
-   "effect": "Stats +10% for every 10 hours of play time.",
+   "effect": "Stats +1% for every 10 hours of play time.",
    "variants": {
+    "mod:overlord-v3": {
+     "effect": "Stats +10% for every 10 hours of play time."
+    },
     "mod:classic-enhanced": {
      "effect": "Stats +1% for every 999 hours of play time."
     }

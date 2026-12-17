@@ -45,7 +45,7 @@ Done when: the shop has been visited.
 ::::step{#cc07-lagdou-1d-floor-10 at="Floor 10" kind=recruit priority=required est=40m collects="ccr-lyon,scroll-p-peerless-tactician,item-p-ruins-10-juna" learn="hb:17-creature-campaign#secret-weapons" risk="Fomortiis and six sacred-weapon bosses at the highest bonus"}
 ### Floor 10: Peerless Tactician; Lyon joins
 :::threats
-- **Fomortiis** (Demon King): about 129 HP, Defence and Resistance 33. Drops a **Cursed Orb** (held: +2 to every stat but HP) on every clear.
+- **Fomortiis** (Demon King): about 120 HP (the enemy HP cap), Defence and Resistance 33. Drops a **Cursed Orb** (held: +2 to every stat but HP) on every clear.
 - Six bosses named after the nations, each with two sacred weapons; **Morva** (Manakete, 139 HP); three dragons. Only eleven enemies, all strong.
 :::
 

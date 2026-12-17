@@ -91,7 +91,7 @@ Swordmasters had almost no way to strike from two tiles in the original; the Win
 
 Healers (Clerics, Troubadours, and promoted Sages, Bishops, Druids and others) use staves from their items. Each use earns EXP.
 
-- **Heal**, **Mend** and **Recover** restore HP to an adjacent ally, more with each. **Physic** heals from far away.
+- **Heal** and **Mend** restore HP to an adjacent ally, more with each. **Recover** fully heals an ally from one to three tiles away (Legacy widens it; the original is adjacent only). **Physic** heals from far away.
 - **Restore** cures a status problem. **Barrier** and the item **Pure Water** raise Res for a few turns.
 - **Rescue** pulls a distant ally next to the healer. **Warp** sends an adjacent ally to a chosen tile in range.
 - **Unlock** opens doors from a distance, **Torch** lights fog, **Hammerne** restores uses.

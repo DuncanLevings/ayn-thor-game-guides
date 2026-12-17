@@ -229,7 +229,7 @@
    "name": "Mushroom King (Erynder Z)",
    "firstSeen": "009-episode-5",
    "kind": "Monster",
-   "unique": "[Mushroom Doping](db:evilities/evility-2104)",
+   "unique": "[Shroom Power](db:evilities/evility-2100)",
    "stats": "HP 40 · SP 10 · ATK 16 · DEF 16 · INT 8 · RES 12 · HIT 16 · SPD 10",
    "aptitudes": "HP 120% · SP 80% · ATK 110% · DEF 110% · INT 70% · RES 90% · HIT 110% · SPD 80%",
    "weapons": "Physical monster weapon 15 · Magic monster weapon 15 · Armour 12",
@@ -239,6 +239,9 @@
    "variants": {
     "mod:overlord-v3": {
      "unique": "None"
+    },
+    "mod:classic-enhanced": {
+     "unique": "[Mushroom Doping](db:evilities/evility-2104)"
     }
    }
   },
@@ -247,7 +250,7 @@
    "name": "Dragon Overlord (Drumdawn)",
    "firstSeen": "013-episode-7",
    "kind": "Monster",
-   "unique": "[Double Attack](db:evilities/evility-2205)",
+   "unique": "[Twin Heads](db:evilities/evility-2200)",
    "stats": "HP 40 · SP 6 · ATK 25 · DEF 25 · INT 25 · RES 25 · HIT 6 · SPD 6",
    "aptitudes": "HP 120% · SP 60% · ATK 120% · DEF 120% · INT 120% · RES 120% · HIT 60% · SPD 60%",
    "weapons": "Physical monster weapon 20 · Magic monster weapon 15 · Armour 13",
@@ -258,6 +261,9 @@
     "mod:overlord-v3": {
      "unique": "None",
      "resist": "Fire 50% · Wind 0% · Ice 50% · Star 0%"
+    },
+    "mod:classic-enhanced": {
+     "unique": "[Double Attack](db:evilities/evility-2205)"
     }
    }
   },

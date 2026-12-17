@@ -898,12 +898,12 @@
    "name": "Become Battle Buddies with Pleinair!",
    "firstSeen": "014-episode-8",
    "cost": 10000,
-   "approval": "+100",
+   "approval": "-30",
    "effect": "Third Pleinair bill: she becomes available.",
    "used": "[Pass Pleinair's three bills](step:014-episode-8-pleinair)",
    "variants": {
-    "mod:classic-enhanced": {
-     "approval": "-30"
+    "mod:overlord-v3": {
+     "approval": "+100"
     }
    }
   },

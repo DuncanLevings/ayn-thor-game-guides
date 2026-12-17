@@ -81,7 +81,7 @@ export function HelpView() {
 
         <section>
           <h2>Spoilers</h2>
-          <p>Phases ahead of your progress are locked and show only a neutral title. Tap one to reveal it on purpose. Hidden text inside steps looks <span class="spoiler">like this</span>. Tap it to reveal (it stays revealed). Hidden text in the step you're currently on is revealed automatically. Handbook topics and data entries unlock as you reach them.</p>
+          <p>Phases ahead of your progress are locked and show only a neutral title. Tap one to reveal it on purpose. Hidden text inside steps looks <span class="spoiler">like this</span>. Tap it to reveal (it stays revealed). Hidden text in the step you're currently on is revealed automatically. Handbook topics and data entries unlock as you reach them. A data entry can unlock at a different point depending on which mods are on.</p>
         </section>
 
         <section>

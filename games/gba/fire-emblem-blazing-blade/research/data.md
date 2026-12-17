@@ -57,4 +57,4 @@ The Hector Hard model: enemy stats are character plus class bases, then the chap
 ## Database notes
 
 - `units` 44, `classes` 68, `items` 139, `chapters` 48 entries; 308 KB source, about 530 KB compiled (45 KB gzipped).
-- A database entry's `firstSeen` can't vary by mod in the app: under FE7 Plus, entries first seen in a non-Plus run (l1, e1, h1) open from the matching Plus phase index, which can be earlier. Reported to the owner, not worked around.
+- FE7 Plus card reveal: Resolved 2026-12-17: the app now takes `firstSeen` from mod variants, and gen-data.cjs gives each card first seen in l1, e1 or h1 a Plus `firstSeen` at the first Plus-run phase covering the same chapters (188 entries). A card with no matching Plus phase would stay locked until the last Plus phase; none do today.

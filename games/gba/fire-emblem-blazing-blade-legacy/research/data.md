@@ -45,7 +45,7 @@ The release notes' patched-ROM hash (8645167b…) is the v1.0 output, not ours.
 ## Not decoded, and why
 
 - **Hard Mode bonus levels**: not applied to card stats or levels; the card labels say so. The pack's per-map values came from the Stage 5 ROM review.
-- **Staff targeting code**: Legacy gives Recover a 1–3 range in its item data (vanilla 1), but the staff-targeting routine wasn't traced, so whether it heals from three tiles is open (to-confirm.md).
+- **Staff targeting code**: Legacy gives Recover a 1–3 range in its item data (vanilla 1), and its patch list includes the staff range fix, so the guide treats Recover as reaching 1–3 tiles. The staff-targeting routine itself wasn't traced; an optional in-play check is in to-confirm.md.
 - **Rank tables, end-of-tale menu**: not decoded; the two set-aside checks in to-confirm.md stay open.
 - **Map terrain and positions**: not turned into cards; the steps carry positions from P02's maps and earlier ROM reads.
 - **Dialogue and descriptions**: deliberately not used (no in-game text on cards).

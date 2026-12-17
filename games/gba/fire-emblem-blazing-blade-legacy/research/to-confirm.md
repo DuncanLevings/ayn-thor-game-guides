@@ -15,12 +15,9 @@ None.
 
 ## Open (written phases)
 
-### Recover staff range (data audit 2026-12-17)
-- **Step**: none states it; handbook `06-weapons#staves-and-status` says Heal, Mend and Recover reach an adjacent ally.
-- **Question**: Legacy's item data gives Recover range 1–3 (the original: 1). Does it heal an ally up to three tiles away?
-- **Tried**: item table (D01, data.md); the decomp's heal-amount routine (no range there).
-- **Not tried**: the staff-targeting code.
-- **Check**: with a Recover user, select the staff next to a hurt ally two or three tiles away and see whether the ally can be targeted. If yes, update handbook 06 and the healer advice in late maps.
+### Recover staff range (data audit 2026-12-17; settled 2026-12-17, in-play check optional)
+- **Settled**: the item table gives Recover range 1-3 (Heal and Mend stay 1; Physic uses the Mag/2 flag), and Legacy's patch list includes a "Staff range fix" (FEBuilderGBA), the patch that makes staff ranges above 1 work. A deliberate edit plus that fix means Recover reaches three tiles. Handbook 06 now says so; no step text relied on adjacent-only Recover.
+- **Unchecked**: the staff-targeting code was not traced and it was not tried in play. Quick check: select Recover with a hurt ally two or three tiles away.
 
 ## Set aside by the owner (2026-12-11)
 

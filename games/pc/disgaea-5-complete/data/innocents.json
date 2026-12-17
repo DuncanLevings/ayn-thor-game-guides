@@ -277,7 +277,7 @@
    "name": "Professional",
    "group": "Ailment and critical",
    "cap": 100,
-   "effect": "Improves critical hits; whether it adds hit chance or damage is unconfirmed.",
+   "effect": "Raises critical-hit damage by its value; it does not add critical chance.",
    "variants": {
     "mod:classic-enhanced": {
      "cap": 25
@@ -678,12 +678,12 @@
    "name": "Mana Robber",
    "firstSeen": "058-unique-innocents-1",
    "group": "Unique",
-   "effect": "Mana from kills +100%.",
+   "effect": "Mana from kills +10%.",
    "source": "Item Worlder prize at 2,300 total floors; Item God kill on the carrying item",
    "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
    "variants": {
-    "mod:classic-enhanced": {
-     "effect": "Mana from kills +10%."
+    "mod:overlord-v3": {
+     "effect": "Mana from kills +100%."
     }
    }
   },

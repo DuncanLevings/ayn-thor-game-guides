@@ -28,6 +28,8 @@ These evolve on their next level-up once their happiness reaches **220**.
 3. Check progress with the **Friendship Checker** Pokétch app. When a Pokémon shows the happiest reaction, its next level-up evolves it. For Espeon, Umbreon and Lucario, make that level-up happen in the right hours.
 4. **[Togekiss](db:pokemon/slot-468)**: once Togepi has become Togetic, use a **Shiny Stone** on it.
 
+Lucario may already be done: if you completed [the optional Lucario step](step:s25-snowpoint-lucario) at Snowpoint, skip its row.
+
 Done when: all nine show as caught.
 :::
 

@@ -104,7 +104,7 @@ Enemy data: [Ch 5x card](db:chapters/chapter-05).
 The throne room sits in the **middle of the castle**, open only on its **south side**. **Zonta** (Mercenary, Steel Blade) stands just below the throne. A **Knight** with a Javelin sits on the throne itself and never moves. A Monk, a Shaman and two Soldiers stand in the room.
 
 :::threats
-- **Zonta** (34 HP) hits Ephraim for about 17, Kyle for about 15 twice, Harriett for 20 twice, Orson for about 12.
+- **Zonta** (28 HP) hits Ephraim for about 17, Kyle for about 15 twice, Harriett for 20 twice, Orson for about 12.
 - The **Shaman** in the room (Flux) hits Ephraim and Kyle for about 17.
 - The throne **Knight** hits back weakly (5–9) but must die before Ephraim can seize.
 :::
