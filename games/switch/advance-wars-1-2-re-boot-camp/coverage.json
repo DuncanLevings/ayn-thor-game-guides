@@ -1,4 +1,2249 @@
 {
-  "achievements": [],
-  "collectibles": []
+  "achievements": [
+    {
+      "id": "medal-id-tag",
+      "name": "ID Tag",
+      "desc": "Complete Field Training."
+    },
+    {
+      "id": "medal-id-tag-color-select",
+      "name": "ID Tag Color Select",
+      "desc": "Connect online first time, set from Online menu. Needs online play or sharing.",
+      "excluded": "Needs online play or map sharing, which the emulator setup cannot do (owner decision, 2026-12-17)"
+    },
+    {
+      "id": "medal-aw-campaign-bronze",
+      "name": "AW Campaign Bronze",
+      "desc": "Complete AW on Casual/Classic."
+    },
+    {
+      "id": "medal-aw-campaign-silver",
+      "name": "AW Campaign Silver",
+      "desc": "Complete every mission in AW (S071: clear 100% of the campaign)."
+    },
+    {
+      "id": "medal-aw-campaign-gold",
+      "name": "AW Campaign Gold",
+      "desc": "Complete AW on Challenge."
+    },
+    {
+      "id": "medal-aw2-campaign-bronze",
+      "name": "AW2 Campaign Bronze",
+      "desc": "Complete AW2 on Casual/Classic."
+    },
+    {
+      "id": "medal-aw2-campaign-silver",
+      "name": "AW2 Campaign Silver",
+      "desc": "Complete every mission in AW2 (S071: clear 100% of the campaign)."
+    },
+    {
+      "id": "medal-aw2-campaign-gold",
+      "name": "AW2 Campaign Gold",
+      "desc": "Complete AW2 on Challenge."
+    },
+    {
+      "id": "medal-war-room-bronze",
+      "name": "War Room Bronze",
+      "desc": "Complete a War Room map with A or better."
+    },
+    {
+      "id": "medal-war-room-silver",
+      "name": "War Room Silver",
+      "desc": "7 War Room maps with A or better."
+    },
+    {
+      "id": "medal-war-room-gold",
+      "name": "War Room Gold",
+      "desc": "15 War Room maps with S rank."
+    },
+    {
+      "id": "medal-design-maps-bronze",
+      "name": "Design Maps Bronze",
+      "desc": "Create a design map."
+    },
+    {
+      "id": "medal-design-maps-silver",
+      "name": "Design Maps Silver",
+      "desc": "Share a design map. Needs online play or sharing.",
+      "excluded": "Needs online play or map sharing, which the emulator setup cannot do (owner decision, 2026-12-17)"
+    },
+    {
+      "id": "medal-design-maps-gold",
+      "name": "Design Maps Gold",
+      "desc": "Share 5 design maps. Needs online play or sharing.",
+      "excluded": "Needs online play or map sharing, which the emulator setup cannot do (owner decision, 2026-12-17)"
+    },
+    {
+      "id": "medal-hachi-s-shop-bronze",
+      "name": "Hachi's Shop Bronze",
+      "desc": "Purchase an item (GameFAQs S071 words it as buying a CO Ticket)."
+    },
+    {
+      "id": "medal-hachi-s-shop-silver",
+      "name": "Hachi's Shop Silver",
+      "desc": "Purchase 3 of each item type (CO, Map, Music, Art)."
+    },
+    {
+      "id": "medal-hachi-s-shop-gold",
+      "name": "Hachi's Shop Gold",
+      "desc": "Purchase all shop items."
+    },
+    {
+      "id": "medal-online-bronze",
+      "name": "Online Bronze",
+      "desc": "Complete 1 online match. Needs online play or sharing.",
+      "excluded": "Needs online play or map sharing, which the emulator setup cannot do (owner decision, 2026-12-17)"
+    },
+    {
+      "id": "medal-online-silver",
+      "name": "Online Silver",
+      "desc": "3 online matches (S071 says 5). Needs online play or sharing.",
+      "excluded": "Needs online play or map sharing, which the emulator setup cannot do (owner decision, 2026-12-17)"
+    },
+    {
+      "id": "medal-online-gold",
+      "name": "Online Gold",
+      "desc": "10 online matches. Needs online play or sharing.",
+      "excluded": "Needs online play or map sharing, which the emulator setup cannot do (owner decision, 2026-12-17)"
+    }
+  ],
+  "collectibles": [
+    {
+      "id": "c-aw1-01-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 1: Tank Ops!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-02-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 2: Copter Tactics!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-03-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 3: Fog of War",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-04-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 4: It's War!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-05-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 5: Gun Fighter!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-06-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 6: Air Ace!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-7a-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 7A: Max Strikes! (Andy)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-7m-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 7M: Max Strikes! (Max)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-8a-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 8A: Max's Folly",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-8m-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 8M: Sniper!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-9a-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 9A: Olaf's Navy!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-9m-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 9M: Blizzard Battle",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-10a-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 10A: Olaf's Sea Strike",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-10m-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 10M: History Lesson",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-11-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 11: Sami's Debut!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-12-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 12: Kanbei Arrives",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-13-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 13: Mighty Kanbei!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-14-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 14: Kanbei's Error?",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-15-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 15: Divide & Conquer!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-16-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 16: Sami Marches On!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-17-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 17: Sonja's Goal!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-18a-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 18A: Captain Drake! (Andy)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-18m-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 18M: Captain Drake! (Max)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-18s-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 18S: Captain Drake! (Sami)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-19a-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 19A: Naval Clash! (Andy)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-19m-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 19M: Naval Clash! (Max)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-19s-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 19S: Naval Clash! (Sami)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-20a-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 20A: Wings of Victory! (Andy)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-20m-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 20M: Wings of Victory! (Max)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-20s-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 20S: Wings of Victory! (Sami)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-21a-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 21A: Battle Mystery! (Andy)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-21m-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 21M: Battle Mystery! (Max)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-21s-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 21S: Battle Mystery! (Sami)",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-22-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 22: Andy Times Two",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-23-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 23: Enigma!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-24-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 24: The Final Battle!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-25-cl",
+      "group": "AW1 campaign clears (Casual or Classic)",
+      "name": "AW1 25: Rivals!",
+      "desc": "Clear this Advance Wars mission on Casual or Classic; every branch and per-CO version counts."
+    },
+    {
+      "id": "c-aw1-01-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 1: Tank Ops!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw1-02-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 2: Copter Tactics!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 5 days."
+    },
+    {
+      "id": "c-aw1-03-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 3: Fog of War",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 6 days."
+    },
+    {
+      "id": "c-aw1-04-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 4: It's War!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 9 days."
+    },
+    {
+      "id": "c-aw1-05-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 5: Gun Fighter!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 15 days."
+    },
+    {
+      "id": "c-aw1-06-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 6: Air Ace!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw1-7a-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 7A: Max Strikes! (Andy)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 7 days."
+    },
+    {
+      "id": "c-aw1-7m-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 7M: Max Strikes! (Max)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 6 days."
+    },
+    {
+      "id": "c-aw1-8a-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 8A: Max's Folly",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 6 days."
+    },
+    {
+      "id": "c-aw1-8m-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 8M: Sniper!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 7 days."
+    },
+    {
+      "id": "c-aw1-9a-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 9A: Olaf's Navy!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw1-9m-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 9M: Blizzard Battle",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 10 days."
+    },
+    {
+      "id": "c-aw1-10a-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 10A: Olaf's Sea Strike",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 11 days."
+    },
+    {
+      "id": "c-aw1-10m-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 10M: History Lesson",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 7 days."
+    },
+    {
+      "id": "c-aw1-11-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 11: Sami's Debut!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 13 days."
+    },
+    {
+      "id": "c-aw1-12-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 12: Kanbei Arrives",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 7 days."
+    },
+    {
+      "id": "c-aw1-13-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 13: Mighty Kanbei!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw1-14-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 14: Kanbei's Error?",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 11 days."
+    },
+    {
+      "id": "c-aw1-15-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 15: Divide & Conquer!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 10 days."
+    },
+    {
+      "id": "c-aw1-16-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 16: Sami Marches On!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 10 days."
+    },
+    {
+      "id": "c-aw1-17-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 17: Sonja's Goal!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 9 days."
+    },
+    {
+      "id": "c-aw1-18a-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 18A: Captain Drake! (Andy)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 11 days."
+    },
+    {
+      "id": "c-aw1-18m-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 18M: Captain Drake! (Max)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 6 days."
+    },
+    {
+      "id": "c-aw1-18s-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 18S: Captain Drake! (Sami)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 18 days."
+    },
+    {
+      "id": "c-aw1-19a-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 19A: Naval Clash! (Andy)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 10 days."
+    },
+    {
+      "id": "c-aw1-19m-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 19M: Naval Clash! (Max)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw1-19s-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 19S: Naval Clash! (Sami)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 9 days."
+    },
+    {
+      "id": "c-aw1-20a-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 20A: Wings of Victory! (Andy)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 7 days."
+    },
+    {
+      "id": "c-aw1-20m-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 20M: Wings of Victory! (Max)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 6 days."
+    },
+    {
+      "id": "c-aw1-20s-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 20S: Wings of Victory! (Sami)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw1-21a-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 21A: Battle Mystery! (Andy)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 7 days."
+    },
+    {
+      "id": "c-aw1-21m-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 21M: Battle Mystery! (Max)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 11 days."
+    },
+    {
+      "id": "c-aw1-21s-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 21S: Battle Mystery! (Sami)",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw1-22-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 22: Andy Times Two",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 7 days."
+    },
+    {
+      "id": "c-aw1-23-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 23: Enigma!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 22 days."
+    },
+    {
+      "id": "c-aw1-24-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 24: The Final Battle!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 15 days."
+    },
+    {
+      "id": "c-aw1-25-ch",
+      "group": "AW1 Challenge S ranks",
+      "name": "AW1 25: Rivals!",
+      "desc": "S rank (280 or more of 300) on Challenge; speed limit 35* days."
+    },
+    {
+      "id": "c-aw2-01-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 01: Cleanup",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-02-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 02: Border Skirmish",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-03-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 03: Orange Dawn",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-04-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 04: Flak Attack",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-05-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 05: Lash Out",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-06-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 06: Andy's Time",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-07-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 07: Test of Time",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic. Hidden mission: Classic: capture the Flak Attack lab city (Challenge: Andy's Time)."
+    },
+    {
+      "id": "c-aw2-08-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 08: Liberation",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-09-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 09: Toy Box",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-10-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 10: Tanks!!!",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-11-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 11: Reclamation",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-12-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 12: Neotanks?!",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic. Hidden mission: capture the Toy Box lab city."
+    },
+    {
+      "id": "c-aw2-13-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 13: T Minus 15",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-14-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 14: Two-Week Test",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-15-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 15: Nature Walk",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-16-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 16: Factory Blues",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-17-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 17: Silo Scramble",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-18-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 18: Showstopper",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-19-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 19: Sensei's Return",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-20-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 20: Sea of Hope",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic. Hidden mission: capture the Showstopper lab city."
+    },
+    {
+      "id": "c-aw2-21-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 21: Duty & Honor",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-22-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 22: A Mirror Darkly",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-23-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 23: Foul Play",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-24-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 24: The Hunt's End",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-25-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 25: Sea Fortress",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-26-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 26: Drake's Dilemma",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-27-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 27: Sinking Feeling",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-28-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 28: Danger Times Nine",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic. Hidden mission: capture the Sinking Feeling lab city."
+    },
+    {
+      "id": "c-aw2-29-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 29: To The Rescue",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-30-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 30: Navy vs Air",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-31-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 31: Rain of Fire",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-32-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 32: Great Sea Battle",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-33-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 33: Hot Pursuit",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-34-cl",
+      "group": "AW2 campaign clears (Casual or Classic)",
+      "name": "AW2 34: Final Front",
+      "desc": "Clear this Black Hole Rising mission on Casual or Classic."
+    },
+    {
+      "id": "c-aw2-01-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 01: Border Skirmish",
+      "desc": "S rank on Challenge; speed limit 10 days."
+    },
+    {
+      "id": "c-aw2-02-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 02: Orange Dawn",
+      "desc": "S rank on Challenge; speed limit 34* days."
+    },
+    {
+      "id": "c-aw2-03-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 03: Andy's Time",
+      "desc": "S rank on Challenge; speed limit 17 days."
+    },
+    {
+      "id": "c-aw2-04-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 04: Mountain Ops",
+      "desc": "S rank on Challenge; speed limit 19 days. Challenge-only mission."
+    },
+    {
+      "id": "c-aw2-05-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 05: Sea for All",
+      "desc": "S rank on Challenge; speed limit 8 days. Challenge-only mission."
+    },
+    {
+      "id": "c-aw2-06-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 06: POW Rescue",
+      "desc": "S rank on Challenge; speed limit 17 days. Challenge-only mission."
+    },
+    {
+      "id": "c-aw2-07-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 07: Test of Time",
+      "desc": "S rank on Challenge; speed limit 7 days."
+    },
+    {
+      "id": "c-aw2-08-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 08: Liberation",
+      "desc": "S rank on Challenge; speed limit 12 days."
+    },
+    {
+      "id": "c-aw2-09-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 09: Toy Box",
+      "desc": "S rank on Challenge; speed limit 27 days."
+    },
+    {
+      "id": "c-aw2-10-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 10: Tanks!!!",
+      "desc": "S rank on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw2-11-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 11: Reclamation",
+      "desc": "S rank on Challenge; speed limit 20 days."
+    },
+    {
+      "id": "c-aw2-12-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 12: Neotanks?!",
+      "desc": "S rank on Challenge; speed limit 12 days."
+    },
+    {
+      "id": "c-aw2-13-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 13: T Minus 15",
+      "desc": "S rank on Challenge; speed limit 13 days."
+    },
+    {
+      "id": "c-aw2-14-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 14: Two-Week Test",
+      "desc": "S rank on Challenge; speed limit 15 days. Always scores 100 in all categories."
+    },
+    {
+      "id": "c-aw2-15-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 15: Nature Walk",
+      "desc": "S rank on Challenge; speed limit 12 days."
+    },
+    {
+      "id": "c-aw2-16-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 16: Factory Blues",
+      "desc": "S rank on Challenge; speed limit 21 days."
+    },
+    {
+      "id": "c-aw2-17-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 17: Silo Scramble",
+      "desc": "S rank on Challenge; speed limit 18 days."
+    },
+    {
+      "id": "c-aw2-18-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 18: Showstopper",
+      "desc": "S rank on Challenge; speed limit 38* days."
+    },
+    {
+      "id": "c-aw2-19-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 19: Sensei's Return",
+      "desc": "S rank on Challenge; speed limit 22 days."
+    },
+    {
+      "id": "c-aw2-20-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 20: Sea of Hope",
+      "desc": "S rank on Challenge; speed limit 18 days."
+    },
+    {
+      "id": "c-aw2-21-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 21: Duty & Honor",
+      "desc": "S rank on Challenge; speed limit 12 days."
+    },
+    {
+      "id": "c-aw2-22-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 22: A Mirror Darkly",
+      "desc": "S rank on Challenge; speed limit 10 days."
+    },
+    {
+      "id": "c-aw2-23-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 23: Foul Play",
+      "desc": "S rank on Challenge; speed limit 13 days."
+    },
+    {
+      "id": "c-aw2-24-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 24: The Hunt's End",
+      "desc": "S rank on Challenge; speed limit 27 days."
+    },
+    {
+      "id": "c-aw2-25-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 25: Sea Fortress",
+      "desc": "S rank on Challenge; speed limit 8 days."
+    },
+    {
+      "id": "c-aw2-26-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 26: Drake's Dilemma",
+      "desc": "S rank on Challenge; speed limit 16 days."
+    },
+    {
+      "id": "c-aw2-27-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 27: Sinking Feeling",
+      "desc": "S rank on Challenge; speed limit 17 days."
+    },
+    {
+      "id": "c-aw2-28-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 28: Danger Times Nine",
+      "desc": "S rank on Challenge; speed limit 9 days."
+    },
+    {
+      "id": "c-aw2-29-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 29: To The Rescue",
+      "desc": "S rank on Challenge; speed limit 12 days."
+    },
+    {
+      "id": "c-aw2-30-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 30: Navy vs Air",
+      "desc": "S rank on Challenge; speed limit 28 days."
+    },
+    {
+      "id": "c-aw2-31-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 31: Rain of Fire",
+      "desc": "S rank on Challenge; speed limit 29 days."
+    },
+    {
+      "id": "c-aw2-32-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 32: Great Sea Battle",
+      "desc": "S rank on Challenge; speed limit 21 days."
+    },
+    {
+      "id": "c-aw2-33-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 33: Hot Pursuit",
+      "desc": "S rank on Challenge; speed limit 20 days."
+    },
+    {
+      "id": "c-aw2-34-ch",
+      "group": "AW2 Challenge S ranks",
+      "name": "AW2 34: Final Front",
+      "desc": "S rank on Challenge; speed limit 25 days."
+    },
+    {
+      "id": "wr-01-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Spann Island (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 10 days."
+    },
+    {
+      "id": "wr-01-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Spann Island (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 12 days."
+    },
+    {
+      "id": "wr-02-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Moji Island (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 14 days."
+    },
+    {
+      "id": "wr-02-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Moji Island (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 14 days."
+    },
+    {
+      "id": "wr-03-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Duo Falls (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 18 days."
+    },
+    {
+      "id": "wr-03-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Duo Falls (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 18 days."
+    },
+    {
+      "id": "wr-04-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Sole Harbor (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 19 days."
+    },
+    {
+      "id": "wr-04-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Sole Harbor (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 19 days."
+    },
+    {
+      "id": "wr-05-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Pivot Isle (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 16 days."
+    },
+    {
+      "id": "wr-05-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Pivot Isle (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 16 days."
+    },
+    {
+      "id": "wr-06-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Land's End (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 18 days."
+    },
+    {
+      "id": "wr-06-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Land's End (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 18 days."
+    },
+    {
+      "id": "wr-07-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Kita Straight (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 25 days."
+    },
+    {
+      "id": "wr-07-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Kita Straight (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 25 days."
+    },
+    {
+      "id": "wr-08-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Point Stormy (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 17 days."
+    },
+    {
+      "id": "wr-08-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Point Stormy (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 17 days."
+    },
+    {
+      "id": "wr-09-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Ridge Island (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 18 days."
+    },
+    {
+      "id": "wr-09-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Ridge Island (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 18 days."
+    },
+    {
+      "id": "wr-10-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Mial's Hope (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 22 days."
+    },
+    {
+      "id": "wr-10-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Mial's Hope (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 22 days."
+    },
+    {
+      "id": "wr-11-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Bounty River (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 35* days."
+    },
+    {
+      "id": "wr-11-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Bounty River (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 35* days."
+    },
+    {
+      "id": "wr-12-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Toil Ferry (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 21 days."
+    },
+    {
+      "id": "wr-12-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Toil Ferry (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 21 days."
+    },
+    {
+      "id": "wr-13-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Twin Isle (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 23 days."
+    },
+    {
+      "id": "wr-13-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Twin Isle (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 23 days."
+    },
+    {
+      "id": "wr-14-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Dire Range (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 33 days."
+    },
+    {
+      "id": "wr-14-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Dire Range (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 33 days."
+    },
+    {
+      "id": "wr-15-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Egg Islands (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 29 days."
+    },
+    {
+      "id": "wr-15-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Egg Islands (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 29 days."
+    },
+    {
+      "id": "wr-16-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Terra Maw (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 40* days."
+    },
+    {
+      "id": "wr-16-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Terra Maw (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 40* days."
+    },
+    {
+      "id": "wr-17-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Stamp Islands (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 23 days."
+    },
+    {
+      "id": "wr-17-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Stamp Islands (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 23 days."
+    },
+    {
+      "id": "wr-18-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Rivers Four (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 27 days."
+    },
+    {
+      "id": "wr-18-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Rivers Four (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 27 days."
+    },
+    {
+      "id": "wr-19-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Ring Islands (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 28 days."
+    },
+    {
+      "id": "wr-19-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Ring Islands (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 28 days."
+    },
+    {
+      "id": "wr-20-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Last Mission (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 30 days."
+    },
+    {
+      "id": "wr-20-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Last Mission (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 30 days."
+    },
+    {
+      "id": "wr-21-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Pay Dirt (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 27 days."
+    },
+    {
+      "id": "wr-21-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Pay Dirt (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 27 days."
+    },
+    {
+      "id": "wr-22-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Long Road (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 24 days."
+    },
+    {
+      "id": "wr-22-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Long Road (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 24 days."
+    },
+    {
+      "id": "wr-23-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Nest Egg (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 20 days."
+    },
+    {
+      "id": "wr-23-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Nest Egg (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 21 days."
+    },
+    {
+      "id": "wr-24-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "The Trident (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 20 days."
+    },
+    {
+      "id": "wr-24-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "The Trident (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 20 days."
+    },
+    {
+      "id": "wr-25-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Banker Hills (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 21 days."
+    },
+    {
+      "id": "wr-25-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Banker Hills (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 21 days."
+    },
+    {
+      "id": "wr-26-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Missile Plains (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 18 days."
+    },
+    {
+      "id": "wr-26-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Missile Plains (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 18 days."
+    },
+    {
+      "id": "wr-27-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Lost Basin (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 35* days."
+    },
+    {
+      "id": "wr-27-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Lost Basin (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 21 days."
+    },
+    {
+      "id": "wr-28-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Risky Vale (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 21 days."
+    },
+    {
+      "id": "wr-28-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Risky Vale (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 21 days."
+    },
+    {
+      "id": "wr-29-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "The Ring (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 28 days."
+    },
+    {
+      "id": "wr-29-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "The Ring (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 26 days."
+    },
+    {
+      "id": "wr-30-s1",
+      "group": "War Room S ranks, Style 1",
+      "name": "Strong Land (Style 1)",
+      "desc": "S rank on this War Room map under Advance Wars rules; speed limit 30 days."
+    },
+    {
+      "id": "wr-30-s2",
+      "group": "War Room S ranks, Style 2",
+      "name": "Strong Land (Style 2)",
+      "desc": "S rank on this War Room map under Black Hole Rising rules; speed limit 30 days."
+    },
+    {
+      "id": "neo-01",
+      "group": "Neotank unlocks",
+      "name": "Neotanks for Orange Star",
+      "desc": "Unlock by: clear Test of Time (which one, Classic or Challenge, is open)."
+    },
+    {
+      "id": "neo-02",
+      "group": "Neotank unlocks",
+      "name": "Neotanks for Blue Moon",
+      "desc": "Unlock by: clear Neotanks?!."
+    },
+    {
+      "id": "neo-03",
+      "group": "Neotank unlocks",
+      "name": "Neotanks for Gold Comet",
+      "desc": "Unlock by: clear Sea of Hope."
+    },
+    {
+      "id": "neo-04",
+      "group": "Neotank unlocks",
+      "name": "Neotanks for Green Earth",
+      "desc": "Unlock by: clear Danger Times Nine."
+    },
+    {
+      "id": "shop-co-nell",
+      "group": "Hachi's Shop: COs",
+      "name": "Nell",
+      "desc": "Buy for 1000 coins. Unlock: Complete every stage in AW campaign."
+    },
+    {
+      "id": "shop-co-hachi",
+      "group": "Hachi's Shop: COs",
+      "name": "Hachi",
+      "desc": "Buy for 1000 coins. Unlock: Complete every stage in AW2 campaign."
+    },
+    {
+      "id": "shop-co-grit",
+      "group": "Hachi's Shop: COs",
+      "name": "Grit",
+      "desc": "Buy for 900 coins. Unlock: Complete Olaf's Sea Strike or History Lesson (AW)."
+    },
+    {
+      "id": "shop-co-colin",
+      "group": "Hachi's Shop: COs",
+      "name": "Colin",
+      "desc": "Buy for 900 coins. Unlock: Complete Two Week Test (AW2)."
+    },
+    {
+      "id": "shop-co-kanbei",
+      "group": "Hachi's Shop: COs",
+      "name": "Kanbei",
+      "desc": "Buy for 900 coins. Unlock: Complete Kanbei's Error (AW)."
+    },
+    {
+      "id": "shop-co-sonja",
+      "group": "Hachi's Shop: COs",
+      "name": "Sonja",
+      "desc": "Buy for 900 coins. Unlock: Complete Sonja's Goal (AW)."
+    },
+    {
+      "id": "shop-co-sensei",
+      "group": "Hachi's Shop: COs",
+      "name": "Sensei",
+      "desc": "Buy for 900 coins. Unlock: Complete Foul Play (AW2)."
+    },
+    {
+      "id": "shop-co-eagle",
+      "group": "Hachi's Shop: COs",
+      "name": "Eagle",
+      "desc": "Buy for 900 coins. Unlock: Complete Wings of Victory (AW)."
+    },
+    {
+      "id": "shop-co-drake",
+      "group": "Hachi's Shop: COs",
+      "name": "Drake",
+      "desc": "Buy for 900 coins. Unlock: Complete Battle Mystery (AW)."
+    },
+    {
+      "id": "shop-co-jess",
+      "group": "Hachi's Shop: COs",
+      "name": "Jess",
+      "desc": "Buy for 900 coins. Unlock: Complete Rain of Fire (AW2)."
+    },
+    {
+      "id": "shop-co-flak",
+      "group": "Hachi's Shop: COs",
+      "name": "Flak",
+      "desc": "Buy for 900 coins. Unlock: Complete Liberation (AW2)."
+    },
+    {
+      "id": "shop-co-lash",
+      "group": "Hachi's Shop: COs",
+      "name": "Lash",
+      "desc": "Buy for 900 coins. Unlock: Complete Factory Blues (AW2)."
+    },
+    {
+      "id": "shop-co-adder",
+      "group": "Hachi's Shop: COs",
+      "name": "Adder",
+      "desc": "Buy for 900 coins. Unlock: Complete The Hunt's End (AW2)."
+    },
+    {
+      "id": "shop-co-hawke",
+      "group": "Hachi's Shop: COs",
+      "name": "Hawke",
+      "desc": "Buy for 900 coins. Unlock: Complete Great Sea Battle (AW2)."
+    },
+    {
+      "id": "shop-co-sturm",
+      "group": "Hachi's Shop: COs",
+      "name": "Sturm",
+      "desc": "Buy for 1000 coins. Unlock: Complete the AW2 campaign."
+    },
+    {
+      "id": "shop-co-clone-andy",
+      "group": "Hachi's Shop: COs",
+      "name": "Clone Andy",
+      "desc": "Buy for 900 coins. Unlock: Complete the AW campaign."
+    },
+    {
+      "id": "shop-challenge-campaign",
+      "group": "Hachi's Shop: modes and extras",
+      "name": "Challenge Campaign (AW1)",
+      "desc": "Buy for 1 coin. Unlock: beat The Final Battle."
+    },
+    {
+      "id": "shop-challenge-campaign-2-aw2",
+      "group": "Hachi's Shop: modes and extras",
+      "name": "Challenge Campaign 2 (AW2)",
+      "desc": "Buy for 2 coins. Unlock: beat the AW2 campaign."
+    },
+    {
+      "id": "shop-dossier",
+      "group": "Hachi's Shop: modes and extras",
+      "name": "Dossier",
+      "desc": "Buy for 300 coins. Unlock: beat The Final Battle (S052); S010 says clear the AW campaign on Casual or Classic. Effect unknown."
+    },
+    {
+      "id": "shop-alt-colors",
+      "group": "Hachi's Shop: modes and extras",
+      "name": "Alt. Colors",
+      "desc": "Buy for 300 coins. Unlock: clear Enigma. Effect unknown."
+    },
+    {
+      "id": "shop-extra-parts-for-design-maps",
+      "group": "Hachi's Shop: modes and extras",
+      "name": "Extra Parts for Design Maps",
+      "desc": "Buy for 300 coins. Unlock: beat the AW2 campaign and view the Style 1/Style 2 tutorial in Design Maps."
+    },
+    {
+      "id": "shop-map-pay-dirt",
+      "group": "Hachi's Shop: maps",
+      "name": "Pay Dirt",
+      "desc": "Buy for 100 coins. Unlock: Factory Blues."
+    },
+    {
+      "id": "shop-map-long-road",
+      "group": "Hachi's Shop: maps",
+      "name": "Long Road",
+      "desc": "Buy for 100 coins. Unlock: Great Sea Battle."
+    },
+    {
+      "id": "shop-map-nest-egg",
+      "group": "Hachi's Shop: maps",
+      "name": "Nest Egg",
+      "desc": "Buy for 100 coins. Unlock: The Hunt's End."
+    },
+    {
+      "id": "shop-map-the-trident",
+      "group": "Hachi's Shop: maps",
+      "name": "The Trident",
+      "desc": "Buy for 100 coins. Unlock: Great Sea Battle."
+    },
+    {
+      "id": "shop-map-banker-hills",
+      "group": "Hachi's Shop: maps",
+      "name": "Banker Hills",
+      "desc": "Buy for 100 coins. Unlock: Factory Blues."
+    },
+    {
+      "id": "shop-map-lost-basin",
+      "group": "Hachi's Shop: maps",
+      "name": "Lost Basin",
+      "desc": "Buy for 100 coins. Unlock: The Hunt's End."
+    },
+    {
+      "id": "shop-map-risky-vale",
+      "group": "Hachi's Shop: maps",
+      "name": "Risky Vale",
+      "desc": "Buy for 100 coins. Unlock: The Hunt's End."
+    },
+    {
+      "id": "shop-map-the-ring",
+      "group": "Hachi's Shop: maps",
+      "name": "The Ring",
+      "desc": "Buy for 100 coins. Unlock: Hot Pursuit."
+    },
+    {
+      "id": "shop-map-strong-land",
+      "group": "Hachi's Shop: maps",
+      "name": "Strong Land",
+      "desc": "Buy for 100 coins. Unlock: Hot Pursuit (same note)."
+    },
+    {
+      "id": "shop-map-missile-plains",
+      "group": "Hachi's Shop: maps",
+      "name": "Missile Plains",
+      "desc": "Buy for 100 coins. Unlock: AW2 campaign cleared."
+    },
+    {
+      "id": "shop-map-big-daddy",
+      "group": "Hachi's Shop: maps",
+      "name": "Big Daddy",
+      "desc": "Buy for 100 coins. Unlock: Factory Blues."
+    },
+    {
+      "id": "shop-map-grid-assault",
+      "group": "Hachi's Shop: maps",
+      "name": "Grid Assault",
+      "desc": "Buy for 100 coins. Unlock: AW2 campaign cleared."
+    },
+    {
+      "id": "shop-map-crossroad",
+      "group": "Hachi's Shop: maps",
+      "name": "Crossroad",
+      "desc": "Buy for 100 coins. Unlock: Great Sea Battle."
+    },
+    {
+      "id": "shop-map-thorn-islands",
+      "group": "Hachi's Shop: maps",
+      "name": "Thorn Islands",
+      "desc": "Buy for 100 coins. Unlock: AW2 campaign cleared."
+    },
+    {
+      "id": "shop-map-portsmouth",
+      "group": "Hachi's Shop: maps",
+      "name": "Portsmouth",
+      "desc": "Buy for 100 coins. Unlock: AW2 campaign cleared."
+    },
+    {
+      "id": "shop-map-wyrm-s-eye",
+      "group": "Hachi's Shop: maps",
+      "name": "Wyrm's Eye",
+      "desc": "Buy for 100 coins. Unlock: Hot Pursuit."
+    },
+    {
+      "id": "shop-map-knotted-keys",
+      "group": "Hachi's Shop: maps",
+      "name": "Knotted Keys",
+      "desc": "Buy for 100 coins. Unlock: Great Sea Battle."
+    },
+    {
+      "id": "shop-map-pipe-maze",
+      "group": "Hachi's Shop: maps",
+      "name": "Pipe Maze",
+      "desc": "Buy for 100 coins. Unlock: The Hunt's End."
+    },
+    {
+      "id": "shop-map-lock-ridge",
+      "group": "Hachi's Shop: maps",
+      "name": "Lock Ridge",
+      "desc": "Buy for 100 coins. Unlock: Factory Blues."
+    },
+    {
+      "id": "shop-map-heartland",
+      "group": "Hachi's Shop: maps",
+      "name": "Heartland",
+      "desc": "Buy for 100 coins. Unlock: Hot Pursuit."
+    },
+    {
+      "id": "shop-map-badlands",
+      "group": "Hachi's Shop: maps",
+      "name": "Badlands",
+      "desc": "Buy for 100 coins. Unlock: AW2 campaign cleared."
+    },
+    {
+      "id": "shop-case-classic",
+      "group": "Hachi's Shop: maps",
+      "name": "Classic Case (17 maps)",
+      "desc": "Map bundle of 17 classic maps; 1,200 coins per one source. Price and unlock condition to be read in the shop."
+    },
+    {
+      "id": "shop-case-bonus",
+      "group": "Hachi's Shop: maps",
+      "name": "Bonus Case (21 maps)",
+      "desc": "Map bundle of 21 maps; 1,200 coins per one source. Price and unlock condition to be read in the shop."
+    },
+    {
+      "id": "shop-art-01-nell-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Nell wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Complete Field Training."
+    },
+    {
+      "id": "shop-art-02-andy-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Andy wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-art-03-max-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Max wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Max Strikes (Andy) or (Max) (AW)."
+    },
+    {
+      "id": "shop-art-04-sami-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Sami wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Sami's Debut (AW)."
+    },
+    {
+      "id": "shop-art-05-hachi-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Hachi wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Clear every stage in AW2."
+    },
+    {
+      "id": "shop-art-06-olaf-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Olaf wallpaper",
+      "desc": "Buy for 200 coins. Unlock: It's War (AW)."
+    },
+    {
+      "id": "shop-art-07-grit-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Grit wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Gunfighter (AW)."
+    },
+    {
+      "id": "shop-art-08-colin-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Colin wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Reclamation (AW2)."
+    },
+    {
+      "id": "shop-art-09-kanbei-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Kanbei wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Kanbei Arrives (AW)."
+    },
+    {
+      "id": "shop-art-10-sonja-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Sonja wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Divide and Conquer (AW)."
+    },
+    {
+      "id": "shop-art-11-sensei-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Sensei wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Sensei's Return (AW2)."
+    },
+    {
+      "id": "shop-art-12-eagle-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Eagle wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Air Ace (AW)."
+    },
+    {
+      "id": "shop-art-13-drake-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Drake wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Captain Drake (AW)."
+    },
+    {
+      "id": "shop-art-14-jess-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Jess wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Sinking Feeling (AW2)."
+    },
+    {
+      "id": "shop-art-15-flak-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Flak wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Flak Attack (AW2)."
+    },
+    {
+      "id": "shop-art-16-lash-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Lash wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Lash Out (AW2)."
+    },
+    {
+      "id": "shop-art-17-adder-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Adder wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Tanks! (AW2)."
+    },
+    {
+      "id": "shop-art-18-hawke-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Hawke wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Sea For All in the AW2 CHALLENGE campaign."
+    },
+    {
+      "id": "shop-art-19-sturm-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Sturm wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Enigma (AW)."
+    },
+    {
+      "id": "shop-art-20-clone-andy-wallpaper",
+      "group": "Hachi's Shop: wallpapers and artworks",
+      "name": "Clone Andy wallpaper",
+      "desc": "Buy for 200 coins. Unlock: Andy Times Two (AW)."
+    },
+    {
+      "id": "free-art-f1-bonus-artwork-1-reward-artwork-1",
+      "group": "Free unlocks",
+      "name": "Bonus Artwork 1 / Reward Artwork 1",
+      "desc": "Free unlock. Unlock: Complete AW campaign Casual or Classic."
+    },
+    {
+      "id": "free-art-f2-bonus-artwork-2-reward-artwork-2",
+      "group": "Free unlocks",
+      "name": "Bonus Artwork 2 / Reward Artwork 2",
+      "desc": "Free unlock. Unlock: Complete AW2 campaign Casual or Classic."
+    },
+    {
+      "id": "free-art-f3-reward-artwork-3",
+      "group": "Free unlocks",
+      "name": "Reward Artwork 3",
+      "desc": "Free unlock. Unlock: Complete AW campaign on Challenge. GameFAQs S073: Gallery images behind the Challenge campaign include an ending image per campaign."
+    },
+    {
+      "id": "free-art-f4-reward-artwork-4",
+      "group": "Free unlocks",
+      "name": "Reward Artwork 4",
+      "desc": "Free unlock. Unlock: Complete AW2 campaign on Challenge. GameFAQs S073: Gallery images behind the Challenge campaign include an ending image per campaign."
+    },
+    {
+      "id": "shop-music-orange-star-national-anthem",
+      "group": "Hachi's Shop: music",
+      "name": "Orange Star National Anthem",
+      "desc": "Buy for 150 coins. Unlock: Liberation (AW2)."
+    },
+    {
+      "id": "shop-music-orange-star-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Orange Star Theme",
+      "desc": "Buy for 150 coins. Unlock: Orange Dawn (AW2)."
+    },
+    {
+      "id": "shop-music-nell-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Nell's Theme",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "free-music-andy-s-anthem",
+      "group": "Free unlocks",
+      "name": "Andy's Anthem",
+      "desc": "Free unlock. Unlock: Complete Field Training."
+    },
+    {
+      "id": "shop-music-max-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Max's Theme",
+      "desc": "Buy for 150 coins. Unlock: Max's Folly (AW)."
+    },
+    {
+      "id": "shop-music-sami-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Sami's Theme",
+      "desc": "Buy for 150 coins. Unlock: Sami Marches On (AW)."
+    },
+    {
+      "id": "shop-music-hachi-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Hachi's Theme",
+      "desc": "Buy for 150 coins. Unlock: Final Front (AW2)."
+    },
+    {
+      "id": "shop-music-blue-moon-national-anthem",
+      "group": "Hachi's Shop: music",
+      "name": "Blue Moon National Anthem",
+      "desc": "Buy for 150 coins. Unlock: Factory Blues (AW2)."
+    },
+    {
+      "id": "shop-music-blue-moon-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Blue Moon Theme",
+      "desc": "Buy for 150 coins. Unlock: Toy Box (AW2)."
+    },
+    {
+      "id": "shop-music-olaf-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Olaf's Theme",
+      "desc": "Buy for 150 coins. Unlock: Olaf's Sea Strike (AW)."
+    },
+    {
+      "id": "shop-music-grit-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Grit's Theme",
+      "desc": "Buy for 150 coins. Unlock: Sniper (AW)."
+    },
+    {
+      "id": "shop-music-colin-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Colin's Theme",
+      "desc": "Buy for 150 coins. Unlock: Reclamation (AW2)."
+    },
+    {
+      "id": "shop-music-green-earth-national-anthem",
+      "group": "Hachi's Shop: music",
+      "name": "Green Earth National Anthem",
+      "desc": "Buy for 150 coins. Unlock: Great Sea Battle (AW2)."
+    },
+    {
+      "id": "shop-music-green-earth-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Green Earth's Theme",
+      "desc": "Buy for 150 coins. Unlock: Drake's Dilemma (AW2)."
+    },
+    {
+      "id": "shop-music-eagle-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Eagle's Theme",
+      "desc": "Buy for 150 coins. Unlock: Sami's Debut (AW)."
+    },
+    {
+      "id": "shop-music-drake-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Drake's Theme",
+      "desc": "Buy for 150 coins. Unlock: Naval Clash (Andy)/(Max)/(Sami) (AW)."
+    },
+    {
+      "id": "shop-music-jess-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Jess' Theme",
+      "desc": "Buy for 150 coins. Unlock: Sinking Feeling (AW2)."
+    },
+    {
+      "id": "shop-music-gold-comet-national-anthem",
+      "group": "Hachi's Shop: music",
+      "name": "Gold Comet National Anthem",
+      "desc": "Buy for 150 coins. Unlock: The Hunt's End (AW2)."
+    },
+    {
+      "id": "shop-music-gold-comet-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Gold Comet Theme",
+      "desc": "Buy for 150 coins. Unlock: Duty & Honor (AW2)."
+    },
+    {
+      "id": "shop-music-kanbei-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Kanbei's Theme",
+      "desc": "Buy for 150 coins. Unlock: Mighty Kanbei (AW)."
+    },
+    {
+      "id": "shop-music-sonja-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Sonja's Theme",
+      "desc": "Buy for 150 coins. Unlock: Sami Marches On (AW)."
+    },
+    {
+      "id": "shop-music-sensei-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Sensei's Theme",
+      "desc": "Buy for 150 coins. Unlock: Sensei's Return (AW2)."
+    },
+    {
+      "id": "shop-music-black-hole-national-anthem",
+      "group": "Hachi's Shop: music",
+      "name": "Black Hole National Anthem",
+      "desc": "Buy for 150 coins. Unlock: Hot Pursuit (AW2)."
+    },
+    {
+      "id": "shop-music-black-hole-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Black Hole's Theme",
+      "desc": "Buy for 150 coins. Unlock: Final Front (AW2)."
+    },
+    {
+      "id": "shop-music-flak-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Flak's Theme",
+      "desc": "Buy for 150 coins. Unlock: T Minus 15 (AW2)."
+    },
+    {
+      "id": "shop-music-lash-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Lash's Theme",
+      "desc": "Buy for 150 coins. Unlock: Nature Walk (AW2)."
+    },
+    {
+      "id": "shop-music-adder-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Adder's Theme",
+      "desc": "Buy for 150 coins. Unlock: Showstopper (AW2)."
+    },
+    {
+      "id": "shop-music-hawke-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Hawke's Theme",
+      "desc": "Buy for 150 coins. Unlock: Sea Fortress (AW2)."
+    },
+    {
+      "id": "shop-music-clone-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Clone's Theme",
+      "desc": "Buy for 150 coins. Unlock: Andy Times Two (AW)."
+    },
+    {
+      "id": "shop-music-sturm-s-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Sturm's Theme",
+      "desc": "Buy for 150 coins. Unlock: The Final Battle (AW)."
+    },
+    {
+      "id": "shop-music-fanfare",
+      "group": "Hachi's Shop: music",
+      "name": "Fanfare",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-fanfare-2",
+      "group": "Hachi's Shop: music",
+      "name": "Fanfare 2",
+      "desc": "Buy for 150 coins. Unlock: Orange Dawn (AW2)."
+    },
+    {
+      "id": "shop-music-wars-world-news",
+      "group": "Hachi's Shop: music",
+      "name": "Wars World News",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-wars-world-news-2",
+      "group": "Hachi's Shop: music",
+      "name": "Wars World News 2",
+      "desc": "Buy for 150 coins. Unlock: Orange Dawn (AW2)."
+    },
+    {
+      "id": "shop-music-prologue",
+      "group": "Hachi's Shop: music",
+      "name": "Prologue",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-the-world-of-macro-land",
+      "group": "Hachi's Shop: music",
+      "name": "The World of Macro Land",
+      "desc": "Buy for 150 coins. Unlock: Orange Dawn (AW2)."
+    },
+    {
+      "id": "shop-music-cosmo-land-map",
+      "group": "Hachi's Shop: music",
+      "name": "Cosmo Land Map",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-macro-land-map",
+      "group": "Hachi's Shop: music",
+      "name": "Macro Land Map",
+      "desc": "Buy for 150 coins. Unlock: Orange Dawn (AW2)."
+    },
+    {
+      "id": "shop-music-mission-start",
+      "group": "Hachi's Shop: music",
+      "name": "Mission Start",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-battle-success",
+      "group": "Hachi's Shop: music",
+      "name": "Battle Success",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-battle-success-2",
+      "group": "Hachi's Shop: music",
+      "name": "Battle Success 2",
+      "desc": "Buy for 150 coins. Unlock: Orange Dawn (AW2)."
+    },
+    {
+      "id": "shop-music-defeat",
+      "group": "Hachi's Shop: music",
+      "name": "Defeat",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-count-up",
+      "group": "Hachi's Shop: music",
+      "name": "Count Up",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-reinforcements",
+      "group": "Hachi's Shop: music",
+      "name": "Reinforcements",
+      "desc": "Buy for 150 coins. Unlock: T Minus 15 (AW2)."
+    },
+    {
+      "id": "shop-music-move-out",
+      "group": "Hachi's Shop: music",
+      "name": "Move Out!",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-it-s-war",
+      "group": "Hachi's Shop: music",
+      "name": "It's War!",
+      "desc": "Buy for 150 coins. Unlock: It's War (AW)."
+    },
+    {
+      "id": "shop-music-sniper",
+      "group": "Hachi's Shop: music",
+      "name": "Sniper!",
+      "desc": "Buy for 150 coins. Unlock: Sniper (AW)."
+    },
+    {
+      "id": "shop-music-air-ace",
+      "group": "Hachi's Shop: music",
+      "name": "Air Ace!",
+      "desc": "Buy for 150 coins. Unlock: Air Ace (AW)."
+    },
+    {
+      "id": "shop-music-mighty-kanbei",
+      "group": "Hachi's Shop: music",
+      "name": "Mighty Kanbei!",
+      "desc": "Buy for 150 coins. Unlock: Mighty Kanbei (AW)."
+    },
+    {
+      "id": "shop-music-captain-drake",
+      "group": "Hachi's Shop: music",
+      "name": "Captain Drake!",
+      "desc": "Buy for 150 coins. Unlock: Captain Drake (AW)."
+    },
+    {
+      "id": "shop-music-sonja-s-goal",
+      "group": "Hachi's Shop: music",
+      "name": "Sonja's Goal!",
+      "desc": "Buy for 150 coins. Unlock: Sonja's Goal (AW)."
+    },
+    {
+      "id": "shop-music-enigma",
+      "group": "Hachi's Shop: music",
+      "name": "Enigma!",
+      "desc": "Buy for 150 coins. Unlock: Enigma (AW)."
+    },
+    {
+      "id": "shop-music-resolve",
+      "group": "Hachi's Shop: music",
+      "name": "Resolve",
+      "desc": "Buy for 150 coins. Unlock: Rivals (AW)."
+    },
+    {
+      "id": "shop-music-victory",
+      "group": "Hachi's Shop: music",
+      "name": "Victory",
+      "desc": "Buy for 150 coins. Unlock: Complete AW campaign."
+    },
+    {
+      "id": "shop-music-to-the-last-stage",
+      "group": "Hachi's Shop: music",
+      "name": "To the Last Stage",
+      "desc": "Buy for 150 coins. Unlock: Complete AW2 campaign."
+    },
+    {
+      "id": "shop-music-last-stage-theme",
+      "group": "Hachi's Shop: music",
+      "name": "Last Stage Theme",
+      "desc": "Buy for 150 coins. Unlock: Complete AW2 campaign."
+    },
+    {
+      "id": "shop-music-epilogue",
+      "group": "Hachi's Shop: music",
+      "name": "Epilogue",
+      "desc": "Buy for 150 coins. Unlock: Complete AW campaign."
+    },
+    {
+      "id": "shop-music-final-front",
+      "group": "Hachi's Shop: music",
+      "name": "Final Front!",
+      "desc": "Buy for 150 coins. Unlock: Complete AW2 campaign."
+    },
+    {
+      "id": "shop-music-victory-fanfare",
+      "group": "Hachi's Shop: music",
+      "name": "Victory Fanfare",
+      "desc": "Buy for 150 coins. Unlock: Complete AW2 campaign."
+    },
+    {
+      "id": "shop-music-co-power",
+      "group": "Hachi's Shop: music",
+      "name": "CO Power!",
+      "desc": "Buy for 150 coins. Unlock: The Hunt's End (AW2)."
+    },
+    {
+      "id": "shop-music-super-co-power",
+      "group": "Hachi's Shop: music",
+      "name": "Super CO Power!",
+      "desc": "Buy for 150 coins. Unlock: Great Sea Battle (AW2)."
+    },
+    {
+      "id": "shop-music-black-hole-co-power",
+      "group": "Hachi's Shop: music",
+      "name": "Black Hole CO Power!",
+      "desc": "Buy for 150 coins. Unlock: Factory Blues (AW2)."
+    },
+    {
+      "id": "shop-music-black-hole-super-co-power",
+      "group": "Hachi's Shop: music",
+      "name": "Black Hole Super CO Power!",
+      "desc": "Buy for 150 coins. Unlock: Liberation (AW2)."
+    },
+    {
+      "id": "shop-music-factory-domination",
+      "group": "Hachi's Shop: music",
+      "name": "Factory Domination",
+      "desc": "Buy for 150 coins. Unlock: Liberation (AW2)."
+    },
+    {
+      "id": "shop-music-staff-roll",
+      "group": "Hachi's Shop: music",
+      "name": "Staff Roll",
+      "desc": "Buy for 150 coins. Unlock: Complete AW campaign."
+    },
+    {
+      "id": "shop-music-staff-roll-2",
+      "group": "Hachi's Shop: music",
+      "name": "Staff Roll 2",
+      "desc": "Buy for 150 coins. Unlock: Complete AW2 campaign."
+    },
+    {
+      "id": "shop-music-changing-hands",
+      "group": "Hachi's Shop: music",
+      "name": "Changing Hands",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "shop-music-design-time",
+      "group": "Hachi's Shop: music",
+      "name": "Design Time",
+      "desc": "Buy for 150 coins. Unlock: Tank Ops (AW)."
+    },
+    {
+      "id": "free-music-gallery",
+      "group": "Free unlocks",
+      "name": "Gallery",
+      "desc": "Free unlock. Unlock: Complete Field Training."
+    },
+    {
+      "id": "egg-deleting-data-tutorial",
+      "group": "Easter eggs (optional)",
+      "name": "Deleting-data tutorial",
+      "desc": "Wipes save data; never do it.",
+      "excluded": "Wipes save data (owner decision, 2026-12-17)"
+    },
+    {
+      "id": "egg-secret-design-map",
+      "group": "Easter eggs (optional)",
+      "name": "Secret Design Map",
+      "desc": "In design maps menu hold minus, then press plus to create new map."
+    },
+    {
+      "id": "egg-hachi-alt-costume",
+      "group": "Easter eggs (optional)",
+      "name": "Hachi Alt Costume",
+      "desc": "Purchase every item from the \"Battle Maps\" shop, then re-enter it."
+    },
+    {
+      "id": "egg-view-hachi-s-hints-again",
+      "group": "Easter eggs (optional)",
+      "name": "View Hachi's Hints again",
+      "desc": "Enter \"Battle Maps\" shop when nothing to sell; say yes to chat."
+    },
+    {
+      "id": "egg-unit-placement-messages-1-4",
+      "group": "Easter eggs (optional)",
+      "name": "Unit placement messages 1-4",
+      "desc": "Illegally place a unit in Design Maps 50 / 100 / 150 / 200 times."
+    },
+    {
+      "id": "egg-shop-combat-music-arrangements",
+      "group": "Easter eggs (optional)",
+      "name": "Shop/Combat music arrangements",
+      "desc": "In Gallery press R3 while a song plays."
+    },
+    {
+      "id": "egg-tank-ops-extra-dialogue",
+      "group": "Easter eggs (optional)",
+      "name": "\"Tank Ops\" extra dialogue",
+      "desc": "Win by HQ capture."
+    },
+    {
+      "id": "egg-copter-tactics-extra-dialogue",
+      "group": "Easter eggs (optional)",
+      "name": "\"Copter Tactics\" extra dialogue",
+      "desc": "Win by rout."
+    },
+    {
+      "id": "egg-olaf-s-navy-extra-dialogue",
+      "group": "Easter eggs (optional)",
+      "name": "\"Olaf's Navy\" extra dialogue",
+      "desc": "Win by rout."
+    },
+    {
+      "id": "egg-cleanup-extra-dialogue",
+      "group": "Easter eggs (optional)",
+      "name": "\"Cleanup\" extra dialogue",
+      "desc": "Run out of fuel with every unit in your army."
+    },
+    {
+      "id": "egg-andy-s-time-extra-dialogue",
+      "group": "Easter eggs (optional)",
+      "name": "\"Andy's Time\" extra dialogue",
+      "desc": "Build a Neotank."
+    },
+    {
+      "id": "egg-test-of-time-extra-dialogue",
+      "group": "Easter eggs (optional)",
+      "name": "\"Test of Time\" extra dialogue",
+      "desc": "Win by rout."
+    },
+    {
+      "id": "egg-silo-scramble-extra-dialogue",
+      "group": "Easter eggs (optional)",
+      "name": "\"Silo Scramble\" extra dialogue",
+      "desc": "Win by HQ capture."
+    }
+  ]
 }
