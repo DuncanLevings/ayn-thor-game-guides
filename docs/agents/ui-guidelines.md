@@ -13,6 +13,7 @@ No source reports what a Chromium browser reports on the Deck. The presets assum
 | `deck` (default, **design baseline**) | 1280 × 800 | Installed PWA or browser running full screen (Gaming Mode non-Steam shortcut, a Steam client tab, or a full-screen app window) |
 | `deck-browser` (**floor**) | 1280 × ~712 | Chrome tab with tab strip and address bar visible |
 
+- **Measured 2026-12-17, Desktop Mode at 100% scale:** the installed app window reports **1280 × 722** CSS px, display mode `standalone` (taskbar and title bar take 78 px). Gaming Mode is not measured yet.
 - Everything must work at **1280 × 712 with the largest in-app font setting**. It is a wide screen, so check that text stays at the capped reading width and nothing stretches awkwardly.
 - **On arrival, open Settings → Device info** in both Gaming Mode and Desktop Mode, record the live viewport, DPR and display mode here, replace the provisional rows, and update the presets in `app/src/Preview.tsx`.
 - Browser zoom and Desktop Mode scaling also enlarge text. Layouts must reflow, never clip.
