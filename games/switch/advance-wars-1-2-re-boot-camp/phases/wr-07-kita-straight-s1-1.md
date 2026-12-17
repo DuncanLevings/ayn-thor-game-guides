@@ -28,17 +28,25 @@ Done when: day 1 of Kita Straight starts in Style 1 with Grit.
 
 ::area[Kita Straight, style 1, first half]{ends="you exit the map after day 12"}
 
-:::step{#wr-07-kita-straight-s1-1-first-half kind=story priority=required est=44m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 12" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-07-kita-straight-s1-1-first-half kind=story priority=required est=44m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 12" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Take your side of Kita Straight and build the gunline
 Aim to reach day 12 with every property on your side, a gunline covering the crossings and **at least 20 units built** with no more than one loss.
 
+:::threats
+- His ground units cross to you at bridges, shoals and narrow water.
+- His ships and guns cover the strait; hold **B** on them.
+:::
+
+:::plan
 1. Day 1: read the map. **+** → **Intel** for both sides' properties; note your ports, his ports, and the places where his ground units can cross to you (bridges, shoals, narrow water). Hold **B** on his ships and guns. Build **Infantry** at every base.
 2. Days 2 to 6: capture every city and port on your side, with an **APC** to carry Infantry to the far ones. Keep building Infantry each day: the long map lets Technique build up early.
 3. Days 4 to 8: at each crossing, put a full-HP **Tank** or Infantry on cover in front and **Artillery** and **Rockets** two or three tiles behind. Build a **Battleship** at a port once income allows; with Grit it out-ranges any ship he has.
 4. Shoot whatever comes into range, but leave several of his units damaged rather than dead: you want a big kill turn later.
 5. Join damaged Infantry together so they don't count as lost, and pull back anything his units could finish.
 6. Look for his HQ's approach: a **Lander** route across the strait or a land route through the crossings. Build the Lander by day 12 if the sea route is shorter.
-7. After your units have moved on day 12, stop: **+** → **Options** → **Exit Map**.
+:::
+
+After your units have moved on day 12, stop: **+** → **Options** → **Exit Map**.
 
 Done when: day 12 is over, you've lost at most one unit, and the map is saved with Exit Map.
-:::
+::::

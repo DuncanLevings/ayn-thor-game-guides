@@ -20,9 +20,18 @@ Done when: day 1 of Point Stormy starts in Style 1 with Max.
 
 ::area[Point Stormy, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-08-point-stormy-s1-s-rank kind=collect priority=required est=1h7m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#co-power-and-super-co-power" collects="wr-08-s1" at="Days 1 to the HQ capture, within 17" verify="The plan is from the original Advance Wars (S056); whether this version keeps the same bases, starting units and enemy behaviour on Point Stormy is unchecked beyond the linked playthrough. To be confirmed while playing."}
+::::step{#wr-08-point-stormy-s1-s-rank kind=collect priority=required est=1h7m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#co-power-and-super-co-power" collects="wr-08-s1" at="Days 1 to the HQ capture, within 17" verify="The plan is from the original Advance Wars (S056); whether this version keeps the same bases, starting units and enemy behaviour on Point Stormy is unchecked beyond the linked playthrough. To be confirmed while playing."}
 ### S-rank Point Stormy with Max by day 17
-The plan wins by HQ capture with an Infantry carried by **APC** or **T-Copter**, and builds **30 units or more** so three losses still give full Technique.
+Build **30 units or more** so three losses still give full Technique. The map is won by capturing his HQ.
+
+:::threats
+- His B-Copter hits Infantry that capture in its reach.
+- Olaf's **Blizzard** slows everything but his units about every other turn once the fighting starts.
+- He may build a Battleship.
+:::
+
+:::plan
+Capture with an Infantry carried by **APC** or **T-Copter**.
 
 1. Day 1: an **APC** at your east base and **Infantry** at the north-east and south-east bases. Day 2: carry the south-east Infantry east, walk the other one east, and build **six Infantry**.
 2. Days 3 to 6: shuttle Infantry east with the APC and a second **APC** (built day 3) to the middle base and the cities around it, then on to the southern base. Don't put an Infantry where his B-Copter can hit it while capturing; if the copter comes, build an **Anti-Air** and leave a spare Infantry in its reach as bait.
@@ -33,9 +42,10 @@ The plan wins by HQ capture with an Infantry carried by **APC** or **T-Copter**,
 7. Save **Max Force** (**+** → **Power**) for a turn when the extra move lets your Tanks reach units they otherwise couldn't, ideally the kill turn.
 8. Capture day: destroy at least one in ten of everything he has fielded, build units for Technique, then finish the capture.
 
+::video{url="https://youtu.be/zubd26CM9Rs" title="Point Stormy, style 1 playthrough" length="full map"}
+:::
+
 If the capturer can't start the capture by day 16, or you've lost more units than one per ten built and can't build back above that, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/zubd26CM9Rs" title="Point Stormy, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 17 and the results screen shows S.
-:::
+::::

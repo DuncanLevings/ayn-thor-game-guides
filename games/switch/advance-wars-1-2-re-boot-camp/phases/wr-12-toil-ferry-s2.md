@@ -21,10 +21,16 @@ Done when: day 1 of Toil Ferry starts in Style 2 with Sami.
 
 ::area[Toil Ferry, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-12-toil-ferry-s2-s-rank kind=collect priority=required est=1h3m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-12-s2" at="Days 1 to the HQ capture, within 21"}
+::::step{#wr-12-toil-ferry-s2-s-rank kind=collect priority=required est=1h3m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-12-s2" at="Days 1 to the HQ capture, within 21"}
 ### S-rank Toil Ferry with a Victory March capture
-The plan wins by **HQ capture** and builds **19 units** so two losses still give full Technique.
+Build **19 units or more** so two losses still give full Technique. The map is won by capturing his HQ.
 
+:::threats
+- His power can knock HP off the capturer.
+- He may have aircraft.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** and pick the transport route to his HQ as in Style 1. Build an **Infantry** at every base.
 2. Days 2–5: capture the cities and the port or airport you need; keep building Infantry.
 3. Build the transport and load a full-HP Infantry; add an **Anti-Air** if he flies, and Tanks to hold your side.
@@ -33,9 +39,10 @@ The plan wins by **HQ capture** and builds **19 units** so two losses still give
 6. The turn before the win, damage several of his units without finishing them.
 7. Win day: kill everything in reach first, then capture. Have 19 units built by now.
 
+::video{url="https://youtu.be/ei4gpvKgFjk" title="Toil Ferry, style 2 playthrough" length="full map"}
+:::
+
 If the transport or capturer is lost, you've lost a third unit, or the capture can't start by day 19, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/ei4gpvKgFjk" title="Toil Ferry, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 21 and the results screen shows S.
-:::
+::::

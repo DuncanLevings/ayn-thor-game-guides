@@ -22,16 +22,25 @@ Done when: day 1 of Pay Dirt starts in Style 2 with Max.
 
 ::area[Pay Dirt, style 2, first half]{ends="you exit the map after day 13"}
 
-:::step{#wr-21-pay-dirt-s2-1-first-half kind=story priority=required est=51m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 13" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-21-pay-dirt-s2-1-first-half kind=story priority=required est=51m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 13" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Read the map and win the opening fight
+This half takes your side's cities and wins the opening fight, to the end of day 13. Keep building one unit per base per day: aim for **28 units** across the map.
+
+:::threats
+- He may build copters against your ground units.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** and **Status**: count both sides' properties and find the shortest transport route to his HQ. Build **Infantry** on every base.
-2. Days 2 to 5: take the nearby neutral cities and keep building one unit per base per day: aim for **28 units** across the map.
+2. Days 2 to 5: take the nearby neutral cities.
 3. Build **Tanks**, then **Neotanks** once funds allow, to hold the contested cities; add Anti-Air if he builds copters.
 4. If his HQ is reachable with few defenders, send a Mech by APC behind your front for an HQ capture; otherwise plan a rout.
 5. Fight on cover, let him attack into your Tanks, and join or repair hurt units.
-6. After day 13's moves, press **+** → **Options** → **Exit Map** to stop here.
+:::
+
+After day 13's moves, press **+** → **Options** → **Exit Map** to stop here.
 
 If you've lost two units by day 13, **Yield** and replay.
 
 Done when: day 13 is played with no more than one loss, then you exit the map.
-:::
+::::

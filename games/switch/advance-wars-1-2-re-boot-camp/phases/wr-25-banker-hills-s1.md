@@ -27,10 +27,16 @@ Done when: day 1 of Banker Hills starts in Style 1 with Sami.
 
 ::area[Banker Hills, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-25-banker-hills-s1-s-rank kind=collect priority=required est=1h18m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:03-terrain-and-fog#terrain-and-defence-stars" collects="wr-25-s1" at="Days 1 to the HQ capture, within 21" verify="That the map is mountain-heavy with a single vehicle lane and no airports or ports comes from the Game Boy Advance strategy only. To be confirmed while playing."}
+::::step{#wr-25-banker-hills-s1-s-rank kind=collect priority=required est=1h18m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:03-terrain-and-fog#terrain-and-defence-stars" collects="wr-25-s1" at="Days 1 to the HQ capture, within 21" verify="That the map is mountain-heavy with a single vehicle lane and no airports or ports comes from the Game Boy Advance strategy only. To be confirmed while playing."}
 ### S-rank Banker Hills with Mechs over the mountains
-The win is an **HQ capture** by a Mech or Infantry that walks over the mountains. Build **19 units** or more so two losses still give full Technique.
+The win is an **HQ capture** by a Mech or Infantry that walks over the mountains, after a Power kill turn of at least a tenth of all the units he had. Build **19 units** or more so two losses still give full Technique.
 
+:::threats
+- His vehicles come down the lane towards you.
+- His guns cover the ground around his HQ.
+:::
+
+:::plan
 1. **Day 1:** **+** → **Intel**: find his HQ and the mountain path to it that avoids the vehicle lane. Build Infantry at every base.
 2. **Days 2 to 5:** capture the cities nearest you, building one Infantry or Mech a day per base. Mechs on mountains get the best cover in the game.
 3. **Days 4 to 8:** add a **Recon** to scout the lane, then **Artillery** and **Rockets** behind it. Park one sturdy unit across the lane as a blocker so his vehicles stop there and take your guns' fire.
@@ -38,9 +44,10 @@ The win is an **HQ capture** by a Mech or Infantry that walks over the mountains
 5. **Before the kill turn:** let his units pile into the lane and damage several without finishing them. Fill the meter.
 6. **Capture:** put a full-HP Mech on his HQ. Next day fire **Double Time** (**+** → **Power**), finish every damaged unit in reach (at least a tenth of all he had), then complete the capture.
 
+::video{url="https://youtu.be/CjR7LkGEOQM" title="Banker Hills, style 1 playthrough" length="full map"}
+:::
+
 If two Mechs are lost before reaching his HQ, you lose a third unit, or the capture can't finish by day 21, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/CjR7LkGEOQM" title="Banker Hills, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 21 and the results screen shows S.
-:::
+::::

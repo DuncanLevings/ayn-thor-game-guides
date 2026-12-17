@@ -27,10 +27,16 @@ Done when: day 1 of Ridge Island starts in Style 1 with Sami.
 
 ::area[Ridge Island, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-09-ridge-island-s1-s-rank kind=collect priority=required est=1h8m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-09-s1" at="Days 1 to the HQ capture, within 18"}
+::::step{#wr-09-ridge-island-s1-s-rank kind=collect priority=required est=1h8m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-09-s1" at="Days 1 to the HQ capture, within 18"}
 ### S-rank Ridge Island by taking the HQ with Sami
-The plan wins by **HQ capture** and builds **19 units** so two losses still give full Technique.
+Build **19 units or more** so two losses still give full Technique. The map is won by capturing his HQ.
 
+:::threats
+- His guns cover the road to his HQ; hold **B** on them.
+- His strongest unit goes for the capturer if nothing else is in its way.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** to see both sides' properties and units. Find the shortest road from your bases to his HQ and the base closest to it. Build an **Infantry** at every base.
 2. Days 2–4: capture the cities nearest you with Infantry; keep building Infantry every day you can afford it. Build an **APC** at the base nearest his HQ on day 2 or 3 and load a full-HP Infantry or **Mech**.
 3. Days 3–6: build two or three **Tanks** to screen the APC. Move the screen first, then the APC behind it, ending every turn outside his guns' reach (hold **B** on them).
@@ -39,9 +45,10 @@ The plan wins by **HQ capture** and builds **19 units** so two losses still give
 6. On the turn before the capture ends, damage several of his units without finishing them, and count his total from **Status**: you need 10% of everything he had, rounded up.
 7. Capture day: fire **Double Time** (**+** → **Power**) if it's ready, kill everything you can reach, and finish the capture last. Make sure you've built 19 units by now.
 
+::video{url="https://youtu.be/c0smgSLOxiw" title="Ridge Island, style 1 playthrough" length="full map"}
+:::
+
 If the capturer dies, you've lost a third unit, or the capture can't start by day 16, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/c0smgSLOxiw" title="Ridge Island, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 18 and the results screen shows S.
-:::
+::::

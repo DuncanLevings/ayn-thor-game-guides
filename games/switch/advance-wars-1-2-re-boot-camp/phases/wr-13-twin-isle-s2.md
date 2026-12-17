@@ -21,9 +21,17 @@ Done when: day 1 of Twin Isle starts in Style 2 with Max.
 
 ::area[Twin Isle, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-13-twin-isle-s2-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-13-s2" at="Days 1 to the HQ capture, within 23"}
+::::step{#wr-13-twin-isle-s2-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-13-s2" at="Days 1 to the HQ capture, within 23"}
 ### S-rank Twin Isle with a Max Blast kill turn
-The plan wins the land fight and then takes the HQ, building **28 units** so three losses still give full Technique.
+Build **28 units or more** so three losses still give full Technique. The map is won by capturing her HQ.
+
+:::threats
+- On turns her meter is full, her armour reaches further than normal.
+- She may build copters.
+:::
+
+:::plan
+Win the land fight, then take the HQ with an APC.
 
 1. Day 1: **+** → **Intel** for both armies and hold **B** on her units; check that the layout matches what you found in Style 1. Build an **Infantry** at every base.
 2. Days 2–5: capture your side's cities and the neutral ones on the route towards her. Then build **Tanks** daily, moving up to **Neotanks**, with an **Anti-Air** if she builds copters.
@@ -32,8 +40,9 @@ The plan wins the land fight and then takes the HQ, building **28 units** so thr
 5. Join damaged units, and build a cheap Infantry each day for the unit count.
 6. Around day 13, send an **APC** with a full-HP Infantry to her HQ behind the Tanks and start the capture with a Tank blocking.
 7. The turn before the capture ends, damage several units without finishing them. Capture day: kill first, capture last. Have 28 units built by now.
+:::
 
 If you've lost a fourth unit, or the capture can't start by day 21, **Yield** (**+** → **Options**) and replay.
 
 Done when: the HQ is yours by day 23 and the results screen shows S.
-:::
+::::

@@ -27,21 +27,28 @@ Done when: day 1 of Long Road starts in Style 1 with Max.
 
 ::area[Long Road, style 1]{ends="you take his HQ or rout his army"}
 
-:::step{#wr-22-long-road-s1-s-rank kind=collect priority=required est=1h31m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power" collects="wr-22-s1" at="Days 1 to the HQ capture or rout, within 24"}
+::::step{#wr-22-long-road-s1-s-rank kind=collect priority=required est=1h31m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power" collects="wr-22-s1" at="Days 1 to the HQ capture or rout, within 24"}
 ### S-rank Long Road with a Max Force kill turn
-Win by HQ capture if a transport can reach it, otherwise by rout. Aim for **28 units** so three losses still give full Technique.
+Win by HQ capture if a transport can reach it, otherwise by rout, after a Power kill turn. Aim for **28 units** so three losses still give full Technique. Max's guns are weak and short, so this map is won with direct units.
 
+:::threats
+- His **Tanks** and guns are the threat.
+- He may send copters.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** and **Status**: count both sides' properties, find the neutral cities nearest you, and find the shortest transport route to his HQ. Build **Infantry** on every base.
 2. Days 2 to 5: capture the nearby cities and keep building one unit per base per day while funds allow.
-3. Build **Tanks** to hold the road; add an Anti-Air if he sends copters. Skip Artillery and Rockets: Max's guns are weak and short.
-4. Fight on forests and cities and let him attack into your Tanks. His Tanks and guns are the threat: kill guns first when you can reach them.
+3. Build **Tanks** to hold the road; add an Anti-Air if he sends copters. Skip Artillery and Rockets.
+4. Fight on forests and cities and let him attack into your Tanks. Kill his guns first when you can reach them.
 5. If his HQ is reachable with few defenders, send a Mech in an APC behind your front.
 6. Leave several of his units damaged, check his total in **Status** so you know what 10% is, then fire **Max Force** (**+** → **Power**) and kill as many as you can in one turn.
 7. Finish: capture his HQ or kill his last units, before day 24. Join or repair hurt units all the way.
 
+::video{url="https://youtu.be/gtzBiTvDgD8" title="Long Road, style 1 playthrough" length="full map"}
+:::
+
 If losses reach three before 28 units are built, or the win can't come by day 24, **Yield** and replay.
 
-::video{url="https://youtu.be/gtzBiTvDgD8" title="Long Road, style 1 playthrough" length="full map"}
-
 Done when: his HQ is yours or his army is gone by day 24 and the results screen shows S.
-:::
+::::

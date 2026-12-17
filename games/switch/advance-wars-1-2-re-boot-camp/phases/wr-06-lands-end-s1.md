@@ -20,9 +20,19 @@ Done when: day 1 of Land's End starts in Style 1 with Sami.
 
 ::area[Land's End, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-06-lands-end-s1-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#co-power-and-super-co-power" collects="wr-06-s1" at="Days 1 to the HQ capture, within 18" verify="The plan is from the original Advance Wars (S056); whether this version keeps the same bases, starting units and enemy behaviour on Land's End is unchecked beyond the linked playthrough. To be confirmed while playing."}
+::::step{#wr-06-lands-end-s1-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#co-power-and-super-co-power" collects="wr-06-s1" at="Days 1 to the HQ capture, within 18" verify="The plan is from the original Advance Wars (S056); whether this version keeps the same bases, starting units and enemy behaviour on Land's End is unchecked beyond the linked playthrough. To be confirmed while playing."}
 ### S-rank Land's End with a T-Copter drop on the HQ
-The plan builds **30 units or more** (three losses still give full Technique) and captures with an Infantry flown in by **T-Copter**. Against Olaf, hold back damage until the drop so his Blizzard isn't ready to slow the T-Copter.
+Build **30 units or more** (three losses still give full Technique). The map is won by capturing his HQ. Against Olaf, hold back damage until the drop so his Blizzard isn't ready to slow the T-Copter.
+
+:::threats
+- His first B-Copter can shoot down the T-Copter; more B-Copters pick at your Infantry near your HQ.
+- He drops Infantry beside your HQ.
+- His Medium Tank or Tank may come forward; his Rockets may stay home guarding the HQ.
+- Olaf's **Blizzard** slows everything but his units, your T-Copter included.
+:::
+
+:::plan
+Capture with an Infantry flown in by **T-Copter**.
 
 1. Day 1: **Infantry** at the north, west and south bases and an **APC** at the east base.
 2. Days 2 to 5: leapfrog Infantry west with the APC: each turn, carry one forward, drop it, and return for the next. Capture the cities on the way, the base by the water and the **airport**. Build an **Artillery** at the north base on days 2 and 3, then an **Anti-Air**, and Infantry at the other bases each day.
@@ -33,9 +43,10 @@ The plan builds **30 units or more** (three losses still give full Technique) an
 7. Drop the Infantry next to his HQ. Next turn fire **Double Time** (**+** → **Power**), kill every B-Copter in reach and start the capture; build Infantry at every base. Make sure nothing of yours can be killed in his turn.
 8. Capture day: destroy at least one in ten of everything he has fielded, build Infantry at every base, then finish the capture.
 
+::video{url="https://youtu.be/OOApoP6lLMU" title="Land's End, style 1 playthrough" length="full map"}
+:::
+
 If the T-Copter is shot down, the capture can't start by day 17, or you've lost three units with fewer than 28 built, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/OOApoP6lLMU" title="Land's End, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 18 and the results screen shows S.
-:::
+::::

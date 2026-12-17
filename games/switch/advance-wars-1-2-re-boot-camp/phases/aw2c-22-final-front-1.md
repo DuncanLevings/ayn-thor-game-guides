@@ -37,9 +37,11 @@ The campaign's last map: three of your armies against Sturm, and a Deathray to d
 5. Colin builds a few units to keep his area secure, then saves for **Bombers** from his airports. Fire **Gold Rush** (**+** → **Power**) when ready: funds × 1.5. Keep the Bombers south, out of cannon and Missile reach, until part 2.
 6. End every turn spread out, so one Meteor Strike only catches a few units. Kill or bomb any Missile that shows up.
 7. After the Deathray fires for the first time, play out that day. At the start of your next day, before moving anything, **+** → **Options** → **Exit Map**. It autosaves the battle; carry on in part 2.
+:::
+
+**Stopping:** after the Deathray fires for the first time, play out that day. At the start of your next day, before moving anything, **+** → **Options** → **Exit Map**.
 
 If a turn goes badly, **+** → **Options** → **Reset Turn**. If the map is lost, pick **Final Front** again from the mission list.
-:::
 
 Done when: the Deathray has fired once, Colin has at least one Bomber ready, and you've left the map with Exit Map.
 ::::

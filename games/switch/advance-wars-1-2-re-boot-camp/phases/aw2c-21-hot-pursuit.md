@@ -37,9 +37,9 @@ The first of Black Hole's two maps: three of your armies side by side, and three
 6. With all three fronts stable, build **Rockets** with Grit (range 3–6) and move them up. Destroy the mini-cannons in the way from outside their reach. Rockets fire over pipelines, so you don't need to break any seam.
 7. The cannons always shoot the healthiest unit in reach, so lead with full-HP Medium Tanks as decoys and bring the Rockets up behind them. Then hit the cannons with Rockets, Artillery and Eagle's Bombers.
 8. Save Grit's **Super Snipe** (**+** → **Super**, +3 range) for the final strike, and let Grit land the last hit on the last cannon: the army that finishes the map is the one scored.
+:::
 
 If a turn goes badly, **+** → **Options** → **Reset Turn**. If the map is lost, pick **Hot Pursuit** again from the mission list; switch it to Casual if it stops you completely, as no rank is needed on this pass.
-:::
 
 Done when: all three Black Cannons are destroyed. Clearing it puts the Black Hole National Anthem and the maps The Ring, Strong Land, Wyrm's Eye and Heartland on sale in Hachi's Shop.
 ::::

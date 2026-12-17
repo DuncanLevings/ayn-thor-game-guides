@@ -21,10 +21,15 @@ Done when: day 1 of Bounty River starts in Style 2 with Grit.
 
 ::area[Bounty River, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-11-bounty-river-s2-s-rank kind=collect priority=required est=1h27m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-11-s2" at="Days 1 to the HQ capture, within 35"}
+::::step{#wr-11-bounty-river-s2-s-rank kind=collect priority=required est=1h27m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-11-s2" at="Days 1 to the HQ capture, within 35"}
 ### S-rank Bounty River with Battleships and an APC
-The plan wins by **HQ capture** and builds **28 units** so three losses still give full Technique.
+Build **28 units or more** so three losses still give full Technique. The map is won by capturing the enemy HQ.
 
+:::threats
+- Enemy Submarines, Battleships, Landers and guns hold the coast; park ships where the Submarines and Battleships can't reach them in one move.
+:::
+
+:::plan
 1. Days 1–9: as in Style 1, build 3 Infantry a day, capture your side and the port, send two **Landers** to the outlying cities, and build two **Rockets** for the river.
 2. Days 8–12: from your port, build a **Battleship** whenever you can afford one, aiming for four. Park them where they hit her coast but her Submarines and Battleships can't reach them in one move.
 3. Days 10–14: Rockets and Battleships sink her Submarines and Landers and hit her guns. Fire **Snipe Attack** (**+** → **Power**) when it clears her beach defences.
@@ -33,9 +38,10 @@ The plan wins by **HQ capture** and builds **28 units** so three losses still gi
 6. From about five days before the win, build cheap units every day until you've built 28.
 7. The turn before the capture ends, damage several of his units without finishing them. Capture day: fire **Super Snipe** (**+** → **Super**) if charged, kill everything in reach, then finish the capture.
 
+::video{url="https://youtu.be/3ZSqE26MqD8" title="Bounty River, style 2 playthrough" length="full map"}
+:::
+
 If the APC or capturer is lost with no replacement in reach, or you've lost a fourth unit, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/3ZSqE26MqD8" title="Bounty River, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 35 and the results screen shows S.
-:::
+::::

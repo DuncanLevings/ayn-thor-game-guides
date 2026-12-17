@@ -21,10 +21,16 @@ Done when: day 1 of Ridge Island starts in Style 2 with Sami.
 
 ::area[Ridge Island, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-09-ridge-island-s2-s-rank kind=collect priority=required est=56m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-09-s2" at="Days 1 to the HQ capture, within 18"}
+::::step{#wr-09-ridge-island-s2-s-rank kind=collect priority=required est=56m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-09-s2" at="Days 1 to the HQ capture, within 18"}
 ### S-rank Ridge Island with a Victory March capture
-The plan wins by **HQ capture** and builds **19 units** so two losses still give full Technique.
+Build **19 units or more** so two losses still give full Technique. The map is won by capturing his HQ.
 
+:::threats
+- Long-range guns cover the approach to his HQ; hold **B** on each one before moving.
+- His strongest unit goes for the capturer if nothing else is in its way.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** for both armies, then pick the APC route to his HQ as in Style 1. Build an **Infantry** at every base.
 2. Days 2–4: capture nearby cities and keep building Infantry. Build an **APC** at the base nearest his HQ and load a full-HP Infantry.
 3. Days 3–6: build **Tanks** to screen the APC. Against long-range guns, close in on them with Tanks in one move rather than stopping one tile short inside their reach.
@@ -33,9 +39,10 @@ The plan wins by **HQ capture** and builds **19 units** so two losses still give
 6. The turn before the win, damage several of his units without finishing them; check **Status** for 10% of his total, rounded up.
 7. Win day: kill everything in reach first, then capture. Have 19 units built by now.
 
+::video{url="https://youtu.be/Xel6KmGVZFI" title="Ridge Island, style 2 playthrough" length="full map"}
+:::
+
 If the capturer dies, you've lost a third unit, or the capture can't start by day 16, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/Xel6KmGVZFI" title="Ridge Island, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 18 and the results screen shows S.
-:::
+::::

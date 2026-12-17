@@ -33,9 +33,9 @@ Resume Final Front and push Grit's Artillery, with Max's Medium Tanks alongside,
 5. Grit's Power turn, around days 18–20: weaken his front line the day before, then fire **Super Snipe** (**+** → **Super**, +3 range) and destroy as many units as the volley allows. Check Sturm's unit total on **+** → **Status**: a tenth of it must fall in that one turn.
 6. Days 20–21: spread out again for the Deathray's day-21 shot and that day's Meteor Strike, and stay outside the mini-cannons' reach.
 7. Days 22–25: Max's Medium Tanks and Grit's Artillery shell the Deathray. Leave its last chunk to Grit, build Infantry with every army's spare funds, then land Grit's final hit.
+:::
 
 If Grit's Artillery can't reach the Deathray by day 23, **Yield** and replay part 1. A finish a day or two late costs only about 1.3 Speed a day, so carry on if Power and Technique are still full.
-:::
 
 Done when: the Deathray falls to Grit's army by day 25 and the results screen shows S. Clearing the Challenge campaign also earns the **AW2 Campaign Gold** medal and unlocks **Reward Artwork 4** in the Gallery.
 ::::

@@ -28,21 +28,28 @@ Done when: day 1 of Missile Plains starts in Style 1 with Sami.
 
 ::area[Missile Plains, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-26-missile-plains-s1-s-rank kind=collect priority=required est=1h8m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power,hb:04-commanders#co-power-and-super-co-power" collects="wr-26-s1" at="Days 1 to the HQ capture, within 18" verify="What this map holds under Advance Wars rules is unknown: the original was a Black Hole Rising map with missile silos and enemy Neotanks, and no source says what replaces them in Style 1. To be confirmed while playing."}
+::::step{#wr-26-missile-plains-s1-s-rank kind=collect priority=required est=1h8m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power,hb:04-commanders#co-power-and-super-co-power" collects="wr-26-s1" at="Days 1 to the HQ capture, within 18" verify="What this map holds under Advance Wars rules is unknown: the original was a Black Hole Rising map with missile silos and enemy Neotanks, and no source says what replaces them in Style 1. To be confirmed while playing."}
 ### S-rank Missile Plains with a kill turn before the capture
-The win is an **HQ capture**, but Power needs a tenth of his whole army destroyed in one turn first. Build **19 units** or more so two losses still give full Technique.
+The win is an **HQ capture**, but Power needs a tenth of his whole army destroyed in one turn first: on day 1, count his units with **+** → **Intel** (a tenth of that, rounded up, is your kill target). Build **19 units** or more so two losses still give full Technique. Keep units at least 3 tiles apart once his meter is near full.
 
-1. **Day 1:** **+** → **Intel**: count his units (a tenth of that, rounded up, is your kill target) and find the shortest path to his HQ. Build Infantry at every base.
-2. **Days 2 to 5:** capture the cities near you with Infantry, building one Infantry a day per base. Keep units at least 3 tiles apart once his meter is near full.
+:::threats
+- His heaviest units attack your line.
+- His power, once his meter is near full: keep your units spread.
+:::
+
+:::plan
+1. **Day 1:** find the shortest path to his HQ. Build Infantry at every base.
+2. **Days 2 to 5:** capture the cities near you with Infantry, building one Infantry a day per base.
 3. **Days 4 to 8:** build **Rockets** and **Artillery** behind a line of Infantry and Mechs on cities or woods. Let him attack that line: the damage he deals fills Sami's meter fast.
 4. **Wear him down:** hit his heaviest units with your guns until they're at a few HP, and leave them alive. Join hurt Infantry into others rather than lose them.
 5. **The capture team:** an **APC** with a full-HP Infantry, or two Mechs, works towards his HQ along the edge of the fight.
 6. **Kill turn:** once you can reach the target, fire **Double Time** (**+** → **Power**) and finish every damaged unit in reach. Put the capturer on his HQ the same day if it can get there.
 7. **Capture:** finish the capture the next day, killing what you can first.
 
+::video{url="https://youtu.be/DCnbBfgwjXs" title="Missile Plains, style 1 playthrough" length="full map"}
+:::
+
 If the kill turn falls short of a tenth of his units, you lose a third unit, or the capture can't finish by day 18, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/DCnbBfgwjXs" title="Missile Plains, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 18 and the results screen shows S.
-:::
+::::

@@ -27,9 +27,17 @@ Done when: day 1 of Twin Isle starts in Style 1 with Max.
 
 ::area[Twin Isle, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-13-twin-isle-s1-s-rank kind=collect priority=required est=1h27m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-13-s1" at="Days 1 to the HQ capture, within 23"}
+::::step{#wr-13-twin-isle-s1-s-rank kind=collect priority=required est=1h27m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-13-s1" at="Days 1 to the HQ capture, within 23"}
 ### S-rank Twin Isle with Max and an APC on his HQ
-The plan wins the land fight and then takes the HQ, building **28 units** so three losses still give full Technique.
+Build **28 units or more** so three losses still give full Technique. The map is won by capturing his HQ.
+
+:::threats
+- His guns cover the land routes; hold **B** on them.
+- He may build copters.
+:::
+
+:::plan
+Win the land fight, then take the HQ with an APC.
 
 1. Day 1, before moving anything: **+** → **Intel** for both armies' properties and units. Scroll the whole map and find the land routes between your half and his (the original had no ports or airports, so the armies meet by land), the neutral cities near you, and the road to his HQ. Hold **B** on his guns. Build an **Infantry** at every base.
 2. Days 2–5: capture every city on your side and the neutral ones on the route towards him. Then build **Tanks** daily, with an **Anti-Air** if he builds copters.
@@ -38,8 +46,9 @@ The plan wins the land fight and then takes the HQ, building **28 units** so thr
 5. Join damaged units, and build a cheap Infantry each day for the unit count.
 6. Around day 13, send an **APC** with a full-HP Infantry along the road to his HQ behind the Tanks and start the capture with a Tank blocking his best attacker.
 7. The turn before the capture ends, damage several of his units without finishing them. Capture day: kill them all first, then capture. Have 28 units built by now.
+:::
 
 If you've lost a fourth unit, or the capture can't start by day 21, **Yield** (**+** → **Options**) and replay. Note what you learned of the layout before the retry.
 
 Done when: the HQ is yours by day 23 and the results screen shows S.
-:::
+::::

@@ -27,16 +27,24 @@ Done when: day 1 of Strong Land starts in Style 1 with Sami.
 
 ::area[Strong Land, style 1, first half]{ends="you exit the map on day 15"}
 
-:::step{#wr-30-strong-land-s1-1-first-half kind=story priority=required est=1h10m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:03-terrain-and-fog#black-hole-structures" at="Days 1 to 15" verify="The layout (an enemy HQ a few days' walk from yours, pipes with seams between the armies) comes from the Game Boy Advance strategy only. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-30-strong-land-s1-1-first-half kind=story priority=required est=1h10m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:03-terrain-and-fog#black-hole-structures" at="Days 1 to 15" verify="The layout (an enemy HQ a few days' walk from yours, pipes with seams between the armies) comes from the Game Boy Advance strategy only. Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Play Strong Land to day 15, then exit the map
 Aim for **28 units** or more by the end so three losses still give full Technique; join spare Infantry near the 50-unit cap.
 
+:::threats
+- The second army sits behind the pipe seam into the middle: hold **B** on its units before stepping through.
+- Once the seam is open, its units come through the breach.
+:::
+
+:::plan
 1. **Day 1:** **+** → **Intel**: find all three HQs, the pipes and their seams, and which HQ is nearest. Build **2 Infantry**.
 2. **Days 2 to 3:** start capturing the nearest base and cities; build 2 more Infantry each day. Send the lead Infantry towards the nearest HQ.
 3. **Days 4 to 6:** start the capture of the nearest HQ with an Infantry at full HP (Sami takes it in two days), killing its weak units with your other Infantry. Build **Artillery** at your bases. In the original that army's cities became yours when its HQ fell, so don't waste units stopping its captures.
-4. **Days 6 to 9:** use the captured bases for **Rockets** and Artillery. Break the pipe seam into the middle with guns and Infantry; hold **B** on the second army's units before stepping through.
+4. **Days 6 to 9:** use the captured bases for **Rockets** and Artillery. Break the pipe seam into the middle with guns and Infantry.
 5. **Days 9 to 15:** block the breach with an **APC** or a sturdy unit and fire on whatever comes through. Damage the second army's units without finishing them. Keep building Infantry and Rockets from the captured bases.
-6. **Day 15:** after your moves, **+** → **Options** → **Exit Map**.
+:::
+
+**Day 15:** after your moves, **+** → **Options** → **Exit Map**.
 
 Done when: day 15 ends with the first HQ yours, the seam open, no more than three units lost, and the map exited.
-:::
+::::

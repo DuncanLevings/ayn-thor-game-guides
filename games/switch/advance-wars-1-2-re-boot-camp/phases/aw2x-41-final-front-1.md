@@ -37,9 +37,11 @@ The last Challenge map, on a new layout where a straight Bomber run at the Death
 6. Day 7: hold **B** on the Deathray first and keep Grit's units off its line. Grit destroys the western Black Cannon and the western mini-cannon. Max advances with his Medium Tank and Tanks.
 7. Days 8–10: Grit shoots down the incoming Bomber, then moves his guns north, building 2 or more Artillery a day. Fire Drake's **Squall** (**+** → **Power**) at the first chance: it halves the navy's fuel and sends ships and aircraft back to refuel. Max pushes towards Sturm's next base. Before each end of turn, keep no more than five of Grit's Artillery and Anti-Airs inside any one diamond, and let Drake's group be the densest target.
 8. Play out day 10. At the start of day 11, before moving anything, **+** → **Options** → **Exit Map**.
+:::
+
+**Stopping:** play out day 10. At the start of day 11, before moving anything, **+** → **Options** → **Exit Map**.
 
 If the eastern Black Cannon still stands at the end of day 6 or the western one at the end of day 8, or Grit has lost more than one unit, **Yield** (**+** → **Options** → **Yield**) and replay from the mission list.
-:::
 
 Done when: both Black Cannons are destroyed, Grit's army is intact, and you've left the map with Exit Map at the start of day 11.
 ::::

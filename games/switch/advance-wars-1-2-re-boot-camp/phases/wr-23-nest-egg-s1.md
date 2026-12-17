@@ -27,21 +27,27 @@ Done when: day 1 of Nest Egg starts in Style 1 with Max.
 
 ::area[Nest Egg, style 1]{ends="you take his HQ or rout his army"}
 
-:::step{#wr-23-nest-egg-s1-s-rank kind=collect priority=required est=1h13m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power" collects="wr-23-s1" at="Days 1 to the HQ capture or rout, within 20"}
+::::step{#wr-23-nest-egg-s1-s-rank kind=collect priority=required est=1h13m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power" collects="wr-23-s1" at="Days 1 to the HQ capture or rout, within 20"}
 ### S-rank Nest Egg with a Max Force kill turn
-Win by HQ capture if a transport can reach it, otherwise by rout. Aim for **19 units** so two losses still give full Technique; build more if funds allow.
+Win by HQ capture if a transport can reach it, otherwise by rout, after a Power kill turn. With 20 days, an HQ capture is the safest finish. Aim for **19 units** so two losses still give full Technique; build more if funds allow. Max's guns are weak and short, so this map is won with direct units.
 
+:::threats
+- His **copters** are what threatens your Tanks.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** and **Status**: count both sides' properties, find the neutral cities nearest you, and find the shortest transport route to his HQ. Build **Infantry** on every base.
 2. Days 2 to 4: capture the nearby cities and keep every base building while funds allow.
-3. Build **Anti-Air** as soon as he shows copters, and **Tanks** for the ground. Skip Artillery and Rockets: Max's guns are weak and short.
-4. If his HQ is reachable with few defenders, send a Mech in an APC behind your front: with 20 days, an HQ capture is the safest finish.
-5. Fight on forests and cities and let him attack into you. Kill his copters first; they're what threatens your Tanks.
+3. Build **Anti-Air** as soon as he shows copters, and **Tanks** for the ground. Skip Artillery and Rockets.
+4. If his HQ is reachable with few defenders, send a Mech in an APC behind your front.
+5. Fight on forests and cities and let him attack into you. Kill his copters first.
 6. Leave several of his units damaged, check his total in **Status** so you know what 10% is, then fire **Max Force** (**+** → **Power**) and kill as many as you can in one turn.
 7. Finish: capture his HQ or kill his last units, before day 20. Join or repair hurt units all the way.
 
+::video{url="https://youtu.be/qAGGXPHxFwM" title="Nest Egg, style 1 playthrough" length="full map"}
+:::
+
 If you've lost three units, or the win can't come by day 20, **Yield** and replay.
 
-::video{url="https://youtu.be/qAGGXPHxFwM" title="Nest Egg, style 1 playthrough" length="full map"}
-
 Done when: his HQ is yours or his army is gone by day 20 and the results screen shows S.
-:::
+::::

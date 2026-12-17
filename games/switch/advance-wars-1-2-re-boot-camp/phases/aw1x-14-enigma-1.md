@@ -35,9 +35,11 @@ Enigma! now has fog and a 22-day limit. This half plays the first eight days: br
 6. Days 5–8: put most of the army on the south-central base and build a **Medium Tank** or **Tank** there every day, with 1–2 Anti-Air following the road. Walk a T-Copter or Infantry next to forests ahead of the column to reveal hidden units. Capture the second middle city and the south-west cities.
 7. Join two damaged Tanks rather than leave one to die: every loss counts against Technique on a map this long.
 8. End of day 8: finish your moves, then **+** → **Options** → **Exit Map** to stop. Part 2 resumes from here.
+:::
+
+**Stopping:** at the end of day 8, finish your moves, then **+** → **Options** → **Exit Map**. Part 2 resumes from here.
 
 If you lose more than two units by day 8, or the air force isn't down by day 3, **Yield** and replay from the mission list. Never use Exit Map as a retry.
-:::
 
 Done when: day 8 ends with Sturm's air force and Submarines gone, the south-central base building tanks, and the map exited.
 ::::

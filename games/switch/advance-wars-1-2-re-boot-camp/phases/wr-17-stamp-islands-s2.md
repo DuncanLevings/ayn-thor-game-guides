@@ -22,21 +22,28 @@ Done when: day 1 of Stamp Islands starts in Style 2 with Eagle.
 
 ::area[Stamp Islands, style 2]{ends="you take the second enemy HQ"}
 
-:::step{#wr-17-stamp-islands-s2-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:04-commanders#black-hole-rising-powers" collects="wr-17-s2" at="Days 1 to the second HQ capture, within 23" verify="That taking an enemy HQ on a multi-army map removes that army and hands you all its properties comes from a guide to the original game (S056); it hasn't been checked for this version. To be confirmed while playing."}
+::::step{#wr-17-stamp-islands-s2-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:04-commanders#black-hole-rising-powers" collects="wr-17-s2" at="Days 1 to the second HQ capture, within 23" verify="That taking an enemy HQ on a multi-army map removes that army and hands you all its properties comes from a guide to the original game (S056); it hasn't been checked for this version. To be confirmed while playing."}
 ### S-rank Stamp Islands, style 2, by two HQ captures
-Win by two HQ captures, the first by a T-Copter Infantry. Build towards **19 units** so two losses still give full Technique.
+Win by two HQ captures, the second after a Power kill turn. Build towards **19 units** so two losses still give full Technique. Count both armies' units for the 10%, to be safe.
 
+:::threats
+- If one enemy is **Eagle**, expect a strong air force.
+- Enemy units near the first HQ go for your capturer.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel**. Pick the first target: the HQ a T-Copter reaches soonest. If one enemy fields a strong air force (an enemy Eagle), take him first; if both are close, leave the weaker air force for last.
 2. Days 1 to 3: build a **T-Copter** and an **Infantry**, then **Fighters** and **Bombers**. Fill free bases with Infantry each day.
 3. Let the first enemy capture neutrals; they turn yours when his HQ falls.
 4. Drop the Infantry next to his HQ; the next day it starts the capture, guarded by your aircraft.
 5. Build from the new airports and send a second loaded T-Copter towards the other HQ.
-6. Kill turn: damage several of his units over two days, then on one turn attack with everything, fire **Lightning Strike** (**+** → **Super**) and attack again. Count both armies' units for the 10%, to be safe.
+6. Kill turn: damage several of his units over two days, then on one turn attack with everything, fire **Lightning Strike** (**+** → **Super**) and attack again.
 7. Capture the second HQ once the kill turn is done, before day 23.
+
+::video{url="https://youtu.be/982wjDfJ1Mc" title="Stamp Islands, style 2 playthrough" length="full map"}
+:::
 
 If you've lost three units, or the second HQ can't fall by day 23, **Yield** and replay.
 
-::video{url="https://youtu.be/982wjDfJ1Mc" title="Stamp Islands, style 2 playthrough" length="full map"}
-
 Done when: the second enemy HQ is yours by day 23 and the results screen shows S.
-:::
+::::

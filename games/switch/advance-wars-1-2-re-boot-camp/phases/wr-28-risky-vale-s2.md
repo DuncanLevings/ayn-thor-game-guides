@@ -21,20 +21,27 @@ Done when: day 1 of Risky Vale starts in Style 2 with Sami.
 
 ::area[Risky Vale, style 2]{ends="you take the second enemy HQ"}
 
-:::step{#wr-28-risky-vale-s2-s-rank kind=collect priority=required est=1h3m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power,hb:04-commanders#black-hole-rising-powers" collects="wr-28-s2" at="Days 1 to the second HQ capture, within 21"}
+::::step{#wr-28-risky-vale-s2-s-rank kind=collect priority=required est=1h3m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power,hb:04-commanders#black-hole-rising-powers" collects="wr-28-s2" at="Days 1 to the second HQ capture, within 21"}
 ### S-rank Risky Vale with Victory March on the second HQ
-The win is **two HQ captures**, nearer army first. Build **19 units** or more so two losses still give full Technique.
+The win is **two HQ captures**, nearer army first, the second after a Power kill turn of a tenth of every unit both armies had, rounded up. Build **19 units** or more so two losses still give full Technique.
 
+:::threats
+- The second army attacks your line while you take the first HQ.
+- Its guns cover the ground around its HQ.
+:::
+
+:::plan
 1. **Day 1:** **+** → **Intel**: find both HQs and the shortest APC route to each. Build Infantry at every base.
 2. **Days 2 to 5:** capture near cities, one Infantry a day per base, and build an **APC** and a **Mech** for it.
 3. **The line:** **Artillery** and **Rockets** behind foot soldiers on cover, facing the army you'll take second. Let it attack so your meter fills.
 4. **First HQ:** APC to the nearer HQ behind a blocker; Mech or full-HP Infantry on it; capture over two days.
 5. **Second HQ:** walk foot soldiers to no more than 5 tiles from it, out of reach of its guns, and damage its units without finishing them.
-6. **Kill and capture:** fire **Victory March**, finish every damaged unit in reach with your other units (a tenth of every unit both armies had, rounded up), then put a foot soldier on the HQ and capture in one turn.
+6. **Kill and capture:** fire **Victory March**, finish every damaged unit in reach with your other units, then put a foot soldier on the HQ and capture in one turn.
+
+::video{url="https://youtu.be/Vf6Ny-QcFPk" title="Risky Vale, style 2 playthrough" length="full map"}
+:::
 
 If a capturer dies on the way to the first HQ, you lose a third unit, or the second capture can't happen by day 21, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/Vf6Ny-QcFPk" title="Risky Vale, style 2 playthrough" length="full map"}
-
 Done when: both HQs are yours by day 21 and the results screen shows S.
-:::
+::::

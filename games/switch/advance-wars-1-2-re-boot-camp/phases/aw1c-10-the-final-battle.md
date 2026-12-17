@@ -46,9 +46,9 @@ Done when: Kanbei (or Eagle) shows as bought in the shop, or you've confirmed yo
 5. Day 4 onwards: build Tanks, Anti-Air and Infantry every day. Capture cities, bases and his airport as you reach them, and park units on his bases and airport to stop him building there.
 6. Kill Bombers, Medium Tanks and Artillery first, then mop up the rest and cross the river.
 7. Finish by capturing his HQ with Infantry or a Mech, or by destroying everything he has left.
+:::
 
 If a turn goes badly, **+** → **Options** → **Reset Turn**. If the map is lost, pick **The Final Battle!** again from the mission list. If it stops you completely, switch it to Casual: no rank is needed on this pass.
-:::
 
 Done when: Sturm's HQ is yours or his army is gone and the ending plays. This earns the AW Campaign Bronze medal and Bonus Artwork 1, and puts **Clone Andy** (900 coins), the **CO Dossier** (300), the **Challenge Campaign** (1 coin), Sturm's Theme and the ending tracks on sale. **Free Play** opens, and every mission you skipped (Max's branch and the other versions of missions 18 to 21) appears on the mission list.
 ::::

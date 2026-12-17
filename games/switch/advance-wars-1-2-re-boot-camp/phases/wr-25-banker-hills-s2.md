@@ -21,10 +21,16 @@ Done when: day 1 of Banker Hills starts in Style 2 with Sami.
 
 ::area[Banker Hills, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-25-banker-hills-s2-s-rank kind=collect priority=required est=1h3m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:03-terrain-and-fog#black-hole-structures,hb:04-commanders#black-hole-rising-powers" collects="wr-25-s2" at="Days 1 to the HQ capture, within 21" verify="The mountain layout, the single vehicle lane and the silos on the left come from the Game Boy Advance strategy only. To be confirmed while playing."}
+::::step{#wr-25-banker-hills-s2-s-rank kind=collect priority=required est=1h3m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:03-terrain-and-fog#black-hole-structures,hb:04-commanders#black-hole-rising-powers" collects="wr-25-s2" at="Days 1 to the HQ capture, within 21" verify="The mountain layout, the single vehicle lane and the silos on the left come from the Game Boy Advance strategy only. To be confirmed while playing."}
 ### S-rank Banker Hills with silos and Victory March
-The win is an **HQ capture**. Build **19 units** or more so two losses still give full Technique.
+The win is an **HQ capture**, after a Power kill turn of at least a tenth of all the units he had. Build **19 units** or more so two losses still give full Technique.
 
+:::threats
+- His vehicles come down the lane towards you.
+- His guns cover the ground around his HQ.
+:::
+
+:::plan
 1. **Day 1:** **+** → **Intel**: find his HQ, the mountain path to it and the missile silos. Build Infantry at every base.
 2. **Days 2 to 5:** capture nearby cities and walk an Infantry onto each silo. Keep building Infantry and Mechs.
 3. **Days 4 to 8:** a **Recon**, then **Artillery** and **Rockets** behind a blocker on the vehicle lane.
@@ -32,9 +38,10 @@ The win is an **HQ capture**. Build **19 units** or more so two losses still giv
 5. **The approach:** two or three Mechs over the mountains towards his HQ, out of reach of his guns, with Infantry behind to join into a hurt Mech. Take damage on your blocker so the meter fills.
 6. **Kill and capture:** with **Victory March** ready and a Mech no more than 4 tiles from his HQ (Victory March adds 2 to its move), fire it, finish every damaged unit in reach with your other units (at least a tenth of all he had), then move the Mech onto his HQ and capture in one turn.
 
+::video{url="https://youtu.be/CkfwujMfuPY" title="Banker Hills, style 2 playthrough" length="full map"}
+:::
+
 If two Mechs are lost before reaching his HQ, you lose a third unit, or the capture can't finish by day 21, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/CkfwujMfuPY" title="Banker Hills, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 21 and the results screen shows S.
-:::
+::::

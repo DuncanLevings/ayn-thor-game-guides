@@ -20,9 +20,17 @@ Done when: day 1 of Duo Falls starts in Style 1 with Sami.
 
 ::area[Duo Falls, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-03-duo-falls-s1-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#picking-a-co-for-an-s-rank" collects="wr-03-s1" at="Days 1 to the HQ capture, within 18"}
+::::step{#wr-03-duo-falls-s1-s-rank kind=collect priority=required est=1h11m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#picking-a-co-for-an-s-rank" collects="wr-03-s1" at="Days 1 to the HQ capture, within 18"}
 ### S-rank Duo Falls with a T-Copter HQ drop
-The plan holds his army on your side while a **T-Copter** carries an Infantry to his HQ. Build **28 units or more** so three losses still give full Technique.
+Build **28 units or more** so three losses still give full Technique. The map is won by capturing his HQ.
+
+:::threats
+- His Anti-Air and Fighters cover his HQ and the flight to it.
+- His copters show up early, and on an air map he can fly a capturer at your HQ too.
+:::
+
+:::plan
+Hold his army on your side while a **T-Copter** carries an Infantry to his HQ.
 
 1. Day 1: read the map. **+** → **Intel** for both sides' properties; find your nearest airport (owned or neutral) and the shortest flight to his HQ. Hold **B** on his Anti-Air and Fighters to see what covers his HQ. Build **Infantry** at every base.
 2. Days 2 to 5: capture the nearest cities and the closest airport first, using an **APC** to reach the far ones. Keep building Infantry each day.
@@ -32,9 +40,10 @@ The plan holds his army on your side while a **T-Copter** carries an Infantry to
 6. The day the Infantry lands on the HQ, start the capture (two turns for Sami at full HP). Kill or block whatever can reach it.
 7. Capture day: fire **Double Time** (**+** → **Power**) if it's ready, destroy at least one in ten of everything he has fielded, then finish the capture.
 
+::video{url="https://youtu.be/w5-dmD6SyT0" title="Duo Falls, style 1 playthrough" length="full map"}
+:::
+
 If the capturer dies and a second T-Copter can't land by day 16, or you've lost more units than one per ten built, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/w5-dmD6SyT0" title="Duo Falls, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 18 and the results screen shows S.
-:::
+::::

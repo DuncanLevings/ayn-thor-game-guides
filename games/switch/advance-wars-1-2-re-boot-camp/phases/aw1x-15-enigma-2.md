@@ -32,9 +32,9 @@ Pick **Enigma!** from the mission list to resume where [part 1](step:aw1x-14-eni
 5. Leave the Rocket and a spare Infantry or Mech at home to shell the foot soldiers coming over the south-west mountains.
 6. Park units on his bases and airport to stop him building, then destroy what's left, or walk Infantry onto his HQ. Kill everything you can reach on the final turn before capturing.
 7. Join damaged Tanks rather than lose them, and build cheap Infantry on the last two turns to pad your unit total.
+:::
 
 If your column hasn't crossed his bridge by day 17, or you've lost more than a fifth of everything you've had, **Yield** and replay from the mission list (both parts).
-:::
 
 Done when: Sturm's HQ is yours or his army is gone by day 22 and the results screen shows S.
 ::::

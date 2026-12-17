@@ -37,8 +37,10 @@ Rivals! opens only once every other Advance Wars mission is cleared, main and al
 7. At home, build two **Medium Tanks** and park them on your own properties, where they heal; they hold off the ground push.
 8. Once income evens out, build a **Bomber** to clear his Anti-Air. Push with Fighters, B-Copters and the Bomber, kill everything around the HQ, then fly a T-Copter in, drop an Infantry onto the HQ and capture over two turns.
 
-Use **Hyper Repair** (**+** → **Power**) after a round of air fighting has hurt several units. If a turn goes badly, **+** → **Options** → **Reset Turn**; if the mission is lost, pick **Rivals!** again from the mission list.
+Use **Hyper Repair** (**+** → **Power**) after a round of air fighting has hurt several units.
 :::
+
+If a turn goes badly, **+** → **Options** → **Reset Turn**; if the mission is lost, pick **Rivals!** again from the mission list.
 
 Done when: Rivals! is cleared. "Resolve" goes on sale, and Nell (1000 coins) should go on sale in Hachi's Shop.
 ::::

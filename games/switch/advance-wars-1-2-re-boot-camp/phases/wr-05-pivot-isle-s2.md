@@ -22,9 +22,17 @@ Done when: day 1 of Pivot Isle starts in Style 2 with Sami.
 
 ::area[Pivot Isle, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-05-pivot-isle-s2-s-rank kind=collect priority=required est=49m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-05-s2" at="Days 1 to the HQ capture, within 16"}
+::::step{#wr-05-pivot-isle-s2-s-rank kind=collect priority=required est=49m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-05-s2" at="Days 1 to the HQ capture, within 16"}
 ### S-rank Pivot Isle with a Victory March capture
-The Style 1 rush, timed to Victory March. Build **19 units or more** so two losses still give full Technique.
+Build **19 units or more** so two losses still give full Technique. The map is won by capturing his HQ.
+
+:::threats
+- His units near the HQ can reach the transport and the dropped capturer; hold **B** on them.
+- His aircraft go for your transport and capturer.
+:::
+
+:::plan
+The Style 1 rush, timed to Victory March.
 
 1. Day 1: find the fastest route to his HQ by **APC**, **T-Copter** or **Lander** (**+** → **Intel**); hold **B** on his units near the HQ. Build **Infantry** at every base.
 2. Days 2 to 4: capture the nearest cities and any airport or port on the route. Build the transport and load a full-HP Infantry.
@@ -33,9 +41,10 @@ The Style 1 rush, timed to Victory March. Build **19 units or more** so two loss
 5. Meanwhile damage several of his units near your lines without finishing them.
 6. Capture turn, by day 15: **+** → **Super** for **Victory March**, destroy at least one in ten of everything he has fielded, then move the Infantry onto the HQ and capture it in one turn. If the meter won't fill in time, start an ordinary capture by day 14 and finish it the next turn.
 
+::video{url="https://youtu.be/-IAALr-GRi0" title="Pivot Isle, style 2 playthrough" length="full map"}
+:::
+
 If the capturer dies and a second can't reach the HQ by day 14, or you've lost more units than one per ten built, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/-IAALr-GRi0" title="Pivot Isle, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 16 and the results screen shows S.
-:::
+::::

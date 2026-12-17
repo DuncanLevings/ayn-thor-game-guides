@@ -21,20 +21,27 @@ Done when: day 1 of Lost Basin starts in Style 2 with Sami.
 
 ::area[Lost Basin, style 2]{ends="you take the second enemy HQ"}
 
-:::step{#wr-27-lost-basin-s2-s-rank kind=collect priority=required est=54m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power,hb:04-commanders#black-hole-rising-powers" collects="wr-27-s2" at="Days 1 to the second HQ capture, within 21"}
+::::step{#wr-27-lost-basin-s2-s-rank kind=collect priority=required est=54m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power,hb:04-commanders#black-hole-rising-powers" collects="wr-27-s2" at="Days 1 to the second HQ capture, within 21"}
 ### S-rank Lost Basin by taking both HQs
-The win is **two HQ captures**, nearer army first. Build **19 units** or more so two losses still give full Technique.
+The win is **two HQ captures**, nearer army first, the second after a Power kill turn of a tenth of every unit both armies had, rounded up. Build **19 units** or more so two losses still give full Technique.
 
+:::threats
+- The second army attacks your line while you take the first HQ.
+- Its guns cover the ground around its HQ.
+:::
+
+:::plan
 1. **Day 1:** **+** → **Intel**: find both HQs and the shortest APC route to each. Build Infantry at every base.
 2. **Days 2 to 5:** capture near cities with Infantry, one a day per base, and build an **APC** and a **Mech** to ride in it.
 3. **First HQ:** drive the APC towards the nearer HQ behind a blocker, unload the Mech or a full-HP Infantry onto it and capture over two days. Kill what you can reach around it on the finishing day.
 4. **Meanwhile:** **Artillery** and **Tanks** hold a line against the second army on cities and woods. Let it attack the line so your meter fills; damage its units without finishing them.
 5. **Second HQ:** walk Infantry and Mechs to no more than 5 tiles from it (Victory March adds 2 to their move), out of reach of its guns.
-6. **Kill and capture:** fire **Victory March**, finish every damaged unit in reach with your other units (a tenth of every unit both armies had, rounded up), then put a foot soldier on the HQ and capture in one turn.
+6. **Kill and capture:** fire **Victory March**, finish every damaged unit in reach with your other units, then put a foot soldier on the HQ and capture in one turn.
+
+::video{url="https://youtu.be/ndGf7RumG-s" title="Lost Basin, style 2 playthrough" length="full map"}
+:::
 
 If a capturer dies, you lose a third unit, or the second capture can't happen by day 21, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/ndGf7RumG-s" title="Lost Basin, style 2 playthrough" length="full map"}
-
 Done when: both HQs are yours by day 21 and the results screen shows S.
-:::
+::::

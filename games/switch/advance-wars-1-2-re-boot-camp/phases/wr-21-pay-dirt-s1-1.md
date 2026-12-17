@@ -27,17 +27,27 @@ Done when: day 1 of Pay Dirt starts in Style 1 with Max.
 
 ::area[Pay Dirt, style 1, first half]{ends="you exit the map after day 13"}
 
-:::step{#wr-21-pay-dirt-s1-1-first-half kind=story priority=required est=1h1m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 13" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
+::::step{#wr-21-pay-dirt-s1-1-first-half kind=story priority=required est=1h1m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" at="Days 1 to 13" verify="Whether the War Room offers Exit Map mid-battle and resumes from it is unconfirmed (TC-03); if it isn't offered, play both parts in one sitting. To be confirmed while playing."}
 ### Read the map and win the opening fight
+This half takes your side's cities and wins the opening fight, to the end of day 13. Keep building one unit per base per day while funds allow: aim for **28 units** across the map so three losses still give full Technique. Max's guns are weak and short, so this map is won with direct units.
+
+:::threats
+- He may build copters against your ground units.
+- He pushes into the contested cities.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** and **Status**: count both sides' bases, cities and airports, find the neutral cities nearest you, and find the shortest route for an APC or T-Copter to his HQ. Build **Infantry** on every base.
-2. Days 2 to 5: capture the nearby neutral cities with Infantry, and keep building one unit per base per day while funds allow: aim for **28 units** across the map so three losses still give full Technique.
-3. Day 3 onward: build **Tanks** (and Anti-Air if he builds copters) to hold the contested cities. Avoid Artillery and Rockets: Max's guns are weak and short.
+2. Days 2 to 5: capture the nearby neutral cities with Infantry.
+3. Day 3 onward: build **Tanks** (and Anti-Air if he builds copters) to hold the contested cities. Avoid Artillery and Rockets.
 4. If his HQ is reachable by a transport with few defenders, plan an HQ capture: send a Mech in an APC (or a T-Copter if you have an airport) behind your front.
 5. Otherwise plan a rout: fight on forests and cities, let him attack into your Tanks, and answer each push with a counter-attack the next turn.
 6. Join any hurt unit into a healthy one of its type; send damaged Tanks back to a city to repair.
-7. After day 13's moves, press **+** → **Options** → **Exit Map** to stop here.
+:::
+
+After day 13's moves, press **+** → **Options** → **Exit Map** to stop here.
 
 If you've lost two units by day 13, **Yield** and replay.
 
 Done when: day 13 is played with no more than one loss, then you exit the map.
-:::
+::::

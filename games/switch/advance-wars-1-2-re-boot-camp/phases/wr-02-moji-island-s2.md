@@ -22,9 +22,17 @@ Done when: day 1 of Moji Island starts in Style 2 with Max.
 
 ::area[Moji Island, style 2]{ends="you take the enemy HQ or rout his army"}
 
-:::step{#wr-02-moji-island-s2-s-rank kind=collect priority=required est=29m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-02-s2" at="Days 1 to the HQ capture, within 14"}
+::::step{#wr-02-moji-island-s2-s-rank kind=collect priority=required est=29m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-02-s2" at="Days 1 to the HQ capture, within 14"}
 ### S-rank Moji Island with Max Blast by day 14
-The Style 1 plan, with the kill turn saved for **Max Blast**. Build **19 units or more** so two losses still give full Technique.
+Build **19 units or more** so two losses still give full Technique. The map is won by capturing his HQ, or by rout if his army falls first.
+
+:::threats
+- His army comes at you across open ground; hold **B** on his units to see their reach.
+- Once his meter is full, his units reach further than usual (see the briefing), so keep yours out of reach.
+:::
+
+:::plan
+The Style 1 plan, with the kill turn saved for **Max Blast**.
 
 1. Day 1: build **Infantry** at every base and find the shortest road to his HQ (**+** → **Intel**, hold **B** on his units).
 2. Days 2 to 4: capture the nearest cities and neutral bases, with an **APC** for the far ones. Keep building Infantry until you're past 19 units.
@@ -35,9 +43,10 @@ The Style 1 plan, with the kill turn saved for **Max Blast**. Build **19 units o
 7. By day 10, drive an APC with a full-HP Infantry to his HQ behind your Tanks and start the capture by day 13, or finish him by rout if his army falls first.
 8. Capture turn: kill everything you can reach first, then capture.
 
+::video{url="https://youtu.be/MOlbXZDmnSk" title="Moji Island, style 2 playthrough" length="full map"}
+:::
+
 If you've lost more units than one per ten built and can't build back above that, or the capture can't start by day 13, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/MOlbXZDmnSk" title="Moji Island, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours (or his army is gone) by day 14 and the results screen shows S.
-:::
+::::

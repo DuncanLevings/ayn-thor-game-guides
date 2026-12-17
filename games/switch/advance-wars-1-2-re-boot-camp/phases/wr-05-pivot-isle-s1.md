@@ -28,9 +28,17 @@ Done when: day 1 of Pivot Isle starts in Style 1 with Sami.
 
 ::area[Pivot Isle, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-05-pivot-isle-s1-s-rank kind=collect priority=required est=1h learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#picking-a-co-for-an-s-rank" collects="wr-05-s1" at="Days 1 to the HQ capture, within 16"}
+::::step{#wr-05-pivot-isle-s1-s-rank kind=collect priority=required est=1h learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#picking-a-co-for-an-s-rank" collects="wr-05-s1" at="Days 1 to the HQ capture, within 16"}
 ### S-rank Pivot Isle with a Sami transport rush
-The plan sends an Infantry to his HQ in whichever transport gets there first, while cheap units at home keep Technique up. Build **19 units or more** so two losses still give full Technique.
+Build **19 units or more** so two losses still give full Technique. The map is won by capturing his HQ.
+
+:::threats
+- His units near the HQ can reach the transport and the dropped capturer; hold **B** on them.
+- He may send units at your HQ.
+:::
+
+:::plan
+Send an Infantry to his HQ in whichever transport gets there first, while cheap units at home keep Technique up.
 
 1. Day 1: read the map. **+** → **Intel** for both sides' properties. In the original Black Hole Rising this map had airports and ports as well as bases, so check which you own: find the fastest route to his HQ by **APC** (road), **T-Copter** (airport) or **Lander** (port). Hold **B** on his units near the HQ. Build **Infantry** at every base.
 2. Days 2 to 4: capture the nearest cities, and any airport or port on your chosen route. Build the transport as soon as you can and load a full-HP Infantry.
@@ -39,9 +47,10 @@ The plan sends an Infantry to his HQ in whichever transport gets there first, wh
 5. Start the capture the turn after it lands (two turns for Sami at full HP). Meanwhile damage several of his units near your lines without finishing them.
 6. Capture day: fire **Double Time** (**+** → **Power**) if it's ready, destroy at least one in ten of everything he has fielded, then finish the capture.
 
+::video{url="https://youtu.be/6VXGHxeYu5U" title="Pivot Isle, style 1 playthrough" length="full map"}
+:::
+
 If the capturer dies and a second can't start the capture by day 14, or you've lost more units than one per ten built, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/6VXGHxeYu5U" title="Pivot Isle, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 16 and the results screen shows S.
-:::
+::::

@@ -22,9 +22,18 @@ Done when: day 1 of Point Stormy starts in Style 2 with Max.
 
 ::area[Point Stormy, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-08-point-stormy-s2-s-rank kind=collect priority=required est=53m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-08-s2" at="Days 1 to the HQ capture, within 17"}
+::::step{#wr-08-point-stormy-s2-s-rank kind=collect priority=required est=53m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-08-s2" at="Days 1 to the HQ capture, within 17"}
 ### S-rank Point Stormy with Max Blast by day 17
-The Style 1 plan, with the capturer kept in its transport while Winter Fury is a threat. Build **30 units or more** so three losses still give full Technique.
+Build **30 units or more** so three losses still give full Technique. The map is won by capturing his HQ.
+
+:::threats
+- **Winter Fury** takes 2 HP from every unit you have, except units inside transports.
+- His copters come for your HQ.
+- He may build a Battleship.
+:::
+
+:::plan
+The Style 1 plan, with the capturer kept in its transport while Winter Fury is a threat.
 
 1. Days 1 to 8: play the Style 1 opening. APCs shuttle Infantry east to the middle base, then the southern base with its **port** and **airport**; build six Infantry on day 2 and Tanks from the middle base once it's yours. Add an **Anti-Air** at home against his copters.
 2. Days 6 to 10: build **Tanks**, a **Medium Tank** or **Neotank**, a **Fighter** and **Bombers**. Kill any Battleship with a Bomber.
@@ -35,9 +44,10 @@ The Style 1 plan, with the capturer kept in its transport while Winter Fury is a
 7. Kill turn, the day of the capture or the day before: **+** → **Super** for **Max Blast** and use the two extra moves to destroy at least one in ten of everything he has fielded.
 8. Capture day: kill everything you can reach first, build units for Technique, then finish the capture.
 
+::video{url="https://youtu.be/CGo2qDR6iFo" title="Point Stormy, style 2 playthrough" length="full map"}
+:::
+
 If the capturer can't start the capture by day 16, or you've lost more units than one per ten built and can't build back above that, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/CGo2qDR6iFo" title="Point Stormy, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 17 and the results screen shows S.
-:::
+::::

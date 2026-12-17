@@ -21,10 +21,16 @@ Done when: day 1 of The Trident starts in Style 2 with Grit.
 
 ::area[The Trident, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-24-the-trident-s2-s-rank kind=collect priority=required est=1h learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-24-s2" at="Days 1 to the HQ capture, within 20" verify="The layout this plan leans on (his HQ at the end of one road inside a pipe-walled area, and ports on your side for Battleships) comes from the Game Boy Advance strategy only. To be confirmed while playing."}
+::::step{#wr-24-the-trident-s2-s-rank kind=collect priority=required est=1h learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-24-s2" at="Days 1 to the HQ capture, within 20" verify="The layout this plan leans on (his HQ at the end of one road inside a pipe-walled area, and ports on your side for Battleships) comes from the Game Boy Advance strategy only. To be confirmed while playing."}
 ### S-rank The Trident with Super Snipe and an HQ capture
-The win is an **HQ capture** by an Infantry in an APC. Build **19 units** or more so two losses still give full Technique.
+The win is an **HQ capture**, after a Power kill turn of at least a tenth of all the units he had. Build **19 units** or more so two losses still give full Technique.
 
+:::threats
+- His guns cover the road to his HQ.
+- He may build a **Bomber**, and may fly other aircraft.
+:::
+
+:::plan
 1. **Day 1:** find his HQ with **+** → **Intel** and trace the road to it; hold **B** on whatever covers it. Build Infantry at every base you can afford.
 2. **Days 2 to 6:** capture everything outside the pipes, one Infantry a day per base while funds allow.
 3. **Days 5 to 10:** build **Artillery**, **Rockets** and, from a port, one or two **Battleships**, plus **Missiles** if he flies. Then one **APC** and its **Infantry**. Kill any Bomber he builds at once.
@@ -32,9 +38,10 @@ The win is an **HQ capture** by an Infantry in an APC. Build **19 units** or mor
 5. **Before the kill turn:** leave several of his units damaged but alive around the HQ, and have **Super Snipe** ready.
 6. **Capture:** APC up behind a blocker; Infantry onto the HQ at full HP. Next day fire **Super Snipe**, finish every damaged unit in reach (at least a tenth of all he had), then complete the capture.
 
+::video{url="https://youtu.be/gnYMgvRVddc" title="The Trident, style 2 playthrough" length="full map"}
+:::
+
 If the APC dies with the Infantry inside, you lose a third unit, or the capture can't finish by day 20, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/gnYMgvRVddc" title="The Trident, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 20 and the results screen shows S.
-:::
+::::

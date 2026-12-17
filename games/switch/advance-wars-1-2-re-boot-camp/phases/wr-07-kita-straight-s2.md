@@ -22,9 +22,17 @@ Done when: day 1 of Kita Straight starts in Style 2 with Grit.
 
 ::area[Kita Straight, style 2]{ends="you take the enemy HQ or rout the enemy army"}
 
-:::step{#wr-07-kita-straight-s2-s-rank kind=collect priority=required est=1h18m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-07-s2" at="Days 1 to the HQ capture, within 25"}
+::::step{#wr-07-kita-straight-s2-s-rank kind=collect priority=required est=1h18m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-07-s2" at="Days 1 to the HQ capture, within 25"}
 ### S-rank Kita Straight with Super Snipe by day 25
-The Style 1 plan in one sitting: take your side, hold the crossings with guns and Battleships, then land a capturer on the enemy HQ. Build **28 units or more** so three losses still give full Technique; join spare Infantry to stay under the 50-unit cap.
+Build **28 units or more** so three losses still give full Technique; join spare Infantry to stay under the 50-unit cap. The map is won by capturing the enemy HQ, or by rout if the enemy army falls first.
+
+:::threats
+- When the enemy meter fills, **Victory March** can capture your HQ in one turn: a unit standing on your HQ stops it.
+- Enemy ships and guns cover the strait; hold **B** on them.
+:::
+
+:::plan
+The Style 1 plan in one sitting: take your side, hold the crossings with guns and Battleships, then land a capturer on the enemy HQ.
 
 1. Day 1: note your ports, the enemy ports and every crossing (**+** → **Intel**); hold **B** on the enemy ships and guns. Build **Infantry** at every base.
 2. Days 2 to 8: capture every city and port on your side, with an **APC** for the far ones. Keep building Infantry each day.
@@ -34,9 +42,10 @@ The Style 1 plan in one sitting: take your side, hold the crossings with guns an
 6. Kill turn, a day or two before the capture ends: **+** → **Super** for **Super Snipe** and destroy at least one in ten of everything the enemy has fielded.
 7. Drop the capturer next to the enemy HQ by day 22 and start the capture by day 23. On the capture turn, kill everything you can reach first, then capture.
 
+::video{url="https://youtu.be/xi1TyPxFeQM" title="Kita Straight, style 2 playthrough" length="full map"}
+:::
+
 If you've lost more units than one per ten built and can't build back above that, or the capture can't start by day 24, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/xi1TyPxFeQM" title="Kita Straight, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours (or the enemy army is gone) by day 25 and the results screen shows S.
-:::
+::::

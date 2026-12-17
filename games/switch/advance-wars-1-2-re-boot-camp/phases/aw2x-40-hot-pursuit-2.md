@@ -31,9 +31,9 @@ Resume Hot Pursuit, finish Sturm's middle army, and send Bombers round the sides
 4. Days 11–13. Kanbei's Rockets and Artillery destroy the four mini-cannons and he captures the middle airport.
 5. Days 12–18. Bombers slip round the left and right ends of the wall, outside each cannon's reach until they strike, then hit the cannons. Andy and Kanbei can take the first cannons.
 6. Leave the last cannon to Grit: his Bombers, or his Artillery under **Super Snipe** (**+** → **Super**, +3 range). Before that last attack, build Infantry with every army's spare funds.
+:::
 
 If no Bomber is airborne by day 13, or two cannons still stand at the start of day 18, **Yield** and replay part 1.
-:::
 
 Done when: the last Black Cannon falls to Grit's army by day 20 and the results screen shows S.
 ::::

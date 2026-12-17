@@ -39,9 +39,11 @@ Open the Challenge mission list: **Rivals!** should be there once every other Ch
 6. Day 5: pull the southern Tank and Artillery back. A Mech hits the northern Tank and a Missile hits the Bomber; keep both Anti-Air walled in.
 7. Day 6: both Missiles and both Anti-Air on his air units, Bombers first. Weaken nothing you can't finish: aim for five or more kills this turn, the best Power turn you'll get early. Build a **Rocket** on a northern base for his Medium Tanks and Infantry everywhere else.
 8. Days 7–10: keep one Missile on your HQ; the other goes up towards the northern bridges, back from his Power's reach. Artillery stays south behind an Infantry wall. Join badly hurt Infantry into others rather than losing them. Replace a lost Missile or Rocket at once. Finish day 10; at the start of day 11, before moving anything, **+** → **Options** → **Exit Map** and carry on in part 2.
+:::
+
+**Stopping:** finish day 10; at the start of day 11, before moving anything, **+** → **Options** → **Exit Map**. Part 2 carries on from there.
 
 If your HQ is threatened, both Missiles are lost, or most of your Anti-Air is gone before day 7, **Yield** and replay.
-:::
 
 Done when: day 11 has started with your HQ safe and both bridges held, and you've left the map with Exit Map.
 ::::

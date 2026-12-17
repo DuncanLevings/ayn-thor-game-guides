@@ -27,10 +27,16 @@ Done when: day 1 of Toil Ferry starts in Style 1 with Sami.
 
 ::area[Toil Ferry, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-12-toil-ferry-s1-s-rank kind=collect priority=required est=1h18m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-12-s1" at="Days 1 to the HQ capture, within 21"}
+::::step{#wr-12-toil-ferry-s1-s-rank kind=collect priority=required est=1h18m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-12-s1" at="Days 1 to the HQ capture, within 21"}
 ### S-rank Toil Ferry with a Sami transport run
-The plan wins by **HQ capture** and builds **19 units** so two losses still give full Technique.
+Build **19 units or more** so two losses still give full Technique. The map is won by capturing his HQ.
 
+:::threats
+- His units along the route can reach the transport; hold **B** on them.
+- He may have aircraft.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** for both armies. Find your port and airport, his HQ and the transport route with the fewest of his units on it: by sea (**Lander**), by air (**T-Copter**) or by road (**APC**). Build an **Infantry** at every base.
 2. Days 2–5: capture the cities and the port or airport you need with Infantry, and keep building Infantry every day you can.
 3. As soon as the port or airport is yours, build the transport and load a full-HP Infantry. Build an **Anti-Air** if he has aircraft, and a **Tank** or two to hold your side.
@@ -39,9 +45,10 @@ The plan wins by **HQ capture** and builds **19 units** so two losses still give
 6. The turn before the capture ends, damage several of his units without finishing them; check **Status** for 10% of his total, rounded up.
 7. Capture day: fire **Double Time** (**+** → **Power**) if it's ready, kill everything in reach, then finish the capture. Have 19 units built by now.
 
+::video{url="https://youtu.be/8ahlH4LGuBs" title="Toil Ferry, style 1 playthrough" length="full map"}
+:::
+
 If the transport or capturer is lost, you've lost a third unit, or the capture can't start by day 19, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/8ahlH4LGuBs" title="Toil Ferry, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 21 and the results screen shows S.
-:::
+::::

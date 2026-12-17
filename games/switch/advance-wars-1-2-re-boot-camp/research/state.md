@@ -92,3 +92,10 @@ S060 to S074 and S090 to S093 folded in: [to-confirm.md](to-confirm.md) updated 
 - Coverage: every item maps to a step or an exclusion; the validator shows 0 errors and no warnings for this pack.
 - Owner approved the closing phases (2026-12-17); `status` set to complete.
 - Next: Stage 5, verification while playing, working through to-confirm.md.
+
+## Help-ladder pass (2026-12-17)
+
+- Owner rule, now in `writing-style.md` (Boss & encounter steps), `content-schema.md` (Help ladder) and the `guide-authoring.md` checklist: any step that spells out an exact solution hides it in `:::plan` (dangers in `:::threats`); important notes (win and loss conditions, limits, budgets, required units, missables, when to stop, retry checkpoints) stay visible.
+- Converted every map step in Field Training, both Classic campaigns, both Challenge campaigns and the War Room: 255 laddered steps, 113 plain (start, buy, prep and info steps). IDs and attributes unchanged.
+- Boss steps written earlier now show their Reset Turn, Yield and Exit Map stop lines outside the plan too.
+- Checked by script: no day-by-day line outside a plan, no `Done when:`, Yield or Reset Turn line inside a tier. Validator: 0 errors.

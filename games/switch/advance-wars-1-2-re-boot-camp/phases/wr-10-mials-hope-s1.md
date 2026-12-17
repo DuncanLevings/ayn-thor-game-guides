@@ -27,9 +27,16 @@ Done when: day 1 of Mial's Hope starts in Style 1 with Max.
 
 ::area[Mial's Hope, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-10-mials-hope-s1-s-rank kind=collect priority=required est=1h22m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-10-s1" at="Days 1 to the HQ capture, within 22"}
+::::step{#wr-10-mials-hope-s1-s-rank kind=collect priority=required est=1h22m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-10-s1" at="Days 1 to the HQ capture, within 22"}
 ### S-rank Mial's Hope with Max and an APC on his HQ
-The plan wins the land fight and then takes the HQ, building **28 units** so three losses still give full Technique.
+Build **28 units or more** so three losses still give full Technique. The map is won by capturing his HQ.
+
+:::threats
+- His airports mean B-Copters or bombers will come.
+:::
+
+:::plan
+Win the land fight, then take the HQ with an APC.
 
 1. Day 1: **+** → **Intel** for both armies. Find the neutral cities and bases between you, and the shortest road to his HQ. Build an **Infantry** at every base.
 2. Days 2–5: capture every city on your side with Infantry. Once income allows, build **Tanks** and at least one **Anti-Air** a day; his airports mean B-Copters or bombers will come.
@@ -39,9 +46,10 @@ The plan wins the land fight and then takes the HQ, building **28 units** so thr
 6. Around day 12, send an **APC** with a full-HP Infantry along the road to his HQ behind your Tanks. Unload next to the HQ and start the capture with a Tank blocking his best attacker.
 7. The turn before the capture ends, damage several of his units without finishing them. Capture day: kill them all first, then finish the capture. Have 28 units built by now.
 
+::video{url="https://youtu.be/v7BqAsr5CMU" title="Mial's Hope, style 1 playthrough" length="full map"}
+:::
+
 If you've lost a fourth unit, or the capture can't start by day 20, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/v7BqAsr5CMU" title="Mial's Hope, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 22 and the results screen shows S.
-:::
+::::

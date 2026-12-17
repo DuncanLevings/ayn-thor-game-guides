@@ -22,9 +22,17 @@ Done when: day 1 of Sole Harbor starts in Style 2 with Grit.
 
 ::area[Sole Harbor, style 2]{ends="you take the enemy HQ or rout his army"}
 
-:::step{#wr-04-sole-harbor-s2-s-rank kind=collect priority=required est=1h learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-04-s2" at="Days 1 to the HQ capture, within 19"}
+::::step{#wr-04-sole-harbor-s2-s-rank kind=collect priority=required est=1h learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:04-commanders#black-hole-rising-powers" collects="wr-04-s2" at="Days 1 to the HQ capture, within 19"}
 ### S-rank Sole Harbor with Super Snipe by day 19
-The Style 1 plan: grind his army from range, then carry an Infantry to his HQ. Build **28 units or more** so three losses still give full Technique.
+Build **28 units or more** so three losses still give full Technique. The map is won by capturing his HQ, or by rout if his army falls first.
+
+:::threats
+- His ships and guns fire across the harbour; hold **B** on them.
+- When his meter fills, **Typhoon** takes 2 HP from every unit you have.
+:::
+
+:::plan
+The Style 1 plan: grind his army from range, then carry an Infantry to his HQ.
 
 1. Day 1: note which ports you own or can capture and whether his HQ is closer by land or sea (**+** → **Intel**); hold **B** on his ships and guns. Build **Infantry** at every base.
 2. Days 2 to 5: capture the nearest cities and any neutral port. Keep building Infantry each day.
@@ -34,9 +42,10 @@ The Style 1 plan: grind his army from range, then carry an Infantry to his HQ. B
 6. Kill turn: **+** → **Super** for **Super Snipe** and destroy at least one in ten of everything he has fielded.
 7. By day 14, send a full-HP Infantry to his HQ in an APC or **Lander** with an escort; start the capture by day 18, or finish by rout if his army falls first. On the capture turn, kill first, then capture.
 
+::video{url="https://youtu.be/UvMg7_ZA79U" title="Sole Harbor, style 2 playthrough" length="full map"}
+:::
+
 If you've lost more units than one per ten built and can't build back above that, or the capture can't start by day 18, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/UvMg7_ZA79U" title="Sole Harbor, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours (or his army is gone) by day 19 and the results screen shows S.
-:::
+::::

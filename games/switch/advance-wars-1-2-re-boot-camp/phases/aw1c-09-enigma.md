@@ -34,9 +34,9 @@ The longest map so far and the first against a new enemy commander. Take Max, ke
 5. Push east along the road. Attack with the units at the back first, then the front ones, so the front units can still move forward afterwards.
 6. Once the sea is clear, carry Tanks from the port straight to the eastern island in a Lander.
 7. Close in on his HQ: kill his units, then capture with a Mech or Infantry, or keep fighting until nothing of his is left.
+:::
 
 If a turn goes badly, **+** → **Options** → **Reset Turn**. If the map is lost, pick **Enigma!** again from the mission list. Classic and Casual share a save, so if this map stops you completely, switch it to Casual: no rank is needed on this pass.
-:::
 
 Done when: his HQ is yours or his army is gone and the map ends. Clearing it puts :spoiler[Sturm's] wallpaper, "Enigma!" and **Alt. Colors** (300 coins) on sale.
 ::::

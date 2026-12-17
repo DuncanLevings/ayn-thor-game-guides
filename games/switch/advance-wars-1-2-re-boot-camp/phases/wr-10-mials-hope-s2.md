@@ -21,9 +21,17 @@ Done when: day 1 of Mial's Hope starts in Style 2 with Max.
 
 ::area[Mial's Hope, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-10-mials-hope-s2-s-rank kind=collect priority=required est=1h7m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-10-s2" at="Days 1 to the HQ capture, within 22"}
+::::step{#wr-10-mials-hope-s2-s-rank kind=collect priority=required est=1h7m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-10-s2" at="Days 1 to the HQ capture, within 22"}
 ### S-rank Mial's Hope with a Max Blast kill turn
-The plan wins the land fight and then takes the HQ, building **28 units** so three losses still give full Technique.
+Build **28 units or more** so three losses still give full Technique. The map is won by capturing his HQ.
+
+:::threats
+- His B-Copters hit very hard.
+- His power drops fresh Infantry on his empty cities.
+:::
+
+:::plan
+Win the land fight, then take the HQ with an APC.
 
 1. Day 1: **+** → **Intel** for both armies and the road to his HQ. Build an **Infantry** at every base.
 2. Days 2–5: capture your side's cities. Then build **Tanks** and **Anti-Air** daily; keep an Anti-Air beside every Tank group.
@@ -33,9 +41,10 @@ The plan wins the land fight and then takes the HQ, building **28 units** so thr
 6. Around day 12, send an **APC** with a full-HP Infantry to his HQ behind the Tanks and start the capture with a Tank blocking.
 7. The turn before the capture ends, damage several units without finishing them. Capture day: kill first, capture last. Have 28 units built by now.
 
+::video{url="https://youtu.be/kweCijx7oRI" title="Mial's Hope, style 2 playthrough" length="full map"}
+:::
+
 If you've lost a fourth unit, or the capture can't start by day 20, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/kweCijx7oRI" title="Mial's Hope, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 22 and the results screen shows S.
-:::
+::::

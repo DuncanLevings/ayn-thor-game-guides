@@ -35,9 +35,9 @@ Resume Rivals! with the defence built. Grind east with Anti-Air, Tanks and long-
 6. Late game: take the base in the north-centre, build a **T-Copter** and an **APC** to move Infantry east fast and refuel the front.
 7. At his HQ, line up a big last turn: weaken several of the defenders, then kill as many as you can on the turn before the capture finishes (units still standing when the HQ falls don't count as kills). Build Infantry with spare funds on the last two days.
 8. Put two or three Infantry next to the HQ so one survives to capture over two days.
+:::
 
 If your HQ falls, or the capture can't start by day 34, **Yield** and replay from part 1.
-:::
 
 Done when: Eagle's HQ is yours by day 35 (36 at most) and the results screen shows S.
 ::::

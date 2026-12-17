@@ -35,9 +35,11 @@ A new map for Black Hole's first mission: pipes split your three armies, and Stu
 5. Day 6. Before ending, spread out: no more than three of Kanbei's or Grit's Artillery inside any one diamond. Bunch Andy's Artillery instead, so the strike lands on him. Kanbei builds only Infantry today.
 6. Days 7–9. All Artillery fire on the middle, Neotanks first, then Medium Tanks. Fire **Snipe Attack** (**+** → **Power**) for Grit and **Morale Boost** for Kanbei as soon as they're ready, but not on a turn when his units are boosted by a fresh strike. Before day 8 ends, set Andy up as the target again.
 7. Play out day 9. At the start of day 10, before moving anything, **+** → **Options** → **Exit Map**.
+:::
+
+**Stopping:** play out day 9. At the start of day 10, before moving anything, **+** → **Options** → **Exit Map**.
 
 If the middle loses more than two units before day 6, or Sturm takes a neutral base, **Yield** (**+** → **Options** → **Yield**) and replay from the mission list.
-:::
 
 Done when: all three fronts still stand, Sturm's middle push is broken, and you've left the map with Exit Map at the start of day 10.
 ::::

@@ -30,9 +30,17 @@ Done when: day 1 of Spann Island starts in Style 1 with Sami.
 
 ::area[Spann Island, style 1]{ends="you take the enemy HQ"}
 
-:::step{#wr-01-spann-island-s1-s-rank kind=collect priority=required est=28m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" collects="wr-01-s1" achievement="medal-war-room-bronze" at="Days 1 to the HQ capture, within 10"}
+::::step{#wr-01-spann-island-s1-s-rank kind=collect priority=required est=28m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique" collects="wr-01-s1" achievement="medal-war-room-bronze" at="Days 1 to the HQ capture, within 10"}
 ### S-rank Spann Island by taking the HQ on day 7
-The plan builds **10 units** so one loss still gives full Technique, and captures with a **Mech** carried by an APC.
+Build **10 units or more** so one loss still gives full Technique. The map is won by capturing his HQ.
+
+:::threats
+- His Tank, Artillery and forward Infantry stand between you and his HQ (the original had them near it).
+- His Artillery covers the approach to the HQ, and his Tank goes for the Mech if nothing else is in its way.
+:::
+
+:::plan
+Capture with a **Mech** carried by an APC.
 
 1. Day 1: build **4 Infantry**.
 2. Day 2: the two northern Infantry walk east to the nearest two cities and start capturing; the two southern Infantry walk 3 east. Build an **Infantry** in the north and an **APC** at your easternmost southern base.
@@ -42,9 +50,10 @@ The plan builds **10 units** so one loss still gives full Technique, and capture
 6. Day 6: Mech onto the HQ and start capturing. Kill everything you can reach this turn and next.
 7. Day 7: kill what you can first, then finish the capture. A Mech at 4 HP or more still completes it.
 
+::video{url="https://youtu.be/e5ifFhJvJKg" title="Spann Island, style 1 playthrough" length="full map"}
+:::
+
 If the Mech is destroyed or can't start the capture by day 8, or you've lost two units, **Yield** and replay.
 
-::video{url="https://youtu.be/e5ifFhJvJKg" title="Spann Island, style 1 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 10 and the results screen shows S. Your first War Room win at A or better also earns the War Room Bronze medal.
-:::
+::::

@@ -284,7 +284,7 @@ Done when: the Warden is defeated with no losses.
 Rules (validated):
 - **Body = prep.** Always visible. Text before, between or after the tiers is all prep-level (keep `Done when:` and `::skipnote`s outside the tiers).
 - At most one `:::threats` then one `:::plan`, in that order, directly in the step body (not inside a `:::variant`; put variants inside the tier instead). The step needs the 4-colon `::::step` fence.
-- **`kind=boss` steps MUST have both.** Other steps may use them for any hard fight.
+- **`kind=boss` steps MUST have both.** Any other step that spells out an exact solution to its condition or challenge puts that solution in `:::plan` (and dangers in `:::threats`); important notes stay in the body (`writing-style.md` → Boss & encounter steps).
 - `missable=`, `risk=` and `verify=` stay attributes. They're always shown, whatever the help level.
 - Tier text is left out of search, so hidden help never leaks into results.
 

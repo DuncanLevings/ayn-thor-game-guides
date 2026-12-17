@@ -32,9 +32,9 @@ Three armies against a Sturm who starts with many more units than on Classic. Cl
 5. Day 5, the Power turn: right after he has spent Meteor Strike, **Hyper Repair** (**+** → **Power**) with Andy, and Max Force and Morale Boost on the flanks, and break his invasion force. Give Andy's army the kills wherever it can land them.
 6. Days 6–10: cross the river without stalling at the bridge. Park units on his bases and airport, capture cities as you pass, and build Medium Tanks, Anti-Air and Recons as needed.
 7. By day 11: an Andy Infantry or Mech next to his HQ, the area around it cleared. On the last turn, make every kill you can with Andy's army, build Infantry with spare funds, then finish the capture.
+:::
 
 If his invasion force isn't broken by the end of day 6, or Andy's army is losing more than a fifth of its units, **Yield** and replay.
-:::
 
 Done when: Sturm's HQ is yours or his army is gone by day 12 and the results screen shows S. This finishes the Advance Wars Challenge main path: it earns the AW Campaign Gold medal and Reward Artwork 3.
 ::::

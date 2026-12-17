@@ -33,9 +33,9 @@ Resume Final Front and send Colin's Bombers north to destroy the Deathray before
 4. Don't attack the Black Cannons: there isn't time, and the Deathray is the only target that wins.
 5. When the Bombers reach the Deathray, attack it with each of them every day. Two or three Bomber hits should finish it. Time the last stretch so they aren't on its line on its firing day.
 6. Let a Colin unit land the final hit: the army that finishes the map is the one scored, practice for the Challenge pass.
+:::
 
 If a turn goes badly, **+** → **Options** → **Reset Turn**. If the map is lost, pick **Final Front** again from the mission list and replay part 1; switch it to Casual if it stops you completely, as no rank is needed on this pass.
-:::
 
 Done when: the Deathray is destroyed and the ending plays. This clears the Black Hole Rising campaign: it earns the **AW2 Campaign Bronze** medal and **Bonus Artwork 2**. Every AW2 mission, hidden ones included, is now cleared, which the **AW2 Campaign Silver** medal needs. The clear puts **Challenge Campaign 2** (2 coins), **Sturm** (1,000), **Hachi** (1,000, for clearing every mission), Hachi's Theme, Black Hole's Theme and the ending tracks on sale.
 ::::

@@ -22,21 +22,28 @@ Done when: day 1 of Long Road starts in Style 2 with Max.
 
 ::area[Long Road, style 2]{ends="you take his HQ or rout his army"}
 
-:::step{#wr-22-long-road-s2-s-rank kind=collect priority=required est=1h15m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:04-commanders#black-hole-rising-powers" collects="wr-22-s2" at="Days 1 to the HQ capture or rout, within 24"}
+::::step{#wr-22-long-road-s2-s-rank kind=collect priority=required est=1h15m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:04-commanders#black-hole-rising-powers" collects="wr-22-s2" at="Days 1 to the HQ capture or rout, within 24"}
 ### S-rank Long Road, style 2, with a Max Blast kill turn
-Win by HQ capture if a transport can reach it, otherwise by rout. Aim for **28 units**.
+Win by HQ capture if a transport can reach it, otherwise by rout, after a Power kill turn. Aim for **28 units**.
 
+:::threats
+- When his power meter fills (check **+** → **CO**), his power boosts a push into your line.
+- He may send copters.
+:::
+
+:::plan
 1. Day 1: **+** → **Intel** and **Status**: properties, nearest neutral cities, transport route to his HQ. Build **Infantry** on every base.
 2. Days 2 to 5: capture the nearby cities and keep building one unit per base per day.
 3. Build **Tanks**, then **Neotanks** once funds allow; add Anti-Air if he sends copters.
-4. When his power meter is nearly full (**+** → **CO**), pull hurt units back onto cover so his boosted push hits healthy units.
+4. When his power meter is nearly full, pull hurt units back onto cover so his boosted push hits healthy units.
 5. If his HQ is reachable with few defenders, send a Mech in an APC behind your front.
 6. Leave several of his units damaged, check his total in **Status**, then fire **Max Blast** (**+** → **Super**) and kill as many as you can. If the stars aren't full in time, use **Max Force** (**+** → **Power**).
 7. Finish: capture his HQ or kill his last units, before day 24.
 
+::video{url="https://youtu.be/5gBNxrO3p6Y" title="Long Road, style 2 playthrough" length="full map"}
+:::
+
 If losses reach three before 28 units are built, or the win can't come by day 24, **Yield** and replay.
 
-::video{url="https://youtu.be/5gBNxrO3p6Y" title="Long Road, style 2 playthrough" length="full map"}
-
 Done when: his HQ is yours or his army is gone by day 24 and the results screen shows S.
-:::
+::::

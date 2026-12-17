@@ -21,10 +21,17 @@ Done when: day 1 of Terra Maw starts in Style 2 with Grit.
 
 ::area[Terra Maw, style 2]{ends="you take the enemy HQ"}
 
-:::step{#wr-16-terra-maw-s2-s-rank kind=collect priority=required est=1h27m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-16-s2" at="Days 1 to the HQ capture, within 40"}
+::::step{#wr-16-terra-maw-s2-s-rank kind=collect priority=required est=1h27m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#technique,hb:05-scoring#power" collects="wr-16-s2" at="Days 1 to the HQ capture, within 40"}
 ### S-rank Terra Maw by landing an APC on her HQ
 The plan wins by **HQ capture**, building **28 units** so three losses still give full Technique.
 
+:::threats
+- Her **Bomber** and **Battleship** come for your side of the map early.
+- Her ships can block her northern port, the landing target.
+- **Counter Break** (her Super CO Power): on the turn after she fires it, her units strike back before your attacker hits.
+:::
+
+:::plan
 1. Days 1–6: as in Style 1, Infantry at all four bases, capture your side, and shuttle Infantry north by **APC** towards the north port and northern base. Build an **Anti-Air** by your HQ on day 4.
 2. Days 6–9: build a **Rocket** and a **Missile** by your HQ; bait her Bomber with an Infantry inside the Missile's reach and her Battleship with an APC. Capture the north port and hold it with Infantry, joining damaged ones.
 3. Days 9–11: build a **Submarine**, then a **Lander**, at the north port; add **Artillery** and Anti-Air at the northern base as needed.
@@ -33,9 +40,10 @@ The plan wins by **HQ capture**, building **28 units** so three losses still giv
 6. Drive the APC to her HQ and start the two-day capture. Build cheap units at every base from about five days before the win until you've built 28.
 7. The turn before the capture ends, damage several of her units without finishing them. Capture day: fire **Super Snipe** (**+** → **Super**) if charged, kill everything in reach, then capture.
 
+::video{url="https://youtu.be/X9vjTvbulDU" title="Terra Maw, style 2 playthrough" length="full map"}
+:::
+
 If the Lander, APC or capturer is lost with no replacement in reach, or you've lost a fourth unit, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/X9vjTvbulDU" title="Terra Maw, style 2 playthrough" length="full map"}
-
 Done when: the HQ is yours by day 40 and the results screen shows S.
-:::
+::::

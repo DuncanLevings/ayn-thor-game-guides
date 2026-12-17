@@ -27,20 +27,27 @@ Done when: day 1 of Risky Vale starts in Style 1 with Sami.
 
 ::area[Risky Vale, style 1]{ends="you take the second enemy HQ"}
 
-:::step{#wr-28-risky-vale-s1-s-rank kind=collect priority=required est=1h18m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power,hb:05-scoring#technique" collects="wr-28-s1" at="Days 1 to the second HQ capture, within 21"}
+::::step{#wr-28-risky-vale-s1-s-rank kind=collect priority=required est=1h18m learn="hb:07-war-room#s-rank-planning-on-the-war-room,hb:05-scoring#power,hb:05-scoring#technique" collects="wr-28-s1" at="Days 1 to the second HQ capture, within 21"}
 ### S-rank Risky Vale by taking both HQs
-The win is **two HQ captures**, nearer army first. Build **19 units** or more so two losses still give full Technique.
+The win is **two HQ captures**, nearer army first, the second after a Power kill turn of a tenth of every unit both armies had, rounded up. Build **19 units** or more so two losses still give full Technique.
 
+:::threats
+- One army reaches you first; find out which on day 1.
+- The second army's **Tanks** and guns: hold **B** on them and stand just outside their reach.
+:::
+
+:::plan
 1. **Day 1:** **+** → **Intel**: find both HQs, the shortest APC route to each, and which army will reach you first. Build Infantry at every base.
 2. **Days 2 to 5:** capture near cities, one Infantry a day per base, and build two **APCs** and two **Mechs** to ride in them.
-3. **The line:** **Artillery** and **Rockets** behind Infantry and Mechs on cities, woods or mountains, facing the army you'll take second. Hold **B** on its Tanks and guns and stand just outside their reach. Let it attack the line so your meter fills.
+3. **The line:** **Artillery** and **Rockets** behind Infantry and Mechs on cities, woods or mountains, facing the army you'll take second. Let it attack the line so your meter fills.
 4. **First HQ:** drive one APC to the nearer HQ behind a blocker and unload the Mech onto it. With Sami a full-HP Mech or Infantry captures an HQ in two days.
 5. **Second HQ:** send the other APC by the safest route while the line holds. Damage the second army's units without finishing them.
-6. **Kill and capture:** with a foot soldier on the second HQ, fire **Double Time** (**+** → **Power**), finish every damaged unit in reach (a tenth of every unit both armies had, rounded up), then complete the capture.
+6. **Kill and capture:** with a foot soldier on the second HQ, fire **Double Time** (**+** → **Power**), finish every damaged unit in reach, then complete the capture.
+
+::video{url="https://youtu.be/LxRRsNQvNs8" title="Risky Vale, style 1 playthrough" length="full map"}
+:::
 
 If both capturers die, you lose a third unit, or the second capture can't finish by day 21, **Yield** (**+** → **Options**) and replay.
 
-::video{url="https://youtu.be/LxRRsNQvNs8" title="Risky Vale, style 1 playthrough" length="full map"}
-
 Done when: both HQs are yours by day 21 and the results screen shows S.
-:::
+::::
