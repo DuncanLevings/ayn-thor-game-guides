@@ -156,13 +156,14 @@ p, li, dd { overflow-wrap: anywhere; }
 .row-with-action a { flex: 1; }
 
 /* ---------- library ---------- */
-/* Card size (Settings → Library cards): cover height, title size and the grid's minimum column widths. */
-:root { --cover-h: 7.5rem; --card-title: 1.25rem; --card-col: 13rem; --card-col-cover: 18rem; }
-:root[data-cards='s'] { --cover-h: 4rem; --card-title: 0.95rem; --card-col: 9rem; --card-col-cover: 12rem; }
-:root[data-cards='m'] { --cover-h: 5.25rem; --card-title: 1.05rem; --card-col: 11rem; --card-col-cover: 15rem; }
-:root[data-cards='xl'] { --cover-h: 10rem; --card-title: 1.5rem; --card-col: 16rem; --card-col-cover: 23rem; }
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-col)), 1fr)); gap: 0.6rem; }
-.tiles:not(.platform-tiles) .tile-title { font-size: var(--card-title); line-height: 1.2; }
+/* Card size (Settings → Library cards): cover height, title size and the grid's column widths. Columns are fixed
+   width; empty ones collapse (auto-fit) and the rest are centered, so a short row sits in the middle of the screen. */
+:root { --cover-h: 7.5rem; --card-title: 1.25rem; --card-col: 13rem; --card-col-cover: 17.5rem; --plat-col: 13.5rem; --plat-art: 9.5rem; }
+:root[data-cards='s'] { --cover-h: 4rem; --card-title: 0.95rem; --card-col: 9rem; --card-col-cover: 12rem; --plat-col: 9rem; --plat-art: 6.25rem; }
+:root[data-cards='m'] { --cover-h: 5.25rem; --card-title: 1.05rem; --card-col: 11rem; --card-col-cover: 15rem; --plat-col: 11rem; --plat-art: 7.75rem; }
+:root[data-cards='xl'] { --cover-h: 10rem; --card-title: 1.5rem; --card-col: 16rem; --card-col-cover: 23rem; --plat-col: 17rem; --plat-art: 12.5rem; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, min(100%, var(--card-col))); justify-content: center; gap: 0.6rem; }
+.tiles .tile-title { font-size: var(--card-title); line-height: 1.2; }
 .tile, .continue-card {
   display: flex; flex-direction: column; justify-content: flex-end; gap: 0.25rem; min-height: 6.5rem; padding: 0.75rem;
   border: 1px solid var(--border); border-radius: var(--radius); color: var(--text); text-decoration: none; text-align: left;
@@ -173,19 +174,19 @@ p, li, dd { overflow-wrap: anywhere; }
 .has-cover .tile-body { flex: 1; align-self: stretch; justify-content: flex-end; }
 .tile-cover { flex: none; width: calc(var(--cover-h) * 0.8); height: var(--cover-h); object-fit: contain; object-position: center; filter: drop-shadow(0 2px 4px rgb(0 0 0 / 0.45)); }
 .continue-card .tile-cover { width: calc(var(--cover-h) * 0.5); height: calc(var(--cover-h) * 0.625); }
-.tiles.with-covers { grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-col-cover)), 1fr)); }
+.tiles.with-covers { grid-template-columns: repeat(auto-fit, min(100%, var(--card-col-cover))); }
 .tile-title { font-family: var(--heading-font); font-weight: 700; font-size: 1.05rem; }
 .tile-meta { font-size: 0.75rem; color: var(--text-muted); }
 .tile-summary { font-size: 0.85rem; line-height: 1.3; }
-.platform-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr)); }
+.platform-tiles { grid-template-columns: repeat(auto-fit, min(100%, var(--plat-col))); }
 .platform-tile { justify-content: flex-start; gap: 0; padding: 0; text-align: center; background: var(--surface); }
 .platform-tile:hover { border-color: var(--text-muted); }
 .platform-art {
-  display: grid; place-items: center; min-width: 0; height: 88px;
+  display: grid; place-items: center; min-width: 0; height: calc(var(--plat-art) * 0.67);
   border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
   background: radial-gradient(ellipse at 50% 40%, var(--surface-alt), var(--surface) 78%);
 }
-.platform-art svg { display: block; width: 132px; height: auto; }
+.platform-art svg { display: block; width: var(--plat-art); height: auto; }
 :root[data-variant='dim'] .platform-art svg { opacity: 0.72; }
 .platform-caption { display: grid; gap: 0.12rem; padding: 0.25rem 0.65rem 0.7rem; overflow-wrap: anywhere; }
 

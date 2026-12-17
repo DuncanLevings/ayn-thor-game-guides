@@ -180,18 +180,24 @@ function GameTiles({ tiles, seriesGroups }: { tiles: Tile[]; seriesGroups?: Map<
     (seriesGroups?.get(tile.games[0].series)?.length ?? 0) > 1 ? [] : tile.games));
   if (!visibleTiles.length) return <p class="muted">No guides found.</p>;
   const coverOf = (group: LibraryEntry[]) => [...group].sort(byVersionOrder).find((x) => x.cover)?.cover;
+  /** A series tile shows the art of its first game that has a cover. */
+  const seriesCover = (members: Tile[]) => members.map((t) => coverOf(t.games)).find(Boolean);
+  const tileCover = (t: Tile) => {
+    const members = seriesGroups?.get(t.games[0].series);
+    return members && members.length > 1 ? seriesCover(members) : coverOf(t.games);
+  };
 
   return (
-    <div class={tilesClass(visibleTiles.some((t) => coverOf(t.games)))}>
+    <div class={tilesClass(visibleTiles.some(tileCover))}>
       {visibleTiles.map(({ key, games: group }) => {
         const g = group[0];
         const members = seriesGroups?.get(g.series);
         if (members && members.length > 1) {
           return (
-            <a key={key} class="tile" href={`#${seriesPath(platformOf(g), g.series)}`} style={{ background: tileStyle(g.theme) }}>
+            <GuideTile key={key} href={`#${seriesPath(platformOf(g), g.series)}`} theme={g.theme} cover={seriesCover(members)}>
               <span class="tile-title">{seriesLabel(g.series)}</span>
               <span class="tile-meta">{members.length} games</span>
-            </a>
+            </GuideTile>
           );
         }
         if (!g.variant) {

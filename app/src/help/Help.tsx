@@ -11,14 +11,14 @@ export function HelpView() {
           <h2>The basics</h2>
           <p>Each game has a <strong>Route</strong> (ordered steps to follow), a <strong>Handbook</strong> (how the game's mechanics work), <strong>Data</strong> (lookup databases), <strong>Progress</strong> and <strong>More</strong> (notes, search, game settings). In landscape they sit in a rail down the left edge; on a portrait screen they're in the bottom bar.</p>
           <p>Tap <strong><Icon name="next" size={14} /> Next</strong> (at the foot of the left rail in landscape) from anywhere to jump to your first unfinished step. Next is hidden on the phase that holds that step, since you are already there. Opening another page, or a new phase, starts at its top. When you finish a phase, a <strong>Continue</strong> button at the bottom of it takes its place and leads to the next phase. Opening a game returns you to where you left off.</p>
-          <p>Choose a platform in the library. If the platform has several games in a series, tap the series tile to see those games. A lone game appears directly on its platform. Guide tiles show the game's cover art when the guide has it. Use <Icon name="back" size={14} /> to return to the previous list. Guide tiles show your progress for your mod setup. "Guide draft" or "Guide in progress" means the guide is still being written. To hide drafts from the library, turn off "Show draft guides" in Settings.</p>
+          <p>Choose a platform in the library. If the platform has several games in a series, tap the series tile to see those games. A lone game appears directly on its platform. Guide tiles show the game's cover art when the guide has it; a series or version tile shows its first game's art. Use <Icon name="back" size={14} /> to return to the previous list. Guide tiles show your progress for your mod setup. "Guide draft" or "Guide in progress" means the guide is still being written. To hide drafts from the library, turn off "Show draft guides" in Settings.</p>
           <p>Some games have several versions, such as the original and fan-made ROM hacks. They share one tile showing how many versions there are and which one you're playing. Tap it to pick a version. Each version is its own guide with its own progress, so switching never mixes them up. <strong>Continue</strong> skips the picker and reopens the version you last played.</p>
         </section>
 
         <section>
           <h2>Font size</h2>
           <p>Open <strong>Settings → Display</strong> from the library, or <strong>More → Game settings</strong> while reading a guide. Use <strong>Smaller text</strong> and <strong>Larger text</strong> to choose 14–28px. The sample and guide text resize immediately; navigation bars stay the same size. Your choice applies to all guides and is saved on this device. <strong>Reset to 17px</strong> restores the default.</p>
-          <p><strong>Library cards</strong>, just below, sets how big the game cards in the library are, from Small to Extra large. Bigger cards show larger cover art and titles, with fewer cards per row.</p>
+          <p><strong>Library cards</strong>, just below, sets how big the game cards in the library are, from Small to Extra large. Bigger cards show larger cover art, console pictures and titles, with fewer cards per row.</p>
         </section>
 
         <section>
