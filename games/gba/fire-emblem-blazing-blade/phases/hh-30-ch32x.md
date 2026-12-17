@@ -14,6 +14,8 @@ Hector's last side chapter: five units in ruins where magic and staves fail and 
 
 :::::step{#hh-30-ch32x-clear-the-value-of-life at="Preparations to the boss" kind=boss priority=required est=60m achievement="sorrow" requires="hh-29-ch32-clear-in-20-turns-or-fewer" risk="Every enemy is a Berserker with a high critical rate; with no staves, a unit left in reach of two of them can die in one enemy phase"}
 ### Clear the ruins and defeat :spoiler[Kishuna]
+Map data: [enemies, boss and loot](db:chapters/ch-0x2d).
+
 :::variant{when="!mod:fe7-plus"}
 If this unlocked in an earlier run, you can skip the extra effort; it's still worth clearing for the experience.
 :::

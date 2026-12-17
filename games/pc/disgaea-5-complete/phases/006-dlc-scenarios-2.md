@@ -30,6 +30,8 @@ Three maps against Almaz and Sapphire. Bring strong spells and a healer.
 3. Map 3: same idea: break or move the Enemy Boost +150% symbol first. Clear the five escorts, then Sapphire. Line up enough damage to take her from full to zero **in one turn**, so her low-HP boost never kicks in. Leave Almaz alone.
 :::
 
+Cards: [Almaz](db:characters/char-670), [Sapphire](db:characters/char-680).
+
 Done when: the third map is cleared and Almaz and Sapphire join.
 ::::
 
@@ -50,6 +52,8 @@ Three maps with Adell watching as a neutral each time.
 2. Map 2: lift Rozalin out of the Lonely area (or wait for her to step out), then surround her with your whole team. Break the Enemy Boost symbol if you can reach it.
 3. Map 3: the same, but ranged attacks are banned on the No Ranged Attacks panels. Pull Axel off them, or send in your best melee hitter.
 :::
+
+Cards: [Adell](db:characters/char-700), [Rozalin](db:characters/char-710), [Axel](db:characters/char-720).
 
 Done when: the third map is cleared and Adell, Rozalin and Axel join.
 ::::

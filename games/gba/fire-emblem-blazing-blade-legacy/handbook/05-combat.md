@@ -102,6 +102,8 @@ A red **!** mark over an enemy on the map warns that it carries a weapon effecti
 
 **Reinforcements** are enemies that appear partway through a map at set turns, usually from forts, stairs or the map edge. Legacy adds Hard-only waves to several maps (for example Lyn's tale Chapters 6, 8 and 10). Each step's threat list gives the turn and place.
 
+Each [chapter card](db:chapters) lists the boss and the reinforcement waves with their turns.
+
 - Most enemies charge the nearest unit they can hurt. On Hard they prefer the weakest unit in reach.
 - Some only attack what comes into range; bosses usually never leave their tile. In Legacy, pressing **A** on a boss shows whether it won't move.
 - In Legacy v1.1, many ambush waves appear during your phase, so they can't strike before you've had a turn to answer.

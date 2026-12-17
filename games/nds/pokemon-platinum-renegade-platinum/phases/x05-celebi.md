@@ -16,7 +16,7 @@ The GS Ball opens eight portals in Eterna Forest; clear them all and Celebi appe
 **Prep:** you need the **GS Ball** from the shrine in Celestic Town. Bring 20 or more **Ultra Balls** and a Pokémon with **False Swipe**. Don't use the Master Ball.
 1. Enter **Eterna Forest** from the Eterna City side and walk forward. The GS Ball shakes, red portals appear around the forest, and Celebi pops out of one and dives back in.
 2. Talk to each portal for a one-Pokémon battle. There are **eight**, each a level 45 Pokémon.
-3. Once all eight are cleared, a new red portal appears near the middle of the forest. Talk to it to fight **Celebi**.
+3. Once all eight are cleared, a new red portal appears near the middle of the forest. Talk to it to fight **[Celebi](db:pokemon/species-251)**.
 
 :::threats
 - The eight portal Pokémon, level 45 each: **Pidgeot** (Heat Wave, Air Slash, Roost), **Scizor** (Bullet Punch, U-turn, X-Scissor), **Miltank** (Rollout, Attract, Milk Drink), **Gengar** (Hypnosis, Dream Eater, Shadow Ball), **Poliwrath** (Hypnosis, Focus Punch, Waterfall), **Steelix** (Earthquake, Rock Slide, Sandstorm), **Mamoswine** (Earthquake, Icicle Spear, Ice Shard) and **Kingdra** (Dragon Pulse, Ice Beam, Hyper Beam).

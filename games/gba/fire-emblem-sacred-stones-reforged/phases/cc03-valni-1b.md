@@ -17,6 +17,8 @@ The same climb continues from floor 5. Heal fully and refill weapons from the co
 2. **Floor 6:** Wights (one with a **Brave Sword**: two hits per attack) and skeletons with **Longbows**. One skeleton with a **Killing Edge** drops a **Chest Key**. Rennac opens the chests, including the **top-right** one, before the last kill.
 3. Go on to floor 7. **Orson** joins at the next preparations screen.
 
+Roster card: [Orson](db:units/unit-036).
+
 Done when: floor 6 is cleared and Orson appears in the army.
 :::
 
@@ -27,6 +29,8 @@ Riev joins once this **one climb** defeats **200** enemies.
 1. **Floor 7** is five towers joined by platforms that open as you clear each one, with one of every monster type. **Gargoyle pairs come back** from the earlier towers as you clear the later ones: keep a guard facing back and kill them all, since they count.
 2. On floor 8, open the map menu → **Records** before the last kill and check this climb's count.
 3. If it's short of 200, kill everything on floor 8 too; if the climb still ends under 200, Riev comes in the next Valni climb instead.
+
+Roster card: [Riev](db:units/unit-040).
 
 Done when: Riev appears in the army, or you've confirmed the count will carry to climb 2.
 :::
@@ -63,6 +67,8 @@ Done when: both heroes, the Cyclopes and the Gorgon are dead.
 2. Weaken him with your strongest hits, each checked on the forecast, and finish him in one turn if you can.
 :::
 
+Enemy, boss and loot card: [Tower of Valni floor 8](db:chapters/chapter-043).
+
 Done when: Dioltach is defeated and the Black Gem is yours.
 ::::
 
@@ -71,6 +77,8 @@ Done when: Dioltach is defeated and the Black Gem is yours.
 1. Clearing floor 8 ends the climb and returns you to the world map. **Ismaire** (and Riev, if the count was reached) join at your **next preparations screen**. This is full clear **1 of 3** toward Selena.
 2. If the screen goes **black**: **R3**, load slot 2; if it won't load, copy slot 3 over it.
 3. Sell the **Black Gem** and any chest gems, restock healing, then **Save** in **slot 2** and copy it to **slot 3** before Lagdou.
+
+Roster card: [Ismaire](db:units/unit-043).
 
 Done when: slot 2 is saved after the climb and copied to slot 3.
 :::

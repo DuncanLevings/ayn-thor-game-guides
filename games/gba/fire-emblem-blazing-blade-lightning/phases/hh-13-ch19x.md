@@ -31,6 +31,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetti
 
 After the chapter, give the **Holyspike** to **Lucius**. He can use it once his light rank reaches **C** (press **R** on him to see weapon ranks).
 
+[Enemy and boss card](db:chapters/chapter-18-hh).
+
 Done when: Hector has seized the gate.
 :::::
 

@@ -47,6 +47,15 @@ This is a version pack (`research-and-sourcing.md` → Version groups). Base-gam
 - Layout: the chapter, asset, character and class tables are at the vanilla addresses. The item table moved to 0x0902D650 and the text table to 0x0904F058. 38 of the 208 4 KB code blocks below 0xD0000 differ.
 - Reads: enemy armies (`rom-enemies.md`), events (`rom-events.md`), code (`rom-code.md`), data tables (`rom-data.md`).
 
+### D01 — Data readers and generated databases (2026-12-16)
+
+- Patched ROM P03, rehashed: SHA-1 matches P01's output. Read in place by `source-notes/tools/bt-rom.cjs` and `rom-enemies.cjs`; `gen-data.cjs` writes `data/*.json`. Details, checks and gaps: data.md.
+- Used for: the four databases, audit.md.
+
+### D02 — Decoder validation source (vanilla pack library)
+
+- Serenes Forest tables for FE7 (characters, classes, weapons), captured in `../../fire-emblem-blazing-blade/research/source-notes/cap/sf/`, compared with the clean ROM by `validate-decoders.cjs` (2026-12-16; results in data.md). Not captured again.
+
 ### B01 — RetroAchievements search for a Blaze and Thunder set (owner paste)
 
 - https://retroachievements.org/gameSearch?title=Blaze. Blocked for agents (site rule, see the registry). Paste file `source-notes/raw/B01-ra-blaze-search-p01.md`, awaiting your paste.

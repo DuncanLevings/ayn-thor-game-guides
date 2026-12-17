@@ -74,6 +74,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetti
 
 At the end the game asks whether to chase the stolen ring: choose **Yes**.
 
+[Enemy and boss card](db:chapters/chapter-07-lh).
+
 Done when: :spoiler[Heintz] is defeated by turn 15, you chose Yes, and you've saved in file 2.
 ::::
 
@@ -148,6 +150,8 @@ With only :spoiler[Beyard] left and nothing else coming, every turn is a safe so
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+[Enemy and boss card](db:chapters/chapter-08-lh).
 
 Done when: :spoiler[Nils] has 16 Plays or more, :spoiler[Beyard] is defeated, and you've saved in file 2.
 ::::

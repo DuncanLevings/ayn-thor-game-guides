@@ -23,6 +23,8 @@ This map has **no enemies** and ends by itself after turn 5. You receive **30,00
 3. **Lyn**, for the [Sound Room talk](step:hh-29-ch31x-lyn-and-hector-talk).
 4. Your sturdiest promoted unit at full HP for the [arena bout](step:hh-29-ch31x-arena-bout).
 
+Enemy data: [chapter card](db:chapters/chapter-43-hh).
+
 Done when: Bartre (Warrior, level 5 or higher, bow equipped, Iron Rune held) or no Bartre because :spoiler[Karla] already joined, plus Lyn and the arena fighter, are deployed.
 :::
 
@@ -37,6 +39,8 @@ On turn 1, :spoiler[**Karla**] (**Swordmaster**, green, **Wo Dao**) walks in and
 3. Move **Bartre** next to her → **Talk**. They fight one scripted round: she strikes, and he can't hit back from one tile.
 4. If both are still standing, she turns **blue** and joins.
 5. If Bartre drops to 0 HP (he isn't killed, but she stays an enemy) or she does, press **R3** (Reset Content) and choose **Restart Chapter** on file 2, then try again ([Resetting](hb:04-permadeath-and-resets#resetting)). Nothing else on this map is lost by restarting.
+
+Unit card: :spoiler[[Karla](db:units/unit-55)].
 
 Done when: :spoiler[Karla] is in your army.
 :::

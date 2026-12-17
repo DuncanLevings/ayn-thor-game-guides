@@ -28,7 +28,7 @@ Only if Giratina fainted or fled in the Distortion World.
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon that causes sleep or paralysis, and don't use the Master Ball. **Save** in front of Giratina.
 
 :::threats
-- **Giratina**, level 70, Ghost and Dragon, as in the Distortion World ([the first attempt](step:s28-distortion-world-giratina)).
+- **[Giratina](db:pokemon/species-487)**, level 70, Ghost and Dragon, as in the Distortion World ([the first attempt](step:s28-distortion-world-giratina)).
 :::
 
 :::plan

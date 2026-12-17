@@ -26,6 +26,8 @@ Done when: six Steel types are at level 80 or just under.
 ### Beat Byron with Steel types only
 **Prep:** Byron waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-856) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Bronzong** (Toxic, Protect, Gyro Ball, Zen Headbutt), **Magnezone** (Thunderbolt, Flash Cannon, Bug Buzz, Light Screen), **Steelix** (Earthquake, Iron Tail, Stone Edge, Fire Fang), **Forretress** (Power Trick, Drill Run, Gyro Ball, Explosion), **Aggron** (Head Smash, Dragon Rush, Earthquake, Iron Tail), **Bastiodon**, level 82 (Focus Sash; Metal Burst, Fissure, Stone Edge, Iron Tail).
 :::

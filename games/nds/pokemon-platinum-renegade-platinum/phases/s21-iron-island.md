@@ -15,6 +15,8 @@ Riley battles you before he teams up with you.
 ### Defeat Riley
 **Prep:** go to Canalave's harbour and talk to the sailor to take the ferry to **Iron Island**. Heal and save before you go. **Riley** meets you on arrival and asks for a battle. His Pokémon are at levels 49 and 50.
 
+[Team card](db:teams/team-970) with every move and held item.
+
 :::threats
 - **Absol**, level 49: **Night Slash** and **Psycho Cut** land critical hits often (Super Luck and a Scope Lens), plus **Megahorn** and **Play Rough**.
 - **Ursaring**, level 49: its Flame Orb burns it on purpose, which its Guts turns into more Attack. **Strength**, **Close Combat**, **Play Rough** and **Protect**.
@@ -78,8 +80,8 @@ Done when: Byron has gone back to Canalave.
 ### Optional: catch the Iron Island Pokémon
 Times of day don't matter here.
 
-1. **Inside the mine**: **Lairon** (about 1 in 7), **Rhydon** and **Steelix** (about 1 in 20 each). **Graveler**, **Golbat**, **Mawile**, **Sableye** and **Nosepass** live here too.
-2. **Outside**: fish with any rod for **Qwilfish** (about 1 in 10).
+1. **Inside the mine**: **[Lairon](db:pokemon/species-305)** (about 1 in 7), **[Rhydon](db:pokemon/species-112)** and **[Steelix](db:pokemon/species-208)** (about 1 in 20 each). **Graveler**, **Golbat**, **Mawile**, **Sableye** and **Nosepass** live here too.
+2. **Outside**: fish with any rod for **[Qwilfish](db:pokemon/species-211)** (about 1 in 10).
 
 Worth considering for your team:
 - **Rhydon**: becomes **Rhyperior** when you use the **Protector** on it.

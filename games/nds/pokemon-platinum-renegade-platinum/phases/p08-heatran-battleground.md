@@ -33,7 +33,7 @@ Done when: you have the Odd Invitation.
 ::::step{#p08-heatran-battleground-heatran at="On arrival" kind=collect priority=recommended est=30m achievement="magma-storm" collects="dex-485-heatran" grants="Heatran, the Magma Stone and the Magma Storm achievement" ifSkipped="No Heatran, and no Magma Stone for Steven's quest later." learn="hb:17-legendaries#how-legendary-encounters-work" affects="p11-latis-weather-trio-soul-dew,p11-latis-weather-trio-latias,p11-latis-weather-trio-latios,p11-latis-weather-trio-orbs,p11-latis-weather-trio-kyogre,p11-latis-weather-trio-groudon,p11-latis-weather-trio-rayquaza"}
 ### Catch Heatran
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
-1. Go back through **Stark Mountain** to the innermost room, where Charon was arrested. **Heatran** is there now.
+1. Go back through **Stark Mountain** to the innermost room, where Charon was arrested. **[Heatran](db:pokemon/species-485)** is there now.
 2. **Save** in front of it, then talk to it.
 
 :::threats

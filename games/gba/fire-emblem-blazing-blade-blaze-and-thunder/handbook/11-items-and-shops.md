@@ -26,6 +26,8 @@ Where the staves you can't buy are: :spoiler[**Warp** from a village in New Reso
 
 Weapon prices changed with their uses. :spoiler[The Brave Lance, Brave Bow and Spear are far cheaper than in the original.] The guide says when a purchase is worth it.
 
+Where each item is sold, found or dropped: [Weapons and items](db:items).
+
 ## Secret shops
 
 A **secret shop** is hidden on an ordinary-looking tile. It opens only for a unit carrying the **Member Card**, which you take from an enemy partway through the main story (the step names the moment). Stand on the tile with the card in that unit's items and choose **Armory** or **Vendor**.

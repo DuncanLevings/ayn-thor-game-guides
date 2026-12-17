@@ -27,5 +27,7 @@ The trophy bill starts at about a **1%** chance to pass, so it nearly always fai
    - **Less than 100M**: Senator Squad level 7 halves Pay Up prices, which can drop it below the line. Choose **Give Up**, then propose a bill whose Pay Up price clears 100M (players report about **139M** for **Fight the Super Overlord!**). Pass the trophy bill by paying anyway or by **Persuade By Force**.
 3. The **Trophy** axe arrives with the bill. Its Innocent is **No.1 Man**: +1% of adjacent allies' stats.
 
+Cards: [No.1 Man](db:innocents/innocent-240).
+
 Done when: "Gimme a Trophy!" and "Making It Rain" have both unlocked and the Trophy is in storage. Save.
 ::::

@@ -38,6 +38,8 @@ Done when: you're standing in front of Jupiter on the fourth floor, healed and s
 ::::step{#s06-galactic-eterna-chateau-jupiter at="After the grunts" kind=boss priority=required est=10m learn="hb:04-battles#abilities-and-held-items"}
 ### Defeat Commander Jupiter
 
+[Team card](db:teams/team-406) with every move and held item.
+
 :::threats
 - **Golbat**, level 26: **Confuse Ray** (confusion), **Giga Drain** and **Leech Life** (both heal it) and **Wing Attack**.
 - **Sableye**, level 26: **Fake Out** (goes first, makes you flinch, only on its first turn), **Shadow Sneak** (goes first), **Shadow Claw** and **Knock Off** (removes your held item). Its ability **Magic Guard** means poison, burns and Leech Seed don't hurt it. Holds a **Sitrus Berry**.
@@ -58,7 +60,7 @@ Done when: Jupiter is beaten and Team Galactic has left the building.
 
 :::step{#s06-galactic-eterna-chateau-porygon at="After Jupiter" kind=collect priority=recommended est=2m achievement="porygon-did-nothing-wrong" collects="dex-137-porygon" learn="hb:12-evolution#stones-and-held-items"}
 ### Take Porygon
-1. Walk behind where Jupiter stood: a **Poké Ball** holds an abandoned **Porygon** (level 22).
+1. Walk behind where Jupiter stood: a **Poké Ball** holds an abandoned **[Porygon](db:pokemon/species-137)** (level 22).
 2. Answer **Yes** to take it. If your party is full it goes nowhere, so make room first.
 
 In this game Porygon evolves into Porygon2 when you use an **Up-Grade** on it, without trading.
@@ -103,7 +105,7 @@ Done when: you have TM90.
 ### Catch Gengar from the glowing painting (one time only)
 1. Upstairs, go into the back room that holds **TM90**. The **painting** on its back wall has glowing red eyes.
 2. **Save** in the corridor before you go in.
-3. Look at the painting, then try to leave the room: a level 20 **Gengar** attacks.
+3. Look at the painting, then try to leave the room: a level 20 **[Gengar](db:pokemon/species-094)** attacks.
 4. Gengar is a Ghost and Poison type with **Levitate**, so Normal, Fighting and Ground moves don't touch it. Weaken it with Psychic, Dark or Ghost moves, then paralyse it or put it to sleep and throw balls.
 5. If it faints or you run out of balls, reset to your save and try again. Once you save after it faints, Gengar is gone for good. Seeing the encounter is enough for **Glowing Painting**.
 
@@ -113,7 +115,7 @@ Done when: Gengar shows as caught in the Pokédex.
 :::step{#s06-galactic-eterna-chateau-rotom at="After the painting" kind=collect priority=recommended est=10m collects="dex-479-rotom"}
 ### Catch Rotom from the TV
 1. Go into the back room **second from the left** upstairs. There's an old **TV** on the back wall.
-2. Press **A** on it and agree to **thump** it: **Rotom** (Electric and Ghost, level 20) jumps out. You can do this at any time of day.
+2. Press **A** on it and agree to **thump** it: **[Rotom](db:pokemon/species-479)** (Electric and Ghost, level 20) jumps out. You can do this at any time of day.
 3. Normal and Fighting moves can't touch it, and its **Levitate** ability blocks Ground moves. Weaken it with other moves, then put it to sleep or paralyse it.
 4. If it faints or flees, thump the TV again.
 
@@ -142,8 +144,8 @@ Done when: Rotom is in the form you want.
 :::step{#s06-galactic-eterna-chateau-catch at="Any time here" kind=collect priority=optional est=10m collects="dex-020-raticate,dex-092-gastly,dex-093-haunter,dex-353-shuppet,dex-355-duskull" learn="hb:11-catching#catch-rates-and-balls" affects="dx03-evolutions-1-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the Old Chateau Pokémon
 Walk around inside the Chateau, at any time of day:
-- **Gastly** (common), **Duskull** and **Shuppet** (about 1 in 10 each)
-- **Raticate** and **Haunter** (about 1 in 20 each)
+- **[Gastly](db:pokemon/species-092)** (common), **[Duskull](db:pokemon/species-355)** and **[Shuppet](db:pokemon/species-353)** (about 1 in 10 each)
+- **[Raticate](db:pokemon/species-020)** and **[Haunter](db:pokemon/species-093)** (about 1 in 20 each)
 
 Ghost Pokémon are immune to Normal and Fighting moves, so bring something else to weaken them.
 

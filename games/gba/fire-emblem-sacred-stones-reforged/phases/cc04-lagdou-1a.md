@@ -42,6 +42,8 @@ Hayden joins once **one climb** defeats **200** enemies. Floors 1–5 hold about
 4. **Floor 4:** kill every Thief before it escapes, open the chests, and check the Gwyllgi's attack speed before baiting it.
 :::
 
+Roster card: [Hayden](db:units/unit-044).
+
 Done when: floor 4 is cleared with everything killed, or Hayden has appeared in the army.
 ::::
 
@@ -51,12 +53,16 @@ Done when: floor 4 is cleared with everything killed, or Hayden has appeared in 
 2. **Thieves** arrive on **turns 2, 4 and 8**; one drops a **Lockpick**. Kill them before they reach a chest or an exit.
 3. **Rennac** opens the chests before the last kill. Check **Records** for Hayden's count first.
 
+Floor cards: [floor 1](db:chapters/chapter-046) · [floor 2](db:chapters/chapter-047) · [floor 3](db:chapters/chapter-048) · [floor 4](db:chapters/chapter-049) · [floor 5](db:chapters/chapter-050) · [floor 6](db:chapters/chapter-051) · [floor 7](db:chapters/chapter-052) · [floor 8](db:chapters/chapter-053) · [floor 9](db:chapters/chapter-054) · [floor 10](db:chapters/chapter-055).
+
 Done when: floor 5 is cleared and the White Gem is yours.
 :::
 
 :::step{#cc04-lagdou-1a-glen at="When floor 5 is cleared" kind=recruit priority=required est=5m collects="cc-recruit-glen"}
 ### Glen joins; go on
 **Glen** joins at floor 6's preparations screen. If the team is short of HP or healing, you may return instead: Glen and the count so far are kept, but Valter and Fado wait for a full climb. Otherwise **go on** to floor 6.
+
+Roster card: [Glen](db:units/unit-037).
 
 Done when: Glen appears in the army.
 :::

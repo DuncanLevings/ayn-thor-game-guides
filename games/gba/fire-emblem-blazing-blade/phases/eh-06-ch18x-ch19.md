@@ -32,6 +32,8 @@ Done when: the Goddess Icon is in your items.
 
 ::::step{#eh-06-ch18x-ch19-clear-imprisoner-of-magic at="Turn 1 to the seize" kind=boss priority=required est=35m achievement="aion-of-aeons" risk="The turn-3 Snipers hit for about 27–32 at two tiles; never end a turn within two tiles of one. The boss's Bolting reaches 10 tiles until the seal covers him" learn="hb:05-weapons#magic,hb:09-map-commands#steal"}
 ### Chapter 18x: wait for the seal, steal, then take :spoiler[Aion]'s gate
+Map data: [enemies, boss and loot](db:chapters/ch-0x18).
+
 :::threats
 - :spoiler[**Aion**] (32 HP, Def 6, Res 16) never moves, but his **Bolting** tome strikes from **3 to 10 tiles** away and can't be answered. It's inaccurate but heavy. Count the 10 tiles from his gate.
 - Knights and Mages hold the way west; most attack only what's in their reach. A level 10 **Shaman** with **Nosferatu** waits in the south-middle.
@@ -82,6 +84,8 @@ Done when: the Brave Bow, Blue Gem and Luna are in your items.
 
 :::step{#eh-06-ch18x-ch19-recruit-legault at="Turns 2–7" kind=recruit priority=required est=10m collects="recruit-legault" achievement="turncoat" missable="Lost if the enemy thief escapes off the north-west edge" learn="hb:09-map-commands#visit-and-talk"}
 ### Chapter 19: trap :spoiler[Legault] and recruit him with Eliwood or Lyn
+Unit card: [bases, growths and supports](db:units/unit-0x36).
+
 If **Turncoat** unlocked in an earlier run, you can skip the extra effort (the status-screen check): :spoiler[Legault] still joins here and you need him.
 
 Turn 2: :spoiler[**Legault**] (enemy **Thief**) appears in the **north-west corner**. He never fights. He goes for any closed chest (the east room's, once the north-west room is empty), then heads back north-west to escape. Only **Eliwood** or **Lyn** can recruit him in this tale.
@@ -128,6 +132,8 @@ Done when: a unit holding the Member Card has entered both shops.
 
 :::::step{#eh-06-ch18x-ch19-clear-dragons-gate at="Turn 1 to the boss's defeat (turn 8 or later)" kind=boss priority=required est=45m risk="The boss's Spear counters at one or two tiles for about 26 minus Def. The Longbow and Killer Bow Archers and the Nomads can kill Fiora in two shots" learn="hb:05-weapons#effective-weapons,hb:13-fog-weather-terrain#terrain"}
 ### Chapter 19: hold the corridors and break :spoiler[Darin]
+Map data: [enemies, boss and loot](db:chapters/ch-0x1a).
+
 ::::threats
 - :spoiler[**Cameron**] (**Paladin**, 31 HP, Def 10, Steel Lance and Steel Sword, carries an **Elixir**) attacks anything in reach.
 - **Archers** with a **Longbow** (reach 3, centre) and a **Killer Bow** (south-east) move at you from turn 1; **Nomads** with bows. All hit fliers extra hard.

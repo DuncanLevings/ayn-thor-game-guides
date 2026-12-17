@@ -46,6 +46,8 @@ Promotion items are scarce until shops sell them late in the story, so the guide
 
 The item is determined by the **current class**, not which branch you select. For example, **Pirate Ross needs an Ocean Seal for Warrior as well as Berserker**. Fighter Ross would use a Hero Crest, but that is not this route's trainee choice.
 
+Base stats, caps, promotion gains and skills for each class: [Classes](db:classes).
+
 ## Trainees
 
 :spoiler[Ross], :spoiler[Amelia] and :spoiler[Ewan] start in **trainee** classes that cap at level 10. They gain EXP very fast, and when they reach level 10 they **promote automatically at the start of the next battle**, no item needed, choosing between two ordinary classes. Then they level from 1 to 20 again and promote a second time with an item, so they end with more level-ups than anyone else.

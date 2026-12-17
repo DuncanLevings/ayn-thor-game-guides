@@ -75,6 +75,8 @@ Done when: :spoiler[Athos] has joined and the three lords hold their weapons.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
 
+[Enemy and boss card](db:chapters/chapter-2e-hh).
+
 Done when: all six rooms are clear, :spoiler[Athos] holds the Gleipnir, and nobody is lost.
 :::::
 
@@ -96,6 +98,8 @@ Done when: all six rooms are clear, :spoiler[Athos] holds the Gleipnir, and nobo
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
+
+[Enemy and boss card](db:chapters/chapter-2e-hh).
 
 Done when: :spoiler[Nergal] is defeated with nobody lost, and you've saved when the game offers.
 :::::

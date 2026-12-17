@@ -24,8 +24,8 @@ Done when: you have the stones and spares listed.
 ### Use Thunderstones
 Open the **Bag**, pick the stone, choose **Use** and tap the Pokémon. It evolves at once.
 
-- **Pikachu → Raichu**. Pikachu: [Trophy Garden](step:s15-route-212-mansion-garden).
-- **Eevee → Jolteon**.
+- **Pikachu → [Raichu](db:pokemon/slot-026)**. Pikachu: [Trophy Garden](step:s15-route-212-mansion-garden).
+- **Eevee → [Jolteon](db:pokemon/slot-135)**.
 
 Where Thunderstones are: Sunyshore City (on the ground), Route 229 and the Solaceon Ruins (both hidden).
 
@@ -36,10 +36,10 @@ Done when: Raichu and Jolteon show as caught.
 ### Use Moon Stones
 Open the **Bag**, pick the stone, choose **Use** and tap the Pokémon. It evolves at once.
 
-- **Nidorina → Nidoqueen** and **Nidorino → Nidoking**. Both: [Poké Radar, east](step:dx03-radar-east-nidorina).
-- **Clefairy → Clefable**. Clefairy: [Mt. Coronet](step:s08-route-208-hearthome-catch).
-- **Jigglypuff → Wigglytuff**. Jigglypuff: [Trophy Garden](step:d06-trophy-garden-1-jigglypuff).
-- **Skitty → Delcatty**. Skitty: [Route 222 swarm](step:d10-swarms-3-skitty).
+- **Nidorina → [Nidoqueen](db:pokemon/slot-031)** and **Nidorino → [Nidoking](db:pokemon/slot-034)**. Both: [Poké Radar, east](step:dx03-radar-east-nidorina).
+- **Clefairy → [Clefable](db:pokemon/slot-036)**. Clefairy: [Mt. Coronet](step:s08-route-208-hearthome-catch).
+- **Jigglypuff → [Wigglytuff](db:pokemon/slot-040)**. Jigglypuff: [Trophy Garden](step:d06-trophy-garden-1-jigglypuff).
+- **Skitty → [Delcatty](db:pokemon/slot-301)**. Skitty: [Route 222 swarm](step:d10-swarms-3-skitty).
 
 Where Moon Stones are: hidden in Eterna City and outside Mt. Coronet's north side. Dig the other three in the Underground.
 
@@ -50,8 +50,8 @@ Done when: all five show as caught.
 ### Use Leaf Stones
 Open the **Bag**, pick the stone, choose **Use** and tap the Pokémon. It evolves at once.
 
-- **Gloom → Vileplume** and **Weepinbell → Victreebel**. Both: [Resort Area](step:p06-resort-area-catch).
-- **Exeggcute → Exeggutor**. Exeggcute: [Great Marsh](step:d08-great-marsh-national-catch).
+- **Gloom → [Vileplume](db:pokemon/slot-045)** and **Weepinbell → [Victreebel](db:pokemon/slot-071)**. Both: [Resort Area](step:p06-resort-area-catch).
+- **Exeggcute → [Exeggutor](db:pokemon/slot-103)**. Exeggcute: [Great Marsh](step:d08-great-marsh-national-catch).
 
 Where Leaf Stones are: Floaroma Meadow (on the ground), the Great Marsh and Route 225 (both hidden).
 
@@ -62,9 +62,9 @@ Done when: all three show as caught.
 ### Use Water Stones
 Open the **Bag**, pick the stone, choose **Use** and tap the Pokémon. It evolves at once.
 
-- **Poliwhirl → Poliwrath**. Poliwhirl: [Resort Area](step:p06-resort-area-catch).
-- **Shellder → Cloyster** and **Staryu → Starmie**. Both: [Super Rod](step:p14-super-rod-tour-catch).
-- **Eevee → Vaporeon**.
+- **Poliwhirl → [Poliwrath](db:pokemon/slot-062)**. Poliwhirl: [Resort Area](step:p06-resort-area-catch).
+- **Shellder → [Cloyster](db:pokemon/slot-091)** and **Staryu → [Starmie](db:pokemon/slot-121)**. Both: [Super Rod](step:p14-super-rod-tour-catch).
+- **Eevee → [Vaporeon](db:pokemon/slot-134)**.
 
 Where Water Stones are: Route 213 (on the ground), Route 230 and the Solaceon Ruins (both hidden). Dig the fourth in the Underground.
 
@@ -75,7 +75,7 @@ Done when: all four show as caught.
 ### Use a Fire Stone
 Open the **Bag**, pick the stone, choose **Use** and tap the Pokémon. It evolves at once.
 
-- **Eevee → Flareon**.
+- **Eevee → [Flareon](db:pokemon/slot-136)**.
 
 Where Fire Stones are: inside the Fuego Ironworks, and hidden in the Solaceon Ruins and Stark Mountain.
 
@@ -86,8 +86,8 @@ Done when: Flareon shows as caught.
 ### Use Sun Stones
 Open the **Bag**, pick the stone, choose **Use** and tap the Pokémon. It evolves at once.
 
-- **Gloom → Bellossom** (your second Gloom).
-- **Sunkern → Sunflora**. Sunkern: [Poké Radar, south](step:dx01-radar-south-sunkern).
+- **Gloom → [Bellossom](db:pokemon/slot-182)** (your second Gloom).
+- **Sunkern → [Sunflora](db:pokemon/slot-192)**. Sunkern: [Poké Radar, south](step:dx01-radar-south-sunkern).
 
 Where Sun Stones are: hidden at Valor Lakefront and on an upper floor of Mt. Coronet.
 
@@ -98,7 +98,7 @@ Done when: both show as caught.
 ### Use a Shiny Stone
 Open the **Bag**, pick the stone, choose **Use** and tap the Pokémon. It evolves at once.
 
-- **Roselia → Roserade**. Roselia: [Route 208](step:s08-route-208-hearthome-catch).
+- **Roselia → [Roserade](db:pokemon/slot-407)**. Roselia: [Route 208](step:s08-route-208-hearthome-catch).
 
 Keep a second Shiny Stone: Togekiss needs one once Togepi has evolved in the next phase. Shiny Stones are on the deepest floor of Iron Island and on Route 228, and hidden on Route 210's north part. The Underground has none.
 
@@ -111,7 +111,7 @@ Done when: Roserade shows as caught.
    - Sneasel: [Routes 216 and 217](step:s24-routes-216-217-catch). Gligar: [Route 206](step:s07-cycling-road-wayward-catch).
    - Razor Claws are on Route 224 and in Victory Road, and hidden in Team Galactic's headquarters. Razor Fangs are on Route 225, and hidden on Route 214.
 2. Between **20:00 and 3:59** game time, level each one up once (a battle or a Rare Candy).
-3. Sneasel becomes **Weavile** and Gligar becomes **Gliscor**. The item is used up.
+3. Sneasel becomes **[Weavile](db:pokemon/slot-461)** and Gligar becomes **[Gliscor](db:pokemon/slot-472)**. The item is used up.
 
 Done when: Weavile and Gliscor show as caught.
 :::
@@ -120,8 +120,8 @@ Done when: Weavile and Gliscor show as caught.
 ### Use Dawn Stones
 Open the **Bag**, pick the stone, choose **Use** and tap the Pokémon. It evolves at once.
 
-- **Male Kirlia → Gallade**. Kirlia: [Route 212](step:s15-route-212-mansion-catch). A female Kirlia won't react to the stone.
-- **Female Snorunt → Froslass**. Snorunt: [Routes 216 and 217](step:s24-routes-216-217-catch). A male Snorunt won't react.
+- **Male Kirlia → [Gallade](db:pokemon/slot-475)**. Kirlia: [Route 212](step:s15-route-212-mansion-catch). A female Kirlia won't react to the stone.
+- **Female Snorunt → [Froslass](db:pokemon/slot-478)**. Snorunt: [Routes 216 and 217](step:s24-routes-216-217-catch). A male Snorunt won't react.
 
 Check the gender symbol on the Summary screen first. Dawn Stones are on Mt. Coronet's first floor (south entrance) and Route 225, and hidden on Route 212's south part. The Underground has none.
 

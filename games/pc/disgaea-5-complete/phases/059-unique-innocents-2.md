@@ -41,5 +41,7 @@ Done when: the carrier reaches this round's checkpoint, and progress is banked w
 3. Keep **Blower, Burner, Freezer, Overclocker and Revenge Booster** separate: those five fixed-source specials are not substitutes for missing ordinary options.
 4. Save at base. If the live pool differs from the documented applicable set, record the exact discrepancy for confirmation; do not mark a missing applicable effect collected or discard the carrier.
 
+Cards: [Innocent database](db:innocents).
+
 Done when: the full applicable ordinary pool is recorded on this one saved item and its intended active effect is selected.
 :::

@@ -16,11 +16,11 @@ These five babies only come from an Egg when the parent **or Ditto holds the rig
 
 | Leave with Ditto | Holding | Hatches into | Where the incense is |
 |---|---|---|---|
-| Wobbuffet ([Radar](step:dx01-radar-south-wobbuffet)) | **Lax Incense** | **Wynaut** | Route 225 |
-| Marill ([Routes 210 and 215](step:s11-routes-210-215-catch)) | **Sea Incense** | **Azurill** | Route 204, south part |
-| Sudowoodo ([Routes 219 to 221](step:s18-routes-219-221-catch)) | **Rock Incense** | **Bonsly** | Fuego Ironworks, inside |
-| Mr. Mime ([Canalave](step:s19-canalave-catch)) | **Odd Incense** | **Mime Jr.** | Solaceon Ruins, last room |
-| Chansey ([Route 209](step:s09-fantina-route-209-catch)) | **Luck Incense** | **Happiny** | Ravaged Path |
+| Wobbuffet ([Radar](step:dx01-radar-south-wobbuffet)) | **Lax Incense** | **[Wynaut](db:pokemon/slot-360)** | Route 225 |
+| Marill ([Routes 210 and 215](step:s11-routes-210-215-catch)) | **Sea Incense** | **[Azurill](db:pokemon/slot-298)** | Route 204, south part |
+| Sudowoodo ([Routes 219 to 221](step:s18-routes-219-221-catch)) | **Rock Incense** | **[Bonsly](db:pokemon/slot-438)** | Fuego Ironworks, inside |
+| Mr. Mime ([Canalave](step:s19-canalave-catch)) | **Odd Incense** | **[Mime Jr.](db:pokemon/slot-439)** | Solaceon Ruins, last room |
+| Chansey ([Route 209](step:s09-fantina-route-209-catch)) | **Luck Incense** | **[Happiny](db:pokemon/slot-440)** | Ravaged Path |
 
 1. Check your Bag for each incense. All five lie on the ground in the places listed, so you may already have them.
 2. Give the incense to the parent (or to Ditto), leave them both at the Day Care, and hatch the Egg.
@@ -34,5 +34,5 @@ Done when: all five show as caught in the Pokédex.
 1. Leave a **Jigglypuff** ([Trophy Garden](step:d06-trophy-garden-1-jigglypuff)) or Wigglytuff with Ditto. No incense is needed.
 2. Hatch the Egg.
 
-Done when: Igglybuff shows as caught in the Pokédex.
+Done when: [Igglybuff](db:pokemon/slot-174) shows as caught in the Pokédex.
 :::

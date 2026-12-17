@@ -51,6 +51,8 @@ On the unpatched game, set **Solo** animations for the lords' boss attacks so th
 7. If anyone dies: **R3** (or **A + B + Start + Select**) → slot 2 → **Restart Chapter**, then replay part 1 more safely.
 :::
 
+Enemy data: [Final, part 1 (Ephraim)](db:chapters/chapter-22).
+
 Done when: Lyon is defeated and all 12 are alive and equipped for part 2.
 ::::
 
@@ -78,6 +80,8 @@ Keep the lords' personal weapons, Gleipnir and Ivaldi if equipped, other monster
 5. If turn 2 can't finish him, **fall back together**, clear the threatening summons and heal. Keep fewer than five fragile units near him, cure Sleep with Restore, and send small healthy groups in for damage between waves. He can move a little, so recheck his range after he does.
 6. If anyone dies, reset to **slot 2 → Restart Chapter** and replay both parts. Once he falls, let the ending, credits and epilogue play.
 :::
+
+Enemy data: [Final, part 2 (Ephraim)](db:chapters/chapter-23).
 
 Done when: Fomortiis is defeated with no losses and the ending has played.
 ::::

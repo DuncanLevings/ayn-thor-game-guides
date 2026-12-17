@@ -33,6 +33,8 @@ The last world-map stop before **Chapters 11 and 12**, which run back to back. T
 4. On a death, use R3 and load slot 1's pre-visit save. Rebuild the formation so that no trainee faces a lethal exchange.
 :::
 
+Floor data: [Floor 1](db:chapters/chapter-24), [Floor 2](db:chapters/chapter-25), [Floor 3](db:chapters/chapter-26).
+
 Done when: floor 3 is cleared with its chest collected, and Amelia has reached trainee level 10 (or was unavailable after escaping Chapter 9). Promote her at the next battle before using her as a Cavalier.
 ::::
 

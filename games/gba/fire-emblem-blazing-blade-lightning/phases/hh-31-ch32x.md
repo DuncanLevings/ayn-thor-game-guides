@@ -57,5 +57,7 @@ Done when: five units are picked, both Iron Runes are on front-line units, and y
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
 
+[Enemy and boss card](db:chapters/chapter-2d-hh).
+
 Done when: :spoiler[Kishuna] is defeated with nobody lost, and you've saved in file 2.
 :::::

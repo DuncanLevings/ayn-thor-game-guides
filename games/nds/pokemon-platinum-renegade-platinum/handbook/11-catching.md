@@ -20,6 +20,8 @@ Town Poké Marts add specialty balls as you go: Heal Balls in Jubilife, Net Ball
 
 This game makes catching easier in two ways: the **Pokédex shows where each species lives**, and Beldum, Metang and Metagross are far easier to catch than in Platinum.
 
+Where each species appears in grass, on water and on a fishing rod, with levels and odds, is on its card in the [Pokémon list](db:pokemon).
+
 ## False Swipe and status
 
 - **Lower its HP** to the red without knocking it out. At 1 HP the odds are about three times those at full HP.

@@ -14,6 +14,8 @@ One battle left, and it should end on your first turn: legendary weapons against
 
 :::::step{#hh-32-final-2-clear-light-part-2 at="Turn 1" kind=boss priority=required est=10m collects="track-096-the-path-to-greatness" learn="hb:05-weapons#legendary-weapons"}
 ### Defeat the dragon on turn 1
+Map data: [enemies, boss and loot](db:chapters/ch-0x2f).
+
 Win by defeating the :spoiler[**Fire Dragon**]. There's no preparations screen: you fight with the units from part 1, starting at the top of a long ramp facing it. Part 1 ended with an in-game save offer: if anyone falls here, soft reset and choose **Restart Chapter** ([Resetting](hb:03-permadeath-and-resets#resetting)).
 
 ::::threats

@@ -15,6 +15,8 @@ A man at Victory Road's exit won't let you reach the League until you've been to
 ### Beat Marley and cross the east wing
 **Prep:** in Victory Road, follow the passage east from the first floor. Two healers in Victory Road restore your team for free. Save before you talk to Marley.
 
+[Team card](db:teams/team-974) with every move and held item.
+
 :::threats
 - **Marley** battles you first. Her six are levels 65 and 66.
 - **Starmie** (Expert Belt): **Hydro Pump**, **Blizzard**, **Thunder** and **Psychic**.
@@ -42,6 +44,8 @@ Done when: Marley has left you at the exit to Route 224.
 ::::step{#p02-route-224-shaymin-dawn at="On Route 224" kind=boss priority=required est=30m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Beat Dawn or Lucas on Route 224
 **Prep:** eight trainers line **Route 224** (levels 66 to 68). A healer on the route restores your team. Dawn (or Lucas, if you play as Dawn) waits at the large stone tablet at the far end. Heal and save, then talk to them and answer **Yes**.
+
+Team cards: [1](db:teams/team-975), [2](db:teams/team-978).
 
 :::threats
 - Your friend's six are level 69, with **Torterra** (level 70) last. They partnered Turtwig, so they also bring **Vaporeon**.
@@ -79,7 +83,7 @@ Done when: you have the Leftovers and the Destiny Knot.
 **Prep:** bring a Pokémon with **False Swipe**, a few **Ultra Balls**, and don't use the Master Ball.
 1. Fly to **Eterna City** and talk to **Professor Oak** in his house. Now that you've beaten Dawn/Lucas, he gives you **Oak's Letter** and asks you to meet him on Route 224.
 2. Return to **Route 224** and walk to the stone tablet at the top of the route. Marley speaks to you, then Oak arrives.
-3. Talk to Oak, then write anything you like on the tablet. A path of flowers opens and **Shaymin** appears, then runs off.
+3. Talk to Oak, then write anything you like on the tablet. A path of flowers opens and **[Shaymin](db:pokemon/species-492)** appears, then runs off.
 4. Follow the new **Seabreak Path** to **Flower Paradise** and talk to Shaymin in the middle.
 
 :::threats
@@ -96,7 +100,7 @@ Done when: Shaymin shows as caught in the Pokédex.
 
 :::step{#p02-route-224-shaymin-catch at="Any time here" kind=collect priority=optional est=10m collects="dex-178-xatu" grants="A new Pokédex entry" ifSkipped="Catch it on a later visit."}
 ### Optional: catch Xatu on Route 224
-**Xatu** lives in Route 224's grass, about 1 in 10.
+**[Xatu](db:pokemon/species-178)** lives in Route 224's grass, about 1 in 10.
 
 Done when: Xatu shows as caught in the Pokédex.
 :::

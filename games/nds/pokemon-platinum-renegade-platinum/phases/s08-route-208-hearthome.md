@@ -15,6 +15,8 @@ An Elite Four member waits on Route 208.
 ### Beat Dawn or Lucas on Route 207 for the Vs. Seeker
 **Prep:** walk east along **Route 207** from where Route 206 comes down. Six trainers here have Pokémon at levels 24 to 26. Pick up the **Metal Coat**, **Iron**, **Super Potion** and **Timer Ball**, and search for the hidden **Rare Candy**, **Revive**, **Great Ball**, **Poké Ball** and **Red Shard**. Heal and save before the east end of the route, near Mt. Coronet: your friend (Dawn if you play as the boy, Lucas if you play as the girl) stops you there for a battle.
 
+Team cards: [1](db:teams/team-940), [2](db:teams/team-943).
+
 :::threats
 - **Piloswine**, level 29: Ice and Ground, **Avalanche**, **Ice Shard** (goes first), **Rock Slide** and **Take Down**. Its **Focus Sash** lets it survive one hit from full HP.
 - **Grotle**, level 30, last: **Seed Bomb**, **Body Slam**, **Leech Seed** and **Bulldoze**. Holds a **Sitrus Berry**.
@@ -51,6 +53,8 @@ Done when: you've reached the gatehouse to Hearthome City.
 ### Optional: battle Aaron in the gatehouse
 **Prep:** Aaron of the **Elite Four** waits in the gatehouse between Route 208 and Hearthome. He offers an unofficial battle with a team close to your level. Losing costs nothing. Heal at the nurse in the same gatehouse first.
 
+[Team card](db:teams/team-946) with every move and held item.
+
 :::threats
 - Five Bug Pokémon at levels 31 and 32. **Fire**, **Flying** and **Rock** moves hit most of them hard.
 - **Scizor**: **Swords Dance**, then **Bullet Punch** (goes first). Fire moves hit it four times as hard.
@@ -73,7 +77,7 @@ Done when: you've spoken to Aaron and have the TM.
 
 :::step{#s08-route-208-hearthome-hearthome at="On arrival" kind=collect priority=recommended est=15m collects="dex-233-porygon2" learn="hb:12-evolution#stones-and-held-items"}
 ### Collect Hearthome's gifts
-1. **Bebe**, in the house north-west of the Pokémon Center, gives you an **Up-Grade**. Use it on your **Porygon** from the Bag: in this game it evolves into **Porygon2** straight away.
+1. **Bebe**, in the house north-west of the Pokémon Center, gives you an **Up-Grade**. Use it on your **Porygon** from the Bag: in this game it evolves into **[Porygon2](db:pokemon/species-233)** straight away.
 2. **Contest Hall**: **Keira** gives you a **Shiny Stone** and an accessory, and your mom is here too. The Shiny Stone evolves **Roselia** into **Roserade** and **Togetic** into **Togekiss**: keep it until you've decided.
 3. **Pokémon Fan Club** (the house right of the Pokémon Center): the chairman gives you the **Poffin Case**.
 4. **South-east house, second floor**: an Ace Trainer gives you the **Shell Bell** (its holder heals a little each time it deals damage).
@@ -98,9 +102,9 @@ Done when: you have the Amulet Coin and both TMs.
 ### Optional: catch the new Pokémon on Route 208 and in Mt. Coronet
 Times of day don't matter here.
 
-1. **Route 208** grass: **Bibarel** and **Roselia** (common), **Skitty**, **Jigglypuff**, **Kirlia**, **Zangoose**, **Seviper** and **Smeargle** (about 1 in 10 each). Use the **Poké Radar** for **Dunsparce**.
-2. **Route 208** water: fish with the **Old Rod** for **Remoraid** (about 1 bite in 10).
-3. **Mt. Coronet**, on the way through: **Golbat** and **Metang** (about 1 in 10 each).
+1. **Route 208** grass: **[Bibarel](db:pokemon/species-400)** and **Roselia** (common), **[Skitty](db:pokemon/species-300)**, **[Jigglypuff](db:pokemon/species-039)**, **[Kirlia](db:pokemon/species-281)**, **[Zangoose](db:pokemon/species-335)**, **[Seviper](db:pokemon/species-336)** and **[Smeargle](db:pokemon/species-235)** (about 1 in 10 each). Use the **Poké Radar** for **[Dunsparce](db:pokemon/species-206)**.
+2. **Route 208** water: fish with the **Old Rod** for **[Remoraid](db:pokemon/species-223)** (about 1 bite in 10).
+3. **Mt. Coronet**, on the way through: **[Golbat](db:pokemon/species-042)** and **[Metang](db:pokemon/species-375)** (about 1 in 10 each).
 
 Worth considering for your team:
 - **Kirlia**: becomes **Gardevoir** (Psychic and Fairy) at 30. A male Kirlia can instead become **Gallade** (Psychic and Fighting) with a **Dawn Stone**: you have one from the Cycle Shop.

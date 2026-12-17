@@ -6,7 +6,7 @@ summary: "Growths, bases and how to spread EXP when nothing can be grinded."
 
 ## Bases and growths
 
-- **Bases** are a unit's stats when it joins. **Growths** are the chance, per stat, of gaining a point on each level up.
+- **Bases** are a unit's stats when it joins. **Growths** are the chance, per stat, of gaining a point on each level up. Every unit's bases, growths, weapon ranks, promotions and support partners are in the [unit list](db:units).
 - Lament changed almost everyone's bases and raised many growths. The status screen shows a unit's growths, so you can see who will grow into what.
 - Rough guide: a growth of 50 gains a point every other level. A unit with high **Spd** growth keeps doubling enemies; one with high **Def** or **Res** growth gets safer as it levels.
 - Prepromoted units (Seth, Innes, Saleh, Duessel, Syrene, Rennac and others) join strong but grow slowly. They carry early maps; trainees and low-level units are the long-term investment.

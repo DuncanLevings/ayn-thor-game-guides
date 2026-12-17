@@ -12,14 +12,14 @@ The Elite Four rematch loop pays the most EXP.
 ### Level up to evolve at levels 31 to 36
 | Level up | At level | Becomes | Where you got it |
 |---|---|---|---|
-| Doduo | 31 | **Dodrio** | [Catch Doduo on Route 201](step:d04-swarms-1-doduo) |
-| Aron | 32 | **Lairon** | [Catch Aron on Fuego Ironworks](step:dx01-radar-south-aron) |
-| Spoink | 32 | **Grumpig** | [Catch Spoink on Route 214](step:d05-swarms-2-spoink) |
-| Staravia | 34 | **Staraptor** | [Catch the new Pokémon on Route 209](step:s09-fantina-route-209-catch) |
-| Swablu | 35 | **Altaria** | [Catch the new Pokémon on Routes 210 north and 211](step:s16-celestic-surf-catch) |
-| Pidgeotto | 36 | **Pidgeot** | [Level up to evolve at levels 15 to 20](step:dx10-evolve-levels-1-lv-15-20) |
-| Vigoroth | 36 | **Slaking** | [Level up to evolve at levels 15 to 20](step:dx10-evolve-levels-1-lv-15-20) |
-| Baltoy | 36 | **Claydol** | [Catch Baltoy on Route 206](step:dx02-radar-central-baltoy) |
+| Doduo | 31 | **[Dodrio](db:pokemon/slot-085)** | [Catch Doduo on Route 201](step:d04-swarms-1-doduo) |
+| Aron | 32 | **[Lairon](db:pokemon/slot-305)** | [Catch Aron on Fuego Ironworks](step:dx01-radar-south-aron) |
+| Spoink | 32 | **[Grumpig](db:pokemon/slot-326)** | [Catch Spoink on Route 214](step:d05-swarms-2-spoink) |
+| Staravia | 34 | **[Staraptor](db:pokemon/slot-398)** | [Catch the new Pokémon on Route 209](step:s09-fantina-route-209-catch) |
+| Swablu | 35 | **[Altaria](db:pokemon/slot-334)** | [Catch the new Pokémon on Routes 210 north and 211](step:s16-celestic-surf-catch) |
+| Pidgeotto | 36 | **[Pidgeot](db:pokemon/slot-018)** | [Level up to evolve at levels 15 to 20](step:dx10-evolve-levels-1-lv-15-20) |
+| Vigoroth | 36 | **[Slaking](db:pokemon/slot-289)** | [Level up to evolve at levels 15 to 20](step:dx10-evolve-levels-1-lv-15-20) |
+| Baltoy | 36 | **[Claydol](db:pokemon/slot-344)** | [Catch Baltoy on Route 206](step:dx02-radar-central-baltoy) |
 
 The fastest way past level 30 is the [Elite Four rematch run](hb:23-rematches#elite-four-rematches) with the Exp. Share on the Pokémon you are levelling.
 
@@ -30,14 +30,14 @@ Done when: all 8 show as caught.
 ### Level up to evolve at levels 37 to 40
 | Level up | At level | Becomes | Where you got it |
 |---|---|---|---|
-| Slowpoke | 37 | **Slowbro** | [Catch Slowpoke on Route 205 north](step:dx01-radar-south-slowpoke) |
-| Grimer | 38 | **Muk** | [Catch Grimer on Route 212 south](step:dx03-radar-east-grimer) |
-| Ponyta | 40 | **Rapidash** | [Catch the new Pokémon around Oreburgh](step:s02-oreburgh-catch) |
-| Omanyte | 40 | **Omastar** | [Revive each fossil at the Mining Museum](step:dx05-fossils-revive) |
-| Kabuto | 40 | **Kabutops** | [Revive each fossil at the Mining Museum](step:dx05-fossils-revive) |
-| Loudred | 40 | **Exploud** | [Catch Loudred on Mt. Coronet outside](step:dx04-radar-north-loudred) |
-| Lileep | 40 | **Cradily** | [Revive each fossil at the Mining Museum](step:dx05-fossils-revive) |
-| Anorith | 40 | **Armaldo** | [Revive each fossil at the Mining Museum](step:dx05-fossils-revive) |
+| Slowpoke | 37 | **[Slowbro](db:pokemon/slot-080)** | [Catch Slowpoke on Route 205 north](step:dx01-radar-south-slowpoke) |
+| Grimer | 38 | **[Muk](db:pokemon/slot-089)** | [Catch Grimer on Route 212 south](step:dx03-radar-east-grimer) |
+| Ponyta | 40 | **[Rapidash](db:pokemon/slot-078)** | [Catch the new Pokémon around Oreburgh](step:s02-oreburgh-catch) |
+| Omanyte | 40 | **[Omastar](db:pokemon/slot-139)** | [Revive each fossil at the Mining Museum](step:dx05-fossils-revive) |
+| Kabuto | 40 | **[Kabutops](db:pokemon/slot-141)** | [Revive each fossil at the Mining Museum](step:dx05-fossils-revive) |
+| Loudred | 40 | **[Exploud](db:pokemon/slot-295)** | [Catch Loudred on Mt. Coronet outside](step:dx04-radar-north-loudred) |
+| Lileep | 40 | **[Cradily](db:pokemon/slot-346)** | [Revive each fossil at the Mining Museum](step:dx05-fossils-revive) |
+| Anorith | 40 | **[Armaldo](db:pokemon/slot-348)** | [Revive each fossil at the Mining Museum](step:dx05-fossils-revive) |
 
 Done when: all 8 show as caught.
 :::
@@ -46,11 +46,11 @@ Done when: all 8 show as caught.
 ### Level up to evolve at levels 42 to 48
 | Level up | At level | Becomes | Where you got it |
 |---|---|---|---|
-| Lairon | 42 | **Aggron** | evolved from Aron earlier in this phase |
-| Snorunt | 42 | **Glalie** | [Catch the new Pokémon on Routes 216 and 217](step:s24-routes-216-217-catch) |
-| Sealeo | 44 | **Walrein** | [Catch the new Pokémon on Routes 228 to 230](step:p06-resort-area-catch) |
-| Metang | 45 | **Metagross** | [Level up to evolve at levels 15 to 20](step:dx10-evolve-levels-1-lv-15-20) |
-| Gabite | 48 | **Garchomp** | [Catch the new Pokémon in Victory Road](step:s33-victory-road-catch) |
+| Lairon | 42 | **[Aggron](db:pokemon/slot-306)** | evolved from Aron earlier in this phase |
+| Snorunt | 42 | **[Glalie](db:pokemon/slot-362)** | [Catch the new Pokémon on Routes 216 and 217](step:s24-routes-216-217-catch) |
+| Sealeo | 44 | **[Walrein](db:pokemon/slot-365)** | [Catch the new Pokémon on Routes 228 to 230](step:p06-resort-area-catch) |
+| Metang | 45 | **[Metagross](db:pokemon/slot-376)** | [Level up to evolve at levels 15 to 20](step:dx10-evolve-levels-1-lv-15-20) |
+| Gabite | 48 | **[Garchomp](db:pokemon/slot-445)** | [Catch the new Pokémon in Victory Road](step:s33-victory-road-catch) |
 
 Any Snorunt becomes Glalie at 42, male or female.
 
@@ -61,9 +61,9 @@ Done when: all 5 show as caught.
 ### Level up to evolve at levels 50 and 55
 | Level up | At level | Becomes | Where you got it |
 |---|---|---|---|
-| Shelgon | 50 | **Salamence** | [Level up to evolve at level 30](step:dx10-evolve-levels-1-lv-28-30) |
-| Dragonair | 55 | **Dragonite** | [Fish up the Super Rod species](step:p14-super-rod-tour-catch) |
-| Pupitar | 55 | **Tyranitar** | [Level up to evolve at level 30](step:dx10-evolve-levels-1-lv-28-30) |
+| Shelgon | 50 | **[Salamence](db:pokemon/slot-373)** | [Level up to evolve at level 30](step:dx10-evolve-levels-1-lv-28-30) |
+| Dragonair | 55 | **[Dragonite](db:pokemon/slot-149)** | [Fish up the Super Rod species](step:p14-super-rod-tour-catch) |
+| Pupitar | 55 | **[Tyranitar](db:pokemon/slot-248)** | [Level up to evolve at level 30](step:dx10-evolve-levels-1-lv-28-30) |
 
 If any of these is in your [Frontier team](step:t01-frontier-team-plan), it may already have evolved.
 

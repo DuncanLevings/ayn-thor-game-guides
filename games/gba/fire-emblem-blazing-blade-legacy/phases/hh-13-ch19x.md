@@ -37,5 +37,7 @@ Done when: everyone is above half HP.
 5. After the battle the game asks whether to take on a side quest: choose **Yes**. It only asks if :spoiler[Kishuna] died.
 :::
 
+Data: [chapter card](db:chapters/chapter-24-h).
+
 Done when: Hector has seized the gate with nobody lost, you chose **Yes**, and the clear is saved in file 2.
 ::::

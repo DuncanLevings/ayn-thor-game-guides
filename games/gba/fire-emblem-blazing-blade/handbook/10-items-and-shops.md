@@ -8,6 +8,8 @@ summary: "Shops, armouries, secret shops, the Member Card, arenas and how to kee
 
 Each unit carries up to **five items**. Weapons, tomes and staves wear out: the number next to an item is its uses left, and at 0 it breaks and disappears.
 
+Each chapter's shop lists, chests and gifts are in [Chapters](db:chapters).
+
 Shops are buildings on the battle map. Move a unit onto one and choose the command that appears:
 - **Armory**: weapons.
 - **Vendor**: tomes, staves and consumables like Vulneraries.

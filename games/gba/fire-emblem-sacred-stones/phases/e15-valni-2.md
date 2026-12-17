@@ -35,6 +35,8 @@ Five Valni floors are open after Chapter 12. Use this optional visit to prepare 
 5. If the generated floor is unsuitable or healing runs low, choose **Retreat** while everyone is alive. Refill on the world map and use easier floors for the missing levels.
 :::
 
+Floor data: [Floor 1](db:chapters/chapter-24), [Floor 2](db:chapters/chapter-25), [Floor 3](db:chapters/chapter-26), [Floor 4](db:chapters/chapter-27), [Floor 5](db:chapters/chapter-28).
+
 Done when: floor 5 is cleared with both chests opened, Ewan has reached **Pupil 10** or already become a **Shaman**, and Franz, Neimi, Vanessa and Colm are **level 10+** in their ordinary classes.
 ::::
 

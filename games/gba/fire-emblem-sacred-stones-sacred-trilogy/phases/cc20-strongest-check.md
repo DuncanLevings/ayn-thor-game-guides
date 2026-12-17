@@ -20,7 +20,7 @@ The two hardest fights in the game, and both are required. The Champion's ninth 
 Done when: you've checked the team and decided whether to stop the rounds.
 :::
 
-::::step{#cc20-strongest-check-champion at="Lagdou Ruins floor 1, the arena at the top centre" kind=boss priority=required est=45m collects="ore-champion,smithy-nidhogg-p" learn="hb:15-valni-and-lagdou#secrets" risk="The Champion: about 142 HP, Strength 51, Speed 39, Defence 44, Resistance 39, with the Wishblade at 1–2 range"}
+::::step{#cc20-strongest-check-champion at="Lagdou Ruins floor 1, the arena at the top centre" kind=boss priority=required est=45m collects="ore-champion,smithy-nidhogg-p" learn="hb:15-valni-and-lagdou#secrets" risk="The Champion: about 125 HP (120 if the class cap applies), Strength 42, Speed 30, Defence 41, Resistance 36, with the Wishblade at 1–2 range"}
 ### Beat the Champion for the ninth Ore
 **The challenge:** a **promoted level 20 unit with at least 100 kills** in this file wins one arena bout on Ruins floor 1. A Champion then challenges you; say **Yes** and he appears on the floor as an enemy. If no challenge comes after a win, that unit hasn't reached 100 kills: keep using it and try again on a later visit.
 

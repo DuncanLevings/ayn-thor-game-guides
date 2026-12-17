@@ -139,6 +139,233 @@
     "15-side-chapters-and-branches",
     "16-sound-room-and-extras"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "chapters",
+      "title": "Chapters, bosses and enemies",
+      "file": "data/chapters.json",
+      "summaryFields": [
+        "mode",
+        "boss"
+      ],
+      "searchFields": [
+        "name",
+        "mode",
+        "boss",
+        "enemies",
+        "others",
+        "drops",
+        "steal"
+      ],
+      "fields": [
+        {
+          "key": "mode",
+          "label": "Mode",
+          "kind": "enum"
+        },
+        {
+          "key": "boss",
+          "label": "Boss",
+          "kind": "text"
+        },
+        {
+          "key": "bossStats",
+          "label": "Boss stats and gear",
+          "kind": "text"
+        },
+        {
+          "key": "hardBonus",
+          "label": "Hard bonus",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "reinforcements",
+          "label": "Reinforcements",
+          "kind": "text"
+        },
+        {
+          "key": "others",
+          "label": "Other named units",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "steal",
+          "label": "Stealable",
+          "kind": "text"
+        },
+        {
+          "key": "steps",
+          "label": "Route steps",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "units",
+      "title": "Playable units",
+      "file": "data/units.json",
+      "summaryFields": [
+        "class",
+        "joins"
+      ],
+      "searchFields": [
+        "name",
+        "class",
+        "joins",
+        "affinity"
+      ],
+      "fields": [
+        {
+          "key": "class",
+          "label": "Class",
+          "kind": "text"
+        },
+        {
+          "key": "level",
+          "label": "Join level",
+          "kind": "number"
+        },
+        {
+          "key": "joins",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growths",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "promotion",
+          "label": "Promotion",
+          "kind": "text"
+        },
+        {
+          "key": "affinity",
+          "label": "Affinity",
+          "kind": "enum"
+        },
+        {
+          "key": "supports",
+          "label": "Supports",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "weapons",
+        "traits"
+      ],
+      "searchFields": [
+        "name",
+        "weapons",
+        "traits",
+        "promotion"
+      ],
+      "fields": [
+        {
+          "key": "weapons",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Stat caps",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Class growths",
+          "kind": "text"
+        },
+        {
+          "key": "promotion",
+          "label": "Promotion",
+          "kind": "text"
+        },
+        {
+          "key": "traits",
+          "label": "Traits",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "stats"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "rank",
+          "label": "Rank",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Stats",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where to get it",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

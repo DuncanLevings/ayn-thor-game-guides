@@ -15,6 +15,8 @@ Commander Mars is the first Galactic boss: bring something for sleep.
 ### Win the tag battle at Jubilife's north exit
 **Prep:** walk back west through Oreburgh Gate and Route 203 to Jubilife, heal at the Pokémon Center and save. Walking to the north exit starts a **double battle**: you and Dawn side by side against two Team Galactic grunts. Dawn brings a level 13 **Clefairy** and a level 14 **Turtwig**.
 
+Team cards: [1](db:teams/team-414), [2](db:teams/team-415).
+
 :::threats
 - **Glameow**, level 13: **Fake Out** (goes first and makes one of you flinch), **Hypnosis** (sleep), **Quick Attack** and **Covet**.
 - **Stunky**, level 13: **Bite**, **Smog**, **Poison Gas** and **Screech** (sharply lowers your Defense). It's Poison and Dark, so only Ground moves hit it hard; Psychic moves can't touch it.
@@ -63,7 +65,7 @@ Done when: you have TM40 and the Sprayduck.
 
 1. Talk to the **interviewer** in the top-left corner of the Floaroma Pokémon Center and agree to the quiz.
 2. Answer **No** to all three questions. She skips the rest and goes straight to a battle.
-3. She uses level 15 **Chikorita** (Magical Leaf, Poison Powder, Synthesis), **Cyndaquil** (Flame Wheel, Quick Attack, Smokescreen) and **Totodile** (Water Gun, Bite, Scary Face). Fire beats Chikorita, Water beats Cyndaquil, and Grass or Electric beats Totodile.
+3. She uses level 15 **[Chikorita](db:pokemon/species-152)** (Magical Leaf, Poison Powder, Synthesis), **[Cyndaquil](db:pokemon/species-155)** (Flame Wheel, Quick Attack, Smokescreen) and **[Totodile](db:pokemon/species-158)** (Water Gun, Bite, Scary Face). Fire beats Chikorita, Water beats Cyndaquil, and Grass or Electric beats Totodile.
 4. Win, then talk to her again to collect all three. If your party fills up, talk to her again for the rest. If you lose, reset and try again from your save.
 
 **Totodile** is the pick of the three for now: a strong physical Water type. **Cyndaquil** gives you a second fast Fire attacker.
@@ -90,8 +92,8 @@ Done when: the Works Key is in your Bag.
 ### Optional: catch Pokémon from the honey trees
 In this game a honey tree gives you a Pokémon straight away. Spread Honey on the bark (stand at the tree and press **A**) and a battle starts at once.
 
-1. **Floaroma Meadow tree** (level 12): **Cherubi** (common), **Shroomish**, **Exeggcute**, **Seedot** and the rarer **Tangela**.
-2. **Valley Windworks tree** (level 12), east of town: **Aipom** (common), **Slakoth**, **Caterpie**, **Weedle** and the rarer **Munchlax**.
+1. **Floaroma Meadow tree** (level 12): **[Cherubi](db:pokemon/species-420)** (common), **[Shroomish](db:pokemon/species-285)**, **[Exeggcute](db:pokemon/species-102)**, **Seedot** and the rarer **[Tangela](db:pokemon/species-114)**.
+2. **Valley Windworks tree** (level 12), east of town: **[Aipom](db:pokemon/species-190)** (common), **[Slakoth](db:pokemon/species-287)**, **Caterpie**, **Weedle** and the rarer **[Munchlax](db:pokemon/species-446)**.
 3. Buy more Honey from the man's house in the meadow if you run out.
 
 Catch a spare **Cherubi** for the trade in the next step.
@@ -101,10 +103,10 @@ Done when: the ones you want show as caught, and you have a Cherubi to trade.
 
 :::step{#s03-floaroma-windworks-skorupi-trade at="Once you have a Cherubi" kind=collect priority=optional est=3m achievement="cherry-for-a-scorpion" collects="dex-451-skorupi" requires="s03-floaroma-windworks-honey"}
 ### Optional: trade a Cherubi for Spike the Skorupi
-1. Go into the house in the middle of Floaroma Town, where you got TM40. The woman there offers her **Skorupi** for a Cherubi.
+1. Go into the house in the middle of Floaroma Town, where you got TM40. The woman there offers her **[Skorupi](db:pokemon/species-451)** for a Cherubi.
 2. Say **Yes** and pick the Cherubi. You get **Spike**, a Skorupi holding a **Poison Barb**, with a Jolly nature and high Attack, Defense and Speed.
 
-Skorupi is a Poison and Bug type that becomes **Drapion** (Poison and Dark) at level 40.
+Skorupi is a Poison and Bug type that becomes **Drapion** (Poison and Dark) at level 30.
 
 Done when: Spike is in your party or PC.
 :::
@@ -129,6 +131,8 @@ Done when: your attackers are level 17 or more and you have Awakenings.
 ### Clear the Valley Windworks and beat Mars
 **Prep:** walk east from Floaroma onto **Route 205** to the Windworks. If trainers on the route spot you, beat them; the rest of Route 205 is in the next phase. Pick up **TM24 Thunderbolt**, **TM34 Shock Wave** and a **Magnet** outside. Open the door with the Works Key. Three grunts wait inside, with Pokémon at levels 14 to 15 (Poochyena, Gulpin, Houndour; Grimer, Koffing; Kakuna, Pineco, Metapod). Heal between fights.
 
+[Team card](db:teams/team-295) with every move and held item.
+
 :::threats
 - **Zubat**, level 18: **Poison Fang**, **Wing Attack**, **Toxic** (poison that gets worse each turn) and **Confuse Ray**.
 - **Bronzor**, level 18: **Hypnosis**, **Extrasensory**, **Gyro Ball** and **Confuse Ray**. It holds a **Sitrus Berry** that heals it once.
@@ -149,10 +153,10 @@ Done when: Mars is beaten and the Windworks is free.
 
 :::step{#s03-floaroma-windworks-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-010-caterpie,dex-013-weedle,dex-027-sandshrew,dex-043-oddish,dex-069-bellsprout,dex-081-magnemite,dex-090-shellder,dex-100-voltorb,dex-118-goldeen,dex-165-ledyba,dex-167-spinarak,dex-170-chinchou,dex-191-sunkern,dex-194-wooper,dex-239-elekid,dex-265-wurmple,dex-280-ralts,dex-296-makuhita,dex-309-electrike,dex-311-plusle,dex-312-minun,dex-315-roselia,dex-339-barboach,dex-406-budew,dex-417-pachirisu,dex-425-drifloon" learn="hb:11-catching#time-of-day" affects="dx03-evolutions-1-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon of Routes 204 and the Windworks
-1. **Route 204**, any time: **Budew**, **Bellsprout**, **Ralts**, **Caterpie** and **Weedle**. Morning only (4:00 to 9:59): **Ledyba**. Day only (10:00 to 19:59): **Sunkern**. Night only (20:00 to 3:59): **Oddish** and **Spinarak**. **Wurmple** in the morning and daytime. Use the **Poké Radar** for **Roselia**.
-2. **Ravaged Path**: **Wooper**, **Sandshrew** and **Makuhita**. Fish with the Old Rod for **Barboach**.
-3. **Route 204**, Old Rod on the south pond: **Goldeen**.
-4. **Valley Windworks** grass: **Magnemite**, **Elekid**, **Electrike**, **Voltorb**, and the rarer **Drifloon** and **Pachirisu**. Use the **Poké Radar** for **Plusle** and **Minun**. Old Rod in the water: **Shellder** and the rarer **Chinchou**.
+1. **Route 204**, any time: **[Budew](db:pokemon/species-406)**, **[Bellsprout](db:pokemon/species-069)**, **[Ralts](db:pokemon/species-280)**, **[Caterpie](db:pokemon/species-010)** and **[Weedle](db:pokemon/species-013)**. Morning only (4:00 to 9:59): **[Ledyba](db:pokemon/species-165)**. Day only (10:00 to 19:59): **[Sunkern](db:pokemon/species-191)**. Night only (20:00 to 3:59): **[Oddish](db:pokemon/species-043)** and **[Spinarak](db:pokemon/species-167)**. **[Wurmple](db:pokemon/species-265)** in the morning and daytime. Use the **Poké Radar** for **[Roselia](db:pokemon/species-315)**.
+2. **Ravaged Path**: **[Wooper](db:pokemon/species-194)**, **[Sandshrew](db:pokemon/species-027)** and **[Makuhita](db:pokemon/species-296)**. Fish with the Old Rod for **[Barboach](db:pokemon/species-339)**.
+3. **Route 204**, Old Rod on the south pond: **[Goldeen](db:pokemon/species-118)**.
+4. **Valley Windworks** grass: **[Magnemite](db:pokemon/species-081)**, **[Elekid](db:pokemon/species-239)**, **[Electrike](db:pokemon/species-309)**, **[Voltorb](db:pokemon/species-100)**, and the rarer **[Drifloon](db:pokemon/species-425)** and **[Pachirisu](db:pokemon/species-417)**. Use the **Poké Radar** for **[Plusle](db:pokemon/species-311)** and **[Minun](db:pokemon/species-312)**. Old Rod in the water: **[Shellder](db:pokemon/species-090)** and the rarer **[Chinchou](db:pokemon/species-170)**.
 
 Worth considering for your team: **Elekid** (a strong Electric type that becomes Electabuzz at 30), **Ralts** (becomes Gardevoir, Psychic and Fairy), **Drifloon** (Ghost and Flying) and **Totodile** from the interviewer.
 

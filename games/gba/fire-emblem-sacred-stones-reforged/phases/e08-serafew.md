@@ -22,6 +22,8 @@ Nothing here can kill anyone. Both runs share this visit: it happens on the Eiri
 
 **Mina** is a **Fencer**, a new sword class (Estoc: strong against lances). She starts at level 1 and is fragile; she promotes later into Myrmidon or Thief lines. **Zenald** is a **Shaman** (dark magic) who joins with solid bases and good growths.
 
+Enemy, boss and loot card: [Serafew district](db:chapters/chapter-059). Roster cards: [Zenald](db:units/unit-012), [Mina](db:units/unit-054).
+
 Done when: Mina and Zenald show in your army, and Zenald's Miasma is in his inventory.
 :::
 

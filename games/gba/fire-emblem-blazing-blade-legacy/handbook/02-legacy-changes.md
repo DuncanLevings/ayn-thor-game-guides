@@ -46,7 +46,7 @@ The other battle formulas (hit, avoid, damage, doubling, criticals) aren't liste
 **More uses, same price per use.** Most weapons have more uses, and their price rose to match. Examples: Iron Sword 600 G, Javelin 800 G, Vulnerary 500 G. You run out less often, so there's less reason to hoard strong weapons.
 
 **Notable weapon changes:**
-- **Wind Edge**: now a physical sword with range 1–2 for Myrmidons, Swordmasters and Lyn. v1.1: 40 uses, 3,600 G.
+- **Wind Edge**: now a physical sword with range 1–2 for Myrmidons, Swordmasters and Lyn. v1.1: 40 uses, 3,400 G (85 G a use; the changelog says 3,600 G, the game data says 3,400).
 - **Wo Dao**: range 1–2. v1.1: B rank, 35 uses, 25 critical (v1.0 had D rank, 40 uses).
 - **Short Bow**: range 1–2, so the archer can also hit adjacent enemies.
 - **Short Spear**: now a light throwing lance.
@@ -56,13 +56,13 @@ Whether the S-rank limit (one weapon type at S per unit) still holds is unconfir
 
 **Item changes:**
 - **Earth Seal** (promotes most classes) replaces two rewards: :spoiler[Wallace's Knight Crest in Lyn's tale] and :spoiler[a village's Elysian Whip in Hector's tale].
-- **Fell Contract** and **Ocean Seal** are removed; the **Knave's Seal** promotes thieves and pirates. :spoiler[Late secret shops sell it.]
+- **Fell Contract** and **Ocean Seal** are removed; the **Knaves Seal** promotes thieves and pirates. :spoiler[Late secret shops sell it.]
 - **Mine** works normally (the original's glitch is gone).
 - A **Red Gem** (sells for gold) replaces an Iron Sword drop in Lyn's tale Chapter 5.
-- New finds: :spoiler[a Blue Gem in Living Legend, a Body Ring in new ruins on the Dread Isle, a stealable Energy Ring in Noble Lady of Caelin (Hector's tale), a Runesword chest in Sands of Time, and a Speedwing and a Physic in Genesis's chests (the original had a Silver Blade and a Secret Book there)].
+- New finds: :spoiler[a Blue Gem in Living Legend, a Body Ring in new ruins on the Dread Isle, a stealable Energy Ring in Noble Lady of Caelin (Hector's tale), a Runesword chest in Sands of Time, and Speedwings and a Physic in Genesis's chests (the original had a Silver Blade and a Secret Book there)].
 - :spoiler[**Emblem Seal**: Sonia drops it. It can't be used; its description claims +10 hit and avoid while carried, but the game's code gives no such bonus: it's only worth gold. It isn't the original's Fell Contract.]
-- **Lord seal**: a new item that promotes a lord at level 10 or higher (20,000 G). Where to get it is unconfirmed.
-- :spoiler[Victory or Death's secret shop now sells Earth Seal, Bolting, Purge, Eclipse, Hammerne, Rescue and Warp. Sands of Time's adds Brave weapons and the Knave's Seal.]
+- **Lord seal**: a new item that promotes Eliwood or Hector at level 10 or higher (20,000 G; not Lyn). The game data shows no chest, shop, village or enemy on this route that gives one.
+- :spoiler[Victory or Death's secret shop now sells Earth Seal, Bolting, Purge, Eclipse, Hammerne, Rescue and Warp. Sands of Time's adds Brave weapons and the Knaves Seal.]
 
 Full topics: [Weapons](hb:06-weapons#notable-weapons), [Items and shops](hb:11-items-and-shops).
 
@@ -138,7 +138,7 @@ Full topics: [Map commands](hb:10-map-commands#danger-zone-and-growths), [Tactic
 ## Removed features
 
 - The **unlock chain**: no Normal playthroughs needed first.
-- The **Fell Contract** and the **Ocean Seal** (both replaced by the Knave's Seal, for thieves and pirates).
+- The **Fell Contract** and the **Ocean Seal** (both replaced by the Knaves Seal, for thieves and pirates).
 - The **Mine glitch**.
 - **Rain** in Lyn's Chapter 10.
 - :spoiler[The Heaven Seal gift in Battle Before Dawn.]

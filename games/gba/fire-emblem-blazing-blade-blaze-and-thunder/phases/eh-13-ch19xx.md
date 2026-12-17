@@ -68,5 +68,7 @@ Done when: the Dragonshield, Talisman and Eclipse are in your items.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Enemy data: [chapter card](db:chapters/chapter-25-eh).
+
 Done when: Eliwood has seized the throne with nobody lost, and the clear is saved in file 1.
 ::::

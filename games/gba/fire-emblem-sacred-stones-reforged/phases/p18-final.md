@@ -47,5 +47,7 @@ The **Demon King** uses **Demon Light** (heavy magic at 1–3 tiles), **Ravager*
 4. Finish him with whoever has a safe kill shown in the forecast.
 :::
 
+Enemy, boss and loot card: [Final: Sacred Stone, part 2](db:chapters/chapter-035).
+
 Done when: the Demon King is defeated with no losses and the ending begins.
 ::::

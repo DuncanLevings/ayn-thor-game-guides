@@ -39,6 +39,8 @@ Done when: you have the 2,000 G.
 1. On turn 1 or 2, move any unit onto the **south-west village** → **Visit**. Lyn gets her own lines with him, so use her if she's free.
 2. :spoiler[Wil] joins next to the village and can act the same turn.
 
+Data: :spoiler[[Wil's unit card](db:units/char-46)].
+
 Done when: :spoiler[Wil] is in your army.
 :::
 
@@ -65,6 +67,8 @@ Win by defeating all nine enemies.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Data: [chapter card](db:chapters/chapter-3-l) · :spoiler[[Florina's unit card](db:units/char-49)].
+
 Done when: every enemy is defeated and you've saved in file 1.
 ::::
 
@@ -84,6 +88,8 @@ Keep **Natalie**, a villager, and Lyn alive until the end of **turn 7**.
 1. Turn 1: put Lyn at the **east entrance** at full HP. Everyone else stays inside.
 2. Enemy phase: :spoiler[Dorcas] attacks Lyn.
 3. Turn 2: Lyn moves next to :spoiler[Dorcas] → **Talk**. He joins.
+
+Data: :spoiler[[Dorcas's unit card](db:units/char-8)].
 
 Done when: :spoiler[Dorcas] is on your side.
 :::
@@ -110,6 +116,8 @@ The map ends by itself after turn 7's enemy phase. Kill every enemy you safely c
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Data: [chapter card](db:chapters/chapter-4-l).
+
 Done when: turn 7 ends with Natalie alive and you've saved in file 1.
 ::::
 
@@ -123,12 +131,16 @@ Done when: turn 7 ends with Natalie alive and you've saved in file 1.
 
 Do it on turn 1: while they're green, their kills earn them nothing.
 
+Data: :spoiler[[Serra's unit card](db:units/char-17)].
+
 Done when: :spoiler[Serra] is blue.
 :::
 
 :::step{#l1-02-ch3-ch4-ch5-recruit-erk at="Turn 1, same talk" kind=recruit priority=required est=1m collects="recruit-erk"}
 ### Check that :spoiler[Erk] joined too
 The same talk recruits :spoiler[**Erk**]. If he's still green, Lyn talks to him on turn 2.
+
+Data: :spoiler[[Erk's unit card](db:units/char-19)].
 
 Done when: :spoiler[Erk] is blue.
 :::
@@ -158,6 +170,8 @@ Done when: :spoiler[Erk] is blue.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-5-l).
 
 Done when: every enemy is defeated, the Red Gem is in your items, and you've saved in file 1.
 ::::

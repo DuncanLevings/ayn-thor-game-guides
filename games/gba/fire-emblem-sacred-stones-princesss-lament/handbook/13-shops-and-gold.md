@@ -6,7 +6,7 @@ summary: "Fixed gold, secret shops, the Member Card and the Ch 28 booster shop."
 
 ## Gold is finite
 
-With no arena and no skirmishes, gold only comes from the story: chests, villages, enemy drops, story rewards and selling.
+With no arena and no skirmishes, gold only comes from the story: chests, villages, enemy drops, story rewards and selling. Each map's chests, shops, drops and rewards are on its card in the [chapter list](db:chapters).
 
 Big sources the route collects:
 - :spoiler[Castle Frelia's two visits: **5,000 G** after Chapter 1 and **10,000 G** before Chapter 9.]

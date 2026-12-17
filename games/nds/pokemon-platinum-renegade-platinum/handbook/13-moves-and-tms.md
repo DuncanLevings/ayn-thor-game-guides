@@ -12,6 +12,8 @@ A Pokémon knows at most **four moves**. When it reaches a level where it learns
 - This game rewrites most level-up lists, so Pokémon learn strong moves of their type at story levels. Eleven old moves were swapped for newer ones, such as Scald, Moonblast and Play Rough ([the move list](hb:02-what-renegade-platinum-changes#moves)).
 - **Move Relearner** (Pastoria City): teaches back any move the Pokémon could have learned by level. In this game he's **free**: no Heart Scale.
 
+Each Pokémon's full level-up list and TM list is on its card in the [Pokémon list](db:pokemon).
+
 ## TMs and HMs
 
 - **TMs** teach a move from the Bag (**TMs & HMs** pocket → the TM → a Pokémon). Each TM you find comes with **99 copies**, so teach freely. TMs can't be bought or sold; a person at the Pokémon League refills them.
@@ -19,6 +21,8 @@ A Pokémon knows at most **four moves**. When it reaches a level where it learns
 - **HMs** are never used up, but an HM move can only be removed by the Move Deleter.
 - **Field moves:** this game has no trees to cut, rocks to smash or fog to clear. You still need **Surf** (Celestic Town), **Waterfall** (Crasher Wake), **Rock Climb** (Candice) and **Fly** (Veilstone, for travel). Each works outside battle once you have the right badge; the route says when.
 - Teach HMs to a Pokémon that can spare the slot. Many more Pokémon can learn Fly here. **Cut** is now a decent Grass attack.
+
+The [move list](db:moves) shows which TM or HM teaches each move.
 
 ## Move tutors
 

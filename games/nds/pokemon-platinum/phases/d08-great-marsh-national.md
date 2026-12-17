@@ -23,7 +23,7 @@ Done when: you know today's daily species in each area.
 ### Catch the National Dex marsh species
 These eight live only in the Great Marsh, and only as an area's daily species:
 
-- **Paras**, **Exeggcute**, **Kangaskhan**, **Shroomish**, **Gulpin**, **Kecleon**, **Drapion** and **Toxicroak**.
+- **[Paras](db:pokemon/slot-046)**, **[Exeggcute](db:pokemon/slot-102)**, **[Kangaskhan](db:pokemon/slot-115)**, **[Shroomish](db:pokemon/slot-285)**, **[Gulpin](db:pokemon/slot-316)**, **[Kecleon](db:pokemon/slot-352)**, **[Drapion](db:pokemon/slot-452)** and **[Toxicroak](db:pokemon/slot-454)**.
 
 1. When the binoculars show one you need, pay ₽500 and go straight to that area: the visit ends after 500 steps.
 2. Walk in the grass there. The daily species is about **1 encounter in 10**; the rest are the usual marsh Pokémon.

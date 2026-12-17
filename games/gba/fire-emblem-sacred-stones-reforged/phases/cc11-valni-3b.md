@@ -36,12 +36,16 @@ Done when: floor 7 is cleared and you've gone on to floor 8.
 4. The climb ends. Sell the gems, **Save** in **slot 2** and copy it to **slot 3**.
 :::
 
+Enemy, boss and loot card: [Tower of Valni floor 8](db:chapters/chapter-043).
+
 Done when: floor 8 is cleared, you're back on the world map and slot 2 is saved.
 ::::
 
 :::step{#cc11-valni-3b-selena at="After the third clear" kind=recruit priority=required est=5m collects="cc-recruit-selena"}
 ### Selena joins
 This is the **third** full Valni clear after the ending. **Selena** joins at your next preparations screen.
+
+Roster card: [Selena](db:units/unit-038).
 
 Done when: Selena appears in the army.
 :::

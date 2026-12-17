@@ -6,6 +6,8 @@ summary: "Uniques vs generics, the Recruiter, tiers and class ranks, unlocking c
 
 Your army mixes **unique characters** (story and DLC characters, each one of a kind) with **generic units** you create yourself.
 
+Stats, aptitudes and Evilities for every class are in the [classes database](db:classes); story, DLC and other named units are in the [characters database](db:characters).
+
 ## What it is
 
 - **Unique characters** join through the story, quests and DLC. Each has its own unique Evility and Overload.

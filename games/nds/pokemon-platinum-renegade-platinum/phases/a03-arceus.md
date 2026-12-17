@@ -27,7 +27,7 @@ Done when: you have the Azure Flute.
 **Prep:** bring 40 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
 1. Climb **Mt. Coronet** to **Spear Pillar**. Just outside the cave, stand on the **flute symbol** on the ground: the game asks whether to play the Azure Flute.
 2. Play it. A staircase appears; climb it to the **Hall of Origin**.
-3. **Save**, then walk up to **Arceus**.
+3. **Save**, then walk up to **[Arceus](db:pokemon/species-493)**.
 
 :::threats
 - **Arceus**, level 80, Normal: very strong all round. **Judgment**, **Hydro Cannon**, **Blast Burn** (both make it rest a turn), **Recover** and **Outrage** are among its moves.

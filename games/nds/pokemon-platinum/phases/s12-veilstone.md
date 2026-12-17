@@ -14,7 +14,7 @@ Veilstone holds the Gym, the Department Store and the Game Corner.
 :::step{#s12-veilstone-porygon kind=collect priority=recommended est=3m collects="dex-137-porygon" achievement="no-gambling-required"}
 ### Collect Porygon
 1. Make sure you have **five or fewer** Pokémon in your party.
-2. In the house just north of the Pokémon Center, a man gives you a level 25 **Porygon**. He only has one.
+2. In the house just north of the Pokémon Center, a man gives you a level 25 **[Porygon](db:pokemon/slot-137)**. He only has one.
 
 Done when: Porygon is in your party or box.
 :::
@@ -73,6 +73,8 @@ Done when: two Pokémon have a Flying or Psychic move at level 28 or more, and o
 ### Defeat Maylene for the Cobble Badge
 **Prep:** push the punching bags to knock over the stacks of tyres and open the way. Four Black Belts have Machop, Machoke, Meditite, Croagunk and a Heracross from level 23 to 28.
 
+Full team, moves and held items: [Maylene's team card](db:teams/team-317).
+
 :::threats
 - **Meditite**, level 28: **Fake Out** first turn (you flinch), **Drain Punch** (heals itself), **Confusion** and **Rock Tomb** (lowers Speed; hurts Flying types).
 - **Machoke**, level 29: **Karate Chop**, **Strength**, **Rock Tomb** and **Focus Energy** (more critical hits).
@@ -98,6 +100,8 @@ Done when: you have the Cobble Badge.
 ::::step{#s12-veilstone-tag-battle kind=boss priority=required est=12m}
 ### Win the tag battle and get HM02 Fly
 **Prep:** leaving the gym, you learn Team Galactic stole Professor Rowan's assistant's Pokédex. Heal first. At the **Galactic Warehouse** in the north-east, the assistant joins you for a **double battle** against two grunts at once. The assistant brings Clefairy and Kadabra (level 25) and **Grotle** (27).
+
+Team cards: [Galactic Grunt 1](db:teams/team-848), [Galactic Grunt 2](db:teams/team-849).
 
 :::threats
 - One grunt: **Zubat** (24), then **Stunky** (26).

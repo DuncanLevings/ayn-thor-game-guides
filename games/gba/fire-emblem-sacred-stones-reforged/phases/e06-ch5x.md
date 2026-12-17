@@ -95,6 +95,8 @@ Done when: Ephraim stands in the throne room by the end of turn 6, with Forde cl
 - The throne raises his Defence and avoid. It doesn't heal him in Reforged, so damage from one turn carries over to the next.
 :::
 
+Skill card: [Precision](db:skills/skill-030).
+
 Done when: Zonta is defeated, ideally by Forde on either phase, and Precision shows on his skill list.
 ::::
 
@@ -112,6 +114,8 @@ With Zonta dead (previous step), move **Ephraim** onto the throne and choose **S
 :::
 
 Save in **slot 1** when asked.
+
+Enemy, boss and loot card: [Chapter 5x: Unbroken Heart](db:chapters/chapter-005).
 
 Done when: Ephraim has seized the throne on turn 10 or earlier with no losses, and the save is in slot 1.
 ::::

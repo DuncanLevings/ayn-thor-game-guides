@@ -34,6 +34,8 @@ Win by defeating :spoiler[**the dragon**]. There's no preparations screen: you f
 7. If it isn't dead by the end of your turn, pull every unit whose HP is at or below its counter damage out of its three-tile reach, and keep everyone outside the casters' ranges (press **Select** to show them).
 :::
 
+Enemy data: [chapter card](db:chapters/chapter-47-eh).
+
 Done when: :spoiler[the dragon] falls with nobody lost.
 ::::
 

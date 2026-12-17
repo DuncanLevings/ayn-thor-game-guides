@@ -14,19 +14,19 @@ These evolve on their next level-up once their happiness reaches **220**.
 
 | Pokémon | Becomes | When | Where you got it |
 |---|---|---|---|
-| Munchlax | **Snorlax** | any time | [Honey trees](step:d01-story-dailies-munchlax) |
-| Golbat | **Crobat** | any time | [Oreburgh Gate, lower floor](step:s03-floaroma-windworks-gate-b1f) |
-| Togepi | **Togetic** | any time | [Cynthia's Egg](step:s06-galactic-eterna-chateau-togepi) |
-| Chansey | **Blissey** | any time | [Route 209](step:s09-fantina-route-209-catch) |
-| Buneary | **Lopunny** | any time | [Eterna Forest](step:s04-eterna-forest-catch) |
-| Eevee | **Espeon** | 4:00 to 19:59 | a spare Eevee |
-| Eevee | **Umbreon** | 20:00 to 3:59 | a spare Eevee |
-| Riolu | **Lucario** | 4:00 to 19:59 | [Riley's Egg](step:s20-iron-island-riolu) |
+| Munchlax | **[Snorlax](db:pokemon/slot-143)** | any time | [Honey trees](step:d01-story-dailies-munchlax) |
+| Golbat | **[Crobat](db:pokemon/slot-169)** | any time | [Oreburgh Gate, lower floor](step:s03-floaroma-windworks-gate-b1f) |
+| Togepi | **[Togetic](db:pokemon/slot-176)** | any time | [Cynthia's Egg](step:s06-galactic-eterna-chateau-togepi) |
+| Chansey | **[Blissey](db:pokemon/slot-242)** | any time | [Route 209](step:s09-fantina-route-209-catch) |
+| Buneary | **[Lopunny](db:pokemon/slot-428)** | any time | [Eterna Forest](step:s04-eterna-forest-catch) |
+| Eevee | **[Espeon](db:pokemon/slot-196)** | 4:00 to 19:59 | a spare Eevee |
+| Eevee | **[Umbreon](db:pokemon/slot-197)** | 20:00 to 3:59 | a spare Eevee |
+| Riolu | **[Lucario](db:pokemon/slot-448)** | 4:00 to 19:59 | [Riley's Egg](step:s20-iron-island-riolu) |
 
 1. Put up to five of them in your party, with a **Soothe Bell** on one if you have it.
 2. Walk and battle with them. A level-up gives the biggest jump, so fight wild Pokémon or use Rare Candies (each gives happiness too).
 3. Check progress with the **Friendship Checker** Pokétch app. When a Pokémon shows the happiest reaction, its next level-up evolves it. For Espeon, Umbreon and Lucario, make that level-up happen in the right hours.
-4. **Togekiss**: once Togepi has become Togetic, use a **Shiny Stone** on it.
+4. **[Togekiss](db:pokemon/slot-468)**: once Togepi has become Togetic, use a **Shiny Stone** on it.
 
 Done when: all nine show as caught.
 :::
@@ -37,15 +37,15 @@ These evolve on a level-up while they know a certain move.
 
 | Pokémon | Needs | How to get it | Becomes |
 |---|---|---|---|
-| Aipom ([honey trees](step:d01-story-dailies-honey-common)) | Double Hit | learns it at level 32 | **Ambipom** |
-| Lickitung ([Routes 210 and 215](step:s11-routes-210-215-catch)) | Rollout | learns it at level 33 | **Lickilicky** |
-| Tangela ([Great Marsh](step:s14-pastoria-great-marsh-catch)) | AncientPower | learns it at level 33 | **Tangrowth** |
-| Yanma ([Great Marsh](step:s14-pastoria-great-marsh-catch)) | AncientPower | learns it at level 33 | **Yanmega** |
-| Piloswine ([Poké Radar](step:dx04-radar-north-piloswine)) | AncientPower | Move Relearner only | **Mamoswine** |
+| Aipom ([honey trees](step:d01-story-dailies-honey-common)) | Double Hit | learns it at level 32 | **[Ambipom](db:pokemon/slot-424)** |
+| Lickitung ([Routes 210 and 215](step:s11-routes-210-215-catch)) | Rollout | learns it at level 33 | **[Lickilicky](db:pokemon/slot-463)** |
+| Tangela ([Great Marsh](step:s14-pastoria-great-marsh-catch)) | AncientPower | learns it at level 33 | **[Tangrowth](db:pokemon/slot-465)** |
+| Yanma ([Great Marsh](step:s14-pastoria-great-marsh-catch)) | AncientPower | learns it at level 33 | **[Yanmega](db:pokemon/slot-469)** |
+| Piloswine ([Poké Radar](step:dx04-radar-north-piloswine)) | AncientPower | Move Relearner only | **[Mamoswine](db:pokemon/slot-473)** |
 
 1. Level each one to the level shown and **let it learn the move** when asked. If it doesn't evolve at that level-up, level it up once more.
 2. **Piloswine** can't learn AncientPower by levelling. Take it to the **Move Relearner** in Pastoria City and pay one **Heart Scale** for AncientPower, then level it up once.
-3. **Mantyke → Mantine**: put a **Remoraid** ([Route 213](step:s13-routes-214-213-catch)) in your party, then level Mantyke up once.
+3. **Mantyke → [Mantine](db:pokemon/slot-226)**: put a **Remoraid** ([Route 213](step:s13-routes-214-213-catch)) in your party, then level Mantyke up once.
 
 Done when: all six show as caught.
 :::
@@ -54,9 +54,9 @@ Done when: all six show as caught.
 ### Evolve at Mt. Coronet, the Moss Rock and the Ice Rock
 These evolve when they level up **inside a certain map**. A battle there or a Rare Candy used there both count.
 
-1. **Mt. Coronet**, any floor or room, including the paths just outside it: **Magneton → Magnezone** ([Magneton](step:s31-sunyshore-catch)) and **Nosepass → Probopass** ([Nosepass](step:s07-cycling-road-wayward-catch)).
-2. **Eterna Forest**, anywhere in it: **Eevee → Leafeon**.
-3. **Route 217**, anywhere on it: **Eevee → Glaceon**.
+1. **Mt. Coronet**, any floor or room, including the paths just outside it: **Magneton → [Magnezone](db:pokemon/slot-462)** ([Magneton](step:s31-sunyshore-catch)) and **Nosepass → [Probopass](db:pokemon/slot-476)** ([Nosepass](step:s07-cycling-road-wayward-catch)).
+2. **Eterna Forest**, anywhere in it: **Eevee → [Leafeon](db:pokemon/slot-470)**.
+3. **Route 217**, anywhere on it: **Eevee → [Glaceon](db:pokemon/slot-471)**.
 
 Use spare Eevee for both, not ones you're raising for Espeon or Umbreon.
 

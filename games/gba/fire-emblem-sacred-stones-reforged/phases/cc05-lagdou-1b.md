@@ -24,6 +24,8 @@ The same climb continues from floor 6: heal fully and refill weapons at each flo
 3. **Valter** joins at floor 8's preparations. Go on.
 :::
 
+Roster card: [Valter](db:units/unit-039).
+
 Done when: floor 7 is cleared, the Black Gem is yours and Valter appears in the army.
 ::::
 
@@ -52,6 +54,8 @@ Done when: floor 9 is cleared and you've gone on to floor 10.
 4. Skulvacht last. Stay out of his 3-tile reach until you can hit him with three or four units in one turn, each checked on the forecast.
 5. Clearing floor 10 ends the climb. **Fado** joins at your next preparations screen. This is full clear **1 of 3** toward Lyon.
 :::
+
+Enemy, boss and loot card: [Lagdou Ruins floor 10](db:chapters/chapter-055). Roster card: [Fado](db:units/unit-042).
 
 Done when: Skulvacht is defeated, the Gold Gem is yours and you're back on the world map.
 ::::

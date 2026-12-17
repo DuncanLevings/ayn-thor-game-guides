@@ -14,6 +14,8 @@ Chapter 6 brings most of the tale's money, so keep its treasure unused. Chapter 
 
 ::::step{#l2-03-ch6-ch7-ch7x-recruit-matthew at="Turns 1–2" kind=recruit priority=required est=5m collects="recruit-matthew" learn="hb:09-map-commands#doors-chests-and-keys"}
 ### Chapter 6: recruit :spoiler[Matthew] and open the Angelic Robe chest
+Unit card: [bases, growths and supports](db:units/unit-0x23).
+
 You're inside the castle of Araphen. Win by pressing three **switches** (a unit ends its move on one). All eight units fight; there's no preparation screen. **Target: 7 turns** (running total 45).
 
 **The map:**
@@ -33,6 +35,8 @@ Done when: :spoiler[Matthew] has joined and the Angelic Robe is in your items.
 
 ::::step{#l2-03-ch6-ch7-ch7x-clear-blood-of-pride at="Turn 2 to the third switch" kind=boss priority=required est=20m collects="recruit-rath" risk="The nomad must survive the chapter to join for good"}
 ### Chapter 6: press the switches and defeat :spoiler[Bool]
+Map data: [enemies, boss and loot](db:chapters/ch-0x06). Unit card: [bases, growths and supports](db:units/unit-0x32).
+
 :::threats
 - Two **Mercenaries** come straight at your starting group. A hidden **Archer** near :spoiler[Bool] can kill Florina with two arrows.
 - One hidden **Soldier** wanders; two others stand still, and each drops a **Door Key**.
@@ -90,6 +94,8 @@ Done when: you have the Pure Water.
 
 ::::step{#l2-03-ch6-ch7-ch7x-clear-siblings-abroad at="Turn 2 to the boss's defeat" kind=boss priority=required est=20m collects="recruit-nils,recruit-lucius"}
 ### Chapter 7: defeat :spoiler[Heintz] by turn 6
+Map data: [enemies, boss and loot](db:chapters/ch-0x07). Unit cards: [first recruit](db:units/unit-0x26) and [second recruit](db:units/unit-0x10).
+
 :::threats
 - Most enemies are **Shamans** with dark magic, which goes through armour. Light magic beats it: they do only 2–3 to :spoiler[Lucius].
 - :spoiler[**Heintz**] (Shaman, 22 HP) does about 3 to :spoiler[Lucius] and about 10 to Lyn. He never moves.
@@ -129,6 +135,8 @@ Done when: the Hammer is in Matthew's items.
 
 ::::step{#l2-03-ch6-ch7-ch7x-clear-the-black-shadow at="Turn 2 to the last enemy" kind=boss priority=required est=25m achievement="niniss-grace"}
 ### Chapter 7x: steal everything and defeat :spoiler[Beyard]
+Map data: [enemies, boss and loot](db:chapters/ch-0x08).
+
 :::threats
 - Mercenaries and Brigands in the corridors; a Cavalier and an Archer attack anything in reach.
 - Turn 3: a Soldier from the stairs north of your start. Turn 4: a Shaman and a Mage from the stairs next to the boss.

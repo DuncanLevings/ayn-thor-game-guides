@@ -37,5 +37,7 @@ Done when: everyone is above half HP.
 5. After the battle the game asks whether to take on a side quest: choose **Yes**. It asks only if :spoiler[Kishuna] died and :spoiler[Nils] is level 4 or more. If it doesn't ask, the file goes on to Chapter 20 and 19xx is lost on this file; carry on with the next phase after 19xx.
 :::
 
+Enemy data: [chapter card](db:chapters/chapter-24-eh).
+
 Done when: Eliwood has seized the gate with nobody lost, you chose **Yes**, and the clear is saved in file 1.
 ::::

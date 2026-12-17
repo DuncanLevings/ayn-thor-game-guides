@@ -18,6 +18,8 @@ After Chapter 15, **Jehanna** opens as a district on the world map: a desert tow
 
 **Vike** is a **Dracoknight**, already promoted: a flying wyvern rider with a **Hex Lance** (it switches off enemy skills). Bows do triple damage to him, like the Pegasus Knights.
 
+Enemy, boss and loot card: [Jehanna district](db:chapters/chapter-060). Roster card: [Vike](db:units/unit-056).
+
 Done when: Vike shows in your army.
 :::
 

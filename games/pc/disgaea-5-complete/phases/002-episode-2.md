@@ -51,6 +51,8 @@ Both quests are new at the **Quest Shop**.
 2. Buy a **Stealing Hand** at the **Item Shop** (30 HL; range 2). In any battle, use it from **Items** on an enemy within 2 panels; story enemies carry equipment, so 2-1 works. Retry on another enemy if it misses.
 3. Accept **"Pranking Footsteps"** and hand in the **stolen** item. Some guides say any item works, but that was a release bug; don't rely on it.
 
+Cards: [Imp](db:classes/class-2020), [Orc](db:classes/class-2030).
+
 Done when: Imp and Orc can be created at the Recruiter.
 :::
 
@@ -78,6 +80,8 @@ Done when: 2-1 is cleared. Its One Time Bonus is a **Star** scroll.
 1. The Skulls and Mage cast **Fire**: put a fire-resistant unit (Seraphina or :spoiler[Red Magnus]) in front.
 2. **Use spells on the Slimes.** They take half damage from non-elemental attacks and resist fists, swords, spears, bows and guns.
 3. Clear the rest normally.
+
+Cards: :spoiler[[Christo](db:characters/char-60)].
 
 Done when: 2-2 is cleared and :spoiler[Christo joins]. He can heal if you need a second healer. Its One Time Bonus is a **Cotton Bandana** (Legendary).
 :::

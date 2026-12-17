@@ -31,6 +31,8 @@ A unit has a separate percentage chance to gain **1 point in each growing stat**
 
 Use a unit's current numbers when choosing a fight. A poor level-up is not a reason to replay the chapter: keep playing and adjust its job. Later training and stat boosters can repair weak stats.
 
+Every unit's join level, stats on Hard, growths and weapon ranks: [Playable units](db:units).
+
 ## EXP and levels on Hard
 
 **100 EXP gives one level.** Ordinary classes stop at level **20**; the first trainee class stops at **10**. At the cap the unit cannot gain more levels until it changes class.

@@ -28,6 +28,8 @@ By Chapters 11–12, several stronger forms matter:
 
 Even within a monster class, the weapon matters. A Halberd threatens cavalry; a bow threatens fliers; a ranged weapon can counter a mage who expected a free hit.
 
+Stats, caps and growths of every monster class: [Classes](db:classes).
+
 ## What beats monsters
 
 - **Monsters have almost no Luck**, so your critical chance against them is higher than against soldiers.

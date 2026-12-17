@@ -4,9 +4,13 @@ Updated 2026-12-08. Bootstrapped from existing research notes and sources.md bec
 
 ## Status
 
-Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 27 verify flags stay open for play-time confirmation (to-confirm.md).
+Complete as of 2026-12-09 after the Stage 5 review (research/review.md). 25 verify flags stay open for play-time confirmation (to-confirm.md; 2026-12-17 count after the data retrofit).
 
-## Latest batch: device change to the Steam Deck (2026-12-13)
+## Latest batch: game data retrofit (2026-12-17)
+
+See data.md and audit.md. Steam install not on the research PC; both mods' database tables decode (D01 Overlord loose tables, D02 CD5E NISPACK). Five databases generated (classes 50, characters 55, evilities 579, innocents 97, bills 178), base values partly provisional (to-confirm data-01). 60 steps and 4 handbook topics linked. Audit: 0 contradictions; fixed Love Therapist name, settled CD5E Chara World tiers in 055/057 (055 verify removed). For the owner: Professional crit wording (data-02). No enemy, item or quest database (no documented layouts). Next: rerun gen.cjs on the base install when available.
+
+## Earlier batch: device change to the Steam Deck (2026-12-13)
 
 See device-compat.md (SD-01 to SD-12; the Odin research moved to odin-compat.md). Deck Verified [S88], ProtonDB Gold [S89], stock Proton, SkipMovie=1 kept [S90][S91]. 000-setup rewritten for the Deck: install, switching (bring the guide up at the base or on your turn; verify), intro movie via Desktop Mode and Dolphin, options, cloud, Overlord via launch option [S92] (verify), CD5E via Browse local files (verify). 000-setup-container deprecated (GameNative-only). Handbook 01, 21 and 004 button note no longer mention the Odin or Android. game.json `device` filled (compat great, unverified); `odin`/`thor` kept as deprecated. Blocked: ProtonDB report text, PCGamingWiki, SteamDB depot (no relay needed; device tests settle the open items). Next: owner tests on the Deck.
 

@@ -37,6 +37,8 @@ Every climb starts at floor 1, so you climb through 1–3 again (they give no se
 4. If healing runs low, choose **Retreat** while everyone is alive; cleared floors keep their rewards.
 :::
 
+Enemy, boss and loot data: [Tower of Valni 4](db:chapters/ch-27), [Tower of Valni 5](db:chapters/ch-28).
+
 Done when: floors 4 and 5 have each been cleared once, both floor-5 chests were opened, and the three scrolls are in the convoy.
 ::::
 

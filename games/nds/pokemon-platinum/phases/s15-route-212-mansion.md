@@ -54,7 +54,7 @@ Done when: you've hit the exact turn count once.
 ### Catch Pikachu and Pichu in the Trophy Garden
 The **Trophy Garden** behind the mansion holds Pokémon found nowhere else yet. Wild encounters are rare here, so be patient.
 
-1. **Pichu** is about 1 encounter in 3; **Pikachu** about 1 in 10.
+1. **[Pichu](db:pokemon/slot-172)** is about 1 encounter in 3; **[Pikachu](db:pokemon/slot-025)** about 1 in 10.
 2. After the National Pokédex, Mr. Backlot adds two more species to the garden every day; that comes much later.
 
 Done when: Pikachu and Pichu show as caught.
@@ -62,7 +62,7 @@ Done when: Pikachu and Pichu show as caught.
 
 :::step{#s15-route-212-mansion-catch kind=collect priority=optional est=10m collects="dex-281-kirlia" learn="hb:08-catching#which-ball-to-throw" affects="dx08-evolve-stones-items-dawn-stone,dx10-evolve-levels-1-lv-28-30" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 212
-1. **Kirlia** on Route 212's north half: about 1 in 5 in the morning and at night, 1 in 10 by day.
+1. **[Kirlia](db:pokemon/slot-281)** on Route 212's north half: about 1 in 5 in the morning and at night, 1 in 10 by day.
 2. **Croagunk** on the south half: about 1 in 10.
 
 Worth keeping an eye on for your team:

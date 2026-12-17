@@ -26,7 +26,7 @@ Done when: the boy has woken up and Cresselia is roaming.
 
 :::step{#p10-cresselia-cresselia at="Once Cresselia roams" kind=collect priority=optional est=40m achievement="sweet-dreams" collects="dex-488-cresselia" learn="hb:19-legendaries#roaming-pok-mon" grants="Cresselia, a very bulky Psychic type that's allowed at the Battle Frontier" ifSkipped="Cresselia keeps roaming; you can catch it any time later"}
 ### Catch the roaming Cresselia
-1. Open the **Marking Map** on your Pokétch. Cresselia's face shows on the route it's on. It moves every time you change area.
+1. Open the **Marking Map** on your Pokétch. [Cresselia](db:pokemon/slot-488)'s face shows on the route it's on. It moves every time you change area.
 2. Go to a route next to it, then step onto its route and walk in the grass or surf.
 3. Use a **Repel** with a level 49 or lower Pokémon first in your party: weaker wild Pokémon stop appearing, but Cresselia (level 50) still does.
 4. It flees on its first turn. Stop that with **Mean Look** or **Block** (Crobat, Umbreon and Mismagius can learn Mean Look; Snorlax learns Block), or put it to sleep with a faster Pokémon. Otherwise chip its HP down each time: damage and status stay between encounters.
@@ -38,7 +38,7 @@ Done when: Cresselia is caught.
 
 :::step{#p10-cresselia-mesprit at="If Mesprit still roams" kind=collect priority=optional est=30m achievement="emotional-support" collects="dex-481-mesprit" learn="hb:19-legendaries#roaming-pok-mon"}
 ### Catch Mesprit if it is still roaming
-Only if you didn't catch **Mesprit** after the lake events.
+Only if you didn't catch **[Mesprit](db:pokemon/slot-481)** after the lake events.
 
 1. Open the **Marking Map** on your Pokétch. Mesprit's face shows on the route it's on. It moves every time you change area.
 2. Go to a route next to it, then step onto its route and walk in the grass or surf.

@@ -42,6 +42,8 @@ Done when: you have the HP Up from the lake bed.
 ### Defeat Saturn in Valor Cavern
 **Prep:** heal, then go into the cave in the middle of the dry lake, **Valor Cavern**. Commander Saturn is inside; the lake's Pokémon, Azelf, is already taken.
 
+Full team, moves and held items: [Saturn's team card](db:teams/team-408).
+
 :::threats
 - **Golbat**, level 38: **Air Cutter**, **Bite**, **Toxic** (bad poison) and **Supersonic**.
 - **Bronzor**, level 38: **Gyro Ball**, **Shadow Ball**, **Rock Tomb** and **Iron Defense**. Its ability is either **Levitate** (immune to Ground moves) or **Heatproof** (halves Fire damage).
@@ -65,6 +67,8 @@ Done when: Saturn is beaten.
 ::::step{#s22-lakes-valor-verity-verity kind=boss priority=required est=15m}
 ### Beat the Lake Verity grunts and Mars
 **Prep:** fly to Twinleaf Town and walk north to **Lake Verity**. Four grunts (levels 33 to 37) stand in pairs facing each other. If you walk between a pair, both see you and you fight them together as a double battle; come at one from the side to fight it alone. Commander Mars waits at the water's edge.
+
+Full team, moves and held items: [Mars's team card](db:teams/team-405).
 
 :::threats
 - **Golbat**, level 38: **Air Cutter**, **Bite**, **Toxic** and **Supersonic**.

@@ -22,6 +22,8 @@ Most monsters are rolled fresh on every floor. Check each group's weapons and ra
 3. **Floor 3:** Baels and an **Elder Bael** boss. **Rennac** opens the chest before the last kill (its contents are random).
 4. Go on to floor 4. **Caellach** joins at the next preparations screen.
 
+Roster card: [Caellach](db:units/unit-041).
+
 Done when: floor 3 is cleared and Caellach appears in the army.
 :::
 

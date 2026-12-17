@@ -34,6 +34,18 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Unchecked**: event-script music commands (cutscene and boss themes) and the Extras → Map / world map after the credits.
 - **Blocked**: none.
 
+### data-audit: boss stats (owner decision, no verify flag)
+- **Question**: the phases state boss HP and damage from foe.js, which over-levels bosses. The decomp-based model (validated 4/4 on vanilla Hard bosses) puts 18 stated boss HPs 5–16 lower and Jude (Ch 28) 7 higher. Re-derive the boss numbers and kill plans, or confirm in play?
+- **Tried**: decomp bmunit.c/eventscr.c load path; vanilla check against Fire Emblem Wiki "Difficult" rows (research/data.md, audit.md).
+- **Unchecked**: on-map values in Lament (randomness of a few points either way).
+- **Blocked**: none.
+
+### data-audit: Dark Pearl (owner decision)
+- **Question**: the item data gives the Dark Pearl the Metis’s Tome use routine (growth boost) plus a stat-bonus list. Does using it raise growths in play, and should the route use it?
+- **Tried**: item table use-effect id 46 (same as Metis’s Tome), bonus pointer, attributes (unsellable).
+- **Unchecked**: whether it can be used from the item menu, and whether the bonus list applies to a non-weapon.
+- **Blocked**: none.
+
 ## Resolved
 
 <!-- Move entries here when settled: answer, source, date. -->

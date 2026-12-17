@@ -51,6 +51,8 @@ Win by defeating every enemy. **Hector** and :spoiler[**Hawkeye**] are forced; y
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)). Next time kill the Bolting Sages a turn sooner.
 ::::
 
+[Enemy and boss card](db:chapters/chapter-1e-hh).
+
 Done when: every enemy is defeated and the three chests are open.
 :::::
 

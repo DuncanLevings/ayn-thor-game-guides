@@ -33,6 +33,8 @@ Complete includes all DLC. Everything in this shop is free: each entry is simply
 5. Claim the nine **Prinny** entries too (Magical Prinny and the eight Helper Prinnys). They're optional units but cost nothing.
 6. Leave **Pleinair** for now: she needs three Dark Assembly bills first. The route comes back to her in the Episode 8 phase, once Mana allows.
 
+Cards: [Female Laharl](db:characters/char-550), [Metallia](db:characters/char-690), [Nisa](db:characters/char-630).
+
 Done when: everything except Pleinair shows as Received.
 :::
 
@@ -40,6 +42,8 @@ Done when: everything except Pleinair shows as Received.
 ### Claim the three DLC classes
 1. In the same **Special Content Shop** list, claim **Kunoichi**, **Sorcerer** and **Celestial Hostess**. The game confirms each one "can now be recruited".
 2. They then appear at the **Recruiter** (which opens after 1-1). You don't need to create any of them yet.
+
+Cards: [Kunoichi](db:classes/class-1250), [Sorcerer](db:classes/class-1260), [Celestial Hostess](db:classes/class-1240).
 
 Done when: all three show as Received.
 :::
@@ -50,6 +54,8 @@ Done when: all three show as Received.
 2. Right away, open each one's **Equip** screen and **remove the monster weapon** they arrive with. Leaving it on can softlock the game.
 
 ::callout[Do step 2 before your next battle.]{type=warn}
+
+Cards: [Tyrant Valvatorez](db:characters/char-790), [Pure Flonne](db:characters/char-780), [Rozalin (CD5E shop version)](db:characters/char-810), [Pricurry](db:characters/char-3028).
 
 Done when: all six are recruited and none holds a monster weapon.
 ::::
@@ -76,6 +82,8 @@ The game requires at least one new unit here, and your first one is free.
 2. Create a **Cleric** or **Clergy** (heals, and learns **Espoir** to cure ailments) and a **Magician** or **Witch** (elemental spells).
 3. When asked for a capability, pick the best you can afford. **Never pick Good-for-Nothing**: it takes 5 bonus points away.
 4. Equip both from the **Weapon Shop**: a staff for each.
+
+Cards: [class database](db:classes).
 
 Done when: both are in the roster with weapons equipped.
 :::
@@ -140,6 +148,8 @@ Done when: the ending credits finish and you're back before 1-5.
 1. Stay out of his reach the whole battle.
 2. Beat the Orc in front of you first, then pull the others down toward your Base Panel.
 3. Don't line your units up: the Fighter's **Blade Rush** hits several squares in a row.
+
+Cards: [Killia](db:characters/char-10), [Seraphina](db:characters/char-40), :spoiler[[Red Magnus](db:characters/char-50)].
 
 Done when: Episode 1 is cleared ("The First Alliance") and :spoiler[Red Magnus joins]. Give him an axe and a pair of **Glasses** to offset the axe's accuracy loss. Its One Time Bonus is an **Imperial Seal** (Legendary), worth having: chain weak units' attacks into big combos to fill the gauge.
 ::::

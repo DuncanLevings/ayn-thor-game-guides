@@ -27,6 +27,8 @@ Done when: you're in Canalave City.
 ### Defeat Barry in Canalave
 **Prep:** heal at the Pokémon Center and save. Barry stops you at the bridge over the canal. His Pokémon are at levels 48 and 49.
 
+[Team card](db:teams/team-478) with every move and held item.
+
 :::threats
 - **Staraptor**, level 48: **Brave Bird**, **Double-Edge** and **Close Combat** with a Choice Band and Reckless: it locks into one move but hits extremely hard. **U-turn** lets it switch out.
 - **Heracross**, level 48: **Megahorn**, **Close Combat**, **Rock Slide** and **Night Slash**.
@@ -58,7 +60,7 @@ Done when: you have TM48 and TM89.
 
 :::step{#s20-canalave-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-101-electrode,dex-122-mrmime,dex-125-electabuzz" learn="hb:12-evolution#stones-and-held-items" affects="dx03-evolutions-1-catch" ifSkipped="Pokémon that later evolution steps need stay uncaught until you come back for them."}
 ### Optional: catch the new Pokémon on Route 218
-1. **Route 218** grass: **Mr. Mime**, **Electrode** and **Electabuzz** (about 1 in 10 each). **Floatzel**, **Gastrodon**, **Purugly**, **Ditto** and **Chatot** live here too.
+1. **Route 218** grass: **[Mr. Mime](db:pokemon/species-122)**, **[Electrode](db:pokemon/species-101)** and **[Electabuzz](db:pokemon/species-125)** (about 1 in 10 each). **Floatzel**, **Gastrodon**, **Purugly**, **Ditto** and **Chatot** live here too.
 2. Fish here or in Canalave for **Staryu** (about 1 in 10).
 
 Worth considering for your team:

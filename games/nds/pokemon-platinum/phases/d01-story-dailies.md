@@ -31,7 +31,7 @@ Done when: Rotom shows as caught in the Pokédex.
 
 :::step{#d01-story-dailies-drifloon kind=collect priority=optional est=10m collects="dex-425-drifloon" achievement="balloon-boy" affects="dx10-evolve-levels-1-lv-25-27" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Drifloon at the Valley Windworks on a Friday
-After you've beaten Mars, a **Drifloon** (Ghost and Flying, level 15) floats outside the Valley Windworks building **on Fridays**.
+After you've beaten Mars, a **[Drifloon](db:pokemon/slot-425)** (Ghost and Flying, level 15) floats outside the Valley Windworks building **on Fridays**.
 
 1. On a Friday, save, then go to the Windworks and talk to the Drifloon by the building.
 2. If it faints or flees, soft reset (L+R+Start+Select) and try again from your save. Otherwise it's back next Friday.
@@ -54,7 +54,7 @@ Done when: every Pokémon in the next three steps is caught, or you've chosen to
 
 :::step{#d01-story-dailies-honey-common kind=collect priority=optional est=20m collects="dex-190-aipom,dex-412-burmy,dex-415-combee,dex-420-cherubi" affects="dx09-evolve-special-moves,dx10-evolve-levels-1-lv-20,dx10-evolve-levels-1-lv-21-25" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch the honey-tree Pokémon
-1. **Combee** (Bug and Flying), **Burmy** (Bug), **Cherubi** (Grass) and **Aipom** (Normal) all come from honey trees. Combee is the most common; Cherubi and Aipom are the rarest.
+1. **[Combee](db:pokemon/slot-415)** (Bug and Flying), **[Burmy](db:pokemon/slot-412)** (Bug), **[Cherubi](db:pokemon/slot-420)** (Grass) and **[Aipom](db:pokemon/slot-190)** (Normal) all come from honey trees. Combee is the most common; Cherubi and Aipom are the rarest.
 2. Catch one of each for the Pokédex.
 
 Done when: all four show as caught.
@@ -81,7 +81,7 @@ Done when: the Macho Brace is in your Bag.
 
 :::step{#d01-story-dailies-munchlax kind=collect priority=optional est=30m collects="dex-446-munchlax" achievement="glutton-for-honey" affects="dx09-evolve-special-happiness" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Munchlax from a honey tree
-Munchlax only appears on your four [Munchlax trees](hb:16-honey-trees#your-munchlax-trees), about once in 100 slatherings there. Expect this to take weeks of real time.
+[Munchlax](db:pokemon/slot-446) only appears on your four [Munchlax trees](hb:16-honey-trees#your-munchlax-trees), about once in 100 slatherings there. Expect this to take weeks of real time.
 
 1. Each round, slather the trees that have shaken three times before.
 2. Save before pressing **A** on a slathered tree. If a Munchlax faints or flees, soft reset and try again from your save. It's a Normal type: Ghost moves can't touch it.
@@ -93,7 +93,7 @@ Done when: Munchlax shows as caught in the Pokédex.
 
 :::step{#d01-story-dailies-heracross kind=collect priority=optional est=20m collects="dex-214-heracross"}
 ### Catch Heracross from a honey tree
-Heracross (Bug and Fighting) is the rare honey-tree Pokémon: about 1 slathering in 100 on an ordinary tree, and 3 or 4 in 100 on your Munchlax trees.
+[Heracross](db:pokemon/slot-214) (Bug and Fighting) is the rare honey-tree Pokémon: about 1 slathering in 100 on an ordinary tree, and 3 or 4 in 100 on your Munchlax trees.
 
 1. Keep up your honey rounds; it turns up alongside them.
 

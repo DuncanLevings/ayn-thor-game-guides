@@ -22,6 +22,8 @@ Chapter 7 must end by turn 15 to open side chapter 7x, and fog covers it from tu
 
 **Preparations:** take Lyn, Kent, Sain, :spoiler[Florina], :spoiler[Wil], Serra, :spoiler[Erk], :spoiler[Rath], :spoiler[Nils], :spoiler[Lucius] and **:spoiler[Leila]** (in fog a thief sees further than anyone). If there's no room, leave :spoiler[Dorcas]: this run feeds :spoiler[Erk] and :spoiler[Lucius]. Then **Fight**.
 
+Unit card: :spoiler[[Nils](db:units/unit-38)].
+
 Done when: :spoiler[Nils] has played on turn 1.
 :::
 
@@ -57,6 +59,10 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetti
 :::
 
 At the end the game asks whether to chase the stolen ring: choose **Yes**.
+
+Enemy data: [chapter card](db:chapters/chapter-7-lh).
+
+Unit card: :spoiler[[Lucius](db:units/unit-16)].
 
 Done when: :spoiler[Heintz] is defeated by turn 15, you chose Yes, and you've saved in file 2.
 ::::
@@ -108,6 +114,8 @@ Done when: each safe steal is done or skipped.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Enemy data: [chapter card](db:chapters/chapter-8-lh).
 
 Done when: every enemy is defeated, :spoiler[Nils] has played every turn, and you've saved in file 2.
 ::::

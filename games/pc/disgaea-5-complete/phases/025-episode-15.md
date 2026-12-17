@@ -41,6 +41,8 @@ Done when: all three are open.
 
 If no spare Legendary spear is in your storage yet, **save this step for later** and turn in the Dynastic Guandao after 15-4.
 
+Cards: [Horseman](db:classes/class-2210).
+
 Done when: **Horseman** can be created at the Recruiter.
 :::
 

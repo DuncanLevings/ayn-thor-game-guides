@@ -40,6 +40,8 @@ They come from chests, villages, enemy drops, story events and secret shops ([It
 
 :spoiler[In Hector's tale the Hero Crest matters for one recruit: Karla appears only if Bartre (a Fighter) is a Warrior of level 5 or higher. The plan uses the Dread Isle crest on him at level 10 or later.]
 
+Promotion gains, caps and the item each class needs: [Classes](db:classes).
+
 ## Class changes on promotion
 
 Blaze and Thunder gives most classes **bigger promotion gains**, in the style of the older series games. Gains are HP / Str (or Mag) / Skl / Spd / Def / Res:

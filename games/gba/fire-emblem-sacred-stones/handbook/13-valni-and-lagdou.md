@@ -39,6 +39,8 @@ Later visits cover the higher floors and their chests. Early training clears do 
 **Sacred Stones Plus MIX** changes difficulty bonuses. Its readme does not describe the random monster tables or all dungeon-specific behaviour. Inspect each generated floor; the early training plan uses visible enemies and fixed chest evidence rather than requiring a particular random spawn.
 :::
 
+Each floor's fixed units, leaders and drops are on its card in [Chapters, bosses and enemies](db:chapters).
+
 ## Lagdou Ruins floors
 
 Lagdou opens **after Chapter 19** and has **ten floors**. It is a later-game dungeon with much stronger enemies and longer climbs; the early Valni training plan does not require it.

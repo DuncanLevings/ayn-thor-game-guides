@@ -30,6 +30,8 @@ A support gives both units bonuses (hit, avoid, critical, critical avoid and som
 
 The route doesn't require any support: no recruit, reward or checklist item needs one, and the steps never ask you to build a pair. Supports come naturally from the units you deploy together. Good habits:
 
+Each unit's possible partners: [Units](db:units).
+
 - Keep a healer with the front-liners it heals; healing builds supports.
 - Give a lord's natural partner (Seth for Eirika, Kyle or Forde for Ephraim) the finishing blows next to the lord.
 - Use **Extras → Support Conversation** on the title screen to rewatch any conversation already seen ([Sound Room and extras](hb:18-sound-room-and-extras)).

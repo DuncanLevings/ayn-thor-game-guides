@@ -25,7 +25,7 @@ Done when: you've spoken to Buck in the Battleground.
 
 :::step{#p09-heatran-battleground-heatran kind=collect priority=recommended est=30m achievement="throwdown-with-the-lava-dome" collects="dex-485-heatran" learn="hb:19-legendaries#catching-a-legendary"}
 ### Catch Heatran
-1. Go back to **Stark Mountain** and through to the innermost room, where Charon was arrested. **Heatran** is there now.
+1. Go back to **Stark Mountain** and through to the innermost room, where Charon was arrested. **[Heatran](db:pokemon/slot-485)** is there now.
 2. **Save** in front of it. If you want a particular nature, this is the moment to soft reset for one ([how](hb:19-legendaries#soft-resets-for-nature)).
 3. **Heatran** (level 50, Fire and Steel) uses **Metal Sound**, **Crunch**, **Scary Face** and **Lava Plume** (which can burn). Its ability, Flash Fire, makes it immune to Fire moves.
 4. It's one of the hardest Pokémon in the game to catch. Wear it down with **False Swipe** (or careful attacks), put it to sleep, then throw **Dusk Balls**: they work well here because it's a cave. Expect many throws.

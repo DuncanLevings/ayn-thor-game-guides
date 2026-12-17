@@ -65,5 +65,7 @@ Done when: the same saved carrier meets this round's checkpoint above, with its 
 3. Select an effect that suits the item's role, such as **Ambusher** for counter prevention or **Flyer** for movement when available. Read the selected effect before equipping it; some options have drawbacks. Keep the prototype and save for later item duplication.
 4. The five fixed-source specials (Blower, Burner, Freezer, Overclocker and Revenge Booster) are a separate collection requirement; do not count them as replacements for missing ordinary options.
 
+Cards: [Innocent database](db:innocents).
+
 Done when: all 46 Item God options are documented on this one saved carrier, and its intended active option is selected.
 :::

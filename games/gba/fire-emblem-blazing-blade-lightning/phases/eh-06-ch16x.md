@@ -29,6 +29,8 @@ When Chapter 16 ends, the story takes you to the port.
 3. :spoiler[Canas] isn't counted by the Chapter 25 branch, and Pirates barely resist magic: he takes kills freely.
 4. Kills otherwise go to **Guy**, **Raven**, **Dorcas** and **Bartre** (they must out-earn the magic users for :spoiler[the Jerme version of Chapter 25]). **Eliwood** takes none.
 
+Unit card: :spoiler[[Canas](db:units/unit-16)].
+
 Done when: :spoiler[Canas] is on your side.
 ::::
 
@@ -55,6 +57,8 @@ Done when: :spoiler[Canas] is on your side.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
+
+[Enemy and boss card](db:chapters/chapter-15-eh).
 
 Done when: every enemy except Fargus and :spoiler[Dart] is defeated and every village is visited.
 :::::

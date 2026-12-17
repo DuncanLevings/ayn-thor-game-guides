@@ -34,6 +34,8 @@ All eight Valni floors are now open, but **every visit starts on floor 1**. This
 4. Open the **northern Blue Gem chest** with Rennac before the final kill, take the boss's marked reward and finish the full clear. Early story clears are training; the bonus recruit climbs are scheduled in the post-game.
 :::
 
+Floor data: [Floor 1](db:chapters/chapter-24), [Floor 2](db:chapters/chapter-25), [Floor 3](db:chapters/chapter-26), [Floor 4](db:chapters/chapter-27), [Floor 5](db:chapters/chapter-28), [Floor 6](db:chapters/chapter-29), [Floor 7](db:chapters/chapter-2a), [Floor 8](db:chapters/chapter-2b).
+
 Done when: floor 8 is cleared with its chest collected, and the six planned weapon types are **A or higher**. Leave this step unchecked if you stop with ranks still short.
 ::::
 

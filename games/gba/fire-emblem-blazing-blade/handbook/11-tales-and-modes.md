@@ -48,4 +48,6 @@ Hector Hard Mode has everything Hard has, and on top of it:
 - many maps have different and larger enemy groups;
 - bosses are stronger.
 
+Each chapter's boss stats and enemy list per mode are in [Chapters](db:chapters).
+
 It's the hardest setting in the game and the guide's main target. Every unit in your army matters, and a careless turn can cost someone. The Hector Hard phases plan each map in detail.

@@ -26,6 +26,8 @@ Done when: six Dragon types are at level 80 or just under.
 ### Beat Buck with Dragon types only
 **Prep:** Buck waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-862) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Torkoal** (Will-O-Wisp, Fire Blast, Stealth Rock, Solar Beam), **Shuckle** (Toxic, Protect, Rock Slide, Rest), **Umbreon** (Curse, Crunch, Play Rough, Gunk Shot), **Dusknoir** (Shadow Punch, Will-O-Wisp, Confuse Ray, Mean Look), **Cloyster** (Icicle Spear, Clamp, Spikes, Rock Blast), **Claydol**, level 82 (Calm Mind, Earth Power, Psychic, Ice Beam).
 :::

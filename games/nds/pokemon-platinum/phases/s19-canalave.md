@@ -40,6 +40,8 @@ Done when: your team has an Electric move, a Flying move and a Water or Ground m
 ### Beat your rival on the Canalave bridge
 **Prep:** heal at the Pokémon Center first. He stops you at the bridge over the canal.
 
+Full team, moves and held items: [your rival's team card](db:teams/team-478).
+
 :::threats
 - **Staraptor**, level 36: **Aerial Ace**, **Take Down**, **Quick Attack** and **Double Team**. Its **Intimidate** lowers your Attack as it comes out.
 - **Heracross**, level 37: **Brick Break**, **Aerial Ace**, **Night Slash** and **Horn Attack**.
@@ -61,7 +63,7 @@ Done when: your rival is beaten.
 
 :::step{#s19-canalave-infernape kind=info priority=optional est=2m collects="dex-392-infernape"}
 ### Evolve Monferno into Infernape
-**Monferno** becomes **Infernape** (Fire and Fighting) at level **36**. It learns **Close Combat** at 41 and **Flare Blitz** at 57. You can stop the evolution by pressing B if you prefer, but Infernape is stronger in every way.
+**Monferno** becomes **[Infernape](db:pokemon/slot-392)** (Fire and Fighting) at level **36**. It learns **Close Combat** at 41 and **Flare Blitz** at 57. You can stop the evolution by pressing B if you prefer, but Infernape is stronger in every way.
 
 Done when: Infernape shows as caught in the Pokédex.
 :::
@@ -84,7 +86,7 @@ Done when: you've read the "tightly shut" message.
 
 :::step{#s19-canalave-catch kind=collect priority=optional est=10m collects="dex-122-mrmime" learn="hb:08-catching#which-ball-to-throw" affects="dx07-breeding-2-incense" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 218
-**Mr. Mime** lives only in Route 218's grass: about 1 in 4.
+**[Mr. Mime](db:pokemon/slot-122)** lives only in Route 218's grass: about 1 in 4.
 
 Worth keeping an eye on for your team: **Mr. Mime** is a Psychic type with high Special Defense.
 

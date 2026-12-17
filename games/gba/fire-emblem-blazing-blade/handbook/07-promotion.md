@@ -35,6 +35,8 @@ A unit can promote from **level 10** by using the right item, either from its it
 | **Earth Seal** | Anyone a crest, bolt, whip or ring could promote |
 | **Heaven Seal** | The lords who don't promote through the story (below) |
 
+Each class, its caps and the gains on promotion are in [Classes](db:classes); each item and the classes it promotes are in [Weapons, staves and items](db:items).
+
 These items are rare: chests, villages, enemies who drop them and story rewards. Two late secret shops also sell them ([Items and shops](hb:10-items-and-shops#secret-shops)). The guide points out each one.
 
 ## The lords

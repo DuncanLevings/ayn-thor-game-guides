@@ -1,0 +1,1371 @@
+{
+ "id": "bills",
+ "entries": [
+  {
+   "id": "bill-1",
+   "name": "Senator List",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-11",
+   "name": "Change Name",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-12",
+   "name": "Change Personality",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-13",
+   "name": "Reincarnation",
+   "firstSeen": "024-growth-3",
+   "cost": 100,
+   "effect": "Reincarnates a unit.",
+   "used": "[Optional: Reincarnate bench characters](step:024-growth-3-reincarnate)"
+  },
+  {
+   "id": "bill-14",
+   "name": "Set a Sub Class",
+   "firstSeen": "020-episode-12",
+   "cost": 0,
+   "used": "[Unlock Celestial Host](step:020-episode-12-celestial-host)"
+  },
+  {
+   "id": "bill-20",
+   "name": "Change Colors",
+   "firstSeen": "020-episode-12",
+   "cost": 0,
+   "used": "[Complete My Own Color and check its record](step:020-episode-12-my-own-color)"
+  },
+  {
+   "id": "bill-21",
+   "name": "Change More Colors",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-22",
+   "name": "Change More Colors of Killia",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-23",
+   "name": "Change More Colors of Usalia",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-24",
+   "name": "Change More Colors of B. Seraphina",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-25",
+   "name": "Change More Colors of Pure Flonne",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-26",
+   "name": "Change More Colors of T. Valvatorez",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-27",
+   "name": "Change More Colors of Sister Artina",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-28",
+   "name": "Change More Colors of Rozalin(?)",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-31",
+   "name": "Better Items at the Store!",
+   "firstSeen": "004-episode-3",
+   "cost": 30,
+   "approval": "+20",
+   "effect": "Raises Product Rank by one now, instead of at the next episode start.",
+   "used": "[Open the Cheat Shop and set the difficulty](step:004-episode-3-assembly)"
+  },
+  {
+   "id": "bill-41",
+   "name": "Equip Unique Evility",
+   "firstSeen": "056-support-build",
+   "cost": 10000,
+   "approval": "-30",
+   "effect": "Gives one unit an extra Unique Evility slot.",
+   "used": "[Open the team's acquired Unique Evility slots](step:056-support-build-slots)"
+  },
+  {
+   "id": "bill-42",
+   "name": "I Wanna Learn Logan's Overload!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 1000,
+   "approval": "+10",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-43",
+   "name": "I Wanna Learn Geese's Overload!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 1000,
+   "approval": "+10",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-44",
+   "name": "I Wanna Learn Hedler's Overload!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 1000,
+   "approval": "+10",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-45",
+   "name": "I Wanna Learn Erynder Z's Overload!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 1000,
+   "approval": "+10",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-46",
+   "name": "I Wanna Learn Izuna's Overload!",
+   "firstSeen": "065-baal",
+   "cost": 1000,
+   "approval": "+10",
+   "used": "[Clear Call of Hell](step:065-baal-call-of-hell)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-47",
+   "name": "I Wanna Learn Drumdawn's Overload!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 1000,
+   "approval": "+10",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-48",
+   "name": "I Wanna Learn Brave's Overload!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 1000,
+   "approval": "+10",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-49",
+   "name": "I Want My Original Overload Back!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+20"
+  },
+  {
+   "id": "bill-61",
+   "name": "Change Controllable Character!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-62",
+   "name": "Let the Prinny Rest!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-63",
+   "name": "Unleash the Power Within!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-64",
+   "name": "Change Usalia Back!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-71",
+   "name": "ÑGive Item to a Friend!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50,
+   "approval": "+50"
+  },
+  {
+   "id": "bill-72",
+   "name": "ÑSpread News to Everyone!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-101",
+   "name": "Triple EXP!",
+   "firstSeen": "034-levels-1000",
+   "cost": 5000,
+   "approval": "-30",
+   "effect": "Triple EXP for the next battle.",
+   "used": "[Level on the Fourth Trial's Bears to Lv 1,000](step:034-levels-1000-mt)"
+  },
+  {
+   "id": "bill-102",
+   "name": "Successful Praise!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10",
+   "effect": "Double Mana for the next battle."
+  },
+  {
+   "id": "bill-103",
+   "name": "Welcome Party!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50,
+   "approval": "+20"
+  },
+  {
+   "id": "bill-104",
+   "name": "Hog All EXP!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-105",
+   "name": "Charge Bonus Gauge!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+15"
+  },
+  {
+   "id": "bill-106",
+   "name": "Better Bonuses!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10",
+   "effect": "Bonus Rank +2 for the next battle."
+  },
+  {
+   "id": "bill-107",
+   "name": "Critical Situation!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-108",
+   "name": "Friends For a Day!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-109",
+   "name": "Explode Ridiculously!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-110",
+   "name": "Exceed the Limit!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 500000,
+   "approval": "+10",
+   "effect": "No Magichange time limit for the next battle."
+  },
+  {
+   "id": "bill-111",
+   "name": "Prinny Day!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+15",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-112",
+   "name": "Asagi Festival!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-113",
+   "name": "Challenge a Crazy Opponent!",
+   "firstSeen": "092-item-mastery-2",
+   "cost": 10000,
+   "approval": "+10",
+   "effect": "Proto Darkdeath appears on your next Item World visit.",
+   "used": "[Defeat Proto Darkdeath](step:092-item-mastery-2-darkdeath)"
+  },
+  {
+   "id": "bill-114",
+   "name": "All-out Attack!",
+   "firstSeen": "063-evil-god",
+   "cost": 1000000,
+   "approval": "+10",
+   "effect": "Raises the dispatch limit to 20 for the next battle.",
+   "used": "[Defeat Carnage Void Dark in Evil God of Tyranny](step:063-evil-god-void-dark)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-115",
+   "name": "Hog All Mana!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-116",
+   "name": "I Need More War Funds!",
+   "firstSeen": "004-episode-3",
+   "cost": 10,
+   "approval": "-100",
+   "used": "[Force a bill through (Netherworld Solutions)](step:004-episode-3-force-bill)"
+  },
+  {
+   "id": "bill-117",
+   "name": "Invite Prinnies!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 5,
+   "approval": "+50"
+  },
+  {
+   "id": "bill-118",
+   "name": "Drive Prinnies Away!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 1,
+   "approval": "+100"
+  },
+  {
+   "id": "bill-119",
+   "name": "Invite Lucky Boards!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+50"
+  },
+  {
+   "id": "bill-120",
+   "name": "Drive Lucky Boards Away!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 1,
+   "approval": "+100"
+  },
+  {
+   "id": "bill-121",
+   "name": "Challenge an Evil Person!",
+   "firstSeen": "064-aptitude-1",
+   "cost": 10000,
+   "approval": "+10",
+   "effect": "Miss Evil appears on the next Super Overlord Chara World run.",
+   "used": "[Beat Miss Evil and unlock her bill](step:064-aptitude-1-miss-evil)"
+  },
+  {
+   "id": "bill-122",
+   "name": "Condense Fragments of Power!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+50"
+  },
+  {
+   "id": "bill-123",
+   "name": "Condense Magic Extract!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 200,
+   "approval": "+50"
+  },
+  {
+   "id": "bill-124",
+   "name": "Borrow Toro and Kuro's Powers!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+100"
+  },
+  {
+   "id": "bill-125",
+   "name": "Return to When She Was a Sister",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+100"
+  },
+  {
+   "id": "bill-126",
+   "name": "Return to Angel Form",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+100"
+  },
+  {
+   "id": "bill-127",
+   "name": "Cancel Prinny Day",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0,
+   "approval": "+100"
+  },
+  {
+   "id": "bill-128",
+   "name": "Cancel the Asagi Festival",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0,
+   "approval": "+100"
+  },
+  {
+   "id": "bill-201",
+   "name": "Train with a Warrior!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-202",
+   "name": "Practice with a Valkyrie!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-203",
+   "name": "Study with a Magician!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-204",
+   "name": "Play with a Witch!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-205",
+   "name": "Train with a Martial Artist!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-206",
+   "name": "Duel a Fight Mistress!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-207",
+   "name": "Get Healing from a Clergy!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-208",
+   "name": "Get Aid from a Cleric!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-209",
+   "name": "Have a Thief Steal Your Heart!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-210",
+   "name": "Get Maid Service!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-211",
+   "name": "Get Pierced by an Archer!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-212",
+   "name": "Get Targeted by a Gunner!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-213",
+   "name": "Meet a Ninja!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-214",
+   "name": "Fight a Lady Samurai!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-215",
+   "name": "Get Protected by an Armor Knight!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-216",
+   "name": "Make Friends with a Magic Knight!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-217",
+   "name": "Get Protected by a Celestial Host!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-218",
+   "name": "Attend a Lecture by a Professor!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-219",
+   "name": "Watch a Wrestler in Action!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-220",
+   "name": "Set Sail with a Pirate!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-221",
+   "name": "Gain Knowledge from a Sage!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-222",
+   "name": "Get Saved by a Dark Knight!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-223",
+   "name": "Rule Prinnies!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-224",
+   "name": "Tame Imps!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-225",
+   "name": "Command Orcs!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-226",
+   "name": "Run Around with Rabbits!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-227",
+   "name": "Have Fun with Fairies!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-228",
+   "name": "Get Sticky with Sludges!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-229",
+   "name": "Pet Slumber Cats!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-230",
+   "name": "Encounter Winged Warriors!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-231",
+   "name": "Get Bitten by the Undead!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-232",
+   "name": "Eat Shrooms!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-233",
+   "name": "Watch Flora Beasts!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-234",
+   "name": "Purr with Felynns!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-235",
+   "name": "Float with Sea Angels!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-236",
+   "name": "Get Seduced by Succubi!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-237",
+   "name": "Get Cursed by Chimeras!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-238",
+   "name": "Bribe Nether Nobles!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-239",
+   "name": "Feed the Bears!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-240",
+   "name": "Flame Up with Dragon Kings!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-241",
+   "name": "Fluff Up Nine-Tails' Tails!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-242",
+   "name": "Mess Around with Twin Dragons!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-243",
+   "name": "Give Orders to Horsemen!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100,
+   "approval": "+10"
+  },
+  {
+   "id": "bill-302",
+   "name": "Use Dual Magichange!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 2000,
+   "approval": "-5"
+  },
+  {
+   "id": "bill-303",
+   "name": "Establish the Boot Camp Squad!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50,
+   "approval": "+30"
+  },
+  {
+   "id": "bill-304",
+   "name": "Establish the Channeling Squad!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50,
+   "approval": "+30"
+  },
+  {
+   "id": "bill-305",
+   "name": "Gimme Back My Overload!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-15",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Not available in this setup."
+    }
+   }
+  },
+  {
+   "id": "bill-306",
+   "name": "Cheat and Have it Easy!",
+   "firstSeen": "004-episode-3",
+   "cost": 100,
+   "approval": "+10",
+   "effect": "Opens the Cheat Shop.",
+   "used": "[Open the Cheat Shop and set the difficulty](step:004-episode-3-assembly)"
+  },
+  {
+   "id": "bill-307",
+   "name": "Make an Original Map!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 300,
+   "approval": "+50"
+  },
+  {
+   "id": "bill-308",
+   "name": "I Want a Trophy!",
+   "firstSeen": "172-big-hl",
+   "cost": 50000,
+   "approval": "-100",
+   "effect": "Gives a joke weapon and an achievement.",
+   "used": "[Pass I Want a Trophy! by paying 100M HL](step:172-big-hl-trophy-bill)"
+  },
+  {
+   "id": "bill-309",
+   "name": "I Wanna Expand Strategies!",
+   "firstSeen": "034-levels-1000",
+   "cost": 1000000,
+   "approval": "-100",
+   "used": "[Optional: Pass I Wanna Expand Strategies!](step:034-levels-1000-dispatch)"
+  },
+  {
+   "id": "bill-310",
+   "name": "I Wanna Expand More Strategies!",
+   "firstSeen": "063-evil-god",
+   "cost": 2500000,
+   "approval": "-100"
+  },
+  {
+   "id": "bill-311",
+   "name": "I Wanna Expand Even More Strategies!",
+   "firstSeen": "063-evil-god",
+   "cost": 5000000,
+   "approval": "-100"
+  },
+  {
+   "id": "bill-312",
+   "name": "I Wanna Expand Beyond Strategies!",
+   "firstSeen": "063-evil-god",
+   "cost": 7500000,
+   "approval": "-100"
+  },
+  {
+   "id": "bill-313",
+   "name": "I Wanna Overdose on Strategies!",
+   "firstSeen": "063-evil-god",
+   "cost": 9999999,
+   "approval": "-100"
+  },
+  {
+   "id": "bill-314",
+   "name": "I Wanna Use Alternative Colors!",
+   "firstSeen": "020-episode-12",
+   "cost": 100,
+   "approval": "+50",
+   "effect": "Unlocks colour presets.",
+   "used": "[Complete My Own Color and check its record](step:020-episode-12-my-own-color)"
+  },
+  {
+   "id": "bill-315",
+   "name": "I Wanna Use More Precise Colors!",
+   "firstSeen": "020-episode-12",
+   "cost": 1000,
+   "approval": "+10",
+   "effect": "Unlocks detailed colour editing.",
+   "used": "[Complete My Own Color and check its record](step:020-episode-12-my-own-color)"
+  },
+  {
+   "id": "bill-316",
+   "name": "Get Friendly with Pleinair!",
+   "firstSeen": "014-episode-8",
+   "cost": 100,
+   "approval": "-10",
+   "effect": "First of three Pleinair bills.",
+   "used": "[Pass Pleinair's three bills](step:014-episode-8-pleinair)"
+  },
+  {
+   "id": "bill-317",
+   "name": "Get Friendlier with Pleinair!",
+   "firstSeen": "014-episode-8",
+   "cost": 1000,
+   "approval": "-20",
+   "effect": "Second of three Pleinair bills.",
+   "used": "[Pass Pleinair's three bills](step:014-episode-8-pleinair)"
+  },
+  {
+   "id": "bill-318",
+   "name": "Become Battle Buddies with Pleinair!",
+   "firstSeen": "014-episode-8",
+   "cost": 10000,
+   "approval": "+100",
+   "effect": "Third Pleinair bill: she becomes available.",
+   "used": "[Pass Pleinair's three bills](step:014-episode-8-pleinair)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "approval": "-30"
+    }
+   }
+  },
+  {
+   "id": "bill-401",
+   "name": "Train at Martial Training!",
+   "firstSeen": "014-episode-8",
+   "cost": 1000,
+   "approval": "-10",
+   "effect": "Opens the first Martial Training map.",
+   "used": "[Open Martial Training](step:014-episode-8-martial-training)"
+  },
+  {
+   "id": "bill-402",
+   "name": "Train More at Martial Training!",
+   "firstSeen": "019-episode-11",
+   "cost": 5000,
+   "approval": "-30",
+   "effect": "Opens the second Martial Training map.",
+   "used": "[Optional: Open Martial Training's Second Trial](step:019-episode-11-martial-training)"
+  },
+  {
+   "id": "bill-403",
+   "name": "Train Even More at Martial Training!",
+   "firstSeen": "025-episode-15",
+   "cost": 10000,
+   "approval": "-50",
+   "used": "[Optional: Open Martial Training's Third Trial](step:025-episode-15-mt3)"
+  },
+  {
+   "id": "bill-404",
+   "name": "Train Beyond at Martial Training!",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-70",
+   "used": "[Pass Train Beyond at Martial Training!](step:028-postgame-setup-mt4)"
+  },
+  {
+   "id": "bill-405",
+   "name": "Master Martial Training!",
+   "firstSeen": "035-possessed-by-heart",
+   "cost": 100000,
+   "approval": "-100",
+   "effect": "Opens the final Martial Training map.",
+   "used": "[Pass Master Martial Training!](step:035-possessed-by-heart-final-trial-bill)"
+  },
+  {
+   "id": "bill-406",
+   "name": "Research a Mysterious Netherworld!",
+   "firstSeen": "032-phantom-copies",
+   "cost": 2500,
+   "approval": "-30",
+   "used": "[Pass Research a Mysterious Netherworld!](step:032-phantom-copies-bill)"
+  },
+  {
+   "id": "bill-407",
+   "name": "Restore Toto Bunny!",
+   "firstSeen": "033-cursed-witch",
+   "cost": 5000,
+   "approval": "-40",
+   "effect": "Opens The Cursed Witch.",
+   "used": "[Pass Restore Toto Bunny!](step:033-cursed-witch-bill)"
+  },
+  {
+   "id": "bill-408",
+   "name": "Pursue Powerful Energies!",
+   "firstSeen": "033-cursed-witch",
+   "cost": 10000,
+   "approval": "-50",
+   "effect": "Opens Possessed By Heart.",
+   "used": "[Clear Hypocrite's Sigh](step:033-cursed-witch-hypocrites-sigh)"
+  },
+  {
+   "id": "bill-409",
+   "name": "Fight New Enemies!",
+   "firstSeen": "044-special-battles-2",
+   "cost": 50000,
+   "approval": "-60",
+   "effect": "Opens Attack of the Carnage Dimension.",
+   "used": "[Clear Where It All Began](step:044-special-battles-2-harbinger)"
+  },
+  {
+   "id": "bill-410",
+   "name": "Fight the Super Overlord!",
+   "firstSeen": "065-baal",
+   "cost": 100,
+   "approval": "-60",
+   "effect": "Opens the first Baal battle.",
+   "used": "[Pass Fight the Super Overlord!](step:065-baal-bill)"
+  },
+  {
+   "id": "bill-411",
+   "name": "Fully Fight the Super Overlord!",
+   "firstSeen": "065-baal",
+   "cost": 100,
+   "approval": "-60",
+   "effect": "Opens the full-power Baal battle.",
+   "used": "[Clear Call of Hell](step:065-baal-call-of-hell)"
+  },
+  {
+   "id": "bill-1001",
+   "name": "Change Item Name",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-1002",
+   "name": "Change Item Looks",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-1003",
+   "name": "Add Unique Innocent",
+   "firstSeen": "028-postgame-setup",
+   "cost": 0
+  },
+  {
+   "id": "bill-1011",
+   "name": "Increase HP a Little",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-10"
+  },
+  {
+   "id": "bill-1012",
+   "name": "Increase SP a Little",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-10"
+  },
+  {
+   "id": "bill-1013",
+   "name": "Increase ATK a Little",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-10"
+  },
+  {
+   "id": "bill-1014",
+   "name": "Increase DEF a Little",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-10"
+  },
+  {
+   "id": "bill-1015",
+   "name": "Increase INT a Little",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-10"
+  },
+  {
+   "id": "bill-1016",
+   "name": "Increase RES a Little",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-10"
+  },
+  {
+   "id": "bill-1017",
+   "name": "Increase HIT a Little",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-10"
+  },
+  {
+   "id": "bill-1018",
+   "name": "Increase SPD a Little",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-10"
+  },
+  {
+   "id": "bill-1021",
+   "name": "Increase HP",
+   "firstSeen": "028-postgame-setup",
+   "cost": 30000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1022",
+   "name": "Increase SP",
+   "firstSeen": "028-postgame-setup",
+   "cost": 30000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1023",
+   "name": "Increase ATK",
+   "firstSeen": "028-postgame-setup",
+   "cost": 30000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1024",
+   "name": "Increase DEF",
+   "firstSeen": "028-postgame-setup",
+   "cost": 30000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1025",
+   "name": "Increase INT",
+   "firstSeen": "028-postgame-setup",
+   "cost": 30000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1026",
+   "name": "Increase RES",
+   "firstSeen": "028-postgame-setup",
+   "cost": 30000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1027",
+   "name": "Increase HIT",
+   "firstSeen": "028-postgame-setup",
+   "cost": 30000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1028",
+   "name": "Increase SPD",
+   "firstSeen": "028-postgame-setup",
+   "cost": 30000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1031",
+   "name": "Increase HP a Lot",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-25"
+  },
+  {
+   "id": "bill-1032",
+   "name": "Increase SP a Lot",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-25"
+  },
+  {
+   "id": "bill-1033",
+   "name": "Increase ATK a Lot",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-25"
+  },
+  {
+   "id": "bill-1034",
+   "name": "Increase DEF a Lot",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-25"
+  },
+  {
+   "id": "bill-1035",
+   "name": "Increase INT a Lot",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-25"
+  },
+  {
+   "id": "bill-1036",
+   "name": "Increase RES a Lot",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-25"
+  },
+  {
+   "id": "bill-1037",
+   "name": "Increase HIT a Lot",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-25"
+  },
+  {
+   "id": "bill-1038",
+   "name": "Increase SPD a Lot",
+   "firstSeen": "028-postgame-setup",
+   "cost": 50000,
+   "approval": "-25"
+  },
+  {
+   "id": "bill-1041",
+   "name": "Increase Jump Ability",
+   "firstSeen": "028-postgame-setup",
+   "cost": 3000,
+   "approval": "-15"
+  },
+  {
+   "id": "bill-1042",
+   "name": "Increase Movement Ability",
+   "firstSeen": "028-postgame-setup",
+   "cost": 20000,
+   "approval": "-30"
+  },
+  {
+   "id": "bill-1043",
+   "name": "Increase Attack Range",
+   "firstSeen": "028-postgame-setup",
+   "cost": 20000,
+   "approval": "-35"
+  },
+  {
+   "id": "bill-1044",
+   "name": "Increase Counter Attacks",
+   "firstSeen": "028-postgame-setup",
+   "cost": 8000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1045",
+   "name": "Increase Critical Rate",
+   "firstSeen": "028-postgame-setup",
+   "cost": 6000,
+   "approval": "-15"
+  },
+  {
+   "id": "bill-1046",
+   "name": "Increase POP level",
+   "firstSeen": "028-postgame-setup",
+   "cost": 2000,
+   "approval": "-35"
+  },
+  {
+   "id": "bill-1047",
+   "name": "Increase Rarity",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-20"
+  },
+  {
+   "id": "bill-1048",
+   "name": "Raise Max Item Level",
+   "firstSeen": "063-evil-god",
+   "cost": 9999999,
+   "approval": "-30",
+   "used": "[Defeat Carnage Void Dark in Evil God of Tyranny](step:063-evil-god-void-dark)"
+  },
+  {
+   "id": "bill-1049",
+   "name": "Recruit Berserk Usalia",
+   "when": "mod:overlord-v3",
+   "firstSeen": "019-episode-11",
+   "cost": 5000,
+   "used": "[Recruit Berserk Usalia after the castle](step:019-episode-11-berserk-usalia)"
+  },
+  {
+   "id": "bill-1050",
+   "name": "Recruit Liezerota Dark",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10000,
+   "approval": "-100",
+   "used": "[Recruit Liezerota Dark](step:028-postgame-setup-liezerota)"
+  },
+  {
+   "id": "bill-1051",
+   "name": "Recruit Prinny Overlord",
+   "when": "mod:overlord-v3",
+   "firstSeen": "045-carnage-dimension",
+   "cost": 100000,
+   "approval": "-50",
+   "used": "[Recruit Overlord Edition's Prinny Overlord](step:045-carnage-dimension-prinny-recruit)"
+  },
+  {
+   "id": "bill-1052",
+   "name": "Recruit Baal",
+   "when": "mod:overlord-v3",
+   "firstSeen": "065-baal",
+   "cost": 9999999,
+   "approval": "-100",
+   "used": "[Recruit Baal and the four Baal Bits](step:065-baal-recruit)"
+  },
+  {
+   "id": "bill-1053",
+   "name": "Recruit Baal Bit (Fire)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "065-baal",
+   "cost": 100000,
+   "approval": "-100",
+   "used": "[Recruit Baal and the four Baal Bits](step:065-baal-recruit)"
+  },
+  {
+   "id": "bill-1054",
+   "name": "Recruit Baal Bit (Ice)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100000,
+   "approval": "-100"
+  },
+  {
+   "id": "bill-1055",
+   "name": "Recruit Baal Bit (Wind)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100000,
+   "approval": "-100"
+  },
+  {
+   "id": "bill-1056",
+   "name": "Recruit Baal Bit (Star)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 100000,
+   "approval": "-100"
+  },
+  {
+   "id": "bill-1057",
+   "name": "Recruit Proto Darkdeath",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 500000,
+   "approval": "-100"
+  },
+  {
+   "id": "bill-20000",
+   "name": "Recruit Battle Suit (Repeatable)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+100",
+   "used": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  },
+  {
+   "id": "bill-20010",
+   "name": "Recruit Android (Repeatable)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+100",
+   "used": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  },
+  {
+   "id": "bill-20300",
+   "name": "Recruit Stella",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+100",
+   "used": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  },
+  {
+   "id": "bill-20310",
+   "name": "Recruit Rutile",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+100",
+   "used": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  },
+  {
+   "id": "bill-20500",
+   "name": "Recruit Majin (Repeatable)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "cost": 10,
+   "approval": "+100",
+   "used": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  }
+ ]
+}

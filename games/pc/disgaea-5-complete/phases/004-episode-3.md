@@ -57,6 +57,8 @@ Both quests are new at the **Quest Shop**. The two items cost 120 HL together an
 3. Accept **"Secret to Jiggling"** and hand in the Soda. Sludge unlocks.
 4. Accept **"Let's Dance"** and hand in the Paw Gloves. Undead unlocks.
 
+Cards: [Sludge](db:classes/class-2060), [Undead](db:classes/class-2090).
+
 Done when: Sludge and Undead can be created at the Recruiter.
 :::
 
@@ -178,6 +180,8 @@ Accept **"Throwing Overlord!"** at the Quest Shop. It opens a one-time map, **1-
 2. Beat the Lv 10 units first, then the Fight Artists.
 3. Focus Logan last with combos and your best skills.
 :::
+
+Cards: [Overlord of Revenge (Logan)](db:characters/char-250).
 
 Done when: the map is cleared and Logan joins.
 ::::

@@ -30,6 +30,8 @@ Three maps against Laharl's crew. Bring strong **physical** attackers (swords, s
 3. Map 3: kill **Sicily first** with **physical** attacks (spells barely hurt her), so nobody heals Flonne. Then focus Flonne with physical or Star attacks and combos; swords, spears and axes do extra. Keep your healer out of her reach.
 :::
 
+Cards: [Laharl](db:characters/char-510), [Etna](db:characters/char-520), [Flonne](db:characters/char-530), [Sicily](db:characters/char-540).
+
 Done when: the third map is cleared and Laharl, Etna, Flonne and Sicily join.
 ::::
 
@@ -50,6 +52,8 @@ Three maps against Mao's academy.
 2. Map 2: pick up the Prinnies before the Wrestlers do and throw them back for chain explosions. Fight Mao from more than 3 squares away where you can.
 3. Map 3: bring the healer and Espoir or poison cures. Kill the Magichange partners on turn 1 if you can reach them, then the bosses one at a time. Don't trade blows with Mao while his Revenge Mode lasts (3 turns).
 :::
+
+Cards: [Mao](db:characters/char-640), [Raspberyl](db:characters/char-650), [Salvatore](db:characters/char-660).
 
 Done when: the third map is cleared and Mao, Raspberyl and Salvatore join.
 ::::
@@ -74,6 +78,8 @@ Three maps against Zetta's family. Every Petta counts as a boss.
 3. Map 3: stay away from Zetta for his first 3 turns while his Revenge Mode runs out. Clear the Pettas first (start with any next to Zetta), then Pram, then Zetta. Keep everyone healed: Pram's end-of-turn hit can reach anyone. If she triggers her Overload, switch targets for 2 turns.
 :::
 
+Cards: [Zetta](db:characters/char-730), [Pram](db:characters/char-740), [Petta](db:characters/char-750).
+
 Done when: the third map is cleared and Zetta, Pram and Petta join.
 ::::
 
@@ -92,6 +98,8 @@ Two of the three maps are a one-on-one fight with Overlord Priere.
 1. Map 1: spells on the Sludges, weapons on the rest.
 2. Maps 2 and 3: attack her with your mages and lower-ATK units; keep your strongest physical hitters for a single combo finish. Surround her so several units hit in one combo, then Execute once.
 :::
+
+Cards: [Priere](db:characters/char-760).
 
 Done when: the third map is cleared and Priere joins.
 ::::

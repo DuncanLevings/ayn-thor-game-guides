@@ -25,7 +25,7 @@ Done when: Oak has given you the Up-Grade.
 
 :::step{#p11-birds-articuno-articuno kind=collect priority=optional est=40m achievement="cold-turkey" collects="dex-144-articuno" learn="hb:19-legendaries#roaming-pok-mon"}
 ### Catch the roaming Articuno
-1. Open the **Marking Map** on your Pokétch. Articuno's face shows on the route it's on. It moves every time you change area.
+1. Open the **Marking Map** on your Pokétch. [Articuno](db:pokemon/slot-144)'s face shows on the route it's on. It moves every time you change area.
 2. Go to a route next to it, then step onto its route and walk in the grass or surf.
 3. Use a **Repel** with a level 59 or lower Pokémon first in your party: weaker wild Pokémon stop appearing, but Articuno (level 60) still does.
 4. It flees on its first turn. Stop that with **Mean Look** or **Block** (Crobat, Umbreon and Mismagius can learn Mean Look; Snorlax learns Block), or put it to sleep with a faster Pokémon. Otherwise chip its HP down each time: damage and status stay between encounters.

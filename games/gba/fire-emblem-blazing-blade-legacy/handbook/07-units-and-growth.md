@@ -45,6 +45,8 @@ Each level-up, every stat has its own chance of rising by 1: the unit's **growth
 
 - **Legacy shows growths in game:** on a unit's status screen, press **Select** to switch to its growth rates. The original game hid them.
 - Level-ups are random. A run of bad ones is normal and never a reason to reset.
+
+Every recruit's bases, growths, ranks and supports: [Units](db:units).
 - **Afa's Drops** adds 5% to every growth of one unit ([Tactician and rankings](hb:13-tactician-and-rankings#the-tactician)).
 
 ### Stat boosters
@@ -56,14 +58,14 @@ These items permanently raise one stat. They're rare; the steps say who gets eac
 | **Angelic Robe** | Max HP +7 |
 | **Energy Ring** | Str or Mag +2 |
 | **Secret Book** | Skl +2 |
-| **Speedwing** | Spd +2 |
-| **Goddess Icon** | Lck +2 |
-| **Dracoshield** | Def +2 |
+| **Speedwings** | Spd +2 |
+| **Goddess Icon** | Lck +3 |
+| **Dragonshield** | Def +2 |
 | **Talisman** | Res +2 |
 | **Boots** | Mov +2 |
 | **Body Ring** | Con +2 |
 
-These are the original game's values; Legacy lists no change. Legacy moves some booster locations ([Items and shops](hb:11-items-and-shops#stat-boosters)).
+The Goddess Icon gives +3 in Legacy (the original gave +2); the others keep the original values (game data). Legacy moves some booster locations ([Items and shops](hb:11-items-and-shops#stat-boosters)).
 
 ## Hard Mode bonus
 

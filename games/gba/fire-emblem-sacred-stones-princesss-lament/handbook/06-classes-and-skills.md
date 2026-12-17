@@ -6,7 +6,7 @@ summary: "Class skills moved around in Lament; read the class descriptions."
 
 ## Reading class descriptions
 
-Lament has no skill system, but it moved the original game's class abilities around and added a few. Every class description in game lists what it can equip and its skill. Open a unit's status screen, select the class name and read it: the description is always right for this version.
+Lament has no skill system, but it moved the original game's class abilities around and added a few. Every class description in game lists what it can equip and its skill. Open a unit's status screen, select the class name and read it: the description is always right for this version. Bases, caps, growths, weapons and promotions for every class you will meet are in the [class list](db:classes).
 
 Skills you'll see:
 

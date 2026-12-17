@@ -44,6 +44,8 @@ Classic Enhanced has no Land Decimator; its **Wormhole** is weaker. Plan on clea
 5. Finish the boss once the copies around her are gone. If the team wipes, load your pre-battle save and level on the Fourth Trial's Bears.
 :::
 
+Cards: :spoiler[[Asagi](db:characters/char-240)].
+
 Done when: Double Fake is cleared and :spoiler[Asagi] has joined. Its One Time Bonus is a **Magical Mini Craft** scroll. The Cheat Shop pool rises by **100**: put it into EXP.
 ::::
 

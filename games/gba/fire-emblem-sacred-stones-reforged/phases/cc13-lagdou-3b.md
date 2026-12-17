@@ -34,12 +34,16 @@ Done when: floor 9 is cleared and you've gone on to floor 10.
 3. The climb ends. Sell the gems (38,500 G), **Save** in **slot 2** and copy it to **slot 3**.
 :::
 
+Enemy, boss and loot card: [Lagdou Ruins floor 10](db:chapters/chapter-055).
+
 Done when: floor 10 is cleared, you're back on the world map and slot 2 is saved.
 ::::
 
 :::step{#cc13-lagdou-3b-lyon at="After the third clear" kind=recruit priority=required est=5m collects="cc-recruit-lyon"}
 ### Lyon joins
 This is the **third** full Lagdou clear after the ending. **Lyon** joins at your next preparations screen. All ten bonus characters are now yours.
+
+Roster card: [Lyon](db:units/unit-035).
 
 Done when: Lyon appears in the army.
 :::

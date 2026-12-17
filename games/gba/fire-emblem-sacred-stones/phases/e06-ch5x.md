@@ -63,5 +63,7 @@ Give the kills to **Ephraim** first, then Forde and Kyle; they all return later 
 
 Save in **slot 1** when asked.
 
+Enemy data: [Chapter 5x](db:chapters/chapter-05).
+
 Done when: Ephraim has seized the throne with no losses and the save is in slot 1.
 ::::

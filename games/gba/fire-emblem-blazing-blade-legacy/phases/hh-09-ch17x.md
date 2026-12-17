@@ -25,6 +25,8 @@ When Chapter 17 ends, choose to go to the port.
 
 1. Turn 1: :spoiler[**Sain**] visits the village just north-west of the start. :spoiler[**Canas**] (**Shaman**, dark magic) joins with a **Flux** tome and a **Secret Book**.
 
+Data: :spoiler[[Canas's unit card](db:units/char-22)].
+
 Done when: :spoiler[Canas] is on your side.
 :::
 
@@ -55,6 +57,8 @@ Done when: all five villages are visited (the Sleep one may wait until after the
 4. Each player phase kill the **Mage**, **Archer** and **Shaman** first when in reach, then the strongest Pirate. :spoiler[Canas], :spoiler[Erk] and :spoiler[Lucius] do the heavy work; lords finish. :spoiler[Priscilla] heals every turn.
 5. If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-21-h).
 
 Done when: :spoiler[Damian] and every crew member except Fargus and :spoiler[Dart] are defeated.
 ::::

@@ -54,6 +54,8 @@ So promotion is never short after the mid-game. Early on, the free seals go to t
 | Troubadour | Valkyrie / Mage Knight |
 | General | Dullahan (Dark Seal) |
 
+Promotion gains and caps for each class: [Classes](db:classes).
+
 The promotion screen shows the two choices for the unit in front of you, with their stats and weapons; pick from that. The chapter steps recommend a branch for each unit the route trains.
 
 ## Trainees

@@ -20,7 +20,7 @@ Professor Oak in Eterna City hands out each wing when he sees the right three le
 4. Swap your catching team back in. **Save**, then talk to the portal with the Silver Wing in your Bag.
 
 :::threats
-- **Lugia**, level 70, Psychic and Flying: extremely bulky. **Aeroblast**, **Dragon Rush**, **Hydro Pump** and **Sky Attack** (charges for a turn first).
+- **[Lugia](db:pokemon/species-249)**, level 70, Psychic and Flying: extremely bulky. **Aeroblast**, **Dragon Rush**, **Hydro Pump** and **Sky Attack** (charges for a turn first).
 :::
 
 :::plan
@@ -41,7 +41,7 @@ Done when: Lugia shows as caught in the Pokédex.
 3. Swap your catching team back in. **Save**, then talk to the portal with the Rainbow Wing in your Bag.
 
 :::threats
-- **Ho-Oh**, level 70, Fire and Flying: very strong Attack. **Sacred Fire** (often burns), **Brave Bird**, **Fire Blast** and **Sky Attack**.
+- **[Ho-Oh](db:pokemon/species-250)**, level 70, Fire and Flying: very strong Attack. **Sacred Fire** (often burns), **Brave Bird**, **Fire Blast** and **Sky Attack**.
 :::
 
 :::plan

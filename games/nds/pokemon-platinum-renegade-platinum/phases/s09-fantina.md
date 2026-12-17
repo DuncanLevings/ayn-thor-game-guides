@@ -30,6 +30,8 @@ Done when: two Pokémon have Dark or Ghost moves, one has a Fairy move, and your
 ### Defeat Fantina for the Relic Badge
 **Prep:** the Gym is a set of dark rooms. In each room, step onto a lit tile: the door ahead only opens if the shape you stand on matches the shape on the door. Six trainers have Ghost Pokémon at levels 26 to 29. Heal and save before Fantina. For **No Scares from Phantoms**, use no items from the Bag during her battle.
 
+[Team card](db:teams/team-318) with every move and held item.
+
 :::threats
 - **Drifblim**, level 32: **Calm Mind**, then **Baton Pass** to hand its boosts to the next Pokémon; **Shadow Ball** and **Air Slash**. Its Starf Berry sharply raises a random stat at low HP, and Unburden then doubles its Speed.
 - **Dusclops**, level 32: very bulky, with **Will-O-Wisp**, **Pain Split**, **Protect** and **Shadow Punch**.
@@ -58,6 +60,8 @@ Done when: the Relic Badge is in your Trainer Case.
 ::::step{#s09-fantina-barry kind=boss priority=required est=12m}
 ### Beat Barry at the Route 209 gate
 **Prep:** heal at the Pokémon Center, then walk into the gatehouse on Hearthome's east side. Barry is waiting and battles you.
+
+[Team card](db:teams/team-472) with every move and held item.
 
 :::threats
 - **Staravia**, level 32: **Facade** (doubles in power if Staravia is burned, poisoned or paralysed), **Aerial Ace**, **Double Team** and **Endeavor** (cuts your HP down to its own).

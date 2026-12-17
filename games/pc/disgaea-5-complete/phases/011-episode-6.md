@@ -32,6 +32,8 @@ Done when: the bill has passed this episode.
 1. At the **Weapon Shop**, buy **3 Medals of Unworth** (INT monster weapons, 80 HL each).
 2. At the **Quest Shop**, accept **"Chimera Problems"** and hand them in.
 
+Cards: [Chimera](db:classes/class-2150).
+
 Done when: Chimera can be created at the Recruiter.
 :::
 
@@ -43,6 +45,8 @@ Done when: Chimera can be created at the Recruiter.
 2. Check your item bag: anything that says it heals a % of HP counts. If you have one, hand it in.
 3. If not, look for the random quest **"Still Challenging"**: defeat **2 Rabbits** for a **Wannabe Curry**. Try the two **Corpses** on 5-3 (a Corpse Rabbit class): replay it from the Dimension Guide and check whether the quest counter moves. If it doesn't, beat any Rabbit-type enemies you meet on Item World floors. Hand the curry in.
 4. Random quests change after every map you clear. If "Still Challenging" isn't on offer, **save this step for later** and check the Quest Shop again after your next few maps.
+
+Cards: [Sea Angel](db:classes/class-2130).
 
 Done when: Sea Angel can be created at the Recruiter.
 :::
@@ -66,6 +70,8 @@ Done when: Sea Angel can be created at the Recruiter.
 3. Fight Izuna with single strong attacks rather than long combos, so the Bonus Gauge doesn't climb.
 4. Don't feed her Revenge gauge with several weak hits. If she enters Revenge Mode, put units you want to protect back in the Base Panel, or lift them, before her turn.
 :::
+
+Cards: :spoiler[[Zeroken](db:characters/char-100)].
 
 Done when: 6-1 is cleared. Its One Time Bonus is an Assassin's Soul scroll. Replays add Lanterns to the roster.
 ::::

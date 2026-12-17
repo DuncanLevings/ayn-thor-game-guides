@@ -27,12 +27,14 @@ A few big shopping stops (such as :spoiler[Battle Preparations], which gives 30,
 
 A **secret shop** is hidden on an ordinary-looking tile. It opens only for a unit carrying the **Member Card**, which you steal from an enemy thief in :spoiler[Dragon's Gate] (the step names the moment). Stand on the tile with the card in that unit's items and choose **Armory** or **Vendor**.
 
+Each [chapter card](db:chapters) lists that map's shops, secret shop, chests and village gifts.
+
 Where they are in Legacy:
 
 - :spoiler[Dragon's Gate]: two. One sells the Blades (heavy, high-might swords), killer weapons, Elixirs and keys; the other killer weapons, Elixirs and keys. The second one's exact tile is still to be confirmed in play.
 - :spoiler[Kinship's Bond]: one, as in the original.
-- :spoiler[Four-Fanged Offense, Lloyd version]: weapons effective against armour and horses (Armorslayer, Heavy Spear, Hammer, Horseslayer, Halberd, Longsword), a Longbow and the **Knave's Seal**.
-- :spoiler[Sands of Time]: promotion items as in the original, plus four **Brave** weapons and the **Knave's Seal** (new).
+- :spoiler[Four-Fanged Offense, Lloyd version]: weapons effective against armour and horses (Armorslayer, Heavy Spear, Hammer, Horseslayer, Halberd, Longsword), a Longbow and the **Knaves Seal**.
+- :spoiler[Sands of Time]: promotion items as in the original, plus four **Brave** weapons and the **Knaves Seal** (new).
 - :spoiler[Victory or Death]: **Earth Seal**, Bolting, Purge, Eclipse, Hammerne, Rescue, Warp (no Ocean Seal and no thief item any more).
 
 The :spoiler[Linus] version of :spoiler[Four-Fanged Offense] had one in the original; Legacy's notes don't describe it.
@@ -67,7 +69,7 @@ Stat boosters permanently raise one stat ([Units and growth](hb:07-units-and-gro
 
 - **Body Ring:** :spoiler[new ruins in The Dread Isle].
 - **Energy Ring:** :spoiler[in Hector's tale, a thief in Noble Lady of Caelin carries one to steal].
-- **Speedwing:** :spoiler[a chest in Genesis, where the original had a Silver Blade and a Secret Book].
+- **Speedwings:** :spoiler[a chest in Genesis, where the original had a Silver Blade and a Secret Book].
 
 Each run's steps collect every booster on its maps and say who gets it.
 

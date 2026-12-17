@@ -51,6 +51,8 @@ You win by keeping :spoiler[Merlinus] alive to the end of **turn 7**. Killing :s
 If anyone falls, :spoiler[Merlinus] included, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+[Enemy and boss card](db:chapters/chapter-10-hh).
+
 Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is unhurt.
 ::::
 
@@ -61,6 +63,8 @@ Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is unhurt.
 3. Save in file 2.
 
 Deploy :spoiler[Merlinus] only where a step says so. **His defeat counts as a death: reset.**
+
+Unit card: :spoiler[[Merlinus](db:units/unit-28)].
 
 Done when: :spoiler[Merlinus] has joined and you've saved in file 2.
 :::

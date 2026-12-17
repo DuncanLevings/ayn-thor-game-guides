@@ -43,6 +43,8 @@ Done when: one Pokémon has a Fighting move and one has an Electric or Rock move
 ### Defeat Cyrus in the Celestic ruins
 **Prep:** a Team Galactic grunt blocks the cave in the middle of town: beat him (**Houndour** 32 and **Golbat** 30). Give the **Old Charm** to the elder, Cynthia's grandmother. Heal at the Pokémon Center, then go into the cave.
 
+Full team, moves and held items: [Cyrus's team card](db:teams/team-913).
+
 :::threats
 - **Sneasel**, level 34: fast but fragile. **Ice Punch**, **Slash** (often a critical hit), **Quick Attack** and **Screech**.
 - **Golbat**, level 34: **Poison Fang** (can badly poison), **Air Cutter**, **Bite** and **Supersonic** (confusion).
@@ -87,9 +89,9 @@ Done when: you've received his Great Ball.
 
 :::step{#s16-celestic-surf-catch kind=collect priority=optional est=15m collects="dex-055-golduck,dex-067-machoke,dex-333-swablu,dex-340-whiscash" learn="hb:08-catching#which-ball-to-throw" affects="dx11-evolve-levels-2-lv-31-36" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Routes 210 north and 211
-1. **Route 210 north**: **Swablu** (about 1 in 5, more by day) and **Machoke** (about 1 in 4).
-2. **Golduck**: Surf on Route 210 north's water (about 1 in 10).
-3. **Whiscash**: Good Rod on Route 210 north, rare (about 1 bite in 20).
+1. **Route 210 north**: **[Swablu](db:pokemon/slot-333)** (about 1 in 5, more by day) and **[Machoke](db:pokemon/slot-067)** (about 1 in 4).
+2. **[Golduck](db:pokemon/slot-055)**: Surf on Route 210 north's water (about 1 in 10).
+3. **[Whiscash](db:pokemon/slot-340)**: Good Rod on Route 210 north, rare (about 1 bite in 20).
 4. West of Celestic, **Route 211**'s east side leads back to Mt. Coronet; its trainers (levels 28 to 34), a **Carbos** and a man who gives **TM77 Psych Up** are there if you want them.
 
 Worth keeping an eye on for your team:

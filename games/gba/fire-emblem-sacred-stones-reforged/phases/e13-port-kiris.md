@@ -20,6 +20,8 @@ Port Kiris is a small harbour town you walk around with Eirika. Nothing here can
 
 **Lucan** is a **Ranger** (mounted archer) who joins with a **Cleaver Bow** and a **Killer Bow** (frequent critical hits). He moves far and shoots from 2 tiles; keep him out of melee reach like Neimi.
 
+Enemy, boss and loot card: [Port Kiris district](db:chapters/chapter-079). Roster card: [Lucan](db:units/unit-055).
+
 Done when: Lucan shows in your army.
 :::
 

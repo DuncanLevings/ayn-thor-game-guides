@@ -61,10 +61,10 @@ Done when: the Link Searcher is on your Pokétch.
 
 :::step{#s17-surf-backtrack-catch kind=collect priority=optional est=20m collects="dex-072-tentacool,dex-073-tentacruel,dex-081-magnemite,dex-119-seaking,dex-126-magmar,dex-419-floatzel,dex-423-gastrodon,dex-456-finneon" learn="hb:08-catching#which-ball-to-throw" affects="dx06-breeding-1-setup,dx06-breeding-1-plain" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Surf and fish for the new Pokémon
-1. **Fuego Ironworks** grass: **Magnemite** (about 1 in 3), **Magmar** (1 in 3, 1 in 5 at night), **Floatzel** (1 in 4), **Gastrodon** (1 in 7, 1 in 4 at night).
-2. **Surfing** around the Ironworks: **Tentacool** (common) and **Tentacruel** (about 1 in 10).
-3. **Finneon**: Good Rod at the Ironworks, the Valley Windworks or Route 205 (nearly half the bites).
-4. **Seaking**: Good Rod at **Lake Verity** near Twinleaf Town, rare (about 1 bite in 20).
+1. **Fuego Ironworks** grass: **[Magnemite](db:pokemon/slot-081)** (about 1 in 3), **[Magmar](db:pokemon/slot-126)** (1 in 3, 1 in 5 at night), **[Floatzel](db:pokemon/slot-419)** (1 in 4), **[Gastrodon](db:pokemon/slot-423)** (1 in 7, 1 in 4 at night).
+2. **Surfing** around the Ironworks: **[Tentacool](db:pokemon/slot-072)** (common) and **[Tentacruel](db:pokemon/slot-073)** (about 1 in 10).
+3. **[Finneon](db:pokemon/slot-456)**: Good Rod at the Ironworks, the Valley Windworks or Route 205 (nearly half the bites).
+4. **[Seaking](db:pokemon/slot-119)**: Good Rod at **Lake Verity** near Twinleaf Town, rare (about 1 bite in 20).
 
 Worth keeping an eye on for your team:
 

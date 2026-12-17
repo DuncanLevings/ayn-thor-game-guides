@@ -20,6 +20,8 @@ Rausten is a walled town of four blocks. Nothing here can kill anyone.
 3. Answer **Yes** to the offering. The prompt asks for **10,000 G**; the game's script actually checks for and takes **1,000 G**. Either way you receive the **Halo Band**.
 4. Give it to the unit who fights the most (**Eirika** or **Ephraim**): it works just by being carried.
 
+Enemy, boss and loot card: [Rausten district](db:chapters/chapter-081).
+
 Done when: the Halo Band is in someone's inventory.
 :::
 

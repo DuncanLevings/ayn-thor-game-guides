@@ -89,7 +89,230 @@
     "15-manaketes",
     "16-sound-room-and-extras"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "units",
+      "title": "Units: bases, growths and joining",
+      "file": "data/units.json",
+      "summaryFields": [
+        "class",
+        "join"
+      ],
+      "searchFields": [
+        "name",
+        "class",
+        "join",
+        "weapons",
+        "promotes",
+        "supports"
+      ],
+      "fields": [
+        {
+          "key": "class",
+          "label": "Class",
+          "kind": "text"
+        },
+        {
+          "key": "join",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Bases at join",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growths",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "promotes",
+          "label": "Promotion",
+          "kind": "text"
+        },
+        {
+          "key": "supports",
+          "label": "Supports (start, per turn)",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "kind",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "weapons",
+        "skills",
+        "users"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Bases",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Caps",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growths (generic enemies)",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Skills",
+          "kind": "text"
+        },
+        {
+          "key": "promotes",
+          "label": "Promotes to",
+          "kind": "text"
+        },
+        {
+          "key": "gains",
+          "label": "Promotion gains",
+          "kind": "text"
+        },
+        {
+          "key": "users",
+          "label": "Your units",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "stats"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type and rank",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Stats",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "chapters",
+      "title": "Maps: bosses, enemies and loot",
+      "file": "data/chapters.json",
+      "summaryFields": [
+        "bosses"
+      ],
+      "searchFields": [
+        "name",
+        "bosses",
+        "enemies",
+        "drops",
+        "steal",
+        "loot"
+      ],
+      "fields": [
+        {
+          "key": "bosses",
+          "label": "Bosses (average Hard stats)",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "reinforcements",
+          "label": "Reinforcements",
+          "kind": "text"
+        },
+        {
+          "key": "hard",
+          "label": "Hard mode",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "steal",
+          "label": "Stealable",
+          "kind": "text"
+        },
+        {
+          "key": "loot",
+          "label": "Chests, rewards and shops",
+          "kind": "text"
+        },
+        {
+          "key": "steps",
+          "label": "Route steps",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {},
   "permadeath": {
     "enabled": true,

@@ -67,5 +67,7 @@ Done when: the Holyspike is in your items.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+[Enemy and boss card](db:chapters/chapter-18-eh).
+
 Done when: Eliwood has seized the gate and you've saved in file 1.
 ::::

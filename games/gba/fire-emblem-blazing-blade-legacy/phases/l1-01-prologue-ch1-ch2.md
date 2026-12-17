@@ -89,6 +89,8 @@ Lyn is alone against a **Brigand** and the boss, :spoiler[**Batta**], who stands
 
 Save in **file 1** when asked.
 
+Data: [chapter card](db:chapters/chapter-0-l) · [Lyn's unit card](db:units/char-45).
+
 Done when: Lyn has seized the gate and the game is saved.
 ::::
 
@@ -118,6 +120,8 @@ Done when: Lyn has seized the gate and the game is saved.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-1-l) · :spoiler[[Sain's unit card](db:units/char-48)] · :spoiler[[Kent's unit card](db:units/char-47)].
 
 Done when: every enemy is defeated and you've saved in file 1.
 ::::
@@ -149,6 +153,8 @@ The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's thron
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-2-l).
 
 Done when: Lyn has seized the throne.
 ::::

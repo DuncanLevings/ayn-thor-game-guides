@@ -1,0 +1,801 @@
+{
+  "id": "units",
+  "entries": [
+    {
+      "id": "unit-0x01",
+      "name": "Eliwood",
+      "firstSeen": "e1-01-ch11-ch12",
+      "class": "[Lord (Eliwood)](db:classes/class-0x01)",
+      "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Eliwood Normal (e1)](step:e1-01-ch11-ch12-dragonshield): Lv 1 Lord (Eliwood), Rapier, Vulnerary<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-birds-of-a-feather): Lv 1 Lord (Eliwood), Rapier, Vulnerary<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 1 Lord (Eliwood), Rapier, Vulnerary<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 1 Lord (Eliwood), Rapier, Vulnerary",
+      "bases": "HP 18 · Str 5 · Skl 5 · Spd 7 · Def 5 · Res 0 · Lck 7 · Con 7 · Mov 5",
+      "growths": "HP 80% · Str 45% · Skl 50% · Spd 40% · Def 30% · Res 35% · Lck 45%",
+      "ranks": "Sword C",
+      "affinity": "Anima",
+      "supports": "[Hector](db:units/unit-0x02) (starts 72, +3 a turn), [Lyn](db:units/unit-0x2d) (starts 10, +2 a turn), [Ninian](db:units/unit-0x25) (starts 0, +5 a turn), [Marcus](db:units/unit-0x1a) (starts 25, +2 a turn), [Lowen](db:units/unit-0x19) (starts 20, +2 a turn), [Harken](db:units/unit-0x38) (starts 25, +3 a turn), [Fiora](db:units/unit-0x1e) (starts 0, +2 a turn)",
+      "promotion": "To [Knight Lord](db:classes/class-0x07) with [Heaven Seal](db:items/item-0x89)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 1 Lord (Eliwood), Rapier, Vulnerary<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 1 Lord (Eliwood), Rapier, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x02",
+      "name": "Hector",
+      "firstSeen": "e1-01-ch11-ch12",
+      "class": "[Lord (Hector)](db:classes/class-0x03)",
+      "joins": "[Ch. 11 (Hector only): Another Journey](db:chapters/ch-0x0d) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Eliwood Normal (e1)](step:e1-01-ch11-ch12-clear-birds-of-a-feather): Lv 1 Lord (Hector), Wolf Beil, Vulnerary<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-another-journey): Lv 1 Lord (Hector), Wolf Beil, Hand Axe<br>[Hector Hard (hh)](step:hh-01-ch11-clear-another-journey): Lv 1 Lord (Hector), Wolf Beil, Hand Axe<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-clear-birds-of-a-feather): Lv 1 Lord (Hector), Wolf Beil, Vulnerary",
+      "bases": "HP 19 · Str 7 · Skl 4 · Spd 5 · Def 8 · Res 0 · Lck 3 · Con 13 · Mov 5",
+      "growths": "HP 90% · Str 60% · Skl 45% · Spd 35% · Def 50% · Res 25% · Lck 30%",
+      "ranks": "Axe C",
+      "affinity": "Thunder",
+      "supports": "[Eliwood](db:units/unit-0x01) (starts 72, +3 a turn), [Lyn](db:units/unit-0x2d) (starts 0, +3 a turn), [Oswin](db:units/unit-0x0b) (starts 20, +2 a turn), [Matthew](db:units/unit-0x23) (starts 20, +3 a turn), [Florina](db:units/unit-0x31) (starts 5, +2 a turn), [Serra](db:units/unit-0x11) (starts 15, +1 a turn), [Farina](db:units/unit-0x1f) (starts 0, +1 a turn)",
+      "promotion": "To [Great Lord](db:classes/class-0x09) with [Heaven Seal](db:items/item-0x89)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 11 (Hector only): Another Journey](db:chapters/ch-0x0d) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Hector Hard (hh)](step:hh-01-ch11-clear-another-journey): Lv 1 Lord (Hector), Wolf Beil, Hand Axe<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-clear-birds-of-a-feather): Lv 1 Lord (Hector), Wolf Beil, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x2d",
+      "name": "Lyn",
+      "firstSeen": "l1-01-prologue-ch1-ch2",
+      "class": "[Lord (Lyn)](db:classes/class-0x02)",
+      "joins": "[Prologue: A Girl from the Plains](db:chapters/ch-0x00) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Normal (l1)](step:l1-01-prologue-ch1-ch2-clear-a-girl-from-the-plains): Lv 1 Lord (Lyn), Iron Sword, Vulnerary, Vulnerary<br>[Lyn Hard (l2)](step:l2-01-prologue-ch1-ch2-clear-a-girl-from-the-plains): Lv 1 Lord (Lyn), Iron Sword, Vulnerary, Vulnerary<br>[Hector Normal (h1)](step:h1-04-ch16-ch17-clear-noble-lady-of-caelin): Lv 4 Lord (Lyn), Mani Katti, Vulnerary<br>[Lyn Hard (l3)](step:l3-01-prologue-ch1-ch2-clear-a-girl-from-the-plains): Lv 1 Lord (Lyn), Iron Sword, Vulnerary, Vulnerary<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 4 Lord (Lyn), Mani Katti, Vulnerary<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 4 Lord (Lyn), Mani Katti, Vulnerary",
+      "bases": "HP 18 · Str 5 · Skl 10 · Spd 11 · Def 2 · Res 0 · Lck 5 · Con 5 · Mov 5",
+      "lyn": "[Lord (Lyn)](db:classes/class-0x02) Lv 1: HP 16 · Str 4 · Skl 7 · Spd 9 · Def 2 · Res 0 · Lck 5 · Con 5 · Mov 5",
+      "growths": "HP 70% · Str 40% · Skl 60% · Spd 60% · Def 20% · Res 30% · Lck 55%",
+      "ranks": "Sword C",
+      "affinity": "Wind",
+      "supports": "[Eliwood](db:units/unit-0x01) (starts 10, +2 a turn), [Hector](db:units/unit-0x02) (starts 0, +3 a turn), [Florina](db:units/unit-0x31) (starts 76, +4 a turn), [Rath](db:units/unit-0x32) (starts 15, +4 a turn), [Kent](db:units/unit-0x2f) (starts 20, +3 a turn), [Wil](db:units/unit-0x2e) (starts 17, +3 a turn), [Wallace](db:units/unit-0x2c) (starts 15, +2 a turn)",
+      "promotion": "To [Blade Lord](db:classes/class-0x08) with [Heaven Seal](db:items/item-0x89)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Prologue: A Girl from the Plains](db:chapters/ch-0x00) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Hard (l2)](step:l2-01-prologue-ch1-ch2-clear-a-girl-from-the-plains): Lv 1 Lord (Lyn), Iron Sword, Vulnerary, Vulnerary<br>[Lyn Hard (l3)](step:l3-01-prologue-ch1-ch2-clear-a-girl-from-the-plains): Lv 1 Lord (Lyn), Iron Sword, Vulnerary, Vulnerary<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 4 Lord (Lyn), Mani Katti, Vulnerary<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 4 Lord (Lyn), Mani Katti, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x2e",
+      "name": "Wil",
+      "firstSeen": "l1-02-ch3-ch4-ch5",
+      "class": "[Archer](db:classes/class-0x18)",
+      "joins": "[Ch. 3: Band of Mercenaries](db:chapters/ch-0x03) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Normal (l1)](step:l1-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 2 Archer, Iron Bow<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 2 Archer, Iron Bow<br>[Hector Normal (h1)](step:h1-04-ch16-ch17-clear-noble-lady-of-caelin): Lv 4 Archer, Iron Bow, Steel Bow, Vulnerary<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 2 Archer, Iron Bow<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 4 Archer, Iron Bow, Steel Bow, Vulnerary<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 4 Archer, Iron Bow, Steel Bow, Vulnerary",
+      "bases": "HP 21 · Str 6 · Skl 5 · Spd 6 · Def 5 · Res 1 · Lck 7 · Con 6 · Mov 5",
+      "lyn": "[Archer](db:classes/class-0x18) Lv 3: HP 20 · Str 6 · Skl 5 · Spd 5 · Def 5 · Res 0 · Lck 6 · Con 6 · Mov 5",
+      "growths": "HP 75% · Str 50% · Skl 50% · Spd 40% · Def 20% · Res 25% · Lck 40%",
+      "ranks": "Bow D",
+      "affinity": "Wind",
+      "supports": "[Lyn](db:units/unit-0x2d) (starts 17, +3 a turn), [Rebecca](db:units/unit-0x0e) (starts 30, +3 a turn), [Rath](db:units/unit-0x32) (starts 0, +2 a turn), [Dart](db:units/unit-0x33) (starts 20, +3 a turn), [Wallace](db:units/unit-0x2c) (starts 0, +2 a turn), [Raven](db:units/unit-0x04) (starts 0, +1 a turn)",
+      "promotion": "To [Sniper](db:classes/class-0x1a) with [Orion's Bolt](db:items/item-0x65) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 3: Band of Mercenaries](db:chapters/ch-0x03) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 2 Archer, Iron Bow<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 2 Archer, Iron Bow<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 4 Archer, Iron Bow, Steel Bow, Vulnerary<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 4 Archer, Iron Bow, Steel Bow, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x2f",
+      "name": "Kent",
+      "firstSeen": "l1-01-prologue-ch1-ch2",
+      "class": "[Cavalier](db:classes/class-0x28)",
+      "joins": "[Ch. 1: Footsteps of Fate](db:chapters/ch-0x01) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Normal (l1)](step:l1-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Sword, Iron Lance, Vulnerary<br>[Lyn Hard (l2)](step:l2-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Sword, Iron Lance, Vulnerary<br>[Hector Normal (h1)](step:h1-04-ch16-ch17-clear-noble-lady-of-caelin): Lv 5 Cavalier, Steel Sword, Javelin<br>[Lyn Hard (l3)](step:l3-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Sword, Iron Lance, Vulnerary<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 5 Cavalier, Steel Sword, Javelin<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 5 Cavalier, Steel Sword, Javelin",
+      "bases": "HP 23 · Str 8 · Skl 7 · Spd 8 · Def 6 · Res 1 · Lck 4 · Con 9 · Mov 7",
+      "lyn": "[Cavalier](db:classes/class-0x28) Lv 1: HP 20 · Str 6 · Skl 6 · Spd 7 · Def 5 · Res 1 · Lck 2 · Con 9 · Mov 7",
+      "growths": "HP 85% · Str 40% · Skl 50% · Spd 45% · Def 25% · Res 25% · Lck 20%",
+      "ranks": "Sword D, Lance D",
+      "affinity": "Anima",
+      "supports": "[Lyn](db:units/unit-0x2d) (starts 20, +3 a turn), [Sain](db:units/unit-0x30) (starts 30, +3 a turn), [Fiora](db:units/unit-0x1e) (starts 0, +3 a turn), [Farina](db:units/unit-0x1f) (starts 0, +1 a turn), [Wallace](db:units/unit-0x2c) (starts 15, +2 a turn), [Heath](db:units/unit-0x20) (starts 0, +2 a turn)",
+      "promotion": "To [Paladin](db:classes/class-0x2a) with [Knight Crest](db:items/item-0x64) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 1: Footsteps of Fate](db:chapters/ch-0x01) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Hard (l2)](step:l2-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Sword, Iron Lance, Vulnerary<br>[Lyn Hard (l3)](step:l3-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Sword, Iron Lance, Vulnerary<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 5 Cavalier, Steel Sword, Javelin<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 5 Cavalier, Steel Sword, Javelin"
+        }
+      }
+    },
+    {
+      "id": "unit-0x30",
+      "name": "Sain",
+      "firstSeen": "l1-01-prologue-ch1-ch2",
+      "class": "[Cavalier](db:classes/class-0x28)",
+      "joins": "[Ch. 1: Footsteps of Fate](db:chapters/ch-0x01) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Normal (l1)](step:l1-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Lance<br>[Lyn Hard (l2)](step:l2-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Lance<br>[Hector Normal (h1)](step:h1-04-ch16-ch17-clear-noble-lady-of-caelin): Lv 4 Cavalier, Steel Lance, Iron Sword<br>[Lyn Hard (l3)](step:l3-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Lance<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 4 Cavalier, Steel Lance, Iron Sword<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 4 Cavalier, Steel Lance, Iron Sword",
+      "bases": "HP 22 · Str 9 · Skl 5 · Spd 7 · Def 7 · Res 0 · Lck 5 · Con 9 · Mov 7",
+      "lyn": "[Cavalier](db:classes/class-0x28) Lv 1: HP 19 · Str 8 · Skl 4 · Spd 6 · Def 6 · Res 0 · Lck 4 · Con 9 · Mov 7",
+      "growths": "HP 80% · Str 60% · Skl 35% · Spd 40% · Def 20% · Res 20% · Lck 35%",
+      "ranks": "Sword D, Lance D",
+      "affinity": "Wind",
+      "supports": "[Kent](db:units/unit-0x2f) (starts 30, +3 a turn), [Fiora](db:units/unit-0x1e) (starts 0, +2 a turn), [Serra](db:units/unit-0x11) (starts 0, +2 a turn), [Rebecca](db:units/unit-0x0e) (starts 0, +2 a turn), [Priscilla](db:units/unit-0x1b) (starts 0, +2 a turn), [Louise](db:units/unit-0x0f) (starts 0, +1 a turn), [Isadora](db:units/unit-0x34) (starts 0, +1 a turn)",
+      "promotion": "To [Paladin](db:classes/class-0x2a) with [Knight Crest](db:items/item-0x64) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 1: Footsteps of Fate](db:chapters/ch-0x01) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Hard (l2)](step:l2-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Lance<br>[Lyn Hard (l3)](step:l3-01-prologue-ch1-ch2-clear-footsteps-of-fate): Lv 1 Cavalier, Iron Lance<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 4 Cavalier, Steel Lance, Iron Sword<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 4 Cavalier, Steel Lance, Iron Sword"
+        }
+      }
+    },
+    {
+      "id": "unit-0x31",
+      "name": "Florina",
+      "firstSeen": "l1-02-ch3-ch4-ch5",
+      "class": "[Peg Knight](db:classes/class-0x32)",
+      "joins": "[Ch. 3: Band of Mercenaries](db:chapters/ch-0x03) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Normal (l1)](step:l1-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 1 Peg Knight, Slim Lance, Vulnerary<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 1 Peg Knight, Slim Lance, Vulnerary<br>[Hector Normal (h1)](step:h1-04-ch16-ch17-clear-noble-lady-of-caelin): Lv 3 Peg Knight, Slim Lance, Javelin, Vulnerary<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 1 Peg Knight, Slim Lance, Vulnerary<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 3 Peg Knight, Slim Lance, Javelin, Vulnerary<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 3 Peg Knight, Slim Lance, Javelin, Vulnerary",
+      "bases": "HP 18 · Str 6 · Skl 8 · Spd 9 · Def 4 · Res 5 · Lck 8 · Con 4 · Mov 7",
+      "lyn": "[Peg Knight](db:classes/class-0x32) Lv 1: HP 17 · Str 5 · Skl 7 · Spd 9 · Def 4 · Res 4 · Lck 7 · Con 4 · Mov 7",
+      "growths": "HP 60% · Str 40% · Skl 50% · Spd 55% · Def 15% · Res 35% · Lck 50%",
+      "ranks": "Lance D",
+      "affinity": "Light",
+      "supports": "[Hector](db:units/unit-0x02) (starts 5, +2 a turn), [Lyn](db:units/unit-0x2d) (starts 76, +4 a turn), [Farina](db:units/unit-0x1f) (starts 35, +3 a turn), [Fiora](db:units/unit-0x1e) (starts 35, +4 a turn), [Ninian](db:units/unit-0x25) (starts 0, +4 a turn), [Nino](db:units/unit-0x14) (starts 0, +2 a turn), [Serra](db:units/unit-0x11) (starts 0, +1 a turn)",
+      "promotion": "To [Falcoknight](db:classes/class-0x33) with [Elysian Whip](db:items/item-0x66) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 3: Band of Mercenaries](db:chapters/ch-0x03) or [Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin](db:chapters/ch-0x13)<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 1 Peg Knight, Slim Lance, Vulnerary<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-clear-band-of-mercenaries): Lv 1 Peg Knight, Slim Lance, Vulnerary<br>[Hector Hard (hh)](step:hh-07-ch16-clear-noble-lady-of-caelin): Lv 3 Peg Knight, Slim Lance, Javelin, Vulnerary<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-clear-noble-lady-of-caelin): Lv 3 Peg Knight, Slim Lance, Javelin, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x32",
+      "name": "Rath",
+      "firstSeen": "l1-03-ch6-ch7-ch7x",
+      "class": "[Nomad](db:classes/class-0x2e)",
+      "joins": "[Ch. 6: Blood of Pride](db:chapters/ch-0x06) or [Ch. 21 (Eliwood) / 22 (Hector): Kinship's Bond](db:chapters/ch-0x1c)<br>[Lyn Normal (l1)](step:l1-03-ch6-ch7-ch7x-clear-blood-of-pride): Lv 7 Nomad, Short Bow, Vulnerary<br>[Eliwood Normal (e1)](step:e1-07-ch20-ch21-recruit-rath): Lv 9 Nomad, Short Bow, Longbow, Light Rune<br>[Lyn Hard (l2)](step:l2-03-ch6-ch7-ch7x-clear-blood-of-pride): Lv 7 Nomad, Short Bow, Vulnerary<br>[Hector Normal (h1)](step:h1-08-ch22-ch23-recruit-rath): Lv 9 Nomad, Short Bow, Longbow, Light Rune<br>[Lyn Hard (l3)](step:l3-03-ch6-ch7-ch7x-clear-blood-of-pride): Lv 7 Nomad, Short Bow, Vulnerary<br>[Hector Hard (hh)](step:hh-16-ch22-recruit-rath): Lv 9 Nomad, Short Bow, Longbow, Light Rune<br>[Eliwood Hard (eh)](step:eh-07-ch20-ch21-recruit-rath): Lv 9 Nomad, Short Bow, Longbow, Light Rune",
+      "bases": "HP 27 · Str 9 · Skl 10 · Spd 11 · Def 8 · Res 2 · Lck 5 · Con 7 · Mov 7",
+      "lyn": "[Nomad](db:classes/class-0x2e) Lv 7: HP 25 · Str 8 · Skl 9 · Spd 10 · Def 7 · Res 2 · Lck 5 · Con 8 · Mov 7",
+      "growths": "HP 80% · Str 50% · Skl 40% · Spd 50% · Def 10% · Res 25% · Lck 30%",
+      "ranks": "Bow B",
+      "affinity": "Dark",
+      "supports": "[Lyn](db:units/unit-0x2d) (starts 15, +4 a turn), [Wil](db:units/unit-0x2e) (starts 0, +2 a turn), [Guy](db:units/unit-0x06) (starts 0, +4 a turn)",
+      "promotion": "To [Nmd Trooper](db:classes/class-0x30) with [Orion's Bolt](db:items/item-0x65) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 6: Blood of Pride](db:chapters/ch-0x06) or [Ch. 21 (Eliwood) / 22 (Hector): Kinship's Bond](db:chapters/ch-0x1c)<br>[Lyn Hard (l2)](step:l2-03-ch6-ch7-ch7x-clear-blood-of-pride): Lv 7 Nomad, Short Bow, Vulnerary<br>[Lyn Hard (l3)](step:l3-03-ch6-ch7-ch7x-clear-blood-of-pride): Lv 7 Nomad, Short Bow, Vulnerary<br>[Hector Hard (hh)](step:hh-16-ch22-recruit-rath): Lv 9 Nomad, Short Bow, Longbow, Light Rune<br>[Eliwood Hard (eh)](step:eh-07-ch20-ch21-recruit-rath): Lv 9 Nomad, Short Bow, Longbow, Light Rune"
+        }
+      }
+    },
+    {
+      "id": "unit-0x08",
+      "name": "Dorcas",
+      "firstSeen": "l1-02-ch3-ch4-ch5",
+      "class": "[Fighter](db:classes/class-0x12)",
+      "joins": "[Ch. 4: In Occupation's Shadow](db:chapters/ch-0x04) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Lyn Normal (l1)](step:l1-02-ch3-ch4-ch5-recruit-dorcas): Lv 3 Fighter, Hand Axe, Vulnerary<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-recruit-dorcas): Lv 3 Fighter, Hand Axe, Vulnerary<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-birds-of-a-feather): Lv 3 Fighter, Iron Axe<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-recruit-dorcas): Lv 3 Fighter, Hand Axe, Vulnerary<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 3 Fighter, Iron Axe",
+      "bases": "HP 30 · Str 7 · Skl 7 · Spd 6 · Def 3 · Res 0 · Lck 3 · Con 14 · Mov 5",
+      "growths": "HP 80% · Str 60% · Skl 40% · Spd 20% · Def 25% · Res 15% · Lck 45%",
+      "ranks": "Axe C",
+      "affinity": "Fire",
+      "supports": "[Bartre](db:units/unit-0x09) (starts 15, +3 a turn), [Geitz](db:units/unit-0x05) (starts 0, +3 a turn), [Oswin](db:units/unit-0x0b) (starts 0, +2 a turn), [Vaida](db:units/unit-0x21) (starts 0, +2 a turn), [Farina](db:units/unit-0x1f) (starts 0, +1 a turn)",
+      "promotion": "To [Warrior](db:classes/class-0x13) with [Hero Crest](db:items/item-0x63) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 4: In Occupation's Shadow](db:chapters/ch-0x04) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-recruit-dorcas): Lv 3 Fighter, Hand Axe, Vulnerary<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-recruit-dorcas): Lv 3 Fighter, Hand Axe, Vulnerary<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 3 Fighter, Iron Axe"
+        }
+      }
+    },
+    {
+      "id": "unit-0x11",
+      "name": "Serra",
+      "firstSeen": "l1-02-ch3-ch4-ch5",
+      "class": "[Cleric](db:classes/class-0x1d)",
+      "joins": "[Ch. 5: Beyond the Borders](db:chapters/ch-0x05) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Lyn Normal (l1)](step:l1-02-ch3-ch4-ch5-recruit-serra): Lv 1 Cleric, Heal, Vulnerary<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-recruit-serra): Lv 1 Cleric, Heal, Vulnerary<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-birds-of-a-feather): Lv 1 Cleric, Heal, Vulnerary<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-recruit-serra): Lv 1 Cleric, Heal, Vulnerary<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 1 Cleric, Heal, Vulnerary",
+      "bases": "HP 17 · Str 2 · Skl 5 · Spd 8 · Def 2 · Res 5 · Lck 6 · Con 4 · Mov 5",
+      "growths": "HP 50% · Str 50% · Skl 30% · Spd 40% · Def 15% · Res 55% · Lck 60%",
+      "ranks": "Staff D",
+      "affinity": "Thunder",
+      "supports": "[Hector](db:units/unit-0x02) (starts 15, +1 a turn), [Matthew](db:units/unit-0x23) (starts 5, +1 a turn), [Florina](db:units/unit-0x31) (starts 0, +1 a turn), [Sain](db:units/unit-0x30) (starts 0, +2 a turn), [Oswin](db:units/unit-0x0b) (starts 10, +1 a turn), [Lucius](db:units/unit-0x10) (starts 0, +2 a turn), [Erk](db:units/unit-0x13) (starts 2, +1 a turn)",
+      "promotion": "To [Bishop](db:classes/class-0x1f) with [Guiding Ring](db:items/item-0x67) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 5: Beyond the Borders](db:chapters/ch-0x05) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-recruit-serra): Lv 1 Cleric, Heal, Vulnerary<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-recruit-serra): Lv 1 Cleric, Heal, Vulnerary<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 1 Cleric, Heal, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x13",
+      "name": "Erk",
+      "firstSeen": "l1-02-ch3-ch4-ch5",
+      "class": "[Mage](db:classes/class-0x20)",
+      "joins": "[Ch. 5: Beyond the Borders](db:chapters/ch-0x05) or [Ch. 14: False Friends](db:chapters/ch-0x11)<br>[Lyn Normal (l1)](step:l1-02-ch3-ch4-ch5-recruit-serra): Lv 1 Mage, Fire<br>[Eliwood Normal (e1)](step:e1-03-ch14-ch15-recruit-erk): Lv 1 Mage, Thunder, Goddess Icon<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-recruit-erk): Lv 1 Mage, Fire<br>[Hector Normal (h1)](step:h1-03-ch14-ch15-recruit-erk): Lv 1 Mage, Thunder, Goddess Icon<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-recruit-erk): Lv 1 Mage, Fire<br>[Hector Hard (hh)](step:hh-05-ch14-recruit-erk): Lv 1 Mage, Thunder, Goddess Icon<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-recruit-erk): Lv 1 Mage, Thunder, Goddess Icon",
+      "bases": "HP 17 · Str 5 · Skl 6 · Spd 7 · Def 2 · Res 4 · Lck 3 · Con 5 · Mov 5",
+      "growths": "HP 65% · Str 40% · Skl 40% · Spd 50% · Def 20% · Res 40% · Lck 30%",
+      "ranks": "Anima D",
+      "affinity": "Thunder",
+      "supports": "[Louise](db:units/unit-0x0f) (starts 20, +2 a turn), [Nino](db:units/unit-0x14) (starts 0, +3 a turn), [Pent](db:units/unit-0x15) (starts 25, +3 a turn), [Priscilla](db:units/unit-0x1b) (starts 15, +3 a turn), [Serra](db:units/unit-0x11) (starts 2, +1 a turn)",
+      "promotion": "To [Sage](db:classes/class-0x22) with [Guiding Ring](db:items/item-0x67) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 5: Beyond the Borders](db:chapters/ch-0x05) or [Ch. 14: False Friends](db:chapters/ch-0x11)<br>[Lyn Hard (l2)](step:l2-02-ch3-ch4-ch5-recruit-erk): Lv 1 Mage, Fire<br>[Lyn Hard (l3)](step:l3-02-ch3-ch4-ch5-recruit-erk): Lv 1 Mage, Fire<br>[Hector Hard (hh)](step:hh-05-ch14-recruit-erk): Lv 1 Mage, Thunder, Goddess Icon<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-recruit-erk): Lv 1 Mage, Thunder, Goddess Icon"
+        }
+      }
+    },
+    {
+      "id": "unit-0x23",
+      "name": "Matthew",
+      "firstSeen": "l1-03-ch6-ch7-ch7x",
+      "class": "[Thief](db:classes/class-0x3c)",
+      "joins": "[Ch. 6: Blood of Pride](db:chapters/ch-0x06)<br>[Lyn Normal (l1)](step:l1-03-ch6-ch7-ch7x-recruit-matthew): Lv 2 Thief, Iron Sword, Lockpick<br>[Lyn Hard (l2)](step:l2-03-ch6-ch7-ch7x-recruit-matthew): Lv 2 Thief, Iron Sword, Lockpick<br>[Lyn Hard (l3)](step:l3-03-ch6-ch7-ch7x-recruit-matthew): Lv 2 Thief, Iron Sword, Lockpick",
+      "bases": "HP 18 · Str 4 · Skl 4 · Spd 11 · Def 3 · Res 0 · Lck 2 · Con 7 · Mov 6",
+      "growths": "HP 75% · Str 30% · Skl 40% · Spd 70% · Def 25% · Res 20% · Lck 50%",
+      "ranks": "Sword D",
+      "affinity": "Wind",
+      "supports": "[Hector](db:units/unit-0x02) (starts 20, +3 a turn), [Jaffar](db:units/unit-0x24) (starts 0, +1 a turn), [Guy](db:units/unit-0x06) (starts 10, +3 a turn), [Serra](db:units/unit-0x11) (starts 5, +1 a turn), [Oswin](db:units/unit-0x0b) (starts 5, +2 a turn), [Legault](db:units/unit-0x36) (starts 0, +2 a turn)",
+      "promotion": "To [Assassin](db:classes/class-0x3e) with [Fell Contract](db:items/item-0x8b)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 6: Blood of Pride](db:chapters/ch-0x06)<br>[Lyn Hard (l2)](step:l2-03-ch6-ch7-ch7x-recruit-matthew): Lv 2 Thief, Iron Sword, Lockpick<br>[Lyn Hard (l3)](step:l3-03-ch6-ch7-ch7x-recruit-matthew): Lv 2 Thief, Iron Sword, Lockpick"
+        }
+      }
+    },
+    {
+      "id": "unit-0x26",
+      "name": "Nils",
+      "firstSeen": "l1-03-ch6-ch7-ch7x",
+      "class": "[Bard](db:classes/class-0x41)",
+      "joins": "[Ch. 7: Siblings Abroad](db:chapters/ch-0x07) or [Ch. 27 (Eliwood) / 29 (Hector): Cog of Destiny](db:chapters/ch-0x27) or [Ch. 30 (Hector only): The Berserker](db:chapters/ch-0x29)<br>[Lyn Normal (l1)](step:l1-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Bard, Vulnerary<br>[Lyn Hard (l2)](step:l2-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Bard, Vulnerary<br>[Hector Normal (h1)](step:h1-13-ch29-ch30-clear-the-berserker): Lv 3 Bard, Vulnerary<br>[Lyn Hard (l3)](step:l3-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Bard, Vulnerary<br>[Hector Hard (hh)](step:hh-26-ch30-clear-the-berserker): Lv 3 Bard, Vulnerary<br>[Eliwood Hard (eh)](step:eh-12-ch27-ch28-clear-valorous-roland): Lv 3 Bard, Vulnerary",
+      "bases": "HP 14 · Str 0 · Skl 0 · Spd 12 · Def 5 · Res 4 · Lck 10 · Con 3 · Mov 5",
+      "growths": "HP 85% · Str 5% · Skl 5% · Spd 70% · Def 30% · Res 70% · Lck 80%",
+      "ranks": "None",
+      "affinity": "Ice",
+      "promotion": "Can't promote",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 7: Siblings Abroad](db:chapters/ch-0x07) or [Ch. 27 (Eliwood) / 29 (Hector): Cog of Destiny](db:chapters/ch-0x27) or [Ch. 30 (Hector only): The Berserker](db:chapters/ch-0x29)<br>[Lyn Hard (l2)](step:l2-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Bard, Vulnerary<br>[Lyn Hard (l3)](step:l3-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Bard, Vulnerary<br>[Hector Hard (hh)](step:hh-26-ch30-clear-the-berserker): Lv 3 Bard, Vulnerary<br>[Eliwood Hard (eh)](step:eh-12-ch27-ch28-clear-valorous-roland): Lv 3 Bard, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x10",
+      "name": "Lucius",
+      "firstSeen": "l1-03-ch6-ch7-ch7x",
+      "class": "[Monk](db:classes/class-0x1c)",
+      "joins": "[Ch. 7: Siblings Abroad](db:chapters/ch-0x07) or [Ch. 16 (Eliwood) / 17 (Hector): Whereabouts Unknown](db:chapters/ch-0x14)<br>[Lyn Normal (l1)](step:l1-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Monk, Lightning<br>[Eliwood Normal (e1)](step:e1-04-ch16-ch16x-recruit-lucius): Lv 3 Monk, no items<br>[Lyn Hard (l2)](step:l2-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Monk, Lightning<br>[Hector Normal (h1)](step:h1-04-ch16-ch17-recruit-lucius): Lv 3 Monk, no items<br>[Lyn Hard (l3)](step:l3-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Monk, Lightning<br>[Hector Hard (hh)](step:hh-08-ch17-recruit-lucius): Lv 3 Monk, no items<br>[Eliwood Hard (eh)](step:eh-04-ch16-ch16x-recruit-lucius): Lv 3 Monk, no items",
+      "bases": "HP 18 · Str 7 · Skl 6 · Spd 10 · Def 1 · Res 6 · Lck 2 · Con 6 · Mov 5",
+      "growths": "HP 55% · Str 60% · Skl 50% · Spd 40% · Def 10% · Res 60% · Lck 20%",
+      "ranks": "Light D",
+      "affinity": "Light",
+      "supports": "[Raven](db:units/unit-0x04) (starts 30, +3 a turn), [Priscilla](db:units/unit-0x1b) (starts 5, +2 a turn), [Serra](db:units/unit-0x11) (starts 0, +2 a turn), [Renault](db:units/unit-0x12) (starts 0, +2 a turn), [Karel](db:units/unit-0x07) (starts 0, +1 a turn)",
+      "promotion": "To [Bishop](db:classes/class-0x1e) with [Guiding Ring](db:items/item-0x67) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 7: Siblings Abroad](db:chapters/ch-0x07) or [Ch. 16 (Eliwood) / 17 (Hector): Whereabouts Unknown](db:chapters/ch-0x14)<br>[Lyn Hard (l2)](step:l2-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Monk, Lightning<br>[Lyn Hard (l3)](step:l3-03-ch6-ch7-ch7x-clear-siblings-abroad): Lv 3 Monk, Lightning<br>[Hector Hard (hh)](step:hh-08-ch17-recruit-lucius): Lv 3 Monk, no items<br>[Eliwood Hard (eh)](step:eh-04-ch16-ch16x-recruit-lucius): Lv 3 Monk, no items"
+        }
+      }
+    },
+    {
+      "id": "unit-0x2c",
+      "name": "Wallace",
+      "firstSeen": "l1-04-ch8-ch9-ch10",
+      "class": "[Knight](db:classes/class-0x14)",
+      "joins": "[Ch. 9: A Grim Reunion](db:chapters/ch-0x0a) or [Ch. 23 (Eliwood) / 24 (Hector): Four-Fanged Offense (first map)](db:chapters/ch-0x1f)<br>[Lyn Normal (l1)](step:l1-04-ch8-ch9-ch10-torch): Lv 12 Knight, Iron Lance, Iron Axe, Vulnerary, Knight Crest<br>[Eliwood Normal (e1)](step:e1-09-ch23-ch24-recruit-wallace): Lv 1 General, Silver Lance, Hand Axe, Elixir<br>[Lyn Hard (l2)](step:l2-04-ch8-ch9-ch10-clear-a-grim-reunion): Lv 12 Knight, Iron Lance, Iron Axe, Vulnerary, Knight Crest<br>[Lyn Hard (l3)](step:l3-04-ch8-ch9-ch10-clear-a-grim-reunion): Lv 12 Knight, Iron Lance, Iron Axe, Vulnerary, Knight Crest<br>[Eliwood Hard (eh)](step:eh-09-ch23-ch24-recruit-wallace): Lv 1 General, Silver Lance, Hand Axe, Elixir",
+      "bases": "HP 30 · Str 13 · Skl 7 · Spd 5 · Def 15 · Res 2 · Lck 10 · Con 13 · Mov 4",
+      "growths": "HP 70% · Str 45% · Skl 40% · Spd 20% · Def 35% · Res 35% · Lck 30%",
+      "ranks": "Lance A",
+      "affinity": "Thunder",
+      "supports": "[Lyn](db:units/unit-0x2d) (starts 15, +2 a turn), [Renault](db:units/unit-0x12) (starts 0, +2 a turn), [Wil](db:units/unit-0x2e) (starts 0, +2 a turn), [Vaida](db:units/unit-0x21) (starts 0, +2 a turn), [Kent](db:units/unit-0x2f) (starts 15, +2 a turn)",
+      "promotion": "To [General](db:classes/class-0x16) with [Knight Crest](db:items/item-0x64) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 9: A Grim Reunion](db:chapters/ch-0x0a) or [Ch. 23 (Eliwood) / 24 (Hector): Four-Fanged Offense (first map)](db:chapters/ch-0x1f)<br>[Lyn Hard (l2)](step:l2-04-ch8-ch9-ch10-clear-a-grim-reunion): Lv 12 Knight, Iron Lance, Iron Axe, Vulnerary, Knight Crest<br>[Lyn Hard (l3)](step:l3-04-ch8-ch9-ch10-clear-a-grim-reunion): Lv 12 Knight, Iron Lance, Iron Axe, Vulnerary, Knight Crest<br>[Eliwood Hard (eh)](step:eh-09-ch23-ch24-recruit-wallace): Lv 1 General, Silver Lance, Hand Axe, Elixir"
+        }
+      }
+    },
+    {
+      "id": "unit-0x04",
+      "name": "Raven",
+      "firstSeen": "e1-04-ch16-ch16x",
+      "class": "[Mercenary](db:classes/class-0x0a)",
+      "joins": "[Ch. 16 (Eliwood) / 17 (Hector): Whereabouts Unknown](db:chapters/ch-0x14)<br>[Eliwood Normal (e1)](step:e1-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla): Lv 5 Mercenary, Steel Sword<br>[Hector Normal (h1)](step:h1-04-ch16-ch17-recruit-raven-by-talking-with-priscilla): Lv 5 Mercenary, Steel Sword<br>[Hector Hard (hh)](step:hh-08-ch17-recruit-raven-by-talking-with-priscilla): Lv 5 Mercenary, Steel Sword<br>[Eliwood Hard (eh)](step:eh-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla): Lv 5 Mercenary, Steel Sword",
+      "bases": "HP 25 · Str 8 · Skl 11 · Spd 13 · Def 5 · Res 1 · Lck 2 · Con 8 · Mov 5",
+      "growths": "HP 85% · Str 55% · Skl 40% · Spd 45% · Def 25% · Res 15% · Lck 35%",
+      "ranks": "Sword C",
+      "affinity": "Ice",
+      "supports": "[Lucius](db:units/unit-0x10) (starts 30, +3 a turn), [Priscilla](db:units/unit-0x1b) (starts 20, +3 a turn), [Rebecca](db:units/unit-0x0e) (starts 0, +2 a turn), [Wil](db:units/unit-0x2e) (starts 0, +1 a turn), [Bartre](db:units/unit-0x09) (starts 0, +1 a turn)",
+      "promotion": "To [Hero](db:classes/class-0x0c) with [Hero Crest](db:items/item-0x63) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 16 (Eliwood) / 17 (Hector): Whereabouts Unknown](db:chapters/ch-0x14)<br>[Hector Hard (hh)](step:hh-08-ch17-recruit-raven-by-talking-with-priscilla): Lv 5 Mercenary, Steel Sword<br>[Eliwood Hard (eh)](step:eh-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla): Lv 5 Mercenary, Steel Sword"
+        }
+      }
+    },
+    {
+      "id": "unit-0x05",
+      "name": "Geitz",
+      "firstSeen": "h1-09-ch23x-ch24",
+      "class": "[Warrior](db:classes/class-0x13)",
+      "joins": "[Ch. 23 (Eliwood) / 24 (Hector): Four-Fanged Offense (first map)](db:chapters/ch-0x1f)<br>[Hector Normal (h1)](step:h1-09-ch23x-ch24-recruit-geitz): Lv 3 Warrior, Killer Axe, Steel Bow<br>[Hector Hard (hh)](step:hh-19-ch24-recruit-geitz): Lv 3 Warrior, Killer Axe, Steel Bow",
+      "bases": "HP 40 · Str 17 · Skl 12 · Spd 13 · Def 11 · Res 3 · Lck 10 · Con 13 · Mov 6",
+      "growths": "HP 85% · Str 50% · Skl 30% · Spd 40% · Def 20% · Res 20% · Lck 40%",
+      "ranks": "Axe B, Bow B",
+      "affinity": "Thunder",
+      "supports": "[Dorcas](db:units/unit-0x08) (starts 0, +3 a turn), [Karel](db:units/unit-0x07) (starts 0, +2 a turn), [Isadora](db:units/unit-0x34) (starts 0, +2 a turn), [Fiora](db:units/unit-0x1e) (starts 0, +1 a turn), [Dart](db:units/unit-0x33) (starts 0, +2 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 23 (Eliwood) / 24 (Hector): Four-Fanged Offense (first map)](db:chapters/ch-0x1f)<br>[Hector Hard (hh)](step:hh-19-ch24-recruit-geitz): Lv 3 Warrior, Killer Axe, Steel Bow"
+        }
+      }
+    },
+    {
+      "id": "unit-0x06",
+      "name": "Guy",
+      "firstSeen": "e1-02-ch13-ch13x",
+      "class": "[Myrmidon](db:classes/class-0x0e)",
+      "joins": "[Ch. 13: In Search of Truth](db:chapters/ch-0x0f)<br>[Eliwood Normal (e1)](step:e1-02-ch13-ch13x-recruit-guy): Lv 3 Myrmidon, Killing Edge, Vulnerary<br>[Hector Normal (h1)](step:h1-02-ch13-ch13x-recruit-guy): Lv 3 Myrmidon, Killing Edge, Vulnerary<br>[Hector Hard (hh)](step:hh-03-ch13-recruit-guy): Lv 3 Myrmidon, Killing Edge, Vulnerary<br>[Eliwood Hard (eh)](step:eh-02-ch13-ch13x-recruit-guy): Lv 3 Myrmidon, Killing Edge, Vulnerary",
+      "bases": "HP 21 · Str 6 · Skl 11 · Spd 11 · Def 5 · Res 0 · Lck 5 · Con 5 · Mov 5",
+      "growths": "HP 75% · Str 30% · Skl 50% · Spd 70% · Def 15% · Res 25% · Lck 45%",
+      "ranks": "Sword C",
+      "affinity": "Fire",
+      "supports": "[Matthew](db:units/unit-0x23) (starts 10, +3 a turn), [Rath](db:units/unit-0x32) (starts 0, +4 a turn), [Karel](db:units/unit-0x07) (starts 5, +3 a turn), [Priscilla](db:units/unit-0x1b) (starts 0, +2 a turn), [Louise](db:units/unit-0x0f) (starts 0, +1 a turn)",
+      "promotion": "To [Swordmaster](db:classes/class-0x10) with [Hero Crest](db:items/item-0x63) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 13: In Search of Truth](db:chapters/ch-0x0f)<br>[Hector Hard (hh)](step:hh-03-ch13-recruit-guy): Lv 3 Myrmidon, Killing Edge, Vulnerary<br>[Eliwood Hard (eh)](step:eh-02-ch13-ch13x-recruit-guy): Lv 3 Myrmidon, Killing Edge, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x07",
+      "name": "Karel",
+      "firstSeen": "e1-10-ch25",
+      "class": "[Swordmaster](db:classes/class-0x10)",
+      "joins": "[Ch. 25 (Eliwood) / 27 (Hector): Pale Flower of Darkness (first map)](db:chapters/ch-0x23)<br>[Eliwood Normal (e1)](step:e1-10-ch25-recruit-karel): Lv 8 Swordmaster, Wo Dao<br>[Hector Hard (hh)](step:hh-22-ch27-recruit-karel): Lv 8 Swordmaster, Wo Dao",
+      "bases": "HP 31 · Str 16 · Skl 23 · Spd 20 · Def 13 · Res 12 · Lck 15 · Con 9 · Mov 6",
+      "growths": "HP 70% · Str 30% · Skl 50% · Spd 50% · Def 10% · Res 15% · Lck 30%",
+      "ranks": "Sword A",
+      "affinity": "Light",
+      "supports": "[Guy](db:units/unit-0x06) (starts 5, +3 a turn), [Geitz](db:units/unit-0x05) (starts 0, +2 a turn), [Karla](db:units/unit-0x37) (starts 25, +2 a turn), [Dart](db:units/unit-0x33) (starts 0, +2 a turn), [Lucius](db:units/unit-0x10) (starts 0, +1 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 25 (Eliwood) / 27 (Hector): Pale Flower of Darkness (first map)](db:chapters/ch-0x23)<br>[Hector Hard (hh)](step:hh-22-ch27-recruit-karel): Lv 8 Swordmaster, Wo Dao"
+        }
+      }
+    },
+    {
+      "id": "unit-0x09",
+      "name": "Bartre",
+      "firstSeen": "e1-01-ch11-ch12",
+      "class": "[Fighter](db:classes/class-0x12)",
+      "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Eliwood Normal (e1)](step:e1-01-ch11-ch12-dragonshield): Lv 2 Fighter, Iron Axe, Hand Axe<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-birds-of-a-feather): Lv 2 Fighter, Iron Axe, Hand Axe<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 2 Fighter, Iron Axe, Hand Axe<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 2 Fighter, Iron Axe, Hand Axe",
+      "bases": "HP 29 · Str 9 · Skl 5 · Spd 3 · Def 4 · Res 0 · Lck 4 · Con 13 · Mov 5",
+      "growths": "HP 85% · Str 50% · Skl 35% · Spd 40% · Def 30% · Res 25% · Lck 30%",
+      "ranks": "Axe D",
+      "affinity": "Thunder",
+      "supports": "[Dorcas](db:units/unit-0x08) (starts 15, +3 a turn), [Raven](db:units/unit-0x04) (starts 0, +1 a turn), [Canas](db:units/unit-0x16) (starts 0, +2 a turn), [Karla](db:units/unit-0x37) (starts 5, +4 a turn), [Renault](db:units/unit-0x12) (starts 0, +1 a turn)",
+      "promotion": "To [Warrior](db:classes/class-0x13) with [Hero Crest](db:items/item-0x63) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 2 Fighter, Iron Axe, Hand Axe<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 2 Fighter, Iron Axe, Hand Axe"
+        }
+      }
+    },
+    {
+      "id": "unit-0x0b",
+      "name": "Oswin",
+      "firstSeen": "e1-01-ch11-ch12",
+      "class": "[Knight](db:classes/class-0x14)",
+      "joins": "[Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Eliwood Normal (e1)](step:e1-01-ch11-ch12-clear-birds-of-a-feather): Lv 9 Knight, Iron Lance, Javelin<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-birds-of-a-feather): Lv 9 Knight, Iron Lance, Javelin<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 9 Knight, Iron Lance, Javelin<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-clear-birds-of-a-feather): Lv 9 Knight, Iron Lance, Javelin",
+      "bases": "HP 28 · Str 13 · Skl 9 · Spd 5 · Def 13 · Res 3 · Lck 3 · Con 14 · Mov 4",
+      "growths": "HP 90% · Str 40% · Skl 30% · Spd 30% · Def 55% · Res 30% · Lck 35%",
+      "ranks": "Lance B",
+      "affinity": "Anima",
+      "supports": "[Hector](db:units/unit-0x02) (starts 20, +2 a turn), [Matthew](db:units/unit-0x23) (starts 5, +2 a turn), [Serra](db:units/unit-0x11) (starts 10, +1 a turn), [Priscilla](db:units/unit-0x1b) (starts 0, +2 a turn), [Dorcas](db:units/unit-0x08) (starts 0, +2 a turn)",
+      "promotion": "To [General](db:classes/class-0x16) with [Knight Crest](db:items/item-0x64) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 9 Knight, Iron Lance, Javelin<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-clear-birds-of-a-feather): Lv 9 Knight, Iron Lance, Javelin"
+        }
+      }
+    },
+    {
+      "id": "unit-0x0e",
+      "name": "Rebecca",
+      "firstSeen": "e1-01-ch11-ch12",
+      "class": "[Archer](db:classes/class-0x19)",
+      "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Eliwood Normal (e1)](step:e1-01-ch11-ch12-dragonshield): Lv 1 Archer, Iron Bow, Vulnerary<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-birds-of-a-feather): Lv 1 Archer, Iron Bow<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 1 Archer, Iron Bow<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 1 Archer, Iron Bow, Vulnerary",
+      "bases": "HP 17 · Str 4 · Skl 5 · Spd 6 · Def 3 · Res 1 · Lck 4 · Con 5 · Mov 5",
+      "growths": "HP 60% · Str 40% · Skl 50% · Spd 60% · Def 15% · Res 30% · Lck 50%",
+      "ranks": "Bow D",
+      "affinity": "Fire",
+      "supports": "[Wil](db:units/unit-0x2e) (starts 30, +3 a turn), [Lowen](db:units/unit-0x19) (starts 5, +2 a turn), [Sain](db:units/unit-0x30) (starts 0, +2 a turn), [Dart](db:units/unit-0x33) (starts 35, +3 a turn), [Louise](db:units/unit-0x0f) (starts 0, +3 a turn), [Raven](db:units/unit-0x04) (starts 0, +2 a turn), [Nino](db:units/unit-0x14) (starts 0, +3 a turn)",
+      "promotion": "To [Sniper](db:classes/class-0x1b) with [Orion's Bolt](db:items/item-0x65) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 1 Archer, Iron Bow<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 1 Archer, Iron Bow, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x0f",
+      "name": "Louise",
+      "firstSeen": "e1-09-ch23-ch24",
+      "class": "[Sniper](db:classes/class-0x1b)",
+      "joins": "[Ch. 24 (Eliwood) / 26 (Hector): Unfulfilled Heart](db:chapters/ch-0x22)<br>[Eliwood Normal (e1)](step:e1-09-ch23-ch24-clear-unfulfilled-heart): Lv 4 Sniper, Silver Bow, White Gem<br>[Hector Normal (h1)](step:h1-10-ch25-ch26-clear-unfulfilled-heart): Lv 4 Sniper, Silver Bow, White Gem, Elixir<br>[Hector Hard (hh)](step:hh-21-ch26-clear-unfulfilled-heart): Lv 4 Sniper, Silver Bow, White Gem, Elixir<br>[Eliwood Hard (eh)](step:eh-09-ch23-ch24-clear-unfulfilled-heart): Lv 4 Sniper, Silver Bow, White Gem",
+      "bases": "HP 28 · Str 12 · Skl 14 · Spd 17 · Def 9 · Res 12 · Lck 16 · Con 6 · Mov 6",
+      "growths": "HP 60% · Str 40% · Skl 40% · Spd 40% · Def 20% · Res 30% · Lck 30%",
+      "ranks": "Bow A",
+      "affinity": "Light",
+      "supports": "[Pent](db:units/unit-0x15) (starts 241, +0 a turn), [Erk](db:units/unit-0x13) (starts 20, +2 a turn), [Hawkeye](db:units/unit-0x22) (starts 20, +3 a turn), [Rebecca](db:units/unit-0x0e) (starts 0, +3 a turn), [Guy](db:units/unit-0x06) (starts 0, +1 a turn), [Heath](db:units/unit-0x20) (starts 0, +1 a turn), [Sain](db:units/unit-0x30) (starts 0, +1 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 24 (Eliwood) / 26 (Hector): Unfulfilled Heart](db:chapters/ch-0x22)<br>[Hector Hard (hh)](step:hh-21-ch26-clear-unfulfilled-heart): Lv 4 Sniper, Silver Bow, White Gem, Elixir<br>[Eliwood Hard (eh)](step:eh-09-ch23-ch24-clear-unfulfilled-heart): Lv 4 Sniper, Silver Bow, White Gem"
+        }
+      }
+    },
+    {
+      "id": "unit-0x12",
+      "name": "Renault",
+      "firstSeen": "e1-14-ch30",
+      "class": "[Bishop](db:classes/class-0x1e)",
+      "joins": "[Ch. 30 (Eliwood) / 32 (Hector): Victory or Death](db:chapters/ch-0x2c)<br>[Eliwood Normal (e1)](step:e1-14-ch30-recruit-renault): Lv 16 Bishop, Divine, Fortify<br>[Hector Normal (h1)](step:h1-15-ch32-ch32x-recruit-renault): Lv 16 Bishop, Divine, Fortify<br>[Hector Hard (hh)](step:hh-29-ch32-recruit-renault): Lv 16 Bishop, Divine, Fortify<br>[Eliwood Hard (eh)](step:eh-14-ch30-recruit-renault): Lv 16 Bishop, Divine, Fortify",
+      "bases": "HP 43 · Str 12 · Skl 22 · Spd 20 · Def 15 · Res 18 · Lck 10 · Con 9 · Mov 6",
+      "growths": "HP 60% · Str 40% · Skl 30% · Spd 35% · Def 20% · Res 40% · Lck 15%",
+      "ranks": "Staff A, Light A",
+      "affinity": "Anima",
+      "supports": "[Bartre](db:units/unit-0x09) (starts 0, +1 a turn), [Isadora](db:units/unit-0x34) (starts 0, +1 a turn), [Lucius](db:units/unit-0x10) (starts 0, +2 a turn), [Wallace](db:units/unit-0x2c) (starts 0, +2 a turn), [Canas](db:units/unit-0x16) (starts 0, +2 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 30 (Eliwood) / 32 (Hector): Victory or Death](db:chapters/ch-0x2c)<br>[Hector Hard (hh)](step:hh-29-ch32-recruit-renault): Lv 16 Bishop, Divine, Fortify<br>[Eliwood Hard (eh)](step:eh-14-ch30-recruit-renault): Lv 16 Bishop, Divine, Fortify"
+        }
+      }
+    },
+    {
+      "id": "unit-0x14",
+      "name": "Nino",
+      "firstSeen": "e1-11-ch26-ch26x",
+      "class": "[Mage](db:classes/class-0x21)",
+      "joins": "[Ch. 26 (Eliwood) / 28 (Hector): Battle before Dawn](db:chapters/ch-0x25)<br>[Eliwood Normal (e1)](step:e1-11-ch26-ch26x-recruit-nino): Lv 5 Mage, Elfire, Elixir<br>[Hector Normal (h1)](step:h1-12-ch28-ch28x-recruit-nino): Lv 5 Mage, Elfire, Elixir<br>[Hector Hard (hh)](step:hh-23-ch28-recruit-nino): Lv 5 Mage, Elfire, Elixir<br>[Eliwood Hard (eh)](step:eh-11-ch26-ch26x-recruit-nino): Lv 5 Mage, Elfire, Elixir",
+      "bases": "HP 19 · Str 7 · Skl 8 · Spd 11 · Def 4 · Res 7 · Lck 10 · Con 3 · Mov 5",
+      "growths": "HP 55% · Str 50% · Skl 55% · Spd 60% · Def 15% · Res 50% · Lck 45%",
+      "ranks": "Anima C",
+      "affinity": "Fire",
+      "supports": "[Jaffar](db:units/unit-0x24) (starts 25, +3 a turn), [Erk](db:units/unit-0x13) (starts 0, +3 a turn), [Florina](db:units/unit-0x31) (starts 0, +2 a turn), [Merlinus](db:units/unit-0x28) (starts 0, +2 a turn), [Legault](db:units/unit-0x36) (starts 0, +2 a turn), [Canas](db:units/unit-0x16) (starts 0, +3 a turn), [Rebecca](db:units/unit-0x0e) (starts 0, +3 a turn)",
+      "promotion": "To [Sage](db:classes/class-0x23) with [Guiding Ring](db:items/item-0x67) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 26 (Eliwood) / 28 (Hector): Battle before Dawn](db:chapters/ch-0x25)<br>[Hector Hard (hh)](step:hh-23-ch28-recruit-nino): Lv 5 Mage, Elfire, Elixir<br>[Eliwood Hard (eh)](step:eh-11-ch26-ch26x-recruit-nino): Lv 5 Mage, Elfire, Elixir"
+        }
+      }
+    },
+    {
+      "id": "unit-0x15",
+      "name": "Pent",
+      "firstSeen": "e1-09-ch23-ch24",
+      "class": "[Sage](db:classes/class-0x22)",
+      "joins": "[Ch. 24 (Eliwood) / 26 (Hector): Unfulfilled Heart](db:chapters/ch-0x22)<br>[Eliwood Normal (e1)](step:e1-09-ch23-ch24-clear-unfulfilled-heart): Lv 6 Sage, Elfire, Physic<br>[Hector Normal (h1)](step:h1-10-ch25-ch26-clear-unfulfilled-heart): Lv 6 Sage, Elfire, Physic<br>[Hector Hard (hh)](step:hh-21-ch26-clear-unfulfilled-heart): Lv 6 Sage, Elfire, Physic<br>[Eliwood Hard (eh)](step:eh-09-ch23-ch24-clear-unfulfilled-heart): Lv 6 Sage, Elfire, Physic",
+      "bases": "HP 33 · Str 18 · Skl 21 · Spd 17 · Def 11 · Res 16 · Lck 14 · Con 8 · Mov 6",
+      "growths": "HP 50% · Str 30% · Skl 20% · Spd 40% · Def 30% · Res 35% · Lck 40%",
+      "ranks": "Staff A, Anima A",
+      "affinity": "Ice",
+      "supports": "[Louise](db:units/unit-0x0f) (starts 241, +0 a turn), [Erk](db:units/unit-0x13) (starts 25, +3 a turn), [Canas](db:units/unit-0x16) (starts 0, +3 a turn), [Hawkeye](db:units/unit-0x22) (starts 20, +3 a turn), [Fiora](db:units/unit-0x1e) (starts 10, +2 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 24 (Eliwood) / 26 (Hector): Unfulfilled Heart](db:chapters/ch-0x22)<br>[Hector Hard (hh)](step:hh-21-ch26-clear-unfulfilled-heart): Lv 6 Sage, Elfire, Physic<br>[Eliwood Hard (eh)](step:eh-09-ch23-ch24-clear-unfulfilled-heart): Lv 6 Sage, Elfire, Physic"
+        }
+      }
+    },
+    {
+      "id": "unit-0x16",
+      "name": "Canas",
+      "firstSeen": "e1-04-ch16-ch16x",
+      "class": "[Shaman](db:classes/class-0x24)",
+      "joins": "[Ch. 16x (Eliwood) / 17x (Hector): The Port of Badon](db:chapters/ch-0x15)<br>[Eliwood Normal (e1)](step:e1-04-ch16-ch16x-recruit-canas): Lv 8 Shaman, Flux, Secret Book, Vulnerary<br>[Hector Normal (h1)](step:h1-05-ch17x-ch18-recruit-canas): Lv 8 Shaman, Flux, Secret Book, Vulnerary<br>[Hector Hard (hh)](step:hh-09-ch17x-recruit-canas): Lv 8 Shaman, Flux, Secret Book, Vulnerary<br>[Eliwood Hard (eh)](step:eh-04-ch16-ch16x-recruit-canas): Lv 8 Shaman, Flux, Secret Book, Vulnerary",
+      "bases": "HP 21 · Str 10 · Skl 9 · Spd 8 · Def 5 · Res 8 · Lck 7 · Con 7 · Mov 5",
+      "growths": "HP 70% · Str 45% · Skl 40% · Spd 35% · Def 25% · Res 45% · Lck 25%",
+      "ranks": "Dark B",
+      "affinity": "Anima",
+      "supports": "[Pent](db:units/unit-0x15) (starts 0, +3 a turn), [Nino](db:units/unit-0x14) (starts 0, +3 a turn), [Renault](db:units/unit-0x12) (starts 0, +2 a turn), [Bartre](db:units/unit-0x09) (starts 0, +2 a turn), [Vaida](db:units/unit-0x21) (starts 0, +2 a turn)",
+      "promotion": "To [Druid](db:classes/class-0x26) with [Guiding Ring](db:items/item-0x67) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 16x (Eliwood) / 17x (Hector): The Port of Badon](db:chapters/ch-0x15)<br>[Hector Hard (hh)](step:hh-09-ch17x-recruit-canas): Lv 8 Shaman, Flux, Secret Book, Vulnerary<br>[Eliwood Hard (eh)](step:eh-04-ch16-ch16x-recruit-canas): Lv 8 Shaman, Flux, Secret Book, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x19",
+      "name": "Lowen",
+      "firstSeen": "e1-01-ch11-ch12",
+      "class": "[Cavalier](db:classes/class-0x28)",
+      "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Eliwood Normal (e1)](step:e1-01-ch11-ch12-dragonshield): Lv 2 Cavalier, Iron Sword, Javelin<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-birds-of-a-feather): Lv 2 Cavalier, Iron Sword, Iron Lance<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 2 Cavalier, Iron Sword, Iron Lance<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 2 Cavalier, Iron Sword, Javelin",
+      "bases": "HP 23 · Str 7 · Skl 5 · Spd 7 · Def 7 · Res 0 · Lck 3 · Con 10 · Mov 7",
+      "growths": "HP 90% · Str 30% · Skl 30% · Spd 30% · Def 40% · Res 30% · Lck 50%",
+      "ranks": "Sword D, Lance D",
+      "affinity": "Fire",
+      "supports": "[Eliwood](db:units/unit-0x01) (starts 20, +2 a turn), [Marcus](db:units/unit-0x1a) (starts 20, +3 a turn), [Isadora](db:units/unit-0x34) (starts 10, +3 a turn), [Harken](db:units/unit-0x38) (starts 15, +3 a turn), [Rebecca](db:units/unit-0x0e) (starts 5, +2 a turn)",
+      "promotion": "To [Paladin](db:classes/class-0x2a) with [Knight Crest](db:items/item-0x64) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 2 Cavalier, Iron Sword, Iron Lance<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 2 Cavalier, Iron Sword, Javelin"
+        }
+      }
+    },
+    {
+      "id": "unit-0x1a",
+      "name": "Marcus",
+      "firstSeen": "e1-01-ch11-ch12",
+      "class": "[Paladin](db:classes/class-0x2a)",
+      "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Eliwood Normal (e1)](step:e1-01-ch11-ch12-dragonshield): Lv 1 Paladin, Steel Sword, Steel Lance<br>[Hector Normal (h1)](step:h1-01-ch11-ch12-clear-birds-of-a-feather): Lv 1 Paladin, Iron Sword, Silver Lance<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 1 Paladin, Iron Sword, Silver Lance<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 1 Paladin, Steel Sword, Steel Lance",
+      "bases": "HP 31 · Str 15 · Skl 15 · Spd 11 · Def 10 · Res 8 · Lck 8 · Con 11 · Mov 8",
+      "growths": "HP 65% · Str 30% · Skl 50% · Spd 25% · Def 15% · Res 35% · Lck 30%",
+      "ranks": "Sword A, Lance A, Axe B",
+      "affinity": "Ice",
+      "supports": "[Eliwood](db:units/unit-0x01) (starts 25, +2 a turn), [Merlinus](db:units/unit-0x28) (starts 0, +2 a turn), [Lowen](db:units/unit-0x19) (starts 20, +3 a turn), [Isadora](db:units/unit-0x34) (starts 15, +3 a turn), [Harken](db:units/unit-0x38) (starts 20, +2 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 11 (Eliwood only): Taking Leave](db:chapters/ch-0x0c) or [Ch. 12: Birds of a Feather](db:chapters/ch-0x0e)<br>[Hector Hard (hh)](step:hh-02-ch12-clear-birds-of-a-feather): Lv 1 Paladin, Iron Sword, Silver Lance<br>[Eliwood Hard (eh)](step:eh-01-ch11-ch12-dragonshield): Lv 1 Paladin, Steel Sword, Steel Lance"
+        }
+      }
+    },
+    {
+      "id": "unit-0x1b",
+      "name": "Priscilla",
+      "firstSeen": "e1-03-ch14-ch15",
+      "class": "[Troubadour](db:classes/class-0x2c)",
+      "joins": "[Ch. 14: False Friends](db:chapters/ch-0x11)<br>[Eliwood Normal (e1)](step:e1-03-ch14-ch15-recruit-priscilla): Lv 3 Troubadour, Mend, Vulnerary<br>[Hector Normal (h1)](step:h1-03-ch14-ch15-recruit-priscilla): Lv 3 Troubadour, Mend, Vulnerary<br>[Hector Hard (hh)](step:hh-05-ch14-recruit-priscilla): Lv 3 Troubadour, Mend, Vulnerary<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-recruit-priscilla): Lv 3 Troubadour, Mend, Vulnerary",
+      "bases": "HP 16 · Str 6 · Skl 6 · Spd 8 · Def 3 · Res 6 · Lck 7 · Con 4 · Mov 7",
+      "growths": "HP 45% · Str 40% · Skl 50% · Spd 40% · Def 15% · Res 50% · Lck 65%",
+      "ranks": "Staff C",
+      "affinity": "Wind",
+      "supports": "[Raven](db:units/unit-0x04) (starts 20, +3 a turn), [Lucius](db:units/unit-0x10) (starts 5, +2 a turn), [Erk](db:units/unit-0x13) (starts 15, +3 a turn), [Oswin](db:units/unit-0x0b) (starts 0, +2 a turn), [Sain](db:units/unit-0x30) (starts 0, +2 a turn), [Heath](db:units/unit-0x20) (starts 0, +2 a turn), [Guy](db:units/unit-0x06) (starts 0, +2 a turn)",
+      "promotion": "To [Valkyrie](db:classes/class-0x2d) with [Guiding Ring](db:items/item-0x67) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 14: False Friends](db:chapters/ch-0x11)<br>[Hector Hard (hh)](step:hh-05-ch14-recruit-priscilla): Lv 3 Troubadour, Mend, Vulnerary<br>[Eliwood Hard (eh)](step:eh-03-ch14-ch15-recruit-priscilla): Lv 3 Troubadour, Mend, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x1e",
+      "name": "Fiora",
+      "firstSeen": "e1-05-ch17-ch18",
+      "class": "[Peg Knight](db:classes/class-0x32)",
+      "joins": "[Ch. 18 (Eliwood) / 19 (Hector): The Dread Isle](db:chapters/ch-0x17)<br>[Eliwood Normal (e1)](step:e1-05-ch17-ch18-recruit-fiora): Lv 7 Peg Knight, Steel Lance, Javelin, Vulnerary<br>[Hector Normal (h1)](step:h1-06-ch19-ch19x-recruit-fiora): Lv 7 Peg Knight, Steel Lance, Javelin, Vulnerary<br>[Hector Hard (hh)](step:hh-11-ch19-recruit-fiora): Lv 7 Peg Knight, Axereaver, Javelin, Vulnerary<br>[Eliwood Hard (eh)](step:eh-05-ch17-ch18-recruit-fiora): Lv 7 Peg Knight, Axereaver, Javelin, Vulnerary",
+      "bases": "HP 21 · Str 8 · Skl 11 · Spd 13 · Def 6 · Res 7 · Lck 6 · Con 5 · Mov 7",
+      "growths": "HP 70% · Str 35% · Skl 60% · Spd 50% · Def 20% · Res 50% · Lck 30%",
+      "ranks": "Lance C",
+      "affinity": "Wind",
+      "supports": "[Farina](db:units/unit-0x1f) (starts 30, +3 a turn), [Florina](db:units/unit-0x31) (starts 35, +4 a turn), [Eliwood](db:units/unit-0x01) (starts 0, +2 a turn), [Kent](db:units/unit-0x2f) (starts 0, +3 a turn), [Sain](db:units/unit-0x30) (starts 0, +2 a turn), [Pent](db:units/unit-0x15) (starts 10, +2 a turn), [Geitz](db:units/unit-0x05) (starts 0, +1 a turn)",
+      "promotion": "To [Falcoknight](db:classes/class-0x33) with [Elysian Whip](db:items/item-0x66) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 18 (Eliwood) / 19 (Hector): The Dread Isle](db:chapters/ch-0x17)<br>[Hector Hard (hh)](step:hh-11-ch19-recruit-fiora): Lv 7 Peg Knight, Axereaver, Javelin, Vulnerary<br>[Eliwood Hard (eh)](step:eh-05-ch17-ch18-recruit-fiora): Lv 7 Peg Knight, Axereaver, Javelin, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x1f",
+      "name": "Farina",
+      "firstSeen": "h1-10-ch25-ch26",
+      "class": "[Peg Knight](db:classes/class-0x32)",
+      "joins": "[Ch. 25 (Hector only): Crazed Beast](db:chapters/ch-0x21)<br>[Hector Normal (h1)](step:h1-10-ch25-ch26-recruit-farina): Lv 12 Peg Knight, Killer Lance, Javelin, Vulnerary<br>[Hector Hard (hh)](step:hh-20-ch25-recruit-farina): Lv 12 Peg Knight, Killer Lance, Javelin, Vulnerary",
+      "bases": "HP 24 · Str 10 · Skl 13 · Spd 14 · Def 10 · Res 12 · Lck 10 · Con 5 · Mov 7",
+      "growths": "HP 75% · Str 50% · Skl 40% · Spd 45% · Def 25% · Res 30% · Lck 45%",
+      "ranks": "Lance A",
+      "affinity": "Anima",
+      "supports": "[Hector](db:units/unit-0x02) (starts 0, +1 a turn), [Florina](db:units/unit-0x31) (starts 35, +3 a turn), [Fiora](db:units/unit-0x1e) (starts 30, +3 a turn), [Kent](db:units/unit-0x2f) (starts 0, +1 a turn), [Dart](db:units/unit-0x33) (starts 0, +2 a turn), [Karla](db:units/unit-0x37) (starts 0, +2 a turn), [Dorcas](db:units/unit-0x08) (starts 0, +1 a turn)",
+      "promotion": "To [Falcoknight](db:classes/class-0x33) with [Elysian Whip](db:items/item-0x66) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 25 (Hector only): Crazed Beast](db:chapters/ch-0x21)<br>[Hector Hard (hh)](step:hh-20-ch25-recruit-farina): Lv 12 Peg Knight, Killer Lance, Javelin, Vulnerary"
+        }
+      }
+    },
+    {
+      "id": "unit-0x20",
+      "name": "Heath",
+      "firstSeen": "e1-07-ch20-ch21",
+      "class": "[Wyvern Rider](db:classes/class-0x34)",
+      "joins": "[Ch. 21 (Eliwood) / 22 (Hector): Kinship's Bond](db:chapters/ch-0x1c)<br>[Eliwood Normal (e1)](step:e1-07-ch20-ch21-recruit-heath): Lv 7 Wyvern Rider, Killer Lance<br>[Hector Normal (h1)](step:h1-08-ch22-ch23-recruit-heath): Lv 7 Wyvern Rider, Killer Lance<br>[Hector Hard (hh)](step:hh-16-ch22-recruit-heath): Lv 7 Wyvern Rider, Killer Lance<br>[Eliwood Hard (eh)](step:eh-07-ch20-ch21-recruit-heath): Lv 7 Wyvern Rider, Killer Lance",
+      "bases": "HP 28 · Str 11 · Skl 8 · Spd 7 · Def 10 · Res 1 · Lck 7 · Con 9 · Mov 7",
+      "growths": "HP 80% · Str 50% · Skl 50% · Spd 45% · Def 30% · Res 20% · Lck 20%",
+      "ranks": "Lance B",
+      "affinity": "Thunder",
+      "supports": "[Vaida](db:units/unit-0x21) (starts 0, +2 a turn), [Legault](db:units/unit-0x36) (starts 0, +2 a turn), [Louise](db:units/unit-0x0f) (starts 0, +1 a turn), [Priscilla](db:units/unit-0x1b) (starts 0, +2 a turn), [Kent](db:units/unit-0x2f) (starts 0, +2 a turn)",
+      "promotion": "To [Wyvern Lord](db:classes/class-0x36) with [Elysian Whip](db:items/item-0x66) or an [Earth Seal](db:items/item-0x87)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 21 (Eliwood) / 22 (Hector): Kinship's Bond](db:chapters/ch-0x1c)<br>[Hector Hard (hh)](step:hh-16-ch22-recruit-heath): Lv 7 Wyvern Rider, Killer Lance<br>[Eliwood Hard (eh)](step:eh-07-ch20-ch21-recruit-heath): Lv 7 Wyvern Rider, Killer Lance"
+        }
+      }
+    },
+    {
+      "id": "unit-0x21",
+      "name": "Vaida",
+      "firstSeen": "e1-12-ch27-ch28",
+      "class": "[Wyvern Lord](db:classes/class-0x37)",
+      "joins": "[Ch. 27 (Eliwood) / 29 (Hector): Cog of Destiny](db:chapters/ch-0x27)<br>[Eliwood Normal (e1)](step:e1-12-ch27-ch28-recruit-vaida): Lv 9 Wyvern Lord, Spear<br>[Hector Hard (hh)](step:hh-25-ch29-recruit-vaida): Lv 9 Wyvern Lord, Spear<br>[Eliwood Hard (eh)](step:eh-12-ch27-ch28-recruit-vaida): Lv 9 Wyvern Lord, Spear",
+      "bases": "HP 43 · Str 20 · Skl 19 · Spd 13 · Def 21 · Res 6 · Lck 11 · Con 12 · Mov 8",
+      "growths": "HP 60% · Str 45% · Skl 25% · Spd 40% · Def 25% · Res 15% · Lck 30%",
+      "ranks": "Sword A, Lance A",
+      "affinity": "Fire",
+      "supports": "[Heath](db:units/unit-0x20) (starts 0, +2 a turn), [Harken](db:units/unit-0x38) (starts 0, +1 a turn), [Karla](db:units/unit-0x37) (starts 0, +2 a turn), [Wallace](db:units/unit-0x2c) (starts 0, +2 a turn), [Canas](db:units/unit-0x16) (starts 0, +2 a turn), [Dorcas](db:units/unit-0x08) (starts 0, +2 a turn), [Merlinus](db:units/unit-0x28) (starts 0, +1 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 27 (Eliwood) / 29 (Hector): Cog of Destiny](db:chapters/ch-0x27)<br>[Hector Hard (hh)](step:hh-25-ch29-recruit-vaida): Lv 9 Wyvern Lord, Spear<br>[Eliwood Hard (eh)](step:eh-12-ch27-ch28-recruit-vaida): Lv 9 Wyvern Lord, Spear"
+        }
+      }
+    },
+    {
+      "id": "unit-0x22",
+      "name": "Hawkeye",
+      "firstSeen": "e1-08-ch22-ch22x",
+      "class": "[Berserker](db:classes/class-0x3b)",
+      "joins": "[Ch. 22 (Eliwood) / 23 (Hector): Living Legend](db:chapters/ch-0x1d)<br>[Eliwood Normal (e1)](step:e1-08-ch22-ch22x-recruit-hawkeye): Lv 4 Berserker, Killer Axe<br>[Hector Normal (h1)](step:h1-08-ch22-ch23-recruit-hawkeye): Lv 4 Berserker, Killer Axe<br>[Hector Hard (hh)](step:hh-17-ch23-recruit-hawkeye): Lv 4 Berserker, Killer Axe<br>[Eliwood Hard (eh)](step:eh-08-ch22-ch22x-recruit-hawkeye): Lv 4 Berserker, Killer Axe",
+      "bases": "HP 50 · Str 18 · Skl 14 · Spd 11 · Def 14 · Res 10 · Lck 13 · Con 16 · Mov 6",
+      "growths": "HP 50% · Str 40% · Skl 30% · Spd 25% · Def 20% · Res 35% · Lck 40%",
+      "ranks": "Axe A",
+      "affinity": "Wind",
+      "supports": "[Ninian](db:units/unit-0x25) (starts 0, +3 a turn), [Pent](db:units/unit-0x15) (starts 20, +3 a turn), [Louise](db:units/unit-0x0f) (starts 20, +3 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 22 (Eliwood) / 23 (Hector): Living Legend](db:chapters/ch-0x1d)<br>[Hector Hard (hh)](step:hh-17-ch23-recruit-hawkeye): Lv 4 Berserker, Killer Axe<br>[Eliwood Hard (eh)](step:eh-08-ch22-ch22x-recruit-hawkeye): Lv 4 Berserker, Killer Axe"
+        }
+      }
+    },
+    {
+      "id": "unit-0x24",
+      "name": "Jaffar",
+      "firstSeen": "e1-11-ch26-ch26x",
+      "class": "[Assassin](db:classes/class-0x3e)",
+      "joins": "[Ch. 26 (Eliwood) / 28 (Hector): Battle before Dawn](db:chapters/ch-0x25)<br>[Eliwood Normal (e1)](step:e1-11-ch26-ch26x-recruit-jaffar): Lv 13 Assassin, Killing Edge, Elixir<br>[Hector Normal (h1)](step:h1-12-ch28-ch28x-recruit-jaffar): Lv 13 Assassin, Killing Edge, Elixir<br>[Hector Hard (hh)](step:hh-23-ch28-recruit-jaffar): Lv 13 Assassin, Killing Edge, Elixir<br>[Eliwood Hard (eh)](step:eh-11-ch26-ch26x-recruit-jaffar): Lv 13 Assassin, Killing Edge, Elixir",
+      "bases": "HP 34 · Str 19 · Skl 25 · Spd 24 · Def 15 · Res 11 · Lck 10 · Con 8 · Mov 6",
+      "growths": "HP 65% · Str 15% · Skl 40% · Spd 35% · Def 30% · Res 30% · Lck 20%",
+      "ranks": "Sword A",
+      "affinity": "Ice",
+      "supports": "[Nino](db:units/unit-0x14) (starts 25, +3 a turn), [Matthew](db:units/unit-0x23) (starts 0, +1 a turn), [Legault](db:units/unit-0x36) (starts 5, +1 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 26 (Eliwood) / 28 (Hector): Battle before Dawn](db:chapters/ch-0x25)<br>[Hector Hard (hh)](step:hh-23-ch28-recruit-jaffar): Lv 13 Assassin, Killing Edge, Elixir<br>[Eliwood Hard (eh)](step:eh-11-ch26-ch26x-recruit-jaffar): Lv 13 Assassin, Killing Edge, Elixir"
+        }
+      }
+    },
+    {
+      "id": "unit-0x25",
+      "name": "Ninian",
+      "firstSeen": "e1-07-ch20-ch21",
+      "class": "[Dancer](db:classes/class-0x40)",
+      "joins": "[Ch. 20 (Eliwood) / 21 (Hector): New Resolve](db:chapters/ch-0x1b)<br>[Eliwood Normal (e1)](step:e1-07-ch20-ch21-clear-new-resolve): Lv 1 Dancer, Ninis's Grace, Elixir<br>[Hector Normal (h1)](step:h1-07-ch20-ch21-clear-new-resolve): Lv 1 Dancer, Ninis's Grace, Elixir<br>[Hector Hard (hh)](step:hh-15-ch21-clear-new-resolve): Lv 1 Dancer, Ninis's Grace, Elixir<br>[Eliwood Hard (eh)](step:eh-07-ch20-ch21-clear-new-resolve): Lv 1 Dancer, Ninis's Grace, Elixir",
+      "bases": "HP 14 · Str 0 · Skl 0 · Spd 12 · Def 5 · Res 4 · Lck 10 · Con 4 · Mov 5",
+      "growths": "HP 85% · Str 5% · Skl 5% · Spd 70% · Def 30% · Res 70% · Lck 80%",
+      "ranks": "None",
+      "affinity": "Ice",
+      "supports": "[Eliwood](db:units/unit-0x01) (starts 0, +5 a turn), [Florina](db:units/unit-0x31) (starts 0, +4 a turn), [Hawkeye](db:units/unit-0x22) (starts 0, +3 a turn)",
+      "promotion": "Can't promote",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 20 (Eliwood) / 21 (Hector): New Resolve](db:chapters/ch-0x1b)<br>[Hector Hard (hh)](step:hh-15-ch21-clear-new-resolve): Lv 1 Dancer, Ninis's Grace, Elixir<br>[Eliwood Hard (eh)](step:eh-07-ch20-ch21-clear-new-resolve): Lv 1 Dancer, Ninis's Grace, Elixir"
+        }
+      }
+    },
+    {
+      "id": "unit-0x27",
+      "name": "Athos",
+      "firstSeen": "e1-15-final-1-final-2",
+      "class": "[Archsage](db:classes/class-0x42)",
+      "joins": "[Final, part 1: Light (part 1)](db:chapters/ch-0x2e)<br>[Eliwood Normal (e1)](step:e1-15-final-1-final-2-clear-light-part-1): Lv 20 Archsage, Forblaze, Aureola, Durandal, Armads<br>[Hector Normal (h1)](step:h1-16-final-1-final-2-clear-light-part-1): Lv 20 Archsage, Forblaze, Aureola, Durandal, Armads<br>[Hector Hard (hh)](step:hh-31-final-1-clear-light-part-1): Lv 20 Archsage, Forblaze, Aureola, Durandal, Armads<br>[Eliwood Hard (eh)](step:eh-15-final-1-final-2-clear-light-part-1): Lv 20 Archsage, Forblaze, Aureola, Durandal, Armads",
+      "bases": "HP 40 · Str 30 · Skl 24 · Spd 20 · Def 20 · Res 28 · Lck 25 · Con 9 · Mov 6",
+      "growths": "HP 0% · Str 0% · Skl 0% · Spd 0% · Def 0% · Res 0% · Lck 0%",
+      "ranks": "Staff S, Anima S, Light S, Dark S",
+      "affinity": "Anima",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Final, part 1: Light (part 1)](db:chapters/ch-0x2e)<br>[Hector Hard (hh)](step:hh-31-final-1-clear-light-part-1): Lv 20 Archsage, Forblaze, Aureola, Durandal, Armads<br>[Eliwood Hard (eh)](step:eh-15-final-1-final-2-clear-light-part-1): Lv 20 Archsage, Forblaze, Aureola, Durandal, Armads"
+        }
+      }
+    },
+    {
+      "id": "unit-0x28",
+      "name": "Merlinus",
+      "firstSeen": "e1-02-ch13-ch13x",
+      "class": "[Transporter (on foot)](db:classes/class-0x44)",
+      "joins": "[Ch. 13x: The Peddler Merlinus](db:chapters/ch-0x10)<br>[Eliwood Normal (e1)](step:e1-02-ch13-ch13x-protect-merlinus-for-7-turns): Lv 1 Civilian, no items<br>[Hector Normal (h1)](step:h1-02-ch13-ch13x-protect-merlinus-for-7-turns): Lv 1 Civilian, no items<br>[Hector Hard (hh)](step:hh-04-ch13x-protect-merlinus-for-7-turns): Lv 1 Civilian, no items<br>[Eliwood Hard (eh)](step:eh-02-ch13-ch13x-protect-merlinus-for-7-turns): Lv 1 Civilian, no items",
+      "bases": "HP 18 · Str 0 · Skl 4 · Spd 5 · Def 5 · Res 2 · Lck 12 · Con 25 · Mov 0",
+      "growths": "HP 120% · Str 0% · Skl 90% · Spd 90% · Def 30% · Res 15% · Lck 100%",
+      "ranks": "None",
+      "affinity": "Dark",
+      "supports": "[Marcus](db:units/unit-0x1a) (starts 0, +2 a turn), [Nino](db:units/unit-0x14) (starts 0, +2 a turn), [Vaida](db:units/unit-0x21) (starts 0, +1 a turn)",
+      "promotion": "To [Transporter (wagon)](db:classes/class-0x59) with no item",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 13x: The Peddler Merlinus](db:chapters/ch-0x10)<br>[Hector Hard (hh)](step:hh-04-ch13x-protect-merlinus-for-7-turns): Lv 1 Civilian, no items<br>[Eliwood Hard (eh)](step:eh-02-ch13-ch13x-protect-merlinus-for-7-turns): Lv 1 Civilian, no items"
+        }
+      }
+    },
+    {
+      "id": "unit-0x33",
+      "name": "Dart",
+      "firstSeen": "e1-05-ch17-ch18",
+      "class": "[Pirate](db:classes/class-0x3a)",
+      "joins": "[Ch. 18 (Eliwood) / 19 (Hector): The Dread Isle](db:chapters/ch-0x17)<br>[Eliwood Normal (e1)](step:e1-05-ch17-ch18-clear-the-dread-isle): Lv 8 Pirate, Steel Axe, Hand Axe, Torch (item)<br>[Hector Normal (h1)](step:h1-06-ch19-ch19x-clear-the-dread-isle): Lv 8 Pirate, Steel Axe, Hand Axe, Torch (item)<br>[Hector Hard (hh)](step:hh-11-ch19-clear-the-dread-isle): Lv 8 Pirate, Steel Axe, Hand Axe, Torch (item)<br>[Eliwood Hard (eh)](step:eh-05-ch17-ch18-clear-the-dread-isle): Lv 8 Pirate, Steel Axe, Hand Axe, Torch (item)",
+      "bases": "HP 34 · Str 12 · Skl 8 · Spd 8 · Def 6 · Res 1 · Lck 3 · Con 10 · Mov 5",
+      "growths": "HP 70% · Str 65% · Skl 20% · Spd 60% · Def 20% · Res 15% · Lck 35%",
+      "ranks": "Axe B",
+      "affinity": "Fire",
+      "supports": "[Farina](db:units/unit-0x1f) (starts 0, +2 a turn), [Wil](db:units/unit-0x2e) (starts 20, +3 a turn), [Geitz](db:units/unit-0x05) (starts 0, +2 a turn), [Rebecca](db:units/unit-0x0e) (starts 35, +3 a turn), [Karel](db:units/unit-0x07) (starts 0, +2 a turn)",
+      "promotion": "To [Berserker](db:classes/class-0x3b) with [Ocean Seal](db:items/item-0x96)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 18 (Eliwood) / 19 (Hector): The Dread Isle](db:chapters/ch-0x17)<br>[Hector Hard (hh)](step:hh-11-ch19-clear-the-dread-isle): Lv 8 Pirate, Steel Axe, Hand Axe, Torch (item)<br>[Eliwood Hard (eh)](step:eh-05-ch17-ch18-clear-the-dread-isle): Lv 8 Pirate, Steel Axe, Hand Axe, Torch (item)"
+        }
+      }
+    },
+    {
+      "id": "unit-0x34",
+      "name": "Isadora",
+      "firstSeen": "e1-07-ch20-ch21",
+      "class": "[Paladin](db:classes/class-0x2b)",
+      "joins": "[Ch. 21 (Eliwood) / 22 (Hector): Kinship's Bond](db:chapters/ch-0x1c)<br>[Eliwood Normal (e1)](step:e1-07-ch20-ch21-clear-kinships-bond): Lv 1 Paladin, Silver Sword, Short Spear, Angelic Robe<br>[Hector Normal (h1)](step:h1-08-ch22-ch23-clear-kinships-bond): Lv 1 Paladin, Silver Sword, Short Spear, Angelic Robe<br>[Hector Hard (hh)](step:hh-16-ch22-clear-kinships-bond): Lv 1 Paladin, Silver Sword, Short Spear, Angelic Robe<br>[Eliwood Hard (eh)](step:eh-07-ch20-ch21-clear-kinships-bond): Lv 1 Paladin, Silver Sword, Short Spear, Angelic Robe",
+      "bases": "HP 28 · Str 13 · Skl 12 · Spd 16 · Def 8 · Res 6 · Lck 10 · Con 6 · Mov 8",
+      "growths": "HP 75% · Str 30% · Skl 35% · Spd 50% · Def 20% · Res 25% · Lck 45%",
+      "ranks": "Sword A, Lance B, Axe D",
+      "affinity": "Dark",
+      "supports": "[Legault](db:units/unit-0x36) (starts 0, +1 a turn), [Lowen](db:units/unit-0x19) (starts 10, +3 a turn), [Marcus](db:units/unit-0x1a) (starts 15, +3 a turn), [Harken](db:units/unit-0x38) (starts 40, +4 a turn), [Geitz](db:units/unit-0x05) (starts 0, +2 a turn), [Renault](db:units/unit-0x12) (starts 0, +1 a turn), [Sain](db:units/unit-0x30) (starts 0, +1 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 21 (Eliwood) / 22 (Hector): Kinship's Bond](db:chapters/ch-0x1c)<br>[Hector Hard (hh)](step:hh-16-ch22-clear-kinships-bond): Lv 1 Paladin, Silver Sword, Short Spear, Angelic Robe<br>[Eliwood Hard (eh)](step:eh-07-ch20-ch21-clear-kinships-bond): Lv 1 Paladin, Silver Sword, Short Spear, Angelic Robe"
+        }
+      }
+    },
+    {
+      "id": "unit-0x36",
+      "name": "Legault",
+      "firstSeen": "e1-06-ch18x-ch19",
+      "class": "[Thief](db:classes/class-0x3c)",
+      "joins": "[Ch. 19 (Eliwood) / 20 (Hector): Dragon's Gate](db:chapters/ch-0x1a)<br>[Eliwood Normal (e1)](step:e1-06-ch18x-ch19-recruit-legault): Lv 12 Thief, Steel Sword, Lockpick, Light Rune<br>[Hector Normal (h1)](step:h1-07-ch20-ch21-recruit-legault): Lv 12 Thief, Steel Sword, Chest Key, Chest Key<br>[Hector Hard (hh)](step:hh-14-ch20-recruit-legault): Lv 12 Thief, Steel Sword, Chest Key, Chest Key<br>[Eliwood Hard (eh)](step:eh-06-ch18x-ch19-recruit-legault): Lv 12 Thief, Steel Sword, Lockpick, Light Rune",
+      "bases": "HP 26 · Str 8 · Skl 11 · Spd 15 · Def 8 · Res 3 · Lck 10 · Con 9 · Mov 6",
+      "growths": "HP 60% · Str 25% · Skl 45% · Spd 60% · Def 25% · Res 25% · Lck 60%",
+      "ranks": "Sword C",
+      "affinity": "Ice",
+      "supports": "[Matthew](db:units/unit-0x23) (starts 0, +2 a turn), [Nino](db:units/unit-0x14) (starts 0, +2 a turn), [Isadora](db:units/unit-0x34) (starts 0, +1 a turn), [Jaffar](db:units/unit-0x24) (starts 5, +1 a turn), [Heath](db:units/unit-0x20) (starts 0, +2 a turn)",
+      "promotion": "To [Assassin](db:classes/class-0x3e) with [Fell Contract](db:items/item-0x8b)",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 19 (Eliwood) / 20 (Hector): Dragon's Gate](db:chapters/ch-0x1a)<br>[Hector Hard (hh)](step:hh-14-ch20-recruit-legault): Lv 12 Thief, Steel Sword, Chest Key, Chest Key<br>[Eliwood Hard (eh)](step:eh-06-ch18x-ch19-recruit-legault): Lv 12 Thief, Steel Sword, Lockpick, Light Rune"
+        }
+      }
+    },
+    {
+      "id": "unit-0x37",
+      "name": "Karla",
+      "firstSeen": "h1-14-ch31-ch31x",
+      "class": "[Swordmaster](db:classes/class-0x11)",
+      "joins": "[Ch. 29x (Eliwood) / 31x (Hector): Battle Preparations](db:chapters/ch-0x2b)<br>[Hector Normal (h1)](step:h1-14-ch31-ch31x-recruit-karla): Lv 5 Swordmaster, Wo Dao<br>[Hector Hard (hh)](step:hh-28-ch31x-recruit-karla): Lv 5 Swordmaster, Wo Dao",
+      "bases": "HP 29 · Str 14 · Skl 21 · Spd 18 · Def 11 · Res 12 · Lck 16 · Con 7 · Mov 6",
+      "growths": "HP 60% · Str 25% · Skl 45% · Spd 55% · Def 10% · Res 20% · Lck 40%",
+      "ranks": "Sword A",
+      "affinity": "Dark",
+      "supports": "[Karel](db:units/unit-0x07) (starts 25, +2 a turn), [Bartre](db:units/unit-0x09) (starts 5, +4 a turn), [Farina](db:units/unit-0x1f) (starts 0, +2 a turn), [Vaida](db:units/unit-0x21) (starts 0, +2 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 29x (Eliwood) / 31x (Hector): Battle Preparations](db:chapters/ch-0x2b)<br>[Hector Hard (hh)](step:hh-28-ch31x-recruit-karla): Lv 5 Swordmaster, Wo Dao"
+        }
+      }
+    },
+    {
+      "id": "unit-0x38",
+      "name": "Harken",
+      "firstSeen": "h1-11-ch27",
+      "class": "[Hero](db:classes/class-0x0c)",
+      "joins": "[Ch. 25 (Eliwood) / 27 (Hector): Pale Flower of Darkness (first map)](db:chapters/ch-0x23)<br>[Hector Normal (h1)](step:h1-11-ch27-recruit-harken): Lv 8 Hero, Brave Sword<br>[Eliwood Hard (eh)](step:eh-10-ch25-recruit-harken): Lv 8 Hero, Brave Sword",
+      "bases": "HP 38 · Str 21 · Skl 20 · Spd 17 · Def 15 · Res 10 · Lck 12 · Con 11 · Mov 6",
+      "growths": "HP 80% · Str 35% · Skl 30% · Spd 40% · Def 30% · Res 25% · Lck 20%",
+      "ranks": "Sword B, Axe B",
+      "affinity": "Fire",
+      "supports": "[Eliwood](db:units/unit-0x01) (starts 25, +3 a turn), [Isadora](db:units/unit-0x34) (starts 40, +4 a turn), [Lowen](db:units/unit-0x19) (starts 15, +3 a turn), [Marcus](db:units/unit-0x1a) (starts 20, +2 a turn), [Vaida](db:units/unit-0x21) (starts 0, +1 a turn)",
+      "promotion": "Already promoted",
+      "variants": {
+        "mod:fe7-plus": {
+          "joins": "[Ch. 25 (Eliwood) / 27 (Hector): Pale Flower of Darkness (first map)](db:chapters/ch-0x23)<br>[Eliwood Hard (eh)](step:eh-10-ch25-recruit-harken): Lv 8 Hero, Brave Sword"
+        }
+      }
+    }
+  ]
+}

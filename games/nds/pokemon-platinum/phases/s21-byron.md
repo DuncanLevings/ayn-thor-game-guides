@@ -30,6 +30,8 @@ Done when: two of your Pokémon have Fighting or Ground moves, and your best is 
 ### Defeat Byron for the Mine Badge
 **Prep:** the Gym is a set of platforms; stand on a lift to move between levels. Seven trainers have levels 34 to 40, mostly Magnemite, Steelix and Bronzor. Heal before Byron.
 
+Full team, moves and held items: [Byron's team card](db:teams/team-250).
+
 :::threats
 - **Magneton**, level 37: **Thunderbolt**, **Flash Cannon**, **Tri Attack** and **Metal Sound**.
 - **Steelix**, level 38: **Earthquake**, **Flash Cannon**, **Ice Fang** and **Sandstorm**. Very high Defense.

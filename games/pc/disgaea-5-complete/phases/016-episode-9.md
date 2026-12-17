@@ -57,6 +57,8 @@ Done when: both squads have members and the Innocent Farm is open.
 2. At the **Weapon Shop**, open the ATK monster-weapon list and buy **5 Strange Feelers**. Product Rank 4 is enough; do not wait for Product Rank 10.
 3. Hand in the five at the Quest Shop.
 
+Cards: [Succubus](db:classes/class-2140).
+
 Done when: Succubus can be created at the Recruiter.
 :::
 

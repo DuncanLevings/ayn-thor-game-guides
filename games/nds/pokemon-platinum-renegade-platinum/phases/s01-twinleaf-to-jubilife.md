@@ -16,7 +16,7 @@ Renegade Platinum hands out a lot in its first hour: take everything, because th
 1. Follow the story: Barry visits your room, then talk to your mother downstairs and visit Barry's house (the house to the north-west).
 2. Head for the north exit of Twinleaf Town. Just before you step onto **Route 201**, press **X** → **Save**. This is the save you come back to if you lose the next battle or reset for Chimchar's nature.
 3. On Route 201, Barry tries to run into the tall grass and **Professor Rowan** stops you. When he asks whether you truly love Pokémon, answer **Yes**.
-4. From the briefcase, pick **Chimchar**, the Fire type, and confirm. Barry takes **Piplup**, the Water type that beats it. You'll get the other two starters in a few minutes, so this choice only decides which one is yours from the very start.
+4. From the briefcase, pick **[Chimchar](db:pokemon/species-390)**, the Fire type, and confirm. Barry takes **Piplup**, the Water type that beats it. You'll get the other two starters in a few minutes, so this choice only decides which one is yours from the very start.
 
 Done when: Chimchar is in your party.
 :::
@@ -25,8 +25,10 @@ Done when: Chimchar is in your party.
 ### Battle Barry on Route 201
 **Prep:** none; the battle starts on its own. It's also the touch-screen test from [Setup](step:00-setup-touch). If you lose, press **R3**, choose **Continue** and replay from the save before Route 201.
 
+[Team card](db:teams/team-852) with every move and held item.
+
 :::threats
-- Barry's **Piplup** (level 5) knows **Bubble**, a Water move that hits Chimchar hard, plus **Pound** and **Growl**.
+- Barry's **Piplup** (level 5) knows only **Pound** and **Growl**: no Water move yet.
 - Chimchar's **Ember** is resisted by Piplup, so it does little.
 :::
 
@@ -85,7 +87,7 @@ Done when: the Pokédex is in your menu.
 ### Take the other two starters and the Poké Radar
 Take the starters now: the briefcase can misbehave if you leave it until late in the story.
 
-1. In Rowan's lab, check the **briefcase** at the top right. Rowan lets you take the two Poké Balls inside; check the briefcase again to receive **Turtwig** and **Piplup**.
+1. In Rowan's lab, check the **briefcase** at the top right. Rowan lets you take the two Poké Balls inside; check the briefcase again to receive **[Turtwig](db:pokemon/species-387)** and **[Piplup](db:pokemon/species-393)**.
 2. In **Sandgem Town**, Rowan gives you the **Poké Radar** and some **Repels**. It finds rare Pokémon hiding in tall grass; you'll use it on the next routes.
 
 Done when: Turtwig and Piplup are in your party and the Poké Radar is in your Key Items.
@@ -97,7 +99,7 @@ Done when: Turtwig and Piplup are in your party and the Poké Radar is in your K
 ### Get Eevee, the Bicycle and the Parcel from Mom
 1. When Dawn sends you home, walk back west to Twinleaf Town and into your house.
 2. Your mother gives you the **Journal**, the **Bicycle** and a **Parcel** to deliver to Barry in Jubilife City.
-3. She also suggests taking **Eevee**: check the Poké Ball she points to and receive it (level 5).
+3. She also suggests taking **[Eevee](db:pokemon/species-133)**: check the Poké Ball she points to and receive it (level 5).
 4. Register the Bicycle: **X** → **Bag** → **Key Items** → **Bicycle** → **Register**. Now **Y** gets you on and off.
 5. Ride back east through Sandgem Town and north onto **Route 202**.
 
@@ -112,6 +114,8 @@ Done when: Eevee is in your party and the Bicycle is registered.
 
 1. At the start of **Route 202**, Dawn shows you how to catch a Pokémon and gives you **Poké Balls**.
 2. She then battles you.
+
+Team cards: [1](db:teams/team-929), [2](db:teams/team-932).
 
 :::threats
 - Dawn's **Turtwig** (level 9) knows **Razor Leaf** and **Absorb** (Grass moves) and **Withdraw** (raises its Defense).
@@ -157,7 +161,7 @@ Done when: you have the Town Map, the Egg and the Pokétch.
 ### Win Bulbasaur, Charmander and Squirtle
 1. In the **Pokémon Center**, deposit Pokémon at the PC until you have three or fewer in your party. Keep Chimchar.
 2. Talk to the **interviewer** at the top left and agree to her quiz. Answer: **Yes**, **No**, **No**, **Yes**, then **Yes** when she asks if you can beat her. A wrong answer only lets you try again.
-3. She battles you with **Bulbasaur**, **Charmander** and **Squirtle**, all level 5.
+3. She battles you with **[Bulbasaur](db:pokemon/species-001)**, **[Charmander](db:pokemon/species-004)** and **[Squirtle](db:pokemon/species-007)**, all level 5.
 4. After the win, talk to her again: she gives you all three, one after another. If your party fills up, put one in the PC and talk to her again.
 
 Done when: Bulbasaur, Charmander and Squirtle are yours.
@@ -176,9 +180,9 @@ Done when: the Old Rod is in your Key Items.
 ### Optional: catch the wild Pokémon of Routes 201 and 202 and Lake Verity
 Buy **Poké Balls** at the Jubilife Poké Mart (₽50 each). Weaken each Pokémon to about half its HP first.
 
-- **Route 201:** Starly, Bidoof, Nidoran♀ and Nidoran♂ at any time. **Pidgey** only from 4:00 to 19:59, **Kricketot** only before 10:00 or from 20:00, **Hoothoot** only from 20:00 to 3:59. The Pokétch clock shows the time.
+- **Route 201:** Starly, Bidoof, Nidoran♀ and Nidoran♂ at any time. **[Pidgey](db:pokemon/species-016)** only from 4:00 to 19:59, **[Kricketot](db:pokemon/species-401)** only before 10:00 or from 20:00, **[Hoothoot](db:pokemon/species-163)** only from 20:00 to 3:59. The Pokétch clock shows the time.
 - **Lake Verity** (the grass by the lake): Surskit, Azurill, Psyduck and Wingull.
-- **Route 202:** Shinx, Zigzagoon, Rattata, Poochyena, Growlithe and Burmy at any time; **Sentret** only from 4:00 to 19:59 (Hoothoot replaces it at night).
+- **Route 202:** Shinx, Zigzagoon, Rattata, Poochyena, Growlithe and Burmy at any time; **[Sentret](db:pokemon/species-161)** only from 4:00 to 19:59 (Hoothoot replaces it at night).
 
 Any species that doesn't fit the time now can wait: these routes are a short ride from Jubilife.
 
@@ -192,15 +196,15 @@ These three appear only with the Radar.
 1. Stand in a wide patch of tall grass, off the Bicycle, and use the **Poké Radar** from **Key Items**. Patches of grass shake.
 2. Walk into a shaking patch to battle what's hiding there. About 1 battle in 5 is the rare species; the rest are the route's usual Pokémon.
 3. The Radar needs **50 steps** to recharge. Walk back and forth in the grass, then use it again.
-4. **Doduo** is on Route 201, **Wynaut** in the grass at Lake Verity and **Houndour** on Route 202.
+4. **[Doduo](db:pokemon/species-084)** is on Route 201, **[Wynaut](db:pokemon/species-360)** in the grass at Lake Verity and **[Houndour](db:pokemon/species-228)** on Route 202.
 
 Done when: all three are caught, or you leave them for later.
 :::
 
 :::step{#s01-twinleaf-to-jubilife-fishing at="Once you have the rod" kind=collect priority=optional est=8m collects="dex-060-poliwag,dex-120-staryu,dex-129-magikarp,dex-456-finneon"}
 ### Optional: fish for Magikarp, Poliwag, Finneon and Staryu
-1. **Route 218**: walk out of the gatehouse where you got the Old Rod, face the water right by the gate and use the rod. Press **A** when the line tugs. **Magikarp**, **Finneon** and, rarely (1 bite in 10), **Staryu**. Stay by the gate: the trainers further along are far stronger than you.
-2. **Twinleaf Town**: fish from the shore of the pond for **Poliwag** (about 1 bite in 3).
+1. **Route 218**: walk out of the gatehouse where you got the Old Rod, face the water right by the gate and use the rod. Press **A** when the line tugs. **[Magikarp](db:pokemon/species-129)**, **[Finneon](db:pokemon/species-456)** and, rarely (1 bite in 10), **[Staryu](db:pokemon/species-120)**. Stay by the gate: the trainers further along are far stronger than you.
+2. **Twinleaf Town**: fish from the shore of the pond for **[Poliwag](db:pokemon/species-060)** (about 1 bite in 3).
 
 Done when: all four are caught, or you leave them for later.
 :::

@@ -1,0 +1,843 @@
+{
+ "id": "characters",
+ "entries": [
+  {
+   "id": "char-10",
+   "name": "Killia",
+   "kind": "Humanoid",
+   "unique": "[War Demon](db:evilities/evility-10), [Destructive Power](db:evilities/evility-11)",
+   "stats": "HP 32 · SP 12 · ATK 21 · DEF 17 · INT 10 · RES 14 · HIT 15 · SPD 19",
+   "aptitudes": "HP 110% · SP 95% · ATK 125% · DEF 110% · INT 90% · RES 100% · HIT 90% · SPD 120%",
+   "weapons": "Fist 20 · Sword 20 · Spear 15 · Bow 10 · Gun 10 · Axe 15 · Staff 10 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire -25% · Wind 0% · Ice 50% · Star 0%",
+   "obtained": "[Clear 1-5 Sterile Atrium](step:001-episode-1-map-1-5)",
+   "variants": {
+    "mod:overlord-v3": {
+     "unique": "[Fighting Spirit](db:evilities/evility-1225), [Destructive Power](db:evilities/evility-11)"
+    },
+    "mod:classic-enhanced": {
+     "unique": "[War Demon](db:evilities/evility-10)"
+    }
+   }
+  },
+  {
+   "id": "char-40",
+   "name": "Seraphina",
+   "kind": "Humanoid",
+   "unique": "[Queen's Temper](db:evilities/evility-40), [Unrequited Love](db:evilities/evility-41)",
+   "stats": "HP 26 · SP 15 · ATK 14 · DEF 15 · INT 15 · RES 15 · HIT 21 · SPD 16",
+   "aptitudes": "HP 100% · SP 120% · ATK 100% · DEF 100% · INT 100% · RES 110% · HIT 120% · SPD 110%",
+   "weapons": "Fist 10 · Sword 10 · Spear 10 · Bow 20 · Gun 20 · Axe 15 · Staff 15 · Armour 10",
+   "movement": "Move 4 · Jump 15 · Counter 1 · Throw 4",
+   "resist": "Fire 50% · Wind 25% · Ice 0% · Star 0%",
+   "obtained": "[Clear 1-5 Sterile Atrium](step:001-episode-1-map-1-5)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Queen's Temper](db:evilities/evility-40)"
+    }
+   }
+  },
+  {
+   "id": "char-50",
+   "name": "Red Magnus",
+   "kind": "Humanoid",
+   "unique": "[Super Crush](db:evilities/evility-50), [Heart of a Leader](db:evilities/evility-51)",
+   "stats": "HP 42 · SP 11 · ATK 17 · DEF 18 · INT 8 · RES 13 · HIT 12 · SPD 14",
+   "aptitudes": "HP 150% · SP 100% · ATK 120% · DEF 120% · INT 80% · RES 80% · HIT 80% · SPD 80%",
+   "weapons": "Fist 15 · Sword 15 · Spear 20 · Bow 10 · Gun 10 · Axe 20 · Staff 10 · Armour 15",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 50% · Wind -30% · Ice -30% · Star 0%",
+   "obtained": "[Clear 1-5 Sterile Atrium](step:001-episode-1-map-1-5)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Super Crush](db:evilities/evility-50)"
+    }
+   }
+  },
+  {
+   "id": "char-60",
+   "name": "Christo",
+   "firstSeen": "002-episode-2",
+   "kind": "Humanoid",
+   "unique": "[Tactician](db:evilities/evility-60), [Superlative Ally](db:evilities/evility-61)",
+   "stats": "HP 26 · SP 20 · ATK 14 · DEF 14 · INT 19 · RES 20 · HIT 16 · SPD 10",
+   "aptitudes": "HP 100% · SP 120% · ATK 100% · DEF 90% · INT 120% · RES 120% · HIT 110% · SPD 80%",
+   "weapons": "Fist 5 · Sword 10 · Spear 10 · Bow 20 · Gun 15 · Axe 5 · Staff 25 · Armour 10",
+   "movement": "Move 4 · Jump 15 · Counter 1 · Throw 3",
+   "resist": "Fire 25% · Wind 0% · Ice 50% · Star 0%",
+   "obtained": "[Clear 2-2 Darkfall Memorial](step:002-episode-2-map-2-2)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Superlative Ally](db:evilities/evility-61)"
+    }
+   }
+  },
+  {
+   "id": "char-70",
+   "name": "Usalia",
+   "firstSeen": "009-episode-5",
+   "kind": "Monster",
+   "unique": "[Anti-Bully Aura](db:evilities/evility-70), [Precious People](db:evilities/evility-71)",
+   "stats": "HP 23 · SP 14 · ATK 14 · DEF 23 · INT 14 · RES 23 · HIT 14 · SPD 23",
+   "aptitudes": "HP 90% · SP 90% · ATK 100% · DEF 120% · INT 100% · RES 120% · HIT 100% · SPD 120%",
+   "weapons": "Physical monster weapon 18 · Magic monster weapon 18 · Armour 10",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 3",
+   "resist": "Fire 0% · Wind 0% · Ice 25% · Star 25%",
+   "obtained": "[Talk to the Dimension Guide](step:009-episode-5-usalia)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Precious People](db:evilities/evility-71)"
+    }
+   }
+  },
+  {
+   "id": "char-90",
+   "name": "Berserk Usalia",
+   "when": "mod:overlord-v3",
+   "firstSeen": "019-episode-11",
+   "kind": "Monster",
+   "unique": "[Magic Enhancement](db:evilities/evility-161)",
+   "stats": "HP 30 · SP 14 · ATK 20 · DEF 20 · INT 10 · RES 18 · HIT 16 · SPD 23",
+   "aptitudes": "HP 120% · SP 100% · ATK 120% · DEF 110% · INT 100% · RES 100% · HIT 100% · SPD 120%",
+   "weapons": "Physical monster weapon 20 · Magic monster weapon 14 · Armour 15",
+   "movement": "Move 6 · Jump 30 · Counter 3 · Throw 5",
+   "resist": "Fire 0% · Wind 0% · Ice 25% · Star 25%",
+   "obtained": "[Recruit Berserk Usalia after the castle](step:019-episode-11-berserk-usalia)"
+  },
+  {
+   "id": "char-100",
+   "name": "Zeroken",
+   "firstSeen": "011-episode-6",
+   "kind": "Humanoid",
+   "unique": "[Flowing Water](db:evilities/evility-100), [Underdog Bravery](db:evilities/evility-101)",
+   "stats": "HP 24 · SP 14 · ATK 13 · DEF 13 · INT 13 · RES 14 · HIT 16 · SPD 25",
+   "aptitudes": "HP 90% · SP 100% · ATK 100% · DEF 90% · INT 100% · RES 110% · HIT 110% · SPD 130%",
+   "weapons": "Fist 20 · Sword 10 · Spear 10 · Bow 15 · Gun 15 · Axe 10 · Staff 15 · Armour 8",
+   "movement": "Move 6 · Jump 30 · Counter 3 · Throw 4",
+   "resist": "Fire 0% · Wind 50% · Ice -25% · Star 0%",
+   "obtained": "[Clear 6-1 Isolation Camp](step:011-episode-6-map-6-1)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Flowing Water](db:evilities/evility-100)"
+    }
+   }
+  },
+  {
+   "id": "char-120",
+   "name": "Goldion",
+   "firstSeen": "045-carnage-dimension",
+   "kind": "Humanoid",
+   "unique": "[Fighting Aura](db:evilities/evility-120)",
+   "stats": "HP 40 · SP 15 · ATK 22 · DEF 22 · INT 12 · RES 17 · HIT 12 · SPD 17",
+   "aptitudes": "HP 130% · SP 100% · ATK 120% · DEF 120% · INT 100% · RES 110% · HIT 100% · SPD 110%",
+   "weapons": "Fist 20 · Sword 10 · Spear 15 · Bow 15 · Gun 10 · Axe 15 · Staff 15 · Armour 15",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 6",
+   "resist": "Fire 15% · Wind 15% · Ice 15% · Star 0%",
+   "obtained": "[Clear Overture of Downfall with a direct final blow](step:045-carnage-dimension-overture)",
+   "variants": {
+    "mod:overlord-v3": {
+     "unique": "[Heavy Stance](db:evilities/evility-1224)"
+    }
+   }
+  },
+  {
+   "id": "char-140",
+   "name": "Majorita",
+   "firstSeen": "033-cursed-witch",
+   "kind": "Humanoid",
+   "unique": "[Queen of Coffins](db:evilities/evility-140)",
+   "stats": "HP 25 · SP 25 · ATK 10 · DEF 10 · INT 22 · RES 18 · HIT 18 · SPD 18",
+   "aptitudes": "HP 80% · SP 130% · ATK 80% · DEF 80% · INT 130% · RES 120% · HIT 120% · SPD 120%",
+   "weapons": "Fist 10 · Sword 12 · Spear 12 · Bow 12 · Gun 10 · Axe 12 · Staff 15 · Armour 8",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 4",
+   "resist": "Fire 25% · Wind 0% · Ice 25% · Star 0%",
+   "obtained": "[Clear Hypocrite's Sigh](step:033-cursed-witch-hypocrites-sigh)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-150",
+   "name": "Void Dark",
+   "firstSeen": "035-possessed-by-heart",
+   "kind": "Humanoid",
+   "unique": "[Endless Animosity](db:evilities/evility-150)",
+   "stats": "HP 35 · SP 20 · ATK 20 · DEF 20 · INT 20 · RES 20 · HIT 20 · SPD 20",
+   "aptitudes": "HP 110% · SP 110% · ATK 110% · DEF 110% · INT 110% · RES 110% · HIT 110% · SPD 110%",
+   "weapons": "Fist 25 · Sword 25 · Spear 25 · Bow 25 · Gun 25 · Axe 25 · Staff 25 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star -25%",
+   "obtained": "[Clear Grudgeful Spirit](step:035-possessed-by-heart-map-3)"
+  },
+  {
+   "id": "char-170",
+   "name": "Liezerota Dark",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "kind": "Monster",
+   "unique": "[Distorted Feelings](db:evilities/evility-170), [Endless Animosity](db:evilities/evility-150)",
+   "stats": "HP 50 · SP 50 · ATK 25 · DEF 25 · INT 25 · RES 25 · HIT 25 · SPD 10",
+   "aptitudes": "HP 100% · SP 100% · ATK 100% · DEF 100% · INT 100% · RES 100% · HIT 100% · SPD 100%",
+   "weapons": "Physical monster weapon 30 · Magic monster weapon 30 · Armour 10",
+   "movement": "Move 6 · Jump 25 · Counter 2 · Throw 4",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star -25%",
+   "obtained": "[Recruit Liezerota Dark](step:028-postgame-setup-liezerota)"
+  },
+  {
+   "id": "char-240",
+   "name": "Asagi",
+   "firstSeen": "032-phantom-copies",
+   "kind": "Humanoid",
+   "unique": "[Main Character R.](db:evilities/evility-240)",
+   "stats": "HP 26 · SP 16 · ATK 14 · DEF 14 · INT 14 · RES 14 · HIT 22 · SPD 22",
+   "aptitudes": "HP 100% · SP 100% · ATK 100% · DEF 100% · INT 100% · RES 100% · HIT 130% · SPD 130%",
+   "weapons": "Fist 10 · Sword 10 · Spear 15 · Bow 20 · Gun 30 · Axe 10 · Staff 10 · Armour 10",
+   "movement": "Move 6 · Jump 30 · Counter 2 · Throw 4",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 50%",
+   "obtained": "[Clear Double Fake](step:032-phantom-copies-double-fake)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-250",
+   "name": "Overlord of Revenge (Logan)",
+   "firstSeen": "004-episode-3",
+   "kind": "Humanoid",
+   "unique": "[Pro Tosser](db:evilities/evility-1190)",
+   "stats": "HP 32 · SP 16 · ATK 16 · DEF 16 · INT 10 · RES 10 · HIT 10 · SPD 10",
+   "aptitudes": "HP 120% · SP 120% · ATK 100% · DEF 100% · INT 80% · RES 80% · HIT 100% · SPD 100%",
+   "weapons": "Fist 25 · Sword 5 · Spear 10 · Bow 10 · Gun 15 · Axe 15 · Staff 5 · Armour 15",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 7",
+   "resist": "Fire -50% · Wind 0% · Ice 25% · Star 0%",
+   "obtained": "[Recruit Logan at 1-6 Overlord of Revenge](step:004-episode-3-logan)",
+   "variants": {
+    "mod:overlord-v3": {
+     "unique": "[Aggression](db:evilities/evility-4501)",
+     "stats": "HP 36 · SP 16 · ATK 20 · DEF 20 · INT 10 · RES 10 · HIT 10 · SPD 10",
+     "aptitudes": "HP 120% · SP 120% · ATK 120% · DEF 120% · INT 80% · RES 80% · HIT 100% · SPD 100%"
+    }
+   }
+  },
+  {
+   "id": "char-280",
+   "name": "Mushroom King (Erynder Z)",
+   "firstSeen": "009-episode-5",
+   "kind": "Monster",
+   "unique": "[Mushroom Doping](db:evilities/evility-2104)",
+   "stats": "HP 40 · SP 10 · ATK 16 · DEF 16 · INT 8 · RES 12 · HIT 16 · SPD 10",
+   "aptitudes": "HP 120% · SP 80% · ATK 110% · DEF 110% · INT 70% · RES 90% · HIT 110% · SPD 80%",
+   "weapons": "Physical monster weapon 15 · Magic monster weapon 15 · Armour 12",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 7",
+   "resist": "Fire 25% · Wind -50% · Ice 50% · Star 0%",
+   "obtained": "[Recruit the Mushroom King on 4-6](step:009-episode-5-mushroom-king)",
+   "variants": {
+    "mod:overlord-v3": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-300",
+   "name": "Dragon Overlord (Drumdawn)",
+   "firstSeen": "013-episode-7",
+   "kind": "Monster",
+   "unique": "[Double Attack](db:evilities/evility-2205)",
+   "stats": "HP 40 · SP 6 · ATK 25 · DEF 25 · INT 25 · RES 25 · HIT 6 · SPD 6",
+   "aptitudes": "HP 120% · SP 60% · ATK 120% · DEF 120% · INT 120% · RES 120% · HIT 60% · SPD 60%",
+   "weapons": "Physical monster weapon 20 · Magic monster weapon 15 · Armour 13",
+   "movement": "Move 3 · Jump 30 · Counter 2 · Throw 7",
+   "resist": "All 0%",
+   "obtained": "[Clear The Dragon Overlord (6-6)](step:013-episode-7-drumdawn)",
+   "variants": {
+    "mod:overlord-v3": {
+     "unique": "None",
+     "resist": "Fire 50% · Wind 0% · Ice 50% · Star 0%"
+    }
+   }
+  },
+  {
+   "id": "char-310",
+   "name": "Prideful King",
+   "firstSeen": "021-episode-13",
+   "kind": "Monster",
+   "unique": "[Rage Charge](db:evilities/evility-2170)",
+   "stats": "HP 50 · SP 10 · ATK 16 · DEF 16 · INT 10 · RES 14 · HIT 10 · SPD 8",
+   "aptitudes": "HP 130% · SP 70% · ATK 110% · DEF 110% · INT 70% · RES 100% · HIT 100% · SPD 70%",
+   "weapons": "Physical monster weapon 15 · Magic monster weapon 10 · Armour 13",
+   "movement": "Move 4 · Jump 20 · Counter 4 · Throw 6",
+   "resist": "Fire 0% · Wind 0% · Ice 50% · Star 0%",
+   "obtained": "[Recruit the Prideful King](step:021-episode-13-brave)",
+   "variants": {
+    "mod:overlord-v3": {
+     "unique": "[Heart of a Leader](db:evilities/evility-51)",
+     "stats": "HP 50 · SP 10 · ATK 20 · DEF 20 · INT 10 · RES 14 · HIT 10 · SPD 8",
+     "aptitudes": "HP 130% · SP 70% · ATK 130% · DEF 130% · INT 70% · RES 100% · HIT 100% · SPD 70%"
+    }
+   }
+  },
+  {
+   "id": "char-430",
+   "name": "Prinny Overlord",
+   "when": "mod:overlord-v3",
+   "firstSeen": "045-carnage-dimension",
+   "kind": "Monster",
+   "unique": "[Mana Scarcity](db:evilities/evility-4052)",
+   "stats": "HP 40 · SP 30 · ATK 30 · DEF 30 · INT 10 · RES 30 · HIT 20 · SPD 20",
+   "aptitudes": "HP 120% · SP 120% · ATK 120% · DEF 120% · INT 100% · RES 120% · HIT 120% · SPD 120%",
+   "weapons": "Physical monster weapon 30 · Magic monster weapon 30 · Armour 10",
+   "movement": "Move 6 · Jump 40 · Counter 1 · Throw 7",
+   "resist": "Fire -25% · Wind 0% · Ice 25% · Star 0%",
+   "obtained": "[Recruit Overlord Edition's Prinny Overlord](step:045-carnage-dimension-prinny-recruit)"
+  },
+  {
+   "id": "char-510",
+   "name": "Laharl",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[Overlord's Dignity](db:evilities/evility-6001)",
+   "stats": "HP 32 · SP 12 · ATK 20 · DEF 18 · INT 15 · RES 13 · HIT 14 · SPD 16",
+   "aptitudes": "HP 120% · SP 100% · ATK 120% · DEF 100% · INT 100% · RES 100% · HIT 100% · SPD 110%",
+   "weapons": "Fist 20 · Sword 20 · Spear 15 · Bow 15 · Gun 10 · Axe 20 · Staff 15 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 50% · Wind 0% · Ice -25% · Star 0%",
+   "obtained": "[Clear The Legend Begins](step:003-dlc-scenarios-1-legend-begins)"
+  },
+  {
+   "id": "char-520",
+   "name": "Etna",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[Sadistic](db:evilities/evility-6005)",
+   "stats": "HP 29 · SP 14 · ATK 18 · DEF 20 · INT 18 · RES 16 · HIT 17 · SPD 16",
+   "aptitudes": "HP 110% · SP 100% · ATK 110% · DEF 120% · INT 100% · RES 100% · HIT 110% · SPD 100%",
+   "weapons": "Fist 10 · Sword 10 · Spear 20 · Bow 10 · Gun 20 · Axe 20 · Staff 15 · Armour 10",
+   "movement": "Move 4 · Jump 25 · Counter 2 · Throw 4",
+   "resist": "Fire -25% · Wind 50% · Ice 0% · Star 0%",
+   "obtained": "[Clear The Legend Begins](step:003-dlc-scenarios-1-legend-begins)"
+  },
+  {
+   "id": "char-530",
+   "name": "Flonne",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[Love Field](db:evilities/evility-6009)",
+   "stats": "HP 26 · SP 17 · ATK 15 · DEF 15 · INT 17 · RES 20 · HIT 19 · SPD 14",
+   "aptitudes": "HP 100% · SP 120% · ATK 100% · DEF 100% · INT 120% · RES 130% · HIT 120% · SPD 90%",
+   "weapons": "Fist 10 · Sword 10 · Spear 10 · Bow 20 · Gun 15 · Axe 5 · Staff 25 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 4",
+   "resist": "Fire 50% · Wind 50% · Ice 50% · Star 0%",
+   "obtained": "[Clear The Legend Begins](step:003-dlc-scenarios-1-legend-begins)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Love Protection](db:evilities/evility-6011)"
+    }
+   }
+  },
+  {
+   "id": "char-540",
+   "name": "Sicily",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[Li'l Sis Aura](db:evilities/evility-6013)",
+   "stats": "HP 27 · SP 14 · ATK 14 · DEF 19 · INT 20 · RES 14 · HIT 16 · SPD 12",
+   "aptitudes": "HP 110% · SP 100% · ATK 100% · DEF 110% · INT 120% · RES 110% · HIT 100% · SPD 100%",
+   "weapons": "Fist 5 · Sword 5 · Spear 15 · Bow 15 · Gun 10 · Axe 10 · Staff 25 · Armour 10",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 3",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 25%",
+   "obtained": "[Clear The Legend Begins](step:003-dlc-scenarios-1-legend-begins)"
+  },
+  {
+   "id": "char-550",
+   "name": "Female Laharl",
+   "kind": "Humanoid",
+   "unique": "[Overlord's Dignity](db:evilities/evility-6017)",
+   "stats": "HP 32 · SP 12 · ATK 20 · DEF 18 · INT 15 · RES 13 · HIT 14 · SPD 16",
+   "aptitudes": "HP 120% · SP 100% · ATK 120% · DEF 100% · INT 100% · RES 100% · HIT 100% · SPD 110%",
+   "weapons": "Fist 20 · Sword 20 · Spear 15 · Bow 15 · Gun 10 · Axe 20 · Staff 15 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 50% · Wind 0% · Ice -25% · Star 0%",
+   "obtained": "[Claim the guest units, HL and scenarios at the Special Content Shop](step:001-episode-1-dlc-units)"
+  },
+  {
+   "id": "char-560",
+   "name": "Pleinair",
+   "firstSeen": "014-episode-8",
+   "kind": "Humanoid",
+   "unique": "[Idol Assist](db:evilities/evility-6021)",
+   "stats": "HP 21 · SP 20 · ATK 11 · DEF 10 · INT 16 · RES 10 · HIT 30 · SPD 35",
+   "aptitudes": "HP 100% · SP 100% · ATK 90% · DEF 80% · INT 100% · RES 100% · HIT 140% · SPD 150%",
+   "weapons": "Fist 10 · Sword 5 · Spear 10 · Bow 15 · Gun 25 · Axe 10 · Staff 20 · Armour 10",
+   "movement": "Move 6 · Jump 30 · Counter 1 · Throw 4",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 25%",
+   "obtained": "[Pass Pleinair's three bills](step:014-episode-8-pleinair)"
+  },
+  {
+   "id": "char-570",
+   "name": "Valvatorez",
+   "firstSeen": "010-dlc-scenarios-3",
+   "kind": "Humanoid",
+   "unique": "[Absorption](db:evilities/evility-6032)",
+   "stats": "HP 31 · SP 14 · ATK 20 · DEF 18 · INT 18 · RES 17 · HIT 17 · SPD 14",
+   "aptitudes": "HP 110% · SP 110% · ATK 130% · DEF 110% · INT 100% · RES 110% · HIT 120% · SPD 90%",
+   "weapons": "Fist 10 · Sword 20 · Spear 20 · Bow 10 · Gun 10 · Axe 15 · Staff 5 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire -25% · Wind 0% · Ice 50% · Star 0%",
+   "obtained": "[Clear The Prinny Coach](step:010-dlc-scenarios-3-prinny-coach)"
+  },
+  {
+   "id": "char-580",
+   "name": "Fenrich",
+   "firstSeen": "010-dlc-scenarios-3",
+   "kind": "Humanoid",
+   "unique": "[Tyrant's Slave](db:evilities/evility-6036)",
+   "stats": "HP 38 · SP 10 · ATK 19 · DEF 16 · INT 10 · RES 12 · HIT 16 · SPD 22",
+   "aptitudes": "HP 130% · SP 90% · ATK 120% · DEF 100% · INT 90% · RES 90% · HIT 100% · SPD 130%",
+   "weapons": "Fist 25 · Sword 10 · Spear 10 · Bow 10 · Gun 10 · Axe 20 · Staff 5 · Armour 10",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 5",
+   "resist": "Fire 0% · Wind 50% · Ice -25% · Star 0%",
+   "obtained": "[Clear The Prinny Coach](step:010-dlc-scenarios-3-prinny-coach)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-590",
+   "name": "Artina",
+   "firstSeen": "010-dlc-scenarios-3",
+   "kind": "Humanoid",
+   "unique": "[Angel Glitter](db:evilities/evility-6040)",
+   "stats": "HP 25 · SP 20 · ATK 15 · DEF 13 · INT 18 · RES 23 · HIT 17 · SPD 16",
+   "aptitudes": "HP 90% · SP 120% · ATK 100% · DEF 90% · INT 120% · RES 130% · HIT 120% · SPD 115%",
+   "weapons": "Fist 5 · Sword 10 · Spear 15 · Bow 20 · Gun 20 · Axe 5 · Staff 20 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 25%",
+   "obtained": "[Clear The Prinny Coach](step:010-dlc-scenarios-3-prinny-coach)"
+  },
+  {
+   "id": "char-600",
+   "name": "Fuka",
+   "firstSeen": "010-dlc-scenarios-3",
+   "kind": "Humanoid",
+   "unique": "[Dream Girl](db:evilities/evility-6044)",
+   "stats": "HP 28 · SP 10 · ATK 25 · DEF 14 · INT 4 · RES 12 · HIT 12 · SPD 15",
+   "aptitudes": "HP 120% · SP 90% · ATK 145% · DEF 110% · INT 65% · RES 90% · HIT 100% · SPD 90%",
+   "weapons": "Fist 15 · Sword 20 · Spear 10 · Bow 10 · Gun 5 · Axe 25 · Staff 5 · Armour 10",
+   "movement": "Move 5 · Jump 30 · Counter 3 · Throw 5",
+   "resist": "Fire 50% · Wind 25% · Ice -50% · Star 0%",
+   "obtained": "[Clear I, Girl Theater](step:010-dlc-scenarios-3-girl-theater)"
+  },
+  {
+   "id": "char-610",
+   "name": "Desco",
+   "firstSeen": "010-dlc-scenarios-3",
+   "kind": "Monster",
+   "unique": "[Final Boss Setting](db:evilities/evility-6048)",
+   "stats": "HP 35 · SP 14 · ATK 19 · DEF 16 · INT 10 · RES 12 · HIT 14 · SPD 14",
+   "aptitudes": "HP 130% · SP 100% · ATK 120% · DEF 100% · INT 100% · RES 120% · HIT 130% · SPD 120%",
+   "weapons": "Physical monster weapon 25 · Magic monster weapon 10 · Armour 10",
+   "movement": "Move 3 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 25% · Wind -50% · Ice 25% · Star 0%",
+   "obtained": "[Clear I, Girl Theater](step:010-dlc-scenarios-3-girl-theater)"
+  },
+  {
+   "id": "char-620",
+   "name": "Emizel",
+   "firstSeen": "010-dlc-scenarios-3",
+   "kind": "Humanoid",
+   "unique": "[Death Spell](db:evilities/evility-6052)",
+   "stats": "HP 23 · SP 20 · ATK 14 · DEF 10 · INT 21 · RES 14 · HIT 14 · SPD 16",
+   "aptitudes": "HP 100% · SP 120% · ATK 100% · DEF 80% · INT 130% · RES 120% · HIT 110% · SPD 100%",
+   "weapons": "Fist 5 · Sword 15 · Spear 10 · Bow 20 · Gun 5 · Axe 5 · Staff 25 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 1 · Throw 3",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 25%",
+   "obtained": "[Clear I, Girl Theater](step:010-dlc-scenarios-3-girl-theater)"
+  },
+  {
+   "id": "char-630",
+   "name": "Nisa",
+   "kind": "Humanoid",
+   "unique": "[Nippon Ichi](db:evilities/evility-6056)",
+   "stats": "HP 36 · SP 20 · ATK 26 · DEF 13 · INT 14 · RES 18 · HIT 17 · SPD 20",
+   "aptitudes": "HP 120% · SP 100% · ATK 130% · DEF 100% · INT 100% · RES 100% · HIT 120% · SPD 120%",
+   "weapons": "Fist 20 · Sword 25 · Spear 10 · Bow 10 · Gun 25 · Axe 15 · Staff 5 · Armour 10",
+   "movement": "Move 6 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 50% · Wind -25% · Ice -25% · Star 0%",
+   "obtained": "[Claim the guest units, HL and scenarios at the Special Content Shop](step:001-episode-1-dlc-units)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-640",
+   "name": "Mao",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[Live Experiment](db:evilities/evility-6066)",
+   "stats": "HP 29 · SP 16 · ATK 18 · DEF 12 · INT 18 · RES 10 · HIT 12 · SPD 10",
+   "aptitudes": "HP 110% · SP 120% · ATK 130% · DEF 100% · INT 130% · RES 100% · HIT 100% · SPD 100%",
+   "weapons": "Fist 10 · Sword 25 · Spear 15 · Bow 10 · Gun 15 · Axe 10 · Staff 15 · Armour 10",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 5",
+   "resist": "Fire -25% · Wind 0% · Ice 50% · Star 25%",
+   "obtained": "[Clear The Field Trip](step:003-dlc-scenarios-1-field-trip)"
+  },
+  {
+   "id": "char-650",
+   "name": "Raspberyl",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Monster",
+   "unique": "[Hello Throw](db:evilities/evility-6070)",
+   "stats": "HP 23 · SP 16 · ATK 12 · DEF 10 · INT 20 · RES 18 · HIT 12 · SPD 12",
+   "aptitudes": "HP 90% · SP 120% · ATK 90% · DEF 100% · INT 130% · RES 120% · HIT 100% · SPD 100%",
+   "weapons": "Physical monster weapon 10 · Magic monster weapon 25 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 4",
+   "resist": "Fire 50% · Wind 25% · Ice 0% · Star 0%",
+   "obtained": "[Clear The Field Trip](step:003-dlc-scenarios-1-field-trip)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-660",
+   "name": "Salvatore",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[G Master](db:evilities/evility-6074)",
+   "stats": "HP 35 · SP 12 · ATK 18 · DEF 14 · INT 14 · RES 16 · HIT 20 · SPD 16",
+   "aptitudes": "HP 120% · SP 100% · ATK 120% · DEF 110% · INT 110% · RES 120% · HIT 130% · SPD 120%",
+   "weapons": "Fist 10 · Sword 20 · Spear 15 · Bow 15 · Gun 25 · Axe 20 · Staff 5 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 3 · Throw 5",
+   "resist": "Fire 25% · Wind 0% · Ice 50% · Star 0%",
+   "obtained": "[Clear The Field Trip](step:003-dlc-scenarios-1-field-trip)"
+  },
+  {
+   "id": "char-670",
+   "name": "Almaz",
+   "firstSeen": "006-dlc-scenarios-2",
+   "kind": "Humanoid",
+   "unique": "[Hero's Proof](db:evilities/evility-6078)",
+   "stats": "HP 30 · SP 10 · ATK 16 · DEF 16 · INT 8 · RES 8 · HIT 12 · SPD 16",
+   "aptitudes": "HP 125% · SP 100% · ATK 125% · DEF 125% · INT 80% · RES 90% · HIT 125% · SPD 100%",
+   "weapons": "Fist 10 · Sword 25 · Spear 20 · Bow 15 · Gun 20 · Axe 10 · Staff 5 · Armour 15",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 5",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
+   "obtained": "[Clear Lover's Quarrel](step:006-dlc-scenarios-2-lovers-quarrel)"
+  },
+  {
+   "id": "char-680",
+   "name": "Sapphire",
+   "firstSeen": "006-dlc-scenarios-2",
+   "kind": "Humanoid",
+   "unique": "[Robust](db:evilities/evility-6082)",
+   "stats": "HP 24 · SP 14 · ATK 14 · DEF 12 · INT 12 · RES 16 · HIT 18 · SPD 14",
+   "aptitudes": "HP 110% · SP 110% · ATK 120% · DEF 100% · INT 100% · RES 100% · HIT 130% · SPD 120%",
+   "weapons": "Fist 10 · Sword 10 · Spear 10 · Bow 20 · Gun 25 · Axe 20 · Staff 20 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 4",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
+   "obtained": "[Clear Lover's Quarrel](step:006-dlc-scenarios-2-lovers-quarrel)"
+  },
+  {
+   "id": "char-690",
+   "name": "Metallia",
+   "kind": "Monster",
+   "unique": "[Swamp Witch](db:evilities/evility-6086)",
+   "stats": "HP 19 · SP 32 · ATK 13 · DEF 12 · INT 35 · RES 28 · HIT 18 · SPD 17",
+   "aptitudes": "HP 75% · SP 135% · ATK 90% · DEF 80% · INT 150% · RES 140% · HIT 100% · SPD 100%",
+   "weapons": "Physical monster weapon 15 · Magic monster weapon 25 · Armour 8",
+   "movement": "Move 5 · Jump 25 · Counter 1 · Throw 4",
+   "resist": "Fire 75% · Wind 75% · Ice 75% · Star 75%",
+   "obtained": "[Claim the guest units, HL and scenarios at the Special Content Shop](step:001-episode-1-dlc-units)"
+  },
+  {
+   "id": "char-700",
+   "name": "Adell",
+   "firstSeen": "006-dlc-scenarios-2",
+   "kind": "Humanoid",
+   "unique": "[Indomitable Fist](db:evilities/evility-6096)",
+   "stats": "HP 40 · SP 8 · ATK 22 · DEF 14 · INT 8 · RES 12 · HIT 14 · SPD 22",
+   "aptitudes": "HP 130% · SP 90% · ATK 130% · DEF 110% · INT 90% · RES 100% · HIT 110% · SPD 130%",
+   "weapons": "Fist 25 · Sword 20 · Spear 15 · Bow 15 · Gun 8 · Axe 12 · Staff 5 · Armour 10",
+   "movement": "Move 5 · Jump 25 · Counter 3 · Throw 5",
+   "resist": "Fire 75% · Wind 0% · Ice -25% · Star 0%",
+   "obtained": "[Clear C. Tournament](step:006-dlc-scenarios-2-c-tournament)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Head-to-Head](db:evilities/evility-1142)"
+    }
+   }
+  },
+  {
+   "id": "char-710",
+   "name": "Rozalin",
+   "firstSeen": "006-dlc-scenarios-2",
+   "kind": "Humanoid",
+   "unique": "[Queen Glitter](db:evilities/evility-6100)",
+   "stats": "HP 28 · SP 20 · ATK 14 · DEF 10 · INT 18 · RES 14 · HIT 18 · SPD 17",
+   "aptitudes": "HP 100% · SP 130% · ATK 100% · DEF 100% · INT 120% · RES 130% · HIT 130% · SPD 100%",
+   "weapons": "Fist 5 · Sword 10 · Spear 10 · Bow 15 · Gun 20 · Axe 5 · Staff 20 · Armour 10",
+   "movement": "Move 4 · Jump 15 · Counter 1 · Throw 5",
+   "resist": "Fire 25% · Wind 25% · Ice 50% · Star 0%",
+   "obtained": "[Clear C. Tournament](step:006-dlc-scenarios-2-c-tournament)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Destructive Power](db:evilities/evility-11)"
+    }
+   }
+  },
+  {
+   "id": "char-720",
+   "name": "Axel",
+   "firstSeen": "006-dlc-scenarios-2",
+   "kind": "Humanoid",
+   "unique": "[Obvious Tendency](db:evilities/evility-6104)",
+   "stats": "HP 31 · SP 14 · ATK 18 · DEF 14 · INT 14 · RES 16 · HIT 16 · SPD 20",
+   "aptitudes": "HP 120% · SP 110% · ATK 120% · DEF 110% · INT 110% · RES 120% · HIT 110% · SPD 130%",
+   "weapons": "Fist 25 · Sword 25 · Spear 10 · Bow 10 · Gun 10 · Axe 10 · Staff 5 · Armour 10",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 3",
+   "resist": "Fire -25% · Wind 25% · Ice 25% · Star 0%",
+   "obtained": "[Clear C. Tournament](step:006-dlc-scenarios-2-c-tournament)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-730",
+   "name": "Zetta",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[Badass Overlord](db:evilities/evility-6108)",
+   "stats": "HP 32 · SP 20 · ATK 30 · DEF 24 · INT 30 · RES 24 · HIT 26 · SPD 20",
+   "aptitudes": "HP 120% · SP 100% · ATK 130% · DEF 110% · INT 130% · RES 110% · HIT 110% · SPD 90%",
+   "weapons": "Fist 15 · Sword 20 · Spear 15 · Bow 15 · Gun 10 · Axe 15 · Staff 10 · Armour 10",
+   "movement": "Move 4 · Jump 25 · Counter 2 · Throw 4",
+   "resist": "Fire 50% · Wind 50% · Ice 50% · Star 50%",
+   "obtained": "[Clear Time Traveling](step:003-dlc-scenarios-1-time-traveling)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-740",
+   "name": "Pram",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[Punishing Prophecy](db:evilities/evility-6112)",
+   "stats": "HP 21 · SP 25 · ATK 17 · DEF 12 · INT 30 · RES 25 · HIT 26 · SPD 19",
+   "aptitudes": "HP 90% · SP 150% · ATK 100% · DEF 80% · INT 150% · RES 110% · HIT 110% · SPD 110%",
+   "weapons": "Fist 5 · Sword 5 · Spear 5 · Bow 10 · Gun 10 · Axe 10 · Staff 25 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 0 · Throw 3",
+   "resist": "Fire 25% · Wind 50% · Ice 99% · Star 50%",
+   "obtained": "[Clear Time Traveling](step:003-dlc-scenarios-1-time-traveling)"
+  },
+  {
+   "id": "char-750",
+   "name": "Petta",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Humanoid",
+   "unique": "[Badass Daughter](db:evilities/evility-6116)",
+   "stats": "HP 16 · SP 20 · ATK 12 · DEF 12 · INT 20 · RES 20 · HIT 23 · SPD 18",
+   "aptitudes": "HP 100% · SP 130% · ATK 100% · DEF 100% · INT 110% · RES 120% · HIT 130% · SPD 120%",
+   "weapons": "Fist 5 · Sword 5 · Spear 5 · Bow 20 · Gun 20 · Axe 5 · Staff 20 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 1 · Throw 3",
+   "resist": "Fire 50% · Wind -25% · Ice 25% · Star 75%",
+   "obtained": "[Clear Time Traveling](step:003-dlc-scenarios-1-time-traveling)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "char-760",
+   "name": "Priere",
+   "firstSeen": "003-dlc-scenarios-1",
+   "kind": "Monster",
+   "unique": "[Bundle Attack](db:evilities/evility-6120)",
+   "stats": "HP 35 · SP 16 · ATK 25 · DEF 16 · INT 13 · RES 18 · HIT 19 · SPD 18",
+   "aptitudes": "HP 130% · SP 100% · ATK 130% · DEF 110% · INT 100% · RES 110% · HIT 120% · SPD 120%",
+   "weapons": "Physical monster weapon 25 · Magic monster weapon 25 · Armour 10",
+   "movement": "Move 5 · Jump 25 · Counter 5 · Throw 6",
+   "resist": "Fire 0% · Wind 25% · Ice 0% · Star 0%",
+   "obtained": "[Clear The Crazy Overlord](step:003-dlc-scenarios-1-crazy-overlord)"
+  },
+  {
+   "id": "char-770",
+   "name": "Baal",
+   "when": "mod:overlord-v3",
+   "firstSeen": "065-baal",
+   "kind": "Monster",
+   "unique": "[Ultimate Revenge](db:evilities/evility-6128)",
+   "stats": "HP 50 · SP 50 · ATK 50 · DEF 50 · INT 50 · RES 50 · HIT 50 · SPD 50",
+   "aptitudes": "HP 255% · SP 255% · ATK 255% · DEF 255% · INT 255% · RES 255% · HIT 255% · SPD 255%",
+   "weapons": "Physical monster weapon 25 · Magic monster weapon 25 · Armour 25",
+   "movement": "Move 5 · Jump 30 · Counter 2 · Throw 3",
+   "resist": "Fire 50% · Wind 50% · Ice 50% · Star 50%",
+   "obtained": "[Recruit Baal and the four Baal Bits](step:065-baal-recruit)"
+  },
+  {
+   "id": "char-780",
+   "name": "Pure Flonne",
+   "when": "mod:classic-enhanced",
+   "kind": "Humanoid",
+   "unique": "[Love Protection](db:evilities/evility-6011)",
+   "stats": "HP 26 · SP 17 · ATK 15 · DEF 15 · INT 17 · RES 20 · HIT 19 · SPD 14",
+   "aptitudes": "HP 100% · SP 120% · ATK 100% · DEF 100% · INT 120% · RES 130% · HIT 120% · SPD 90%",
+   "weapons": "Fist 10 · Sword 10 · Spear 10 · Bow 20 · Gun 15 · Axe 5 · Staff 25 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 4",
+   "resist": "Fire 50% · Wind 50% · Ice 50% · Star 0%",
+   "obtained": "[Recruit the six CD5E shop characters](step:001-episode-1-cd5e-shop)"
+  },
+  {
+   "id": "char-790",
+   "name": "Tyrant Valvatorez",
+   "when": "mod:classic-enhanced",
+   "kind": "Humanoid",
+   "unique": "[Absorption](db:evilities/evility-6032)",
+   "stats": "HP 31 · SP 14 · ATK 20 · DEF 18 · INT 18 · RES 17 · HIT 17 · SPD 14",
+   "aptitudes": "HP 110% · SP 110% · ATK 130% · DEF 110% · INT 100% · RES 110% · HIT 120% · SPD 90%",
+   "weapons": "Fist 10 · Sword 20 · Spear 20 · Bow 10 · Gun 10 · Axe 15 · Staff 5 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire -25% · Wind 0% · Ice 50% · Star 0%",
+   "obtained": "[Recruit the six CD5E shop characters](step:001-episode-1-cd5e-shop)"
+  },
+  {
+   "id": "char-810",
+   "name": "Rozalin (CD5E shop version)",
+   "when": "mod:classic-enhanced",
+   "kind": "Humanoid",
+   "unique": "[Destructive Power](db:evilities/evility-11)",
+   "stats": "HP 28 · SP 20 · ATK 14 · DEF 10 · INT 18 · RES 14 · HIT 18 · SPD 17",
+   "aptitudes": "HP 100% · SP 130% · ATK 100% · DEF 100% · INT 120% · RES 130% · HIT 130% · SPD 100%",
+   "weapons": "Fist 5 · Sword 10 · Spear 10 · Bow 15 · Gun 20 · Axe 5 · Staff 20 · Armour 10",
+   "movement": "Move 4 · Jump 15 · Counter 1 · Throw 5",
+   "resist": "Fire 25% · Wind 25% · Ice 50% · Star 0%",
+   "obtained": "[Recruit the six CD5E shop characters](step:001-episode-1-cd5e-shop)"
+  },
+  {
+   "id": "char-820",
+   "name": "Baal Bit (Fire)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "065-baal",
+   "kind": "Monster",
+   "unique": "[Flame Destroyer](db:evilities/evility-6129)",
+   "stats": "HP 35 · SP 50 · ATK 45 · DEF 35 · INT 35 · RES 35 · HIT 45 · SPD 35",
+   "aptitudes": "HP 200% · SP 200% · ATK 100% · DEF 200% · INT 200% · RES 200% · HIT 200% · SPD 200%",
+   "weapons": "Physical monster weapon 25 · Magic monster weapon 25 · Armour 25",
+   "movement": "Move 5 · Jump 30 · Counter 2 · Throw 5",
+   "resist": "Fire 99% · Wind 0% · Ice -25% · Star 0%",
+   "obtained": "[Recruit Baal and the four Baal Bits](step:065-baal-recruit)"
+  },
+  {
+   "id": "char-830",
+   "name": "Baal Bit (Ice)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "065-baal",
+   "kind": "Monster",
+   "unique": "[Water Destroyer](db:evilities/evility-6130)",
+   "stats": "HP 35 · SP 55 · ATK 35 · DEF 35 · INT 35 · RES 45 · HIT 35 · SPD 35",
+   "aptitudes": "HP 200% · SP 200% · ATK 100% · DEF 200% · INT 200% · RES 200% · HIT 200% · SPD 200%",
+   "weapons": "Physical monster weapon 25 · Magic monster weapon 25 · Armour 25",
+   "movement": "Move 5 · Jump 30 · Counter 2 · Throw 5",
+   "resist": "Fire 0% · Wind -25% · Ice 99% · Star 0%",
+   "obtained": "[Recruit Baal and the four Baal Bits](step:065-baal-recruit)"
+  },
+  {
+   "id": "char-840",
+   "name": "Baal Bit (Wind)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "065-baal",
+   "kind": "Monster",
+   "unique": "[Wind Destroyer](db:evilities/evility-6131)",
+   "stats": "HP 35 · SP 50 · ATK 35 · DEF 45 · INT 35 · RES 35 · HIT 35 · SPD 45",
+   "aptitudes": "HP 200% · SP 200% · ATK 100% · DEF 200% · INT 200% · RES 200% · HIT 200% · SPD 200%",
+   "weapons": "Physical monster weapon 25 · Magic monster weapon 25 · Armour 25",
+   "movement": "Move 5 · Jump 30 · Counter 2 · Throw 5",
+   "resist": "Fire -25% · Wind 99% · Ice 0% · Star 0%",
+   "obtained": "[Recruit Baal and the four Baal Bits](step:065-baal-recruit)"
+  },
+  {
+   "id": "char-850",
+   "name": "Baal Bit (Star)",
+   "when": "mod:overlord-v3",
+   "firstSeen": "065-baal",
+   "kind": "Monster",
+   "unique": "[Star Destroyer](db:evilities/evility-6132)",
+   "stats": "HP 45 · SP 50 · ATK 35 · DEF 35 · INT 45 · RES 35 · HIT 35 · SPD 35",
+   "aptitudes": "HP 200% · SP 200% · ATK 100% · DEF 200% · INT 200% · RES 200% · HIT 200% · SPD 200%",
+   "weapons": "Physical monster weapon 25 · Magic monster weapon 25 · Armour 25",
+   "movement": "Move 5 · Jump 30 · Counter 2 · Throw 5",
+   "resist": "Fire -10% · Wind -10% · Ice -10% · Star 99%",
+   "obtained": "[Recruit Baal and the four Baal Bits](step:065-baal-recruit)"
+  },
+  {
+   "id": "char-2610",
+   "name": "Proto Darkdeath",
+   "when": "mod:overlord-v3",
+   "firstSeen": "092-item-mastery-2",
+   "kind": "Monster",
+   "unique": "[Like a Boss](db:evilities/evility-5003)",
+   "stats": "HP 50 · SP 50 · ATK 25 · DEF 25 · INT 10 · RES 25 · HIT 20 · SPD 10",
+   "aptitudes": "HP 120% · SP 120% · ATK 120% · DEF 120% · INT 70% · RES 120% · HIT 100% · SPD 70%",
+   "weapons": "Physical monster weapon 30 · Magic monster weapon 30 · Armour 10",
+   "movement": "Move 5 · Jump 30 · Counter 5 · Throw 7",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
+   "obtained": "[Recruit Proto Darkdeath](step:092-item-mastery-2-recruit)"
+  },
+  {
+   "id": "char-3028",
+   "name": "Pricurry",
+   "when": "mod:classic-enhanced",
+   "kind": "Monster",
+   "unique": "[Explosive Body](db:evilities/evility-2010)",
+   "stats": "HP 24 · SP 12 · ATK 15 · DEF 15 · INT 15 · RES 15 · HIT 25 · SPD 30",
+   "aptitudes": "HP 100% · SP 100% · ATK 100% · DEF 100% · INT 100% · RES 100% · HIT 105% · SPD 105%",
+   "weapons": "Physical monster weapon 30 · Magic monster weapon 30 · Armour 10",
+   "movement": "Move 5 · Jump 30 · Counter 2 · Throw 5",
+   "resist": "Fire 0% · Wind -50% · Ice 0% · Star 0%",
+   "obtained": "[Recruit the six CD5E shop characters](step:001-episode-1-cd5e-shop)"
+  },
+  {
+   "id": "char-20300",
+   "name": "Stella",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "kind": "Humanoid",
+   "unique": "[Presidential Air](db:evilities/evility-20300)",
+   "stats": "HP 26 · SP 20 · ATK 22 · DEF 14 · INT 22 · RES 16 · HIT 16 · SPD 18",
+   "aptitudes": "HP 100% · SP 120% · ATK 120% · DEF 100% · INT 100% · RES 110% · HIT 100% · SPD 100%",
+   "weapons": "Fist 10 · Sword 25 · Spear 20 · Bow 15 · Gun 10 · Axe 10 · Staff 15 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 50% · Wind 0% · Ice 0% · Star 25%",
+   "obtained": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  },
+  {
+   "id": "char-20310",
+   "name": "Rutile",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "kind": "Humanoid",
+   "unique": "[Ring of Friends](db:evilities/evility-20310)",
+   "stats": "HP 28 · SP 16 · ATK 22 · DEF 16 · INT 14 · RES 22 · HIT 20 · SPD 25",
+   "aptitudes": "HP 110% · SP 120% · ATK 120% · DEF 100% · INT 80% · RES 110% · HIT 110% · SPD 120%",
+   "weapons": "Fist 20 · Sword 15 · Spear 15 · Bow 15 · Gun 20 · Axe 20 · Staff 15 · Armour 10",
+   "movement": "Move 5 · Jump 25 · Counter 3 · Throw 6",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
+   "obtained": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  }
+ ]
+}

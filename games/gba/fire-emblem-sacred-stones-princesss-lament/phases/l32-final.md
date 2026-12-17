@@ -54,6 +54,8 @@ Done when: both chests are open.
 
 ::::step{#l32-final-29-clear at="Turns 1–15, up through the halls to the top" kind=boss priority=required est=40m}
 ### Lyon
+Enemy data: [Ch 29 part 1 card](db:chapters/chapter-15).
+
 
 :::threats
 - **Middle halls:** **Wights** (lances, swords, a **Light Brand**), two **Draco Zombies** with **Wretched Air** (it ignores Defence; they attack anything within reach), and two Wight archers. Several charge from turn 1.
@@ -89,6 +91,8 @@ Done when: everyone is healed and holding their effective weapon.
 
 ::::step{#l32-final-29-part-2-clear at="Turns 1–10, the top of the hall" kind=boss priority=required est=20m}
 ### Three bodies of the Demon King
+Enemy data: [Ch 29 part 2 card](db:chapters/chapter-16).
+
 
 :::threats
 - The **Demon King** stands at the top middle (about 120 HP, Defence 29, Resistance 29). **Ravager** hits adjacent units for about **44 minus Defence**.

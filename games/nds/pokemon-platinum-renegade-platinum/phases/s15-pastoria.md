@@ -15,6 +15,8 @@ Wake's team sets up fast: bring Grass or Electric.
 ### Defeat Barry in Pastoria
 **Prep:** heal at the Pokémon Center first. Barry stops you near the Gym and battles you. His Pokémon are at levels 41 and 42.
 
+[Team card](db:teams/team-475) with every move and held item.
+
 :::threats
 - **Staraptor**, level 41: **Double-Edge** and **Close Combat** boosted by Reckless and a Muscle Band, plus **Aerial Ace** and **Roost**.
 - **Heracross**, level 41: **Megahorn**, **Brick Break**, **Night Slash** and **Bullet Seed**.
@@ -38,7 +40,7 @@ Done when: Barry is beaten.
 ### Hear the old lady's story and take Lapras
 1. Make sure your party has a free slot.
 2. In the house in the north of town, an old lady asks if you'll listen to her story. Say **Yes**.
-3. At the end, she asks you to take her **Lapras** (level 35) so it can cross the seas again. Say **Yes**.
+3. At the end, she asks you to take her **[Lapras](db:pokemon/species-131)** (level 35) so it can cross the seas again. Say **Yes**.
 4. Around town, search for a hidden **Zinc**. A man in the middle house gives you the **Macho Brace**.
 5. The **Move Tutor** in the east house teaches any move a Pokémon learns by levelling up, for free.
 
@@ -64,10 +66,10 @@ Done when: you have TM17.
 ### Optional: catch the Great Marsh Pokémon
 Times of day don't matter here. The marsh's areas come in pairs, numbered from the entrance.
 
-1. **Areas 1 and 2**: **Quagsire**, **Tropius** (about 1 in 5 each), **Carnivine** (about 1 in 10).
-2. **Areas 3 and 4**: **Parasect** (common), **Toxicroak** and **Kangaskhan** (about 1 in 10 each).
-3. **Areas 5 and 6**: **Skorupi** (common), **Gulpin** (about 1 in 5), **Swalot**, **Breloom** and **Drapion** (about 1 in 10 each).
-4. Fish anywhere with any rod for **Carvanha** (about 1 in 10).
+1. **Areas 1 and 2**: **[Quagsire](db:pokemon/species-195)**, **[Tropius](db:pokemon/species-357)** (about 1 in 5 each), **[Carnivine](db:pokemon/species-455)** (about 1 in 10).
+2. **Areas 3 and 4**: **[Parasect](db:pokemon/species-047)** (common), **[Toxicroak](db:pokemon/species-454)** and **[Kangaskhan](db:pokemon/species-115)** (about 1 in 10 each).
+3. **Areas 5 and 6**: **[Skorupi](db:pokemon/species-451)** (common), **[Gulpin](db:pokemon/species-316)** (about 1 in 5), **[Swalot](db:pokemon/species-317)**, **[Breloom](db:pokemon/species-286)** and **[Drapion](db:pokemon/species-452)** (about 1 in 10 each).
+4. Fish anywhere with any rod for **[Carvanha](db:pokemon/species-318)** (about 1 in 10).
 
 Worth considering for your team:
 - **Breloom**: Grass and Fighting, with **Spore**; strong against Wake.
@@ -108,6 +110,8 @@ Done when: two Pokémon have Electric or Grass moves and your main attackers are
 ::::step{#s15-pastoria-wake at="After the team check" kind=boss priority=required est=20m achievement="marshy-fen,crashing-waves" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Crasher Wake for the Fen Badge
 **Prep:** the Gym floods and drains when you press the coloured switches; the six trainers have Pokémon at level 39. Heal and save before Wake. For **Crashing Waves**, use no items from the Bag during his battle.
+
+[Team card](db:teams/team-316) with every move and held item.
 
 :::threats
 - **Quagsire**, level 43: **Earthquake**, **Aqua Tail**, **Ice Punch** and **Recover**. Water Absorb heals it from Water moves.

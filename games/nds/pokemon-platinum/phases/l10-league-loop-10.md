@@ -31,6 +31,8 @@ Done when: Cynthia is beaten a second time in this phase.
 ### Beat the rival's final team on a weekend
 **Prep:** once the Hall of Fame holds **20 entries** (your first win counts, and so does every rematch win), your rival in the Survival Area uses his strongest team on Saturdays and Sundays. By the end of this phase you have 20 if you did every run so far; otherwise run the League again first. Heal and save before talking to him; it's a single battle with no items between rounds.
 
+Full team, moves and held items: [your rival's team card](db:teams/team-873).
+
 :::threats
 - **Staraptor** 81: Close Combat, Brave Bird, Quick Attack, U-turn.
 - **Roserade** 79: Sludge Bomb, Giga Drain, Shadow Ball, GrassWhistle (sleep).

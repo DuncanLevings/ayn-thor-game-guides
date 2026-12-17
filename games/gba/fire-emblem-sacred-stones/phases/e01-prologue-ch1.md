@@ -68,6 +68,8 @@ Seth starts **wounded**, but axes barely scratch him while he holds a sword. Equ
 
 After the win, the game asks where to save: choose **slot 1**.
 
+Enemy data: [Prologue](db:chapters/chapter-00).
+
 Done when: O'Neill is defeated and the file is saved in slot 1.
 ::::
 
@@ -96,6 +98,8 @@ Give the kills to Eirika, Franz and Gilliam when the forecast shows they'll kill
 7. With Breguet dead, move Eirika onto the gate and choose **Seize**.
 :::
 
+Enemy data: [Chapter 1](db:chapters/chapter-01).
+
 Done when: Eirika has seized the gate with no losses.
 ::::
 
@@ -106,6 +110,8 @@ Done when: Eirika has seized the gate with no losses.
 After the seize, the story adds **Vanessa** (Pegasus Knight) and **Moulder** (Priest, heals with staves) to the army and gives **5,000 gold**. Nothing to do but watch.
 
 Save in **slot 1** when asked.
+
+Unit cards: [Vanessa](db:units/unit-06), [Moulder](db:units/unit-05).
 
 Done when: the save after Chapter 1 is in slot 1 and Chapter 2 is starting.
 :::

@@ -1,0 +1,686 @@
+{
+  "id": "chapters",
+  "entries": [
+    {
+      "id": "ch-0x00",
+      "name": "Prologue: A Girl from the Plains",
+      "firstSeen": "l1-01-prologue-ch1-ch2",
+      "tale": "Lyn's tale",
+      "boss": "**Batta** — Lv 2 Brigand · HP 21 · Str 5 · Skl 1 · Spd 3 · Def 3 · Res 0 · Lck 2 · Con 10 · Mov 5. Carries [Iron Axe](db:items/item-0x1f).",
+      "ln": "2 at the start (Lv 1): Brigand.",
+      "lh": "2 at the start (Lv 1): Brigand."
+    },
+    {
+      "id": "ch-0x01",
+      "name": "Ch. 1: Footsteps of Fate",
+      "firstSeen": "l1-01-prologue-ch1-ch2",
+      "tale": "Lyn's tale",
+      "boss": "**Zugu** — Lv 4 Brigand · HP 23 · Str 6 · Skl 2 · Spd 4 · Def 4 · Res 0 · Lck 1 · Con 11 · Mov 5. Carries [Iron Axe](db:items/item-0x1f).",
+      "ln": "5 at the start (Lv 1–2): 4 Brigand.",
+      "lh": "5 at the start (Lv 1–2): 4 Brigand.",
+      "gets": "Gifts: [Iron Sword](db:items/item-0x01) (an event)"
+    },
+    {
+      "id": "ch-0x02",
+      "name": "Ch. 2: Sword of Spirits",
+      "firstSeen": "l1-01-prologue-ch1-ch2",
+      "tale": "Lyn's tale",
+      "boss": "**Glass** — Lv 3 Mercenary · HP 20 · Str 5 · Skl 4 · Spd 5 · Def 3 · Res 0 · Lck 0 · Con 9 · Mov 5. Carries [Iron Sword](db:items/item-0x01), [Vulnerary](db:items/item-0x6b) (drops Vulnerary).",
+      "ln": "6 at the start (Lv 1–2): 5 Brigand.",
+      "lh": "6 at the start (Lv 1–2): 5 Brigand.",
+      "drops": "[Vulnerary](db:items/item-0x6b) (Glass)",
+      "steal": "[Vulnerary](db:items/item-0x6b) (Glass)"
+    },
+    {
+      "id": "ch-0x03",
+      "name": "Ch. 3: Band of Mercenaries",
+      "firstSeen": "l1-02-ch3-ch4-ch5",
+      "tale": "Lyn's tale",
+      "boss": "**Migal** — Lv 6 Brigand · HP 25 · Str 7 · Skl 3 · Spd 5 · Def 5 · Res 0 · Lck 2 · Con 12 · Mov 5. Carries [Steel Axe](db:items/item-0x20).",
+      "ln": "9 at the start (Lv 1–2): 3 Brigand, 3 Mercenary, 2 Archer. Notable weapons and items: Steel Axe.",
+      "lh": "9 at the start (Lv 1–2): 3 Brigand, 3 Mercenary, 2 Archer. Notable weapons and items: Steel Axe.",
+      "gets": "Gifts: 2000 gold (a visit)",
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14)"
+    },
+    {
+      "id": "ch-0x04",
+      "name": "Ch. 4: In Occupation's Shadow",
+      "firstSeen": "l1-02-ch3-ch4-ch5",
+      "tale": "Lyn's tale",
+      "boss": "**Carjiga** — Lv 8 Brigand · HP 27 · Str 6 · Skl 5 · Spd 4 · Def 7 · Res 0 · Lck 2 · Con 15 · Mov 5. Carries [Steel Axe](db:items/item-0x20).",
+      "ln": "14 at the start (Lv 1–3): 8 Brigand, 2 Archer, 2 Mercenary, Fighter. Notable weapons and items: Steel Axe. Arrivals during the map: turn 2: Brigand (Lv 1); turn 3 or turns 4–7: Mercenary, Brigand (Lv 1–2).",
+      "lh": "14 at the start (Lv 1–3): 8 Brigand, 2 Archer, 2 Mercenary, Fighter. Notable weapons and items: Steel Axe. Arrivals during the map: turn 2: Brigand (Lv 1); turn 3 or turns 4–7: Mercenary, Brigand (Lv 1–2).",
+      "drops": "[Iron Axe](db:items/item-0x1f) (Brigand)",
+      "steal": "[Vulnerary](db:items/item-0x6b) (Fighter)"
+    },
+    {
+      "id": "ch-0x05",
+      "name": "Ch. 5: Beyond the Borders",
+      "firstSeen": "l1-02-ch3-ch4-ch5",
+      "tale": "Lyn's tale",
+      "boss": "**Bug** — Lv 9 Brigand · HP 29 · Str 8 · Skl 4 · Spd 6 · Def 8 · Res 0 · Lck 1 · Con 15 · Mov 5. Carries [Steel Axe](db:items/item-0x20).",
+      "ln": "5 at the start (Lv 1–2): 2 Brigand, 2 Archer. Notable weapons and items: Steel Axe. Arrivals during the map: turn 1: 2 Mercenary (Lv 2).",
+      "lh": "5 at the start (Lv 1–2): 2 Brigand, 2 Archer. Notable weapons and items: Steel Axe. Arrivals during the map: turn 1: 2 Mercenary (Lv 2).",
+      "drops": "[Iron Sword](db:items/item-0x01) (Brigand)",
+      "shops": "Armory: [Javelin](db:items/item-0x1c), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)"
+    },
+    {
+      "id": "ch-0x06",
+      "name": "Ch. 6: Blood of Pride",
+      "firstSeen": "l1-03-ch6-ch7-ch7x",
+      "tale": "Lyn's tale",
+      "boss": "**Bool** — Lv 5 Knight · HP 26 · Str 8 · Skl 4 · Spd 2 · Def 10 · Res 0 · Lck 1 · Con 13 · Mov 4. Carries [Steel Lance](db:items/item-0x16).",
+      "ln": "8 at the start (Lv 1–2): 3 Mercenary, Archer, 3 Soldier. Notable weapons and items: Steel Lance, Door Key.",
+      "lh": "8 at the start (Lv 1–2): 3 Mercenary, Archer, 3 Soldier. Notable weapons and items: Steel Lance, Door Key.",
+      "drops": "[Door Key](db:items/item-0x69) (Soldier)",
+      "steal": "[Door Key](db:items/item-0x69) (Soldier)",
+      "gets": "Chests: [Angelic Robe](db:items/item-0x5a), [Armorslayer](db:items/item-0x0e). Gifts: [Door Key](db:items/item-0x69) (a visit); 5000 gold (reaching an area)"
+    },
+    {
+      "id": "ch-0x07",
+      "name": "Ch. 7: Siblings Abroad",
+      "firstSeen": "l1-03-ch6-ch7-ch7x",
+      "tale": "Lyn's tale",
+      "boss": "**Heintz** — Lv 5 Shaman · HP 22 · Str 3 · Skl 5 · Spd 7 · Def 3 · Res 5 · Lck 3 · Con 9 · Mov 5. Carries [Flux](db:items/item-0x44).",
+      "ln": "11 at the start (Lv 1–2): 3 Brigand, 2 Mercenary, Archer, 3 Shaman, Mage.",
+      "lh": "11 at the start (Lv 1–2): 3 Brigand, 2 Mercenary, Archer, 3 Shaman, Mage.",
+      "drops": "[Iron Lance](db:items/item-0x14) (Brigand)",
+      "gets": "Gifts: [Pure Water](db:items/item-0x6d) (a visit)",
+      "shops": "Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)"
+    },
+    {
+      "id": "ch-0x08",
+      "name": "Ch. 7x: The Black Shadow",
+      "firstSeen": "l1-03-ch6-ch7-ch7x",
+      "tale": "Lyn's tale",
+      "boss": "**Beyard** — Lv 7 Mercenary · HP 24 · Str 6 · Skl 8 · Spd 7 · Def 5 · Res 1 · Lck 4 · Con 10 · Mov 5. Carries [Steel Sword](db:items/item-0x03).",
+      "ln": "12 at the start (Lv 1–2): Thief, Archer, 3 Soldier, Cavalier, Mage, 2 Mercenary, 2 Brigand. Notable weapons and items: Steel Sword, Lockpick, Thunder, Door Key. Arrivals during the map: turn 3: Soldier (Lv 1); turn 4: Mage, Shaman (Lv 1).",
+      "lh": "12 at the start (Lv 1–2): Thief, Archer, 3 Soldier, Cavalier, Mage, 2 Mercenary, 2 Brigand. Notable weapons and items: Steel Sword, Lockpick, Thunder, Door Key. Arrivals during the map: turn 3: Soldier (Lv 1); turn 4: Mage, Shaman (Lv 1).",
+      "drops": "[Vulnerary](db:items/item-0x6b) (Soldier)",
+      "steal": "[Lockpick](db:items/item-0x6a) (Thief); [Vulnerary](db:items/item-0x6b) (Archer); [Vulnerary](db:items/item-0x6b) (Cavalier); [Vulnerary](db:items/item-0x6b) (Soldier); [Door Key](db:items/item-0x69) (Mage); [Vulnerary](db:items/item-0x6b) (Mercenary)",
+      "gets": "Chests: [Hammer](db:items/item-0x26)"
+    },
+    {
+      "id": "ch-0x09",
+      "name": "Ch. 8: Vortex of Strategy",
+      "firstSeen": "l1-04-ch8-ch9-ch10",
+      "tale": "Lyn's tale",
+      "boss": "**Yogi** — Lv 6 Knight · HP 25 · Str 9 · Skl 7 · Spd 3 · Def 11 · Res 1 · Lck 2 · Con 12 · Mov 4. Carries [Axereaver](db:items/item-0x1e).",
+      "ln": "14 at the start (Lv 1–2): 3 Soldier, 2 Archer, 2 Brigand, 2 Cavalier, 2 Mercenary, Mage, Shaman. Notable weapons and items: 2 Axereaver, Lancereaver, Swordreaver. Arrivals during the map: turns 3–4: 2 Soldier (Lv 2).",
+      "lh": "14 at the start (Lv 1–2): 3 Soldier, 2 Archer, 2 Brigand, 2 Cavalier, 2 Mercenary, Mage, Shaman. Notable weapons and items: 2 Axereaver, Lancereaver, Swordreaver. Arrivals during the map: turns 3–4: 2 Soldier (Lv 2).",
+      "gets": "Gifts: [Lancereaver](db:items/item-0x12) (a visit)",
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)"
+    },
+    {
+      "id": "ch-0x0a",
+      "name": "Ch. 9: A Grim Reunion",
+      "firstSeen": "l1-04-ch8-ch9-ch10",
+      "tale": "Lyn's tale",
+      "boss": "**Eagler** — Lv 1 Paladin · HP 30 · Str 10 · Skl 6 · Spd 7 · Def 10 · Res 5 · Lck 2 · Con 12 · Mov 8. Carries [Javelin](db:items/item-0x1c), [Hand Axe](db:items/item-0x28).",
+      "ln": "5 at the start (Lv 2–3): 2 Soldier, Myrmidon, Mercenary. Arrivals during the map: turns 1–4: Brigand, Soldier (Lv 1–2); turns 1–3: Brigand, Cavalier (Lv 1); turns 1–2: Brigand, Archer (Lv 1–2).",
+      "lh": "5 at the start (Lv 2–3): 2 Soldier, Myrmidon, Mercenary. Arrivals during the map: turns 1–4: Brigand, Soldier (Lv 1–2); turns 1–3: Brigand, Cavalier (Lv 1); turns 1–2: Brigand, Archer (Lv 1–2).",
+      "gets": "Gifts: [Torch (item)](db:items/item-0x6f) (a visit)"
+    },
+    {
+      "id": "ch-0x0b",
+      "name": "Ch. 10: The Distant Plains",
+      "firstSeen": "l1-04-ch8-ch9-ch10",
+      "tale": "Lyn's tale",
+      "boss": "**Lundgren** — Lv 5 General · HP 35 · Str 12 · Skl 8 · Spd 5 · Def 14 · Res 7 · Lck 6 · Con 15 · Mov 5. Carries [Silver Lance](db:items/item-0x17), [Javelin](db:items/item-0x1c).",
+      "ln": "11 at the start (Lv 1–3): Brigand, Soldier, Mage, Shaman, 3 Archer, 2 Mercenary, Knight. Notable weapons and items: Silver Lance. Arrivals during the map: turns 5–7 or turns 8–9: Cavalier (Lv 1).",
+      "lh": "11 at the start (Lv 1–3): Brigand, Soldier, Mage, Shaman, 3 Archer, 2 Mercenary, Knight. Notable weapons and items: Silver Lance. Arrivals during the map: turns 5–7 or turns 8–9: Cavalier (Lv 1).",
+      "gets": "Gifts: [Energy Ring](db:items/item-0x5b) (a visit)",
+      "shops": "Armory: [Steel Bow](db:items/item-0x2d), [Armorslayer](db:items/item-0x0e), [Heavy Spear](db:items/item-0x94), [Hammer](db:items/item-0x26)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e)"
+    },
+    {
+      "id": "ch-0x0c",
+      "name": "Ch. 11 (Eliwood only): Taking Leave",
+      "firstSeen": "e1-01-ch11-ch12",
+      "tale": "Eliwood's tale only",
+      "boss": "**Groznyi** — Lv 5 Brigand · HP 25 · Str 7 · Skl 4 · Spd 4 · Def 4 · Res 2 · Lck 1 · Con 12 · Mov 5. Carries [Iron Axe](db:items/item-0x1f).",
+      "en": "10 at the start (Lv 1–3): 2 Archer, 7 Brigand.",
+      "eh": "13 at the start (Lv 1–3): 2 Archer, 10 Brigand.",
+      "gets": "Gifts: [Dragonshield](db:items/item-0x5f) (a visit)",
+      "shops": "Vendor: [Vulnerary](db:items/item-0x6b)"
+    },
+    {
+      "id": "ch-0x0d",
+      "name": "Ch. 11 (Hector only): Another Journey",
+      "firstSeen": "h1-01-ch11-ch12",
+      "tale": "Hector's tale only",
+      "boss": "**Wire** — Hector Normal: Lv 7 Knight · HP 25 · Str 9 · Skl 6 · Spd 3 · Def 13 · Res 3 · Lck 3 · Con 13 · Mov 4. Hector Hard: Lv 7 Knight · HP 28–30 · Str 10–12 · Skl 7–8 · Spd 3–4 · Def 14–15 · Res 3–5 · Lck 3 · Con 13 · Mov 4. Carries [Iron Lance](db:items/item-0x14), [Vulnerary](db:items/item-0x6b).",
+      "hn": "9 at the start (Lv 3–5): 3 Soldier, Knight, 4 Archer.",
+      "hh": "10 at the start (Lv 1–5): 3 Soldier, Knight, 4 Archer, Thief. Notable weapons and items: Lockpick. Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Vulnerary](db:items/item-0x6b) (Knight); [Vulnerary](db:items/item-0x6b) (Archer)",
+      "steal": "[Vulnerary](db:items/item-0x6b) (Wire); [Vulnerary](db:items/item-0x6b) (Knight); [Vulnerary](db:items/item-0x6b) (Archer); [Lockpick](db:items/item-0x6a) (Thief) — Hector Hard",
+      "gets": "Chests: [Red Gem](db:items/item-0x75)"
+    },
+    {
+      "id": "ch-0x0e",
+      "name": "Ch. 12: Birds of a Feather",
+      "firstSeen": "e1-01-ch11-ch12",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Zagan** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 9 Fighter · HP 32 · Str 11 · Skl 4 · Spd 6 · Def 6 · Res 5 · Lck 2 · Con 14 · Mov 5. Hector Hard: Lv 9 Fighter · HP 35–37 · Str 13–15 · Skl 5–6 · Spd 7–8 · Def 6–7 · Res 5–6 · Lck 2 · Con 14 · Mov 5. Carries [Steel Axe](db:items/item-0x20).",
+      "en": "15 at the start (Lv 1–3): 4 Soldier, 3 Brigand, 3 Mercenary, 2 Fighter, 2 Archer. Notable weapons and items: Steel Axe. Arrivals during the map: turn 4: Soldier (Lv 2).",
+      "eh": "20 at the start (Lv 1–3): 4 Soldier, 8 Brigand, 3 Mercenary, 2 Fighter, 2 Archer. Notable weapons and items: Steel Axe. Arrivals during the map: turn 4: Soldier (Lv 2).",
+      "hn": "12 at the start (Lv 1–5): 4 Brigand, 4 Peg Knight, Mercenary, 2 Archer. Notable weapons and items: Steel Axe.",
+      "hh": "16 at the start (Lv 1–5): 5 Brigand, 7 Peg Knight, Mercenary, 2 Archer. Notable weapons and items: Steel Axe. Every enemy also gains 5 bonus levels when it appears.",
+      "gets": "Gifts: [Secret Book](db:items/item-0x5c) (a visit)",
+      "shops": "Vendor: [Vulnerary](db:items/item-0x6b)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)"
+    },
+    {
+      "id": "ch-0x0f",
+      "name": "Ch. 13: In Search of Truth",
+      "firstSeen": "e1-02-ch13-ch13x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Boies** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Knight · HP 27 · Str 12 · Skl 8 · Spd 4 · Def 13 · Res 7 · Lck 1 · Con 13 · Mov 4. Hector Hard: Lv 13 Knight · HP 30–32 · Str 13–15 · Skl 9–10 · Spd 4–5 · Def 14–15 · Res 7–9 · Lck 1 · Con 13 · Mov 4. Carries [Steel Lance](db:items/item-0x16).",
+      "en": "12 at the start (Lv 1–4): 4 Archer, 4 Soldier, Mercenary, Brigand, Myrmidon. Notable weapons and items: Steel Lance, Steel Bow, Killing Edge. Arrivals during the map: turns 3–4: Brigand (Lv 2); turns 5–6: Soldier, Archer (Lv 2); turn 7: Soldier (Lv 6).",
+      "eh": "16 at the start (Lv 1–4): 5 Archer, 4 Soldier, Mercenary, 4 Brigand, Myrmidon. Notable weapons and items: Steel Lance, Steel Bow, Killing Edge. Arrivals during the map: turns 2–4: Brigand (Lv 2); turns 5–6: Soldier, Archer (Lv 2); turns 6–8: Soldier (Lv 6).",
+      "hn": "14 at the start (Lv 1–5): 5 Archer, 3 Cavalier, 2 Peg Knight, Brigand, Myrmidon, Soldier. Notable weapons and items: Steel Lance, Steel Bow, Killing Edge. Arrivals during the map: turns 3–4: Brigand (Lv 2); turns 5–6: Soldier, Archer (Lv 2); turn 7: Peg Knight (Lv 6).",
+      "hh": "19 at the start (Lv 1–5): 5 Archer, 4 Cavalier, 6 Peg Knight, Brigand, Myrmidon, Soldier. Notable weapons and items: 2 Steel Lance, Steel Bow, Killing Edge. Arrivals during the map: turns 2–4: Brigand (Lv 2); turns 5–6: Soldier, Archer (Lv 2); turn 6 or turn 8: Cavalier (Lv 6); turn 7: Peg Knight (Lv 6). Every enemy also gains 5 bonus levels when it appears.",
+      "steal": "[Vulnerary](db:items/item-0x6b) (Archer); [Vulnerary](db:items/item-0x6b) (Myrmidon); [Vulnerary](db:items/item-0x6b) (Soldier); [Vulnerary](db:items/item-0x6b) (Brigand) — Eliwood Hard",
+      "gets": "Gifts: [Mine](db:items/item-0x79) (a visit); [Torch (item)](db:items/item-0x6f) (a visit)",
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Javelin](db:items/item-0x1c), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a)"
+    },
+    {
+      "id": "ch-0x10",
+      "name": "Ch. 13x: The Peddler Merlinus",
+      "firstSeen": "e1-02-ch13-ch13x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Puzon** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 10 Mercenary · HP 26 · Str 10 · Skl 8 · Spd 9 · Def 6 · Res 6 · Lck 5 · Con 11 · Mov 5. Hector Hard: Lv 10 Mercenary · HP 29–31 · Str 11–13 · Skl 9–11 · Spd 10–11 · Def 6–8 · Res 6–8 · Lck 5 · Con 11 · Mov 5. Carries [Steel Sword](db:items/item-0x03), [Vulnerary](db:items/item-0x6b).",
+      "en": "13 at the start (Lv 1–3): 9 Brigand, Myrmidon, Mercenary, Archer. Notable weapons and items: Steel Sword, Steel Axe. Arrivals during the map: turn 2 or turn 5: Myrmidon, Nomad (Lv 2–3); turn 3: Brigand, Nomad (Lv 2–3).",
+      "eh": "17 at the start (Lv 1–3): 11 Brigand, Myrmidon, Mercenary, 2 Archer, Nomad. Notable weapons and items: Steel Sword, Steel Axe. Arrivals during the map: turn 2 or turn 5: Myrmidon, Nomad (Lv 2–3); turn 3: Brigand, Nomad (Lv 2–3); turn 4: Mercenary, Mage (Lv 2–3).",
+      "hn": "13 at the start (Lv 1–3): 7 Brigand, Mage, 2 Myrmidon, Mercenary, Archer. Notable weapons and items: Steel Sword, 2 Steel Axe. Arrivals during the map: turns 1–2 or turn 5: Myrmidon, Nomad (Lv 2–3); turn 3 or turn 4: Brigand, Nomad (Lv 2–3).",
+      "hh": "21 at the start (Lv 1–3): 13 Brigand, Mage, 2 Myrmidon, Mercenary, 2 Archer, Nomad. Notable weapons and items: Steel Sword, 2 Steel Axe. Arrivals during the map: turn 2 or turn 5 or turn 1 or turn 6: Myrmidon, Nomad (Lv 2–3); turn 3 or turn 4: Brigand, Nomad (Lv 2–3); turn 4: Mercenary, Mage (Lv 2–3). Every enemy also gains 5 bonus levels when it appears.",
+      "steal": "[Vulnerary](db:items/item-0x6b) (Puzon); [Vulnerary](db:items/item-0x6b) (Myrmidon); [Vulnerary](db:items/item-0x6b) (Archer); [Vulnerary](db:items/item-0x6b) (Brigand)",
+      "gets": "Gifts: 5000 gold (a visit)"
+    },
+    {
+      "id": "ch-0x11",
+      "name": "Ch. 14: False Friends",
+      "firstSeen": "e1-03-ch14-ch15",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Erik** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 14 Cavalier · HP 28 · Str 8 · Skl 9 · Spd 8 · Def 8 · Res 9 · Lck 6 · Con 10 · Mov 7. Hector Hard: Lv 14 Cavalier · HP 31–33 · Str 9–10 · Skl 10–12 · Spd 9–10 · Def 8–9 · Res 9–10 · Lck 6 · Con 10 · Mov 7. Eliwood Normal, Hector Normal: [Silver Lance](db:items/item-0x17) (drops Silver Lance). Eliwood Hard, Hector Hard: [Horseslayer](db:items/item-0x1b) (drops Horseslayer).",
+      "en": "21 at the start (Lv 1–3): Myrmidon, 2 Archer, 13 Cavalier, 3 Soldier, Knight. Notable weapons and items: Silver Lance, Steel Sword. Arrivals during the map: turns 3–4: Pirate (Lv 3); turn 7: 2 Pirate (Lv 3); turns 4–5: Brigand (Lv 3).",
+      "eh": "22 at the start (Lv 2–3): Myrmidon, 10 Cavalier, 2 Archer, 7 Soldier, Knight. Notable weapons and items: Horseslayer, Steel Sword. Arrivals during the map: turns 3–5: Pirate, Brigand (Lv 3); turns 6–7: 2 Pirate (Lv 3).",
+      "hn": "18 at the start (Lv 1–5): Myrmidon, Archer, 6 Cavalier, Nomad, Knight, 5 Soldier, 2 Mercenary. Notable weapons and items: Silver Lance, Steel Sword. Arrivals during the map: turns 1–2: Pirate, Brigand (Lv 3); turn 4: 2 Peg Knight (Lv 6).",
+      "hh": "29 at the start (Lv 1–5): 7 Cavalier, Myrmidon, Nomad, 3 Archer, 2 Knight, 9 Soldier, 3 Mercenary, 2 Peg Knight. Notable weapons and items: Horseslayer, Steel Sword. Arrivals during the map: turns 1–2 or turn 5: Pirate (Lv 3); turn 4 or turn 6: 2 Peg Knight (Lv 6); turns 1–3: Brigand (Lv 3). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Silver Lance](db:items/item-0x17) (Erik) — Eliwood Normal, Hector Normal; [Horseslayer](db:items/item-0x1b) (Erik) — Eliwood Hard, Hector Hard",
+      "steal": "[Vulnerary](db:items/item-0x6b) (Myrmidon); [Vulnerary](db:items/item-0x6b) (Archer) — Eliwood Normal, Hector Normal; [Vulnerary](db:items/item-0x6b) (Cavalier); [Vulnerary](db:items/item-0x6b) (Knight) — Eliwood Hard, Hector Hard",
+      "gets": "Gifts: [Iron Blade](db:items/item-0x05) (a visit)",
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Iron Axe](db:items/item-0x1f), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)"
+    },
+    {
+      "id": "ch-0x12",
+      "name": "Ch. 15 (Hector only): Talons Alight",
+      "firstSeen": "h1-03-ch14-ch15",
+      "tale": "Hector's tale only",
+      "boss": "**Sealen** — Hector Normal: Lv 15 Nomad · HP 26 · Str 10 · Skl 9 · Spd 7 · Def 7 · Res 6 · Lck 10 · Con 7 · Mov 7. Hector Hard: Lv 15 Nomad · HP 28–30 · Str 11–12 · Skl 10–12 · Spd 8–10 · Def 7–8 · Res 6–7 · Lck 10 · Con 7 · Mov 7. Hector Normal: [Longbow](db:items/item-0x33), [Steel Bow](db:items/item-0x2d) (drops Steel Bow). Hector Hard: [Longbow](db:items/item-0x33), [Steel Bow](db:items/item-0x2d), [Dragonshield](db:items/item-0x5f) (drops Dragonshield).",
+      "hn": "10 at the start (Lv 3–6): Nomad, Knight, Archer, Thief, 2 Mage, Mercenary, 2 Soldier. Notable weapons and items: Longbow, Steel Bow, Steel Lance, Lockpick, Door Key. Arrivals during the map: turn 3: Fighter (Lv 4); turns 5–7: 2 Cavalier (Lv 4); turns 3–4: Myrmidon, Mercenary (Lv 4).",
+      "hh": "16 at the start (Lv 3–6): 3 Nomad, 4 Knight, Thief, 2 Mage, Mercenary, 2 Soldier, 2 Archer. Notable weapons and items: Longbow, Steel Bow, Dragonshield, 4 Steel Lance, Lockpick, Door Key. Arrivals during the map: turns 2–4: Fighter (Lv 4); turns 4–7: 2 Cavalier (Lv 4); turns 3–4: Myrmidon, Mercenary (Lv 4); turn 3 or turn 5: 2 Fighter (Lv 4). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Steel Bow](db:items/item-0x2d) (Sealen) — Hector Normal; [Dragonshield](db:items/item-0x5f) (Sealen) — Hector Hard",
+      "steal": "[Lockpick](db:items/item-0x6a) (Thief); [Vulnerary](db:items/item-0x6b) (Mage); [Door Key](db:items/item-0x69) (Mercenary); [Dragonshield](db:items/item-0x5f) (Sealen) — Hector Hard",
+      "gets": "Chests: [Silver Axe](db:items/item-0x21), [Mend](db:items/item-0x4b)"
+    },
+    {
+      "id": "ch-0x13",
+      "name": "Ch. 15 (Eliwood) / 16 (Hector): Noble Lady of Caelin",
+      "firstSeen": "e1-03-ch14-ch15",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Bauker** — Eliwood Normal, Eliwood Hard: Lv 18 Knight · HP 31 · Str 13 · Skl 10 · Spd 4 · Def 11 · Res 11 · Lck 4 · Con 14 · Mov 4. Hector Normal: Lv 8 Knight · HP 31 · Str 13 · Skl 10 · Spd 4 · Def 11 · Res 11 · Lck 4 · Con 14 · Mov 4. Hector Hard: Lv 8 Knight · HP 34–36 · Str 14–16 · Skl 11–12 · Spd 4–5 · Def 12–13 · Res 11–13 · Lck 4 · Con 14 · Mov 4. Eliwood Normal, Eliwood Hard: [Javelin](db:items/item-0x1c). Hector Normal, Hector Hard: [Steel Lance](db:items/item-0x16), [Javelin](db:items/item-0x1c).",
+      "en": "19 at the start (Lv 2–9): 6 Mercenary, 5 Cavalier, 2 Myrmidon, Thief, 2 Archer, 2 Mage. Notable weapons and items: 2 Steel Sword, Lockpick, Horseslayer, Steel Bow, Thunder. Arrivals during the map: turns 3–4: Brigand (Lv 3); turn 6: Brigand (Lv 4); turns 5–6: Mercenary, Cavalier (Lv 4); turns 10–13: 2 Cavalier (Lv 3–4).",
+      "eh": "21 at the start (Lv 2–6): 6 Mercenary, 7 Cavalier, 2 Myrmidon, Thief, 2 Archer, 2 Mage. Notable weapons and items: 2 Steel Sword, Lockpick, Steel Bow, Thunder. Arrivals during the map: turns 2–4: Brigand (Lv 3); turns 5–6: Brigand, Mercenary, Cavalier (Lv 4); turns 9–13: 2 Cavalier (Lv 3–4).",
+      "hn": "18 at the start (Lv 2–9): 5 Mercenary, 3 Peg Knight, 2 Myrmidon, Thief, 2 Archer, 2 Cavalier, 2 Mage. Notable weapons and items: Steel Lance, 3 Steel Sword, Lockpick, Steel Bow, Horseslayer, Thunder. Arrivals during the map: turns 3–4: Brigand (Lv 3); turn 6: Brigand (Lv 4); turns 5–6: Mercenary, Cavalier (Lv 4); turns 10–13: 2 Cavalier (Lv 7).",
+      "hh": "24 at the start (Lv 2–7): 5 Mercenary, 5 Peg Knight, 2 Myrmidon, Thief, 2 Archer, 6 Cavalier, 2 Mage. Notable weapons and items: Steel Lance, 5 Steel Sword, Lockpick, Steel Bow, Thunder. Arrivals during the map: turns 2–4: Brigand (Lv 3); turns 5–6: Brigand (Lv 4); turns 4–6: Mercenary, Cavalier (Lv 4); turns 9–13: 2 Cavalier (Lv 7). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Horseslayer](db:items/item-0x1b) (Mercenary) — Eliwood Normal; [Thunder](db:items/item-0x38) (Mage) — Eliwood Normal, Hector Normal; [Fire](db:items/item-0x37) (Mage) — Eliwood Hard, Hector Hard; [Horseslayer](db:items/item-0x1b) (Cavalier) — Hector Normal",
+      "steal": "[Vulnerary](db:items/item-0x6b) (Mercenary); [Vulnerary](db:items/item-0x6b) (Myrmidon); [Lockpick](db:items/item-0x6a) (Thief); [Vulnerary](db:items/item-0x6b) (Cavalier)",
+      "gets": "Gifts: [Red Gem](db:items/item-0x75) (a visit); [Heavy Spear](db:items/item-0x94) (a visit)",
+      "shops": "Armory: [Slim Sword](db:items/item-0x02), [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Iron Axe](db:items/item-0x1f), [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28)<br>Armory: [Slim Lance](db:items/item-0x15), [Iron Lance](db:items/item-0x14), [Steel Lance](db:items/item-0x16), [Javelin](db:items/item-0x1c), [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37)"
+    },
+    {
+      "id": "ch-0x14",
+      "name": "Ch. 16 (Eliwood) / 17 (Hector): Whereabouts Unknown",
+      "firstSeen": "e1-04-ch16-ch16x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Bernard** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 1 General · HP 29 · Str 14 · Skl 9 · Spd 3 · Def 13 · Res 10 · Lck 2 · Con 15 · Mov 5. Hector Hard: Lv 1 General · HP 32–34 · Str 15–16 · Skl 9–11 · Spd 3–4 · Def 14–15 · Res 11–12 · Lck 2 · Con 15 · Mov 5. Eliwood Normal: [Steel Lance](db:items/item-0x16). Eliwood Hard: [Steel Lance](db:items/item-0x16), [Hand Axe](db:items/item-0x28). Hector Normal, Hector Hard: [Steel Axe](db:items/item-0x20), [Javelin](db:items/item-0x1c).",
+      "en": "24 at the start (Lv 2–8): 13 Archer, 8 Knight, Fighter, Shaman. Notable weapons and items: 2 Steel Lance, 2 Steel Bow, 4 Door Key, Chest Key (5 uses), Hammer, Short Bow. Arrivals during the map: opening or turn 1: Mercenary (Lv 5); turn 1: Soldier (Lv 1); turns 9–12: Shaman (Lv 5); turns 8–10: 2 Cavalier (Lv 5).",
+      "eh": "27 at the start (Lv 2–8): 17 Archer, 7 Knight, Shaman, Fighter. Notable weapons and items: 2 Steel Lance, Steel Bow, 3 Door Key, Short Bow, Hammer. Arrivals during the map: opening or turn 1: Mercenary (Lv 5); turn 1: Soldier (Lv 1); turns 8–12: Archer (Lv 8); turns 7–11: 2 Cavalier (Lv 5).",
+      "hn": "24 at the start (Lv 2–8): 6 Archer, 7 Knight, Fighter, 3 Nomad, 2 Cavalier, Shaman, Mage, Myrmidon, Mercenary. Notable weapons and items: Steel Axe, 3 Steel Bow, 4 Door Key, Chest Key (5 uses), Hammer, Steel Sword, Short Bow, 2 Steel Lance, Thunder. Arrivals during the map: opening or turn 1: Mercenary (Lv 5); turn 1: Soldier (Lv 1); turns 9–12: Shaman (Lv 5); turn 6: Thief (Lv 8); turns 8–10: Cavalier, Nomad (Lv 5).",
+      "hh": "28 at the start (Lv 3–10): 11 Archer, 6 Knight, 2 Cavalier, Shaman, 3 Nomad, Mage, Myrmidon, Mercenary, Fighter. Notable weapons and items: Steel Axe, 3 Steel Bow, 4 Door Key, Steel Sword, Short Bow, 2 Steel Lance, Thunder, Hammer. Arrivals during the map: opening or turn 1: Mercenary (Lv 5); turn 1: Soldier (Lv 1); turns 8–12: Archer (Lv 8); turn 4: Thief (Lv 8); turn 5: Thief (Lv 10); turns 7–10: Cavalier, Nomad (Lv 5). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Door Key](db:items/item-0x69) (Archer); [Chest Key (5 uses)](db:items/item-0x78) (Archer) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Knight) — Eliwood Normal, Hector Normal; [Hammer](db:items/item-0x26) (Fighter)",
+      "steal": "[Door Key](db:items/item-0x69) (Archer); [Chest Key (5 uses)](db:items/item-0x78) (Archer) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Knight) — Eliwood Normal, Hector Normal; [Vulnerary](db:items/item-0x6b) (Archer) — Eliwood Normal; [Vulnerary](db:items/item-0x6b) (Knight) — Eliwood Normal, Hector Normal; [Vulnerary](db:items/item-0x6b) (Cavalier) — Eliwood Hard; [Vulnerary](db:items/item-0x6b) (Nomad) — Hector Normal; [Lockpick](db:items/item-0x6a) (Thief) — Hector Normal, Hector Hard",
+      "gets": "Chests: [Knight Crest](db:items/item-0x64), [Silver Sword](db:items/item-0x04), [Unlock](db:items/item-0x57), [Hero Crest](db:items/item-0x63)"
+    },
+    {
+      "id": "ch-0x15",
+      "name": "Ch. 16x (Eliwood) / 17x (Hector): The Port of Badon",
+      "firstSeen": "e1-04-ch16-ch16x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Damian** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 5 Paladin · HP 34 · Str 12 · Skl 7 · Spd 5 · Def 14 · Res 13 · Lck 2 · Con 11 · Mov 8. Hector Hard: Lv 5 Paladin · HP 37–38 · Str 13–14 · Skl 8–9 · Spd 5–7 · Def 14–15 · Res 13–15 · Lck 2 · Con 11 · Mov 8. Eliwood Normal, Eliwood Hard: [Killing Edge](db:items/item-0x0d). Hector Normal, Hector Hard: [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16).",
+      "en": "14 at the start (Lv 4–15, promoted Lv 18): Berserker, 10 Pirate, Archer, Mage, Shaman. Notable weapons and items: 2 Killer Axe, Steel Axe, 3 Silver Axe, Killer Bow, Hammer, Elfire. Arrivals during the map: turn 2: Paladin, 2 Cavalier, Troubadour (Lv 5–10).",
+      "eh": "21 at the start (Lv 4–17, promoted Lv 18): Berserker, 17 Pirate, Archer, Mage, Shaman. Notable weapons and items: 2 Killer Axe, Steel Axe, 3 Silver Axe, Killer Bow, Hammer, Elfire. Arrivals during the map: turn 2: Paladin, 2 Cavalier, Troubadour (Lv 5–10).",
+      "hn": "14 at the start (Lv 4–17, promoted Lv 18): Berserker, 10 Pirate, Archer, Mage, Shaman. Notable weapons and items: Silver Axe, Steel Axe, Killer Axe, Devil Axe, Killer Bow, Hammer, Swordslayer, Elfire, Nosferatu, Halberd. Arrivals during the map: turn 2: Paladin, Cavalier, Troubadour, Nomad (Lv 5).",
+      "hh": "21 at the start (Lv 4–17, promoted Lv 18): Berserker, 17 Pirate, Archer, Mage, Shaman. Notable weapons and items: Silver Axe, Killer Axe, Devil Axe, Killer Bow, Hammer, Swordslayer, Elfire, Nosferatu, Halberd, Steel Axe. Arrivals during the map: turn 2: Paladin, Cavalier, Troubadour, Nomad (Lv 5). Every enemy also gains 5 bonus levels when it appears.",
+      "steal": "[Vulnerary](db:items/item-0x6b) (Pirate); [Vulnerary](db:items/item-0x6b) (Mage)",
+      "gets": "Gifts: [Lancereaver](db:items/item-0x12) (a visit); [Sleep](db:items/item-0x51) (a visit); [Short Bow](db:items/item-0x32) (a visit); [Devil Axe](db:items/item-0x27) (a visit)",
+      "shops": "Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e)"
+    },
+    {
+      "id": "ch-0x16",
+      "name": "Ch. 17 (Eliwood) / 18 (Hector): Pirate Ship",
+      "firstSeen": "e1-05-ch17-ch18",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Zoldam** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Shaman · HP 28 · Str 12 · Skl 11 · Spd 10 · Def 7 · Res 15 · Lck 8 · Con 7 · Mov 5. Hector Hard: Lv 18 Shaman · HP 30–31 · Str 14–15 · Skl 12–13 · Spd 11–12 · Def 7–8 · Res 16–17 · Lck 8 · Con 7 · Mov 5. Eliwood Normal, Hector Normal: [Luna](db:items/item-0x45), [Speedwings](db:items/item-0x5d). Eliwood Hard, Hector Hard: [Luna](db:items/item-0x45), [Guiding Ring](db:items/item-0x67).",
+      "en": "18 at the start (Lv 4–8): 8 Shaman, 8 Mercenary, Archer. Notable weapons and items: Luna, Speedwings, Guiding Ring, Longsword, Lancereaver, 3 Pure Water, Steel Bow, Red Gem, Nosferatu, Steel Sword. Arrivals during the map: turn 7: 2 Mercenary, Shaman, Myrmidon (Lv 5–6); turn 3 or turn 10: Mercenary, Myrmidon (Lv 4); turn 5: 2 Shaman (Lv 5–6); turn 9: 2 Mercenary, Myrmidon, 2 Peg Knight (Lv 4–5).",
+      "eh": "20 at the start (Lv 4–8): 9 Shaman, 9 Mercenary, Archer. Notable weapons and items: Luna, Guiding Ring, Nosferatu, 2 Pure Water, Longsword, Lancereaver, Steel Sword, Steel Bow. Arrivals during the map: turn 7 or turns 9–12: 2 Mercenary, Shaman, Myrmidon (Lv 5–6); turn 3 or turn 10 or turn 5: Mercenary, Myrmidon (Lv 4); turn 3 or turn 5 or turn 10: 2 Shaman (Lv 5–6); turns 3–4: Shaman (Lv 4); turn 9: 2 Mercenary, Myrmidon, 2 Peg Knight (Lv 4–5).",
+      "hn": "11 at the start (Lv 4–8): 3 Shaman, 3 Mercenary, Archer, 3 Peg Knight. Notable weapons and items: Luna, Speedwings, Guiding Ring, Longsword, Lancereaver, 3 Pure Water, Steel Bow, Red Gem, Nosferatu, Steel Lance, Steel Sword. Arrivals during the map: turn 7: 2 Mercenary, Shaman, Myrmidon (Lv 5–6); turn 3 or turn 10: Mercenary, Myrmidon (Lv 4); turn 5: 2 Shaman (Lv 5–6); turn 9: 5 Peg Knight (Lv 4–5).",
+      "hh": "24 at the start (Lv 4–8): 6 Shaman, 6 Peg Knight, 8 Mercenary, 3 Archer. Notable weapons and items: Luna, Guiding Ring, 3 Nosferatu, 4 Pure Water, Longsword, Lancereaver, Elysian Whip, 6 Steel Sword, 3 Steel Bow, 4 Steel Lance. Arrivals during the map: turn 7 or turns 9–12: 2 Mercenary, Shaman, Myrmidon (Lv 5–6); turn 3 or turn 10 or turn 5: Mercenary, Myrmidon (Lv 4); turns 3–6 or turn 9: Shaman (Lv 4); turn 4 or turn 6 or turn 9: 5 Peg Knight (Lv 4–5); turn 10: 2 Shaman (Lv 5–6). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Guiding Ring](db:items/item-0x67) (Shaman) — Eliwood Normal, Hector Normal; [Longsword](db:items/item-0x13) (Mercenary); [Pure Water](db:items/item-0x6d) (Mercenary) — Eliwood Normal, Hector Normal; [Red Gem](db:items/item-0x75) (Archer) — Eliwood Normal, Hector Normal; [Flux](db:items/item-0x44) (Shaman) — Eliwood Hard, Hector Hard",
+      "steal": "[Speedwings](db:items/item-0x5d) (Zoldam) — Eliwood Normal, Hector Normal; [Guiding Ring](db:items/item-0x67) (Shaman) — Eliwood Normal, Hector Normal; [Pure Water](db:items/item-0x6d) (Mercenary) — Eliwood Normal, Hector Normal; [Red Gem](db:items/item-0x75) (Archer) — Eliwood Normal, Hector Normal; [Pure Water](db:items/item-0x6d) (Shaman); [Vulnerary](db:items/item-0x6b) (Shaman) — Eliwood Normal, Eliwood Hard; [Vulnerary](db:items/item-0x6b) (Mercenary) — Eliwood Normal; [Guiding Ring](db:items/item-0x67) (Zoldam) — Eliwood Hard, Hector Hard; [Vulnerary](db:items/item-0x6b) (Peg Knight) — Hector Normal, Hector Hard; [Elysian Whip](db:items/item-0x66) (Peg Knight) — Hector Hard",
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16), [Javelin](db:items/item-0x1c), [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)"
+    },
+    {
+      "id": "ch-0x17",
+      "name": "Ch. 18 (Eliwood) / 19 (Hector): The Dread Isle",
+      "firstSeen": "e1-05-ch17-ch18",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Uhai** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 7 Nmd Trooper · HP 33 · Str 15 · Skl 13 · Spd 12 · Def 12 · Res 13 · Lck 4 · Con 10 · Mov 8. Hector Hard: Lv 7 Nmd Trooper · HP 35–37 · Str 16–17 · Skl 14–15 · Spd 13–14 · Def 12–13 · Res 13–14 · Lck 4 · Con 10 · Mov 8. Eliwood Normal, Eliwood Hard: [Steel Sword](db:items/item-0x03), [Longbow](db:items/item-0x33), [Short Bow](db:items/item-0x32), [Orion's Bolt](db:items/item-0x65) (drops Orion's Bolt). Hector Normal, Hector Hard: [Killing Edge](db:items/item-0x0d), [Longbow](db:items/item-0x33), [Short Bow](db:items/item-0x32), [Orion's Bolt](db:items/item-0x65) (drops Orion's Bolt).",
+      "en": "21 at the start (Lv 5–12): 6 Nomad, Thief, Shaman, 7 Cavalier, 2 Pirate, Monk, Myrmidon, Archer. Notable weapons and items: 2 Steel Sword, 2 Longbow, 2 Short Bow, Orion's Bolt, 2 Torch (item), Torch, Nosferatu, Light Rune, Steel Axe, Mine, Steel Bow. Arrivals during the map: turns 3–5: 2 Pirate (Lv 6).",
+      "eh": "29 at the start (Lv 5–12): 6 Nomad, 13 Cavalier, 2 Monk, Myrmidon, 4 Pirate, Archer, Thief. Notable weapons and items: 2 Steel Sword, 2 Longbow, 2 Short Bow, Orion's Bolt, Steel Axe, 3 Torch (item), Torch, Steel Bow. Arrivals during the map: turns 2–6: Pirate (Lv 6); turns 3–6: Nomad, Pirate (Lv 6).",
+      "hn": "21 at the start (Lv 5–12): 6 Nomad, Thief, Shaman, 6 Cavalier, 2 Pirate, 2 Peg Knight, Monk, Myrmidon. Notable weapons and items: Killing Edge, 2 Longbow, 2 Short Bow, Orion's Bolt, 2 Torch (item), Torch, Nosferatu, Steel Sword, Light Rune, 2 Steel Axe, Mine, Steel Lance, Steel Bow. Arrivals during the map: turns 3–5: Peg Knight, Pirate (Lv 6).",
+      "hh": "33 at the start (Lv 5–12): 9 Nomad, 8 Peg Knight, 7 Cavalier, 2 Monk, Myrmidon, 4 Pirate, Thief. Notable weapons and items: Killing Edge, 2 Longbow, 2 Short Bow, Orion's Bolt, 8 Steel Lance, Steel Sword, 3 Steel Axe, 3 Torch (item), Torch, 4 Steel Bow. Arrivals during the map: turns 2–6: Pirate (Lv 6); turns 3–6: Nomad, Peg Knight (Lv 6). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Orion's Bolt](db:items/item-0x65) (Uhai); [Torch (item)](db:items/item-0x6f) (Nomad); [Longbow](db:items/item-0x33) (Nomad) — Eliwood Normal, Hector Normal; [Torch](db:items/item-0x55) (Thief); [Nosferatu](db:items/item-0x46) (Shaman) — Eliwood Normal, Hector Normal; [Torch (item)](db:items/item-0x6f) (Pirate) — Eliwood Hard, Hector Hard; [Lightning](db:items/item-0x3e) (Monk) — Eliwood Hard, Hector Hard",
+      "steal": "[Orion's Bolt](db:items/item-0x65) (Uhai); [Torch (item)](db:items/item-0x6f) (Nomad); [Light Rune](db:items/item-0x7a) (Cavalier) — Eliwood Normal, Hector Normal; [Torch (item)](db:items/item-0x6f) (Pirate); [Mine](db:items/item-0x79) (Cavalier) — Eliwood Normal, Hector Normal"
+    },
+    {
+      "id": "ch-0x18",
+      "name": "Ch. 18x (Eliwood) / 19x (Hector): Imprisoner of Magic",
+      "firstSeen": "e1-06-ch18x-ch19",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Aion** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 4 Sage · HP 32 · Str 12 · Skl 9 · Spd 12 · Def 6 · Res 16 · Lck 9 · Con 7 · Mov 6. Hector Hard: Lv 4 Sage · HP 33–35 · Str 13–15 · Skl 10–11 · Spd 13–14 · Def 6–7 · Res 17–19 · Lck 9 · Con 7 · Mov 6. Eliwood Normal, Hector Normal: [Bolting](db:items/item-0x3a), [Thunder](db:items/item-0x38). Eliwood Hard, Hector Hard: [Elfire](db:items/item-0x39), [Bolting](db:items/item-0x3a), [Silver Card](db:items/item-0x72).<br>**Kishuna** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 1 Magic Seal · HP 50 · Str 0 · Skl 0 · Spd 24 · Def 13 · Res 0 · Lck 0 · Con 7 · Mov 6. Hector Hard: Lv 1 Magic Seal · HP 51–53 · Str 1–3 · Skl 1–2 · Spd 25 · Def 13–14 · Res 1–2 · Lck 0 · Con 7 · Mov 6. Carries no items.",
+      "en": "23 at the start (Lv 5–10): 7 Knight, 9 Mage, Shaman, 5 Peg Knight. Notable weapons and items: Bolting, 5 Thunder, Nosferatu, Steel Lance. Arrivals during the map: turn 3 or an event: Magic Seal, 2 Knight, 2 Sniper (Lv 1–15); turn 1: Brigand (Lv 6); turn 9: 2 Mage (Lv 6).",
+      "eh": "26 at the start (Lv 5–10): 7 Knight, 11 Mage, Shaman, 5 Peg Knight, Brigand. Notable weapons and items: Elfire, Bolting, Silver Card, 4 Thunder, Nosferatu, Steel Lance, Elysian Whip, Swordreaver. Arrivals during the map: turn 3 or an event: Magic Seal, 2 Knight, 2 Sniper (Lv 1–15); turns 1–2: Brigand (Lv 6); turns 8–9: 2 Mage (Lv 6).",
+      "hn": "19 at the start (Lv 5–10): 5 Knight, 9 Mage, Shaman, 3 Peg Knight. Notable weapons and items: Bolting, 4 Thunder, 2 Steel Lance, Nosferatu, Elfire, 3 Axereaver. Arrivals during the map: turn 3 or an event: Magic Seal, 2 Knight, 2 Sniper (Lv 1–15); turn 1: Brigand (Lv 6); turns 9–12: 2 Mage (Lv 6).",
+      "hh": "29 at the start (Lv 5–10): 8 Knight, 12 Mage, Shaman, 6 Peg Knight, Brigand. Notable weapons and items: 2 Elfire, Bolting, Silver Card, 2 Steel Lance, 3 Thunder, Nosferatu, 6 Axereaver, Swordreaver. Arrivals during the map: turn 3 or an event: Magic Seal, 2 Knight, 2 Sniper (Lv 1–15); turns 1–2: Brigand (Lv 6); turns 8–9 or turns 10–12: 2 Mage (Lv 6). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Fire](db:items/item-0x37) (Mage) — Eliwood Hard, Hector Hard; [Swordreaver](db:items/item-0x2a) (Brigand) — Eliwood Hard, Hector Hard",
+      "steal": "[Silver Card](db:items/item-0x72) (Aion) — Eliwood Hard, Hector Hard; [Elysian Whip](db:items/item-0x66) (Peg Knight) — Eliwood Hard",
+      "gets": "Gifts: [Goddess Icon](db:items/item-0x5e) (a visit)"
+    },
+    {
+      "id": "ch-0x19",
+      "name": "Ch. 19xx (Hector only): A Glimpse in Time",
+      "firstSeen": "hh-13-ch19xx",
+      "tale": "Hector's tale only",
+      "boss": "**Teodor** — Hector Normal: Lv 17 Druid · HP 30 · Str 16 · Skl 15 · Spd 12 · Def 9 · Res 18 · Lck 3 · Con 8 · Mov 6. Hector Hard: Lv 17 Druid · HP 31–33 · Str 18–20 · Skl 16–17 · Spd 13–14 · Def 9–10 · Res 19–20 · Lck 3 · Con 8 · Mov 6. Carries [Eclipse](db:items/item-0x47), [Nosferatu](db:items/item-0x46).",
+      "hn": "23 at the start (Lv 7–20): 2 Peg Knight, 4 Archer, 7 Knight, 2 Troubadour, 3 Mage, 4 Thief. Notable weapons and items: Eclipse, Nosferatu, 2 Steel Lance, 2 Steel Bow, Sleep, Mend, Horseslayer, 2 Poison Lance, Antitoxin, 2 Thunder, Lockpick, Longbow, Chest Key, Door Key, Silence, Physic.",
+      "hh": "27 at the start (Lv 7–20, promoted Lv 2): 2 Wyvern Rider, 4 Archer, 7 Knight, 2 Troubadour, 4 Mage, 6 Thief, Sniper. Notable weapons and items: Eclipse, Nosferatu, 2 Steel Lance, 3 Steel Bow, Sleep, Mend, Horseslayer, 2 Poison Lance, Antitoxin, 3 Thunder, Lockpick, Longbow, Chest Key, Door Key, Silence, Physic. Every enemy also gains 5 bonus levels when it appears.",
+      "steal": "[Antitoxin](db:items/item-0x6e) (Knight); [Lockpick](db:items/item-0x6a) (Thief); [Chest Key](db:items/item-0x68) (Thief); [Door Key](db:items/item-0x69) (Thief)",
+      "gets": "Chests: [Dragonshield](db:items/item-0x5f), [Talisman](db:items/item-0x60), [Eclipse](db:items/item-0x47)"
+    },
+    {
+      "id": "ch-0x1a",
+      "name": "Ch. 19 (Eliwood) / 20 (Hector): Dragon's Gate",
+      "firstSeen": "e1-06-ch18x-ch19",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Darin** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 5 General · HP 34 · Str 14 · Skl 9 · Spd 8 · Def 15 · Res 13 · Lck 2 · Con 15 · Mov 5. Hector Hard: Lv 5 General · HP 37–39 · Str 15–16 · Skl 9–11 · Spd 8–9 · Def 16–17 · Res 14–15 · Lck 2 · Con 15 · Mov 5. Eliwood Normal: [Silver Lance](db:items/item-0x17), [Hand Axe](db:items/item-0x28). Eliwood Hard, Hector Normal, Hector Hard: [Spear](db:items/item-0x1d).<br>**Cameron** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 4 Paladin · HP 31 · Str 9 · Skl 10 · Spd 12 · Def 10 · Res 11 · Lck 5 · Con 11 · Mov 8. Hector Hard: Lv 4 Paladin · HP 34–35 · Str 10–11 · Skl 11–12 · Spd 12–14 · Def 10–11 · Res 11–13 · Lck 5 · Con 11 · Mov 8. Eliwood Normal, Hector Normal: [Halberd](db:items/item-0x25) (drops Halberd). Eliwood Hard, Hector Hard: [Steel Lance](db:items/item-0x16), [Steel Sword](db:items/item-0x03), [Elixir](db:items/item-0x6c) (drops Elixir).",
+      "en": "26 at the start (Lv 6–9, promoted Lv 2): Archer, 6 Knight, 6 Cavalier, Sniper, 4 Nomad, Soldier, Myrmidon, 2 Shaman, Troubadour, Mage. Notable weapons and items: Silver Lance, Halberd, Longbow, 4 Door Key, Short Spear, 2 Steel Lance, Chest Key (5 uses), Silver Bow, 2 Armorslayer, Poison Lance, Antitoxin, Steel Bow, Luna, Mend, Axereaver, Thunder. Arrivals during the map: turn 2: Thief (Lv 12); turns 5–6: Archer, Fighter (Lv 7); turn 5: Archer, Mage (Lv 7); turn 5 or turn 7: Mercenary (Lv 6); turn 6 or turn 8: Shaman (Lv 7); turn 20 or turn 22 or turn 24: 2 Mage (Lv 7); turn 21 or turn 23 or turn 25: 2 Knight (Lv 7); turns 9–10: 2 Peg Knight (Lv 7); turn 7: Thief (Lv 4).",
+      "eh": "33 at the start (Lv 6–9): 3 Archer, 4 Nomad, 6 Cavalier, 12 Knight, Soldier, Myrmidon, 2 Shaman, Troubadour, Mage. Notable weapons and items: Spear, 10 Steel Lance, Steel Sword, Elixir, Longbow, Steel Bow, Armorslayer, Luna, Mend, Poison Lance, Antitoxin, Axereaver, Thunder, Door Key, Killer Bow. Arrivals during the map: turns 4–6: Archer, Fighter (Lv 7); turns 4–5: Archer, Mage (Lv 7); turns 8–10: 2 Peg Knight (Lv 7); turn 3 or turn 5 or turn 7: Mercenary (Lv 6); turn 4 or turn 6 or turn 8: Shaman (Lv 7); turn 15 or turn 17 or turn 19 or turn 21 or turn 23 or turn 25: 2 Knight (Lv 7); turn 16 or turn 18 or turn 20 or turn 22 or turn 24: 2 Mage (Lv 7); turn 2: Thief (Lv 12); turn 6: Thief (Lv 4); turn 7: Thief (Lv 4).",
+      "hn": "23 at the start (Lv 6–9, promoted Lv 2): Archer, 7 Knight, 3 Cavalier, Sniper, Myrmidon, 3 Nomad, Soldier, 2 Shaman, Troubadour, Mage. Notable weapons and items: Spear, Halberd, Longbow, 5 Door Key, Short Spear, 2 Steel Lance, Chest Key (5 uses), Silver Bow, 2 Armorslayer, Poison Lance, Antitoxin, Steel Bow, Luna, Mend, Axereaver, Thunder. Arrivals during the map: turn 1 or turn 2: Fighter (Lv 7); turn 1: Thief (Lv 12); turns 5–6: Archer, Fighter (Lv 7); turn 5: Archer (Lv 7); turn 5 or turn 7: Mercenary (Lv 6); turn 6 or turn 8: Shaman (Lv 7); turn 20 or turn 22 or turn 24: 2 Mage (Lv 7); turn 21 or turn 23 or turn 25: 2 Knight (Lv 7); turns 9–11: 2 Peg Knight (Lv 7); turn 2: Thief (Lv 4); turns 5–8: Mage (Lv 7).",
+      "hh": "36 at the start (Lv 6–15): 3 Archer, 6 Nomad, 6 Cavalier, 10 Knight, Soldier, Myrmidon, 4 Shaman, Troubadour, 2 Mage. Notable weapons and items: Spear, 5 Steel Lance, Steel Sword, Elixir, 2 Longbow, Steel Bow, Armorslayer, Nosferatu, Mend, 2 Poison Lance, 2 Antitoxin, Axereaver, 2 Thunder, 2 Door Key, Killer Bow. Arrivals during the map: turn 1 or turns 2–3: Fighter (Lv 7); turns 4–6: Archer, Fighter (Lv 7); turns 4–5: Archer (Lv 7); turns 8–10 or turn 11: 2 Peg Knight (Lv 7); turn 3 or turn 5 or turn 7: Mercenary (Lv 6); turn 4 or turn 6 or turn 8: Shaman (Lv 7); turn 15 or turn 17 or turn 19 or turn 21 or turn 23 or turn 25: 2 Knight (Lv 7); turn 16 or turn 18 or turn 20 or turn 22 or turn 24: 2 Mage (Lv 7); turn 1: Thief (Lv 12); turn 2: Thief (Lv 4); turn 3: Thief (Lv 4); turns 4–8: Mage (Lv 7). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Halberd](db:items/item-0x25) (Cameron) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Archer) — Eliwood Normal, Hector Normal; [Short Spear](db:items/item-0x95) (Knight) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Cavalier) — Eliwood Normal, Hector Normal; [Chest Key (5 uses)](db:items/item-0x78) (Knight) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Sniper) — Eliwood Normal, Hector Normal; [Armorslayer](db:items/item-0x0e) (Cavalier) — Eliwood Normal, Hector Normal; [Elixir](db:items/item-0x6c) (Cameron) — Eliwood Hard, Hector Hard; [Longbow](db:items/item-0x33) (Archer) — Eliwood Hard, Hector Hard; [Steel Lance](db:items/item-0x16) (Cavalier) — Eliwood Hard, Hector Hard; [Killer Bow](db:items/item-0x30) (Archer) — Eliwood Hard, Hector Hard; [Nosferatu](db:items/item-0x46) (Shaman) — Hector Hard",
+      "steal": "[Door Key](db:items/item-0x69) (Archer) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Cavalier) — Eliwood Normal, Hector Normal; [Chest Key (5 uses)](db:items/item-0x78) (Knight) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Sniper) — Eliwood Normal, Hector Normal; [Antitoxin](db:items/item-0x6e) (Knight); [Door Key](db:items/item-0x69) (Knight); [Lockpick](db:items/item-0x6a) (Thief) — Eliwood Normal, Eliwood Hard; [Light Rune](db:items/item-0x7a) (Thief) — Eliwood Normal, Eliwood Hard; [Chest Key](db:items/item-0x68) (Thief); [Member Card](db:items/item-0x71) (Thief); [Elixir](db:items/item-0x6c) (Cameron) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Myrmidon) — Hector Normal",
+      "gets": "Chests: [Blue Gem](db:items/item-0x74), [Luna](db:items/item-0x45), [Brave Bow](db:items/item-0x31), [Barrier](db:items/item-0x58), [Guiding Ring](db:items/item-0x67)",
+      "shops": "Secret shop: [Killing Edge](db:items/item-0x0d), [Killer Lance](db:items/item-0x1a), [Killer Axe](db:items/item-0x24), [Killer Bow](db:items/item-0x30), [Elixir](db:items/item-0x6c), [Chest Key (5 uses)](db:items/item-0x78), [Lockpick](db:items/item-0x6a)<br>Secret shop: [Iron Blade](db:items/item-0x05), [Steel Blade](db:items/item-0x06), [Silver Blade](db:items/item-0x07), [Physic](db:items/item-0x4d), [Unlock](db:items/item-0x57)"
+    },
+    {
+      "id": "ch-0x1b",
+      "name": "Ch. 20 (Eliwood) / 21 (Hector): New Resolve",
+      "firstSeen": "e1-07-ch20-ch21",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Oleg** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 5 Warrior · HP 42 · Str 16 · Skl 9 · Spd 7 · Def 12 · Res 7 · Lck 3 · Con 13 · Mov 6. Hector Hard: Lv 5 Warrior · HP 45–47 · Str 17–19 · Skl 10–11 · Spd 7–9 · Def 12–13 · Res 7–8 · Lck 3 · Con 13 · Mov 6. Eliwood Normal: [Silver Axe](db:items/item-0x21), [Steel Bow](db:items/item-0x2d), [Hero Crest](db:items/item-0x63). Eliwood Hard: [Silver Axe](db:items/item-0x21), [Hand Axe](db:items/item-0x28), [Hero Crest](db:items/item-0x63). Hector Normal, Hector Hard: [Killer Axe](db:items/item-0x24), [Steel Bow](db:items/item-0x2d), [Hero Crest](db:items/item-0x63).",
+      "en": "18 at the start (Lv 6–7): 2 Cavalier, 2 Archer, 8 Monk, 3 Brigand, 2 Wyvern Rider. Notable weapons and items: Silver Axe, 2 Steel Bow, Hero Crest, Steel Sword, Torch (item), Poison Bow, 2 Antitoxin, 3 Shine, Poison Axe, Hammer, 2 Steel Lance, Poison Lance. Arrivals during the map: turn 4: Brigand (Lv 9); turn 5: 2 Monk (Lv 6); turn 6: 2 Wyvern Rider (Lv 5); turn 7: Nomad, Cavalier (Lv 6); turn 10: 2 Knight (Lv 7); turn 12: Nomad, Cavalier (Lv 6).",
+      "eh": "26 at the start (Lv 6–7): 3 Brigand, 12 Monk, 2 Wyvern Rider, 2 Cavalier, 2 Archer, 4 Knight. Notable weapons and items: Silver Axe, Hero Crest, Hammer, Poison Axe, 3 Shine, 6 Steel Lance, Poison Lance, Steel Sword, Steel Bow, Poison Bow, Antitoxin. Arrivals during the map: turns 4–5: Brigand (Lv 9); turn 5: 2 Monk (Lv 6); turns 6–7: 2 Wyvern Rider, Nomad, Cavalier (Lv 5–6); turns 9–10: 2 Knight (Lv 7); turns 11–12: Nomad, Cavalier (Lv 6).",
+      "hn": "16 at the start (Lv 6–7): 2 Wyvern Rider, 2 Archer, 3 Monk, 3 Brigand, 5 Peg Knight. Notable weapons and items: Killer Axe, Steel Bow, Hero Crest, 7 Poison Lance, Torch (item), 2 Poison Bow, 2 Antitoxin, Shine, Poison Axe, Hammer. Arrivals during the map: turn 4: Brigand (Lv 9); turn 5: 2 Monk (Lv 6); turn 6 or turn 8: 2 Wyvern Rider (Lv 5); turn 7 or turn 10: 2 Knight (Lv 7); turns 7–8: 2 Peg Knight (Lv 6); turns 11–12: 2 Peg Knight (Lv 6).",
+      "hh": "23 at the start (Lv 8–14): 3 Brigand, 5 Peg Knight, 8 Monk, 4 Wyvern Rider, 2 Archer. Notable weapons and items: Killer Axe, Steel Bow, Hero Crest, Hammer, Poison Axe, 9 Poison Lance, 2 Poison Bow, Antitoxin, 7 Shine. Arrivals during the map: turns 4–5: Brigand (Lv 9); turn 5: 2 Monk (Lv 6); turns 6–7 or turns 8–9: 2 Wyvern Rider (Lv 5); turns 9–10 or turns 7–8: 2 Knight (Lv 7); turns 6–8: 2 Wyvern Rider (Lv 9); turns 10–12: 2 Wyvern Rider (Lv 9). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Torch (item)](db:items/item-0x6f) (Cavalier) — Eliwood Normal; [Antitoxin](db:items/item-0x6e) (Archer) — Eliwood Normal, Hector Normal; [Shine](db:items/item-0x3f) (Monk); [Lightning](db:items/item-0x3e) (Monk) — Eliwood Hard, Hector Hard; [Torch (item)](db:items/item-0x6f) (Wyvern Rider) — Hector Normal",
+      "steal": "[Hero Crest](db:items/item-0x63) (Oleg); [Torch (item)](db:items/item-0x6f) (Cavalier) — Eliwood Normal; [Antitoxin](db:items/item-0x6e) (Archer); [Antitoxin](db:items/item-0x6e) (Brigand) — Eliwood Normal, Hector Normal; [Torch (item)](db:items/item-0x6f) (Wyvern Rider) — Hector Normal",
+      "gets": "Gifts: [Wyrmslayer](db:items/item-0x0f) (a visit); [Light Rune](db:items/item-0x7a) (a visit); [Elysian Whip](db:items/item-0x66) (a visit); [Restore](db:items/item-0x4f) (a visit)",
+      "shops": "Armory: [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16), [Steel Axe](db:items/item-0x20), [Steel Bow](db:items/item-0x2d)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Javelin](db:items/item-0x1c), [Iron Axe](db:items/item-0x1f), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Door Key](db:items/item-0x69), [Pure Water](db:items/item-0x6d), [Antitoxin](db:items/item-0x6e)<br>Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)"
+    },
+    {
+      "id": "ch-0x1c",
+      "name": "Ch. 21 (Eliwood) / 22 (Hector): Kinship's Bond",
+      "firstSeen": "e1-07-ch20-ch21",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Eubans** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 6 Paladin · HP 38 · Str 14 · Skl 10 · Spd 9 · Def 12 · Res 14 · Lck 5 · Con 11 · Mov 8. Hector Hard: Lv 6 Paladin · HP 41–42 · Str 15–16 · Skl 11–12 · Spd 9–11 · Def 12–13 · Res 14–16 · Lck 5 · Con 11 · Mov 8. Eliwood Normal, Hector Normal: [Spear](db:items/item-0x1d) (drops Spear). Eliwood Hard, Hector Hard: [Spear](db:items/item-0x1d), [Knight Crest](db:items/item-0x64) (drops Knight Crest).",
+      "en": "13 at the start (Lv 7–9): Cavalier, 4 Fighter, Thief, Shaman, 2 Mage, Nomad, Archer, Wyvern Rider. Notable weapons and items: Spear, Steel Sword, Knight Crest, Poison Axe, 3 Door Key, Steel Axe, Lockpick, Hammer, Nosferatu, 2 Thunder, 2 Steel Bow, Steel Lance. Arrivals during the map: turn 1: Wyvern Rider (Lv 7); turn 3: 2 Fighter (Lv 8); turn 4: 2 Monk, 2 Knight (Lv 7–8); turn 4 or turn 8: Nomad, Archer (Lv 7); turn 5 or turn 9: Peg Knight, Wyvern Rider (Lv 6–7); turn 5: Archer, Fighter (Lv 8); turn 8: Peg Knight, Wyvern Rider (Lv 6–7); turns 8–9: 2 Mage (Lv 8); an event: Soldier (Lv 7).",
+      "eh": "21 at the start (Lv 7–9): 4 Fighter, Shaman, 2 Mage, 2 Nomad, 2 Cavalier, 3 Archer, 5 Wyvern Rider, Thief. Notable weapons and items: Spear, Knight Crest, Hammer, Poison Axe, 3 Door Key, Nosferatu, 2 Thunder, 5 Steel Bow, Armorslayer, 5 Steel Lance, Steel Axe, Lockpick, Steel Sword. Arrivals during the map: turn 1: Wyvern Rider (Lv 7); turn 2 or turns 3–4: 2 Monk, 2 Knight (Lv 7–8); turns 8–9: 2 Mage (Lv 8); turns 3–4 or turns 7–8: Nomad, Archer (Lv 7); turns 4–5 or turns 8–9: Peg Knight, Wyvern Rider (Lv 6–7); turns 7–8: Peg Knight, Wyvern Rider (Lv 6–7); turns 2–3: 2 Fighter (Lv 8); turns 4–5: Archer, Fighter (Lv 8); an event: Soldier (Lv 7).",
+      "hn": "15 at the start (Lv 7–9): Cavalier, 4 Fighter, Shaman, 2 Mage, Nomad, 2 Archer, 2 Wyvern Rider, Thief. Notable weapons and items: Spear, 2 Lancereaver, Knight Crest, 4 Swordreaver, 3 Door Key, Nosferatu, 2 Thunder, 3 Steel Bow, 2 Axereaver, Lockpick. Arrivals during the map: turn 1: Wyvern Rider (Lv 7); turn 3: 2 Fighter (Lv 8); turn 4: 2 Monk, 2 Knight (Lv 7–8); turn 4 or turn 8: Cavalier, Nomad (Lv 7); turn 5 or turn 9: 2 Wyvern Rider (Lv 6–7); turn 5: Archer, Fighter (Lv 8); turn 8: 2 Wyvern Rider (Lv 6–7); turns 8–9: 2 Mage (Lv 8); an event: Soldier (Lv 7).",
+      "hh": "35 at the start (Lv 7–9): 6 Fighter, 2 Shaman, 7 Mage, 3 Nomad, 3 Cavalier, 2 Archer, 6 Wyvern Rider, Thief, 4 Knight. Notable weapons and items: Spear, Knight Crest, 5 Swordreaver, 5 Door Key, 2 Nosferatu, 7 Thunder, 5 Steel Bow, 3 Lancereaver, 10 Axereaver, Lockpick, Armorslayer. Arrivals during the map: turn 1: Wyvern Rider (Lv 7); turn 2: 2 Monk, 2 Knight (Lv 7–8); turns 8–9: 2 Mage (Lv 8); turns 3–4: 2 Monk, 2 Knight (Lv 7–8); turns 3–4 or turns 7–8: Cavalier, Nomad (Lv 7); turns 4–5 or turns 8–9: 2 Wyvern Rider (Lv 6–7); turns 7–8: 2 Wyvern Rider (Lv 6–7); turns 2–3: 2 Fighter (Lv 8); turns 4–5: Archer, Fighter (Lv 8); an event: Soldier (Lv 7). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Spear](db:items/item-0x1d) (Eubans) — Eliwood Normal, Hector Normal; [Knight Crest](db:items/item-0x64) (Cavalier) — Eliwood Normal, Hector Normal; [Knight Crest](db:items/item-0x64) (Eubans) — Eliwood Hard, Hector Hard; [Armorslayer](db:items/item-0x0e) (Cavalier) — Eliwood Hard, Hector Hard",
+      "steal": "[Knight Crest](db:items/item-0x64) (Cavalier) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Fighter); [Lockpick](db:items/item-0x6a) (Thief); [Mine](db:items/item-0x79) (Wyvern Rider); [Knight Crest](db:items/item-0x64) (Eubans) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Mage) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Peg Knight) — Eliwood Hard; [Door Key](db:items/item-0x69) (Wyvern Rider) — Eliwood Hard; [Door Key](db:items/item-0x69) (Archer) — Eliwood Hard, Hector Hard",
+      "gets": "Chests: 10000 gold, [Brave Axe](db:items/item-0x23)",
+      "shops": "Secret shop: [Elixir](db:items/item-0x6c), [Chest Key (5 uses)](db:items/item-0x78), [Lockpick](db:items/item-0x6a), [Physic](db:items/item-0x4d), [Torch](db:items/item-0x55), [Unlock](db:items/item-0x57), [Barrier](db:items/item-0x58)"
+    },
+    {
+      "id": "ch-0x1d",
+      "name": "Ch. 22 (Eliwood) / 23 (Hector): Living Legend",
+      "firstSeen": "e1-08-ch22-ch22x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Paul** — Eliwood Normal, Hector Normal: Lv 8 Warrior · HP 47 · Str 19 · Skl 12 · Spd 12 · Def 11 · Res 9 · Lck 2 · Con 13 · Mov 6. Eliwood Hard: Lv 5 Warrior · HP 47 · Str 19 · Skl 12 · Spd 12 · Def 11 · Res 9 · Lck 2 · Con 13 · Mov 6. Hector Hard: Lv 5 Warrior · HP 50–52 · Str 20–22 · Skl 13–14 · Spd 12–14 · Def 11–12 · Res 9–10 · Lck 2 · Con 13 · Mov 6. Eliwood Normal, Hector Normal, Hector Hard: [Killer Axe](db:items/item-0x24). Eliwood Hard: [Killer Axe](db:items/item-0x24), [White Gem](db:items/item-0x73).<br>**Jasmine** — Eliwood Normal, Hector Normal: Lv 9 Warrior · HP 46 · Str 17 · Skl 14 · Spd 14 · Def 8 · Res 11 · Lck 6 · Con 13 · Mov 6. Eliwood Hard: Lv 4 Warrior · HP 46 · Str 17 · Skl 14 · Spd 14 · Def 8 · Res 11 · Lck 6 · Con 13 · Mov 6. Hector Hard: Lv 4 Warrior · HP 49–51 · Str 18–20 · Skl 15–16 · Spd 14–16 · Def 8–9 · Res 11–12 · Lck 6 · Con 13 · Mov 6. Eliwood Normal, Hector Normal: [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28), [Guiding Ring](db:items/item-0x67). Eliwood Hard: [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28). Hector Hard: [Steel Axe](db:items/item-0x20), [Hand Axe](db:items/item-0x28), [White Gem](db:items/item-0x73).",
+      "en": "20 at the start (Lv 9): Shaman, Brigand, 4 Archer, 7 Mage, Nomad, Cavalier, 2 Knight, Monk. Notable weapons and items: Killer Axe, Steel Axe, Guiding Ring, Luna, Hammer, 5 Steel Bow, 7 Thunder, Steel Sword, 2 Steel Lance, Shine. Arrivals during the map: turn 3: 2 Wyvern Rider (Lv 9); turn 5: 2 Wyvern Rider (Lv 9); turns 5–6: Mage (Lv 9); turns 7–8: 2 Shaman (Lv 9).",
+      "eh": "27 at the start (Lv 9–15): Brigand, 4 Archer, Shaman, 9 Mage, Nomad, Cavalier, 2 Knight, Monk, 5 Wyvern Rider. Notable weapons and items: Killer Axe, White Gem, Steel Axe, Hammer, 5 Steel Bow, Luna, 9 Thunder, Steel Sword, 7 Steel Lance, Shine, Guiding Ring. Arrivals during the map: turns 2–3: 2 Wyvern Rider (Lv 9); turns 4–5: 2 Wyvern Rider (Lv 9); turns 4–6: Mage (Lv 9); turns 6–8: 2 Shaman (Lv 9).",
+      "hn": "20 at the start (Lv 9): Shaman, Brigand, 4 Archer, 7 Mage, Nomad, Cavalier, 2 Knight, Monk. Notable weapons and items: Killer Axe, Steel Axe, Guiding Ring, Luna, Hammer, 5 Steel Bow, 7 Thunder, Steel Sword, 2 Steel Lance, Shine. Arrivals during the map: turn 3: 2 Wyvern Rider (Lv 9); turn 5: 2 Wyvern Rider (Lv 9); turns 5–6: Mage (Lv 9); turns 7–8: 2 Shaman (Lv 9).",
+      "hh": "31 at the start (Lv 9–15): Brigand, 5 Archer, Shaman, 8 Mage, 2 Cavalier, 2 Nomad, 2 Knight, 2 Monk, 6 Wyvern Rider. Notable weapons and items: Killer Axe, Steel Axe, White Gem, Hammer, 6 Steel Bow, 7 Thunder, 2 Steel Sword, 8 Steel Lance, Elfire, Guiding Ring, 2 Shine, Longbow. Arrivals during the map: turns 2–3: 2 Wyvern Rider (Lv 9); turns 4–5: 2 Wyvern Rider (Lv 9); turns 4–6: Mage (Lv 9); turns 6–8: 2 Shaman (Lv 9). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Luna](db:items/item-0x45) (Shaman) — Eliwood Normal, Eliwood Hard, Hector Normal",
+      "steal": "[Guiding Ring](db:items/item-0x67) (Jasmine) — Eliwood Normal, Hector Normal; [White Gem](db:items/item-0x73) (Paul) — Eliwood Hard; [Guiding Ring](db:items/item-0x67) (Monk) — Eliwood Hard; [White Gem](db:items/item-0x73) (Jasmine) — Hector Hard; [Guiding Ring](db:items/item-0x67) (Mage) — Hector Hard",
+      "gets": "Gifts: [Afa's Drops](db:items/item-0x88) (an event); [Hero Crest](db:items/item-0x63) (reaching an area); [Light Brand](db:items/item-0x10) (reaching an area); [Filla's Might](db:items/item-0x7c) (reaching an area); [Eclipse](db:items/item-0x47) (reaching an area); [Ocean Seal](db:items/item-0x96) (reaching an area); [Body Ring](db:items/item-0x62) (reaching an area)"
+    },
+    {
+      "id": "ch-0x1e",
+      "name": "Ch. 22x (Eliwood) / 23x (Hector): Genesis",
+      "firstSeen": "e1-08-ch22-ch22x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Kishuna** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 10 Magic Seal · HP 53–55 · Str 3–5 · Skl 2–4 · Spd 25 · Def 13–15 · Res 2–4 · Lck 0 · Con 7 · Mov 6. Hector Hard: Lv 10 Magic Seal · HP 54–58 · Str 4–8 · Skl 3–6 · Spd 25 · Def 13–16 · Res 3–6 · Lck 0 · Con 7 · Mov 6. Carries no items.",
+      "en": "15 at the start (promoted Lv 5): 2 Bishop, 2 Sniper, 4 General, 2 Sage, Hero, Swordmaster, 2 Druid. Notable weapons and items: 2 Shine, 2 Silver Bow, 3 Silver Lance, 4 Door Key, 2 Elfire, Bolting, Silver Axe, Spear, Light Brand, Luna, Nosferatu. Arrivals during the map: an event: Mage, Shaman, Monk, Troubadour, Archer, Mercenary, Knight, Fighter (Lv 12).",
+      "eh": "19 at the start (promoted Lv 5): 2 Bishop, 2 Sniper, 6 General, 2 Sage, Hero, Swordmaster, 4 Druid. Notable weapons and items: 2 Shine, 2 Silver Bow, 5 Silver Lance, 4 Door Key, 2 Elfire, Bolting, Silver Axe, Spear, Light Brand, 3 Luna, Nosferatu. Arrivals during the map: an event: Mage, Shaman, Monk, Troubadour, Archer, Mercenary, Knight, Fighter (Lv 12).",
+      "hn": "15 at the start (promoted Lv 5): 2 Bishop, 2 Sniper, 4 General, 2 Sage, Hero, Swordmaster, 2 Druid. Notable weapons and items: 2 Shine, 2 Silver Bow, 3 Silver Lance, 4 Door Key, 2 Elfire, Bolting, Silver Axe, Spear, Light Brand, Luna, Nosferatu. Arrivals during the map: an event: Mage, Shaman, Monk, Troubadour, Archer, Mercenary, Knight, Fighter (Lv 12).",
+      "hh": "21 at the start (promoted Lv 5): General, Hero, Swordmaster, Sniper, 5 Bishop, 5 Sage, 6 Druid. Notable weapons and items: Spear, Silver Axe, Light Brand, Silver Bow, 3 Shine, 2 Purge, Berserk, 2 Divine, 4 Door Key, 5 Elfire, 2 Bolting, Sleep, Silence, 4 Luna, 2 Nosferatu, 2 Eclipse. Arrivals during the map: turns 6–10: Mage, Shaman (Lv 12); an event: Mage, Shaman, Monk, Troubadour, Archer, Mercenary, Knight, Fighter (Lv 12). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Door Key](db:items/item-0x69) (General) — Eliwood Normal, Eliwood Hard, Hector Normal; [Door Key](db:items/item-0x69) (Druid); [Door Key](db:items/item-0x69) (Bishop); [Elfire](db:items/item-0x39) (Mage); [Nosferatu](db:items/item-0x46) (Shaman); [Shine](db:items/item-0x3f) (Monk); [Recover](db:items/item-0x4c) (Troubadour); [Silver Bow](db:items/item-0x2e) (Archer); [Silver Sword](db:items/item-0x04) (Mercenary); [Silver Lance](db:items/item-0x17) (Knight); [Silver Axe](db:items/item-0x21) (Fighter)",
+      "steal": "[Door Key](db:items/item-0x69) (General) — Eliwood Normal, Eliwood Hard, Hector Normal; [Door Key](db:items/item-0x69) (Druid); [Door Key](db:items/item-0x69) (Bishop); [Door Key](db:items/item-0x69) (Sage) — Hector Hard",
+      "gets": "Chests: [Silver Blade](db:items/item-0x07), [Secret Book](db:items/item-0x5c), [Berserk](db:items/item-0x52). Gifts: [Afa's Drops](db:items/item-0x88) (an event)"
+    },
+    {
+      "id": "ch-0x1f",
+      "name": "Ch. 23 (Eliwood) / 24 (Hector): Four-Fanged Offense (first map)",
+      "firstSeen": "e1-09-ch23-ch24",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Lloyd** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 12 Swordmaster · HP 41 · Str 18 · Skl 19 · Spd 19 · Def 8 · Res 15 · Lck 16 · Con 9 · Mov 6. Hector Hard: Lv 12 Swordmaster · HP 43–45 · Str 19–20 · Skl 20–21 · Spd 20–21 · Def 8–9 · Res 15–17 · Lck 16 · Con 9 · Mov 6. Eliwood Normal: [Silver Sword](db:items/item-0x04). Eliwood Hard: [Silver Sword](db:items/item-0x04), [Red Gem](db:items/item-0x75). Hector Normal, Hector Hard: [Light Brand](db:items/item-0x10).",
+      "en": "18 at the start (Lv 9–15, promoted Lv 7): 3 Mercenary, Sniper, 3 Monk, 5 Myrmidon, Knight, 3 Wyvern Rider, Archer. Notable weapons and items: Silver Sword, 3 Steel Sword, Silver Bow, Orion's Bolt, 2 Shine, Armorslayer, Red Gem, Steel Blade, 3 Steel Lance, 2 Lancereaver, Steel Bow. Arrivals during the map: turn 4 or turn 8: 2 Myrmidon (Lv 10–15); turn 6: Brigand (Lv 10); turn 5: 2 Monk (Lv 10); turn 8: Monk, Myrmidon (Lv 10); turn 7 or turn 9: Myrmidon, Monk (Lv 10).",
+      "eh": "28 at the start (Lv 9–15, promoted Lv 7): 3 Mercenary, 3 Sniper, 3 Monk, 8 Myrmidon, 2 Knight, 7 Wyvern Rider, Archer. Notable weapons and items: Silver Sword, 2 Red Gem, 4 Steel Sword, 3 Silver Bow, 2 Shine, Armorslayer, 2 Steel Blade, 8 Steel Lance, 2 Lancereaver, Steel Bow. Arrivals during the map: turn 2 or turn 6 or turn 10 or turns 3–4 or turns 7–8: 2 Myrmidon (Lv 10–15); turn 3 or turn 5 or turn 7 or turn 9: Myrmidon, Monk (Lv 10); turns 4–5: 2 Monk (Lv 10); turn 3: Brigand (Lv 10); turn 4: 2 Wyvern Rider (Lv 10); turns 7–8: Monk, Myrmidon (Lv 10); turns 5–6: Brigand (Lv 10).",
+      "hn": "19 at the start (Lv 9–15, promoted Lv 4–7): Hero, Sniper, 3 Monk, 2 Mercenary, Bishop, 5 Myrmidon, Knight, 3 Wyvern Rider, Archer. Notable weapons and items: Light Brand, 4 Steel Sword, Silver Bow, 2 Shine, Orion's Bolt, Armorslayer, Steel Blade, 4 Steel Lance, 2 Lancereaver, Red Gem, Steel Bow. Arrivals during the map: turn 4 or turn 8: 2 Myrmidon (Lv 15); turns 4–6: Brigand (Lv 10); turn 5 or turns 10–11: 2 Monk (Lv 10); turns 8–9: 2 Monk, Myrmidon, Mercenary (Lv 10); turn 7 or turn 9: Myrmidon, Monk (Lv 10); turn 7: 2 Wyvern Rider (Lv 10).",
+      "hh": "28 at the start (Lv 9–15, promoted Lv 4–7): Hero, 2 Sniper, 4 Monk, 4 Mercenary, Bishop, 5 Myrmidon, 2 Knight, 7 Wyvern Rider, Archer. Notable weapons and items: Light Brand, 6 Steel Sword, Red Gem, 2 Silver Bow, 3 Shine, Purge, Armorslayer, Steel Blade, 9 Steel Lance, 2 Lancereaver, Steel Bow. Arrivals during the map: turn 2 or turn 6 or turn 10: 2 Myrmidon (Lv 10–15); turn 3 or turn 5 or turn 7 or turn 9: Myrmidon, Monk (Lv 10); turns 4–5 or turns 9–11: 2 Monk (Lv 10); turn 3: Brigand (Lv 10); turn 4 or turns 6–7: 2 Wyvern Rider (Lv 10); turns 7–8 or turn 9: Monk, Myrmidon (Lv 10); turns 3–4 or turns 7–8: 2 Myrmidon (Lv 15); turns 3–6: Brigand (Lv 10); turns 7–9: Monk, Mercenary (Lv 10). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Orion's Bolt](db:items/item-0x65) (Sniper) — Eliwood Normal; [Shine](db:items/item-0x3f) (Monk) — Eliwood Hard; [Orion's Bolt](db:items/item-0x65) (Bishop) — Hector Normal; [Purge](db:items/item-0x41) (Bishop) — Hector Hard",
+      "steal": "[Orion's Bolt](db:items/item-0x65) (Sniper) — Eliwood Normal; [Red Gem](db:items/item-0x75) (Myrmidon) — Eliwood Normal, Hector Normal; [Red Gem](db:items/item-0x75) (Lloyd) — Eliwood Hard; [Red Gem](db:items/item-0x75) (Mercenary) — Eliwood Hard; [Orion's Bolt](db:items/item-0x65) (Bishop) — Hector Normal; [Red Gem](db:items/item-0x75) (Hero) — Hector Hard",
+      "gets": "Gifts: [Earth Seal](db:items/item-0x87) (a visit); [Silence](db:items/item-0x50) (a visit)",
+      "shops": "Armory: [Steel Sword](db:items/item-0x03), [Lancereaver](db:items/item-0x12), [Steel Lance](db:items/item-0x16), [Axereaver](db:items/item-0x1e), [Steel Axe](db:items/item-0x20), [Swordreaver](db:items/item-0x2a), [Steel Bow](db:items/item-0x2d)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Javelin](db:items/item-0x1c), [Iron Axe](db:items/item-0x1f), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Antitoxin](db:items/item-0x6e), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Restore](db:items/item-0x4f)<br>Vendor: [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)<br>Secret shop: [Armorslayer](db:items/item-0x0e), [Longsword](db:items/item-0x13), [Heavy Spear](db:items/item-0x94), [Horseslayer](db:items/item-0x1b), [Hammer](db:items/item-0x26), [Halberd](db:items/item-0x25)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Lloyd** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 12 Swordmaster · HP 41 · Str 19 · Skl 21 · Spd 22 · Def 9 · Res 16 · Lck 16 · Con 9 · Mov 6. Hector Hard: Lv 12 Swordmaster · HP 43–45 · Str 20–21 · Skl 22–23 · Spd 23–24 · Def 9–10 · Res 16–18 · Lck 16 · Con 9 · Mov 6. Eliwood Normal: [Silver Sword](db:items/item-0x04). Eliwood Hard: [Silver Sword](db:items/item-0x04), [Red Gem](db:items/item-0x75). Hector Normal, Hector Hard: [Light Brand](db:items/item-0x10)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x20",
+      "name": "Ch. 23 (Eliwood) / 24 (Hector): Four-Fanged Offense (second map)",
+      "firstSeen": "e1-09-ch23-ch24",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Linus** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 12 Hero · HP 45 · Str 21 · Skl 18 · Spd 12 · Def 14 · Res 12 · Lck 14 · Con 14 · Mov 6. Hector Hard: Lv 12 Hero · HP 48–50 · Str 22–23 · Skl 19–20 · Spd 12–14 · Def 14–16 · Res 12–14 · Lck 14 · Con 14 · Mov 6. Carries [Silver Blade](db:items/item-0x07), [Hand Axe](db:items/item-0x28).",
+      "en": "26 at the start (Lv 10–15, promoted Lv 1): 2 Archer, Sage, 2 Wyvern Rider, 5 Corsair, 9 Mercenary, 2 Cavalier, 2 Nomad, 2 Mage. Notable weapons and items: Silver Blade, 2 Steel Bow, Elfire, Bolting, 2 Steel Lance, Red Gem, Steel Axe, Hammer, 5 Steel Sword, Silver Sword, Halberd, Armorslayer, Short Bow, 2 Thunder, Lancereaver. Arrivals during the map: turn 1: Warrior (Lv 3); turn 6 or turn 12 or turn 16: 2 Wyvern Rider (Lv 10); turn 5: 3 Corsair (Lv 10); turn 10 or turn 14 or turn 18: 2 Wyvern Rider (Lv 10); turn 6: 4 Mercenary (Lv 10).",
+      "eh": "36 at the start (Lv 10–15, promoted Lv 1): 2 Archer, Sage, 5 Wyvern Rider, 7 Corsair, 12 Mercenary, 2 Cavalier, 2 Nomad, 4 Mage. Notable weapons and items: Silver Blade, 2 Steel Bow, Elfire, Bolting, 3 Steel Lance, Red Gem, 2 Steel Axe, Hammer, 8 Steel Sword, Silver Sword, Halberd, Armorslayer, Short Bow, 4 Thunder, Lancereaver. Arrivals during the map: turn 1: Warrior (Lv 3); turns 5–6 or turns 11–12 or turns 15–16: 2 Wyvern Rider (Lv 10); turns 4–5: 3 Corsair (Lv 10); turns 9–10 or turns 13–14 or turns 17–18: 2 Wyvern Rider (Lv 10); turns 5–6: 4 Mercenary (Lv 10).",
+      "hn": "24 at the start (Lv 10, promoted Lv 1–10): 3 Hero, Sage, 7 Wyvern Rider, 7 Corsair, 5 Mercenary. Notable weapons and items: Silver Blade, 7 Steel Sword, Elfire, Bolting, 7 Steel Lance, Red Gem, 4 Steel Axe, Hammer, Silver Sword. Arrivals during the map: turn 1: Warrior (Lv 3); turn 6 or turn 8 or turn 12 or turn 16: 2 Wyvern Rider (Lv 10); turn 5: 3 Corsair (Lv 10); turn 10 or turn 14 or turn 18: 2 Wyvern Rider (Lv 10); turn 6: 4 Mercenary (Lv 10).",
+      "hh": "38 at the start (Lv 10, promoted Lv 1–10): 3 Hero, Sage, 12 Wyvern Rider, 8 Corsair, 13 Mercenary. Notable weapons and items: Silver Blade, 15 Steel Sword, Elfire, Bolting, 12 Steel Lance, 5 Steel Axe, Hammer, Silver Sword. Arrivals during the map: turn 1: Warrior (Lv 3); turns 5–6 or turns 11–12 or turns 15–16 or turn 4 or turn 8: 2 Wyvern Rider (Lv 10); turns 4–5: 3 Corsair (Lv 10); turns 9–10 or turns 13–14 or turns 17–18 or turn 4 or turn 8: 2 Wyvern Rider (Lv 10); turns 5–6: 4 Mercenary (Lv 10). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Bolting](db:items/item-0x3a) (Sage) — Eliwood Hard, Hector Hard; [Silver Sword](db:items/item-0x04) (Mercenary) — Eliwood Hard; [Silver Sword](db:items/item-0x04) (Hero) — Hector Hard",
+      "steal": "[Red Gem](db:items/item-0x75) (Wyvern Rider) — Eliwood Normal, Eliwood Hard, Hector Normal",
+      "gets": "Gifts: [Silence](db:items/item-0x50) (a visit); [Orion's Bolt](db:items/item-0x65) (a visit); [Earth Seal](db:items/item-0x87) (a visit)",
+      "shops": "Armory: [Steel Sword](db:items/item-0x03), [Lancereaver](db:items/item-0x12), [Steel Lance](db:items/item-0x16), [Axereaver](db:items/item-0x1e), [Steel Axe](db:items/item-0x20), [Swordreaver](db:items/item-0x2a), [Steel Bow](db:items/item-0x2d)<br>Armory: [Iron Sword](db:items/item-0x01), [Iron Lance](db:items/item-0x14), [Javelin](db:items/item-0x1c), [Iron Axe](db:items/item-0x1f), [Hand Axe](db:items/item-0x28), [Iron Bow](db:items/item-0x2c)<br>Vendor: [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Antitoxin](db:items/item-0x6e), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Restore](db:items/item-0x4f)<br>Secret shop: [Armorslayer](db:items/item-0x0e), [Longsword](db:items/item-0x13), [Heavy Spear](db:items/item-0x94), [Horseslayer](db:items/item-0x1b), [Hammer](db:items/item-0x26), [Halberd](db:items/item-0x25), [Ocean Seal](db:items/item-0x96)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Linus** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 12 Hero · HP 45 · Str 22 · Skl 20 · Spd 15 · Def 15 · Res 13 · Lck 14 · Con 14 · Mov 6. Hector Hard: Lv 12 Hero · HP 48–50 · Str 23–24 · Skl 21–22 · Spd 15–17 · Def 15–17 · Res 13–15 · Lck 14 · Con 14 · Mov 6. Carries [Silver Blade](db:items/item-0x07), [Hand Axe](db:items/item-0x28)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x21",
+      "name": "Ch. 25 (Hector only): Crazed Beast",
+      "firstSeen": "h1-10-ch25-ch26",
+      "tale": "Hector's tale only",
+      "boss": "**Pascal** — Hector Normal: Lv 14 Paladin · HP 48 · Str 17 · Skl 13 · Spd 10 · Def 13 · Res 8 · Lck 11 · Con 12 · Mov 8. Hector Hard: Lv 14 Paladin · HP 51–52 · Str 18–19 · Skl 14–15 · Spd 10–12 · Def 13–14 · Res 8–10 · Lck 11 · Con 12 · Mov 8. Carries [Spear](db:items/item-0x1d).",
+      "hn": "27 at the start (Lv 11–15, promoted Lv 6): 4 Cavalier, 3 Archer, 11 Pirate, 2 Peg Knight, Bishop, 4 Monk, Warrior. Notable weapons and items: Spear, 6 Steel Lance, 3 Steel Bow, 6 Halberd, Purge, 2 Divine, 3 Shine, Silver Axe, 3 Steel Axe, Swordslayer. Arrivals during the map: turns 1–99: 2 Monk, 3 Cavalier, 3 Pirate (Lv 11); turns 5–7: 2 Peg Knight (Lv 15); turns 9–12: 2 Peg Knight (Lv 15); turns 2–5: 2 Cavalier (Lv 11); turns 2–3: Pirate (Lv 11).",
+      "hh": "27 at the start (Lv 11–15, promoted Lv 6): 4 Cavalier, 3 Archer, 11 Pirate, 2 Peg Knight, Bishop, 4 Monk, Warrior. Notable weapons and items: Spear, 6 Steel Lance, 3 Steel Bow, 6 Halberd, Purge, 2 Divine, 3 Shine, Silver Axe, 3 Steel Axe, Swordslayer. Arrivals during the map: turns 1–99: 4 Monk, 5 Cavalier, 5 Pirate (Lv 11); turns 5–7: 2 Peg Knight (Lv 15); turns 9–12: 2 Peg Knight (Lv 15); turns 2–5: 2 Cavalier (Lv 11); turns 2–3: Pirate (Lv 11). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Divine](db:items/item-0x40) (Monk)",
+      "gets": "Gifts: [Elysian Whip](db:items/item-0x66) (a visit)",
+      "shops": "Armory: [Steel Sword](db:items/item-0x03), [Steel Lance](db:items/item-0x16), [Steel Axe](db:items/item-0x20), [Steel Bow](db:items/item-0x2d)<br>Vendor: [Mend](db:items/item-0x4b), [Thunder](db:items/item-0x38), [Lightning](db:items/item-0x3e), [Flux](db:items/item-0x44)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Pascal** — Hector Normal: Lv 14 Paladin · HP 48 · Str 18 · Skl 15 · Spd 13 · Def 14 · Res 9 · Lck 11 · Con 12 · Mov 8. Hector Hard: Lv 14 Paladin · HP 51–52 · Str 19–20 · Skl 16–17 · Spd 13–15 · Def 14–15 · Res 9–11 · Lck 11 · Con 12 · Mov 8. Carries [Spear](db:items/item-0x1d)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x22",
+      "name": "Ch. 24 (Eliwood) / 26 (Hector): Unfulfilled Heart",
+      "firstSeen": "e1-09-ch23-ch24",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Vaida** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 10 Wyvern Lord · HP 43 · Str 20 · Skl 19 · Spd 13 · Def 21 · Res 6 · Lck 0 · Con 12 · Mov 8. Hector Hard: Lv 10 Wyvern Lord · HP 46–48 · Str 21–23 · Skl 20–21 · Spd 13–15 · Def 21–23 · Res 6–7 · Lck 0 · Con 12 · Mov 8. Carries [Spear (Vaida's)](db:items/item-0x77).",
+      "en": "23 at the start (Lv 11, promoted Lv 5): 3 Nomad, 5 Wyvern Rider, 2 Shaman, 5 Brigand, Sage, Monk, Cavalier, Archer, Myrmidon, Mage, Knight. Notable weapons and items: Spear (Vaida's), 2 Short Bow, 3 Steel Lance, 3 Steel Axe, 2 Steel Bow, 2 Elfire, Shine, Luna, Armorslayer, Knight Crest, Steel Blade. Arrivals during the map: turns 7–8: 4 Wyvern Rider (Lv 11).",
+      "eh": "34 at the start (Lv 11–18, promoted Lv 5): 3 Nomad, 9 Wyvern Rider, 2 Shaman, 10 Brigand, Sage, 3 Monk, Cavalier, Archer, Myrmidon, Mage, Knight. Notable weapons and items: Spear (Vaida's), 2 Short Bow, 3 Steel Lance, 8 Steel Axe, Halberd, 2 Steel Bow, 2 Elfire, 3 Shine, Nosferatu, Armorslayer, Knight Crest, Steel Blade. Arrivals during the map: turns 6–8: 4 Wyvern Rider (Lv 11); turns 8–10: 4 Wyvern Rider (Lv 11); turns 3–4: 4 Wyvern Rider (Lv 11); turns 2–3: 2 Shaman (Lv 11).",
+      "hn": "24 at the start (Lv 11, promoted Lv 5): 3 Nomad, 6 Wyvern Rider, 2 Shaman, 5 Brigand, Sage, Monk, Cavalier, Archer, Myrmidon, Mage, Knight. Notable weapons and items: Spear (Vaida's), 4 Steel Bow, 3 Steel Lance, 5 Steel Axe, 2 Elfire, Shine, Luna, Armorslayer, Knight Crest, Steel Blade. Arrivals during the map: turns 4–5: 4 Wyvern Rider (Lv 11); turns 7–10: 4 Wyvern Rider (Lv 11); turn 3: 4 Wyvern Rider (Lv 11); turn 2: 4 Wyvern Rider (Lv 11).",
+      "hh": "34 at the start (Lv 11–18, promoted Lv 5): 6 Nomad, 10 Wyvern Rider, 3 Shaman, 5 Brigand, Sage, Monk, 2 Cavalier, 2 Archer, Myrmidon, Mage, Knight. Notable weapons and items: Spear (Vaida's), 8 Steel Bow, 3 Steel Lance, 4 Steel Axe, Halberd, 2 Elfire, Shine, Luna, 2 Armorslayer, Steel Blade. Arrivals during the map: turns 4–5: 4 Wyvern Rider (Lv 11); turns 7–10: 4 Wyvern Rider (Lv 11); turn 3: 4 Wyvern Rider (Lv 11); turn 2: 4 Wyvern Rider (Lv 11); turn 5: 4 Wyvern Rider (Lv 11); turn 9: 4 Wyvern Rider (Lv 11); turn 4: 2 Shaman (Lv 11). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Luna](db:items/item-0x45) (Shaman) — Eliwood Normal, Hector Normal, Hector Hard; [Halberd](db:items/item-0x25) (Brigand) — Eliwood Hard, Hector Hard; [Nosferatu](db:items/item-0x46) (Shaman) — Eliwood Hard",
+      "steal": "[Knight Crest](db:items/item-0x64) (Cavalier) — Eliwood Normal, Eliwood Hard, Hector Normal",
+      "gets": "Gifts: [Heaven Seal](db:items/item-0x89) (turn 1); [Hammerne](db:items/item-0x56) (a visit)",
+      "shops": "Armory: [Killing Edge](db:items/item-0x0d), [Killer Lance](db:items/item-0x1a), [Javelin](db:items/item-0x1c), [Killer Axe](db:items/item-0x24), [Hand Axe](db:items/item-0x28), [Killer Bow](db:items/item-0x30)<br>Vendor: [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Elfire](db:items/item-0x39), [Shine](db:items/item-0x3f), [Flux](db:items/item-0x44)"
+    },
+    {
+      "id": "ch-0x23",
+      "name": "Ch. 25 (Eliwood) / 27 (Hector): Pale Flower of Darkness (first map)",
+      "firstSeen": "e1-10-ch25",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Kenneth** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Bishop · HP 41 · Str 19 · Skl 16 · Spd 13 · Def 9 · Res 21 · Lck 6 · Con 10 · Mov 6. Hector Hard: Lv 13 Bishop · HP 42–44 · Str 20–21 · Skl 17–18 · Spd 13–15 · Def 9–10 · Res 22–24 · Lck 6 · Con 10 · Mov 6. Eliwood Normal, Hector Normal: [Aura](db:items/item-0x42) (drops Aura). Eliwood Hard, Hector Hard: [Aura](db:items/item-0x42), [Purge](db:items/item-0x41) (drops Purge).",
+      "en": "25 at the start (Lv 12, promoted Lv 3–8): 10 Mage, 3 Shaman, 5 Wyvern Rider, General, Sage, 2 Monk, Bishop, Druid. Notable weapons and items: Aura, 9 Thunder, 5 Steel Lance, Short Spear, Elfire, Chest Key, 3 Shine, Purge, Nosferatu, Eclipse, Bolting. Arrivals during the map: turn 10: Hero (Lv 8); turn 7: 2 Shaman, Mage, 2 Wyvern Rider (Lv 12); turn 9: Mage, Thief (Lv 12); turn 5: Mage, Monk (Lv 10); turns 3–4: 2 Wyvern Rider (Lv 12).",
+      "eh": "34 at the start (Lv 12, promoted Lv 5–8): 16 Mage, 3 Shaman, 9 Wyvern Rider, Sage, 2 Monk, Bishop, Druid. Notable weapons and items: Aura, 2 Purge, 16 Thunder, 9 Steel Lance, Elfire, Speedwings, 3 Shine, Nosferatu, Eclipse. Arrivals during the map: turn 10: Hero (Lv 8); turns 6–7: 2 Wyvern Rider, 2 Shaman, Mage (Lv 12); turns 2–4: 2 Wyvern Rider (Lv 12); turns 8–9: Thief, Mage (Lv 12); turns 4–5: Mage, Monk (Lv 10).",
+      "hn": "24 at the start (Lv 12, promoted Lv 5–8): Swordmaster, 5 Archer, 2 Sniper, 5 Wyvern Rider, General, 2 Myrmidon, 2 Mercenary, Bishop, Hero, Mage, 2 Knight. Notable weapons and items: Aura, Silver Sword, 4 Longbow, 2 Silver Bow, 7 Steel Lance, Short Spear, Chest Key, 5 Steel Sword, Shine, Purge, 2 Steel Bow, Bolting. Arrivals during the map: turn 10: Hero (Lv 8); turn 7: 2 Myrmidon, Archer, 2 Wyvern Rider (Lv 12); turn 9: Archer (Lv 12); turn 5: Archer, Brigand (Lv 12); turn 5 or turn 9: Thief (Lv 12); turns 3–4: 2 Wyvern Rider (Lv 12).",
+      "hh": "36 at the start (Lv 12, promoted Lv 5–8): Swordmaster, 9 Archer, 2 Sniper, 8 Wyvern Rider, General, 2 Myrmidon, 4 Mercenary, Bishop, 2 Hero, Mage, 4 Knight. Notable weapons and items: Aura, 2 Purge, Silver Sword, 6 Longbow, 2 Silver Bow, 8 Steel Lance, Silver Lance, Speedwings, 8 Steel Sword, Shine, 4 Steel Bow, Thunder. Arrivals during the map: turn 10: Hero (Lv 8); turns 6–7 or turn 8: 2 Wyvern Rider (Lv 12); turns 2–4 or turn 5: 2 Wyvern Rider (Lv 12); turns 8–9 or turns 4–5: Thief (Lv 12); turns 4–5: Archer, Brigand (Lv 12); turn 6: Monk, Shaman (Lv 12); turns 6–7: 2 Myrmidon, Archer (Lv 12); turn 8: Monk (Lv 12); turns 8–9: Archer (Lv 12). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Aura](db:items/item-0x42) (Kenneth) — Eliwood Normal, Hector Normal; [Chest Key](db:items/item-0x68) (Sage) — Eliwood Normal; [Bolting](db:items/item-0x3a) (Mage) — Eliwood Normal, Hector Normal; [Purge](db:items/item-0x41) (Kenneth) — Eliwood Hard, Hector Hard; [Flux](db:items/item-0x44) (Shaman) — Eliwood Hard; [Speedwings](db:items/item-0x5d) (Sage) — Eliwood Hard; [Thunder](db:items/item-0x38) (Mage) — Eliwood Hard, Hector Hard; [Chest Key](db:items/item-0x68) (General) — Hector Normal; [Speedwings](db:items/item-0x5d) (General) — Hector Hard",
+      "steal": "[Chest Key](db:items/item-0x68) (Sage) — Eliwood Normal; [Lockpick](db:items/item-0x6a) (Thief); [Speedwings](db:items/item-0x5d) (Sage) — Eliwood Hard; [Chest Key](db:items/item-0x68) (General) — Hector Normal; [Speedwings](db:items/item-0x5d) (General) — Hector Hard",
+      "gets": "Chests: [Guiding Ring](db:items/item-0x67), [Blue Gem](db:items/item-0x74), [Talisman](db:items/item-0x60)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Kenneth** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Bishop · HP 41 · Str 20 · Skl 18 · Spd 16 · Def 10 · Res 22 · Lck 6 · Con 10 · Mov 6. Hector Hard: Lv 13 Bishop · HP 42–44 · Str 21–22 · Skl 19–20 · Spd 16–18 · Def 10–11 · Res 23–25 · Lck 6 · Con 10 · Mov 6. Eliwood Normal, Hector Normal: [Aura](db:items/item-0x42) (drops Aura). Eliwood Hard, Hector Hard: [Aura](db:items/item-0x42), [Purge](db:items/item-0x41) (drops Purge)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x24",
+      "name": "Ch. 25 (Eliwood) / 27 (Hector): Pale Flower of Darkness (second map)",
+      "firstSeen": "e1-10-ch25",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Jerme** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Assassin · HP 46 · Str 18 · Skl 18 · Spd 17 · Def 10 · Res 14 · Lck 10 · Con 6 · Mov 6. Hector Hard: Lv 13 Assassin · HP 48–49 · Str 18–19 · Skl 19–21 · Spd 18–20 · Def 10–11 · Res 14–16 · Lck 10 · Con 6 · Mov 6. Carries [Light Brand](db:items/item-0x10) (drops Light Brand).",
+      "en": "38 at the start (Lv 12, promoted Lv 5): General, Warrior, Paladin, Hero, Falcoknight, Wyvern Lord, 3 Sniper, 3 Cavalier, 4 Brigand, 4 Knight, Nmd Trooper, 3 Myrmidon, 4 Archer, 5 Mercenary, 2 Peg Knight, 2 Wyvern Rider. Notable weapons and items: Light Brand, 3 Axereaver, 6 Door Key, Steel Axe, 6 Steel Bow, 6 Steel Lance, 6 Steel Sword, Short Spear, Silver Bow, Chest Key (5 uses), Poison Axe, 2 Antitoxin, Poison Bow, 3 Lancereaver, 2 Armorslayer, Longsword, Longbow, Killer Lance, Hammer, Swordreaver. Arrivals during the map: turn 10: Hero (Lv 8); turn 4 or turn 10: 2 Nomad, Nmd Trooper (Lv 5–12); turn 14 or turn 19: 2 Cavalier, Paladin (Lv 5–12); turn 7: 2 Falcoknight (Lv 5); turn 8 or turn 15: 2 Wyvern Rider, Wyvern Lord (Lv 8–12).",
+      "eh": "46 at the start (Lv 12, promoted Lv 5): 3 Cavalier, 5 Knight, General, Warrior, 6 Brigand, Paladin, Nmd Trooper, Hero, 4 Sniper, 5 Myrmidon, 4 Archer, 7 Mercenary, Falcoknight, 2 Peg Knight, Wyvern Lord, 2 Wyvern Rider. Notable weapons and items: Light Brand, 8 Steel Sword, 5 Door Key, 3 Axereaver, Steel Axe, 6 Steel Bow, Poison Axe, 2 Antitoxin, 7 Steel Lance, 2 Poison Bow, 5 Lancereaver, 2 Armorslayer, Horseslayer, Longbow, Short Spear, 2 Killer Lance, 2 Hammer, Swordreaver, Silver Bow. Arrivals during the map: turn 10: Hero (Lv 8); turns 3–4 or turns 9–10: 2 Nomad, Nmd Trooper (Lv 5–12); turns 13–14 or turns 18–19: 2 Cavalier, Paladin (Lv 5–12); turns 6–8: 2 Falcoknight (Lv 5); turns 7–8 or turns 14–15: 2 Wyvern Rider, Wyvern Lord (Lv 8–12).",
+      "hn": "38 at the start (Lv 12, promoted Lv 5): General, Warrior, Paladin, Hero, Falcoknight, Wyvern Lord, 3 Sniper, 3 Cavalier, 4 Brigand, 4 Knight, Nmd Trooper, 3 Myrmidon, 4 Archer, 5 Mercenary, 2 Peg Knight, 2 Wyvern Rider. Notable weapons and items: Light Brand, 3 Axereaver, 6 Door Key, Steel Axe, 6 Steel Bow, 6 Steel Lance, 6 Steel Sword, Short Spear, Silver Bow, Chest Key (5 uses), Poison Axe, 2 Antitoxin, Poison Bow, 3 Lancereaver, 2 Armorslayer, Longsword, Longbow, Killer Lance, Hammer, Swordreaver. Arrivals during the map: turn 10: Hero (Lv 8); turn 4 or turn 10: 2 Nomad, Nmd Trooper (Lv 5–12); turn 14 or turn 19: 2 Cavalier, Paladin (Lv 5–12); turn 7: 2 Falcoknight (Lv 5); turn 8 or turn 15: 2 Wyvern Rider, Wyvern Lord (Lv 8–12).",
+      "hh": "54 at the start (Lv 12, promoted Lv 5): 6 Myrmidon, 3 Druid, 6 Shaman, Hero, 7 Mage, Bishop, 8 Monk, Paladin, 6 Cavalier, Falcoknight, 4 Peg Knight, Wyvern Lord, 4 Wyvern Rider, Sage, 2 Brigand, Nmd Trooper. Notable weapons and items: Light Brand, 5 Lancereaver, Longsword, Nosferatu, 2 Luna, 4 Steel Sword, 3 Elfire, 5 Door Key, 5 Thunder, Divine, 6 Shine, 14 Steel Lance, Short Spear, Bolting, Hammer, Swordreaver, Steel Bow. Arrivals during the map: turn 10: Hero (Lv 8); turns 3–4 or turns 9–10: 2 Nomad, Nmd Trooper (Lv 5–12); turns 13–14 or turns 18–19: 2 Cavalier, Paladin (Lv 5–12); turns 6–8: 2 Falcoknight (Lv 5); turns 7–8 or turns 14–15: 2 Wyvern Rider, Wyvern Lord (Lv 8–12). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Light Brand](db:items/item-0x10) (Jerme); [Door Key](db:items/item-0x69) (General) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Warrior) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Paladin); [Door Key](db:items/item-0x69) (Hero) — Eliwood Normal, Hector Normal; [Short Spear](db:items/item-0x95) (Falcoknight) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Wyvern Lord) — Eliwood Normal, Hector Normal; [Chest Key (5 uses)](db:items/item-0x78) (Sniper) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Cavalier) — Eliwood Hard, Hector Normal, Hector Hard; [Door Key](db:items/item-0x69) (Mercenary) — Eliwood Hard; [Door Key](db:items/item-0x69) (Falcoknight) — Eliwood Hard, Hector Hard; [Short Spear](db:items/item-0x95) (Wyvern Rider) — Eliwood Hard, Hector Hard; [Flux](db:items/item-0x44) (Shaman) — Hector Hard; [Door Key](db:items/item-0x69) (Mage) — Hector Hard",
+      "steal": "[Door Key](db:items/item-0x69) (General) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Warrior) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Paladin); [Door Key](db:items/item-0x69) (Hero) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Wyvern Lord); [Chest Key (5 uses)](db:items/item-0x78) (Sniper) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Cavalier); [Antitoxin](db:items/item-0x6e) (Brigand) — Eliwood Normal, Eliwood Hard, Hector Normal; [Antitoxin](db:items/item-0x6e) (Sniper) — Eliwood Normal, Eliwood Hard, Hector Normal; [Door Key](db:items/item-0x69) (Mercenary) — Eliwood Hard; [Door Key](db:items/item-0x69) (Falcoknight) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Mage) — Hector Hard",
+      "gets": "Chests: [Talisman](db:items/item-0x60), [White Gem](db:items/item-0x73), [Hero Crest](db:items/item-0x63), [Bolting](db:items/item-0x3a)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Jerme** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 13 Assassin · HP 46 · Str 19 · Skl 20 · Spd 20 · Def 11 · Res 15 · Lck 10 · Con 6 · Mov 6. Hector Hard: Lv 13 Assassin · HP 48–49 · Str 19–20 · Skl 21–23 · Spd 21–23 · Def 11–12 · Res 15–17 · Lck 10 · Con 6 · Mov 6. Carries [Light Brand](db:items/item-0x10) (drops Light Brand)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x25",
+      "name": "Ch. 26 (Eliwood) / 28 (Hector): Battle before Dawn",
+      "firstSeen": "e1-11-ch26-ch26x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Ursula** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 15 Valkyrie · HP 36 · Str 18 · Skl 19 · Spd 22 · Def 12 · Res 28 · Lck 12 · Con 7 · Mov 8. Hector Hard: Lv 15 Valkyrie · HP 37–39 · Str 19–20 · Skl 20–21 · Spd 23–25 · Def 12–13 · Res 28 · Lck 12 · Con 7 · Mov 8. Carries [Bolting](db:items/item-0x3a), [Elfire](db:items/item-0x39).",
+      "en": "28 at the start (Lv 13, promoted Lv 6–13): Paladin, 4 Knight, 6 Mercenary, 2 Archer, 6 Mage, 2 Hero, 3 Fighter, Monk, Bishop, Thief. Notable weapons and items: Bolting, Elfire, Silver Lance, 4 Steel Lance, 6 Steel Sword, 2 Steel Bow, 6 Thunder, 2 Silver Sword, 3 Door Key, 2 Steel Axe, 2 Lockpick, Swordslayer, Shine, Divine, Physic, Elysian Whip. Arrivals during the map: turn 2: Mage, Shaman (Lv 13); turn 3: Thief, Fighter (Lv 13); turn 5 or turn 9 or turns 12–14: Mage, Shaman (Lv 13); turn 6: Hero, Mercenary (Lv 6–13); turn 8: Knight, General (Lv 5–13); turn 5: Shaman, Monk (Lv 13).",
+      "eh": "34 at the start (Lv 13–20, promoted Lv 6–13): Paladin, 5 Fighter, 8 Mage, Bishop, Monk, Shaman, 4 Knight, 2 Archer, 2 Hero, 6 Mercenary, 2 Thief. Notable weapons and items: Bolting, Elfire, Silver Lance, Swordslayer, 3 Door Key, 3 Steel Axe, 8 Thunder, Divine, Physic, Shine, 4 Steel Lance, 2 Steel Bow, 2 Silver Sword, 6 Steel Sword, 2 Lockpick, Hammer. Arrivals during the map: turn 1: Druid (Lv 8); turns 4–5: Shaman, Monk (Lv 13); turns 5–6: Hero, Mercenary (Lv 6–13); turn 5 or turns 8–9 or turns 11–14: Mage, Shaman (Lv 13); turns 7–8: Knight, General (Lv 5–13); turns 2–3: Thief, Fighter (Lv 13).",
+      "hn": "34 at the start (Lv 10–15, promoted Lv 6–13): Paladin, Bishop, 6 Mage, 10 Fighter, Hero, Monk, 3 Knight, 2 Archer, 8 Mercenary. Notable weapons and items: Bolting, Elfire, Silver Lance, Divine, Physic, Elysian Whip, 6 Thunder, 2 Door Key, 5 Swordreaver, Silver Sword, Lockpick, Shine, 3 Steel Lance, 2 Steel Bow, 8 Steel Sword, 2 Swordslayer, Hammer, Steel Axe. Arrivals during the map: turn 5 or turn 9 or turns 12–14 or turn 7: Mage, Shaman (Lv 13); turn 6: Hero, Mercenary (Lv 6–13); turn 8: Knight, General (Lv 5–13); turn 5: Shaman, Monk (Lv 13); turn 4 or turn 7: Archer, Sniper (Lv 5–13); turns 2–4: Thief (Lv 13).",
+      "hh": "38 at the start (Lv 10–15, promoted Lv 6–13): Paladin, 15 Fighter, 6 Mage, Bishop, Monk, 3 Knight, 2 Archer, Hero, 7 Mercenary. Notable weapons and items: Bolting, Elfire, Silver Lance, 9 Swordreaver, 2 Steel Axe, 6 Thunder, Divine, Physic, Shine, 3 Steel Lance, 2 Steel Bow, Silver Sword, 7 Steel Sword, Hammer, Swordslayer, Door Key. Arrivals during the map: turn 1: Druid (Lv 8); turns 4–5: Shaman, Monk (Lv 13); turns 5–6: Hero, Mercenary (Lv 6–13); turn 5 or turns 8–9 or turns 11–14 or turns 6–7: Mage, Shaman (Lv 13); turns 7–8: Knight, General (Lv 5–13); turns 2–5: Thief (Lv 13); turn 4 or turn 7: Archer, Sniper (Lv 5–13). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Door Key](db:items/item-0x69) (Knight) — Eliwood Normal; [Lockpick](db:items/item-0x6a) (Hero) — Eliwood Normal, Hector Normal; [Elysian Whip](db:items/item-0x66) (Bishop) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Mage) — Hector Normal; [Door Key](db:items/item-0x69) (Fighter) — Hector Normal, Hector Hard",
+      "steal": "[Door Key](db:items/item-0x69) (Knight) — Eliwood Normal, Eliwood Hard; [Lockpick](db:items/item-0x6a) (Hero) — Eliwood Normal, Hector Normal; [Door Key](db:items/item-0x69) (Fighter); [Elysian Whip](db:items/item-0x66) (Bishop) — Eliwood Normal, Hector Normal; [Lockpick](db:items/item-0x6a) (Thief); [Earth Seal](db:items/item-0x87) (Druid) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Monk) — Eliwood Hard, Hector Hard; [Door Key](db:items/item-0x69) (Mage) — Hector Normal",
+      "gets": "Chests: [Boots](db:items/item-0x61), [Brave Lance](db:items/item-0x19), [Rescue](db:items/item-0x54), [Delphi Shield](db:items/item-0x70). Gifts: [Heaven Seal](db:items/item-0x89) (turn 16)"
+    },
+    {
+      "id": "ch-0x26",
+      "name": "Ch. 26x (Eliwood) / 28x (Hector): Night of Farewells",
+      "firstSeen": "e1-11-ch26-ch26x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Sonia** — Eliwood Normal, Hector Normal: Lv 17 Sage (second) · HP 44 · Str 19 · Skl 18 · Spd 18 · Def 19 · Res 23 · Lck 0 · Con 7 · Mov 6. Eliwood Hard: Lv 10 Sage · HP 44 · Str 19 · Skl 18 · Spd 18 · Def 19 · Res 23 · Lck 0 · Con 4 · Mov 6. Hector Hard: Lv 10 Sage · HP 45–47 · Str 20–22 · Skl 19–20 · Spd 19–20 · Def 19–20 · Res 24–25 · Lck 0 · Con 4 · Mov 6. Carries [Bolting](db:items/item-0x3a), [Fimbulvetr](db:items/item-0x3b), [Fell Contract](db:items/item-0x8b) (drops Fell Contract).",
+      "en": "28 at the start (Lv 14, promoted Lv 8–14): 6 Wyvern Rider, Druid, Bishop, Mage, General, Hero, 2 Wyvern Lord, Sniper, Shaman, Monk, Nmd Trooper, Sage, Paladin, Cavalier, 5 Pirate, Myrmidon, Mercenary. Notable weapons and items: 2 Bolting, Fimbulvetr, Fell Contract, 7 Steel Lance, Luna, 2 Physic, 2 Divine, Berserk, Angelic Robe, 2 Elfire, 3 Silver Lance, Light Brand, Red Gem, Blue Gem, 2 Silver Bow, Nosferatu, Steel Sword, Poison Lance, Antitoxin, Swordreaver, Swordslayer, Mine, Poison Axe, Devil Axe, Lancereaver, Poison Sword. Arrivals during the map: turns 2–3 or turn 10: Cavalier, Pirate, Peg Knight (Lv 13); turn 3: 2 Cavalier, Nomad (Lv 13); turn 8: Mercenary (Lv 13); turns 8–10: Nomad, Cavalier (Lv 13); turns 10–11: Wyvern Rider, Thief (Lv 13); turns 12–13: 2 Pirate, Shaman, Nomad (Lv 13).",
+      "eh": "36 at the start (Lv 14, promoted Lv 8–14): 10 Wyvern Rider, Druid, Bishop, 3 Mage, 2 General, 2 Hero, 2 Wyvern Lord, Sniper, Shaman, Monk, Nmd Trooper, Sage, Paladin, Cavalier, 5 Pirate, Myrmidon, Mercenary. Notable weapons and items: 2 Bolting, Fimbulvetr, Fell Contract, 11 Steel Lance, Luna, 2 Physic, 2 Divine, Berserk, Angelic Robe, 2 Elfire, 4 Silver Lance, Light Brand, Blue Gem, 2 Silver Bow, Nosferatu, Steel Sword, Poison Lance, Antitoxin, Swordreaver, Swordslayer, Poison Axe, Devil Axe, Lancereaver, Poison Sword, 2 Thunder, Armorslayer. Arrivals during the map: turns 2–3: 2 Cavalier, Nomad (Lv 13); turns 2–4 or turns 10–11: Cavalier, Pirate, Peg Knight (Lv 13); turns 8–9: Mercenary (Lv 13); turns 8–11: Nomad, Cavalier (Lv 13); turns 10–12: Wyvern Rider, Thief (Lv 13); turns 12–14: 2 Pirate, Shaman, Nomad (Lv 13).",
+      "hn": "32 at the start (Lv 6–14, promoted Lv 5–14): 6 Wyvern Rider, Druid, Bishop, Mage, General, Hero, 2 Wyvern Lord, 2 Sniper, Shaman, 3 Archer, Falcoknight, Paladin, Cavalier, 5 Pirate, Mercenary, 2 Peg Knight, Sage. Notable weapons and items: 2 Bolting, Fimbulvetr, Fell Contract, 8 Steel Lance, Luna, Sleep, Divine, Berserk, Angelic Robe, 2 Elfire, 3 Silver Lance, Light Brand, Red Gem, Blue Gem, Silver Bow, Nosferatu, 4 Steel Bow, Poison Lance, Antitoxin, Swordreaver, Swordslayer, Mine, Poison Axe, Devil Axe, Poison Sword, Silence. Arrivals during the map: turns 12–14: 2 Peg Knight, Falcoknight, 3 Pirate (Lv 6–13); turns 14–16: Thief, 2 Pirate, Nomad (Lv 13); turns 2–3: Nomad, Cavalier (Lv 13); turns 4–6: 2 Wyvern Rider (Lv 13); turns 5–8: Wyvern Rider (Lv 13); turns 11–16: Cavalier (Lv 13).",
+      "hh": "50 at the start (Lv 6–14, promoted Lv 5–14): 10 Wyvern Rider, Druid, 2 Bishop, 3 Mage, 3 General, Hero, 2 Wyvern Lord, 2 Sniper, 3 Shaman, Falcoknight, Paladin, Cavalier, 5 Pirate, 3 Mercenary, 4 Peg Knight, 6 Archer, Sage. Notable weapons and items: 4 Bolting, Fimbulvetr, Fell Contract, 12 Steel Lance, Luna, 2 Sleep, 2 Divine, Berserk, Angelic Robe, 4 Elfire, 5 Silver Lance, Light Brand, Blue Gem, Silver Bow, 3 Nosferatu, Poison Lance, Antitoxin, Swordreaver, Swordslayer, Poison Axe, Devil Axe, 5 Steel Bow, 3 Poison Sword, Silence, 2 Longbow. Arrivals during the map: turns 11–14: 2 Peg Knight, Falcoknight, 3 Pirate (Lv 6–13); turns 3–6: 2 Wyvern Rider (Lv 13); turns 4–8: Wyvern Rider (Lv 13); turns 13–16: Thief, 2 Pirate, Nomad (Lv 13); turns 2–4: Nomad, Cavalier (Lv 13); turns 10–16: Cavalier (Lv 13). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Fell Contract](db:items/item-0x8b) (Sonia)",
+      "steal": "[Fell Contract](db:items/item-0x8b) (Sonia); [Angelic Robe](db:items/item-0x5a) (Bishop); [Red Gem](db:items/item-0x75) (Hero) — Eliwood Normal, Hector Normal; [Blue Gem](db:items/item-0x74) (Wyvern Lord) — Eliwood Normal, Hector Normal; [Antitoxin](db:items/item-0x6e) (Cavalier); [Mine](db:items/item-0x79) (Pirate) — Eliwood Normal, Hector Normal; [Blue Gem](db:items/item-0x74) (Hero) — Eliwood Hard, Hector Hard; [Chest Key](db:items/item-0x68) (Thief) — Hector Normal, Hector Hard",
+      "gets": "Chests: [Fenrir](db:items/item-0x48), [Thor's Ire](db:items/item-0x7e), [Recover](db:items/item-0x4c), [Speedwings](db:items/item-0x5d)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Sonia** — Eliwood Normal, Hector Normal: Lv 17 Sage (second) · HP 44 · Str 20 · Skl 20 · Spd 21 · Def 20 · Res 24 · Lck 0 · Con 7 · Mov 6. Eliwood Hard: Lv 10 Sage · HP 44 · Str 20 · Skl 20 · Spd 21 · Def 20 · Res 24 · Lck 0 · Con 4 · Mov 6. Hector Hard: Lv 10 Sage · HP 45–47 · Str 21–23 · Skl 21–22 · Spd 22–23 · Def 20–21 · Res 25 · Lck 0 · Con 4 · Mov 6. Carries [Bolting](db:items/item-0x3a), [Fimbulvetr](db:items/item-0x3b), [Fell Contract](db:items/item-0x8b) (drops Fell Contract)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x27",
+      "name": "Ch. 27 (Eliwood) / 29 (Hector): Cog of Destiny",
+      "firstSeen": "e1-12-ch27-ch28",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Linus** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Hero · HP 58 · Str 24 · Skl 20 · Spd 15 · Def 19 · Res 15 · Lck 14 · Con 14 · Mov 6. Hector Hard: Lv 18 Hero · HP 61–63 · Str 25 · Skl 21–22 · Spd 15–17 · Def 19–21 · Res 15–17 · Lck 14 · Con 14 · Mov 6. Carries [Light Brand](db:items/item-0x10), [Iron Rune](db:items/item-0x7b) (drops Iron Rune).<br>**Lloyd** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Swordmaster · HP 52 · Str 20 · Skl 23 · Spd 21 · Def 15 · Res 19 · Lck 16 · Con 9 · Mov 6. Hector Hard: Lv 18 Swordmaster · HP 54–56 · Str 21–22 · Skl 24–25 · Spd 22–23 · Def 15–16 · Res 19–21 · Lck 16 · Con 9 · Mov 6. Carries [Light Brand](db:items/item-0x10), [Iron Rune](db:items/item-0x7b) (drops Iron Rune).",
+      "en": "42 at the start (Lv 14, promoted Lv 5–14): 2 Nmd Trooper, 3 Brigand, 10 Myrmidon, General, 7 Knight, 3 Cavalier, Paladin, 2 Mercenary, Hero, 2 Nomad, 6 Sniper, Warrior, Fighter, 2 Berserker. Notable weapons and items: 3 Short Bow, 10 Steel Sword, 4 Steel Axe, 2 Swordslayer, Blue Gem, 2 Lancereaver, 5 Steel Lance, Longbow, Elixir, 2 Silver Lance, Silver Sword, Mine, Poison Lance, Antitoxin, Killing Edge, 6 Steel Bow, Silver Bow, Guiding Ring, Light Rune. Arrivals during the map: opening or turn 1: Hero, Swordmaster (Lv 18); turns 1–99: Cavalier, Paladin, Nomad, General, 2 Knight, Hero, Mercenary, Myrmidon, 5 Wyvern Rider, Wyvern Lord (Lv 8–14).",
+      "eh": "42 at the start (Lv 14, promoted Lv 8–14): 2 Nmd Trooper, 7 Brigand, 10 Myrmidon, General, 7 Knight, 3 Cavalier, Paladin, 2 Mercenary, Hero, 2 Nomad, 6 Sniper. Notable weapons and items: 3 Short Bow, 10 Steel Sword, 4 Steel Axe, 2 Swordslayer, 2 Lancereaver, 5 Steel Lance, Longbow, 2 Silver Lance, Silver Sword, Poison Lance, Antitoxin, Killing Edge, 5 Steel Bow, Silver Bow, Orion's Bolt. Arrivals during the map: opening or turn 1: Hero, Swordmaster (Lv 18); turns 1–99: 2 Cavalier, Paladin, 2 Nomad, General, 4 Knight, Hero, 2 Mercenary, 2 Myrmidon, 10 Wyvern Rider, Wyvern Lord (Lv 8–14).",
+      "hn": "42 at the start (Lv 14, promoted Lv 5–14): 2 Nmd Trooper, 3 Brigand, 10 Myrmidon, General, 7 Knight, 3 Cavalier, Paladin, 2 Mercenary, Hero, 2 Nomad, 6 Sniper, Warrior, Fighter, 2 Berserker. Notable weapons and items: 3 Short Bow, 10 Steel Sword, 4 Steel Axe, 2 Swordslayer, Blue Gem, 2 Lancereaver, 5 Steel Lance, Longbow, Elixir, 2 Silver Lance, Silver Sword, Mine, Poison Lance, Antitoxin, Killing Edge, 6 Steel Bow, Silver Bow, Guiding Ring, Light Rune. Arrivals during the map: opening or turn 1: Hero, Swordmaster (Lv 18); turns 1–99: Cavalier, Paladin, Nomad, General, 2 Knight, Hero, Mercenary, Myrmidon, 5 Wyvern Rider, Wyvern Lord (Lv 8–14).",
+      "hh": "44 at the start (Lv 14, promoted Lv 8–20): Sage, 10 Valkyrie, 5 Mage, 3 Bishop, 7 Monk, 3 Druid, 10 Shaman, Troubadour, Sniper, 2 Hero, Brigand. Notable weapons and items: Bolting, 4 Elfire, 7 Recover, 11 Thunder, 8 Physic, 4 Divine, 3 Purge, 4 Shine, 6 Luna, 3 Eclipse, 3 Nosferatu, 3 Sleep, 2 Silence, Fortify, 2 Berserk, Silver Bow, Longbow, 2 Silver Sword. Arrivals during the map: opening or turn 1: Hero, Swordmaster (Lv 18); turns 1–99: 4 Valkyrie, Bishop, 4 Monk, Druid, 4 Shaman, 10 Wyvern Rider, Wyvern Lord (Lv 8–14). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Iron Rune](db:items/item-0x7b) (Linus); [Iron Rune](db:items/item-0x7b) (Lloyd)",
+      "steal": "[Blue Gem](db:items/item-0x74) (General) — Eliwood Normal, Hector Normal; [Elixir](db:items/item-0x6c) (Nmd Trooper) — Eliwood Normal, Hector Normal; [Mine](db:items/item-0x79) (Hero) — Eliwood Normal, Hector Normal; [Antitoxin](db:items/item-0x6e) (Cavalier) — Eliwood Normal, Eliwood Hard, Hector Normal; [Guiding Ring](db:items/item-0x67) (Sniper) — Eliwood Normal, Hector Normal; [Light Rune](db:items/item-0x7a) (Warrior) — Eliwood Normal, Hector Normal; [Iron Rune](db:items/item-0x7b) (Linus); [Iron Rune](db:items/item-0x7b) (Lloyd); [Orion's Bolt](db:items/item-0x65) (Sniper) — Eliwood Hard",
+      "gets": "Gifts: [Warp](db:items/item-0x53) (a visit)",
+      "shops": "Armory: [Iron Sword](db:items/item-0x01), [Silver Sword](db:items/item-0x04), [Iron Lance](db:items/item-0x14), [Silver Lance](db:items/item-0x17), [Iron Axe](db:items/item-0x1f), [Silver Axe](db:items/item-0x21), [Iron Bow](db:items/item-0x2c), [Silver Bow](db:items/item-0x2e)<br>Vendor: [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Elfire](db:items/item-0x39), [Lightning](db:items/item-0x3e), [Shine](db:items/item-0x3f), [Flux](db:items/item-0x44)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Linus** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Hero · HP 58 · Str 25 · Skl 22 · Spd 18 · Def 20 · Res 16 · Lck 14 · Con 14 · Mov 6. Hector Hard: Lv 18 Hero · HP 61–63 · Str 25 · Skl 23–24 · Spd 18–20 · Def 20–22 · Res 16–18 · Lck 14 · Con 14 · Mov 6. Carries [Runesword](db:items/item-0x11), [Iron Rune](db:items/item-0x7b) (drops Iron Rune).<br>**Lloyd** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 18 Swordmaster · HP 52 · Str 21 · Skl 25 · Spd 24 · Def 16 · Res 20 · Lck 16 · Con 9 · Mov 6. Hector Hard: Lv 18 Swordmaster · HP 54–56 · Str 22–23 · Skl 26–27 · Spd 25–26 · Def 16–17 · Res 20–22 · Lck 16 · Con 9 · Mov 6. Carries [Runesword](db:items/item-0x11), [Iron Rune](db:items/item-0x7b) (drops Iron Rune)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x28",
+      "name": "Ch. 28 (Eliwood only): Valorous Roland",
+      "firstSeen": "e1-12-ch27-ch28",
+      "tale": "Eliwood's tale only",
+      "boss": "**Georg** — Eliwood Normal: Lv 15 Berserker · HP 60 · Str 27 · Skl 17 · Spd 13 · Def 18 · Res 21 · Lck 0 · Con 15 · Mov 6. Eliwood Hard: Lv 10 Berserker · HP 60 · Str 27 · Skl 17 · Spd 13 · Def 18 · Res 21 · Lck 0 · Con 15 · Mov 6. Carries [Tomahawk](db:items/item-0x29) (drops Tomahawk).",
+      "en": "26 at the start (Lv 10, promoted Lv 1–3): 2 Warrior, Myrmidon, 2 Knight, Druid, 5 Mage, 5 Archer, Sniper, Monk, 4 Fighter, 2 Mercenary, Sage. Notable weapons and items: Tomahawk, 4 Elixir, 2 Steel Sword, Rapier, 3 Thunder, Pure Water, Steel Lance, 4 Steel Bow, 2 Longbow, Silver Bow, 3 Elfire, 3 Steel Axe, Steel Blade, Bolting.",
+      "eh": "32 at the start (Lv 10, promoted Lv 3): 8 Mage, 2 Knight, 8 Archer, Sniper, Monk, Warrior, 5 Fighter, Myrmidon, 2 Mercenary, Sage, Shaman. Notable weapons and items: Tomahawk, 3 Thunder, Pure Water, Steel Lance, 7 Steel Bow, 2 Longbow, Silver Bow, 6 Elfire, 2 Elixir, 2 Steel Sword, Rapier, 3 Steel Axe, Steel Blade, Bolting.",
+      "drops": "[Tomahawk](db:items/item-0x29) (Georg); [Elixir](db:items/item-0x6c) (Warrior); [Rapier](db:items/item-0x09) (Myrmidon); [Elixir](db:items/item-0x6c) (Knight); [Elixir](db:items/item-0x6c) (Druid) — Eliwood Normal; [Pure Water](db:items/item-0x6d) (Mage) — Eliwood Hard; [Vulnerary](db:items/item-0x6b) (Fighter) — Eliwood Hard; [Vulnerary](db:items/item-0x6b) (Shaman) — Eliwood Hard",
+      "steal": "[Elixir](db:items/item-0x6c) (Warrior); [Elixir](db:items/item-0x6c) (Knight); [Elixir](db:items/item-0x6c) (Druid) — Eliwood Normal; [Pure Water](db:items/item-0x6d) (Mage); [Vulnerary](db:items/item-0x6b) (Fighter); [Vulnerary](db:items/item-0x6b) (Shaman) — Eliwood Hard",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Georg** — Eliwood Normal: Lv 15 Berserker · HP 60 · Str 28 · Skl 19 · Spd 16 · Def 19 · Res 21 · Lck 0 · Con 15 · Mov 6. Eliwood Hard: Lv 10 Berserker · HP 60 · Str 28 · Skl 19 · Spd 16 · Def 19 · Res 21 · Lck 0 · Con 15 · Mov 6. Carries [Tomahawk](db:items/item-0x29) (drops Tomahawk)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x29",
+      "name": "Ch. 30 (Hector only): The Berserker",
+      "firstSeen": "h1-13-ch29-ch30",
+      "tale": "Hector's tale only",
+      "boss": "**Kaim** — Hector Normal: Lv 16 Hero · HP 60 · Str 20 · Skl 18 · Spd 15 · Def 15 · Res 22 · Lck 0 · Con 13 · Mov 6. Hector Hard: Lv 16 Hero · HP 63–65 · Str 21–22 · Skl 19–20 · Spd 15–17 · Def 15–17 · Res 22 · Lck 0 · Con 13 · Mov 6. Carries [Tomahawk](db:items/item-0x29) (drops Tomahawk).",
+      "hn": "22 at the start (Lv 9–20): 10 Knight, 6 Mage, 2 Fighter, 3 Thief. Notable weapons and items: Tomahawk, 4 Axereaver, 6 Elfire, 2 Silver Axe, Wolf Beil, 6 Steel Lance, 3 Chest Key.",
+      "hh": "22 at the start (Lv 9–20): 10 Knight, 6 Mage, Mercenary, Fighter, 3 Thief. Notable weapons and items: Tomahawk, 4 Axereaver, 6 Elfire, Speedwings, Steel Blade, Swordreaver, Goddess Icon, 6 Steel Lance, 3 Chest Key. Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Tomahawk](db:items/item-0x29) (Kaim); [Wolf Beil](db:items/item-0x8d) (Fighter) — Hector Normal; [Chest Key](db:items/item-0x68) (Thief); [Steel Blade](db:items/item-0x06) (Mercenary) — Hector Hard",
+      "steal": "[Chest Key](db:items/item-0x68) (Thief); [Speedwings](db:items/item-0x5d) (Mage) — Hector Hard; [Goddess Icon](db:items/item-0x5e) (Fighter) — Hector Hard",
+      "gets": "Chests: [Pure Water](db:items/item-0x6d), [Elixir](db:items/item-0x6c), [Wolf Beil](db:items/item-0x8d)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Kaim** — Hector Normal: Lv 16 Hero · HP 60 · Str 21 · Skl 20 · Spd 18 · Def 16 · Res 22 · Lck 0 · Con 13 · Mov 6. Hector Hard: Lv 16 Hero · HP 63–65 · Str 22–23 · Skl 21–22 · Spd 18–20 · Def 16–18 · Res 22 · Lck 0 · Con 13 · Mov 6. Carries [Tomahawk](db:items/item-0x29) (drops Tomahawk)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x2a",
+      "name": "Ch. 29 (Eliwood) / 31 (Hector): Sands of Time",
+      "firstSeen": "e1-13-ch29-ch29x",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Denning** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 19 Sniper · HP 51 · Str 18 · Skl 18 · Spd 18 · Def 14 · Res 22 · Lck 0 · Con 8 · Mov 6. Hector Hard: Lv 19 Sniper · HP 53–55 · Str 19–20 · Skl 19–20 · Spd 18–20 · Def 14–15 · Res 22–23 · Lck 0 · Con 8 · Mov 6. Carries [Silver Bow](db:items/item-0x2e), [Longbow](db:items/item-0x33).",
+      "en": "28 at the start (Lv 15, promoted Lv 3–15): 6 Sniper, 12 Archer, 6 Shaman, Swordmaster, 2 Druid. Notable weapons and items: 2 Silver Bow, 3 Longbow, Swordslayer, 13 Poison Bow, 4 Nosferatu, Luna, Killing Edge, Silence, Sleep, 2 Steel Bow. Arrivals during the map: turns 3–5: Thief (Lv 15); turn 7: Druid (Lv 15); turn 5: 2 Sniper (Lv 3); turn 6: 2 Knight (Lv 15); turn 3 or turn 5 or turns 10–11: 2 Cavalier (Lv 15); turns 6–9: 2 Myrmidon (Lv 15).",
+      "eh": "35 at the start (Lv 15, promoted Lv 3–15): 6 Sniper, 16 Archer, 6 Shaman, 2 Swordmaster, 4 Druid. Notable weapons and items: 2 Silver Bow, 3 Longbow, 17 Poison Bow, Antitoxin, 6 Nosferatu, Luna, Killing Edge, Silence, Restore, 2 Sleep, 2 Steel Bow, Wo Dao, Berserk. Arrivals during the map: turns 2–5: Thief (Lv 15); turns 6–7: Druid (Lv 15); turns 2–8: Shaman, Archer (Lv 15); turn 3 or turn 5 or turns 10–11: 2 Cavalier (Lv 15); turns 4–5: 2 Sniper (Lv 3); turn 6: 2 Knight (Lv 15); turns 6–9: 2 Myrmidon (Lv 15).",
+      "hn": "27 at the start (Lv 15, promoted Lv 3–15): 4 Sniper, 3 General, 8 Knight, 4 Shaman, Swordmaster, 2 Archer, 2 Myrmidon, 2 Druid. Notable weapons and items: 2 Silver Bow, 3 Longbow, Swordslayer, 3 Poison Bow, 2 Poison Axe, Silver Lance, Axereaver, 6 Poison Lance, Luna, 3 Nosferatu, Killing Edge, 2 Poison Sword, Silence, Sleep, Antitoxin. Arrivals during the map: turns 2–5: Thief (Lv 15); turn 7: Druid (Lv 15); turns 3–8: Shaman, Archer (Lv 15); turn 5: 2 Sniper (Lv 3); turn 6: 2 Knight (Lv 15); turn 2 or turn 8: General, 2 Knight (Lv 6–15); turn 3 or turn 6: 3 Knight (Lv 12); turn 7 or turns 10–11: 2 Wyvern Rider, Wyvern Lord (Lv 6–15).",
+      "hh": "37 at the start (Lv 15–20, promoted Lv 3–15): 4 Sniper, 9 General, 8 Knight, 6 Shaman, 4 Druid, Swordmaster, 2 Archer, 2 Myrmidon. Notable weapons and items: 3 Silver Bow, 3 Longbow, Poison Axe, 2 Antitoxin, 4 Silver Lance, Axereaver, 4 Poison Lance, 2 Luna, 4 Nosferatu, Restore, Killing Edge, 2 Poison Bow, 2 Silver Sword, Silence, Sleep, Spear, 2 Killer Axe, Horseslayer, Hammer, Devil Axe, Berserk. Arrivals during the map: turns 2–5: Thief (Lv 15); turns 6–7: Druid (Lv 15); turns 2–8: Druid, Sniper (Lv 5); turns 4–5: 2 Sniper (Lv 3); turns 5–6: 2 General (Lv 5); turns 9–11 or turn 7: 2 Wyvern Rider, Wyvern Lord (Lv 6–15); turn 2 or turn 5 or turn 8: General, 2 Knight (Lv 6–15); turn 3 or turn 6: 3 Knight (Lv 12). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Swordslayer](db:items/item-0x2b) (Sniper) — Eliwood Normal, Hector Normal; [Longbow](db:items/item-0x33) (Sniper) — Eliwood Hard, Hector Hard; [Restore](db:items/item-0x4f) (Druid) — Eliwood Hard, Hector Hard; [Silver Bow](db:items/item-0x2e) (Sniper) — Hector Hard",
+      "steal": "[Lockpick](db:items/item-0x6a) (Thief); [Antitoxin](db:items/item-0x6e) (Sniper) — Eliwood Hard; [Antitoxin](db:items/item-0x6e) (General) — Hector Normal, Hector Hard; [Antitoxin](db:items/item-0x6e) (Knight) — Hector Hard",
+      "gets": "Chests: [White Gem](db:items/item-0x73), [Dragonshield](db:items/item-0x5f), [Body Ring](db:items/item-0x62)",
+      "shops": "Secret shop: [Hero Crest](db:items/item-0x63), [Knight Crest](db:items/item-0x64), [Elysian Whip](db:items/item-0x66), [Orion's Bolt](db:items/item-0x65), [Guiding Ring](db:items/item-0x67)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Denning** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 19 Sniper · HP 51 · Str 19 · Skl 20 · Spd 21 · Def 15 · Res 23 · Lck 0 · Con 8 · Mov 6. Hector Hard: Lv 19 Sniper · HP 53–55 · Str 20–21 · Skl 21–22 · Spd 21–23 · Def 15–16 · Res 23 · Lck 0 · Con 8 · Mov 6. Carries [Silver Bow](db:items/item-0x2e), [Longbow](db:items/item-0x33)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x2b",
+      "name": "Ch. 29x (Eliwood) / 31x (Hector): Battle Preparations",
+      "firstSeen": "e1-13-ch29-ch29x",
+      "tale": "Eliwood's and Hector's tales",
+      "en": "0 at the start: boss only.",
+      "eh": "0 at the start: boss only.",
+      "hn": "0 at the start: boss only.",
+      "hh": "0 at the start: boss only. Every enemy also gains 5 bonus levels when it appears.",
+      "gets": "Gifts: 30000 gold (turn 1)",
+      "shops": "Armory: [Slim Sword](db:items/item-0x02), [Iron Sword](db:items/item-0x01), [Steel Sword](db:items/item-0x03), [Silver Sword](db:items/item-0x04), [Killing Edge](db:items/item-0x0d), [Lancereaver](db:items/item-0x12)<br>Armory: [Slim Lance](db:items/item-0x15), [Iron Lance](db:items/item-0x14), [Steel Lance](db:items/item-0x16), [Silver Lance](db:items/item-0x17), [Killer Lance](db:items/item-0x1a), [Axereaver](db:items/item-0x1e), [Javelin](db:items/item-0x1c)<br>Armory: [Iron Axe](db:items/item-0x1f), [Steel Axe](db:items/item-0x20), [Silver Axe](db:items/item-0x21), [Killer Axe](db:items/item-0x24), [Swordreaver](db:items/item-0x2a), [Hand Axe](db:items/item-0x28)<br>Armory: [Iron Bow](db:items/item-0x2c), [Steel Bow](db:items/item-0x2d), [Silver Bow](db:items/item-0x2e), [Killer Bow](db:items/item-0x30), [Short Bow](db:items/item-0x32), [Longbow](db:items/item-0x33)<br>Vendor: [Fire](db:items/item-0x37), [Thunder](db:items/item-0x38), [Elfire](db:items/item-0x39), [Lightning](db:items/item-0x3e), [Shine](db:items/item-0x3f), [Divine](db:items/item-0x40), [Flux](db:items/item-0x44)<br>Vendor: [Vulnerary](db:items/item-0x6b), [Elixir](db:items/item-0x6c), [Pure Water](db:items/item-0x6d), [Door Key](db:items/item-0x69), [Heal](db:items/item-0x4a), [Mend](db:items/item-0x4b), [Recover](db:items/item-0x4c), [Restore](db:items/item-0x4f)"
+    },
+    {
+      "id": "ch-0x2c",
+      "name": "Ch. 30 (Eliwood) / 32 (Hector): Victory or Death",
+      "firstSeen": "e1-14-ch30",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Limstella** — Eliwood Normal, Hector Normal: Lv 20 Sage (second) · HP 68 · Str 24 · Skl 20 · Spd 17 · Def 24 · Res 27 · Lck 0 · Con 7 · Mov 6. Eliwood Hard: Lv 20 Sage · HP 68 · Str 24 · Skl 20 · Spd 17 · Def 21 · Res 25 · Lck 0 · Con 4 · Mov 6. Hector Hard: Lv 20 Sage · HP 69–71 · Str 25–27 · Skl 21–22 · Spd 18–19 · Def 21 · Res 25 · Lck 0 · Con 4 · Mov 6. Eliwood Normal: [Fimbulvetr](db:items/item-0x3b) (drops Fimbulvetr). Eliwood Hard, Hector Normal, Hector Hard: [Bolting](db:items/item-0x3a), [Fimbulvetr](db:items/item-0x3b) (drops Fimbulvetr).",
+      "en": "25 at the start (Lv 16, promoted Lv 3–16): Druid, 4 Wyvern Rider, 2 Warrior, Brigand, Swordmaster, 2 Hero, Sage, 2 Bishop, 2 Knight, General, 2 Cavalier, 5 Sniper. Notable weapons and items: 2 Fimbulvetr, Eclipse, Nosferatu, Killer Lance, 5 Steel Lance, Silver Axe, Devil Axe, Killer Bow, Steel Axe, Wo Dao, Light Brand, Silver Sword, Bolting, 2 Aura, Purge, Fortify, Silver Lance, 3 Silver Bow, 2 Steel Bow. Arrivals during the map: turns 15–16: 2 Cavalier (Lv 16); turns 15–16 or reaching an area: General, 4 Knight (Lv 8–16); turns 8–9: 2 Falcoknight (Lv 10); turns 9–10: 2 Nmd Trooper, Brigand (Lv 8–16); turns 11–12: Wyvern Lord, 2 Wyvern Rider, Paladin, 2 Cavalier (Lv 8–16); turns 6–7: Brigand (Lv 16); turns 25–35: 2 Cavalier, 2 Falcoknight, 2 Nmd Trooper, 2 Wyvern Rider (Lv 8–16); reaching an area: Paladin, 2 Cavalier, 2 Nmd Trooper, Warrior, 2 Brigand (Lv 8–16).",
+      "eh": "36 at the start (Lv 16, promoted Lv 3–16): Druid, 8 Wyvern Rider, 2 Warrior, Brigand, Swordmaster, 2 Hero, Sage, 2 Bishop, 4 Knight, General, 2 Cavalier, 10 Sniper. Notable weapons and items: 2 Bolting, 2 Fimbulvetr, Eclipse, Nosferatu, 3 Killer Lance, 7 Steel Lance, Silver Axe, Devil Axe, Killer Bow, Steel Axe, Wo Dao, Light Brand, Silver Sword, 2 Fortify, 2 Aura, Purge, Silver Lance, 4 Silver Bow, 6 Steel Bow. Arrivals during the map: turns 20–35: 2 Cavalier, 2 Falcoknight, 2 Nmd Trooper, 2 Wyvern Rider (Lv 8–16); turns 12–14: 2 Cavalier (Lv 16); turns 14–16: 2 Cavalier (Lv 16); turns 15–16: General, 4 Knight (Lv 8–16); turns 7–9: 2 Falcoknight (Lv 10); turns 8–10: 2 Nmd Trooper, Brigand (Lv 8–16); turns 10–12: Wyvern Lord, 2 Wyvern Rider, Paladin, 2 Cavalier (Lv 8–16); turns 5–7: Brigand (Lv 16); reaching an area: 2 Paladin, 8 Cavalier, 3 Knight, 4 Nmd Trooper, Warrior, 4 Brigand (Lv 8–16).",
+      "hn": "32 at the start (Lv 16, promoted Lv 8–16): Druid, 2 Wyvern Lord, 4 Wyvern Rider, 2 Warrior, 2 Brigand, Swordmaster, 2 Hero, Sage, 2 Bishop, 2 Knight, General, 4 Cavalier, 6 Sniper, Paladin. Notable weapons and items: 2 Bolting, 2 Fimbulvetr, Eclipse, Nosferatu, 4 Silver Lance, 2 Killer Lance, 7 Steel Lance, Horseslayer, 2 Silver Axe, Devil Axe, Killer Bow, 2 Steel Axe, Wo Dao, Light Brand, Silver Sword, 2 Aura, Purge, Fortify, 6 Silver Bow. Arrivals during the map: turns 15–16 or turn 10: General, 4 Knight (Lv 8–16); turns 10–12: 2 Falcoknight, Wyvern Lord, 2 Wyvern Rider, Paladin, 2 Cavalier (Lv 8–16); turns 8–10: 2 Cavalier (Lv 16); turns 3–5: Brigand (Lv 16); turns 5–7: Brigand (Lv 16); turn 8 or turn 12: Paladin, 4 Cavalier (Lv 8–16); turns 25–35: 2 Cavalier, 2 Falcoknight, 2 Nmd Trooper, 2 Wyvern Rider (Lv 8–16); reaching an area: 5 Sniper, Paladin, 4 Cavalier, 4 Brigand, 2 Warrior, 5 Nmd Trooper (Lv 6–16).",
+      "hh": "39 at the start (Lv 16, promoted Lv 6–20): Druid, 2 Wyvern Lord, 8 Wyvern Rider, 3 Paladin, 2 Cavalier, 4 Hero, Swordmaster, 3 Warrior, 2 Brigand, Sage, 2 Bishop, 2 Knight, General, 6 Sniper. Notable weapons and items: 2 Bolting, 2 Fimbulvetr, Fenrir, Nosferatu, 4 Silver Lance, 4 Killer Lance, 2 Horseslayer, 2 Axereaver, 5 Steel Lance, Longsword, 5 Silver Axe, 2 Light Brand, Silver Sword, Wo Dao, Devil Axe, Killer Bow, 2 Steel Axe, 2 Aura, Purge, Fortify, Berserk, 6 Silver Bow, Longbow. Arrivals during the map: turns 20–35: 2 Cavalier, 2 Falcoknight, 2 Nmd Trooper, 2 Wyvern Rider (Lv 8–16); turns 12–14: 2 Cavalier (Lv 16); turns 2–5: Brigand (Lv 16); turns 4–7: Brigand (Lv 16); turns 7–8 or turns 14–16 or reaching an area: 7 Shaman, Druid (Lv 8–16); turns 7–10: 2 Valkyrie (Lv 8); turns 9–10: General, 4 Knight (Lv 8–16); turns 9–12: 2 Falcoknight, Wyvern Lord, 4 Wyvern Rider, 4 Valkyrie (Lv 8–16); turns 11–12: Paladin, 4 Cavalier (Lv 8–16); turn 13: 2 Cavalier (Lv 16); reaching an area: Bishop, 4 Monk, 4 Mage, 2 Sage, 5 Nmd Trooper (Lv 6–20). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Fimbulvetr](db:items/item-0x3b) (Limstella); [Nosferatu](db:items/item-0x46) (Druid)",
+      "gets": "Gifts: [Earth Seal](db:items/item-0x87) (turn 1); [Set's Litany](db:items/item-0x7f) (a visit); [Talisman](db:items/item-0x60) (a visit)",
+      "shops": "Secret shop: [Earth Seal](db:items/item-0x87), [Fell Contract](db:items/item-0x8b), [Ocean Seal](db:items/item-0x96), [Physic](db:items/item-0x4d), [Unlock](db:items/item-0x57), [Barrier](db:items/item-0x58)",
+      "variants": {
+        "mod:fe7-plus": {
+          "boss": "**Limstella** — Eliwood Normal, Hector Normal: Lv 20 Sage (second) · HP 68 · Str 25 · Skl 22 · Spd 20 · Def 25 · Res 28 · Lck 0 · Con 7 · Mov 6. Eliwood Hard: Lv 20 Sage · HP 68 · Str 25 · Skl 22 · Spd 20 · Def 21 · Res 25 · Lck 0 · Con 4 · Mov 6. Hector Hard: Lv 20 Sage · HP 69–71 · Str 26–28 · Skl 23–24 · Spd 21–22 · Def 21 · Res 25 · Lck 0 · Con 4 · Mov 6. Eliwood Normal: [Fimbulvetr](db:items/item-0x3b) (drops Fimbulvetr). Eliwood Hard, Hector Normal, Hector Hard: [Bolting](db:items/item-0x3a), [Fimbulvetr](db:items/item-0x3b) (drops Fimbulvetr)."
+        }
+      }
+    },
+    {
+      "id": "ch-0x2d",
+      "name": "Ch. 32x (Hector only): The Value of Life",
+      "firstSeen": "h1-15-ch32-ch32x",
+      "tale": "Hector's tale only",
+      "boss": "**Kishuna** — Hector Normal: Lv 18 Magic Seal · HP 56–59 · Str 6–9 · Skl 4–6 · Spd 25 · Def 14–15 · Res 5–7 · Lck 0 · Con 7 · Mov 6. Hector Hard: Lv 18 Magic Seal · HP 57–62 · Str 7–12 · Skl 5–8 · Spd 25 · Def 14–16 · Res 6–9 · Lck 0 · Con 7 · Mov 6. Carries no items.",
+      "hn": "17 at the start (promoted Lv 14–20): 8 General, 2 Swordmaster, 4 Sniper, 2 Hero. Notable weapons and items: 5 Spear, 3 Tomahawk, Door Key, Runesword, 4 Silver Bow, 4 Longbow, Brave Sword, Light Brand, Wo Dao. Arrivals during the map: an event: 2 Sniper, 2 General, 4 Berserker (Lv 14); turns 2–4: General (Lv 14); turns 3–5: Sniper (Lv 14); turns 7–9: General (Lv 14); turns 12–17: Valkyrie (Lv 14).",
+      "hh": "17 at the start (promoted Lv 12–20): 16 Berserker. Notable weapons and items: 8 Tomahawk, 6 Devil Axe, Door Key, 3 Swordslayer. Arrivals during the map: an event: 8 Berserker (Lv 14); turns 2–4 or turns 12–17: Berserker (Lv 14); turns 3–5 or turns 12–17: Berserker (Lv 14); turns 7–9 or turns 12–17: Berserker (Lv 14); turns 12–17: Berserker (Lv 14). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Door Key](db:items/item-0x69) (General) — Hector Normal; [Runesword](db:items/item-0x11) (Swordmaster) — Hector Normal; [Door Key](db:items/item-0x69) (Berserker) — Hector Hard; [Swordslayer](db:items/item-0x2b) (Berserker) — Hector Hard",
+      "steal": "[Door Key](db:items/item-0x69) (General) — Hector Normal; [Door Key](db:items/item-0x69) (Berserker) — Hector Hard",
+      "gets": "Chests: [Fortify](db:items/item-0x4e), [Runesword](db:items/item-0x11)"
+    },
+    {
+      "id": "ch-0x2e",
+      "name": "Final, part 1: Light (part 1)",
+      "firstSeen": "e1-15-final-1-final-2",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Nergal** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 20 Dark Druid · HP 75 · Str 30 · Skl 18 · Spd 15 · Def 28 · Res 30 · Lck 20 · Con 10 · Mov 6. Hector Hard: Lv 20 Dark Druid · HP 76–78 · Str 30 · Skl 19–20 · Spd 16–17 · Def 28–29 · Res 30 · Lck 20 · Con 10 · Mov 6. Carries [Ereshkigal](db:items/item-0x8e).",
+      "en": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 7–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
+      "eh": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 7–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
+      "hn": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 7–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
+      "hh": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 7–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19). Every enemy also gains 5 bonus levels when it appears.",
+      "drops": "[Gespenst](db:items/item-0x49) (Druid); [Luce](db:items/item-0x43) (Bishop); [Regal Blade](db:items/item-0x90) (Swordmaster); [Basilikos](db:items/item-0x92) (Warrior); [Rex Hasta](db:items/item-0x91) (General); [Excalibur](db:items/item-0x3d) (Valkyrie); [Rienfleche](db:items/item-0x93) (Nmd Trooper)",
+      "gets": "Chests: [Elixir](db:items/item-0x6c), [Fortify](db:items/item-0x4e), [Barrier](db:items/item-0x58), [Boots](db:items/item-0x61)",
+      "variants": {
+        "mod:fe7-plus": {
+          "en": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
+          "eh": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
+          "hn": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19).",
+          "hh": "17 at the start (promoted Lv 17–20): 2 Sage, 2 Druid, Bishop, Swordmaster, Hero, 2 Warrior, 2 General, Valkyrie, 2 Sniper, Nmd Trooper, Assassin. Notable weapons and items: Ereshkigal, 2 Fimbulvetr, Fortify, Nosferatu, Berserk, Eclipse, Gespenst, Luce, Bolting, Physic, Regal Blade, Brave Sword, Tomahawk, 2 Silver Axe, 3 Silver Bow, Basilikos, Silver Lance, Rex Hasta, Excalibur, 2 Longbow, Rienfleche, Runesword. Arrivals during the map: turn 1: Dark Druid, Assassin, Valkyrie, Hero, Nmd Trooper, General, Warrior, Bishop, Swordmaster (Lv 20); turns 5–99: 2 Druid, 2 Bishop, 2 Sage, 3 General (Lv 10–19). Every enemy also gains 5 bonus levels when it appears."
+        }
+      }
+    },
+    {
+      "id": "ch-0x2f",
+      "name": "Final, part 2: Light (part 2)",
+      "firstSeen": "e1-15-final-1-final-2",
+      "tale": "Eliwood's and Hector's tales",
+      "boss": "**Dragon** — Eliwood Normal, Eliwood Hard, Hector Normal: Lv 20 Fire Dragon · HP 120 · Str 17 · Skl 25 · Spd 15 · Def 20 · Res 30 · Lck 24 · Con 25 · Mov 8. Hector Hard: Lv 20 Fire Dragon · HP 120 · Str 18–20 · Skl 26–27 · Spd 15–17 · Def 20 · Res 30 · Lck 24 · Con 25 · Mov 8. Carries [Flametongue](db:items/item-0x8f).",
+      "en": "7 at the start (promoted Lv 10): 2 Druid, 2 Sage, 2 Bishop. Notable weapons and items: Flametongue, Fenrir, Sleep, Nosferatu, Berserk, 2 Bolting, Silence, 2 Purge.",
+      "eh": "7 at the start (promoted Lv 10): 2 Druid, 2 Sage, 2 Bishop. Notable weapons and items: Flametongue, Fenrir, Sleep, Nosferatu, Berserk, 2 Bolting, Silence, 2 Purge.",
+      "hn": "7 at the start (promoted Lv 10): 2 Druid, 2 Sage, 2 Bishop. Notable weapons and items: Flametongue, Fenrir, Sleep, Nosferatu, Berserk, 2 Bolting, Silence, 2 Purge.",
+      "hh": "7 at the start (promoted Lv 10): 2 Druid, 2 Sage, 2 Bishop. Notable weapons and items: Flametongue, Fenrir, Sleep, Nosferatu, Berserk, 2 Bolting, Silence, 2 Purge. Every enemy also gains 5 bonus levels when it appears.",
+      "gets": "Chests: [Wyrmslayer](db:items/item-0x0f), [Hammerne](db:items/item-0x56)"
+    }
+  ]
+}

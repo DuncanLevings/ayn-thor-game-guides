@@ -1,0 +1,1128 @@
+{
+ "id": "chapters",
+ "entries": [
+  {
+   "id": "chapter-00",
+   "name": "Prologue: The Fall of Renais",
+   "firstSeen": "e01-prologue-ch1",
+   "route": "Shared",
+   "bonus": "+1 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Valter** · [Wyvern Kn. (male)](db:classes/class-23) Lv 5 · HP 34–35 · Str 13–14 · Skl 14–15 · Spd 14–15 · Lck 2–3 · Def 10–11 · Res 6–7 · Con 11 · Mov 8 · [Silver Lance](db:items/item-17)\n\n**O'Neill** · [Fighter](db:classes/class-3f) Lv 4 · HP 23–24 · Str 6–7 · Skl 4–5 · Spd 7–8 · Lck 0–1 · Def 2–3 · Res 0–1 · Con 11 · Mov 5 · [Iron Axe](db:items/item-1f)",
+   "enemies": "[Fighter](db:classes/class-3f) ×2 (Lv 1–2)",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+3 hidden levels for generic enemies on Hard (+1 unpatched); promoted generics also get +19",
+     "boss": "**Valter** · [Wyvern Kn. (male)](db:classes/class-23) Lv 5 · HP 35–37 · Str 13–15 · Skl 14–15 · Spd 14–15 · Lck 2–3 · Def 10–11 · Res 6–7 · Con 11 · Mov 8 · [Silver Lance](db:items/item-17)\n\n**O'Neill** · [Fighter](db:classes/class-3f) Lv 4 · HP 25–26 · Str 7–8 · Skl 4–6 · Spd 7–8 · Lck 0–1 · Def 2–3 · Res 0–1 · Con 11 · Mov 5 · [Iron Axe](db:items/item-1f)"
+    }
+   }
+  },
+  {
+   "id": "chapter-01",
+   "name": "Chapter 1: Escape!",
+   "firstSeen": "e01-prologue-ch1",
+   "route": "Shared",
+   "bonus": "+1 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Breguet** · [Knight (male)](db:classes/class-09) Lv 4 · HP 20–21 · Str 8–9 · Skl 2–3 · Spd 1–2 · Lck 2–3 · Def 9–10 · Res 0–1 · Con 13 · Mov 4 · [Iron Lance](db:items/item-14)",
+   "enemies": "[Fighter](db:classes/class-3f) ×5 (Lv 1–2), [Soldier](db:classes/class-4e) ×4 (Lv 2–3)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Fighter ×2, Soldier (Lv 1–2)",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+3 hidden levels for generic enemies on Hard (+1 unpatched); promoted generics also get +19",
+     "boss": "**Breguet** · [Knight (male)](db:classes/class-09) Lv 4 · HP 22–23 · Str 9–10 · Skl 2–3 · Spd 1–2 · Lck 2–3 · Def 9–10 · Res 0–1 · Con 13 · Mov 4 · [Iron Lance](db:items/item-14)"
+    }
+   }
+  },
+  {
+   "id": "chapter-02",
+   "name": "Chapter 2: The Protected",
+   "firstSeen": "e02-ch2",
+   "route": "Shared",
+   "bonus": "+2 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Bone** · [Brigand](db:classes/class-41) Lv 4 · HP 24–25 · Str 6–8 · Skl 4–5 · Spd 5–6 · Lck 0–1 · Def 4–5 · Res 0–1 · Con 12 · Mov 5 · [Iron Axe](db:items/item-1f)\n\n**Bazba** · [Brigand](db:classes/class-41) Lv 6 · HP 26–27 · Str 8–10 · Skl 5–6 · Spd 7–8 · Lck 1–2 · Def 5–6 · Res 2–3 · Con 12 · Mov 5 · [Steel Axe](db:items/item-20)",
+   "enemies": "[Brigand](db:classes/class-41) ×6 (Lv 2–3), [Archer (male)](db:classes/class-19) (Lv 1)",
+   "reinforcements": "Turn 3, player phase: Brigand ×2 (Lv 2–3)",
+   "drops": "[Vulnerary (3 uses)](db:items/item-6c) from Brigand",
+   "steal": "[Vulnerary (3 uses)](db:items/item-6c)",
+   "loot": "Village: [Red Gem](db:items/item-76), Village: [Elixir](db:items/item-6d), Village: [Pure Water](db:items/item-6e)",
+   "shops": "Armory: [Slim Sword](db:items/item-02), [Iron Sword](db:items/item-01), [Slim Lance](db:items/item-15), [Iron Lance](db:items/item-14), [Iron Axe](db:items/item-1f)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+4 hidden levels for generic enemies on Hard (+2 unpatched); promoted generics also get +19",
+     "boss": "**Bone** · [Brigand](db:classes/class-41) Lv 4 · HP 25–27 · Str 7–9 · Skl 5–6 · Spd 5–6 · Lck 0–1 · Def 4–5 · Res 0–1 · Con 12 · Mov 5 · [Iron Axe](db:items/item-1f)\n\n**Bazba** · [Brigand](db:classes/class-41) Lv 6 · HP 27–29 · Str 9–11 · Skl 6–7 · Spd 7–8 · Lck 1–2 · Def 5–6 · Res 2–3 · Con 12 · Mov 5 · [Steel Axe](db:items/item-20)"
+    }
+   }
+  },
+  {
+   "id": "chapter-03",
+   "name": "Chapter 3: The Bandits of Borgo",
+   "firstSeen": "e03-ch3",
+   "route": "Shared",
+   "bonus": "+2 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Bazba** · [Brigand](db:classes/class-41) Lv 6 · HP 26–27 · Str 8–10 · Skl 5–6 · Spd 7–8 · Lck 1–2 · Def 5–6 · Res 2–3 · Con 12 · Mov 5 · [Steel Axe](db:items/item-20), [Hand Axe](db:items/item-28)",
+   "enemies": "[Brigand](db:classes/class-41) ×6 (Lv 3–4), [Archer (male)](db:classes/class-19) (Lv 4), [Mercenary](db:classes/class-0f) (Lv 2), [Thief](db:classes/class-0d) (Lv 3)",
+   "reinforcements": "None decoded",
+   "drops": "[Door Key](db:items/item-6a) from Brigand, [Chest Key (1 use)](db:items/item-69) from Brigand",
+   "steal": "[Antitoxin](db:items/item-6f), [Pure Water](db:items/item-6e), [Door Key](db:items/item-6a), [Chest Key (1 use)](db:items/item-69)",
+   "loot": "Chest: [Iron Lance](db:items/item-14), Chest: [Hand Axe](db:items/item-28), Chest: [Iron Sword](db:items/item-01), Chest: [Javelin](db:items/item-1c)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+4 hidden levels for generic enemies on Hard (+2 unpatched); promoted generics also get +19",
+     "boss": "**Bazba** · [Brigand](db:classes/class-41) Lv 6 · HP 27–29 · Str 9–11 · Skl 6–7 · Spd 7–8 · Lck 1–2 · Def 5–6 · Res 2–3 · Con 12 · Mov 5 · [Steel Axe](db:items/item-20), [Hand Axe](db:items/item-28)"
+    }
+   }
+  },
+  {
+   "id": "chapter-04",
+   "name": "Chapter 4: Ancient Horrors",
+   "firstSeen": "e04-ch4",
+   "route": "Shared",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Entombed** · [Entombed](db:classes/class-53) Lv 1 · HP 37–38 · Str 4–5 · Skl 0–1 · Spd 1–2 · Lck 1–2 · Def 0–1 · Res 0–1 · Con 6 · Mov 5 · [Fetid Claw](db:items/item-ae)",
+   "enemies": "[Revenant](db:classes/class-52) ×12 (Lv 1–3), [Bonewalker](db:classes/class-54) ×6 (Lv 1–3), [Mogall](db:classes/class-5f) ×4 (Lv 1–2)",
+   "reinforcements": "Turn 2, player phase: Bonewalker ×3 (Lv 1–2)\n\nFrom turn 1, player phase, when its condition is met: Revenant ×4 (Lv 2)",
+   "drops": "None",
+   "steal": "[Vulnerary (3 uses)](db:items/item-6c)",
+   "loot": "Village: [Iron Axe](db:items/item-1f)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Entombed** · [Entombed](db:classes/class-53) Lv 1 · HP 38–40 · Str 4–6 · Skl 1–2 · Spd 1–2 · Lck 2–3 · Def 0–1 · Res 0–1 · Con 6 · Mov 5 · [Fetid Claw](db:items/item-ae)"
+    }
+   }
+  },
+  {
+   "id": "chapter-06",
+   "name": "Chapter 5: The Empire's Reach",
+   "firstSeen": "e05-ch5",
+   "route": "Shared",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Saar** · [Knight (male)](db:classes/class-09) Lv 8 · HP 32–33 · Str 12–13 · Skl 7–8 · Spd 3–4 · Lck 4–5 · Def 11–12 · Res 3–4 · Con 13 · Mov 4 · [Javelin](db:items/item-1c)",
+   "enemies": "[Brigand](db:classes/class-41) ×6 (Lv 4–6), [Soldier](db:classes/class-4e) ×6 (Lv 5–6), [Fighter](db:classes/class-3f) ×5 (Lv 4–5), [Archer (male)](db:classes/class-19) ×3 (Lv 4–5), Joshua (Myrmidon (male)) (Lv 5), [Mercenary](db:classes/class-0f) (Lv 6)",
+   "reinforcements": "Turn 2, player phase: Brigand ×2 (Lv 4)\n\nTurn 6, player phase: Brigand ×2 (Lv 5)\n\nTurn 8, player phase: Brigand ×2 (Lv 6)",
+   "drops": "None",
+   "steal": "None",
+   "loot": "Village: [Armorslayer](db:items/item-0e), Village: [Dragonshield](db:items/item-60), Village: [Secret Book](db:items/item-5d), Village: [Torch (5 uses)](db:items/item-70), Event gift: [Guiding Ring](db:items/item-68)",
+   "shops": "Armory: [Slim Sword](db:items/item-02), [Iron Sword](db:items/item-01), [Steel Sword](db:items/item-03), [Slim Lance](db:items/item-15), [Iron Lance](db:items/item-14), [Steel Lance](db:items/item-16), [Iron Axe](db:items/item-1f), [Steel Axe](db:items/item-20), [Iron Bow](db:items/item-2d), [Steel Bow](db:items/item-2e)\n\nVendor: [Fire](db:items/item-38), [Lightning](db:items/item-3f), [Heal](db:items/item-4b), [Vulnerary (3 uses)](db:items/item-6c)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Saar** · [Knight (male)](db:classes/class-09) Lv 8 · HP 33–35 · Str 12–14 · Skl 8–9 · Spd 3–4 · Lck 5–6 · Def 12–13 · Res 3–5 · Con 13 · Mov 4 · [Javelin](db:items/item-1c)"
+    }
+   }
+  },
+  {
+   "id": "chapter-05",
+   "name": "Chapter 5x: Unbroken Heart",
+   "firstSeen": "e06-ch5x",
+   "route": "Shared",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Zonta** · [Mercenary](db:classes/class-0f) Lv 8 · HP 27–28 · Str 10–11 · Skl 9–10 · Spd 9–11 · Lck 4–5 · Def 6–7 · Res 6–7 · Con 9 · Mov 5 · [Steel Blade](db:items/item-06)",
+   "enemies": "[Soldier](db:classes/class-4e) ×9 (Lv 5–6), [Fighter](db:classes/class-3f) ×5 (Lv 4), [Archer (male)](db:classes/class-19) ×4 (Lv 3–5), [Cavalier (male)](db:classes/class-05) ×3 (Lv 4), [Knight (male)](db:classes/class-09) ×3 (Lv 3–5), [Mage (male)](db:classes/class-25) ×2 (Lv 4–5), [Shaman](db:classes/class-2d) ×2 (Lv 3–4), [Mercenary](db:classes/class-0f) (Lv 4), [Monk](db:classes/class-44) (Lv 4)",
+   "reinforcements": "None decoded",
+   "drops": "[Door Key](db:items/item-6a) from Knight (male), [Elixir](db:items/item-6d) from Archer (male), [Chest Key (1 use)](db:items/item-69) from Mage (male), [Chest Key (1 use)](db:items/item-69) from Fighter",
+   "steal": "[Door Key](db:items/item-6a), [Elixir](db:items/item-6d), [Chest Key (1 use)](db:items/item-69)",
+   "loot": "Chest: [Elixir](db:items/item-6d), Chest: [Killer Lance](db:items/item-1a)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Zonta** · [Mercenary](db:classes/class-0f) Lv 8 · HP 28–30 · Str 10–12 · Skl 9–11 · Spd 10–11 · Lck 5–6 · Def 6–7 · Res 6–8 · Con 9 · Mov 5 · [Steel Blade](db:items/item-06)"
+    }
+   }
+  },
+  {
+   "id": "chapter-07",
+   "name": "Chapter 6: Victims of War",
+   "firstSeen": "e07-ch6",
+   "route": "Shared",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Novala** · [Shaman](db:classes/class-2d) Lv 10 · HP 29–30 · Str 11–12 · Skl 8–10 · Spd 6–7 · Lck 7–8 · Def 5–6 · Res 9–10 · Con 7 · Mov 5 · [Flux](db:items/item-45)",
+   "enemies": "[Cavalier (male)](db:classes/class-05) ×6 (Lv 6–7), [Soldier](db:classes/class-4e) ×6 (Lv 6–7), [Fighter](db:classes/class-3f) ×3 (Lv 5–6), [Knight (male)](db:classes/class-09) ×3 (Lv 6), [Mercenary](db:classes/class-0f) ×2 (Lv 6), [Archer (male)](db:classes/class-19) (Lv 6), [Bael](db:classes/class-58) (Lv 1), [Mage (male)](db:classes/class-25) (Lv 6), [Priest](db:classes/class-45) (Lv 6), [Shaman](db:classes/class-2d) (Lv 6), [Troubadour](db:classes/class-4b) (Lv 6)",
+   "reinforcements": "Turn 4, player phase: Cavalier (male) ×3 (Lv 6–7)",
+   "drops": "[Iron Blade](db:items/item-05) from Mercenary, [Elixir](db:items/item-6d) from Troubadour, [Halberd](db:items/item-25) from Fighter",
+   "steal": "[Elixir](db:items/item-6d)",
+   "loot": "Village: [Antitoxin](db:items/item-6f), Event gift: [Orion's Bolt](db:items/item-66)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Novala** · [Shaman](db:classes/class-2d) Lv 10 · HP 30–31 · Str 12–13 · Skl 9–10 · Spd 7–8 · Lck 7–9 · Def 5–6 · Res 10–11 · Con 7 · Mov 5 · [Flux](db:items/item-45)"
+    }
+   }
+  },
+  {
+   "id": "chapter-08",
+   "name": "Chapter 7: Waterside Renvall",
+   "firstSeen": "e08-ch7",
+   "route": "Shared",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Murray** · [Cavalier (male)](db:classes/class-05) Lv 12 · HP 33–35 · Str 8–10 · Skl 10–11 · Spd 10–11 · Lck 7–8 · Def 7–8 · Res 6–7 · Con 9 · Mov 7 · [Steel Sword](db:items/item-03), [Javelin](db:items/item-1c), [Knight Crest](db:items/item-65) (drops the last item)",
+   "enemies": "[Fighter](db:classes/class-3f) ×5 (Lv 7), [Archer (male)](db:classes/class-19) ×4 (Lv 5–7), [Soldier](db:classes/class-4e) ×4 (Lv 7–8), [Mage (male)](db:classes/class-25) ×3 (Lv 7), [Mercenary](db:classes/class-0f) ×2 (Lv 7–8)",
+   "reinforcements": "None decoded",
+   "drops": "[Pure Water](db:items/item-6e) from Mage (male), [Knight Crest](db:items/item-65) from Murray",
+   "steal": "[Energy Ring](db:items/item-5c), [Pure Water](db:items/item-6e), [Knight Crest](db:items/item-65)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Murray** · [Cavalier (male)](db:classes/class-05) Lv 12 · HP 35–37 · Str 9–10 · Skl 10–12 · Spd 11–12 · Lck 8–9 · Def 7–8 · Res 6–7 · Con 9 · Mov 7 · [Steel Sword](db:items/item-03), [Javelin](db:items/item-1c), [Knight Crest](db:items/item-65) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-09",
+   "name": "Chapter 8: It's a Trap!",
+   "firstSeen": "e09-ch8",
+   "route": "Shared",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Tirado** · [General (male)](db:classes/class-0b) Lv 1 · HP 41–43 · Str 13–14 · Skl 8–9 · Spd 5–6 · Lck 2–3 · Def 14–15 · Res 8–9 · Con 15 · Mov 5 · [Silver Lance](db:items/item-17), [Javelin](db:items/item-1c)",
+   "enemies": "[Knight (male)](db:classes/class-09) ×9 (Lv 6–8), [Soldier](db:classes/class-4e) ×6 (Lv 6–8), [Archer (male)](db:classes/class-19) ×5 (Lv 6–8), [Mage (male)](db:classes/class-25) ×5 (Lv 6–7), [Cavalier (male)](db:classes/class-05) ×3 (Lv 8), [Mercenary](db:classes/class-0f) ×3 (Lv 7–8), [Shaman](db:classes/class-2d) ×3 (Lv 6–8), [Fighter](db:classes/class-3f) (Lv 7), [Myrmidon (male)](db:classes/class-13) (Lv 6), [Thief](db:classes/class-0d) (Lv 10)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Mage (male) ×2, Thief (Lv 7–10)\n\nTurn 5, player phase: Cavalier (male) ×3 (Lv 8)",
+   "drops": "[Door Key](db:items/item-6a) from Knight (male)",
+   "steal": "[Door Key](db:items/item-6a), [Lockpick](db:items/item-6b)",
+   "loot": "Chest: [Silver Sword](db:items/item-04), Chest: [Elysian Whip](db:items/item-67), Chest: [Angelic Robe](db:items/item-5b)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Tirado** · [General (male)](db:classes/class-0b) Lv 1 · HP 43–45 · Str 14–15 · Skl 8–10 · Spd 5–6 · Lck 2–4 · Def 15–16 · Res 9–10 · Con 15 · Mov 5 · [Silver Lance](db:items/item-17), [Javelin](db:items/item-1c)"
+    }
+   }
+  },
+  {
+   "id": "chapter-0a",
+   "name": "Chapter 9 (Eirika): Distant Blade",
+   "firstSeen": "e10-ch9a",
+   "route": "Eirika's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Binks** · [Warrior](db:classes/class-40) Lv 5 · HP 44–45 · Str 17–18 · Skl 10–11 · Spd 8–9 · Lck 3–4 · Def 12–13 · Res 8–9 · Con 13 · Mov 6 · [Steel Axe](db:items/item-20), [Steel Bow](db:items/item-2e)",
+   "enemies": "[Mercenary](db:classes/class-0f) ×10 (Lv 8–9), [Soldier](db:classes/class-4e) ×8 (Lv 8–9), [Archer (male)](db:classes/class-19) ×7 (Lv 8–9), [Pirate](db:classes/class-42) ×7 (Lv 9), [Fighter](db:classes/class-3f) ×6 (Lv 9), [Mage (male)](db:classes/class-25) ×3 (Lv 8), Amelia (Recruit) (Lv 1), [Myrmidon (male)](db:classes/class-13) (Lv 9), [Shaman](db:classes/class-2d) (Lv 8), [Sniper (male)](db:classes/class-1b) (Lv 2)",
+   "reinforcements": "Turn 5, player phase: Fighter ×2 (Lv 9)\n\nTurn 3, player phase: Mercenary, Mage (male) (Lv 8–9)\n\nTurn 4, player phase: Soldier, Mercenary (Lv 8)\n\nTurn 2, player phase: Pirate (Lv 9)\n\nTurn 3, player phase: Archer (male) ×2 (Lv 8)\n\nTurn 4, player phase: Fighter ×2 (Lv 9)\n\nTurn 5, player phase: Mage (male) ×2 (Lv 8)\n\nTurn 5, player phase: Soldier ×3, Recruit (Lv 1–9)",
+   "drops": "[Axereaver](db:items/item-1e) from Soldier, [Killing Edge](db:items/item-0d) from Myrmidon (male), [Ocean Seal](db:items/item-97) from Pirate, [Elfire](db:items/item-3a) from Mage (male)",
+   "steal": "[Ocean Seal](db:items/item-97), [Speedwing](db:items/item-5e)",
+   "loot": "Village: [Dragonshield](db:items/item-60), Village: [Rapier](db:items/item-09), Event gift: [Angelic Robe](db:items/item-5b)",
+   "shops": "Vendor: [Fire](db:items/item-38), [Thunder](db:items/item-39), [Lightning](db:items/item-3f), [Shine](db:items/item-40), [Heal](db:items/item-4b), [Mend](db:items/item-4c), [Unlock](db:items/item-58), [Vulnerary (3 uses)](db:items/item-6c), [Antitoxin](db:items/item-6f), [Torch (5 uses)](db:items/item-70)\n\nArmory: [Iron Sword](db:items/item-01), [Steel Sword](db:items/item-03), [Iron Blade](db:items/item-05), [Iron Lance](db:items/item-14), [Steel Lance](db:items/item-16), [Javelin](db:items/item-1c), [Iron Axe](db:items/item-1f), [Steel Axe](db:items/item-20), [Hand Axe](db:items/item-28), [Iron Bow](db:items/item-2d), [Steel Bow](db:items/item-2e)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Binks** · [Warrior](db:classes/class-40) Lv 5 · HP 45–47 · Str 17–19 · Skl 11–12 · Spd 8–10 · Lck 3–4 · Def 12–13 · Res 8–9 · Con 13 · Mov 6 · [Steel Axe](db:items/item-20), [Steel Bow](db:items/item-2e)"
+    }
+   }
+  },
+  {
+   "id": "chapter-0b",
+   "name": "Chapter 10 (Eirika): Revolt at Carcino",
+   "firstSeen": "e11-ch10a",
+   "route": "Eirika's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Pablo** · [Sage (male)](db:classes/class-27) Lv 7 · HP 37–38 · Str 14–15 · Skl 9–10 · Spd 12–13 · Lck 9–10 · Def 7–8 · Res 18–19 · Con 7 · Mov 6 · [Divine](db:items/item-41), [Guiding Ring](db:items/item-68) (drops the last item)",
+   "enemies": "[Soldier](db:classes/class-4e) ×8 (Lv 10), [Mercenary](db:classes/class-0f) ×7 (Lv 10–11), [Myrmidon (male)](db:classes/class-13) ×7 (Lv 10–11), [Pegasus Kn.](db:classes/class-48) ×7 (Lv 9–10), [Archer (male)](db:classes/class-19) ×6 (Lv 9–10), [Brigand](db:classes/class-41) ×5 (Lv 10), [Fighter](db:classes/class-3f) ×4 (Lv 10), [Cavalier (male)](db:classes/class-05) ×3 (Lv 10), [Mage (male)](db:classes/class-25) ×2 (Lv 9), [Falcoknight](db:classes/class-49) (Lv 1), Marisa (Myrmidon (female)) (Lv 5), [Priest](db:classes/class-45) (Lv 11), [Ranger (male)](db:classes/class-1d) (Lv 1)",
+   "reinforcements": "Turn 2–5, player phase: Brigand ×2 (Lv 10)\n\nFrom turn 1, player phase, when its condition is met: Pegasus Kn. ×3 (Lv 9–10)\n\nFrom turn 1, player phase, when its condition is met: Pegasus Kn. ×4, Falcoknight (Lv 1–10)\n\nFrom turn 1, player phase, when its condition is met: Cavalier (male) ×3, Ranger (male) (Lv 1–10)",
+   "drops": "[Guiding Ring](db:items/item-68) from Pablo, [Longbow](db:items/item-34) from Archer (male), [Door Key](db:items/item-6a) from Soldier, [Lancereaver](db:items/item-12) from Mercenary, [Killer Axe](db:items/item-24) from Fighter, [Torch (10 uses)](db:items/item-56) from Priest",
+   "steal": "[Guiding Ring](db:items/item-68), [Door Key](db:items/item-6a), [Red Gem](db:items/item-76), [Vulnerary (3 uses)](db:items/item-6c), [Talisman](db:items/item-61)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Pablo** · [Sage (male)](db:classes/class-27) Lv 7 · HP 37–39 · Str 14–16 · Skl 10–11 · Spd 13–14 · Lck 9–10 · Def 7–8 · Res 18–20 · Con 7 · Mov 6 · [Divine](db:items/item-41), [Guiding Ring](db:items/item-68) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-24",
+   "name": "Tower of Valni 1",
+   "firstSeen": "e12-valni-1",
+   "route": "Optional dungeon",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Entombed (floor leader)** · [Entombed](db:classes/class-53) Lv 1 · HP 44–45 · Str 6–7 · Skl 2–3 · Spd 2–3 · Lck 2–3 · Def 2–3 · Res 2–3 · Con 6 · Mov 5 · [Rotten Claw](db:items/item-ad)",
+   "enemies": "None",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "Armory: [Wind Sword](db:items/item-a1)\n\nVendor: [Ocean Seal](db:items/item-97)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Entombed (floor leader)** · [Entombed](db:classes/class-53) Lv 1 · HP 45–47 · Str 6–8 · Skl 3–4 · Spd 2–3 · Lck 3–4 · Def 2–3 · Res 2–3 · Con 6 · Mov 5 · [Rotten Claw](db:items/item-ad)"
+    }
+   }
+  },
+  {
+   "id": "chapter-25",
+   "name": "Tower of Valni 2",
+   "firstSeen": "e12-valni-1",
+   "route": "Optional dungeon",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Maelduin (floor leader)** · [Maelduin](db:classes/class-5e) Lv 2 · HP 33–36 · Str 10–12 · Skl 6–8 · Spd 8–10 · Lck 1–3 · Def 11–13 · Res 5–7 · Con 12 · Mov 8 · [Tomahawk](db:items/item-29)",
+   "enemies": "[Bonewalker (variant 55)](db:classes/class-55) ×2 (Lv 7)",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Maelduin (floor leader)** · [Maelduin](db:classes/class-5e) Lv 2 · HP 35–38 · Str 11–13 · Skl 7–9 · Spd 8–10 · Lck 1–3 · Def 11–13 · Res 5–8 · Con 12 · Mov 8 · [Tomahawk](db:items/item-29)"
+    }
+   }
+  },
+  {
+   "id": "chapter-26",
+   "name": "Tower of Valni 3",
+   "firstSeen": "e12-valni-1",
+   "route": "Optional dungeon",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Elder Bael (floor leader)** · [Elder Bael](db:classes/class-59) Lv 3 · HP 45–48 · Str 11–14 · Skl 7–10 · Spd 6–9 · Lck 1–4 · Def 11–14 · Res 6–9 · Con 15 · Mov 6 · [Sharp Claw](db:items/item-8b)",
+   "enemies": "None",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "Chest: 3000 gold",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Elder Bael (floor leader)** · [Elder Bael](db:classes/class-59) Lv 3 · HP 46–50 · Str 11–15 · Skl 8–11 · Spd 6–10 · Lck 1–4 · Def 11–15 · Res 6–9 · Con 15 · Mov 6 · [Sharp Claw](db:items/item-8b)"
+    }
+   }
+  },
+  {
+   "id": "chapter-3d",
+   "name": "Chapter 11 (Eirika): Creeping Darkness",
+   "firstSeen": "e13-ch11a",
+   "route": "Eirika's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Wight** · [Wight](db:classes/class-56) Lv 8 · HP 37–39 · Str 12–13 · Skl 15–16 · Spd 13–14 · Lck 1–2 · Def 9–10 · Res 9–10 · Con 9 · Mov 6 · [Steel Sword](db:items/item-03)\n\n**Glen** · [Wyvern Lord](db:classes/class-21) Lv 1 · HP 47–49 · Str 21–22 · Skl 17–18 · Spd 13–14 · Lck 7–8 · Def 18–19 · Res 5–6 · Con 12 · Mov 8 · [Silver Sword](db:items/item-04)\n\n**Valter** · [Wyvern Kn. (male)](db:classes/class-23) Lv 1 · HP 46–48 · Str 19–21 · Skl 17–18 · Spd 17–18 · Lck 3–4 · Def 13–14 · Res 12–13 · Con 11 · Mov 8 · [Killer Lance](db:items/item-1a)",
+   "enemies": "[Bonewalker](db:classes/class-54) ×41 (Lv 2–10), [Bonewalker (variant 55)](db:classes/class-55) ×12 (Lv 9–10), [Revenant](db:classes/class-52) ×11 (Lv 10), [Gargoyle](db:classes/class-63) ×8 (Lv 10), [Mogall](db:classes/class-5f) ×8 (Lv 9), [Mauthe Doog](db:classes/class-5b) ×6 (Lv 9–10), [Deathgoyle](db:classes/class-64) ×2 (Lv 2), [Entombed](db:classes/class-53) ×2 (Lv 4)",
+   "reinforcements": "Turn 9, player phase: Bonewalker (Lv 10)\n\nTurn 4–5, player phase: Revenant ×3 (Lv 10)\n\nTurn 8, player phase: Bonewalker (variant 55), Bonewalker ×2 (Lv 9–10)\n\nTurn 12, player phase: Bonewalker ×2, Bonewalker (variant 55) (Lv 10)\n\nFlag event: Wyvern Lord (Lv 1)\n\nFlag event: Wyvern Lord (Lv 1)\n\nFlag event: Wyvern Kn. (male) (Lv 1)",
+   "drops": "[Chest Key (1 use)](db:items/item-69) from Bonewalker (×5)",
+   "steal": "[Chest Key (1 use)](db:items/item-69), [Door Key](db:items/item-6a)",
+   "loot": "Chest: [Restore](db:items/item-50), Chest: [Short Spear](db:items/item-96), Chest: [Secret Book](db:items/item-5d)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Wight** · [Wight](db:classes/class-56) Lv 8 · HP 38–40 · Str 13–14 · Skl 16–17 · Spd 13–15 · Lck 1–2 · Def 9–10 · Res 9–11 · Con 9 · Mov 6 · [Steel Sword](db:items/item-03)\n\n**Glen** · [Wyvern Lord](db:classes/class-21) Lv 1 · HP 49–51 · Str 21–23 · Skl 18–19 · Spd 13–15 · Lck 7–9 · Def 18–20 · Res 5–6 · Con 12 · Mov 8 · [Silver Sword](db:items/item-04)\n\n**Valter** · [Wyvern Kn. (male)](db:classes/class-23) Lv 1 · HP 47–49 · Str 20–21 · Skl 18–19 · Spd 18–19 · Lck 4–5 · Def 13–14 · Res 12–13 · Con 11 · Mov 8 · [Killer Lance](db:items/item-1a)"
+    }
+   }
+  },
+  {
+   "id": "chapter-0c",
+   "name": "Chapter 12 (Eirika): Village of Silence",
+   "firstSeen": "e14-ch12a",
+   "route": "Eirika's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Maelduin** · [Maelduin](db:classes/class-5e) Lv 9 · HP 41–43 · Str 14–15 · Skl 10–11 · Spd 9–10 · Lck 0–1 · Def 13–14 · Res 11–12 · Con 12 · Mov 8 · [Halberd](db:items/item-25), [Steel Bow](db:items/item-2e) (drops the last item)",
+   "enemies": "[Gargoyle](db:classes/class-63) ×19 (Lv 9–10), [Mauthe Doog](db:classes/class-5b) ×9 (Lv 8–10), [Bael](db:classes/class-58) ×8 (Lv 9–10), [Mogall](db:classes/class-5f) ×5 (Lv 9), [Revenant](db:classes/class-52) ×5 (Lv 10), [Bonewalker](db:classes/class-54) ×3 (Lv 7), [Tarvos](db:classes/class-5d) ×2 (Lv 9), [Entombed](db:classes/class-53) (Lv 4)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Gargoyle ×4 (Lv 9–10)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle (Lv 10)\n\nFrom turn 1, player phase, when its condition is met: Mauthe Doog ×3 (Lv 9)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle ×2 (Lv 9)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle ×2 (Lv 9–10)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle ×3 (Lv 9–10)",
+   "drops": "[Steel Bow](db:items/item-2e) from Maelduin, [Horseslayer](db:items/item-1b) from Gargoyle",
+   "steal": "None",
+   "loot": "House: [Barrier](db:items/item-59)",
+   "shops": "Vendor: [Fire](db:items/item-38), [Thunder](db:items/item-39), [Lightning](db:items/item-3f), [Shine](db:items/item-40), [Heal](db:items/item-4b), [Mend](db:items/item-4c), [Restore](db:items/item-50), [Vulnerary (3 uses)](db:items/item-6c), [Elixir](db:items/item-6d), [Pure Water](db:items/item-6e), [Antitoxin](db:items/item-6f)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Maelduin** · [Maelduin](db:classes/class-5e) Lv 9 · HP 43–45 · Str 15–16 · Skl 11–12 · Spd 9–10 · Lck 0–1 · Def 13–14 · Res 11–13 · Con 12 · Mov 8 · [Halberd](db:items/item-25), [Steel Bow](db:items/item-2e) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-27",
+   "name": "Tower of Valni 4",
+   "firstSeen": "e15-valni-2",
+   "route": "Optional dungeon",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Gwyllgi (floor leader)** · [Gwyllgi](db:classes/class-5c) Lv 4 · HP 29–34 · Str 8–12 · Skl 14–19 · Spd 13–18 · Lck 1–5 · Def 7–11 · Res 4–8 · Con 8 · Mov 8 · [Hellfang](db:items/item-b2)",
+   "enemies": "None",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Gwyllgi (floor leader)** · [Gwyllgi](db:classes/class-5c) Lv 4 · HP 30–35 · Str 9–13 · Skl 15–19 · Spd 14–18 · Lck 2–6 · Def 7–11 · Res 4–9 · Con 8 · Mov 8 · [Hellfang](db:items/item-b2)"
+    }
+   }
+  },
+  {
+   "id": "chapter-28",
+   "name": "Tower of Valni 5",
+   "firstSeen": "e15-valni-2",
+   "route": "Optional dungeon",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Entombed (floor leader)** · [Entombed](db:classes/class-53) Lv 5 · HP 44–49 · Str 6–11 · Skl 2–7 · Spd 2–7 · Lck 2–7 · Def 2–7 · Res 2–7 · Con 6 · Mov 5 · [Fetid Claw](db:items/item-ae), [Chest Key (1 use)](db:items/item-69) (drops the last item)",
+   "enemies": "None",
+   "reinforcements": "None decoded",
+   "drops": "[Chest Key (1 use)](db:items/item-69) from Entombed (×2)",
+   "steal": "[Chest Key (1 use)](db:items/item-69)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Entombed (floor leader)** · [Entombed](db:classes/class-53) Lv 5 · HP 45–51 · Str 6–12 · Skl 3–8 · Spd 2–7 · Lck 3–8 · Def 2–7 · Res 2–7 · Con 6 · Mov 5 · [Fetid Claw](db:items/item-ae), [Chest Key (1 use)](db:items/item-69) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-0d",
+   "name": "Chapter 13 (Eirika): Hamill Canyon",
+   "firstSeen": "e16-ch13a",
+   "route": "Eirika's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Aias** · [Great Knight (male)](db:classes/class-35) Lv 10 · HP 47–49 · Str 18–19 · Skl 11–12 · Spd 10–11 · Lck 11–12 · Def 19–20 · Res 12–13 · Con 14 · Mov 6 · [Short Spear](db:items/item-96), [Silver Blade](db:items/item-07), [Swordslayer](db:items/item-2b), [Knight Crest](db:items/item-65) (drops the last item)\n\n**Caellach** · [Hero](db:classes/class-11) Lv 12 · HP 48–50 · Str 19–20 · Skl 14–15 · Spd 13–14 · Lck 14–15 · Def 15–16 · Res 13–14 · Con 13 · Mov 6 · [Silver Axe](db:items/item-21)\n\n**Pablo** · [Sage (male)](db:classes/class-27) Lv 9 · HP 37–40 · Str 14–17 · Skl 9–12 · Spd 12–15 · Lck 9–12 · Def 7–10 · Res 18–21 · Con 7 · Mov 6 · [Elfire](db:items/item-3a), [Purge](db:items/item-42), [Mend](db:items/item-4c)",
+   "enemies": "[Cavalier (male)](db:classes/class-05) ×11 (Lv 11–12), [Archer (male)](db:classes/class-19) ×6 (Lv 11), [Soldier](db:classes/class-4e) ×6 (Lv 12), [Mercenary](db:classes/class-0f) ×5 (Lv 11–12), [Brigand](db:classes/class-41) ×4 (Lv 12), [Knight (male)](db:classes/class-09) ×4 (Lv 12), [Ranger (male)](db:classes/class-1d) ×3 (Lv 2–3), [Fighter](db:classes/class-3f) ×2 (Lv 12), [Mage (male)](db:classes/class-25) ×2 (Lv 11), [Priest](db:classes/class-45) ×2 (Lv 10–13), [Wyvern Rider](db:classes/class-1f) ×2 (Lv 10), Amelia (Recruit) (Lv 4), Cormag (Wyvern Rider) (Lv 11), [Warrior](db:classes/class-40) (Lv 2)",
+   "reinforcements": "Turn 12, player phase: Hero (Lv 12)\n\nTurn 9, player phase: Sage (male), Brigand ×4, Mercenary ×2, Warrior, Mage (male) ×2 (Lv 2–12)\n\nTurn 9, player phase: Cavalier (male) ×2 (Lv 12)\n\nTurn 5–9, player phase: Cavalier (male) ×2 (Lv 12)\n\nTurn 5–9, player phase: Cavalier (male) ×3 (Lv 11–12)\n\nTurn 2, player phase: Mercenary, Fighter (Lv 11–12)\n\nTurn 3–5, player phase: Mercenary, Fighter (Lv 12)\n\nTurn 5, player phase: Wyvern Rider ×3 (Lv 10–11)",
+   "drops": "[Knight Crest](db:items/item-65) from Aias, [Hand Axe](db:items/item-28) from Warrior, [Zanbato](db:items/item-13) from Mercenary, [Elysian Whip](db:items/item-67) from Wyvern Rider",
+   "steal": "[Red Gem](db:items/item-76), [Vulnerary (3 uses)](db:items/item-6c), [Speedwing](db:items/item-5e), [Knight Crest](db:items/item-65), [Body Ring](db:items/item-63), [Elysian Whip](db:items/item-67)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Aias** · [Great Knight (male)](db:classes/class-35) Lv 10 · HP 49–50 · Str 19–20 · Skl 11–13 · Spd 10–11 · Lck 11–13 · Def 19–21 · Res 12–14 · Con 14 · Mov 6 · [Short Spear](db:items/item-96), [Silver Blade](db:items/item-07), [Swordslayer](db:items/item-2b), [Knight Crest](db:items/item-65) (drops the last item)\n\n**Caellach** · [Hero](db:classes/class-11) Lv 12 · HP 50–52 · Str 20–21 · Skl 15–16 · Spd 13–15 · Lck 15–16 · Def 15–17 · Res 13–15 · Con 13 · Mov 6 · [Silver Axe](db:items/item-21)\n\n**Pablo** · [Sage (male)](db:classes/class-27) Lv 9 · HP 37–41 · Str 14–18 · Skl 10–13 · Spd 13–16 · Lck 9–12 · Def 7–10 · Res 18–22 · Con 7 · Mov 6 · [Elfire](db:items/item-3a), [Purge](db:items/item-42), [Mend](db:items/item-4c)"
+    }
+   }
+  },
+  {
+   "id": "chapter-0e",
+   "name": "Chapter 14 (Eirika): Queen of White Dunes",
+   "firstSeen": "e17-ch14a",
+   "route": "Eirika's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Carlyle** · [Swordmaster (male)](db:classes/class-15) Lv 11 · HP 42–44 · Str 12–13 · Skl 17–18 · Spd 18–19 · Lck 8–9 · Def 9–10 · Res 10–11 · Con 9 · Mov 6 · [Wind Sword](db:items/item-a1)",
+   "enemies": "[Knight (male)](db:classes/class-09) ×16 (Lv 12–14), [Shaman](db:classes/class-2d) ×10 (Lv 12–13), [Fighter](db:classes/class-3f) ×7 (Lv 12), [Archer (male)](db:classes/class-19) ×6 (Lv 12), [Mercenary](db:classes/class-0f) ×4 (Lv 13), [Cavalier (male)](db:classes/class-05) ×3 (Lv 12–13), [Mage (male)](db:classes/class-25) ×2 (Lv 13), [Monk](db:classes/class-44) ×2 (Lv 13), [Soldier](db:classes/class-4e) ×2 (Lv 12), [Myrmidon (male)](db:classes/class-13) (Lv 14), [Priest](db:classes/class-45) (Lv 12), Rennac (Rogue) (Lv 1), [Sniper (male)](db:classes/class-1b) (Lv 3)",
+   "reinforcements": "Turn 5–8, player phase: Archer (male) (Lv 12)\n\nTurn 6–8, player phase: Cavalier (male) ×3 (Lv 12–13)\n\nFrom turn 1, player phase, when its condition is met: Shaman ×2 (Lv 13)\n\nTurn 1, enemy phase: Knight (male) ×3, Sniper (male), Fighter ×2 (Lv 3–14)\n\nFrom turn 1, player phase, when its condition is met: Knight (male) ×3 (Lv 13)",
+   "drops": "[Mend](db:items/item-4c) from Priest, [Chest Key (1 use)](db:items/item-69) from Knight (male), [Door Key](db:items/item-6a) from Knight (male) (×3), [Hero Crest](db:items/item-64) from Myrmidon (male), [Swordreaver](db:items/item-2a) from Fighter, [Door Key](db:items/item-6a) from Soldier (×2), [Member Card](db:items/item-72) from Rogue, [Heavy Spear](db:items/item-95) from Knight (male)",
+   "steal": "[Chest Key (1 use)](db:items/item-69), [Door Key](db:items/item-6a), [Hero Crest](db:items/item-64), [Vulnerary (3 uses)](db:items/item-6c), [Member Card](db:items/item-72)",
+   "loot": "Chest: [Hammerne](db:items/item-57), Chest: [Dragonspear](db:items/item-8d), Chest: [Spear](db:items/item-1d), Chest: [Energy Ring](db:items/item-5c), Chest: [Guiding Ring](db:items/item-68), Chest: 10000 gold",
+   "shops": "Secret shop: [Steel Blade](db:items/item-06), [Silver Blade](db:items/item-07), [Killing Edge](db:items/item-0d), [Killer Lance](db:items/item-1a), [Battle Axe](db:items/item-86), [Killer Axe](db:items/item-24), [Killer Bow](db:items/item-31), [Barrier](db:items/item-59), [Physic](db:items/item-4e), [Lockpick](db:items/item-6b), [Hero Crest](db:items/item-64), [Knight Crest](db:items/item-65), [Orion's Bolt](db:items/item-66), [Elysian Whip](db:items/item-67), [Guiding Ring](db:items/item-68), [Ocean Seal](db:items/item-97)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Carlyle** · [Swordmaster (male)](db:classes/class-15) Lv 11 · HP 43–45 · Str 13–14 · Skl 18–19 · Spd 19–20 · Lck 9–10 · Def 9–10 · Res 10–12 · Con 9 · Mov 6 · [Wind Sword](db:items/item-a1)"
+    }
+   }
+  },
+  {
+   "id": "chapter-29",
+   "name": "Tower of Valni 6",
+   "firstSeen": "e18-valni-3",
+   "route": "Optional dungeon",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Wight (floor leader)** · [Wight](db:classes/class-56) Lv 6 · HP 29–36 · Str 9–15 · Skl 7–13 · Spd 7–13 · Lck 1–7 · Def 7–13 · Res 4–10 · Con 9 · Mov 6 · [Brave Sword](db:items/item-0b)",
+   "enemies": "[Bonewalker](db:classes/class-54) ×6 (Lv 11), [Bonewalker (variant 55)](db:classes/class-55) ×5 (Lv 11), [Wight](db:classes/class-56) ×4 (Lv 3), [Wight (variant 57)](db:classes/class-57) ×2 (Lv 3)",
+   "reinforcements": "None decoded",
+   "drops": "[Steel Lance](db:items/item-16) from Wight, [Chest Key (1 use)](db:items/item-69) from Bonewalker",
+   "steal": "[Chest Key (1 use)](db:items/item-69)",
+   "loot": "Chest: 5000 gold",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Wight (floor leader)** · [Wight](db:classes/class-56) Lv 6 · HP 30–37 · Str 10–16 · Skl 8–14 · Spd 7–14 · Lck 1–7 · Def 7–13 · Res 4–11 · Con 9 · Mov 6 · [Brave Sword](db:items/item-0b)"
+    }
+   }
+  },
+  {
+   "id": "chapter-0f",
+   "name": "Chapter 15 (Eirika): Scorched Sand",
+   "firstSeen": "e19-ch15",
+   "route": "Eirika's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Valter** · [Wyvern Kn. (male)](db:classes/class-23) Lv 13 · HP 46–48 · Str 19–21 · Skl 17–18 · Spd 17–18 · Lck 3–4 · Def 13–14 · Res 12–13 · Con 11 · Mov 8 · [Spear](db:items/item-1d), [Killer Lance](db:items/item-1a), [Fili Shield](db:items/item-71) (drops the last item)\n\n**Caellach** · [Hero](db:classes/class-11) Lv 12 · HP 48–50 · Str 19–20 · Skl 14–15 · Spd 13–14 · Lck 14–15 · Def 15–16 · Res 13–14 · Con 13 · Mov 6 · [Tomahawk](db:items/item-29), [Silver Axe](db:items/item-21), [Hoplon Guard](db:items/item-7c) (drops the last item)",
+   "enemies": "[Wyvern Rider](db:classes/class-1f) ×11 (Lv 13), [Mercenary](db:classes/class-0f) ×10 (Lv 11–14), [Fighter](db:classes/class-3f) ×7 (Lv 11–13), [Cavalier (male)](db:classes/class-05) ×6 (Lv 14), [Mage (male)](db:classes/class-25) ×5 (Lv 13–14), [Myrmidon (male)](db:classes/class-13) ×5 (Lv 13), [Shaman](db:classes/class-2d) ×5 (Lv 13), [Pegasus Kn.](db:classes/class-48) ×4 (Lv 13), [Berserker](db:classes/class-43) ×2 (Lv 5–6), [Paladin (male)](db:classes/class-07) ×2 (Lv 4), [Ranger (male)](db:classes/class-1d) ×2 (Lv 4), [Troubadour](db:classes/class-4b) ×2 (Lv 3), [Brigand](db:classes/class-41) (Lv 13)",
+   "reinforcements": "Turn 3–5, player phase: Pegasus Kn. ×2 (Lv 13)\n\nTurn 4–5, player phase: Pegasus Kn. ×2 (Lv 13)\n\nTurn 8–9, player phase: Shaman ×2 (Lv 13)\n\nTurn 8–9, player phase: Shaman (Lv 13)\n\nTurn 8, player phase: Paladin (male), Cavalier (male) ×2, Fighter ×2, Mercenary, Mage (male) ×3 (Lv 4–14)\n\nTurn 4–6, player phase: Cavalier (male) ×2 (Lv 14)",
+   "drops": "[Fili Shield](db:items/item-71) from Valter, [Mend](db:items/item-4c) from Troubadour, [Devil Axe](db:items/item-27) from Berserker, [Luna](db:items/item-46) from Shaman, [Hoplon Guard](db:items/item-7c) from Caellach, [Hand Axe](db:items/item-28) from Berserker",
+   "steal": "[Fili Shield](db:items/item-71), [Guiding Ring](db:items/item-68), [Hoplon Guard](db:items/item-7c), [Elixir](db:items/item-6d)",
+   "loot": "Village: [Master Seal](db:items/item-88), Event gift: [Gleipnir](db:items/item-4a), Event gift: [Garm](db:items/item-93), Event gift: [Audhulma](db:items/item-91), Event gift: [Excalibur](db:items/item-3e)",
+   "shops": "Vendor: [Thunder](db:items/item-39), [Elfire](db:items/item-3a), [Shine](db:items/item-40), [Divine](db:items/item-41), [Flux](db:items/item-45), [Heal](db:items/item-4b), [Mend](db:items/item-4c), [Restore](db:items/item-50), [Vulnerary (3 uses)](db:items/item-6c), [Elixir](db:items/item-6d), [Pure Water](db:items/item-6e), [Antitoxin](db:items/item-6f)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Valter** · [Wyvern Kn. (male)](db:classes/class-23) Lv 13 · HP 48–50 · Str 20–22 · Skl 18–20 · Spd 18–20 · Lck 4–5 · Def 13–14 · Res 12–14 · Con 11 · Mov 8 · [Spear](db:items/item-1d), [Killer Lance](db:items/item-1a), [Fili Shield](db:items/item-71) (drops the last item)\n\n**Caellach** · [Hero](db:classes/class-11) Lv 12 · HP 50–53 · Str 20–22 · Skl 15–17 · Spd 14–15 · Lck 15–16 · Def 16–17 · Res 14–15 · Con 13 · Mov 6 · [Tomahawk](db:items/item-29), [Silver Axe](db:items/item-21), [Hoplon Guard](db:items/item-7c) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-2a",
+   "name": "Tower of Valni 7",
+   "firstSeen": "e20-valni-4",
+   "route": "Optional dungeon",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Deathgoyle (floor leader)** · [Deathgoyle](db:classes/class-64) Lv 6 · HP 31–38 · Str 11–17 · Skl 7–13 · Spd 9–15 · Lck 1–7 · Def 11–17 · Res 3–9 · Con 11 · Mov 7 · [Javelin](db:items/item-1c), [Steel Lance](db:items/item-16)",
+   "enemies": "[Gargoyle](db:classes/class-63) ×8 (Lv 12–13), [Arch Mogall](db:classes/class-60) (Lv 5), [Elder Bael](db:classes/class-59) (Lv 5), [Entombed](db:classes/class-53) (Lv 5), [Gwyllgi](db:classes/class-5c) (Lv 5), [Wight](db:classes/class-56) (Lv 5)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Gargoyle ×2 (Lv 12)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle ×2 (Lv 12)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle ×2 (Lv 12)",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Deathgoyle (floor leader)** · [Deathgoyle](db:classes/class-64) Lv 6 · HP 33–40 · Str 11–18 · Skl 8–14 · Spd 10–16 · Lck 1–7 · Def 11–18 · Res 3–9 · Con 11 · Mov 7 · [Javelin](db:items/item-1c), [Steel Lance](db:items/item-16)"
+    }
+   }
+  },
+  {
+   "id": "chapter-2b",
+   "name": "Tower of Valni 8",
+   "firstSeen": "e20-valni-4",
+   "route": "Optional dungeon",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Sniper (male) (floor leader)** · [Sniper (male)](db:classes/class-1b) Lv 7 · HP 29–37 · Str 9–16 · Skl 8–15 · Spd 6–13 · Lck 1–8 · Def 7–14 · Res 4–11 · Con 8 · Mov 6 · [Tomahawk](db:items/item-29), [Swordslayer](db:items/item-2b)",
+   "enemies": "[Cyclops](db:classes/class-5a) ×2 (Lv 6), [Gorgon](db:classes/class-61) (Lv 6)",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "Chest: [Blue Gem](db:items/item-75)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Sniper (male) (floor leader)** · [Sniper (male)](db:classes/class-1b) Lv 7 · HP 30–38 · Str 10–17 · Skl 9–16 · Spd 6–14 · Lck 2–9 · Def 7–14 · Res 4–12 · Con 8 · Mov 6 · [Tomahawk](db:items/item-29), [Swordslayer](db:items/item-2b)"
+    }
+   }
+  },
+  {
+   "id": "chapter-10",
+   "name": "Chapter 16 (Eirika): Ruled by Madness",
+   "firstSeen": "e21-ch16",
+   "route": "Eirika's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Orson** · [Paladin (male)](db:classes/class-07) Lv 13 · HP 50–52 · Str 18–20 · Skl 16–17 · Spd 14–15 · Lck 6–8 · Def 14–15 · Res 11–12 · Con 12 · Mov 8 · [Spear](db:items/item-1d), [Silver Sword](db:items/item-04)",
+   "enemies": "[Knight (male)](db:classes/class-09) ×8 (Lv 13–14), [Great Knight (male)](db:classes/class-35) ×6 (Lv 3–4), [Warrior](db:classes/class-40) ×5 (Lv 3–4), [Cavalier (male)](db:classes/class-05) ×4 (Lv 15), [Shaman](db:classes/class-2d) ×4 (Lv 16), [Druid](db:classes/class-2f) ×3 (Lv 4–8), [Fighter](db:classes/class-3f) ×3 (Lv 15), [Hero](db:classes/class-11) ×3 (Lv 5), [Mage (male)](db:classes/class-25) ×2 (Lv 13), [Mercenary](db:classes/class-0f) ×2 (Lv 14), [Priest](db:classes/class-45) ×2 (Lv 3), [Sage (male)](db:classes/class-27) ×2 (Lv 10), [Thief](db:classes/class-0d) ×2 (Lv 16), [Swordmaster (male)](db:classes/class-15) (Lv 3)",
+   "reinforcements": "Turn 12, player phase: Thief (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Great Knight (male) ×3, Cavalier (male) (Lv 3–15)\n\nFrom turn 1, player phase, when its condition is met: Great Knight (male) ×3 (Lv 3)\n\nFrom turn 1, player phase, when its condition is met: Cavalier (male) ×3 (Lv 15)\n\nFrom turn 1, player phase, when its condition is met: Thief (Lv 16)\n\nTurn 13–15, player phase: Druid (Lv 4)",
+   "drops": "[Purge](db:items/item-42) from Sage (male), [Hero Crest](db:items/item-64) from Hero, [Physic](db:items/item-4e) from Priest, [Door Key](db:items/item-6a) from Knight (male), [Chest Key (1 use)](db:items/item-69) from Druid",
+   "steal": "[Red Gem](db:items/item-76), [Hero Crest](db:items/item-64), [Vulnerary (3 uses)](db:items/item-6c), [Door Key](db:items/item-6a), [Chest Key (1 use)](db:items/item-69), [Lockpick](db:items/item-6b), [Elixir](db:items/item-6d)",
+   "loot": "Chest: 5000 gold, Chest: [Knight Crest](db:items/item-65), Chest: [Tomahawk](db:items/item-29), Chest: [Talisman](db:items/item-61)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Orson** · [Paladin (male)](db:classes/class-07) Lv 13 · HP 51–53 · Str 19–20 · Skl 16–18 · Spd 14–16 · Lck 7–8 · Def 14–15 · Res 12–13 · Con 12 · Mov 8 · [Spear](db:items/item-1d), [Silver Sword](db:items/item-04)"
+    }
+   }
+  },
+  {
+   "id": "chapter-11",
+   "name": "Chapter 17 (Eirika): River of Regrets",
+   "firstSeen": "e22-ch17",
+   "route": "Eirika's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Lyon** · [Necromancer](db:classes/class-4f) Lv 14 · HP 45–47 · Str 23–25 · Skl 14–15 · Spd 11–13 · Lck 4–5 · Def 17–18 · Res 20–21 · Con 7 · Mov 6 · [Fenrir](db:items/item-49), [Nosferatu](db:items/item-47) (drops the last item)",
+   "enemies": "[Wyvern Rider](db:classes/class-1f) ×8 (Lv 10–17), [Druid](db:classes/class-2f) ×7 (Lv 3), [Hero](db:classes/class-11) ×4 (Lv 4), [Paladin (male)](db:classes/class-07) ×3 (Lv 4), [Cavalier (male)](db:classes/class-05) ×2 (Lv 16), [Fighter](db:classes/class-3f) ×2 (Lv 15), [Mage (male)](db:classes/class-25) ×2 (Lv 17), [Sage (male)](db:classes/class-27) ×2 (Lv 4–7), [Valkyrie](db:classes/class-4c) ×2 (Lv 4), [Warrior](db:classes/class-40) ×2 (Lv 3), [Berserker](db:classes/class-43) (Lv 3), [Great Knight (male)](db:classes/class-35) (Lv 4), [Swordmaster (male)](db:classes/class-15) (Lv 5), [Wyvern Lord](db:classes/class-21) (Lv 3)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Warrior ×2 (Lv 3)\n\nTurn 4, player phase: Druid ×3 (Lv 3)\n\nTurn 4, player phase: Cavalier (male) ×2 (Lv 16)\n\nTurn 10, player phase: Paladin (male), Great Knight (male) (Lv 4)\n\nTurn 3, player phase: Wyvern Rider ×2 (Lv 17)",
+   "drops": "[Fimbulvetr](db:items/item-3c) from Sage (male) (×2), [Brave Axe](db:items/item-23) from Hero, [Guiding Ring](db:items/item-68) from Mage (male), [Nosferatu](db:items/item-47) from Lyon",
+   "steal": "[Elixir](db:items/item-6d), [Guiding Ring](db:items/item-68), [Dragonshield](db:items/item-60)",
+   "loot": "Event gift: [Nidhogg](db:items/item-94), Event gift: [Vidofnir](db:items/item-8e), Event gift: [Rescue](db:items/item-55)",
+   "shops": "Vendor: [Thunder](db:items/item-39), [Elfire](db:items/item-3a), [Shine](db:items/item-40), [Divine](db:items/item-41), [Flux](db:items/item-45), [Nosferatu](db:items/item-47), [Heal](db:items/item-4b), [Mend](db:items/item-4c), [Restore](db:items/item-50), [Elixir](db:items/item-6d), [Pure Water](db:items/item-6e), [Antitoxin](db:items/item-6f)\n\nArmory: [Iron Sword](db:items/item-01), [Steel Sword](db:items/item-03), [Lancereaver](db:items/item-12), [Killing Edge](db:items/item-0d), [Iron Lance](db:items/item-14), [Steel Lance](db:items/item-16), [Axereaver](db:items/item-1e), [Killer Lance](db:items/item-1a), [Javelin](db:items/item-1c), [Iron Axe](db:items/item-1f), [Steel Axe](db:items/item-20), [Swordreaver](db:items/item-2a), [Killer Axe](db:items/item-24), [Hand Axe](db:items/item-28), [Iron Bow](db:items/item-2d), [Steel Bow](db:items/item-2e), [Killer Bow](db:items/item-31)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Lyon** · [Necromancer](db:classes/class-4f) Lv 14 · HP 46–48 · Str 24–26 · Skl 14–16 · Spd 12–13 · Lck 5–6 · Def 17–18 · Res 20–22 · Con 7 · Mov 6 · [Fenrir](db:items/item-49), [Nosferatu](db:items/item-47) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-12",
+   "name": "Chapter 18 (Eirika): Two Faces of Evil",
+   "firstSeen": "e23-ch18",
+   "route": "Eirika's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Gorgon** · [Gorgon](db:classes/class-61) Lv 15 · HP 45–47 · Str 20–21 · Skl 15–16 · Spd 11–13 · Lck 4–5 · Def 10–11 · Res 20–21 · Con 11 · Mov 6 · [Demon Surge](db:items/item-ab), [Stone](db:items/item-b5)",
+   "enemies": "[Gorgon Egg](db:classes/class-62) ×24 (Lv 1–4), [Bael](db:classes/class-58) ×9 (Lv 16), [Gargoyle](db:classes/class-63) ×5 (Lv 16–17), [Mogall](db:classes/class-5f) ×4 (Lv 16), [Gorgon](db:classes/class-61) ×2 (Lv 5–6)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Bael ×2 (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Bael ×2 (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Bael ×3 (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle (Lv 17)\n\nFrom turn 1, player phase, when its condition is met: Bael ×2 (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle (Lv 17)",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Gorgon** · [Gorgon](db:classes/class-61) Lv 15 · HP 46–48 · Str 21–23 · Skl 15–17 · Spd 12–13 · Lck 4–6 · Def 10–11 · Res 21–22 · Con 11 · Mov 6 · [Demon Surge](db:items/item-ab), [Stone](db:items/item-b5)"
+    }
+   }
+  },
+  {
+   "id": "chapter-13",
+   "name": "Chapter 19 (Eirika): Last Hope",
+   "firstSeen": "e24-ch19",
+   "route": "Eirika's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Riev** · [Bishop (male)](db:classes/class-2b) Lv 16 · HP 50–52 · Str 15–16 · Skl 21–23 · Spd 19–20 · Lck 10–11 · Def 16–17 · Res 19–20 · Con 7 · Mov 6 · [Aura](db:items/item-43) (drops the last item)",
+   "enemies": "[Warrior](db:classes/class-40) ×6 (Lv 5–6), [Hero](db:classes/class-11) ×5 (Lv 5), [Druid](db:classes/class-2f) ×4 (Lv 5–6), [General (male)](db:classes/class-0b) ×4 (Lv 4–6), [Swordmaster (male)](db:classes/class-15) ×4 (Lv 4), [Sniper (male)](db:classes/class-1b) ×3 (Lv 5), [Archer (male)](db:classes/class-19) ×2 (Lv 17), [Fighter](db:classes/class-3f) ×2 (Lv 17), [Knight (male)](db:classes/class-09) ×2 (Lv 18), [Mercenary](db:classes/class-0f) ×2 (Lv 18), [Myrmidon (male)](db:classes/class-13) ×2 (Lv 18), [Thief](db:classes/class-0d) ×2 (Lv 18), [Great Knight (male)](db:classes/class-35) (Lv 6), [Mage Knight (male)](db:classes/class-29) (Lv 5), [Paladin (male)](db:classes/class-07) (Lv 6), [Ranger (male)](db:classes/class-1d) (Lv 5)",
+   "reinforcements": "Turn 6, player phase: Thief (Lv 18)\n\nTurn 6–7, player phase: Thief (Lv 18)\n\nTurn 3–7, player phase: Warrior, Sniper (male) (Lv 5–6)\n\nTurn 4–8, player phase: Hero ×2 (Lv 5)\n\nTurn 8–12, player phase: General (male) ×2 (Lv 6)\n\nTurn 9–13, player phase: Warrior ×2 (Lv 5)\n\nTurn 3–9, player phase: Mage Knight (male), Warrior, Paladin (male), Ranger (male) (Lv 5–6)\n\nTurn 2–8, player phase: Swordmaster (male) ×2, Great Knight (male) (Lv 4–6)",
+   "drops": "[Aura](db:items/item-43) from Riev, [Brave Lance](db:items/item-19) from General (male), [Brave Sword](db:items/item-0b) from Hero, [Brave Bow](db:items/item-32) from Sniper (male)",
+   "steal": "[Goddess Icon](db:items/item-5f), [Lockpick](db:items/item-6b)",
+   "loot": "Chest: [Runesword](db:items/item-11), Chest: [Fenrir](db:items/item-49), Chest: [Fortify](db:items/item-4f), Chest: 5000 gold, Chest: [Speedwing](db:items/item-5e), Chest: [Bolting](db:items/item-3b), Event gift: [Ivaldi](db:items/item-87), Event gift: [Latona](db:items/item-8c), Event gift: [Light Brand](db:items/item-10)",
+   "shops": "Secret shop: [Barrier](db:items/item-59), [Physic](db:items/item-4e), [Hero Crest](db:items/item-64), [Knight Crest](db:items/item-65), [Orion's Bolt](db:items/item-66), [Elysian Whip](db:items/item-67), [Guiding Ring](db:items/item-68), [Ocean Seal](db:items/item-97)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Riev** · [Bishop (male)](db:classes/class-2b) Lv 16 · HP 51–53 · Str 15–17 · Skl 22–23 · Spd 20–21 · Lck 11–12 · Def 16–17 · Res 20–21 · Con 7 · Mov 6 · [Aura](db:items/item-43) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-2e",
+   "name": "Lagdou Ruins 1",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Wight (floor leader)** · [Wight](db:classes/class-56) Lv 14 · HP 30–44 · Str 9–24 · Skl 7–22 · Spd 7–21 · Lck 1–15 · Def 7–21 · Res 4–18 · Con 9 · Mov 6 · [Steel Blade](db:items/item-06), [Javelin](db:items/item-1c)",
+   "enemies": "[Wight (variant 57)](db:classes/class-57) ×2 (Lv 13), [Maelduin](db:classes/class-5e) (Lv 13), [Wight](db:classes/class-56) (Lv 13)",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Wight (floor leader)** · [Wight](db:classes/class-56) Lv 14 · HP 31–46 · Str 10–24 · Skl 8–22 · Spd 8–22 · Lck 1–15 · Def 7–21 · Res 5–19 · Con 9 · Mov 6 · [Steel Blade](db:items/item-06), [Javelin](db:items/item-1c)"
+    }
+   }
+  },
+  {
+   "id": "chapter-2f",
+   "name": "Lagdou Ruins 2",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Cyclops (floor leader)** · [Cyclops](db:classes/class-5a) Lv 15 · HP 50–66 · Str 11–26 · Skl 8–23 · Spd 7–23 · Lck 1–16 · Def 15–30 · Res 2–18 · Con 16 · Mov 5 · [Battle Axe](db:items/item-86), [Hand Axe](db:items/item-28)",
+   "enemies": "[Bonewalker](db:classes/class-54) (Lv 14), [Cyclops](db:classes/class-5a) (Lv 14)",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Cyclops (floor leader)** · [Cyclops](db:classes/class-5a) Lv 15 · HP 51–68 · Str 11–27 · Skl 8–24 · Spd 8–23 · Lck 1–16 · Def 16–30 · Res 3–18 · Con 16 · Mov 5 · [Battle Axe](db:items/item-86), [Hand Axe](db:items/item-28)"
+    }
+   }
+  },
+  {
+   "id": "chapter-30",
+   "name": "Lagdou Ruins 3",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Wight (floor leader)** · [Wight](db:classes/class-56) Lv 16 · HP 30–46 · Str 9–24 · Skl 7–24 · Spd 7–23 · Lck 1–17 · Def 7–22 · Res 4–20 · Con 9 · Mov 6 · [Runesword](db:items/item-11), [Steel Blade](db:items/item-06), [Blue Gem](db:items/item-75) (drops the last item)",
+   "enemies": "[Gorgon](db:classes/class-61) ×6 (Lv 15), [Wight](db:classes/class-56) ×4 (Lv 15–16), [Wight (variant 57)](db:classes/class-57) ×2 (Lv 15)",
+   "reinforcements": "Turn 3, player phase: Wight (Lv 15)\n\nTurn 2, player phase: Wight (Lv 15)\n\nTurn 2, player phase: Wight (Lv 15)",
+   "drops": "[Blue Gem](db:items/item-75) from Wight, [Chest Key (1 use)](db:items/item-69) from Wight",
+   "steal": "[Blue Gem](db:items/item-75), [Chest Key (1 use)](db:items/item-69), [Door Key](db:items/item-6a)",
+   "loot": "Chest: 3000 gold",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Wight (floor leader)** · [Wight](db:classes/class-56) Lv 16 · HP 31–48 · Str 10–24 · Skl 8–24 · Spd 8–24 · Lck 1–17 · Def 7–22 · Res 5–21 · Con 9 · Mov 6 · [Runesword](db:items/item-11), [Steel Blade](db:items/item-06), [Blue Gem](db:items/item-75) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-31",
+   "name": "Lagdou Ruins 4",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Gwyllgi (floor leader)** · [Gwyllgi](db:classes/class-5c) Lv 17 · HP 30–47 · Str 8–24 · Skl 15–29 · Spd 14–30 · Lck 1–19 · Def 7–22 · Res 4–21 · Con 8 · Mov 8 · [Hellfang](db:items/item-b2)",
+   "enemies": "[Wight (variant 57)](db:classes/class-57) ×5 (Lv 16), random monster ×2 (Lv 20)",
+   "reinforcements": "Turn 4, player phase: random monster (Lv 20)\n\nTurn 8–9, player phase: random monster (Lv 20)",
+   "drops": "None",
+   "steal": "[Lockpick](db:items/item-6b)",
+   "loot": "None",
+   "shops": "None",
+   "notes": "Slots marked \"random monster\" are filled from the floor's random monster table when the floor loads; that table isn't decoded here.",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Gwyllgi (floor leader)** · [Gwyllgi](db:classes/class-5c) Lv 17 · HP 31–49 · Str 9–24 · Skl 15–29 · Spd 14–30 · Lck 2–19 · Def 7–22 · Res 5–22 · Con 8 · Mov 8 · [Hellfang](db:items/item-b2)"
+    }
+   }
+  },
+  {
+   "id": "chapter-32",
+   "name": "Lagdou Ruins 5",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Maelduin (floor leader)** · [Maelduin](db:classes/class-5e) Lv 18 · HP 34–53 · Str 11–25 · Skl 7–25 · Spd 8–24 · Lck 1–19 · Def 11–25 · Res 5–23 · Con 12 · Mov 8 · [Battle Axe](db:items/item-86), [Steel Bow](db:items/item-2e), [White Gem](db:items/item-74) (drops the last item)",
+   "enemies": "random monster ×3 (Lv 20), [Maelduin](db:classes/class-5e) ×2 (Lv 17)",
+   "reinforcements": "Turn 8, player phase: random monster (Lv 20)\n\nTurn 2, player phase: random monster (Lv 20)\n\nTurn 4, player phase: random monster (Lv 20)",
+   "drops": "[White Gem](db:items/item-74) from Maelduin, [Lockpick](db:items/item-6b) from Thief",
+   "steal": "[White Gem](db:items/item-74), [Lockpick](db:items/item-6b)",
+   "loot": "None",
+   "shops": "None",
+   "notes": "Slots marked \"random monster\" are filled from the floor's random monster table when the floor loads; that table isn't decoded here.",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Maelduin (floor leader)** · [Maelduin](db:classes/class-5e) Lv 18 · HP 35–55 · Str 11–25 · Skl 7–26 · Spd 8–24 · Lck 1–19 · Def 11–25 · Res 6–24 · Con 12 · Mov 8 · [Battle Axe](db:items/item-86), [Steel Bow](db:items/item-2e), [White Gem](db:items/item-74) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-33",
+   "name": "Lagdou Ruins 6",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Elder Bael (floor leader)** · [Elder Bael](db:classes/class-59) Lv 19 · HP 45–65 · Str 11–30 · Skl 7–27 · Spd 6–25 · Lck 1–20 · Def 11–26 · Res 6–22 · Con 15 · Mov 6 · [Lethal Talon](db:items/item-b0)",
+   "enemies": "[Elder Bael](db:classes/class-59) ×13 (Lv 17–18), [Gorgon](db:classes/class-61) ×3 (Lv 18), [Wight (variant 57)](db:classes/class-57) ×3 (Lv 18), [Arch Mogall](db:classes/class-60) (Lv 18), [Cyclops](db:classes/class-5a) (Lv 18)",
+   "reinforcements": "None decoded",
+   "drops": "[Door Key](db:items/item-6a) from Cyclops, [Door Key](db:items/item-6a) from Wight (variant 57)",
+   "steal": "[Door Key](db:items/item-6a)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Elder Bael (floor leader)** · [Elder Bael](db:classes/class-59) Lv 19 · HP 47–67 · Str 12–30 · Skl 8–27 · Spd 7–26 · Lck 1–20 · Def 12–26 · Res 6–22 · Con 15 · Mov 6 · [Lethal Talon](db:items/item-b0)"
+    }
+   }
+  },
+  {
+   "id": "chapter-34",
+   "name": "Lagdou Ruins 7",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Gorgon (floor leader)** · [Gorgon](db:classes/class-61) Lv 20 · HP 27–48 · Str 12–29 · Skl 6–26 · Spd 5–26 · Lck 2–22 · Def 7–21 · Res 10–28 · Con 11 · Mov 6 · [Demon Surge](db:items/item-ab), [Stone](db:items/item-b5), [Black Gem](db:items/item-ba) (drops the last item)",
+   "enemies": "[Gorgon](db:classes/class-61) ×5 (Lv 19), [Wight (variant 57)](db:classes/class-57) ×4 (Lv 19), [Wight](db:classes/class-56) (Lv 19)",
+   "reinforcements": "None decoded",
+   "drops": "[Black Gem](db:items/item-ba) from Gorgon",
+   "steal": "[Black Gem](db:items/item-ba)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Gorgon (floor leader)** · [Gorgon](db:classes/class-61) Lv 20 · HP 28–49 · Str 13–29 · Skl 6–26 · Spd 6–26 · Lck 2–23 · Def 7–21 · Res 11–28 · Con 11 · Mov 6 · [Demon Surge](db:items/item-ab), [Stone](db:items/item-b5), [Black Gem](db:items/item-ba) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-35",
+   "name": "Lagdou Ruins 8",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Deathgoyle (floor leader)** · [Deathgoyle](db:classes/class-64) Lv 20 · HP 32–53 · Str 11–27 · Skl 8–25 · Spd 9–23 · Lck 1–21 · Def 11–28 · Res 3–22 · Con 11 · Mov 7 · [Brave Lance](db:items/item-19), [Javelin](db:items/item-1c)",
+   "enemies": "[Cyclops](db:classes/class-5a) ×3 (Lv 20), [Arch Mogall](db:classes/class-60) ×2 (Lv 20), [Deathgoyle](db:classes/class-64) ×2 (Lv 20)",
+   "reinforcements": "None decoded",
+   "drops": "[Door Key](db:items/item-6a) from Cyclops",
+   "steal": "[Door Key](db:items/item-6a)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Deathgoyle (floor leader)** · [Deathgoyle](db:classes/class-64) Lv 20 · HP 33–55 · Str 12–27 · Skl 8–25 · Spd 10–23 · Lck 1–21 · Def 12–28 · Res 3–22 · Con 11 · Mov 7 · [Brave Lance](db:items/item-19), [Javelin](db:items/item-1c)"
+    }
+   }
+  },
+  {
+   "id": "chapter-36",
+   "name": "Lagdou Ruins 9",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Cyclops (floor leader)** · [Cyclops](db:classes/class-5a) Lv 20 · HP 50–71 · Str 11–29 · Skl 8–28 · Spd 7–28 · Lck 1–21 · Def 15–30 · Res 2–23 · Con 16 · Mov 5 · [Tomahawk](db:items/item-29), [Brave Axe](db:items/item-23)",
+   "enemies": "[Arch Mogall](db:classes/class-60) ×6 (Lv 20), [Maelduin](db:classes/class-5e) ×2 (Lv 20)",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Cyclops (floor leader)** · [Cyclops](db:classes/class-5a) Lv 20 · HP 51–73 · Str 11–29 · Skl 8–29 · Spd 8–28 · Lck 1–21 · Def 16–30 · Res 3–23 · Con 16 · Mov 5 · [Tomahawk](db:items/item-29), [Brave Axe](db:items/item-23)"
+    }
+   }
+  },
+  {
+   "id": "chapter-37",
+   "name": "Lagdou Ruins 10",
+   "firstSeen": "e26-lagdou-1",
+   "route": "Optional dungeon",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Draco Zombie (floor leader)** · [Draco Zombie](db:classes/class-65) Lv 20 · HP 62–83 · Str 4–24 · Skl 2–22 · Spd 2–22 · Lck 1–22 · Def 3–23 · Res 5–25 · Con 25 · Mov 5 · [Wretched Air](db:items/item-90), [Gold Gem](db:items/item-bb) (drops the last item)",
+   "enemies": "random monster ×5 (Lv 20), [Draco Zombie](db:classes/class-65) ×4 (Lv 20)",
+   "reinforcements": "None decoded",
+   "drops": "[Gold Gem](db:items/item-bb) from Draco Zombie",
+   "steal": "[Gold Gem](db:items/item-bb)",
+   "loot": "None",
+   "shops": "None",
+   "notes": "Slots marked \"random monster\" are filled from the floor's random monster table when the floor loads; that table isn't decoded here.",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Draco Zombie (floor leader)** · [Draco Zombie](db:classes/class-65) Lv 20 · HP 64–85 · Str 4–25 · Skl 3–23 · Spd 3–23 · Lck 2–22 · Def 3–24 · Res 5–25 · Con 25 · Mov 5 · [Wretched Air](db:items/item-90), [Gold Gem](db:items/item-bb) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-14",
+   "name": "Chapter 20 (Eirika): Darkling Woods",
+   "firstSeen": "e27-ch20",
+   "route": "Eirika's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Riev** · [Bishop (male)](db:classes/class-2b) Lv 17 · HP 50–53 · Str 15–17 · Skl 21–24 · Spd 19–21 · Lck 10–12 · Def 16–18 · Res 19–21 · Con 7 · Mov 6 · [Aura](db:items/item-43)\n\n**Morva** · [Manakete (male)](db:classes/class-3b) Lv 18 · HP 60 · Str 17–18 · Skl 11–12 · Spd 13–14 · Lck 7–9 · Def 4 · Res 8–9 · Con 25 · Mov 3 · [Wretched Air](db:items/item-90)",
+   "enemies": "[Wight](db:classes/class-56) ×32 (Lv 3), [Maelduin](db:classes/class-5e) ×23 (Lv 4–5), [Wight (variant 57)](db:classes/class-57) ×12 (Lv 3), [Gargoyle](db:classes/class-63) ×11 (Lv 15), [Deathgoyle](db:classes/class-64) ×9 (Lv 3), [Cyclops](db:classes/class-5a) ×8 (Lv 4–6), [Mogall](db:classes/class-5f) ×7 (Lv 14–15), [Gorgon](db:classes/class-61) ×6 (Lv 6–7), [Arch Mogall](db:classes/class-60) ×5 (Lv 5), [Elder Bael](db:classes/class-59) ×4 (Lv 5), [Gwyllgi](db:classes/class-5c) ×3 (Lv 5)",
+   "reinforcements": "Turn 15–21, player phase: Maelduin ×2 (Lv 5)\n\nTurn 15–21, player phase: Maelduin (Lv 5)\n\nTurn 16–22, player phase: Deathgoyle ×2 (Lv 3)\n\nTurn 16–22, player phase: Deathgoyle (Lv 3)\n\nFrom turn 1, player phase, when its condition is met: Cyclops ×2 (Lv 5)\n\nFrom turn 1, player phase, when its condition is met: Deathgoyle ×3 (Lv 3)\n\nFrom turn 1, player phase, when its condition is met: Deathgoyle ×3 (Lv 3)\n\nFrom turn 1, player phase, when its condition is met: Mogall ×3 (Lv 15)\n\nTurn 19–29, player phase: Elder Bael ×3 (Lv 5)\n\nTurn 19–29, player phase: Gwyllgi, Elder Bael (Lv 5)\n\nTurn 19–29, player phase: Gwyllgi (Lv 5)\n\nTurn 19–29, player phase: Gwyllgi (Lv 5)\n\nTurn 5–6, player phase: Gargoyle ×3 (Lv 15)",
+   "drops": "[Vulnerary (3 uses)](db:items/item-6c) from Maelduin (×2), [Antitoxin](db:items/item-6f) from Cyclops (×2), [Antitoxin](db:items/item-6f) from Gargoyle (×2), [Steel Sword](db:items/item-03) from Wight (×2), [Lancereaver](db:items/item-12) from Wight (×2), [Axereaver](db:items/item-1e) from Wight (×2), [Killing Edge](db:items/item-0d) from Wight (×2), [Swordslayer](db:items/item-2b) from Maelduin (×2), [Elixir](db:items/item-6d) from Maelduin (×2), [Elixir](db:items/item-6d) from Cyclops (×2), [Steel Blade](db:items/item-06) from Wight (×2), [Spear](db:items/item-1d) from Wight (×2), [Longbow](db:items/item-34) from Wight (variant 57) (×2)",
+   "steal": "[Vulnerary (3 uses)](db:items/item-6c), [Antitoxin](db:items/item-6f), [Elixir](db:items/item-6d)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Riev** · [Bishop (male)](db:classes/class-2b) Lv 17 · HP 51–54 · Str 15–18 · Skl 22–24 · Spd 20–22 · Lck 11–13 · Def 16–18 · Res 20–22 · Con 7 · Mov 6 · [Aura](db:items/item-43)\n\n**Morva** · [Manakete (male)](db:classes/class-3b) Lv 18 · HP 60 · Str 18–19 · Skl 11–13 · Spd 14–15 · Lck 8–9 · Def 4 · Res 8–9 · Con 25 · Mov 3 · [Wretched Air](db:items/item-90)"
+    }
+   }
+  },
+  {
+   "id": "chapter-15",
+   "name": "Final, part 1 (Eirika): Sacred Stone",
+   "firstSeen": "e28-final",
+   "route": "Eirika's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Lyon** · [Necromancer](db:classes/class-4f) Lv 18 · HP 74–76 · Str 30 · Skl 20–21 · Spd 15–17 · Lck 9–10 · Def 26–27 · Res 30 · Con 7 · Mov 6 · [Naglfar](db:items/item-8f)",
+   "enemies": "[Wight](db:classes/class-56) ×17 (Lv 5–6), [Gorgon](db:classes/class-61) ×8 (Lv 7–8), [Arch Mogall](db:classes/class-60) ×5 (Lv 6), [Deathgoyle](db:classes/class-64) ×4 (Lv 6), [Elder Bael](db:classes/class-59) ×3 (Lv 5–7), [Great Lord (male)](db:classes/class-03) ×3 (Lv 5), [Draco Zombie](db:classes/class-65) ×2 (Lv 10), [Gwyllgi](db:classes/class-5c) ×2 (Lv 5–8), [Wight (variant 57)](db:classes/class-57) ×2 (Lv 5), [Maelduin](db:classes/class-5e) (Lv 8)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Great Lord (male) ×3 (Lv 5)\n\nFrom turn 1, player phase, when its condition is met: Arch Mogall ×5 (Lv 6)\n\nFrom turn 1, player phase, when its condition is met: Deathgoyle ×4 (Lv 6)",
+   "drops": "[Door Key](db:items/item-6a) from Wight (×2), [Chest Key (1 use)](db:items/item-69) from Wight",
+   "steal": "[Door Key](db:items/item-6a), [Chest Key (1 use)](db:items/item-69)",
+   "loot": "Chest: [Angelic Robe](db:items/item-5b), Chest: [Master Seal](db:items/item-88)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Lyon** · [Necromancer](db:classes/class-4f) Lv 18 · HP 75–77 · Str 30 · Skl 20–22 · Spd 16–17 · Lck 10–11 · Def 26–27 · Res 30 · Con 7 · Mov 6 · [Naglfar](db:items/item-8f)"
+    }
+   }
+  },
+  {
+   "id": "chapter-16",
+   "name": "Final, part 2 (Eirika): Sacred Stone",
+   "firstSeen": "e28-final",
+   "route": "Eirika's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Fomortiis** · [Demon King](db:classes/class-66) Lv 20 · HP 120 · Str 24–25 · Skl 21–22 · Spd 18–19 · Lck 10–12 · Def 25–26 · Res 25–26 · Con 25 · Mov 2 · [Demon Light](db:items/item-a8), [Ravager](db:items/item-a9), [Nightmare](db:items/item-a6)",
+   "enemies": "None",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Fomortiis** · [Demon King](db:classes/class-66) Lv 20 · HP 120 · Str 25–26 · Skl 21–23 · Spd 19–20 · Lck 11–12 · Def 26–27 · Res 26–27 · Con 25 · Mov 2 · [Demon Light](db:items/item-a8), [Ravager](db:items/item-a9), [Nightmare](db:items/item-a6)"
+    }
+   }
+  },
+  {
+   "id": "chapter-17",
+   "name": "Chapter 9 (Ephraim): Fort Rigwald",
+   "firstSeen": "p01-ch9b",
+   "route": "Ephraim's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Gheb** · [Warrior](db:classes/class-40) Lv 5 · HP 47–48 · Str 19–20 · Skl 8–9 · Spd 6–7 · Lck 1–2 · Def 13–14 · Res 5–6 · Con 16 · Mov 6 · [Iron Axe](db:items/item-1f), [Killer Axe](db:items/item-24) (drops the last item)",
+   "enemies": "[Cavalier (male)](db:classes/class-05) ×25 (Lv 9), [Archer (male)](db:classes/class-19) ×22 (Lv 8–9), [Knight (male)](db:classes/class-09) ×19 (Lv 9–10), [Soldier](db:classes/class-4e) ×17 (Lv 9), [Mage (male)](db:classes/class-25) ×14 (Lv 9), [Mercenary](db:classes/class-0f) ×14 (Lv 9–10), [Fighter](db:classes/class-3f) ×8 (Lv 9), [Shaman](db:classes/class-2d) ×7 (Lv 9), [Priest](db:classes/class-45) ×6 (Lv 9–11), [Myrmidon (male)](db:classes/class-13) ×4 (Lv 10), Amelia (Recruit) ×3 (Lv 1)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Shaman (Lv 9)\n\nFrom turn 1, player phase, when its condition is met: Cavalier (male) ×2 (Lv 9)\n\nFrom turn 1, player phase, when its condition is met: Cavalier (male) ×4 (Lv 9)\n\nFrom turn 1, player phase, when its condition is met: Cavalier (male) ×3 (Lv 9)",
+   "drops": "[Killer Axe](db:items/item-24) from Gheb (×4), [Chest Key (1 use)](db:items/item-69) from Mage (male) (×4), [Door Key](db:items/item-6a) from Soldier (×4), [Heavy Spear](db:items/item-95) from Cavalier (male) (×4), [Axereaver](db:items/item-1e) from Knight (male) (×2), [Door Key](db:items/item-6a) from Knight (male)",
+   "steal": "[Chest Key (1 use)](db:items/item-69), [Red Gem](db:items/item-76), [Door Key](db:items/item-6a), [Goddess Icon](db:items/item-5f), [Speedwing](db:items/item-5e), [Vulnerary (3 uses)](db:items/item-6c)",
+   "loot": "Chest: [Restore](db:items/item-50), Chest: 2500 gold, Chest: [Ocean Seal](db:items/item-97)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Gheb** · [Warrior](db:classes/class-40) Lv 5 · HP 48–50 · Str 19–21 · Skl 9–10 · Spd 6–8 · Lck 1–2 · Def 13–14 · Res 5–6 · Con 16 · Mov 6 · [Iron Axe](db:items/item-1f), [Killer Axe](db:items/item-24) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-18",
+   "name": "Chapter 10 (Ephraim): Turning Traitor",
+   "firstSeen": "p02-ch10b",
+   "route": "Ephraim's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Selena** · [Mage Knight (female)](db:classes/class-2a) Lv 8 · HP 39–40 · Str 14–15 · Skl 13–14 · Spd 17–18 · Lck 11–12 · Def 11–12 · Res 18–19 · Con 6 · Mov 7 · [Bolting](db:items/item-3b), [Elfire](db:items/item-3a)\n\n**Beran** · [Ranger (male)](db:classes/class-1d) Lv 7 · HP 44–46 · Str 15–16 · Skl 13–14 · Spd 14–16 · Lck 6–7 · Def 14–15 · Res 12–13 · Con 9 · Mov 7 · [Lancereaver](db:items/item-12), [Killer Bow](db:items/item-31), [Longbow](db:items/item-34)",
+   "enemies": "[Cavalier (male)](db:classes/class-05) ×11 (Lv 10–11), [Mercenary](db:classes/class-0f) ×10 (Lv 7–10), [Pirate](db:classes/class-42) ×9 (Lv 9), [Fighter](db:classes/class-3f) ×7 (Lv 9–10), [Archer (male)](db:classes/class-19) ×4 (Lv 9), [Fleet](db:classes/class-50) ×4 (Lv 10), [Soldier](db:classes/class-4e) ×4 (Lv 10), [Myrmidon (male)](db:classes/class-13) ×2 (Lv 10), [Shaman](db:classes/class-2d) ×2 (Lv 10), [Wyvern Rider](db:classes/class-1f) ×2 (Lv 8), Cormag (Wyvern Rider) (Lv 9), [Troubadour](db:classes/class-4b) (Lv 9)",
+   "reinforcements": "Turn 3–8, player phase: Mercenary ×2 (Lv 10)\n\nTurn 6, player phase: Cavalier (male) ×5, Troubadour (Lv 9–10)\n\nTurn 6, player phase: Cavalier (male) ×2 (Lv 10)\n\nTurn 1, enemy phase: Ranger (male) (Lv 7)",
+   "drops": "[Secret Book](db:items/item-5d) from Fleet (×2), [Horseslayer](db:items/item-1b) from Cavalier (male) (×2), [Killing Edge](db:items/item-0d) from Cavalier (male) (×2), [Lancereaver](db:items/item-12) from Myrmidon (male) (×2), [Elysian Whip](db:items/item-67) from Wyvern Rider",
+   "steal": "[Secret Book](db:items/item-5d), [Elysian Whip](db:items/item-67)",
+   "loot": "Village: [Torch (10 uses)](db:items/item-56), Village: [Hero Crest](db:items/item-64), Event gift: [Knight Crest](db:items/item-65)",
+   "shops": "Armory: [Iron Sword](db:items/item-01), [Steel Sword](db:items/item-03), [Iron Blade](db:items/item-05), [Iron Lance](db:items/item-14), [Steel Lance](db:items/item-16), [Javelin](db:items/item-1c), [Iron Axe](db:items/item-1f), [Steel Axe](db:items/item-20), [Hand Axe](db:items/item-28), [Iron Bow](db:items/item-2d), [Steel Bow](db:items/item-2e)\n\nVendor: [Fire](db:items/item-38), [Thunder](db:items/item-39), [Lightning](db:items/item-3f), [Shine](db:items/item-40), [Heal](db:items/item-4b), [Mend](db:items/item-4c), [Restore](db:items/item-50), [Unlock](db:items/item-58), [Vulnerary (3 uses)](db:items/item-6c), [Antitoxin](db:items/item-6f), [Torch (5 uses)](db:items/item-70)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Selena** · [Mage Knight (female)](db:classes/class-2a) Lv 8 · HP 39–41 · Str 14–16 · Skl 14–15 · Spd 17–19 · Lck 11–13 · Def 11–12 · Res 18–20 · Con 6 · Mov 7 · [Bolting](db:items/item-3b), [Elfire](db:items/item-3a)\n\n**Beran** · [Ranger (male)](db:classes/class-1d) Lv 7 · HP 45–47 · Str 16–17 · Skl 14–15 · Spd 15–16 · Lck 7–8 · Def 14–15 · Res 12–13 · Con 9 · Mov 7 · [Lancereaver](db:items/item-12), [Killer Bow](db:items/item-31), [Longbow](db:items/item-34)"
+    }
+   }
+  },
+  {
+   "id": "chapter-3e",
+   "name": "Chapter 11 (Ephraim): Phantom Ship",
+   "firstSeen": "p03-ch11b",
+   "route": "Ephraim's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Deathgoyle** · [Deathgoyle](db:classes/class-64) Lv 8 · HP 38–40 · Str 14–15 · Skl 14–15 · Spd 14–15 · Lck 0–1 · Def 13–14 · Res 5–6 · Con 11 · Mov 7 · [Short Spear](db:items/item-96) (drops the last item)",
+   "enemies": "[Mogall](db:classes/class-5f) ×14 (Lv 1–9), [Gargoyle](db:classes/class-63) ×12 (Lv 1–9), [Bonewalker](db:classes/class-54) ×11 (Lv 9–10), [Revenant](db:classes/class-52) ×6 (Lv 9–10), [Bonewalker (variant 55)](db:classes/class-55) ×3 (Lv 9–10), [Entombed](db:classes/class-53) ×2 (Lv 3–4), [Wight](db:classes/class-56) (Lv 3)",
+   "reinforcements": "Turn 4–6, player phase: Bonewalker ×2 (Lv 10)\n\nTurn 5, player phase: Deathgoyle, Gargoyle ×2 (Lv 8–9)\n\nTurn 5, player phase: Gargoyle ×2 (Lv 9)\n\nTurn 5, player phase: Mogall ×2 (Lv 9)\n\nTurn 5, player phase: Mogall ×2 (Lv 9)\n\nTurn 2, player phase: Revenant ×6, Bonewalker (variant 55) ×2, Bonewalker ×4 (Lv 9–10)\n\nTurn 2, player phase: Wight, Entombed ×2, Bonewalker ×5, Bonewalker (variant 55) (Lv 3–10)\n\nTurn 4, player phase: Gargoyle ×2 (Lv 1)\n\nTurn 4, player phase: Mogall ×2 (Lv 1)\n\nTurn 3, player phase: Mogall ×2 (Lv 9)\n\nTurn 3, player phase: Mogall ×2 (Lv 9)",
+   "drops": "[Short Spear](db:items/item-96) from Deathgoyle",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Deathgoyle** · [Deathgoyle](db:classes/class-64) Lv 8 · HP 40–42 · Str 14–16 · Skl 15–16 · Spd 15–16 · Lck 0–1 · Def 13–15 · Res 5–6 · Con 11 · Mov 7 · [Short Spear](db:items/item-96) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-19",
+   "name": "Chapter 12 (Ephraim): Landing at Taizel",
+   "firstSeen": "p04-ch12b",
+   "route": "Ephraim's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Caellach** · [Hero](db:classes/class-11) Lv 12 · HP 48–50 · Str 19–20 · Skl 14–15 · Spd 13–14 · Lck 14–15 · Def 15–16 · Res 13–14 · Con 13 · Mov 6 · [Tomahawk](db:items/item-29), [Silver Axe](db:items/item-21), [Hoplon Guard](db:items/item-7c)\n\n**Cyclops** · [Cyclops](db:classes/class-5a) Lv 9 · HP 60–62 · Str 15–16 · Skl 8–10 · Spd 9–10 · Lck 0–1 · Def 15–16 · Res 10–11 · Con 16 · Mov 5 · [Hand Axe](db:items/item-28), [Swordslayer](db:items/item-2b) (drops the last item)",
+   "enemies": "[Shaman](db:classes/class-2d) ×10 (Lv 10–11), [Cavalier (male)](db:classes/class-05) ×7 (Lv 11), [Bonewalker](db:classes/class-54) ×6 (Lv 9–11), [Archer (male)](db:classes/class-19) ×5 (Lv 10–11), [Mage (male)](db:classes/class-25) ×5 (Lv 11), [Bael](db:classes/class-58) ×4 (Lv 9), [Fighter](db:classes/class-3f) ×4 (Lv 11), [Mercenary](db:classes/class-0f) ×4 (Lv 11), [Gargoyle](db:classes/class-63) ×3 (Lv 10), [Mauthe Doog](db:classes/class-5b) ×2 (Lv 10), [Pirate](db:classes/class-42) ×2 (Lv 11), [Bonewalker (variant 55)](db:classes/class-55) (Lv 10), [Entombed](db:classes/class-53) (Lv 5), Marisa (Myrmidon (female)) (Lv 5)",
+   "reinforcements": "Turn 2, player phase: Cyclops, Entombed, Bonewalker (variant 55), Bonewalker ×3 (Lv 5–10)\n\nTurn 2, player phase: Mauthe Doog ×2, Bonewalker (Lv 9–10)\n\nTurn 2, player phase: Bael ×2 (Lv 9)\n\nTurn 2, player phase: Gargoyle ×3 (Lv 10)\n\nTurn 3–4, player phase: Archer (male), Mercenary (Lv 10–11)\n\nTurn 4–6, player phase: Bael (Lv 9)\n\nTurn 5–7, player phase: Bael (Lv 9)\n\nTurn 8–10, player phase: Bonewalker ×2 (Lv 11)",
+   "drops": "[Elfire](db:items/item-3a) from Mage (male), [Guiding Ring](db:items/item-68) from Shaman, [Short Bow](db:items/item-33) from Archer (male), [Swordslayer](db:items/item-2b) from Cyclops",
+   "steal": "[Hoplon Guard](db:items/item-7c), [Elixir](db:items/item-6d), [Guiding Ring](db:items/item-68)",
+   "loot": "None",
+   "shops": "Vendor: [Fire](db:items/item-38), [Thunder](db:items/item-39), [Lightning](db:items/item-3f), [Shine](db:items/item-40), [Heal](db:items/item-4b), [Mend](db:items/item-4c), [Restore](db:items/item-50), [Vulnerary (3 uses)](db:items/item-6c), [Elixir](db:items/item-6d), [Pure Water](db:items/item-6e), [Antitoxin](db:items/item-6f)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Caellach** · [Hero](db:classes/class-11) Lv 12 · HP 50–52 · Str 20–21 · Skl 15–16 · Spd 13–15 · Lck 15–16 · Def 15–17 · Res 13–15 · Con 13 · Mov 6 · [Tomahawk](db:items/item-29), [Silver Axe](db:items/item-21), [Hoplon Guard](db:items/item-7c)\n\n**Cyclops** · [Cyclops](db:classes/class-5a) Lv 9 · HP 62–64 · Str 16–17 · Skl 9–10 · Spd 10–11 · Lck 0–1 · Def 16–17 · Res 11–12 · Con 16 · Mov 5 · [Hand Axe](db:items/item-28), [Swordslayer](db:items/item-2b) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-1a",
+   "name": "Chapter 13 (Ephraim): Fluorspar's Oath",
+   "firstSeen": "p06-ch13b",
+   "route": "Ephraim's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Selena** · [Mage Knight (female)](db:classes/class-2a) Lv 11 · HP 39–40 · Str 14–15 · Skl 13–14 · Spd 17–18 · Lck 11–12 · Def 11–12 · Res 18–19 · Con 6 · Mov 7 · [Bolting](db:items/item-3b), [Elfire](db:items/item-3a)",
+   "enemies": "[Cavalier (male)](db:classes/class-05) ×20 (Lv 11–12), [Fighter](db:classes/class-3f) ×6 (Lv 11–13), [Archer (male)](db:classes/class-19) ×3 (Lv 11), [Mage (male)](db:classes/class-25) ×3 (Lv 12–13), [Pegasus Kn.](db:classes/class-48) ×3 (Lv 12), [Shaman](db:classes/class-2d) ×3 (Lv 12–13), [Knight (male)](db:classes/class-09) ×2 (Lv 11–12), [Soldier](db:classes/class-4e) ×2 (Lv 11), [Brigand](db:classes/class-41) (Lv 11), [Great Knight (male)](db:classes/class-35) (Lv 5), [Mercenary](db:classes/class-0f) (Lv 13), [Pirate](db:classes/class-42) (Lv 11), [Sniper (male)](db:classes/class-1b) (Lv 2), [Troubadour](db:classes/class-4b) (Lv 12)",
+   "reinforcements": "Turn 7–8, player phase: Pirate (Lv 11)\n\nTurn 3–4, player phase: Brigand (Lv 11)\n\nTurn 3–5, player phase: Pegasus Kn. ×2 (Lv 12)\n\nTurn 3–6, player phase: Pegasus Kn. (Lv 12)",
+   "drops": "[Energy Ring](db:items/item-5c) from Troubadour, [Dragonspear](db:items/item-8d) from Cavalier (male), [Halberd](db:items/item-25) from Fighter, [Zanbato](db:items/item-13) from Mercenary",
+   "steal": "[Energy Ring](db:items/item-5c), [Red Gem](db:items/item-76), [Speedwing](db:items/item-5e)",
+   "loot": "Village: [Barrier](db:items/item-59), Village: [Talisman](db:items/item-61)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Selena** · [Mage Knight (female)](db:classes/class-2a) Lv 11 · HP 39–41 · Str 14–16 · Skl 14–15 · Spd 17–19 · Lck 11–13 · Def 11–12 · Res 18–20 · Con 6 · Mov 7 · [Bolting](db:items/item-3b), [Elfire](db:items/item-3a)"
+    }
+   }
+  },
+  {
+   "id": "chapter-1b",
+   "name": "Chapter 14 (Ephraim): Father and Son",
+   "firstSeen": "p07-ch14b",
+   "route": "Ephraim's route",
+   "bonus": "+3 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Vigarde** · [General (male)](db:classes/class-0b) Lv 13 · HP 53–55 · Str 21–22 · Skl 14–15 · Spd 11–12 · Lck 9–10 · Def 20–21 · Res 12–13 · Con 17 · Mov 5 · [Spear](db:items/item-1d), [Knight Crest](db:items/item-65) (drops the last item)",
+   "enemies": "[Knight (male)](db:classes/class-09) ×15 (Lv 13), [Shaman](db:classes/class-2d) ×10 (Lv 13–14), [Fighter](db:classes/class-3f) ×8 (Lv 12–13), [Myrmidon (male)](db:classes/class-13) ×6 (Lv 12–13), [Soldier](db:classes/class-4e) ×6 (Lv 12–13), [Mage (male)](db:classes/class-25) ×5 (Lv 13–14), [Archer (male)](db:classes/class-19) ×4 (Lv 12–13), [Mercenary](db:classes/class-0f) ×4 (Lv 12–13), [Bishop (male)](db:classes/class-2b) ×2 (Lv 6), [Druid](db:classes/class-2f) ×2 (Lv 5), [Priest](db:classes/class-45) ×2 (Lv 14), Rennac (Rogue) (Lv 1), [Sniper (male)](db:classes/class-1b) (Lv 5)",
+   "reinforcements": "Turn 2, player phase: Rogue (Lv 1)\n\nTurn 2, player phase: Fighter ×2 (Lv 13)\n\nTurn 2, player phase: Soldier ×2 (Lv 13)\n\nTurn 3, player phase: Soldier ×2 (Lv 13)\n\nTurn 3, player phase: Mercenary ×2 (Lv 13)\n\nTurn 4, player phase: Knight (male) ×2 (Lv 13)\n\nTurn 4, player phase: Myrmidon (male) ×2 (Lv 13)\n\nTurn 7–9, player phase: Mage (male) ×2 (Lv 13)\n\nTurn 7–9, player phase: Shaman ×2 (Lv 13)\n\nFrom turn 1, player phase, when its condition is met: Shaman ×2 (Lv 13)\n\nFrom turn 1, player phase, when its condition is met: Priest, Shaman ×2 (Lv 14)\n\nFrom turn 1, player phase, when its condition is met: Priest, Mage (male) ×2 (Lv 14)",
+   "drops": "[Knight Crest](db:items/item-65) from Vigarde, [Shine](db:items/item-40) from Bishop (male), [Red Gem](db:items/item-76) from Druid, [Door Key](db:items/item-6a) from Shaman, [Chest Key (1 use)](db:items/item-69) from Shaman, [Armorslayer](db:items/item-0e) from Mercenary, [Door Key](db:items/item-6a) from Knight (male) (×3), [Swordreaver](db:items/item-2a) from Fighter, [Longbow](db:items/item-34) from Sniper (male), [Member Card](db:items/item-72) from Rogue, [Hammer](db:items/item-26) from Fighter",
+   "steal": "[Knight Crest](db:items/item-65), [Red Gem](db:items/item-76), [Door Key](db:items/item-6a), [Chest Key (1 use)](db:items/item-69), [Body Ring](db:items/item-63), [Elixir](db:items/item-6d), [Member Card](db:items/item-72)",
+   "loot": "Chest: [Guiding Ring](db:items/item-68), Chest: [Hammerne](db:items/item-57), Chest: [Spear](db:items/item-1d), Chest: [Angelic Robe](db:items/item-5b), Chest: 10000 gold",
+   "shops": "Secret shop: [Steel Blade](db:items/item-06), [Silver Blade](db:items/item-07), [Killing Edge](db:items/item-0d), [Killer Lance](db:items/item-1a), [Battle Axe](db:items/item-86), [Killer Axe](db:items/item-24), [Killer Bow](db:items/item-31), [Barrier](db:items/item-59), [Physic](db:items/item-4e), [Lockpick](db:items/item-6b), [Hero Crest](db:items/item-64), [Knight Crest](db:items/item-65), [Orion's Bolt](db:items/item-66), [Elysian Whip](db:items/item-67), [Guiding Ring](db:items/item-68), [Ocean Seal](db:items/item-97)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+3 unpatched); promoted generics also get +19",
+     "boss": "**Vigarde** · [General (male)](db:classes/class-0b) Lv 13 · HP 55–57 · Str 22–23 · Skl 14–16 · Spd 11–12 · Lck 9–11 · Def 21–22 · Res 13–14 · Con 17 · Mov 5 · [Spear](db:items/item-1d), [Knight Crest](db:items/item-65) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-1c",
+   "name": "Chapter 15 (Ephraim): Scorched Sand",
+   "firstSeen": "p09-ch15",
+   "route": "Ephraim's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Valter** · [Wyvern Kn. (male)](db:classes/class-23) Lv 13 · HP 47–48 · Str 20–21 · Skl 18–19 · Spd 18–19 · Lck 3–5 · Def 13–14 · Res 12–13 · Con 11 · Mov 8 · [Spear](db:items/item-1d), [Killer Lance](db:items/item-1a), [Fili Shield](db:items/item-71) (drops the last item)\n\n**Caellach** · [Hero](db:classes/class-11) Lv 12 · HP 49–51 · Str 20–21 · Skl 15–16 · Spd 13–14 · Lck 14–16 · Def 15–16 · Res 13–14 · Con 13 · Mov 6 · [Tomahawk](db:items/item-29), [Silver Axe](db:items/item-21), [Hoplon Guard](db:items/item-7c) (drops the last item)",
+   "enemies": "[Wyvern Rider](db:classes/class-1f) ×11 (Lv 13), [Fighter](db:classes/class-3f) ×10 (Lv 11–13), [Shaman](db:classes/class-2d) ×7 (Lv 13–14), [Cavalier (male)](db:classes/class-05) ×6 (Lv 14), [Mage (male)](db:classes/class-25) ×6 (Lv 13–14), [Mercenary](db:classes/class-0f) ×5 (Lv 11–14), [Pegasus Kn.](db:classes/class-48) ×4 (Lv 13), [Archer (male)](db:classes/class-19) ×2 (Lv 14), [Berserker](db:classes/class-43) ×2 (Lv 5–6), [Myrmidon (male)](db:classes/class-13) ×2 (Lv 13), [Paladin (male)](db:classes/class-07) ×2 (Lv 4), [Ranger (male)](db:classes/class-1d) ×2 (Lv 4), [Troubadour](db:classes/class-4b) ×2 (Lv 3)",
+   "reinforcements": "Turn 3–5, player phase: Pegasus Kn. ×2 (Lv 13)\n\nTurn 4–5, player phase: Pegasus Kn. ×2 (Lv 13)\n\nTurn 8–9, player phase: Mage (male) ×3 (Lv 13)\n\nTurn 8, player phase: Paladin (male), Cavalier (male) ×2, Fighter ×2, Mercenary, Mage (male) ×3 (Lv 4–14)\n\nTurn 4–6, player phase: Cavalier (male) ×2 (Lv 14)",
+   "drops": "[Fili Shield](db:items/item-71) from Valter, [Mend](db:items/item-4c) from Troubadour, [Devil Axe](db:items/item-27) from Berserker, [Hand Axe](db:items/item-28) from Berserker, [Hoplon Guard](db:items/item-7c) from Caellach, [Luna](db:items/item-46) from Shaman",
+   "steal": "[Fili Shield](db:items/item-71), [Guiding Ring](db:items/item-68), [Hoplon Guard](db:items/item-7c), [Elixir](db:items/item-6d)",
+   "loot": "Village: [Master Seal](db:items/item-88), Event gift: [Gleipnir](db:items/item-4a), Event gift: [Garm](db:items/item-93), Event gift: [Audhulma](db:items/item-91), Event gift: [Excalibur](db:items/item-3e)",
+   "shops": "Vendor: [Thunder](db:items/item-39), [Elfire](db:items/item-3a), [Shine](db:items/item-40), [Divine](db:items/item-41), [Flux](db:items/item-45), [Heal](db:items/item-4b), [Mend](db:items/item-4c), [Restore](db:items/item-50), [Vulnerary (3 uses)](db:items/item-6c), [Elixir](db:items/item-6d), [Pure Water](db:items/item-6e), [Antitoxin](db:items/item-6f)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+5 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Valter** · [Wyvern Kn. (male)](db:classes/class-23) Lv 13 · HP 47–49 · Str 20–21 · Skl 18–19 · Spd 18–19 · Lck 4–5 · Def 13–14 · Res 12–13 · Con 11 · Mov 8 · [Spear](db:items/item-1d), [Killer Lance](db:items/item-1a), [Fili Shield](db:items/item-71) (drops the last item)\n\n**Caellach** · [Hero](db:classes/class-11) Lv 12 · HP 50–52 · Str 20–21 · Skl 15–16 · Spd 13–15 · Lck 15–16 · Def 15–17 · Res 13–15 · Con 13 · Mov 6 · [Tomahawk](db:items/item-29), [Silver Axe](db:items/item-21), [Hoplon Guard](db:items/item-7c) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-1d",
+   "name": "Chapter 16 (Ephraim): Ruled by Madness",
+   "firstSeen": "p10-ch16",
+   "route": "Ephraim's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Orson** · [Paladin (male)](db:classes/class-07) Lv 13 · HP 50–52 · Str 18–20 · Skl 16–17 · Spd 14–15 · Lck 6–8 · Def 14–15 · Res 11–12 · Con 12 · Mov 8 · [Runesword](db:items/item-11), [Silver Lance](db:items/item-17)",
+   "enemies": "[Knight (male)](db:classes/class-09) ×7 (Lv 8–12), [Cavalier (male)](db:classes/class-05) ×6 (Lv 15), [Druid](db:classes/class-2f) ×6 (Lv 5–10), [Fighter](db:classes/class-3f) ×4 (Lv 12–14), [Mercenary](db:classes/class-0f) ×4 (Lv 15), [Monk](db:classes/class-44) ×4 (Lv 14), [Shaman](db:classes/class-2d) ×4 (Lv 14), [Priest](db:classes/class-45) ×3 (Lv 12–14), [Ranger (male)](db:classes/class-1d) ×3 (Lv 3), [Mage (male)](db:classes/class-25) ×2 (Lv 14), [Myrmidon (male)](db:classes/class-13) ×2 (Lv 14), [Sage (male)](db:classes/class-27) ×2 (Lv 5), [Soldier](db:classes/class-4e) ×2 (Lv 14), [Swordmaster (male)](db:classes/class-15) ×2 (Lv 5), [Thief](db:classes/class-0d) ×2 (Lv 18), [Great Knight (male)](db:classes/class-35) (Lv 4), [Valkyrie](db:classes/class-4c) (Lv 3), [Warrior](db:classes/class-40) (Lv 8)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Sage (male) ×2 (Lv 5)\n\nFrom turn 1, player phase, when its condition is met: Ranger (male) ×3, Valkyrie (Lv 3)\n\nFrom turn 1, player phase, when its condition is met: Cavalier (male) ×4, Great Knight (male) (Lv 4–15)\n\nFrom turn 1, player phase, when its condition is met: Cavalier (male) ×2 (Lv 15)\n\nTurn 16, player phase: Thief (Lv 18)\n\nTurn 6, player phase: Thief (Lv 18)",
+   "drops": "[Hero Crest](db:items/item-64) from Warrior, [Door Key](db:items/item-6a) from Knight (male) (×2), [Physic](db:items/item-4e) from Priest, [Chest Key (1 use)](db:items/item-69) from Shaman, [Purge](db:items/item-42) from Sage (male)",
+   "steal": "[Hero Crest](db:items/item-64), [Door Key](db:items/item-6a), [Vulnerary (3 uses)](db:items/item-6c), [Chest Key (1 use)](db:items/item-69), [Red Gem](db:items/item-76), [Lockpick](db:items/item-6b)",
+   "loot": "Chest: [Tomahawk](db:items/item-29), Chest: [Talisman](db:items/item-61), Chest: [Knight Crest](db:items/item-65), Chest: 5000 gold",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Orson** · [Paladin (male)](db:classes/class-07) Lv 13 · HP 51–53 · Str 19–20 · Skl 16–18 · Spd 14–16 · Lck 7–8 · Def 14–15 · Res 12–13 · Con 12 · Mov 8 · [Runesword](db:items/item-11), [Silver Lance](db:items/item-17)"
+    }
+   }
+  },
+  {
+   "id": "chapter-1e",
+   "name": "Chapter 17 (Ephraim): River of Regrets",
+   "firstSeen": "p11-ch17",
+   "route": "Ephraim's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Lyon** · [Necromancer](db:classes/class-4f) Lv 14 · HP 45–47 · Str 23–25 · Skl 14–15 · Spd 11–13 · Lck 4–5 · Def 17–18 · Res 20–21 · Con 7 · Mov 6 · [Fenrir](db:items/item-49), [Nosferatu](db:items/item-47) (drops the last item)",
+   "enemies": "[Wyvern Rider](db:classes/class-1f) ×8 (Lv 10–17), [Druid](db:classes/class-2f) ×7 (Lv 3), [Hero](db:classes/class-11) ×4 (Lv 4), [Paladin (male)](db:classes/class-07) ×3 (Lv 4), [Cavalier (male)](db:classes/class-05) ×2 (Lv 16), [Fighter](db:classes/class-3f) ×2 (Lv 15), [Mage (male)](db:classes/class-25) ×2 (Lv 17), [Sage (male)](db:classes/class-27) ×2 (Lv 4–7), [Valkyrie](db:classes/class-4c) ×2 (Lv 4), [Warrior](db:classes/class-40) ×2 (Lv 3), [Berserker](db:classes/class-43) (Lv 3), [Great Knight (male)](db:classes/class-35) (Lv 4), [Swordmaster (male)](db:classes/class-15) (Lv 5), [Wyvern Lord](db:classes/class-21) (Lv 3)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Warrior ×2 (Lv 3)\n\nTurn 4, player phase: Druid ×3 (Lv 3)\n\nTurn 4, player phase: Cavalier (male) ×2 (Lv 16)\n\nTurn 10, player phase: Paladin (male), Great Knight (male) (Lv 4)\n\nTurn 3, player phase: Wyvern Rider ×2 (Lv 17)",
+   "drops": "[Fimbulvetr](db:items/item-3c) from Sage (male) (×2), [Brave Axe](db:items/item-23) from Hero, [Guiding Ring](db:items/item-68) from Mage (male), [Nosferatu](db:items/item-47) from Lyon",
+   "steal": "[Elixir](db:items/item-6d), [Guiding Ring](db:items/item-68), [Dragonshield](db:items/item-60)",
+   "loot": "Event gift: [Nidhogg](db:items/item-94), Event gift: [Vidofnir](db:items/item-8e), Event gift: [Rescue](db:items/item-55)",
+   "shops": "Vendor: [Thunder](db:items/item-39), [Elfire](db:items/item-3a), [Shine](db:items/item-40), [Divine](db:items/item-41), [Flux](db:items/item-45), [Nosferatu](db:items/item-47), [Heal](db:items/item-4b), [Mend](db:items/item-4c), [Restore](db:items/item-50), [Elixir](db:items/item-6d), [Pure Water](db:items/item-6e), [Antitoxin](db:items/item-6f)\n\nArmory: [Iron Sword](db:items/item-01), [Steel Sword](db:items/item-03), [Lancereaver](db:items/item-12), [Killing Edge](db:items/item-0d), [Iron Lance](db:items/item-14), [Steel Lance](db:items/item-16), [Axereaver](db:items/item-1e), [Killer Lance](db:items/item-1a), [Javelin](db:items/item-1c), [Iron Axe](db:items/item-1f), [Steel Axe](db:items/item-20), [Swordreaver](db:items/item-2a), [Killer Axe](db:items/item-24), [Hand Axe](db:items/item-28), [Iron Bow](db:items/item-2d), [Steel Bow](db:items/item-2e), [Killer Bow](db:items/item-31)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Lyon** · [Necromancer](db:classes/class-4f) Lv 14 · HP 46–48 · Str 24–26 · Skl 14–16 · Spd 12–13 · Lck 5–6 · Def 17–18 · Res 20–22 · Con 7 · Mov 6 · [Fenrir](db:items/item-49), [Nosferatu](db:items/item-47) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-1f",
+   "name": "Chapter 18 (Ephraim): Two Faces of Evil",
+   "firstSeen": "p12-ch18",
+   "route": "Ephraim's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Gorgon** · [Gorgon](db:classes/class-61) Lv 15 · HP 45–47 · Str 20–21 · Skl 15–16 · Spd 11–13 · Lck 4–5 · Def 10–11 · Res 20–21 · Con 11 · Mov 6 · [Demon Surge](db:items/item-ab), [Stone](db:items/item-b5)",
+   "enemies": "[Gorgon Egg](db:classes/class-62) ×24 (Lv 1–4), [Bael](db:classes/class-58) ×9 (Lv 16), [Gargoyle](db:classes/class-63) ×5 (Lv 16–17), [Mogall](db:classes/class-5f) ×4 (Lv 16), [Gorgon](db:classes/class-61) ×2 (Lv 5–6)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Bael ×2 (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Bael ×2 (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Bael ×3 (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle (Lv 17)\n\nFrom turn 1, player phase, when its condition is met: Bael ×2 (Lv 16)\n\nFrom turn 1, player phase, when its condition is met: Gargoyle (Lv 17)",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Gorgon** · [Gorgon](db:classes/class-61) Lv 15 · HP 46–48 · Str 21–23 · Skl 15–17 · Spd 12–13 · Lck 4–6 · Def 10–11 · Res 21–22 · Con 11 · Mov 6 · [Demon Surge](db:items/item-ab), [Stone](db:items/item-b5)"
+    }
+   }
+  },
+  {
+   "id": "chapter-20",
+   "name": "Chapter 19 (Ephraim): Last Hope",
+   "firstSeen": "p13-ch19",
+   "route": "Ephraim's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Riev** · [Bishop (male)](db:classes/class-2b) Lv 16 · HP 50–52 · Str 15–16 · Skl 21–23 · Spd 19–20 · Lck 10–11 · Def 16–17 · Res 19–20 · Con 7 · Mov 6 · [Aura](db:items/item-43) (drops the last item)",
+   "enemies": "[Warrior](db:classes/class-40) ×6 (Lv 5–6), [Hero](db:classes/class-11) ×5 (Lv 5), [Druid](db:classes/class-2f) ×4 (Lv 5–6), [General (male)](db:classes/class-0b) ×4 (Lv 4–6), [Swordmaster (male)](db:classes/class-15) ×4 (Lv 4), [Sniper (male)](db:classes/class-1b) ×3 (Lv 5), [Archer (male)](db:classes/class-19) ×2 (Lv 17), [Fighter](db:classes/class-3f) ×2 (Lv 17), [Knight (male)](db:classes/class-09) ×2 (Lv 18), [Mercenary](db:classes/class-0f) ×2 (Lv 18), [Myrmidon (male)](db:classes/class-13) ×2 (Lv 18), [Thief](db:classes/class-0d) ×2 (Lv 18), [Great Knight (male)](db:classes/class-35) (Lv 6), [Mage Knight (male)](db:classes/class-29) (Lv 5), [Paladin (male)](db:classes/class-07) (Lv 6), [Ranger (male)](db:classes/class-1d) (Lv 5)",
+   "reinforcements": "Turn 6, player phase: Thief (Lv 18)\n\nTurn 6–7, player phase: Thief (Lv 18)\n\nTurn 3–7, player phase: Warrior, Sniper (male) (Lv 5–6)\n\nTurn 4–8, player phase: Hero ×2 (Lv 5)\n\nTurn 8–12, player phase: General (male) ×2 (Lv 6)\n\nTurn 9–13, player phase: Warrior ×2 (Lv 5)\n\nTurn 3–9, player phase: Mage Knight (male), Warrior, Paladin (male), Ranger (male) (Lv 5–6)\n\nTurn 2–8, player phase: Swordmaster (male) ×2, Great Knight (male) (Lv 4–6)",
+   "drops": "[Aura](db:items/item-43) from Riev, [Brave Lance](db:items/item-19) from General (male), [Brave Sword](db:items/item-0b) from Hero, [Brave Bow](db:items/item-32) from Sniper (male)",
+   "steal": "[Goddess Icon](db:items/item-5f), [Lockpick](db:items/item-6b)",
+   "loot": "Chest: [Runesword](db:items/item-11), Chest: [Fenrir](db:items/item-49), Chest: [Fortify](db:items/item-4f), Chest: 5000 gold, Chest: [Speedwing](db:items/item-5e), Chest: [Bolting](db:items/item-3b), Event gift: [Ivaldi](db:items/item-87), Event gift: [Latona](db:items/item-8c), Event gift: [Light Brand](db:items/item-10)",
+   "shops": "Secret shop: [Barrier](db:items/item-59), [Physic](db:items/item-4e), [Hero Crest](db:items/item-64), [Knight Crest](db:items/item-65), [Orion's Bolt](db:items/item-66), [Elysian Whip](db:items/item-67), [Guiding Ring](db:items/item-68), [Ocean Seal](db:items/item-97)",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Riev** · [Bishop (male)](db:classes/class-2b) Lv 16 · HP 51–53 · Str 15–17 · Skl 22–23 · Spd 20–21 · Lck 11–12 · Def 16–17 · Res 20–21 · Con 7 · Mov 6 · [Aura](db:items/item-43) (drops the last item)"
+    }
+   }
+  },
+  {
+   "id": "chapter-21",
+   "name": "Chapter 20 (Ephraim): Darkling Woods",
+   "firstSeen": "p16-ch20",
+   "route": "Ephraim's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Riev** · [Bishop (male)](db:classes/class-2b) Lv 17 · HP 50–53 · Str 15–17 · Skl 21–24 · Spd 19–21 · Lck 10–12 · Def 16–18 · Res 19–21 · Con 7 · Mov 6 · [Aura](db:items/item-43)\n\n**Morva** · [Manakete (male)](db:classes/class-3b) Lv 18 · HP 60 · Str 17–18 · Skl 11–12 · Spd 13–14 · Lck 7–9 · Def 4 · Res 8–9 · Con 25 · Mov 3 · [Wretched Air](db:items/item-90)",
+   "enemies": "[Wight](db:classes/class-56) ×32 (Lv 3), [Maelduin](db:classes/class-5e) ×23 (Lv 4–5), [Wight (variant 57)](db:classes/class-57) ×12 (Lv 3), [Gargoyle](db:classes/class-63) ×11 (Lv 15), [Deathgoyle](db:classes/class-64) ×9 (Lv 3), [Cyclops](db:classes/class-5a) ×8 (Lv 4–6), [Mogall](db:classes/class-5f) ×7 (Lv 14–15), [Gorgon](db:classes/class-61) ×6 (Lv 6–7), [Arch Mogall](db:classes/class-60) ×5 (Lv 5), [Elder Bael](db:classes/class-59) ×4 (Lv 5), [Gwyllgi](db:classes/class-5c) ×3 (Lv 5)",
+   "reinforcements": "Turn 15–21, player phase: Maelduin ×2 (Lv 5)\n\nTurn 15–21, player phase: Maelduin (Lv 5)\n\nTurn 16–22, player phase: Deathgoyle ×2 (Lv 3)\n\nTurn 16–22, player phase: Deathgoyle (Lv 3)\n\nFrom turn 1, player phase, when its condition is met: Cyclops ×2 (Lv 5)\n\nFrom turn 1, player phase, when its condition is met: Deathgoyle ×3 (Lv 3)\n\nFrom turn 1, player phase, when its condition is met: Deathgoyle ×3 (Lv 3)\n\nFrom turn 1, player phase, when its condition is met: Mogall ×3 (Lv 15)\n\nTurn 19–29, player phase: Elder Bael ×3 (Lv 5)\n\nTurn 19–29, player phase: Gwyllgi, Elder Bael (Lv 5)\n\nTurn 19–29, player phase: Gwyllgi (Lv 5)\n\nTurn 19–29, player phase: Gwyllgi (Lv 5)\n\nTurn 5–6, player phase: Gargoyle ×3 (Lv 15)",
+   "drops": "[Vulnerary (3 uses)](db:items/item-6c) from Maelduin (×2), [Antitoxin](db:items/item-6f) from Cyclops (×2), [Antitoxin](db:items/item-6f) from Gargoyle (×2), [Steel Sword](db:items/item-03) from Wight (×2), [Lancereaver](db:items/item-12) from Wight (×2), [Axereaver](db:items/item-1e) from Wight (×2), [Killing Edge](db:items/item-0d) from Wight (×2), [Swordslayer](db:items/item-2b) from Maelduin (×2), [Elixir](db:items/item-6d) from Maelduin (×2), [Elixir](db:items/item-6d) from Cyclops (×2), [Steel Blade](db:items/item-06) from Wight (×2), [Spear](db:items/item-1d) from Wight (×2), [Longbow](db:items/item-34) from Wight (variant 57) (×2)",
+   "steal": "[Vulnerary (3 uses)](db:items/item-6c), [Antitoxin](db:items/item-6f), [Elixir](db:items/item-6d)",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Riev** · [Bishop (male)](db:classes/class-2b) Lv 17 · HP 51–54 · Str 15–18 · Skl 22–24 · Spd 20–22 · Lck 11–13 · Def 16–18 · Res 20–22 · Con 7 · Mov 6 · [Aura](db:items/item-43)\n\n**Morva** · [Manakete (male)](db:classes/class-3b) Lv 18 · HP 60 · Str 18–19 · Skl 11–13 · Spd 14–15 · Lck 8–9 · Def 4 · Res 8–9 · Con 25 · Mov 3 · [Wretched Air](db:items/item-90)"
+    }
+   }
+  },
+  {
+   "id": "chapter-22",
+   "name": "Final, part 1 (Ephraim): Sacred Stone",
+   "firstSeen": "p17-final",
+   "route": "Ephraim's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Lyon** · [Necromancer](db:classes/class-4f) Lv 18 · HP 74–76 · Str 30 · Skl 20–21 · Spd 15–17 · Lck 9–10 · Def 26–27 · Res 30 · Con 7 · Mov 6 · [Naglfar](db:items/item-8f)",
+   "enemies": "[Wight](db:classes/class-56) ×17 (Lv 5–6), [Gorgon](db:classes/class-61) ×8 (Lv 7–8), [Arch Mogall](db:classes/class-60) ×5 (Lv 6), [Deathgoyle](db:classes/class-64) ×4 (Lv 6), [Elder Bael](db:classes/class-59) ×3 (Lv 5–7), [Great Lord (male)](db:classes/class-03) ×3 (Lv 5), [Draco Zombie](db:classes/class-65) ×2 (Lv 10), [Gwyllgi](db:classes/class-5c) ×2 (Lv 5–8), [Wight (variant 57)](db:classes/class-57) ×2 (Lv 5), [Maelduin](db:classes/class-5e) (Lv 8)",
+   "reinforcements": "From turn 1, player phase, when its condition is met: Great Lord (male) ×3 (Lv 5)\n\nFrom turn 1, player phase, when its condition is met: Arch Mogall ×5 (Lv 6)\n\nFrom turn 1, player phase, when its condition is met: Deathgoyle ×4 (Lv 6)",
+   "drops": "[Door Key](db:items/item-6a) from Wight (×2), [Chest Key (1 use)](db:items/item-69) from Wight",
+   "steal": "[Door Key](db:items/item-6a), [Chest Key (1 use)](db:items/item-69)",
+   "loot": "Chest: [Angelic Robe](db:items/item-5b), Chest: [Master Seal](db:items/item-88)",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Lyon** · [Necromancer](db:classes/class-4f) Lv 18 · HP 75–77 · Str 30 · Skl 20–22 · Spd 16–17 · Lck 10–11 · Def 26–27 · Res 30 · Con 7 · Mov 6 · [Naglfar](db:items/item-8f)"
+    }
+   }
+  },
+  {
+   "id": "chapter-23",
+   "name": "Final, part 2 (Ephraim): Sacred Stone",
+   "firstSeen": "p17-final",
+   "route": "Ephraim's route",
+   "bonus": "+4 hidden levels for generic enemies on Hard; promoted generics also get +19",
+   "boss": "**Fomortiis** · [Demon King](db:classes/class-66) Lv 20 · HP 120 · Str 24–25 · Skl 21–22 · Spd 18–19 · Lck 10–12 · Def 25–26 · Res 25–26 · Con 25 · Mov 2 · [Demon Light](db:items/item-a8), [Ravager](db:items/item-a9), [Nightmare](db:items/item-a6)",
+   "enemies": "None",
+   "reinforcements": "None decoded",
+   "drops": "None",
+   "steal": "None",
+   "loot": "None",
+   "shops": "None",
+   "variants": {
+    "mod:sacred-stones-plus": {
+     "bonus": "+6 hidden levels for generic enemies on Hard (+4 unpatched); promoted generics also get +19",
+     "boss": "**Fomortiis** · [Demon King](db:classes/class-66) Lv 20 · HP 120 · Str 25–26 · Skl 21–23 · Spd 19–20 · Lck 11–12 · Def 26–27 · Res 26–27 · Con 25 · Mov 2 · [Demon Light](db:items/item-a8), [Ravager](db:items/item-a9), [Nightmare](db:items/item-a6)"
+    }
+   }
+  }
+ ]
+}

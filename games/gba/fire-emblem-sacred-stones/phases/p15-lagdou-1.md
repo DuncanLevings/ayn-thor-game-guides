@@ -38,5 +38,7 @@ Save on the world map in **slot 2**, then enter **Lagdou Ruins → floor 1**. Br
 9. Back on the world map, sell the gems, equip [Gleipnir](step:p14-last-world-map-s-gleipnir) and [Ivaldi](step:p14-last-world-map-s-ivaldi) if ready, restock and save in **slot 2**. If anyone dies: **R3** (or **A + B + Start + Select**) → slot 2 → **Restart Chapter**, then retry with a tighter formation. Don't reset to change dungeon drops.
 :::
 
+Floor data: [Floor 1](db:chapters/chapter-2e), [Floor 2](db:chapters/chapter-2f), [Floor 3](db:chapters/chapter-30), [Floor 4](db:chapters/chapter-31), [Floor 5](db:chapters/chapter-32), [Floor 6](db:chapters/chapter-33), [Floor 7](db:chapters/chapter-34), [Floor 8](db:chapters/chapter-35), [Floor 9](db:chapters/chapter-36), [Floor 10](db:chapters/chapter-37).
+
 Done when: both ranks are S or floor 5 is cleared, the rewards are kept and the army is restocked in slot 2.
 ::::

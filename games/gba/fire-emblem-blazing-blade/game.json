@@ -160,7 +160,273 @@
     "15-sound-room-and-extras",
     "16-fe7-plus"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "units",
+      "title": "Units: bases, growths and how they join",
+      "file": "data/units.json",
+      "summaryFields": [
+        "class",
+        "ranks"
+      ],
+      "searchFields": [
+        "name",
+        "class",
+        "joins",
+        "bases",
+        "lyn",
+        "growths",
+        "ranks",
+        "affinity",
+        "supports",
+        "promotion"
+      ],
+      "fields": [
+        {
+          "key": "class",
+          "label": "Starting class",
+          "kind": "text"
+        },
+        {
+          "key": "joins",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "lyn",
+          "label": "In Lyn's tale",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growth rates",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "affinity",
+          "label": "Affinity",
+          "kind": "text"
+        },
+        {
+          "key": "supports",
+          "label": "Support partners",
+          "kind": "text"
+        },
+        {
+          "key": "promotion",
+          "label": "Promotion",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes: stats, caps and promotion",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "tier",
+        "promotion",
+        "bases",
+        "caps",
+        "growths",
+        "weapons",
+        "traits"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "text"
+        },
+        {
+          "key": "promotion",
+          "label": "Promotion",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Maximum stats",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Class growths (enemies)",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons",
+          "kind": "text"
+        },
+        {
+          "key": "traits",
+          "label": "Traits",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons, staves and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "stats"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "rank",
+        "stats",
+        "uses",
+        "price",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "rank",
+          "label": "Rank",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Stats",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "chapters",
+      "title": "Chapters: bosses, enemies and loot",
+      "file": "data/chapters.json",
+      "summaryFields": [
+        "tale"
+      ],
+      "searchFields": [
+        "name",
+        "tale",
+        "boss",
+        "ln",
+        "lh",
+        "en",
+        "eh",
+        "hn",
+        "hh",
+        "drops",
+        "steal",
+        "gets",
+        "shops"
+      ],
+      "fields": [
+        {
+          "key": "tale",
+          "label": "Tale",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Boss",
+          "kind": "text"
+        },
+        {
+          "key": "ln",
+          "label": "Enemies, Lyn Normal",
+          "kind": "text"
+        },
+        {
+          "key": "lh",
+          "label": "Enemies, Lyn Hard",
+          "kind": "text"
+        },
+        {
+          "key": "en",
+          "label": "Enemies, Eliwood Normal",
+          "kind": "text"
+        },
+        {
+          "key": "eh",
+          "label": "Enemies, Eliwood Hard",
+          "kind": "text"
+        },
+        {
+          "key": "hn",
+          "label": "Enemies, Hector Normal",
+          "kind": "text"
+        },
+        {
+          "key": "hh",
+          "label": "Enemies, Hector Hard",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Enemy drops",
+          "kind": "text"
+        },
+        {
+          "key": "steal",
+          "label": "Stealable",
+          "kind": "text"
+        },
+        {
+          "key": "gets",
+          "label": "Chests and gifts",
+          "kind": "text"
+        },
+        {
+          "key": "shops",
+          "label": "Shops",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {},
   "permadeath": {
     "enabled": true,

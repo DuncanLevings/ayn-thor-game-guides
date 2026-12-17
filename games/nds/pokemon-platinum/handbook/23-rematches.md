@@ -9,6 +9,8 @@ firstSeen: s35-pokemon-league
 
 The **Vs. Seeker** (from Route 207) makes trainers want to battle again.
 
+Every rematch team is on the [trainer team cards](db:teams): search the trainer's name or "rematch".
+
 1. Walk **100 steps** to charge it.
 2. Use it from the Key Items pocket. Trainers nearby who are ready raise a hand: each has an even chance.
 3. Their rematch teams get stronger as you progress: after Celestic Town, after Spear Pillar, after the Hall of Fame and after Stark Mountain.

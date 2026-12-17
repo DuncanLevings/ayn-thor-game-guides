@@ -42,5 +42,7 @@ The monsters are rolled at random on every visit, and they're stronger than in t
 
 **Stop** when every unit you plan to field in the last three chapters is **promoted** and at **promoted level 10 or higher**, or when you've cleared floor 8.
 
+Floor cards: [floor 1](db:chapters/chapter-036) · [floor 2](db:chapters/chapter-037) · [floor 3](db:chapters/chapter-038) · [floor 4](db:chapters/chapter-039) · [floor 5](db:chapters/chapter-040) · [floor 6](db:chapters/chapter-041) · [floor 7](db:chapters/chapter-042) · [floor 8](db:chapters/chapter-043).
+
 Done when: the team meets that target or floor 8 is cleared, and you've saved in slot 1 on the world map.
 :::

@@ -68,6 +68,8 @@ Where each kind happens in this hack:
 3. The danger zone (**Select**) doesn't show enemies who aren't on the map yet, so it can look safe when it isn't.
 4. Fragile units (healers, :spoiler[Nils], :spoiler[Ninian]) go furthest from every spawn point.
 
+Each map's reinforcement turns and phases: [chapter cards](db:chapters).
+
 ## Unlocking modes
 
 On a fresh save, **New Game** skips the mode menu and starts Lyn's tale on Normal. Clearing Eliwood's tale then opens Hector's tale and Hard for Lyn and Eliwood; Hector Hard needs a Hector Normal clear as well. That would mean three Normal runs before the first Hard one.

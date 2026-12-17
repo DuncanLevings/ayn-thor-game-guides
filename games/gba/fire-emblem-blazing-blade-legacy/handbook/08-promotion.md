@@ -24,20 +24,22 @@ A unit can promote from **level 10** by using the right item: on the map (**Item
 | **Orion's Bolt** | Archers, Nomads |
 | **Elysian Whip** | Pegasus Knights, Wyvern Riders |
 | **Guiding Ring** | Mages, Shamans, Clerics, Monks, Troubadours |
-| **Knave's Seal** | Thieves and Pirates (new in Legacy) |
-| **Earth Seal** | Anyone a crest, bolt, whip, ring or Knave's Seal could promote |
+| **Knaves Seal** | Thieves and Pirates (new in Legacy) |
+| **Earth Seal** | Anyone a crest, bolt, whip, ring or Knaves Seal could promote |
 | **Heaven Seal** | The lords who don't promote through the story (below) |
-| **Lord seal** | A lord of level 10 or higher (new in Legacy) |
+
+Each item's exact class list is on its [item card](db:items); each class's promotion gains are on its [class card](db:classes).
+| **Lord seal** | Eliwood or Hector, level 10 or higher (new in Legacy) |
 
 They come from chests, villages, enemy drops, story events and late secret shops ([Items and shops](hb:11-items-and-shops#secret-shops)). Each step names the one it collects.
 
 **Legacy changes:**
 
-- The **Fell Contract** (the original thief item) is gone. The **Knave's Seal** promotes thieves and pirates instead, for 10,000 G; the secret shops in :spoiler[the Lloyd version of Four-Fanged Offense and in Sands of Time] sell it.
+- The **Fell Contract** (the original thief item) is gone. The **Knaves Seal** promotes thieves and pirates instead, for 10,000 G; the secret shops in :spoiler[the Lloyd version of Four-Fanged Offense and in Sands of Time] sell it.
 - :spoiler[Wallace] in Lyn's tale brings an **Earth Seal** instead of a Knight Crest. Hector's tale's :spoiler[Crazed Beast] village gives an Earth Seal instead of an Elysian Whip. The aim is that no single unit is the obvious one to promote first.
-- The **Lord seal** costs 20,000 G. Where it's sold or found isn't confirmed; the guide doesn't plan around it.
+- The **Lord seal** costs 20,000 G and promotes Eliwood or Hector, not Lyn. The game data shows no chest, shop, village or enemy on this route that gives one (only a cutscene copy of a late boss carries it), so the guide doesn't plan around it.
 - The **Emblem Seal** that one late boss drops is **not** a promotion item and can't be used ([Items and shops](hb:11-items-and-shops#useful-items)).
-- The original's **Ocean Seal** (pirates) is gone too: the Knave's Seal takes its place, including the copy buried in the desert of :spoiler[Living Legend]. The original's last secret shop sold the Ocean Seal and the Fell Contract; Legacy's sells neither.
+- The original's **Ocean Seal** (pirates) is gone too: the Knaves Seal takes its place, including the copy buried in the desert of :spoiler[Living Legend]. The original's last secret shop sold the Ocean Seal and the Fell Contract; Legacy's sells neither.
 
 ## Class changes on promotion
 

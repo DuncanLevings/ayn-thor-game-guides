@@ -28,6 +28,8 @@ Done when: you're on Route 206's ground level with the items.
 ### Beat Mira and find her ribbon
 **Prep:** the cave's main entrance is on Route 206's ground level, just west of the bridge. It's dark inside, but you can see enough to walk. Ten trainers here have Pokémon at levels 24 to 26, including a Collector with Gible, Bagon and Gabite. Heal and save before you go deep in.
 
+[Team card](db:teams/team-1065) with every move and held item.
+
 :::threats
 - Mira is somewhere in the middle of the cave. She panics when you walk up and **battles you**.
 - **Togetic**, level 27: **Dazzling Gleam**, **Air Cutter**, **Sweet Kiss** (confuses) and **Soft-Boiled** (heals). Its Serene Grace makes extra effects twice as likely.
@@ -59,10 +61,10 @@ Done when: Mira has given you TM85 and left.
 2. Inside, ride your Bicycle over the ramps and mud slopes. The **B** button switches gears: if a slope won't let you up, switch gear and try again.
 3. Pick up the **Grip Claw**, **Max Ether** and **Rare Candy**, and search for the hidden **Stardust** and **Dusk Stone**.
 4. At the end, take the stairs up into a small room. **Save** at the top of the stairs.
-5. Walk forward: a level 25 **Gabite** attacks. It's a Dragon and Ground type, so **Ice** moves hit it four times as hard; Electric moves don't touch it. Weaken it, then put it to sleep or paralyse it and throw balls.
+5. Walk forward: a level 25 **[Gabite](db:pokemon/species-444)** attacks. It's a Dragon and Ground type, so **Ice** moves hit it four times as hard; Electric moves don't touch it. Weaken it, then put it to sleep or paralyse it and throw balls.
 6. If it faints, reset to your save and try again. Seeing it earns **It Doesn't Bite**, but once you save after it faints, it's gone for good.
 
-Wild **Gible** also lives all through Wayward Cave (about 1 encounter in 5). Gabite becomes **Garchomp**, one of the strongest Pokémon in the game.
+Wild **[Gible](db:pokemon/species-443)** also lives all through Wayward Cave (about 1 encounter in 5). Gabite becomes **Garchomp**, one of the strongest Pokémon in the game.
 
 Done when: Gabite is caught, or at least you've seen it.
 :::
@@ -76,7 +78,7 @@ Done when: Gabite is caught, or at least you've seen it.
 3. Repeat once for each kind: **Helix** (Omanyte), **Dome** (Kabuto), **Old Amber** (Aerodactyl), **Root** (Lileep), **Claw** (Anorith), **Skull** (Cranidos) and **Armor** (Shieldon). You need a free party slot each time.
 4. Keep the spare fossils. Reviving them later gives extra Pokémon for trades or breeding.
 
-Showing an **Aerodactyl** to the scientist at the Underground Man's house in Eterna gets you **TM80 Rock Slide**. Do it next time you're in Eterna.
+Showing an **[Aerodactyl](db:pokemon/species-142)** to the scientist at the Underground Man's house in Eterna gets you **TM80 Rock Slide**. Do it next time you're in Eterna.
 
 Done when: all seven fossil Pokémon show as caught in the Pokédex.
 :::
@@ -85,9 +87,9 @@ Done when: all seven fossil Pokémon show as caught in the Pokédex.
 ### Optional: catch the new Pokémon of Route 206 and Wayward Cave
 Times of day don't matter here.
 
-1. **Route 206** grass: **Stunky**, **Slugma** and **Mankey** (common), **Magby**, **Spoink**, **Numel** and **Gligar** (about 1 in 10 each). Use the **Poké Radar** for **Torkoal**.
-2. **Route 206 honey tree**: **Silcoon** and **Cascoon** (about 1 in 10 each).
-3. **Wayward Cave**: **Baltoy** (about 1 in 10), **Sableye** and **Mawile** (about 1 in 20 each).
+1. **Route 206** grass: **[Stunky](db:pokemon/species-434)**, **[Slugma](db:pokemon/species-218)** and **[Mankey](db:pokemon/species-056)** (common), **[Magby](db:pokemon/species-240)**, **[Spoink](db:pokemon/species-325)**, **[Numel](db:pokemon/species-322)** and **[Gligar](db:pokemon/species-207)** (about 1 in 10 each). Use the **Poké Radar** for **[Torkoal](db:pokemon/species-324)**.
+2. **Route 206 honey tree**: **[Silcoon](db:pokemon/species-266)** and **[Cascoon](db:pokemon/species-268)** (about 1 in 10 each).
+3. **Wayward Cave**: **[Baltoy](db:pokemon/species-343)** (about 1 in 10), **[Sableye](db:pokemon/species-302)** and **[Mawile](db:pokemon/species-303)** (about 1 in 20 each).
 
 Worth considering for your team:
 - **Gligar**: Ground and Flying, so Electric moves can't hurt it.

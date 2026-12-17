@@ -37,6 +37,8 @@ Done when: :spoiler[Wil] has joined and you have the 2,000 G.
 
 ::::step{#l1-02-ch3-ch4-ch5-clear-band-of-mercenaries at="Turn 2 to the last enemy" kind=boss priority=required est=20m collects="recruit-florina,recruit-wil"}
 ### Chapter 3: hold the gap, then defeat :spoiler[Migal]
+Map data: [enemies, boss and loot](db:chapters/ch-0x03). Unit cards: [first recruit](db:units/unit-0x31) and [second recruit](db:units/unit-0x2e).
+
 Win by defeating every enemy. Nine come at you: Brigands (axes), **Mercenaries** (swords), two Archers and the boss.
 
 On Normal the game has :spoiler[Wil] shoot a Mercenary on turn 2 and :spoiler[Florina] finish it. Go along with it, then play freely.
@@ -65,6 +67,8 @@ Done when: every enemy is defeated and you've saved in file 1.
 
 ::::step{#l1-02-ch3-ch4-ch5-recruit-dorcas at="Turns 1–2" kind=recruit priority=required est=5m collects="recruit-dorcas" risk="The fighter attacks only Lyn on the first enemy phase: about 11 damage. She must end turn 1 with at least 12 HP"}
 ### Chapter 4: recruit :spoiler[Dorcas] with Lyn
+Unit card: [bases, growths and supports](db:units/unit-0x08).
+
 You're defending a ruined fortress where **Natalie**, a villager, is staying. Win by keeping her and Lyn alive until the end of **turn 7**. The boss doesn't need to die.
 
 **The map:**
@@ -83,6 +87,8 @@ Done when: :spoiler[Dorcas] is on your side.
 
 ::::step{#l1-02-ch3-ch4-ch5-clear-in-occupations-shadow at="Turns 2–7" kind=boss priority=required est=15m}
 ### Chapter 4: hold the hallway until turn 7 ends
+Map data: [enemies, boss and loot](db:chapters/ch-0x04).
+
 :::threats
 - **Natalie has 10 HP.** Almost any hit kills her, and that's a Game Over.
 - Bandits pour in from the south and west. From turn 3 to turn 7, a **Mercenary** arrives from the north-east corner and a **Brigand** from the south-west corner every turn. They can't act on the turn they appear.
@@ -111,6 +117,8 @@ Done when: turn 7 ends with Natalie alive and you've saved in file 1.
 
 ::::step{#l1-02-ch3-ch4-ch5-recruit-serra at="Turn 1" kind=recruit priority=required est=3m collects="recruit-serra,recruit-erk"}
 ### Chapter 5: recruit :spoiler[Serra] and :spoiler[Erk] with Lyn
+Unit cards: [first recruit](db:units/unit-0x11) and [second recruit](db:units/unit-0x13).
+
 :spoiler[**Serra**] (**Cleric**, healing staves) and :spoiler[**Erk**] (**Mage**, fire magic) start as green units, allies the computer controls. Win by defeating every enemy.
 
 1. Turn 1: move **Lyn** next to :spoiler[Serra] or :spoiler[Erk] and choose **Talk**. Both join.
@@ -123,6 +131,8 @@ Done when: :spoiler[Serra] and :spoiler[Erk] are blue (your units).
 
 ::::step{#l1-02-ch3-ch4-ch5-clear-beyond-the-borders at="Turn 1 to the last enemy" kind=boss priority=required est=20m}
 ### Chapter 5: buy a Javelin and defeat :spoiler[Bug]
+Map data: [enemies, boss and loot](db:chapters/ch-0x05).
+
 **The map:**
 - A lake in the middle; lots of forest and mountains, so walking units move slowly. Florina can carry a unit across with **Rescue**.
 - The boss, :spoiler[**Bug**], sits in the south-east next to a forest and never moves.

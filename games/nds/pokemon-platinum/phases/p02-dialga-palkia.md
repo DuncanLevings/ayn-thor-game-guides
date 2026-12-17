@@ -26,7 +26,7 @@ Done when: you've spoken to the elder and carry both orbs.
 ### Catch Dialga with the Adamant Orb
 1. Climb **Mt. Coronet** to **Spear Pillar** again (from Route 207; use Repels).
 2. With the Adamant Orb in your Bag, a blue portal opens at the top. **Save** in front of it, then step through.
-3. **Dialga** (level 70, Steel and Dragon) waits inside. It uses **Roar of Time** (huge damage, but it must rest the next turn), **Heal Block**, **Earth Power** and **Slash**. Its Pressure ability doubles the PP your moves use.
+3. **[Dialga](db:pokemon/slot-483)** (level 70, Steel and Dragon) waits inside. It uses **Roar of Time** (huge damage, but it must rest the next turn), **Heal Block**, **Earth Power** and **Slash**. Its Pressure ability doubles the PP your moves use.
 4. Throw a **Quick Ball** on turn 1. Then lower its HP with Fighting or Ground moves (double damage) carefully, put it to sleep or paralyse it, and throw Ultra Balls, or Dusk Balls at night. It's easier to catch than most legendaries.
 5. If it faints or you run, **soft reset** and try again.
 
@@ -36,7 +36,7 @@ Done when: Dialga is caught.
 :::step{#p02-dialga-palkia-palkia at="After Dialga" kind=collect priority=recommended est=20m achievement="infinite-space" collects="dex-484-palkia" learn="hb:19-legendaries#catching-a-legendary"}
 ### Catch Palkia with the Lustrous Orb
 1. After Dialga, leave Spear Pillar and come back in. With the Lustrous Orb in your Bag, a purple portal opens. **Save** in front of it.
-2. **Palkia** (level 70, Water and Dragon) waits inside. It uses **Spacial Rend** (often a critical hit), **Heal Block**, **Earth Power** and **Slash**.
+2. **[Palkia](db:pokemon/slot-484)** (level 70, Water and Dragon) waits inside. It uses **Spacial Rend** (often a critical hit), **Heal Block**, **Earth Power** and **Slash**.
 3. **Net Balls** work four times as well on Water types: bring plenty, plus a Quick Ball for turn 1.
 4. Only Dragon moves do double damage to it, so lower its HP with ordinary moves, then put it to sleep or paralyse it.
 5. If it faints or you run, **soft reset** and try again.

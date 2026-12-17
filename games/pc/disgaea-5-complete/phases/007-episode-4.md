@@ -51,6 +51,8 @@ All four quests are new at the **Quest Shop**.
    - Its follow-up, **"A Little Effort"** (hold 1,000,000 HL), gives a **Gold Bar**. Keep that one for bribing senators.
 4. **"Cute Animal, Meow"** (Slumber Cat): hand in a **Sardine**. Shops don't sell it. Replay **1-1** and open the **Bonus List**: a Sardine sometimes shows up there. If it does, fill the Bonus Gauge to its level and clear the map. If not, clear it and check the next run's list.
 
+Cards: [Slumber Cat](db:classes/class-2070), [Winged Warrior](db:classes/class-2080), [Flora Beast](db:classes/class-2110), [Nether Noble](db:classes/class-2160).
+
 Done when: the four classes can be created at the Recruiter.
 :::
 

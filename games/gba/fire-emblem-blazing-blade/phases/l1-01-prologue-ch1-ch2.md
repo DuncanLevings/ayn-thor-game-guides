@@ -15,6 +15,8 @@ Start Run 1 on file 1 and play the first three maps of Lyn's tale. On Normal the
 
 :::step{#l1-01-prologue-ch1-ch2-create-the-tactician-profile at="Title screen" kind=prep priority=required est=5m learn="hb:02-playthrough-plan#the-runs"}
 ### Start a new game on file 1 and make your tactician
+Map data: [enemies, boss and loot](db:chapters/ch-0x00).
+
 The game casts you as the army's **tactician**, an unseen strategist the characters talk to. Your profile gives a small permanent bonus, and a later item is only handed out if you have one.
 
 1. At the title screen press **Start**, choose **New Game**, then **file 1**.
@@ -31,6 +33,8 @@ Done when: the Prologue map appears with Lyn on it.
 
 :::step{#l1-01-prologue-ch1-ch2-clear-a-girl-from-the-plains at="The whole map" kind=story priority=required est=10m collects="recruit-lyn" learn="hb:01-basics#controls-ui,hb:01-basics#the-core-loop"}
 ### Prologue: defeat :spoiler[Batta] and seize the gate
+Unit card: [bases, growths and supports](db:units/unit-0x2d).
+
 The Prologue is a step-by-step lesson. Lyn is alone against two bandits (**Brigands**, axe users), and on Normal the game tells you exactly which button to press and where to move. Follow every prompt. The script makes sure Lyn wins.
 
 What the lesson covers, in order:
@@ -50,6 +54,8 @@ Done when: Lyn has seized the gate and the game is saved in file 1.
 
 ::::step{#l1-01-prologue-ch1-ch2-clear-footsteps-of-fate at="The whole map" kind=boss priority=required est=15m collects="recruit-sain,recruit-kent" learn="hb:04-combat"}
 ### Chapter 1: rout the bandits with :spoiler[Sain] and :spoiler[Kent]
+Map data: [enemies, boss and loot](db:chapters/ch-0x01). Unit cards: [first recruit](db:units/unit-0x30) and [second recruit](db:units/unit-0x2f).
+
 :spoiler[**Sain**] and :spoiler[**Kent**], two knights on horseback (**Cavaliers**), join from the start. Win by defeating every enemy: four Brigands and the boss :spoiler[**Zugu**], who sits in the far corner and never moves.
 
 The first three turns are scripted lessons: :spoiler[Sain] attacks first and misses, the game shows how weapons beat each other, how forests help you dodge, and how to trade items. Follow the prompts; free play starts on turn 4.
@@ -99,6 +105,8 @@ Done when: the options match the list.
 
 ::::step{#l1-01-prologue-ch1-ch2-clear-sword-of-spirits at="Turn 1 to the seize" kind=boss priority=required est=20m}
 ### Chapter 2: break into the shrine and seize the throne
+Map data: [enemies, boss and loot](db:chapters/ch-0x02).
+
 No new units. The boss, :spoiler[**Glass**], sits on the throne inside a shrine and never moves. Lyn wins by standing on the throne and choosing **Seize**.
 
 **The map:**

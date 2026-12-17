@@ -152,6 +152,274 @@
     "17-sound-room-and-extras",
     "18-sacred-stones-plus"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "units",
+      "title": "Playable units",
+      "file": "data/units.json",
+      "summaryFields": [
+        "cls",
+        "joins"
+      ],
+      "searchFields": [
+        "name",
+        "cls",
+        "joins",
+        "promotes",
+        "supports"
+      ],
+      "fields": [
+        {
+          "key": "joins",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "cls",
+          "label": "Class and level",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Stats on joining (Hard)",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growth rates",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "promotes",
+          "label": "Promotes to",
+          "kind": "text"
+        },
+        {
+          "key": "affinity",
+          "label": "Affinity",
+          "kind": "text"
+        },
+        {
+          "key": "supports",
+          "label": "Support partners (start, gain per turn)",
+          "kind": "text"
+        },
+        {
+          "key": "items",
+          "label": "Starting items",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "tier",
+        "weapons",
+        "skills"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "enum"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons",
+          "kind": "text"
+        },
+        {
+          "key": "mov",
+          "label": "Move",
+          "kind": "number"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Stat caps",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Class growths (enemies)",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Skills",
+          "kind": "text"
+        },
+        {
+          "key": "promotesTo",
+          "label": "Promotes to",
+          "kind": "text"
+        },
+        {
+          "key": "promotesFrom",
+          "label": "Promotes from",
+          "kind": "text"
+        },
+        {
+          "key": "promoGains",
+          "label": "Promotion gains",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "rank",
+          "label": "Rank",
+          "kind": "text"
+        },
+        {
+          "key": "might",
+          "label": "Might",
+          "kind": "number"
+        },
+        {
+          "key": "hit",
+          "label": "Hit",
+          "kind": "number"
+        },
+        {
+          "key": "crit",
+          "label": "Crit",
+          "kind": "number"
+        },
+        {
+          "key": "weight",
+          "label": "Weight",
+          "kind": "number"
+        },
+        {
+          "key": "range",
+          "label": "Range",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "number"
+        },
+        {
+          "key": "price",
+          "label": "Shop price",
+          "kind": "number"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "chapters",
+      "title": "Chapters, bosses and enemies",
+      "file": "data/chapters.json",
+      "summaryFields": [
+        "route",
+        "boss"
+      ],
+      "searchFields": [
+        "name",
+        "boss",
+        "enemies",
+        "loot",
+        "drops",
+        "steal",
+        "shops"
+      ],
+      "fields": [
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "enum"
+        },
+        {
+          "key": "bonus",
+          "label": "Hard bonus",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Boss (Hard stat range)",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "reinforcements",
+          "label": "Reinforcements and later spawns",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "steal",
+          "label": "Stealable items",
+          "kind": "text"
+        },
+        {
+          "key": "loot",
+          "label": "Chests, villages and gifts",
+          "kind": "text"
+        },
+        {
+          "key": "shops",
+          "label": "Shops",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

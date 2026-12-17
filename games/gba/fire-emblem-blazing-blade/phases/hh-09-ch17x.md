@@ -14,6 +14,8 @@ Only six units fit on this map, and Fargus's crew is level 17 with killer weapon
 
 ::::step{#hh-09-ch17x-recruit-canas at="Preparations to turn 2" kind=recruit priority=required est=8m collects="recruit-canas" achievement="dark-scholar" learn="hb:09-map-commands#visit-and-talk,hb:14-side-chapters-and-branches#the-pale-flower-branch"}
 ### Chapter 17x: deploy six and recruit :spoiler[Canas] from the far-east village
+Unit card: [bases, growths and supports](db:units/unit-0x16).
+
 :::variant{when="!mod:fe7-plus"}
 If **Dark Scholar** unlocked in an earlier run, you can skip the extra effort: :spoiler[Canas] still joins here and you need him.
 :::
@@ -36,6 +38,8 @@ Done when: :spoiler[Canas] is on your side.
 
 ::::step{#hh-09-ch17x-clear-the-port-of-badon at="Turns 2–8" kind=boss priority=required est=30m risk="Level 17 Pirates with a Killer Axe, a Devil Axe and a Hammer, plus a Killer Bow Archer, an Elfire Mage and a Nosferatu Shaman. Two of them can kill Priscilla or Canas in one enemy phase" learn="hb:05-weapons#the-weapon-triangle,hb:05-weapons#effective-weapons"}
 ### Chapter 17x: rout the crew and :spoiler[Damian]
+Map data: [enemies, boss and loot](db:chapters/ch-0x15).
+
 **Never attack Fargus or :spoiler[Dart]** in a real play: fighting Fargus is a Game Over, and a beaten :spoiler[Dart] won't join (:spoiler[he's needed for a recruit in Chapter 24]). Defeat every other enemy.
 
 :::threats

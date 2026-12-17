@@ -43,6 +43,8 @@ Done when: your team has Rock, Electric and Fighting moves, with your best Poké
 ### Defeat Cyrus
 **Prep:** heal with items first. Cynthia heals your team after this battle.
 
+Full team, moves and held items: [Cyrus's team card](db:teams/team-404).
+
 :::threats
 - **Houndoom**, level 45: **Flamethrower**, **Dark Pulse**, **Will-O-Wisp** (burns, halving physical damage) and **Thunder Fang**.
 - **Honchkrow**, level 47: **Drill Peck**, **Night Slash**, **Heat Wave** and **Psychic**.
@@ -69,7 +71,7 @@ Done when: Cyrus is beaten.
 **Prep:** after Cyrus, **save the game** in front of Giratina. Bring 20 or more Ultra Balls (Dusk Balls if it's 20:00 to 3:59), a Quick Ball, and a Pokémon that can put it to sleep or paralyse it. Don't use the Master Ball here unless you want to; Giratina can be caught with patience.
 
 :::threats
-- **Giratina** (Origin Forme), level 47. Ghost and Dragon.
+- **[Giratina](db:pokemon/slot-487)** (Origin Forme), level 47. Ghost and Dragon.
 - **Shadow Force**: Giratina vanishes for a turn, then hits hard. You can't hit it, or throw balls usefully, while it's gone.
 - **Dragon Claw**, **Ancient Power** and **Ominous Wind**.
 - Its **Pressure** ability makes your moves use 2 PP each.

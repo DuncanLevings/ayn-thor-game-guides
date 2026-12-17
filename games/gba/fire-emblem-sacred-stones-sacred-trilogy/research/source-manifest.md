@@ -54,3 +54,7 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 ### Second walkthrough
 
 - Search 2026-12-10 (web, "Sacred Trilogy" playthrough/walkthrough): none found beyond the FEU thread. Next: YouTube search in batch 2; otherwise the gate rests on the ROM plus the author's guide and sheets, as Lament's did (owner decision at the gate).
+
+### Game data (2026-12-17, see data.md)
+
+- **D-R** patched ROM (= T-S02 output, SHA-1 `b7cf9528…`), **D-P** UPS patch (T-S02), **D-V** clean US ROM (SHA-1 `c25b145e…`, decoder validation only), **D-C** FE8 decomp extract in the base pack's `cap/decomp`. Owner's files on this PC; never copied into the repo. Generator and audit in `source-notes/tools/` (`gen-data.js`, `audit-data.js`).

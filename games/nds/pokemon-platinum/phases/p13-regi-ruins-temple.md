@@ -25,8 +25,8 @@ Done when: you've examined the statue and collected the temple's items.
 ### Catch Jynx and Smoochum in Snowpoint Temple
 Wild Pokémon are very rare in the temple.
 
-1. **Smoochum**: first floor only, about 1 in 10.
-2. **Jynx**: the basement floors, about 1 in 10.
+1. **[Smoochum](db:pokemon/slot-238)**: first floor only, about 1 in 10.
+2. **[Jynx](db:pokemon/slot-124)**: the basement floors, about 1 in 10.
 
 Done when: both show as caught in the Pokédex.
 :::

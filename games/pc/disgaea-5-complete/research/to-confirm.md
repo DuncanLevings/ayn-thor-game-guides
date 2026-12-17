@@ -40,13 +40,23 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ### 060-unique-innocents-3-continue / 061-unique-innocents-4-continue (CD5E unique pool)
 - **Question**: Under CD5E, which unique Innocents remain in the boss-unlock pool, and does the count match the expected 45 (46 less Caregiver)?
-- **Tried**: same evidence as 058 (SpeedBump 3.3, GG unique list, wiki mechanics, CD5E author changelog). The changelog removes Caregiver "hopefully"; no source lists the live CD5E pool.
+- **Tried**: same evidence as 058 (SpeedBump 3.3, GG unique list, wiki mechanics, CD5E author changelog). The changelog removes Caregiver "hopefully"; no source lists the live CD5E pool. Decoded CD5E HABIT.dat (2026-12-17) marks record 207 (Caregiver) removed and keeps the other 45 unique records in the Item God block; the live pool is still unobserved.
 - **Blocked**: none. Record the carrier's actual unlock options under CD5E and any name missing from the 46.
 
 ### 165-records-10-count (item list 100%)
 - **Question**: Can the item list reach 100%, and is round 9's Carnage joke-weapon quest list complete?
 - **Tried**: records.md sources, the 2026-12-08 records follow-up (45 named Carnage quest rewards from three guides). No source reports a finished list or compares the rewards against the game's item data.
 - **Blocked**: none. Record the final percentage and every entry still empty.
+
+### data-01 (base-game data values; not a step flag)
+- **Question**: Do the base-game Evility, class, character and bill values in data/ match the unmodified game?
+- **Tried**: the Steam install is not on the research PC; values were resolved from the two mods' decoded tables, both changelogs and written sources (data.md). 337 Evility fields, 42 class/character fields and 1 bill approval fell back to the Overlord value.
+- **Blocked**: none. Point a run of `source-notes/tools/gen.cjs` at the base install's `Data/Database/database_0.dat` and diff. No step text depends on a provisional value.
+
+### data-02 (Professional Innocent; hb:11-innocents, 173-big-damage-prep)
+- **Question**: Does Professional raise critical-hit chance or critical damage?
+- **Tried**: HABIT.dat record 28 (both mods): its description only says the item causes critical hits; the handbook and 173 say damage. 173 also uses a 100% crit-rate curry, so the build depends on the answer. Text not changed.
+- **Blocked**: none. Read the Innocent's in-game description and compare a unit's critical stat before and after equipping it.
 
 ## Parked (2026-12-07)
 
@@ -211,7 +221,7 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Blocked**: none. Record actual selectable entries/ranks, current mastery and elapsed time; do not infer six-tier families from recruit names.
 
 ### 055-weapon-mastery-setup / collector / attackers
-- **Question**: Exact counter/meter behavior and time on active setup; CD5E SofteningAura acquisition tier?
+- **Question**: Exact counter/meter behavior and time on active setup? (CD5E Softening Aura tier settled 2026-12-17 by CD5E Skill.dat: Demon Chara World, 1 slot.)
 - **Tried**: RF counters/quests, D70 costs, Wiki quest/Innocent tables, R06 counter-rate report; new full-visible-main PC discussion[S79]; localCD5E authorchangelog. ForcedCounter tier2/2slots, SofteningAura1slot confirmed but no explicit tier. No matching mod timer.
 - **Blocked**: none. Pilot both allyHP and masterybar, use ordinary enemy attacks if safety/passives unavailable; record learnedtier, type, Instructorvalue, CheatShop and elapsedtime. GenericGenius transitions keep ten-category collection on one character.
 
@@ -221,7 +231,7 @@ The six CD5E characters are free and listed by name in the Special Content Shop 
 - **Blocked**: none. Test normalcompletedbattle without rerolls; record actual effects, costs, activepassives and missingofferings. Earlier “which replacement gives extraaction” is not a prerequisite of this ordinaryturnCD5Eplan.
 
 ### 057-carnage-line-3-scorching-flame / toto-bunny / castle / fortress
-- **Question**: CD5E Evade Danger acquisition tier and observed blast immunity?
+- **Question**: Observed CD5E blast immunity? (Acquisition tier settled 2026-12-17 by CD5E Skill.dat: Demon Chara World, 1 slot, 500 Mana.)
 - **Tried**: D70 p03 complete rosters/chain, MVG p04 and GG map sections, D70/RF detailedEvility entries, directlocalCD5Echangelog. EvadeDanger retained1slot but no tier; HeavyStance tier3/2slots/value10 confirmed. No controlled live-mod blast test.
 - **Blocked**: none. Record learnedtier, deployedprotection and observedimmunity; deferCastle until safe, retainrequiredclear. Timing75m budget excludes unmeasured acquisition.
 

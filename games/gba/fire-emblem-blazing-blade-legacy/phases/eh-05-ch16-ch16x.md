@@ -40,6 +40,8 @@ Done when: you press **Fight** with that team.
 3. Bring :spoiler[**Priscilla**] up behind the front line. Select :spoiler[Raven] (**A**) each turn and keep her outside his reach.
 4. On a player phase when she can reach a tile next to him, move her there → **Talk**. He joins and takes kills from now on.
 
+Data: :spoiler[[Raven's unit card](db:units/char-4)].
+
 Done when: :spoiler[Raven] is on your side.
 ::::
 
@@ -70,6 +72,8 @@ Done when: the Unlock, Hero Crest, Knight Crest and Silver Sword are in your ite
 1. Turns 5–6: keep :spoiler[Raven] near the cell door, on its west side.
 2. The cell door opens on **turn 7's enemy phase**, and :spoiler[Lucius] receives a tome.
 3. Turn 8: move :spoiler[Raven] next to him → **Talk**. He joins at the level he reached in Lyn's tale.
+
+Data: :spoiler[[Lucius's unit card](db:units/char-16)].
 
 Done when: :spoiler[Lucius] is on your side.
 :::
@@ -109,6 +113,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetti
 
 The soldiers give their reward after the battle. Keep it unsold.
 
+Data: [chapter card](db:chapters/chapter-20-e).
+
 Done when: Eliwood has seized, at least one soldier lived, and you've saved in file 1.
 ::::
 
@@ -128,6 +134,8 @@ When Chapter 16 ends, choose to go to the port.
 
 1. Turn 1: any unit visits the village just west of the start. :spoiler[**Canas**] (**Shaman**, dark magic) joins with a **Secret Book** (+2 Skill): keep it unused.
 2. Pirates barely resist magic: :spoiler[Canas] and :spoiler[Erk] take kills freely.
+
+Data: :spoiler[[Canas's unit card](db:units/char-22)].
 
 Done when: :spoiler[Canas] is on your side.
 :::
@@ -153,6 +161,8 @@ Done when: :spoiler[Canas] is on your side.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-21-e).
 
 Done when: every enemy except Fargus and :spoiler[Dart] is defeated and every village is visited.
 ::::

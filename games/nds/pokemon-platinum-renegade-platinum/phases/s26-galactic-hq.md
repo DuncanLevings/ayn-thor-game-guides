@@ -23,9 +23,9 @@ Done when: the Lake Acuity scene has ended.
 
 :::step{#s26-galactic-hq-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-087-dewgong,dex-130-gyarados,dex-202-wobbuffet,dex-364-sealeo" grants="Four new Pokédex entries" ifSkipped="Catch them on a later visit; Lake Acuity doesn't change." learn="hb:11-catching#the-pok-radar" affects="dx04-evolutions-2-catch"}
 ### Optional: catch the Lake Acuity Pokémon
-1. **Surf** on the lake: **Sealeo** (about 3 in 5) and **Dewgong** (about 1 in 3).
-2. **Super Rod**: **Gyarados** every time.
-3. **Wobbuffet**: use the **Poké Radar** in the lake's grass.
+1. **Surf** on the lake: **[Sealeo](db:pokemon/species-364)** (about 3 in 5) and **[Dewgong](db:pokemon/species-087)** (about 1 in 3).
+2. **Super Rod**: **[Gyarados](db:pokemon/species-130)** every time.
+3. **[Wobbuffet](db:pokemon/species-202)**: use the **Poké Radar** in the lake's grass.
 
 Done when: all four show as caught in the Pokédex.
 :::
@@ -74,12 +74,14 @@ Done when: your team covers those types and your main attackers are level 56 or 
 ### Defeat Cyrus
 **Prep:** heal with items and save before you enter his office on 4F.
 
+[Team card](db:teams/team-403) with every move and held item.
+
 :::threats
 - **Crobat**, level 57: very fast. **Brave Bird**, **U-turn** (hits, then switches out), **Cross Poison** and **Zen Headbutt**, with a Choice Band (huge Attack, locked into one move).
 - **Honchkrow**, level 57: **Brave Bird**, **Night Slash** and **Heat Wave**, with critical hits more likely; also **Thunder Wave**.
 - **Houndoom**, level 57: lowers your Attack as it comes in (Intimidate). **Nasty Plot** raises its Special Attack sharply, then **Dark Pulse**, **Flamethrower** and **Sludge Bomb**, with a Life Orb.
 - **Magnezone**, level 57: **Thunderbolt**, **Flash Cannon**, **Signal Beam** and **Mirror Coat** (sends back double the special damage it took). Your Steel types can't switch out.
-- **Weavile**, level 58, last: **Crunch**, **Icicle Crash**, **Aerial Ace** and **X-Scissor**, with an Expert Belt.
+- **Weavile**, level 58, last: **Crunch**, **Ice Shard** (goes first), **Aerial Ace** and **X-Scissor**, with an Expert Belt.
 :::
 
 :::plan
@@ -100,6 +102,8 @@ Done when: Cyrus is beaten.
 ::::step{#s26-galactic-hq-saturn kind=boss priority=required est=15m}
 ### Defeat Saturn and free the lake Pokémon
 **Prep:** take the warp panel Cyrus's office opens. It leads to the laboratory, where Uxie, Mesprit and Azelf are held. Pick up the **Full Restore** there and heal with items. Commander Saturn guards the machine.
+
+[Team card](db:teams/team-409) with every move and held item.
 
 :::threats
 - **Bronzong**, level 56: sets **Reflect** and **Light Screen** (they last longer with its Light Clay), then **Gyro Ball** and **Zen Headbutt**.

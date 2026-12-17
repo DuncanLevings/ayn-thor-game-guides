@@ -80,6 +80,8 @@ Done when: Endless Effort is cleared. Its One Time Bonus is a **Destiny Lens** (
 4. If the team wipes, load your pre-battle save and level on the Bears at a higher star.
 :::
 
+Cards: :spoiler[[Void Dark](db:characters/char-150)].
+
 Done when: Grudgeful Spirit is cleared and :spoiler[Void Dark] has joined at Lv 1,000. Its One Time Bonus is a **Chaos Orb** (Legendary). The **Elite Four** squad opens and the Cheat Shop pool rises by **100**.
 ::::
 

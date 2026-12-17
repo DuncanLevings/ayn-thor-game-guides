@@ -119,6 +119,8 @@ Sacred Trilogy's own deadlines beyond the base pack's (MIS-*, which carry over: 
 - **TM-31 Skill learnset tables.** Not located in the ROM in this pass. The author's sheets (T-S05) list class and personal skills; the in-game skill screen confirms them in play (Stage 4 reads each unit's join loadout from the chapter dumps). Same basis as Reforged's accepted skill decision (Reforged gate Q1).
 - **TM-32 Secret-weapon retries (TMIS-20).** The OP describes each as a first-clear floor reward with a condition; whether a failed condition can be met on a later visit is not settled. Zero-loss covers it: the route meets each condition on the first visit, and a failure is followed by a soft reset to the floor's start save (saving inside the Ruins is allowed, #846). Kept as a play check.
 
+- **TM-39 Data pass (2026-12-17).** Skill tables found: personal 0xB2F7DC, class 0xB2F6DC, class level-up lists 0xB2F2E4 (settles TM-31). Boss stat figures in TM-36/TM-37 used the old foe.js estimate and are superseded by data.md and audit.md. Forde has Even Rhythm and Kyle Odd Rhythm in the ROM (the author's sheet has them the other way round).
+
 ## Left for play confirmation
 
 Difficulty label on the new-game screen (TM-06); 33 MB ROM boot and the save/reset/resume test on the device (TDC-02, TDC-04); Riev's Ch 19 Ore (TM-23); the Ch 19 warrior's Smite and each enemy-carried scroll's skill (TM-20); whether held growth items affect fixed growths (TR-07); Sound Room track 52 (TM-25); TMIS-20 retries (TM-32); Ch 5 village destruction (TMIS-02, Stage 4 map read).

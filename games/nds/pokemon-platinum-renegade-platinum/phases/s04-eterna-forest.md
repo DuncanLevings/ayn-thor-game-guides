@@ -24,7 +24,7 @@ Done when: you're at the entrance of Eterna Forest.
 
 :::step{#s04-eterna-forest-honey at="Any time on the route" kind=collect priority=optional est=5m collects="dex-214-heracross,dex-412-burmy,dex-415-combee" learn="hb:11-catching#honey-trees"}
 ### Optional: the Route 205 honey tree
-Spread Honey on the honey tree on the southern part of Route 205. A battle starts at once (level 12): **Combee** (common), **Burmy**, **Pineco**, **Wurmple** and the rarer **Heracross**.
+Spread Honey on the honey tree on the southern part of Route 205. A battle starts at once (level 12): **[Combee](db:pokemon/species-415)** (common), **[Burmy](db:pokemon/species-412)**, **Pineco**, **Wurmple** and the rarer **[Heracross](db:pokemon/species-214)**.
 
 **Heracross** (Bug and Fighting) is a strong attacker for most of the game. Repeat until you have one, buying more Honey in Floaroma Meadow if you need it.
 
@@ -37,11 +37,13 @@ Done when: you have the ones you want.
 ### Beat Cheryl at the forest entrance
 **Prep:** heal at the house on Route 205 and save. **Cheryl** stands just inside the forest and asks for a battle to test you before she'll travel with you.
 
+[Team card](db:teams/team-1064) with every move and held item.
+
 :::threats
-- **Drifloon**, level 19: Ghost and Flying. **Ominous Wind**, **Air Cutter**, **Shock Wave** and **Swift**. It holds a **Sitrus Berry**, and once that's eaten its **Unburden** ability doubles its Speed. Normal and Fighting moves can't touch it.
+- **Drifloon**, level 19: Ghost and Flying. **Ominous Wind**, **Air Cutter**, **Shock Wave** and **Swift**. It holds no item, so its **Unburden** ability never triggers. Normal and Fighting moves can't touch it.
 - **Makuhita**, level 19: **Fake Out**, **Knock Off** (removes your held item), **Brick Break** and **Bullet Punch** (goes first). **Thick Fat** halves Fire and Ice damage.
 - **Wailmer**, level 19: **Water Pulse**, **Rock Tomb**, **Rollout** and **Mist**. Lots of HP.
-- **Chansey**, level 20, last: **Hyper Voice**, **Ice Beam**, **Thunderbolt** and **Soft-Boiled** (heals half its HP). Huge HP but very low Defense. It holds a **Sitrus Berry**.
+- **Chansey**, level 20, last: **Hyper Voice**, **Ice Beam**, **Thunderbolt** and **Soft-Boiled** (heals half its HP). Huge HP but very low Defense. No held item.
 :::
 
 :::plan
@@ -84,7 +86,7 @@ Now you've walked the forest with Cheryl, the woman and the kids who blocked the
 
 1. Walk the path that runs outside the forest's southern entrance.
 2. Pick up **TM82 Sleep Talk** and **SilverPowder** (it boosts Bug moves when held).
-3. The honey tree here only attracts **Beedrill** (level 15). Spread Honey on it to catch one.
+3. The honey tree here only attracts **[Beedrill](db:pokemon/species-015)** (level 15). Spread Honey on it to catch one.
 
 Done when: you have both items and a Beedrill.
 :::
@@ -106,10 +108,10 @@ Done when: you're in Eterna City.
 ### Optional: catch the new Pokémon of Route 205 and Eterna Forest
 Battles in the forest are single again now Cheryl has gone.
 
-1. **Route 205, south**: **Shellos**, **Mareep** and **Buizel** at any time. **Hoppip** in the morning and daytime (4:00 to 19:59). **Venonat** only at night (20:00 to 3:59).
-2. **Eterna Forest**: **Buneary** (common), **Nincada** and **Taillow** at any time. **Paras** in the morning and daytime. **Murkrow** and **Misdreavus** only at night. Use the **Poké Radar** for **Beautifly** and **Dustox**.
-3. **Route 205, north**: **Slowpoke**, **Marill**, **Croagunk**, **Volbeat** and **Illumise** at any time. Use the **Poké Radar** for **Yanma**.
-4. **Honey trees**: **Farfetch'd**, **Pidgey** and **Hoothoot** from the Route 205 north tree.
+1. **Route 205, south**: **[Shellos](db:pokemon/species-422)**, **[Mareep](db:pokemon/species-179)** and **[Buizel](db:pokemon/species-418)** at any time. **[Hoppip](db:pokemon/species-187)** in the morning and daytime (4:00 to 19:59). **[Venonat](db:pokemon/species-048)** only at night (20:00 to 3:59).
+2. **Eterna Forest**: **[Buneary](db:pokemon/species-427)** (common), **[Nincada](db:pokemon/species-290)** and **[Taillow](db:pokemon/species-276)** at any time. **[Paras](db:pokemon/species-046)** in the morning and daytime. **[Murkrow](db:pokemon/species-198)** and **[Misdreavus](db:pokemon/species-200)** only at night. Use the **Poké Radar** for **[Beautifly](db:pokemon/species-267)** and **[Dustox](db:pokemon/species-269)**.
+3. **Route 205, north**: **[Slowpoke](db:pokemon/species-079)**, **[Marill](db:pokemon/species-183)**, **[Croagunk](db:pokemon/species-453)**, **[Volbeat](db:pokemon/species-313)** and **[Illumise](db:pokemon/species-314)** at any time. Use the **Poké Radar** for **[Yanma](db:pokemon/species-193)**.
+4. **Honey trees**: **Farfetch'd**, **[Pidgey](db:pokemon/species-016)** and **[Hoothoot](db:pokemon/species-163)** from the Route 205 north tree.
 
 Worth considering for your team: **Murkrow** and **Misdreavus** (they evolve with a Dusk Stone), **Buneary** (becomes Lopunny when very fond of you), **Mareep** (becomes Flaaffy at 15, a strong Electric line) and **Croagunk** (Poison and Fighting).
 

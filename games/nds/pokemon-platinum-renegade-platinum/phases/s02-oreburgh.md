@@ -15,6 +15,8 @@ Roark brings six Pokémon and Stealth Rock: the gift Water and Grass starters do
 ### Battle Barry on Route 203
 **Prep:** heal at the Jubilife Pokémon Center and save (**X** → **Save**), then walk east onto **Route 203**. Barry stops you a few steps in. Your best Grass or Electric attacker should be level 10 or more.
 
+[Team card](db:teams/team-249) with every move and held item.
+
 :::threats
 - **Starly**, level 10: **Wing Attack** (Flying, hits Grass types hard), **Quick Attack** (always goes first) and **Growl**.
 - **Munchlax**, level 10: **Tackle**, **Rock Tomb** (lowers your Speed), **Amnesia** (sharply raises its Special Defense) and **Metronome** (a random move, so anything can happen).
@@ -76,7 +78,7 @@ Done when: you have the Oval Stone, Dusk Ball, Great Ball and Super Potion (and 
 :::step{#s02-oreburgh-steven at="After the town gifts" kind=collect priority=recommended est=3m achievement="champion-s-favorite" collects="dex-374-beldum"}
 ### Get Beldum from Steven
 1. Go into the house near the entrance to **Oreburgh Mine**, at the south of town. **Steven** is inside.
-2. After he introduces himself, say **Yes** when he offers his **Beldum**. You need a free party slot.
+2. After he introduces himself, say **Yes** when he offers his **[Beldum](db:pokemon/species-374)**. You need a free party slot.
 
 Beldum arrives at level 10 knowing **Iron Head**, **Zen Headbutt**, **Take Down** and **Iron Defense**. Its Steel moves hit every one of Roark's Pokémon twice as hard, and it takes little damage from Rock moves. Its weak spots are Ground and Fire moves, which two of Roark's Pokémon carry.
 
@@ -89,7 +91,7 @@ Done when: Beldum is in your party.
 
 1. Talk to the **interviewer** in the top-left corner of the Pokémon Center and agree to the quiz.
 2. Answer **Yes**, **No**, **No**. The fourth question asks where you're from: either answer is fine. Either answer is fine for the fifth one too.
-3. She battles you with **Treecko**, **Torchic** and **Mudkip**, all level 10 with their basic moves. Fire handles Treecko, Water handles Torchic, and Grass handles Mudkip.
+3. She battles you with **[Treecko](db:pokemon/species-252)**, **[Torchic](db:pokemon/species-255)** and **[Mudkip](db:pokemon/species-258)**, all level 10 with their basic moves. Fire handles Treecko, Water handles Torchic, and Grass handles Mudkip.
 4. Win, and she gives you all three. If your party fills up first, talk to her again for the rest. If you lose, reset and try again from your save.
 
 **Mudkip** is the star for the Gym: Water Gun hits all of Roark's team hard, and at level 16 it becomes **Marshtomp**, a Water and Ground type that Electric moves can't touch.
@@ -99,8 +101,8 @@ Done when: Treecko, Torchic and Mudkip are yours.
 
 :::step{#s02-oreburgh-spheal-trade at="Once you have a Ponyta" kind=collect priority=optional est=6m achievement="horse-for-a-seal" collects="dex-077-ponyta,dex-363-spheal"}
 ### Optional: trade a Ponyta for Gaia the Spheal
-1. Leave Oreburgh north onto **Route 207** and catch a **Ponyta** in the grass (1 encounter in 5). You can only explore the lower part of the route for now.
-2. Go into the house north of the **Poké Mart**. The person on the ground floor offers a **Spheal** for a Ponyta.
+1. Leave Oreburgh north onto **Route 207** and catch a **[Ponyta](db:pokemon/species-077)** in the grass (1 encounter in 5). You can only explore the lower part of the route for now.
+2. Go into the house north of the **Poké Mart**. The person on the ground floor offers a **[Spheal](db:pokemon/species-363)** for a Ponyta.
 3. Say **Yes** and pick the Ponyta. You get **Gaia**, a Spheal holding **Never-Melt Ice** (it boosts Ice moves), with a Quiet nature and high Attack and Special Attack.
 
 Spheal is an Ice and Water type with **Water Gun**, so it's another good attacker against Roark. It evolves at level 24.
@@ -112,11 +114,11 @@ Done when: Gaia is in your party or PC.
 ### Optional: catch the new Pokémon around Oreburgh
 Times of day don't matter here.
 
-1. **Route 203:** **Spearow**, **Seedot**, **Lotad**, **Cubone** and **Abra**. Abra teleports away on its first turn, so throw a ball straight away. Fish with the **Old Rod** in the pond for **Corphish**.
-2. **Oreburgh Gate:** **Zubat**, **Geodude**, **Diglett** and the rarer **Riolu** (1 encounter in 10).
-3. **Oreburgh Mine** (next step): **Whismur**, **Aron**, **Onix** and **Trapinch**, plus Geodude and Zubat.
-4. **Route 207** (lower part): **Machop**, **Rhyhorn**, **Phanpy**, **Ponyta** and the rarer **Larvitar**.
-5. **Poké Radar** ([how it works](hb:11-catching#the-pok-radar)): **Pineco** on Route 203 and **Stantler** on Route 207.
+1. **Route 203:** **[Spearow](db:pokemon/species-021)**, **[Seedot](db:pokemon/species-273)**, **[Lotad](db:pokemon/species-270)**, **[Cubone](db:pokemon/species-104)** and **[Abra](db:pokemon/species-063)**. Abra teleports away on its first turn, so throw a ball straight away. Fish with the **Old Rod** in the pond for **[Corphish](db:pokemon/species-341)**.
+2. **Oreburgh Gate:** **[Zubat](db:pokemon/species-041)**, **[Geodude](db:pokemon/species-074)**, **[Diglett](db:pokemon/species-050)** and the rarer **[Riolu](db:pokemon/species-447)** (1 encounter in 10).
+3. **Oreburgh Mine** (next step): **[Whismur](db:pokemon/species-293)**, **[Aron](db:pokemon/species-304)**, **[Onix](db:pokemon/species-095)** and **[Trapinch](db:pokemon/species-328)**, plus Geodude and Zubat.
+4. **Route 207** (lower part): **[Machop](db:pokemon/species-066)**, **[Rhyhorn](db:pokemon/species-111)**, **[Phanpy](db:pokemon/species-231)**, **Ponyta** and the rarer **[Larvitar](db:pokemon/species-246)**.
+5. **Poké Radar** ([how it works](hb:11-catching#the-pok-radar)): **[Pineco](db:pokemon/species-204)** on Route 203 and **[Stantler](db:pokemon/species-234)** on Route 207.
 
 Worth considering for Roark: **Riolu** (Force Palm at 12), **Machop** (Karate Chop, then Brick Break at 14) and **Aron**, whose Steel moves hit Rock types hard.
 
@@ -139,7 +141,7 @@ Done when: Roark has left for his Gym and the stone is in your Bag.
 
 :::step{#s02-oreburgh-monferno at="Once Chimchar reaches level 14" kind=collect priority=optional est=3m collects="dex-391-monferno" learn="hb:12-evolution#level-evolutions"}
 ### Evolve Chimchar into Monferno
-At level 14 Chimchar evolves into **Monferno**, a Fire and Fighting type, and learns **Mach Punch**: a Fighting move that always goes first and hits Rock types twice as hard. If Monferno's ability is **Iron Fist** (check its Summary), punching moves get stronger still.
+At level 14 Chimchar evolves into **[Monferno](db:pokemon/species-391)**, a Fire and Fighting type, and learns **Mach Punch**: a Fighting move that always goes first and hits Rock types twice as hard. If Monferno's ability is **Iron Fist** (check its Summary), punching moves get stronger still.
 
 1. Let the evolution finish (don't press B).
 2. Teach **Mach Punch** when asked. Forget **Leer** if it already knows four moves.
@@ -165,6 +167,8 @@ Done when: your Water lead and your finisher are both level 15 or 16.
 ::::step{#s02-oreburgh-roark at="After the team check" kind=boss priority=required est=10m achievement="coal-it-a-day,the-strongest-ore" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Roark for the Coal Badge
 **Prep:** heal, then save in front of the Gym. Two trainers inside have level 13 fossil and Rock Pokémon. For **The Strongest Ore**, use no items from the Bag during Roark's battle and go in with everyone at level 15 or below, so the fight's experience can't push anyone past 16.
+
+[Team card](db:teams/team-246) with every move and held item.
 
 :::threats
 - **Nosepass** (lead): **Sturdy** means it always survives one hit from full HP. It sets **Stealth Rock** (damages each Pokémon you send in afterwards), **Sandstorm** (damages everything that isn't Rock, Ground or Steel each turn) and **Thunder Wave** (paralysis). It also has **Shock Wave**.

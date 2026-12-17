@@ -29,6 +29,8 @@ Done when: two Pokémon have Flying, Psychic or Fairy moves and your main attack
 ### Defeat Maylene for the Cobble Badge
 **Prep:** push the punching bags to knock over the stacks of tyres and open the way. Four Black Belts have Fighting Pokémon at levels 33 to 36. Heal and save before Maylene. For **Black Belt**, use no items from the Bag during her battle.
 
+[Team card](db:teams/team-317) with every move and held item.
+
 :::threats
 - **Medicham**, level 38: **Fake Out** (first turn only), **High Jump Kick**, **Zen Headbutt** and **Ice Punch**. Its Pure Power doubles its Attack: it hits very hard.
 - **Machamp**, level 38: its Toxic Orb poisons it on purpose, which its Guts ability turns into more Attack. **Close Combat**, **Payback**, **Thunder Punch** and **Protect**.

@@ -27,7 +27,7 @@ Done when: you reach the room past the third pillar.
 ### Catch Giratina if it escaped
 Only if Giratina fainted or fled in the Distortion World.
 
-1. In the last room, **Giratina** (Altered Forme, level 47) waits. **Save** in front of it.
+1. In the last room, **[Giratina](db:pokemon/slot-487)** (Altered Forme, level 47) waits. **Save** in front of it.
 2. Catch it as before ([the first attempt](step:s29-distortion-world-giratina)): Quick Ball first, wear it down, put it to sleep, then Dusk Balls (this is a cave) or Ultra Balls.
 3. If it faints or you run, **soft reset** and try again.
 

@@ -53,6 +53,8 @@ Done when: :spoiler[Kishuna] is defeated on turn 12 or earlier.
 
 ::::step{#hh-12-ch19x-clear-imprisoner-of-magic at="Turn 1 to the seize" kind=boss priority=required est=60m achievement="aion-of-aeons" risk="Before the seal is up, the boss's Bolting plus two mages can kill a unit on a mountain. Stay more than 10 tiles from his gate until turn 4" learn="hb:05-weapons#magic,hb:05-weapons#the-weapon-triangle,hb:05-weapons#effective-weapons"}
 ### Chapter 19x: kill :spoiler[Aion] under the seal, clear the guards, take the gate
+Map data: [enemies, boss and loot](db:chapters/ch-0x18).
+
 :::variant{when="!mod:fe7-plus"}
 If **:spoiler[Aion] of Aeons** unlocked in an earlier run, the achievement is done; the map still has to be cleared for the next chapter.
 :::

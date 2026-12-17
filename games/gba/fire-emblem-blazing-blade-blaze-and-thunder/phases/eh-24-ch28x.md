@@ -31,6 +31,10 @@ Win by seizing the throne the boss sits on. You lose if a lord dies. **Eliwood**
 4. Give the **Delphi Shield** to the flier who'll carry the thief.
 5. Turn 1: :spoiler[**Jaffar**] joins your army automatically.
 
+Enemy data: [chapter card](db:chapters/chapter-38-eh).
+
+Unit card: :spoiler[[Jaffar](db:units/unit-36)].
+
 Done when: :spoiler[Jaffar] is in your army.
 :::
 

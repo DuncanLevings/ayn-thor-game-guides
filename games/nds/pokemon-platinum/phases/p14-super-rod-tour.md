@@ -14,17 +14,17 @@ A fishing loop across Sinnoh and the Fight Area region.
 ### Fish up the Super Rod species
 Register the **Super Rod** to a button and keep Ultra Balls handy. Each stop below takes one or two species.
 
-1. **Gyarados**: any lake (Verity, Valor, Acuity) or Eterna City, about half the bites; every bite in Victory Road's water. Or evolve a Magikarp at 20.
-2. **Dratini** and **Dragonair**: the water in **Mt. Coronet**'s upper cave (where the orbs were). Dratini is about 2 bites in 5, Dragonair about 1 in 20 (or evolve Dratini at 30).
-3. **Corphish** and **Crawdaunt**: **Celestic Town**. Corphish about 2 bites in 5, Crawdaunt about 1 in 7.
-4. **Wailmer** and **Wailord**: **Route 223** or **Route 230**. Wailmer about 2 bites in 5, Wailord about 1 in 20 (or evolve Wailmer at 40).
-5. **Seadra** and **Relicanth**: **Route 226**. Seadra nearly half the bites, Relicanth about 1 in 7.
-6. **Carvanha**: the **Great Marsh**, nearly half the bites (with Safari Balls).
-7. **Staryu**: Canalave City or Sunyshore City, about 1 bite in 7.
-8. **Shellder**: the Fuego Ironworks, the Valley Windworks or Route 205 south, about 1 in 7.
-9. **Qwilfish**: Iron Island, about 1 in 7.
-10. **Chinchou**: Route 220, about 1 in 7.
-11. **Luvdisc**: Route 224 or the Pokémon League, about 1 in 7.
+1. **[Gyarados](db:pokemon/slot-130)**: any lake (Verity, Valor, Acuity) or Eterna City, about half the bites; every bite in Victory Road's water. Or evolve a Magikarp at 20.
+2. **[Dratini](db:pokemon/slot-147)** and **[Dragonair](db:pokemon/slot-148)**: the water in **Mt. Coronet**'s upper cave (where the orbs were). Dratini is about 2 bites in 5, Dragonair about 1 in 20 (or evolve Dratini at 30).
+3. **[Corphish](db:pokemon/slot-341)** and **[Crawdaunt](db:pokemon/slot-342)**: **Celestic Town**. Corphish about 2 bites in 5, Crawdaunt about 1 in 7.
+4. **[Wailmer](db:pokemon/slot-320)** and **[Wailord](db:pokemon/slot-321)**: **Route 223** or **Route 230**. Wailmer about 2 bites in 5, Wailord about 1 in 20 (or evolve Wailmer at 40).
+5. **[Seadra](db:pokemon/slot-117)** and **[Relicanth](db:pokemon/slot-369)**: **Route 226**. Seadra nearly half the bites, Relicanth about 1 in 7.
+6. **[Carvanha](db:pokemon/slot-318)**: the **Great Marsh**, nearly half the bites (with Safari Balls).
+7. **[Staryu](db:pokemon/slot-120)**: Canalave City or Sunyshore City, about 1 bite in 7.
+8. **[Shellder](db:pokemon/slot-090)**: the Fuego Ironworks, the Valley Windworks or Route 205 south, about 1 in 7.
+9. **[Qwilfish](db:pokemon/slot-211)**: Iron Island, about 1 in 7.
+10. **[Chinchou](db:pokemon/slot-170)**: Route 220, about 1 in 7.
+11. **[Luvdisc](db:pokemon/slot-370)**: Route 224 or the Pokémon League, about 1 in 7.
 
 Worth keeping an eye on: **Dratini** becomes **Dragonite** at 55, one of the strongest Pokémon in the game.
 

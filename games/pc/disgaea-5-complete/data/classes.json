@@ -1,0 +1,811 @@
+{
+ "id": "classes",
+ "entries": [
+  {
+   "id": "class-1010",
+   "name": "Warrior",
+   "kind": "Humanoid",
+   "unique": "[Wild Cry](db:evilities/evility-1010)",
+   "stats": "HP 29 · SP 6 · ATK 15 · DEF 15 · INT 6 · RES 9 · HIT 13 · SPD 8",
+   "aptitudes": "HP 115% · SP 70% · ATK 115% · DEF 115% · INT 70% · RES 90% · HIT 100% · SPD 80%",
+   "weapons": "Fist 10 · Sword 15 · Spear 15 · Bow 10 · Gun 3 · Axe 15 · Staff 2 · Armour 11",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 0% · Wind 0% · Ice -50% · Star 0%",
+   "stats6": "HP 39 · SP 11 · ATK 25 · DEF 25 · INT 11 · RES 14 · HIT 18 · SPD 13",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Muscle Mastery](db:evilities/evility-1011) (rank 2), [Power Axe](db:evilities/evility-1012) (rank 3), [Fighting Instinct](db:evilities/evility-1013) (rank 4), [Shaking Excitement](db:evilities/evility-1014) (rank 5), [Super Guts](db:evilities/evility-1015) (rank 6)"
+  },
+  {
+   "id": "class-1020",
+   "name": "Valkyrie",
+   "kind": "Humanoid",
+   "unique": "[Assault Attack](db:evilities/evility-1020)",
+   "stats": "HP 28 · SP 6 · ATK 15 · DEF 14 · INT 6 · RES 8 · HIT 14 · SPD 10",
+   "aptitudes": "HP 110% · SP 70% · ATK 115% · DEF 110% · INT 70% · RES 85% · HIT 110% · SPD 85%",
+   "weapons": "Fist 10 · Sword 15 · Spear 15 · Bow 15 · Gun 3 · Axe 10 · Staff 2 · Armour 11",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 0% · Wind -50% · Ice 0% · Star 0%",
+   "stats6": "HP 38 · SP 11 · ATK 25 · DEF 24 · INT 11 · RES 13 · HIT 19 · SPD 15",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Defense Mastery](db:evilities/evility-1021) (rank 2), [Effort](db:evilities/evility-1022) (rank 3), [Pierce](db:evilities/evility-1023) (rank 4), [Start Dash](db:evilities/evility-1024) (rank 5), [Hit and Away](db:evilities/evility-1025) (rank 6)"
+  },
+  {
+   "id": "class-1030",
+   "name": "Magician",
+   "kind": "Humanoid",
+   "unique": "[Magic Bundle](db:evilities/evility-1030)",
+   "stats": "HP 19 · SP 14 · ATK 7 · DEF 8 · INT 15 · RES 12 · HIT 12 · SPD 14",
+   "aptitudes": "HP 75% · SP 110% · ATK 70% · DEF 80% · INT 120% · RES 110% · HIT 100% · SPD 110%",
+   "weapons": "Fist 5 · Sword 10 · Spear 10 · Bow 5 · Gun 3 · Axe 5 · Staff 16 · Armour 8",
+   "movement": "Move 4 · Jump 15 · Counter 0 · Throw 3",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
+   "stats6": "HP 29 · SP 24 · ATK 12 · DEF 13 · INT 25 · RES 17 · HIT 17 · SPD 24",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Casting Mastery](db:evilities/evility-1031) (rank 2), [Magic Training](db:evilities/evility-1032) (rank 3), [Enlarge](db:evilities/evility-1033) (rank 4), [Lights of Life](db:evilities/evility-1034) (rank 5), [Over Limit](db:evilities/evility-1035) (rank 6)"
+  },
+  {
+   "id": "class-1040",
+   "name": "Witch",
+   "kind": "Humanoid",
+   "unique": "[Magic Moderation](db:evilities/evility-1040)",
+   "stats": "HP 18 · SP 14 · ATK 7 · DEF 9 · INT 15 · RES 12 · HIT 14 · SPD 12",
+   "aptitudes": "HP 70% · SP 110% · ATK 70% · DEF 85% · INT 120% · RES 110% · HIT 110% · SPD 100%",
+   "weapons": "Fist 5 · Sword 5 · Spear 5 · Bow 10 · Gun 10 · Axe 3 · Staff 16 · Armour 8",
+   "movement": "Move 4 · Jump 15 · Counter 0 · Throw 3",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
+   "stats6": "HP 28 · SP 24 · ATK 12 · DEF 14 · INT 25 · RES 17 · HIT 24 · SPD 17",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Mind Mastery](db:evilities/evility-1041) (rank 2), [Expand](db:evilities/evility-1042) (rank 3), [Damage Convert](db:evilities/evility-1043) (rank 4), [Magic Collection](db:evilities/evility-1044) (rank 5), [Overflowing Magic](db:evilities/evility-1045) (rank 6)"
+  },
+  {
+   "id": "class-1050",
+   "name": "Martial Artist",
+   "kind": "Humanoid",
+   "unique": "[Fury](db:evilities/evility-1050)",
+   "stats": "HP 32 · SP 5 · ATK 15 · DEF 12 · INT 6 · RES 10 · HIT 13 · SPD 15",
+   "aptitudes": "HP 120% · SP 70% · ATK 115% · DEF 100% · INT 60% · RES 85% · HIT 85% · SPD 110%",
+   "weapons": "Fist 16 · Sword 10 · Spear 14 · Bow 10 · Gun 6 · Axe 6 · Staff 2 · Armour 9",
+   "movement": "Move 5 · Jump 25 · Counter 4 · Throw 5",
+   "resist": "All 0%",
+   "stats6": "HP 42 · SP 10 · ATK 25 · DEF 17 · INT 11 · RES 15 · HIT 18 · SPD 25",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Grappler](db:evilities/evility-1051) (rank 2), [Retribution](db:evilities/evility-1052) (rank 3), [Blasting Fist](db:evilities/evility-1053) (rank 4), [Counter Chance](db:evilities/evility-1054) (rank 5), [Forced Counter](db:evilities/evility-1055) (rank 6)"
+  },
+  {
+   "id": "class-1060",
+   "name": "Fight Mistress",
+   "kind": "Humanoid",
+   "unique": "[Rapid Movement](db:evilities/evility-1060)",
+   "stats": "HP 30 · SP 7 · ATK 13 · DEF 10 · INT 6 · RES 12 · HIT 13 · SPD 17",
+   "aptitudes": "HP 115% · SP 75% · ATK 110% · DEF 95% · INT 60% · RES 90% · HIT 85% · SPD 115%",
+   "weapons": "Fist 16 · Sword 14 · Spear 10 · Bow 10 · Gun 6 · Axe 6 · Staff 2 · Armour 9",
+   "movement": "Move 5 · Jump 25 · Counter 4 · Throw 5",
+   "resist": "All 0%",
+   "stats6": "HP 40 · SP 12 · ATK 23 · DEF 15 · INT 11 · RES 17 · HIT 18 · SPD 27",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Chi Charging](db:evilities/evility-1061) (rank 2), [Impromptu](db:evilities/evility-1062) (rank 3), [No-miss Counter](db:evilities/evility-1063) (rank 4), [Smash Hit](db:evilities/evility-1064) (rank 5), [Counter Dodge](db:evilities/evility-1065) (rank 6)"
+  },
+  {
+   "id": "class-1070",
+   "name": "Clergy",
+   "kind": "Humanoid",
+   "unique": "[Medical Heal](db:evilities/evility-1070)",
+   "stats": "HP 21 · SP 15 · ATK 10 · DEF 12 · INT 13 · RES 14 · HIT 10 · SPD 10",
+   "aptitudes": "HP 85% · SP 115% · ATK 80% · DEF 95% · INT 100% · RES 115% · HIT 95% · SPD 95%",
+   "weapons": "Fist 5 · Sword 5 · Spear 14 · Bow 10 · Gun 5 · Axe 10 · Staff 15 · Armour 9",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire 0% · Wind 25% · Ice 50% · Star 0%",
+   "stats6": "HP 31 · SP 25 · ATK 15 · DEF 17 · INT 18 · RES 24 · HIT 15 · SPD 15",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Healing Hands](db:evilities/evility-1071) (rank 2), [Staff Rebellion](db:evilities/evility-1072) (rank 3), [Light Salvation](db:evilities/evility-1073) (rank 4), [Staff of Healing](db:evilities/evility-1074) (rank 5), [Light Protection](db:evilities/evility-1075) (rank 6)"
+  },
+  {
+   "id": "class-1080",
+   "name": "Cleric",
+   "kind": "Humanoid",
+   "unique": "[Expert Hands](db:evilities/evility-1080)",
+   "stats": "HP 22 · SP 14 · ATK 12 · DEF 10 · INT 12 · RES 14 · HIT 13 · SPD 8",
+   "aptitudes": "HP 90% · SP 115% · ATK 90% · DEF 90% · INT 90% · RES 115% · HIT 110% · SPD 80%",
+   "weapons": "Fist 5 · Sword 10 · Spear 10 · Bow 15 · Gun 5 · Axe 5 · Staff 15 · Armour 9",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire 50% · Wind 0% · Ice 25% · Star 0%",
+   "stats6": "HP 32 · SP 24 · ATK 17 · DEF 15 · INT 17 · RES 24 · HIT 18 · SPD 13",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Resist Mastery](db:evilities/evility-1081) (rank 2), [Res Arrows](db:evilities/evility-1082) (rank 3), [Heart of Affection](db:evilities/evility-1083) (rank 4), [Vital Arrow](db:evilities/evility-1084) (rank 5), [Advanced Healing](db:evilities/evility-1085) (rank 6)"
+  },
+  {
+   "id": "class-1090",
+   "name": "Thief",
+   "firstSeen": "008-growth-1",
+   "kind": "Humanoid",
+   "unique": "[Thief Skills](db:evilities/evility-1090)",
+   "stats": "HP 15 · SP 14 · ATK 10 · DEF 8 · INT 12 · RES 10 · HIT 12 · SPD 18",
+   "aptitudes": "HP 80% · SP 100% · ATK 90% · DEF 80% · INT 100% · RES 90% · HIT 100% · SPD 120%",
+   "weapons": "Fist 9 · Sword 9 · Spear 8 · Bow 14 · Gun 14 · Axe 3 · Staff 6 · Armour 8",
+   "movement": "Move 6 · Jump 25 · Counter 1 · Throw 4",
+   "resist": "Fire 50% · Wind 25% · Ice -50% · Star 0%",
+   "stats6": "HP 25 · SP 19 · ATK 15 · DEF 13 · INT 17 · RES 15 · HIT 17 · SPD 28",
+   "obtained": "[Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight](step:008-growth-1-classes)",
+   "evilities": "[Dodge Mastery](db:evilities/evility-1091) (rank 2), [Bomb Trainer](db:evilities/evility-1092) (rank 3), [Evade Danger](db:evilities/evility-1093) (rank 4), [Lucky Finger](db:evilities/evility-1094) (rank 5), [Treasure Hunt](db:evilities/evility-1095) (rank 6)"
+  },
+  {
+   "id": "class-1100",
+   "name": "Maid",
+   "kind": "Humanoid",
+   "unique": "[Efficient Work](db:evilities/evility-1100)",
+   "stats": "HP 24 · SP 8 · ATK 13 · DEF 13 · INT 13 · RES 14 · HIT 14 · SPD 13",
+   "aptitudes": "HP 100% · SP 90% · ATK 100% · DEF 100% · INT 100% · RES 105% · HIT 105% · SPD 100%",
+   "weapons": "Fist 8 · Sword 10 · Spear 12 · Bow 12 · Gun 13 · Axe 8 · Staff 12 · Armour 11",
+   "movement": "Move 5 · Jump 15 · Counter 0 · Throw 4",
+   "resist": "Fire 10% · Wind 10% · Ice 10% · Star 10%",
+   "stats6": "HP 34 · SP 13 · ATK 18 · DEF 18 · INT 18 · RES 24 · HIT 24 · SPD 18",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[Know How to Use It](db:evilities/evility-1101) (rank 2), [Cannon for an Arm](db:evilities/evility-1102) (rank 3), [Relaxing Tea](db:evilities/evility-1103) (rank 4), [Winning Lottery](db:evilities/evility-1104) (rank 5), [Licensed Caregiver](db:evilities/evility-1105) (rank 6)"
+  },
+  {
+   "id": "class-1110",
+   "name": "Archer",
+   "firstSeen": "008-growth-1",
+   "kind": "Humanoid",
+   "unique": "[Support Attack](db:evilities/evility-1110)",
+   "stats": "HP 25 · SP 12 · ATK 14 · DEF 12 · INT 8 · RES 15 · HIT 16 · SPD 10",
+   "aptitudes": "HP 100% · SP 100% · ATK 100% · DEF 90% · INT 80% · RES 110% · HIT 120% · SPD 80%",
+   "weapons": "Fist 6 · Sword 8 · Spear 12 · Bow 20 · Gun 12 · Axe 3 · Staff 8 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire 25% · Wind 25% · Ice 0% · Star 0%",
+   "stats6": "HP 35 · SP 17 · ATK 24 · DEF 17 · INT 13 · RES 25 · HIT 26 · SPD 15",
+   "obtained": "[Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight](step:008-growth-1-classes)",
+   "evilities": "[Hit Mastery](db:evilities/evility-1111) (rank 2), [Bow Range](db:evilities/evility-1112) (rank 3), [Arrow in the Knee](db:evilities/evility-1113) (rank 4), [Fly Swatter](db:evilities/evility-1114) (rank 5), [Support Fire](db:evilities/evility-1115) (rank 6)"
+  },
+  {
+   "id": "class-1120",
+   "name": "Gunner",
+   "firstSeen": "008-growth-1",
+   "kind": "Humanoid",
+   "unique": "[Assist](db:evilities/evility-1120)",
+   "stats": "HP 22 · SP 14 · ATK 10 · DEF 10 · INT 8 · RES 14 · HIT 16 · SPD 14",
+   "aptitudes": "HP 90% · SP 110% · ATK 85% · DEF 85% · INT 80% · RES 100% · HIT 120% · SPD 110%",
+   "weapons": "Fist 15 · Sword 4 · Spear 4 · Bow 10 · Gun 20 · Axe 4 · Staff 8 · Armour 10",
+   "movement": "Move 4 · Jump 25 · Counter 1 · Throw 4",
+   "resist": "Fire 0% · Wind 50% · Ice 0% · Star 0%",
+   "stats6": "HP 32 · SP 19 · ATK 15 · DEF 15 · INT 13 · RES 24 · HIT 26 · SPD 24",
+   "obtained": "[Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight](step:008-growth-1-classes)",
+   "evilities": "[Hawk Eye](db:evilities/evility-1121) (rank 2), [Sniping](db:evilities/evility-1122) (rank 3), [Second Attack](db:evilities/evility-1123) (rank 4), [Flying Bullets](db:evilities/evility-1124) (rank 5), [Marking](db:evilities/evility-1125) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Hawk Eye](db:evilities/evility-1121)"
+    }
+   }
+  },
+  {
+   "id": "class-1130",
+   "name": "Ninja",
+   "firstSeen": "015-growth-2",
+   "kind": "Humanoid",
+   "unique": "[Mirage](db:evilities/evility-1130)",
+   "stats": "HP 24 · SP 14 · ATK 12 · DEF 8 · INT 15 · RES 8 · HIT 14 · SPD 18",
+   "aptitudes": "HP 80% · SP 120% · ATK 100% · DEF 80% · INT 110% · RES 80% · HIT 100% · SPD 125%",
+   "weapons": "Fist 14 · Sword 14 · Spear 9 · Bow 9 · Gun 6 · Axe 14 · Staff 14 · Armour 8",
+   "movement": "Move 6 · Jump 30 · Counter 3 · Throw 4",
+   "resist": "Fire 0% · Wind 25% · Ice 0% · Star 0%",
+   "stats6": "HP 34 · SP 19 · ATK 22 · DEF 13 · INT 25 · RES 13 · HIT 24 · SPD 28",
+   "obtained": "[Unlock the second class chain](step:015-growth-2-classes)",
+   "evilities": "[Sharp Eye](db:evilities/evility-1131) (rank 2), [Sasuke](db:evilities/evility-1132) (rank 3), [Feint](db:evilities/evility-1133) (rank 4), [Assassination](db:evilities/evility-1134) (rank 5), [Secret Recon](db:evilities/evility-1135) (rank 6)"
+  },
+  {
+   "id": "class-1140",
+   "name": "Lady Samurai",
+   "firstSeen": "015-growth-2",
+   "kind": "Humanoid",
+   "unique": "[Bushido](db:evilities/evility-1140)",
+   "stats": "HP 28 · SP 10 · ATK 17 · DEF 14 · INT 8 · RES 10 · HIT 16 · SPD 10",
+   "aptitudes": "HP 115% · SP 100% · ATK 125% · DEF 110% · INT 70% · RES 100% · HIT 110% · SPD 70%",
+   "weapons": "Fist 8 · Sword 20 · Spear 14 · Bow 14 · Gun 6 · Axe 10 · Staff 3 · Armour 12",
+   "movement": "Move 5 · Jump 20 · Counter 3 · Throw 5",
+   "resist": "Fire 25% · Wind -25% · Ice 0% · Star 0%",
+   "stats6": "HP 38 · SP 15 · ATK 27 · DEF 24 · INT 13 · RES 15 · HIT 26 · SPD 15",
+   "obtained": "[Unlock the second class chain](step:015-growth-2-classes)",
+   "evilities": "[Mind's Eye](db:evilities/evility-1141) (rank 2), [Head-to-Head](db:evilities/evility-1142) (rank 3), [Euthanasia](db:evilities/evility-1143) (rank 4), [Duelist](db:evilities/evility-1144) (rank 5), [To the Death](db:evilities/evility-1145) (rank 6)"
+  },
+  {
+   "id": "class-1150",
+   "name": "Armor Knight",
+   "firstSeen": "008-growth-1",
+   "kind": "Humanoid",
+   "unique": "[Hero's Shield](db:evilities/evility-1150)",
+   "stats": "HP 33 · SP 6 · ATK 15 · DEF 18 · INT 6 · RES 14 · HIT 12 · SPD 6",
+   "aptitudes": "HP 120% · SP 60% · ATK 100% · DEF 130% · INT 70% · RES 120% · HIT 100% · SPD 60%",
+   "weapons": "Fist 6 · Sword 14 · Spear 20 · Bow 2 · Gun 2 · Axe 16 · Staff 2 · Armour 18",
+   "movement": "Move 4 · Jump 15 · Counter 1 · Throw 5",
+   "resist": "Fire -10% · Wind -10% · Ice -10% · Star 0%",
+   "stats6": "HP 43 · SP 11 · ATK 25 · DEF 28 · INT 11 · RES 24 · HIT 17 · SPD 11",
+   "obtained": "[Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight](step:008-growth-1-classes)",
+   "evilities": "[Synch Guard](db:evilities/evility-1151) (rank 2), [Advance Guard](db:evilities/evility-1152) (rank 3), [Hold the Line](db:evilities/evility-1153) (rank 4), [Swift Stance](db:evilities/evility-1154) (rank 5), [Defensive Stance](db:evilities/evility-1155) (rank 6)"
+  },
+  {
+   "id": "class-1160",
+   "name": "Magic Knight",
+   "firstSeen": "008-growth-1",
+   "kind": "Humanoid",
+   "unique": "[Elemental Force](db:evilities/evility-1160)",
+   "stats": "HP 26 · SP 14 · ATK 14 · DEF 12 · INT 14 · RES 12 · HIT 10 · SPD 6",
+   "aptitudes": "HP 100% · SP 110% · ATK 110% · DEF 90% · INT 110% · RES 90% · HIT 90% · SPD 70%",
+   "weapons": "Fist 2 · Sword 17 · Spear 10 · Bow 10 · Gun 2 · Axe 10 · Staff 16 · Armour 10",
+   "movement": "Move 4 · Jump 15 · Counter 1 · Throw 4",
+   "resist": "Fire 20% · Wind 20% · Ice 20% · Star 5%",
+   "stats6": "HP 36 · SP 24 · ATK 24 · DEF 17 · INT 24 · RES 17 · HIT 15 · SPD 11",
+   "obtained": "[Unlock Thief, Archer, Gunner, Armor Knight and Magic Knight](step:008-growth-1-classes)",
+   "evilities": "[Elemental Rise](db:evilities/evility-1161) (rank 2), [Mana Blade](db:evilities/evility-1162) (rank 3), [Oracle Sword](db:evilities/evility-1163) (rank 4), [Spirit Protection](db:evilities/evility-1164) (rank 5), [Spirit Gun](db:evilities/evility-1165) (rank 6)"
+  },
+  {
+   "id": "class-1170",
+   "name": "Celestial Host",
+   "firstSeen": "020-episode-12",
+   "kind": "Humanoid",
+   "unique": "[Angel Song](db:evilities/evility-1170)",
+   "stats": "HP 25 · SP 10 · ATK 15 · DEF 14 · INT 12 · RES 15 · HIT 14 · SPD 8",
+   "aptitudes": "HP 100% · SP 90% · ATK 100% · DEF 100% · INT 90% · RES 120% · HIT 100% · SPD 80%",
+   "weapons": "Fist 6 · Sword 14 · Spear 14 · Bow 14 · Gun 6 · Axe 14 · Staff 14 · Armour 13",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 25%",
+   "stats6": "HP 35 · SP 15 · ATK 25 · DEF 24 · INT 17 · RES 25 · HIT 24 · SPD 13",
+   "obtained": "[Unlock Celestial Host](step:020-episode-12-celestial-host)",
+   "evilities": "[Blessing of Love](db:evilities/evility-1171) (rank 2), [Angel Majesty](db:evilities/evility-1172) (rank 3), [Guardian Angel](db:evilities/evility-1173) (rank 4), [All Range +](db:evilities/evility-1174) (rank 5), [Angel Leadership](db:evilities/evility-1175) (rank 6)"
+  },
+  {
+   "id": "class-1180",
+   "name": "Professor",
+   "firstSeen": "015-growth-2",
+   "kind": "Humanoid",
+   "unique": "[Medical Insertion](db:evilities/evility-1180)",
+   "stats": "HP 18 · SP 16 · ATK 10 · DEF 10 · INT 16 · RES 15 · HIT 18 · SPD 12",
+   "aptitudes": "HP 70% · SP 120% · ATK 80% · DEF 80% · INT 120% · RES 110% · HIT 120% · SPD 100%",
+   "weapons": "Fist 8 · Sword 6 · Spear 6 · Bow 6 · Gun 16 · Axe 8 · Staff 20 · Armour 9",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire -25% · Wind 25% · Ice 25% · Star 0%",
+   "stats6": "HP 28 · SP 26 · ATK 15 · DEF 15 · INT 26 · RES 25 · HIT 28 · SPD 17",
+   "obtained": "[Unlock the second class chain](step:015-growth-2-classes)",
+   "evilities": "[Research Desire](db:evilities/evility-1181) (rank 2), [Chemical Reaction](db:evilities/evility-1182) (rank 3), [Tension Booster](db:evilities/evility-1183) (rank 4), [Effective Delivery](db:evilities/evility-1184) (rank 5), [Demon Researcher](db:evilities/evility-1185) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Chemical Reaction](db:evilities/evility-1182)"
+    }
+   }
+  },
+  {
+   "id": "class-1190",
+   "name": "Wrestler",
+   "firstSeen": "015-growth-2",
+   "kind": "Humanoid",
+   "unique": "[Pro Tosser](db:evilities/evility-1190)",
+   "stats": "HP 36 · SP 6 · ATK 22 · DEF 18 · INT 8 · RES 10 · HIT 13 · SPD 17",
+   "aptitudes": "HP 120% · SP 75% · ATK 100% · DEF 90% · INT 75% · RES 80% · HIT 85% · SPD 95%",
+   "weapons": "Fist 20 · Sword 8 · Spear 8 · Bow 8 · Gun 14 · Axe 20 · Staff 6 · Armour 4",
+   "movement": "Move 5 · Jump 25 · Counter 3 · Throw 6",
+   "resist": "Fire 0% · Wind -50% · Ice -25% · Star 0%",
+   "stats6": "HP 46 · SP 11 · ATK 32 · DEF 28 · INT 13 · RES 15 · HIT 18 · SPD 27",
+   "obtained": "[Unlock the second class chain](step:015-growth-2-classes)",
+   "evilities": "[Attack Mastery](db:evilities/evility-1191) (rank 2), [Power Throw](db:evilities/evility-1192) (rank 3), [Vacuum Lift](db:evilities/evility-1193) (rank 4), [Standing Suplex](db:evilities/evility-1194) (rank 5), [Captain Tower](db:evilities/evility-1195) (rank 6)"
+  },
+  {
+   "id": "class-1200",
+   "name": "Pirate",
+   "firstSeen": "015-growth-2",
+   "kind": "Humanoid",
+   "unique": "[Acceleration Shot](db:evilities/evility-1200)",
+   "stats": "HP 28 · SP 10 · ATK 16 · DEF 12 · INT 10 · RES 12 · HIT 20 · SPD 18",
+   "aptitudes": "HP 110% · SP 90% · ATK 105% · DEF 100% · INT 90% · RES 100% · HIT 125% · SPD 120%",
+   "weapons": "Fist 10 · Sword 15 · Spear 10 · Bow 15 · Gun 19 · Axe 15 · Staff 6 · Armour 10",
+   "movement": "Move 6 · Jump 25 · Counter 2 · Throw 5",
+   "resist": "Fire 0% · Wind 0% · Ice 50% · Star 0%",
+   "stats6": "HP 38 · SP 15 · ATK 26 · DEF 17 · INT 15 · RES 17 · HIT 30 · SPD 28",
+   "obtained": "[Unlock the second class chain](step:015-growth-2-classes)",
+   "evilities": "[Demonic Marksman](db:evilities/evility-1201) (rank 2), [Plunder](db:evilities/evility-1202) (rank 3), [Explorer](db:evilities/evility-1203) (rank 4), [Gun Fight](db:evilities/evility-1204) (rank 5), [Adventuring Spirit](db:evilities/evility-1205) (rank 6)"
+  },
+  {
+   "id": "class-1210",
+   "name": "Sage",
+   "firstSeen": "015-growth-2",
+   "kind": "Humanoid",
+   "unique": "[Mass Blaster](db:evilities/evility-1210)",
+   "stats": "HP 22 · SP 14 · ATK 14 · DEF 8 · INT 18 · RES 22 · HIT 18 · SPD 10",
+   "aptitudes": "HP 80% · SP 110% · ATK 90% · DEF 80% · INT 120% · RES 125% · HIT 120% · SPD 90%",
+   "weapons": "Fist 5 · Sword 12 · Spear 15 · Bow 18 · Gun 5 · Axe 13 · Staff 19 · Armour 12",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 3",
+   "resist": "Fire 25% · Wind 50% · Ice 25% · Star 25%",
+   "stats6": "HP 32 · SP 24 · ATK 24 · DEF 13 · INT 28 · RES 32 · HIT 28 · SPD 15",
+   "obtained": "[Unlock the second class chain](step:015-growth-2-classes)",
+   "evilities": "[Wisdom Incarnate](db:evilities/evility-1211) (rank 2), [Magic Conversion](db:evilities/evility-1212) (rank 3), [Star Break](db:evilities/evility-1213) (rank 4), [Anti-Demon Decoy](db:evilities/evility-1214) (rank 5), [Concentration](db:evilities/evility-1215) (rank 6)"
+  },
+  {
+   "id": "class-1220",
+   "name": "Dark Knight",
+   "firstSeen": "015-growth-2",
+   "kind": "Humanoid",
+   "unique": "[Ripple Impact](db:evilities/evility-1220)",
+   "stats": "HP 32 · SP 8 · ATK 19 · DEF 19 · INT 8 · RES 10 · HIT 16 · SPD 16",
+   "aptitudes": "HP 120% · SP 80% · ATK 125% · DEF 125% · INT 80% · RES 90% · HIT 100% · SPD 100%",
+   "weapons": "Fist 15 · Sword 18 · Spear 18 · Bow 10 · Gun 5 · Axe 18 · Staff 5 · Armour 15",
+   "movement": "Move 5 · Jump 20 · Counter 3 · Throw 4",
+   "resist": "Fire 50% · Wind -25% · Ice -25% · Star 0%",
+   "stats6": "HP 42 · SP 13 · ATK 29 · DEF 29 · INT 13 · RES 15 · HIT 26 · SPD 26",
+   "obtained": "[Unlock the second class chain](step:015-growth-2-classes)",
+   "evilities": "[Veteran Hero](db:evilities/evility-1221) (rank 2), [Purgatory](db:evilities/evility-1222) (rank 3), [In the Fight](db:evilities/evility-1223) (rank 4), [Heavy Stance](db:evilities/evility-1224) (rank 5), [Fighting Spirit](db:evilities/evility-1225) (rank 6)"
+  },
+  {
+   "id": "class-1230",
+   "name": "Asagi (Fake)",
+   "firstSeen": "032-phantom-copies",
+   "kind": "Humanoid",
+   "unique": "[Unstable Settings](db:evilities/evility-1230)",
+   "stats": "HP 18 · SP 10 · ATK 10 · DEF 10 · INT 10 · RES 10 · HIT 12 · SPD 12",
+   "aptitudes": "HP 90% · SP 90% · ATK 90% · DEF 90% · INT 90% · RES 90% · HIT 100% · SPD 120%",
+   "weapons": "Fist 8 · Sword 8 · Spear 10 · Bow 12 · Gun 15 · Axe 8 · Staff 8 · Armour 10",
+   "movement": "Move 5 · Jump 30 · Counter 2 · Throw 4",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star 25%",
+   "stats6": "HP 33 · SP 20 · ATK 20 · DEF 20 · INT 20 · RES 20 · HIT 27 · SPD 27",
+   "obtained": "[Unlock the Asagi class](step:032-phantom-copies-asagi-class)",
+   "evilities": "[Next Game's Main](db:evilities/evility-1231) (rank 1), [Mini](db:evilities/evility-1232) (rank 1), [Desperate](db:evilities/evility-1233) (rank 1), [Depression](db:evilities/evility-1234) (rank 1), [Idol](db:evilities/evility-1235) (rank 1), [Prinny](db:evilities/evility-1236) (rank 1), [Beetle Size](db:evilities/evility-1237) (rank 2), [Asagiri Power](db:evilities/evility-1238) (rank 3), [Nature Muscle](db:evilities/evility-1239) (rank 4), [8-Bit Giant](db:evilities/evility-1240) (rank 5), [Robot Doll Body](db:evilities/evility-1241) (rank 6), [Dark Song](db:evilities/evility-1242) (rank 7)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "aptitudes": "HP 90% · SP 90% · ATK 90% · DEF 90% · INT 90% · RES 90% · HIT 100% · SPD 100%"
+    }
+   }
+  },
+  {
+   "id": "class-1240",
+   "name": "Celestial Hostess",
+   "kind": "Humanoid",
+   "unique": "[Angel Protection](db:evilities/evility-6025)",
+   "stats": "HP 23 · SP 14 · ATK 18 · DEF 8 · INT 15 · RES 18 · HIT 16 · SPD 7",
+   "aptitudes": "HP 90% · SP 100% · ATK 100% · DEF 85% · INT 105% · RES 120% · HIT 100% · SPD 80%",
+   "weapons": "Fist 6 · Sword 14 · Spear 10 · Bow 14 · Gun 10 · Axe 6 · Staff 14 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire 0% · Wind 0% · Ice 50% · Star 0%",
+   "stats6": "HP 33 · SP 19 · ATK 28 · DEF 13 · INT 25 · RES 28 · HIT 26 · SPD 12",
+   "obtained": "[Claim the three DLC classes](step:001-episode-1-dlc-classes)",
+   "evilities": "[Angel Conciliation](db:evilities/evility-6026) (rank 2), [Angel Blessing](db:evilities/evility-6027) (rank 3), [Angel Cheering](db:evilities/evility-6029) (rank 4), [Angel Immunity](db:evilities/evility-6028) (rank 5), [Angel Flight](db:evilities/evility-6030) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "stats": "HP 23 · SP 14 · ATK 13 · DEF 8 · INT 15 · RES 18 · HIT 16 · SPD 7",
+     "stats6": "HP 33 · SP 19 · ATK 18 · DEF 13 · INT 25 · RES 28 · HIT 26 · SPD 12"
+    }
+   }
+  },
+  {
+   "id": "class-1250",
+   "name": "Kunoichi",
+   "kind": "Humanoid",
+   "unique": "[Flame Haze](db:evilities/evility-6060)",
+   "stats": "HP 19 · SP 16 · ATK 12 · DEF 8 · INT 14 · RES 10 · HIT 10 · SPD 16",
+   "aptitudes": "HP 80% · SP 120% · ATK 100% · DEF 80% · INT 110% · RES 90% · HIT 90% · SPD 120%",
+   "weapons": "Fist 14 · Sword 14 · Spear 9 · Bow 9 · Gun 6 · Axe 14 · Staff 14 · Armour 8",
+   "movement": "Move 5 · Jump 35 · Counter 2 · Throw 4",
+   "resist": "Fire -25% · Wind 0% · Ice 25% · Star 0%",
+   "stats6": "HP 29 · SP 21 · ATK 22 · DEF 13 · INT 24 · RES 15 · HIT 15 · SPD 26",
+   "obtained": "[Claim the three DLC classes](step:001-episode-1-dlc-classes)",
+   "evilities": "[Nirrti](db:evilities/evility-6061) (rank 2), [Rebellious Blade](db:evilities/evility-6062) (rank 3), [Aggressive Spying](db:evilities/evility-6064) (rank 4), [Body Replacement](db:evilities/evility-6063) (rank 5), [Emergency Evasion](db:evilities/evility-6065) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Bad Trip](db:evilities/evility-4058)"
+    }
+   }
+  },
+  {
+   "id": "class-1260",
+   "name": "Sorcerer",
+   "kind": "Humanoid",
+   "unique": "[Cursed Dance](db:evilities/evility-6090)",
+   "stats": "HP 19 · SP 16 · ATK 12 · DEF 12 · INT 14 · RES 16 · HIT 10 · SPD 10",
+   "aptitudes": "HP 80% · SP 120% · ATK 100% · DEF 100% · INT 110% · RES 100% · HIT 90% · SPD 90%",
+   "weapons": "Fist 5 · Sword 5 · Spear 13 · Bow 8 · Gun 3 · Axe 13 · Staff 20 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire 50% · Wind 0% · Ice 25% · Star 0%",
+   "stats6": "HP 29 · SP 26 · ATK 17 · DEF 17 · INT 24 · RES 26 · HIT 15 · SPD 15",
+   "obtained": "[Claim the three DLC classes](step:001-episode-1-dlc-classes)",
+   "evilities": "[Dullness Dance](db:evilities/evility-6094) (rank 2), [Gloomy Dance](db:evilities/evility-6093) (rank 3), [Contagious Curse](db:evilities/evility-6092) (rank 4), [Death Throes](db:evilities/evility-6091) (rank 5), [Sorrowful Moment](db:evilities/evility-6095) (rank 6)"
+  },
+  {
+   "id": "class-2010",
+   "name": "Prinny",
+   "kind": "Monster",
+   "unique": "[Explosive Body](db:evilities/evility-2010)",
+   "stats": "HP 20 · SP 14 · ATK 12 · DEF 12 · INT 8 · RES 12 · HIT 10 · SPD 14",
+   "aptitudes": "HP 90% · SP 110% · ATK 100% · DEF 100% · INT 90% · RES 100% · HIT 95% · SPD 110%",
+   "weapons": "Physical monster weapon 20 · Magic monster weapon 20 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 4",
+   "resist": "Fire -25% · Wind 0% · Ice 25% · Star 0%",
+   "stats6": "HP 30 · SP 19 · ATK 17 · DEF 17 · INT 13 · RES 17 · HIT 15 · SPD 24",
+   "obtained": "[Create a healer and a mage at the Recruiter](step:001-episode-1-starter-team)",
+   "evilities": "[1 HL](db:evilities/evility-2011) (rank 2), [Cross Bomber](db:evilities/evility-2012) (rank 3), [Through Adversity](db:evilities/evility-2013) (rank 4), [Focused Bomb](db:evilities/evility-2014) (rank 5), [Recycle Spirit](db:evilities/evility-2015) (rank 6)"
+  },
+  {
+   "id": "class-2020",
+   "name": "Imp",
+   "firstSeen": "002-episode-2",
+   "kind": "Monster",
+   "unique": "[Bullying](db:evilities/evility-2020)",
+   "stats": "HP 20 · SP 10 · ATK 14 · DEF 12 · INT 12 · RES 6 · HIT 12 · SPD 14",
+   "aptitudes": "HP 100% · SP 90% · ATK 105% · DEF 100% · INT 100% · RES 70% · HIT 100% · SPD 110%",
+   "weapons": "Physical monster weapon 12 · Magic monster weapon 12 · Armour 9",
+   "movement": "Move 5 · Jump 25 · Counter 2 · Throw 4",
+   "resist": "Fire 0% · Wind 0% · Ice 0% · Star -25%",
+   "stats6": "HP 30 · SP 20 · ATK 24 · DEF 17 · INT 17 · RES 11 · HIT 17 · SPD 24",
+   "obtained": "[Unlock the Imp and Orc classes](step:002-episode-2-class-quests)",
+   "evilities": "[Poison Heal](db:evilities/evility-2021) (rank 2), [Binding Dash](db:evilities/evility-2022) (rank 3), [Elemental Reverse](db:evilities/evility-2023) (rank 4), [Weaken Life](db:evilities/evility-2024) (rank 5), [Isolation](db:evilities/evility-2025) (rank 6)"
+  },
+  {
+   "id": "class-2030",
+   "name": "Orc",
+   "firstSeen": "002-episode-2",
+   "kind": "Monster",
+   "unique": "[Group Strategy](db:evilities/evility-2030)",
+   "stats": "HP 24 · SP 14 · ATK 15 · DEF 13 · INT 6 · RES 12 · HIT 10 · SPD 6",
+   "aptitudes": "HP 100% · SP 110% · ATK 110% · DEF 100% · INT 70% · RES 100% · HIT 90% · SPD 70%",
+   "weapons": "Physical monster weapon 13 · Magic monster weapon 10 · Armour 11",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 3",
+   "resist": "Fire 25% · Wind 0% · Ice -50% · Star 0%",
+   "stats6": "HP 34 · SP 24 · ATK 25 · DEF 18 · INT 11 · RES 17 · HIT 15 · SPD 11",
+   "obtained": "[Unlock the Imp and Orc classes](step:002-episode-2-class-quests)",
+   "evilities": "[Amnesic Blast](db:evilities/evility-2031) (rank 2), [Axe Guard](db:evilities/evility-2032) (rank 3), [Toady](db:evilities/evility-2033) (rank 4), [Mass Psyche](db:evilities/evility-2034) (rank 5), [Boar Charge](db:evilities/evility-2035) (rank 6)"
+  },
+  {
+   "id": "class-2040",
+   "name": "Rabbit",
+   "firstSeen": "009-episode-5",
+   "kind": "Monster",
+   "unique": "[Benefits of Gaea](db:evilities/evility-2040)",
+   "stats": "HP 22 · SP 10 · ATK 14 · DEF 12 · INT 10 · RES 10 · HIT 10 · SPD 14",
+   "aptitudes": "HP 90% · SP 80% · ATK 105% · DEF 90% · INT 80% · RES 80% · HIT 80% · SPD 105%",
+   "weapons": "Physical monster weapon 15 · Magic monster weapon 10 · Armour 10",
+   "movement": "Move 5 · Jump 35 · Counter 1 · Throw 5",
+   "resist": "Fire 25% · Wind 0% · Ice -25% · Star 0%",
+   "stats6": "HP 35 · SP 16 · ATK 26 · DEF 19 · INT 16 · RES 16 · HIT 16 · SPD 26",
+   "obtained": "[Unlock the Fairy and Rabbit classes](step:009-episode-5-class-quests)",
+   "evilities": "[Bunny Hop](db:evilities/evility-2041) (rank 2), [Bow Guard](db:evilities/evility-2042) (rank 3), [Hidden Valley](db:evilities/evility-2043) (rank 4), [Lightning Speed](db:evilities/evility-2044) (rank 5), [Fatal Slash](db:evilities/evility-2045) (rank 6)"
+  },
+  {
+   "id": "class-2050",
+   "name": "Fairy",
+   "firstSeen": "009-episode-5",
+   "kind": "Monster",
+   "unique": "[Magic Creation](db:evilities/evility-2050)",
+   "stats": "HP 14 · SP 18 · ATK 12 · DEF 8 · INT 13 · RES 13 · HIT 10 · SPD 16",
+   "aptitudes": "HP 80% · SP 130% · ATK 80% · DEF 80% · INT 110% · RES 110% · HIT 100% · SPD 115%",
+   "weapons": "Physical monster weapon 10 · Magic monster weapon 12 · Armour 7",
+   "movement": "Move 5 · Jump 25 · Counter 0 · Throw 3",
+   "resist": "Fire -25% · Wind 25% · Ice 0% · Star 25%",
+   "stats6": "HP 24 · SP 28 · ATK 17 · DEF 13 · INT 21 · RES 21 · HIT 15 · SPD 26",
+   "obtained": "[Unlock the Fairy and Rabbit classes](step:009-episode-5-class-quests)",
+   "evilities": "[Sleep Powder](db:evilities/evility-2051) (rank 2), [Staff Guard](db:evilities/evility-2052) (rank 3), [Generate Pain](db:evilities/evility-2053) (rank 4), [Blessing Bell](db:evilities/evility-2054) (rank 5), [Mind Break](db:evilities/evility-2055) (rank 6)"
+  },
+  {
+   "id": "class-2060",
+   "name": "Sludge",
+   "firstSeen": "004-episode-3",
+   "kind": "Monster",
+   "unique": "[Gel Body](db:evilities/evility-2060)",
+   "stats": "HP 10 · SP 10 · ATK 14 · DEF 24 · INT 6 · RES 6 · HIT 14 · SPD 6",
+   "aptitudes": "HP 80% · SP 110% · ATK 110% · DEF 140% · INT 70% · RES 70% · HIT 110% · SPD 90%",
+   "weapons": "Physical monster weapon 12 · Magic monster weapon 8 · Armour 15",
+   "movement": "Move 3 · Jump 20 · Counter 2 · Throw 6",
+   "resist": "Fire -75% · Wind -75% · Ice -75% · Star -75%",
+   "stats6": "HP 20 · SP 20 · ATK 24 · DEF 39 · INT 11 · RES 11 · HIT 24 · SPD 11",
+   "obtained": "[Unlock the Sludge and Undead classes](step:004-episode-3-class-quests)",
+   "evilities": "[Poisonous Matter](db:evilities/evility-2061) (rank 2), [Knuckle Guard](db:evilities/evility-2062) (rank 3), [Poison Gel](db:evilities/evility-2063) (rank 4), [Weak Gel](db:evilities/evility-2064) (rank 5), [Impact Charge](db:evilities/evility-2065) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "resist": "Fire -50% · Wind -50% · Ice -50% · Star -25%"
+    }
+   }
+  },
+  {
+   "id": "class-2070",
+   "name": "Slumber Cat",
+   "firstSeen": "007-episode-4",
+   "kind": "Monster",
+   "unique": "[Weakening Aura](db:evilities/evility-2070)",
+   "stats": "HP 15 · SP 10 · ATK 14 · DEF 10 · INT 8 · RES 10 · HIT 14 · SPD 16",
+   "aptitudes": "HP 80% · SP 90% · ATK 100% · DEF 90% · INT 80% · RES 90% · HIT 110% · SPD 120%",
+   "weapons": "Physical monster weapon 13 · Magic monster weapon 8 · Armour 10",
+   "movement": "Move 6 · Jump 30 · Counter 1 · Throw 4",
+   "resist": "Fire 50% · Wind 0% · Ice -50% · Star 0%",
+   "stats6": "HP 25 · SP 15 · ATK 24 · DEF 15 · INT 13 · RES 15 · HIT 24 · SPD 26",
+   "obtained": "[Unlock four monster classes](step:007-episode-4-class-quests)",
+   "evilities": "[Sword Guard](db:evilities/evility-2071) (rank 2), [Softening Aura](db:evilities/evility-2072) (rank 3), [Asleep Attack](db:evilities/evility-2073) (rank 4), [Cat Step](db:evilities/evility-2074) (rank 5), [Kinship Awareness](db:evilities/evility-2075) (rank 6)"
+  },
+  {
+   "id": "class-2080",
+   "name": "Winged Warrior",
+   "firstSeen": "007-episode-4",
+   "kind": "Monster",
+   "unique": "[Spreading Miasma](db:evilities/evility-2080)",
+   "stats": "HP 16 · SP 12 · ATK 12 · DEF 6 · INT 12 · RES 16 · HIT 12 · SPD 16",
+   "aptitudes": "HP 80% · SP 100% · ATK 100% · DEF 60% · INT 100% · RES 120% · HIT 100% · SPD 120%",
+   "weapons": "Physical monster weapon 13 · Magic monster weapon 13 · Armour 8",
+   "movement": "Move 7 · Jump 35 · Counter 1 · Throw 4",
+   "resist": "Fire 25% · Wind -50% · Ice 25% · Star 0%",
+   "stats6": "HP 26 · SP 17 · ATK 17 · DEF 11 · INT 17 · RES 26 · HIT 17 · SPD 26",
+   "obtained": "[Unlock four monster classes](step:007-episode-4-class-quests)",
+   "evilities": "[Paralysis Dust](db:evilities/evility-2081) (rank 2), [Lance Guard](db:evilities/evility-2082) (rank 3), [Poison Accelerator](db:evilities/evility-2083) (rank 4), [Lengthen Ailment](db:evilities/evility-2084) (rank 5), [Overdose](db:evilities/evility-2085) (rank 6)"
+  },
+  {
+   "id": "class-2090",
+   "name": "Undead",
+   "firstSeen": "004-episode-3",
+   "kind": "Monster",
+   "unique": "[Predation](db:evilities/evility-2090)",
+   "stats": "HP 34 · SP 10 · ATK 14 · DEF 15 · INT 6 · RES 10 · HIT 11 · SPD 6",
+   "aptitudes": "HP 120% · SP 90% · ATK 105% · DEF 105% · INT 70% · RES 90% · HIT 90% · SPD 80%",
+   "weapons": "Physical monster weapon 15 · Magic monster weapon 5 · Armour 12",
+   "movement": "Move 4 · Jump 20 · Counter 3 · Throw 4",
+   "resist": "Fire -50% · Wind 0% · Ice 25% · Star 0%",
+   "stats6": "HP 44 · SP 15 · ATK 24 · DEF 25 · INT 11 · RES 15 · HIT 16 · SPD 11",
+   "obtained": "[Unlock the Sludge and Undead classes](step:004-episode-3-class-quests)",
+   "evilities": "[Rifle Guard](db:evilities/evility-2091) (rank 2), [Poison Chance](db:evilities/evility-2092) (rank 3), [Undead](db:evilities/evility-2093) (rank 4), [Regeneration](db:evilities/evility-2094) (rank 5), [Corpse Cannibal](db:evilities/evility-2095) (rank 6)"
+  },
+  {
+   "id": "class-2100",
+   "name": "Shroom",
+   "firstSeen": "009-episode-5",
+   "kind": "Monster",
+   "unique": "[Shroom Power](db:evilities/evility-2100)",
+   "stats": "HP 25 · SP 11 · ATK 13 · DEF 13 · INT 6 · RES 13 · HIT 13 · SPD 8",
+   "aptitudes": "HP 100% · SP 100% · ATK 110% · DEF 110% · INT 70% · RES 110% · HIT 110% · SPD 80%",
+   "weapons": "Physical monster weapon 15 · Magic monster weapon 15 · Armour 10",
+   "movement": "Move 4 · Jump 20 · Counter 0 · Throw 6",
+   "resist": "Fire -25% · Wind 0% · Ice 25% · Star 0%",
+   "stats6": "HP 35 · SP 16 · ATK 23 · DEF 23 · INT 11 · RES 23 · HIT 23 · SPD 13",
+   "obtained": "[Recruit the Mushroom King on 4-6](step:009-episode-5-mushroom-king)",
+   "evilities": "[Listless Spores](db:evilities/evility-2101) (rank 2), [Self-Sacrifice](db:evilities/evility-2102) (rank 3), [Macho Splendor](db:evilities/evility-2103) (rank 4), [Mushroom Doping](db:evilities/evility-2104) (rank 5), [Eryngi Fluid](db:evilities/evility-2105) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Mushroom Doping](db:evilities/evility-2104)"
+    }
+   }
+  },
+  {
+   "id": "class-2110",
+   "name": "Flora Beast",
+   "firstSeen": "007-episode-4",
+   "kind": "Monster",
+   "unique": "[Sweet Aroma](db:evilities/evility-2110)",
+   "stats": "HP 18 · SP 16 · ATK 13 · DEF 8 · INT 13 · RES 16 · HIT 13 · SPD 10",
+   "aptitudes": "HP 80% · SP 120% · ATK 100% · DEF 80% · INT 100% · RES 120% · HIT 100% · SPD 80%",
+   "weapons": "Physical monster weapon 12 · Magic monster weapon 12 · Armour 12",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 5",
+   "resist": "Fire 0% · Wind 50% · Ice 25% · Star 0%",
+   "stats6": "HP 28 · SP 26 · ATK 23 · DEF 13 · INT 23 · RES 26 · HIT 23 · SPD 15",
+   "obtained": "[Unlock four monster classes](step:007-episode-4-class-quests)",
+   "evilities": "[Prevention](db:evilities/evility-2111) (rank 2), [Herbal Therapy](db:evilities/evility-2112) (rank 3), [Relaxation](db:evilities/evility-2113) (rank 4), [Power Aroma](db:evilities/evility-2114) (rank 5), [Leaf Shield](db:evilities/evility-2115) (rank 6)"
+  },
+  {
+   "id": "class-2120",
+   "name": "Felynn",
+   "firstSeen": "018-episode-10",
+   "kind": "Monster",
+   "unique": "[Final Blow](db:evilities/evility-2120)",
+   "stats": "HP 32 · SP 6 · ATK 16 · DEF 10 · INT 6 · RES 12 · HIT 12 · SPD 16",
+   "aptitudes": "HP 110% · SP 70% · ATK 110% · DEF 90% · INT 70% · RES 100% · HIT 100% · SPD 110%",
+   "weapons": "Physical monster weapon 12 · Magic monster weapon 8 · Armour 12",
+   "movement": "Move 6 · Jump 25 · Counter 1 · Throw 4",
+   "resist": "Fire 0% · Wind 25% · Ice -25% · Star 0%",
+   "stats6": "HP 42 · SP 11 · ATK 26 · DEF 15 · INT 11 · RES 17 · HIT 17 · SPD 26",
+   "obtained": "[Unlock Felynn with five fist weapons](step:018-episode-10-felynn)",
+   "evilities": "[Exploding Punch](db:evilities/evility-2121) (rank 2), [Team Formation](db:evilities/evility-2122) (rank 3), [Desperation](db:evilities/evility-2123) (rank 4), [Vendetta](db:evilities/evility-2124) (rank 5), [Beyond the Future](db:evilities/evility-2125) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Beyond the Future](db:evilities/evility-2125)",
+     "movement": "Move 6 · Jump 25 · Counter 3 · Throw 4"
+    }
+   }
+  },
+  {
+   "id": "class-2130",
+   "name": "Sea Angel",
+   "firstSeen": "011-episode-6",
+   "kind": "Monster",
+   "unique": "[Lovely Song](db:evilities/evility-2130)",
+   "stats": "HP 15 · SP 14 · ATK 10 · DEF 14 · INT 12 · RES 17 · HIT 10 · SPD 8",
+   "aptitudes": "HP 70% · SP 100% · ATK 90% · DEF 100% · INT 110% · RES 120% · HIT 100% · SPD 80%",
+   "weapons": "Physical monster weapon 5 · Magic monster weapon 12 · Armour 12",
+   "movement": "Move 4 · Jump 25 · Counter 2 · Throw 5",
+   "resist": "Fire -75% · Wind 25% · Ice 50% · Star 0%",
+   "stats6": "HP 25 · SP 24 · ATK 15 · DEF 24 · INT 17 · RES 27 · HIT 15 · SPD 13",
+   "obtained": "[Unlock the Sea Angel class](step:011-episode-6-sea-angel)",
+   "evilities": "[Happy Song](db:evilities/evility-2131) (rank 2), [Fortune Song](db:evilities/evility-2132) (rank 3), [Cute Song](db:evilities/evility-2133) (rank 4), [Charmy Song](db:evilities/evility-2134) (rank 5), [Lucky Song](db:evilities/evility-2135) (rank 6)"
+  },
+  {
+   "id": "class-2140",
+   "name": "Succubus",
+   "firstSeen": "016-episode-9",
+   "kind": "Monster",
+   "unique": "[Sexy Aura](db:evilities/evility-2140)",
+   "stats": "HP 18 · SP 12 · ATK 14 · DEF 12 · INT 14 · RES 14 · HIT 12 · SPD 10",
+   "aptitudes": "HP 80% · SP 100% · ATK 110% · DEF 100% · INT 110% · RES 110% · HIT 100% · SPD 90%",
+   "weapons": "Physical monster weapon 13 · Magic monster weapon 13 · Armour 13",
+   "movement": "Move 5 · Jump 25 · Counter 1 · Throw 4",
+   "resist": "Fire 50% · Wind 0% · Ice 25% · Star 0%",
+   "stats6": "HP 28 · SP 17 · ATK 24 · DEF 17 · INT 24 · RES 24 · HIT 17 · SPD 15",
+   "obtained": "[Unlock the Succubus class](step:016-episode-9-succubus)",
+   "evilities": "[Temptation](db:evilities/evility-2141) (rank 2), [Punishing Punisher](db:evilities/evility-2142) (rank 3), [Bones Out](db:evilities/evility-2143) (rank 4), [Shame](db:evilities/evility-2144) (rank 5), [Charm Pheromones](db:evilities/evility-2145) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Charm Pheromones](db:evilities/evility-2145)"
+    }
+   }
+  },
+  {
+   "id": "class-2150",
+   "name": "Chimera",
+   "firstSeen": "011-episode-6",
+   "kind": "Monster",
+   "unique": "[Evil Eye](db:evilities/evility-2150)",
+   "stats": "HP 23 · SP 13 · ATK 12 · DEF 15 · INT 13 · RES 18 · HIT 10 · SPD 8",
+   "aptitudes": "HP 80% · SP 100% · ATK 100% · DEF 115% · INT 100% · RES 125% · HIT 90% · SPD 80%",
+   "weapons": "Physical monster weapon 10 · Magic monster weapon 14 · Armour 12",
+   "movement": "Move 3 · Jump 30 · Counter 1 · Throw 3",
+   "resist": "Fire -50% · Wind 25% · Ice 0% · Star 10%",
+   "stats6": "HP 33 · SP 23 · ATK 17 · DEF 25 · INT 23 · RES 28 · HIT 15 · SPD 13",
+   "obtained": "[Unlock the Chimera class](step:011-episode-6-class-quests)",
+   "evilities": "[Reduction Curse](db:evilities/evility-2151) (rank 2), [Lock Eyes](db:evilities/evility-2152) (rank 3), [Grief Shout](db:evilities/evility-2153) (rank 4), [Day of Calamity](db:evilities/evility-2154) (rank 5), [Calamity Shield](db:evilities/evility-2155) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Mind Break](db:evilities/evility-2055)"
+    }
+   }
+  },
+  {
+   "id": "class-2160",
+   "name": "Nether Noble",
+   "firstSeen": "007-episode-4",
+   "kind": "Monster",
+   "unique": "[Greedy Disposition](db:evilities/evility-2160)",
+   "stats": "HP 37 · SP 6 · ATK 16 · DEF 14 · INT 6 · RES 6 · HIT 12 · SPD 12",
+   "aptitudes": "HP 120% · SP 60% · ATK 115% · DEF 105% · INT 70% · RES 70% · HIT 100% · SPD 100%",
+   "weapons": "Physical monster weapon 13 · Magic monster weapon 5 · Armour 13",
+   "movement": "Move 4 · Jump 20 · Counter 3 · Throw 5",
+   "resist": "Fire 0% · Wind 0% · Ice -50% · Star 0%",
+   "stats6": "HP 47 · SP 11 · ATK 26 · DEF 24 · INT 11 · RES 11 · HIT 17 · SPD 17",
+   "obtained": "[Unlock four monster classes](step:007-episode-4-class-quests)",
+   "evilities": "[Brain Crusher](db:evilities/evility-2161) (rank 2), [Golden Finger](db:evilities/evility-2162) (rank 3), [Great Debater](db:evilities/evility-2163) (rank 4), [Money Heal](db:evilities/evility-2164) (rank 5), [Money Is Power](db:evilities/evility-2165) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Power of Adversity](db:evilities/evility-2175)"
+    }
+   }
+  },
+  {
+   "id": "class-2170",
+   "name": "Bear",
+   "firstSeen": "014-episode-8",
+   "kind": "Monster",
+   "unique": "[Rage Charge](db:evilities/evility-2170)",
+   "stats": "HP 45 · SP 10 · ATK 15 · DEF 8 · INT 8 · RES 8 · HIT 10 · SPD 6",
+   "aptitudes": "HP 130% · SP 70% · ATK 115% · DEF 90% · INT 90% · RES 90% · HIT 110% · SPD 70%",
+   "weapons": "Physical monster weapon 12 · Magic monster weapon 7 · Armour 12",
+   "movement": "Move 4 · Jump 15 · Counter 3 · Throw 7",
+   "resist": "Fire -25% · Wind -25% · Ice 50% · Star 0%",
+   "stats6": "HP 60 · SP 20 · ATK 25 · DEF 13 · INT 13 · RES 13 · HIT 15 · SPD 11",
+   "obtained": "[Unlock the Bear class](step:014-episode-8-bear)",
+   "evilities": "[Best Condition](db:evilities/evility-2171) (rank 2), [Wild Power](db:evilities/evility-2172) (rank 3), [Survival Instincts](db:evilities/evility-2173) (rank 4), [Hunting](db:evilities/evility-2174) (rank 5), [Power of Adversity](db:evilities/evility-2175) (rank 6)"
+  },
+  {
+   "id": "class-2180",
+   "name": "Dragon King",
+   "firstSeen": "027-final-episode",
+   "kind": "Monster",
+   "unique": "[Anti-Element](db:evilities/evility-2180)",
+   "stats": "HP 40 · SP 10 · ATK 22 · DEF 14 · INT 6 · RES 12 · HIT 6 · SPD 10",
+   "aptitudes": "HP 125% · SP 90% · ATK 130% · DEF 110% · INT 70% · RES 90% · HIT 70% · SPD 90%",
+   "weapons": "Physical monster weapon 15 · Magic monster weapon 8 · Armour 10",
+   "movement": "Move 4 · Jump 15 · Counter 2 · Throw 5",
+   "resist": "Fire 50% · Wind -50% · Ice -25% · Star 0%",
+   "stats6": "HP 50 · SP 15 · ATK 32 · DEF 24 · INT 11 · RES 17 · HIT 11 · SPD 15",
+   "obtained": "[Unlock the Dragon King class](step:027-final-episode-dragon-king)",
+   "evilities": "[Crush](db:evilities/evility-2181) (rank 2), [Ruling Penetration](db:evilities/evility-2182) (rank 3), [Protection Break](db:evilities/evility-2183) (rank 4), [Element Charge](db:evilities/evility-2184) (rank 5), [Attack Weakness](db:evilities/evility-2185) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Violence](db:evilities/evility-162)"
+    }
+   }
+  },
+  {
+   "id": "class-2190",
+   "name": "Nine-Tails",
+   "firstSeen": "013-episode-7",
+   "kind": "Monster",
+   "unique": "[Good Fortune](db:evilities/evility-2190)",
+   "stats": "HP 23 · SP 18 · ATK 10 · DEF 13 · INT 17 · RES 15 · HIT 13 · SPD 9",
+   "aptitudes": "HP 90% · SP 120% · ATK 90% · DEF 100% · INT 130% · RES 110% · HIT 100% · SPD 90%",
+   "weapons": "Physical monster weapon 5 · Magic monster weapon 15 · Armour 9",
+   "movement": "Move 4 · Jump 20 · Counter 1 · Throw 3",
+   "resist": "Fire 50% · Wind 25% · Ice -25% · Star 25%",
+   "stats6": "HP 33 · SP 28 · ATK 15 · DEF 18 · INT 27 · RES 25 · HIT 23 · SPD 14",
+   "obtained": "[Unlock the Nine-Tails class](step:013-episode-7-nine-tails)",
+   "evilities": "[Punishment](db:evilities/evility-2191) (rank 2), [Fluffy Barrier](db:evilities/evility-2192) (rank 3), [Geo Damage](db:evilities/evility-2193) (rank 4), [Starlight](db:evilities/evility-2194) (rank 5), [Geo Protect](db:evilities/evility-2195) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "None"
+    }
+   }
+  },
+  {
+   "id": "class-2200",
+   "name": "Twin Dragon",
+   "firstSeen": "021-episode-13",
+   "kind": "Monster",
+   "unique": "[Twin Heads](db:evilities/evility-2200)",
+   "stats": "HP 37 · SP 9 · ATK 18 · DEF 16 · INT 12 · RES 14 · HIT 7 · SPD 6",
+   "aptitudes": "HP 115% · SP 80% · ATK 125% · DEF 115% · INT 100% · RES 100% · HIT 70% · SPD 70%",
+   "weapons": "Physical monster weapon 12 · Magic monster weapon 12 · Armour 12",
+   "movement": "Move 4 · Jump 20 · Counter 2 · Throw 4",
+   "resist": "Fire 25% · Wind 50% · Ice -75% · Star 0%",
+   "stats6": "HP 47 · SP 14 · ATK 28 · DEF 26 · INT 17 · RES 24 · HIT 12 · SPD 11",
+   "obtained": "[Unlock Twin Dragon with a spare orb](step:021-episode-13-twin-dragon)",
+   "evilities": "[Dragon Treasure](db:evilities/evility-2201) (rank 2), [Imperial Wrath](db:evilities/evility-2202) (rank 3), [Damage Cut](db:evilities/evility-2203) (rank 4), [King's Dignity](db:evilities/evility-2204) (rank 5), [Double Attack](db:evilities/evility-2205) (rank 6)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "unique": "[Double Attack](db:evilities/evility-2205)"
+    }
+   }
+  },
+  {
+   "id": "class-2210",
+   "name": "Horseman",
+   "firstSeen": "025-episode-15",
+   "kind": "Monster",
+   "unique": "[Immortal Body](db:evilities/evility-2210)",
+   "stats": "HP 25 · SP 10 · ATK 16 · DEF 20 · INT 8 · RES 10 · HIT 15 · SPD 8",
+   "aptitudes": "HP 90% · SP 80% · ATK 110% · DEF 130% · INT 90% · RES 90% · HIT 110% · SPD 80%",
+   "weapons": "Physical monster weapon 15 · Magic monster weapon 10 · Armour 14",
+   "movement": "Move 5 · Jump 20 · Counter 4 · Throw 4",
+   "resist": "Fire 25% · Wind -75% · Ice 0% · Star 0%",
+   "stats6": "HP 35 · SP 15 · ATK 26 · DEF 30 · INT 13 · RES 15 · HIT 25 · SPD 13",
+   "obtained": "[Unlock the Horseman class](step:025-episode-15-horseman)",
+   "evilities": "[Death Fang](db:evilities/evility-2211) (rank 2), [Blood Insanity](db:evilities/evility-2212) (rank 3), [Turbo Boost](db:evilities/evility-2213) (rank 4), [Shield Dash](db:evilities/evility-2214) (rank 5), [Combat High](db:evilities/evility-2215) (rank 6)"
+  },
+  {
+   "id": "class-20000",
+   "name": "Battle Suit",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "kind": "Humanoid",
+   "unique": "[Limiter Release](db:evilities/evility-20000)",
+   "stats": "HP 35 · SP 12 · ATK 22 · DEF 22 · INT 8 · RES 12 · HIT 18 · SPD 16",
+   "aptitudes": "HP 120% · SP 80% · ATK 120% · DEF 120% · INT 60% · RES 80% · HIT 100% · SPD 100%",
+   "weapons": "Fist 20 · Sword 10 · Spear 10 · Bow 10 · Gun 20 · Axe 20 · Staff 10 · Armour 10",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 6",
+   "resist": "All 0%",
+   "obtained": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  },
+  {
+   "id": "class-20010",
+   "name": "Android",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "kind": "Humanoid",
+   "unique": "[Modular Body](db:evilities/evility-20010)",
+   "stats": "HP 32 · SP 18 · ATK 18 · DEF 18 · INT 10 · RES 18 · HIT 18 · SPD 18",
+   "aptitudes": "HP 110% · SP 110% · ATK 110% · DEF 110% · INT 60% · RES 100% · HIT 110% · SPD 110%",
+   "weapons": "Fist 15 · Sword 15 · Spear 15 · Bow 15 · Gun 15 · Axe 15 · Staff 10 · Armour 15",
+   "movement": "Move 5 · Jump 20 · Counter 2 · Throw 5",
+   "resist": "Fire 25% · Wind 25% · Ice 25% · Star 0%",
+   "obtained": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  },
+  {
+   "id": "class-20500",
+   "name": "Majin",
+   "when": "mod:overlord-v3",
+   "firstSeen": "028-postgame-setup",
+   "kind": "Humanoid",
+   "unique": "[Divine General](db:evilities/evility-20500)",
+   "stats": "HP 35 · SP 15 · ATK 20 · DEF 20 · INT 18 · RES 20 · HIT 20 · SPD 20",
+   "aptitudes": "HP 120% · SP 120% · ATK 120% · DEF 120% · INT 110% · RES 120% · HIT 120% · SPD 120%",
+   "weapons": "Fist 20 · Sword 20 · Spear 20 · Bow 20 · Gun 20 · Axe 20 · Staff 18 · Armour 20",
+   "movement": "Move 6 · Jump 25 · Counter 3 · Throw 5",
+   "resist": "Fire 15% · Wind 15% · Ice 15% · Star 15%",
+   "obtained": "[Recruit the Overlord imports](step:028-postgame-setup-overlord-recruits)"
+  }
+ ]
+}

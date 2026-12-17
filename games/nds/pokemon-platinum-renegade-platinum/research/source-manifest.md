@@ -50,6 +50,13 @@ Version pack of `pokemon-platinum` (vanilla Platinum owns the shared research: s
 - URL: https://nuzlockeuniversity.ca/2020/09/22/the-definitive-guide-to-a-renegade-platinum-nuzlocke/
 - Capture status: not captured (HTTP 429 on the one fetch, 2026-12-13). Covers only the first three gyms, Nuzlocke-focused; optional supplementary source for boss strategy, not needed for the gate.
 
+### S204 — Renegade Platinum v1.3.0 ROM data (decoded)
+
+- File: `source-notes/rom/RenegadePlatinum-v130.nds` (SHA-1 `d4ee068b…`, the owner's build minus the code-only Speed-up patch)
+- Decoded 2026-12-17 by `tools/rpdb.cjs`: species, learnsets, evolutions, moves, TM table, trainers (with computed personality), encounter tables, map headers, name banks. Validation and coverage: `data.md`; validation output `notes/RP-validate.txt`
+- Generates `data/*.json` (`tools/gen-db.cjs`); audit `tools/audit-data.cjs` → `audit.md`
+- Validation sources: S202 docs (author's sheets) and the base pack's decomp S001 with its vanilla ROM
+
 ### Base-pack sources reused (not recaptured)
 
 S001 decompilation (vanilla scripts, systems, Frontier, contests, Underground), S002/S003 vanilla walkthroughs (story structure), S020–S027 device sources, S070 vanilla RetroAchievements set, S071–S112 system sources. See the base manifest.

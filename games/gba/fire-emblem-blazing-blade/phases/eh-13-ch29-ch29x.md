@@ -47,6 +47,8 @@ Done when: the card holder has opened the shop and bought one item.
 
 :::::step{#eh-13-ch29-ch29x-clear-sands-of-time at="Turns 1–11" kind=boss priority=required est=60m risk="Four status Druids can put a lord to sleep or berserk a healer next to enemies; a Shaman and an Archer spawn beside the throne every turn from 2 to 8"}
 ### Chapter 29E: hold the throne and farm the waves
+Map data: [enemies, boss and loot](db:chapters/ch-0x2a).
+
 Load the save from preparations if anything goes wrong below.
 
 ::::threats
@@ -88,6 +90,8 @@ Done when: turn 11 ends with nobody lost, the three chests are yours, and you've
 
 ::::step{#eh-13-ch29-ch29x-one-unit-with-five-c-supports-viewed at="Turns 1–2" kind=achievement priority=required est=5m achievement="make-friends-and-war" learn="hb:08-supports#the-five-level-cap"}
 ### Chapter 29xE: give Kent his last C support and view it
+Map data: [enemies, boss and loot](db:chapters/ch-0x2b).
+
 :::variant{when="!mod:fe7-plus"}
 If **Make Friends and War** unlocked in an earlier run, you can skip the extra effort: just shop on this map.
 :::

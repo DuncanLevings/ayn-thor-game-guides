@@ -27,7 +27,7 @@ Done when: you have the Soul Dew.
 2. Talk to the rock from below it, with the Soul Dew in your Bag. **Save**, then choose **Red**.
 
 :::threats
-- **Latias**, level 68, Dragon and Psychic: fast and bulky. **Recover**, **Psychic**, **Dragon Pulse** and **Last Resort**.
+- **[Latias](db:pokemon/species-380)**, level 68, Dragon and Psychic: fast and bulky. **Recover**, **Psychic**, **Dragon Pulse** and **Last Resort**.
 :::
 
 :::plan
@@ -44,7 +44,7 @@ Done when: Latias shows as caught in the Pokédex.
 1. Talk to the same rock, **save**, and choose **Blue**.
 
 :::threats
-- **Latios**, level 68, Dragon and Psychic: fast, with high Special Attack. **Recover**, **Psychic**, **Dragon Pulse** and **Last Resort**.
+- **[Latios](db:pokemon/species-381)**, level 68, Dragon and Psychic: fast, with high Special Attack. **Recover**, **Psychic**, **Dragon Pulse** and **Last Resort**.
 :::
 
 :::plan
@@ -73,7 +73,7 @@ Done when: you have all three orbs.
 2. **Save**, then talk to the portal with the Blue Orb in your Bag.
 
 :::threats
-- **Kyogre**, level 70, Water: brings rain when it comes in (Drizzle), which powers up its Water moves. **Water Spout** (strongest at full HP), **Hydro Pump**, **Thunder** (never misses in rain) and **Double-Edge**.
+- **[Kyogre](db:pokemon/species-382)**, level 70, Water: brings rain when it comes in (Drizzle), which powers up its Water moves. **Water Spout** (strongest at full HP), **Hydro Pump**, **Thunder** (never misses in rain) and **Double-Edge**.
 :::
 
 :::plan
@@ -91,7 +91,7 @@ Done when: Kyogre shows as caught in the Pokédex.
 2. **Save**, then talk to the portal with the Red Orb in your Bag.
 
 :::threats
-- **Groudon**, level 70, Ground: brings harsh sunlight when it comes in (Drought). **Eruption** (strongest at full HP), **Fire Blast**, **Earthquake** and **Solar Beam** (no charging turn in sun).
+- **[Groudon](db:pokemon/species-383)**, level 70, Ground: brings harsh sunlight when it comes in (Drought). **Eruption** (strongest at full HP), **Fire Blast**, **Earthquake** and **Solar Beam** (no charging turn in sun).
 :::
 
 :::plan
@@ -109,7 +109,7 @@ Done when: Groudon shows as caught in the Pokédex.
 2. **Save**, then talk to the portal with the Jade Orb in your Bag.
 
 :::threats
-- **Rayquaza**, level 70, Dragon and Flying: very strong on both sides. **Outrage**, **Hyper Beam** (it must rest after), **Hyper Voice** and **Fly**.
+- **[Rayquaza](db:pokemon/species-384)**, level 70, Dragon and Flying: very strong on both sides. **Outrage**, **Hyper Beam** (it must rest after), **Hyper Voice** and **Fly**.
 :::
 
 :::plan

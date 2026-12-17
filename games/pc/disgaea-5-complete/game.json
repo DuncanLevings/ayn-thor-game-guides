@@ -289,6 +289,249 @@
     "27-records",
     "28-endings"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "classes",
+      "title": "Generic classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "kind",
+        "unique"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "unique",
+        "evilities"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "unique",
+          "label": "Unique Evility",
+          "kind": "text"
+        },
+        {
+          "key": "evilities",
+          "label": "Class Evilities",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Base stats (rank 1)",
+          "kind": "text"
+        },
+        {
+          "key": "stats6",
+          "label": "Base stats (rank 6)",
+          "kind": "text"
+        },
+        {
+          "key": "aptitudes",
+          "label": "Stat aptitudes",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapon aptitude (10 = C, 15 = B, 20 = A, 25 = S)",
+          "kind": "text"
+        },
+        {
+          "key": "movement",
+          "label": "Movement",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Elemental resistance",
+          "kind": "text"
+        },
+        {
+          "key": "obtained",
+          "label": "Unlocked by",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "characters",
+      "title": "Unique characters",
+      "file": "data/characters.json",
+      "summaryFields": [
+        "kind",
+        "unique"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "unique"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "unique",
+          "label": "Unique Evilities",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "aptitudes",
+          "label": "Stat aptitudes",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapon aptitude (10 = C, 15 = B, 20 = A, 25 = S)",
+          "kind": "text"
+        },
+        {
+          "key": "movement",
+          "label": "Movement",
+          "kind": "text"
+        },
+        {
+          "key": "resist",
+          "label": "Elemental resistance",
+          "kind": "text"
+        },
+        {
+          "key": "obtained",
+          "label": "Joins",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "evilities",
+      "title": "Evilities",
+      "file": "data/evilities.json",
+      "summaryFields": [
+        "type",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "learnedBy",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "learnedBy",
+          "label": "Learned from",
+          "kind": "text"
+        },
+        {
+          "key": "slots",
+          "label": "Slots",
+          "kind": "number"
+        },
+        {
+          "key": "mana",
+          "label": "Cost (Mana)",
+          "kind": "number"
+        }
+      ]
+    },
+    {
+      "id": "innocents",
+      "title": "Innocents",
+      "file": "data/innocents.json",
+      "summaryFields": [
+        "group",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "group",
+        "effect",
+        "source"
+      ],
+      "fields": [
+        {
+          "key": "group",
+          "label": "Group",
+          "kind": "enum"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "cap",
+          "label": "Cap",
+          "kind": "number"
+        },
+        {
+          "key": "source",
+          "label": "Where to get it",
+          "kind": "text"
+        },
+        {
+          "key": "obtained",
+          "label": "Guide step",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "bills",
+      "title": "Strategy Assembly bills",
+      "file": "data/bills.json",
+      "summaryFields": [
+        "cost",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "cost",
+          "label": "Cost (Mana)",
+          "kind": "number"
+        },
+        {
+          "key": "approval",
+          "label": "Approval modifier",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "used",
+          "label": "Used in",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

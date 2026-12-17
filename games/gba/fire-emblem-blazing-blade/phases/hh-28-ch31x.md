@@ -14,6 +14,8 @@ No enemies here: five quiet turns, 30,000 G and an arena. Recruit a Hector-only 
 
 ::::step{#hh-28-ch31x-recruit-karla-with-bartre at="Preparations" kind=prep priority=required est=5m achievement="a-challenger-approaches" affects="hh-28-ch31x-recruit-karla" ifSkipped="She doesn't appear, and this is her only chance" missable="She only appears if Bartre is deployed here as a level 5+ Warrior"}
 ### Deploy Bartre as a level 5 Warrior
+Map data: [enemies, boss and loot](db:chapters/ch-0x2b).
+
 :::variant{when="!mod:fe7-plus"}
 If the achievement unlocked in an earlier run, you can skip the extra effort for it; still recruit her, for the full roster.
 :::
@@ -32,6 +34,8 @@ Done when: Bartre is deployed as a level 5+ Warrior with a bow equipped and the 
 
 :::step{#hh-28-ch31x-recruit-karla at="Turn 1" kind=recruit priority=required est=5m collects="recruit-karla" achievement="a-challenger-approaches" requires="hh-28-ch31x-recruit-karla-with-bartre" risk="She and Bartre fight one round; if either falls, or Bartre talks with nothing equipped, she's gone"}
 ### Recruit :spoiler[Karla] with Bartre
+Unit card: [bases, growths and supports](db:units/unit-0x37).
+
 :spoiler[**Karla**] (**Swordmaster**, green, **Wo Dao**) stands above the arena.
 
 1. Make sure Bartre is at **full HP** and his bow is **equipped** (with nothing equipped, she leaves the map).

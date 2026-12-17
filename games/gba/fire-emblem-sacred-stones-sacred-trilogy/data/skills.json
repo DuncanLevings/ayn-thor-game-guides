@@ -1,0 +1,1680 @@
+{
+ "id": "skills",
+ "entries": [
+  {
+   "id": "skill-01",
+   "name": "Acrobat",
+   "effect": "Every passable tile costs 1 movement.",
+   "holders": "Learned: [Rogue](db:classes/class-33) Lv 11, [Gwyllgi](db:classes/class-5c) Lv 10",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-02",
+   "name": "Pass",
+   "effect": "Walks through tiles held by enemies.",
+   "holders": "Learned: [Gwyllgi](db:classes/class-5c) Lv 13, [Trickster](db:classes/class-9d) Lv 14",
+   "scroll": "Lagdou Ruins 7: event",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-03",
+   "name": "Canto+",
+   "effect": "Moves again with any movement left after attacking or any other action.",
+   "holders": "Class skill: [Great Lord (Ephraim)](db:classes/class-03), [Great Lord (Eirika)](db:classes/class-04), [Paladin (Franz, Forde)](db:classes/class-07), [Paladin (enemy)](db:classes/class-08), [Ranger (Franz, Gerik)](db:classes/class-1d), [Ranger (Neimi)](db:classes/class-1e), [Malig Knight](db:classes/class-20), [Wyvern Lord](db:classes/class-21), [Wyvern Master](db:classes/class-22), [Wyvern Knight (Cormag)](db:classes/class-23), [Wyvern Knight (Vanessa, Tana)](db:classes/class-24), [Mage Knight (enemy)](db:classes/class-29), [Mage Knight (Lute)](db:classes/class-2a), [Great Knight (Gilliam, Franz, Forde…)](db:classes/class-35), [Great Knight (enemy)](db:classes/class-36), [Falcoknight](db:classes/class-49), [Valkyrie (enemy)](db:classes/class-4c), [Silver Knight](db:classes/class-8a), [Bow Knight](db:classes/class-8e), [Crusader](db:classes/class-90), [Praetor (Gilliam, Forde, Kyle)](db:classes/class-91), [Praetor (enemy)](db:classes/class-92), [Dark Knight](db:classes/class-99), [Nomad Trooper](db:classes/class-a3), [Arbalest](db:classes/class-ab), [Jubilee](db:classes/class-b4), [Valkyrie (Natasha, L'Arachel)](db:classes/class-b5), [Gold Knight](db:classes/class-b7), [Pack Rider](db:classes/class-bd), [Pack Alpha](db:classes/class-be), [Aristocrat](db:classes/class-c6), [Hussar](db:classes/class-ca), [Knight Errant](db:classes/class-cc)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-04",
+   "name": "Wary Fighter",
+   "effect": "Neither this unit nor its opponent can make a follow-up attack.",
+   "holders": "Learned: [General (Gilliam, Kyle)](db:classes/class-0b) Lv 2, [General (enemy)](db:classes/class-0c) Lv 2, [Draco Zombie](db:classes/class-65) Lv 18, [Monarch (Fado)](db:classes/class-86) Lv 13, [Monarch (enemy)](db:classes/class-a2) Lv 13, [Baron](db:classes/class-af) Lv 9",
+   "scroll": "Lagdou Ruins 1: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-05",
+   "name": "Sure Strike",
+   "effect": "Chance (Skill %) of a strike that cannot miss and deals 1.5× damage.",
+   "holders": "Learned: [Archer (enemy)](db:classes/class-19) Lv 11, [Archer (Neimi)](db:classes/class-1a) Lv 11, [Sniper (enemy)](db:classes/class-1b) kept from the base class, [Sniper (enemy 2)](db:classes/class-1c) kept from the base class, [Ranger (Franz, Gerik)](db:classes/class-1d) kept from the base class, [Ranger (Neimi)](db:classes/class-1e) kept from the base class, [Nomad Trooper](db:classes/class-a3) kept from the base class, [Sniper (Innes)](db:classes/class-b8) kept from the base class, [Sniper (Neimi)](db:classes/class-b9) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-06",
+   "name": "Provoke",
+   "effect": "Enemies prefer to attack this unit.",
+   "holders": "Personal: [Gilliam](db:units/unit-03)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-07",
+   "name": "Savior",
+   "effect": "Carrying a rescued unit costs no stats.",
+   "holders": "Personal: [Syrene](db:units/unit-21)",
+   "firstSeen": "e22-ch17"
+  },
+  {
+   "id": "skill-08",
+   "name": "Mercy",
+   "effect": "Attacks never drop an enemy below 1 HP.",
+   "holders": "Personal: [Artur](db:units/unit-13)",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-09",
+   "name": "Frenzy",
+   "effect": "Deals +1 damage for every 4 HP the unit is missing.",
+   "holders": "Learned: [Journeyman (enemy)](db:classes/class-38) Lv 2, [Warrior (Garcia)](db:classes/class-40) Lv 2, [Demon King](db:classes/class-66) kept from the base class, [Warrior (enemy)](db:classes/class-a4) Lv 2, [Warrior (enemy 2)](db:classes/class-b0) Lv 2"
+  },
+  {
+   "id": "skill-0a",
+   "name": "Adept",
+   "effect": "Chance (Speed %) of an extra consecutive strike.",
+   "holders": "Learned: [Mage (Ewan)](db:classes/class-25) Lv 10, [Mage (Lute)](db:classes/class-26) Lv 10, [Sage (Moulder, Artur, Saleh)](db:classes/class-27) kept from the base class, [Sage (Lute)](db:classes/class-28) kept from the base class, [Mage Knight (enemy)](db:classes/class-29) kept from the base class, [Mage Knight (Lute)](db:classes/class-2a) kept from the base class, [Pupil (enemy)](db:classes/class-39) kept from the base class, [Pupil (Ewan 2)](db:classes/class-7f) Lv 10, [Pontifex (Mansel)](db:classes/class-8f) Lv 8, [Knight Errant](db:classes/class-cc) kept from the base class",
+   "scroll": "Lagdou Ruins 2: event"
+  },
+  {
+   "id": "skill-0b",
+   "name": "Canto",
+   "effect": "Moves again with leftover movement after some actions.",
+   "holders": "Class skill: [Sword Cavalier (Franz)](db:classes/class-05), [Sword Cavalier (enemy)](db:classes/class-06), [Wyvern Rider](db:classes/class-1f), [Pegasus Knight](db:classes/class-48), [Troubadour](db:classes/class-4b), [Lance Cavalier (Forde)](db:classes/class-80), [Lance Cavalier (enemy)](db:classes/class-81), [Axe Cavalier (Kyle)](db:classes/class-82), [Axe Cavalier (enemy)](db:classes/class-83), [Thaumaturge](db:classes/class-ad)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-0c",
+   "name": "Shade",
+   "effect": "Enemies prefer other targets.",
+   "holders": "Personal: [Neimi](db:units/unit-08)",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-0d",
+   "name": "Lethality",
+   "effect": "Chance (half Skill %) to kill the foe outright.",
+   "holders": "Class skill: [Assassin (Colm, Joshua)](db:classes/class-17), [Assassin (Marisa)](db:classes/class-18)",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-0e",
+   "name": "Luna",
+   "effect": "Chance (Skill %) for a strike to ignore the foe's Defence or Resistance.",
+   "holders": "Learned: [Malig Knight](db:classes/class-20) Lv 15, [Wyvern Knight (Cormag)](db:classes/class-23) Lv 3, [Wyvern Knight (Vanessa, Tana)](db:classes/class-24) Lv 3, [Silver Knight](db:classes/class-8a) Lv 14",
+   "scroll": "Lagdou Ruins 3: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-0f",
+   "name": "Sol",
+   "effect": "Chance (Skill %) to heal HP equal to the damage dealt.",
+   "holders": "Learned: [Hero (Garcia, Gerik)](db:classes/class-11) Lv 2, [Hero (enemy)](db:classes/class-12) Lv 2, [Gold Knight](db:classes/class-b7) Lv 13",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "e02-ch2"
+  },
+  {
+   "id": "skill-10",
+   "name": "Aether",
+   "effect": "Chance (half Skill %) of a two-hit combo: a draining strike, then one that ignores defences.",
+   "holders": "Learned: [Great Lord (Ephraim)](db:classes/class-03) Lv 7, [Great Lord (Eirika)](db:classes/class-04) Lv 3, [Mage Lord](db:classes/class-84) Lv 3, [Trooper Lord](db:classes/class-85) Lv 7, [Aristocrat](db:classes/class-c6) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-11",
+   "name": "Astra",
+   "effect": "Chance (Skill %) of five strikes at half damage.",
+   "holders": "Learned: [Swordmaster (enemy)](db:classes/class-15) Lv 6, [Swordmaster (Marisa)](db:classes/class-16) Lv 6, [Queen (Ismaire)](db:classes/class-8c) Lv 12, [Swordmaster (Joshua)](db:classes/class-94) Lv 6, [Trueblade](db:classes/class-cb) Lv 6",
+   "scroll": "Lagdou Ruins 8: event",
+   "firstSeen": "e05-ch5"
+  },
+  {
+   "id": "skill-13",
+   "name": "Swordbreaker",
+   "effect": "+50 Hit and Avoid against sword users.",
+   "holders": "Class skill: [Champion](db:classes/class-c5) · Learned: [Wyvern Lord](db:classes/class-21) Lv 15",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e16-ch13a"
+  },
+  {
+   "id": "skill-14",
+   "name": "Lancebreaker",
+   "effect": "+50 Hit and Avoid against lance users.",
+   "holders": "Learned: [Malig Knight](db:classes/class-20) Lv 20, [Arbalest](db:classes/class-ab) Lv 10, [Champion](db:classes/class-c5) kept from the base class",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-15",
+   "name": "Axebreaker",
+   "effect": "+50 Hit and Avoid against axe users.",
+   "holders": "Learned: [Hero (Garcia, Gerik)](db:classes/class-11) Lv 12, [Hero (enemy)](db:classes/class-12) Lv 12, [Cyclops](db:classes/class-5a) Lv 15, [Ogre](db:classes/class-bb) Lv 15, [Champion](db:classes/class-c5) kept from the base class",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e02-ch2"
+  },
+  {
+   "id": "skill-16",
+   "name": "Bowbreaker",
+   "effect": "+50 Hit and Avoid against bow users.",
+   "holders": "Learned: [Ranger (Franz, Gerik)](db:classes/class-1d) Lv 9, [Ranger (Neimi)](db:classes/class-1e) Lv 9, [Nomad Trooper](db:classes/class-a3) Lv 9, [Champion](db:classes/class-c5) kept from the base class",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-17",
+   "name": "Tomebreaker",
+   "effect": "+50 Hit and Avoid against tome users.",
+   "holders": "Learned: [Druid (Knoll)](db:classes/class-2f) Lv 12, [Druid (enemy)](db:classes/class-30) Lv 12, [Champion](db:classes/class-c5) kept from the base class",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-18",
+   "name": "Aegis",
+   "effect": "Chance (Skill %) to block a magic hit entirely.",
+   "holders": "Learned: [Paladin (Franz, Forde)](db:classes/class-07) Lv 11, [Paladin (enemy)](db:classes/class-08) Lv 11, [Silver Knight](db:classes/class-8a) Lv 18, [Baron](db:classes/class-af) Lv 19, [Sorcerer](db:classes/class-b6) Lv 13, [Knight Errant](db:classes/class-cc) Lv 8",
+   "scroll": "Lagdou Ruins 6: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-19",
+   "name": "Pavise",
+   "effect": "Chance (Skill %) to block a physical hit entirely.",
+   "holders": "Learned: [General (Gilliam, Kyle)](db:classes/class-0b) Lv 15, [General (enemy)](db:classes/class-0c) Lv 15",
+   "scroll": "Lagdou Ruins 6: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-1a",
+   "name": "Duelist's Blow",
+   "effect": "+30 Avoid on the unit's own attacks.",
+   "holders": "Learned: [Myrmidon (enemy)](db:classes/class-13) Lv 2, [Myrmidon (Marisa)](db:classes/class-14) Lv 2, [Swordmaster (enemy)](db:classes/class-15) kept from the base class, [Swordmaster (Marisa)](db:classes/class-16) kept from the base class, [Reaver](db:classes/class-8b) Lv 1, [Myrmidon (Joshua)](db:classes/class-93) Lv 2, [Swordmaster (Joshua)](db:classes/class-94) kept from the base class, [Dread Fighter (Lute, Marisa)](db:classes/class-9c) kept from the base class, [Dread Fighter (Joshua)](db:classes/class-ac) kept from the base class, [Trueblade](db:classes/class-cb) kept from the base class",
+   "scroll": "Lagdou Ruins 7: event",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-1b",
+   "name": "Grim Blow",
+   "effect": "+20 Crit on the unit's own attacks.",
+   "holders": "Learned: [Wyvern Master](db:classes/class-22) Lv 9, [Falcoknight](db:classes/class-49) Lv 5",
+   "scroll": "Lagdou Ruins 7: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-1c",
+   "name": "Darting Blow",
+   "effect": "+5 attack speed on the unit's own attacks.",
+   "holders": "Learned: [Sorcerer](db:classes/class-b6) Lv 8",
+   "scroll": "Lagdou Ruins 7: event",
+   "firstSeen": "cc04-lagdou-1a"
+  },
+  {
+   "id": "skill-1d",
+   "name": "Warding Blow",
+   "effect": "+20 Resistance on the unit's own attacks.",
+   "holders": "Learned: [Crusader](db:classes/class-90) Lv 3, [War Monk](db:classes/class-98) Lv 2, [War Cleric](db:classes/class-aa) Lv 2, [Queen Bael](db:classes/class-ae) Lv 5",
+   "scroll": "Lagdou Ruins 7: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-1e",
+   "name": "Certain Blow",
+   "effect": "+40 Hit on the unit's own attacks.",
+   "holders": "Learned: [Archer (enemy)](db:classes/class-19) Lv 4, [Archer (Neimi)](db:classes/class-1a) Lv 4, [Sniper (enemy)](db:classes/class-1b) kept from the base class, [Sniper (enemy 2)](db:classes/class-1c) kept from the base class, [Ranger (Franz, Gerik)](db:classes/class-1d) kept from the base class, [Ranger (Neimi)](db:classes/class-1e) kept from the base class, [Bonewalker (enemy 2)](db:classes/class-55) Lv 7, [Wight (enemy 2)](db:classes/class-57) kept from the base class, [Nomad Trooper](db:classes/class-a3) kept from the base class, [Sniper (Innes)](db:classes/class-b8) kept from the base class, [Sniper (Neimi)](db:classes/class-b9) kept from the base class",
+   "scroll": "Lagdou Ruins 7: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-1f",
+   "name": "Armored Blow",
+   "effect": "+10 Defence on the unit's own attacks.",
+   "holders": "Learned: [Great Knight (Gilliam, Franz, Forde…)](db:classes/class-35) Lv 4, [Great Knight (enemy)](db:classes/class-36) Lv 4, [Elder Bael](db:classes/class-59) Lv 5, [Manakete (enemy 3)](db:classes/class-89) Lv 17, [Baellista](db:classes/class-bf) Lv 5",
+   "scroll": "Lagdou Ruins 7: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-20",
+   "name": "Vantage",
+   "effect": "Below half HP, strikes first even when attacked.",
+   "holders": "Learned: [Myrmidon (enemy)](db:classes/class-13) Lv 14, [Myrmidon (Marisa)](db:classes/class-14) Lv 14, [Swordmaster (enemy)](db:classes/class-15) kept from the base class, [Swordmaster (Marisa)](db:classes/class-16) kept from the base class, [Mogall](db:classes/class-5f) Lv 13, [Arch Mogall](db:classes/class-60) kept from the base class, [Silver Knight](db:classes/class-8a) Lv 9, [Queen (Ismaire)](db:classes/class-8c) Lv 2, [Myrmidon (Joshua)](db:classes/class-93) Lv 14, [Swordmaster (Joshua)](db:classes/class-94) kept from the base class, [Dread Fighter (Lute, Marisa)](db:classes/class-9c) kept from the base class, [Dread Fighter (Joshua)](db:classes/class-ac) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-21",
+   "name": "Desperation",
+   "effect": "Below half HP, the follow-up comes before the foe's counter.",
+   "holders": "Learned: [Reaver](db:classes/class-8b) Lv 12, [Harpy](db:classes/class-c3) Lv 12, [Hussar](db:classes/class-ca) kept from the base class",
+   "scroll": "Tower of Valni 5: event",
+   "firstSeen": "e10-ch9a"
+  },
+  {
+   "id": "skill-22",
+   "name": "Wrath",
+   "effect": "Below half HP, +20 Crit.",
+   "holders": "Learned: [Berserker (Garcia, Dozla)](db:classes/class-43) Lv 7, [Fire Dragon](db:classes/class-88) kept from the base class, [Berserker (enemy)](db:classes/class-a6) Lv 7",
+   "firstSeen": "e02-ch2"
+  },
+  {
+   "id": "skill-23",
+   "name": "Counter",
+   "effect": "Physical damage taken at 1–2 range is returned to the attacker.",
+   "holders": "Learned: [Journeyman (enemy)](db:classes/class-38) Lv 15, [Warrior (Garcia)](db:classes/class-40) Lv 15, [Entombed](db:classes/class-53) Lv 12, [Warrior (enemy)](db:classes/class-a4) Lv 15, [Warrior (enemy 2)](db:classes/class-b0) Lv 15, [Gold Knight](db:classes/class-b7) Lv 18"
+  },
+  {
+   "id": "skill-24",
+   "name": "Countermagic",
+   "effect": "Magic damage taken at 1–2 range is returned to the attacker.",
+   "holders": "Learned: [Mage Knight (enemy)](db:classes/class-29) Lv 10, [Mage Knight (Lute)](db:classes/class-2a) Lv 10, [Gorgon](db:classes/class-61) Lv 11",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-25",
+   "name": "Miracle",
+   "effect": "Above half HP, survives a lethal hit.",
+   "holders": "Learned: [Bishop (Moulder, Artur)](db:classes/class-2b) kept from the base class, [Bishop (Natasha)](db:classes/class-2c) kept from the base class, [Priest](db:classes/class-45) Lv 6, [Cleric](db:classes/class-4a) Lv 6, [War Monk](db:classes/class-98) kept from the base class, [Warlock](db:classes/class-a7) Lv 4, [War Cleric](db:classes/class-aa) kept from the base class, [Hierarch](db:classes/class-c8) kept from the base class",
+   "scroll": "Chapter 5: village",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-26",
+   "name": "Swordfaire",
+   "effect": "+4 damage with a sword equipped.",
+   "holders": "Learned: [Swordmaster (enemy)](db:classes/class-15) Lv 12, [Swordmaster (Marisa)](db:classes/class-16) Lv 12, [Swordmaster (Joshua)](db:classes/class-94) Lv 12",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e05-ch5"
+  },
+  {
+   "id": "skill-27",
+   "name": "Lancefaire",
+   "effect": "+4 damage with a lance equipped.",
+   "holders": "Learned: [Wyvern Knight (Cormag)](db:classes/class-23) Lv 13, [Wyvern Knight (Vanessa, Tana)](db:classes/class-24) Lv 13, [Deathgoyle](db:classes/class-64) Lv 13",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-28",
+   "name": "Axefaire",
+   "effect": "+4 damage with an axe equipped.",
+   "holders": "Learned: [Berserker (Garcia, Dozla)](db:classes/class-43) Lv 14, [Cyclops](db:classes/class-5a) Lv 13, [Berserker (enemy)](db:classes/class-a6) Lv 14, [Ogre](db:classes/class-bb) Lv 13",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e02-ch2"
+  },
+  {
+   "id": "skill-29",
+   "name": "Bowfaire",
+   "effect": "+4 damage with a bow equipped.",
+   "holders": "Learned: [Sniper (enemy)](db:classes/class-1b) Lv 10, [Sniper (enemy 2)](db:classes/class-1c) Lv 10, [Wight (enemy 2)](db:classes/class-57) Lv 10, [Bow Knight](db:classes/class-8e) Lv 18, [Sniper (Innes)](db:classes/class-b8) Lv 10, [Sniper (Neimi)](db:classes/class-b9) Lv 10",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-2a",
+   "name": "Tomefaire",
+   "effect": "+4 damage with a tome equipped.",
+   "holders": "Learned: [Sage (Moulder, Artur, Saleh)](db:classes/class-27) Lv 9, [Sage (Lute)](db:classes/class-28) Lv 9, [Pupil (enemy)](db:classes/class-39) Lv 9, [Necromancer](db:classes/class-4f) Lv 12",
+   "scroll": "Lagdou Ruins 9: event"
+  },
+  {
+   "id": "skill-2b",
+   "name": "Crit Boost",
+   "effect": "+15 Crit.",
+   "holders": "Class skill: [Swordmaster (enemy)](db:classes/class-15), [Swordmaster (Marisa)](db:classes/class-16), [Sniper (enemy)](db:classes/class-1b), [Sniper (enemy 2)](db:classes/class-1c), [Journeyman (enemy)](db:classes/class-38), [Recruit (enemy)](db:classes/class-3a), [Berserker (Garcia, Dozla)](db:classes/class-43), [Swordmaster (Joshua)](db:classes/class-94), [Halberdier (enemy)](db:classes/class-96), [Halberdier (enemy 2)](db:classes/class-97), [Dragoon](db:classes/class-9a), [Berserker (enemy)](db:classes/class-a6), [Sniper (Innes)](db:classes/class-b8), [Sniper (Neimi)](db:classes/class-b9), [Trueblade](db:classes/class-cb) · Learned: [Wyvern Knight (Cormag)](db:classes/class-23) Lv 1, [Wyvern Knight (Vanessa, Tana)](db:classes/class-24) Lv 1"
+  },
+  {
+   "id": "skill-2c",
+   "name": "Slayer",
+   "effect": "Attacks are effective against monsters.",
+   "holders": "Class skill: [Bishop (Moulder, Artur)](db:classes/class-2b), [Bishop (Natasha)](db:classes/class-2c), [Pontifex (Mansel)](db:classes/class-8f), [Hierarch](db:classes/class-c8) · Learned: [Jubilee](db:classes/class-b4) Lv 3",
+   "scroll": "Chapter 19 · Eirika's route: event; Chapter 19 · Ephraim's route: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-2d",
+   "name": "Summon",
+   "effect": "Command: calls up a phantom soldier to fight on your side.",
+   "holders": "Class skill: [Summoner (Knoll)](db:classes/class-31), [Summoner (enemy)](db:classes/class-32), [Necromancer](db:classes/class-4f), [Demon King](db:classes/class-66)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-2e",
+   "name": "Dance",
+   "effect": "Command: lets an ally who has acted take another turn.",
+   "holders": "Class skill: [Dancer](db:classes/class-4d)",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-2f",
+   "name": "Lifetaker",
+   "effect": "Heals up to half of max HP after killing on its own attack.",
+   "holders": "Learned: [Assassin (Colm, Joshua)](db:classes/class-17) Lv 8, [Assassin (Marisa)](db:classes/class-18) Lv 8, [Necromancer](db:classes/class-4f) Lv 6",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-30",
+   "name": "Galeforce",
+   "effect": "Acts again after killing on its own attack.",
+   "holders": "Learned: [Falcoknight](db:classes/class-49) Lv 9, [Crusader](db:classes/class-90) Lv 16, [Harpy](db:classes/class-c3) Lv 19",
+   "scroll": "Lagdou Ruins 9: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-31",
+   "name": "Renewal",
+   "effect": "Heals 30% of max HP at the start of each turn.",
+   "holders": "Learned: [Wyvern Master](db:classes/class-22) Lv 16, [Manakete (enemy 2)](db:classes/class-3b) Lv 2, [Demon King](db:classes/class-66) kept from the base class, [Demon Dragon](db:classes/class-87) kept from the base class, [War Monk](db:classes/class-98) Lv 9, [War Cleric](db:classes/class-aa) Lv 9, [Earth Dragon](db:classes/class-b1) kept from the base class, [Mage Dragon](db:classes/class-b2) kept from the base class, [Divine Dragon](db:classes/class-b3) kept from the base class, [Brigand Vvulf](db:classes/class-c1) Lv 14, [Hussar](db:classes/class-ca) Lv 9",
+   "scroll": "Final chapter, part 1 · Eirika's route: chest; Final chapter, part 1 · Ephraim's route: chest",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-32",
+   "name": "Corona",
+   "effect": "Chance (Skill %) to add the unit's Resistance to its damage.",
+   "holders": "Learned: [Bishop (Moulder, Artur)](db:classes/class-2b) Lv 10, [Bishop (Natasha)](db:classes/class-2c) Lv 10, [Pontifex (Mansel)](db:classes/class-8f) Lv 19, [Hierarch](db:classes/class-c8) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-33",
+   "name": "Demoiselle",
+   "effect": "Male allies within 2 tiles take 2 less damage.",
+   "holders": "Personal: [Tethys](db:units/unit-15)",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-34",
+   "name": "Gentilhomme",
+   "effect": "Female allies within 2 tiles take 2 less damage.",
+   "holders": "Personal: [Rennac](db:units/unit-1c)",
+   "firstSeen": "e17-ch14a"
+  },
+  {
+   "id": "skill-35",
+   "name": "Malefic Aura",
+   "effect": "Enemies within 2 tiles take 2 more magic damage.",
+   "holders": "Learned: [Shaman (Ewan, Knoll)](db:classes/class-2d) Lv 10, [Shaman (enemy)](db:classes/class-2e) Lv 10, [Druid (Knoll)](db:classes/class-2f) kept from the base class, [Druid (enemy)](db:classes/class-30) kept from the base class, [Summoner (Knoll)](db:classes/class-31) kept from the base class, [Summoner (enemy)](db:classes/class-32) kept from the base class, [Dark Knight](db:classes/class-99) kept from the base class, [Sorcerer](db:classes/class-b6) kept from the base class, [Occultist](db:classes/class-c0) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-36",
+   "name": "Inspiration",
+   "effect": "Allies within 2 tiles deal 2 more damage and take 2 less.",
+   "holders": "Personal: [Ephraim](db:units/unit-0f)",
+   "firstSeen": "e09-ch8"
+  },
+  {
+   "id": "skill-37",
+   "name": "Motivate",
+   "effect": "Allies within 2 tiles deal 3 more damage.",
+   "holders": "Personal: [Jake](db:units/unit-2f)",
+   "firstSeen": "e25-ch19x"
+  },
+  {
+   "id": "skill-38",
+   "name": "Voice of Peace",
+   "effect": "Enemies within 2 tiles deal 2 less damage.",
+   "holders": "Personal: [Knoll](db:units/unit-1f)",
+   "firstSeen": "e19-ch15"
+  },
+  {
+   "id": "skill-3a",
+   "name": "Spur Strength",
+   "effect": "Adjacent allies deal 4 more physical damage.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 1: event",
+   "firstSeen": "e27-lagdou-1"
+  },
+  {
+   "id": "skill-3b",
+   "name": "Spur Magic",
+   "effect": "Adjacent allies deal 4 more magic damage.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 1: event",
+   "firstSeen": "e27-lagdou-1"
+  },
+  {
+   "id": "skill-3c",
+   "name": "Spur Speed",
+   "effect": "Adjacent allies gain 4 attack speed.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 1: event",
+   "firstSeen": "e27-lagdou-1"
+  },
+  {
+   "id": "skill-3d",
+   "name": "Spur Defense",
+   "effect": "Adjacent allies take 4 less physical damage.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 1: event",
+   "firstSeen": "e27-lagdou-1"
+  },
+  {
+   "id": "skill-3e",
+   "name": "Spur Resistance",
+   "effect": "Adjacent allies take 4 less magic damage.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 1: event",
+   "firstSeen": "e27-lagdou-1"
+  },
+  {
+   "id": "skill-3f",
+   "name": "Nihil",
+   "effect": "Switches off the opponent's skills during combat.",
+   "holders": "Scroll only",
+   "scroll": "Chapter 19x: event",
+   "firstSeen": "e25-ch19x"
+  },
+  {
+   "id": "skill-40",
+   "name": "Nullify",
+   "effect": "Immune to effective-damage bonuses.",
+   "holders": "Learned: [Great Knight (Gilliam, Franz, Forde…)](db:classes/class-35) Lv 14, [Great Knight (enemy)](db:classes/class-36) Lv 14, [Manakete (Myrrh)](db:classes/class-3c) Lv 19, [Maelduin](db:classes/class-5e) Lv 15, [Manakete (enemy 4)](db:classes/class-c9) Lv 19",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-41",
+   "name": "Paragon",
+   "effect": "Doubles experience gained.",
+   "holders": "Scroll only",
+   "scroll": "Chapter 19 · Eirika's route: chest; Chapter 19 · Ephraim's route: chest",
+   "firstSeen": "e24-ch19"
+  },
+  {
+   "id": "skill-42",
+   "name": "Impale",
+   "effect": "Chance (Skill %) of a strike for 4× damage.",
+   "holders": "Learned: [Recruit (enemy)](db:classes/class-3a) Lv 13, [Halberdier (enemy)](db:classes/class-96) Lv 13, [Halberdier (enemy 2)](db:classes/class-97) Lv 13"
+  },
+  {
+   "id": "skill-43",
+   "name": "Colossus",
+   "effect": "Chance (Skill %) to triple Strength for a strike.",
+   "holders": "Personal: [Garcia](db:units/unit-0a)",
+   "firstSeen": "e02-ch2"
+  },
+  {
+   "id": "skill-44",
+   "name": "Rally Strength",
+   "effect": "Command: allies within 2 tiles get +4 Strength for the turn.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 6: event",
+   "firstSeen": "e18-valni-3"
+  },
+  {
+   "id": "skill-45",
+   "name": "Rally Magic",
+   "effect": "Command: allies within 2 tiles get +4 Magic for the turn.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 6: event",
+   "firstSeen": "e18-valni-3"
+  },
+  {
+   "id": "skill-46",
+   "name": "Rally Skill",
+   "effect": "Command: allies within 2 tiles get +4 Skill for the turn.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 3: event",
+   "firstSeen": "e12-valni-1"
+  },
+  {
+   "id": "skill-47",
+   "name": "Rally Speed",
+   "effect": "Command: allies within 2 tiles get +4 Speed for the turn.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 3: event",
+   "firstSeen": "e12-valni-1"
+  },
+  {
+   "id": "skill-48",
+   "name": "Rally Luck",
+   "effect": "Command: allies within 2 tiles get +4 Luck for the turn.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 1: event",
+   "firstSeen": "e12-valni-1"
+  },
+  {
+   "id": "skill-49",
+   "name": "Rally Defense",
+   "effect": "Command: allies within 2 tiles get +4 Defence for the turn.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 4: event",
+   "firstSeen": "e15-valni-2"
+  },
+  {
+   "id": "skill-4a",
+   "name": "Rally Resistance",
+   "effect": "Command: allies within 2 tiles get +4 Resistance for the turn.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 4: event",
+   "firstSeen": "e15-valni-2"
+  },
+  {
+   "id": "skill-4b",
+   "name": "Rally Movement",
+   "effect": "Command: allies within 2 tiles get +1 Move for the turn.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 6: event",
+   "firstSeen": "e18-valni-3"
+  },
+  {
+   "id": "skill-4c",
+   "name": "Rally Spectrum",
+   "effect": "Command: allies within 2 tiles get +2 to every stat for the turn.",
+   "holders": "Learned: [Great Lord (Eirika)](db:classes/class-04) Lv 14, [Mage Lord](db:classes/class-84) Lv 14",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-4d",
+   "name": "Bow Range +1",
+   "effect": "Bows reach one tile farther.",
+   "holders": "Personal: [Hayden](db:units/unit-2c)",
+   "firstSeen": "e28-ch20"
+  },
+  {
+   "id": "skill-4e",
+   "name": "Staff Savant",
+   "effect": "Staves reach one tile farther.",
+   "holders": "Learned: [Bishop (Moulder, Artur)](db:classes/class-2b) Lv 3, [Bishop (Natasha)](db:classes/class-2c) Lv 3, [Dark Druid](db:classes/class-46) Lv 13",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-4f",
+   "name": "Live to Serve",
+   "effect": "Healing an ally also heals the user.",
+   "holders": "Learned: [Bishop (Moulder, Artur)](db:classes/class-2b) kept from the base class, [Bishop (Natasha)](db:classes/class-2c) kept from the base class, [Priest](db:classes/class-45) Lv 14, [Cleric](db:classes/class-4a) Lv 14, [War Monk](db:classes/class-98) kept from the base class, [War Cleric](db:classes/class-aa) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-50",
+   "name": "Ignis",
+   "effect": "Chance (Skill %) to add half Defence and half Resistance to damage.",
+   "holders": "Learned: [Summoner (Knoll)](db:classes/class-31) Lv 15, [Summoner (enemy)](db:classes/class-32) Lv 15, [Warlock](db:classes/class-a7) Lv 18",
+   "firstSeen": "e10-ch9a"
+  },
+  {
+   "id": "skill-51",
+   "name": "Life and Death",
+   "effect": "Deals and takes 10 more damage.",
+   "holders": "Personal: [Caellach](db:units/unit-29)",
+   "firstSeen": "cc02-valni-1a"
+  },
+  {
+   "id": "skill-52",
+   "name": "Locktouch",
+   "effect": "Opens doors and chests without keys.",
+   "holders": "Class skill: [Rogue](db:classes/class-33), [Trickster](db:classes/class-9d), [Adventurer](db:classes/class-ba)",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-53",
+   "name": "Lunge",
+   "effect": "Trades places with the opponent after combat.",
+   "holders": "Learned: [Wight (enemy)](db:classes/class-56) Lv 13",
+   "firstSeen": "e13-ch11a"
+  },
+  {
+   "id": "skill-54",
+   "name": "Intimidate",
+   "effect": "Enemies within 2 tiles have 10 less Avoid.",
+   "holders": "Learned: [Brigand (enemy)](db:classes/class-41) Lv 6, [Gargoyle](db:classes/class-63) Lv 4, [Deathgoyle](db:classes/class-64) kept from the base class, [Fire Dragon](db:classes/class-88) kept from the base class, [Brigand (enemy 2)](db:classes/class-a5) Lv 6, [Pack Rider](db:classes/class-bd) kept from the base class, [Pack Alpha](db:classes/class-be) kept from the base class, [Brigand Vvulf](db:classes/class-c1) kept from the base class",
+   "firstSeen": "e02-ch2"
+  },
+  {
+   "id": "skill-55",
+   "name": "Opportunist",
+   "effect": "+4 damage when the foe can't counter.",
+   "holders": "Personal: [Amelia](db:units/unit-12)",
+   "firstSeen": "e10-ch9a"
+  },
+  {
+   "id": "skill-56",
+   "name": "Trample",
+   "effect": "+5 damage against units on foot.",
+   "holders": "Learned: [Elder Bael](db:classes/class-59) Lv 17, [Tarvos](db:classes/class-5d) Lv 14, [Maelduin](db:classes/class-5e) kept from the base class, [Praetor (Gilliam, Forde, Kyle)](db:classes/class-91) Lv 2, [Praetor (enemy)](db:classes/class-92) Lv 2, [High Centauride](db:classes/class-9e) kept from the base class, [Baellista](db:classes/class-bf) Lv 17, [Centauride](db:classes/class-c4) Lv 14, [Knight Errant](db:classes/class-cc) Lv 2",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-57",
+   "name": "Camaraderie",
+   "effect": "Heals 10% of max HP each turn when an ally is within 2 tiles.",
+   "holders": "Learned: [Pirate (Ross)](db:classes/class-42) Lv 7, [Berserker (Garcia, Dozla)](db:classes/class-43) kept from the base class, [Bow Knight](db:classes/class-8e) Lv 1, [Berserker (enemy)](db:classes/class-a6) kept from the base class, [Pirate (enemy)](db:classes/class-a8) Lv 7",
+   "firstSeen": "e02-ch2"
+  },
+  {
+   "id": "skill-58",
+   "name": "Survey",
+   "effect": "Command: uses a Surveying Kit to search the next area for treasure.",
+   "holders": "Learned: [Adventurer](db:classes/class-ba) Lv 10",
+   "firstSeen": "e25-ch19x"
+  },
+  {
+   "id": "skill-59",
+   "name": "Savage Blow",
+   "effect": "After its attack, enemies within 2 tiles lose 20% of their HP.",
+   "holders": "Learned: [Wyvern Lord](db:classes/class-21) Lv 4, [Draco Zombie](db:classes/class-65) Lv 3",
+   "firstSeen": "e16-ch13a"
+  },
+  {
+   "id": "skill-5a",
+   "name": "Relief",
+   "effect": "Heals 20% of max HP each turn when no ally is within 2 tiles.",
+   "holders": "Learned: [Pegasus Knight](db:classes/class-48) Lv 6, [Falcoknight](db:classes/class-49) kept from the base class, [Arbalest](db:classes/class-ab) kept from the base class, [Brigand Vvulf](db:classes/class-c1) kept from the base class, [Harpy](db:classes/class-c3) Lv 6",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-5b",
+   "name": "Tantivy",
+   "effect": "+10 Hit and Avoid when no ally is within 3 tiles.",
+   "holders": "Learned: [Wyvern Rider](db:classes/class-1f) Lv 5, [Wyvern Lord](db:classes/class-21) kept from the base class, [Wyvern Master](db:classes/class-22) Lv 4, [Wyvern Knight (Cormag)](db:classes/class-23) kept from the base class, [Wyvern Knight (Vanessa, Tana)](db:classes/class-24) kept from the base class, [Arbalest](db:classes/class-ab) kept from the base class, [Harpy](db:classes/class-c3) Lv 4",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-5c",
+   "name": "Focus",
+   "effect": "+10 Crit when no ally is within 3 tiles.",
+   "holders": "Learned: [Mage (Ewan)](db:classes/class-25) Lv 3, [Mage (Lute)](db:classes/class-26) Lv 3, [Sage (Moulder, Artur, Saleh)](db:classes/class-27) kept from the base class, [Sage (Lute)](db:classes/class-28) kept from the base class, [Mage Knight (enemy)](db:classes/class-29) kept from the base class, [Mage Knight (Lute)](db:classes/class-2a) kept from the base class, [Pupil (enemy)](db:classes/class-39) kept from the base class, [Necromancer](db:classes/class-4f) Lv 3, [Mogall](db:classes/class-5f) Lv 10, [Arch Mogall](db:classes/class-60) kept from the base class, [Pupil (Ewan 2)](db:classes/class-7f) Lv 3"
+  },
+  {
+   "id": "skill-5d",
+   "name": "Bond",
+   "effect": "Allies within 3 tiles heal 10% of their HP each turn.",
+   "holders": "Learned: [Pontifex (Mansel)](db:classes/class-8f) Lv 12, [Hierarch](db:classes/class-c8) Lv 3",
+   "scroll": "Chapter 17 · Eirika's route: event; Chapter 17 · Ephraim's route: event",
+   "firstSeen": "e22-ch17"
+  },
+  {
+   "id": "skill-5e",
+   "name": "Anathema",
+   "effect": "Enemies within 3 tiles have 10 less Avoid and Dodge.",
+   "holders": "Learned: [Summoner (Knoll)](db:classes/class-31) Lv 7, [Summoner (enemy)](db:classes/class-32) Lv 7, [Arch Mogall](db:classes/class-60) Lv 2, [Demon Dragon](db:classes/class-87) kept from the base class, [Warlock](db:classes/class-a7) Lv 13",
+   "firstSeen": "e10-ch9a"
+  },
+  {
+   "id": "skill-5f",
+   "name": "Lily's Poise",
+   "effect": "Adjacent allies deal 1 more damage and take 3 less.",
+   "holders": "Personal: [Natasha](db:units/unit-0d)",
+   "firstSeen": "e05-ch5"
+  },
+  {
+   "id": "skill-60",
+   "name": "Expertise",
+   "effect": "Critical hits against this unit deal half their extra damage.",
+   "holders": "Learned: [Lord (Ephraim)](db:classes/class-01) Lv 9, [Great Lord (Ephraim)](db:classes/class-03) kept from the base class, [Trooper Lord](db:classes/class-85) kept from the base class, [Aristocrat](db:classes/class-c6) kept from the base class",
+   "firstSeen": "e05-ch5"
+  },
+  {
+   "id": "skill-61",
+   "name": "Celerity",
+   "effect": "+2 Move.",
+   "holders": "Personal: [Ewan](db:units/unit-18)",
+   "firstSeen": "e14-ch12a"
+  },
+  {
+   "id": "skill-62",
+   "name": "Fiery Blood",
+   "effect": "+4 damage while not at full HP.",
+   "holders": "Learned: [Malig Knight](db:classes/class-20) Lv 4, [Journeyman (enemy)](db:classes/class-38) kept from the base class, [Fighter (Ross, Garcia)](db:classes/class-3f) Lv 7, [Warrior (Garcia)](db:classes/class-40) kept from the base class, [Journeyman (Ross)](db:classes/class-7e) Lv 7, [Manakete (enemy 3)](db:classes/class-89) Lv 7, [Warrior (enemy)](db:classes/class-a4) kept from the base class, [Fighter (enemy)](db:classes/class-a9) Lv 7, [Warrior (enemy 2)](db:classes/class-b0) kept from the base class"
+  },
+  {
+   "id": "skill-63",
+   "name": "Elbow Room",
+   "effect": "+3 damage on terrain with no bonuses.",
+   "holders": "Learned: [Sword Cavalier (Franz)](db:classes/class-05) Lv 5, [Sword Cavalier (enemy)](db:classes/class-06) Lv 5, [Paladin (Franz, Forde)](db:classes/class-07) kept from the base class, [Paladin (enemy)](db:classes/class-08) kept from the base class, [Tarvos](db:classes/class-5d) Lv 7, [Maelduin](db:classes/class-5e) kept from the base class, [Lance Cavalier (Forde)](db:classes/class-80) Lv 5, [Lance Cavalier (enemy)](db:classes/class-81) Lv 5, [Axe Cavalier (Kyle)](db:classes/class-82) Lv 5, [Axe Cavalier (enemy)](db:classes/class-83) Lv 5, [Crusader](db:classes/class-90) Lv 7, [Praetor (Gilliam, Forde, Kyle)](db:classes/class-91) kept from the base class, [Praetor (enemy)](db:classes/class-92) kept from the base class, [High Centauride](db:classes/class-9e) kept from the base class, [Pack Rider](db:classes/class-bd) kept from the base class, [Centauride](db:classes/class-c4) Lv 7, [Knight Errant](db:classes/class-cc) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-64",
+   "name": "Natural Cover",
+   "effect": "Takes 3 less damage on terrain that gives bonuses.",
+   "holders": "Learned: [Knight (Gilliam)](db:classes/class-09) Lv 3, [Knight (Amelia)](db:classes/class-0a) Lv 3, [General (Gilliam, Kyle)](db:classes/class-0b) kept from the base class, [General (enemy)](db:classes/class-0c) kept from the base class, [Great Knight (Gilliam, Franz, Forde…)](db:classes/class-35) kept from the base class, [Great Knight (enemy)](db:classes/class-36) kept from the base class, [Reaver](db:classes/class-8b) Lv 6, [Raider](db:classes/class-9f) Lv 11, [Baron](db:classes/class-af) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-65",
+   "name": "Seal Strength",
+   "effect": "After combat, the foe loses 6 Strength, regained 1 a turn.",
+   "holders": "Learned: [Recruit (Amelia)](db:classes/class-37) Lv 15, [Recruit (enemy)](db:classes/class-3a) kept from the base class, [Soldier (enemy)](db:classes/class-4e) Lv 15, [Soldier (Amelia)](db:classes/class-95) Lv 15, [Halberdier (enemy)](db:classes/class-96) kept from the base class, [Halberdier (enemy 2)](db:classes/class-97) kept from the base class, [Dragoon](db:classes/class-9a) kept from the base class, [Trueblade](db:classes/class-cb) kept from the base class",
+   "scroll": "Lagdou Ruins 6: event"
+  },
+  {
+   "id": "skill-66",
+   "name": "Seal Skill",
+   "effect": "After combat, the foe loses 6 Skill, regained 1 a turn.",
+   "holders": "Learned: [Sniper (enemy)](db:classes/class-1b) Lv 5, [Sniper (enemy 2)](db:classes/class-1c) Lv 5, [Sniper (Innes)](db:classes/class-b8) Lv 5, [Sniper (Neimi)](db:classes/class-b9) Lv 5, [Aristocrat](db:classes/class-c6) kept from the base class",
+   "scroll": "Lagdou Ruins 6: event",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-67",
+   "name": "Seal Speed",
+   "effect": "After combat, the foe loses 6 Speed, regained 1 a turn.",
+   "holders": "Learned: [Ranger (Franz, Gerik)](db:classes/class-1d) Lv 3, [Ranger (Neimi)](db:classes/class-1e) Lv 3, [Nomad Trooper](db:classes/class-a3) Lv 3, [Hussar](db:classes/class-ca) Lv 3",
+   "scroll": "Lagdou Ruins 6: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-68",
+   "name": "Seal Luck",
+   "effect": "After combat, the foe loses 6 Luck, regained 1 a turn.",
+   "holders": "Learned: [Gargoyle](db:classes/class-63) Lv 12, [Deathgoyle](db:classes/class-64) kept from the base class",
+   "scroll": "Lagdou Ruins 6: event",
+   "firstSeen": "e13-ch11a"
+  },
+  {
+   "id": "skill-69",
+   "name": "Seal Defense",
+   "effect": "After combat, the foe loses 6 Defence, regained 1 a turn.",
+   "holders": "Learned: [Gladiator](db:classes/class-a0) Lv 4, [Marshall](db:classes/class-c7) kept from the base class",
+   "scroll": "Lagdou Ruins 6: event",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-6a",
+   "name": "Seal Resistance",
+   "effect": "After combat, the foe loses 6 Resistance, regained 1 a turn.",
+   "holders": "Learned: [Druid (Knoll)](db:classes/class-2f) Lv 8, [Druid (enemy)](db:classes/class-30) Lv 8",
+   "scroll": "Lagdou Ruins 6: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-6c",
+   "name": "Gamble",
+   "effect": "Hit rate is halved and Crit doubled.",
+   "holders": "Personal: [Joshua](db:units/unit-20)",
+   "firstSeen": "e05-ch5"
+  },
+  {
+   "id": "skill-6d",
+   "name": "Great Shield",
+   "effect": "Chance (Defence %) to take no damage from a hit.",
+   "holders": "Learned: [Monarch (Fado)](db:classes/class-86) Lv 20, [Monarch (enemy)](db:classes/class-a2) Lv 20, [Marshall](db:classes/class-c7) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-6e",
+   "name": "Quick Draw",
+   "effect": "+4 damage on its own attacks.",
+   "holders": "Learned: [Lord (Eirika)](db:classes/class-02) Lv 20, [Great Lord (Eirika)](db:classes/class-04) kept from the base class, [Bonewalker (enemy 2)](db:classes/class-55) Lv 19, [Wight (enemy 2)](db:classes/class-57) kept from the base class, [Mage Lord](db:classes/class-84) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-70",
+   "name": "Strong Riposte",
+   "effect": "+3 damage when attacked.",
+   "holders": "Learned: [Lord (Eirika)](db:classes/class-02) Lv 8, [Great Lord (Eirika)](db:classes/class-04) kept from the base class, [Bonewalker (enemy)](db:classes/class-54) Lv 6, [Wight (enemy)](db:classes/class-56) kept from the base class, [Mage Lord](db:classes/class-84) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-71",
+   "name": "Patience",
+   "effect": "+10 Avoid when attacked.",
+   "holders": "Learned: [Mercenary (Gerik)](db:classes/class-0f) Lv 10, [Mercenary (enemy)](db:classes/class-10) Lv 10, [Hero (Garcia, Gerik)](db:classes/class-11) kept from the base class, [Hero (enemy)](db:classes/class-12) kept from the base class, [Silver Knight](db:classes/class-8a) Lv 1, [Gladiator](db:classes/class-a0) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-72",
+   "name": "Pursuit",
+   "effect": "+2 attack speed when attacked.",
+   "holders": "Learned: [Malig Knight](db:classes/class-20) Lv 10, [Brigand (enemy)](db:classes/class-41) Lv 14, [Pirate (Ross)](db:classes/class-42) Lv 12, [Berserker (Garcia, Dozla)](db:classes/class-43) kept from the base class, [Brigand (enemy 2)](db:classes/class-a5) Lv 14, [Berserker (enemy)](db:classes/class-a6) kept from the base class, [Pirate (enemy)](db:classes/class-a8) Lv 12",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-73",
+   "name": "Light Weight",
+   "effect": "+3 attack speed while carrying three items or fewer.",
+   "holders": "Learned: [Monk](db:classes/class-44) Lv 6, [Revenant](db:classes/class-52) Lv 11, [Entombed](db:classes/class-53) kept from the base class, [Thaumaturge](db:classes/class-ad) Lv 6",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-74",
+   "name": "Killing Machine",
+   "effect": "Doubles the final Crit rate.",
+   "holders": "Personal: [Ismaire](db:units/unit-2b)",
+   "firstSeen": "cc03-valni-1b"
+  },
+  {
+   "id": "skill-75",
+   "name": "Critical Force",
+   "effect": "Base Crit becomes 1.5× Skill.",
+   "holders": "Personal: [Marisa](db:units/unit-16)",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-76",
+   "name": "Chivalry",
+   "effect": "Against a foe at full HP, +2 damage and +2 Defence and Resistance.",
+   "holders": "Learned: [Paladin (Franz, Forde)](db:classes/class-07) Lv 7, [Paladin (enemy)](db:classes/class-08) Lv 7, [Maelduin](db:classes/class-5e) Lv 3",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-77",
+   "name": "Pragmatic",
+   "effect": "Against a wounded foe, +3 damage and +1 Defence and Resistance.",
+   "holders": "Personal: [Cormag](db:units/unit-0e)",
+   "firstSeen": "e16-ch13a"
+  },
+  {
+   "id": "skill-78",
+   "name": "Armsthrift",
+   "effect": "Chance (Luck %) that an attack uses no weapon durability.",
+   "holders": "Learned: [Mercenary (Gerik)](db:classes/class-0f) Lv 5, [Mercenary (enemy)](db:classes/class-10) Lv 5, [Hero (Garcia, Gerik)](db:classes/class-11) kept from the base class, [Hero (enemy)](db:classes/class-12) kept from the base class, [Gladiator](db:classes/class-a0) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-79",
+   "name": "Keep Up",
+   "effect": "+2 Move when within 3 tiles of an ally with Canto or Canto+.",
+   "holders": "Learned: [Dancer](db:classes/class-4d) Lv 1",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-7a",
+   "name": "Shove",
+   "effect": "Command: pushes an adjacent unit one tile.",
+   "holders": "Class skill: [Lord (Ephraim)](db:classes/class-01), [Lord (Eirika)](db:classes/class-02), [Mercenary (Gerik)](db:classes/class-0f), [Mercenary (enemy)](db:classes/class-10), [Hero (Garcia, Gerik)](db:classes/class-11), [Hero (enemy)](db:classes/class-12), [Myrmidon (enemy)](db:classes/class-13), [Myrmidon (Marisa)](db:classes/class-14), [Archer (enemy)](db:classes/class-19), [Archer (Neimi)](db:classes/class-1a), [Recruit (Amelia)](db:classes/class-37), [Journeyman (enemy 2)](db:classes/class-3d), [Fighter (Ross, Garcia)](db:classes/class-3f), [Brigand (enemy)](db:classes/class-41), [Pirate (Ross)](db:classes/class-42), [Recruit (Amelia 2)](db:classes/class-47), [Soldier (enemy)](db:classes/class-4e), [Journeyman (Ross)](db:classes/class-7e), [Mage Lord](db:classes/class-84), [Trooper Lord](db:classes/class-85), [Queen (Ismaire)](db:classes/class-8c), [Myrmidon (Joshua)](db:classes/class-93), [Soldier (Amelia)](db:classes/class-95), [Dread Fighter (Lute, Marisa)](db:classes/class-9c), [Brigand (enemy 2)](db:classes/class-a5), [Pirate (enemy)](db:classes/class-a8), [Fighter (enemy)](db:classes/class-a9), [Dread Fighter (Joshua)](db:classes/class-ac), [Journeyman (Ross 2)](db:classes/class-cd) · Learned: [Swordmaster (enemy)](db:classes/class-15) Lv 1, [Swordmaster (Marisa)](db:classes/class-16) Lv 1, [Sniper (enemy)](db:classes/class-1b) Lv 1, [Sniper (enemy 2)](db:classes/class-1c) Lv 1, [Recruit (enemy)](db:classes/class-3a) Lv 1, [Dancer](db:classes/class-4d) Lv 1, [Swordmaster (Joshua)](db:classes/class-94) Lv 1, [Halberdier (enemy)](db:classes/class-96) Lv 1, [Halberdier (enemy 2)](db:classes/class-97) Lv 1, [Dragoon](db:classes/class-9a) Lv 1, [Sniper (Innes)](db:classes/class-b8) Lv 1, [Sniper (Neimi)](db:classes/class-b9) Lv 1"
+  },
+  {
+   "id": "skill-7b",
+   "name": "Smite",
+   "effect": "Command: pushes an adjacent unit two tiles.",
+   "holders": "Class skill: [Warrior (Garcia)](db:classes/class-40), [War Monk](db:classes/class-98), [Warrior (enemy)](db:classes/class-a4), [War Cleric](db:classes/class-aa), [Warrior (enemy 2)](db:classes/class-b0) · Learned: [Journeyman (enemy)](db:classes/class-38) Lv 1, [Berserker (Garcia, Dozla)](db:classes/class-43) Lv 1, [Berserker (enemy)](db:classes/class-a6) Lv 1"
+  },
+  {
+   "id": "skill-7c",
+   "name": "Bane",
+   "effect": "Chance (half Skill %) to leave the foe at 1 HP.",
+   "holders": "Learned: [Dark Druid](db:classes/class-46) Lv 18, [Arch Mogall](db:classes/class-60) Lv 15, [Dark Knight](db:classes/class-99) Lv 11, [Occultist](db:classes/class-c0) Lv 12",
+   "firstSeen": "e10-ch9a"
+  },
+  {
+   "id": "skill-7d",
+   "name": "Corrosion",
+   "effect": "Chance (half Skill %) to wear the foe's weapon down by the user's level in uses.",
+   "holders": "Learned: [Entombed](db:classes/class-53) Lv 3, [Gladiator](db:classes/class-a0) Lv 9",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-7e",
+   "name": "Arcane Blade",
+   "effect": "Attacking in melee adds 3 + half Magic to Hit and Crit.",
+   "holders": "Learned: [Mage Knight (enemy)](db:classes/class-29) Lv 8, [Mage Knight (Lute)](db:classes/class-2a) Lv 8",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-7f",
+   "name": "Peerless Tactician",
+   "effect": "Skill activation chances become 100%.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 10: event",
+   "firstSeen": "cc07-lagdou-1d"
+  },
+  {
+   "id": "skill-80",
+   "name": "Rightful King",
+   "effect": "+10% to skill activation chances.",
+   "holders": "Learned: [Great Lord (Ephraim)](db:classes/class-03) Lv 15, [Trooper Lord](db:classes/class-85) Lv 15",
+   "firstSeen": "e09-ch8"
+  },
+  {
+   "id": "skill-82",
+   "name": "Lucky Seven",
+   "effect": "+20 Hit and Avoid until turn 7.",
+   "holders": "Learned: [Rogue](db:classes/class-33) Lv 5",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-83",
+   "name": "Odd Rhythm",
+   "effect": "+10 Hit and Avoid on odd turns.",
+   "holders": "Personal: [Kyle](db:units/unit-11)",
+   "firstSeen": "e09-ch8"
+  },
+  {
+   "id": "skill-84",
+   "name": "Even Rhythm",
+   "effect": "+10 Hit and Avoid on even turns.",
+   "holders": "Personal: [Forde](db:units/unit-10)",
+   "firstSeen": "e09-ch8"
+  },
+  {
+   "id": "skill-85",
+   "name": "Quick Burn",
+   "effect": "+15 Hit and Avoid, shrinking each turn.",
+   "holders": "Learned: [Sword Cavalier (Franz)](db:classes/class-05) Lv 10, [Sword Cavalier (enemy)](db:classes/class-06) Lv 10, [Paladin (Franz, Forde)](db:classes/class-07) kept from the base class, [Paladin (enemy)](db:classes/class-08) kept from the base class, [Lance Cavalier (Forde)](db:classes/class-80) Lv 10, [Lance Cavalier (enemy)](db:classes/class-81) Lv 10, [Axe Cavalier (Kyle)](db:classes/class-82) Lv 10, [Axe Cavalier (enemy)](db:classes/class-83) Lv 10, [Praetor (Gilliam, Forde, Kyle)](db:classes/class-91) kept from the base class, [Praetor (enemy)](db:classes/class-92) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-86",
+   "name": "Slow Burn",
+   "effect": "+1 Hit and Avoid per turn passed, up to +15.",
+   "holders": "Learned: [Knight (Gilliam)](db:classes/class-09) Lv 9, [Knight (Amelia)](db:classes/class-0a) Lv 9, [General (Gilliam, Kyle)](db:classes/class-0b) kept from the base class, [General (enemy)](db:classes/class-0c) kept from the base class, [Great Knight (Gilliam, Franz, Forde…)](db:classes/class-35) kept from the base class, [Great Knight (enemy)](db:classes/class-36) kept from the base class, [Cyclops](db:classes/class-5a) Lv 5, [Baron](db:classes/class-af) kept from the base class, [Ogre](db:classes/class-bb) Lv 5, [Marshall](db:classes/class-c7) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-87",
+   "name": "Despoil",
+   "effect": "Chance (Luck %) of a Red Gem after killing on its own attack.",
+   "holders": "Learned: [Thief](db:classes/class-0d) Lv 7, [Assassin (Colm, Joshua)](db:classes/class-17) kept from the base class, [Assassin (Marisa)](db:classes/class-18) kept from the base class, [Rogue](db:classes/class-33) kept from the base class, [Trickster](db:classes/class-9d) kept from the base class",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-88",
+   "name": "Pivot",
+   "effect": "Command: hops to the far side of an adjacent ally.",
+   "holders": "Learned: [Thief](db:classes/class-0d) Lv 1, [Assassin (Colm, Joshua)](db:classes/class-17) Lv 1, [Assassin (Marisa)](db:classes/class-18) Lv 1, [Rogue](db:classes/class-33) Lv 1, [Trickster](db:classes/class-9d) Lv 1, [Adventurer](db:classes/class-ba) Lv 1",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-89",
+   "name": "Reposition",
+   "effect": "Command: moves an adjacent ally to the user's other side.",
+   "holders": "Class skill: [Mage (Ewan)](db:classes/class-25), [Mage (Lute)](db:classes/class-26), [Sage (Moulder, Artur, Saleh)](db:classes/class-27), [Sage (Lute)](db:classes/class-28), [Shaman (Ewan, Knoll)](db:classes/class-2d), [Shaman (enemy)](db:classes/class-2e), [Druid (Knoll)](db:classes/class-2f), [Druid (enemy)](db:classes/class-30), [Pupil (enemy)](db:classes/class-39), [Pupil (Ewan)](db:classes/class-3e), [Monk](db:classes/class-44), [Priest](db:classes/class-45), [Dark Druid](db:classes/class-46), [Cleric](db:classes/class-4a), [Pupil (Ewan 2)](db:classes/class-7f), [Warlock](db:classes/class-a7), [Occultist](db:classes/class-c0) · Learned: [Bishop (Moulder, Artur)](db:classes/class-2b) Lv 1, [Bishop (Natasha)](db:classes/class-2c) Lv 1, [Summoner (Knoll)](db:classes/class-31) Lv 1, [Summoner (enemy)](db:classes/class-32) Lv 1, [Necromancer](db:classes/class-4f) Lv 1, [Pontifex (Mansel)](db:classes/class-8f) Lv 1"
+  },
+  {
+   "id": "skill-8a",
+   "name": "Swap",
+   "effect": "Command: trades places with an adjacent ally.",
+   "holders": "Class skill: [Knight (Gilliam)](db:classes/class-09), [Knight (Amelia)](db:classes/class-0a), [General (Gilliam, Kyle)](db:classes/class-0b), [General (enemy)](db:classes/class-0c), [Monarch (Fado)](db:classes/class-86), [Reaver](db:classes/class-8b), [Gladiator](db:classes/class-a0), [Monarch (enemy)](db:classes/class-a2), [Baron](db:classes/class-af), [Marshall](db:classes/class-c7)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-8b",
+   "name": "Breath of Life",
+   "effect": "After its attack, allies within 2 tiles heal 20% of max HP.",
+   "holders": "Learned: [Manakete (Myrrh)](db:classes/class-3c) Lv 7, [Manakete (enemy 4)](db:classes/class-c9) Lv 7",
+   "firstSeen": "e21-ch16"
+  },
+  {
+   "id": "skill-8c",
+   "name": "Fury",
+   "effect": "+2 attack, speed, Defence and Resistance; takes 6 damage after each combat.",
+   "holders": "Learned: [Cyclops](db:classes/class-5a) Lv 10, [Ogre](db:classes/class-bb) Lv 10",
+   "firstSeen": "e20-valni-4"
+  },
+  {
+   "id": "skill-8d",
+   "name": "Dazzle",
+   "effect": "The foe can't counterattack.",
+   "holders": "Learned: [Valkyrie (enemy)](db:classes/class-4c) Lv 13, [Gorgon](db:classes/class-61) Lv 14, [Queen (Ismaire)](db:classes/class-8c) Lv 19, [Jubilee](db:classes/class-b4) Lv 14, [Valkyrie (Natasha, L'Arachel)](db:classes/class-b5) Lv 13",
+   "firstSeen": "e05-ch5"
+  },
+  {
+   "id": "skill-8e",
+   "name": "Triangle Adept",
+   "effect": "Weapon triangle bonuses and penalties are doubled.",
+   "holders": "Learned: [Wyvern Master](db:classes/class-22) Lv 14, [Bonewalker (enemy)](db:classes/class-54) Lv 14, [Wight (enemy)](db:classes/class-56) kept from the base class, [Gold Knight](db:classes/class-b7) Lv 3",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-8f",
+   "name": "Supply",
+   "effect": "Can use the convoy anywhere.",
+   "holders": "Learned: [Adventurer](db:classes/class-ba) Lv 1",
+   "firstSeen": "e25-ch19x"
+  },
+  {
+   "id": "skill-91",
+   "name": "Imbue",
+   "effect": "Heals HP equal to Magic at the start of each turn.",
+   "holders": "Learned: [Dread Fighter (Lute, Marisa)](db:classes/class-9c) Lv 7, [Dread Fighter (Joshua)](db:classes/class-ac) Lv 7, [Occultist](db:classes/class-c0) Lv 8",
+   "scroll": "Chapter 16 · Eirika's route: chest; Chapter 16 · Ephraim's route: chest",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-92",
+   "name": "Raze",
+   "effect": "Command: a magic blast that hits every enemy in an area.",
+   "holders": "Learned: [Necromancer](db:classes/class-4f) Lv 19",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-93",
+   "name": "Blue Flame",
+   "effect": "+2 attack, and another +2 next to an ally who also has Blue Flame.",
+   "holders": "Scroll only",
+   "scroll": "Chapter 19x: village; Lagdou Ruins 3: chest",
+   "firstSeen": "e25-ch19x"
+  },
+  {
+   "id": "skill-94",
+   "name": "Charisma",
+   "effect": "Allies within 3 tiles get +10 Hit and Avoid.",
+   "holders": "Personal: [Eirika](db:units/unit-01)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-95",
+   "name": "Death Blow",
+   "effect": "+6 attack on the unit's own attacks.",
+   "holders": "Learned: [Wyvern Rider](db:classes/class-1f) Lv 13, [Wyvern Lord](db:classes/class-21) kept from the base class, [Wyvern Knight (Cormag)](db:classes/class-23) kept from the base class, [Wyvern Knight (Vanessa, Tana)](db:classes/class-24) kept from the base class",
+   "scroll": "Lagdou Ruins 7: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-97",
+   "name": "Double Lion",
+   "effect": "Every weapon strikes twice like a brave weapon.",
+   "holders": "Personal: [Fado](db:units/unit-2a)",
+   "firstSeen": "cc07-lagdou-1d"
+  },
+  {
+   "id": "skill-98",
+   "name": "Vantage+",
+   "effect": "Always strikes first, even when attacked; immune to critical hits.",
+   "holders": "Learned: [Demon King](db:classes/class-66) kept from the base class",
+   "firstSeen": "e29-final"
+  },
+  {
+   "id": "skill-99",
+   "name": "Hawkeye",
+   "effect": "Attacks never miss.",
+   "holders": "Learned: [Fire Dragon](db:classes/class-88) kept from the base class",
+   "firstSeen": "cc06-lagdou-1c"
+  },
+  {
+   "id": "skill-9a",
+   "name": "Solidarity",
+   "effect": "Adjacent allies get +10 Crit and Crit avoid.",
+   "holders": "Learned: [Troubadour](db:classes/class-4b) Lv 6, [Valkyrie (enemy)](db:classes/class-4c) kept from the base class, [Jubilee](db:classes/class-b4) kept from the base class, [Valkyrie (Natasha, L'Arachel)](db:classes/class-b5) kept from the base class",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-9b",
+   "name": "Bracing Stance",
+   "effect": "+4 Defence and Resistance when attacked.",
+   "holders": "Learned: [Deathgoyle](db:classes/class-64) Lv 2",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "e13-ch11a"
+  },
+  {
+   "id": "skill-9c",
+   "name": "Darting Stance",
+   "effect": "+6 Speed when attacked.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-9d",
+   "name": "Fierce Stance",
+   "effect": "+6 attack when attacked.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-9e",
+   "name": "Kestrel Stance",
+   "effect": "+4 attack and Speed when attacked.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-9f",
+   "name": "Mirror Stance",
+   "effect": "+4 attack and Resistance when attacked.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-a0",
+   "name": "Ready Stance",
+   "effect": "+4 Speed and Defence when attacked.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-a1",
+   "name": "Steady Stance",
+   "effect": "+6 Defence when attacked.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-a2",
+   "name": "Sturdy Stance",
+   "effect": "+4 attack and Defence when attacked.",
+   "holders": "Learned: [Manakete (enemy 3)](db:classes/class-89) Lv 2",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-a3",
+   "name": "Swift Stance",
+   "effect": "+4 Speed and Resistance when attacked.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-a4",
+   "name": "Warding Stance",
+   "effect": "+6 Resistance when attacked.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 4: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-a5",
+   "name": "Menacing Mien",
+   "effect": "+2 attack, Speed, Defence and Resistance when attacked.",
+   "holders": "Personal: [Lyon](db:units/unit-23)",
+   "firstSeen": "cc07-lagdou-1d"
+  },
+  {
+   "id": "skill-a6",
+   "name": "Steal",
+   "effect": "Command: steals an item from an enemy.",
+   "holders": "Class skill: [Thief](db:classes/class-0d) · Learned: [Assassin (Colm, Joshua)](db:classes/class-17) Lv 33, [Assassin (Marisa)](db:classes/class-18) Lv 33",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-a7",
+   "name": "Steal+",
+   "effect": "Can also steal unequipped weapons and staves the user can carry (Con above weight).",
+   "holders": "Learned: [Rogue](db:classes/class-33) Lv 1, [Trickster](db:classes/class-9d) Lv 1, [Adventurer](db:classes/class-ba) Lv 1",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-a9",
+   "name": "Black Magic",
+   "effect": "Chance (Skill %) to inflict a random status.",
+   "holders": "Personal: [Riev](db:units/unit-28)",
+   "firstSeen": "cc03-valni-1b"
+  },
+  {
+   "id": "skill-ac",
+   "name": "Foresight",
+   "effect": "Shrugs off the extra damage of enemy critical hits and skill activations.",
+   "holders": "Personal: [Selena](db:units/unit-26)",
+   "firstSeen": "cc03-valni-1b"
+  },
+  {
+   "id": "skill-ad",
+   "name": "Axefaith",
+   "effect": "Axes lose no uses, and Hit rises by 1.5× Luck with an axe.",
+   "holders": "Scroll only",
+   "scroll": "Lagdou Ruins 5: event",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-ae",
+   "name": "Armor March",
+   "effect": "At turn start, next to an armoured ally, both gain +2 Move.",
+   "holders": "Learned: [Monarch (Fado)](db:classes/class-86) Lv 1, [Monarch (enemy)](db:classes/class-a2) Lv 1",
+   "scroll": "Tower of Valni 2: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-af",
+   "name": "Inspiring Tune",
+   "effect": "Units it refreshes get +2 attack and Defence until next turn.",
+   "holders": "Learned: [Dancer](db:classes/class-4d) Lv 6",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-b0",
+   "name": "Forager",
+   "effect": "Heals 20% of max HP each turn on plains, forest or mountains.",
+   "holders": "Personal: [Myrrh](db:units/unit-1e)",
+   "firstSeen": "e21-ch16"
+  },
+  {
+   "id": "skill-b1",
+   "name": "Divine Protection",
+   "effect": "Immune to every Seal skill.",
+   "holders": "Personal: [Moulder](db:units/unit-05)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-b2",
+   "name": "Liquid Ooze",
+   "effect": "Foes that drain HP from this unit lose HP instead.",
+   "holders": "Learned: [Revenant](db:classes/class-52) Lv 4, [Entombed](db:classes/class-53) kept from the base class, [Lich](db:classes/class-9b) Lv 3",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-b3",
+   "name": "Shadowgift",
+   "effect": "Lets a magic user cast dark magic at their best magic rank.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 8: event; Lagdou Ruins 5: event",
+   "firstSeen": "e20-valni-4"
+  },
+  {
+   "id": "skill-b4",
+   "name": "Lumina",
+   "effect": "Lets a magic user cast light magic at their best magic rank.",
+   "holders": "Scroll only",
+   "scroll": "Tower of Valni 8: event; Lagdou Ruins 5: event",
+   "firstSeen": "e20-valni-4"
+  },
+  {
+   "id": "skill-b5",
+   "name": "Devil's Luck",
+   "effect": "Never suffers a Devil backfire and passes its own backfire chance to the foe.",
+   "holders": "Personal: [Orson](db:units/unit-24)",
+   "firstSeen": "cc03-valni-1b"
+  },
+  {
+   "id": "skill-b8",
+   "name": "Poison Strike",
+   "effect": "After its own attack, the foe loses 20% of their max HP.",
+   "holders": "Learned: [Wight (enemy)](db:classes/class-56) Lv 2, [Trueblade](db:classes/class-cb) Lv 1",
+   "scroll": "Chapter 12 · Eirika's route: map tile; Chapter 12 · Ephraim's route: village",
+   "firstSeen": "e13-ch11a"
+  },
+  {
+   "id": "skill-b9",
+   "name": "Grisly Wound",
+   "effect": "After any combat, the foe loses 20% of their max HP.",
+   "holders": "Learned: [Mauthe Doog](db:classes/class-5b) Lv 16, [Gwyllgi](db:classes/class-5c) kept from the base class, [Pack Alpha](db:classes/class-be) kept from the base class",
+   "firstSeen": "e13-ch11a"
+  },
+  {
+   "id": "skill-ba",
+   "name": "Hex",
+   "effect": "Adjacent enemies have 15 less Avoid.",
+   "holders": "Learned: [Shaman (Ewan, Knoll)](db:classes/class-2d) Lv 4, [Shaman (enemy)](db:classes/class-2e) Lv 4, [Druid (Knoll)](db:classes/class-2f) kept from the base class, [Druid (enemy)](db:classes/class-30) kept from the base class, [Summoner (Knoll)](db:classes/class-31) kept from the base class, [Summoner (enemy)](db:classes/class-32) kept from the base class, [Dark Druid](db:classes/class-46) Lv 4, [Gorgon](db:classes/class-61) Lv 5, [Dark Knight](db:classes/class-99) kept from the base class, [Sorcerer](db:classes/class-b6) kept from the base class, [Occultist](db:classes/class-c0) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-bb",
+   "name": "Barricade",
+   "effect": "After the first hit taken in a combat, damage taken is halved.",
+   "holders": "Learned: [Journeyman (enemy)](db:classes/class-38) kept from the base class, [Fighter (Ross, Garcia)](db:classes/class-3f) Lv 15, [Warrior (Garcia)](db:classes/class-40) kept from the base class, [Dark Druid](db:classes/class-46) Lv 9, [Bael](db:classes/class-58) Lv 15, [Elder Bael](db:classes/class-59) kept from the base class, [Journeyman (Ross)](db:classes/class-7e) Lv 15, [Warrior (enemy)](db:classes/class-a4) kept from the base class, [Fighter (enemy)](db:classes/class-a9) Lv 15, [Queen Bael](db:classes/class-ae) kept from the base class, [Warrior (enemy 2)](db:classes/class-b0) kept from the base class, [Baellista](db:classes/class-bf) kept from the base class"
+  },
+  {
+   "id": "skill-bd",
+   "name": "Point Blank",
+   "effect": "Bows can also hit adjacent foes.",
+   "holders": "Personal: [Innes](db:units/unit-0b)",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-be",
+   "name": "Perfectionist",
+   "effect": "+15 Hit and Avoid at full HP.",
+   "holders": "Personal: [Vanessa](db:units/unit-06)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-bf",
+   "name": "Puissance",
+   "effect": "+3 damage when Strength is higher than the foe's.",
+   "holders": "Personal: [Ross](db:units/unit-07)",
+   "firstSeen": "e02-ch2"
+  },
+  {
+   "id": "skill-c0",
+   "name": "Battle Veteran",
+   "effect": "+1 damage and +5 Hit for every 10 levels.",
+   "holders": "Personal: [Gerik](db:units/unit-14)",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-c1",
+   "name": "Holy Aura",
+   "effect": "With light magic: +1 damage, +5 Hit, Avoid and Crit.",
+   "holders": "Learned: [Monk](db:classes/class-44) Lv 9, [Pontifex (Mansel)](db:classes/class-8f) Lv 5, [Thaumaturge](db:classes/class-ad) Lv 9",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-c2",
+   "name": "Silent Pride",
+   "effect": "+2 damage dealt and 2 less taken for each 25% of HP missing.",
+   "holders": "Learned: [Lord (Ephraim)](db:classes/class-01) Lv 20, [Great Lord (Ephraim)](db:classes/class-03) kept from the base class, [Trooper Lord](db:classes/class-85) kept from the base class",
+   "firstSeen": "e05-ch5"
+  },
+  {
+   "id": "skill-c3",
+   "name": "Loyalty",
+   "effect": "Within 2 tiles of a lord: takes 3 less damage and gets +15 Hit.",
+   "holders": "Personal: [Seth](db:units/unit-02)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-c4",
+   "name": "Thunderstorm",
+   "effect": "With a heavier weapon than the foe's: +2 damage, +15 Hit, +5 Crit.",
+   "holders": "Learned: [Arbalest](db:classes/class-ab) Lv 4, [Marshall](db:classes/class-c7) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-c5",
+   "name": "Outrider",
+   "effect": "Per tile moved before attacking: 1 less damage taken and +3 Crit.",
+   "holders": "Personal: [Duessel](db:units/unit-1d)",
+   "firstSeen": "e19-ch15"
+  },
+  {
+   "id": "skill-c6",
+   "name": "Heavy Strikes",
+   "effect": "Adds the weapon's weight to Crit.",
+   "holders": "Personal: [Dozla](db:units/unit-1a)",
+   "firstSeen": "e13-ch11a"
+  },
+  {
+   "id": "skill-c7",
+   "name": "Superior Tactics",
+   "effect": "+1 damage for every two tiles moved before attacking.",
+   "holders": "Personal: [Lute](db:units/unit-0c)",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-c8",
+   "name": "Infiltrator",
+   "effect": "Within 2 tiles of two or more enemies: +3 damage and +15 Hit.",
+   "holders": "Learned: [Thief](db:classes/class-0d) Lv 9, [Assassin (Colm, Joshua)](db:classes/class-17) kept from the base class, [Assassin (Marisa)](db:classes/class-18) kept from the base class, [Rogue](db:classes/class-33) kept from the base class, [Trickster](db:classes/class-9d) kept from the base class, [Pack Rider](db:classes/class-bd) Lv 1",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-c9",
+   "name": "Vanity",
+   "effect": "At 2 range: +2 damage and +10 Hit.",
+   "holders": "Personal: [L'Arachel](db:units/unit-19)",
+   "firstSeen": "e13-ch11a"
+  },
+  {
+   "id": "skill-ca",
+   "name": "Mage Slayer",
+   "effect": "Against magic users: +2 damage and +10 Crit.",
+   "holders": "Learned: [Dragoon](db:classes/class-9a) Lv 3",
+   "firstSeen": "e16-ch13a"
+  },
+  {
+   "id": "skill-cb",
+   "name": "Knight Aspirant",
+   "effect": "Above 75% HP: +2 damage and +15 Avoid.",
+   "holders": "Personal: [Franz](db:units/unit-04)",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-ce",
+   "name": "Sagacity",
+   "effect": "Below half HP: +30% to skill activation chances.",
+   "holders": "Personal: [Saleh](db:units/unit-17)",
+   "firstSeen": "e14-ch12a"
+  },
+  {
+   "id": "skill-cf",
+   "name": "Boon",
+   "effect": "Clears bad status at the start of each turn.",
+   "holders": "Learned: [Manakete (enemy 2)](db:classes/class-3b) Lv 7, [Manakete (Myrrh)](db:classes/class-3c) Lv 15, [Draco Zombie](db:classes/class-65) Lv 12, [Demon King](db:classes/class-66) kept from the base class, [Demon Dragon](db:classes/class-87) kept from the base class, [Earth Dragon](db:classes/class-b1) kept from the base class, [Mage Dragon](db:classes/class-b2) kept from the base class, [Divine Dragon](db:classes/class-b3) kept from the base class, [Manakete (enemy 4)](db:classes/class-c9) Lv 15",
+   "scroll": "Tower of Valni 7: event",
+   "firstSeen": "e18-valni-3"
+  },
+  {
+   "id": "skill-d0",
+   "name": "Re-Move",
+   "effect": "Chance (Luck %) to act again at the end of the turn.",
+   "holders": "Learned: [Dancer](db:classes/class-4d) Lv 16",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-d1",
+   "name": "Powerstaff",
+   "effect": "Acts again after using a staff.",
+   "holders": "Personal: [Mansel](db:units/unit-2d)",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-d2",
+   "name": "Seal Magic",
+   "effect": "After combat, the foe loses 6 Magic, regained 1 a turn.",
+   "holders": "Learned: [Valkyrie (enemy)](db:classes/class-4c) Lv 2, [Queen Bael](db:classes/class-ae) Lv 17, [Valkyrie (Natasha, L'Arachel)](db:classes/class-b5) Lv 2, [Hierarch](db:classes/class-c8) Lv 1",
+   "scroll": "Lagdou Ruins 6: event",
+   "firstSeen": "e05-ch5"
+  },
+  {
+   "id": "skill-d3",
+   "name": "Drive Strength",
+   "effect": "Allies within 2 tiles get +4 Strength.",
+   "holders": "Learned: [Monarch (Fado)](db:classes/class-86) Lv 2, [Monarch (enemy)](db:classes/class-a2) Lv 2",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-d4",
+   "name": "Drive Magic",
+   "effect": "Allies within 2 tiles get +4 Magic.",
+   "holders": "Learned: [Warlock](db:classes/class-a7) Lv 8",
+   "firstSeen": "e10-ch9a"
+  },
+  {
+   "id": "skill-d5",
+   "name": "Drive Speed",
+   "effect": "Allies within 2 tiles get +4 Speed.",
+   "holders": "Learned: [Adventurer](db:classes/class-ba) Lv 5",
+   "firstSeen": "e25-ch19x"
+  },
+  {
+   "id": "skill-d6",
+   "name": "Drive Defense",
+   "effect": "Allies within 2 tiles get +4 Defence.",
+   "holders": "Learned: [Bow Knight](db:classes/class-8e) Lv 10",
+   "firstSeen": "e28-ch20"
+  },
+  {
+   "id": "skill-d7",
+   "name": "Drive Resistance",
+   "effect": "Allies within 2 tiles get +4 Resistance.",
+   "holders": "Learned: [Crusader](db:classes/class-90) Lv 14",
+   "firstSeen": "e06-ch5x"
+  },
+  {
+   "id": "skill-da",
+   "name": "Nature Rush",
+   "effect": "+2 Move when starting on rough terrain.",
+   "holders": "Learned: [Mauthe Doog](db:classes/class-5b) Lv 7, [Gwyllgi](db:classes/class-5c) kept from the base class, [High Centauride](db:classes/class-9e) Lv 6, [Pack Alpha](db:classes/class-be) kept from the base class",
+   "scroll": "Chapter 3: chest",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-db",
+   "name": "Resolve",
+   "effect": "Below half HP: Strength, Skill and Speed ×1.5.",
+   "holders": "Learned: [Reaver](db:classes/class-8b) Lv 16, [Praetor (Gilliam, Forde, Kyle)](db:classes/class-91) Lv 12, [Praetor (enemy)](db:classes/class-92) Lv 12",
+   "scroll": "Chapter 15 · Eirika's route: event; Chapter 15 · Ephraim's route: event",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-dc",
+   "name": "Insight",
+   "effect": "+20 Hit.",
+   "holders": "Learned: [Queen (Ismaire)](db:classes/class-8c) Lv 7",
+   "firstSeen": "cc03-valni-1b"
+  },
+  {
+   "id": "skill-dd",
+   "name": "Vigilance",
+   "effect": "+20 Avoid.",
+   "holders": "Learned: [Troubadour](db:classes/class-4b) Lv 15, [Valkyrie (enemy)](db:classes/class-4c) kept from the base class, [Jubilee](db:classes/class-b4) kept from the base class, [Valkyrie (Natasha, L'Arachel)](db:classes/class-b5) kept from the base class",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-de",
+   "name": "Daunt",
+   "effect": "Enemies within 3 tiles get −10 Hit and Crit.",
+   "holders": "Personal: [Valter](db:units/unit-27)",
+   "firstSeen": "cc06-lagdou-1c"
+  },
+  {
+   "id": "skill-df",
+   "name": "Blood Tide",
+   "effect": "Adjacent allies get +5 attack and Hit.",
+   "holders": "Learned: [Manakete (Myrrh)](db:classes/class-3c) Lv 5, [Manakete (enemy 3)](db:classes/class-89) Lv 12, [Divine Dragon](db:classes/class-b3) Lv 1, [Manakete (enemy 4)](db:classes/class-c9) Lv 5",
+   "firstSeen": "e21-ch16"
+  },
+  {
+   "id": "skill-e0",
+   "name": "White Pool",
+   "effect": "Adjacent allies get +5 attack and attack speed.",
+   "holders": "Learned: [Demon Dragon](db:classes/class-87) kept from the base class, [Mage Dragon](db:classes/class-b2) kept from the base class",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-e1",
+   "name": "Night Tide",
+   "effect": "Adjacent allies get +5 Defence and Resistance.",
+   "holders": "Learned: [Draco Zombie](db:classes/class-65) Lv 7, [Earth Dragon](db:classes/class-b1) kept from the base class",
+   "firstSeen": "e29-final"
+  },
+  {
+   "id": "skill-e3",
+   "name": "Defiant Avoid",
+   "effect": "At 25% HP or less: +30 Avoid.",
+   "holders": "Learned: [Trickster](db:classes/class-9d) Lv 8",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-e4",
+   "name": "In Extremis",
+   "effect": "At 25% HP or less: +30 Crit.",
+   "holders": "Personal: [Glen](db:units/unit-25)",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-e5",
+   "name": "Defiant Str",
+   "effect": "At 25% HP or less: +4 Strength.",
+   "holders": "Learned: [Recruit (Amelia)](db:classes/class-37) Lv 7, [Recruit (enemy)](db:classes/class-3a) kept from the base class, [Soldier (enemy)](db:classes/class-4e) Lv 7, [Soldier (Amelia)](db:classes/class-95) Lv 7, [Halberdier (enemy)](db:classes/class-96) kept from the base class, [Halberdier (enemy 2)](db:classes/class-97) kept from the base class, [Dragoon](db:classes/class-9a) kept from the base class, [Brigand Vvulf](db:classes/class-c1) Lv 7"
+  },
+  {
+   "id": "skill-e6",
+   "name": "Defiant Mag",
+   "effect": "At 25% HP or less: +4 Magic.",
+   "holders": "Learned: [Gorgon](db:classes/class-61) Lv 6",
+   "firstSeen": "e20-valni-4"
+  },
+  {
+   "id": "skill-e8",
+   "name": "Defiant Spd",
+   "effect": "At 25% HP or less: +4 Speed.",
+   "holders": "Learned: [Divine Dragon](db:classes/class-b3) kept from the base class",
+   "firstSeen": "cc06-lagdou-1c"
+  },
+  {
+   "id": "skill-e9",
+   "name": "Defiant Luck",
+   "effect": "At 25% HP or less: +4 Luck.",
+   "holders": "Learned: [Dancer](db:classes/class-4d) Lv 13",
+   "firstSeen": "e11-ch10a"
+  },
+  {
+   "id": "skill-ea",
+   "name": "Defiant Def",
+   "effect": "At 25% HP or less: +4 Defence.",
+   "holders": "Learned: [Earth Dragon](db:classes/class-b1) kept from the base class",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-eb",
+   "name": "Defiant Res",
+   "effect": "At 25% HP or less: +4 Resistance.",
+   "holders": "Learned: [Mage Dragon](db:classes/class-b2) kept from the base class",
+   "firstSeen": "cc05-lagdou-1b"
+  },
+  {
+   "id": "skill-ec",
+   "name": "Bargain",
+   "effect": "Shop prices are halved (doesn't stack with the Silver Card).",
+   "holders": "Personal: [Anna](db:units/unit-2e)",
+   "firstSeen": "e25-ch19x"
+  },
+  {
+   "id": "skill-ed",
+   "name": "Short Shield",
+   "effect": "+6 Defence against melee attacks.",
+   "holders": "Learned: [Recruit (enemy)](db:classes/class-3a) Lv 2, [Halberdier (enemy)](db:classes/class-96) Lv 2, [Halberdier (enemy 2)](db:classes/class-97) Lv 2"
+  },
+  {
+   "id": "skill-ee",
+   "name": "Tower Shield",
+   "effect": "+6 Defence against ranged attacks.",
+   "holders": "Learned: [Monarch (Fado)](db:classes/class-86) Lv 6, [Monarch (enemy)](db:classes/class-a2) Lv 6, [Gold Knight](db:classes/class-b7) Lv 7, [Aristocrat](db:classes/class-c6) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-ef",
+   "name": "Dragonskin",
+   "effect": "Takes no damage from ranged attacks.",
+   "holders": "Learned: [Fire Dragon](db:classes/class-88) kept from the base class",
+   "firstSeen": "cc06-lagdou-1c"
+  },
+  {
+   "id": "skill-f1",
+   "name": "Indoor Fighter",
+   "effect": "+10 Hit and Avoid indoors.",
+   "holders": "Learned: [Raider](db:classes/class-9f) Lv 2",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-f2",
+   "name": "Outdoor Fighter",
+   "effect": "+10 Hit and Avoid outdoors.",
+   "holders": "Learned: [Pegasus Knight](db:classes/class-48) Lv 14, [Falcoknight](db:classes/class-49) kept from the base class, [Bael](db:classes/class-58) Lv 8, [Elder Bael](db:classes/class-59) kept from the base class, [Queen Bael](db:classes/class-ae) kept from the base class, [Baellista](db:classes/class-bf) kept from the base class",
+   "firstSeen": "e01-prologue-ch1"
+  },
+  {
+   "id": "skill-f3",
+   "name": "Tome Range +1",
+   "effect": "Tomes reach one tile farther.",
+   "holders": "Learned: [Dark Knight](db:classes/class-99) Lv 7, [Lich](db:classes/class-9b) Lv 14",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-f7",
+   "name": "Flare",
+   "effect": "Chance (Skill %) to halve the foe's Resistance for a strike.",
+   "holders": "Learned: [Sage (Moulder, Artur, Saleh)](db:classes/class-27) Lv 8, [Sage (Lute)](db:classes/class-28) Lv 8, [Pupil (enemy)](db:classes/class-39) Lv 8, [High Centauride](db:classes/class-9e) Lv 13"
+  },
+  {
+   "id": "skill-f8",
+   "name": "Gridmaster",
+   "effect": "Command skills such as Shove or Swap don't end the unit's action.",
+   "holders": "Personal: [Colm](db:units/unit-09)",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-f9",
+   "name": "Assassinate",
+   "effect": "Attacking in melee: +2 damage and the follow-up comes before the counter.",
+   "holders": "Learned: [Assassin (Colm, Joshua)](db:classes/class-17) Lv 15, [Assassin (Marisa)](db:classes/class-18) Lv 15",
+   "firstSeen": "e03-ch3"
+  },
+  {
+   "id": "skill-fa",
+   "name": "Petrify",
+   "effect": "Chance (Skill %) to turn the foe to stone.",
+   "holders": "Learned: [Dragoon](db:classes/class-9a) Lv 13",
+   "firstSeen": "e16-ch13a"
+  },
+  {
+   "id": "skill-fb",
+   "name": "Enrage",
+   "effect": "Chance (Skill %) to berserk the foe.",
+   "holders": "Learned: [Dread Fighter (Lute, Marisa)](db:classes/class-9c) Lv 13, [Dread Fighter (Joshua)](db:classes/class-ac) Lv 13",
+   "firstSeen": "e04-ch4"
+  },
+  {
+   "id": "skill-fc",
+   "name": "Deadeye",
+   "effect": "Hit rate doubled; chance (Skill %) to put the foe to sleep.",
+   "holders": "Learned: [Wight (enemy 2)](db:classes/class-57) Lv 14, [Bow Knight](db:classes/class-8e) Lv 13, [Hussar](db:classes/class-ca) kept from the base class",
+   "firstSeen": "e18-valni-3"
+  },
+  {
+   "id": "skill-fd",
+   "name": "Dragon Fang",
+   "effect": "Chance (Skill %) of a strike for 1.5× damage.",
+   "holders": "Class skill: [Manakete (enemy 2)](db:classes/class-3b), [Manakete (Myrrh)](db:classes/class-3c), [Draco Zombie](db:classes/class-65), [Demon Dragon](db:classes/class-87), [Fire Dragon](db:classes/class-88), [Manakete (enemy 3)](db:classes/class-89), [Earth Dragon](db:classes/class-b1), [Mage Dragon](db:classes/class-b2), [Divine Dragon](db:classes/class-b3), [Manakete (enemy 4)](db:classes/class-c9)",
+   "firstSeen": "e21-ch16"
+  },
+  {
+   "id": "skill-fe",
+   "name": "Fortune",
+   "effect": "Can't be hit by critical hits during the enemy phase.",
+   "holders": "Personal: [Tana](db:units/unit-22)",
+   "firstSeen": "e10-ch9a"
+  }
+ ]
+}

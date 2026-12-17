@@ -29,6 +29,8 @@ Win by having **Eliwood** seize the throne the boss sits on. You lose if a lord 
 3. Give the **Delphi Shield** from Chapter 26 to the flier who will carry the thief: bows stop doing extra damage to it.
 4. Turn 1: :spoiler[**Jaffar**] (**Assassin**) joins your army automatically.
 
+Data: :spoiler[[Jaffar's unit card](db:units/char-36)].
+
 Done when: :spoiler[Jaffar] is in your army.
 :::
 
@@ -72,6 +74,8 @@ Done when: all four chests are open and both stolen items are in your units' slo
 7. **Eliwood** steps onto the throne and chooses **Seize**.
 8. If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-38-e).
 
 Done when: Eliwood has seized the throne with nobody lost, and you've saved in file 1.
 ::::

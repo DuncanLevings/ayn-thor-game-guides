@@ -32,5 +32,7 @@ Save on the world map in **slot 2**, then enter **Tower of Valni → floor 1**. 
 8. Save the trained army in **slot 2** and restock ordinary weapons/healing. On a death, **R3** (or **A + B + Start + Select**) → slot 2 → **Restart Chapter**; use a safer guard or retreat to easier floors after the retry begins. Do not reset to reroll drops.
 :::
 
+Floor data: [Floor 1](db:chapters/chapter-24), [Floor 2](db:chapters/chapter-25), [Floor 3](db:chapters/chapter-26), [Floor 4](db:chapters/chapter-27), [Floor 5](db:chapters/chapter-28).
+
 Done when: floor 5 is cleared, Ross is **Pirate 10+**, the visit has ended and slot 2 is saved. Any deferred Artur/bench training remains a later task.
 ::::

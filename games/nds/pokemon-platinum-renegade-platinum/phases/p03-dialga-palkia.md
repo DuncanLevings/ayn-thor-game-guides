@@ -38,7 +38,7 @@ Done when: you have both orbs.
 2. **Save** in front of the blue portal, then talk to it.
 
 :::threats
-- **Dialga**, level 70, Steel and Dragon: **Roar of Time** (huge damage, then it must rest a turn), **Flash Cannon**, **Earth Power** and **Aura Sphere**. Its Pressure ability makes your moves use 2 PP each.
+- **[Dialga](db:pokemon/species-483)**, level 70, Steel and Dragon: **Roar of Time** (huge damage, then it must rest a turn), **Flash Cannon**, **Earth Power** and **Aura Sphere**. Its Pressure ability makes your moves use 2 PP each.
 :::
 
 :::plan
@@ -56,7 +56,7 @@ Done when: Dialga shows as caught in the Pokédex.
 1. With the Lustrous Orb in your Bag, **save** in front of the pink portal at Spear Pillar, then talk to it.
 
 :::threats
-- **Palkia**, level 70, Water and Dragon: **Spacial Rend** (often lands a critical hit), **Hydro Pump**, **Earth Power** and **Aura Sphere**. Pressure doubles your PP use.
+- **[Palkia](db:pokemon/species-484)**, level 70, Water and Dragon: **Spacial Rend** (often lands a critical hit), **Hydro Pump**, **Earth Power** and **Aura Sphere**. Pressure doubles your PP use.
 :::
 
 :::plan

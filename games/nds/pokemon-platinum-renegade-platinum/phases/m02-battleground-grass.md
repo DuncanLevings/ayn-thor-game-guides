@@ -26,6 +26,8 @@ Done when: six Grass types are at level 80 or just under.
 ### Beat Gardenia with Grass types only
 **Prep:** Gardenia waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-857) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Cherrim** (Heat Rock; Sunny Day, Solar Beam, Weather Ball, Morning Sun), **Tangrowth** (Sleep Powder, Power Whip, Earthquake, Poison Jab), **Bellossom** (Petal Dance, Earth Power, Moonblast, Sleep Powder), **Torterra** (Choice Band; Wood Hammer, Earthquake, Stone Edge, Iron Head), **Breloom** (Focus Sash; Mach Punch, Seed Bomb, Spore, Thunder Punch), **Roserade**, level 82 (Giga Drain, Sludge Bomb, Sleep Powder, Dazzling Gleam).
 :::

@@ -37,11 +37,15 @@ The classes you'll meet early:
 | Archer line | **Sure Shot**: a charged shot that always hits for 5 extra damage |
 | General | **Great Shield**: a charged block of one attack |
 
+Every class's skills, with the level each arrives at, are on the [class cards](db:classes); every skill's effect is on the [skill cards](db:skills).
+
 The promotion topic lists the skill each promoted class adds.
 
 ## Lunatic skill drops
 
 On Lunatic, a short animation at the start of some chapters marks one enemy, usually the boss. **The unit that defeats it gains that enemy's first skill**, and only that one. These rare skills can't be learned any other way.
+
+Each marked enemy and its chapter are listed on the [skill cards](db:skills).
 
 - Each route has **9 marked enemies**. In v1.0.4, :spoiler[Riev's Soulbound drop is broken on Ephraim's route], leaving **8 obtainable drops** there. The guide excludes that broken opportunity.
 - Give the intended unit the kill. **An enemy-phase counter-attack counts**, just like an attack on your turn.

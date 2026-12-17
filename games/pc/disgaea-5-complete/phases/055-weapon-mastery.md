@@ -10,7 +10,7 @@ Choose a **generic collector**, such as a trained Sage, for the ten-category rec
 
 ::area[At the base]{ends="you enter the Final Trial"}
 
-::::step{#055-weapon-mastery-setup at="On arrival" kind=prep priority=required est=10m learn="hb:07-evilities,hb:11-innocents" verify="The ally loop is documented, but CD5E Softening Aura's Chara World tier isn't in the author notes. Use the safe fallback if it isn't learned. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
+::::step{#055-weapon-mastery-setup at="On arrival" kind=prep priority=required est=10m learn="hb:07-evilities,hb:11-innocents"}
 ### Prepare two safe counter partners
 1. Choose the **generic collector** and a trained helper. Use [the mastery loop](step:051-class-master-1-master) to finish their **Martial Artist** and **Slumber Cat** prerequisites if needed.
 2. Equip **Forced Counter** and **Softening Aura** on **both units** (how to learn them is below). Softening Aura prevents allied damage; Forced Counter extends exchanges.
@@ -23,7 +23,7 @@ Learn **Forced Counter** at the **Skill Shop** after Martial Artist rank 6 (**5,
 :::
 
 :::variant{when="mod:classic-enhanced"}
-**Forced Counter** is a **2-slot Demon Lord Chara World** offering; **Softening Aura** costs **1 slot**, but the captured author notes do not specify its tier. Use **Learn Evility** on normal completed board runs and check the actual available Demon/Demon Lord/Overlord offerings rather than assuming vanilla shop access. Transfer a learned common Evility through Chara World scrolls for the partner if helpful. Never reload an offering.
+**Forced Counter** is a **2-slot Demon Lord Chara World** offering; **Softening Aura** is a **1-slot Demon Chara World** offering. Use **Learn Evility** on normal completed board runs and check the actual available Demon/Demon Lord/Overlord offerings rather than assuming vanilla shop access. Transfer a learned common Evility through Chara World scrolls for the partner if helpful. Never reload an offering.
 
 If either safety/passive is missing, do **ordinary enemy training** on a manageable Martial Training map: use normal attacks/weapon skills with the desired weapon, take survivable hits for armor mastery, heal and clear normally. Do not start an unsafe ally counter chain while waiting for the passive. Record missing acquisition details for confirmation.
 :::
@@ -58,6 +58,8 @@ Done when: the same generic retains mastery 100 in all ten categories, is restor
 2. Collect the final human-weapon rewards: **Ambitious Fist → Watermelon**, **Sword Master → Leek**, **Lan Lan Lancer → Shovel**, **Guardian's Master → Flower Wreath**, **Hand of God → Chopstick Gun**, **Inherited Skill → Kitty Paw Stick**, **Top Witch! → Balloon**.
 3. Collect the remaining finals: **Power is Everything → Black Belt** (physical monster), **Promise with Dad → Foresight** (magic monster), **Netherworld Guards → Accelerator** (armor).
 4. Keep the seven joke weapons with their unique Innocents: Watermelon Smasher, Combo Maker, All Digger, Berry Picker, Tag Champion, Cat Burglar and Flyer respectively. Inspect their lists before selling or handing them to another quest. Save at base.
+
+Cards: [Flyer](db:innocents/innocent-244), [Watermelon Smasher](db:innocents/innocent-202), [Berry Picker](db:innocents/innocent-224), [Tag Champion](db:innocents/innocent-232), [Combo Maker](db:innocents/innocent-210), [Cat Burglar](db:innocents/innocent-237), [All Digger](db:innocents/innocent-214).
 
 Done when: all ten final quests are turned in and their reward items, including the seven named unique Innocents, are collected.
 :::

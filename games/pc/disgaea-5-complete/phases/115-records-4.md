@@ -18,6 +18,8 @@ The item list fills properly only when you've owned each item at **Epic rarity (
 3. Fun Collections gives the **Beetle**, which carries **Bug King** (Throw +1). Road to Completion gives the **Folding Fan**, which carries **Mogul** (Bonus Gauge gain +5%). Keep both in storage.
 4. If you're still under 25%, turn the rest in during a later records round.
 
+Cards: [Bug King](db:innocents/innocent-241), [Mogul](db:innocents/innocent-228).
+
 Done when: every item-list quest you qualify for is turned in, and the Beetle and Folding Fan are in storage (now or after a later round).
 :::
 

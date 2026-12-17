@@ -7,7 +7,7 @@ firstSeen: l04-ch4
 
 ## Monster classes
 
-Monsters fight with claws, eyes, fangs or breath. Those count as no sword, lance or axe, so the weapon triangle doesn't apply to them. They get the same Hard bonus levels as human enemies.
+Monsters fight with claws, eyes, fangs or breath. Those count as no sword, lance or axe, so the weapon triangle doesn't apply to them. They get the same Hard bonus levels as human enemies. Each map's monsters and bosses are on its card in the [chapter list](db:chapters).
 
 | Monster | What it does |
 |---|---|

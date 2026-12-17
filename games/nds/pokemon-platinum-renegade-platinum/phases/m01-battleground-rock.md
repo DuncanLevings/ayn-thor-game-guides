@@ -26,6 +26,8 @@ Done when: six Rock types are at level 80 or just under.
 ### Beat Roark with Rock types only
 **Prep:** Roark waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-858) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Golem** (Focus Sash; Earthquake, Stone Edge, Fire Punch, Thunder Punch), **Probopass** (Earth Power, Power Gem, Thunderbolt, Thunder Wave), **Sudowoodo** (Stone Edge, Hammer Arm, Wood Hammer, Sucker Punch), **Aerodactyl** (Brave Bird, Earthquake, Stone Edge, Crunch), **Tyranitar** (Dragon Dance, Crunch, Stone Edge, Fire Punch), **Rampardos**, level 82 (Choice Scarf; Head Smash, Zen Headbutt, Superpower, Fire Punch).
 :::

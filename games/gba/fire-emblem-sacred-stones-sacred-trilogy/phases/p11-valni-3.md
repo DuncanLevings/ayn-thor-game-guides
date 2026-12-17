@@ -28,6 +28,8 @@ Climb to the top of the Tower. Floor 7 gives **Boon**; floor 8's first clear giv
 3. If healing runs low, **Retreat** while everyone is alive. On a death, R3 and load slot 2.
 :::
 
+Enemy, boss and loot data: [Tower of Valni 7](db:chapters/ch-2a), [Tower of Valni 8](db:chapters/ch-2b).
+
 Done when: floors 7 and 8 have each been cleared once and the Ore and both scrolls are in the convoy.
 ::::
 

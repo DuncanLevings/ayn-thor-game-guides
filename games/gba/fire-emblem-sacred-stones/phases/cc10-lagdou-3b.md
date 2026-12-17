@@ -17,6 +17,8 @@ Floors 6–10 as in [the first climb](step:cc04-lagdou-1b-fado). Floor 8: cross 
 1. Play floors 6–10 with the first climb's plans.
 2. Clearing floor 10 for the **third time since the ending** unlocks **Lyon** (Necromancer 14, with Naglfar, Physic and Repair). He joins at your next battle's preparations.
 
+Unit card: [Lyon](db:units/unit-23).
+
 Done when: Lyon appears as a new ally.
 :::
 

@@ -26,6 +26,8 @@ Chapter 7 must end by turn 15 to open side chapter 7x, and on Hard fog covers it
 
 **Preparations:** pick your units, Lyn included. Take Kent, Sain, :spoiler[Florina], :spoiler[Wil], Serra, :spoiler[Dorcas], :spoiler[Rath] and **:spoiler[Leila]** (in fog a thief sees further than anyone). Leave **:spoiler[Erk]** if there's no room: dark magic beats his fire. Then **Fight**.
 
+Unit card: :spoiler[[Nils](db:units/unit-38)].
+
 Done when: :spoiler[Nils] has played on turn 1.
 :::
 
@@ -67,6 +69,10 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetti
 :::
 
 At the end the game asks whether to chase the stolen ring: choose **Yes**.
+
+Enemy data: [chapter card](db:chapters/chapter-7-lh).
+
+Unit card: :spoiler[[Lucius](db:units/unit-16)].
 
 Done when: :spoiler[Heintz] is defeated by turn 15, you chose Yes, and you've saved in file 1.
 ::::
@@ -116,6 +122,8 @@ Done when: the Hammer is in :spoiler[Leila]'s items.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Enemy data: [chapter card](db:chapters/chapter-8-lh).
 
 Done when: every enemy is defeated, :spoiler[Nils] has played every turn, and you've saved in file 1.
 ::::

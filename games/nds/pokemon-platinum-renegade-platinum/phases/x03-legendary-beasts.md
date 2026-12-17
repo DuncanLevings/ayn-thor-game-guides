@@ -27,7 +27,7 @@ Done when: you have the balls and the two support Pokémon.
 **Prep:** fly to Hearthome City and walk west onto **Route 208**. Rock Climb up to the platform on the left (west) side of the route and talk to the **portal**.
 
 :::threats
-- **Raikou**, level 60, Electric: **Rain Dance**, **Calm Mind**, **Thunder** (never misses in rain) and **Aura Sphere**.
+- **[Raikou](db:pokemon/species-243)**, level 60, Electric: **Rain Dance**, **Calm Mind**, **Thunder** (never misses in rain) and **Aura Sphere**.
 :::
 
 :::plan
@@ -43,7 +43,7 @@ Done when: Raikou shows as caught in the Pokédex.
 **Prep:** fly to Celestic Town and walk west onto **Route 211**. Rock Climb up to the platform at the top of the route and talk to the **portal**.
 
 :::threats
-- **Entei**, level 60, Fire: **Fire Blast**, **Calm Mind**, **Eruption** (strongest at full HP) and **Flare Blitz** (it takes some recoil).
+- **[Entei](db:pokemon/species-244)**, level 60, Fire: **Fire Blast**, **Calm Mind**, **Eruption** (strongest at full HP) and **Flare Blitz** (it takes some recoil).
 :::
 
 :::plan
@@ -60,7 +60,7 @@ Done when: Entei shows as caught in the Pokédex.
 **Prep:** fly to Pastoria City and walk east onto **Route 213**. Rock Climb up to the platform in the middle of the route; the **portal** is at the bottom of it.
 
 :::threats
-- **Suicune**, level 60, Water: **Hydro Pump**, **Calm Mind**, **Blizzard** and **Air Slash**.
+- **[Suicune](db:pokemon/species-245)**, level 60, Water: **Hydro Pump**, **Calm Mind**, **Blizzard** and **Air Slash**.
 :::
 
 :::plan

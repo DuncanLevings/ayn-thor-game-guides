@@ -33,6 +33,8 @@ Done when: all four chests are open and the stolen items are in your units' slot
 
 :::::step{#hh-24-ch28x-clear-night-of-farewells at="Turn 1 to the seize" kind=boss priority=required est=80m achievement="narcissism" requires="hh-23-ch28-recruit-jaffar" learn="hb:03-permadeath-and-resets#resetting,hb:05-weapons#magic"}
 ### Drain the long-range attacks, cross the lake, and defeat :spoiler[Sonia]
+Map data: [enemies, boss and loot](db:chapters/ch-0x26).
+
 :::variant{when="!mod:fe7-plus"}
 If "Narcissism" unlocked in an earlier run, there's nothing extra to do: just clear the map.
 :::
@@ -45,7 +47,7 @@ If "Narcissism" unlocked in an earlier run, there's nothing extra to do: just cl
 - Ten **Wyvern Riders**; the southern four and a **Wyvern Lord** with a Silver Lance start moving on turn 8. Snipers, Archers and ballistae near the throne. Pegasus Knights and a Falcoknight in the south-west. Three Generals with Silver Lances. Pirates in the water with Swordreaver, Swordslayer, Poison and **Devil Axe**.
 - Reinforcements: Nomad + Cavalier from the north-east stairs turns 2–4; Wyvern Riders from the southern stairs turns 3–8; a Cavalier turns 10–16; Pegasus Knights, a Falcoknight and three Pirates from the north turns 11–14; Pirates, a Nomad and Thieves from the southern stairs turns 13–16. Nothing comes after turn 16.
 :::variant{when="mod:fe7-plus"}
-:spoiler[Sonia] is tougher (about Spd 22–23, Skl 21–22, Mag 21–23, Res 25–26) and the throne gives more. Enemy bows and ballistae do triple damage to fliers.
+:spoiler[Sonia] is tougher (about Spd 22–23, Skl 21–22, Mag 21–23, Res 25) and the throne gives more. Enemy bows and ballistae do triple damage to fliers.
 :::
 ::::
 

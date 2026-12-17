@@ -75,7 +75,7 @@ The cap check that follows the gain routine (`bl 0x8028264; cmp r0,#4`) is byte-
 
 ### LM-32 Ch 25 allied units (partly open)
 
-The Swiftsole needs CHECK_NPCS ≥ 6 at the end of Ch 25 (LM-27). The chapter's opening loads Mansel, a Rausten General and a Frelian Cavalier as green, and Rausten Knights through a group the reader shows once but loads twice; the default load list ("LOAD -1") isn't decoded by the tools. So the number of allied units on the map is not read. Tried: opening/ending scripts, chapter dump, turn events. Remaining: count the green units on the map at the start. **Play check.**
+The Swiftsole needs CHECK_NPCS ≥ 6 at the end of Ch 25 (LM-27). The chapter's opening loads Mansel, a Rausten General and a Frelian Cavalier as green, and Rausten Knights through a group the reader shows once but loads twice; the default load list ("LOAD -1") isn't decoded by the tools. So the number of allied units on the map is not read. Tried: opening/ending scripts, chapter dump, turn events. Remaining: count the green units on the map at the start. **Play check.** 2026-12-17: with the slot-arithmetic reader fix the opening reads Mansel, the General, the Frelian Cavalier (scene messenger) and a group of eight green Rausten Knights (L20, Slim Lance, Vulnerary), consistent with l28's ten.
 
 ### LM-33 Post-game
 

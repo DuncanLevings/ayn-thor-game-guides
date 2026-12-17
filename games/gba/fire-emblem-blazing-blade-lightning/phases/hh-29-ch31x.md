@@ -39,6 +39,8 @@ Done when: Hector, Bartre (a Warrior of level 5 or more), :spoiler[Karel] and th
 
 **Only if :spoiler[Karel] isn't in your army** (the Pale Flower chapter took the other version): Bartre recruits her instead, through a scripted duel. Heal him to **full HP**, give him the **Iron Rune** (no critical hits against him) and **equip his bow**, so he can't strike back from the next tile and can't hurt her. Then move him next to her → **Talk**. They fight one round; if both survive, she joins. If he falls, or she leaves because he had nothing equipped, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 
+Unit card: :spoiler[[Karla](db:units/unit-37)].
+
 Done when: :spoiler[Karla] is in your army.
 :::
 

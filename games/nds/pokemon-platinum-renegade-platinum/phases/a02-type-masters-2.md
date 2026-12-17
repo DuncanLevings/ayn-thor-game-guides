@@ -15,6 +15,8 @@ Each Type Master fights one-on-one at level 85, and you may bring only one Poké
 ### Beat the Poison Type Master
 **Prep:** the Poison Type Master stands in **Pastoria City**, on the top floor of the Great Marsh building. Put one **Poison** type alone in your party, heal and **save**.
 
+[Team card](db:teams/team-1040) with every move and held item.
+
 :::threats
 - Level 85: **Nidoking**, Poison and Ground: **Earthquake**, **Fire Blast**, **Thunderbolt** and **Amnesia**.
 :::
@@ -30,6 +32,8 @@ Done when: you have the **Toxic Plate**.
 ::::step{#a02-type-masters-2-dragon at="Second Master" kind=boss priority=optional est=12m grants="The Draco Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work" affects="a03-arceus-flute,a03-arceus-arceus"}
 ### Beat the Dragon Type Master
 **Prep:** the Dragon Type Master stands in **Celestic Town**, inside the ruins. Put one **Dragon** type alone in your party, heal and **save**.
+
+[Team card](db:teams/team-1050) with every move and held item.
 
 :::threats
 - Level 85: **Garchomp**, Dragon and Ground: **Outrage** and **Earthquake**.
@@ -47,6 +51,8 @@ Done when: you have the **Draco Plate**.
 ### Beat the Dark Type Master
 **Prep:** the Dark Type Master stands in **Sendoff Spring**, just past the entrance from Route 214. Put one **Dark** type alone in your party, heal and **save**.
 
+[Team card](db:teams/team-1051) with every move and held item.
+
 :::threats
 - Level 85: **Tyranitar**, Rock and Dark: **Low Kick**, **Stone Edge**, **Crunch** and **Earthquake**.
 :::
@@ -62,6 +68,8 @@ Done when: you have the **Dread Plate**.
 ::::step{#a02-type-masters-2-ice at="Fourth Master" kind=boss priority=optional est=12m grants="The Icicle Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work" affects="a03-arceus-flute,a03-arceus-arceus"}
 ### Beat the Ice Type Master
 **Prep:** the Ice Type Master stands in **Snowpoint City**, to the right of the Gym. Put one **Ice** type alone in your party, heal and **save**.
+
+[Team card](db:teams/team-1049) with every move and held item.
 
 :::threats
 - Level 85: **Weavile**, Dark and Ice: **Low Kick**, **Night Slash**, **Quick Attack** and **X-Scissor**.
@@ -79,6 +87,8 @@ Done when: you have the **Icicle Plate**.
 ### Beat the Steel Type Master
 **Prep:** the Steel Type Master stands on **Iron Island**, just south of the cave entrance. Put one **Steel** type alone in your party, heal and **save**.
 
+[Team card](db:teams/team-1043) with every move and held item.
+
 :::threats
 - Level 85: **Lucario**, Fighting and Steel: **Close Combat**, **Blaze Kick** and **Earthquake**.
 :::
@@ -94,6 +104,8 @@ Done when: you have the **Iron Plate**.
 ::::step{#a02-type-masters-2-electric at="Sixth Master" kind=boss priority=optional est=12m grants="The Zap Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work" affects="a03-arceus-flute,a03-arceus-arceus"}
 ### Beat the Electric Type Master
 **Prep:** the Electric Type Master stands in **Sunyshore City**, inside Vista Lighthouse. Put one **Electric** type alone in your party, heal and **save**.
+
+[Team card](db:teams/team-1047) with every move and held item.
 
 :::threats
 - Level 85: **Electivire**, Electric and Fighting in this game: **Earthquake**, **Close Combat** and **Ice Punch**. Electric moves raise its Speed.
@@ -111,6 +123,8 @@ Done when: you have the **Zap Plate**.
 ### Beat the Flying Type Master
 **Prep:** the Flying Type Master stands at the **Pokémon League**, on the right outside the building. Put one **Flying** type alone in your party, heal and **save**.
 
+[Team card](db:teams/team-1052) with every move and held item.
+
 :::threats
 - Level 85: **Dragonite**, Dragon and Flying: **Thunder Punch**, **Ice Punch**, **Roost** and **Thunder Wave**.
 :::
@@ -126,6 +140,8 @@ Done when: you have the **Sky Plate**.
 ::::step{#a02-type-masters-2-fire at="Eighth Master" kind=boss priority=optional est=12m grants="The Flame Plate" ifSkipped="Without all sixteen Plates there is no Azure Flute, and no Arceus." learn="hb:18-type-masters-and-arceus#how-the-type-masters-work" affects="a03-arceus-flute,a03-arceus-arceus"}
 ### Beat the Fire Type Master
 **Prep:** the Fire Type Master stands on **Route 226**, just right of the Survival Area. Put one **Fire** type alone in your party, heal and **save**.
+
+[Team card](db:teams/team-1044) with every move and held item.
 
 :::threats
 - Level 85: **Magcargo**, Fire and Rock: **Power Gem**, **Earth Power** and **Iron Defense**.

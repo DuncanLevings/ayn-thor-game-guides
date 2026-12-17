@@ -73,6 +73,8 @@ Done when: two of your Pokémon have Ground moves, and your best is level 49 or 
 ### Defeat Volkner for the Beacon Badge
 **Prep:** the Gym's floor is a set of rotating walkways: press the buttons to turn them and open the way. Eight trainers have levels 42 to 48. If you leave to heal, the walkways reset, but the trainers stay beaten.
 
+Full team, moves and held items: [Volkner's team card](db:teams/team-320).
+
 :::threats
 - **Jolteon**, level 46: very fast. **Charge Beam** (raises its Special Attack), **Thunder Wave**, **Iron Tail** and **Quick Attack**.
 - **Raichu**, level 46: **Charge Beam**, **Focus Blast**, **Signal Beam** and **Quick Attack**.
@@ -105,9 +107,9 @@ Done when: a party Pokémon knows Waterfall.
 
 :::step{#s31-sunyshore-catch kind=collect priority=optional est=10m collects="dex-082-magneton,dex-125-electabuzz,dex-404-luxio" learn="hb:08-catching#which-ball-to-throw" affects="dx06-breeding-1-plain,dx09-evolve-special-places,dx10-evolve-levels-1-lv-28-30" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 222
-1. **Electabuzz**: about 1 in 3 (1 in 5 at night). It lives only here.
-2. **Magneton**: about 1 in 7.
-3. **Luxio**: about 1 in 10.
+1. **[Electabuzz](db:pokemon/slot-125)**: about 1 in 3 (1 in 5 at night). It lives only here.
+2. **[Magneton](db:pokemon/slot-082)**: about 1 in 7.
+3. **[Luxio](db:pokemon/slot-404)**: about 1 in 10.
 
 Worth keeping an eye on for your team:
 

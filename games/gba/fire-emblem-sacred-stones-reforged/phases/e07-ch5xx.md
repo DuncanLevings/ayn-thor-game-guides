@@ -73,5 +73,7 @@ Each enemy phase while he's alive, he'll attack someone in reach. The plan makes
 
 Save in **slot 1** when asked.
 
+Enemy, boss and loot card: [Chapter 5xx: Unbent Will](db:chapters/chapter-084).
+
 Done when: Valter is defeated, the chapter has ended, and the save is in slot 1.
 ::::

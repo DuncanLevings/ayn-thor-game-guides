@@ -133,6 +133,258 @@
     "15-side-chapters-and-branches",
     "16-sound-room-and-extras"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "units",
+      "title": "Units: bases, growths and joins",
+      "file": "data/units.json",
+      "summaryFields": [
+        "class",
+        "joins"
+      ],
+      "searchFields": [
+        "name",
+        "class",
+        "joins",
+        "ranks",
+        "affinity"
+      ],
+      "fields": [
+        {
+          "key": "class",
+          "label": "Class and level",
+          "kind": "text"
+        },
+        {
+          "key": "joins",
+          "label": "Joins",
+          "kind": "text"
+        },
+        {
+          "key": "note",
+          "label": "Note",
+          "kind": "text"
+        },
+        {
+          "key": "items",
+          "label": "Joins with",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Join stats",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growths",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "promotion",
+          "label": "Promotion",
+          "kind": "text"
+        },
+        {
+          "key": "affinity",
+          "label": "Affinity",
+          "kind": "text"
+        },
+        {
+          "key": "supports",
+          "label": "Supports (start, gain per turn)",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes: bases, caps and promotions",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "tier",
+        "weapons",
+        "traits",
+        "units"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons",
+          "kind": "text"
+        },
+        {
+          "key": "traits",
+          "label": "Traits",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Caps",
+          "kind": "text"
+        },
+        {
+          "key": "gains",
+          "label": "Promotion gains",
+          "kind": "text"
+        },
+        {
+          "key": "promotion",
+          "label": "Promotion",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Enemy growths",
+          "kind": "text"
+        },
+        {
+          "key": "units",
+          "label": "Recruits in this class",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "stats"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Stats",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Price",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "users",
+          "label": "Promotes",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "chapters",
+      "title": "Chapters: bosses, enemies and loot",
+      "file": "data/chapters.json",
+      "summaryFields": [
+        "tale"
+      ],
+      "searchFields": [
+        "name",
+        "boss",
+        "enemies",
+        "drops",
+        "steal",
+        "chests"
+      ],
+      "fields": [
+        {
+          "key": "tale",
+          "label": "Tale",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Boss (base stats)",
+          "kind": "text"
+        },
+        {
+          "key": "hard",
+          "label": "Hard mode",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Enemies at the start",
+          "kind": "text"
+        },
+        {
+          "key": "reinforcements",
+          "label": "Reinforcements",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "steal",
+          "label": "Stealable",
+          "kind": "text"
+        },
+        {
+          "key": "chests",
+          "label": "Chests (map data)",
+          "kind": "text"
+        },
+        {
+          "key": "shops",
+          "label": "Shops",
+          "kind": "text"
+        },
+        {
+          "key": "steps",
+          "label": "Steps",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

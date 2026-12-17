@@ -15,6 +15,8 @@ Through Oreburgh Gate to the mining town and its Rock-type Gym, your first badge
 ### Battle the rival on Route 203
 **Prep:** heal at the Jubilife Pokémon Center, then save (X → **Save**) before you walk east onto **Route 203**: the rival is waiting at its start. Chimchar at level 10 or more is plenty. If you lose, you wake up at the Pokémon Center and can walk straight back.
 
+Full team, moves and held items: [your rival's team card](db:teams/team-249).
+
 :::threats
 - **Starly**, level 7: Quick Attack (always strikes first) and Growl.
 - **Piplup**, level 9: Pound and Growl. It's a Water type, so Fire moves do half damage to it.
@@ -70,7 +72,7 @@ Done when: you have the Dusk Ball, the Great Ball and the Super Potion (and the 
 Machop is a Fighting type: its moves hit Rock types twice as hard, so it's a strong pick against the Gym. You also need one for the trade in the next step. Catch two if you want to keep one.
 
 1. Leave Oreburgh City north onto **Route 207**. You can only explore its lower part for now.
-2. Walk in the grass. **Machop** is common in the daytime (10:00 to 19:59); at other hours it's rarer. **Geodude** and **Ponyta** live here too.
+2. Walk in the grass. **[Machop](db:pokemon/slot-066)** is common in the daytime (10:00 to 19:59); at other hours it's rarer. **Geodude** and **Ponyta** live here too.
 3. Machop knows **Low Kick** from the start and learns **Karate Chop** at 10. Low Kick hits heavier Pokémon harder, and the Gym's Onix is very heavy.
 
 Done when: you have the Machop you want.
@@ -78,7 +80,7 @@ Done when: you have the Machop you want.
 
 :::step{#s02-oreburgh-abra-trade kind=collect priority=optional est=3m achievement="wait-a-few-more-levels" collects="dex-063-abra" requires="s02-oreburgh-machop"}
 ### Optional: trade a Machop for Kazza the Abra
-1. Go into the house north of the **Poké Mart**. The girl on the ground floor offers her Abra for a Machop.
+1. Go into the house north of the **Poké Mart**. The girl on the ground floor offers her [Abra](db:pokemon/slot-063) for a Machop.
 2. Say **Yes** and pick the Machop you don't want to keep. That Machop is gone for good.
 3. You get **Kazza**, an Abra holding an **Oran Berry**. Because it was traded, it earns 1.5 times the experience.
 4. Abra only knows **Teleport**, so it can't fight yet. Raise it from the back of the party with the Exp. Share later: at 16 it becomes **Kadabra**, a fast Psychic type with strong special attacks, excellent against the Fighting-type Gym further on.
@@ -88,10 +90,10 @@ Done when: Kazza is in your party.
 
 :::step{#s02-oreburgh-catch kind=collect priority=optional est=15m at="Before the mine" collects="dex-041-zubat,dex-054-psyduck,dex-063-abra,dex-074-geodude,dex-077-ponyta,dex-095-onix" learn="hb:08-catching#how-catching-works" affects="dx11-evolve-levels-2-lv-36-40" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon around Oreburgh
-1. **Oreburgh Gate**: **Zubat**, **Psyduck**, **Geodude**.
-2. **Route 207** (lower part): **Geodude**, **Ponyta**.
-3. **Oreburgh Mine**, which you enter next: **Geodude**, **Zubat** and the less common **Onix**.
-4. **Route 203**: **Abra**, if you skip the trade. It teleports away on its first turn, so throw a ball straight away.
+1. **Oreburgh Gate**: **[Zubat](db:pokemon/slot-041)**, **[Psyduck](db:pokemon/slot-054)**, **[Geodude](db:pokemon/slot-074)**.
+2. **Route 207** (lower part): **Geodude**, **[Ponyta](db:pokemon/slot-077)**.
+3. **Oreburgh Mine**, which you enter next: **Geodude**, **Zubat** and the less common **[Onix](db:pokemon/slot-095)**.
+4. **Route 203**: **[Abra](db:pokemon/slot-063)**, if you skip the trade. It teleports away on its first turn, so throw a ball straight away.
 
 Worth keeping an eye on for your team:
 
@@ -119,7 +121,7 @@ Done when: Roark has left for his Gym.
 
 :::step{#s02-oreburgh-monferno kind=collect priority=optional est=10m collects="dex-391-monferno" learn="hb:09-evolution#levels"}
 ### Evolve Chimchar into Monferno
-At level 14 Chimchar evolves into **Monferno**, a Fire and Fighting type, and learns **Mach Punch**: a Fighting move that always strikes first and hits Rock types twice as hard.
+At level 14 Chimchar evolves into **[Monferno](db:pokemon/slot-391)**, a Fire and Fighting type, and learns **Mach Punch**: a Fighting move that always strikes first and hits Rock types twice as hard.
 
 1. If Chimchar is under 14, fight wild Pokémon on Route 207 or in the mine, or battle any trainers you skipped.
 2. Let the evolution finish (don't press B), then teach it **Mach Punch** when asked. Forget **Leer** if it already knows four moves.
@@ -147,6 +149,8 @@ Done when: two of your Pokémon have a Water, Grass or Fighting move, and your b
 ::::step{#s02-oreburgh-roark kind=boss priority=required est=10m achievement="mine-diamonds" learn="hb:03-battles#switching-under-set-style"}
 ### Defeat Roark for the Coal Badge
 **Prep:** the team from [Check your team for Roark](step:s02-oreburgh-team-check), healed, with a few Potions. Save in front of the Gym. Two trainers inside, with Geodude and Onix up to level 11, are on the way to him.
+
+Full team, moves and held items: [Roark's team card](db:teams/team-246).
 
 :::threats
 - **Geodude**, level 12, and **Onix**, level 12: Rock and Ground types. Both use **Stealth Rock** (sharp stones that hurt each Pokémon you send out afterwards; Fire and Flying types take the most) and **Rock Throw**. Onix also uses **Screech**, which sharply lowers your Defense.

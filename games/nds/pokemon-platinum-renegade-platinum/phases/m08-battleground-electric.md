@@ -26,6 +26,8 @@ Done when: six Electric types are at level 80 or just under.
 ### Beat Volkner with Electric types only
 **Prep:** Volkner waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-855) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Jolteon** (Thunderbolt, Grass Knot, Baton Pass, Agility), **Raichu** (Thunderbolt, Surf, Focus Blast, Fake Out), **Rotom**, Heat form (Thunderbolt, Overheat, Shadow Ball, Will-O-Wisp), **Rotom**, Wash form (Thunderbolt, Hydro Pump, Shadow Ball, Thunder Wave), **Luxray**, Electric and Dark here (Wild Charge, Superpower, Sucker Punch, Swagger), **Electivire**, level 82, Electric and Fighting here (Close Combat, Wild Charge, Ice Punch, Earthquake).
 :::

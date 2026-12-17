@@ -18,7 +18,7 @@ After Stark Mountain the Elite Four and Cynthia use stronger teams, levels **65 
 - **Fire or Rock attacker** for Aaron's Bug types (Scizor takes 4× from Fire): **Infernape**, **Heatran**, **Rapidash** or **Tyranitar**.
 - **Water or Grass attacker** for Bertha's Ground types: **Gyarados**, **Milotic**, **Vaporeon** or **Roserade**. An **Ice** move handles her Gliscor (4×).
 - **Water or Ground attacker** for Flint's Fire types: **Gyarados**, **Garchomp**, **Milotic** or **Rhyperior**.
-- **Dark or Ghost attacker** for Lucian's Psychic types: **Tyranitar**, **Weavile**, **Spiritomb** or **Gengar**.
+- **Dark or Ghost attacker** for Lucian's Psychic types: **Tyranitar**, **Weavile** or **Gengar**.
 - **Ice attacker** for Cynthia's Garchomp (4×): **Weavile**, **Mamoswine**, **Glaceon** or **Froslass**.
 
 Keep your **Frontier six out** of these runs until their training is done (later phases): every Pokémon they beat would add training points to the wrong stats.
@@ -29,6 +29,8 @@ Done when: you have six Pokémon at level 65 or higher covering these roles, wit
 ::::step{#l01-league-loop-1-run-a at="First run" kind=boss priority=optional est=35m grants="About ₽50,000 (₽100,000 with the Amulet Coin), lots of experience and a Hall of Fame entry" ifSkipped="Money and Hall of Fame entries come slower; nothing else depends on it" learn="hb:23-rematches#elite-four-rematches"}
 ### Win a rematch run
 **Prep:** heal and save in the Pokémon League lobby. You face Aaron, Bertha, Flint, Lucian and Cynthia in a row; you can use items between battles but can't leave. Each win pays about **₽50,000**, or about **₽100,000** if a Pokémon that battles holds the **Amulet Coin** ([Amity Square](step:s08-route-208-hearthome-amity-square)). Each win also adds one **Hall of Fame** entry.
+
+Team cards: [Aaron](db:teams/team-866), [Bertha](db:teams/team-867), [Flint](db:teams/team-868), [Lucian](db:teams/team-869), [Cynthia](db:teams/team-870).
 
 :::threats
 **Aaron** (Bug): **Yanmega** 65 (Air Slash, Bug Buzz, U-turn, Double Team), **Scizor** 65 (Iron Head, X-Scissor, Night Slash, Quick Attack), **Vespiquen** 66 (Attack Order, Defend Order, Heal Order, Power Gem), **Heracross** 67 (Megahorn, Close Combat, Night Slash, Stone Edge), **Drapion** 69 (X-Scissor, Cross Poison, Ice Fang, Aerial Ace; Sitrus Berry).

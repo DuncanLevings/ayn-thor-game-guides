@@ -19,5 +19,8 @@ Floors 5 to 8 each add one recruit. The Binding Blade on floor 8 waits until you
 3. Train **Orson** and **Ismaire** here: Orson must kill Nergal on Ruins 7 and Ismaire must kill Uhai on Ruins 2.
 4. After floor 8, leave the Tower and **Save → slot 2**.
 
+Enemy, boss and loot data: [Tower of Valni 5](db:chapters/ch-28), [Tower of Valni 6](db:chapters/ch-29), [Tower of Valni 7](db:chapters/ch-2a), [Tower of Valni 8](db:chapters/ch-2b).
+Unit data: [Orson](db:units/unit-24), [Selena](db:units/unit-26), [Riev](db:units/unit-28), [Ismaire](db:units/unit-2b).
+
 Done when: all four have joined and slot 2 is saved.
 :::

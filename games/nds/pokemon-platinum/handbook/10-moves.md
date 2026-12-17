@@ -8,6 +8,8 @@ summary: "Learning, forgetting and relearning moves; field moves and which badge
 
 A Pokémon knows at most **four moves**. When it reaches a level where it learns a new one and already knows four, the game asks whether to forget one. Pick the move to drop, or decline to skip the new one. Don't give up a Pokémon's only move of its own type, or its only move that hits a type you're about to face.
 
+Every move's type, power, accuracy, PP and effect, and the machine that teaches it, is on its [move card](db:moves). Each Pokémon's card lists the levels it learns moves at and the machines it can use.
+
 ## TMs and HMs
 
 - **TMs** (Technical Machines) teach a move from the Bag (TMs & HMs pocket → the TM → a Pokémon). Each TM is used up once taught. The list shows which of your Pokémon can learn it.

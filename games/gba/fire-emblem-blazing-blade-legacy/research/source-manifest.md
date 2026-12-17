@@ -47,6 +47,10 @@ This is a version pack (`research-and-sourcing.md` → Version groups). Base-gam
 - The P01 output, compared byte for byte with the clean ROM (vanilla V26). FE7 US decompilation (vanilla S014, github.com/7ucina/fireemblem7u: `symbols.ld`, `src/soundroom.c`, `src/events/chNN.c`, constants) gives the vanilla meaning of each table.
 - Reads so far: soft-reset routine (LG-02), Sound Room table (LG-04), 61 of 208 4 KB code blocks in the first 0xD0000 changed (patches hook code). Chapter enemy groups for all 48 chapter ids per mode: `source-notes/rom-enemies.md` (LG-06; tools `source-notes/tools/rom-enemies*.cjs`, rebuild by running them on the two ROMs). Event questions (branches, recruits, turns): `source-notes/rom-events.md` (LG-07).
 
+### D01–D04 — Game data (2026-12-17)
+
+- D01 patched ROM (= P05), D02 clean US ROM, D03 the v1.1 BPS, D04 decomp extracts in `legacy-work/decomp/`. Hashes, tables and checks: data.md. Generator and audit: `source-notes/tools/gen-data.cjs`, `fe7-tables.cjs`, `link-content.cjs`, `audit-data.cjs`; output `data/*.json`, private cache `source-notes/cache/`.
+
 ### L01 — RetroAchievements search for a Legacy set (owner paste)
 
 - https://retroachievements.org/gameSearch?title=Legacy. Blocked for agents (site rule, vanilla registry). Paste file `source-notes/raw/L01-ra-legacy-search-p01.md`, awaiting paste. A web search (2026-12-11) found no Legacy set; not conclusive.

@@ -41,5 +41,7 @@ Win by defeating :spoiler[**Kishuna**]. You lose if Hector dies. Hector is force
 7. If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
 
+Data: [chapter card](db:chapters/chapter-45-h).
+
 Done when: :spoiler[Kishuna] is defeated with nobody lost, and you've saved in file 2.
 :::::

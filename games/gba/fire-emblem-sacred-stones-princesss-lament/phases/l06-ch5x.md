@@ -14,6 +14,8 @@ Ephraim's side story: four units against about thirty soldiers, and **Ephraim** 
 
 :::step{#l06-ch5x-start at="At the start" kind=recruit priority=required est=2m collects="recruit-ephraim,recruit-forde,recruit-kyle"}
 ### Ephraim, Forde and Kyle join
+Unit data: [Ephraim](db:units/unit-0f), [Forde](db:units/unit-10), [Kyle](db:units/unit-11).
+
 This is a new castle map in Lament. Your four units start in the **south-west corner**.
 
 - **Ephraim** (Lord) carries **Reginleif**, a lance that deals triple damage to mounted and armoured units (Cavaliers, Knights, Paladins, Generals): about **27–32 per hit** on them.
@@ -64,6 +66,8 @@ Done when: both chests are open.
 
 ::::step{#l06-ch5x-harriett at="North-west corner, after the chest room" kind=recruit priority=required est=8m collects="recruit-harriett" missable="Harriett joins only if Ephraim talks to her and she's alive at the end; she must also talk to Elaine, or neither joins"}
 ### Ephraim recruits Harriett
+Unit data: [Harriett](db:units/unit-2f).
+
 **Harriett** (Archer, Killer Bow) waits in the **north-west corner**, with a Fighter and a Mercenary near her (both charge, so they may already be dead).
 
 Harriett never attacks while she's an enemy (from turn 2 she may walk toward you), so she's safe to approach.
@@ -77,6 +81,8 @@ Done when: Harriett is blue.
 
 ::::step{#l06-ch5x-elaine at="North-east corner, along the north corridor" kind=recruit priority=required est=12m collects="recruit-elaine" missable="Elaine joins only if Harriett talks to her and both are alive at the end" risk="Elaine's Killer Axe hits Harriett for about 17 twice and Orson for about 8 twice, and either can crit (triple damage). She also carries a Hatchet that reaches 2 tiles"}
 ### Harriett recruits Elaine
+Unit data: [Elaine](db:units/unit-2e).
+
 **Elaine** (Fighter) waits in the **north-east corner**. Only **Harriett** can talk to her. Elaine moves and attacks once anyone is within about 7 tiles of her, and she's fast enough to strike twice.
 
 The north corridor between the two corners has three **Cavaliers** and two Soldiers. **Ephraim's Reginleif** kills each Cavalier in one round (about 30 a hit).
@@ -93,6 +99,8 @@ Done when: Elaine is blue.
 
 ::::step{#l06-ch5x-seize at="Last: the throne room in the middle" kind=boss priority=required est=20m}
 ### Defeat Zonta and seize the throne
+Enemy data: [Ch 5x card](db:chapters/chapter-05).
+
 The throne room sits in the **middle of the castle**, open only on its **south side**. **Zonta** (Mercenary, Steel Blade) stands just below the throne. A **Knight** with a Javelin sits on the throne itself and never moves. A Monk, a Shaman and two Soldiers stand in the room.
 
 :::threats

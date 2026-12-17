@@ -35,6 +35,8 @@ Win by defeating :spoiler[**the dragon**]. There's no preparations screen: you f
 
 Hector's tale clear unlocks Sound Room track **96**, **The Path to Greatness**.
 
+Enemy data: [chapter card](db:chapters/chapter-47-hh).
+
 Done when: :spoiler[the dragon] falls with nobody lost.
 ::::
 

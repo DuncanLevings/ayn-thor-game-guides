@@ -36,5 +36,7 @@ Done when: floor 7 is cleared and you've gone on to floor 8.
 4. The climb ends. Sell the gems, **Save** in **slot 2** and copy it to **slot 3**.
 :::
 
+Enemy, boss and loot card: [Tower of Valni floor 8](db:chapters/chapter-043).
+
 Done when: floor 8 is cleared, you're back on the world map and slot 2 is saved.
 ::::

@@ -14,6 +14,8 @@ A Hector-only side chapter that opens because you won 19x's one-turn strike. No 
 
 ::::step{#hh-13-ch19xx-clear-a-glimpse-in-time at="Preparations to the boss's defeat" kind=boss priority=required est=60m achievement="nulmag" risk="A Sleep staff can put your best unit out of action for several turns, and there's no cure yet. Two Wyvern Riders fly out of the fog by the boss" learn="hb:13-fog-weather-terrain#fog-of-war,hb:09-map-commands#steal,hb:09-map-commands#doors-chests-and-keys"}
 ### Chapter 19xx: loot the ruin and defeat :spoiler[Teodor]
+Map data: [enemies, boss and loot](db:chapters/ch-0x19).
+
 Win by defeating the boss, :spoiler[**Teodor**] (**Druid**). This chapter exists only in Hector's tale, and **NulMag** unlocks only here.
 
 **The map:**

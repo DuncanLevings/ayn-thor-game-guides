@@ -74,5 +74,7 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetti
 
 **Ocean Seal:** it promotes a thief, Pirate or Barbarian at level 10 or higher. Use it on **Legault** or **Matthew** (as an Assassin he keeps Steal and his Lockpick) or on **Dart** (Pirate) at the next preparations screen (**Items** → Ocean Seal → **Use**).
 
+[Enemy and boss card](db:chapters/chapter-26-hh).
+
 Done when: Hector has seized the throne with nobody lost, the **Ocean Seal** is in someone's items, and you've saved in file 2.
 ::::

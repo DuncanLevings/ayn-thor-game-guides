@@ -35,6 +35,8 @@ Done when: all three Episode 10 base chests are open.
 2. At the **Weapon Shop**, buy **5 Thimbles** from the **Fist** category: base list price **80 HL each**, **400 HL total** before shop modifiers. Spare unequipped fist weapons also count; keep your main team's equipment.
 3. Return to the Quest Shop and hand in the five weapons to complete the quest.
 
+Cards: [Felynn](db:classes/class-2120).
+
 Done when: **Felynn** appears in the Recruiter's available classes. Creating one now is optional.
 :::
 

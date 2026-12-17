@@ -25,7 +25,9 @@ Press **R** on a unit to see its numbers.
 
 Each level-up rolls a separate chance for each growing stat to rise by 1: a 50% Strength growth means a coin flip every level, not one point every two. HP, Strength/Magic, Skill, Speed, Luck, Defence and Resistance grow; Constitution and Movement only change through promotion and boosters.
 
-Playable units in Reforged have generous growths (Eirika's are 90% HP, 55% Strength and 60% Skill, Speed and Resistance, for example), so trained units end strong. The game doesn't show growth rates, so judge a unit by how its stats rise over several levels. A bad level-up is never a reason to reset: keep going, adjust the unit's job, and fix weak stats later with boosters.
+Each unit's bases and growths: [Units](db:units).
+
+Playable units in Reforged have generous growths (Eirika's are 90% HP, 55% Strength and 60% Skill, Speed and Luck, for example), so trained units end strong. The game doesn't show growth rates, so judge a unit by how its stats rise over several levels. A bad level-up is never a reason to reset: keep going, adjust the unit's job, and fix weak stats later with boosters.
 
 ## EXP on Lunatic
 
@@ -41,6 +43,8 @@ There's little room to grind on Lunatic. The **Tower of Valni**, a repeatable mo
 ## Stat caps
 
 Each class caps each stat. Unpromoted classes cap at **20** in most stats and **60 HP**; promoted classes reach the mid-20s to 30 depending on the class (a Sage caps Magic higher than a Mage Knight, a General caps Defence at 30). A stat's number turns **green** on the status screen when it reaches the cap.
+
+Every class's caps: [Classes](db:classes).
 
 Promotion keeps every point the unit already has and raises the caps, so a unit near its unpromoted caps should promote soon ([When to promote](hb:09-promotion#when-to-promote)). Never use a booster on a capped stat.
 

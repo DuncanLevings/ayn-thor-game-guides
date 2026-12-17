@@ -7,6 +7,8 @@ firstSeen: 005-item-world-intro
 
 Innocents are little residents that live inside items and boost them. A sword holding "Gladiator 4" gives its wearer +4 ATK.
 
+Every Innocent type with its cap and effect, and every unique Innocent with its sources, is in the [Innocent database](db:innocents).
+
 ## What it is
 
 - They're found on Item World floors (not on boss floors). They stand around as neutral units; enemies leave them alone.

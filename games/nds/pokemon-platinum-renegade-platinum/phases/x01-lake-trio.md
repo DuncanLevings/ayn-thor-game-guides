@@ -26,7 +26,7 @@ Done when: you have the balls and the two support Pokémon.
 **Prep:** fly to Snowpoint, walk to **Lake Acuity** (Rock Climb on the Lakefront), surf to the island and enter the cave.
 
 :::threats
-- **Uxie**, level 60, Psychic: **Amnesia** (raises its Special Defense), **Rest** (heals fully and sleeps), **Extrasensory** and **Psychic**.
+- **[Uxie](db:pokemon/species-480)**, level 60, Psychic: **Amnesia** (raises its Special Defense), **Rest** (heals fully and sleeps), **Extrasensory** and **Psychic**.
 :::
 
 :::plan
@@ -42,7 +42,7 @@ Done when: Uxie shows as caught in the Pokédex.
 **Prep:** fly to Twinleaf Town, walk north to **Lake Verity**, surf to the island and enter the cave.
 
 :::threats
-- **Mesprit**, level 60, Psychic: **Charm** (sharply lowers your Attack), **Rest**, **Extrasensory** and **Psychic**.
+- **[Mesprit](db:pokemon/species-481)**, level 60, Psychic: **Charm** (sharply lowers your Attack), **Rest**, **Extrasensory** and **Psychic**.
 :::
 
 :::plan
@@ -58,7 +58,7 @@ Done when: Mesprit shows as caught in the Pokédex.
 **Prep:** fly to Pastoria City and walk to **Lake Valor**, now full of water again. Surf to the island in the middle and enter the cave.
 
 :::threats
-- **Azelf**, level 60, Psychic: **Nasty Plot** (sharply raises its Special Attack), **Rest**, **Extrasensory** and **Psychic**. It hits hard once Nasty Plot is up.
+- **[Azelf](db:pokemon/species-482)**, level 60, Psychic: **Nasty Plot** (sharply raises its Special Attack), **Rest**, **Extrasensory** and **Psychic**. It hits hard once Nasty Plot is up.
 :::
 
 :::plan

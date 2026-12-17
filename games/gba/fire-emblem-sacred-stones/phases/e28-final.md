@@ -54,6 +54,8 @@ For missing battle music, use **Solo** animations for the lords' boss attacks. I
 7. Continue directly into part 2; there is no new roster selection or normal save. On a death, **R3** (or **A + B + Start + Select**) → slot 1 → **Restart Chapter**, then replay part 1 with the safer plan.
 :::
 
+Enemy data: [Final, part 1 (Eirika)](db:chapters/chapter-15).
+
 Done when: Lyon is defeated, all 12 units are alive and equipped for part 2.
 ::::
 
@@ -85,6 +87,8 @@ Use the same 12. Keep the lords' personal weapons, other usable monster-effectiv
 :::variant{when="!mod:sacred-stones-plus"}
 The ending plays Sound Room **67 Victory and the Future, 68 Fly with the Breeze, 69 Epilogue**. Let each begin; the unlocks are global and persist separately from the chapter save.
 :::
+
+Enemy data: [Final, part 2 (Eirika)](db:chapters/chapter-16).
 
 Done when: the final boss is defeated on Hard with no permanent losses, the ending has played, and the all 33 -recruits goal is credited only if that full roster survived.
 ::::

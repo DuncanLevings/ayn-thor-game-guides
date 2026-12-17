@@ -8,6 +8,8 @@ summary: "How support points build, the five-level cap, and the supports this gu
 
 From Eliwood's tale on, certain pairs of characters can build a **support**: a friendship (or romance) with three ranks, **C**, **B** and **A**.
 
+Each unit's partners, starting points and points a turn are on its card in [Units](db:units).
+
 - Each turn the two spend **next to each other** (or one carrying the other with Rescue), the pair gains support points. How many depends on the pair. Being merely nearby builds nothing.
 - When the pair has enough points for the next rank, the **Talk** command appears when one moves next to the other. Talking plays a short conversation and raises the rank. Nothing happens until you Talk.
 - A pair can raise its rank only **once per map**, so an A takes at least three chapters.

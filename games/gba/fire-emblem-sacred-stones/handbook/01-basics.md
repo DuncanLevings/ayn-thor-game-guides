@@ -58,6 +58,8 @@ Promoted enemies get far more (about 19 extra levels' worth), so a "level 3 Gene
 
 On top of that, the owner's rule for this guide: **nobody dies**. Any death means a reset ([Permadeath and resets](hb:03-permadeath-and-resets)). Every level target and plan in the guide is set for Hard with no losses.
 
+Each chapter card in [Chapters, bosses and enemies](db:chapters) gives its Hard bonus and the boss's stat range.
+
 :::variant{when="mod:sacred-stones-plus"}
 The MIX patch uses the Japanese difficulty values: enemies are about **2 more levels** stronger than the table above in every chapter (3 more in Eirika's Chapter 15, 1 more in Ephraim's). That's roughly +1 to +2 HP and +1 to most stats per enemy, which matters most early (Chapters 2–5) and wherever a unit only barely doubles an enemy. Leave a margin of at least 2 Speed for doubling.
 :::

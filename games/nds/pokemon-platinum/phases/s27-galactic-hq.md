@@ -57,6 +57,8 @@ Done when: you have an Electric or Rock move and a Fighting or Fire move, with y
 ### Defeat Cyrus
 **Prep:** heal with items before you enter his office on 4F.
 
+Full team, moves and held items: [Cyrus's team card](db:teams/team-403).
+
 :::threats
 - **Sneasel**, level 44: **Slash**, **Ice Punch**, **Quick Attack** and **Screech**.
 - **Crobat**, level 44: very fast. **Poison Fang** (can badly poison), **Air Cutter**, **Bite** and **Supersonic**.
@@ -81,6 +83,8 @@ Done when: Cyrus is beaten.
 ::::step{#s27-galactic-hq-saturn kind=boss priority=required est=15m}
 ### Defeat Saturn and free the lake Pokémon
 **Prep:** take the warp panel Cyrus's office opens. It leads to the laboratory, where Uxie, Mesprit and Azelf are held. Pick up the **Full Restore** there. Commander Saturn guards the machine.
+
+Full team, moves and held items: [Saturn's team card](db:teams/team-409).
 
 :::threats
 - **Golbat**, level 42: **Air Cutter**, **Bite**, **Poison Fang** and **Confuse Ray**.

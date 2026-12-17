@@ -37,9 +37,9 @@ Done when: you've checked each tutor's moves against your team.
 ### Optional: catch the new Pokémon on Route 212 south
 Times of day don't matter here.
 
-1. Grass: **Grimer** (about 1 in 5), **Koffing** and **Ekans** (about 1 in 7 each), **Lombre** (about 1 in 10), **Arbok** (about 1 in 20). **Croagunk** and **Weepinbell** live here too.
-2. Use the **Poké Radar** for **Muk** and **Weezing** (about 1 in 10 each).
-3. The honey tree gives **Cherrim** (about 1 in 3).
+1. Grass: **[Grimer](db:pokemon/species-088)** (about 1 in 5), **[Koffing](db:pokemon/species-109)** and **[Ekans](db:pokemon/species-023)** (about 1 in 7 each), **[Lombre](db:pokemon/species-271)** (about 1 in 10), **[Arbok](db:pokemon/species-024)** (about 1 in 20). **Croagunk** and **Weepinbell** live here too.
+2. Use the **Poké Radar** for **[Muk](db:pokemon/species-089)** and **[Weezing](db:pokemon/species-110)** (about 1 in 10 each).
+3. The honey tree gives **[Cherrim](db:pokemon/species-421)** (about 1 in 3).
 
 Worth considering for your team:
 - **Lombre**: Water and Grass; becomes **Ludicolo** with a Water Stone.

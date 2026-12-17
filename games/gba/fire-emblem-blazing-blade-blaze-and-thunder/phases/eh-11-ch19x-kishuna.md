@@ -62,6 +62,8 @@ Done when: the Goddess Icon is in your items.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Enemy data: [chapter card](db:chapters/chapter-24-eh).
+
 Done when: turn 3's enemy phase has passed and :spoiler[Kishuna] is on the map.
 ::::
 
@@ -84,6 +86,8 @@ Done when: turn 3's enemy phase has passed and :spoiler[Kishuna] is on the map.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Enemy data: [chapter card](db:chapters/chapter-24-eh).
 
 Done when: :spoiler[Aion] is dead and the Silver Card is in your items.
 ::::
@@ -112,6 +116,8 @@ Done when: :spoiler[Aion] is dead and the Silver Card is in your items.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Enemy data: [chapter card](db:chapters/chapter-24-eh).
 
 Done when: :spoiler[Kishuna] is dead and nobody has fallen.
 ::::

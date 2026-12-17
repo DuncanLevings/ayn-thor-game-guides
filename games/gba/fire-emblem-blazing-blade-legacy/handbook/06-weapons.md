@@ -45,6 +45,8 @@ The number next to a weapon is its **uses** left. At 0 it breaks and vanishes.
 - There's no repair shop. Buy a replacement, or use the **Hammerne** staff, which restores one weapon or item to full uses.
 - Legendary and rare weapons can't be bought again. The guide says when to spend their uses.
 
+Every weapon's numbers, price and where to get it: [Weapons and items](db:items).
+
 ## Effective weapons
 
 An **effective** weapon has its might **tripled** in Legacy (×2 in the original US game) against its target type ([Combat](hb:05-combat#effective-weapons)).
@@ -70,7 +72,7 @@ Check an enemy's items (**A** on it) for these before moving near it:
 - **Light Brand** and **Runesword**: strike from one or two tiles; the two-tile hit is magic, checked against Res. The Runesword heals its user by the damage dealt. Legacy gives both more uses.
 - **Longbow**: reaches two or three tiles.
 - **Bolting**, **Purge**: tomes that strike from 3 to 10 tiles. Low hit, few uses.
-- **Nosferatu** (light) heals its user by the damage dealt; Legacy strengthens it. **Eclipse** (dark) casts from far away and halves the target's current HP.
+- **Nosferatu** (dark) heals its user by the damage dealt; Legacy strengthens it. **Eclipse** (dark) casts from far away and halves the target's current HP.
 - **Luna** (dark): Legacy gives it 20 uses.
 - **Ballistae**: huge fixed bows on some maps. An archer on one fires it at long range.
 
@@ -78,7 +80,7 @@ Check an enemy's items (**A** on it) for these before moving near it:
 
 Legacy reworks a few weapons enough to change how you use them:
 
-- **Wind Edge**: now a **physical** sword reaching **one or two tiles**, usable only by Myrmidons, Swordmasters and Lyn. 40 uses, 3,600 G. Its effectiveness stays ×2.
+- **Wind Edge**: now a **physical** sword reaching **one or two tiles**, usable only by Myrmidons, Swordmasters and Lyn. 40 uses, 3,400 G (85 G a use). Its effectiveness stays ×2.
 - **Wo Dao**: now reaches **one or two tiles**. B rank, 35 uses, crit 25.
 - **Short Bow**: now reaches **one or two tiles**, so an archer holding it can fight back up close. Effectiveness stays ×2.
 - **Short Spear**: a light thrown lance.

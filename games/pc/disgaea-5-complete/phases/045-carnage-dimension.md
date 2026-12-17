@@ -85,6 +85,8 @@ Done when: Fight God's Return is cleared and its Legendary Golden Right collecte
 
 Repeat Overture later for other attackers: each character can gain this killing-blow slot once. The new Carnage access also raises the Cheat Shop CP ceiling toward **1000** after the earlier area bonuses; configure it in the next phase.
 
+Cards: [Goldion](db:characters/char-120).
+
 Done when: Goldion is recruited, full Carnage maps are accessible, Overlord Armor is collected and your chosen finisher has its extra Unique Evility slot.
 ::::
 
@@ -96,6 +98,8 @@ Done when: Goldion is recruited, full Carnage maps are accessible, Overlord Armo
 2. Pass it through the normal Assembly procedure. The author's config adds one **Lv2000** Prinny Overlord and hides the bill while that unit is owned.
 3. If absent, check the unit is not already recruited and your party has fewer than **128** units. Dismiss an expendable generic only after checking it holds no equipment or role you need, then revisit the bill list.
 4. Finish the [earlier imported-recruit collection](step:028-postgame-setup-overlord-recruits) if any are missing; they do not require a new Carnage gate. Keep the trained team for now and save.
+
+Cards: [Prinny Overlord](db:characters/char-430).
 
 Done when: Prinny Overlord is on your roster and the earlier imported-recruit collection is complete.
 :::

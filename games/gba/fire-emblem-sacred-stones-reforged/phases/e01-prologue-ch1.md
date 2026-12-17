@@ -61,6 +61,8 @@ Before moving, put Seth's **Steel Sword** on top: select Seth → **Item** → S
 
 After the win, the game asks where to save: choose **slot 1**.
 
+Enemy, boss and loot card: [Prologue: The Fall of Renais](db:chapters/chapter-000). Roster cards: [Eirika](db:units/unit-001), [Seth](db:units/unit-002).
+
 Done when: O'Neill is defeated and the file is saved in slot 1.
 ::::
 
@@ -106,6 +108,8 @@ Seth starts with a **Steel Sword** and a **Silver Lance**. Give the kills to Eir
 7. With Breguet dead, move Eirika onto the gate and choose **Seize**.
 :::
 
+Enemy, boss and loot card: [Chapter 1: Escape!](db:chapters/chapter-001). Roster cards: [Gilliam](db:units/unit-003), [Franz](db:units/unit-004).
+
 Done when: Eirika has seized the gate with no losses.
 ::::
 
@@ -116,6 +120,8 @@ Done when: Eirika has seized the gate with no losses.
 After the seize, the story moves to Castle Frelia, adds **Vanessa** (Pegasus Knight) and **Moulder** (Priest, heals with staves) to the army and gives **5,000 gold**. Nothing to do but watch.
 
 Save in **slot 1** when asked.
+
+Roster cards: [Moulder](db:units/unit-005), [Vanessa](db:units/unit-006).
 
 Done when: the save after Chapter 1 is in slot 1 and Chapter 2 is starting.
 :::

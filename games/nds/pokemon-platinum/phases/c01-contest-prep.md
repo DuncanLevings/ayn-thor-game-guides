@@ -57,5 +57,5 @@ Feebas evolves when it levels up with **Beauty 170** or more.
 1. **Your contest Feebas:** after the feeding, its Beauty is 190. Level it up once (battle, or a **Rare Candy**).
 2. **Earlier, for your team:** any time after catching it, feed a Feebas 6 bought Poffins with Dry in them (Spicy-Dry, Dry-Sweet, Dry-Bitter or Dry-Sour): Beauty reaches 192. Then level it up. That Feebas can't be your contest Pokémon afterwards.
 
-Done when: Milotic shows as caught in the Pokédex.
+Done when: [Milotic](db:pokemon/slot-350) shows as caught in the Pokédex.
 :::

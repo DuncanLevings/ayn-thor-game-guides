@@ -246,9 +246,9 @@ Read with `source-notes/tools/chsum.js` (goal text from chapter data +0x88/+0x8A
 
 ### Ch 25 — Last Hope (0x13)
 - Objective: Guard Mansel for 13 turns/Defeat bosses (end turn 14)
-- Bosses: Riev (Bishop L5); Monster (Revenant L8, Flux/Fire/Flux/Poison Bow); Jude (Sniper L10, Silver Bow)
+- Bosses: Riev (Bishop L16, Aura, drops it); Jude (Sniper L10, Silver Bow). (2026-12-17 reader fix: the earlier Riev L5 copy is a scene actor, and the Revenant was a garbage read.)
 - Chests and shops: chest Tomahawk; chest Fenrir; chest Energy Ring; chest 5000 G; **Secret shop:** Barrier, Physic, Master Seal; chest Speedwing; chest Spear
-- Enemy drops: Arbalest
+- Enemy drops: Arbalest, Aura (Riev), Brave Bow; steal Goddess Icon (Archer)
 - Reinforcements (turn: red/green count): T2–8 3r; T3–7 2r; T3–9 4r; T4–8 2r; T6 1r; T6–7 1r; T8 3r; T8–12 2r; T9–13 2r
 - Scripted rewards: Ivaldi, Latona; Swiftsole if at least six allied (green) units survive
 

@@ -77,12 +77,12 @@ Done when: you've collected the items you want.
 ### Optional: surf and fish for the new Pokémon
 Times of day don't matter here.
 
-1. **Fuego Ironworks** grass: **Magneton** and **Magmar** (about 1 in 5 each), **Manectric** and **Forretress** (about 1 in 7 each). Its honey tree gives **Vespiquen** (about 1 in 10). Surf here for **Tentacool** (about 1 in 3) and **Tentacruel** (about 1 in 20).
-2. **Route 219 and Route 221** water: fish for **Krabby** (common) and **Clamperl** (about 1 in 10).
-3. **Route 220**: surf for **Mantyke** (about 1 in 3) and **Mantine** (about 1 in 20); fish for **Luvdisc** (common) and **Corsola** (about 1 in 10).
-4. **Route 221** grass: **Sudowoodo** and **Skuntank** (about 1 in 5 each), **Dodrio** (about 1 in 10).
-5. **Route 204 south** or **Route 212 north**: surf for **Azumarill** (about 1 in 10).
-6. **Lake Verity**, by Twinleaf Town: surf for **Masquerain** (about 1 in 10).
+1. **Fuego Ironworks** grass: **[Magneton](db:pokemon/species-082)** and **[Magmar](db:pokemon/species-126)** (about 1 in 5 each), **[Manectric](db:pokemon/species-310)** and **[Forretress](db:pokemon/species-205)** (about 1 in 7 each). Its honey tree gives **[Vespiquen](db:pokemon/species-416)** (about 1 in 10). Surf here for **[Tentacool](db:pokemon/species-072)** (about 1 in 3) and **[Tentacruel](db:pokemon/species-073)** (about 1 in 20).
+2. **Route 219 and Route 221** water: fish for **[Krabby](db:pokemon/species-098)** (common) and **[Clamperl](db:pokemon/species-366)** (about 1 in 10).
+3. **Route 220**: surf for **[Mantyke](db:pokemon/species-458)** (about 1 in 3) and **[Mantine](db:pokemon/species-226)** (about 1 in 20); fish for **[Luvdisc](db:pokemon/species-370)** (common) and **[Corsola](db:pokemon/species-222)** (about 1 in 10).
+4. **Route 221** grass: **[Sudowoodo](db:pokemon/species-185)** and **[Skuntank](db:pokemon/species-435)** (about 1 in 5 each), **[Dodrio](db:pokemon/species-085)** (about 1 in 10).
+5. **Route 204 south** or **Route 212 north**: surf for **[Azumarill](db:pokemon/species-184)** (about 1 in 10).
+6. **Lake Verity**, by Twinleaf Town: surf for **[Masquerain](db:pokemon/species-284)** (about 1 in 10).
 
 Worth considering for your team:
 - **Magneton**: Electric and Steel, with many resistances.

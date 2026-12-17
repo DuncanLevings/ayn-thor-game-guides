@@ -32,6 +32,15 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: RetroArch defaults (GBA SD-12), libretro/desmume issues (none about focus), Steam Deck searches (nothing for this core).
 - **Left**: a test on the Deck.
 
+### d12-battleground-1-team-check — Cresselia suggested before it's caught (data audit, 2026-12-17)
+- **Question**: the Psychic/Flying candidates name **Cresselia**, which the route catches in p10, after d12. Keep it as a later swap-in, or move it out of the list?
+- **Tried**: audit.cjs (team-check candidates vs first collect step); audit.md → For the owner.
+- **Left**: an owner choice about route order; not changed.
+
+### s25-snowpoint-team-check — Lucario as a Steel candidate (data audit, 2026-12-17)
+- **Question**: Lucario's first collect step is the post-game happiness evolution (dx09). It's only on the team by Snowpoint if the Iron Island Riolu was hatched and befriended early. Keep the suggestion?
+- **Left**: an owner choice; not changed.
+
 ## Resolved
 
 ### AC-064 to AC-066 (Regirock, Regice, Registeel) — resolved 2026-12-13: impossible on one cartridge

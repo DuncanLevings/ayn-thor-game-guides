@@ -55,7 +55,7 @@ Done when: C. Scorching Flame is turned in and C. Toto Bunny is accepted.
 Done when: C. Toto Bunny is turned in and the Toto Bunny Castle quest is accepted.
 ::::
 
-::::step{#057-carnage-line-3-castle at="Third: Toto Bunny Castle" kind=boss priority=required est=25m learn="hb:07-evilities" verify="Sources agree Evade Danger handles the Prinny blasts, but CD5E's acquisition tier and live immunity aren't tested. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
+::::step{#057-carnage-line-3-castle at="Third: Toto Bunny Castle" kind=boss priority=required est=25m learn="hb:07-evilities" verify="Sources agree Evade Danger handles the Prinny blasts, but its immunity hasn't been tested in CD5E. To be confirmed while playing" verifyWhen="mod:classic-enhanced"}
 ### Clear C. Toto Bunny Castle with blast protection
 **Prep:** before entry, equip **Evade Danger** on **every unit you will deploy**. A trained learner can make **Transfer Evility** scrolls in Demon Chara World for others. Put **Heavy Stance** on frontline units that must avoid lifting. Heal and save, then enter **Carnage Guide → Toto Bunny Castle → Carnage Stage**. Keep unprotected units inside the base.
 
@@ -79,7 +79,7 @@ Learn **Evade Danger** from **Thief rank 4** at the **Skill Shop** (**1,000 Mana
 :::
 
 :::variant{when="mod:classic-enhanced"}
-**Evade Danger uses 1 slot**, but the saved author notes do not specify its Chara World tier. Learn it through actual available offerings or transfer it from a unit that already knows it; keep this map Later until the planned deployed units are protected. **Heavy Stance is an Overlord Chara World option, 2 slots**, with its stat bonus reduced to 10. Do not use unavailable Curry or vanilla shop assumptions to bypass this setup.
+**Evade Danger** is a **1-slot Demon Chara World** offering. Learn it through actual available offerings or transfer it from a unit that already knows it; keep this map Later until the planned deployed units are protected. **Heavy Stance is an Overlord Chara World option, 2 slots**, with its stat bonus reduced to 10. Do not use unavailable Curry or vanilla shop assumptions to bypass this setup.
 :::
 
 Done when: the Castle quest is turned in and C. F. de Gaulle is accepted, with the protection setup that worked noted.

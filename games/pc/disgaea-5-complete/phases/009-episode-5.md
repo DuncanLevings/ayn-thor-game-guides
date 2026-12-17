@@ -57,12 +57,16 @@ Both quests are new at the **Quest Shop**. Accept them now; the Shroom quest goe
 1. **"Serious Warrior"** (Rabbit): defeat **3 Imps**. The Mischiefs on **5-1** are Imps; turn the quest in after that map.
 2. **"Small Friend"** (Fairy): hand in a **Fairy Dust**. The Item Shop sells it for 40 HL.
 
+Cards: [Fairy](db:classes/class-2050), [Rabbit](db:classes/class-2040).
+
 Done when: Fairy and Rabbit can be created at the Recruiter.
 :::
 
 :::step{#009-episode-5-usalia at="Last, before 5-1" kind=story priority=required est=3m collects="char-usalia"}
 ### Talk to the Dimension Guide
 Talk to the **Dimension Guide**. A scene plays and :spoiler[Usalia] joins your army.
+
+Cards: :spoiler[[Usalia](db:characters/char-70)].
 
 Done when: :spoiler[Usalia] is in your army and 5-1 is selectable.
 :::
@@ -139,6 +143,8 @@ Done when: 5-4 is cleared. Its One Time Bonus is a Mana Potion II (Legendary).
 :::
 
 3. Turn in both quests.
+
+Cards: [Mushroom King (Erynder Z)](db:characters/char-280), [Shroom](db:classes/class-2100).
 
 Done when: Erynder Z has joined and Shroom can be created at the Recruiter.
 ::::

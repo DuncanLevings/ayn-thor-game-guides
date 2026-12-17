@@ -54,6 +54,8 @@ You'll have more units than a map lets you deploy. Train a core group; the rest 
 
 Each level-up, every stat has its own chance of rising by 1: the unit's **growth rate** for that stat. A 60% Spd growth means Spd rises in about three level-ups out of five.
 
+Each unit's join stats, growths (Mag included) and weapon ranks are in the [unit cards](db:units).
+
 - Every playable character has its own growths, Mag included. Casters' Str growth and most physical units' Mag growth are 5%, so those stats barely move.
 - This guide plays with **random growths** (the hack also comes in a fixed-growth version, which the guide doesn't use).
 - Level-ups are random. A run of bad ones is normal and never a reason to reset: zero-loss resets only on a death.

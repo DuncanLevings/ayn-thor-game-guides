@@ -22,6 +22,12 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Question**: with 15H and 25H added, do Eliwood's tale's title cards show Hector-style numbers (16 for Noble Lady) or the original Eliwood numbers?
 - **Tried**: nothing (chapter-title graphics not read).
 
+### Wallace's Hard bonus in Lyn's Chapter 9
+- **Step**: none depends on it (info on his card, `unit-44` in data/units.json; audit.md → For the owner).
+- **Question**: the event walker reads Wallace's turn-1 load in Lyn Hard Chapter 9 as a red unit that an event then moves to your side. If so, he joins with the chapter's +5 Hard bonus level-ups on top of his listed bases.
+- **Tried**: rom-enemies walker (faction bits of his unit-group entry), 2026-12-16.
+- **Unchecked**: the turn-1 script that switches his side. Compare his stats with the card when he joins. To be confirmed while playing.
+
 ## Resolved
 
 ### Tactician Emblem gifts

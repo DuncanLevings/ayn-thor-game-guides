@@ -1,0 +1,1011 @@
+{
+ "id": "innocents",
+ "entries": [
+  {
+   "id": "innocent-1",
+   "name": "Dietician",
+   "group": "Single stat",
+   "cap": 50000,
+   "effect": "Adds its value to the item's HP.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-2",
+   "name": "Master",
+   "group": "Single stat",
+   "cap": 50000,
+   "effect": "Adds its value to the item's SP.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-3",
+   "name": "Gladiator",
+   "group": "Single stat",
+   "cap": 50000,
+   "effect": "Adds its value to the item's ATK.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-4",
+   "name": "Sentry",
+   "group": "Single stat",
+   "cap": 50000,
+   "effect": "Adds its value to the item's DEF.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-5",
+   "name": "Tutor",
+   "group": "Single stat",
+   "cap": 50000,
+   "effect": "Adds its value to the item's INT.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-6",
+   "name": "Physician",
+   "group": "Single stat",
+   "cap": 50000,
+   "effect": "Adds its value to the item's RES.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-7",
+   "name": "Marksman",
+   "group": "Single stat",
+   "cap": 50000,
+   "effect": "Adds its value to the item's HIT.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-8",
+   "name": "Coach",
+   "group": "Single stat",
+   "cap": 50000,
+   "effect": "Adds its value to the item's SPD.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-11",
+   "name": "Muscleman",
+   "firstSeen": "016-episode-9",
+   "group": "Dual stat",
+   "cap": 50000,
+   "effect": "Adds its value to ATK and HP.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-12",
+   "name": "Sprinter",
+   "firstSeen": "016-episode-9",
+   "group": "Dual stat",
+   "cap": 50000,
+   "effect": "Adds its value to ATK and SPD.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-13",
+   "name": "Nerd",
+   "firstSeen": "016-episode-9",
+   "group": "Dual stat",
+   "cap": 50000,
+   "effect": "Adds its value to INT and SP.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-14",
+   "name": "Hard Worker",
+   "firstSeen": "016-episode-9",
+   "group": "Dual stat",
+   "cap": 50000,
+   "effect": "Adds its value to ATK and INT.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-15",
+   "name": "Patient",
+   "firstSeen": "016-episode-9",
+   "group": "Dual stat",
+   "cap": 50000,
+   "effect": "Adds its value to DEF and RES.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-16",
+   "name": "Pugilist",
+   "firstSeen": "016-episode-9",
+   "group": "Dual stat",
+   "cap": 50000,
+   "effect": "Adds its value to ATK and HIT.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-17",
+   "name": "Sniper",
+   "firstSeen": "016-episode-9",
+   "group": "Dual stat",
+   "cap": 50000,
+   "effect": "Adds its value to HIT and SPD.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 200000
+    }
+   }
+  },
+  {
+   "id": "innocent-21",
+   "name": "Alchemist",
+   "group": "Ailment and critical",
+   "cap": 100,
+   "effect": "Value = % chance to Poison on attack.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-22",
+   "name": "Hypnotist",
+   "group": "Ailment and critical",
+   "cap": 100,
+   "effect": "Value = % chance to cause Sleep on attack.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-23",
+   "name": "Witch Doctor",
+   "group": "Ailment and critical",
+   "cap": 100,
+   "effect": "Value = % chance to Paralyze on attack.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-24",
+   "name": "Amnesiac",
+   "group": "Ailment and critical",
+   "cap": 100,
+   "effect": "Value = % chance to cause Forget on attack.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-25",
+   "name": "Drainer",
+   "group": "Ailment and critical",
+   "cap": 100,
+   "effect": "Value = % chance to Weaken on attack.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-26",
+   "name": "Shrinker",
+   "group": "Ailment and critical",
+   "cap": 100,
+   "effect": "Value = % chance to Shrink on attack.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-27",
+   "name": "Charmer",
+   "group": "Ailment and critical",
+   "cap": 100,
+   "effect": "Value = % chance to Charm on attack.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-28",
+   "name": "Professional",
+   "group": "Ailment and critical",
+   "cap": 100,
+   "effect": "Improves critical hits; whether it adds hit chance or damage is unconfirmed.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 25
+    }
+   }
+  },
+  {
+   "id": "innocent-41",
+   "name": "Pharmacist",
+   "group": "Ailment resistance",
+   "cap": 100,
+   "effect": "Poison resistance +value."
+  },
+  {
+   "id": "innocent-42",
+   "name": "Coffee Maker",
+   "group": "Ailment resistance",
+   "cap": 100,
+   "effect": "Sleep resistance +value."
+  },
+  {
+   "id": "innocent-43",
+   "name": "Medicine Man",
+   "group": "Ailment resistance",
+   "cap": 100,
+   "effect": "Paralysis resistance +value."
+  },
+  {
+   "id": "innocent-44",
+   "name": "Psychologist",
+   "group": "Ailment resistance",
+   "cap": 100,
+   "effect": "Forget resistance +value."
+  },
+  {
+   "id": "innocent-45",
+   "name": "Toxicologist",
+   "group": "Ailment resistance",
+   "cap": 100,
+   "effect": "Weaken resistance +value."
+  },
+  {
+   "id": "innocent-46",
+   "name": "Expander",
+   "group": "Ailment resistance",
+   "cap": 100,
+   "effect": "Shrink resistance +value."
+  },
+  {
+   "id": "innocent-47",
+   "name": "Pastor",
+   "group": "Ailment resistance",
+   "cap": 100,
+   "effect": "Charm resistance +value."
+  },
+  {
+   "id": "innocent-51",
+   "name": "Firefighter",
+   "group": "Elemental resistance",
+   "cap": 100,
+   "effect": "Fire resistance +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-52",
+   "name": "Aeronaut",
+   "group": "Elemental resistance",
+   "cap": 100,
+   "effect": "Wind resistance +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-53",
+   "name": "Cryophile",
+   "group": "Elemental resistance",
+   "cap": 100,
+   "effect": "Ice resistance +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-61",
+   "name": "Boxing Coach",
+   "group": "Weapon resistance",
+   "cap": 20,
+   "effect": "Resistance to fist weapons +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-62",
+   "name": "Fencing Coach",
+   "group": "Weapon resistance",
+   "cap": 20,
+   "effect": "Resistance to swords +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-63",
+   "name": "Spear Teacher",
+   "group": "Weapon resistance",
+   "cap": 20,
+   "effect": "Resistance to spears +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-64",
+   "name": "Archery Coach",
+   "group": "Weapon resistance",
+   "cap": 20,
+   "effect": "Resistance to bows +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-65",
+   "name": "Marksman Coach",
+   "group": "Weapon resistance",
+   "cap": 20,
+   "effect": "Resistance to guns +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-66",
+   "name": "Lumberjack Coach",
+   "group": "Weapon resistance",
+   "cap": 20,
+   "effect": "Resistance to axes +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-67",
+   "name": "Staff Twirler",
+   "group": "Weapon resistance",
+   "cap": 20,
+   "effect": "Resistance to staves +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-68",
+   "name": "Monster Trainer",
+   "group": "Weapon resistance",
+   "cap": 20,
+   "effect": "Resistance to monster weapons +value%.",
+   "variants": {
+    "mod:classic-enhanced": {
+     "cap": 50
+    }
+   }
+  },
+  {
+   "id": "innocent-71",
+   "name": "Broker",
+   "group": "Extra gains",
+   "cap": 300,
+   "effect": "HL from kills +value%."
+  },
+  {
+   "id": "innocent-72",
+   "name": "Statistician",
+   "group": "Extra gains",
+   "cap": 900,
+   "effect": "EXP from kills +value%."
+  },
+  {
+   "id": "innocent-73",
+   "name": "Manager",
+   "group": "Extra gains",
+   "cap": 300,
+   "effect": "Mana earned +value%.",
+   "variants": {
+    "mod:overlord-v3": {
+     "cap": 900
+    }
+   }
+  },
+  {
+   "id": "innocent-74",
+   "name": "Instructor",
+   "group": "Extra gains",
+   "cap": 1900,
+   "effect": "Weapon mastery gain +value%."
+  },
+  {
+   "id": "innocent-75",
+   "name": "Mentor",
+   "group": "Extra gains",
+   "cap": 1900,
+   "effect": "Skill EXP gain +value%."
+  },
+  {
+   "id": "innocent-201",
+   "name": "45 Degree Angler",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Normal attacks also cure this unit's ailments.",
+   "source": "Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-202",
+   "name": "Watermelon Smasher",
+   "firstSeen": "055-weapon-mastery",
+   "group": "Unique",
+   "effect": "Damage +50%, accuracy −50%.",
+   "source": "Quest: fist mastery 100; Item Worlder prize at 1,300 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in all ten mastery quest chains](step:055-weapon-mastery-rewards)"
+  },
+  {
+   "id": "innocent-203",
+   "name": "Ambusher",
+   "firstSeen": "077-item-mastery-1",
+   "group": "Unique",
+   "effect": "Targets can't counterattack.",
+   "source": "Quest: Pie Bar Mystery Room; Item Worlder prize at 900 total floors; Item God kill on the carrying item",
+   "obtained": "[Take a Pie from the Pie Master Bar](step:077-item-mastery-1-pie)"
+  },
+  {
+   "id": "innocent-204",
+   "name": "Town Crier",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Counterattacks +5.",
+   "source": "Item Worlder prize at 1,000 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-205",
+   "name": "Sun Bather",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "50% chance to put the target to Sleep.",
+   "source": "Item Worlder prize at 600 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "effect": "25% chance to put the target to Sleep."
+    }
+   }
+  },
+  {
+   "id": "innocent-206",
+   "name": "Joke Slapper",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "50% chance to inflict Forget.",
+   "source": "Item Worlder prize at 500 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "effect": "25% chance to inflict Forget."
+    }
+   }
+  },
+  {
+   "id": "innocent-207",
+   "name": "Caregiver",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Magic damage taken −20%.",
+   "source": "Quest: 25% skill list; Item Worlder prize at 3,700 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "notes": "Removed in this setup."
+    }
+   }
+  },
+  {
+   "id": "innocent-208",
+   "name": "Personal Trainer",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "source": "Item Worlder prize at 2,600 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-209",
+   "name": "Secret Trainer",
+   "firstSeen": "041-carnage-key-research",
+   "group": "Unique",
+   "effect": "Stat gains on level-up +10%.",
+   "source": "Quest: 15 Netherworlds; Item Worlder prize at 2,800 total floors; Item God kill on the carrying item",
+   "obtained": "[Collect the three Netherworld Index rewards](step:041-carnage-key-research-rewards)"
+  },
+  {
+   "id": "innocent-210",
+   "name": "Combo Maker",
+   "firstSeen": "055-weapon-mastery",
+   "group": "Unique",
+   "effect": "Normal attacks strike 1 extra time.",
+   "source": "Quest: sword mastery 100; Item Worlder prize at 4,200 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in all ten mastery quest chains](step:055-weapon-mastery-rewards)"
+  },
+  {
+   "id": "innocent-211",
+   "name": "Utilitarian",
+   "firstSeen": "099-records-3",
+   "group": "Unique",
+   "effect": "Recovers 5% SP at the end of each turn.",
+   "source": "Quest: 10% skill list; Item Worlder prize at 4,300 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in the watched-skill quests](step:099-records-3-quests)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "effect": "Recovers 50% SP at the end of each turn."
+    }
+   }
+  },
+  {
+   "id": "innocent-212",
+   "name": "Habitual Licker",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "25% of attack damage also hits the target's SP.",
+   "source": "Item Worlder prize at 2,500 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-213",
+   "name": "Love Therapist",
+   "firstSeen": "038-extracts-1",
+   "group": "Unique",
+   "effect": "25% chance to Charm the target.",
+   "source": "Quest: 25 captured; Item Worlder prize at 800 total floors; Item God kill on the carrying item",
+   "obtained": "[Collect the Bouquet and Megaphone](step:038-extracts-1-rewards)"
+  },
+  {
+   "id": "innocent-214",
+   "name": "All Digger",
+   "firstSeen": "055-weapon-mastery",
+   "group": "Unique",
+   "effect": "Damage +30% from behind.",
+   "source": "Quest: spear mastery 100; Item Worlder prize at 4,000 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in all ten mastery quest chains](step:055-weapon-mastery-rewards)"
+  },
+  {
+   "id": "innocent-215",
+   "name": "Rubber",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Normal attacks cure the target's ailments and stat drops.",
+   "source": "Item Worlder prize at 2,400 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-216",
+   "name": "Howler",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "50% chance to Paralyze the target.",
+   "source": "Item Worlder prize at 400 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "effect": "25% chance to Paralyze the target."
+    }
+   }
+  },
+  {
+   "id": "innocent-217",
+   "name": "Mana Robber",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Mana from kills +100%.",
+   "source": "Item Worlder prize at 2,300 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "effect": "Mana from kills +10%."
+    }
+   }
+  },
+  {
+   "id": "innocent-218",
+   "name": "Wuss",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Physical damage taken −20%.",
+   "source": "Item Worlder prize at 3,800 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-219",
+   "name": "Blood Pumper",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Below 30% HP: stats +30%.",
+   "source": "Item Worlder prize at 2,200 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "effect": "Below 50% HP: stats +15%."
+    }
+   }
+  },
+  {
+   "id": "innocent-220",
+   "name": "Spear Fisherman",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Recovers 3% HP when attacking.",
+   "source": "Item Worlder prize at 4,500 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-221",
+   "name": "Sand Thrower",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Normal attacks cut the target's HIT by 50% for 3 turns.",
+   "source": "Item Worlder prize at 2,100 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "effect": "Normal attacks cut the target's HIT by 15% for 3 turns."
+    }
+   }
+  },
+  {
+   "id": "innocent-222",
+   "name": "Gourmet Chef",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Recovers 30% HP after a normal-attack kill.",
+   "source": "Item Worlder prize at 3,600 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-223",
+   "name": "Kinder Gardener",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Damage taken −10%.",
+   "source": "Item Worlder prize at 3,900 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-224",
+   "name": "Berry Picker",
+   "firstSeen": "055-weapon-mastery",
+   "group": "Unique",
+   "effect": "Team Attack chance becomes 100%.",
+   "source": "Quest: bow mastery 100; Item Worlder prize at 2,000 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in all ten mastery quest chains](step:055-weapon-mastery-rewards)"
+  },
+  {
+   "id": "innocent-225",
+   "name": "Balanced Dieter",
+   "firstSeen": "041-carnage-key-research",
+   "group": "Unique",
+   "effect": "All elemental and weapon resistances are fixed at 0.",
+   "source": "Quest: 25 Netherworlds; Item Worlder prize at 1,800 total floors; Item God kill on the carrying item",
+   "obtained": "[Collect the three Netherworld Index rewards](step:041-carnage-key-research-rewards)"
+  },
+  {
+   "id": "innocent-226",
+   "name": "Indoor Fighter",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "All aptitudes +20%.",
+   "source": "Item Worlder prize at 3,300 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-227",
+   "name": "Rainbow Warrior",
+   "firstSeen": "099-records-3",
+   "group": "Unique",
+   "effect": "Fire, wind and ice resistance +50%.",
+   "source": "Quest: 50% skill list; Item Worlder prize at 3,500 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in the watched-skill quests](step:099-records-3-quests)"
+  },
+  {
+   "id": "innocent-228",
+   "name": "Mogul",
+   "firstSeen": "115-records-4",
+   "group": "Unique",
+   "effect": "Bonus Gauge gain +5%.",
+   "source": "Quest: 25% item list; Item Worlder prize at 1,900 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in the item-list quests](step:115-records-4-quests)"
+  },
+  {
+   "id": "innocent-229",
+   "name": "Hostage Negotiator",
+   "firstSeen": "038-extracts-1",
+   "group": "Unique",
+   "effect": "Defeated enemies are 30% likelier to surrender.",
+   "source": "Quest: 50 captured; Item Worlder prize at 1,700 total floors; Item God kill on the carrying item",
+   "obtained": "[Collect the Bouquet and Megaphone](step:038-extracts-1-rewards)"
+  },
+  {
+   "id": "innocent-230",
+   "name": "Watersport Athlete",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Ice damage dealt +20%.",
+   "source": "Item Worlder prize at 1,600 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-231",
+   "name": "Secret Spice Chef",
+   "firstSeen": "041-carnage-key-research",
+   "group": "Unique",
+   "effect": "After attacking, one random stat +10% for 3 turns.",
+   "source": "Quest: 50 Netherworlds; Item Worlder prize at 3,400 total floors; Item God kill on the carrying item",
+   "obtained": "[Collect the three Netherworld Index rewards](step:041-carnage-key-research-rewards)"
+  },
+  {
+   "id": "innocent-232",
+   "name": "Tag Champion",
+   "firstSeen": "055-weapon-mastery",
+   "group": "Unique",
+   "effect": "Attacks leave the target with at least 1 HP.",
+   "source": "Quest: gun mastery 100; Item Worlder prize at 1,500 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in all ten mastery quest chains](step:055-weapon-mastery-rewards)"
+  },
+  {
+   "id": "innocent-233",
+   "name": "Incubator",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Each kill makes Mr. Egg 5% likelier to appear.",
+   "source": "Item Worlder prize at 1,400 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-234",
+   "name": "Slide Tackler",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Attacks cut the target's Move by 1 for 3 turns.",
+   "source": "Item Worlder prize at 1,200 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-235",
+   "name": "Punisher",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Normal attacks from behind halve the target's HP.",
+   "source": "Item Worlder prize at 4,700 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-236",
+   "name": "Sweet Tempter",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Recovers 5% HP at the end of each turn.",
+   "source": "Item Worlder prize at 4,400 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-237",
+   "name": "Cat Burglar",
+   "firstSeen": "055-weapon-mastery",
+   "group": "Unique",
+   "effect": "30% chance to steal from an enemy it defeats.",
+   "source": "Quest: axe mastery 100; Item Worlder prize at 4,600 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in all ten mastery quest chains](step:055-weapon-mastery-rewards)"
+  },
+  {
+   "id": "innocent-238",
+   "name": "Chalkboard Scraper",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "25% chance to Weaken the target.",
+   "source": "Item Worlder prize at 4,100 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-239",
+   "name": "Sumo Wrestler",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Allied monsters on the map: ATK +10%.",
+   "source": "Item Worlder prize at 3,200 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)",
+   "variants": {
+    "mod:classic-enhanced": {
+     "effect": "Allied monsters on the map: ATK +5%."
+    }
+   }
+  },
+  {
+   "id": "innocent-240",
+   "name": "No.1 Man",
+   "firstSeen": "172-big-hl",
+   "group": "Unique",
+   "effect": "Adds 1% of adjacent allies' base stats to its own.",
+   "source": "From the Trophy (bill \"I Want a Trophy!\"); Item God kill on the carrying item",
+   "obtained": "[Pass I Want a Trophy! by paying 100M HL](step:172-big-hl-trophy-bill)"
+  },
+  {
+   "id": "innocent-241",
+   "name": "Bug King",
+   "firstSeen": "115-records-4",
+   "group": "Unique",
+   "effect": "Throw range +1.",
+   "source": "Quest: 15% item list; Item Worlder prize at 1,100 total floors; Item God kill on the carrying item",
+   "obtained": "[Turn in the item-list quests](step:115-records-4-quests)"
+  },
+  {
+   "id": "innocent-242",
+   "name": "Juicer",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Enemies target this unit more often.",
+   "source": "Item Worlder prize at 3,100 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-243",
+   "name": "Homeopathic Healer",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Units that hit it lose 30% ATK for 3 turns.",
+   "source": "Item Worlder prize at 2,900 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-244",
+   "name": "Flyer",
+   "firstSeen": "055-weapon-mastery",
+   "group": "Unique",
+   "effect": "Movement becomes flying.",
+   "source": "Quest only (staff mastery 100); Item God kill on the carrying item",
+   "obtained": "[Turn in all ten mastery quest chains](step:055-weapon-mastery-rewards)"
+  },
+  {
+   "id": "innocent-245",
+   "name": "Boomerang Hunter",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Enemies target this unit less often.",
+   "source": "Item Worlder prize at 3,000 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-246",
+   "name": "Pacifier",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "25% chance to Shrink the target.",
+   "source": "Item Worlder prize at 700 total floors; Item God kill on the carrying item",
+   "obtained": "[Audit Overlord's complete Item God pool](step:058-unique-innocents-1-overlord-audit)"
+  },
+  {
+   "id": "innocent-247",
+   "name": "Burner",
+   "firstSeen": "028-postgame-setup",
+   "group": "Unique",
+   "effect": "Attacks become fire.",
+   "source": "Fixed on certain weapon-shop items",
+   "obtained": "[Buy the three elemental unique Innocents](step:028-postgame-setup-elemental-innocents)"
+  },
+  {
+   "id": "innocent-248",
+   "name": "Blower",
+   "firstSeen": "028-postgame-setup",
+   "group": "Unique",
+   "effect": "Attacks become wind.",
+   "source": "Fixed on certain weapon-shop items",
+   "obtained": "[Buy the three elemental unique Innocents](step:028-postgame-setup-elemental-innocents)"
+  },
+  {
+   "id": "innocent-249",
+   "name": "Freezer",
+   "firstSeen": "028-postgame-setup",
+   "group": "Unique",
+   "effect": "Attacks become ice.",
+   "source": "Fixed on certain weapon-shop items",
+   "obtained": "[Buy the three elemental unique Innocents](step:028-postgame-setup-elemental-innocents)"
+  },
+  {
+   "id": "innocent-250",
+   "name": "Revenge Booster",
+   "firstSeen": "058-unique-innocents-1",
+   "group": "Unique",
+   "effect": "Starts each map with 20% Revenge Gauge.",
+   "source": "Fixed on rank 40 Nether Research weapons"
+  },
+  {
+   "id": "innocent-308",
+   "name": "Overclocker",
+   "firstSeen": "065-baal",
+   "group": "Unique",
+   "effect": "Movement becomes fast flying.",
+   "source": "Fixed on the Axel Gear",
+   "obtained": "[Clear Call of Hell](step:065-baal-call-of-hell)"
+  }
+ ]
+}

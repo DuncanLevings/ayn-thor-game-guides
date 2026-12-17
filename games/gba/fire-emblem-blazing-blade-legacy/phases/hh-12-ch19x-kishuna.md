@@ -82,10 +82,12 @@ While :spoiler[Aion] lives, :spoiler[Kishuna] leaves on the **turn-12 enemy phas
 3. Don't touch :spoiler[Kishuna] yet: the attack menu lists him if he's in reach.
 :::
 
+Data: [chapter card](db:chapters/chapter-24-h).
+
 Done when: :spoiler[Aion] is dead.
 ::::
 
-::::step{#hh-12-ch19x-kishuna-strike at="After :spoiler[Aion] dies" kind=boss priority=required est=25m missable=":spoiler[Kishuna] leaves for good on the enemy phase after any fight he survives, and on turn 12 if :spoiler[Aion] still lives; then 19xx can't open" affects="hh-14-ch19xx-clear-a-glimpse-in-time" ifSkipped="Side chapter 19xx never opens on this file: its Talisman, Dracoshield and Eclipse chests are lost" risk="The guard Knights' Spears hit hard; a unit left in reach of two guards can die in one enemy phase" learn="hb:10-map-commands#rescue-and-drop,hb:05-combat#effective-weapons"}
+::::step{#hh-12-ch19x-kishuna-strike at="After :spoiler[Aion] dies" kind=boss priority=required est=25m missable=":spoiler[Kishuna] leaves for good on the enemy phase after any fight he survives, and on turn 12 if :spoiler[Aion] still lives; then 19xx can't open" affects="hh-14-ch19xx-clear-a-glimpse-in-time" ifSkipped="Side chapter 19xx never opens on this file: its Talisman, Dragonshield and Eclipse chests are lost" risk="The guard Knights' Spears hit hard; a unit left in reach of two guards can die in one enemy phase" learn="hb:10-map-commands#rescue-and-drop,hb:05-combat#effective-weapons"}
 ### Chapter 19x: clear the four guards, then kill :spoiler[Kishuna] in one turn
 :::threats
 - Four guards (Knights level 15, Archers level 20) **never move** while :spoiler[Kishuna] stays, but attack anything within **2 tiles** and counter at 1–2 tiles.
@@ -104,6 +106,8 @@ Done when: :spoiler[Aion] is dead.
    4. Read each forecast: once his remaining HP fits one hit, use whoever shows the kill.
 5. If he's still alive after every attack, press **R3** and choose **Restart Chapter** on file 2: don't end the turn, he leaves on the enemy phase ([Resetting](hb:04-permadeath-and-resets#resetting)). The same if anyone falls.
 :::
+
+Data: [chapter card](db:chapters/chapter-24-h).
 
 Done when: :spoiler[Kishuna] is dead.
 ::::

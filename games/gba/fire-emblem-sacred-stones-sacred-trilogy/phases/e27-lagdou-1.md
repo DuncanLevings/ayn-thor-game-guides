@@ -37,5 +37,7 @@ Done when: eight sacred weapons are unbreakable.
 5. **Optional, build-only:** waiting on the open chest near the **south-west** has a 5% chance of a **Spur** scroll, one try per visit. Only replay the floor from the world map if the class plan needs a Spur; never reset for it.
 :::
 
+Enemy, boss and loot data: [Lagdou Ruins 1](db:chapters/ch-2e).
+
 Done when: the floor is cleared with no losses and the Maltet and Wary Fighter scroll are in the convoy.
 ::::

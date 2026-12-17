@@ -32,7 +32,7 @@ Done when: you have one of each of the six fossils you can get.
 2. Give a fossil to the scientist at the counter. Leave the building and come back in: it's now a level 20 Pokémon.
 3. One fossil at a time, and you need a free party slot to take the Pokémon. Repeat for each.
 
-Worth keeping an eye on: **Aerodactyl** is very fast; **Omanyte**, **Kabuto**, **Lileep** and **Anorith** all evolve at 40.
+Worth keeping an eye on: **[Aerodactyl](db:pokemon/slot-142)** is very fast; **[Omanyte](db:pokemon/slot-138)**, **[Kabuto](db:pokemon/slot-140)**, **[Lileep](db:pokemon/slot-345)** and **[Anorith](db:pokemon/slot-347)** all evolve at 40.
 
 Done when: Omanyte, Kabuto, Aerodactyl, Lileep and Anorith show as caught in the Pokédex.
 :::
@@ -41,7 +41,7 @@ Done when: Omanyte, Kabuto, Aerodactyl, Lileep and Anorith show as caught in the
 ### Revive the Skull Fossil (odd Trainer IDs)
 Skip this step if your Trainer ID ends in an even number: the Skull Fossil can never be dug on your game.
 
-1. Give the **Skull Fossil** to the Mining Museum scientist and collect **Cranidos**.
+1. Give the **Skull Fossil** to the Mining Museum scientist and collect **[Cranidos](db:pokemon/slot-408)**.
 
 Done when: Cranidos shows as caught, or your ID is even.
 :::
@@ -50,7 +50,7 @@ Done when: Cranidos shows as caught, or your ID is even.
 ### Revive the Armor Fossil (even Trainer IDs)
 Skip this step if your Trainer ID ends in an odd number: the Armor Fossil can never be dug on your game.
 
-1. Give the **Armor Fossil** to the Mining Museum scientist and collect **Shieldon**.
+1. Give the **Armor Fossil** to the Mining Museum scientist and collect **[Shieldon](db:pokemon/slot-410)**.
 
 Done when: Shieldon shows as caught, or your ID is odd.
 :::

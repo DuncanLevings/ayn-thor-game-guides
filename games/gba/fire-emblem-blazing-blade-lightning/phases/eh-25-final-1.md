@@ -39,6 +39,8 @@ On turn 1, :spoiler[**Athos**] (**Arch Sage**, level 20, S rank in every kind of
 
 :spoiler[Athos] is level 20 and promoted, so he earns no EXP: let others take kills when it's safe.
 
+Unit card: :spoiler[[Athos](db:units/unit-27)].
+
 Done when: :spoiler[Athos] has joined and the three lords hold their weapons.
 :::
 
@@ -74,6 +76,8 @@ Done when: :spoiler[Athos] has joined and the three lords hold their weapons.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
 
+[Enemy and boss card](db:chapters/chapter-2e-eh).
+
 Done when: all six rooms are clear, :spoiler[Athos] holds the Gleipnir, and nobody is lost.
 :::::
 
@@ -95,6 +99,8 @@ Done when: all six rooms are clear, :spoiler[Athos] holds the Gleipnir, and nobo
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
+
+[Enemy and boss card](db:chapters/chapter-2e-eh).
 
 Done when: :spoiler[Nergal] is defeated with nobody lost, and you've saved when the game offers.
 :::::

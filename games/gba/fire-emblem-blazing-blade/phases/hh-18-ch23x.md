@@ -13,6 +13,8 @@ Four turns decide this map: when the seal-keeper leaves at the start of turn 5, 
 
 :::::step{#hh-18-ch23x-clear-genesis at="Preparations to the last enemy" kind=boss priority=required est=60m learn="hb:09-map-commands#doors-chests-and-keys,hb:05-weapons#magic,hb:03-permadeath-and-resets#resetting"}
 ### Split the army, beat the casters before turn 5, then rout
+Map data: [enemies, boss and loot](db:chapters/ch-0x1e).
+
 Win by defeating every enemy. **Hector** and **Hawkeye** are forced; you pick **6** more.
 
 **The map:**

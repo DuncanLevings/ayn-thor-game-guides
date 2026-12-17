@@ -46,6 +46,8 @@ Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 7. If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
 
+Data: [chapter card](db:chapters/chapter-46-h) · :spoiler[[Athos's unit card](db:units/char-39)].
+
 Done when: every enemy in the six side rooms is dead, with nobody lost.
 :::::
 
@@ -78,6 +80,8 @@ Done when: you've opened every chest you could find.
 3. :spoiler[Nergal]: :spoiler[Athos] with **Aureola** beats him outright; Hector finishes with **Armads** when the forecast shows a kill.
 4. If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
+
+Data: [chapter card](db:chapters/chapter-46-h).
 
 Done when: :spoiler[Nergal] is defeated with nobody lost.
 :::::

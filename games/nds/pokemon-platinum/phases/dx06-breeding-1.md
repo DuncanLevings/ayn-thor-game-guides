@@ -27,15 +27,15 @@ None of these first forms live in the wild in this game, but you already own an 
 
 | Leave with Ditto | Egg hatches into | Where you caught the parent |
 |---|---|---|
-| Dewgong | **Seel** | [Route 224](step:p07-victory-road-east-catch) |
-| Ledian | **Ledyba** | [Resort Area](step:p06-resort-area-catch) |
-| Ariados | **Spinarak** | [Resort Area](step:p06-resort-area-catch) |
-| Swellow | **Taillow** | [Poké Radar, east](step:dx03-radar-east-swellow) |
-| Loudred | **Whismur** | [Poké Radar, north](step:dx04-radar-north-loudred) |
-| Banette | **Shuppet** | [Survival Area](step:p05-survival-area-catch) |
-| Sealeo | **Spheal** | [Resort Area](step:p06-resort-area-catch) |
-| Electabuzz | **Elekid** | [Sunyshore](step:s31-sunyshore-catch) |
-| Magmar | **Magby** | [after Surf](step:s17-surf-backtrack-catch) |
+| Dewgong | **[Seel](db:pokemon/slot-086)** | [Route 224](step:p07-victory-road-east-catch) |
+| Ledian | **[Ledyba](db:pokemon/slot-165)** | [Resort Area](step:p06-resort-area-catch) |
+| Ariados | **[Spinarak](db:pokemon/slot-167)** | [Resort Area](step:p06-resort-area-catch) |
+| Swellow | **[Taillow](db:pokemon/slot-276)** | [Poké Radar, east](step:dx03-radar-east-swellow) |
+| Loudred | **[Whismur](db:pokemon/slot-293)** | [Poké Radar, north](step:dx04-radar-north-loudred) |
+| Banette | **[Shuppet](db:pokemon/slot-353)** | [Survival Area](step:p05-survival-area-catch) |
+| Sealeo | **[Spheal](db:pokemon/slot-363)** | [Resort Area](step:p06-resort-area-catch) |
+| Electabuzz | **[Elekid](db:pokemon/slot-239)** | [Sunyshore](step:s31-sunyshore-catch) |
+| Magmar | **[Magby](db:pokemon/slot-240)** | [after Surf](step:s17-surf-backtrack-catch) |
 
 1. Take each Egg, swap the parent for the next one in the table, and carry the Eggs while you ride.
 2. Held items do nothing for these Eggs. Take any useful item off a parent before leaving it, so you know where it is.

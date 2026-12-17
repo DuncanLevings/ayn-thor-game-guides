@@ -37,5 +37,7 @@ Done when: :spoiler[Proto Darkdeath] is defeated and Unlosing Ranger Status has 
 1. At the **Strategy Assembly**, propose **Recruit :spoiler[Proto Darkdeath]** (**500,000 Mana**).
 2. The senators start strongly against it. Bribe, then force by battle if it fails.
 
+Cards: :spoiler[[Proto Darkdeath](db:characters/char-2610)].
+
 Done when: :spoiler[Proto Darkdeath] is on your roster.
 :::

@@ -53,6 +53,8 @@ Done when: two Pokémon have Ground moves, one has Dark or Ghost moves, and your
 ### Defeat Volkner for the Beacon Badge
 **Prep:** the Gym's floor is a set of rotating walkways: press the buttons to turn them and open the way. Eight trainers have Pokémon at levels 56 to 60. If you leave to heal, the walkways reset, but the trainers stay beaten. Heal and save before Volkner. For **Do You Know Thunderbolt?**, use no items from the Bag during his battle.
 
+[Team card](db:teams/team-320) with every move and held item.
+
 :::threats
 - **Jolteon**, level 61: very fast. **Thunderbolt**, **Shadow Ball**, **Grass Knot** and **Thunder Wave**. Its **Focus Sash** lets it survive one hit from full HP.
 - **Raichu**, level 61: **Thunderbolt**, **Grass Knot** (hurts Ground types), **Focus Blast** and **Surf**, with an Expert Belt.
@@ -79,6 +81,8 @@ Done when: the Beacon Badge is in your Trainer Case.
 ### Optional: battle Dahlia
 **Prep:** with all eight badges, **Dahlia**, the Battle Arcade's leader, offers a battle where she watches the sea in Sunyshore. Her team is level 63, so if you're still keeping to the challenge level caps, check your party first: the next cap is 78, at the Elite Four.
 
+[Team card](db:teams/team-973) with every move and held item.
+
 :::threats
 - **Blaziken**: gets faster every turn (Speed Boost); **Swords Dance**, then **Baton Pass** hands the boosts on. **High Jump Kick** and **Blaze Kick**. Its **Focus Sash** lets it survive one hit from full HP.
 - **Dusknoir**: **Shadow Punch**, **Thunder Punch**, **Ice Punch** and **Drain Punch**, with a Lum Berry.
@@ -100,10 +104,10 @@ Done when: Dahlia is beaten.
 
 :::step{#s29-sunyshore-catch at="Any time here" kind=collect priority=optional est=25m collects="dex-099-kingler,dex-121-starmie,dex-143-snorlax,dex-180-flaaffy,dex-224-octillery,dex-301-delcatty,dex-321-wailord,dex-404-luxio" grants="Eight new Pokédex entries" ifSkipped="Catch them on a later visit; these spots don't change." learn="hb:11-catching#fishing-rods" affects="dx04-evolutions-2-catch"}
 ### Optional: catch the new Pokémon around Sunyshore
-1. **Route 222 grass**: **Luxio** and **Flaaffy** (each about 1 in 10). Use the **Poké Radar** for **Delcatty**.
-2. **Route 222 honey trees**: **Snorlax** (about 1 in 10 per honeyed tree; [honey trees](hb:11-catching#honey-trees)).
-3. **Route 222, Super Rod**: **Octillery** and **Wailord** (each about 1 in 20).
-4. **Sunyshore City, Super Rod**: **Kingler** (about 3 in 10) and **Starmie** (about 1 in 10).
+1. **Route 222 grass**: **[Luxio](db:pokemon/species-404)** and **[Flaaffy](db:pokemon/species-180)** (each about 1 in 10). Use the **Poké Radar** for **[Delcatty](db:pokemon/species-301)**.
+2. **Route 222 honey trees**: **[Snorlax](db:pokemon/species-143)** (about 1 in 10 per honeyed tree; [honey trees](hb:11-catching#honey-trees)).
+3. **Route 222, Super Rod**: **[Octillery](db:pokemon/species-224)** and **[Wailord](db:pokemon/species-321)** (each about 1 in 20).
+4. **Sunyshore City, Super Rod**: **[Kingler](db:pokemon/species-099)** (about 3 in 10) and **[Starmie](db:pokemon/species-121)** (about 1 in 10).
 
 Done when: all eight show as caught in the Pokédex.
 :::

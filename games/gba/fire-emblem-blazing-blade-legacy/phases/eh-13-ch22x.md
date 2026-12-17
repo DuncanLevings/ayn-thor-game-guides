@@ -46,6 +46,8 @@ Win by defeating every enemy. **Eliwood** and **Hawkeye** must deploy.
 8. If anyone dies, press **R3** and choose **Restart Chapter** on file 1, then kill the Bolting Sage a turn sooner.
 :::
 
+Data: [chapter card](db:chapters/chapter-30-e).
+
 Done when: every enemy is defeated and the three chests are open.
 ::::
 

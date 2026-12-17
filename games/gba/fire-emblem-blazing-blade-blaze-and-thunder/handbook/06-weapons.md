@@ -102,6 +102,8 @@ What this means in play:
 - Mages hardly ever lose speed to tome weight, so they double more reliably than in the original.
 - Light magic is less accurate but light to carry.
 
+Every weapon and item, with its numbers and where to get it: [Weapons and items](db:items).
+
 ## Effective weapons
 
 An **effective** weapon has its might **tripled** against its target type in this hack (the original doubled it). See [Combat](hb:05-combat#effective-weapons).

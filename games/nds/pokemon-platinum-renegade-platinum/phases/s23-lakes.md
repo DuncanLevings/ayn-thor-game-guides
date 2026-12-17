@@ -36,6 +36,8 @@ Done when: you have the HP Up from the lake bed.
 ### Defeat Saturn in Valor Cavern
 **Prep:** heal and save, then go into the cave in the middle of the dry lake, **Valor Cavern**. Commander Saturn is inside; the lake's Pokémon, Azelf, has already been taken.
 
+[Team card](db:teams/team-408) with every move and held item.
+
 :::threats
 - **Alakazam**, level 52: fast; uses **Calm Mind** to raise its special stats and **Recover** to heal, then **Psychic** and **Focus Blast**.
 - **Octillery**, level 52: **Hydro Pump**, **Seed Bomb**, **Flamethrower** and **Flash Cannon**; its Expert Belt boosts hits that are super effective.
@@ -62,6 +64,8 @@ Done when: Saturn is beaten.
 ::::step{#s23-lakes-mars at="At the lake" kind=boss priority=required est=20m}
 ### Beat the Lake Verity grunts and Mars
 **Prep:** fly to **Twinleaf Town** and walk north to **Lake Verity**. Four grunts (levels 49 and 50) stand in pairs facing each other. If you walk between a pair, both see you and you fight them together as a double battle; come at one from the side to fight it alone. Commander Mars waits at the water's edge. Heal and save before her.
+
+[Team card](db:teams/team-405) with every move and held item.
 
 :::threats
 - **Crobat**, level 52: **Hypnosis** (sleep), **Double Team** (harder to hit), **Brave Bird** and **Giga Drain**, with Bright Powder.

@@ -38,10 +38,10 @@ Done when: you have the items you want.
 
 :::step{#s27-spear-pillar-catch at="Any time here" kind=collect priority=optional est=20m collects="dex-036-clefable,dex-086-seel,dex-117-seadra,dex-148-dragonair,dex-217-ursaring,dex-232-donphan,dex-308-medicham,dex-349-feebas,dex-363-spheal,dex-437-bronzong" grants="Ten new Pokédex entries" ifSkipped="Catch them on a later visit; Mt. Coronet doesn't change." learn="hb:11-catching#fishing-rods" affects="dx03-evolutions-1-catch,dx04-evolutions-2-catch,dx04-evolutions-2-special"}
 ### Optional: catch the new Pokémon on Mt. Coronet
-1. **Inside the mountain** (2F to 6F): **Bronzong** (about 1 in 5).
-2. **Snowy slopes and summit**: **Medicham** (about 1 in 5), **Donphan** and **Ursaring** (each about 1 in 10). Use the **Poké Radar** there for **Clefable**.
-3. **4F** or the **Route 207 entrance**, with the **Super Rod**: **Seadra** (about 3 in 10) and **Dragonair** (about 1 in 10).
-4. **B1F**, the lake below the first floor: **Surf** for **Spheal** (about 3 in 5) and **Seel** (about 3 in 10), and fish with any rod for **Feebas** every time.
+1. **Inside the mountain** (2F to 6F): **[Bronzong](db:pokemon/species-437)** (about 1 in 5).
+2. **Snowy slopes and summit**: **[Medicham](db:pokemon/species-308)** (about 1 in 5), **[Donphan](db:pokemon/species-232)** and **[Ursaring](db:pokemon/species-217)** (each about 1 in 10). Use the **Poké Radar** there for **[Clefable](db:pokemon/species-036)**.
+3. **4F** or the **Route 207 entrance**, with the **Super Rod**: **[Seadra](db:pokemon/species-117)** (about 3 in 10) and **[Dragonair](db:pokemon/species-148)** (about 1 in 10).
+4. **B1F**, the lake below the first floor: **Surf** for **[Spheal](db:pokemon/species-363)** (about 3 in 5) and **[Seel](db:pokemon/species-086)** (about 3 in 10), and fish with any rod for **[Feebas](db:pokemon/species-349)** every time.
 
 Worth keeping an eye on for your team:
 - **Feebas** becomes **Milotic** (Water and Fairy) when you use a **Prism Scale** on it; the Snowpoint seller has one ([evolution](hb:12-evolution#stones-and-held-items)).
@@ -68,6 +68,8 @@ Done when: your team covers Electric, Fire, Fighting, Ground and Grass, with you
 ### Win the double battle against two grunts
 **Prep:** at the top, two grunts block the way and fight you together, two Pokémon against two. Put the two Pokémon you want to lead with first in your party.
 
+Team cards: [1](db:teams/team-521), [2](db:teams/team-527).
+
 :::threats
 - First grunt, all level 56: **Toxicroak**, **Venomoth** and **Golbat**.
 - Second grunt, all level 56: **Persian**, **Beautifly** and **Hypno**.
@@ -85,6 +87,8 @@ Done when: both grunts are beaten.
 ::::step{#s27-spear-pillar-pillar at="At the top" kind=boss priority=required est=20m learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Beat Mars and Jupiter with Barry
 **Prep:** Barry arrives and fights beside you against both Commanders at once. He uses his own team, with **Empoleon** as his ace.
+
+Team cards: [1](db:teams/team-407), [2](db:teams/team-528).
 
 :::threats
 - **Mars**, levels 57 and 58: **Crobat** (Brave Bird, Sludge Bomb, Confuse Ray, Torment), **Yanmega** (gets faster every turn; Bug Buzz, Hurricane, Shadow Ball, Detect), **Bronzong** (sets **Stealth Rock**; Earthquake, Gyro Ball, Zen Headbutt), **Electivire** (elemental punches and Cross Chop; Electric moves power it up instead of hurting it), **Kangaskhan** (Fake Out, Body Slam, Crunch, Hammer Arm) and **Purugly** (Fake Out, Hypnosis, Body Slam, Play Rough).

@@ -29,6 +29,8 @@ Win by seizing the throne the boss sits on. You lose if a lord dies.
 3. **Merlinus** can't come: there's no convoy on this map. Leave a free item slot on the units who'll steal and on the unit you expect to kill the boss.
 4. Turn 1: :spoiler[**Jaffar**] (**Assassin**: Killing Edge, **Silver Knife** reaching one or two tiles, Elixir) joins your army automatically. He's very fast and very skilled.
 
+Unit card: :spoiler[[Jaffar](db:units/unit-24)].
+
 Done when: :spoiler[Jaffar] is in your army and the Heaven Seal is used or held for a lord who isn't level 10 yet.
 :::
 
@@ -76,6 +78,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetti
 ::::
 
 **Ocean Seal:** it promotes a **thief** (or a Pirate or Barbarian) at level 10 or higher. Use it on **Legault** at the next preparations screen (**Items** → Ocean Seal → **Use**): as an **Assassin** he keeps Steal and his Lockpick. The Ocean Seal dug up in Chapter 22 can promote **Matthew** once he's level 10.
+
+[Enemy and boss card](db:chapters/chapter-26-eh).
 
 Done when: Eliwood has seized the throne with nobody lost, the **Ocean Seal** is in someone's items, and you've saved in file 1.
 :::::

@@ -70,6 +70,8 @@ Done when: the options match the list.
 
 :::::step{#l3-01-prologue-ch1-ch2-clear-a-girl-from-the-plains at="The whole map" kind=boss priority=required est=15m collects="recruit-lyn" risk="Lyn dies to two hits: the Brigand and the boss each do about 10, she has 16 HP" learn="hb:03-permadeath-and-resets#resetting,hb:04-combat#hit-avoid-and-true-hit"}
 ### Prologue: defeat :spoiler[Batta] and seize the gate
+Map data: [enemies, boss and loot](db:chapters/ch-0x00). Unit card: [bases, growths and supports](db:units/unit-0x2d).
+
 Lyn is alone against a **Brigand** and the boss, :spoiler[**Batta**], who stands on the gate and never moves. Win by moving Lyn onto the gate and choosing **Seize**. There's no turn target this run.
 
 :::threats
@@ -107,6 +109,8 @@ Done when: Lyn has seized the gate and the game is saved.
 
 ::::step{#l3-01-prologue-ch1-ch2-clear-footsteps-of-fate at="The whole map" kind=boss priority=required est=15m collects="recruit-sain,recruit-kent" learn="hb:05-weapons#the-weapon-triangle,hb:09-map-commands#trade-and-the-convoy"}
 ### Chapter 1: rout the bandits and feed Lyn
+Map data: [enemies, boss and loot](db:chapters/ch-0x01). Unit cards: [first recruit](db:units/unit-0x30) and [second recruit](db:units/unit-0x2f).
+
 :spoiler[**Sain**] and :spoiler[**Kent**] (**Cavaliers**) join from the start. Win by defeating all five enemies: four Brigands and the boss :spoiler[**Zugu**], in the top-right corner, who never moves. :spoiler[Sain] gets no free sword on Hard.
 
 **The map:** open ground with forests. One group of Brigands is near you to the south, another to the north-east with :spoiler[Zugu].
@@ -135,6 +139,8 @@ Done when: every enemy is defeated and you've saved.
 
 ::::step{#l3-01-prologue-ch1-ch2-clear-sword-of-spirits at="Turn 1 to the seize" kind=boss priority=required est=20m}
 ### Chapter 2: clear the bandits, then seize the throne
+Map data: [enemies, boss and loot](db:chapters/ch-0x02).
+
 The boss, :spoiler[**Glass**] (**Mercenary**, sword), sits on the shrine's throne and never moves. Lyn wins by seizing the throne, but this run kills every Brigand first for EXP.
 
 **The map:**

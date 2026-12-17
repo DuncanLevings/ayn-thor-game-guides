@@ -16,7 +16,7 @@ A sick boy in Canalave City leads you to both islands: Cresselia first, then Dar
 **Prep:** bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and one that causes sleep or paralysis. Don't use the Master Ball.
 1. Fly to **Canalave City** and enter the house next to the harbour. Talk to the boy lying in bed.
 2. Talk to the **sailor** at the harbour outside: he takes you to **Fullmoon Island**.
-3. Walk into the grove at the island's centre. **Save**, then talk to **Cresselia**.
+3. Walk into the grove at the island's centre. **Save**, then talk to **[Cresselia](db:pokemon/species-488)**.
 
 :::threats
 - **Cresselia**, level 68, Psychic: very bulky. **Moonlight** (restores HP), **Moonblast**, **Ice Beam** and **Psychic**.
@@ -47,7 +47,7 @@ Done when: you have the Member Card.
 ### Catch Darkrai
 **Prep:** the same supplies as for Cresselia. Bring a Pokémon that can't fall asleep, or carry **Awakenings**. Don't use the Master Ball.
 1. In **Canalave City**, enter the house at the top of the town with the Member Card. It sends you to **Newmoon Island**.
-2. Walk into the grove at the island's centre. **Save**, then talk to **Darkrai**.
+2. Walk into the grove at the island's centre. **Save**, then talk to **[Darkrai](db:pokemon/species-491)**.
 
 :::threats
 - **Darkrai**, level 68, Dark: very fast. **Dark Void** (puts your Pokémon to sleep), **Nasty Plot** (sharply raises its Special Attack), **Dream Eater** and **Dark Pulse**.

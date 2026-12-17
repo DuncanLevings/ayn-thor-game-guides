@@ -26,6 +26,8 @@ Done when: six Water types are at level 80 or just under.
 ### Beat Wake with Water types only
 **Prep:** Wake waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-859) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Quagsire** (Rain Dance, Earthquake, Aqua Tail, Recover), **Gyarados** (Focus Sash; Dragon Dance, Aqua Tail, Outrage, Earthquake), **Poliwrath** (Substitute, Focus Punch, Waterfall, Ice Punch), **Ludicolo** (Hydro Pump, Ice Beam, Energy Ball, Rain Dance), **Sharpedo** (Focus Sash; Waterfall, Crunch, Ice Fang, Zen Headbutt), **Floatzel**, level 82 (Choice Band; Aqua Tail, Crunch, Ice Punch, Play Rough).
 :::

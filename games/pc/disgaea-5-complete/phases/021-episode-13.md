@@ -41,6 +41,8 @@ Done when: all three Episode 13 base chests are open.
 
 Twin Dragon is a monster attacker whose **Twin Heads** allows another attack when it has not moved. It is useful when enemies come within reach of a fixed position; moving to chase a target gives up that advantage. Unlocking the class does not require replacing a trained attacker now.
 
+Cards: [Twin Dragon](db:classes/class-2200).
+
 Done when: the quest is completed and Twin Dragon is available. If you lack a spare qualifying orb, continue the story and return to this step later.
 :::
 
@@ -65,6 +67,8 @@ Done when: the quest is completed and Twin Dragon is available. If you lack a sp
 4. If Brave triggers his Overload, step out of his reach and fight the escorts until it wears off.
 5. Win, then return to the **Quest Shop** and complete the quest. Check that **Brave** has joined and save.
 :::
+
+Cards: [Prideful King](db:characters/char-310).
 
 Done when: Brave is on the roster and Prideful King is completed. The recruitment map disappears after completion and has **no One Time Bonus**. If the fight is too difficult, leave this step pending and return with the stronger story team.
 ::::

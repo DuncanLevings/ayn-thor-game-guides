@@ -14,6 +14,8 @@ An optional prison side chapter, opened by Natasha's talk in Chapter 6: free **a
 
 :::step{#l08-ch6x-start at="At the start" kind=recruit priority=required est=3m collects="recruit-novala,recruit-melville"}
 ### Novala and Melville join
+Unit data: [Melville](db:units/unit-31), [Novala](db:units/unit-34).
+
 The game places your team in two groups:
 
 - **Eirika, Novala and Melville** start just **south of Einar's room**, at the top.
@@ -70,6 +72,8 @@ Done when: all four cells are open. Tick it once the Red Gem arrives.
 
 ::::step{#l08-ch6x-einar at="Last, as soon as all four cells are open" kind=boss priority=required est=20m}
 ### Defeat Einar
+Enemy data: [Ch 6x card](db:chapters/chapter-3b).
+
 **Einar** (Halberdier, Short Spear, 40 HP, very fast) never leaves his room. He drops a **Master Seal**. His defeat ends the chapter, so free the prisoners first.
 
 :::threats

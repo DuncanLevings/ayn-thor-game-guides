@@ -84,6 +84,8 @@ Done when: the Divine Icon and the Holyspike are in your items and the east is c
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
 
+[Enemy and boss card](db:chapters/chapter-18-hh).
+
 Done when: :spoiler[Aion] and all four guards are dead, you hold the Silver Card, and it's turn 12 or earlier.
 :::::
 
@@ -107,6 +109,8 @@ Done when: :spoiler[Aion] and all four guards are dead, you hold the Silver Card
 
 Each strike lands about half the time; with a stronger team it lands more. Expect to restart a few times.
 ::::
+
+[Enemy and boss card](db:chapters/chapter-18-hh).
 
 Done when: :spoiler[Kishuna] is defeated on turn 12 or earlier.
 :::::

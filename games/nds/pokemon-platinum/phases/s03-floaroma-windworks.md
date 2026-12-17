@@ -18,7 +18,7 @@ With the Coal Badge, Rock Smash breaks the cracked rocks in Oreburgh Gate.
 1. Teach **Rock Smash** (HM06) to a Pokémon you don't rely on in battle: Bidoof is ideal ([field-move helper](hb:26-team-building#the-field-move-helper)).
 2. In Oreburgh Gate, smash the rock at the top of the first floor and go down the stairs to **B1F**.
 3. Pick up **TM70 Flash** and the **Big Pearl** (on the left, behind rocks). Leave the rest of the floor: it needs Surf and Strength later.
-4. **Golbat** (level 10) live down here: catch one if you skipped Zubat or want a head start.
+4. **[Golbat](db:pokemon/slot-042)** (level 10) live down here: catch one if you skipped Zubat or want a head start.
 5. Walk back west through Route 203 to **Jubilife City**.
 
 Done when: you're back in Jubilife City.
@@ -29,6 +29,8 @@ Done when: you're back in Jubilife City.
 ::::step{#s03-floaroma-windworks-tag-battle kind=boss priority=required est=8m at="At the north exit"}
 ### Win the tag battle at Jubilife's north exit
 **Prep:** heal at the Pokémon Center first. Walking up to the north exit starts a **double battle**: you and Professor Rowan's assistant, side by side, against two Team Galactic grunts ([Double battles](hb:03-battles#double-and-multi-battles)). The assistant brings a level 13 Turtwig.
+
+Team cards: [Galactic Grunt 1](db:teams/team-414), [Galactic Grunt 2](db:teams/team-415).
 
 :::threats
 - **Glameow**, level 11: a Normal type.
@@ -109,6 +111,8 @@ Done when: one Pokémon has a Fighting move at level 16 or more, and one has an 
 ### Clear the Valley Windworks and beat Mars
 **Prep:** walk east from Floaroma onto **Route 205**. A girl near the bridge asks you to rescue her father from the Windworks. Pick up the **Potion** outside. A grunt at the door (level 13 Glameow) battles you and runs inside; open the door with the Works Key. Inside, two more grunts wait (a level 13 Zubat; a level 11 Glameow and Stunky). Heal with items between fights.
 
+Full team, moves and held items: [Mars's team card](db:teams/team-295).
+
 :::threats
 - **Zubat**, level 15: **Bite** (can make you flinch), **Leech Life** (heals itself) and **Toxic** (bad poison that worsens every turn).
 - **Purugly**, level 17, her ace: fast and hits hard. **Fake Out** on its first turn always goes first and makes you flinch. **Faint Attack** never misses. It holds an **Oran Berry** that heals it once.
@@ -127,8 +131,8 @@ Done when: Mars is beaten and the girl's father is free.
 
 :::step{#s03-floaroma-windworks-catch kind=collect priority=optional est=15m collects="dex-265-wurmple,dex-406-budew,dex-417-pachirisu,dex-418-buizel,dex-422-shellos" learn="hb:08-catching#which-ball-to-throw"}
 ### Optional: catch the new Pokémon of Routes 204 and 205
-1. **Route 204**: **Budew** (more common in the daytime) and **Wurmple** (about 1 encounter in 10, never at night, 20:00 to 3:59).
-2. Outside the **Valley Windworks** and on **Route 205** south of the river: **Shellos** and **Buizel** (common) and **Pachirisu** (about 1 encounter in 10).
+1. **Route 204**: **[Budew](db:pokemon/slot-406)** (more common in the daytime) and **[Wurmple](db:pokemon/slot-265)** (about 1 encounter in 10, never at night, 20:00 to 3:59).
+2. Outside the **Valley Windworks** and on **Route 205** south of the river: **[Shellos](db:pokemon/slot-422)** and **[Buizel](db:pokemon/slot-418)** (common) and **[Pachirisu](db:pokemon/slot-417)** (about 1 encounter in 10).
 3. **Golbat** comes from Oreburgh Gate's lower floor, if you didn't catch it there.
 
 Worth keeping an eye on for your team:

@@ -46,6 +46,8 @@ Bring full-health **Seth and Franz**, **Saleh**, **Moulder**, **Tethys** and the
 6. On a death, **R3 → Restart → slot 3 → Restart Chapter**, or use A + B + Start + Select before the same choices. If the fifth turn passes with Aias alive, finish normally; do not reset mid-map to reroll a miss. Leave the timed goal unchecked and preserve the original starting copy by declining to overwrite it after an unsuccessful clear.
 :::
 
+Enemy data: [Chapter 13 (Eirika)](db:chapters/chapter-0d).
+
 Done when: the slot-3 copy has cleared Hamill Canyon in **5 turns or fewer** with no allied losses.
 ::::
 

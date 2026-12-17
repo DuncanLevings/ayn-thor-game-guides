@@ -47,6 +47,8 @@ Eliwood takes no kills and fights nothing. Kills go to Raven, Guy, Bartre and Do
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)). Next time kill the Bolting Sage a turn sooner.
 ::::
 
+[Enemy and boss card](db:chapters/chapter-1e-eh).
+
 Done when: every enemy is defeated and the three chests are open.
 :::::
 

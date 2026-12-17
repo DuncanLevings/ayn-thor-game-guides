@@ -44,7 +44,7 @@ Roles that help, with Pokémon you can have by now:
 
 - **Fire attacker**: **Infernape**, **Houndoom**, **Rapidash**, **Magmar**.
 - **Steel or Rock attacker**: **Lucario**, **Magnezone**, **Steelix**, **Bronzong**, **Rhydon**, **Probopass**.
-- **Ghost or Dark attacker** for Froslass: **Haunter**, **Drifblim**, **Honchkrow**, **Houndoom**.
+- **Ghost or Dark attacker** for Froslass: **Haunter**, **Drifblim**, **Houndoom**.
 
 A popular walkthrough calls Fire the best answer, names **Houndoom** as ideal, and warns that Fighting does nothing to Froslass.
 
@@ -54,6 +54,8 @@ Done when: two of your Pokémon have Fire, Steel or Rock moves, and your best is
 ::::step{#s25-snowpoint-candice kind=boss priority=required est=25m achievement="candice-what"}
 ### Defeat Candice for the Icicle Badge
 **Prep:** the Gym floor is ice; you slide until something stops you. Find the route to Candice; six Ace Trainers (levels 39 to 44) wait on the way. Heal before her.
+
+Full team, moves and held items: [Candice's team card](db:teams/team-319).
 
 :::threats
 - **Sneasel**, level 40: fast. **Ice Shard** (always first), **Slash**, **Aerial Ace** and **Faint Attack**.

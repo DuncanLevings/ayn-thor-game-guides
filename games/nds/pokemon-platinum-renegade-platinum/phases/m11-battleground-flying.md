@@ -26,6 +26,8 @@ Done when: six Flying types are at level 80 or just under.
 ### Beat Riley with Flying types only
 **Prep:** Riley waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-861) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Absol** (Swords Dance, Night Slash, Psycho Cut, Megahorn), **Ursaring** (Toxic Orb; Thrash, Play Rough, Hammer Arm, Protect), **Metagross** (Meteor Mash, Zen Headbutt, Hammer Arm, Bullet Punch), **Salamence** (Dragon Dance, Outrage, Fire Blast, Fly), **Slaking** (Body Slam, Play Rough, Hammer Arm, Earthquake), **Lucario**, level 82 (High Jump Kick, Meteor Mash, Extreme Speed, Crunch).
 :::

@@ -27,6 +27,8 @@ An effective weapon **triples its might** against its target type:
 
 The reverse matters as much: enemy archers deal triple damage to your fliers. Keep Vanessa out of every bow's range.
 
+Every weapon's might, hit, weight, range, uses, price and effectiveness: [Weapons and items](db:items).
+
 ## Weapon ranks and S rank
 
 Each unit has a rank (E, D, C, B, A, S) in each weapon type it can use, and only uses weapons at or below its rank. Ranks rise by fighting: every attack gives weapon experience, and a kill gives double. Higher weapons (Steel at D, Silver at A) need the rank first, so a unit that will want a Silver weapon later should fight with its main weapon type now. A unit can reach **S** in only one weapon type.

@@ -35,6 +35,8 @@ Done when: the bill has passed this episode.
 2. Check your bag and the item storage for any Secret Treasure. Item World floors, chests and Bonus Gauge rewards can all give one. Several One Time Bonuses are this type: **1-5** (Imperial Seal), **3-5** (Dark Rosary) and **7-5** (Devil Ring). If you have one, hand it in; if you skipped 1-5's bonus, replay 1-5 with the gauge at 9 to get one.
 3. If you don't, **save this step for later**. Hand one in as soon as one turns up, for example on your next Item World trip. The Dragon Overlord step below has another source.
 
+Cards: [Nine-Tails](db:classes/class-2190).
+
 Done when: Nine-Tails can be created at the Recruiter.
 :::
 
@@ -154,6 +156,8 @@ At the Quest Shop, accept **"The Dragon Overlord"** (it follows "Mushroom Challe
 :::
 
 If you have a **Thief** of Lv 40 or more, its **Snag Item** skill can steal the Feather Token before you finish him. That weakens him, and the token is a Secret Treasure for "Colla-tail-ral". A Thief's steal rate is far higher than anyone else's.
+
+Cards: [Dragon Overlord (Drumdawn)](db:characters/char-300).
 
 Done when: 6-6 is cleared and :spoiler[Drumdawn] joins.
 ::::

@@ -78,6 +78,8 @@ Turn in each quest as soon as it's ready:
 
 Sage and Dark Knight need classes this step creates, so they take longest. If they aren't done by the end of this phase, **save this step for later** and keep those units in your fights.
 
+Cards: [Ninja](db:classes/class-1130), [Professor](db:classes/class-1180), [Lady Samurai](db:classes/class-1140), [Pirate](db:classes/class-1200), [Wrestler](db:classes/class-1190), [Sage](db:classes/class-1210), [Dark Knight](db:classes/class-1220).
+
 Done when: all seven classes can be created at the Recruiter.
 :::
 

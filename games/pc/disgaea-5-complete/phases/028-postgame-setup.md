@@ -65,6 +65,8 @@ Three unique Innocents only come on shop weapons. Buy the cheapest carrier of ea
 2. **Blower** (attacks become Wind): **Windblade War Axe**, about 19,800 HL.
 3. **Burner** (attacks become Fire): **Flame Club**, about 220,000 HL. Buy a new one even if you bought one for the Dragon King quest: that one was handed in.
 
+Cards: [Blower](db:innocents/innocent-248), [Burner](db:innocents/innocent-247), [Freezer](db:innocents/innocent-249).
+
 Done when: all three weapons are in your storage.
 :::
 
@@ -98,6 +100,8 @@ Done when: **Fourth Trial** is listed under Martial Training at the Dimension Gu
 1. At the **Strategy Assembly**, select a unit holding **10,000 Mana** → **Recruit Liezerota Dark**. She joins at **Lv 120**.
 2. The senators start strongly against it. Bribe first; if the vote still fails, **force it by battle** ([how](hb:12-dark-assembly#forcing-a-bill)) or choose **Give Up** and try again after another battle.
 
+Cards: [Liezerota Dark](db:characters/char-170).
+
 Done when: **Liezerota Dark** is on your roster. If Mana is short, save this step for later.
 :::
 
@@ -108,6 +112,8 @@ Each costs **10 Mana** and passes easily.
 1. At the **Strategy Assembly**, pass **Recruit Majin (Repeatable)** (joins at Lv 100) and **Recruit Android (Repeatable)** (Lv 100). Both open with the story clear. "Repeatable" means you can buy more copies; one each is enough.
 2. Pass **Recruit Stella** and **Recruit Rutile** (both Lv 10) if you haven't already: both opened after **Episode 3**.
 3. Pass **Recruit Battle Suit (Repeatable)** (Lv 50). If it isn't listed, finish **Black Knight** at the Quest Shop to unlock Dark Knight rank 1: Wrestler, Lady Samurai and Ninja each need **Rank 2**. Follow the [class chain](step:015-growth-2-classes) if those prerequisites are unfinished, then return to the Assembly. No Carnage or Baal clear is needed.
+
+Cards: [Majin](db:classes/class-20500), [Battle Suit](db:classes/class-20000), [Android](db:classes/class-20010), [Stella](db:characters/char-20300), [Rutile](db:characters/char-20310).
 
 Done when: Majin, Android, Stella, Rutile and Battle Suit are on your roster.
 :::

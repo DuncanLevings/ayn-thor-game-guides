@@ -5,7 +5,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
 - Scope / edition / patch / active mods: see ../intake.md (The Lightning Hack v1.0, Apr 2026 build, CrimsonFox, `[LEM-HMB]` patch, random growths). No mods.
 - **Steam Deck retarget (2026-12-13):** target is now the Steam Deck; Odin research kept in odin-compat.md (vanilla packs) or the device-compat.md history. 00-setup rewritten for RetroArch on Steam + mGBA DLC: Menu Toggle on L3, Reset Content on R3, new step 00-setup-keyboard-lockdown (keyboard keys cleared in retroarch.cfg), clean exit via Close Content + Quit RetroArch (never Exit Game), app-switching rewritten (verify; to-confirm.md). Shared findings SD-01 to SD-14 in ../../fire-emblem-sacred-stones/research/device-compat.md. game.json device filled, unverified.
 - Current stage: **Stage 5 review complete (2026-12-12); game.json `status: complete`.** Next: owner play-testing (device checks in device-compat.md; B01 RetroAchievements paste still open).
-- Last updated: 2026-12-11
+- Last updated: 2026-12-17
 - Completed:
   - Stage 0 scaffold and intake (approved 2026-12-10).
   - Stage 2 delta research (2026-12-11):
@@ -13,6 +13,7 @@ Keep this short. Link to evidence and detailed task lists instead of repeating t
     - read the FEU thread and the credits file in full;
     - ROM reads of code, data tables, events and armies against the clean ROM (private notes in `source-notes/`).
   - Committed: delta.md, chapters.md, rates.md, device-compat.md, gate.md, to-confirm.md, coverage.json (164 items), sources.md.
+- **Game data retrofit (2026-12-17):** four databases generated from the ROM (units 44, classes 75, items 154, chapters 72; 276 KB), declared in game.json, linked from 137 boss and recruit steps and five handbook topics. Decoders validated against the wiki captures and the author's sheets (data.md); text audit found no contradictions (audit.md). Re-run order: gen-data, add-links, audit-data.
 - Current task: none.
 - Relevant research files / claim IDs:
   - Vanilla research owns everything not in delta.md: ../../fire-emblem-blazing-blade/research/.

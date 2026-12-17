@@ -32,6 +32,8 @@ Done when: two Pokémon have Fire, Fighting or Ground moves and your main attack
 ### Defeat Byron for the Mine Badge
 **Prep:** ride the Gym's lifts up and down to reach Byron. Seven trainers have Pokémon at levels 46 to 51. Heal and save before Byron. For **Netherite Pickaxe**, use no items from the Bag during his battle.
 
+[Team card](db:teams/team-250) with every move and held item.
+
 :::threats
 - **Bronzong**, level 52, first: sets **Stealth Rock** (hurts every Pokémon you switch in), **Reflect** and **Light Screen**, and attacks with **Gyro Ball**.
 - **Magnezone**, level 52: **Thunderbolt**, **Flash Cannon**, **Signal Beam** and **Thunder Wave**. Its Magnet Pull stops your Steel types switching out.

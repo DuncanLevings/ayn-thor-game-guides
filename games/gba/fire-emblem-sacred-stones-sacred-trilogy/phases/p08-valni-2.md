@@ -30,6 +30,8 @@ Climb to floor 6 for six skill scrolls, then promote Ephraim's file into its own
 3. If healing runs low, **Retreat**: cleared floors keep their rewards. On a death, R3 and load slot 2.
 :::
 
+Enemy, boss and loot data: [Tower of Valni 4](db:chapters/ch-27), [Tower of Valni 5](db:chapters/ch-28), [Tower of Valni 6](db:chapters/ch-29).
+
 Done when: floors 4–6 are each cleared once and the six scrolls are in the convoy.
 ::::
 

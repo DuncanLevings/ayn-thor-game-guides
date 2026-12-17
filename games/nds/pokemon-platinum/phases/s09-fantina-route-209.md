@@ -30,6 +30,8 @@ Done when: two Pokémon have a Dark or Ghost move and your best one is level 25 
 ### Defeat Fantina for the Relic Badge
 **Prep:** the gym is a set of dark rooms. In each room, step onto a lit tile: the door ahead only opens if the shape you stand on matches the shape on the door. Six trainers have Gastly, Haunter, Drifloon and Misdreavus from level 20 to 24. Heal with items before Fantina.
 
+Full team, moves and held items: [Fantina's team card](db:teams/team-318).
+
 :::threats
 - **Duskull**, level 24: **Will-O-Wisp** (burns, halving your physical damage), **Shadow Sneak** (always strikes first), **Pursuit** and **Future Sight** (hits two turns later).
 - **Haunter**, level 24: **Hypnosis** (sleep), **Confuse Ray**, **Shadow Claw** and **Sucker Punch**.
@@ -69,6 +71,8 @@ Done when: one Pokémon has an Electric or Grass move at level 25 or more.
 ### Beat your rival at the Route 209 gate
 **Prep:** heal first, and set your team as in [the rival team check](step:s09-fantina-route-209-rival-team-check).
 
+Full team, moves and held items: [your rival's team card](db:teams/team-472).
+
 :::threats
 - **Staravia**, level 25: **Wing Attack**, **Quick Attack**, **Endeavor** (cuts your HP to match its own) and **Double Team**.
 - **Roselia**, level 23: **Mega Drain**, **Poison Sting**, **Leech Seed** and **Stun Spore**.
@@ -91,7 +95,7 @@ Done when: your rival is beaten.
 :::step{#s09-fantina-route-209-good-rod kind=collect priority=recommended est=3m collects="dex-118-goldeen"}
 ### Get the Good Rod
 1. Just past the gate, a Fisherman by the water gives you the **Good Rod**.
-2. Register it to a button and fish from the bank: nearly half the bites here are **Goldeen**.
+2. Register it to a button and fish from the bank: nearly half the bites here are **[Goldeen](db:pokemon/slot-118)**.
 
 Done when: the Good Rod is in your Bag.
 :::
@@ -130,9 +134,9 @@ Done when: you have TM27 and the Oval Stone.
 
 :::step{#s09-fantina-route-209-catch kind=collect priority=optional est=15m collects="dex-113-chansey,dex-355-duskull,dex-397-staravia" learn="hb:08-catching#which-ball-to-throw" affects="dx07-breeding-2-incense,dx09-evolve-special-happiness,dx11-evolve-levels-2-lv-31-36" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 209
-1. **Staravia** (about 1 in 5) and **Ralts** (about 1 in 5).
-2. **Duskull**: night only (20:00 to 3:59), about 1 in 10.
-3. **Chansey**: rare, about 1 in 20. It has lots of HP but little Defense; one strong hit can knock it out, so use weak moves and throw balls early.
+1. **[Staravia](db:pokemon/slot-397)** (about 1 in 5) and **Ralts** (about 1 in 5).
+2. **[Duskull](db:pokemon/slot-355)**: night only (20:00 to 3:59), about 1 in 10.
+3. **[Chansey](db:pokemon/slot-113)**: rare, about 1 in 20. It has lots of HP but little Defense; one strong hit can knock it out, so use weak moves and throw balls early.
 
 Worth keeping an eye on for your team:
 

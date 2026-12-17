@@ -33,6 +33,10 @@ Win by seizing the throne the boss sits on. You lose if a lord dies. **Hector** 
 6. Give the **Delphi Shield** to the flier who'll carry the thief, the **Boots** to Ninian, and everyone a Vulnerary.
 7. Turn 1: :spoiler[**Jaffar**] joins your army automatically.
 
+Enemy data: [chapter card](db:chapters/chapter-38-hh).
+
+Unit card: :spoiler[[Jaffar](db:units/unit-36)].
+
 Done when: :spoiler[Jaffar] is in your army.
 :::
 

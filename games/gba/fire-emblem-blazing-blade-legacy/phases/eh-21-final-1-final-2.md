@@ -52,6 +52,8 @@ Win by defeating :spoiler[**Nergal**]. You lose if Eliwood, Hector or Lyn dies.
 9. If anyone dies, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Data: [chapter card](db:chapters/chapter-46-e) · :spoiler[[Athos's unit card](db:units/char-39)].
+
 Done when: :spoiler[Nergal] is defeated with nobody lost, and you've saved when the game offers.
 ::::
 
@@ -76,6 +78,8 @@ Win by defeating the :spoiler[**Fire Dragon**]. There's no preparations screen: 
 6. **Lyn** with :spoiler[Sol Katti] adds damage if her forecast shows her surviving.
 7. If it isn't dead by the end of your turn, pull every unit that couldn't survive a hit out of its three-tile reach.
 :::
+
+Data: [chapter card](db:chapters/chapter-47-e).
 
 Done when: :spoiler[the dragon] falls with nobody lost.
 ::::

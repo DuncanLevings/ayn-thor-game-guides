@@ -17,6 +17,8 @@ Each unit's status screen (**R** on it) shows its stats. What they do is in [Bas
 
 A unit gains a **level** at 100 EXP. Each level, every stat has its own chance to go up by 1: the unit's **growth rate** for that stat. A unit with a 60% Spd growth gains Spd at roughly three levels out of five.
 
+Each unit's base stats, growth rates and support partners are in [Units](db:units).
+
 - Growth rates are fixed per character and hidden in the game. The guide names the strong growers when it matters.
 - Level-ups are random. A run of bad ones is normal and never a reason to reset ([Permadeath and resets](hb:03-permadeath-and-resets)).
 - Each class has a **cap** per stat. A stat at its cap stops growing until the unit promotes.

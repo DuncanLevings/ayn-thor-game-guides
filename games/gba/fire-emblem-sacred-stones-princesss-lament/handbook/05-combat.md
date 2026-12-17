@@ -31,8 +31,8 @@ The **combat forecast** before every attack shows both sides' damage, hit and cr
   - the Rapier and Reginleif against armoured and mounted units;
   - the **Horseslayer** against mounted units, the **Armorslayer** against armour;
   - the monster-slaying weapons and the Sacred Twins against monsters ([Monsters](hb:14-monsters));
-  - Lament's **Corrupt Knight** tome against every human unit.
-- **Magical weapons** (Light Brand at range, Runesword, Flame Spear, Dark Bow, Bolt Axe) hit against Res, not Def. They're the answer to armoured units.
+  - Lament's **Corrupt Kight** tome against every human unit.
+- **Magical weapons** (Runesword, Flame Spear, Dark Bow, Bolt Axe) hit against Res, not Def. They're the answer to armoured units.
 
 ## Lament enemies
 

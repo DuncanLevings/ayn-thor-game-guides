@@ -39,6 +39,8 @@ Done when: you have a Ground attacker and a Water attacker, with your best Poké
 ### Beat Volkner and Flint with your rival
 **Prep:** two against two. Your rival fights beside you with his own team, with **Staraptor**, **Heracross**, **Snorlax** and **Empoleon** among them.
 
+Team cards: [Volkner](db:teams/team-921), [Flint](db:teams/team-922).
+
 :::threats
 - **Volkner**: **Luxray** level 56 (Ice Fang, Thunder Fang, Crunch, Fire Fang), **Jolteon** level 56 (Pin Missile, Charge Beam, Double Kick, Quick Attack) and **Electivire** level 58 (Thunder Punch, Fire Punch, Brick Break, Giga Impact; Sitrus Berry).
 - **Flint**: **Houndoom** level 56 (Flamethrower, Sludge Bomb, Dark Pulse, Sunny Day), **Flareon** level 56 (Overheat, Giga Impact, Quick Attack, Will-O-Wisp) and **Magmortar** level 58 (Flamethrower, Thunderbolt, Solar Beam, Hyper Beam; Sitrus Berry).

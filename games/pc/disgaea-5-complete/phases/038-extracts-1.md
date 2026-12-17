@@ -27,9 +27,11 @@ Done when: both squads have a member and your capturer has a Capture skill avail
 1. At the **Quest Shop**, accept **Capture Enemies!** if unfinished. It needs **10** captures. If it is already done, take its next unfinished follow-up.
 2. Enter **Dimension Guide → Sandcano → Challenge Stage**. Keep the capturer at the Base Panel and use **Capture** on Hitmen in range. They already have 1 HP; do not weaken them with an attack. Use your widest Capture skill on groups. Finish survivors with ordinary attacks when none are in capture range.
 3. Return to the Quest Shop after each clear. Turn in **Capture Enemies!**, then accept and complete **More the Merrier** at **25 total captures** for the **Bouquet**. Next complete **Capturing Is Fun!** at **50 total captures** for the **Megaphone**. These are cumulative totals, not 10 + 25 + 50 new prisoners.
-4. Keep both weapons. The Bouquet carries **Love Therapist** (also listed as Lover Therapist); the Megaphone carries **Hostage Negotiator**. Check their Innocent lists before selling or handing either weapon to another quest.
+4. Keep both weapons. The Bouquet carries **Love Therapist**; the Megaphone carries **Hostage Negotiator**. Check their Innocent lists before selling or handing either weapon to another quest.
 
 If captures fail, use your strongest unit in the Capture Squad and stay at 0★. Finish the battle, heal, and retry the map normally; failed attempts are not a reason to reload.
+
+Cards: [Love Therapist](db:innocents/innocent-213), [Hostage Negotiator](db:innocents/innocent-229).
 
 Done when: all three capture quests are turned in and you own the Bouquet and Megaphone with their unique Innocents.
 :::

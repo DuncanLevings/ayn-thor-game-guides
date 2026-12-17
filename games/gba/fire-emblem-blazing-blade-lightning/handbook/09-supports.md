@@ -55,6 +55,8 @@ These are the original game's rules; the hack doesn't change them:
 
 ### Supports this guide builds
 
+Every unit's partners, with starting points and gain per turn, are in the [unit cards](db:units).
+
 Viewing every support conversation isn't part of this guide's 100% (owner decision): it would take many extra runs.
 
 - No Sound Room track needs a support in this hack, because every track is open from the start ([Sound Room and extras](hb:16-sound-room-and-extras#sound-room)).

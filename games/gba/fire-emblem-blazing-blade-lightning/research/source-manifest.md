@@ -10,6 +10,7 @@ This pack's `research/source-notes/` is git-ignored. It holds:
 - `rom-events.md`: chapter flow, recruits, gifts, drops, the new 31x secret shop and Hard deploy counts (LT-07).
 - `rom-enemies.md`: enemy armies per chapter for Lyn, Eliwood and Hector Hard, clean vs hack (LT-06).
 - `tools/`: Node readers, adapted from the Blaze and Thunder pack's (`lt-*` and `rom-*.cjs`). New ones: `ups-apply.cjs`, `lt-msg.cjs`, `lt-notes.cjs`, `rom-unitgroups.cjs`, `deploy-slots.cjs`.
+- `tools/gen-data.cjs`, `validate-decoders.cjs`, `audit-data.cjs`, `add-links.cjs`, `lt-config.cjs`: the database generator and its checks (D03, data.md).
 - `raw/`: owner paste files (B01).
 
 The survey captures stay in the vanilla pack: the FEU thread is at `../../fire-emblem-blazing-blade/research/source-notes/cap/feu/36315.md`, the credits file at `cap/owner-downloads/fe7-lightning-README-CREDITS.txt`.
@@ -63,6 +64,18 @@ Availability: present on the owner's PC (2026-12-11).
 
 - The P01 output, compared with the clean ROM (vanilla V26). The FE7 US decompilation (vanilla S014) gives each vanilla table's and function's meaning.
 - Layout: LT-04. Reads: `rom-code.md`, `rom-data.md`, `rom-events.md`, `rom-enemies.md`.
+
+### D01: Clean US ROM (owner's file, read in place)
+
+- `Downloads/legacy-work/rom/Fire Emblem (USA, Australia).gba`, SHA-1 c735fdbb9e8abe19e0c6a44708df19acc962e204. The patch base; used for the vanilla comparison and for decoder validation (data.md).
+
+### D02: FE7 decompilation headers (vanilla S014, local copy)
+
+- `Downloads/legacy-work/decomp/`. Struct layouts and enums for the generator.
+
+### D03: Generated databases (2026-12-17)
+
+- `data/units.json`, `classes.json`, `items.json`, `chapters.json`, written by `source-notes/tools/gen-data.cjs` from P03 (hash-checked). Validation, gaps and re-run order: data.md. Text checks: audit.md.
 
 ### B01: RetroAchievements search for a Lightning Hack set (owner paste)
 

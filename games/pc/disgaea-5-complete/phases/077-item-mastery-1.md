@@ -52,5 +52,7 @@ The **Pie** is a joke fist weapon that carries the unique Innocent **Ambusher**:
 3. You can leave now. Talking to the **Witch** six times starts a fight against eight enemies, and stealing from the Fight Mistress then gives a second Pie. Neither is needed.
 4. Leave with a Gency Exit or through Innocent Town and save. Keep the Pie in storage; never sell it.
 
+Cards: [Ambusher](db:innocents/innocent-203).
+
 Done when: a Pie is in your storage.
 :::

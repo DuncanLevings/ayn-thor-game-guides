@@ -33,7 +33,7 @@ Done when: you have the items you want.
 
 :::step{#s23-coronet-north-feebas kind=collect priority=optional est=30m achievement="not-you-again" collects="dex-349-feebas" affects="c01-contest-prep-pick" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Fish up a Feebas in the B1F lake
-**Feebas** lives on only **four water tiles** in the B1F lake, and those tiles change every day. On one of them, about half your casts hook a Feebas; everywhere else you get Magikarp or Barboach.
+**[Feebas](db:pokemon/slot-349)** lives on only **four water tiles** in the B1F lake, and those tiles change every day. On one of them, about half your casts hook a Feebas; everywhere else you get Magikarp or Barboach.
 
 1. Stand by the water with any rod. Cast twice at the tile in front of you.
 2. Step one tile along the shore (or surf one tile) and cast twice again. Work across the lake in rows so you don't repeat a tile.

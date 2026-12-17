@@ -80,5 +80,7 @@ Done when: all three chests are empty.
 4. On a death, R3 (or A + B + Start + Select) and Restart Chapter from slot 2.
 :::
 
+Enemy, boss and loot data: [Chapter 9](db:chapters/ch-17).
+
 Done when: Ephraim seizes with no losses and slot 2 is saved.
 ::::

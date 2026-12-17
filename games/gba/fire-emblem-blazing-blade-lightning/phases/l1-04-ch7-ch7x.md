@@ -20,6 +20,8 @@ Defeat Chapter 7's boss by turn 15, or side chapter 7x never opens. In 7x one ar
 
 **Preparations:** pick 8 units, Lyn included: Kent, :spoiler[Sain], :spoiler[Florina], :spoiler[Wil], :spoiler[Serra], :spoiler[Dorcas] and :spoiler[Rath]. Leave :spoiler[Erk] (dark magic beats his fire) and :spoiler[Matthew] (nothing to open). Then **Fight**.
 
+Unit card: :spoiler[[Nils](db:units/unit-26)].
+
 Done when: :spoiler[Nils] has played on turn 1.
 :::
 
@@ -61,6 +63,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetti
 :::
 
 At the end the game asks whether to chase the stolen ring: choose **Yes**.
+
+[Enemy and boss card](db:chapters/chapter-07-lh). Unit card: :spoiler[[Lucius](db:units/unit-10)].
 
 Done when: :spoiler[Heintz] is defeated by turn 15, you chose Yes, and you've saved in file 1.
 ::::
@@ -133,6 +137,8 @@ Done when: every enemy except :spoiler[Beyard] is dead and the Lockpick, both Vu
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+[Enemy and boss card](db:chapters/chapter-08-lh).
 
 Done when: :spoiler[Beyard] is defeated and you've saved in file 1.
 ::::

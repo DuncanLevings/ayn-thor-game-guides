@@ -29,7 +29,7 @@ Done when: Relicanth and Wailord are both in your party.
 2. Walk over each **glowing tile** in the room, then talk to the statue. **Save** first.
 
 :::threats
-- **Regirock**, level 60, Rock: very high Defense. **Stone Edge**, **Superpower**, **Hyper Beam** (it must rest after) and **Sandstorm**.
+- **[Regirock](db:pokemon/species-377)**, level 60, Rock: very high Defense. **Stone Edge**, **Superpower**, **Hyper Beam** (it must rest after) and **Sandstorm**.
 :::
 
 :::plan
@@ -47,7 +47,7 @@ Done when: Regirock shows as caught in the Pokédex.
 2. Enter the cave entrance at the top right of that room, walk over each **glowing tile**, then talk to the statue. **Save** first.
 
 :::threats
-- **Regice**, level 60, Ice: very high Special Defense. **Ice Beam**, **Superpower**, **Hyper Beam** and **Hail**.
+- **[Regice](db:pokemon/species-378)**, level 60, Ice: very high Special Defense. **Ice Beam**, **Superpower**, **Hyper Beam** and **Hail**.
 :::
 
 :::plan
@@ -65,7 +65,7 @@ Done when: Regice shows as caught in the Pokédex.
 2. Enter the cave entrance at the top right of that room, walk over each **glowing tile**, then talk to the statue. **Save** first.
 
 :::threats
-- **Registeel**, level 60, Steel: high Defense and Special Defense. **Iron Head**, **Flash Cannon**, **Superpower** and **Hyper Beam** are among its moves.
+- **[Registeel](db:pokemon/species-379)**, level 60, Steel: high Defense and Special Defense. **Iron Head**, **Flash Cannon**, **Superpower** and **Hyper Beam** are among its moves.
 :::
 
 :::plan

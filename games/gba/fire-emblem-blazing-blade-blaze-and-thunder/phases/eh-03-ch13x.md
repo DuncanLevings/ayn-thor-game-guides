@@ -58,5 +58,9 @@ You win when **turn 7** ends with :spoiler[Merlinus] alive. Killing :spoiler[Puz
 If anyone falls, or :spoiler[Merlinus] does, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Enemy data: [chapter card](db:chapters/chapter-16-eh).
+
+Unit card: :spoiler[[Merlinus](db:units/unit-40)].
+
 Done when: turn 7 has ended, :spoiler[Merlinus] has joined, nobody has died, and you've saved in file 1.
 ::::

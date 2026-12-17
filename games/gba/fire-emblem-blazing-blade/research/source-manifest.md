@@ -32,6 +32,22 @@ Survey sources V1–V20 and S1 are listed in `versions.md` → Sources, with cap
 - Matches: Legacy readme's required SHA-1; the source CRC of every FE7 Plus, Lightning and Legacy patch (checked 2026-12-10)
 - Original research files: mods.md MOD-01; hack packs' source manifests
 
+### D01 — Owner's US ROM, decoded
+
+- File: V26's ROM, copied to `source-notes/rom/fe7u.gba` (SHA-1 `c735fdbb…`, CRC32 `2a524221`)
+- Use: primary evidence for unit, class, item, chapter, enemy and boss data (data.md); generator `source-notes/tools/gen-data.cjs`
+- Original research files: data.md, audit.md, data/*.json
+
+### D02 — FE7 Plus (JP) ROM, built locally
+
+- Built from D01 with `FE7 (JP).ups` from V25 (patch SHA-1 `f3cf1a0f…`; output SHA-1 `c0fe54b5…`, CRC32 `f6fc178f`, both footer CRCs matched)
+- Use: FE7 Plus variants in data/*.json; Plus checks in audit.md
+
+### D03 — FE7 US decomp headers
+
+- Capture: `source-notes/cap/decomp/` (S014; constants, unit and chapter structs, event macros, `src/unit.c`)
+- Use: table layouts, enums and the enemy stat model for D01/D02
+
 ### S001 — Fire Emblem Wiki, Blazing Blade pages
 
 - URL: https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_The_Blazing_Blade (and linked pages)

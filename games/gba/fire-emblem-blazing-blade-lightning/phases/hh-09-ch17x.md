@@ -28,6 +28,8 @@ When Chapter 17 ends, the story takes you to the port.
 2. Turn 1: any unit visits the village just west of the start. :spoiler[**Canas**] (**Shaman**, dark magic) joins with **Flux**, a **Secret Book** and a Vulnerary. Use the Secret Book (+4 Skill) on him now or keep it.
 3. :spoiler[Canas] isn't counted by either branch, and Pirates barely resist magic: he takes kills freely.
 
+Unit card: :spoiler[[Canas](db:units/unit-16)].
+
 Done when: :spoiler[Canas] is on your side.
 ::::
 
@@ -56,6 +58,8 @@ Done when: :spoiler[Canas] is on your side.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
+
+[Enemy and boss card](db:chapters/chapter-15-hh).
 
 Done when: every enemy except Fargus and :spoiler[Dart] is defeated and every village is visited.
 :::::

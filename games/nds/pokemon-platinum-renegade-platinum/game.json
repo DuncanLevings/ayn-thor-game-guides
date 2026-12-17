@@ -204,6 +204,195 @@
     "23-frontier-team",
     "24-trainer-card"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "pokemon",
+      "title": "Pokémon: types, stats, moves and where to get them",
+      "file": "data/pokemon.json",
+      "summaryFields": [
+        "typing",
+        "location"
+      ],
+      "searchFields": [
+        "name",
+        "typing",
+        "abilities",
+        "catch",
+        "weak",
+        "stats",
+        "evolution",
+        "level",
+        "machine",
+        "location"
+      ],
+      "fields": [
+        {
+          "key": "typing",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "abilities",
+          "label": "Abilities",
+          "kind": "text"
+        },
+        {
+          "key": "catch",
+          "label": "Catch",
+          "kind": "text"
+        },
+        {
+          "key": "weak",
+          "label": "Weaknesses",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "evolution",
+          "label": "Evolution",
+          "kind": "text"
+        },
+        {
+          "key": "level",
+          "label": "Level-up moves",
+          "kind": "text"
+        },
+        {
+          "key": "machine",
+          "label": "Compatible machines",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "teams",
+      "title": "Trainer teams, moves and held items",
+      "file": "data/teams.json",
+      "summaryFields": [
+        "location",
+        "lead",
+        "levels"
+      ],
+      "searchFields": [
+        "name",
+        "location",
+        "group",
+        "slot0",
+        "slot1",
+        "slot2",
+        "slot3",
+        "slot4",
+        "slot5"
+      ],
+      "fields": [
+        {
+          "key": "location",
+          "label": "Area",
+          "kind": "text"
+        },
+        {
+          "key": "group",
+          "label": "Battle",
+          "kind": "text"
+        },
+        {
+          "key": "slot0",
+          "label": "Lead",
+          "kind": "text"
+        },
+        {
+          "key": "slot1",
+          "label": "Second",
+          "kind": "text"
+        },
+        {
+          "key": "slot2",
+          "label": "Third",
+          "kind": "text"
+        },
+        {
+          "key": "slot3",
+          "label": "Fourth",
+          "kind": "text"
+        },
+        {
+          "key": "slot4",
+          "label": "Fifth",
+          "kind": "text"
+        },
+        {
+          "key": "slot5",
+          "label": "Sixth",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "moves",
+      "title": "Moves and battle values",
+      "file": "data/moves.json",
+      "summaryFields": [
+        "typing",
+        "category"
+      ],
+      "searchFields": [
+        "name",
+        "typing",
+        "category",
+        "power",
+        "accuracy",
+        "pp",
+        "priority",
+        "machine",
+        "effect"
+      ],
+      "fields": [
+        {
+          "key": "typing",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "category",
+          "label": "Category",
+          "kind": "text"
+        },
+        {
+          "key": "power",
+          "label": "Power",
+          "kind": "text"
+        },
+        {
+          "key": "accuracy",
+          "label": "Base accuracy",
+          "kind": "text"
+        },
+        {
+          "key": "pp",
+          "label": "Base PP",
+          "kind": "text"
+        },
+        {
+          "key": "priority",
+          "label": "Priority",
+          "kind": "text"
+        },
+        {
+          "key": "machine",
+          "label": "Machine",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

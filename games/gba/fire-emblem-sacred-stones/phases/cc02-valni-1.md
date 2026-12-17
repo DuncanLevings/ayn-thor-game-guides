@@ -20,6 +20,8 @@ Riev joins once **one climb** defeats **200 or more enemies**. The game checks t
 2. Kill everything on floor 8 before the boss falls.
 3. Riev joins at the next preparations screen. If this climb ends under 200, he comes in the next Valni climb instead: play it the same way.
 
+Unit card: [Riev](db:units/unit-28).
+
 Done when: Riev appears as a new ally.
 :::
 
@@ -38,6 +40,8 @@ Valni's monsters are generated fresh on every floor at the Hard bonus for Chapte
 3. **Floor 3:** Rennac opens the **northern chest (3,000 G)** before the last kill. The boss is an **Elder Bael**.
 4. Go on to floor 4. **Caellach** joins at the next preparations screen.
 
+Unit card: [Caellach](db:units/unit-29).
+
 Done when: floor 3 is cleared and Caellach appears as a new ally.
 ::::
 
@@ -47,6 +51,8 @@ Done when: floor 3 is cleared and Caellach appears as a new ally.
 2. **Floor 5:** reinforcements come from the **north-west and south-east stairs on turns 2–6**: hold a guard at each and let them come to you. The two **Entombed** bosses carry **Chest Keys**; Rennac opens both **random-item chests** before the last kill.
 3. **Floor 6:** Rennac opens the **south-west chest**, the **two chests at the top centre** and the **north-east 5,000 G chest** before the last kill. The **Wight** boss has a **Brave Sword** (two hits per attack); face it with high Defence.
 4. Go on to floor 7. **Orson** joins at the next preparations screen.
+
+Unit card: [Orson](db:units/unit-24).
 
 Done when: floor 6 is cleared with its chests opened and Orson appears as a new ally.
 :::
@@ -64,6 +70,8 @@ Done when: floor 6 is cleared with its chests opened and Orson appears as a new 
 3. Rennac opens the **northern chest (Blue Gem)**. Fight the Cyclops with magic or high-Defence units and keep a healer and a Rescue user back.
 4. Clearing floor 8 ends the climb and returns you to the world map. **Ismaire** joins at the next preparations screen.
 :::
+
+Unit card: [Ismaire](db:units/unit-2b).
 
 Done when: floor 8 is cleared and Ismaire appears as a new ally.
 ::::

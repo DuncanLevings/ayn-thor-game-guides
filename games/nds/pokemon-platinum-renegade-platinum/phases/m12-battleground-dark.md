@@ -26,6 +26,8 @@ Done when: six Dark types are at level 80 or just under.
 ### Beat Marley with Dark types only
 **Prep:** Marley waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-863) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Starmie** (Hydro Pump, Psychic, Grass Knot, Dazzling Gleam), **Electrode** (Focus Sash; Thunderbolt, Bug Buzz, Light Screen, Explosion), **Sceptile**, Grass and Dragon here (Substitute, Leech Seed, Energy Ball, Dragon Pulse), **Crobat** (Brave Bird, Confuse Ray, Double Team, U-turn), **Weavile** (Fake Out, Night Slash, Ice Shard, Ice Punch), **Arcanine**, level 82 (Overheat, Extreme Speed, Close Combat, Play Rough).
 :::

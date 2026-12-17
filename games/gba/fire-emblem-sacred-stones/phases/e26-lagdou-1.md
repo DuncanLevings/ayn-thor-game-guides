@@ -37,5 +37,7 @@ Save on the world map in **slot 1**, then enter **Lagdou Ruins → floor 1**. Us
 8. Return to the world map, sell gems, restock and check the preceding S-weapon steps. Save in **slot 1**. On a death, **R3** (or **A + B + Start + Select**) → slot 1 → **Restart Chapter**; use a safer formation or retreat once play resumes. Do not reset to reroll dungeon drops.
 :::
 
+Floor data: [Floor 1](db:chapters/chapter-2e), [Floor 2](db:chapters/chapter-2f), [Floor 3](db:chapters/chapter-30), [Floor 4](db:chapters/chapter-31), [Floor 5](db:chapters/chapter-32), [Floor 6](db:chapters/chapter-33), [Floor 7](db:chapters/chapter-34), [Floor 8](db:chapters/chapter-35), [Floor 9](db:chapters/chapter-36), [Floor 10](db:chapters/chapter-37).
+
 Done when: the desired S ranks are ready or the five-floor training visit has ended, rewards are retained and the army is restocked before Chapter 20.
 ::::

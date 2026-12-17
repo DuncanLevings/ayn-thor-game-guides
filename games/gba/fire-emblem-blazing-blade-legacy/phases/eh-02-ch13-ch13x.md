@@ -60,6 +60,8 @@ Done when: the Mine is in your items.
 5. From now on :spoiler[**Guy**] takes kills. Give him an **Iron Sword** for ordinary enemies and save the Killing Edge for tough ones.
 :::
 
+Data: :spoiler[[Guy's unit card](db:units/char-6)].
+
 Done when: :spoiler[Guy] is on your side.
 ::::
 
@@ -85,6 +87,8 @@ Done when: :spoiler[Guy] is on your side.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-15-e).
 
 Done when: Eliwood has seized, :spoiler[Guy] has joined, and you've saved in file 1.
 ::::
@@ -129,6 +133,8 @@ Done when: the 5,000 G is yours.
 6. He drops the **Armorslayer**: keep it for the Knights and Generals ahead.
 :::
 
+Data: [chapter card](db:chapters/chapter-16-e).
+
 Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is still being carried, unhurt.
 ::::
 
@@ -139,6 +145,8 @@ Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is still being car
 3. Save in **file 1**.
 
 Deploy :spoiler[Merlinus] only where a step says so. **His defeat counts as a death: reset.**
+
+Data: :spoiler[[Merlinus's unit card](db:units/char-40)].
 
 Done when: :spoiler[Merlinus] has joined and you've saved in file 1.
 :::

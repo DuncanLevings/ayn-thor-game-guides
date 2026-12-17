@@ -7,6 +7,8 @@ firstSeen: 002-episode-2
 
 Evilities are passive abilities. Every unit has some, and picking them is one of the main ways to build a character.
 
+Every Evility with its slots, Mana cost and where it is learned is in the [Evility database](db:evilities).
+
 ## What it is
 
 - **Unique Evility**: each class and each story character has one, built in. Examples: the Thief's Thief Skills doubles its steal rate; Christo's **Tactician** sets adjacent allies' accuracy to 100% and their evasion to 25%.

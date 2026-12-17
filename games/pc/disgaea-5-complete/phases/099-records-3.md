@@ -20,12 +20,16 @@ The **watched-skill list** counts every skill you've seen used in battle, by you
 This mod removes **Caregiver**, so the Umbrella comes without it.
 :::
 
+Cards: [Utilitarian](db:innocents/innocent-211), [Rainbow Warrior](db:innocents/innocent-227).
+
 Done when: all three quests are turned in and the three weapons are in storage.
 ::::
 
 :::step{#099-records-3-caregiver kind=collect priority=required est=1m when="!mod:classic-enhanced" collects=innocent-caregiver learn="hb:27-records#the-three-lists"}
 ### Check Caregiver
 The **Umbrella** from **Watch Lotsa Skills!** carries **Caregiver** (magic damage taken −20%). It may already be in storage from the unique Innocent rounds.
+
+Cards: [Caregiver](db:innocents/innocent-207).
 
 Done when: an item with Caregiver is in your storage.
 :::

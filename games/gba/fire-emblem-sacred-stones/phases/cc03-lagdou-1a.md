@@ -48,12 +48,16 @@ Hayden joins once **one climb** defeats **200 enemies**. Lagdou's floors 1–5 h
 7. Clearing floor 5 offers to go on: **go on** to floor 6 and continue with the next phase. If the team is too battered or short of healing for floors 6–10, choose to **return** instead: the 200 count and Glen are kept, and Valter and Fado wait for the next climb.
 :::
 
+Unit card: [Hayden](db:units/unit-2c).
+
 Done when: Hayden appears as a new ally at a preparations screen.
 ::::
 
 :::step{#cc03-lagdou-1a-glen at="When floor 5 is cleared" kind=recruit priority=required est=5m achievement="going-down" collects="cc-recruit-glen"}
 ### Glen joins after floor 5
 **Glen** is unlocked the moment floor 5 is cleared. He joins at the next battle preparations screen: floor 6's, or your next battle's if you returned to the world map.
+
+Unit card: [Glen](db:units/unit-25).
 
 Done when: Glen appears as a new ally.
 :::

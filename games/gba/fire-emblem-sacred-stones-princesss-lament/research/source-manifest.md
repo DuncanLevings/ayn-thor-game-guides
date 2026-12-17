@@ -44,3 +44,9 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Coverage: 2 pages, 36 posts, March 3 to 17, 2023 (one 2025 reply); ironman run on an early 1.1x version; **stops around Ch 9**. Mostly screenshots (about 1,400 images); text is commentary. Not captured yet.
 - Use: partial second source for the Prologue to Ch 9 only (unit base changes, early-chapter maps). Capture those pages into `source-notes/raw/` when batch 2 reaches the early chapters.
 - Handbook pass (2026-12-10): in-game class and item descriptions read from the patched ROM (class table +0x2, item table +0x2 text IDs via fe8.js tR) into private `source-notes/rom/classes-desc.txt` and `items-desc.txt` (with item Mt/Hit/Wt/Crt/uses). Combat formulas from the base pack's decomp `bmbattle.c` (no skill system or formula patch in Lament's patch list, LM-01).
+
+### L-D01 — Game data (patched ROM and clean ROM, decoded)
+
+- Files, hashes, tools, decoded tables and validation: research/data.md. Same files as L-S02; clean US ROM used only for validation. Databases in data/ are generated from it by `source-notes/tools/gen-data.js`.
+- Validation sources: Fire Emblem Wiki vanilla lists and chapter pages already captured in the base pack (`../../fire-emblem-sacred-stones/research/source-notes/cap/few`), decomp files in the base and FE7 packs. Nothing newly fetched.
+- Accessed: 2026-12-17.

@@ -54,6 +54,8 @@ CD5E has no Overloads for your units, no curry, and a 0-slot Foot Soldier Squad,
 
 **Rewards:** **Axel Gear**, every clear. It's a low-stat accessory with **Move +4** and the unique Innocent **Overclocker**, which makes its holder fly over units and obstacles. The **Fully Fight the Super Overlord!** bill unlocks; the Carnage Baal phases use it. Beating Baal also lets him turn up later in Item World secret rooms; the watched-skill records phase uses that for his **Sword Rain** and **Grand Sword**.
 
+Cards: [Overclocker](db:innocents/innocent-308).
+
 Done when: Call of Hell is cleared and Axel Gear (with Overclocker) is in your storage. Save in your main slot.
 ::::
 
@@ -65,6 +67,8 @@ Overlord adds recruit bills once Baal is beaten.
 
 1. At the **Strategy Assembly**, propose **Recruit Baal** (**9,999,999 Mana**). Then propose **Recruit Baal Bit (Fire)**, **(Ice)**, **(Wind)** and **(Star)**, at **100,000 Mana** each.
 2. All five start with the senators strongly against them. Bribe, then force by battle as needed.
+
+Cards: [Baal](db:characters/char-770), [Baal Bit (Fire)](db:characters/char-820), [Baal Bit (Ice)](db:characters/char-830), [Baal Bit (Wind)](db:characters/char-840), [Baal Bit (Star)](db:characters/char-850).
 
 Done when: Baal and all four Baal Bits are on your roster.
 :::

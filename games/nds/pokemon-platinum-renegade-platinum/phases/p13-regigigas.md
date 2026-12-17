@@ -19,7 +19,7 @@ Only if Regigigas fainted or fled in Snowpoint Temple ([the first attempt](step:
 2. **Save**, then talk to Regigigas.
 
 :::threats
-- **Regigigas**, level 70, Normal, as in the story: **Crush Grip** (stronger the more HP it has left), **Superpower**, **Giga Impact** and **Nature Power**. Its Slow Start ability halves its Attack and Speed for its first five turns.
+- **[Regigigas](db:pokemon/species-486)**, level 70, Normal, as in the story: **Crush Grip** (stronger the more HP it has left), **Superpower**, **Giga Impact** and **Nature Power**. Its Slow Start ability halves its Attack and Speed for its first five turns.
 :::
 
 :::plan

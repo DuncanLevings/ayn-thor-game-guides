@@ -51,5 +51,7 @@ Done when: all four chests are open and the stolen items are in your units' slot
 7. If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)), and drain the staves for one more turn before pushing.
 ::::
 
+Data: [chapter card](db:chapters/chapter-38-h).
+
 Done when: Hector has seized the throne with nobody lost and you've saved in file 2.
 :::::

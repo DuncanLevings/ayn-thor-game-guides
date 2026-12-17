@@ -49,6 +49,8 @@ Done when: you have the Super Rod.
 ### Beat the Snowpoint Temple guards
 **Prep:** you need at least two Pokémon able to fight. Heal and save, then talk to the two guards at the temple door. They fight you together as a double battle.
 
+Team cards: [1](db:teams/team-936), [2](db:teams/team-937).
+
 :::threats
 - **Ace Trainer Aran**, all level 54: **Heracross** (Megahorn, Close Combat, Rock Slide), **Typhlosion** (Lava Plume, Earth Power, Extrasensory) and **Tyranitar** (Rock Slide, Crunch, Fire Blast). All three know **Protect**.
 - **Ace Trainer Nephenee**, all level 54: **Blissey** (Light Screen, Hyper Voice, Soft-Boiled, Dazzling Gleam), **Meganium** (Petal Dance, Earth Power, Grass Whistle, Reflect) and **Feraligatr** (Aqua Tail, Crunch, Aqua Jet, Agility).
@@ -83,7 +85,7 @@ Done when: you've reached Candice and Maylene on the bottom floor.
 **Prep:** this is your **one chance** to catch Regigigas in the story. Heal, and **save** on the floor before you talk to Candice. Bring at least 30 **Ultra Balls**, a Pokémon with **False Swipe** (it always leaves the target at 1 HP or more), and a Pokémon that can cause sleep or paralysis. Don't use the Master Ball: the achievement forbids it.
 
 :::threats
-- **Regigigas**, level 70: **Crush Grip** (stronger the more HP it has left), **Superpower**, **Giga Impact** and **Nature Power**.
+- **[Regigigas](db:pokemon/species-486)**, level 70: **Crush Grip** (stronger the more HP it has left), **Superpower**, **Giga Impact** and **Nature Power**.
 - **Slow Start**: for its first five turns out, its Attack and Speed are halved. After that it hits very hard.
 - It is very hard to catch, even at low HP and asleep.
 :::
@@ -104,9 +106,9 @@ Done when: Regigigas shows as caught in the Pokédex and you have HM08.
 
 :::step{#s24-snowpoint-catch at="After the temple" kind=collect priority=optional est=20m collects="dex-124-jynx,dex-221-piloswine,dex-362-glalie,dex-460-abomasnow,dex-461-weavile,dex-478-froslass" grants="Six new Pokédex entries" ifSkipped="Catch them on a later visit; they stay here." learn="hb:11-catching#the-pok-radar" affects="dx04-evolutions-2-special"}
 ### Optional: catch the new Pokémon of the north
-1. **Route 217** and **Acuity Lakefront**: **Piloswine** (about 3 in 10), **Glalie**, **Jynx** and **Abomasnow** (each about 1 in 10).
-2. **Froslass**: use the **Poké Radar** on Route 217 or Acuity Lakefront.
-3. **Weavile**: about 1 in 20 inside Snowpoint Temple.
+1. **Route 217** and **Acuity Lakefront**: **[Piloswine](db:pokemon/species-221)** (about 3 in 10), **[Glalie](db:pokemon/species-362)**, **[Jynx](db:pokemon/species-124)** and **[Abomasnow](db:pokemon/species-460)** (each about 1 in 10).
+2. **[Froslass](db:pokemon/species-478)**: use the **Poké Radar** on Route 217 or Acuity Lakefront.
+3. **[Weavile](db:pokemon/species-461)**: about 1 in 20 inside Snowpoint Temple.
 
 Done when: all six show as caught in the Pokédex.
 :::

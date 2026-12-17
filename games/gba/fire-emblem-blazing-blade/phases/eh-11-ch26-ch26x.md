@@ -14,6 +14,8 @@ Hold out 15 turns in the fog with ten units while a young mage joins and talks t
 
 :::step{#eh-11-ch26-ch26x-recruit-nino at="Preparations to turn 6" kind=recruit priority=required est=15m collects="recruit-nino" achievement="little-assassin" ifSkipped="Without her the assassin can't join, and the side chapter after this one doesn't open" affects="eh-11-ch26-ch26x-recruit-nino-and-have-her-talk-to-jaffar" learn="hb:13-fog-weather-terrain#fog-of-war,hb:09-map-commands#visit-and-talk"}
 ### Split up in the fog and recruit :spoiler[Nino] with Lyn
+Unit card: [bases, growths and supports](db:units/unit-0x14).
+
 If **Little Assassin** unlocked in an earlier run, you can skip the extra effort of viewing her, but recruit her anyway: she opens the side chapter.
 
 Win by keeping **Prince Zephiel** alive until turn 15 ends. You lose if he or a lord dies. **Fog** covers the map: you see only a few tiles around each unit; thieves see further ([Fog of war](hb:13-fog-weather-terrain#fog-of-war)).
@@ -70,6 +72,8 @@ Done when: :spoiler[Nino] has talked to :spoiler[Jaffar] and both are alive.
 
 :::::step{#eh-11-ch26-ch26x-clear-battle-before-dawn at="Turns 1–15" kind=boss priority=required est=40m risk="Zephiel has 20 HP and most enemies head straight for him" learn="hb:05-weapons#the-weapon-triangle,hb:03-permadeath-and-resets#resetting"}
 ### Protect Zephiel for 15 turns and defeat :spoiler[Ursula]
+Map data: [first map](db:chapters/ch-0x25) or [second map](db:chapters/ch-0x26).
+
 **Prep:** the three groups above, everyone at full HP, a **Pure Water** or **Barrier** staff for the unit that goes for the boss.
 
 ::::threats
@@ -107,6 +111,8 @@ Done when: turn 15 has ended with Zephiel, :spoiler[Nino] and :spoiler[Jaffar] a
 
 :::step{#eh-11-ch26-ch26x-recruit-jaffar at="Preparations and turn 1" kind=recruit priority=required est=8m collects="recruit-jaffar" achievement="warmed-soul" requires="eh-11-ch26-ch26x-recruit-nino-and-have-her-talk-to-jaffar" learn="hb:09-map-commands#rescue-and-drop,hb:07-promotion#the-lords"}
 ### Set up for the bridges; :spoiler[Jaffar] joins
+Unit card: [bases, growths and supports](db:units/unit-0x24).
+
 If **Warmed Soul** unlocked in an earlier run, you can skip the extra effort of viewing him; he still joins here.
 
 Win by seizing the throne the boss sits on. You lose if a lord dies.

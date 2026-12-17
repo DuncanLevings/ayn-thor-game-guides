@@ -40,6 +40,8 @@ Done when: all three are open.
 2. The cheapest is the **Flame Club** from the **Equipment Shop**. Buy one and don't put any Innocents you want on it.
 3. Hand it in at the Quest Shop.
 
+Cards: [Dragon King](db:classes/class-2180).
+
 Done when: **Dragon King** can be created at the Recruiter. It's the last monster class.
 :::
 

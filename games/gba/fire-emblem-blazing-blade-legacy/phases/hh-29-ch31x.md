@@ -31,6 +31,8 @@ Done when: Bartre (Warrior, level 2+) and :spoiler[Karel] are deployed.
 1. Move :spoiler[**Karel**] next to her → **Talk**. She joins at once, with no fight.
 2. Don't let Bartre talk to her while :spoiler[Karel] can: his talk starts a real duel, and she joins only if both survive it. Use it only if :spoiler[Karel] isn't here, with Bartre at full HP and an **Iron Rune** if you have one.
 
+Data: :spoiler[[Karla's unit card](db:units/char-55)].
+
 Done when: :spoiler[Karla] is in your army.
 :::
 
@@ -73,6 +75,8 @@ Done when: one unit has won an arena bout.
 5. Keep **20,000 G** for Chapter 32's secret shop (**Earth Seal**, **Hammerne**).
 6. More **arena** bouts for EXP if you like; press **B** between exchanges to give up a bout that turns risky.
 7. End turn 5, and save in file 2 when the game offers.
+
+Data: [chapter card](db:chapters/chapter-43-h).
 
 Done when: turn 5 has ended and you've saved.
 :::

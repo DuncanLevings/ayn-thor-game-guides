@@ -34,6 +34,8 @@ Most of these become available to buy as you progress; the route says where.
 
 The Pokédex records each species you've **seen** (met in battle, or shown in a few special places) and each you've **caught** (owned at any time, including by evolving or hatching one). Catching one of a species is enough; releasing it later doesn't remove it from the Pokédex.
 
+The [Pokémon cards](db:pokemon) list where each species lives, with levels and encounter odds, and link the step that catches it.
+
 Seeing matters too:
 
 - **35 species seen** unlocks the **Exp. Share** from Professor Rowan's assistant.

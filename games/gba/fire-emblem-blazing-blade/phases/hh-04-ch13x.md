@@ -31,6 +31,8 @@ Done when: the 5,000 G is yours.
 
 ::::step{#hh-04-ch13x-clear-the-peddler-merlinus at="Turns 1–6" kind=boss priority=required est=30m risk="The merchant has 13 HP and 2 Def: almost any hit kills him, and his death is a Game Over"}
 ### Chapter 13x: guard :spoiler[Merlinus] and defeat :spoiler[Puzon]
+Map data: [enemies, boss and loot](db:chapters/ch-0x10).
+
 You win by keeping :spoiler[Merlinus] alive to the end of **turn 7**. Killing :spoiler[Puzon] doesn't end the map; it stops the reinforcements.
 
 :::threats
@@ -54,6 +56,8 @@ Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is unhurt.
 
 ::::step{#hh-04-ch13x-protect-merlinus-for-7-turns at="Turns 6–7" kind=achievement priority=required est=5m achievement="hocus-pocus" collects="recruit-merlinus" learn="hb:03-permadeath-and-resets#merlinus,hb:07-promotion#merlinus"}
 ### Chapter 13x: see out turn 7 and recruit :spoiler[Merlinus]
+Unit card: [bases, growths and supports](db:units/unit-0x28).
+
 :::variant{when="!mod:fe7-plus"}
 If **Hocus Pocus** unlocked in an earlier run, you can skip the extra effort: :spoiler[Merlinus] still joins here and you need him.
 :::

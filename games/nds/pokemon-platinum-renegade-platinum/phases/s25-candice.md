@@ -30,6 +30,8 @@ Done when: two Pokémon have Fire, Fighting or Steel moves and your main attacke
 ### Defeat Candice for the Icicle Badge
 **Prep:** the Gym floor is ice. Slide into the big snowballs with enough run-up to smash them and open the way. Six Ace Trainers have Pokémon at levels 51 to 55. Heal and save before Candice. For **Candice Who?**, use no items from the Bag during her battle.
 
+[Team card](db:teams/team-319) with every move and held item.
+
 :::threats
 - **Abomasnow**, level 55, first: starts **Hail** (chips HP from every non-Ice Pokémon each turn; Blizzard never misses). **Wood Hammer**, **Earthquake**, **Blizzard** and **Ice Shard**, with an Expert Belt.
 - **Weavile**, level 55: very fast. **Swords Dance**, then **Icicle Crash**, **Crunch** and **Aerial Ace**. Its **Focus Sash** lets it survive one hit from full HP.

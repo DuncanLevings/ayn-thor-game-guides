@@ -29,6 +29,8 @@ Every boss step hides the boss's team under **threats**. Each line gives a Poké
   - **Leftovers**, **Sitrus Berry**: it heals, so finish it quickly.
 - **Ability.** Levitate, Thick Fat, Motor Drive and Dry Skin make some of your moves useless against it.
 
+Each boss step also links the full **team card** ([all trainer teams](db:teams)): every Pokémon with its level, ability, held item and four moves, read from the game itself.
+
 ## Hazards, setup and priority
 
 **Hazards** stay on your side of the field once set:

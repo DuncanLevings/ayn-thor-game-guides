@@ -37,6 +37,8 @@ Done when: :spoiler[Wil] has joined and you have the 2,000 G.
 
 ::::step{#l2-02-ch3-ch4-ch5-clear-band-of-mercenaries at="Turn 1 to the last enemy" kind=boss priority=required est=20m collects="recruit-florina,recruit-wil"}
 ### Chapter 3: break the choke point and defeat :spoiler[Migal]
+Map data: [enemies, boss and loot](db:chapters/ch-0x03). Unit cards: [first recruit](db:units/unit-0x31) and [second recruit](db:units/unit-0x2e).
+
 Win by defeating all nine enemies. **Target: 7 turns** (running total 26), and 300 EXP for the chapter.
 
 :::threats
@@ -62,6 +64,8 @@ Done when: every enemy is defeated, the turn is 7 or less, and you've saved in t
 
 ::::step{#l2-02-ch3-ch4-ch5-recruit-dorcas at="Turns 1–2" kind=recruit priority=required est=5m collects="recruit-dorcas" risk="The fighter attacks only Lyn on the first enemy phase: about 11 damage. She must end turn 1 with at least 12 HP"}
 ### Chapter 4: recruit :spoiler[Dorcas] with Lyn
+Unit card: [bases, growths and supports](db:units/unit-0x08).
+
 Keep **Natalie**, a villager, and Lyn alive until the end of **turn 7**. On Hard nothing is scripted, but the plan is the same.
 
 **The map:**
@@ -80,6 +84,8 @@ Done when: :spoiler[Dorcas] is on your side.
 
 ::::step{#l2-02-ch3-ch4-ch5-clear-in-occupations-shadow at="Turns 2–7" kind=boss priority=required est=20m}
 ### Chapter 4: hold the hallway and kill everything that comes
+Map data: [enemies, boss and loot](db:chapters/ch-0x04).
+
 This map always counts as **8 turns** toward the rank (the target is 8, running total 34), so nothing here saves or loses turns. What it gives is **experience**: 450 for the chapter. Kill every enemy you safely can, including the last arrivals.
 
 :::threats
@@ -106,6 +112,8 @@ Done when: turn 7 ends with Natalie alive and you've saved.
 
 :::step{#l2-02-ch3-ch4-ch5-recruit-serra at="Turn 1" kind=recruit priority=required est=3m collects="recruit-serra"}
 ### Chapter 5: recruit :spoiler[Serra] with Lyn
+Unit card: [bases, growths and supports](db:units/unit-0x11).
+
 :spoiler[**Serra**] (**Cleric**, healing staves) and :spoiler[**Erk**] (**Mage**, fire magic) start as green units the computer controls. Win by defeating all seven enemies. **Target: 4 turns**, the tightest in the tale.
 
 1. Turn 1: move **Lyn** next to :spoiler[Serra] or :spoiler[Erk] → **Talk**. Both join.
@@ -117,6 +125,8 @@ Done when: :spoiler[Serra] is blue.
 
 :::step{#l2-02-ch3-ch4-ch5-recruit-erk at="Turn 1, same talk" kind=recruit priority=required est=1m collects="recruit-erk"}
 ### Check that :spoiler[Erk] joined too
+Unit card: [bases, growths and supports](db:units/unit-0x13).
+
 The same talk recruits :spoiler[**Erk**]. If he's still green, Lyn can't talk again this turn: talk to him next turn with Lyn.
 
 Done when: :spoiler[Erk] is blue.
@@ -124,6 +134,8 @@ Done when: :spoiler[Erk] is blue.
 
 ::::step{#l2-02-ch3-ch4-ch5-clear-beyond-the-borders at="Turns 1–4" kind=boss priority=required est=25m}
 ### Chapter 5: ferry Lyn to :spoiler[Bug] and rout the map fast
+Map data: [enemies, boss and loot](db:chapters/ch-0x05).
+
 **The map:**
 - A lake in the middle; forests and mountains everywhere, so walking is slow.
 - The boss, :spoiler[**Bug**], sits in the south-east next to a forest and never moves.

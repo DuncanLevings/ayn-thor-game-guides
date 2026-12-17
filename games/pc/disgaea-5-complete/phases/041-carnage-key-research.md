@@ -30,6 +30,8 @@ Done when: Master Researcher is turned in and Harbinger is available or already 
 3. Take **Research Everything** and turn it in at **50** for **Curry**. Continue expeditions alongside later battles if short of a threshold.
 4. Keep the weapons and their unique Innocents: Raised Flag has **Secret Trainer**, Balance Toy has **Balanced Dieter**, Curry has **Secret Spice Chef**. Curry here is a weapon reward, not a homemade Curry Shop meal.
 
+Cards: [Secret Trainer](db:innocents/innocent-209), [Balanced Dieter](db:innocents/innocent-225), [Secret Spice Chef](db:innocents/innocent-231).
+
 Done when: all three quests are turned in and their unique-Innocent weapons are collected.
 :::
 

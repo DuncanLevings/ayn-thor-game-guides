@@ -16,7 +16,7 @@ The opening: choose Chimchar, get the Pokédex and learn to catch. Ends with the
 1. Follow the story: the rival visits your room, then talk to your mother downstairs and visit the rival's house (the house to the north-west).
 2. Head for the north exit of Twinleaf Town. Just before you step onto **Route 201**, press **X** → **Save**. If you want to reset for Chimchar's nature later, this is the save you come back to.
 3. On Route 201 the rival tries to run into the tall grass and **Professor Rowan** stops you. When he asks whether you truly love Pokémon, answer **Yes** (any other answer only repeats the question).
-4. From the briefcase, pick **Chimchar**, the Fire type, and confirm. The rival takes **Piplup**, the Water type that beats it.
+4. From the briefcase, pick **[Chimchar](db:pokemon/slot-390)**, the Fire type, and confirm. The rival takes **Piplup**, the Water type that beats it.
 
 Done when: Chimchar is in your party.
 :::
@@ -24,6 +24,8 @@ Done when: Chimchar is in your party.
 ::::step{#s01-twinleaf-to-jubilife-rival-1 kind=boss priority=required est=5m at="Straight after the choice" learn="hb:03-battles#how-a-turn-works"}
 ### Battle the rival on Route 201
 **Prep:** nothing to prepare; the battle starts on its own. Win or lose, the story carries on, and a loss costs only a little money. This is also the touch-screen test from [Setup](step:00-setup-touch).
+
+Full team, moves and held items: [your rival's team card](db:teams/team-852).
 
 :::threats
 - The rival's **Piplup** (level 5) has a little more HP and Defense than Chimchar.
@@ -141,9 +143,9 @@ Done when: the Pokétch shows on the touch screen.
 ### Optional: catch Starly, Bidoof, Shinx, Kricketot and Magikarp
 These five are easy now and each counts toward the Pokédex. Buy more **Poké Balls** at the Jubilife Poké Mart if you need them.
 
-1. **Route 202** (south of Jubilife): **Starly** and **Bidoof** are common. **Shinx** shows up in about 3 encounters in 10.
-2. **Kricketot** appears on Route 202 only **before 10:00 or from 20:00** (the Pokétch clock shows the time), in about 1 encounter in 10. It never appears between 10:00 and 19:59 anywhere in the game, so if it's daytime now, catch it on any early route the next time you play in the morning or at night.
-3. **Magikarp**: walk out of Jubilife's west gate onto Route 218, face the water right by the gate and use the **Old Rod** from the Bag (**Key Items**). Press **A** when the line tugs. Stay by the gate: the trainers further along have Pokémon near level 30.
+1. **Route 202** (south of Jubilife): **[Starly](db:pokemon/slot-396)** and **[Bidoof](db:pokemon/slot-399)** are common. **[Shinx](db:pokemon/slot-403)** shows up in about 3 encounters in 10.
+2. **[Kricketot](db:pokemon/slot-401)** appears on Route 202 only **before 10:00 or from 20:00** (the Pokétch clock shows the time), in about 1 encounter in 10. It never appears between 10:00 and 19:59 anywhere in the game, so if it's daytime now, catch it on any early route the next time you play in the morning or at night.
+3. **[Magikarp](db:pokemon/slot-129)**: walk out of Jubilife's west gate onto Route 218, face the water right by the gate and use the **Old Rod** from the Bag (**Key Items**). Press **A** when the line tugs. Stay by the gate: the trainers further along have Pokémon near level 30.
 4. Weaken each to about half HP with **Scratch** before throwing a ball.
 
 Worth keeping an eye on for your team (none is required):

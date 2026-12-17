@@ -27,6 +27,8 @@ When Chapter 17 ends, choose to go to the port.
 1. Turn 1: any unit visits the village just west of the start. :spoiler[**Canas**] (**Shaman**, dark magic) joins with a second **Secret Book** (+2 Skill): keep it unused.
 2. :spoiler[Canas] is in the **caster group** for the later branch: he stays at the back and casts only to save someone or to take a kill nobody else can.
 
+Unit card: :spoiler[[Canas](db:units/unit-22)].
+
 Done when: :spoiler[Canas] is on your side.
 :::
 
@@ -52,6 +54,8 @@ Done when: :spoiler[Canas] is on your side.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Enemy data: [chapter card](db:chapters/chapter-21-eh).
 
 Done when: every enemy except Fargus and :spoiler[Dart] is defeated and all five villages are visited.
 ::::

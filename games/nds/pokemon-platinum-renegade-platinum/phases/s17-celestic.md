@@ -19,6 +19,8 @@ Fourteen trainers here have Pokémon at levels 39 to 43, including the **Double 
 
 Partway along, **Dawn** (or **Lucas**, if you play as Dawn) heals your party, then battles you. Levels 44 and 45.
 
+Team cards: [1](db:teams/team-963), [2](db:teams/team-966).
+
 :::threats
 - **Alakazam**, level 44: fast, with **Psychic**, **Shadow Ball**, **Energy Ball** and **Dazzling Gleam**, made stronger by a Life Orb.
 - **Mamoswine**, level 44: **Earthquake**, **Avalanche**, **Stone Edge** and **Ice Shard** (goes first).
@@ -55,6 +57,8 @@ Done when: one Pokémon has a Rock move and one a Fighting or Ground move, both 
 ::::step{#s17-celestic-cyrus at="At the ruins" kind=boss priority=required est=15m}
 ### Defeat Cyrus in the Celestic ruins
 **Prep:** a Team Galactic grunt blocks the cave in the middle of town: beat him (**Houndoom**, **Golbat** and **Beedrill**, all level 43). Give the **Old Charm** to the elder, Cynthia's grandmother. Heal at the Pokémon Center and save, then go into the cave.
+
+[Team card](db:teams/team-913) with every move and held item.
 
 :::threats
 - **Crobat**, level 45: **Hypnosis** (sleep), then **Sludge Bomb**, **Air Slash** and **Giga Drain**.
@@ -98,10 +102,10 @@ Done when: you have the GS Ball and the Choice Specs.
 ### Optional: catch the new Pokémon on Routes 210 north and 211 east
 Times of day don't matter here.
 
-1. **Route 210 north** grass: **Fearow** (about 1 in 5), **Machoke**, **Drifblim**, **Skarmory** and **Shelgon** (about 1 in 10 each). **Zangoose** and **Seviper** live here too. Use the **Poké Radar** for **Altaria**.
-2. **Route 210 north** water: fish for **Horsea** (about 1 in 3); Surf for **Golduck** (about 1 in 10).
-3. **Celestic Town** pond: fish for **Relicanth** (about 1 in 10).
-4. **Route 211 east**, west of Celestic: **Bagon** (about 1 in 10). Its four trainers (levels 20 to 22) are easy. Pick up the **Fire Stone** (the **Red Flute** and a hidden **Calcium** need Rock Climb later), and a man gives **TM77 Psych Up**.
+1. **Route 210 north** grass: **[Fearow](db:pokemon/species-022)** (about 1 in 5), **[Machoke](db:pokemon/species-067)**, **[Drifblim](db:pokemon/species-426)**, **[Skarmory](db:pokemon/species-227)** and **[Shelgon](db:pokemon/species-372)** (about 1 in 10 each). **Zangoose** and **Seviper** live here too. Use the **Poké Radar** for **[Altaria](db:pokemon/species-334)**.
+2. **Route 210 north** water: fish for **[Horsea](db:pokemon/species-116)** (about 1 in 3); Surf for **[Golduck](db:pokemon/species-055)** (about 1 in 10).
+3. **Celestic Town** pond: fish for **[Relicanth](db:pokemon/species-369)** (about 1 in 10).
+4. **Route 211 east**, west of Celestic: **[Bagon](db:pokemon/species-371)** (about 1 in 10). Its four trainers (levels 20 to 22) are easy. Pick up the **Fire Stone** (the **Red Flute** and a hidden **Calcium** need Rock Climb later), and a man gives **TM77 Psych Up**.
 
 Worth considering for your team:
 - **Shelgon** or **Bagon**: becomes **Salamence** at 50, a top Dragon and Flying attacker.

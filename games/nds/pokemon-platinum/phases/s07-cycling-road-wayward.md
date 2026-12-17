@@ -64,7 +64,7 @@ Done when: Mira has left you.
 
 :::step{#s07-cycling-road-wayward-hidden-cave kind=collect priority=recommended est=15m collects="dex-443-gible"}
 ### Take the hidden entrance for Gible and TM26
-A second, hidden entrance leads to the cave's lower floor, the only place to find **Gible** in the story.
+A second, hidden entrance leads to the cave's lower floor, the only place to find **[Gible](db:pokemon/slot-443)** in the story.
 
 1. Stand on Route 206's ground level under the Cycling Road. From the bridge's pillar, walk about nine steps west, then north: the hidden entrance is in the rock there.
 2. Inside, ride your Bicycle over the ramps and mud slopes. The **B** button switches gears, and the gear changes how far a ramp throws you: if you can't reach a ledge, switch gear and try again.
@@ -79,9 +79,9 @@ Done when: you have TM26 Earthquake, and Gible if you want it.
 
 :::step{#s07-cycling-road-wayward-catch kind=collect priority=optional est=20m collects="dex-173-cleffa,dex-207-gligar,dex-299-nosepass,dex-307-meditite,dex-402-kricketune,dex-433-chingling,dex-436-bronzor" learn="hb:08-catching#which-ball-to-throw" affects="dx08-evolve-stones-items-held-items,dx09-evolve-special-places" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon of Routes 206 and 211
-1. **Route 206** grass: **Gligar** (about 1 in 5, more by day) and **Kricketune** (morning and night only).
-2. **Route 211 west**: **Meditite** (common), **Chingling** and **Bronzor** (about 1 in 10 each).
-3. **Mt. Coronet's first room** off Route 211: **Cleffa** (about 1 in 10, morning and night only, not 10:00 to 19:59) and **Nosepass** (about 1 in 20).
+1. **Route 206** grass: **[Gligar](db:pokemon/slot-207)** (about 1 in 5, more by day) and **[Kricketune](db:pokemon/slot-402)** (morning and night only).
+2. **Route 211 west**: **[Meditite](db:pokemon/slot-307)** (common), **[Chingling](db:pokemon/slot-433)** and **[Bronzor](db:pokemon/slot-436)** (about 1 in 10 each).
+3. **Mt. Coronet's first room** off Route 211: **[Cleffa](db:pokemon/slot-173)** (about 1 in 10, morning and night only, not 10:00 to 19:59) and **[Nosepass](db:pokemon/slot-299)** (about 1 in 20).
 4. Bronzor also lives in Wayward Cave.
 
 Worth keeping an eye on for your team:

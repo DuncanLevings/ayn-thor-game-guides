@@ -8,6 +8,8 @@ summary: "Shops, secret shops, gems, arenas and boosters."
 
 An **armory** sells weapons, a **vendor** sells tomes, staves and items. On chapter maps, move a unit onto the shop's door and choose **Armory** or **Vendor**; on the world map, select the location and the shop from its menu. You can also open them from the preparations screen where the chapter has one.
 
+Every map shop's stock is on its [chapter card](db:chapters); each item card lists where it is sold.
+
 - Reforged trims most stock: early armories sell only one or two weapons per type, and vendors focus on tomes, a healing staff and Vulnerary or Elixir. The steps say what's worth buying at each one.
 - Weapons never break ([No weapon durability](hb:07-weapons-and-items#no-weapon-durability)), so you buy each weapon **once** for the unit that needs it, never spares. Gold goes to staves, healing items, promotion items and boosters.
 - **Selling** gives half an item's price. Sell gems and anything nobody will use; keep keys, boosters and promotion items.

@@ -57,7 +57,7 @@ Done when: you've dug one wall and reported back to the Underground Man.
 
 :::step{#s05-eterna-gym-chatot-trade kind=collect priority=optional est=10m collects="dex-441-chatot" achievement="the-pitch-perfect-bird" missable}
 ### Optional: trade a Buizel for the Chatot
-1. On the condominiums' first floor, a man named **Norton** wants a **Buizel** and offers his **Chatot**, nicknamed Charap, holding a **Leppa Berry**.
+1. On the condominiums' first floor, a man named **Norton** wants a **Buizel** and offers his **[Chatot](db:pokemon/slot-441)**, nicknamed Charap, holding a **Leppa Berry**.
 2. If you don't have a spare Buizel, catch one outside the Valley Windworks or on Route 205 south (common there).
 3. Talk to Norton and pick the Buizel. This trade happens only once.
 
@@ -83,6 +83,8 @@ Done when: two Pokémon with a Fire or Flying move are level 20 or more.
 ::::step{#s05-eterna-gym-gardenia kind=boss priority=required est=15m achievement="like-clockwork"}
 ### Defeat Gardenia for the Forest Badge
 **Prep:** the gym's floor is a giant clock. Each of the three trainers you beat turns its hands, opening a new path. They use Grass types from level 15 to 19 (Budew, Cherubi, Roselia). Heal with items before Gardenia.
+
+Full team, moves and held items: [Gardenia's team card](db:teams/team-315).
 
 :::threats
 - **Turtwig**, level 20: **Razor Leaf** and **Grass Knot**; sets up **Sunny Day** and **Reflect** (halves your physical damage for five turns).

@@ -80,6 +80,9 @@ If Seth ever fights, the Ore is gone, but nothing else is lost; finish the map n
 
 After the win, the game asks where to save: choose **slot 1**.
 
+Enemy, boss and loot data: [Prologue](db:chapters/ch-00).
+Unit data: [Eirika](db:units/unit-01), [Seth](db:units/unit-02).
+
 Done when: O'Neill is defeated, Seth never fought, Seth's items include a **Magvelian Ore**, and the file is saved in slot 1.
 ::::
 
@@ -123,6 +126,9 @@ Give the kills to Eirika, Franz and Gilliam when the forecast shows they'll kill
 6. With Breguet dead, move Eirika onto the gate and choose **Seize**.
 :::
 
+Enemy, boss and loot data: [Chapter 1](db:chapters/ch-01).
+Unit data: [Gilliam](db:units/unit-03), [Franz](db:units/unit-04).
+
 Done when: Eirika has seized the gate with no losses.
 ::::
 
@@ -133,6 +139,8 @@ Done when: Eirika has seized the gate with no losses.
 After the seize, the story adds **Vanessa** (Pegasus Knight) and **Moulder** (Priest, heals with staves) to the army and gives **5,000 gold**. Nothing to do but watch.
 
 Save in **slot 1** when asked.
+
+Unit data: [Moulder](db:units/unit-05), [Vanessa](db:units/unit-06).
 
 Done when: the save after Chapter 1 is in slot 1 and Chapter 2 is starting.
 :::

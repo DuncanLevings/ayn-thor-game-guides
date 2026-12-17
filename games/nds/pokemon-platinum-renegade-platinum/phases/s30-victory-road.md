@@ -52,7 +52,7 @@ Done when: you have TM68.
 2. If it faints or you run, talk to the portal again: it stays until caught.
 
 :::threats
-- **Moltres**, level 60, Fire and Flying: **Sky Attack** (charges a turn, then hits very hard), **Roost**, **Hurricane** and **Overheat**.
+- **[Moltres](db:pokemon/species-146)**, level 60, Fire and Flying: **Sky Attack** (charges a turn, then hits very hard), **Roost**, **Hurricane** and **Overheat**.
 :::
 
 :::plan
@@ -65,9 +65,9 @@ Done when: Moltres shows as caught in the Pokédex.
 
 :::step{#s30-victory-road-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-105-marowak,dex-297-hariyama,dex-444-gabite" grants="Three new Pokédex entries" ifSkipped="Catch them on a later visit; Victory Road doesn't change."}
 ### Optional: catch the new Pokémon in Victory Road
-1. **Hariyama**: 1F, about 1 in 10.
-2. **Marowak**: 2F, about 1 in 10.
-3. **Gabite**: every floor, about 1 in 10.
+1. **[Hariyama](db:pokemon/species-297)**: 1F, about 1 in 10.
+2. **[Marowak](db:pokemon/species-105)**: 2F, about 1 in 10.
+3. **[Gabite](db:pokemon/species-444)**: every floor, about 1 in 10.
 
 Done when: all three show as caught in the Pokédex.
 :::

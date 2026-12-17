@@ -34,6 +34,8 @@ Six Valni floors are open. Train the next promotion group only as much as needed
 4. If weapons or healing run low, choose **Retreat** while everyone lives and resupply. On a death, restart from slot 1's saved visit rather than continuing with a missing recruit.
 :::
 
+Floor data: [Floor 1](db:chapters/chapter-24), [Floor 2](db:chapters/chapter-25), [Floor 3](db:chapters/chapter-26), [Floor 4](db:chapters/chapter-27), [Floor 5](db:chapters/chapter-28), [Floor 6](db:chapters/chapter-29).
+
 Done when: floor 6 is cleared with all four chests collected and **Gilliam, Kyle, Marisa, Garcia, Cormag and Moulder are level 10+** in their ordinary classes.
 ::::
 

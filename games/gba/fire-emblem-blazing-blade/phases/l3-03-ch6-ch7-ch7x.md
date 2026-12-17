@@ -14,6 +14,8 @@ Chapter 6 brings most of the tale's money; keep its treasure unused. From Chapte
 
 ::::step{#l3-03-ch6-ch7-ch7x-recruit-matthew at="Turns 1–2" kind=recruit priority=required est=5m collects="recruit-matthew" learn="hb:09-map-commands#doors-chests-and-keys"}
 ### Chapter 6: recruit :spoiler[Matthew] and open the Angelic Robe chest
+Unit card: [bases, growths and supports](db:units/unit-0x23).
+
 You're inside the castle of Araphen. Win by pressing three **switches** (a unit ends its move on one). All eight units fight; there's no preparation screen.
 
 **The map:**
@@ -33,6 +35,8 @@ Done when: :spoiler[Matthew] has joined and the Angelic Robe is in your items.
 
 ::::step{#l3-03-ch6-ch7-ch7x-clear-blood-of-pride at="Turn 2 to the third switch" kind=boss priority=required est=25m collects="recruit-rath" risk="The nomad must survive the chapter to join for good"}
 ### Chapter 6: take the Armorslayer, then defeat :spoiler[Bool]
+Map data: [enemies, boss and loot](db:chapters/ch-0x06). Unit card: [bases, growths and supports](db:units/unit-0x32).
+
 :::threats
 - Two **Mercenaries** come straight at your starting group. A hidden **Archer** near :spoiler[Bool] can kill Florina with two arrows.
 - One hidden **Soldier** wanders; two others stand still, and each drops a **Door Key**.
@@ -93,6 +97,8 @@ Done when: you have the Pure Water.
 
 ::::step{#l3-03-ch6-ch7-ch7x-clear-siblings-abroad at="Turn 1 to the boss's defeat on turn 12" kind=boss priority=required est=30m collects="recruit-nils,recruit-lucius" missable="Side chapter 7x is lost if the boss isn't defeated by turn 15"}
 ### Chapter 7: clear the map, then defeat :spoiler[Heintz] on turn 12
+Map data: [enemies, boss and loot](db:chapters/ch-0x07). Unit cards: [first recruit](db:units/unit-0x26) and [second recruit](db:units/unit-0x10).
+
 Win by defeating :spoiler[**Heintz**], at the far end of the map; he never moves. Defeating him **by turn 15** opens side chapter 7x. This run kills him on **turn 12**: 12 Plays for :spoiler[Nils] with three turns to spare.
 
 :::threats
@@ -174,6 +180,8 @@ Done when: Nils is **level 5**.
 
 ::::step{#l3-03-ch6-ch7-ch7x-clear-the-black-shadow at="Once Nils is level 5" kind=boss priority=required est=5m achievement="niniss-grace"}
 ### Chapter 7x: defeat :spoiler[Beyard]
+Map data: [enemies, boss and loot](db:chapters/ch-0x08).
+
 This side chapter's clear gives the Ninis's Grace achievement, earned already in an earlier run: nothing extra to do.
 
 :::threats

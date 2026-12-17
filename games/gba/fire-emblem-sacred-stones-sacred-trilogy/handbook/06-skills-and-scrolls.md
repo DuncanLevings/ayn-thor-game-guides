@@ -4,6 +4,8 @@ title: "Skills and scrolls"
 summary: "How units learn skills, the six-skill limit and how to use skill scrolls safely."
 ---
 
+Every skill, who has it and where its scrolls are: [Skills](db:skills).
+
 ## Personal, class and learned skills
 
 Every unit has up to three kinds of skill, shown on the status screen (**R** on the unit):

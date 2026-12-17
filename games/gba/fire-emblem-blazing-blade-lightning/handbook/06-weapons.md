@@ -104,6 +104,8 @@ The number next to a weapon is its **uses** left. Each strike with it costs one,
 
 Check an enemy's items (**A** on it) for these before moving near it.
 
+Every weapon's Mt, hit, crit, weight, range, uses and price, read from the game's data: [Weapons and items](db:items).
+
 **Effective weapons** (might ×3 against their targets, [Combat](hb:05-combat#effective-weapons)):
 
 - **Against fliers** (Pegasi, Falcoknights, Wyverniers, Dracoknights): every bow, Wind Edge and **Galecut** (an anima tome).

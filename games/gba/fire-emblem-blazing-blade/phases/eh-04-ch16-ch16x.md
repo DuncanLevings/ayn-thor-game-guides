@@ -41,6 +41,8 @@ Done when: you press **Fight** with that team.
 
 ::::step{#eh-04-ch16-ch16x-recruit-raven-by-talking-with-priscilla at="Turns 1–6" kind=recruit priority=required est=12m collects="recruit-raven" missable="The mercenary is lost if he's defeated before Priscilla talks to him" risk="The mercenary attacks anyone in his reach and may attack Priscilla too. Never end her turn where he can reach her" learn="hb:09-map-commands#visit-and-talk"}
 ### Chapter 16: recruit :spoiler[Raven] with Priscilla
+Unit card: [bases, growths and supports](db:units/unit-0x04).
+
 1. On the turn-1 enemy phase :spoiler[Raven] walks out of the cell into the corridor beside it. From then on he attacks anyone who comes into his reach, but he doesn't come looking.
 2. Advance north up the middle and east, killing Archers and Knights on the way (prep step's kill rules). **Dorcas** and **Bartre** take the Knights with axes (axes beat lances); swords barely scratch them.
 3. Bring **Priscilla** up behind the front line. Select :spoiler[Raven] with **A** each turn and keep her outside his reach.
@@ -65,6 +67,8 @@ Done when: the Unlock, Hero Crest, Knight Crest and Silver Sword are in your ite
 
 ::::step{#eh-04-ch16-ch16x-recruit-lucius at="Turn 7" kind=recruit priority=required est=3m collects="recruit-lucius" achievement="everybody-loves-raven" missable="The monk joins only if the mercenary talks to him in this chapter"}
 ### Chapter 16: Raven recruits :spoiler[Lucius] when the cell opens
+Unit card: [bases, growths and supports](db:units/unit-0x10).
+
 If :spoiler[**Everybody Loves Raven**] unlocked in an earlier run, you can skip the extra effort: :spoiler[Lucius] still joins here and you need him.
 
 :spoiler[**Lucius**] (**Monk**, light magic) waits in the cell and never attacks, so he's in no danger.
@@ -92,6 +96,8 @@ Done when: Eliwood seizes with at least one soldier alive (all three for the Red
 
 :::::step{#eh-04-ch16-ch16x-clear-whereabouts-unknown at="Turn 1 to the seize" kind=boss priority=required est=35m achievement="crossed-paths-with-eliwood" risk="Eliwood, Hector or Lyn dying is a Game Over. Turns 7–11: two Cavaliers appear at the west end of the start rows, behind the army" learn="hb:13-fog-weather-terrain#terrain,hb:05-weapons#effective-weapons"}
 ### Chapter 16: clear the castle and seize :spoiler[Bernard]'s throne
+Map data: [enemies, boss and loot](db:chapters/ch-0x14).
+
 :::variant{when="!mod:fe7-plus"}
 If **Crossed Paths with Eliwood** unlocked in an earlier run, the achievement is done; seizing is still how the map ends.
 :::
@@ -129,6 +135,8 @@ Done when: Eliwood has seized, at least one soldier lived, and you've saved in t
 
 ::::step{#eh-04-ch16-ch16x-recruit-canas at="Preparations to turn 1" kind=recruit priority=required est=8m collects="recruit-canas" achievement="dark-scholar" learn="hb:09-map-commands#visit-and-talk,hb:14-side-chapters-and-branches#the-pale-flower-branch"}
 ### Chapter 16x: deploy six and recruit :spoiler[Canas] beside the start
+Unit card: [bases, growths and supports](db:units/unit-0x16).
+
 If **Dark Scholar** unlocked in an earlier run, you can skip the extra effort: :spoiler[Canas] still joins here and you need him.
 
 When Chapter 16 ends, choose to go to the port.
@@ -149,6 +157,8 @@ Done when: :spoiler[Canas] is on your side.
 
 :::::step{#eh-04-ch16-ch16x-clear-the-port-of-badon at="Turns 1–8" kind=boss priority=required est=35m risk="The Killer Axe Pirate, the Killer Bow Archer and the Paladin's Killing Edge land critical hits often (three times normal damage), and the Elfire Mage hits hard from two tiles. Keep Priscilla and Canas out of every enemy's reach" learn="hb:05-weapons#the-weapon-triangle,hb:04-combat#critical-hits"}
 ### Chapter 16x: rout the crew and :spoiler[Damian]
+Map data: [enemies, boss and loot](db:chapters/ch-0x15).
+
 **Never attack Fargus or :spoiler[Dart]** in a real play: fighting Fargus is a Game Over, and a beaten :spoiler[Dart] won't join (:spoiler[he's a recruit in Chapter 18]). Defeat every other enemy.
 
 **Prep:** everyone at full HP with a Vulnerary before anyone steps into the crew's zone.

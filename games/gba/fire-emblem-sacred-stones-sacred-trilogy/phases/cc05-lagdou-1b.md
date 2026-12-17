@@ -26,6 +26,8 @@ Floors 4 to 6 hold six first-clear scrolls and two recruits. Floor 5 has the fir
 3. First clear gives **Luce** and **Aureola** (light tomes) and skill scroll **Sol**. Save in slot 2 when offered.
 :::
 
+Enemy, boss and loot data: [Lagdou Ruins 4](db:chapters/ch-31).
+
 Done when: floor 4 is cleared and its rewards are in the convoy.
 ::::
 
@@ -42,6 +44,9 @@ Done when: floor 4 is cleared and its rewards are in the convoy.
 2. Clear the floor. First clear gives **Basilikos** (sword), **Regal Blade** (sword), skill scrolls **Axefaith** and **Shadowgift**, and adds **Glen** (Wyvern Master).
 :::
 
+Enemy, boss and loot data: [Lagdou Ruins 5](db:chapters/ch-32).
+Unit data: [Glen](db:units/unit-25).
+
 Done when: floor 5 is cleared, Glen has joined and the rewards are in the convoy.
 ::::
 
@@ -50,6 +55,8 @@ Done when: floor 5 is cleared, Glen has joined and the rewards are in the convoy
 1. Before the last enemy dies, have a staff user **Warp** a unit with gold to the **sealed tile on the east edge, level with the middle of the map** (a one-tile nook with walls on every side).
 2. Visit it: it sells poison weapons and held stat items (**Gauntlets** Str+3, **Earrings** Mag+3, **Arm Bracer** Skl+3, **Gem Necklace** Def+3, **Circlet** Res+3, **Lucky Coin** Lck+3) and **Swiftsole**.
 3. Buy one held item for each final-team attacker matching its key stat, if gold allows. Held items work from the inventory.
+
+Enemy, boss and loot data: [Lagdou Ruins 5](db:chapters/ch-32).
 
 Done when: the shop has been visited.
 :::
@@ -66,6 +73,9 @@ Done when: the shop has been visited.
 1. Mages and armour-effective weapons on the Generals; dragon-effective weapons on the Earth Dragons.
 2. First clear gives **Rienfleche** (bow), **Gespenst** (dark tome), skill scrolls **Aegis** and **Pavise**, and adds **Mansel** (Pontifex: staves and magic). Save in slot 2 when offered, then **proceed**.
 :::
+
+Enemy, boss and loot data: [Lagdou Ruins 6](db:chapters/ch-33).
+Unit data: [Mansel](db:units/unit-2d).
 
 Done when: floor 6 is cleared, Mansel has joined and slot 2 is saved between floors.
 ::::

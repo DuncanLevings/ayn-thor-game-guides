@@ -20,7 +20,7 @@ Win by keeping the throne safe until **turn 11** ends. You lose if a lord dies o
 - The throne room is at the **top**, the throne at its **left end**. Most of your army starts around it, with green **Ostian** Knights, Generals and Bishops (allies you don't control) in front.
 - **Four start slots are walled off** in the middle of the map, on the east side. That group does most of the killing.
 - Two **stairs on the throne room's top row**, east of the throne, bring enemies on turns 2–8.
-- On the **west side**, a room a little south of the throne room holds two chests: **Dracoshield** and **White Gem**. Its door is on the south side; its cracked wall is quicker.
+- On the **west side**, a room a little south of the throne room holds two chests: **Dragonshield** and **White Gem**. Its door is on the south side; its cracked wall is quicker.
 - Further south, two more chests: a **Runesword** (new in Legacy) and a **Body Ring**.
 - The **secret shop** is a patch of plains **outside the castle wall at the bottom left**. Only **Warp** gets a unit there.
 - The boss, :spoiler[**Denning**], waits in the **far south**.
@@ -62,6 +62,8 @@ Done when: the four walled-off slots and the west team are set.
 10. If anyone dies, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Data: [chapter card](db:chapters/chapter-42-e).
+
 Done when: turn 11 ends with nobody lost and the four chests are yours.
 ::::
 
@@ -72,7 +74,7 @@ Do this on turn 10 or 11, the last player phases, so the warped unit isn't misse
 1. Move :spoiler[**Pent**] close enough to the bottom-left patch that the **Warp** screen offers it, with the **Member Card** holder next to him.
 2. :spoiler[Pent] uses **Warp** on the card holder and picks a tile on the patch.
 3. The card holder walks onto the shop tile and opens the shop.
-4. Stock: **Brave Sword**, **Brave Lance**, **Brave Axe**, **Brave Bow**, **Hero Crest**, **Knight Crest**, **Elysian Whip**, **Orion's Bolt**, **Guiding Ring** and **Knave's Seal**.
+4. Stock: **Brave Sword**, **Brave Lance**, **Brave Axe**, **Brave Bow**, **Hero Crest**, **Knight Crest**, **Elysian Whip**, **Orion's Bolt**, **Guiding Ring** and **Knaves Seal**.
 5. Buy what you'll use: a promotion item for someone unpromoted you'll field in the last chapters, or a Brave weapon for a strong user. Keep enough gold for **Door Keys** on the next map.
 
 Done when: the card holder has opened the shop.
@@ -94,6 +96,8 @@ This map has **no enemies**. You receive **30,000 G**, and it ends by itself aft
 3. Buy **Elixirs** and **Pure Water** for the last two maps, and replace any Silver weapon or Restore staff that's nearly used up.
 4. Keep some gold for the next chapter's secret shop. Keep the gems.
 5. End turn 5 and save in **file 1** when the game offers.
+
+Data: [chapter card](db:chapters/chapter-43-e).
 
 Done when: turn 5 has ended, you hold four Door Keys, and you've saved in file 1.
 :::

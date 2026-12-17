@@ -29,6 +29,8 @@ Three maps against Valvatorez, Fenrich and, from map 2, Artina. Bring your stron
 3. Map 3: kill the six monsters on turn 1 if you can, before they Magichange. Keep your weaker units out of Valvatorez's reach for the 3 Tyrant turns, so he can't turn them against you. Then take the bosses one at a time, Valvatorez last.
 :::
 
+Cards: [Valvatorez](db:characters/char-570), [Fenrich](db:characters/char-580), [Artina](db:characters/char-590).
+
 Done when: the third map is cleared and Valvatorez, Fenrich and Artina join.
 ::::
 
@@ -49,6 +51,8 @@ Three maps against Fuka, Desco and Emizel. Bring tough front-liners: two of them
 2. Map 2: break or move Fuka's symbols before you engage her. Beat the monsters, then Fuka.
 3. Map 3: move the **yellow** symbol onto the **blue** panels and destroy it. The chain clears the ×6 boost. Then the monsters, then the bosses one at a time.
 :::
+
+Cards: [Fuka](db:characters/char-600), [Desco](db:characters/char-610), [Emizel](db:characters/char-620).
 
 Done when: the third map is cleared and Fuka, Desco and Emizel join.
 ::::

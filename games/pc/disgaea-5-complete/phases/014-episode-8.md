@@ -60,6 +60,8 @@ Three bills in a row, each shown once the one before has passed. Bills cost the 
 
 If a vote fails, Give Up and try again later: the senators who vote no can be far above your level, so don't Persuade By Force yet. If nobody has 10,000 Mana yet, **save this step for later** and check again at each new episode's Assembly visit.
 
+Cards: [Pleinair](db:characters/char-560).
+
 Done when: Pleinair shows as Received and is in your army.
 :::
 
@@ -78,6 +80,8 @@ Done when: Pleinair shows as Received and is in your army.
 :::variant{when="mod:overlord-v3"}
 Overlord Edition's equip shop sells Muscles. Buy three Brawny Muscles there and skip the replays.
 :::
+
+Cards: [Bear](db:classes/class-2170).
 
 Done when: Bear can be created at the Recruiter.
 ::::

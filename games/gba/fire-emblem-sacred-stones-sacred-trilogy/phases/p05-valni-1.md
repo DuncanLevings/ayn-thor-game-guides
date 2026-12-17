@@ -35,6 +35,8 @@ The first-clear scrolls are earned again on this file. Train the trainees here b
 3. On a death, R3 and load slot 2.
 :::
 
+Enemy, boss and loot data: [Tower of Valni 1](db:chapters/ch-24), [Tower of Valni 2](db:chapters/ch-25), [Tower of Valni 3](db:chapters/ch-26).
+
 Done when: floors 1–3 have each been cleared once and the four scrolls are in the convoy.
 ::::
 

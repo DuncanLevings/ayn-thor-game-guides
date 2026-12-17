@@ -48,9 +48,9 @@ Done when: you have the Matchup Checker and the Toxic Plate.
 
 :::step{#s14-pastoria-great-marsh-catch kind=collect priority=optional est=30m collects="dex-114-tangela,dex-193-yanma,dex-194-wooper,dex-195-quagsire,dex-339-barboach,dex-357-tropius,dex-451-skorupi,dex-453-croagunk,dex-455-carnivine" affects="dx09-evolve-special-moves" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon in the Great Marsh
-1. Always here: **Wooper**, **Quagsire**, **Yanma**, **Tangela**, and **Tropius** (areas 1 and 2 only).
-2. Daily species: **Skorupi**, **Croagunk** and **Carnivine** appear only as an area's daily species. Check the binoculars each day you're in Pastoria and come back when one shows.
-3. **Barboach**: fish with the Good Rod in the marsh, or on Route 205 north or in Eterna City (nearly half the bites).
+1. Always here: **[Wooper](db:pokemon/slot-194)**, **[Quagsire](db:pokemon/slot-195)**, **[Yanma](db:pokemon/slot-193)**, **[Tangela](db:pokemon/slot-114)**, and **[Tropius](db:pokemon/slot-357)** (areas 1 and 2 only).
+2. Daily species: **[Skorupi](db:pokemon/slot-451)**, **[Croagunk](db:pokemon/slot-453)** and **[Carnivine](db:pokemon/slot-455)** appear only as an area's daily species. Check the binoculars each day you're in Pastoria and come back when one shows.
+3. **[Barboach](db:pokemon/slot-339)**: fish with the Good Rod in the marsh, or on Route 205 north or in Eterna City (nearly half the bites).
 
 Worth keeping an eye on for your team:
 
@@ -82,6 +82,8 @@ Done when: one Pokémon has an Electric move and one has a Grass move, both at l
 ### Beat your rival outside the Gym
 **Prep:** heal at the Pokémon Center first. Your rival stops you at the Gym door.
 
+Full team, moves and held items: [your rival's team card](db:teams/team-475).
+
 :::threats
 - **Staravia**, level 34: **Wing Attack**, **Quick Attack**, **Endeavor** and **Double Team**.
 - **Roselia**, level 32: **Magical Leaf**, **Mega Drain**, **Poison Sting** and **Leech Seed**.
@@ -102,6 +104,8 @@ Done when: your rival is beaten.
 ::::step{#s14-pastoria-great-marsh-wake kind=boss priority=required est=20m achievement="wrangling-with-wake"}
 ### Defeat Crasher Wake for the Fen Badge
 **Prep:** the Gym's floor floods. Press the coloured buttons to raise and lower the water and open a path; trainers stand on the way. Six trainers have Water types from level 27 to 33. Heal with items before Wake.
+
+Full team, moves and held items: [Wake's team card](db:teams/team-316).
 
 :::threats
 - **Gyarados**, level 33: **Waterfall**, **Brine** (stronger against a target below half HP), **Bite** and **Twister**. Its **Intimidate** lowers your Attack as it comes out.

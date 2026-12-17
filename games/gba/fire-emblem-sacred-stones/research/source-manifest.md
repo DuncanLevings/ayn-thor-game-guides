@@ -10,6 +10,13 @@ This is the shared base library for all four Sacred Stones packs (`research-and-
 
 A full capture is not proof of full review. Different URLs that repeat the same underlying evidence do not count as independent sources.
 
+## Game data (see data.md)
+
+- **D01** Owner's US ROM (SHA-1 c25b145e…, outside the repo). Primary evidence for units, classes, items, chapter enemies, Hard bonuses.
+- **D02** Sacred Stones Plus MIX UPS (from S008b, SHA-1 1fc9e363…), private copy in source-notes/rom.
+- **D03** D01 + D02 patched locally (SHA-1 55d52b7a…), source-notes/rom.
+- **D04** fireemblem8u decomp extracts (S014), source-notes/cap/decomp.
+
 ## Game sources
 
 ### S001 — Fire Emblem Wiki, Sacred Stones pages

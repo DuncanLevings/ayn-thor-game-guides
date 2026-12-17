@@ -26,6 +26,8 @@ Done when: six Ice types are at level 80 or just under.
 ### Beat Candice with Ice types only
 **Prep:** Candice waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-853) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Abomasnow** (Protect, Blizzard, Leech Seed, Swagger), **Weavile** (Night Slash, Icicle Crash, Low Kick, Aerial Ace), **Glaceon** (Ice Beam, Earth Power, Shadow Ball, Water Pulse), **Walrein** (Surf, Blizzard, Rest, Sleep Talk), **Mamoswine** (Choice Scarf; Earthquake, Stone Edge, Ice Fang, Superpower), **Froslass**, level 82 (Blizzard, Thunderbolt, Shadow Ball, Destiny Bond).
 :::

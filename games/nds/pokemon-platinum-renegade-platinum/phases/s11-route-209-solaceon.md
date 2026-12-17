@@ -33,7 +33,7 @@ Done when: you're in Solaceon Town.
 ### Catch Spiritomb at the Hallowed Tower
 A small broken tower of stones, the **Hallowed Tower**, stands along Route 209.
 1. **Save** in front of it.
-2. Face it and press **A**, then agree to push the **Odd Keystone** from Route 208 into it. A level 30 **Spiritomb** appears at once.
+2. Face it and press **A**, then agree to push the **Odd Keystone** from Route 208 into it. A level 30 **[Spiritomb](db:pokemon/species-442)** appears at once.
 3. Spiritomb is a Ghost and Dark type: only **Fairy** moves hit it hard, and Normal, Fighting and Psychic moves don't touch it. Weaken it with neutral moves, then put it to sleep or paralyse it.
 4. If it faints, reset to your save and try again.
 
@@ -82,10 +82,10 @@ Done when: you have HM05 and TM04.
 ### Optional: catch the new Pokémon on Route 209, in the Lost Tower and the Ruins
 Times of day don't matter here.
 
-1. **Route 209** grass: **Glameow** (common), **Vulpix**, **Bonsly**, **Mime Jr.**, **Snubbull**, **Meowth** and **Chansey** (about 1 in 10 each). Use the **Poké Radar** for **Purugly**.
-2. **Route 209 honey tree**: **Pidgeotto**, **Noctowl** and **Swellow** (about 1 in 5 each).
-3. **Lost Tower**: **Dusclops** and **Banette** (about 1 in 20 each).
-4. **Solaceon Ruins**: **Unown**, in many letter forms.
+1. **Route 209** grass: **[Glameow](db:pokemon/species-431)** (common), **[Vulpix](db:pokemon/species-037)**, **[Bonsly](db:pokemon/species-438)**, **[Mime Jr.](db:pokemon/species-439)**, **[Snubbull](db:pokemon/species-209)**, **[Meowth](db:pokemon/species-052)** and **[Chansey](db:pokemon/species-113)** (about 1 in 10 each). Use the **Poké Radar** for **[Purugly](db:pokemon/species-432)**.
+2. **Route 209 honey tree**: **[Pidgeotto](db:pokemon/species-017)**, **[Noctowl](db:pokemon/species-164)** and **[Swellow](db:pokemon/species-277)** (about 1 in 5 each).
+3. **Lost Tower**: **[Dusclops](db:pokemon/species-356)** and **[Banette](db:pokemon/species-354)** (about 1 in 20 each).
+4. **Solaceon Ruins**: **[Unown](db:pokemon/species-201)**, in many letter forms.
 
 Worth considering for your team:
 - **Chansey**: becomes **Blissey** when very happy; extremely sturdy against special attacks.

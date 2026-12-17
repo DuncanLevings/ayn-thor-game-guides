@@ -15,6 +15,8 @@ The last two maps of Eliwood's tale: a hall of sealed rooms with a boss behind e
 
 ::::step{#e1-15-final-1-final-2-clear-light-part-1 at="Preparations to the boss's defeat" kind=boss priority=required est=40m collects="recruit-athos" risk="The last two room bosses fight as a supported pair and hit very hard together; keep them apart"}
 ### Final part 1: clear the rooms and defeat :spoiler[Nergal] within 9 turns
+Map data: [enemies, boss and loot](db:chapters/ch-0x2e). Unit card: [bases, growths and supports](db:units/unit-0x27).
+
 Win by defeating :spoiler[**Nergal**]. **Turn target (5★): 9**, experience target **3,300**.
 
 **Preparations** (items only: no map, no repositioning):
@@ -55,6 +57,8 @@ Done when: :spoiler[Nergal] is defeated by turn 9 with nobody lost, and every dr
 
 ::::step{#e1-15-final-1-final-2-clear-light-part-2 at="Turn 1" kind=boss priority=required est=10m}
 ### Final part 2: defeat :spoiler[the dragon] on turn 1
+Map data: [enemies, boss and loot](db:chapters/ch-0x2f).
+
 Win by defeating the :spoiler[**Fire Dragon**]. **Turn target (5★): 1.** There's no preparations screen: you fight with the units from part 1, starting at the top of a long ramp facing it.
 
 :::threats

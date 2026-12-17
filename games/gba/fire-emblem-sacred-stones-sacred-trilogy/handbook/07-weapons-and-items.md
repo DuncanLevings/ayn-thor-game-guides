@@ -4,6 +4,8 @@ title: "Weapons and items"
 summary: "Weapon ranks, durability and Magvelian Ores, legendary weapons, boosters and held items."
 ---
 
+Every weapon and item with stats, price and where to get it: [Weapons and items](db:items).
+
 ## Weapon ranks
 
 Each weapon has a rank from **E** to **S**. A unit can use a weapon only if its rank in that type is high enough, shown on the status screen. Ranks rise by using that weapon type. Staves work the same way: Restore and Warp need higher staff ranks than Heal.

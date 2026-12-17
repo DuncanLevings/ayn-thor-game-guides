@@ -6,6 +6,8 @@ summary: "Shops, arenas, the secret shops (with the new flier-only shop), gold, 
 
 ## Shops
 
+What each chapter's shops sell is on its [chapter card](db:chapters); prices and where each item turns up are in [Weapons and items](db:items).
+
 Shops are buildings on the battle map. Move a unit onto one and choose the command that appears:
 
 - **Armory**: weapons.

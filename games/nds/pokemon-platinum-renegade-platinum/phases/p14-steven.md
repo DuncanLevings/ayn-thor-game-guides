@@ -15,6 +15,8 @@ Once you've entered the Hall of Fame, Steven accepts a battle in his Oreburgh ho
 ### Defeat Steven
 **Prep:** fly to **Oreburgh City**, enter Steven's house, heal and **save**. Talk to him and choose **Battle**.
 
+[Team card](db:teams/team-005) with every move and held item.
+
 :::threats
 - **Skarmory** (Stealth Rock, Brave Bird, Drill Run), **Aggron** (Focus Sash; Head Smash, Thunder Wave), **Aerodactyl** (Brave Bird, Stone Edge), **Cradily** (Recover, Toxic), **Armaldo** (Swords Dance, Aqua Jet) and **Metagross** (level 89; Meteor Mash, Earthquake, Ice Punch). Most are Steel or Rock types.
 :::

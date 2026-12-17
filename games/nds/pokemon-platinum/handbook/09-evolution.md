@@ -8,6 +8,8 @@ summary: "Every evolution method in Platinum, and the trade ones this guide can'
 
 Most Pokémon **evolve** when they reach a set level: right after the battle that levels them up, the evolution starts. Chimchar becomes Monferno at 14 and Infernape at 36. An evolved Pokémon has higher stats, sometimes a new type, and learns a different set of moves from then on.
 
+Each [Pokémon card](db:pokemon) shows its evolution level or condition.
+
 Check what a species learns before letting it evolve: a few learn a move earlier, or only, before evolving. The guide's steps say when that matters.
 
 ## Stones and held items

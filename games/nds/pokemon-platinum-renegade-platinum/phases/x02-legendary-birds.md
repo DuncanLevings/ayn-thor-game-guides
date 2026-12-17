@@ -19,7 +19,7 @@ Two level 60 birds behind portals; Moltres waits in Victory Road, later.
 3. If it faints or you run, talk to the portal again: it stays until caught.
 
 :::threats
-- **Articuno**, level 60, Ice and Flying: **Blizzard**, **Roost** (heals half its HP), **Hurricane** and **Sheer Cold**.
+- **[Articuno](db:pokemon/species-144)**, level 60, Ice and Flying: **Blizzard**, **Roost** (heals half its HP), **Hurricane** and **Sheer Cold**.
 - **Sheer Cold** knocks out your Pokémon in one hit if it lands (it rarely does). It can't hit a Pokémon of a higher level than Articuno, so a level 61 Pokémon is safe from it.
 - If its ability is Snow Cloak, it is harder to hit in Hail.
 :::
@@ -41,7 +41,7 @@ Done when: Articuno shows as caught in the Pokédex.
 3. If it faints or you run, talk to the portal again: it stays until caught.
 
 :::threats
-- **Zapdos**, level 60, Electric and Flying: **Thunder**, **Roost**, **Light Screen** and **Zap Cannon** (rarely hits, but always paralyses when it does).
+- **[Zapdos](db:pokemon/species-145)**, level 60, Electric and Flying: **Thunder**, **Roost**, **Light Screen** and **Zap Cannon** (rarely hits, but always paralyses when it does).
 :::
 
 :::plan

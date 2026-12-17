@@ -20,7 +20,7 @@ Two level 40 mythical Pokémon, each at the end of a short chain of visits.
 4. **Route 201**: a **Pachirisu** now waits on the route. Talk to it: it turns into Mew and stays. Talk to Mew to fight it.
 
 :::threats
-- **Mew**, level 40, Psychic: **Amnesia**, **Me First** (copies your attack and uses it first), **Ancient Power** and **Psychic**.
+- **[Mew](db:pokemon/species-151)**, level 40, Psychic: **Amnesia**, **Me First** (copies your attack and uses it first), **Ancient Power** and **Psychic**.
 - If it faints or you run, talk to it again: it stays until caught.
 :::
 
@@ -44,7 +44,7 @@ Done when: Mew shows as caught in the Pokédex.
 5. Catch a **Jigglypuff** on **Route 208** (about 1 in 10) if you don't have one. With it in your party, talk to Jirachi and choose **Yes** to sing to it. The battle starts.
 
 :::threats
-- **Jirachi**, level 40, Steel and Psychic: **Snatch**, **Psycho Shift** (passes its status problem to you), **Zen Headbutt** and **Cosmic Power** (raises its Defense and Special Defense).
+- **[Jirachi](db:pokemon/species-385)**, level 40, Steel and Psychic: **Snatch**, **Psycho Shift** (passes its status problem to you), **Zen Headbutt** and **Cosmic Power** (raises its Defense and Special Defense).
 - If it faints or you run, talk to it again: it stays until caught.
 :::
 

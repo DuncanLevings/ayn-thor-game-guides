@@ -45,6 +45,8 @@ Done when: all eight weapon S achievements have unlocked, or every short pick ha
 
 :::::step{#hh-31-final-1-clear-light-part-1 at="Preparations to the final villain's defeat" kind=boss priority=required est=65m collects="recruit-athos" risk="The first room boss is loose from turn 1 and doubles almost anyone; the last two fight as a supported pair"}
 ### Clear the rooms and defeat :spoiler[Nergal]
+Map data: [enemies, boss and loot](db:chapters/ch-0x2e). Unit card: [bases, growths and supports](db:units/unit-0x27).
+
 Win by defeating :spoiler[**Nergal**]. You lose if Hector dies.
 
 **Preparations** (items only: no map, no repositioning):

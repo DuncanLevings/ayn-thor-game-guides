@@ -26,6 +26,8 @@ Done when: you've arrived in the Fight Area.
 ### Beat Volkner and Flint with Barry
 **Prep:** at the Frontier gate, **Volkner** and **Flint** challenge you and Barry to a double battle. If you need to get ready, answer **No** when Barry asks to team up, then talk to him again. Save first.
 
+Team cards: [1](db:teams/team-921), [2](db:teams/team-922).
+
 :::threats
 - **Volkner**: **Raichu**, level 74 (Wide Lens; Thunder, Focus Blast, Grass Knot), **Jolteon**, level 74 (Thunderbolt, Extrasensory, Grass Knot) and **Electivire**, level 75 (Wild Charge, Ice Punch, Close Combat).
 - **Flint**: **Arcanine**, level 74 (Flare Blitz, Close Combat, Wild Charge), **Flareon**, level 74 (Flare Blitz, Close Combat, Play Rough) and **Magmortar**, level 75 (Fire Blast, Thunderbolt, Aura Sphere).
@@ -59,6 +61,8 @@ Done when: you have the Scope Lens.
 ### Beat Heather on Route 225 and Wyver on Route 226
 **Prep:** take **Route 225**, the land route out of the Fight Area, to the **Survival Area**; Route 226 runs on from there (you need **Surf** and **Rock Climb**). Each route has a handful of trainers at levels 73 to 76. Heal at the Survival Area's Pokémon Center and save before each expert. Each one asks first; answer **Yes**.
 
+Team cards: [1](db:teams/team-938), [2](db:teams/team-1024).
+
 :::threats
 - **Heather** (Route 225, Flying): **Pelipper**, level 76, starts **rain** as it comes in (Drizzle) and has a Focus Sash; **Togekiss** (Hurricane, Moonblast); **Aerodactyl** (Brave Bird, Stone Edge, Earthquake); **Pidgeot** (No Guard: its Hurricane never misses); **Tropius** (Roost); and **Dragonite**, level 77 (Hurricane, Draco Meteor, Thunder, Ice Beam). Hurricane never misses in rain.
 - **Wyver** (Route 226, Dragon): **Kingdra** (Dragon Dance; faster in rain), **Flygon** (Draco Meteor, Earth Power, Fire Blast), **Altaria** (Toxic, Rest), **Dragonite** (Extreme Speed, Outrage), **Garchomp** (Choice Scarf: fast; Outrage, Earthquake), all level 76, and **Salamence**, level 77 (Focus Sash; Intimidate, Dragon Dance).
@@ -89,9 +93,9 @@ Done when: you've traded for Foppa.
 
 :::step{#p05-fight-area-catch at="Any time here" kind=collect priority=optional est=15m collects="dex-028-sandslash,dex-057-primeape,dex-326-grumpig" grants="Three new Pokédex entries" ifSkipped="Catch them on a later visit."}
 ### Optional: catch the new Pokémon on Routes 225 and 226
-1. **Primeape**: Route 225, about 1 in 7.
-2. **Grumpig**: Route 225, rare (about 1 in 20).
-3. **Sandslash**: Route 226, about 1 in 7.
+1. **[Primeape](db:pokemon/species-057)**: Route 225, about 1 in 7.
+2. **[Grumpig](db:pokemon/species-326)**: Route 225, rare (about 1 in 20).
+3. **[Sandslash](db:pokemon/species-028)**: Route 226, about 1 in 7.
 
 Done when: all three show as caught in the Pokédex.
 :::

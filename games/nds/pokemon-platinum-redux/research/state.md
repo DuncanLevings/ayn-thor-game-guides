@@ -4,7 +4,7 @@
 
 See audit.md for the full comparison against Platinum and Renegade. The 48 phases link 493 roster slots, 100 machines, six gift Eggs, seven fossil finds, 41 campaign fights, 24 postgame teams and all 20 Contest ranks. The tracker records five card goals and ten prints including exclusions. See endgame.md for the scope. Use stages.md for progression and rates.md for encounter estimates.
 
-The local diagnostic copy uses Rev 1. Do not distribute it. Use an owner-supplied US 3541 Rev 0 base for a full patch checksum pass, then compare the first window, particularly map headers, the chart and machine list. Follow to-confirm.md on hardware. Preserve the original saves and guide progress.
+The local diagnostic copy uses Rev 1. Do not distribute it. Use an owner-supplied US 3541 Rev 0 base for a full patch checksum pass, then compare the first window, particularly map headers, the chart and machine list. Decoded tables and their checks are in data.md. Follow to-confirm.md on hardware. Preserve the original saves and guide progress.
 
 2026-12-16 · Stages 1–3 rewritten by hand in the Renegade style (areas, numbered actions, per-step grass locations, trainers, role-based team checks). Published step IDs kept; 15 steps added. New ROM evidence: map objects, terrain and dialogue for these stages, summarised in research/phase-notes/s01–s03. Route corrections: Oreburgh Tunnel is open before Roark, Ravaged Path has no boulders, the Verity Cliff group is missable, Byron stands north of the Route 204 grass. Stages 4–41 are still generator output.
 

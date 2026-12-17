@@ -52,7 +52,7 @@ Give the kills to **Ephraim** first, then Forde and Kyle; they all return later 
 - **Knights** with **Iron Axes** hit Ephraim for about 10 (axe beats lance); Reginleif still kills them in one round.
 - **Cavaliers** (two Sword, one Lance) reach far. Reginleif kills them in one round.
 - **Archers** hit from 2 tiles.
-- **Zonta** (Mercenary, level 14, Steel Sword and **Lance Reaver**) sits on the throne (+30 avoid, +3 Def) and never moves. About **16** to Ephraim and Forde, 17 to Kyle; about 46 HP. The Lance Reaver beats axes, so Kyle never attacks him.
+- **Zonta** (Mercenary, level 14, Steel Sword and **Lance Reaver**) sits on the throne (+30 avoid, +3 Def) and never moves. About **16** to Ephraim and Forde, 17 to Kyle; about 34 HP. The Lance Reaver beats axes, so Kyle never attacks him.
 :::
 
 :::plan
@@ -65,6 +65,8 @@ Give the kills to **Ephraim** first, then Forde and Kyle; they all return later 
 :::
 
 Save in **slot 1** when asked.
+
+Enemy, boss and loot data: [Chapter 5x](db:chapters/ch-05).
 
 Done when: Ephraim has seized the throne with no losses and the save is in slot 1.
 ::::

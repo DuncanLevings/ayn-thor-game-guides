@@ -76,6 +76,8 @@ The exact bonuses aren't shown on the item. Give the accessory and check the uni
 
 Reforged adds about 90 weapons and items. The ones you'll meet most:
 
+Full stats, prices and sources for every weapon and item: [Weapons and items](db:items).
+
 - **Swordbane, Lancebane, Axebane**: B-rank reavers. Like the basic reavers they beat the weapon type in their name, with a much bigger triangle bonus. First sold in Beyond Escape's armory (Chapter 16).
 - **Arcane Edge, Hex Lance, Runed Axe**: cancel the enemy's combat skills.
 - **Crest Lance**: its second strike comes straight after the first.

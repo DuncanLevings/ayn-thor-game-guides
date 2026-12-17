@@ -4,6 +4,8 @@ title: "Tower of Valni and Lagdou Ruins"
 summary: "The two optional dungeons: how climbs work, first-clear rewards and the secrets."
 ---
 
+Monsters, bosses and rewards of each floor: [Chapters](db:chapters).
+
 ## Tower of Valni
 
 An eight-floor tower of monsters, open from the world map early in the route. You climb from floor 1: after each floor you choose to **proceed** to the next or leave, and you can **save** between floors. Each floor ends when every enemy is defeated.

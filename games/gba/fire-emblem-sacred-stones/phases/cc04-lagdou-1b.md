@@ -26,6 +26,8 @@ This continues the same climb from floor 6, still with **no save between floors*
 4. **Valter** is unlocked when floor 7 is cleared and joins at floor 8's preparations. Go on to floor 8.
 :::
 
+Unit card: [Valter](db:units/unit-27).
+
 Done when: floor 7 is cleared and Valter appears as a new ally.
 ::::
 
@@ -47,6 +49,8 @@ Done when: floor 7 is cleared and Valter appears as a new ally.
 6. Rennac opens the **chest at the top centre of the hall**, behind the upper stairs: a **White Gem**, or rarely a spare **Member Card**.
 7. Clearing floor 10 ends the climb and returns you to the world map. **Fado** joins at your next battle's preparations. This is full clear **1 of 3** toward Lyon.
 :::
+
+Unit card: [Fado](db:units/unit-2a).
 
 Done when: floor 10 is cleared, the climb has returned to the world map and Fado is unlocked.
 ::::

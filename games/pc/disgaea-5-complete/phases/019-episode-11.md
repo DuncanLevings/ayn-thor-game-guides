@@ -168,5 +168,7 @@ Done when: Episode 11 is cleared and **Disaster Averted** unlocks. Its One Time 
 2. Propose **Recruit Berserk Usalia**, bribe opposing senators and pass the vote. If it fails, choose **Give Up** and try again after another map; do not reload to change the vote.
 3. Check your roster for **Berserk Usalia**, who joins at **Lv 60**. This is a separate recruit; keep normal Usalia in your trained team unless you choose to develop the new unit too.
 
+Cards: [Berserk Usalia](db:characters/char-90).
+
 Done when: **Berserk Usalia** is on your roster. If Mana is short, leave this recommended recruit for later and continue Episode 12.
 :::

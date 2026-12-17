@@ -61,10 +61,10 @@ Done when: you have the five items.
 ### Optional: catch the new Pokémon in Eterna Forest
 Walk back into the forest alone; battles are single again.
 
-1. **Buneary**: about 1 encounter in 4. This forest is the only place it lives in the wild.
-2. **Silcoon** and **Cascoon**: about 1 in 20 each. Level each up once (they're already past 10) and they become **Beautifly** and **Dustox**. Catching those directly is much rarer.
-3. **Gastly**: about 1 in 25, any time.
-4. **Hoothoot**: only at night (20:00 to 3:59), about 1 in 10.
+1. **[Buneary](db:pokemon/slot-427)**: about 1 encounter in 4. This forest is the only place it lives in the wild.
+2. **[Silcoon](db:pokemon/slot-266)** and **[Cascoon](db:pokemon/slot-268)**: about 1 in 20 each. Level each up once (they're already past 10) and they become **[Beautifly](db:pokemon/slot-267)** and **[Dustox](db:pokemon/slot-269)**. Catching those directly is much rarer.
+3. **[Gastly](db:pokemon/slot-092)**: about 1 in 25, any time.
+4. **[Hoothoot](db:pokemon/slot-163)**: only at night (20:00 to 3:59), about 1 in 10.
 5. The **Net Ball** from the forest is three times as good on Bug types.
 
 Worth keeping an eye on for your team:

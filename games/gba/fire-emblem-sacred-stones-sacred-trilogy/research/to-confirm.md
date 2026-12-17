@@ -26,6 +26,16 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: patched ROM unit data (0x1CAA22C, AI bytes) and the ending script (five Melkaen alive checks + three village flags → Nihil); the author's guide only says to visit all villages and keep the NPCs alive.
 - **Blocked**: none.
 
+### boss-stats-data-pass (e06, e16, e17, e19, e21, e22, e24, e28, e29, p04, p09, p10, p12, p14, p18, p19, cc04, cc06, cc07, cc20 boss steps)
+- **Question**: (1) do late bosses whose bases exceed their class caps get cut to the cap on Hard (Riev, Morva, Lyon in the final, Fomortiis, the Champion, Ruins 2–10 bosses; text shows both values)? (2) the per-hit damage figures beside bosses came from an older estimate that overstated boss Strength and Magic; are the written damage numbers and full-HP thresholds still right? (3) Morva's Defence/Resistance in Ch 20 (text 33/32, unit data 10/21 before weapon bonuses).
+- **Tried**: patched ROM unit and class tables with the decomp load model, validated on 7 vanilla units against documented Difficult stats (data.md); the hack's cap code was not traced. See audit.md → For the owner.
+- **Blocked**: none. One status-screen check per boss settles it. To be confirmed while playing.
+
+### e24-ch19-sniper-steal (also p14-ch19)
+- **Question**: should the route steal the north officer Sniper's (tile 18,3) non-weapon item: Defense Phial (Eirika route) or Spirit Draught (Ephraim route)? Stealability follows the usual non-weapon rule.
+- **Tried**: patched ROM unit load for Chapter 19 (both routes), recovered after the chread.js event-arithmetic fix. Not decided because it adds a route action (owner decision).
+- **Blocked**: none.
+
 ### cc08-catch-up-track-52
 Sound Room track 52 "Into the Shadow of Victory": no chapter in 2.1.3 uses it as map music (chapter music settings read for every map, TM-25). Not checked: event scenes that change music mid-chapter. If it's still locked after both routes, exclude it as unreachable. To be confirmed while playing.
 

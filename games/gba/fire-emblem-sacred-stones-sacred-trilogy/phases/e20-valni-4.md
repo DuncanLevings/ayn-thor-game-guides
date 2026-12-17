@@ -38,6 +38,8 @@ First clear gives: **Magvelian Ore** and skill scroll **Lumina** (a magic user c
 4. If healing runs low, **Retreat** while everyone is alive.
 :::
 
+Enemy, boss and loot data: [Tower of Valni 8](db:chapters/ch-2b).
+
 Done when: floor 8 has been cleared once, and the Ore and the Lumina scroll are in the convoy.
 ::::
 

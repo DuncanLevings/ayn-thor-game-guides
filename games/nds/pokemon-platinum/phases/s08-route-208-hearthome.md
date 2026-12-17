@@ -52,7 +52,7 @@ Done when: you're in Hearthome City.
 ### Collect Eevee from Bebe
 1. Make sure you have **five or fewer** Pokémon in your party.
 2. **Save** outside the house just north-west of the Pokémon Center.
-3. Inside, **Bebe** offers you a level 20 **Eevee**. Accept.
+3. Inside, **Bebe** offers you a level 20 **[Eevee](db:pokemon/slot-133)**. Accept.
 4. Optional: check its nature on the Summary's second page. If it doesn't suit how you'd use it, soft reset and try again: Bebe gives only one.
 
 Eevee evolves seven different ways ([Evolution](hb:09-evolution#stones-and-held-items)): with a Water, Thunder or Fire Stone; by levelling near the mossy rock in Eterna Forest (Leafeon) or an icy rock later; or by high happiness during the day (Espeon) or at night (Umbreon). Keep it unevolved until you've decided.
@@ -86,8 +86,8 @@ Done when: you have the Poffin Case and the Shell Bell.
 
 :::step{#s08-route-208-hearthome-catch kind=collect priority=optional est=15m collects="dex-035-clefairy,dex-280-ralts,dex-315-roselia,dex-400-bibarel" learn="hb:08-catching#which-ball-to-throw" affects="dx08-evolve-stones-items-moon-stone,dx08-evolve-stones-items-shiny-stone" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon on Route 208
-1. **Route 208** grass: **Bibarel** (about 1 in 5), **Roselia** and **Ralts** (about 1 in 7 each, at any time).
-2. **Mt. Coronet** (the path you came through): **Clefairy**, about 1 in 10, morning and night only (not 10:00 to 19:59).
+1. **Route 208** grass: **[Bibarel](db:pokemon/slot-400)** (about 1 in 5), **[Roselia](db:pokemon/slot-315)** and **[Ralts](db:pokemon/slot-280)** (about 1 in 7 each, at any time).
+2. **Mt. Coronet** (the path you came through): **[Clefairy](db:pokemon/slot-035)**, about 1 in 10, morning and night only (not 10:00 to 19:59).
 
 Worth keeping an eye on for your team:
 

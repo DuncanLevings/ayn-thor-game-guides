@@ -52,12 +52,12 @@ Done when: you've traded for Foppa.
 ### Catch the new Pokémon on Routes 225 and 226
 New for the National Pokédex here:
 
-1. **Fearow**: grass on both routes, common, more so by day (10:00 to 19:59).
-2. **Raticate**: grass on both routes, about 1 in 7.
-3. **Rattata**: grass on both routes, rare (about 1 in 20).
-4. **Spearow**: grass on **Route 225** only, rare (about 1 in 20).
-5. **Banette**: grass on either route, **night only** (20:00 to 3:59), about 1 in 5.
-6. **Horsea**: Good Rod on Route 226, nearly half the bites. It becomes **Seadra** at 32; trading Seadra with a Dragon Scale makes Kingdra, which needs a second game.
+1. **[Fearow](db:pokemon/slot-022)**: grass on both routes, common, more so by day (10:00 to 19:59).
+2. **[Raticate](db:pokemon/slot-020)**: grass on both routes, about 1 in 7.
+3. **[Rattata](db:pokemon/slot-019)**: grass on both routes, rare (about 1 in 20).
+4. **[Spearow](db:pokemon/slot-021)**: grass on **Route 225** only, rare (about 1 in 20).
+5. **[Banette](db:pokemon/slot-354)**: grass on either route, **night only** (20:00 to 3:59), about 1 in 5.
+6. **[Horsea](db:pokemon/slot-116)**: Good Rod on Route 226, nearly half the bites. It becomes **Seadra** at 32; trading Seadra with a Dragon Scale makes Kingdra, which needs a second game.
 
 Done when: all six show as caught in the Pokédex.
 :::

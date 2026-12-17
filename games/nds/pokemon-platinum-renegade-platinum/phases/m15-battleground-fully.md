@@ -26,6 +26,8 @@ Done when: six fully evolved starters are at level 83 or just under.
 ### Beat Barry with fully evolved starters only
 **Prep:** Barry waits outside the Battleground, on **Saturdays and Sundays** only. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-873) with every move and held item.
+
 :::threats
 - Level 84 unless noted: **Staraptor** (Close Combat, Brave Bird, Double-Edge, Quick Attack), **Heracross** (Focus Sash; Megahorn, Close Combat, Rock Slide, Aerial Ace), **Snorlax** (Curse, Body Slam, Crunch, Slack Off), **Breloom** (Seed Bomb, Drain Punch, Spore, Rock Slide), **Arcanine** (Flare Blitz, Close Combat, Play Rough, Extreme Speed), **Empoleon**, level 85, as you chose Chimchar (Hydro Cannon, Flash Cannon, Grass Knot, Yawn).
 :::

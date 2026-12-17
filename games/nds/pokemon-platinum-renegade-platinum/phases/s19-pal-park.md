@@ -15,6 +15,8 @@ The road to Canalave now goes through Pal Park.
 ### Defeat Darach
 **Prep:** Pal Park is the big building at the west end of **Route 221**. Fly to **Sandgem Town** and surf there if you aren't already on the route. Inside, Barry and **Professor Oak** are watching a Catching Show. Talk to Oak, then to the two people by the window: **Darach** asks for a battle on behalf of his employer, Lady Caitlin. Heal and save first. His six Pokémon are all level 48, one of them a legendary.
 
+[Team card](db:teams/team-969) with every move and held item.
+
 :::threats
 - **Gallade**, level 48: **Psycho Cut** and **Night Slash** land critical hits often (Scope Lens), plus **Close Combat** and **Leaf Blade**.
 - **Empoleon**, level 48: **Hydro Pump**, **Ice Beam**, **Flash Cannon** and **Aqua Jet** (goes first).

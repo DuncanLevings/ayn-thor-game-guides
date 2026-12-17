@@ -38,6 +38,8 @@ Done when: you have the Iron Plate and the Shiny Stone.
 ### Clear B2F with Riley and beat the grunts
 **Prep:** in B2F's left room, Riley joins you. From here every battle is a double battle with his **Lucario** (level 41) beside you, and he heals your team after each one. Team Galactic grunts wait at the end.
 
+Team cards: [Galactic Grunt 1](db:teams/team-835), [Galactic Grunt 2](db:teams/team-836).
+
 :::threats
 - First grunt: **Zubat**, **Houndour** and **Golbat**, all level 34.
 - Second grunt: **Glameow**, **Stunky** and **Croagunk**, all level 34.
@@ -59,7 +61,7 @@ Done when: both grunts are beaten.
 ### Take the Riolu Egg
 1. After the grunts, Riley offers you an **Egg**. Take it. If your party is full, he waits: store a Pokémon in the PC and come back.
 2. Keep it in your party; it hatches after about 6,400 steps (Bicycle rides count).
-3. **Riolu** evolves into **Lucario** (Fighting and Steel) when levelled up during the day while very fond of you.
+3. **[Riolu](db:pokemon/slot-447)** evolves into **Lucario** (Fighting and Steel) when levelled up during the day while very fond of you.
 4. Receiving the Egg also matters later: it lets Riley appear as a partner at the post-game Battleground.
 
 Done when: the Riolu Egg has hatched.
@@ -67,7 +69,7 @@ Done when: the Riolu Egg has hatched.
 
 :::step{#s20-iron-island-catch kind=collect priority=optional est=10m collects="dex-208-steelix" learn="hb:08-catching#which-ball-to-throw"}
 ### Optional: catch the new Pokémon on Iron Island
-**Steelix** appears on the lowest floors: about 1 in 10 in B2F and 1 in 3 in B3F. Wild Pokémon are rare in these caves, so walk back and forth.
+**[Steelix](db:pokemon/slot-208)** appears on the lowest floors: about 1 in 10 in B2F and 1 in 3 in B3F. Wild Pokémon are rare in these caves, so walk back and forth.
 
 Worth keeping an eye on for your team:
 

@@ -149,6 +149,290 @@
     "17-creature-campaign",
     "18-sound-room-and-extras"
   ],
-  "databases": [],
+  "databases": [
+    {
+      "id": "units",
+      "title": "Units",
+      "file": "data/units.json",
+      "summaryFields": [
+        "class",
+        "joins"
+      ],
+      "searchFields": [
+        "name",
+        "class",
+        "skills",
+        "affinity"
+      ],
+      "fields": [
+        {
+          "key": "class",
+          "label": "Starting class",
+          "kind": "text"
+        },
+        {
+          "key": "joins",
+          "label": "Recruit step",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Growths",
+          "kind": "text"
+        },
+        {
+          "key": "ranks",
+          "label": "Weapon ranks",
+          "kind": "text"
+        },
+        {
+          "key": "promotion",
+          "label": "Promotion",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Skills",
+          "kind": "text"
+        },
+        {
+          "key": "affinity",
+          "label": "Affinity",
+          "kind": "text"
+        },
+        {
+          "key": "supports",
+          "label": "Support partners",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "title": "Classes",
+      "file": "data/classes.json",
+      "summaryFields": [
+        "tier",
+        "weapons"
+      ],
+      "searchFields": [
+        "name",
+        "weapons",
+        "skills",
+        "units"
+      ],
+      "fields": [
+        {
+          "key": "tier",
+          "label": "Tier",
+          "kind": "text"
+        },
+        {
+          "key": "weapons",
+          "label": "Weapons (base rank)",
+          "kind": "text"
+        },
+        {
+          "key": "bases",
+          "label": "Base stats",
+          "kind": "text"
+        },
+        {
+          "key": "caps",
+          "label": "Stat caps",
+          "kind": "text"
+        },
+        {
+          "key": "growths",
+          "label": "Class growths (enemy level-ups)",
+          "kind": "text"
+        },
+        {
+          "key": "promotesTo",
+          "label": "Promotes to",
+          "kind": "text"
+        },
+        {
+          "key": "promotesFrom",
+          "label": "Promotes from",
+          "kind": "text"
+        },
+        {
+          "key": "promoGains",
+          "label": "Promotion gains",
+          "kind": "text"
+        },
+        {
+          "key": "skills",
+          "label": "Class skills",
+          "kind": "text"
+        },
+        {
+          "key": "units",
+          "label": "Playable units starting here",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "items",
+      "title": "Weapons and items",
+      "file": "data/items.json",
+      "summaryFields": [
+        "type",
+        "stats"
+      ],
+      "searchFields": [
+        "name",
+        "type",
+        "effect",
+        "where"
+      ],
+      "fields": [
+        {
+          "key": "type",
+          "label": "Type",
+          "kind": "text"
+        },
+        {
+          "key": "stats",
+          "label": "Stats",
+          "kind": "text"
+        },
+        {
+          "key": "uses",
+          "label": "Uses",
+          "kind": "text"
+        },
+        {
+          "key": "price",
+          "label": "Shop price",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "where",
+          "label": "Where to get it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills",
+      "file": "data/skills.json",
+      "summaryFields": [
+        "kind",
+        "effect"
+      ],
+      "searchFields": [
+        "name",
+        "kind",
+        "effect",
+        "holders"
+      ],
+      "fields": [
+        {
+          "key": "kind",
+          "label": "Kind",
+          "kind": "text"
+        },
+        {
+          "key": "effect",
+          "label": "Effect",
+          "kind": "text"
+        },
+        {
+          "key": "holders",
+          "label": "Who has it",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "id": "chapters",
+      "title": "Chapters, bosses and loot",
+      "file": "data/chapters.json",
+      "summaryFields": [
+        "route",
+        "boss"
+      ],
+      "searchFields": [
+        "name",
+        "boss",
+        "bosses",
+        "enemies",
+        "drops",
+        "loot",
+        "shops"
+      ],
+      "fields": [
+        {
+          "key": "route",
+          "label": "Route",
+          "kind": "text"
+        },
+        {
+          "key": "boss",
+          "label": "Boss",
+          "kind": "text"
+        },
+        {
+          "key": "bonus",
+          "label": "Lunatic levels",
+          "kind": "text"
+        },
+        {
+          "key": "bosses",
+          "label": "Bosses and named enemies",
+          "kind": "text"
+        },
+        {
+          "key": "enemies",
+          "label": "Other enemies",
+          "kind": "text"
+        },
+        {
+          "key": "reinforcements",
+          "label": "Reinforcements",
+          "kind": "text"
+        },
+        {
+          "key": "drops",
+          "label": "Drops",
+          "kind": "text"
+        },
+        {
+          "key": "steal",
+          "label": "Stealable items",
+          "kind": "text"
+        },
+        {
+          "key": "loot",
+          "label": "Chests, villages and gifts",
+          "kind": "text"
+        },
+        {
+          "key": "shops",
+          "label": "Shops",
+          "kind": "text"
+        },
+        {
+          "key": "steps",
+          "label": "Guide steps",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
   "glossary": {}
 }

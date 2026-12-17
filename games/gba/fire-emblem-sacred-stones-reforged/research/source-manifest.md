@@ -88,3 +88,9 @@ Base sources (S001–S017, V1–V16) live in the base pack: ../../fire-emblem-sa
 - Version: **pre-1.0.3** (delta.md, R-S04 status): older skills and names; growths differ from the ROM for 17 of 39 units. Derived from R-S04 by a player.
 - Promotion Bonus tab (gid 946315839) checked against the ROM class table: 46 of 64 promotion rows match, 18 differ (e.g. Paladin HP +2 vs ROM +4, Warrior HP +3 vs +4, Wyvern Lord, Savant, Sentinel, Justicar), 9 not matched by name (Trainee tiers, Seraph Knight, Warlock). So promotion gains come from the ROM (classes table, RF-06).
 - Use: vanilla comparison only. Not a source for 1.0.4 unit or skill data.
+
+### R-D01 — ROM decode and database generator (2026-12-17)
+
+- Input: R-S02 patched ROM (SHA-1 `d39c61e2…`) and the clean US ROM as the vanilla reference. Independent checks: R-S03 and R-S04.
+- Tools: `source-notes/tools/gen-data.js`, `gen-config.js`, `check-data.js`, `audit-data.js`, `add-links.js`, plus `chread.js` with the value-arithmetic port. Private outputs: `source-notes/rom/check-data.txt`, `audit-data.txt`, `gen-data-summary.json`, and re-dumped `rom/chapters/R/` (the old dumps are in `rom/chapters/R-chread-v1/`).
+- Committed results: `data/*.json`, data.md, audit.md.

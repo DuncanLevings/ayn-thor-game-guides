@@ -16,7 +16,7 @@ This phase closes the Pokédex gaps before Arceus: the old woman in Hearthome on
 **Prep:** you need **Manaphy** (from the Pokémon Mansion Egg) and a **Ditto**. Ditto lives in **Maniac Tunnel**, off Route 214 (about 1 in 10).
 1. Leave Manaphy and Ditto at the **Solaceon Day Care**.
 2. Walk or cycle until the Day Care man has an Egg, then take it. Eggs hatch straight away in this game.
-3. The Egg hatches into **Phione**. Take Manaphy back.
+3. The Egg hatches into **[Phione](db:pokemon/species-489)**. Take Manaphy back.
 
 Done when: Phione shows as caught in the Pokédex.
 :::

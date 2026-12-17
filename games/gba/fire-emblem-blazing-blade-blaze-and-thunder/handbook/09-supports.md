@@ -18,6 +18,8 @@ From Eliwood's or Hector's tale on, a pair that can support gains **support poin
 
 It's still slow enough that you won't reach A by accident: plan which pairs end their turns near each other.
 
+Each unit's partners, starting points and gain per turn: [Playable units](db:units).
+
 ## Affinities
 
 The bonus depends on each partner's **affinity**, the element symbol on its status screen. Each partner adds its affinity's bonuses, and the total grows with each rank. The bonuses work whenever the two are within **3 tiles** of each other.

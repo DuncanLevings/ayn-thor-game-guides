@@ -18,5 +18,7 @@ The third Valni climb, played like [the first](step:cc02-valni-1-caellach). Save
 2. Clearing floor 8 for the **third time since the ending** unlocks **Selena** (Mage Knight 11, with Bolting, Elfire and Recover). She joins at your next battle's preparations.
 3. Sell the **Blue Gem**, restock and **Save → slot 2**.
 
+Unit card: [Selena](db:units/unit-26).
+
 Done when: Selena appears as a new ally.
 :::

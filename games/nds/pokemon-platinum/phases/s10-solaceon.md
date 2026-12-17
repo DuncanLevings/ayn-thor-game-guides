@@ -37,7 +37,7 @@ Done when: you have the Seal Case.
 
 :::step{#s10-solaceon-ruins kind=story priority=required est=15m collects="dex-201-unown"}
 ### Get HM05 Defog in the Solaceon Ruins
-The **Solaceon Ruins** are north of town. Inside, rooms connect by stairs; only one route reaches the last room. Wild **Unown** live in every room.
+The **Solaceon Ruins** are north of town. Inside, rooms connect by stairs; only one route reaches the last room. Wild **[Unown](db:pokemon/slot-201)** live in every room.
 
 1. You must see at least one wild Unown here: the Pokédex needs it, and no trainer carries one. Catch one while you're at it.
 2. An inscription in the ruins gives the route. Take the stairs in this order: **top right, lower left, top right, top left, top left, lower left**.

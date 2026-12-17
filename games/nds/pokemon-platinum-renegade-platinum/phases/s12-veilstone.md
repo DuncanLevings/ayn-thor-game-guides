@@ -32,7 +32,7 @@ Done when: you're in Veilstone City.
    - **3rd floor**: the Stone Corner sells all the evolution stones, plus the **Oval Stone**, **Everstone** and **Hard Stone**.
    - **Rooftop (5th floor)**: **Bertha** of the Elite Four gives you **TM26 Earthquake**.
    - Talk to the staff and shoppers on each floor: several hand out small gifts.
-2. **North-east house**: a man gives you the **Dubious Disc**. Use it on your **Porygon2** from the Bag: it evolves into **Porygon-Z** straight away.
+2. **North-east house**: a man gives you the **Dubious Disc**. Use it on your **Porygon2** from the Bag: it evolves into **[Porygon-Z](db:pokemon/species-474)** straight away.
 3. **South-east house**: a woman gives you the **Coin Case** for the **Game Corner**. The Game Corner's prize counter sells held items such as the **Life Orb** and **Wise Glasses** for coins. A man there gives **TM64 Explosion** if you win ten bonus rounds in a row: optional.
 4. Around town, pick up **TM79 Dark Pulse** and a **Star Piece** (the **Full Incense** needs Rock Climb later), and search for the hidden **PP Up**, **Calcium** and **Star Piece**. A townsperson gives **TM63 Embargo**.
 5. A trainer in the south-west house wants a Fighting-type battle: that's for after the story.
@@ -44,10 +44,10 @@ Done when: you have TM26 and the Coin Case, and Porygon-Z if you want it.
 ### Optional: catch the new Pokémon on Routes 210 and 215
 Times of day don't matter here.
 
-1. **Route 210 south** grass: **Kricketune** and **Nuzleaf** (common), **Scyther** (about 1 in 7), **Pinsir**, **Miltank** and **Tauros** (about 1 in 10 each), **Rapidash** (about 1 in 20). Use the **Poké Radar** for **Kecleon**.
-2. **Route 210 honey tree**: **Wormadam** and **Mothim** (about 1 in 10 each).
-3. **Route 215** grass: **Drowzee** (common), **Lickitung** and **Kadabra** (about 1 in 7 each), **Mightyena** and **Linoone** (about 1 in 10 each), **Hypno** (about 1 in 20). Use the **Poké Radar** for **Absol**.
-4. **Route 215 honey tree**: **Vigoroth**, **Metapod** and **Kakuna** (about 1 in 5 each).
+1. **Route 210 south** grass: **[Kricketune](db:pokemon/species-402)** and **Nuzleaf** (common), **[Scyther](db:pokemon/species-123)** (about 1 in 7), **[Pinsir](db:pokemon/species-127)**, **[Miltank](db:pokemon/species-241)** and **[Tauros](db:pokemon/species-128)** (about 1 in 10 each), **[Rapidash](db:pokemon/species-078)** (about 1 in 20). Use the **Poké Radar** for **[Kecleon](db:pokemon/species-352)**.
+2. **Route 210 honey tree**: **[Wormadam](db:pokemon/species-413)** and **[Mothim](db:pokemon/species-414)** (about 1 in 10 each).
+3. **Route 215** grass: **[Drowzee](db:pokemon/species-096)** (common), **[Lickitung](db:pokemon/species-108)** and **[Kadabra](db:pokemon/species-064)** (about 1 in 7 each), **[Mightyena](db:pokemon/species-262)** and **[Linoone](db:pokemon/species-264)** (about 1 in 10 each), **[Hypno](db:pokemon/species-097)** (about 1 in 20). Use the **Poké Radar** for **[Absol](db:pokemon/species-359)**.
+4. **Route 215 honey tree**: **[Vigoroth](db:pokemon/species-288)**, **[Metapod](db:pokemon/species-011)** and **[Kakuna](db:pokemon/species-014)** (about 1 in 5 each).
 
 Worth considering for your team:
 - **Scyther**: Bug and Flying, fast and strong; becomes **Scizor** when you use a **Metal Coat** (Route 207) on it.

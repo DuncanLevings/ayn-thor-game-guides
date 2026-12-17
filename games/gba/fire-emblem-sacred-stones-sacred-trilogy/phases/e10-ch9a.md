@@ -21,6 +21,8 @@ At **Port Kiris**, save both villages and recruit **:spoiler[Amelia]** before fi
 3. Give Franz a sword, lance and Vulnerary; he'll go for the south-west recruit. Give Tana/Vanessa Vulneraries.
 4. Save preparations in **slot 1**. Keep the pre-choice copy in **slot 2** intact.
 
+Unit data: [Tana](db:units/unit-22).
+
 Done when: Tana is blue, equipped and deployed, with Franz ready to recruit.
 :::
 
@@ -63,6 +65,8 @@ Done when: both villages were visited and the Vitality Drop was awarded.
 5. Keep her **Speed Blend** (+2 Speed) in the convoy. If she escaped alive, continue; Chapter 13 has the second chance. If she died, reset now.
 :::
 
+Unit data: [Amelia](db:units/unit-12).
+
 Done when: Amelia is blue and safe. If she escaped alive, leave this step unchecked for the Chapter 13 second chance.
 ::::
 
@@ -96,6 +100,8 @@ Your retry point is the Chapter 9 preparation save in slot 1.
 4. Repeat until Binks is low; **Joshua** (Silver Sword or Killing Edge) finishes when the forecast shows a kill.
 5. Check both villages, Amelia and the drops before killing the last enemy. Rout, collect the Vitality Drop and save in **slot 1**.
 :::
+
+Enemy, boss and loot data: [Chapter 9](db:chapters/ch-0a).
 
 Done when: every enemy is defeated with no losses, the chapter rewards are collected and slot 1 is saved.
 ::::

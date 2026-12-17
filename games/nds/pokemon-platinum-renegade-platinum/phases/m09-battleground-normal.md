@@ -26,6 +26,8 @@ Done when: six Normal types are at level 80 or just under.
 ### Beat Cheryl with Normal types only
 **Prep:** Cheryl waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-865) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Wobbuffet** (Counter, Mirror Coat, Safeguard, Encore), **Snorlax** (Rest, Sleep Talk, Body Slam, Earthquake), **Drifblim**, a Ghost type (Toxic, Shadow Ball, Double Team, Protect), **Hariyama** (Cross Chop, Counter, Knock Off, Bullet Punch), **Wailord** (Choice Scarf; Water Spout, Blizzard, Drill Run, Zen Headbutt), **Blissey**, level 82 (Seismic Toss, Soft-Boiled, Toxic, Counter).
 :::

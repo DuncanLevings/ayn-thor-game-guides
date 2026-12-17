@@ -25,7 +25,7 @@ Done when: you've spoken to Rowan.
 :::step{#s30-lake-trio-uxie kind=collect priority=recommended est=15m achievement="knowledge-is-power" collects="dex-480-uxie" learn="hb:19-legendaries#catching-a-legendary"}
 ### Catch Uxie in Acuity Cavern
 1. Fly to Snowpoint City and walk to **Lake Acuity**. Surf to the cave in the middle of the lake.
-2. **Save** in front of **Uxie** (level 50, Psychic). It uses **Swift**, **Yawn** (puts you to sleep next turn), **Future Sight** and **Amnesia**, and barely attacks.
+2. **Save** in front of **[Uxie](db:pokemon/slot-480)** (level 50, Psychic). It uses **Swift**, **Yawn** (puts you to sleep next turn), **Future Sight** and **Amnesia**, and barely attacks.
 3. Bring Dusk Balls: they're much better in caves. Weaken it, put it to sleep, and throw.
 4. If it faints or your team is beaten, **soft reset** and try again: either way it would vanish until your next Hall of Fame. Optional: soft reset after catching for a better nature.
 
@@ -35,7 +35,7 @@ Done when: Uxie is caught.
 :::step{#s30-lake-trio-azelf kind=collect priority=recommended est=15m achievement="filled-with-determination" collects="dex-482-azelf" learn="hb:19-legendaries#catching-a-legendary"}
 ### Catch Azelf in Valor Cavern
 1. Fly to Pastoria City and walk to **Lake Valor**, now full of water again. Pick up **TM25 Thunder** on the south-east platform. Surf to the cave in the middle.
-2. **Save** in front of **Azelf** (level 50, Psychic). It hits harder than Uxie: **Swift**, **Uproar**, **Future Sight** and **Nasty Plot** (raises its Special Attack sharply). It's also frail, so be careful not to knock it out.
+2. **Save** in front of **[Azelf](db:pokemon/slot-482)** (level 50, Psychic). It hits harder than Uxie: **Swift**, **Uproar**, **Future Sight** and **Nasty Plot** (raises its Special Attack sharply). It's also frail, so be careful not to knock it out.
 3. Use Dusk Balls after weakening it.
 4. If it faints or your team is beaten, **soft reset** and try again: either way it would vanish until your next Hall of Fame.
 
@@ -54,7 +54,7 @@ Done when: Mesprit is roaming.
 
 :::step{#s30-lake-trio-mesprit-catch kind=collect priority=optional est=40m achievement="emotional-support" collects="dex-481-mesprit" learn="hb:19-legendaries#roaming-pok-mon"}
 ### Catch the roaming Mesprit
-Mesprit moves to a new route every time you change area, and flees on its first turn.
+[Mesprit](db:pokemon/slot-481) moves to a new route every time you change area, and flees on its first turn.
 
 1. Open the **Marking Map** on your Pokétch. Mesprit's face shows on the route it's on.
 2. Fly or walk to the route next to it, then step onto its route. Walk in the grass.
@@ -69,7 +69,7 @@ Done when: Mesprit is caught.
 
 :::step{#s30-lake-trio-catch kind=collect priority=optional est=10m collects="dex-356-dusclops" learn="hb:08-catching#which-ball-to-throw"}
 ### Optional: catch the new Pokémon at Sendoff Spring
-**Dusclops** lives at **Sendoff Spring**: about 1 in 20 by day, about 1 in 7 at night.
+**[Dusclops](db:pokemon/slot-356)** lives at **Sendoff Spring**: about 1 in 20 by day, about 1 in 7 at night.
 
 Worth keeping an eye on for your team: **Dusclops** is a Ghost type with very high Defense and Special Defense.
 

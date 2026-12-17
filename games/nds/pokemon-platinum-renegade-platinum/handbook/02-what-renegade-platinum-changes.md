@@ -105,6 +105,8 @@ The author also gave 29 Pokémon new types:
 - **Level-up moves** are rewritten so most Pokémon learn useful attacks of their type at levels you reach in the story.
 - **Natures on the Summary.** The Summary screen marks the stat a nature raises and the one it lowers ([Stats, natures and IVs](hb:07-stats-natures-ivs#natures-shown-on-the-summary-screen)).
 
+Every species has a card in the [Pokémon list](db:pokemon) with this game's types, abilities, base stats, level-up moves, TMs, evolution and where to catch it.
+
 ## Moves
 
 Moves use their later-game power, accuracy and type: Curse is Ghost type, and Charm, Moonlight and Sweet Kiss are Fairy type. Eleven unpopular moves were swapped for newer ones:
@@ -144,6 +146,8 @@ Twenty-two moves were changed. Those you'll meet most:
 | Disarming Voice | Power 50 |
 
 Three moves lose an effect the old game engine can't do: **Hurricane** never confuses, **Scald** doesn't thaw a frozen target, and **Draining Kiss** heals half the damage, not three quarters. Moonblast can't be used while the user is under Heal Block (a bug).
+
+The [move list](db:moves) has the power, accuracy, PP, priority and effect of every move as this game uses them.
 
 ## Evolution
 

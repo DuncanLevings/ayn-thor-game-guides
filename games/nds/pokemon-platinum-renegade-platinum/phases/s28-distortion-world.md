@@ -37,6 +37,8 @@ Done when: your team has Dragon, Fairy, Fighting, Electric and Ground moves betw
 ### Defeat Cyrus's Dialga and Palkia
 **Prep:** Cynthia warns you that Cyrus still controls Dialga and Palkia. Put your two strongest Dragon or Fairy attackers first in your party.
 
+[Team card](db:teams/team-972) with every move and held item.
+
 :::threats
 - **Dialga**, level 70: **Roar of Time** (huge damage, then it must rest a turn), **Flash Cannon**, **Earth Power** and **Aura Sphere**.
 - **Palkia**, level 70: **Spacial Rend** (critical hits more likely), **Hydro Pump**, **Earth Power** and **Aura Sphere**.
@@ -57,6 +59,8 @@ Done when: Dialga and Palkia are both beaten.
 ::::step{#s28-distortion-world-cyrus at="After the legendaries" kind=boss priority=required est=20m learn="hb:05-boss-ai#reading-a-boss-team"}
 ### Defeat Cyrus
 **Prep:** this follows at once. Heal with items between his Pokémon as needed.
+
+[Team card](db:teams/team-404) with every move and held item.
 
 :::threats
 - **Crobat**, level 59: very fast. **Brave Bird**, **U-turn**, **Cross Poison** and **Zen Headbutt**, with a Choice Band.
@@ -87,7 +91,7 @@ Done when: Cyrus is beaten.
 **Prep:** after Cyrus, **save the game** in front of Giratina. Bring 30 or more **Ultra Balls**, a Pokémon with **False Swipe**, and a Pokémon that can cause sleep or paralysis. Don't use the Master Ball: the achievement forbids it.
 
 :::threats
-- **Giratina** (Origin Forme), level 70. Ghost and Dragon.
+- **[Giratina](db:pokemon/species-487)** (Origin Forme), level 70. Ghost and Dragon.
 - **Shadow Force**: Giratina vanishes for a turn, then hits hard. You can't hit it while it's gone.
 - **Aura Sphere**, **Earth Power** and **Dragon Pulse**.
 - **Ice**, **Ghost**, **Dragon**, **Dark** and **Fairy** moves hit it for double damage: use them carefully or you may knock it out.

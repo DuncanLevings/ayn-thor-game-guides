@@ -14,13 +14,9 @@ Facts research couldn't settle yet. Stage 2 items are settled by the ROM check (
 - **Tried**: Jubilife script decode (guard is object 27, hidden by flag 568); literal SetFlag 568 search across both ROMs found nothing (phase-notes/s03)
 - **Next**: look for the flag set by a variable or C code; else check the door on each later Jubilife visit while playing
 
-### Distortion World legendary pair
-- **Question**: is Cyrus's Dialga/Palkia entry (TP:1022) a double battle or two singles in a row
-- **Tried**: S200 Trainer Pokemon (no doubles marks anywhere)
-- **Next**: decode the Distortion World script (trainer data grew by ~190 entries, so the entry can't be matched by index); else in play
-
 ## Resolved
 
+- Distortion World legendary pair (2026-12-17, data retrofit): a double battle. Trainer 972 (Cyrus: Palkia and Dialga, Lv. 70) has the double-battle flag set in its ROM header; s28 already says so (`data.md`).
 - Valley Windworks Drifloon (2026-12-13): a normal 10% wild encounter at any time and day in RP (WP), no Friday event needed (phase-notes/s03).
 - RD-32 starter variant (2026-12-13): unchanged from Platinum. RP's main code matches vanilla except the shiny threshold, so the rival-starter functions are vanilla, and the Route 201 script still branches on the rival's starter: Chimchar start → Barry Piplup line, Dawn/Lucas Turtwig line (phase-notes/s01).
 - RD-90 file check (2026-12-13): contests, Underground, Frontier sets, Safari, shop stock and prices settled from the patched ROM (delta.md RD-90).

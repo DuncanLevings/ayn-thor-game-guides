@@ -30,6 +30,8 @@ You start in the town west of the castle of Araphen. Win by pressing the castle'
 3. :spoiler[Matthew] heads into the castle and opens the **middle chest** with his Lockpick (stand next to it → **Chest**): the **Angelic Robe**.
 4. When Matthew and Lyn next stand side by side (or at the next preparations screen), trade the Robe to **Lyn** and use it (**Items** → **Angelic Robe** → **Use**): +7 maximum HP for good. Stats gained in Lyn's tale stay with her when she rejoins in Eliwood's tale; an unused Robe would only vanish at the end of this tale.
 
+Data: :spoiler[[Matthew's unit card](db:units/char-35)].
+
 Done when: :spoiler[Matthew] has joined and Lyn has used the Angelic Robe.
 :::
 
@@ -57,6 +59,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetti
 :::
 
 After the battle :spoiler[Rath] gives Lyn **5,000 G** and joins.
+
+Data: [chapter card](db:chapters/chapter-6-l) · :spoiler[[Rath's unit card](db:units/char-50)].
 
 Done when: the last switch is pressed, :spoiler[Rath] is alive, and you've saved in file 1.
 ::::
@@ -110,6 +114,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetti
 
 At the end the game asks whether to chase the stolen ring: choose **Yes**.
 
+Data: [chapter card](db:chapters/chapter-7-l) · :spoiler[[Nils's unit card](db:units/char-38)] · :spoiler[[Lucius's unit card](db:units/char-16)].
+
 Done when: :spoiler[Heintz] is defeated by turn 15, you chose Yes, and you've saved in file 1.
 ::::
 
@@ -153,6 +159,8 @@ Done when: the Hammer is in Matthew's items.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-8-l).
 
 Done when: every enemy is defeated and you've saved in file 1.
 ::::

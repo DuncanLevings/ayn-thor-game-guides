@@ -58,5 +58,7 @@ Done when: every enemy is defeated and the three chests are open.
 3. **Under 50**: don't save. Press **R3**, choose **Restart Chapter**, and replay Genesis with the lords taking every kill they can survive. If they still fall short, restart Chapter 23 from your file 2 save and feed them there too.
 4. On the next preparations screen, use the drops on a young unpromoted unit you'll field to the end, such as :spoiler[Fiora] or Florina.
 
+Enemy data: [chapter card](db:chapters/chapter-30-hh).
+
 Done when: you hold Afa's Drops and you've saved in file 2 with the lords' total at 50 or more.
 :::

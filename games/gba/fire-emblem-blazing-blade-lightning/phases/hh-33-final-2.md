@@ -34,6 +34,8 @@ Win by defeating the boss. There's no preparations screen: you fight with the un
 7. If the forecasts can't reach a kill this turn, end with everyone outside its three-tile reach and out of the Druids' ten-tile Eclipse reach where possible, heal, and finish next turn.
 ::::
 
+[Enemy and boss card](db:chapters/chapter-2f-hh).
+
 Done when: :spoiler[the dragon] falls with nobody lost.
 :::::
 

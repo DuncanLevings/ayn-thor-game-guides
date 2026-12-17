@@ -66,6 +66,8 @@ Overlord V3 retains Angel Song's **25%** adjacent-ally bonus.
 CD5E retains innate Angel Song but lowers its adjacent-ally bonus to **10%**.
 :::
 
+Cards: [Celestial Host](db:classes/class-1170).
+
 Done when: **Celestial Messenger** is completed and Celestial Host appears at the Recruiter. Leave this step for later if the class ranks are still missing; the story does not require it.
 ::::
 

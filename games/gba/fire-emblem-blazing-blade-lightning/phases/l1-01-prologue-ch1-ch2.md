@@ -82,6 +82,8 @@ Lyn is alone against a **Barbarian** (axe bandit) and the boss, :spoiler[**Batta
 
 Save in **file 1** when asked.
 
+[Enemy and boss card](db:chapters/chapter-00-lh). Unit card: :spoiler[[Lyn](db:units/unit-03)].
+
 Done when: Lyn has seized the gate and the game is saved.
 ::::
 
@@ -112,6 +114,8 @@ Done when: Lyn has seized the gate and the game is saved.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+[Enemy and boss card](db:chapters/chapter-01-lh). Unit cards: :spoiler[[Kent](db:units/unit-17)], :spoiler[[Sain](db:units/unit-18)].
 
 Done when: every enemy is defeated and you've saved in file 1.
 ::::
@@ -145,6 +149,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetti
 :::
 
 In the closing scene Lyn takes the shrine's sword, the **Mani Katti**. On Chapter 3's first turn, select Lyn → **Item** → **Mani Katti** → **Equip**. It's **effective** (triple might) against mounted and armoured enemies, it can't be sold, and it's Lyn's weapon for the rest of the tale.
+
+[Enemy and boss card](db:chapters/chapter-02-lh).
 
 Done when: Lyn has seized the throne and you've saved in file 1.
 ::::

@@ -20,6 +20,8 @@ At **Port Kiris**, save both villages and recruit **:spoiler[Amelia]** before fi
 2. Give Franz a sword, lance and Vulnerary; he will approach the south-west recruit. Equip Seth for the western push. Give Tana/Vanessa Vulneraries, and keep bow ranges clear of their flight paths.
 3. Save preparations in **slot 1**. Keep the pre-choice copy in **slot 2** intact.
 
+Unit card: [Tana](db:units/unit-22).
+
 Done when: Tana is blue, equipped and deployed, with Franz ready to recruit.
 :::
 
@@ -64,6 +66,8 @@ Done when: both villages were visited and the Robe was awarded.
 5. Keep her **Speedwing** in the convoy for the later stat plan. If she escaped alive, continue and use the Chapter 13 recruitment step; do not reset merely for missing the deadline. If she died, use the zero-loss restart now.
 :::
 
+Unit card: [Amelia](db:units/unit-12).
+
 Done when: Amelia is blue and safe. If she escaped alive, leave this step unchecked for the Chapter 13 second chance.
 ::::
 
@@ -101,6 +105,8 @@ Bring **Seth**, a healer, **Joshua with a sword**, and a lance user able to equi
 5. Check both villages, Amelia and the Ocean Seal before killing the last enemy. Rout, collect the Robe and save in **slot 1**.
 6. On a death, R3 (or A + B + Start + Select) and Restart Chapter from slot 1. Adjust the failed pull or heal before repeating that exchange.
 :::
+
+Enemy data: [Chapter 9 (Eirika)](db:chapters/chapter-0a).
 
 Done when: every enemy is defeated with no losses, the chapter rewards are collected and slot 1 is saved.
 ::::

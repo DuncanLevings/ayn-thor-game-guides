@@ -4,6 +4,8 @@ title: "Promotion"
 summary: "When to promote, the three options per class, the lords' alternative classes and trainees."
 ---
 
+Promotion options, gains, caps and class skills: [Classes](db:classes).
+
 ## When to promote
 
 A unit promotes with a **promotion item** matching its class (Hero Crest, Knight Crest, Orion's Bolt, Elysian Crest, Guiding Ring, Ocean Seal, or a **Master Seal** for any class) once it is **level 10 or higher**. Promotion resets the level to 1, adds a one-time stat bonus, raises the stat caps and often adds weapon types.

@@ -12,7 +12,7 @@ The boss's thunder reaches ten tiles until a magic seal appears on turn 3 and si
 
 ::area[Chapter 18x map]{ends="Eliwood seizes the gate"}
 
-:::step{#eh-08-ch18x-goddess-icon at="Preparations to turn 4" kind=collect priority=recommended est=6m missable="Lost if a raiding Brigand reaches the ruin first, or if Eliwood seizes before it's visited" grants="A Goddess Icon (+2 Luck for good)" ifSkipped="No Goddess Icon; nothing else changes" learn="hb:10-map-commands#visit-and-talk,hb:11-items-and-shops#stat-boosters"}
+:::step{#eh-08-ch18x-goddess-icon at="Preparations to turn 4" kind=collect priority=recommended est=6m missable="Lost if a raiding Brigand reaches the ruin first, or if Eliwood seizes before it's visited" grants="A Goddess Icon (+3 Luck for good)" ifSkipped="No Goddess Icon; nothing else changes" learn="hb:10-map-commands#visit-and-talk,hb:11-items-and-shops#stat-boosters"}
 ### Chapter 18x: deploy, and fly to the ruin for the Goddess Icon
 Win when **Eliwood** seizes the **gate** the boss, :spoiler[**Aion**] (**Sage**), stands on.
 
@@ -55,6 +55,8 @@ Done when: the Goddess Icon is in your items, or you've decided the route is too
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Data: [chapter card](db:chapters/chapter-24-e).
 
 Done when: Eliwood has seized the gate and you've saved in file 1.
 ::::

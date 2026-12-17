@@ -1,0 +1,2453 @@
+{
+ "id": "items",
+ "entries": [
+  {
+   "id": "item-001",
+   "name": "Iron Sword",
+   "firstSeen": "e08-serafew",
+   "type": "Sword, rank E",
+   "stats": "Mt 5 · Hit 90 · Crit 0 · Wt 5 · Range 1",
+   "uses": "Unbreakable",
+   "price": "450 G",
+   "where": "[Serafew district](db:chapters/chapter-059) armory; Serafew armory (world map); [Port Kiris district](db:chapters/chapter-079) vendor"
+  },
+  {
+   "id": "item-002",
+   "name": "Slim Sword",
+   "firstSeen": "e03-ch3",
+   "type": "Sword, rank E",
+   "stats": "Mt 3 · Hit 100 · Crit 10 · Wt 2 · Range 1",
+   "uses": "Unbreakable",
+   "price": "550 G",
+   "effect": "Faster weapon-rank gains.",
+   "where": "Ide armory (world map); [Port Kiris district](db:chapters/chapter-079) armory; [Port Kiris district](db:chapters/chapter-079) vendor"
+  },
+  {
+   "id": "item-003",
+   "name": "Steel Sword",
+   "firstSeen": "e03-ch3",
+   "type": "Sword, rank D",
+   "stats": "Mt 8 · Hit 75 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "950 G",
+   "where": "[Chapter 3: The Bandits of Borgo](db:chapters/chapter-003) chest; [Port Kiris district](db:chapters/chapter-079) armory; Port Kiris armory (world map); [Bethroen district](db:chapters/chapter-080) armory; Bethroen armory (world map)"
+  },
+  {
+   "id": "item-004",
+   "name": "Silver Sword",
+   "firstSeen": "e12-ch9",
+   "type": "Sword, rank A",
+   "stats": "Mt 13 · Hit 80 · Crit 0 · Wt 6 · Range 1",
+   "uses": "Unbreakable",
+   "price": "3,450 G",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) armory; [Rausten district](db:chapters/chapter-081) armory; Rausten Court armory (world map)"
+  },
+  {
+   "id": "item-005",
+   "name": "Iron Blade",
+   "firstSeen": "e02-ch2",
+   "type": "Sword, rank D",
+   "stats": "Mt 9 · Hit 65 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "650 G",
+   "where": "[Chapter 2: The Protected](db:chapters/chapter-002) armory"
+  },
+  {
+   "id": "item-006",
+   "name": "Steel Blade",
+   "firstSeen": "e08-serafew",
+   "type": "Sword, rank C",
+   "stats": "Mt 11 · Hit 60 · Crit 0 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,150 G",
+   "where": "[Serafew district](db:chapters/chapter-059) talk; [Chapter 9: Distant Blade](db:chapters/chapter-010) armory; [Chapter 10: Turning Traitor](db:chapters/chapter-024) armory"
+  },
+  {
+   "id": "item-007",
+   "name": "Silver Blade",
+   "firstSeen": "e17-ch13",
+   "type": "Sword, rank A",
+   "stats": "Mt 14 · Hit 65 · Crit 0 · Wt 9 · Range 1",
+   "uses": "Unbreakable",
+   "price": "3,650 G"
+  },
+  {
+   "id": "item-008",
+   "name": "Poison Sword",
+   "firstSeen": "e15-ch11",
+   "type": "Sword, rank D",
+   "stats": "Mt 3 · Hit 70 · Crit 0 · Wt 6 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Poisons the target."
+  },
+  {
+   "id": "item-009",
+   "name": "Rapier",
+   "type": "Sword, personal or locked",
+   "stats": "Mt 7 · Hit 95 · Crit 10 · Wt 5 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Cavalier, Chevalier, Paladin, Savant, Knight, Captain, General, Veteran, Troubadour, Valkyrie, Great Knight, Ranger."
+  },
+  {
+   "id": "item-010",
+   "name": "Luce",
+   "firstSeen": "e23-ch18",
+   "type": "Light tome, rank B",
+   "stats": "Mt 10 · Hit 80 · Crit 15 · Wt 9 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,100 G",
+   "effect": "+30 Avoid when the wielder attacks first.",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) vendor; [Chapter 18: River of Regrets](db:chapters/chapter-030) vendor"
+  },
+  {
+   "id": "item-011",
+   "name": "Brave Sword",
+   "firstSeen": "e22-ch17",
+   "type": "Sword, rank B",
+   "stats": "Mt 6 · Hit 75 · Crit 0 · Wt 12 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,950 G",
+   "effect": "Strikes twice per attack.",
+   "where": "[Chapter 17: Ruled by Madness](db:chapters/chapter-016) chest; [Chapter 15: Scorched Sand](db:chapters/chapter-028) enemy drop; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-012",
+   "name": "Shamshir",
+   "firstSeen": "e13-port-kiris",
+   "type": "Sword, rank C",
+   "stats": "Mt 6 · Hit 75 · Crit 40 · Wt 5 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,250 G",
+   "where": "[Port Kiris district](db:chapters/chapter-079) armory; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-013",
+   "name": "Killing Edge",
+   "firstSeen": "e18-ch14",
+   "type": "Sword, rank C",
+   "stats": "Mt 7 · Hit 70 · Crit 30 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,100 G",
+   "where": "Jehanna Hall armory (world map); [Jehanna district](db:chapters/chapter-060) armory"
+  },
+  {
+   "id": "item-014",
+   "name": "Armorslayer",
+   "firstSeen": "e05-ch5",
+   "type": "Sword, rank D",
+   "stats": "Mt 10 · Hit 90 · Crit 0 · Wt 14 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,600 G",
+   "effect": "Effective against Knight, Savant, General, Great Knight, Captain, Veteran, Dullahan, Sentinel.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) village; Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-015",
+   "name": "Wyrmslayer",
+   "firstSeen": "e21-ch16",
+   "type": "Sword, rank B",
+   "stats": "Mt 11 · Hit 75 · Crit 0 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,750 G",
+   "effect": "Effective against Wyvern Rider, Wyvern Lord, Great Drake, Dracoknight, Manakete, Dracozombie.",
+   "where": "[Chapter 16: Beyond Escape](db:chapters/chapter-082) village; [Chapter 20: Last Hope](db:chapters/chapter-019) enemy drop; [Chapter 16: Beyond Escape](db:chapters/chapter-083) village; [Chapter 20: Last Hope](db:chapters/chapter-032) enemy drop"
+  },
+  {
+   "id": "item-016",
+   "name": "Light Brand",
+   "firstSeen": "e04-ch4",
+   "type": "Sword, rank D",
+   "stats": "Mt 7 · Hit 70 · Crit 0 · Wt 5 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "1,500 G",
+   "effect": "Deals magic damage at range.",
+   "where": "[Chapter 4: Ancient Horrors](db:chapters/chapter-004) event; [Port Kiris district](db:chapters/chapter-079) vendor; Grado Keep secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-017",
+   "name": "Runesword",
+   "firstSeen": "e25-ch20",
+   "type": "Sword, rank A",
+   "stats": "Mt 10 · Hit 65 · Crit 0 · Wt 15 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,750 G",
+   "effect": "Deals magic damage at range. Heals the wielder by the damage dealt."
+  },
+  {
+   "id": "item-018",
+   "name": "Lancereaver",
+   "firstSeen": "e05-ch5",
+   "type": "Sword, rank D",
+   "stats": "Mt 9 · Hit 75 · Crit 0 · Wt 9 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,200 G",
+   "effect": "Reverses the weapon triangle.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) armory; Grado Keep secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-019",
+   "name": "Zanbato",
+   "firstSeen": "e11-ch8",
+   "type": "Sword, rank C",
+   "stats": "Mt 8 · Hit 70 · Crit 0 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,250 G",
+   "effect": "Effective against Troubadour, Valkyrie, Cavalier, Justicar, Paladin, Chevalier, Ranger, Mage Knight, Great Knight, Tarvos, Maelduin, Great Lord.",
+   "where": "[Chapter 8: It's a Trap!](db:chapters/chapter-009) enemy drop; Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-020",
+   "name": "Iron Lance",
+   "firstSeen": "e08-serafew",
+   "type": "Lance, rank E",
+   "stats": "Mt 7 · Hit 80 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "400 G",
+   "where": "[Serafew district](db:chapters/chapter-059) armory; Serafew armory (world map)"
+  },
+  {
+   "id": "item-021",
+   "name": "Slim Lance",
+   "firstSeen": "e03-ch3",
+   "type": "Lance, rank E",
+   "stats": "Mt 5 · Hit 90 · Crit 10 · Wt 4 · Range 1",
+   "uses": "Unbreakable",
+   "price": "500 G",
+   "effect": "Faster weapon-rank gains.",
+   "where": "Ide armory (world map)"
+  },
+  {
+   "id": "item-022",
+   "name": "Steel Lance",
+   "firstSeen": "e13-port-kiris",
+   "type": "Lance, rank D",
+   "stats": "Mt 10 · Hit 70 · Crit 0 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "900 G",
+   "where": "[Port Kiris district](db:chapters/chapter-079) armory; Port Kiris armory (world map); [Tower of Valni floor 6](db:chapters/chapter-041) enemy drop; [Bethroen district](db:chapters/chapter-080) armory; Bethroen armory (world map)"
+  },
+  {
+   "id": "item-023",
+   "name": "Silver Lance",
+   "firstSeen": "e26-rausten",
+   "type": "Lance, rank A",
+   "stats": "Mt 14 · Hit 75 · Crit 0 · Wt 9 · Range 1",
+   "uses": "Unbreakable",
+   "price": "3,400 G",
+   "where": "[Rausten district](db:chapters/chapter-081) armory; Rausten Court armory (world map); [Chapter 10: Turning Traitor](db:chapters/chapter-024) armory"
+  },
+  {
+   "id": "item-024",
+   "name": "Toxin Lance",
+   "firstSeen": "e15-ch11",
+   "type": "Lance, rank E",
+   "stats": "Mt 4 · Hit 65 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Poisons the target."
+  },
+  {
+   "id": "item-025",
+   "name": "Brave Lance",
+   "firstSeen": "e19-ch15",
+   "type": "Lance, rank B",
+   "stats": "Mt 8 · Hit 70 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,900 G",
+   "effect": "Strikes twice per attack.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) enemy drop; [Chapter 17: Ruled by Madness](db:chapters/chapter-029) chest; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-026",
+   "name": "Killer Lance",
+   "firstSeen": "e18-ch14",
+   "type": "Lance, rank C",
+   "stats": "Mt 9 · Hit 65 · Crit 30 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,050 G",
+   "where": "Jehanna Hall armory (world map); [Jehanna district](db:chapters/chapter-060) armory"
+  },
+  {
+   "id": "item-027",
+   "name": "Horseslayer",
+   "firstSeen": "p03-bethroen",
+   "type": "Lance, rank C",
+   "stats": "Mt 9 · Hit 65 · Crit 0 · Wt 13 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,000 G",
+   "effect": "Effective against Troubadour, Valkyrie, Cavalier, Justicar, Paladin, Chevalier, Ranger, Mage Knight, Great Knight, Tarvos, Maelduin, Great Lord.",
+   "where": "[Bethroen district](db:chapters/chapter-080) talk; Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-028",
+   "name": "Javelin",
+   "firstSeen": "e02-ch2",
+   "type": "Lance, rank E",
+   "stats": "Mt 6 · Hit 65 · Crit 0 · Wt 13 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "850 G",
+   "where": "[Chapter 2: The Protected](db:chapters/chapter-002) armory; [Chapter 5x: Unbroken Heart](db:chapters/chapter-005) chest"
+  },
+  {
+   "id": "item-029",
+   "name": "Spear",
+   "firstSeen": "e25-ch20",
+   "type": "Lance, rank A",
+   "stats": "Mt 12 · Hit 70 · Crit 0 · Wt 12 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,300 G",
+   "where": "[Chapter 20: Last Hope](db:chapters/chapter-019) chest; [Chapter 20: Last Hope](db:chapters/chapter-032) chest"
+  },
+  {
+   "id": "item-030",
+   "name": "Axereaver",
+   "firstSeen": "e05-ch5",
+   "type": "Lance, rank D",
+   "stats": "Mt 10 · Hit 60 · Crit 0 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,150 G",
+   "effect": "Reverses the weapon triangle.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) armory; Grado Keep secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-031",
+   "name": "Iron Axe",
+   "firstSeen": "e08-serafew",
+   "type": "Axe, rank E",
+   "stats": "Mt 8 · Hit 75 · Crit 0 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "350 G",
+   "where": "[Serafew district](db:chapters/chapter-059) armory; Serafew armory (world map)"
+  },
+  {
+   "id": "item-032",
+   "name": "Steel Axe",
+   "firstSeen": "e04-ch4",
+   "type": "Axe, rank E",
+   "stats": "Mt 11 · Hit 65 · Crit 0 · Wt 13 · Range 1",
+   "uses": "Unbreakable",
+   "price": "850 G",
+   "where": "[Chapter 4: Ancient Horrors](db:chapters/chapter-004) village; [Port Kiris district](db:chapters/chapter-079) armory; Port Kiris armory (world map); [Bethroen district](db:chapters/chapter-080) armory; Bethroen armory (world map)"
+  },
+  {
+   "id": "item-033",
+   "name": "Silver Axe",
+   "firstSeen": "e13-port-kiris",
+   "type": "Axe, rank A",
+   "stats": "Mt 15 · Hit 70 · Crit 0 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "3,350 G",
+   "where": "[Port Kiris district](db:chapters/chapter-079) armory; [Port Kiris district](db:chapters/chapter-079) vendor; [Rausten district](db:chapters/chapter-081) armory; Rausten Court armory (world map)"
+  },
+  {
+   "id": "item-034",
+   "name": "Poison Axe",
+   "firstSeen": "e09-ch6",
+   "type": "Axe, rank D",
+   "stats": "Mt 4 · Hit 60 · Crit 0 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Poisons the target."
+  },
+  {
+   "id": "item-035",
+   "name": "Brave Axe",
+   "firstSeen": "e23-ch18",
+   "type": "Axe, rank B",
+   "stats": "Mt 9 · Hit 65 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,850 G",
+   "effect": "Strikes twice per attack.",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) enemy drop; [Chapter 18: River of Regrets](db:chapters/chapter-030) enemy drop; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-036",
+   "name": "Killer Axe",
+   "firstSeen": "e18-ch14",
+   "type": "Axe, rank C",
+   "stats": "Mt 10 · Hit 60 · Crit 30 · Wt 13 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,000 G",
+   "where": "Jehanna Hall armory (world map); [Jehanna district](db:chapters/chapter-060) armory"
+  },
+  {
+   "id": "item-037",
+   "name": "Halberd",
+   "firstSeen": "cc01-start",
+   "type": "Axe, rank C",
+   "stats": "Mt 10 · Hit 60 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,950 G",
+   "effect": "Effective against Troubadour, Valkyrie, Cavalier, Justicar, Paladin, Chevalier, Ranger, Mage Knight, Great Knight, Tarvos, Maelduin, Great Lord.",
+   "where": "Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-038",
+   "name": "Hammer",
+   "firstSeen": "e11-ch8",
+   "type": "Axe, rank D",
+   "stats": "Mt 10 · Hit 55 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,500 G",
+   "effect": "Effective against Knight, Savant, General, Great Knight, Captain, Veteran, Dullahan, Sentinel.",
+   "where": "[Chapter 8: It's a Trap!](db:chapters/chapter-009) chest; Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-039",
+   "name": "Devil Axe",
+   "firstSeen": "e19-ch15",
+   "type": "Axe, rank E",
+   "stats": "Mt 18 · Hit 55 · Crit 0 · Wt 18 · Range 1",
+   "uses": "Unbreakable",
+   "price": "660 G",
+   "effect": "May hurt the wielder instead.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) armory; [Chapter 15: Scorched Sand](db:chapters/chapter-028) armory"
+  },
+  {
+   "id": "item-040",
+   "name": "Hand Axe",
+   "firstSeen": "e02-ch2",
+   "type": "Axe, rank E",
+   "stats": "Mt 7 · Hit 60 · Crit 0 · Wt 15 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "800 G",
+   "where": "[Chapter 2: The Protected](db:chapters/chapter-002) armory; [Chapter 9: Distant Blade](db:chapters/chapter-010) armory; [Chapter 10: Turning Traitor](db:chapters/chapter-024) armory"
+  },
+  {
+   "id": "item-041",
+   "name": "Tomahawk",
+   "firstSeen": "e13-port-kiris",
+   "type": "Axe, rank A",
+   "stats": "Mt 13 · Hit 65 · Crit 0 · Wt 14 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,150 G",
+   "where": "[Port Kiris district](db:chapters/chapter-079) armory; [Chapter 17: Ruled by Madness](db:chapters/chapter-016) chest; [Chapter 17: Ruled by Madness](db:chapters/chapter-029) chest"
+  },
+  {
+   "id": "item-042",
+   "name": "Swordreaver",
+   "firstSeen": "e05-ch5",
+   "type": "Axe, rank D",
+   "stats": "Mt 11 · Hit 65 · Crit 0 · Wt 13 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,100 G",
+   "effect": "Reverses the weapon triangle.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) armory; Grado Keep secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-043",
+   "name": "Stormbow",
+   "firstSeen": "e04-ch4",
+   "type": "Bow, rank D",
+   "stats": "Mt 3 · Hit 75 · Crit 10 · Wt 6 · Range 2",
+   "uses": "Unbreakable",
+   "price": "1,550 G",
+   "effect": "A kill with it grants another action. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Chapter 4: Ancient Horrors](db:chapters/chapter-004) event; Grado Keep secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-044",
+   "name": "Hatchet",
+   "type": "Axe, rank E",
+   "stats": "Mt 3 · Hit 75 · Crit 0 · Wt 5 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "250 G"
+  },
+  {
+   "id": "item-045",
+   "name": "Iron Bow",
+   "firstSeen": "e08-serafew",
+   "type": "Bow, rank E",
+   "stats": "Mt 6 · Hit 85 · Crit 0 · Wt 5 · Range 2",
+   "uses": "Unbreakable",
+   "price": "500 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Serafew district](db:chapters/chapter-059) armory; Serafew armory (world map)"
+  },
+  {
+   "id": "item-046",
+   "name": "Steel Bow",
+   "firstSeen": "e03-ch3",
+   "type": "Bow, rank D",
+   "stats": "Mt 9 · Hit 70 · Crit 0 · Wt 8 · Range 2",
+   "uses": "Unbreakable",
+   "price": "1,000 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Chapter 3: The Bandits of Borgo](db:chapters/chapter-003) chest; [Port Kiris district](db:chapters/chapter-079) armory; Port Kiris armory (world map); [Bethroen district](db:chapters/chapter-080) armory; Bethroen armory (world map)"
+  },
+  {
+   "id": "item-047",
+   "name": "Silver Bow",
+   "firstSeen": "e21-ch16",
+   "type": "Bow, rank A",
+   "stats": "Mt 13 · Hit 75 · Crit 0 · Wt 6 · Range 2",
+   "uses": "Unbreakable",
+   "price": "3,500 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Chapter 16: Beyond Escape](db:chapters/chapter-082) armory; [Rausten district](db:chapters/chapter-081) armory; Rausten Court armory (world map); [Chapter 16: Beyond Escape](db:chapters/chapter-083) armory"
+  },
+  {
+   "id": "item-048",
+   "name": "Poison Bow",
+   "firstSeen": "e15-ch11",
+   "type": "Bow, rank D",
+   "stats": "Mt 4 · Hit 65 · Crit 0 · Wt 5 · Range 2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Poisons the target. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie."
+  },
+  {
+   "id": "item-049",
+   "name": "Killer Bow",
+   "firstSeen": "e18-ch14",
+   "type": "Bow, rank C",
+   "stats": "Mt 8 · Hit 65 · Crit 30 · Wt 8 · Range 2",
+   "uses": "Unbreakable",
+   "price": "2,150 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "Jehanna Hall armory (world map); [Jehanna district](db:chapters/chapter-060) armory"
+  },
+  {
+   "id": "item-050",
+   "name": "Brave Bow",
+   "firstSeen": "e21-ch16",
+   "type": "Bow, rank B",
+   "stats": "Mt 8 · Hit 70 · Crit 0 · Wt 12 · Range 2",
+   "uses": "Unbreakable",
+   "price": "3,000 G",
+   "effect": "Strikes twice per attack. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Chapter 16: Beyond Escape](db:chapters/chapter-082) enemy drop; [Chapter 16: Beyond Escape](db:chapters/chapter-083) enemy drop; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-051",
+   "name": "Short Bow",
+   "firstSeen": "e12-ch9",
+   "type": "Bow, rank C",
+   "stats": "Mt 8 · Hit 85 · Crit 15 · Wt 3 · Range 2",
+   "uses": "Unbreakable",
+   "price": "2,050 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) armory; [Chapter 10: Turning Traitor](db:chapters/chapter-024) armory"
+  },
+  {
+   "id": "item-052",
+   "name": "Longbow",
+   "firstSeen": "e19-ch15",
+   "type": "Bow, rank B",
+   "stats": "Mt 7 · Hit 55 · Crit 0 · Wt 10 · Range 2–3",
+   "uses": "Unbreakable",
+   "price": "3,150 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) armory; [Chapter 20: Last Hope](db:chapters/chapter-019) chest; [Chapter 15: Scorched Sand](db:chapters/chapter-028) armory; [Chapter 20: Last Hope](db:chapters/chapter-032) chest; Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-053",
+   "name": "Ballista",
+   "firstSeen": "p02-ch10",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 10 · Hit 60 · Crit 0 · Wt 20 · Range 3–10",
+   "uses": "5",
+   "price": "Not sold",
+   "effect": "Foes can't counter it. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie."
+  },
+  {
+   "id": "item-054",
+   "name": "Provoke",
+   "firstSeen": "e05-ch5",
+   "type": "Staff, rank D",
+   "stats": "Mt 17 · Wt 4 · Range 1",
+   "uses": "10",
+   "price": "3,250 G",
+   "effect": "Staff: makes an ally the enemy's preferred target for a turn.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) village; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-055",
+   "name": "Killer Ballista",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 15 · Hit 75 · Crit 20 · Wt 20 · Range 3–10",
+   "uses": "8",
+   "price": "Not sold",
+   "effect": "Foes can't counter it. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie."
+  },
+  {
+   "id": "item-056",
+   "name": "Fire",
+   "firstSeen": "e08-serafew",
+   "type": "Anima tome, rank E",
+   "stats": "Mt 5 · Hit 90 · Crit 0 · Wt 4 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "550 G",
+   "where": "[Serafew district](db:chapters/chapter-059) vendor; Serafew vendor (world map); [Bethroen district](db:chapters/chapter-080) vendor"
+  },
+  {
+   "id": "item-057",
+   "name": "Thunder",
+   "firstSeen": "e08-serafew",
+   "type": "Anima tome, rank D",
+   "stats": "Mt 8 · Hit 80 · Crit 0 · Wt 6 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "700 G",
+   "where": "[Serafew district](db:chapters/chapter-059) talk; [Port Kiris district](db:chapters/chapter-079) vendor; Port Kiris vendor (world map); Bethroen vendor (world map)"
+  },
+  {
+   "id": "item-058",
+   "name": "Elfire",
+   "firstSeen": "e16-ch12",
+   "type": "Anima tome, rank C",
+   "stats": "Mt 10 · Hit 85 · Crit 0 · Wt 8 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "2,000 G",
+   "where": "[Chapter 12: Village of Silence](db:chapters/chapter-012) vendor; Jehanna Hall vendor (world map); [Jehanna district](db:chapters/chapter-060) vendor; [Chapter 12: Landing at Taizel](db:chapters/chapter-025) vendor"
+  },
+  {
+   "id": "item-059",
+   "name": "Bolting",
+   "firstSeen": "e23-ch18",
+   "type": "Anima tome, rank B",
+   "stats": "Mt 6 · Hit 60 · Crit 0 · Wt 20 · Range 3–8",
+   "uses": "Unbreakable",
+   "price": "3,050 G",
+   "effect": "Foes can't counter it.",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) vendor; [Chapter 20: Last Hope](db:chapters/chapter-019) chest; [Chapter 18: River of Regrets](db:chapters/chapter-030) vendor"
+  },
+  {
+   "id": "item-060",
+   "name": "Fimbulvetr",
+   "firstSeen": "e23-ch18",
+   "type": "Anima tome, rank A",
+   "stats": "Mt 13 · Hit 80 · Crit 0 · Wt 12 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,500 G",
+   "effect": "Effective against Troubadour, Valkyrie, Cavalier, Justicar, Paladin, Chevalier, Ranger, Mage Knight, Great Knight, Tarvos, Maelduin, Great Lord.",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) enemy drop; [Chapter 18: River of Regrets](db:chapters/chapter-030) enemy drop"
+  },
+  {
+   "id": "item-061",
+   "name": "Sariel",
+   "firstSeen": "e23-ch18",
+   "type": "Dark tome, rank A",
+   "stats": "Mt 18 · Hit 75 · Crit 0 · Wt 14 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,600 G",
+   "effect": "A kill with it restores half the wielder's HP.",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) enemy drop; [Chapter 18: River of Regrets](db:chapters/chapter-030) enemy drop"
+  },
+  {
+   "id": "item-062",
+   "name": "Excalibur",
+   "firstSeen": "e19-ch15",
+   "type": "Anima tome, rank S",
+   "stats": "Mt 15 · Hit 90 · Crit 5 · Wt 5 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "The wielder can move again after attacking. Effective against Demon King, Dracozombie, Pegasus Kn., Falcoknight, Wyvern Rider, Manakete, Wyvern Lord, Great Drake, Dracoknight, Deathgoyle, Gargoyle, Seraph Kn..",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event"
+  },
+  {
+   "id": "item-063",
+   "name": "Flash",
+   "firstSeen": "e08-serafew",
+   "type": "Light tome, rank E",
+   "stats": "Mt 4 · Hit 95 · Crit 0 · Wt 3 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "600 G",
+   "where": "[Serafew district](db:chapters/chapter-059) vendor; Serafew vendor (world map); [Bethroen district](db:chapters/chapter-080) vendor"
+  },
+  {
+   "id": "item-064",
+   "name": "Miasma",
+   "firstSeen": "e08-serafew",
+   "type": "Dark tome, rank C",
+   "stats": "Mt 12 · Hit 75 · Crit 0 · Wt 10 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "2,100 G",
+   "effect": "Turns off the foe's combat skills.",
+   "where": "[Serafew district](db:chapters/chapter-059) talk; [Port Kiris district](db:chapters/chapter-079) armory; [Port Kiris district](db:chapters/chapter-079) vendor; [Chapter 12: Village of Silence](db:chapters/chapter-012) vendor; Jehanna Hall vendor (world map); [Jehanna district](db:chapters/chapter-060) vendor; and more"
+  },
+  {
+   "id": "item-065",
+   "name": "Shine",
+   "firstSeen": "e08-serafew",
+   "type": "Light tome, rank D",
+   "stats": "Mt 7 · Hit 90 · Crit 5 · Wt 5 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "750 G",
+   "where": "[Serafew district](db:chapters/chapter-059) talk; [Port Kiris district](db:chapters/chapter-079) armory; [Port Kiris district](db:chapters/chapter-079) vendor; Port Kiris vendor (world map); Bethroen vendor (world map)"
+  },
+  {
+   "id": "item-066",
+   "name": "Garish Axe",
+   "firstSeen": "e04-ch4",
+   "type": "Axe, rank D",
+   "stats": "Mt 7 · Hit 80 · Crit 20 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,400 G",
+   "effect": "Raises the wielder's offensive growth rates while held.",
+   "where": "[Chapter 4: Ancient Horrors](db:chapters/chapter-004) event; Grado Keep secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-067",
+   "name": "Aura",
+   "firstSeen": "e25-ch20",
+   "type": "Light tome, rank A",
+   "stats": "Mt 12 · Hit 85 · Crit 20 · Wt 11 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,550 G",
+   "effect": "+20 Crit when the wielder attacks first.",
+   "where": "[Chapter 20: Last Hope](db:chapters/chapter-019) enemy drop; [Chapter 20: Last Hope](db:chapters/chapter-032) enemy drop"
+  },
+  {
+   "id": "item-068",
+   "name": "Rienfleche",
+   "type": "Bow, rank A",
+   "stats": "Mt 8 · Hit 85 · Crit 20 · Wt 5 · Range 2",
+   "uses": "Unbreakable",
+   "price": "200 G (can't be sold)",
+   "effect": "Effective against Troubadour, Valkyrie, Cavalier, Seraph Kn., Paladin, Justicar, Ranger, Mage Knight, Great Knight, Tarvos, Maelduin, Great Lord. While equipped: +5 Spd."
+  },
+  {
+   "id": "item-069",
+   "name": "Flux",
+   "firstSeen": "e08-serafew",
+   "type": "Dark tome, rank E",
+   "stats": "Mt 7 · Hit 80 · Crit 0 · Wt 6 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "650 G",
+   "where": "[Serafew district](db:chapters/chapter-059) vendor; Serafew vendor (world map); [Bethroen district](db:chapters/chapter-080) vendor"
+  },
+  {
+   "id": "item-070",
+   "name": "Luna",
+   "firstSeen": "e13-port-kiris",
+   "type": "Dark tome, rank D",
+   "stats": "Mt 3 · Hit 70 · Crit 0 · Wt 8 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "800 G",
+   "effect": "Ignores Defence or Resistance.",
+   "where": "[Port Kiris district](db:chapters/chapter-079) vendor; Port Kiris vendor (world map); Bethroen vendor (world map)"
+  },
+  {
+   "id": "item-071",
+   "name": "Divine",
+   "firstSeen": "e16-ch12",
+   "type": "Light tome, rank C",
+   "stats": "Mt 9 · Hit 85 · Crit 10 · Wt 7 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "2,050 G",
+   "effect": "+4 Speed when the wielder attacks first.",
+   "where": "[Chapter 12: Village of Silence](db:chapters/chapter-012) vendor; Jehanna Hall vendor (world map); [Jehanna district](db:chapters/chapter-060) vendor; [Chapter 12: Landing at Taizel](db:chapters/chapter-025) vendor"
+  },
+  {
+   "id": "item-072",
+   "name": "Swiftcaps",
+   "firstSeen": "e03-ch3",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "+1 Movement (permanent).",
+   "where": "[Chapter 3: The Bandits of Borgo](db:chapters/chapter-003) chest"
+  },
+  {
+   "id": "item-073",
+   "name": "Fenrir",
+   "firstSeen": "e23-ch18",
+   "type": "Dark tome, rank B",
+   "stats": "Mt 15 · Hit 90 · Crit 0 · Wt 12 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,150 G",
+   "effect": "Foes may hurt themselves instead of the wielder.",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) vendor; [Chapter 18: River of Regrets](db:chapters/chapter-030) vendor"
+  },
+  {
+   "id": "item-074",
+   "name": "Gleipnir",
+   "firstSeen": "e19-ch15",
+   "type": "Dark tome, rank S",
+   "stats": "Mt 20 · Hit 80 · Crit 0 · Wt 16 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "More power as the wielder's HP drops. Effective against Demon King.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event"
+  },
+  {
+   "id": "item-075",
+   "name": "Heal",
+   "firstSeen": "e05-ch5",
+   "type": "Staff, rank D",
+   "stats": "Mt 1 · Wt 2 · Range 1–2",
+   "uses": "40",
+   "price": "3,000 G",
+   "effect": "Restores HP to an ally within range.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) vendor; Jehanna Hall vendor (world map); [Jehanna district](db:chapters/chapter-060) vendor; Narube River vendor (world map); [Rausten district](db:chapters/chapter-081) vendor; Rausten Court vendor (world map)"
+  },
+  {
+   "id": "item-076",
+   "name": "Mend",
+   "firstSeen": "e12-ch9",
+   "type": "Staff, rank C",
+   "stats": "Mt 2 · Wt 4 · Range 1",
+   "uses": "25",
+   "price": "3,000 G",
+   "effect": "Restores more HP to an adjacent ally.",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) vendor; Jehanna Hall vendor (world map); [Jehanna district](db:chapters/chapter-060) vendor; Narube River vendor (world map); [Rausten district](db:chapters/chapter-081) vendor; Rausten Court vendor (world map); and more"
+  },
+  {
+   "id": "item-077",
+   "name": "Recover",
+   "firstSeen": "e22-ch17",
+   "type": "Staff, rank B",
+   "stats": "Mt 3 · Wt 6 · Range 1",
+   "uses": "15",
+   "price": "3,000 G",
+   "effect": "Fully heals an adjacent ally and briefly raises Res by 7.",
+   "where": "[Chapter 17: Ruled by Madness](db:chapters/chapter-016) chest; Narube River vendor (world map); [Rausten district](db:chapters/chapter-081) vendor; Rausten Court vendor (world map); [Chapter 17: Ruled by Madness](db:chapters/chapter-029) chest"
+  },
+  {
+   "id": "item-078",
+   "name": "Physic",
+   "firstSeen": "e21-ch16",
+   "type": "Staff, rank B",
+   "stats": "Mt 4 · Wt 5 · Range 1–Mag/2",
+   "uses": "10",
+   "price": "3,750 G",
+   "effect": "Restores HP to an ally far away.",
+   "where": "[Chapter 16: Beyond Escape](db:chapters/chapter-082) vendor; [Chapter 16: Beyond Escape](db:chapters/chapter-083) vendor; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-079",
+   "name": "Fortify",
+   "firstSeen": "e26-rausten",
+   "type": "Staff, rank A",
+   "stats": "Mt 5 · Wt 7 · Range 1–Mag/2",
+   "uses": "10",
+   "price": "5,000 G",
+   "effect": "Fully heals allies in an area.",
+   "where": "[Rausten district](db:chapters/chapter-081) talk; [Rausten district](db:chapters/chapter-081) vendor; Rausten Court vendor (world map); [Chapter 22: Sacred Stone](db:chapters/chapter-021) chest"
+  },
+  {
+   "id": "item-080",
+   "name": "Restore",
+   "firstSeen": "e15-ch11",
+   "type": "Staff, rank C",
+   "stats": "Mt 6 · Wt 4 · Range 1–Mag/2",
+   "uses": "15",
+   "price": "1,500 G",
+   "effect": "Cures status problems.",
+   "where": "[Chapter 11: Creeping Darkness](db:chapters/chapter-061) chest; [Chapter 12: Village of Silence](db:chapters/chapter-012) vendor; [Rausten district](db:chapters/chapter-081) vendor; Rausten Court vendor (world map); [Chapter 12: Landing at Taizel](db:chapters/chapter-025) vendor; [Chapter 22: Sacred Stone](db:chapters/chapter-034) chest"
+  },
+  {
+   "id": "item-081",
+   "name": "Silence",
+   "firstSeen": "e19-ch15",
+   "type": "Staff, rank B",
+   "stats": "Mt 9 · Wt 7 · Range 3–8",
+   "uses": "10",
+   "price": "2,000 G",
+   "effect": "Silences an enemy for three turns.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 18: River of Regrets](db:chapters/chapter-017) vendor; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event; [Chapter 18: River of Regrets](db:chapters/chapter-030) vendor; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-082",
+   "name": "Sleep",
+   "firstSeen": "cc01-start",
+   "type": "Staff, rank B",
+   "stats": "Mt 10 · Wt 8 · Range 3–8",
+   "uses": "5",
+   "price": "2,000 G",
+   "effect": "Puts an enemy to sleep for three turns.",
+   "where": "Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-083",
+   "name": "Berserk",
+   "firstSeen": "e19-ch15",
+   "type": "Staff, rank B",
+   "stats": "Mt 11 · Wt 8 · Range 3–8",
+   "uses": "5",
+   "price": "2,000 G",
+   "effect": "Makes an enemy attack anyone for three turns.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event; [Chapter 21: Darkling Woods](db:chapters/chapter-033) enemy drop; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-084",
+   "name": "Warp",
+   "firstSeen": "e20-jehanna",
+   "type": "Staff, rank A",
+   "stats": "Mt 12 · Wt 5 · Range 1",
+   "uses": "3",
+   "price": "9,000 G",
+   "effect": "Moves an adjacent ally to another space.",
+   "where": "[Jehanna district](db:chapters/chapter-060) talk; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-085",
+   "name": "Rescue",
+   "firstSeen": "e18-ch14",
+   "type": "Staff, rank B",
+   "stats": "Mt 13 · Wt 6 · Range 1–Mag/2",
+   "uses": "10",
+   "price": "5,000 G",
+   "effect": "Pulls a distant ally next to the user.",
+   "where": "[Chapter 14: Queen of White Dunes](db:chapters/chapter-014) chest; [Chapter 14: Father and Son](db:chapters/chapter-027) chest; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-086",
+   "name": "Torch",
+   "firstSeen": "p02-ch10",
+   "type": "Staff, rank D",
+   "stats": "Mt 14 · Wt 5 · Range 1–Mag/2",
+   "uses": "5",
+   "price": "1,150 G",
+   "effect": "Lights an area; the light shrinks each turn.",
+   "where": "[Chapter 10: Turning Traitor](db:chapters/chapter-024) village"
+  },
+  {
+   "id": "item-087",
+   "name": "Hammerne",
+   "firstSeen": "cc01-start",
+   "type": "Staff, rank C",
+   "stats": "Mt 18 · Wt 7 · Range 1",
+   "uses": "3",
+   "price": "7,500 G",
+   "effect": "Restores an adjacent ally's staves to full uses.",
+   "where": "Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-088",
+   "name": "Unlock",
+   "firstSeen": "e12-ch9",
+   "type": "Staff, rank D",
+   "stats": "Mt 15 · Wt 7 · Range 1–Mag/2",
+   "uses": "5",
+   "price": "3,300 G",
+   "effect": "Opens a lock from a distance.",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) vendor; [Chapter 14: Queen of White Dunes](db:chapters/chapter-014) chest; [Chapter 10: Turning Traitor](db:chapters/chapter-024) vendor; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-089",
+   "name": "Haste",
+   "firstSeen": "e12-ch9",
+   "type": "Staff, rank D",
+   "stats": "Mt 16 · Wt 4 · Range 1",
+   "uses": "5",
+   "price": "1,250 G",
+   "effect": "For a turn, an ally gains Avoid and strikes twice.",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) village; [Chapter 9: Fort Rigwald](db:chapters/chapter-023) chest; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-090",
+   "name": "Dragon Axe",
+   "firstSeen": "p05-ch12",
+   "type": "Axe, rank B",
+   "stats": "Mt 14 · Hit 60 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,650 G",
+   "effect": "Effective against Wyvern Rider, Wyvern Lord, Great Drake, Dracoknight, Manakete, Dracozombie.",
+   "where": "[Chapter 12: Landing at Taizel](db:chapters/chapter-025) enemy drop"
+  },
+  {
+   "id": "item-091",
+   "name": "Angelic Robe",
+   "firstSeen": "e11-ch8",
+   "type": "Item",
+   "uses": "1",
+   "price": "4,000 G",
+   "effect": "+5 max HP (permanent).",
+   "where": "[Chapter 8: It's a Trap!](db:chapters/chapter-009) chest; [Chapter 9: Distant Blade](db:chapters/chapter-010) event; [Chapter 22: Sacred Stone](db:chapters/chapter-021) chest; [Chapter 10: Turning Traitor](db:chapters/chapter-024) event; [Chapter 14: Father and Son](db:chapters/chapter-027) chest; [Chapter 22: Sacred Stone](db:chapters/chapter-034) chest; and more"
+  },
+  {
+   "id": "item-092",
+   "name": "Energy Ring",
+   "firstSeen": "e06-ch5x",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "+1 Str/Mag (permanent).",
+   "where": "[Chapter 5x: Unbroken Heart](db:chapters/chapter-005) chest; [Chapter 10: Revolt at Carcino](db:chapters/chapter-011) enemy drop; [Chapter 14: Queen of White Dunes](db:chapters/chapter-014) chest; [Chapter 20: Last Hope](db:chapters/chapter-019) chest; [Chapter 22: Sacred Stone](db:chapters/chapter-021) enemy drop; [Chapter 13: Fluorspar's Oath](db:chapters/chapter-026) enemy drop; and more"
+  },
+  {
+   "id": "item-093",
+   "name": "Secret Book",
+   "firstSeen": "e05-ch5",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "+2 Skill (permanent).",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) village; [Chapter 11: Creeping Darkness](db:chapters/chapter-061) chest; [Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 10: Turning Traitor](db:chapters/chapter-024) enemy drop; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-094",
+   "name": "Speedwing",
+   "firstSeen": "e11-ch8",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "+1 Speed (permanent).",
+   "where": "[Chapter 8: It's a Trap!](db:chapters/chapter-009) enemy drop; [Chapter 9: Distant Blade](db:chapters/chapter-010) village; [Chapter 18: River of Regrets](db:chapters/chapter-017) vendor; [Chapter 20: Last Hope](db:chapters/chapter-019) chest; [Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop; [Chapter 15: Scorched Sand](db:chapters/chapter-028) enemy drop; and more"
+  },
+  {
+   "id": "item-095",
+   "name": "Goddess Icon",
+   "firstSeen": "e02-ch2",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "+2 Luck (permanent).",
+   "where": "[Chapter 2: The Protected](db:chapters/chapter-002) village; [Chapter 15: Scorched Sand](db:chapters/chapter-015) village; [Rausten district](db:chapters/chapter-081) village; [Chapter 15: Scorched Sand](db:chapters/chapter-028) village; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-096",
+   "name": "Dragonshield",
+   "firstSeen": "e12-ch9",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "+1 Defence (permanent).",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) enemy drop; [Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 16: Beyond Escape](db:chapters/chapter-082) enemy drop; [Chapter 16: Beyond Escape](db:chapters/chapter-082) vendor; [Chapter 22: Sacred Stone](db:chapters/chapter-021) enemy drop; [Chapter 9: Fort Rigwald](db:chapters/chapter-023) enemy drop; and more"
+  },
+  {
+   "id": "item-097",
+   "name": "Talisman",
+   "firstSeen": "e10-ch7",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "+1 Resistance (permanent).",
+   "where": "[Chapter 7: Waterside Renvall](db:chapters/chapter-008) enemy drop; [Chapter 14: Queen of White Dunes](db:chapters/chapter-014) chest; [Chapter 13: Fluorspar's Oath](db:chapters/chapter-026) village; [Chapter 14: Father and Son](db:chapters/chapter-027) chest; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-098",
+   "name": "Swiftsoles",
+   "firstSeen": "e19-ch15",
+   "type": "Item",
+   "uses": "1",
+   "price": "5,000 G",
+   "effect": "+2 Movement (permanent).",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-099",
+   "name": "Body Ring",
+   "firstSeen": "e07-ch5xx",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "+2 Constitution (permanent).",
+   "where": "[Chapter 5xx: Unbent Will](db:chapters/chapter-084) enemy drop; [Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-100",
+   "name": "Hero Crest",
+   "type": "Item",
+   "uses": "1",
+   "price": "5,000 G",
+   "effect": "Promotes Mercenaries, Myrmidons and Fighters from Lv 10."
+  },
+  {
+   "id": "item-101",
+   "name": "Knight Crest",
+   "type": "Item",
+   "uses": "1",
+   "price": "5,000 G",
+   "effect": "Promotes Knights and Cavaliers from Lv 10."
+  },
+  {
+   "id": "item-102",
+   "name": "Orion's Bolt",
+   "type": "Item",
+   "uses": "1",
+   "price": "5,000 G",
+   "effect": "Promotes Archers from Lv 10."
+  },
+  {
+   "id": "item-103",
+   "name": "Elysian Whip",
+   "type": "Item",
+   "uses": "1",
+   "price": "5,000 G",
+   "effect": "Promotes Pegasus Knights and Wyvern Riders from Lv 10."
+  },
+  {
+   "id": "item-104",
+   "name": "Guiding Ring",
+   "type": "Item",
+   "uses": "1",
+   "price": "5,000 G",
+   "effect": "Promotes magic users and Troubadours from Lv 10."
+  },
+  {
+   "id": "item-105",
+   "name": "Chest Key",
+   "firstSeen": "e03-ch3",
+   "type": "Item",
+   "uses": "1",
+   "price": "300 G",
+   "effect": "Opens one chest.",
+   "where": "[Chapter 3: The Bandits of Borgo](db:chapters/chapter-003) enemy drop; [Chapter 5x: Unbroken Heart](db:chapters/chapter-005) enemy drop; [Chapter 8: It's a Trap!](db:chapters/chapter-009) enemy drop; [Port Kiris district](db:chapters/chapter-079) talk; [Chapter 11: Creeping Darkness](db:chapters/chapter-061) enemy drop; [Chapter 14: Queen of White Dunes](db:chapters/chapter-014) enemy drop; and more"
+  },
+  {
+   "id": "item-106",
+   "name": "Door Key",
+   "firstSeen": "e03-ch3",
+   "type": "Item",
+   "uses": "1",
+   "price": "50 G",
+   "effect": "Opens one door next to the user.",
+   "where": "[Chapter 3: The Bandits of Borgo](db:chapters/chapter-003) enemy drop; [Chapter 5x: Unbroken Heart](db:chapters/chapter-005) enemy drop; [Chapter 8: It's a Trap!](db:chapters/chapter-009) enemy drop; [Chapter 10: Revolt at Carcino](db:chapters/chapter-011) enemy drop; [Chapter 14: Queen of White Dunes](db:chapters/chapter-014) enemy drop; [Chapter 17: Ruled by Madness](db:chapters/chapter-016) enemy drop; and more"
+  },
+  {
+   "id": "item-107",
+   "name": "Lockpick",
+   "firstSeen": "e22-ch17",
+   "type": "Item",
+   "uses": "20",
+   "price": "1,200 G",
+   "effect": "Thieves only: opens doors and chests.",
+   "where": "[Chapter 17: Ruled by Madness](db:chapters/chapter-016) enemy drop; [Chapter 17: Ruled by Madness](db:chapters/chapter-029) enemy drop; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign); [Lagdou Ruins floor 5](db:chapters/chapter-050) enemy drop"
+  },
+  {
+   "id": "item-108",
+   "name": "Vulnerary",
+   "firstSeen": "e02-ch2",
+   "type": "Item",
+   "uses": "3",
+   "price": "300 G",
+   "effect": "Restores some HP.",
+   "where": "[Chapter 2: The Protected](db:chapters/chapter-002) enemy drop; [Chapter 5: The Empire's Reach](db:chapters/chapter-006) vendor; [Serafew district](db:chapters/chapter-059) vendor; Serafew vendor (world map); [Chapter 9: Distant Blade](db:chapters/chapter-010) vendor; [Port Kiris district](db:chapters/chapter-079) vendor; and more"
+  },
+  {
+   "id": "item-109",
+   "name": "Elixir",
+   "firstSeen": "e02-ch2",
+   "type": "Item",
+   "uses": "3",
+   "price": "3,000 G",
+   "effect": "Restores all HP.",
+   "where": "[Chapter 2: The Protected](db:chapters/chapter-002) village; [Chapter 5xx: Unbent Will](db:chapters/chapter-084) enemy drop; [Chapter 6: Victims of War](db:chapters/chapter-007) enemy drop; [Port Kiris district](db:chapters/chapter-079) village; [Port Kiris district](db:chapters/chapter-079) vendor; Port Kiris vendor (world map); and more"
+  },
+  {
+   "id": "item-110",
+   "name": "Pure Water",
+   "firstSeen": "e05-ch5",
+   "type": "Item",
+   "uses": "3",
+   "price": "900 G",
+   "effect": "Raises Resistance; fades each turn.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) vendor; [Serafew district](db:chapters/chapter-059) village; [Chapter 7: Waterside Renvall](db:chapters/chapter-008) enemy drop; [Chapter 16: Beyond Escape](db:chapters/chapter-082) vendor; [Chapter 18: River of Regrets](db:chapters/chapter-017) vendor; [Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop; and more"
+  },
+  {
+   "id": "item-111",
+   "name": "Antitoxin",
+   "firstSeen": "e09-ch6",
+   "type": "Item",
+   "uses": "3",
+   "price": "450 G",
+   "effect": "Cures poison.",
+   "where": "[Chapter 6: Victims of War](db:chapters/chapter-007) village; [Chapter 9: Distant Blade](db:chapters/chapter-010) vendor; [Chapter 12: Village of Silence](db:chapters/chapter-012) vendor; [Chapter 16: Beyond Escape](db:chapters/chapter-082) vendor; [Chapter 18: River of Regrets](db:chapters/chapter-017) vendor; [Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop; and more"
+  },
+  {
+   "id": "item-112",
+   "name": "Torch",
+   "firstSeen": "e05-ch5",
+   "type": "Item",
+   "uses": "5",
+   "price": "500 G",
+   "effect": "Lights an area; dims each turn.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) village"
+  },
+  {
+   "id": "item-113",
+   "name": "Fili Shield",
+   "firstSeen": "e21-ch16",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "10,000 G",
+   "effect": "Holder takes no bonus damage from bows.",
+   "where": "[Chapter 16: Beyond Escape](db:chapters/chapter-082) enemy drop; [Chapter 16: Beyond Escape](db:chapters/chapter-083) enemy drop"
+  },
+  {
+   "id": "item-114",
+   "name": "Member Card",
+   "firstSeen": "e18-ch14",
+   "type": "Item",
+   "uses": "1",
+   "price": "6,000 G",
+   "effect": "Opens secret shops.",
+   "where": "[Chapter 14: Queen of White Dunes](db:chapters/chapter-014) enemy drop; [Chapter 14: Father and Son](db:chapters/chapter-027) enemy drop"
+  },
+  {
+   "id": "item-115",
+   "name": "Silver Card",
+   "type": "Item",
+   "uses": "1",
+   "price": "4,000 G",
+   "effect": "Halves shop prices while carried."
+  },
+  {
+   "id": "item-116",
+   "name": "White Gem",
+   "firstSeen": "e19-ch15",
+   "type": "Item",
+   "uses": "1",
+   "price": "10,000 G",
+   "effect": "Gem: sell it for gold.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event; [Lagdou Ruins floor 5](db:chapters/chapter-050) enemy drop"
+  },
+  {
+   "id": "item-117",
+   "name": "Blue Gem",
+   "firstSeen": "cc04-lagdou-1a",
+   "type": "Item",
+   "uses": "1",
+   "price": "7,000 G",
+   "effect": "Gem: sell it for gold.",
+   "where": "[Lagdou Ruins floor 3](db:chapters/chapter-048) enemy drop"
+  },
+  {
+   "id": "item-118",
+   "name": "Red Gem",
+   "firstSeen": "e02-ch2",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "Gem: sell it for gold.",
+   "where": "[Chapter 2: The Protected](db:chapters/chapter-002) village; [Chapter 17: Ruled by Madness](db:chapters/chapter-016) enemy drop"
+  },
+  {
+   "id": "item-120",
+   "name": "Reginleif",
+   "type": "Lance, personal or locked",
+   "stats": "Mt 8 · Hit 85 · Crit 10 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "160 G (can't be sold)",
+   "effect": "Effective against Cavalier, Chevalier, Paladin, Savant, Knight, Captain, General, Veteran, Troubadour, Valkyrie, Great Knight, Ranger."
+  },
+  {
+   "id": "item-121",
+   "name": "Flash",
+   "type": "Light tome, rank E",
+   "stats": "Mt 4 · Hit 95 · Crit 4 · Wt 3 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "600 G"
+  },
+  {
+   "id": "item-122",
+   "name": "Hex Lance",
+   "firstSeen": "e12-ch9",
+   "type": "Lance, rank C",
+   "stats": "Mt 8 · Hit 75 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,100 G",
+   "effect": "Turns off the foe's combat skills.",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) armory; Caer Pelyn armory (world map); [Chapter 10: Turning Traitor](db:chapters/chapter-024) armory; Taizel armory (world map)"
+  },
+  {
+   "id": "item-123",
+   "name": "Runed Axe",
+   "firstSeen": "e12-ch9",
+   "type": "Axe, rank C",
+   "stats": "Mt 9 · Hit 70 · Crit 0 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,050 G",
+   "effect": "Turns off the foe's combat skills.",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) armory; Caer Pelyn armory (world map); [Chapter 10: Turning Traitor](db:chapters/chapter-024) armory; Taizel armory (world map)"
+  },
+  {
+   "id": "item-124",
+   "name": "Hoplon Guard",
+   "firstSeen": "e19-ch15",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "Enemies can't land critical hits on the holder.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) enemy drop; [Chapter 15: Scorched Sand](db:chapters/chapter-028) enemy drop"
+  },
+  {
+   "id": "item-125",
+   "name": "Filla's Might",
+   "type": "Dance",
+   "uses": "15",
+   "price": "3,000 G",
+   "effect": "Dance: raises allies' attack for a turn."
+  },
+  {
+   "id": "item-126",
+   "name": "Ninis's Grace",
+   "firstSeen": "e18-ch14",
+   "type": "Dance",
+   "uses": "15",
+   "price": "3,000 G",
+   "effect": "Dance: raises allies' defences for a turn.",
+   "where": "[Chapter 14: Queen of White Dunes](db:chapters/chapter-014) secret shop; [Chapter 20: Last Hope](db:chapters/chapter-019) secret shop; [Chapter 14: Father and Son](db:chapters/chapter-027) secret shop; [Chapter 20: Last Hope](db:chapters/chapter-032) secret shop; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-127",
+   "name": "Thor's Ire",
+   "firstSeen": "e18-ch14",
+   "type": "Dance",
+   "uses": "15",
+   "price": "3,000 G",
+   "effect": "Dance: raises allies' Crit for a turn.",
+   "where": "[Chapter 14: Queen of White Dunes](db:chapters/chapter-014) secret shop; [Chapter 20: Last Hope](db:chapters/chapter-019) secret shop; [Chapter 14: Father and Son](db:chapters/chapter-027) secret shop; [Chapter 20: Last Hope](db:chapters/chapter-032) secret shop; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-128",
+   "name": "Fa's Lullaby",
+   "firstSeen": "e18-ch14",
+   "type": "Dance",
+   "uses": "15",
+   "price": "3,000 G",
+   "effect": "Dance: puts an enemy to sleep for a turn.",
+   "where": "[Chapter 14: Queen of White Dunes](db:chapters/chapter-014) secret shop; [Chapter 20: Last Hope](db:chapters/chapter-019) secret shop; [Chapter 14: Father and Son](db:chapters/chapter-027) secret shop; [Chapter 20: Last Hope](db:chapters/chapter-032) secret shop"
+  },
+  {
+   "id": "item-129",
+   "name": "Black Fang",
+   "firstSeen": "e12-ch9",
+   "type": "Dagger, personal or locked",
+   "stats": "Mt 5 · Hit 90 · Crit 50 · Wt 5 · Range 1",
+   "uses": "Unbreakable",
+   "price": "5,000 G",
+   "effect": "Critical hits can kill outright.",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) armory; [Chapter 10: Turning Traitor](db:chapters/chapter-024) armory; Rausten Court secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-130",
+   "name": "Solar Brand",
+   "firstSeen": "e28-ch21",
+   "type": "Sword, rank A",
+   "stats": "Mt 14 · Hit 80 · Crit 0 · Wt 10 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,650 G",
+   "effect": "Deals magic damage at range.",
+   "where": "[Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop; [Chapter 21: Darkling Woods](db:chapters/chapter-033) enemy drop"
+  },
+  {
+   "id": "item-131",
+   "name": "Rusty Locket",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "While held: +2 Def, +2 Res."
+  },
+  {
+   "id": "item-132",
+   "name": "Glaistig",
+   "firstSeen": "e27-valni",
+   "type": "Lance, rank S",
+   "stats": "Mt 18 · Hit 85 · Crit 0 · Wt 20 · Range 1–3",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "While equipped: +5 Str/Mag, +8 Def, +8 Res."
+  },
+  {
+   "id": "item-133",
+   "name": "Sieglinde",
+   "type": "Sword, personal or locked",
+   "stats": "Mt 13 · Hit 90 · Crit 10 · Wt 8 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Deals magic damage at range. Effective against Revenant, Entombed, Bonewalker, Wight, Bael, Elder Bael, Cyclops, Mauthe Doog, Gwyllgi, Tarvos, Maelduin, Mogall."
+  },
+  {
+   "id": "item-134",
+   "name": "Battle Axe",
+   "firstSeen": "cc04-lagdou-1a",
+   "type": "Axe, rank B",
+   "stats": "Mt 13 · Hit 60 · Crit 20 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,600 G"
+  },
+  {
+   "id": "item-135",
+   "name": "Ivaldi",
+   "firstSeen": "e25-ch20",
+   "type": "Light tome, rank S",
+   "stats": "Mt 13 · Hit 95 · Crit 25 · Wt 7 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King.",
+   "where": "[Chapter 20: Last Hope](db:chapters/chapter-019) event; [Chapter 20: Last Hope](db:chapters/chapter-032) event"
+  },
+  {
+   "id": "item-136",
+   "name": "Master Seal",
+   "firstSeen": "e09-ch6",
+   "type": "Item",
+   "uses": "1",
+   "price": "3,000 G",
+   "effect": "Promotes any class from Lv 10.",
+   "where": "[Chapter 6: Victims of War](db:chapters/chapter-007) event; [Chapter 7: Waterside Renvall](db:chapters/chapter-008) enemy drop; [Chapter 11: Creeping Darkness](db:chapters/chapter-061) enemy drop; [Chapter 11: Creeping Darkness](db:chapters/chapter-061) chest; [Chapter 12: Village of Silence](db:chapters/chapter-012) vendor; [Chapter 13: Hamill Canyon](db:chapters/chapter-013) enemy drop; and more"
+  },
+  {
+   "id": "item-137",
+   "name": "Sacred Scroll",
+   "firstSeen": "e05-ch5",
+   "type": "Item",
+   "uses": "1",
+   "price": "Not sold",
+   "effect": "+5% to all growth rates (permanent).",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) event"
+  },
+  {
+   "id": "item-138",
+   "name": "Vortex",
+   "firstSeen": "e11-ch8",
+   "type": "Anima tome, rank D",
+   "stats": "Mt 6 · Hit 85 · Crit 5 · Wt 5 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "750 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie."
+  },
+  {
+   "id": "item-139",
+   "name": "Sharp Claw",
+   "firstSeen": "e16-ch12",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 14 · Hit 80 · Crit 0 · Wt 14 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-140",
+   "name": "Latona",
+   "firstSeen": "e25-ch20",
+   "type": "Staff, rank S",
+   "stats": "Wt 5 · Range Whole map",
+   "uses": "5",
+   "price": "Not sold",
+   "effect": "Fully heals and cures every ally.",
+   "where": "[Chapter 20: Last Hope](db:chapters/chapter-019) event; [Chapter 20: Last Hope](db:chapters/chapter-032) event"
+  },
+  {
+   "id": "item-141",
+   "name": "Dragonspear",
+   "firstSeen": "e16-ch12",
+   "type": "Lance, rank B",
+   "stats": "Mt 12 · Hit 70 · Crit 0 · Wt 13 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,700 G",
+   "effect": "Effective against Wyvern Rider, Wyvern Lord, Great Drake, Dracoknight, Manakete, Dracozombie.",
+   "where": "[Chapter 12: Village of Silence](db:chapters/chapter-012) enemy drop; [Chapter 14: Father and Son](db:chapters/chapter-027) enemy drop"
+  },
+  {
+   "id": "item-142",
+   "name": "Vidofnir",
+   "firstSeen": "e23-ch18",
+   "type": "Lance, rank S",
+   "stats": "Mt 15 · Hit 85 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Foes can't counter it. Effective against Demon King.",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) event; [Chapter 18: River of Regrets](db:chapters/chapter-030) event"
+  },
+  {
+   "id": "item-143",
+   "name": "Naglfar",
+   "firstSeen": "e29-ch22",
+   "type": "Dark tome, rank S",
+   "stats": "Mt 20 · Hit 95 · Crit 0 · Wt 7 · Range 1–3",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-144",
+   "name": "Wretched Air",
+   "firstSeen": "e29-ch22",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 10 · Hit 100 · Crit 0 · Wt 0 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Ignores Defence or Resistance. While equipped: +15 Str/Mag, +5 Skl, +20 Def, +20 Res."
+  },
+  {
+   "id": "item-145",
+   "name": "Audhulma",
+   "firstSeen": "e19-ch15",
+   "type": "Sword, rank S",
+   "stats": "Mt 14 · Hit 85 · Crit 0 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "The wielder strikes first when attacked. Effective against Demon King.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event"
+  },
+  {
+   "id": "item-146",
+   "name": "Siegmund",
+   "type": "Lance, personal or locked",
+   "stats": "Mt 14 · Hit 80 · Crit 10 · Wt 10 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Deals magic damage at range. Effective against Revenant, Entombed, Bonewalker, Wight, Bael, Elder Bael, Cyclops, Mauthe Doog, Gwyllgi, Tarvos, Maelduin, Mogall."
+  },
+  {
+   "id": "item-147",
+   "name": "Garm",
+   "firstSeen": "e19-ch15",
+   "type": "Axe, rank S",
+   "stats": "Mt 16 · Hit 75 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King. While equipped: +10 Skl.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event"
+  },
+  {
+   "id": "item-148",
+   "name": "Nidhogg",
+   "firstSeen": "e23-ch18",
+   "type": "Bow, rank S",
+   "stats": "Mt 14 · Hit 80 · Crit 35 · Wt 10 · Range 2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King, Dracozombie, Pegasus Kn., Falcoknight, Wyvern Rider, Manakete, Wyvern Lord, Great Drake, Dracoknight, Deathgoyle, Gargoyle, Seraph Kn..",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) event; [Chapter 18: River of Regrets](db:chapters/chapter-030) event"
+  },
+  {
+   "id": "item-149",
+   "name": "Heavy Spear",
+   "firstSeen": "e05-ch5",
+   "type": "Lance, rank D",
+   "stats": "Mt 9 · Hit 70 · Crit 0 · Wt 14 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,550 G",
+   "effect": "Effective against Knight, Savant, General, Great Knight, Captain, Veteran, Dullahan, Sentinel.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) enemy drop; Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-150",
+   "name": "Short Spear",
+   "firstSeen": "e18-ch14",
+   "type": "Lance, rank C",
+   "stats": "Mt 9 · Hit 75 · Crit 0 · Wt 10 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "2,150 G",
+   "where": "[Chapter 14: Queen of White Dunes](db:chapters/chapter-014) chest; [Chapter 15: Scorched Sand](db:chapters/chapter-015) armory; [Chapter 14: Father and Son](db:chapters/chapter-027) chest; [Chapter 15: Scorched Sand](db:chapters/chapter-028) armory"
+  },
+  {
+   "id": "item-151",
+   "name": "Dark Seal",
+   "type": "Item",
+   "uses": "1",
+   "price": "5,000 G (can't be sold)",
+   "effect": "General only: promotes to Dullahan (the class table's only General branch)."
+  },
+  {
+   "id": "item-152",
+   "name": "Lunar Brace",
+   "type": "Item",
+   "uses": "1",
+   "price": "Not sold",
+   "effect": "Eirika only: promotes her."
+  },
+  {
+   "id": "item-153",
+   "name": "Solar Brace",
+   "type": "Item",
+   "uses": "1",
+   "price": "Not sold",
+   "effect": "Ephraim only: promotes him."
+  },
+  {
+   "id": "item-154",
+   "name": "Cure",
+   "firstSeen": "e08-serafew",
+   "type": "Staff, rank E",
+   "stats": "Wt 0 · Range 1",
+   "uses": "15",
+   "price": "900 G",
+   "effect": "Restores HP to an adjacent ally.",
+   "where": "[Serafew district](db:chapters/chapter-059) vendor; Serafew vendor (world map); [Port Kiris district](db:chapters/chapter-079) talk; [Bethroen district](db:chapters/chapter-080) talk; [Bethroen district](db:chapters/chapter-080) vendor"
+  },
+  {
+   "id": "item-155",
+   "name": "Burglar Axe",
+   "firstSeen": "e03-ch3",
+   "type": "Axe, rank D",
+   "stats": "Mt 6 · Hit 65 · Crit 5 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "550 G",
+   "effect": "The wielder can steal.",
+   "where": "[Chapter 3: The Bandits of Borgo](db:chapters/chapter-003) chest"
+  },
+  {
+   "id": "item-156",
+   "name": "Draught",
+   "firstSeen": "e06-ch5x",
+   "type": "Item",
+   "uses": "3",
+   "price": "900 G",
+   "effect": "For a while, enemies prefer to attack the user.",
+   "where": "[Chapter 5x: Unbroken Heart](db:chapters/chapter-005) enemy drop; [Chapter 8: It's a Trap!](db:chapters/chapter-009) enemy drop"
+  },
+  {
+   "id": "item-157",
+   "name": "Mystic Bow",
+   "firstSeen": "p05-ch12",
+   "type": "Bow, rank B",
+   "stats": "Mt 10 · Hit 80 · Crit 0 · Wt 5 · Range 2",
+   "uses": "Unbreakable",
+   "price": "3,050 G",
+   "effect": "Attacking swaps places with the target. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "Taizel armory (world map); Grado Keep secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-161",
+   "name": "Windshear",
+   "firstSeen": "e19-ch15",
+   "type": "Sword, rank B",
+   "stats": "Mt 8 · Hit 65 · Crit 15 · Wt 8 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,150 G",
+   "effect": "Deals magic damage at range. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) armory; [Tower of Valni floor 1](db:chapters/chapter-036) armory; [Chapter 15: Scorched Sand](db:chapters/chapter-028) armory"
+  },
+  {
+   "id": "item-162",
+   "name": "Crest Lance",
+   "firstSeen": "e04-ch4",
+   "type": "Lance, rank D",
+   "stats": "Mt 7 · Hit 75 · Crit 25 · Wt 6 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,450 G",
+   "effect": "Its follow-up attack comes right after the first strike.",
+   "where": "[Chapter 4: Ancient Horrors](db:chapters/chapter-004) event; Grado Keep secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-163",
+   "name": "Arcane Edge",
+   "firstSeen": "e16-ch12",
+   "type": "Sword, rank C",
+   "stats": "Mt 6 · Hit 80 · Crit 20 · Wt 5 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,150 G",
+   "effect": "Turns off the foe's combat skills.",
+   "where": "Caer Pelyn armory (world map); Taizel armory (world map); [Chapter 20: Last Hope](db:chapters/chapter-032) chest"
+  },
+  {
+   "id": "item-164",
+   "name": "Shatter",
+   "firstSeen": "e05-ch5",
+   "type": "Anima tome, rank C",
+   "stats": "Mt 7 · Hit 80 · Crit 10 · Wt 7 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "1,500 G",
+   "effect": "Effective against Knight, Savant, General, Great Knight, Captain, Veteran, Dullahan, Sentinel.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) vendor; [Chapter 18: River of Regrets](db:chapters/chapter-017) enemy drop; [Chapter 18: River of Regrets](db:chapters/chapter-030) enemy drop"
+  },
+  {
+   "id": "item-165",
+   "name": "Dance",
+   "type": "Dance",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-166",
+   "name": "Nightmare",
+   "firstSeen": "e30-final",
+   "type": "Staff, personal or locked",
+   "stats": "Wt 25 · Range 1–3",
+   "uses": "1",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-167",
+   "name": "Blight Lance",
+   "firstSeen": "e28-ch21",
+   "type": "Lance, rank A",
+   "stats": "Mt 8 · Hit 75 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,700 G (can't be sold)",
+   "effect": "Deals magic damage.",
+   "where": "[Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop; [Chapter 21: Darkling Woods](db:chapters/chapter-033) enemy drop"
+  },
+  {
+   "id": "item-168",
+   "name": "Demon Light",
+   "firstSeen": "e30-final",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 15 · Hit 60 · Crit 0 · Wt 25 · Range 1–3",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "While equipped: +5 Str/Mag, +5 Skl, +5 Spd, +15 Def, +15 Res, +5 Lck."
+  },
+  {
+   "id": "item-169",
+   "name": "Ravager",
+   "firstSeen": "e30-final",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 15 · Hit 85 · Crit 10 · Wt 25 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "While equipped: +15 Str/Mag, +10 Skl, +10 Spd, +10 Def, +10 Res, +10 Lck."
+  },
+  {
+   "id": "item-170",
+   "name": "Dragonstone",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 16 · Hit 100 · Crit 15 · Wt 0 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King. While equipped: +12 Str/Mag, +12 Skl, +15 Def, +20 Res."
+  },
+  {
+   "id": "item-171",
+   "name": "Demon Surge",
+   "firstSeen": "e24-ch19",
+   "type": "Dark tome, rank A",
+   "stats": "Mt 11 · Hit 80 · Crit 0 · Wt 10 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-172",
+   "name": "Shadowshot",
+   "firstSeen": "e24-ch19",
+   "type": "Dark tome, rank A",
+   "stats": "Hit 70 · Crit 0 · Wt 20 · Range 3–8",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Halves the target's HP."
+  },
+  {
+   "id": "item-173",
+   "name": "Rotten Claw",
+   "firstSeen": "e04-ch4",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 9 · Hit 85 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-174",
+   "name": "Fetid Claw",
+   "firstSeen": "e04-ch4",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 13 · Hit 80 · Crit 0 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-175",
+   "name": "Poison Claw",
+   "firstSeen": "e09-ch6",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 7 · Hit 85 · Crit 0 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Poisons the target."
+  },
+  {
+   "id": "item-176",
+   "name": "Lethal Talon",
+   "firstSeen": "e27-valni",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 11 · Hit 80 · Crit 0 · Wt 12 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Poisons the target."
+  },
+  {
+   "id": "item-177",
+   "name": "Fiery Fang",
+   "firstSeen": "e15-ch11",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 7 · Hit 90 · Crit 0 · Wt 5 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-178",
+   "name": "Hellfang",
+   "firstSeen": "e27-valni",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 13 · Hit 85 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-179",
+   "name": "Evil Eye",
+   "firstSeen": "e04-ch4",
+   "type": "Dark tome, rank E",
+   "stats": "Mt 8 · Hit 85 · Crit 0 · Wt 4 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-180",
+   "name": "Crimson Eye",
+   "firstSeen": "e27-valni",
+   "type": "Dark tome, rank C",
+   "stats": "Mt 14 · Hit 75 · Crit 0 · Wt 7 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-181",
+   "name": "Stone",
+   "firstSeen": "e24-ch19",
+   "type": "Dark tome, rank A",
+   "stats": "Hit 55 · Crit 0 · Wt 8 · Range 1–3",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Petrifies the target."
+  },
+  {
+   "id": "item-182",
+   "name": "Mortal Axe",
+   "firstSeen": "e28-ch21",
+   "type": "Axe, rank A",
+   "stats": "Mt 14 · Hit 70 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,650 G",
+   "effect": "Restores some HP to the wielder each turn.",
+   "where": "[Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop; [Chapter 21: Darkling Woods](db:chapters/chapter-033) enemy drop"
+  },
+  {
+   "id": "item-183",
+   "name": "Juna Fruit",
+   "firstSeen": "e23-ch18",
+   "type": "Item",
+   "uses": "1",
+   "price": "Not sold",
+   "effect": "Use effect not decoded.",
+   "where": "[Chapter 18: River of Regrets](db:chapters/chapter-017) event; [Chapter 18: River of Regrets](db:chapters/chapter-030) event"
+  },
+  {
+   "id": "item-186",
+   "name": "Black Gem",
+   "firstSeen": "e27-valni",
+   "type": "Item",
+   "uses": "1",
+   "price": "20,000 G",
+   "effect": "Gem: sell it for gold.",
+   "where": "[Tower of Valni floor 8](db:chapters/chapter-043) enemy drop; [Lagdou Ruins floor 7](db:chapters/chapter-052) enemy drop"
+  },
+  {
+   "id": "item-187",
+   "name": "Gold Gem",
+   "firstSeen": "cc05-lagdou-1b",
+   "type": "Item",
+   "uses": "1",
+   "price": "40,000 G",
+   "effect": "Gem: sell it for gold.",
+   "where": "[Lagdou Ruins floor 10](db:chapters/chapter-055) enemy drop"
+  },
+  {
+   "id": "item-188",
+   "name": "Slim Axe",
+   "firstSeen": "e03-ch3",
+   "type": "Axe, rank E",
+   "stats": "Mt 6 · Hit 85 · Crit 10 · Wt 5 · Range 1",
+   "uses": "Unbreakable",
+   "price": "450 G",
+   "effect": "Faster weapon-rank gains.",
+   "where": "Ide armory (world map)"
+  },
+  {
+   "id": "item-189",
+   "name": "Rapier",
+   "type": "Sword, rank A",
+   "stats": "Mt 10 · Hit 80 · Crit 5 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Deals magic damage. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "[Prologue: The Fall of Renais](db:chapters/chapter-000) event"
+  },
+  {
+   "id": "item-190",
+   "name": "Spirit Axe",
+   "type": "Axe, personal or locked",
+   "stats": "Mt 6 · Hit 70 · Crit 0 · Wt 6 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Deals magic damage at range."
+  },
+  {
+   "id": "item-191",
+   "name": "Umbral Edge",
+   "type": "Sword, personal or locked",
+   "stats": "Mt 3 · Hit 80 · Crit 5 · Wt 3 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Ignores Defence or Resistance."
+  },
+  {
+   "id": "item-192",
+   "name": "Soulstone",
+   "firstSeen": "e28-ch21",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 10 · Hit 100 · Crit 0 · Wt 0 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Ignores Defence or Resistance. While equipped: +8 Str/Mag, +8 Skl, +15 Def, +15 Res.",
+   "where": "[Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop; [Chapter 21: Darkling Woods](db:chapters/chapter-033) enemy drop"
+  },
+  {
+   "id": "item-193",
+   "name": "Duskblade",
+   "firstSeen": "e22-ch17",
+   "type": "Sword, rank A",
+   "stats": "Mt 16 · Hit 70 · Crit 0 · Wt 13 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "3,650 G",
+   "effect": "Deals magic damage at range. Ignores Defence or Resistance.",
+   "where": "[Chapter 17: Ruled by Madness](db:chapters/chapter-016) enemy drop; [Chapter 17: Ruled by Madness](db:chapters/chapter-029) enemy drop"
+  },
+  {
+   "id": "item-194",
+   "name": "Stiletto",
+   "firstSeen": "e03-ch3",
+   "type": "Dagger, personal or locked",
+   "stats": "Hit 95 · Crit 10 · Wt 2 · Range 1",
+   "uses": "Unbreakable",
+   "price": "650 G",
+   "effect": "Ignores Defence or Resistance."
+  },
+  {
+   "id": "item-195",
+   "name": "Null Brace",
+   "firstSeen": "e22-ch17",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "While held: -3 Spd, +5 Res.",
+   "where": "[Chapter 17: Ruled by Madness](db:chapters/chapter-016) enemy drop; [Chapter 12: Landing at Taizel](db:chapters/chapter-025) enemy drop"
+  },
+  {
+   "id": "item-196",
+   "name": "Plate Shield",
+   "firstSeen": "e17-ch13",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "While held: -3 Spd, +5 Def.",
+   "where": "[Chapter 13: Hamill Canyon](db:chapters/chapter-013) enemy drop; [Chapter 17: Ruled by Madness](db:chapters/chapter-029) enemy drop"
+  },
+  {
+   "id": "item-197",
+   "name": "Wild Fetters",
+   "firstSeen": "e12-ch9",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "While held: +5 Str/Mag, -3 Def, -3 Res.",
+   "where": "[Chapter 9: Distant Blade](db:chapters/chapter-010) enemy drop; [Chapter 9: Fort Rigwald](db:chapters/chapter-023) enemy drop"
+  },
+  {
+   "id": "item-198",
+   "name": "Main Gauche",
+   "firstSeen": "e18-ch14",
+   "type": "Dagger, personal or locked",
+   "stats": "Mt 3 · Hit 90 · Crit 15 · Wt 4 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,750 G",
+   "effect": "Foes can't counter it."
+  },
+  {
+   "id": "item-199",
+   "name": "Obsidian",
+   "type": "Lance, rank S",
+   "stats": "Mt 15 · Hit 80 · Crit 30 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Hurts the wielder after combat. While equipped: +5 Skl, +5 Def, +5 Res."
+  },
+  {
+   "id": "item-200",
+   "name": "Rune",
+   "firstSeen": "e16-ch12",
+   "type": "Staff, rank D",
+   "stats": "Mt 7 · Wt 8 · Range 1–Mag/2",
+   "uses": "5",
+   "price": "1,350 G",
+   "effect": "Makes one space impassable.",
+   "where": "[Chapter 12: Village of Silence](db:chapters/chapter-012) house or event tile; [Chapter 16: Beyond Escape](db:chapters/chapter-082) vendor; [Chapter 13: Fluorspar's Oath](db:chapters/chapter-026) village; [Chapter 16: Beyond Escape](db:chapters/chapter-083) vendor; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-201",
+   "name": "Limpet",
+   "firstSeen": "e19-ch15",
+   "type": "Staff, rank B",
+   "stats": "Mt 8 · Wt 12 · Range 1–Mag/2",
+   "uses": "5",
+   "price": "2,500 G",
+   "effect": "Turns a space into a trap that explodes when stepped on.",
+   "where": "[Chapter 15: Scorched Sand](db:chapters/chapter-015) event; [Chapter 18: River of Regrets](db:chapters/chapter-017) vendor; [Chapter 15: Scorched Sand](db:chapters/chapter-028) event; [Chapter 18: River of Regrets](db:chapters/chapter-030) vendor; Grado Keep secret shop (world map, Creature Campaign); Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-202",
+   "name": "Forge",
+   "firstSeen": "e25-ch20",
+   "type": "Staff, rank B",
+   "stats": "Mt 18 · Wt 5 · Range 1–Mag/2",
+   "uses": "3",
+   "price": "Not sold",
+   "effect": "Copies an enemy weapon or item.",
+   "where": "[Chapter 20: Last Hope](db:chapters/chapter-019) event; [Chapter 20: Last Hope](db:chapters/chapter-032) event"
+  },
+  {
+   "id": "item-203",
+   "name": "Fale Amulet",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "While held: +5 Lck."
+  },
+  {
+   "id": "item-204",
+   "name": "Wyvernstone",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "While held: +5 Skl."
+  },
+  {
+   "id": "item-205",
+   "name": "Broken Slot",
+   "type": "Bow, rank D",
+   "stats": "Mt 8 · Hit 80 · Crit 0 · Wt 7 · Range 2",
+   "uses": "Unbreakable",
+   "price": "1,250 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Great Drake, Wyvern Rider, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie, Dark Sage."
+  },
+  {
+   "id": "item-206",
+   "name": "Rancid Ooze",
+   "firstSeen": "cc05-lagdou-1b",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 11 · Hit 85 · Crit 0 · Wt 14 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold"
+  },
+  {
+   "id": "item-207",
+   "name": "Caustic Ooze",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 12 · Hit 80 · Crit 0 · Wt 16 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Knight, Savant, General, Great Knight, Captain, Veteran, Dullahan, Sentinel."
+  },
+  {
+   "id": "item-208",
+   "name": "Shrike",
+   "firstSeen": "e29-ch22",
+   "type": "Bow, rank A",
+   "stats": "Mt 12 · Hit 70 · Crit 0 · Wt 8 · Range 2",
+   "uses": "Unbreakable",
+   "price": "1,800 G",
+   "effect": "Deals extra damage after combat. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie."
+  },
+  {
+   "id": "item-209",
+   "name": "Memento",
+   "firstSeen": "e25-ch20",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "While held: +3 Skl, +3 Lck.",
+   "where": "[Chapter 20: Last Hope](db:chapters/chapter-019) event"
+  },
+  {
+   "id": "item-210",
+   "name": "Ruintongue",
+   "firstSeen": "cc05-lagdou-1b",
+   "type": "Monster weapon, personal or locked",
+   "stats": "Mt 15 · Hit 100 · Crit 0 · Wt 0 · Range 1–3",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Ignores Defence or Resistance. While equipped: +20 Str/Mag, +10 Skl, +5 Spd, +25 Def, +25 Res."
+  },
+  {
+   "id": "item-211",
+   "name": "Purge",
+   "type": "Light tome, rank A",
+   "stats": "Mt 10 · Hit 80 · Crit 0 · Wt 20 · Range 3–10",
+   "uses": "Unbreakable",
+   "price": "3,550 G",
+   "effect": "Foes can't counter it."
+  },
+  {
+   "id": "item-212",
+   "name": "Harpoon",
+   "firstSeen": "e12-ch9",
+   "type": "Lance, rank E",
+   "stats": "Mt 6 · Hit 65 · Crit 0 · Wt 13 · Range 2–3",
+   "uses": "Unbreakable",
+   "price": "925 G"
+  },
+  {
+   "id": "item-214",
+   "name": "Swordbane",
+   "firstSeen": "e21-ch16",
+   "type": "Axe, rank B",
+   "stats": "Mt 12 · Hit 55 · Crit 0 · Wt 14 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,100 G",
+   "effect": "Reverses the weapon triangle.",
+   "where": "[Chapter 16: Beyond Escape](db:chapters/chapter-082) armory; [Chapter 16: Beyond Escape](db:chapters/chapter-083) armory"
+  },
+  {
+   "id": "item-215",
+   "name": "Axebane",
+   "firstSeen": "e21-ch16",
+   "type": "Lance, rank B",
+   "stats": "Mt 11 · Hit 50 · Crit 0 · Wt 12 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,150 G",
+   "effect": "Reverses the weapon triangle.",
+   "where": "[Chapter 16: Beyond Escape](db:chapters/chapter-082) armory; [Chapter 16: Beyond Escape](db:chapters/chapter-083) armory"
+  },
+  {
+   "id": "item-216",
+   "name": "Lancebane",
+   "firstSeen": "e21-ch16",
+   "type": "Sword, rank B",
+   "stats": "Mt 10 · Hit 65 · Crit 0 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "2,200 G",
+   "effect": "Reverses the weapon triangle.",
+   "where": "[Chapter 16: Beyond Escape](db:chapters/chapter-082) armory; [Chapter 16: Beyond Escape](db:chapters/chapter-083) armory"
+  },
+  {
+   "id": "item-217",
+   "name": "Slim Bow",
+   "firstSeen": "e03-ch3",
+   "type": "Bow, rank E",
+   "stats": "Mt 4 · Hit 95 · Crit 10 · Wt 3 · Range 2",
+   "uses": "Unbreakable",
+   "price": "600 G",
+   "effect": "Faster weapon-rank gains. Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie.",
+   "where": "Ide armory (world map)"
+  },
+  {
+   "id": "item-218",
+   "name": "Halo Band",
+   "firstSeen": "e26-rausten",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "10,000 G",
+   "effect": "While held: +2 Str/Mag, +2 Skl, +2 Spd, +2 Def, +2 Res, +2 Lck.",
+   "where": "[Rausten district](db:chapters/chapter-081) village"
+  },
+  {
+   "id": "item-219",
+   "name": "Iron Blade",
+   "type": "Sword, rank D",
+   "stats": "Mt 9 · Hit 70 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "650 G"
+  },
+  {
+   "id": "item-220",
+   "name": "Steel Blade",
+   "firstSeen": "e06-ch5x",
+   "type": "Sword, rank C",
+   "stats": "Mt 11 · Hit 65 · Crit 0 · Wt 11 · Range 1",
+   "uses": "Unbreakable",
+   "price": "1,150 G"
+  },
+  {
+   "id": "item-221",
+   "name": "Silver Blade",
+   "type": "Sword, rank A",
+   "stats": "Mt 14 · Hit 60 · Crit 0 · Wt 9 · Range 1",
+   "uses": "Unbreakable",
+   "price": "3,650 G"
+  },
+  {
+   "id": "item-222",
+   "name": "Iron Lance",
+   "type": "Lance, rank E",
+   "stats": "Mt 7 · Hit 80 · Crit 3 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "400 G"
+  },
+  {
+   "id": "item-223",
+   "name": "Cleaver Bow",
+   "firstSeen": "e18-ch14",
+   "type": "Bow, rank B",
+   "stats": "Mt 11 · Hit 65 · Crit 10 · Wt 12 · Range 2",
+   "uses": "Unbreakable",
+   "price": "3,000 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Wyvern Rider, Great Drake, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Veteran, Manakete, Dracozombie.",
+   "where": "[Chapter 14: Queen of White Dunes](db:chapters/chapter-014) enemy drop"
+  },
+  {
+   "id": "item-224",
+   "name": "Mageseeker",
+   "firstSeen": "e05-ch5",
+   "type": "Bow, rank D",
+   "stats": "Mt 8 · Hit 80 · Crit 0 · Wt 7 · Range 2",
+   "uses": "Unbreakable",
+   "price": "1,250 G",
+   "effect": "Effective against Pegasus Kn., Falcoknight, Great Drake, Wyvern Rider, Wyvern Lord, Seraph Kn., Dracoknight, Gargoyle, Deathgoyle, Manakete, Dracozombie, Dark Sage.",
+   "where": "[Chapter 5: The Empire's Reach](db:chapters/chapter-006) armory; Jehanna Hall secret shop (world map, Creature Campaign)"
+  },
+  {
+   "id": "item-225",
+   "name": "Runeglaive",
+   "firstSeen": "p07-ch14",
+   "type": "Sword, personal or locked",
+   "stats": "Mt 15 · Hit 95 · Crit 0 · Wt 15 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "4,000 G",
+   "effect": "Hits with magic at range."
+  },
+  {
+   "id": "item-226",
+   "name": "Steel Sword",
+   "type": "Sword, rank D",
+   "stats": "Mt 10 · Hit 51 · Crit 0 · Wt 8 · Range 1",
+   "uses": "Unbreakable",
+   "price": "950 G"
+  },
+  {
+   "id": "item-227",
+   "name": "Nox Garm",
+   "firstSeen": "e27-valni",
+   "type": "Axe, rank S",
+   "stats": "Mt 20 · Hit 80 · Crit 30 · Wt 12 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King. While equipped: +10 Skl."
+  },
+  {
+   "id": "item-228",
+   "name": "Kin Excalibur",
+   "firstSeen": "e27-valni",
+   "type": "Anima tome, rank S",
+   "stats": "Mt 16 · Hit 95 · Crit 30 · Wt 10 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King, Dracozombie, Pegasus Kn., Falcoknight, Wyvern Rider, Manakete, Wyvern Lord, Great Drake, Dracoknight, Deathgoyle, Gargoyle, Seraph Kn.."
+  },
+  {
+   "id": "item-229",
+   "name": "Arc Ivaldi",
+   "firstSeen": "e27-valni",
+   "type": "Light tome, rank S",
+   "stats": "Mt 15 · Hit 100 · Crit 30 · Wt 10 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King."
+  },
+  {
+   "id": "item-230",
+   "name": "Rex Vidofnir",
+   "firstSeen": "e27-valni",
+   "type": "Lance, rank S",
+   "stats": "Mt 15 · Hit 85 · Crit 30 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Foes can't counter it. Effective against Demon King."
+  },
+  {
+   "id": "item-231",
+   "name": "Rex Nidhogg",
+   "firstSeen": "e27-valni",
+   "type": "Bow, rank S",
+   "stats": "Mt 15 · Hit 85 · Crit 60 · Wt 10 · Range 2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King, Dracozombie, Pegasus Kn., Falcoknight, Wyvern Rider, Manakete, Wyvern Lord, Great Drake, Dracoknight, Deathgoyle, Gargoyle, Seraph Kn.."
+  },
+  {
+   "id": "item-232",
+   "name": "Kin Audhulma",
+   "firstSeen": "e27-valni",
+   "type": "Sword, rank S",
+   "stats": "Mt 13 · Hit 85 · Crit 30 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "The wielder strikes first when attacked. Effective against Demon King."
+  },
+  {
+   "id": "item-233",
+   "name": "Sol Sieglinde",
+   "firstSeen": "e27-valni",
+   "type": "Sword, rank S",
+   "stats": "Mt 18 · Hit 100 · Crit 30 · Wt 6 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Deals magic damage at range. Effective against Revenant, Entombed, Bonewalker, Wight, Bael, Elder Bael, Cyclops, Mauthe Doog, Gwyllgi, Tarvos, Maelduin, Mogall."
+  },
+  {
+   "id": "item-234",
+   "name": "Sol Siegmund",
+   "firstSeen": "e27-valni",
+   "type": "Lance, rank S",
+   "stats": "Mt 19 · Hit 95 · Crit 30 · Wt 8 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Deals magic damage at range. Effective against Revenant, Entombed, Bonewalker, Wight, Bael, Elder Bael, Cyclops, Mauthe Doog, Gwyllgi, Tarvos, Maelduin, Mogall."
+  },
+  {
+   "id": "item-235",
+   "name": "Nox Gleipnir",
+   "firstSeen": "e27-valni",
+   "type": "Dark tome, rank S",
+   "stats": "Mt 22 · Hit 85 · Crit 30 · Wt 10 · Range 1–2",
+   "uses": "Unbreakable",
+   "price": "Not sold",
+   "effect": "Effective against Demon King."
+  },
+  {
+   "id": "item-236",
+   "name": "Arc Latona",
+   "firstSeen": "e27-valni",
+   "type": "Staff, rank S",
+   "stats": "Wt 5 · Range Whole map",
+   "uses": "10",
+   "price": "Not sold",
+   "effect": "Fully heals and cures every ally."
+  },
+  {
+   "id": "item-237",
+   "name": "Saint Amulet",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "5,000 G",
+   "effect": "While held: +3 Spd, +3 Res."
+  },
+  {
+   "id": "item-238",
+   "name": "Estoc",
+   "type": "Sword, rank E",
+   "stats": "Mt 8 · Hit 65 · Crit 0 · Wt 5 · Range 1",
+   "uses": "Unbreakable",
+   "price": "750 G",
+   "effect": "Reverses the weapon triangle."
+  },
+  {
+   "id": "item-239",
+   "name": "Balmthorn",
+   "firstSeen": "e08-serafew",
+   "type": "Item",
+   "uses": "Held, never used up",
+   "price": "1,000 G",
+   "effect": "Use: restores HP, but lowers Def and Res. While held: -1 Def, -1 Res.",
+   "where": "[Serafew district](db:chapters/chapter-059) talk"
+  },
+  {
+   "id": "item-240",
+   "name": "Dainsleif",
+   "firstSeen": "e28-ch21",
+   "type": "Axe, rank A",
+   "stats": "Mt 16 · Hit 80 · Crit 0 · Wt 15 · Range 1",
+   "uses": "Unbreakable",
+   "price": "3,150 G",
+   "effect": "Restores some HP to the wielder each turn.",
+   "where": "[Chapter 21: Darkling Woods](db:chapters/chapter-020) enemy drop"
+  },
+  {
+   "id": "item-241",
+   "name": "Waterbass",
+   "firstSeen": "e13-port-kiris",
+   "type": "Item",
+   "uses": "1",
+   "price": "500 G",
+   "effect": "Fish: restores all HP.",
+   "where": "[Port Kiris district](db:chapters/chapter-079) talk; [Bethroen district](db:chapters/chapter-080) talk"
+  },
+  {
+   "id": "item-242",
+   "name": "Shrimplet",
+   "firstSeen": "e13-port-kiris",
+   "type": "Item",
+   "uses": "1",
+   "price": "750 G",
+   "effect": "Fish: +1 Speed (permanent).",
+   "where": "[Port Kiris district](db:chapters/chapter-079) talk"
+  },
+  {
+   "id": "item-243",
+   "name": "Puffbonnet",
+   "firstSeen": "e13-port-kiris",
+   "type": "Item",
+   "uses": "1",
+   "price": "750 G",
+   "effect": "Fish: +1 Defence (permanent).",
+   "where": "[Port Kiris district](db:chapters/chapter-079) talk"
+  },
+  {
+   "id": "item-244",
+   "name": "Squillifish",
+   "firstSeen": "p03-bethroen",
+   "type": "Item",
+   "uses": "1",
+   "price": "750 G",
+   "effect": "Fish: +1 Resistance (permanent).",
+   "where": "[Bethroen district](db:chapters/chapter-080) talk"
+  },
+  {
+   "id": "item-245",
+   "name": "Trenchcraw",
+   "firstSeen": "p03-bethroen",
+   "type": "Item",
+   "uses": "1",
+   "price": "750 G",
+   "effect": "Crab: +1 Str/Mag (permanent).",
+   "where": "[Bethroen district](db:chapters/chapter-080) talk"
+  },
+  {
+   "id": "item-246",
+   "name": "Saberfish",
+   "firstSeen": "e13-port-kiris",
+   "type": "Sword, rank C",
+   "stats": "Mt 8 · Hit 70 · Crit 25 · Wt 6 · Range 1",
+   "uses": "Unbreakable",
+   "price": "850 G",
+   "where": "[Port Kiris district](db:chapters/chapter-079) talk; [Bethroen district](db:chapters/chapter-080) talk"
+  },
+  {
+   "id": "item-247",
+   "name": "Old Sword",
+   "firstSeen": "e13-port-kiris",
+   "type": "Sword, rank E",
+   "stats": "Mt 3 · Hit 60 · Crit 0 · Wt 6 · Range 1",
+   "uses": "Unbreakable",
+   "price": "250 G",
+   "effect": "Broken: a smith in Rausten can reforge it.",
+   "where": "[Port Kiris district](db:chapters/chapter-079) talk"
+  },
+  {
+   "id": "item-248",
+   "name": "Old Lance",
+   "firstSeen": "p03-bethroen",
+   "type": "Lance, rank E",
+   "stats": "Mt 5 · Hit 50 · Crit 0 · Wt 9 · Range 1",
+   "uses": "Unbreakable",
+   "price": "200 G",
+   "effect": "Broken: a smith in Rausten can reforge it.",
+   "where": "[Bethroen district](db:chapters/chapter-080) talk"
+  },
+  {
+   "id": "item-249",
+   "name": "Gilded Sword",
+   "firstSeen": "e26-rausten",
+   "type": "Sword, rank A",
+   "stats": "Mt 14 · Hit 85 · Crit 0 · Wt 7 · Range 1",
+   "uses": "Unbreakable",
+   "price": "3,450 G",
+   "effect": "Effective against Revenant, Entombed, Bonewalker, Wight, Bael, Elder Bael, Cyclops, Mauthe Doog, Gwyllgi, Tarvos, Maelduin, Mogall.",
+   "where": "[Rausten district](db:chapters/chapter-081) talk"
+  },
+  {
+   "id": "item-250",
+   "name": "Gilded Lance",
+   "firstSeen": "e26-rausten",
+   "type": "Lance, rank A",
+   "stats": "Mt 15 · Hit 80 · Crit 0 · Wt 10 · Range 1",
+   "uses": "Unbreakable",
+   "price": "3,400 G",
+   "effect": "Effective against Revenant, Entombed, Bonewalker, Wight, Bael, Elder Bael, Cyclops, Mauthe Doog, Gwyllgi, Tarvos, Maelduin, Mogall.",
+   "where": "[Rausten district](db:chapters/chapter-081) talk"
+  }
+ ]
+}

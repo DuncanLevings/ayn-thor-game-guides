@@ -33,7 +33,7 @@ Source: Disgaea Wiki (Fandom), "List of Disgaea 5 Bills" [S11d], read in full 20
 - **Dispatch limit +1 chain**, raising it to 11 → 15. Costs 1M → 2.5M → 5M → 7.5M → 9,999,999. The second needs Phantom Copies beaten. [S19] agrees on the costs (all 1% initial approval) and says the last one also needs the Carnage Dimension.
 - **Use Dual Magichange!**: after using Magichange 10 times.
 - Colour bills: I Wanna Use Alternative Colors! (100), and I Wanna Use More Precise Colors! (after My Own Color, 1,000; also available automatically after the story). They unlock the colour changes that the quest "My Own Color" counts; finish that quest before the story ends (`missables.md`).
-- One-battle boosts: Triple EXP! (5,000), Successful Praise! (×2 Mana), Charge Bonus Gauge!, Better Bonuses! (Bonus Rank +2), Friends For a Day!, Exceed the Limit! (unlimited Magichange, 50,000; Overlord data: 500,000 [S30]), Hog All EXP!, Welcome Party!
+- One-battle boosts: Triple EXP! (5,000), Successful Praise! (×2 Mana), Charge Bonus Gauge!, Better Bonuses! (Bonus Rank +2), Friends For a Day!, Exceed the Limit! (unlimited Magichange, 500,000 in both decoded mod tables, data.md D01/D02 and Overlord data [S30]; an earlier written source said 50,000), Hog All EXP!, Welcome Party!
 
 ## Item Assembly bills (per item)
 - Increase [stat] a Little / normal / a Lot: Rank × 10k / 30k / 50k points.

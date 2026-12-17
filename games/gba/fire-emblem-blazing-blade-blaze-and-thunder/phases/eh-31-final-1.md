@@ -28,6 +28,8 @@ Win by defeating :spoiler[**Nergal**]. You lose if Eliwood, Hector or Lyn dies.
 - **Durandal** to Eliwood (Str +5 while held), :spoiler[**Armads**] to Hector (Def +5), :spoiler[**Sol Katti**] to Lyn (Res +5; in this version 16 might and lighter, with no critical bonus of its own). They can't be sold, so use them freely.
 - :spoiler[Athos] keeps **Forblaze** and **Aureola**. Aureola is effective against :spoiler[Nergal].
 
+Unit card: :spoiler[[Athos](db:units/unit-39)].
+
 Done when: the legendary weapons are with Eliwood, Hector, Lyn and :spoiler[Athos].
 :::
 
@@ -59,6 +61,8 @@ Done when: the legendary weapons are with Eliwood, Hector, Lyn and :spoiler[Atho
 8. :spoiler[Nergal]: :spoiler[Athos] wears him down with **Aureola**, then Eliwood finishes with **Durandal** when the forecast shows a kill.
 9. If anyone dies, press **R3** (Reset Content) and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+Enemy data: [chapter card](db:chapters/chapter-46-eh).
 
 Done when: :spoiler[Nergal] is defeated with nobody lost, and you've saved in file 1 when the game offers.
 ::::

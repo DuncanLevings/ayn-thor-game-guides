@@ -32,7 +32,7 @@ Just inside, Mars and then Jupiter battle you one after the other, with **no hea
 Roles that help, with Pokémon you can have by now:
 
 - **Electric or Ice attacker** for the Golbat: **Luxray**, **Magnezone**, **Rotom**, **Lapras**, **Mamoswine**, **Weavile**.
-- **Ghost or Dark attacker** for the Bronzong: **Honchkrow**, **Tyranitar**, **Houndoom**, **Spiritomb**. Fire works too, unless its ability is **Heatproof**.
+- **Ghost or Dark attacker** for the Bronzong: **Tyranitar**, **Houndoom**. Fire works too, unless its ability is **Heatproof**.
 - **Ground attacker** for Skuntank: **Garchomp**, **Hippowdon**, **Rhyperior**, **Mamoswine**, **Gastrodon**.
 - **Fighting attacker** for Purugly: **Infernape**, **Lucario**, **Gallade**.
 
@@ -42,6 +42,8 @@ Done when: your best Pokémon are level 60 or more, and you carry Revives and he
 ::::step{#p08-stark-mountain-commanders kind=boss priority=required est=20m}
 ### Defeat Mars and Jupiter back to back
 **Prep:** heal at the Route 227 house first. Put your Electric or Ice attacker first.
+
+Team cards: [Mars](db:teams/team-926), [Jupiter](db:teams/team-927).
 
 :::threats
 - **Mars**: **Bronzong** level 58 (Gyro Ball, Extrasensory, Light Screen, Confuse Ray), **Golbat** level 58 (Air Cutter, Bite, Poison Fang, Confuse Ray) and **Purugly** level 60 (Slash, Shadow Claw, Aerial Ace, Hypnosis; Sitrus Berry).
@@ -91,8 +93,8 @@ Done when: Looker has taken Charon away.
 ### Catch the new Pokémon on Stark Mountain
 Wild Pokémon are rare everywhere here.
 
-1. **Route 227** and outside the mountain: **Camerupt** (about 1 in 5), **Weezing** (1 in 10), **Skarmory** (1 in 20) and **Numel** (1 in 20).
-2. Inside: **Magcargo** (common), **Weezing**, **Slugma** (1 in 20) and, in the large room only, **Koffing** (1 in 20).
+1. **Route 227** and outside the mountain: **[Camerupt](db:pokemon/slot-323)** (about 1 in 5), **[Weezing](db:pokemon/slot-110)** (1 in 10), **[Skarmory](db:pokemon/slot-227)** (1 in 20) and **[Numel](db:pokemon/slot-322)** (1 in 20).
+2. Inside: **[Magcargo](db:pokemon/slot-219)** (common), **Weezing**, **[Slugma](db:pokemon/slot-218)** (1 in 20) and, in the large room only, **[Koffing](db:pokemon/slot-109)** (1 in 20).
 
 Worth keeping an eye on: **Skarmory** is very hard to hurt with physical moves.
 

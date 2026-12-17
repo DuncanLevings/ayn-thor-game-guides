@@ -26,6 +26,8 @@ Done when: six Ghost types are at level 80 or just under.
 ### Beat Fantina with Ghost types only
 **Prep:** Fantina waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-860) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Drifblim** (Petaya Berry; Shadow Ball, Air Slash, Thunderbolt, Substitute), **Dusknoir** (Shadow Punch and the three elemental punches), **Banette** (Shadow Claw, Sucker Punch, Gunk Shot, Destiny Bond), **Spiritomb** (Will-O-Wisp, Protect, Dark Pulse, Rest), **Gengar** (Shadow Ball, Giga Drain, Focus Blast, Thunderbolt), **Mismagius**, level 82, Ghost and Fairy here (Focus Sash; Moonblast, Shadow Ball, Thunderbolt, Nasty Plot).
 :::

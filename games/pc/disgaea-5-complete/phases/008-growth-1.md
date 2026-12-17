@@ -46,6 +46,8 @@ A class's ranks open through **class mastery**: a unit of that class gains it by
    - **"Impregnable Guard"** (Armor Knight): Fighter Rank 3 and Brawler Rank 3.
    - **"Magical Warrior"** (Magic Knight): Fighter Rank 3 and Mage Rank 3.
 
+Cards: [Thief](db:classes/class-1090), [Archer](db:classes/class-1110), [Gunner](db:classes/class-1120), [Armor Knight](db:classes/class-1150), [Magic Knight](db:classes/class-1160).
+
 Done when: all five classes can be created at the Recruiter.
 :::
 

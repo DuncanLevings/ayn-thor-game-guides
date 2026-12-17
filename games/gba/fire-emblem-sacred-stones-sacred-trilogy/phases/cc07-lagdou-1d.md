@@ -16,7 +16,7 @@ The last two floors. Floor 9 hides the Forblaze and the second secret shop; floo
 ### Floor 9: Forblaze, Dragonstone and Galeforce; Fado joins
 :::threats
 - **Idunn** (Demon Dragon, north-west corner): about 116 HP, Resistance 30. Drops a **Fleetness Brew**.
-- **Jahn** (Manakete, north): about 127 HP but Defence 6. Drops **5,000 G**.
+- **Jahn** (Manakete, north): about 116 HP but Defence 13. Drops **5,000 G**.
 - **Fourteen War Dragons**, Gorgons, Mage Knights and Sages; enemies keep loading during the fight. Dragon-effective weapons are worth their weight.
 :::
 
@@ -26,6 +26,9 @@ The last two floors. Floor 9 hides the Forblaze and the second secret shop; floo
 3. Clear the floor. First clear gives a **Dragonstone** (Myrrh) and skill scroll **Galeforce**, and adds **Fado** (Monarch).
 :::
 
+Enemy, boss and loot data: [Lagdou Ruins 9](db:chapters/ch-36).
+Unit data: [Fado](db:units/unit-2a).
+
 Done when: floor 9 is cleared, Fado has joined and Forblaze is in hand.
 ::::
 
@@ -34,13 +37,15 @@ Done when: floor 9 is cleared, Fado has joined and Forblaze is in hand.
 1. Before the last enemy dies, **Warp** a unit with gold onto the **shop tile in the middle of the chasm**.
 2. It sells **Fell** weapons, **Imhullu**, the **Fili Shield** and **Hoplon Guard**, a **Royal Badge** (+1 to most stats while held), **Fleetness Brew** and **Surveying Kits**.
 
+Enemy, boss and loot data: [Lagdou Ruins 9](db:chapters/ch-36).
+
 Done when: the shop has been visited.
 :::
 
 ::::step{#cc07-lagdou-1d-floor-10 at="Floor 10" kind=recruit priority=required est=40m collects="ccr-lyon,scroll-p-peerless-tactician,item-p-ruins-10-juna" learn="hb:17-creature-campaign#secret-weapons" risk="Fomortiis and six sacred-weapon bosses at the highest bonus"}
 ### Floor 10: Peerless Tactician; Lyon joins
 :::threats
-- **Fomortiis** (Demon King): about 147 HP, Defence and Resistance 37. Drops a **Cursed Orb** (held: +2 to every stat but HP) on every clear.
+- **Fomortiis** (Demon King): about 129 HP, Defence and Resistance 33. Drops a **Cursed Orb** (held: +2 to every stat but HP) on every clear.
 - Six bosses named after the nations, each with two sacred weapons; **Morva** (Manakete, 139 HP); three dragons. Only eleven enemies, all strong.
 :::
 
@@ -50,6 +55,9 @@ Done when: the shop has been visited.
 3. Draw the bosses out one or two at a time; never let two reach the same unit in one enemy phase.
 4. First clear gives skill scroll **Peerless Tactician** and adds **Lyon** (Necromancer). Save in slot 2.
 :::
+
+Enemy, boss and loot data: [Lagdou Ruins 10](db:chapters/ch-37).
+Unit data: [Lyon](db:units/unit-23).
 
 Done when: floor 10 is cleared, Lyon has joined and slot 2 is saved.
 ::::

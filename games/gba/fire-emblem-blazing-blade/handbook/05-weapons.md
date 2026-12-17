@@ -35,6 +35,8 @@ All tomes reach one or two tiles. **Staves** (healing, and some status staves) a
 
 Each unit has a rank from **E** to **A** (and **S**) in each weapon type its class can use. A weapon can only be used at or above its rank: an Iron Sword needs E, a Silver Sword A.
 
+Every weapon and staff, with its numbers and where to get it, is in [Weapons, staves and items](db:items).
+
 - Every attack with a weapon type earns weapon experience, whether it hits or not. A kill earns double.
 - Rank thresholds, in total weapon experience: E 1, D 31, C 71, B 121, A 181, **S 251**.
 - Unpromoted units stop at **A**.

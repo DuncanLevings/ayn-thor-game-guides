@@ -47,6 +47,8 @@ Each level-up, every stat has its own chance of rising by 1: the unit's **growth
 - Level-ups are random. A run of bad ones is normal and never a reason to reset.
 - **Afa's Drops** adds 5% to every growth of one unit ([Tactician and rankings](hb:13-tactician-and-rankings#the-tactician)).
 
+Every playable unit's bases, growths and supports: [Playable units](db:units).
+
 ## Stat boosters
 
 These items permanently raise one stat of the unit who uses them. Values are unchanged from the original.
@@ -100,3 +102,5 @@ How big it is, per map:
 On top of that, ordinary enemies' shown levels are 3 to 8 higher than in the original from :spoiler[Noble Lady of Caelin] on. Those levels do count for EXP, so your units level faster than in the original.
 
 **What it means in play:** never judge an enemy by its level. Open its stats (**R** on it) or read the combat forecast, and use the danger zone (**Select** on the map) before ending your turn ([Map commands](hb:10-map-commands#danger-zone-and-growths)).
+
+Each [chapter card](db:chapters) gives that map's bonus and the boss's stats before and after it.

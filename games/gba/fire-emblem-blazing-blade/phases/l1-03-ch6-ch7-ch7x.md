@@ -15,6 +15,8 @@ Four units join here, and Chapter 7 has a deadline: defeat its boss by turn 15 t
 
 ::::step{#l1-03-ch6-ch7-ch7x-recruit-matthew at="Turns 1–2" kind=recruit priority=required est=5m collects="recruit-matthew" learn="hb:10-items-and-shops"}
 ### Chapter 6: recruit :spoiler[Matthew] and open the treasure chest
+Unit card: [bases, growths and supports](db:units/unit-0x23).
+
 You're inside the castle of Araphen. Win by pressing three **switches**: a unit presses one by ending its move on it. There's no preparation screen; all eight units fight.
 
 **The map:**
@@ -35,6 +37,8 @@ Done when: :spoiler[Matthew] has joined and the Angelic Robe is in your items.
 
 ::::step{#l1-03-ch6-ch7-ch7x-clear-blood-of-pride at="Turn 2 to the third switch" kind=boss priority=required est=20m collects="recruit-rath" risk="The nomad must survive the chapter to join for good"}
 ### Chapter 6: press the switches and defeat :spoiler[Bool]
+Map data: [enemies, boss and loot](db:chapters/ch-0x06). Unit card: [bases, growths and supports](db:units/unit-0x32).
+
 :::threats
 - Two **Mercenaries** come straight at your starting group.
 - An Archer hides near :spoiler[Bool] and can kill Florina with two arrows.
@@ -80,6 +84,8 @@ Done when: you have the Pure Water.
 
 ::::step{#l1-03-ch6-ch7-ch7x-clear-siblings-abroad at="Turn 1 to the boss's defeat" kind=boss priority=required est=25m collects="recruit-nils,recruit-lucius" missable="Side chapter 7x is lost if the boss isn't defeated by turn 15"}
 ### Chapter 7: defeat :spoiler[Heintz] by turn 15
+Map data: [enemies, boss and loot](db:chapters/ch-0x07). Unit cards: [first recruit](db:units/unit-0x26) and [second recruit](db:units/unit-0x10).
+
 Win by defeating :spoiler[**Heintz**], who stands at the far end of the map and never moves. Defeat him **on turn 15 or earlier** to open the side chapter 7x.
 
 :::threats
@@ -119,6 +125,8 @@ Done when: the Hammer is in Matthew's items.
 
 ::::step{#l1-03-ch6-ch7-ch7x-clear-the-black-shadow at="Turn 1 to the last enemy" kind=boss priority=required est=25m achievement="niniss-grace"}
 ### Chapter 7x: rout the fortress and defeat :spoiler[Beyard]
+Map data: [enemies, boss and loot](db:chapters/ch-0x08).
+
 Win by defeating every enemy.
 
 :::threats

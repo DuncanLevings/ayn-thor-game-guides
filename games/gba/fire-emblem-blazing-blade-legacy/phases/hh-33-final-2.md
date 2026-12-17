@@ -28,6 +28,8 @@ Win by defeating the :spoiler[**Fire Dragon**]. There's no preparations screen: 
 5. Before ending a turn, move everyone the forecast says it could kill out of its reach, and heal.
 ::::
 
+Data: [chapter card](db:chapters/chapter-47-h).
+
 Done when: the dragon falls with nobody lost.
 :::::
 

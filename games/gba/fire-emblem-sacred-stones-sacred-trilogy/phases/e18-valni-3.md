@@ -34,6 +34,8 @@ Two more Valni floors are open. Their enemies are the strongest yet, so climb wi
 3. If healing runs low, choose **Retreat** while everyone is alive; cleared floors keep their rewards.
 :::
 
+Enemy, boss and loot data: [Tower of Valni 6](db:chapters/ch-29), [Tower of Valni 7](db:chapters/ch-2a).
+
 Done when: floors 6 and 7 have each been cleared once and the four scrolls are in the convoy.
 ::::
 

@@ -22,6 +22,8 @@ Done when: you have the Sky Plate.
 ### Beat your rival at the League
 **Prep:** heal at the Pokémon Center. Your rival meets you inside and challenges you before you can go on.
 
+Full team, moves and held items: [your rival's team card](db:teams/team-481).
+
 :::threats
 - **Staraptor**, level 48: **Close Combat**, **Aerial Ace**, **Steel Wing** and **U-turn**. Its **Intimidate** lowers your Attack.
 - **Roserade**, level 47: **Giga Drain**, **Poison Jab**, **Shadow Ball** and **Grass Whistle** (sleep).
@@ -48,6 +50,8 @@ Done when: your rival is beaten.
 ### Defeat Aaron
 **Prep:** once you go through the door, you can't leave until you win or lose. You can heal with items and **save between rooms**: do it after every win. If you lose, you start again from Aaron.
 
+Full team, moves and held items: [Aaron's team card](db:teams/team-261).
+
 :::threats
 - **Yanmega**, level 49: **Air Slash**, **Bug Buzz**, **U-turn** and **Double Team**. Its **Speed Boost** makes it faster each turn: knock it out fast.
 - **Scizor**, level 49: **Iron Head**, **X-Scissor**, **Night Slash** and **Quick Attack**. Takes four times damage from **Fire**.
@@ -70,6 +74,8 @@ Done when: Aaron is beaten.
 ### Defeat Bertha
 **Prep:** heal, revive and save before you step into Bertha's room.
 
+Full team, moves and held items: [Bertha's team card](db:teams/team-262).
+
 :::threats
 - **Whiscash**, level 50: **Earth Power**, **Aqua Tail**, **Zen Headbutt** and **Sandstorm**. Takes four times damage from **Grass**.
 - **Gliscor**, level 53: **Earthquake**, **Ice Fang**, **Fire Fang** and **Thunder Fang**. Takes four times damage from **Ice**.
@@ -91,6 +97,8 @@ Done when: Bertha is beaten.
 ::::step{#s35-pokemon-league-flint kind=boss priority=required est=15m}
 ### Defeat Flint
 **Prep:** heal, revive and save before you step into Flint's room.
+
+Full team, moves and held items: [Flint's team card](db:teams/team-263).
 
 :::threats
 - **Houndoom**, level 52: **Flamethrower**, **Sludge Bomb**, **Dark Pulse** and **Sunny Day**.
@@ -115,6 +123,8 @@ Done when: Flint is beaten.
 ### Defeat Lucian
 **Prep:** heal, revive and save before you step into Lucian's room.
 
+Full team, moves and held items: [Lucian's team card](db:teams/team-264).
+
 :::threats
 - **Mr. Mime**, level 53: **Psychic**, **Thunderbolt**, **Reflect** and **Light Screen** (these halve your damage for five turns).
 - **Espeon**, level 55: **Psychic**, **Shadow Ball**, **Signal Beam** and **Quick Attack**.
@@ -137,6 +147,8 @@ Done when: Lucian is beaten.
 ::::step{#s35-pokemon-league-champion kind=boss priority=required est=20m achievement="and-the-winner-is" collects="star-hall-of-fame"}
 ### Defeat the Champion
 **Prep:** the Champion is **Cynthia**. Revive and heal everyone, and use your best items here. She has six Pokémon and four Full Restores.
+
+Full team, moves and held items: [Cynthia's team card](db:teams/team-267).
 
 :::threats
 - **Spiritomb**, level 58: **Dark Pulse**, **Psychic**, **Silver Wind** and **Shadow Ball**. Ghost and Dark: **no weaknesses**. Just hit it hard.

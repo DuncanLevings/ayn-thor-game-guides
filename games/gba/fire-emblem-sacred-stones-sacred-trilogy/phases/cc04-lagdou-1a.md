@@ -27,7 +27,7 @@ Done when: the five tomes are in one unit's inventory, or the missing ones have 
 2. Floor 2's first clear gives **Mulagir** (bow) and skill scroll **Adept**. If **Ismaire** lands the killing blow on **Uhai**, she also receives **Sol Katti** after the clear.
 
 :::threats
-- **Uhai** (Nomad Trooper, south-east): about 89 HP, 37 Speed, Defence/Resistance 24. Drops a **Vitality Drop**.
+- **Uhai** (Nomad Trooper, south-east): about 75 HP, 31 Speed, Defence/Resistance 22. Drops a **Vitality Drop**.
 - **Darin** (General, north centre) drops **5,000 G**; a Cyclops and a Harpy boss drop **3,000 G** each.
 - **Deathgoyles** (flying lances) down the east edge and in the north; a reinforcement wave on turn 2.
 :::
@@ -38,6 +38,8 @@ Done when: the five tomes are in one unit's inventory, or the missing ones have 
 3. **Ismaire attacks last.** If she can attack from a range where he can't hit back, use it; otherwise only attack when the forecast shows he dies before his counter.
 4. If someone else kills him by accident, finish the floor anyway: the reward can be earned on a later visit (it's given the first time the condition is met).
 :::
+
+Enemy, boss and loot data: [Lagdou Ruins 2](db:chapters/ch-2f).
 
 Done when: floor 2 is cleared and Sol Katti, Mulagir and Adept are in the convoy.
 ::::
@@ -55,6 +57,8 @@ Done when: floor 2 is cleared and Sol Katti, Mulagir and Adept are in the convoy
 2. Kill the Gorgons one at a time, then Murdock and Ursula.
 3. First clear gives **Rex Hasta** (lance), **Mjolnir** (anima) and skill scroll **Luna**. Save in slot 2 when offered, then **proceed**.
 :::
+
+Enemy, boss and loot data: [Lagdou Ruins 3](db:chapters/ch-30).
 
 Done when: floor 3 is cleared and its rewards are in the convoy.
 ::::

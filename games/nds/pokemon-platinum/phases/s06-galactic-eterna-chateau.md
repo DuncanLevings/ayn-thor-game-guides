@@ -33,6 +33,8 @@ Done when: one Pokémon has a Ground move, or your two best attackers are level 
 2. On the fourth floor, grab the **Blue Shard** and **Revive** in the side room, and the **Up-Grade** beside Jupiter.
 3. Heal with items and save before talking to Jupiter.
 
+Full team, moves and held items: [Jupiter's team card](db:teams/team-406).
+
 :::threats
 - **Zubat**, level 21: **Giga Drain** (heals itself), **Wing Attack** and **Bite**.
 - **Skuntank**, level 23, her ace: **Night Slash** (often lands a critical hit), **Poison Gas** (poisons), **Screech** (sharply lowers your Defense) and **Smoke Screen** (lowers your accuracy). Holds a **Sitrus Berry** that heals it once.
@@ -62,7 +64,7 @@ Done when: the Bicycle is in your Bag.
 :::step{#s06-galactic-eterna-chateau-togepi kind=collect priority=recommended est=3m collects="dex-175-togepi" affects="dx09-evolve-special-happiness" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Take the Togepi Egg from Cynthia
 1. Make sure you have **five or fewer** Pokémon in your party: deposit one at the Pokémon Center if needed.
-2. **Cynthia** waits outside the bike shop and gives you a **Togepi Egg**.
+2. **Cynthia** waits outside the bike shop and gives you a **[Togepi](db:pokemon/slot-175) Egg**.
 3. Keep the egg in your party. It hatches after about 2,500 steps; riding the Bicycle covers them quickly.
 
 If your party was full, Cynthia stays outside the bike shop until you come back with a free slot.
@@ -102,7 +104,7 @@ Done when: you have the Dread Plate and TM90.
 
 :::step{#s06-galactic-eterna-chateau-rotom kind=collect priority=recommended est=10m collects="dex-479-rotom" achievement="totally-not-a-virus-exe" learn="hb:08-catching#which-ball-to-throw" affects="d01-story-dailies-rotom" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Rotom from the Chateau's TV
-In one of the upstairs back rooms there's an old **TV**. Between **20:00 and 3:59**, press **A** on it and agree to thump it: **Rotom** (Electric and Ghost, level 20) jumps out.
+In one of the upstairs back rooms there's an old **TV**. Between **20:00 and 3:59**, press **A** on it and agree to thump it: **[Rotom](db:pokemon/slot-479)** (Electric and Ghost, level 20) jumps out.
 
 1. Save before you thump the TV.
 2. You get **one try per day**. If it faints or flees, soft reset (L+R+Start+Select) and try again from your save.

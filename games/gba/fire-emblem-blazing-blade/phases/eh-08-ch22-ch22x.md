@@ -36,6 +36,8 @@ Done when: this team is on the map and you've noted their levels and EXP.
 
 :::step{#eh-08-ch22-ch22x-recruit-hawkeye at="Turns 1–3" kind=recruit priority=required est=5m collects="recruit-hawkeye" achievement="desert-protector" risk="Talking is the only recruit that opens Genesis; if he dies or joins only at the end, it's lost" learn="hb:09-map-commands#visit-and-talk"}
 ### Chapter 22: recruit :spoiler[Hawkeye] with Eliwood
+Unit card: [bases, growths and supports](db:units/unit-0x22).
+
 If **Desert Protector** unlocked in an earlier run, you can skip the extra effort of the status screen; the Talk itself still matters.
 
 :spoiler[**Hawkeye**] (**Berserker**, a promoted axe fighter, 50 HP, **Killer Axe**) appears as a green unit on turn 2 in the south-east corner and walks toward Eliwood.
@@ -62,6 +64,8 @@ Done when: your tally reaches 750 or more and :spoiler[Pent] is alive.
 
 :::::step{#eh-08-ch22-ch22x-clear-living-legend at="Turns 1–12" kind=boss priority=required est=40m risk="One boss's Killer Axe lands critical hits often enough to kill anyone in one blow" learn="hb:09-map-commands#steal,hb:04-combat#critical-hits"}
 ### Chapter 22: steal the gem and ring, and defeat both bosses
+Map data: [enemies, boss and loot](db:chapters/ch-0x1d).
+
 Clear the map, but **keep one harmless enemy alive** so it doesn't end before the digging is done.
 
 ::::threats
@@ -122,6 +126,8 @@ Done when: all six items are in your items, the last enemy is dead, you've chose
 
 :::::step{#eh-08-ch22-ch22x-clear-genesis at="Preparations to the last enemy" kind=boss priority=required est=45m requires="eh-08-ch22-ch22x-recruit-hawkeye" learn="hb:09-map-commands#doors-chests-and-keys,hb:05-weapons#magic,hb:03-permadeath-and-resets#resetting"}
 ### Genesis: open the sealed door and rout the ruins
+Map data: [enemies, boss and loot](db:chapters/ch-0x1e).
+
 Win by defeating every enemy. **Eliwood** and **Hawkeye** are forced; you pick **6** more.
 
 **The map:**

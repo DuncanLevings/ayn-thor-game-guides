@@ -20,6 +20,8 @@ Jehanna is a desert town around a small lake.
 
 **Vike** is a **Dracoknight**, already promoted: a flying wyvern rider with a **Hex Lance** (it switches off enemy skills). Bows do triple damage to him, like the Pegasus Knights.
 
+Roster card: [Vike](db:units/unit-056).
+
 Done when: Vike shows in your army.
 :::
 

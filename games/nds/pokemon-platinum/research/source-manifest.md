@@ -112,6 +112,13 @@ This pack owns the shared research for `pokemon-platinum`, `pokemon-platinum-ren
 - Checked 2026-12-13: 134,217,728 bytes; header title POKEMON PL, game code CPUE, ROM version 1; SHA-1 `0862ec35b24de5c7e2dcb88c9eea0873110d755c` = S001 `platinum.us/rom_rev1.sha1` (Rev 0 would be `ce81046e…dec7`); CRC32 `69d628e8`
 - Use: confirms the revision (Rev 1 bugs and patches that require Rev 1); the clean base for checking hack patch CRCs and for comparing hack data against vanilla
 
+- Retrofit 2026-12-17: full decode by `tools/romlib.cjs` (species, moves, TMs, evolutions, learnsets, trainers, encounters, map headers, type chart), validated by `tools/check.cjs` against S001; generates `data/*.json` (`tools/gen.cjs`). See data.md.
+
+### S120 — Renegade Platinum "Move Changes.txt", vanilla-side values
+
+- Location: `../pokemon-platinum-renegade-platinum/research/source-notes/docs/Move Changes.txt` (that pack's library, read only)
+- Use: independent check on the decoded move table (33 values; data.md). Written source, not game data
+
 ### Other candidates (not yet assigned)
 
 - GameFAQs Platinum guide index: https://gamefaqs.gamespot.com/ds/946308-pokemon-platinum-version/faqs (curl reads the index; individual guides need the built-in browser). Notable: howellgames walkthrough 54062 (3.6 MB), Drayano Legendary FAQ 47678, Battle Frontier FAQ by _nza 56174, Boss Guides 48918 and 57389, Underground FAQ 48281, Sidequest FAQ 48198, EV Training Hotspot Guide 48969.

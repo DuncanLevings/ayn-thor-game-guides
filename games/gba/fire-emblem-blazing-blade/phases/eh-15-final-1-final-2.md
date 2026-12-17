@@ -14,6 +14,8 @@ The last two maps of Eliwood's tale: a hall of sealed rooms with a boss behind e
 
 :::::step{#eh-15-final-1-final-2-clear-light-part-1 at="Preparations to the boss's defeat" kind=boss priority=required est=60m collects="recruit-athos" risk="The bottom-right room is open from turn 1 and its boss doubles almost anyone from two tiles; the upper-right room's two bosses fight as a supported pair"}
 ### Final part 1: clear the rooms and defeat :spoiler[Nergal]
+Map data: [enemies, boss and loot](db:chapters/ch-0x2e). Unit card: [bases, growths and supports](db:units/unit-0x27).
+
 Win by defeating :spoiler[**Nergal**]. You lose if Eliwood, Hector or Lyn dies.
 
 **Preparations** (items only: no map, no repositioning):
@@ -59,6 +61,8 @@ Done when: :spoiler[Nergal] is defeated with nobody lost, and every dropped weap
 
 :::::step{#eh-15-final-1-final-2-clear-light-part-2 at="Turn 1" kind=boss priority=required est=10m learn="hb:05-weapons#legendary-weapons"}
 ### Final part 2: defeat :spoiler[the dragon] on turn 1
+Map data: [enemies, boss and loot](db:chapters/ch-0x2f).
+
 Win by defeating the :spoiler[**Fire Dragon**]. There's no preparations screen: you fight with the units from part 1, starting at the top of a long ramp facing it. Part 1 ended with a save offer: if anyone falls here, soft reset and choose **Restart Chapter** ([Resetting](hb:03-permadeath-and-resets#resetting)).
 
 ::::threats

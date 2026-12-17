@@ -41,9 +41,9 @@ Done when: you have the items you want.
 
 :::step{#s28-mt-coronet-spear-pillar-catch kind=collect priority=optional est=15m collects="dex-308-medicham,dex-358-chimecho,dex-359-absol,dex-437-bronzong,dex-460-abomasnow" learn="hb:08-catching#which-ball-to-throw"}
 ### Optional: catch the new Pokémon on Mt. Coronet
-1. **Inside the mountain**: **Bronzong** (about 1 in 5) and **Medicham** (about 1 in 5).
-2. **Chimecho**: only on the highest floors, rare (about 1 in 20).
-3. **Snowy slopes outside**: **Abomasnow** (about 1 in 3) and **Absol** (rare, about 1 in 20).
+1. **Inside the mountain**: **[Bronzong](db:pokemon/slot-437)** (about 1 in 5) and **[Medicham](db:pokemon/slot-308)** (about 1 in 5).
+2. **[Chimecho](db:pokemon/slot-358)**: only on the highest floors, rare (about 1 in 20).
+3. **Snowy slopes outside**: **[Abomasnow](db:pokemon/slot-460)** (about 1 in 3) and **[Absol](db:pokemon/slot-359)** (rare, about 1 in 20).
 
 Worth keeping an eye on for your team:
 
@@ -63,7 +63,7 @@ Spear Pillar is two double battles in a row with no healing between, except what
 Roles that help, with Pokémon you can have by now:
 
 - **Electric attacker** for the Golbat: **Luxray**, **Magnezone**, **Rotom**.
-- **Fire, Ghost or Dark attacker** for the Bronzor: **Infernape**, **Houndoom**, **Honchkrow**, **Haunter**.
+- **Fire, Ghost or Dark attacker** for the Bronzor: **Infernape**, **Houndoom**, **Haunter**.
 - **Ground attacker** for Skuntank: **Quagsire**, **Gastrodon**, **Rhydon**, **Hippowdon**, **Garchomp** or **Gabite**, **Mamoswine** or **Piloswine**.
 - **Fighting attacker** for Purugly: **Infernape**, **Lucario**, **Gallade**.
 
@@ -73,6 +73,8 @@ Done when: you have Electric, Fire and Ground moves, with your best Pokémon at 
 ::::step{#s28-mt-coronet-spear-pillar-grunts kind=boss priority=required est=10m}
 ### Win the double battle against two grunts
 **Prep:** at the top, two grunts block the way and fight you together, two Pokémon against two. Put the two Pokémon you want to lead with first in your party.
+
+Team cards: [Galactic Grunt 1](db:teams/team-521), [Galactic Grunt 2](db:teams/team-527).
 
 :::threats
 - First grunt: **Croagunk** level 39 and **Croagunk** level 43.
@@ -92,6 +94,8 @@ Done when: both grunts are beaten.
 ::::step{#s28-mt-coronet-spear-pillar-commanders kind=boss priority=required est=15m}
 ### Beat Mars and Jupiter with your rival
 **Prep:** your rival arrives and fights beside you against both Commanders at once. He uses his own team (led by **Munchlax** and **Staraptor**, with **Empoleon** as his ace).
+
+Team cards: [Mars](db:teams/team-528), [Jupiter](db:teams/team-407).
 
 :::threats
 - **Mars**: **Bronzor** level 44 (Gyro Ball, Extrasensory, Light Screen, Confuse Ray), **Golbat** level 44 (Air Cutter, Bite, Poison Fang, Confuse Ray), and **Purugly** level 46 (Slash, Shadow Claw, Aerial Ace, Hypnosis; Sitrus Berry).

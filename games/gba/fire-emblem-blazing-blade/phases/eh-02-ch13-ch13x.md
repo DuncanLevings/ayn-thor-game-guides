@@ -44,6 +44,8 @@ Done when: the Mine is in your items.
 
 ::::step{#eh-02-ch13-ch13x-recruit-guy at="Turns 2–5" kind=recruit priority=required est=10m collects="recruit-guy" achievement="just-some-guy" missable="The swordsman is lost if he's defeated before Matthew talks to him" risk="Matthew has 18 HP: two Hand Axe hits (about 9 each) kill him, and the swordsman's Killing Edge lands critical hits often"}
 ### Chapter 13: recruit :spoiler[Guy] with Matthew
+Unit card: [bases, growths and supports](db:units/unit-0x06).
+
 If :spoiler[**Just Some Guy**] unlocked in an earlier run, you can skip the extra effort of a careful approach: he still joins here, and this run needs him.
 
 :spoiler[**Guy**] (**Myrmidon**, a fast swordsman, Killing Edge) stands south of the middle, beside the fort west of the south bridge. **Matthew** recruits him by talking to him.
@@ -67,6 +69,8 @@ Done when: :spoiler[Guy] is on your side.
 
 ::::step{#eh-02-ch13-ch13x-clear-in-search-of-truth at="Turn 1 to the seize" kind=boss priority=required est=30m risk="Eliwood or Hector dying is a Game Over. The boss's Steel Lance hits Hector for about 15 of his 20 HP"}
 ### Chapter 13: defeat :spoiler[Boies] and seize the gate
+Map data: [enemies, boss and loot](db:chapters/ch-0x0f).
+
 Win when Eliwood seizes the gate. If anyone falls, soft reset and **Restart Chapter** on this run's file.
 
 :::threats
@@ -112,6 +116,8 @@ Done when: the 5,000 G is yours.
 
 ::::step{#eh-02-ch13-ch13x-clear-the-peddler-merlinus at="Turns 1–6" kind=boss priority=required est=25m risk="The merchant has 13 HP: two hits from almost anything kill him, and his death is a Game Over. The Archer beside him shoots on the first enemy phase"}
 ### Chapter 13x: guard :spoiler[Merlinus] and defeat :spoiler[Puzon]
+Map data: [enemies, boss and loot](db:chapters/ch-0x10).
+
 You win by keeping :spoiler[Merlinus] alive to the end of **turn 7**. Killing :spoiler[Puzon] or every enemy doesn't end the map early, so spend the turns earning EXP.
 
 :::threats
@@ -138,6 +144,8 @@ Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is unhurt.
 
 ::::step{#eh-02-ch13-ch13x-protect-merlinus-for-7-turns at="Turns 6–7" kind=achievement priority=required est=5m achievement="hocus-pocus" collects="recruit-merlinus" learn="hb:03-permadeath-and-resets#merlinus"}
 ### Chapter 13x: see out turn 7 and recruit :spoiler[Merlinus]
+Unit card: [bases, growths and supports](db:units/unit-0x28).
+
 If **Hocus Pocus** unlocked in an earlier run, there's no extra effort here anyway: :spoiler[Merlinus] still joins, and this run uses him.
 
 1. Kill whatever is left in reach while Eliwood keeps :spoiler[Merlinus] safe.

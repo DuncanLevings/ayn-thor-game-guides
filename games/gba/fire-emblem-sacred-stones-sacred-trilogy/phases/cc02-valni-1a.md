@@ -19,5 +19,8 @@ The first post-game Tower climb. The floors are the ones from the story, so the 
 3. Floor contents are as in [the story climbs](step:p05-valni-1-floors) and [floors 4–6](step:p08-valni-2-floors). Floor 4's Gorgon goes first, as before.
 4. Put **Caellach** in from floor 4 and feed him kills: he must kill the Fire Dragon on Ruins floor 8 later.
 
+Enemy, boss and loot data: [Tower of Valni 1](db:chapters/ch-24), [Tower of Valni 2](db:chapters/ch-25), [Tower of Valni 3](db:chapters/ch-26), [Tower of Valni 4](db:chapters/ch-27).
+Unit data: [Caellach](db:units/unit-29).
+
 Done when: floor 4 is cleared, Caellach is in the army and slot 2 is saved.
 :::

@@ -42,8 +42,8 @@ Done when: you've spoken to Gardenia in the lodge and you're back in Eterna City
 
 :::step{#s05-eterna-route-216-snorunt at="Once on Route 216" kind=collect priority=optional est=8m achievement="ice-for-a-parrot" collects="dex-361-snorunt,dex-441-chatot"}
 ### Optional: trade a Snorunt for Macaw the Chatot
-1. On **Route 216**, catch a **Snorunt** (about 1 encounter in 7).
-2. Back in Eterna, go to the first floor of the **condominiums**. A man there offers his **Chatot** for a Snorunt.
+1. On **Route 216**, catch a **[Snorunt](db:pokemon/species-361)** (about 1 encounter in 7).
+2. Back in Eterna, go to the first floor of the **condominiums**. A man there offers his **[Chatot](db:pokemon/species-441)** for a Snorunt.
 3. Say **Yes** and pick the Snorunt. You get **Macaw**, a Chatot holding a **Sharp Beak** (it boosts Flying moves), with a Modest nature and high Special Attack, Special Defense and Speed.
 
 Chatot is a Normal and Flying type, so it's a useful Flying attacker against Gardenia.
@@ -55,10 +55,10 @@ Done when: Macaw is in your party or PC.
 ### Optional: catch the new Pokémon around Eterna and Mt. Coronet
 Times of day don't matter here.
 
-1. **Eterna City**: fish with the **Old Rod** in the pond for **Dratini** (about 1 bite in 10).
-2. **Route 211**: **Meditite**, **Swablu**, **Teddiursa**, **Natu** and **Chingling**. Use the **Poké Radar** for **Tyrogue**.
-3. **Mt. Coronet**: **Bronzor**, **Nosepass**, **Cleffa** (near the Route 211 entrance), **Clefairy** and **Chimecho** (deeper in), and the rarer **Solrock** and **Lunatone**.
-4. **Route 216**: **Snover**, **Swinub**, **Smoochum**, **Snorunt** and **Sneasel**. Use the **Poké Radar** for **Delibird**.
+1. **Eterna City**: fish with the **Old Rod** in the pond for **[Dratini](db:pokemon/species-147)** (about 1 bite in 10).
+2. **Route 211**: **[Meditite](db:pokemon/species-307)**, **[Swablu](db:pokemon/species-333)**, **[Teddiursa](db:pokemon/species-216)**, **[Natu](db:pokemon/species-177)** and **[Chingling](db:pokemon/species-433)**. Use the **Poké Radar** for **[Tyrogue](db:pokemon/species-236)**.
+3. **Mt. Coronet**: **[Bronzor](db:pokemon/species-436)**, **[Nosepass](db:pokemon/species-299)**, **[Cleffa](db:pokemon/species-173)** (near the Route 211 entrance), **[Clefairy](db:pokemon/species-035)** and **[Chimecho](db:pokemon/species-358)** (deeper in), and the rarer **[Solrock](db:pokemon/species-338)** and **[Lunatone](db:pokemon/species-337)**.
+4. **Route 216**: **[Snover](db:pokemon/species-459)**, **[Swinub](db:pokemon/species-220)**, **[Smoochum](db:pokemon/species-238)**, **Snorunt** and **[Sneasel](db:pokemon/species-215)**. Use the **Poké Radar** for **[Delibird](db:pokemon/species-225)**.
 
 Worth considering for your team: **Dratini** (becomes Dragonite), **Swablu** (a Fairy and Flying type in this game), **Sneasel** (fast Dark and Ice) and **Bronzor** (Steel and Psychic, very bulky).
 
@@ -85,6 +85,8 @@ Done when: two attackers with Fire, Flying or Ice moves are level 24 to 26.
 ::::step{#s05-eterna-route-216-gardenia at="After the team check" kind=boss priority=required est=12m achievement="lush-forest,burning-the-garden" learn="hb:05-boss-ai#hazards-setup-and-priority"}
 ### Defeat Gardenia for the Forest Badge
 **Prep:** heal and save in front of the Gym. Three trainers inside have Grass Pokémon at levels 22 to 23. For **Burning the Garden**, use no items from the Bag during Gardenia's battle and go in with everyone at level 25 or below, so the fight's experience can't push anyone past 26.
+
+[Team card](db:teams/team-315) with every move and held item.
 
 :::threats
 - **Bellossom**, level 25: **Grass Knot**, **Dazzling Gleam**, **Stun Spore** (paralysis) and **Teeter Dance** (confuses everyone). Its **Wide Lens** makes its moves miss less.

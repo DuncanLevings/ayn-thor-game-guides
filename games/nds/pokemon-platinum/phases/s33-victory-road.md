@@ -48,11 +48,11 @@ Done when: you have TM71 Stone Edge.
 
 :::step{#s33-victory-road-catch kind=collect priority=optional est=15m collects="dex-112-rhydon,dex-184-azumarill,dex-224-octillery,dex-444-gabite,dex-458-mantyke" learn="hb:08-catching#which-ball-to-throw" affects="dx11-evolve-levels-2-lv-40-48" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Optional: catch the new Pokémon in Victory Road
-1. **Rhydon**: Victory Road 1F, about 1 in 7.
-2. **Gabite**: any floor of Victory Road, rare (about 1 in 20).
-3. **Azumarill**: Victory Road B1F, about 1 in 3.
-4. **Mantyke**: surfing on Route 223, about 1 in 10.
-5. **Octillery**: Good Rod on Route 223, rare (about 1 bite in 20).
+1. **[Rhydon](db:pokemon/slot-112)**: Victory Road 1F, about 1 in 7.
+2. **[Gabite](db:pokemon/slot-444)**: any floor of Victory Road, rare (about 1 in 20).
+3. **[Azumarill](db:pokemon/slot-184)**: Victory Road B1F, about 1 in 3.
+4. **[Mantyke](db:pokemon/slot-458)**: surfing on Route 223, about 1 in 10.
+5. **[Octillery](db:pokemon/slot-224)**: Good Rod on Route 223, rare (about 1 bite in 20).
 
 Worth keeping an eye on for your team:
 

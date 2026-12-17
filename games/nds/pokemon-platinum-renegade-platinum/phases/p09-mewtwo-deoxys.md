@@ -22,7 +22,7 @@ Going for the shiny legendary achievement? Stop at the portal and save there: th
 3. **Save**, then talk to the portal with the Odd Invitation in your Bag.
 
 :::threats
-- **Mewtwo**, level 70, Psychic: very fast with high Special Attack. **Psychic**, **Aura Sphere**, **Mist** and **Me First** (copies your attack first). Its moves can knock out a Pokémon in one hit.
+- **[Mewtwo](db:pokemon/species-150)**, level 70, Psychic: very fast with high Special Attack. **Psychic**, **Aura Sphere**, **Mist** and **Me First** (copies your attack first). Its moves can knock out a Pokémon in one hit.
 :::
 
 :::plan
@@ -42,7 +42,7 @@ Done when: Mewtwo shows as caught in the Pokédex.
 **Prep:** the same supplies as for Mewtwo. Don't use the Master Ball.
 1. Fly to **Veilstone City** and examine any of the **meteorites** in the town. A message says something is growing angry.
 2. Go down into the **lowest meteorite pit**, the one with two meteorites, past the steps.
-3. **Save**, then climb the steps out of the pit. A portal opens behind you and **Deoxys** rushes out.
+3. **Save**, then climb the steps out of the pit. A portal opens behind you and **[Deoxys](db:pokemon/species-386)** rushes out.
 
 :::threats
 - **Deoxys**, level 70, Psychic: extremely fast and frail. **Psycho Boost** (huge damage, lowers its own Special Attack), **Cosmic Power**, **Recover** and **Hyper Beam**.

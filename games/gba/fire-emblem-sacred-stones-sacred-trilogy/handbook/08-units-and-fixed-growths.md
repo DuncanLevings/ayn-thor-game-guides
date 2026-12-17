@@ -4,6 +4,8 @@ title: "Units and fixed growths"
 summary: "How levels raise stats under fixed growths and what that means for training."
 ---
 
+Bases, growths, weapon ranks and personal skills of every unit: [Units](db:units).
+
 ## Stats
 
 Every unit has a **base** value for each stat (where it starts) and a **growth rate** (how fast it rises with levels), and each class has a **cap** for each stat. Press **R** on a unit to see its stats; the status screen can also show growth rates. Promotion adds a one-time stat bonus and raises the caps.

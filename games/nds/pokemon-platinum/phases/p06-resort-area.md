@@ -60,23 +60,23 @@ Nineteen new species. Some only appear at certain times, so this may take two vi
 
 **Route 228** (grass; wild Pokémon are rare):
 
-- **Dugtrio** and **Hippowdon**: common. **Cacturne**: common, more so at night.
-- **Diglett** and **Cacnea**: rare (about 1 in 20 each).
-- Surf: **Poliwhirl** (common) and **Poliwag** (about 1 in 3).
+- **[Dugtrio](db:pokemon/slot-051)** and **[Hippowdon](db:pokemon/slot-450)**: common. **[Cacturne](db:pokemon/slot-332)**: common, more so at night.
+- **[Diglett](db:pokemon/slot-050)** and **[Cacnea](db:pokemon/slot-331)**: rare (about 1 in 20 each).
+- Surf: **[Poliwhirl](db:pokemon/slot-061)** (common) and **[Poliwag](db:pokemon/slot-060)** (about 1 in 3).
 
 **Route 229** (grass):
 
-- **Ledian**: **morning only** (4:00 to 9:59), about 1 in 5.
-- **Volbeat** and **Illumise**: about 1 in 10 each.
-- **Pidgey**: rare at any time, common by day (10:00 to 19:59).
-- **Ariados**: **night only** (20:00 to 3:59), about 1 in 5.
-- Surf: **Surskit** (common) and **Masquerain** (rare, about 1 in 20).
+- **[Ledian](db:pokemon/slot-166)**: **morning only** (4:00 to 9:59), about 1 in 5.
+- **[Volbeat](db:pokemon/slot-313)** and **[Illumise](db:pokemon/slot-314)**: about 1 in 10 each.
+- **[Pidgey](db:pokemon/slot-016)**: rare at any time, common by day (10:00 to 19:59).
+- **[Ariados](db:pokemon/slot-168)**: **night only** (20:00 to 3:59), about 1 in 5.
+- Surf: **[Surskit](db:pokemon/slot-283)** (common) and **[Masquerain](db:pokemon/slot-284)** (rare, about 1 in 20).
 
 **Route 230** (grass and sea):
 
-- **Bellsprout**: morning and day, about 1 in 5. **Oddish**: **night only**, about 1 in 5.
-- **Gloom** and **Weepinbell**: about 1 in 20 each.
-- Surf: **Sealeo**, common.
+- **[Bellsprout](db:pokemon/slot-069)**: morning and day, about 1 in 5. **[Oddish](db:pokemon/slot-043)**: **night only**, about 1 in 5.
+- **[Gloom](db:pokemon/slot-044)** and **[Weepinbell](db:pokemon/slot-070)**: about 1 in 20 each.
+- Surf: **[Sealeo](db:pokemon/slot-364)**, common.
 
 Worth keeping an eye on:
 

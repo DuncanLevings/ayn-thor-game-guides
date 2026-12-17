@@ -18,9 +18,9 @@ Floors 7 and 8 bring back bosses from earlier Fire Emblem games. Two of them mus
 2. If **Orson** lands the killing blow on **Nergal**, he receives **Durandal** after the clear.
 
 :::threats
-- **Nergal** (Dark Druid, south-east): about 121 HP, Magic 42, Resistance 32; **Ereshkigal**. Drops a **Defense Phial**.
-- **Limstella** (Sage, beside Nergal): **Apocalypse**, about 104 HP. Drops a **Speed Blend**.
-- **Jaffar** (Assassin, east): Killing Edge, about 95 HP. Drops a **Spirit Draught**.
+- **Nergal** (Dark Druid, south-east): about 113 HP, Magic 34, Resistance 29; **Ereshkigal**. Drops a **Defense Phial**.
+- **Limstella** (Sage, beside Nergal): **Apocalypse**, about 93 HP. Drops a **Speed Blend**.
+- **Jaffar** (Assassin, east): Killing Edge, about 85 HP. Drops a **Spirit Draught**.
 - Story bosses return as revenants, plus three **Divine Dragons**, Gorgons and Bishops that heal. Enemies keep loading during the fight.
 :::
 
@@ -31,6 +31,9 @@ Floors 7 and 8 bring back bosses from earlier Fire Emblem games. Two of them mus
 4. First clear gives **Ereshkigal** and **Apocalypse** (dark tomes) and skill scroll **Pass**, and adds **Valter** (Malig Knight). If Orson missed the kill, Durandal can be earned on a later visit.
 :::
 
+Enemy, boss and loot data: [Lagdou Ruins 7](db:chapters/ch-34).
+Unit data: [Valter](db:units/unit-27).
+
 Done when: floor 7 is cleared, Valter has joined and Durandal is Orson's.
 ::::
 
@@ -39,8 +42,8 @@ Done when: floor 7 is cleared, Valter has joined and Durandal is Orson's.
 1. Deploy **Caellach**. If he lands the killing blow on the **Fire Dragon**, he receives **Armads** after the clear.
 
 :::threats
-- **Fire Dragon** (north-east): about 142 HP, Defence 23. Drops a **Gold Gem** (sell it). Dragon-effective weapons triple-hit it.
-- **Zephiel** (Monarch, north centre): **Eckesachs**, about 123 HP, Defence 33.
+- **Fire Dragon** (north-east): about 127 HP, Defence 20. Drops a **Gold Gem** (sell it). Dragon-effective weapons triple-hit it.
+- **Zephiel** (Monarch, north centre): **Eckesachs**, about 106 HP, Defence 30.
 - Falcoknights with Zulfiqar and Brave Lances, Berserkers, Swordmasters, **Draco Zombies**. Enemies keep loading during the fight.
 :::
 
@@ -50,6 +53,8 @@ Done when: floor 7 is cleared, Valter has joined and Durandal is Orson's.
 3. Bring the **Fire Dragon** to an HP the forecast shows **Caellach** finishes; Caellach attacks last.
 4. First clear gives **Eckesachs** (sword) and skill scroll **Astra**. Save in slot 2 when offered, then **proceed**.
 :::
+
+Enemy, boss and loot data: [Lagdou Ruins 8](db:chapters/ch-35).
 
 Done when: floor 8 is cleared and Armads and Eckesachs are in hand.
 ::::

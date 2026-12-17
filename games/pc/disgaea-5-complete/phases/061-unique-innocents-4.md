@@ -34,5 +34,7 @@ Done when: the same saved carrier has **45 applicable options**, with its comple
 4. If the live pool differs from the documented applicable set, record exactly which names are missing/extra for confirmation. Do not discard the item or mark an unobserved option collected. Keep unfinished applicable entries saved for later.
 5. Save at base. Once the full applicable pool is documented, no extra farming is needed just because four phases were scheduled.
 
+Cards: [Innocent database](db:innocents).
+
 Done when: all45 applicable ordinary options are recorded on the saved carrier, its intended effect is selected, and any unexpected live-pool discrepancy is explicitly flagged.
 :::

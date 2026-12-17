@@ -78,6 +78,8 @@ Lyn is alone against a **Barbarian** (axe bandit) and the boss, :spoiler[**Batta
 
 Save in **file 2** when asked.
 
+[Enemy and boss card](db:chapters/chapter-00-lh).
+
 Done when: Lyn has seized the gate and the game is saved in file 2.
 ::::
 
@@ -106,6 +108,8 @@ Done when: Lyn has seized the gate and the game is saved in file 2.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+[Enemy and boss card](db:chapters/chapter-01-lh).
 
 Done when: every enemy is defeated and you've saved in file 2.
 ::::
@@ -138,6 +142,8 @@ If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetti
 :::
 
 In the closing scene Lyn takes the **Mani Katti**. On Chapter 3's first turn, select Lyn → **Item** → **Mani Katti** → **Equip**. It's **effective** (triple might) against mounted and armoured enemies and is her weapon for the rest of the tale.
+
+[Enemy and boss card](db:chapters/chapter-02-lh).
 
 Done when: Lyn has seized the throne and you've saved in file 2.
 ::::

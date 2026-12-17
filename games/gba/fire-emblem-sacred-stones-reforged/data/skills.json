@@ -1,0 +1,491 @@
+{
+ "id": "skills",
+ "entries": [
+  {
+   "id": "skill-005",
+   "name": "Sure Shot",
+   "firstSeen": "e02-ch2",
+   "kind": "Class",
+   "effect": "Proc: after two hits, the next attack always hits and deals +5 damage.",
+   "holders": "Lucan in [Chapter 14: Queen of White Dunes](db:chapters/chapter-014); Beran in [Chapter 10: Turning Traitor](db:chapters/chapter-024); [Archer](db:classes/class-025) class; [Archer](db:classes/class-026) class; [Sniper](db:classes/class-027) class; [Sniper](db:classes/class-028) class; [Ranger](db:classes/class-029) class; [Ranger](db:classes/class-030) class"
+  },
+  {
+   "id": "skill-007",
+   "name": "Savior",
+   "firstSeen": "cc05-lagdou-1b",
+   "kind": "Personal",
+   "effect": "Rescues without stat penalties.",
+   "holders": "[Fado](db:units/unit-042) (personal)"
+  },
+  {
+   "id": "skill-009",
+   "name": "Carnage",
+   "firstSeen": "e17-ch13",
+   "kind": "Personal",
+   "effect": "+1 damage for every 4 HP it is missing.",
+   "holders": "Groth in [Chapter 13: Hamill Canyon](db:chapters/chapter-013); [Groth](db:units/unit-047) (personal)"
+  },
+  {
+   "id": "skill-011",
+   "name": "Canto",
+   "kind": "Class",
+   "effect": "Can keep moving after actions other than combat or staves.",
+   "holders": "Valter in [Prologue: The Fall of Renais](db:chapters/chapter-000); Valter in [Chapter 5xx: Unbent Will](db:chapters/chapter-084); Murray in [Chapter 7: Waterside Renvall](db:chapters/chapter-008); Aias in [Chapter 13: Hamill Canyon](db:chapters/chapter-013); Cormag in [Chapter 13: Hamill Canyon](db:chapters/chapter-013); Lucan in [Chapter 14: Queen of White Dunes](db:chapters/chapter-014); Valter in [Chapter 16: Beyond Escape](db:chapters/chapter-082); Orson in [Chapter 17: Ruled by Madness](db:chapters/chapter-016); Siegfried in [Tower of Valni floor 8](db:chapters/chapter-043); Frelia in [Tower of Valni floor 8](db:chapters/chapter-043); Selena in [Chapter 21: Darkling Woods](db:chapters/chapter-020); Glen in [Chapter 21: Darkling Woods](db:chapters/chapter-020); Valter in [Chapter 21: Darkling Woods](db:chapters/chapter-020); Selena in [Chapter 10: Turning Traitor](db:chapters/chapter-024); and others"
+  },
+  {
+   "id": "skill-014",
+   "name": "Luna",
+   "firstSeen": "e22-ch17",
+   "kind": "Class",
+   "effect": "Proc: after two hits, the next attack ignores the foe's Resistance.",
+   "holders": "Grado in [Tower of Valni floor 8](db:chapters/chapter-043); [Dark Sage](db:classes/class-010) class"
+  },
+  {
+   "id": "skill-015",
+   "name": "Sol",
+   "firstSeen": "e14-ch10",
+   "kind": "Class",
+   "effect": "Proc: after one staff use, the next attack heals the unit by the damage dealt.",
+   "holders": "Pablo in [Chapter 10: Revolt at Carcino](db:chapters/chapter-011); Pablo in [Chapter 13: Hamill Canyon](db:chapters/chapter-013); [Light Sage](db:classes/class-118) class"
+  },
+  {
+   "id": "skill-016",
+   "name": "Azure Twinblade",
+   "kind": "Personal",
+   "effect": "After battling twice next to an ally, the next attack ignores the foe's Defence and heals the unit.",
+   "holders": "[Eirika](db:units/unit-001) (personal)"
+  },
+  {
+   "id": "skill-017",
+   "name": "Astra",
+   "firstSeen": "e18-ch14",
+   "kind": "Class",
+   "effect": "Proc: after three hits, the next attack deals 2.5× damage.",
+   "holders": "Carlyle in [Chapter 14: Queen of White Dunes](db:chapters/chapter-014); [Swordmaster](db:classes/class-021) class; [Swordmaster](db:classes/class-022) class; [Swordmaster](db:classes/class-143) class"
+  },
+  {
+   "id": "skill-023",
+   "name": "Tomebreaker",
+   "firstSeen": "p04-ch11",
+   "kind": "Personal",
+   "effect": "+50 Hit and Avoid against magic users.",
+   "holders": "[Scylla](db:units/unit-048) (personal)"
+  },
+  {
+   "id": "skill-024",
+   "name": "Pierce",
+   "kind": "Class",
+   "effect": "Proc: after being hit twice, the next attack ignores the foe's Defence.",
+   "holders": "Valter in [Prologue: The Fall of Renais](db:chapters/chapter-000); Valter in [Chapter 5xx: Unbent Will](db:chapters/chapter-084); Valter in [Chapter 16: Beyond Escape](db:chapters/chapter-082); Valter in [Chapter 21: Darkling Woods](db:chapters/chapter-020); Valter in [Chapter 16: Beyond Escape](db:chapters/chapter-083); Valter in [Chapter 21: Darkling Woods](db:chapters/chapter-033); [Dracoknight](db:classes/class-035) class; [Dracoknight](db:classes/class-145) class"
+  },
+  {
+   "id": "skill-025",
+   "name": "Great Shield",
+   "firstSeen": "e07-ch5xx",
+   "kind": "Class",
+   "effect": "Proc: after being hit once, the next attack against the unit is nullified.",
+   "holders": "Tirado in [Chapter 8: It's a Trap!](db:chapters/chapter-009); Fado in [Chapter 21: Darkling Woods](db:chapters/chapter-020); Vigarde in [Chapter 14: Father and Son](db:chapters/chapter-027); Alice in [Chapter 14: Father and Son](db:chapters/chapter-027); [General](db:classes/class-011) class"
+  },
+  {
+   "id": "skill-030",
+   "name": "Precision",
+   "firstSeen": "e06-ch5x",
+   "kind": "Lunatic skill drop",
+   "effect": "+20 Hit when it attacks first.",
+   "holders": "Zonta in [Chapter 5x: Unbroken Heart](db:chapters/chapter-005); Lunatic skill drop: defeat Zonta in [Chapter 5x: Unbroken Heart](db:chapters/chapter-005)"
+  },
+  {
+   "id": "skill-032",
+   "name": "Vantage",
+   "firstSeen": "cc03-valni-1b",
+   "kind": "Personal",
+   "effect": "Below half HP, strikes first even when attacked.",
+   "holders": "[Ismaire](db:units/unit-043) (personal)"
+  },
+  {
+   "id": "skill-034",
+   "name": "Wrath",
+   "firstSeen": "e02-ch2",
+   "kind": "Lunatic skill drop",
+   "effect": "Below half HP: +25 Crit.",
+   "holders": "Bone in [Chapter 2: The Protected](db:chapters/chapter-002); Lunatic skill drop: defeat Bone in [Chapter 2: The Protected](db:chapters/chapter-002)"
+  },
+  {
+   "id": "skill-043",
+   "name": "Crit Boost",
+   "firstSeen": "e12-ch9",
+   "kind": "Class",
+   "effect": "+15 Crit.",
+   "holders": "Binks in [Chapter 9: Distant Blade](db:chapters/chapter-010); Pablo in [Chapter 10: Revolt at Carcino](db:chapters/chapter-011); Pablo in [Chapter 13: Hamill Canyon](db:chapters/chapter-013); Carlyle in [Chapter 14: Queen of White Dunes](db:chapters/chapter-014); [Swordmaster](db:classes/class-021) class; [Swordmaster](db:classes/class-022) class; [Berserker](db:classes/class-067) class; [Light Sage](db:classes/class-118) class; [Berserker](db:classes/class-124) class; [Swordmaster](db:classes/class-143) class; [Sentinel](db:classes/class-147) class"
+  },
+  {
+   "id": "skill-044",
+   "name": "Slayer",
+   "firstSeen": "e18-ch14",
+   "kind": "Class",
+   "effect": "Every attack is effective against monsters.",
+   "holders": "Latona in [Tower of Valni floor 8](db:chapters/chapter-043); Riev in [Chapter 20: Last Hope](db:chapters/chapter-032); [Riev](db:units/unit-040); [Bishop](db:classes/class-034) class; [Bishop](db:classes/class-125) class"
+  },
+  {
+   "id": "skill-045",
+   "name": "Summon",
+   "firstSeen": "e28-ch21",
+   "kind": "Personal, Class",
+   "effect": "Command: summons a phantom ally, up to 5 times a map.",
+   "holders": "[Lyon](db:units/unit-035) (personal); [Summoner](db:classes/class-040) class; [Summoner](db:classes/class-049) class"
+  },
+  {
+   "id": "skill-046",
+   "name": "Dance",
+   "firstSeen": "e14-ch10",
+   "kind": "Class",
+   "effect": "Command: lets an adjacent ally act again.",
+   "holders": "[Dancer](db:classes/class-077) class"
+  },
+  {
+   "id": "skill-048",
+   "name": "Blade Waltz",
+   "kind": "Class",
+   "effect": "Defeating an enemy on its own attack grants another action.",
+   "holders": "[Duelist](db:classes/class-131) class"
+  },
+  {
+   "id": "skill-049",
+   "name": "Renewal",
+   "firstSeen": "e30-final",
+   "kind": "Class",
+   "effect": "Recovers a third of max HP at the start of each turn.",
+   "holders": "Fomortiis in [Final: Sacred Stone, part 2](db:chapters/chapter-022); Fomortiis in [Final: Sacred Stone, part 2](db:chapters/chapter-035); Skulvacht in [Lagdou Ruins floor 10](db:chapters/chapter-055); [Demon King](db:classes/class-102) class; [Great Drake](db:classes/class-138) class"
+  },
+  {
+   "id": "skill-050",
+   "name": "Healer",
+   "kind": "Class",
+   "effect": "Can use the healing staves (Heal, Mend, Recover).",
+   "holders": "Latona in [Tower of Valni floor 8](db:chapters/chapter-043); Riev in [Chapter 20: Last Hope](db:chapters/chapter-032); [Riev](db:units/unit-040); [Bishop](db:classes/class-034) class; [Priest](db:classes/class-069) class; [Cleric](db:classes/class-074) class; [Troubadour](db:classes/class-075) class; [Valkyrie](db:classes/class-076) class; [Bishop](db:classes/class-125) class"
+  },
+  {
+   "id": "skill-065",
+   "name": "Studious",
+   "firstSeen": "e16-ch12",
+   "kind": "Personal",
+   "effect": "Gains more experience from battles.",
+   "holders": "[Ewan](db:units/unit-024) (personal)"
+  },
+  {
+   "id": "skill-066",
+   "name": "Silencer",
+   "firstSeen": "e25-ch20",
+   "kind": "Class",
+   "effect": "Proc: after landing a critical hit, the next attack deals 4× damage.",
+   "holders": "[Assassin](db:classes/class-023) class; [Assassin](db:classes/class-024) class; [Assassin](db:classes/class-135) class"
+  },
+  {
+   "id": "skill-067",
+   "name": "Shadowfiend",
+   "firstSeen": "e27-valni",
+   "kind": "Class",
+   "effect": "Proc: after being hit twice, Strength is tripled.",
+   "holders": "Dioltach in [Tower of Valni floor 8](db:chapters/chapter-043); [Dullahan](db:classes/class-117) class"
+  },
+  {
+   "id": "skill-071",
+   "name": "Greenwing",
+   "kind": "Personal",
+   "effect": "Rally: +4 Speed to allies within 2 tiles; recharges when the unit defeats an enemy.",
+   "holders": "[Vanessa](db:units/unit-006) (personal)"
+  },
+  {
+   "id": "skill-075",
+   "name": "Into the Fray",
+   "firstSeen": "e23-ch18",
+   "kind": "Personal",
+   "effect": "Rally: +1 Movement to allies within 2 tiles; recharges when the unit defeats an enemy.",
+   "holders": "[Syrene](db:units/unit-033) (personal)"
+  },
+  {
+   "id": "skill-077",
+   "name": "Zethla's Heir",
+   "firstSeen": "e03-ch3",
+   "kind": "Personal",
+   "effect": "Bows reach one tile further.",
+   "holders": "[Neimi](db:units/unit-008) (personal)"
+  },
+  {
+   "id": "skill-079",
+   "name": "Live to Serve",
+   "kind": "Personal",
+   "effect": "Heals itself whenever it heals an ally.",
+   "holders": "[Moulder](db:units/unit-005) (personal)"
+  },
+  {
+   "id": "skill-080",
+   "name": "Ignis",
+   "firstSeen": "e07-ch5xx",
+   "kind": "Class",
+   "effect": "Proc: after defeating a foe, the next attack adds the unit's Resistance to its damage.",
+   "holders": "[Druid](db:classes/class-047) class"
+  },
+  {
+   "id": "skill-082",
+   "name": "Locktouch",
+   "firstSeen": "e18-ch14",
+   "kind": "Class",
+   "effect": "Opens doors and chests without keys.",
+   "holders": "Rennac in [Chapter 14: Queen of White Dunes](db:chapters/chapter-014); Rennac in [Chapter 14: Father and Son](db:chapters/chapter-027); [Rogue](db:classes/class-051) class; [Rogue](db:classes/class-129) class; [Rogue](db:classes/class-149) class"
+  },
+  {
+   "id": "skill-085",
+   "name": "Stormcall",
+   "firstSeen": "p02-ch10",
+   "kind": "Personal, Lunatic skill drop",
+   "effect": "+4 damage when the foe cannot counter.",
+   "holders": "Selena in [Chapter 10: Turning Traitor](db:chapters/chapter-024); Selena in [Chapter 13: Fluorspar's Oath](db:chapters/chapter-026); [Selena](db:units/unit-038) (personal); Lunatic skill drop: defeat Selena in [Chapter 13: Fluorspar's Oath](db:chapters/chapter-026)"
+  },
+  {
+   "id": "skill-089",
+   "name": "Cleave",
+   "firstSeen": "e11-ch8",
+   "kind": "Class, Lunatic skill drop",
+   "effect": "After it attacks, enemies next to the target take 5 damage.",
+   "holders": "Tirado in [Chapter 8: It's a Trap!](db:chapters/chapter-009); Fomortiis in [Final: Sacred Stone, part 2](db:chapters/chapter-022); Fomortiis in [Final: Sacred Stone, part 2](db:chapters/chapter-035); [Demon King](db:classes/class-102) class; Lunatic skill drop: defeat Tirado in [Chapter 8: It's a Trap!](db:chapters/chapter-009)"
+  },
+  {
+   "id": "skill-096",
+   "name": "Demonic Presence",
+   "firstSeen": "e30-final",
+   "kind": "Class",
+   "effect": "Halves the extra damage from critical hits against it.",
+   "holders": "Fomortiis in [Final: Sacred Stone, part 2](db:chapters/chapter-022); Fomortiis in [Final: Sacred Stone, part 2](db:chapters/chapter-035); [Demon King](db:classes/class-102) class"
+  },
+  {
+   "id": "skill-100",
+   "name": "Natural Cover",
+   "firstSeen": "e09-ch6",
+   "kind": "Lunatic skill drop",
+   "effect": "Takes 3 less damage while on terrain with a bonus.",
+   "holders": "Novala in [Chapter 6: Victims of War](db:chapters/chapter-007); Lunatic skill drop: defeat Novala in [Chapter 6: Victims of War](db:chapters/chapter-007)"
+  },
+  {
+   "id": "skill-101",
+   "name": "Soul Shackle",
+   "firstSeen": "e14-ch10",
+   "kind": "Lunatic skill drop",
+   "effect": "After combat, the foe has −5 Str/Mag for a while.",
+   "holders": "Pablo in [Chapter 10: Revolt at Carcino](db:chapters/chapter-011); Pablo in [Chapter 13: Hamill Canyon](db:chapters/chapter-013); Lunatic skill drop: defeat Pablo in [Chapter 10: Revolt at Carcino](db:chapters/chapter-011)"
+  },
+  {
+   "id": "skill-103",
+   "name": "Death Breath",
+   "firstSeen": "e28-ch21",
+   "kind": "Class",
+   "effect": "After combat, the foe has −5 Speed for a while.",
+   "holders": "Morva in [Chapter 21: Darkling Woods](db:chapters/chapter-020); Morva in [Chapter 21: Darkling Woods](db:chapters/chapter-033); [Manakete](db:classes/class-059) class; [Dracozombie](db:classes/class-101) class"
+  },
+  {
+   "id": "skill-106",
+   "name": "Dark Binding",
+   "firstSeen": "e24-ch19",
+   "kind": "Lunatic skill drop",
+   "effect": "After combat, the foe has −5 Resistance for a while.",
+   "holders": "Monster in [Chapter 19: Two Faces of Evil](db:chapters/chapter-018); Monster in [Chapter 19: Two Faces of Evil](db:chapters/chapter-031); Lunatic skill drop: defeat Monster in [Chapter 19: Two Faces of Evil](db:chapters/chapter-018); Lunatic skill drop: defeat Monster in [Chapter 19: Two Faces of Evil](db:chapters/chapter-031)"
+  },
+  {
+   "id": "skill-108",
+   "name": "Gamble",
+   "firstSeen": "e05-ch5",
+   "kind": "Personal",
+   "effect": "Combat option: an attack the foe can't counter, with 50% Hit and 100% Crit.",
+   "holders": "Joshua in [Chapter 5: The Empire's Reach](db:chapters/chapter-006); [Joshua](db:units/unit-032) (personal)"
+  },
+  {
+   "id": "skill-110",
+   "name": "Upcast",
+   "firstSeen": "e04-ch4",
+   "kind": "Personal",
+   "effect": "+4 Magic when it attacks first.",
+   "holders": "[Lute](db:units/unit-027) (personal)"
+  },
+  {
+   "id": "skill-113",
+   "name": "Frontline",
+   "firstSeen": "e17-ch13",
+   "kind": "Lunatic skill drop",
+   "effect": "+10 Avoid when the foe attacks first.",
+   "holders": "Aias in [Chapter 13: Hamill Canyon](db:chapters/chapter-013); Lunatic skill drop: defeat Aias in [Chapter 13: Hamill Canyon](db:chapters/chapter-013)"
+  },
+  {
+   "id": "skill-114",
+   "name": "Pursuit",
+   "kind": "Enemy",
+   "effect": "+2 Speed when the foe attacks first.",
+   "holders": "O'Neill in [Prologue: The Fall of Renais](db:chapters/chapter-000)"
+  },
+  {
+   "id": "skill-115",
+   "name": "Ambition",
+   "firstSeen": "e17-ch13",
+   "kind": "Personal, Lunatic skill drop",
+   "effect": "+5 damage while carrying only one item.",
+   "holders": "Caellach in [Chapter 13: Hamill Canyon](db:chapters/chapter-013); Caellach in [Chapter 15: Scorched Sand](db:chapters/chapter-015); Caellach in [Chapter 12: Landing at Taizel](db:chapters/chapter-025); Caellach in [Chapter 15: Scorched Sand](db:chapters/chapter-028); [Caellach](db:units/unit-041) (personal); Lunatic skill drop: defeat Caellach in [Chapter 15: Scorched Sand](db:chapters/chapter-015); Lunatic skill drop: defeat Caellach in [Chapter 15: Scorched Sand](db:chapters/chapter-028)"
+  },
+  {
+   "id": "skill-116",
+   "name": "Lethal Marksman",
+   "firstSeen": "e14-ch10",
+   "kind": "Personal",
+   "effect": "Doubles the unit's total Crit.",
+   "holders": "[Innes](db:units/unit-011) (personal)"
+  },
+  {
+   "id": "skill-119",
+   "name": "Crimson Flash",
+   "firstSeen": "e14-ch10",
+   "kind": "Personal",
+   "effect": "+5 damage against a foe that is missing HP.",
+   "holders": "Marisa in [Chapter 10: Revolt at Carcino](db:chapters/chapter-011); Marisa in [Chapter 12: Landing at Taizel](db:chapters/chapter-025); [Marisa](db:units/unit-022) (personal)"
+  },
+  {
+   "id": "skill-124",
+   "name": "Blackheart",
+   "firstSeen": "e23-ch18",
+   "kind": "Class",
+   "effect": "Attacks can set the foe's HP to 1 (chance-based).",
+   "holders": "Lyon in [Chapter 18: River of Regrets](db:chapters/chapter-017); Lyon in [Chapter 22: Sacred Stone](db:chapters/chapter-021); Lyon in [Chapter 18: River of Regrets](db:chapters/chapter-030); Lyon in [Chapter 22: Sacred Stone](db:chapters/chapter-034); [Necromancer](db:classes/class-079) class"
+  },
+  {
+   "id": "skill-139",
+   "name": "Merciful Magic",
+   "firstSeen": "e04-ch4",
+   "kind": "Personal",
+   "effect": "After attacking, allies within 2 tiles recover 10 HP.",
+   "holders": "[Artur](db:units/unit-019) (personal)"
+  },
+  {
+   "id": "skill-145",
+   "name": "Fomortiis",
+   "firstSeen": "e30-final",
+   "kind": "Class",
+   "effect": "Cancels all of the opponent's combat skills.",
+   "holders": "Fomortiis in [Final: Sacred Stone, part 2](db:chapters/chapter-022); Fomortiis in [Final: Sacred Stone, part 2](db:chapters/chapter-035); [Demon King](db:classes/class-102) class"
+  },
+  {
+   "id": "skill-150",
+   "name": "Kinship",
+   "firstSeen": "e21-ch16",
+   "kind": "Event",
+   "effect": "+2 Strength and Speed (needs Glen's survival).",
+   "holders": "[Cormag](db:units/unit-014), after the Glen event in [Chapter 16: Beyond Escape](step:e21-ch16-kinship) (granted by script)"
+  },
+  {
+   "id": "skill-153",
+   "name": "Hawkeye",
+   "firstSeen": "p02-ch10",
+   "kind": "Lunatic skill drop",
+   "effect": "Attacks always hit.",
+   "holders": "Beran in [Chapter 10: Turning Traitor](db:chapters/chapter-024); Lunatic skill drop: defeat Beran in [Chapter 10: Turning Traitor](db:chapters/chapter-024)"
+  },
+  {
+   "id": "skill-159",
+   "name": "Soulbound",
+   "firstSeen": "e25-ch20",
+   "kind": "Personal, Lunatic skill drop",
+   "effect": "+4 damage and +4 Resistance when the foe attacks first.",
+   "holders": "Riev in [Chapter 20: Last Hope](db:chapters/chapter-019); Riev in [Chapter 21: Darkling Woods](db:chapters/chapter-020); Riev in [Chapter 20: Last Hope](db:chapters/chapter-032); Riev in [Chapter 21: Darkling Woods](db:chapters/chapter-033); [Riev](db:units/unit-040) (personal); Lunatic skill drop: defeat Riev in [Chapter 21: Darkling Woods](db:chapters/chapter-020); Lunatic skill drop: defeat Riev in [Chapter 21: Darkling Woods](db:chapters/chapter-033)"
+  },
+  {
+   "id": "skill-166",
+   "name": "Lawless",
+   "firstSeen": "e03-ch3",
+   "kind": "Class",
+   "effect": "Can steal and use daggers in combat.",
+   "holders": "Rennac in [Chapter 14: Queen of White Dunes](db:chapters/chapter-014); Rennac in [Chapter 14: Father and Son](db:chapters/chapter-027); [Thief](db:classes/class-013) class; [Rogue](db:classes/class-051) class; [Thief](db:classes/class-130) class; [Rogue](db:classes/class-149) class"
+  },
+  {
+   "id": "skill-180",
+   "name": "Volley",
+   "firstSeen": "e12-ch9",
+   "kind": "Class",
+   "effect": "Its follow-up attack comes before the foe's counter.",
+   "holders": "[Sniper](db:classes/class-027) class; [Sniper](db:classes/class-028) class"
+  },
+  {
+   "id": "skill-187",
+   "name": "Everlasting",
+   "firstSeen": "e27-valni",
+   "kind": "Class",
+   "effect": "After the first hit it takes, damage against it is halved.",
+   "holders": "Dioltach in [Tower of Valni floor 8](db:chapters/chapter-043); Skulvacht in [Lagdou Ruins floor 10](db:chapters/chapter-055); [Dullahan](db:classes/class-117) class; [Great Drake](db:classes/class-138) class"
+  },
+  {
+   "id": "skill-198",
+   "name": "Heavy Strikes",
+   "firstSeen": "e15-ch11",
+   "kind": "Personal",
+   "effect": "Adds the held weapon's weight to Crit.",
+   "holders": "[Dozla](db:units/unit-026) (personal)"
+  },
+  {
+   "id": "skill-199",
+   "name": "Charge",
+   "firstSeen": "cc04-lagdou-1a",
+   "kind": "Personal",
+   "effect": "+1 damage for every two tiles moved before attacking.",
+   "holders": "[Hayden](db:units/unit-044) (personal)"
+  },
+  {
+   "id": "skill-209",
+   "name": "Powerstaff",
+   "kind": "Class",
+   "effect": "After using a staff, gets a second action (once a turn).",
+   "holders": "[Maiden](db:classes/class-044) class"
+  },
+  {
+   "id": "skill-218",
+   "name": "Inspire",
+   "firstSeen": "e06-ch5x",
+   "kind": "Class",
+   "effect": "Proc: below half HP, an attack that heals and gives +4 Attack to nearby allies.",
+   "holders": "Zonta in [Chapter 5x: Unbroken Heart](db:chapters/chapter-005); [Rebel](db:classes/class-008) class; [Rebel](db:classes/class-016) class"
+  },
+  {
+   "id": "skill-219",
+   "name": "Azure Twinblade",
+   "firstSeen": "e11-ch8",
+   "kind": "Personal",
+   "effect": "After battling twice next to an ally, the next attack ignores the foe's Defence and heals the unit.",
+   "holders": "[Ephraim](db:units/unit-015) (personal)"
+  },
+  {
+   "id": "skill-220",
+   "name": "Hide",
+   "firstSeen": "e18-ch14",
+   "kind": "Class",
+   "effect": "Command: hides the unit; enemies can't attack or pass it for a turn. Recharges when it hits or steals.",
+   "holders": "[Rogue](db:classes/class-051) class"
+  },
+  {
+   "id": "skill-221",
+   "name": "Shadowstep",
+   "kind": "Class",
+   "effect": "Hides automatically after defeating an enemy; recharges on each kill.",
+   "holders": "[Assassin](db:classes/class-123) class"
+  },
+  {
+   "id": "skill-224",
+   "name": "Conquest",
+   "firstSeen": "e07-ch5xx",
+   "kind": "Class",
+   "effect": "After 4 kills on a map: +4 Str, Def and Spd for the rest of that map.",
+   "holders": "Bram in [Chapter 5xx: Unbent Will](db:chapters/chapter-084); Gheb in [Chapter 9: Fort Rigwald](db:chapters/chapter-023); [Warrior](db:classes/class-064) class"
+  },
+  {
+   "id": "skill-225",
+   "name": "Einherjar",
+   "firstSeen": "e23-ch18",
+   "kind": "Class",
+   "effect": "Proc: after one staff use, its next attack deals 20 damage to enemies next to the target.",
+   "holders": "[Valkyrie](db:classes/class-076) class"
+  }
+ ]
+}

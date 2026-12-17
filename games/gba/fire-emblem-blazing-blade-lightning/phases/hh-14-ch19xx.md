@@ -63,5 +63,7 @@ Done when: the Dracoshield, Talisman and Eclipse are in your items.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 ::::
 
+[Enemy and boss card](db:chapters/chapter-19-hh).
+
 Done when: :spoiler[Teodor] falls and you've saved in file 2.
 :::::

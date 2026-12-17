@@ -20,6 +20,8 @@ You need **5,000 G** for Alice, plus whatever you set aside for fishing.
 
 **Alice** is a **General** (heavy armour) who joins with a **Silver Blade** and a **Dragonspear** (a lance effective against wyverns). She's slow but very hard to hurt with weapons; keep her away from mages.
 
+Enemy, boss and loot card: [Bethroen district](db:chapters/chapter-080). Roster card: [Alice](db:units/unit-057).
+
 Done when: Alice shows in your army.
 :::
 

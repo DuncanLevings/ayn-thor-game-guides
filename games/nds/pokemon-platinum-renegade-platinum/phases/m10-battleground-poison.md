@@ -26,6 +26,8 @@ Done when: six Poison types are at level 80 or just under.
 ### Beat Mira with Poison types only
 **Prep:** Mira waits in the Battleground. Heal, check Battle Style is **Set**, and **save**.
 
+[Team card](db:teams/team-864) with every move and held item.
+
 :::threats
 - Level 81 unless noted: **Togekiss** (Moonblast, Hurricane, Aura Sphere, Nasty Plot), **Gengar** (Shadow Ball, Hypnosis, Sludge Bomb, Energy Ball), **Exeggutor** (Leaf Storm, Psychic, Sleep Powder, Reflect), **Magnezone** (Thunder, Flash Cannon, Bug Buzz, Hyper Beam), **Porygon-Z** (Hyper Beam, Thunderbolt, Ice Beam, Gravity), **Alakazam**, level 82 (Psychic, Focus Blast, Shadow Ball, Grass Knot).
 :::

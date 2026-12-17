@@ -7,6 +7,8 @@ firstSeen: 004-episode-3
 
 The **Strategy Assembly** (the game's Dark Assembly) is where you propose **bills**: one-off upgrades and unlocks that the senators vote on. It opens at the start of Episode 3.
 
+Every bill with its Mana cost and approval modifier is in the [bill database](db:bills).
+
 ## What it is
 
 - A bill costs **Mana** to propose. Cheap ones cost 1–100; late-game ones cost thousands or more.

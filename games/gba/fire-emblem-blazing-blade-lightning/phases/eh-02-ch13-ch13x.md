@@ -71,6 +71,8 @@ Done when: the Cleave Bow is in Rebecca's items.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Unit card: :spoiler[[Guy](db:units/unit-06)].
+
 Done when: :spoiler[Guy] is on your side.
 ::::
 
@@ -96,6 +98,8 @@ Win when Eliwood seizes the gate.
 
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
+
+[Enemy and boss card](db:chapters/chapter-0f-eh).
 
 Done when: Eliwood has seized, :spoiler[Guy] has joined, nobody has died, and you've saved in file 1.
 ::::
@@ -140,6 +144,8 @@ You win by keeping :spoiler[Merlinus] alive to the end of **turn 7**. Killing :s
 If anyone falls, press **R3** and choose **Restart Chapter** on file 1 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+[Enemy and boss card](db:chapters/chapter-10-eh).
+
 Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is alive.
 ::::
 
@@ -150,6 +156,8 @@ Done when: :spoiler[Puzon] is defeated and :spoiler[Merlinus] is alive.
 3. Save in file 1.
 
 Deploy :spoiler[Merlinus] only where a step says so. **His defeat counts as a death: reset.**
+
+Unit card: :spoiler[[Merlinus](db:units/unit-28)].
 
 Done when: :spoiler[Merlinus] has joined and you've saved in file 1.
 :::

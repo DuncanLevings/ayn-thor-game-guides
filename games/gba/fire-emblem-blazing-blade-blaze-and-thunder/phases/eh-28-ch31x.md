@@ -29,5 +29,7 @@ This map has **no enemies**. You receive **30,000 G** at the start, and it ends 
 6. Skip the arena: a death there is permanent, and the route doesn't farm money.
 7. End turn 5 and save in **file 1** when the game offers.
 
+Enemy data: [chapter card](db:chapters/chapter-43-eh).
+
 Done when: turn 5 has ended, you hold four Door Keys, and you've saved in file 1.
 :::

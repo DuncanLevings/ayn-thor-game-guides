@@ -21,6 +21,8 @@ Monsters are enemies with no weapon triangle of their own: most fight with claws
 | **Cyclops** | Huge HP, Strength and Defence; slow |
 | **Gorgon** | Casts **Stone** (see below) and dark magic; may hatch from **Gorgon Eggs** that sit still and grow if left alone |
 
+Monster class stats are on the [class cards](db:classes); each chapter's monsters are on its [chapter card](db:chapters).
+
 Monster stats grow with the same Lunatic bonus levels as human enemies.
 
 ## What beats monsters

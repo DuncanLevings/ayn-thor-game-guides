@@ -75,6 +75,8 @@ Where the less common ones come from (each step names the item it collects; [Ite
 
 What each promoted class adds, as HP / Str / Mag / Skl / Spd / Def / Res:
 
+The [class cards](db:classes) also list each class's bases, caps and weapons.
+
 | Promoted class | Gains |
 |---|---|
 | Champion | 4 / 2 / 0 / 2 / 2 / 2 / 2 |

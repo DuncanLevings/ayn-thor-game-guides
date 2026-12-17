@@ -38,6 +38,8 @@ Done when: the grunts are beaten and Barry has caught up with you.
 ### Defeat Saturn and Mr. Backlot with Barry
 **Prep:** **Saturn** makes the Mansion's owner, **Mr. Backlot**, battle beside him. Barry teams up with you: it's a double battle, two against two, with one of your Pokémon and one of Barry's out at a time.
 
+Team cards: [1](db:teams/team-959), [2](db:teams/team-960).
+
 :::threats
 - **Saturn's Bronzong**, level 33: **Hypnosis**, **Confuse Ray**, **Gyro Ball** and **Zen Headbutt**. Its Levitate blocks Ground moves; Fire is the best answer.
 - **Saturn's Octillery**, level 33: **Octazooka** (lowers accuracy), **Ice Beam**, **Flamethrower** and **Signal Beam**.
@@ -61,7 +63,7 @@ Done when: Saturn has left.
 :::step{#s10-route-212-north-manaphy-egg at="After Saturn" kind=collect priority=recommended est=5m achievement="prince-of-the-sea" collects="dex-490-manaphy" learn="hb:16-breeding" affects="dx05-phione-dex-check-phione" ifSkipped="No Manaphy, so Phione can't be bred."}
 ### Take the Manaphy Egg
 1. Make sure you have **five or fewer** Pokémon in your party.
-2. Go into Mr. Backlot's **office**. His assistant gives you a blue **Egg**: it hatches into **Manaphy**.
+2. Go into Mr. Backlot's **office**. His assistant gives you a blue **Egg**: it hatches into **[Manaphy](db:pokemon/species-490)**.
 3. Pick up the **Luxury Ball** in the office, and talk to the man there for **TM87 Swagger**.
 4. Keep the Egg in your party and walk a little: in this game every Egg hatches almost at once. Hatching it earns **Prince of the Sea**.
 
@@ -74,9 +76,9 @@ Done when: Manaphy has hatched.
 ### Optional: catch the Trophy Garden and Route 212 Pokémon
 The **Trophy Garden** is the garden behind the Mansion. Every Pokémon here appears at any time of day.
 
-1. **Trophy Garden**: **Pichu** and **Pikachu** (common), **Cleffa**, **Igglybuff**, **Togepi**, **Porygon**, **Happiny** and **Eevee** (about 1 in 10 each). Use the **Poké Radar** for **Castform**.
-2. **Route 212 north** grass: **Staravia** (common), **Gloom** and **Weepinbell** (about 1 in 10 each).
-3. **Route 212 honey tree**: **Nuzleaf** (about 1 in 5).
+1. **Trophy Garden**: **[Pichu](db:pokemon/species-172)** and **[Pikachu](db:pokemon/species-025)** (common), **Cleffa**, **[Igglybuff](db:pokemon/species-174)**, **[Togepi](db:pokemon/species-175)**, **Porygon**, **[Happiny](db:pokemon/species-440)** and **Eevee** (about 1 in 10 each). Use the **Poké Radar** for **[Castform](db:pokemon/species-351)**.
+2. **Route 212 north** grass: **[Staravia](db:pokemon/species-397)** (common), **[Gloom](db:pokemon/species-044)** and **[Weepinbell](db:pokemon/species-070)** (about 1 in 10 each).
+3. **Route 212 honey tree**: **[Nuzleaf](db:pokemon/species-274)** (about 1 in 5).
 
 Worth considering for your team:
 - **Togepi**: becomes **Togekiss** (Fairy and Flying) with the **Shiny Stone** once it's a happy Togetic.

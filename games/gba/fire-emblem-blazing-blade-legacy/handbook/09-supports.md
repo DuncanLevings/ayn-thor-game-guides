@@ -10,6 +10,8 @@ A **support** is a bond between two characters that gives both of them combat bo
 
 From Eliwood's tale on, a pair that can support gains **support points** for each turn they end **next to each other** (or with one carrying the other by Rescue). Being nearby isn't enough.
 
+Who each unit can support, and how fast: [Units](db:units).
+
 - When the pair has enough points, a **Talk** command appears when one moves next to the other. Talking plays a short conversation and raises the rank. Nothing happens until you Talk.
 - As in the original, a pair can raise its rank only **once per map**, so A takes at least three chapters.
 - Points don't build in Lyn's tale, and the last turn of a map adds nothing (original rules; Legacy lists no change).

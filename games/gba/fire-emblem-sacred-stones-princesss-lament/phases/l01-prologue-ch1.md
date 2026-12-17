@@ -40,6 +40,8 @@ Done when: Autoend Turns is OFF and the other options match the list.
 
 ::::step{#l01-prologue-ch1-prologue at="Turn 1 to the seize" kind=boss priority=required est=15m collects="recruit-eirika,recruit-seth" risk="Seth starts at 13 of 30 HP: one Halberd hit (about 26) kills him until he has healed past it, and Halberds stay dangerous to him all map" learn="hb:01-basics#controls-and-ui"}
 ### Prologue: defeat O'Neill and seize the fort
+Unit data: [Eirika](db:units/unit-01), [Seth](db:units/unit-02). Enemy data: [Prologue card](db:chapters/chapter-00).
+
 Eirika (Rapier) and Seth start in the middle of a mountain pass. The goal is the **fort** in the top-left corner, across two bridge tiles; the boss **O'Neill** (Fighter, Hand Axe) sits on it and never moves. Eirika must stand on the fort and choose **Seize**.
 
 Seth starts **wounded, at 13 of 30 HP** (press **R** on him to check). Before moving, give him the **Silver Lance**: select Seth → **Item** → Silver Lance → **Equip**. His **Crimson Javelin** reaches two tiles and never misses, but it's so heavy that every axe user would strike him twice. Leave it in his bag for now. His **Vulnerary** has 3 uses and heals 10 each.
@@ -70,6 +72,8 @@ Done when: Eirika has seized the fort and the file is saved in slot 1.
 
 ::::step{#l01-prologue-ch1-brigand at="Before the seize" kind=boss priority=optional est=8m grants="Boss EXP for Seth and an Iron Sword from the village" ifSkipped="No Iron Sword; Chapter 2's armory sells them"}
 ### Optional: defeat the Brigand at the village with Seth
+Enemy data: [Prologue card](db:chapters/chapter-00).
+
 The Brigand on the village at the right edge is an optional boss. Only Seth can fight him safely. Do this before Eirika seizes the fort; the map ends with the seize.
 
 :::threats
@@ -118,6 +122,8 @@ Done when: both talks have played.
 
 ::::step{#l01-prologue-ch1-ch1 at="Turn 1 to the seize" kind=boss priority=required est=25m collects="recruit-franz,recruit-gilliam" risk="Franz dies to one Halberd hit (about 28 to his 21 HP); Gilliam nearly dies to one Hammer hit"}
 ### Chapter 1: defeat Breguet and seize the gate
+Unit data: [Gilliam](db:units/unit-03), [Franz](db:units/unit-04). Enemy data: [Ch 1 card](db:chapters/chapter-01).
+
 Eirika and Seth start in the south-east corner. The castle **gate** is in the north-west corner; Eirika must stand on it and choose **Seize**. The boss **Breguet** (Knight, Short Spear) stands three tiles south of the gate and never moves. Most enemies hold the west side around him, with two Archers in the south-west corner.
 
 Check Seth still has the **Silver Lance** equipped. **Gilliam** carries an **Iron Lance** and an **Iron Bow**: in Lament, Knights can use bows.
@@ -147,6 +153,8 @@ Done when: Eirika has seized the gate with no losses.
 
 :::step{#l01-prologue-ch1-castle-frelia at="After the seize" kind=recruit priority=required est=3m collects="recruit-vanessa,recruit-moulder"}
 ### Collect Vanessa, Moulder and 5,000 G at Castle Frelia
+Unit data: [Moulder](db:units/unit-05), [Vanessa](db:units/unit-06).
+
 After the seize, the story moves to Castle Frelia. **Vanessa** (Pegasus Knight) and **Moulder** (Priest, heals with staves) join and the army gets **5,000 gold**. Nothing to do but watch.
 
 Save in **slot 1** when asked.

@@ -86,5 +86,7 @@ Bring accurate **Fire/Lightning**, Javelins/Hand Axes, healing and Restore. Fini
 6. On a death, soft reset → slot 2 → **Restart Chapter** and use a safer guard/formation. Keep slot 1's completed army untouched.
 :::
 
+Enemy data: [Chapter 9 (Ephraim)](db:chapters/chapter-17).
+
 Done when: Ephraim has seized on Hard with no losses and slot 2 is saved.
 ::::

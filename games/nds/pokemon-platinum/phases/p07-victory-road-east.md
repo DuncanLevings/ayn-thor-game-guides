@@ -25,8 +25,8 @@ Done when: Marley has left you at the exit to Route 224.
 :::step{#p07-victory-road-east-catch at="Once Marley leaves" kind=collect priority=optional est=15m collects="dex-087-dewgong,dex-131-lapras" affects="dx06-breeding-1-plain" ifSkipped="Later steps that build on it (linked in the warning) can't be finished until you come back for it"}
 ### Catch Dewgong and Lapras in Victory Road
 1. In the **east-wing room** you crossed with Marley, wild Pokémon are rare.
-2. **Dewgong**: in the cave (about 1 in 7) or on the water (about 1 in 3).
-3. **Lapras**: on the water only, rare (about 1 in 10). It's strong and bulky, with Water and Ice moves.
+2. **[Dewgong](db:pokemon/slot-087)**: in the cave (about 1 in 7) or on the water (about 1 in 3).
+3. **[Lapras](db:pokemon/slot-131)**: on the water only, rare (about 1 in 10). It's strong and bulky, with Water and Ice moves.
 
 Done when: both show as caught in the Pokédex.
 :::

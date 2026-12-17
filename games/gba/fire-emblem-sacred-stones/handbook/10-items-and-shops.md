@@ -8,6 +8,8 @@ summary: "Money, shops, the Silver Card, secret shops, stat boosters and arenas.
 
 **Armories** sell weapons, **vendors** sell tomes, staves and items. Before Chapter 8 they're buildings on some battle maps (a unit walks in); from Chapter 8 they're also on the world map between chapters. Bought items go to the unit, or the convoy if its inventory is full. You can also **sell** there: gems exist only to be sold.
 
+Each map's shop stock, chests and village gifts are on its card in [Chapters, bosses and enemies](db:chapters).
+
 ## Silver Card and gems
 
 **Gems are money**: sell them through a shop's Sell menu. Red Gem gives **2,500 G**, Blue **5,000 G**, White **10,000 G**. Do not confuse the **Member Card**, which opens shops, with something to sell.

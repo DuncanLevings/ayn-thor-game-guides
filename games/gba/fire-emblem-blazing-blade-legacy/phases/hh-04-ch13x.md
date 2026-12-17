@@ -52,6 +52,8 @@ You win when **turn 7** ends with :spoiler[Merlinus] alive. Killing :spoiler[Puz
 6. If anyone falls, :spoiler[Merlinus] included, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Data: [chapter card](db:chapters/chapter-16-h).
+
 Done when: :spoiler[Puzon] is defeated and his **Armorslayer** is in your items.
 ::::
 
@@ -62,6 +64,8 @@ Done when: :spoiler[Puzon] is defeated and his **Armorslayer** is in your items.
 3. Save in **file 2**.
 
 Deploy :spoiler[Merlinus] only when a step says so; **his defeat counts as a death**.
+
+Data: :spoiler[[Merlinus's unit card](db:units/char-40)].
 
 Done when: :spoiler[Merlinus] has joined and the clear is saved in file 2.
 :::

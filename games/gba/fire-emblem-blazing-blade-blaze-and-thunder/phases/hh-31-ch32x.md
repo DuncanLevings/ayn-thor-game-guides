@@ -60,5 +60,7 @@ Done when: five physical units are deployed with healing items, and you've saved
 7. If anyone dies, press **R3** (Reset Content) and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Enemy data: [chapter card](db:chapters/chapter-45-hh).
+
 Done when: :spoiler[Kishuna] is defeated with nobody lost, and you've saved in file 2 when the game offers.
 ::::

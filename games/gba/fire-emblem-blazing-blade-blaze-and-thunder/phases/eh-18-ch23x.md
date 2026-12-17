@@ -58,5 +58,7 @@ Done when: every enemy is defeated and the three chests are open.
 3. **50 or more**: don't save. Press **R3**, choose **Restart Chapter**, and replay Genesis with Eliwood out of every fight.
 4. On the next preparations screen, use the drops on a young unpromoted unit you'll field to the end, such as **Guy** or **Fiora**.
 
+Enemy data: [chapter card](db:chapters/chapter-30-eh).
+
 Done when: you hold Afa's Drops and you've saved in file 1 with the lords' total at 49 or less.
 :::

@@ -77,5 +77,7 @@ Done when: the Dragonshield, Talisman and Eclipse are in your items.
 If anyone falls, press **R3** and choose **Restart Chapter** on file 2 ([Resetting](hb:04-permadeath-and-resets#resetting)).
 :::
 
+Enemy data: [chapter card](db:chapters/chapter-25-hh).
+
 Done when: Hector has seized the throne with nobody lost, and the clear is saved in file 2.
 ::::

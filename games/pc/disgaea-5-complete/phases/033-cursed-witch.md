@@ -62,5 +62,7 @@ Done when: Reviving Evil is cleared. Its One Time Bonus is a **Skadi's Ice Staff
 4. If the team wipes, load your pre-battle save and level more on the Bears.
 :::
 
+Cards: :spoiler[[Majorita](db:characters/char-140)].
+
 Done when: Hypocrite's Sigh is cleared and :spoiler[Majorita] has joined. Its One Time Bonus is a **Hildegrim** (Legendary). The **Flatty Squad** opens, the Cheat Shop pool rises by **100** (put it into EXP) and the bill **Pursue Powerful Energies!** appears.
 ::::
