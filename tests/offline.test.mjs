@@ -1,4 +1,5 @@
 // Exercise the production worker under a Pages-style path, using only a disposable Chrome profile.
+// Set GUIDE_TEST_URL (ending in /) to run the same checks against a deployed site instead of the local build.
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { mkdtemp, rm } from 'node:fs/promises';
@@ -9,15 +10,26 @@ import { preview } from 'vite';
 
 test('offline launch, reading position, write recovery and immediate closure', { timeout: 150000 }, async t => {
   const base = '/guide-test/';
-  const server = await preview({ configFile: false, base, build: { outDir: 'dist' },
-    preview: { host: '127.0.0.1', port: 0 } });
-  const url = 'http://127.0.0.1:' + server.httpServer.address().port + base;
+  // Answer the first request for one file with 503, as GitHub Pages sometimes does, so install must retry.
+  let throttled = false;
+  const throttleOnce = { name: 'throttle-once', configurePreviewServer(server) {
+    server.middlewares.use((req, res, next) => { if (req.url.includes('library')) console.error('REQ', req.url);
+      // Workbox adds __WB_REVISION__ to its install requests; the page's own fetches pass through.
+      if (throttled || !req.url.includes('/content/library.json?__WB_REVISION__')) return next();
+      throttled = true;
+      res.statusCode = 503;
+      res.end();
+    });
+  } };
+  const server = process.env.GUIDE_TEST_URL ? null : await preview({ configFile: false, base,
+    plugins: [throttleOnce], build: { outDir: 'dist' }, preview: { host: '127.0.0.1', port: 0 } });
+  const url = process.env.GUIDE_TEST_URL ?? 'http://127.0.0.1:' + server.httpServer.address().port + base;
   const game = url + '#/g/thor-guides-demo';
   const profile = await mkdtemp(join(tmpdir(), 'guide-test-'));
   let context;
   t.after(async () => {
     await context?.close();
-    await server.close();
+    await server?.close();
     await rm(profile, { recursive: true, force: true, maxRetries: 5 });
   });
   async function open(offline) {
@@ -30,6 +42,7 @@ test('offline launch, reading position, write recovery and immediate closure', {
   await page.goto(url + '#/settings');
   await page.getByRole('button', { name: 'Skip', exact: true }).click();
   await page.getByText(/Ready offline/).waitFor({ timeout: 90000 });
+  assert.equal(throttled, !process.env.GUIDE_TEST_URL);
   const larger = page.getByLabel('Larger text');
   for (let i = 0; i < 12 && await larger.isEnabled(); i++) await larger.click();
   assert.equal(await page.getByLabel('Current font size').innerText(), '28px');
