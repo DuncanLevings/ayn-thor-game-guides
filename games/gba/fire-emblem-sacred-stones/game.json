@@ -28,7 +28,7 @@
     "enabled": true,
     "policy": "zero-loss"
   },
-  "cover": "media/sacred_stones.jpg",
+  "cover": "media/cover.jpg",
   "theme": {
     "family": "fire-emblem"
   },

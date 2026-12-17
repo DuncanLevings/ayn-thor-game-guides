@@ -24,7 +24,7 @@
     "setting": "Hardcore",
     "notes": "The game enforces level caps and restricts item use in trainer battles."
   },
-  "cover": "media/Pokemon_Platinum.png",
+  "cover": "media/cover.jpg",
   "theme": {
     "family": "pokemon"
   },
