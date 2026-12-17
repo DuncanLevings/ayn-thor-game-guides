@@ -4,6 +4,11 @@ import { signal } from '@preact/signals';
 export const offlineFiles = signal(import.meta.env.DEV ? 'Preview build · offline cache disabled' : 'Waiting for installation');
 export const lifecycle = signal<string[]>([]);
 export const returns = signal<number[]>([]);
+/** Result of the last manual update check, shown in Settings. */
+export const updateStatus = signal('');
+/** A new version finished downloading after a manual check; shows the update bar even after Later. */
+export const updateReady = signal(false);
+let swRegistration: ServiceWorkerRegistration | undefined;
 let checkId = 0;
 
 export function checkOfflineFiles() {
@@ -37,6 +42,7 @@ export function registrationFailed() {
 
 export function watchInstallation(_url: string, registration?: ServiceWorkerRegistration) {
   if (!registration) return registrationFailed();
+  swRegistration = registration;
   if (navigator.serviceWorker.controller) checkOfflineFiles();
   const worker = registration.installing;
   worker?.addEventListener('statechange', () => {
@@ -59,6 +65,27 @@ function watchForUpdates(registration: ServiceWorkerRegistration) {
   document.addEventListener('visibilitychange', check);
   window.addEventListener('focus', check);
   setInterval(check, UPDATE_GAP_MS);
+}
+
+/** Ask the site for a newer build now. A found update downloads in the background, then the update bar offers Reload. */
+export async function checkForUpdates() {
+  if (import.meta.env.DEV) { updateStatus.value = 'Preview build · updates disabled'; return; }
+  if (!navigator.onLine) { updateStatus.value = 'Offline. Connect to check for updates.'; return; }
+  const registration = swRegistration;
+  if (!registration) { updateStatus.value = 'Offline installation isn’t active. Reopen the guide online.'; return; }
+  updateStatus.value = 'Checking for updates…';
+  try { await registration.update(); }
+  catch { updateStatus.value = 'Couldn’t reach the guide site. Try again later.'; return; }
+  const ready = () => { updateReady.value = true; updateStatus.value = 'Update downloaded. Tap Reload in the update bar.'; };
+  const worker = registration.installing;
+  if (registration.waiting) ready();
+  else if (worker) {
+    updateStatus.value = 'Update found. Downloading…';
+    worker.addEventListener('statechange', () => {
+      if (worker.state === 'installed') ready();
+      else if (worker.state === 'redundant') updateStatus.value = 'Update download failed. Try again later.';
+    });
+  } else updateStatus.value = 'Up to date.';
 }
 
 navigator.serviceWorker?.addEventListener('controllerchange', checkOfflineFiles);

@@ -107,7 +107,7 @@ interface GameProgress {
 - **Skip propagation**: when a step with `affects` is skipped, each affected step shows a banner ("You skipped *<title>* — <ifSkipped>") plus any matching `::skipnote`. Un-skipping removes them.
 - **Missables / risk**: steps with `missable` or `risk` show badges. The phase header counts open missables.
 - **Themes**: entering a game applies its family tokens (plus the accent override) via CSS custom properties on the root. The library uses each game's tile style.
-- **Updates**: hash routing never reloads the page, so the app calls `registration.update()` when the guide becomes visible or focused online (throttled to 10 minutes, plus a 10-minute interval). When a new service worker is waiting, show a small "Update available — reload" bar. Never auto-reload mid-session.
+- **Updates**: hash routing never reloads the page, so the app calls `registration.update()` when the guide becomes visible or focused online (throttled to 10 minutes, plus a 10-minute interval). **Settings → Check for updates** runs the same check immediately and reports the result (offline, up to date, downloading, downloaded or failed). A manual check that finds a downloaded update shows the bar again, even after Later. When a new service worker is waiting, show a small "Update available — reload" bar. Never auto-reload mid-session.
 - **Content updates must not break progress**: unknown step IDs in saved progress are kept, just not shown.
 
 ## Desktop preview mode

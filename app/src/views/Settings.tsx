@@ -9,7 +9,7 @@ import {
   settings, updateSettings, makeBackup, parseBackup, mergeBackup, storagePersisted, saveFailed, saving, type Backup,
 } from '../lib/store';
 import { online, openSheet, showToast } from '../lib/ui';
-import { checkOfflineFiles, lifecycle, offlineFiles, returns } from '../lib/device';
+import { checkForUpdates, checkOfflineFiles, lifecycle, offlineFiles, returns, updateStatus } from '../lib/device';
 
 declare const __BUILD_TIME__: string;
 
@@ -49,6 +49,8 @@ export function SettingsView() {
         <h2 class="section-title">Offline files</h2>
         <p role="status">{offlineFiles.value}</p>
         <button class="btn" onClick={checkOfflineFiles}>Check offline files</button>
+        <button class="btn" onClick={checkForUpdates}>Check for updates</button>
+        {updateStatus.value && <p role="status">{updateStatus.value}</p>}
         <h2 class="section-title">Device info</h2>
         <DeviceInfo />
         <details>

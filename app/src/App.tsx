@@ -12,7 +12,7 @@ import {
 import { loadManifest, useAsync, nextStep } from './lib/content';
 import { applyTheme } from './lib/theme';
 import { stepPath } from './lib/actions';
-import { registrationFailed, watchInstallation } from './lib/device';
+import { registrationFailed, updateReady, watchInstallation } from './lib/device';
 import { SheetHost } from './components/Sheets';
 import { ToastHost, Celebration, Loading, ErrorView } from './components/Chrome';
 import { Library } from './views/Library';
@@ -137,16 +137,23 @@ function resumeTarget(m: GameManifest, prog: GameProgress): string {
   return s ? stepPath(m, s) : `/g/${m.id}/route`;
 }
 
+// The plugin reloads only for updates Workbox calls its own. Updates found more than a minute after
+// opening (every check in a long session) count as external, so reload once the new worker takes over.
+function reloadToUpdate(updateServiceWorker: (reload?: boolean) => Promise<void>) {
+  navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true });
+  void updateServiceWorker(true);
+}
+
 function UpdateBar() {
   const { needRefresh: [needRefresh, setNeedRefresh], updateServiceWorker } = useRegisterSW({
     onRegisteredSW: watchInstallation, onRegisterError: registrationFailed,
   });
-  if (!needRefresh || saveFailed.value) return null;
+  if (!(needRefresh || updateReady.value) || saveFailed.value) return null;
   return (
     <div class="update-bar" role="status">
       <span>Update available</span>
-      <button class="btn small primary" onClick={() => updateServiceWorker(true)}>Reload</button>
-      <button class="btn small" onClick={() => setNeedRefresh(false)}>Later</button>
+      <button class="btn small primary" onClick={() => reloadToUpdate(updateServiceWorker)}>Reload</button>
+      <button class="btn small" onClick={() => { setNeedRefresh(false); updateReady.value = false; }}>Later</button>
     </div>
   );
 }
