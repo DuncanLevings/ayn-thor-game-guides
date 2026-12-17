@@ -1,10 +1,11 @@
-// Global settings: text size, theme variant, haptics, demo visibility, boss help level, backup, storage and device info.
+// Global settings: text size, library card size, theme variant, haptics, demo visibility, boss help level, backup, storage and device info.
 import { useEffect, useState } from 'preact/hooks';
 import { SyncPanel } from '../components/SyncPanel';
 import { TopBar } from '../components/Chrome';
 import { Icon } from '../components/Icon';
 import { HelpLevelPicker } from '../components/HelpLevelPicker';
 import { FontSizePicker } from '../components/FontSizePicker';
+import { CardSizePicker } from '../components/CardSizePicker';
 import {
   settings, updateSettings, makeBackup, parseBackup, mergeBackup, storagePersisted, saveFailed, saving, type Backup,
 } from '../lib/store';
@@ -22,6 +23,7 @@ export function SettingsView() {
       <main class="page">
         <h2 class="section-title">Display</h2>
         <FontSizePicker />
+        <CardSizePicker />
         <Toggle label="Dim mode (night)" checked={s.variant === 'dim'} onChange={(v) => updateSettings({ variant: v ? 'dim' : 'normal' })} />
         <Toggle label="Haptic feedback" checked={s.haptics} onChange={(v) => updateSettings({ haptics: v })} />
         <Toggle label="Show demo guide" checked={s.showDemo} onChange={(v) => updateSettings({ showDemo: v })} />

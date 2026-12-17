@@ -71,6 +71,7 @@ p, li, dd { overflow-wrap: anywhere; }
 .screen { min-height: 100dvh; display: flex; flex-direction: column; }
 /* Reading width cap (~75 characters, scales with the font setting) so prose stays readable on the wide landscape screen. */
 .page { flex: 1; width: 100%; max-width: var(--read-w); margin-inline: auto; padding: 0.75rem 0.875rem calc(var(--nav-h) + 4.5rem); }
+.library-page { max-width: none; } /* the library grid uses the whole screen; reading pages keep --read-w */
 
 .topbar {
   position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 0.25rem;
@@ -155,7 +156,13 @@ p, li, dd { overflow-wrap: anywhere; }
 .row-with-action a { flex: 1; }
 
 /* ---------- library ---------- */
-.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.6rem; }
+/* Card size (Settings → Library cards): cover height, title size and the grid's minimum column widths. */
+:root { --cover-h: 7.5rem; --card-title: 1.25rem; --card-col: 13rem; --card-col-cover: 18rem; }
+:root[data-cards='s'] { --cover-h: 4rem; --card-title: 0.95rem; --card-col: 9rem; --card-col-cover: 12rem; }
+:root[data-cards='m'] { --cover-h: 5.25rem; --card-title: 1.05rem; --card-col: 11rem; --card-col-cover: 15rem; }
+:root[data-cards='xl'] { --cover-h: 10rem; --card-title: 1.5rem; --card-col: 16rem; --card-col-cover: 23rem; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-col)), 1fr)); gap: 0.6rem; }
+.tiles:not(.platform-tiles) .tile-title { font-size: var(--card-title); line-height: 1.2; }
 .tile, .continue-card {
   display: flex; flex-direction: column; justify-content: flex-end; gap: 0.25rem; min-height: 6.5rem; padding: 0.75rem;
   border: 1px solid var(--border); border-radius: var(--radius); color: var(--text); text-decoration: none; text-align: left;
@@ -164,9 +171,9 @@ p, li, dd { overflow-wrap: anywhere; }
 .tile-body { display: flex; flex-direction: column; gap: 0.25rem; min-width: 0; }
 .has-cover { flex-direction: row; align-items: center; gap: 0.65rem; }
 .has-cover .tile-body { flex: 1; align-self: stretch; justify-content: flex-end; }
-.tile-cover { flex: none; width: 4.25rem; height: 5.25rem; object-fit: contain; object-position: center; filter: drop-shadow(0 2px 4px rgb(0 0 0 / 0.45)); }
-.continue-card .tile-cover { width: 3rem; height: 3.75rem; }
-.tiles.with-covers { grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
+.tile-cover { flex: none; width: calc(var(--cover-h) * 0.8); height: var(--cover-h); object-fit: contain; object-position: center; filter: drop-shadow(0 2px 4px rgb(0 0 0 / 0.45)); }
+.continue-card .tile-cover { width: calc(var(--cover-h) * 0.5); height: calc(var(--cover-h) * 0.625); }
+.tiles.with-covers { grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-col-cover)), 1fr)); }
 .tile-title { font-family: var(--heading-font); font-weight: 700; font-size: 1.05rem; }
 .tile-meta { font-size: 0.75rem; color: var(--text-muted); }
 .tile-summary { font-size: 0.85rem; line-height: 1.3; }
@@ -463,7 +470,7 @@ a.video.offline .video-meta::after { content: ' · needs internet'; color: var(-
 /* ---------- settings ---------- */
 .setting-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--tap); padding: 0.25rem 0; border-bottom: 1px solid var(--border); }
 .stepper { display: inline-flex; align-items: center; gap: 0.25rem; }
-.stepper output { min-width: 3rem; text-align: center; }
+.stepper output { min-width: 3rem; text-align: center; white-space: nowrap; }
 .font-size-row { flex-wrap: wrap; gap: 8px; }
 .font-size-row .stepper { flex: none; gap: 8px; }
 .font-size-preview { padding: 0.75rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }

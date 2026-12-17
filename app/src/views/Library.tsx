@@ -93,7 +93,7 @@ export function Library({ platform, series, group }: { platform?: string; series
   return (
     <div class="screen">
       <TopBar title={title} back={back} actions={actions} />
-      <main class="page">
+      <main class="page library-page">
         {res.error && <ErrorView error={res.error} />}
         {!res.data && !res.error && <Loading />}
         {res.data && (group

@@ -93,6 +93,7 @@ The app explains itself, so that after months away the owner can relearn it with
 
 - Single column by default. Page content and bottom sheets are capped at a reading width (about 75 characters at the current font size) and centred.
 - Library platform tiles use original hardware illustrations in a shared SVG frame. The platform name and guide count remain visible as text. The illustrations ship with the app for offline use. Add a matching illustration in `app/src/components/PlatformArt.tsx` when adding a platform label in `app/src/lib/platforms.ts`.
+- Game cards show the pack's cover art (`game.json` → `cover`) beside the title. **Settings → Library cards** (Small, Medium, Large, Extra large; default Large) scales the cover, title and grid columns together through `--cover-h`, `--card-title`, `--card-col` and `--card-col-cover` in `styles.css`. Platform tiles keep their own size.
 - A platform displays one series tile when at least two distinct games share a `series` slug. Show the series name and game count on that tile. Keep single games directly on the platform list. A game with several versions counts once and opens the existing version picker.
 - **Top bar (52 px)**: back · game/phase title (truncated) · phase status (wide layout) · mods chip (if any active) · search.
 - **Game nav**: `Route` · `Handbook` · `Data` · `Progress` · `More` (Notes, game settings and mods, help). Five items max, icon plus a short label. Wide layout: a **left rail** (76 px) down the left edge, chosen by the owner for the left thumb. Otherwise: a bottom bar.

@@ -35,7 +35,8 @@ export function App() {
   useEffect(() => {
     document.documentElement.style.fontSize = `${s.fontSize}px`;
     document.documentElement.dataset.variant = s.variant;
-  }, [s.fontSize, s.variant]);
+    document.documentElement.dataset.cards = s.cardSize;
+  }, [s.fontSize, s.variant, s.cardSize]);
 
   if (loadFailed.value) return (
     <main class="page">

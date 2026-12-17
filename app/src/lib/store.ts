@@ -15,6 +15,7 @@ export interface Settings {
   haptics: boolean;
   showDemo: boolean;
   showDrafts: boolean;
+  cardSize: CardSize;
   seenIntro: boolean;
   lastGame?: string;
 }
@@ -54,7 +55,17 @@ export const places = new Map<string, ReadingPlace>();
 export const FONT_SIZES = [14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28];
 export const DEFAULT_FONT_SIZE = 17;
 
-const defaultSettings: Settings = { fontSize: DEFAULT_FONT_SIZE, helpLevel: 'prep', variant: 'normal', haptics: true, showDemo: true, showDrafts: true, seenIntro: false };
+/** Library card sizes: each scales the cover art, title and grid columns together (styles.css → library). */
+export const CARD_SIZES = [
+  { id: 's', label: 'Small' },
+  { id: 'm', label: 'Medium' },
+  { id: 'l', label: 'Large' },
+  { id: 'xl', label: 'Extra large' },
+] as const;
+export type CardSize = (typeof CARD_SIZES)[number]['id'];
+export const DEFAULT_CARD_SIZE: CardSize = 'l';
+
+const defaultSettings: Settings = { fontSize: DEFAULT_FONT_SIZE, helpLevel: 'prep', variant: 'normal', haptics: true, showDemo: true, showDrafts: true, cardSize: DEFAULT_CARD_SIZE, seenIntro: false };
 
 export const settings = signal<Settings>({ ...defaultSettings });
 /** Map of gameId → progress. Replaced immutably on every change so signals fire. */
