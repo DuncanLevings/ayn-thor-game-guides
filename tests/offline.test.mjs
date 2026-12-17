@@ -10,12 +10,12 @@ import { preview } from 'vite';
 
 test('offline launch, reading position, write recovery and immediate closure', { timeout: 150000 }, async t => {
   const base = '/guide-test/';
-  // Answer the first request for one file with 503, as GitHub Pages sometimes does, so install must retry.
+  // Answer the first request for one precached file with 503, as GitHub Pages sometimes does, so the
+  // offline install must retry. Only the worker fetches this image before the offline launch below.
   let throttled = false;
   const throttleOnce = { name: 'throttle-once', configurePreviewServer(server) {
-    server.middlewares.use((req, res, next) => { if (req.url.includes('library')) console.error('REQ', req.url);
-      // Workbox adds __WB_REVISION__ to its install requests; the page's own fetches pass through.
-      if (throttled || !req.url.includes('/content/library.json?__WB_REVISION__')) return next();
+    server.middlewares.use((req, res, next) => {
+      if (throttled || !req.url.endsWith('/media/e19-desert-loot.svg')) return next();
       throttled = true;
       res.statusCode = 503;
       res.end();

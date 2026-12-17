@@ -49,6 +49,10 @@ bash tests/launcher.sh
 
 The production build includes validation and can update game ID lockfiles. Review the diff and keep unrelated work separate. The kit build produces `deck/dist/GameGuides-Deck.zip` separately from Pages. Rebuild before transferring the kit. The archive is generated and ignored by Git. The offline test uses a disposable Chrome profile and a loopback server. Earlier sandboxed runs prevented worker installation. If this recurs, request permission to run that test outside the sandbox.
 
+### No-Deck checks, 17 December 2026
+
+On current main every command above passed. The kit was rebuilt the same day. Running the offline test against the live Pages site (`GUIDE_TEST_URL=https://duncanlevings.github.io/steam-deck-game-guides/ npm run test:offline`) **failed**: the install stopped after about 175 of 1,620 files with "Offline installation failed". A sweep of every precached URL found one transient GitHub Pages 503. Workbox fails the whole install when any single file fails. `app/sw.js` now retries 429 and 5xx answers three times with a growing pause. The local offline test now answers one precache request with 503: it fails without the retry and passes with it. **The live site keeps failing until a deployment includes the fix.** After deploying, rerun the live test.
+
 ## Next session
 
 1. **Without the Deck**, run the regression checks against current main. Verify the renamed live URL with a disposable profile. Install once, go offline, edit a note and clear a step, immediately close, then reopen online and confirm both changes. Check that updating from the previous worker preserves progress. Keep existing site data intact.
