@@ -32,6 +32,7 @@ export function HelpView() {
               <tr><th>Long-press, or <Icon name="more" size={14} /></th><td>Actions: done, skip, save for later, reset, add note, copy link</td></tr>
             </tbody>
           </table>
+          <p><strong>With the Steam Deck controls:</strong> the D-pad or left stick selects the previous or next step (a ring marks it) and reads through an open step before moving past it. <strong>A</strong> ticks the selected step, <strong>X</strong> opens or closes it, <strong>L1</strong> and <strong>R1</strong> page up and down, and <strong>B</strong> closes an open panel. With a keyboard, the up and down arrows select steps. Touching the screen clears the selection. In Gaming Mode set the Game Guides shortcut's controller layout to <strong>Gamepad with Mouse Trackpad</strong>.</p>
           <p>Every action shows a small <strong>Undo</strong> pill at the bottom left (next to the rail in landscape) for a few seconds. It never blocks anything and disappears as soon as you tap elsewhere. Expanded steps also end with a big <strong>Done</strong> button on the right, with small <strong>Skip</strong> and <strong>Later</strong> buttons (or <strong>Reset</strong>) to its left. Marking a step done, skipped or saved for later closes it and opens the next unfinished step, with its hidden text already revealed.</p>
         </section>
 
@@ -112,7 +113,7 @@ export function HelpView() {
 
         <section>
           <h2>Using it alongside a game</h2>
-          <p>Install the guide in Desktop Chrome with <strong>Cast, save, and share → Install page as app</strong>. In Gaming Mode, open the same app through its Steam shortcut. Keep it running and switch windows through Steam or your configured desktop shortcut. Pause first if the game keeps running in the background.</p>
+          <p>Install the guide in Desktop Chrome with <strong>Cast, save, and share → Install page as app</strong>. In Gaming Mode, open the same app through its Steam shortcut. Keep it running. <strong>R4</strong> shows or hides it: in Desktop Mode through the Game Guides window script, in Gaming Mode through the Game Guides Switcher Decky plugin. The Steam menu still works too. Pause first if the game keeps running in the background.</p>
           <p><strong>Continue</strong> restores the last route, including scroll position on route lists, phases and handbook articles. Phases also remember expanded steps and area choices. <strong>Next</strong> takes you to the current step.</p>
           <p><strong>Settings → Device info</strong> shows the screen size and storage status. <strong>Switch diagnostics</strong> keeps recent visibility and focus events and browser frame timings in memory. Clear them to start another trial. A restart clears them too.</p>
         </section>

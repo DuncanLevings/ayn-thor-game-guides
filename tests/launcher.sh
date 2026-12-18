@@ -16,6 +16,7 @@ expected=$'<run>\n<com.google.Chrome>\n<--profile-directory=Profile 1>\n'
 id=abcdefghijklmnopabcdefghijklmnop
 bash "$launcher" --configure 'Profile 1' "$id"
 [[ $(bash "$launcher") == "$expected<--app-id=$id>" ]]
+[[ $(SteamGamepadUI=1 bash "$launcher") == "$expected<--app-id=$id>"$'\n<--start-fullscreen>' ]]
 if bash "$launcher" --configure '../wrong' 2>/dev/null; then exit 1; fi
 if bash "$launcher" --configure Default invalid 2>/dev/null; then exit 1; fi
 echo 'Launcher argument tests passed'

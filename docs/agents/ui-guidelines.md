@@ -13,14 +13,14 @@ No source reports what a Chromium browser reports on the Deck. The presets assum
 | `deck` (default, **design baseline**) | 1280 × 800 | Installed PWA or browser running full screen (Gaming Mode non-Steam shortcut, a Steam client tab, or a full-screen app window) |
 | `deck-browser` (**floor**) | 1280 × ~712 | Chrome tab with tab strip and address bar visible |
 
-- **Measured 2026-12-17, Desktop Mode at 100% scale:** the installed app window reports **1280 × 722** CSS px, display mode `standalone` (taskbar and title bar take 78 px). Gaming Mode is not measured yet.
+- **Measured 2026-12-17, Desktop Mode at 100% scale:** the installed app window reports **1280 × 722** CSS px, display mode `standalone` (taskbar and title bar take 78 px). Gaming Mode measured **1050 × 780** in a non-full-screen Chrome window, which Steam scales up; the launcher now starts Chrome full screen there. Remeasure.
 - Everything must work at **1280 × 712 with the largest in-app font setting**. It is a wide screen, so check that text stays at the capped reading width and nothing stretches awkwardly.
 - **On arrival, open Settings → Device info** in both Gaming Mode and Desktop Mode, record the live viewport, DPR and display mode here, replace the provisional rows, and update the presets in `app/src/Preview.tsx`.
 - Browser zoom and Desktop Mode scaling also enlarge text. Layouts must reflow, never clip.
 
 ### How it's used: switching between game and guide
 
-The game runs full screen. The player brings the guide up from Steam in Gaming Mode or with a window toggle in Desktop Mode, reads, maybe marks a step, then goes back. Both modes must use the same progress offline. The wrapper is still open; see [Steam Deck delivery](../research/steam-deck-delivery.md). Design for **many short visits**:
+The game runs full screen. The owner's rule: the guide stays running in the background and **R4 shows or hides it instantly** in both modes (Desktop Mode: KWin script on Ctrl+Alt+G; Gaming Mode: the Decky switcher reading R4; see `deck/README.md`). The player brings it up, reads, maybe marks a step, then goes back. Both modes must use the same progress offline. The wrapper is still open; see [Steam Deck delivery](../research/steam-deck-delivery.md). Design for **many short visits**:
 
 - **Reopen exactly where it was**: same route, scroll position and expanded step. Never reload or reset state when the app becomes visible again. If the app was closed, cold start shows the library, whose **Continue** card is one tap from the game's last route (`lastRoute`).
 - **The current step is visible without scrolling or tapping** on reopen whenever possible. Next must always be one tap away from any page other than the current step's phase.
@@ -37,7 +37,7 @@ On 2026-12-13 the owner made the Steam Deck the only target. The Odin and Thor p
 ### Input and holding
 
 - **Settings → Device info** shows the live `innerWidth`, `innerHeight`, `devicePixelRatio` and display mode. Firmware updates can change the density; if it differs from the table, update this file.
-- Operated **by thumb, by touch**, holding the handheld in landscape. Thumbs rest near the bottom corners, so the **bottom edge and the right side** are the easiest reach and the top-centre is the hardest. Put the primary action of a row on the right, secondary/rare actions on the left. The controller belongs to the game. Never require a keyboard except for search/notes.
+- Operated **by thumb, by touch**, holding the handheld in landscape. Thumbs rest near the bottom corners, so the **bottom edge and the right side** are the easiest reach and the top-centre is the hardest. Put the primary action of a row on the right, secondary/rare actions on the left. The controller belongs to the game while the game is in front. While the guide is in front it must be fully usable from the Deck controls (owner rule): D-pad or left stick selects steps and reads through an open step, A ticks, X opens or closes, L1/R1 page, B closes a sheet (`app/src/lib/controller.ts`). Touch stays first-class. Never require a keyboard except for search/notes.
 - The screen is **wide and short**. Spend height carefully: fixed chrome goes on the sides where possible (left rail), the top bar stays thin, and don't stack banners. Long prose lines are hard to read at 1280 px wide, so text content is capped at a comfortable reading width (about 75 characters) and centred.
 - Secondary targets: phone and desktop browser (for preview/editing). They must work but don't drive design.
 

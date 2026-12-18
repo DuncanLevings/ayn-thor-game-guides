@@ -28,4 +28,7 @@ if [[ ! -f "$HOME/.var/app/com.google.Chrome/config/google-chrome/$profile/Prefe
 fi
 target='--app=https://duncanlevings.github.io/steam-deck-game-guides/'
 if [[ -n $app ]]; then target="--app-id=$app"; fi
-exec flatpak run com.google.Chrome "--profile-directory=$profile" "$target"
+# Gaming Mode sets SteamGamepadUI. Without full screen Chrome opens a smaller window that Steam scales up.
+extra=()
+if [[ -n ${SteamGamepadUI:-} ]]; then extra=(--start-fullscreen); fi
+exec flatpak run com.google.Chrome "--profile-directory=$profile" "$target" "${extra[@]}"
