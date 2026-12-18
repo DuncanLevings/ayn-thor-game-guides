@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import type { GameManifest, StepMeta } from '../app/src/content-types.ts';
 import type { GameProgress } from '../app/src/lib/store.ts';
-import { coverageStatus, coverageStats, gameStats, progressTasks, filterProgressTasks } from '../app/src/lib/content.ts';
+import { coverageStatus, coverageStats, gameStats, progressTasks, filterProgressTasks, phaseOpen } from '../app/src/lib/content.ts';
+import { parseWhen, specializePass, whenToString } from '../app/src/lib/when.ts';
 
 function fixture() {
   const steps: StepMeta[] = [
@@ -71,4 +72,25 @@ test('skipped missables remain actionable, completed missables leave attention',
   prog.steps.start = { status: 'done', at: '' };
   assert.equal(filterProgressTasks(progressTasks(m, prog), prog, 'attention').length, 0);
   assert.deepEqual(filterProgressTasks(progressTasks(m, prog), prog, 'completed').map((s) => s.id), ['start']);
+});
+
+test('opensAfter opens a later phase early once its step is settled', () => {
+  const { m, prog } = fixture();
+  m.phases[3] = { ...m.phases[3], opensAfter: 'start' };
+  assert.equal(phaseOpen(m, prog, 'p2'), false);
+  assert.equal(phaseOpen(m, prog, 'p3'), false);
+  prog.steps.start = { status: 'done', at: '' };
+  assert.equal(phaseOpen(m, prog, 'p2'), false, 'ordinary phases still wait their turn');
+  assert.equal(phaseOpen(m, prog, 'p3'), true);
+});
+
+test('pass: terms resolve per pass and leave the mod part', () => {
+  const spec = (w: string, pass: string) => { const r = specializePass(parseWhen(w), pass); return typeof r === 'boolean' ? r : whenToString(r); };
+  assert.equal(spec('pass:hard', 'hard'), true);
+  assert.equal(spec('pass:hard', 'normal'), false);
+  assert.equal(spec('!pass:hard', 'normal'), true);
+  assert.equal(spec('pass:hard & mod:x', 'hard'), 'mod:x');
+  assert.equal(spec('pass:hard & mod:x', 'normal'), false);
+  assert.equal(spec('pass:hard | mod:x', 'normal'), 'mod:x');
+  assert.equal(spec('!(pass:hard & vanilla)', 'hard'), '!vanilla');
 });

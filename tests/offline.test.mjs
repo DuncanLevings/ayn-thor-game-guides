@@ -26,9 +26,15 @@ test('offline launch, reading position, write recovery and immediate closure', {
   const url = process.env.GUIDE_TEST_URL ?? 'http://127.0.0.1:' + server.httpServer.address().port + base;
   const game = url + '#/g/thor-guides-demo';
   const profile = await mkdtemp(join(tmpdir(), 'guide-test-'));
-  let context;
+  let context, installed = false;
   t.after(async () => {
     await context?.close();
+    // Installing gives the app desktop and Start Menu shortcuts on Windows that outlive the profile.
+    if (installed) {
+      const page = await open(false);
+      await (await context.newCDPSession(page)).send('PWA.uninstall', { manifestId: url });
+      await context.close();
+    }
     await server?.close();
     await rm(profile, { recursive: true, force: true, maxRetries: 5 });
   });
@@ -64,6 +70,7 @@ test('offline launch, reading position, write recovery and immediate closure', {
   const y = await page.evaluate(() => window.scrollY);
   await page.waitForTimeout(250); // let the scroll debounce finish
   const client = await context.newCDPSession(page);
+  installed = true;
   await client.send('PWA.install', { manifestId: url });
   await context.close();
 

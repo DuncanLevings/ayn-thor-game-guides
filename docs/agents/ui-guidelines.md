@@ -163,6 +163,7 @@ Every game has a theme. Games in the same series share a **theme family**, so al
 
 Rolled out in parts (`app-architecture.md` → Characters and builds rollout); the character chip and character list are built, the rest is planned. Only games with `characters` show any of this. Everything must fit the floor preset at the largest font (hard rule 7), so each element is one row or less until opened.
 
+- **Pass headings** (built): in the route list, copies of repeated phases sit under one section heading per pass, and each copy's title ends in ` · <pass label>`.
 - **Character chip** in the top bar: the active character's name (build and pass join it in later parts), truncated to fit. Tapping it opens the character list. It sits before the mods chip.
 - **Character list** (`#/g/:game/characters`, also under More): the active character first with its name field, Retire and Remove; then every character as a tap row (name, Retired badge, % and done count). Tapping another character switches to it and resumes where it left off. Add character creates "Character N" and selects it, so no typing is needed. Remove asks for confirmation and keeps a recovery snapshot; the last character can't be removed.
 - **Current bracket**: one collapsed row above the route ("Levels 30–40 · 3 skill changes · 1 devotion"), opening in place. Its check circle ticks the bracket.

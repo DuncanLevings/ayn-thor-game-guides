@@ -80,9 +80,11 @@ export function maxReachedIndex(m: GameManifest, prog: GameProgress): number {
   return max;
 }
 
-/** A phase is open (full title/content shown) if reached, or it's the next one. */
+/** A phase is open (full title/content shown) if reached, the next one, or its opensAfter step is settled. */
 export function phaseOpen(m: GameManifest, prog: GameProgress, phaseId: string): boolean {
-  return phaseIndex(m, phaseId) <= maxReachedIndex(m, prog) + 1;
+  if (phaseIndex(m, phaseId) <= maxReachedIndex(m, prog) + 1) return true;
+  const after = m.phases.find((p) => p.id === phaseId)?.opensAfter;
+  return !!after && isSettled(prog, after);
 }
 
 /** firstSeen gating for handbook topics, db entries and search docs. */

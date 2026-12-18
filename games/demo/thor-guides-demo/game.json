@@ -16,7 +16,12 @@
   "permadeath": { "enabled": true, "policy": "zero-loss", "rewind": "Time Crystal" },
   "theme": { "family": "default" },
   "cover": "media/cover.svg",
-  "characters": {},
+  "characters": {
+    "passes": [
+      { "id": "normal", "label": "Normal" },
+      { "id": "hard", "label": "Hard mode" }
+    ]
+  },
   "mods": [
     {
       "id": "rebalance-plus",
@@ -31,7 +36,7 @@
       "achievements": "Still unlock"
     }
   ],
-  "phases": ["00-setup", "01-first-steps", "02-the-tower"],
+  "phases": ["00-setup", "01-first-steps", "02-the-tower", "03-trial-caves"],
   "handbook": ["01-basics", "02-permadeath"],
   "databases": [
     {

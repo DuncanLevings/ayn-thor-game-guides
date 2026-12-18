@@ -93,6 +93,11 @@ export interface PhaseMeta {
   recommendedLevel?: string;
   deathRisk?: DeathRisk;
   when?: string;
+  /** Copies of a repeated phase: the pass this copy belongs to, and the phase file it came from. */
+  pass?: string;
+  base?: string;
+  /** Step that must be done (or skipped) before this phase opens, even if earlier phases aren't finished. */
+  opensAfter?: string;
   steps: string[];
 }
 
@@ -126,8 +131,13 @@ export interface MatchupChart {
   maxDefenders?: number;
 }
 
-/** Per-character play. Later rollout parts add passes, options, choices and builds. */
-export type CharactersConfig = Record<string, never>;
+/** One run of the campaign at one difficulty (e.g. Normal, Elite, Ultimate). */
+export interface PassDef { id: string; label: string }
+
+/** Per-character play. Later rollout parts add options, choices and builds. */
+export interface CharactersConfig {
+  passes?: PassDef[];
+}
 
 export interface GameManifest {
   schemaVersion: 1;

@@ -156,7 +156,7 @@ No `when` = always shown. `when` is allowed on: phase frontmatter, handbook fron
 
 For replayable build-driven games (action RPGs such as Grim Dawn): several characters per game, each following a **build** that adjusts one shared route. Approved by the owner 2026-12-17; evidence in [the Grim Dawn build survey](../research/grim-dawn-build-survey.md). Every part is opt-in through `game.json` `characters`; packs without it work exactly as before.
 
-> **Status: part 1 of 5 built.** `"characters": {}` in `game.json` works now: it turns on the character list and per-character progress. Everything else in this section (passes, options, choices, builds, account coverage) is specified but not built; the validator rejects any key inside `characters` until its rollout part lands (`app-architecture.md` → Characters and builds rollout).
+> **Status: parts 1–2 of 5 built.** `"characters": {}` in `game.json` turns on the character list and per-character progress, and `characters.passes`, `repeat`, `opensAfter` and `pass:` terms work. Everything else in this section (options, choices, builds, account coverage) is specified but not built; the validator rejects any other key inside `characters` until its rollout part lands (`app-architecture.md` → Characters and builds rollout).
 
 | Concept | What it is |
 |---|---|
@@ -198,7 +198,11 @@ Choice option IDs are unique across all choices in the pack, so `pick:` terms ar
 - Links and anchors inside a repeated phase (`step:`, `requires`, `affects`, `opensAfter`) resolve within the same pass when written bare. Write the suffix to point at another pass.
 - Text that differs by pass goes in `:::variant{when="pass:elite"}`. A step that exists on one pass only gets `when="pass:ultimate"`.
 - `game.json` `phases` is the **default order** within one pass. Passes run in order unless a build says otherwise.
-- `opensAfter: <step-id>` says which step must be done before the phase can start. It is what makes a reorder legal (an expansion that opens after the first act's boss, not after the base game ends). Phases without it open after the previous phase in default order.
+- `opensAfter: <step-id>` says which step must be done before the phase can start. It is what makes a reorder legal (an expansion that opens after the first act's boss, not after the base game ends). Phases without it open after the previous phase in default order. The step must be in an earlier phase; in a repeated phase a bare ID resolves within the same pass.
+- **Order of copies:** consecutive repeated phases form one block, played in full once per pass (Act 1–3 Normal, then Act 1–3 Elite). A phase without `repeat` ends the block.
+- **Titles:** each copy's title and spoiler title get ` · <pass label>` appended, and the route list groups copies under a heading per pass.
+- **Pass-only content:** a variant or step whose `when` depends only on the pass is resolved at build time: it becomes plain text in the passes it applies to and is dropped from the rest. `pass:` terms are only allowed inside repeated phases. `affects`/`requires` pointing at a copy that a pass leaves out are dropped for that pass; links and coverage must name a copy that exists.
+- **Other references:** `coverage.json` steps, `step:` links from outside the phase and `firstSeen` take a suffixed ID (`02-act-1-krieg@elite`, `02-act-1@elite`). A bare phase ID in `firstSeen` means its first copy. `writtenThrough` takes the phase file ID and publishes every copy of it.
 
 ### Conditions
 

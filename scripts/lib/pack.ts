@@ -7,9 +7,9 @@ import type { RootContent, Heading } from 'mdast';
 import {
   STEP_KINDS, PRIORITIES, COMPAT, DEATH_RISK,
   type GameManifest, type MatchupChart, type StepMeta, type PhaseMeta, type HandbookMeta, type CompiledPhase,
-  type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock,
+  type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock, type PassDef,
 } from '../../app/src/content-types.ts';
-import { parseWhen, modsInWhen } from '../../app/src/lib/when.ts';
+import { parseWhen, modsInWhen, passesInWhen, specializePass, whenToString } from '../../app/src/lib/when.ts';
 import { modMentionChecker } from './mod-mentions.ts';
 import { parseMarkdown, renderNodes, renderInline, slugify, toString, HELP_TIERS, type RenderContext } from './markdown.ts';
 
@@ -96,12 +96,22 @@ export function compilePack(dir: string): CompiledPack {
       if (v.order !== undefined && typeof v.order !== 'number') errors.push(`${P('game.json')}: variant.order must be a number`);
     }
   }
-  // Characters (content-schema.md → Characters, passes and builds). Only the empty switch is built so far;
-  // passes, options, choices and builds come with later rollout parts (app-architecture.md).
+  // Characters (content-schema.md → Characters, passes and builds). Built so far: the switch itself and passes;
+  // options, choices and builds come with later rollout parts (app-architecture.md).
+  const passes: PassDef[] = [];
   if (g.characters !== undefined) {
     const c = g.characters;
     if (!c || typeof c !== 'object' || Array.isArray(c)) errors.push(`${P('game.json')}: characters must be an object, like {}`);
-    else for (const k of Object.keys(c)) errors.push(`${P('game.json')}: characters.${k} is not supported yet (see app-architecture.md → Characters and builds rollout)`);
+    else for (const [k, v] of Object.entries(c as Record<string, any>)) {
+      if (k !== 'passes') { errors.push(`${P('game.json')}: characters.${k} is not supported yet (see app-architecture.md → Characters and builds rollout)`); continue; }
+      if (!Array.isArray(v) || !v.length) { errors.push(`${P('game.json')}: characters.passes must be a non-empty list of { id, label }`); continue; }
+      for (const ps of v) {
+        if (!ps?.id || !ID_RE.test(ps.id)) errors.push(`${P('game.json')}: pass id "${ps?.id}" must be kebab-case`);
+        else if (passes.some((x) => x.id === ps.id)) errors.push(`${P('game.json')}: duplicate pass "${ps.id}"`);
+        else if (!ps.label || typeof ps.label !== 'string') errors.push(`${P('game.json')}: pass "${ps.id}" needs a label`);
+        else passes.push({ id: ps.id, label: ps.label });
+      }
+    }
   }
   if (!g.theme?.family) errors.push(`${P('game.json')}: theme.family required`);
   else if (!fs.existsSync(path.join(THEMES_DIR, `${g.theme.family}.json`))) errors.push(`${P('game.json')}: theme family "${g.theme.family}" not found in app/src/themes/families/`);
@@ -138,10 +148,65 @@ export function compilePack(dir: string): CompiledPack {
   const doneWhenMissing: string[] = [];
   const searchHtml: Record<string, string> = {}; // step id → body HTML without hidden help tiers
 
+  // Repeated phases (content-schema.md → Passes): a phase with `repeat` compiles once per listed pass, with
+  // "@<pass>" on its id and every step id. Consecutive repeated phases form a block played once per pass.
+  const sources = new Map<string, { fm: Record<string, unknown>; body: string }>();
   for (const pid of phaseIds) {
     const file = path.join(dir, 'phases', `${pid}.md`);
-    if (!fs.existsSync(file)) continue;
-    const { fm, body } = splitFrontmatter(fs.readFileSync(file, 'utf8'));
+    if (fs.existsSync(file)) sources.set(pid, splitFrontmatter(fs.readFileSync(file, 'utf8')));
+  }
+  const repeats = new Map<string, string[]>();
+  for (const [pid, { fm }] of sources) {
+    if (fm.repeat === undefined) continue;
+    const list = ([] as unknown[]).concat(fm.repeat).map(String);
+    const where = P(`phases/${pid}.md`);
+    if (!passes.length) errors.push(`${where}: repeat= needs characters.passes in game.json`);
+    for (const x of list) if (!passes.some((ps) => ps.id === x)) errors.push(`${where}: repeat names unknown pass "${x}"`);
+    if (!list.length) errors.push(`${where}: repeat must list at least one pass`);
+    repeats.set(pid, list);
+  }
+  // Bare step ids in repeated phases, so links can resolve to the right copy.
+  const repeatedSteps = new Map<string, string[]>();
+  for (const [pid, list] of repeats) for (const m of sources.get(pid)!.body.matchAll(/^:{3,}step\{#([a-z0-9-]+)/gm)) repeatedSteps.set(m[1], list);
+  const copies: { pid: string; pass?: string }[] = [];
+  let block: string[] = [];
+  const flushBlock = () => {
+    for (const ps of passes) for (const pid of block) if (repeats.get(pid)!.includes(ps.id)) copies.push({ pid, pass: ps.id });
+    block = [];
+  };
+  for (const pid of phaseIds) {
+    if (!sources.has(pid)) continue;
+    if (repeats.has(pid)) block.push(pid);
+    else { flushBlock(); copies.push({ pid }); }
+  }
+  flushBlock();
+  const copyId = (id: string, pass?: string) => (pass ? `${id}@${pass}` : id);
+  const resolveStepIn = (pass?: string) => (id: string) => (pass && !id.includes('@') && repeatedSteps.get(id)?.includes(pass) ? copyId(id, pass) : id);
+  /** A copy left out of its pass by a pass: condition, e.g. "x@normal" for a step with when="pass:hard". */
+  const droppedCopy = (t: string) => {
+    const [b, ps] = t.split('@');
+    return !!ps && !steps[t] && !!repeatedSteps.get(b)?.includes(ps);
+  };
+  const unknownStep = (t: string) => repeatedSteps.has(t)
+    ? `"${t}" is in a repeated phase; name one copy, like "${t}@${repeatedSteps.get(t)![0]}"`
+    : droppedCopy(t) ? `"${t}" doesn't exist on that pass (its when= leaves it out)` : `unknown step "${t}"`;
+  /** A when= in one copy: undefined = always, false = never, else the expression without pass: terms. */
+  const whenFor = (src: unknown, pass: string | undefined, where: string): string | false | undefined => {
+    if (src === undefined || src === null || src === '') return undefined;
+    if (!pass) return checkWhen(src, where);
+    let ast;
+    try { ast = parseWhen(String(src)); } catch (e) { errors.push(`${where}: ${(e as Error).message}`); return undefined; }
+    for (const x of passesInWhen(ast)) if (!passes.some((ps) => ps.id === x)) errors.push(`${where}: when="${src}" names unknown pass "${x}"`);
+    const r = specializePass(ast, pass);
+    if (r === true) return undefined;
+    return r === false ? false : checkWhen(whenToString(r), where);
+  };
+
+  for (const { pid, pass } of copies) {
+    const { fm, body } = sources.get(pid)!;
+    const phaseId = copyId(pid, pass);
+    const passLabel = passes.find((ps) => ps.id === pass)?.label;
+    const resolveStep = resolveStepIn(pass);
     const where = P(`phases/${pid}.md`);
     if (fm.id !== pid) errors.push(`${where}: frontmatter id "${fm.id}" must equal "${pid}"`);
     if (!fm.title) errors.push(`${where}: frontmatter title required`);
@@ -154,20 +219,24 @@ export function compilePack(dir: string): CompiledPack {
     for (const k of ['title', 'spoilerTitle', 'summary', 'recommendedLevel']) modMentions.text(fm[k] as string | undefined, fmWhen, `${where} ${k}`);
     modMentions.tree(tree, fmWhen, where);
     strayFences(tree, where, errors);
-    const ctx = newCtx(gameId, where, pid, errors);
+    const withPass = (c: RenderContext) => pass ? Object.assign(c, { resolveStep, resolveWhen: (w: string) => whenFor(w, pass, where) ?? true }) : c;
+    const ctx = withPass(newCtx(gameId, where, phaseId, errors));
     allRefs.push({ ctx, file: where });
     const intro: RootContent[] = [];
     const blocks: PhaseBlock[] = [];
     let pending: RootContent[] = [];
+    const label = (t: string) => (passLabel ? `${t} · ${passLabel}` : t);
     const meta: PhaseMeta = {
-      id: pid,
-      title: String(fm.title ?? pid),
-      spoilerTitle: String(fm.spoilerTitle ?? fm.title ?? pid),
+      id: phaseId,
+      title: label(String(fm.title ?? pid)),
+      spoilerTitle: label(String(fm.spoilerTitle ?? fm.title ?? pid)),
       summary: fm.summary ? String(fm.summary) : undefined,
       est: fm.est ? String(fm.est) : undefined,
       recommendedLevel: fm.recommendedLevel ? String(fm.recommendedLevel) : undefined,
       deathRisk: fm.deathRisk as PhaseMeta['deathRisk'],
       when: checkWhen(fm.when, where),
+      pass, base: pass ? pid : undefined,
+      opensAfter: fm.opensAfter ? resolveStep(String(fm.opensAfter)) : undefined,
       steps: [],
     };
     const flush = () => {
@@ -178,10 +247,13 @@ export function compilePack(dir: string): CompiledPack {
     };
 
     const areaIds = new Set<string>();
-    let areaSteps = -1; // steps since the last ::area; -1 = no area yet
+    let areaSteps = -1; // steps since the last ::area in this copy; -1 = no area yet
+    let areaSource = 0; // the same, before pass-only steps were dropped
     const closeArea = () => {
       const last = [...blocks].reverse().find((b) => b.type === 'area');
-      if (areaSteps === 0 && last?.type === 'area') errors.push(`${where}: ::area "${last.title}" has no steps after it`);
+      if (areaSteps !== 0 || last?.type !== 'area') return;
+      if (!areaSource) errors.push(`${where}: ::area "${last.title}" has no steps after it`);
+      else blocks.splice(blocks.indexOf(last), 1); // every step in it belongs to other passes
     };
     for (const node of tree.children) {
       const n = node as any;
@@ -198,6 +270,7 @@ export function compilePack(dir: string): CompiledPack {
         modMentions.text(title, fmWhen, `${where} area`);
         blocks.push({ type: 'area', id: aid, title, ends });
         areaSteps = 0;
+        areaSource = 0;
         continue;
       }
       if (n.type !== 'containerDirective' || n.name !== 'step') {
@@ -206,11 +279,16 @@ export function compilePack(dir: string): CompiledPack {
       }
       flush();
       const a: Record<string, string> = n.attributes ?? {};
-      const id = a.id;
-      const sw = `${where} step "${id ?? '?'}"`;
-      if (!id) { errors.push(`${where}: step without #id`); continue; }
-      if (!id.startsWith(`${pid}-`) || !ID_RE.test(id)) errors.push(`${sw}: id must be "<phase-id>-<kebab-slug>"`);
+      const bare = a.id;
+      const sw = `${where} step "${bare ?? '?'}"`;
+      if (!bare) { errors.push(`${where}: step without #id`); continue; }
+      if (!bare.startsWith(`${pid}-`) || !ID_RE.test(bare)) errors.push(`${sw}: id must be "<phase-id>-<kebab-slug>"`);
+      const id = copyId(bare, pass);
       if (steps[id]) errors.push(`${sw}: duplicate step id`);
+      areaSource++;
+      const stepWhen = whenFor(a.when, pass, sw);
+      if (stepWhen === false) continue; // a step for other passes only
+      const verifyWhen = whenFor(a.verifyWhen, pass, sw);
       if (!STEP_KINDS.includes(a.kind as never)) errors.push(`${sw}: kind "${a.kind}" invalid`);
       if (!PRIORITIES.includes(a.priority as never)) errors.push(`${sw}: priority "${a.priority}" invalid`);
       if (a.est && !EST_RE.test(a.est)) errors.push(`${sw}: est "${a.est}" invalid`);
@@ -220,7 +298,7 @@ export function compilePack(dir: string): CompiledPack {
       if (hIdx !== 0) errors.push(`${sw}: body must start with a ### title`);
       const bodyNodes = children.filter((_, i) => i !== hIdx);
       const bodyText = bodyNodes.map((c) => toString(c)).join('\n');
-      const stepCtx = newCtx(gameId, sw, id, errors, true);
+      const stepCtx = withPass(newCtx(gameId, sw, id, errors, true));
       allRefs.push({ ctx: stepCtx, file: sw });
       const titleHtml = hIdx >= 0
         ? renderNodes([{ type: 'paragraph', children: (children[hIdx] as Heading).children } as RootContent], stepCtx).replace(/^<p>([\s\S]*)<\/p>$/, '$1')
@@ -230,12 +308,12 @@ export function compilePack(dir: string): CompiledPack {
       const html = renderNodes(bodyNodes, stepCtx);
 
       const s: StepMeta = {
-        id, phase: pid, title,
+        id, phase: phaseId, title,
         kind: a.kind as StepMeta['kind'], priority: a.priority as StepMeta['priority'],
         est: a.est, missable: a.missable, grants: a.grants, ifSkipped: a.ifSkipped,
-        affects: list(a.affects), requires: list(a.requires), learn: list(a.learn),
+        affects: list(a.affects)?.map(resolveStep), requires: list(a.requires)?.map(resolveStep), learn: list(a.learn),
         achievement: list(a.achievement), collects: list(a.collects),
-        verify: a.verify, verifyWhen: checkWhen(a.verifyWhen, sw), when: checkWhen(a.when, sw), risk: a.risk, deprecated: a.deprecated,
+        verify: verifyWhen === false ? undefined : a.verify, verifyWhen: verifyWhen || undefined, when: stepWhen, risk: a.risk, deprecated: a.deprecated,
         at: a.at,
       };
       if (areaSteps >= 0) areaSteps++;
@@ -256,7 +334,7 @@ export function compilePack(dir: string): CompiledPack {
       if (s.kind === 'boss' && !(tiers.includes('threats') && tiers.includes('plan'))) errors.push(`${sw}: boss steps need a :::threats and a :::plan section (the body is the prep)`);
       // Search must not leak hidden help: index the body without the tiers.
       const isTier = (c: RootContent) => c.type === 'containerDirective' && HELP_TIERS.includes((c as { name: string }).name as never);
-      searchHtml[id] = tiers.length ? renderNodes(bodyNodes.filter((c) => !isTier(c)), newCtx(gameId, sw, id, [], true)) : html;
+      searchHtml[id] = tiers.length ? renderNodes(bodyNodes.filter((c) => !isTier(c)), withPass(newCtx(gameId, sw, id, [], true))) : html;
       for (const l of s.learn ?? []) stepCtx.links.push({ kind: 'hb', target: l.replace(/^hb:/, '') });
       if (s.learn?.some((l) => !l.startsWith('hb:'))) errors.push(`${sw}: learn= entries must start with hb:`);
 
@@ -269,7 +347,7 @@ export function compilePack(dir: string): CompiledPack {
     closeArea();
     checkIntro(intro, where, errors);
     phases.push(meta);
-    compiledPhases.push({ id: pid, introHtml: intro.length ? renderNodes(intro, ctx) : '', blocks });
+    compiledPhases.push({ id: phaseId, introHtml: intro.length ? renderNodes(intro, ctx) : '', blocks });
   }
   for (const w of doneWhenMissing) errors.push(`${w}: grind must contain a "Done when:" line`);
 
@@ -362,7 +440,7 @@ export function compilePack(dir: string): CompiledPack {
     if (!item.steps?.length && !item.excluded) {
       (g.status === 'complete' ? errors : warnings).push(`${cw}: not mapped to any step and not excluded`);
     }
-    for (const s of item.steps ?? []) if (!steps[s]) errors.push(`${cw}: unknown step "${s}"`);
+    for (const s of item.steps ?? []) if (!steps[s]) errors.push(`${cw}: ${unknownStep(s)}`);
   }
   for (const s of Object.values(steps)) {
     for (const a of s.achievement ?? []) if (!covIds.achievement.has(a)) errors.push(`step "${s.id}": achievement "${a}" not in coverage.json`);
@@ -373,7 +451,7 @@ export function compilePack(dir: string): CompiledPack {
   const hbHeadings = new Map(compiledHb.map((h) => [h.id, new Set(h.headings.map((x) => x.id))]));
   for (const { ctx, file } of allRefs) {
     for (const l of ctx.links) {
-      if (l.kind === 'step' && !steps[l.target]) errors.push(`${file}: link to unknown step "${l.target}"`);
+      if (l.kind === 'step' && !steps[l.target]) errors.push(`${file}: step link: ${unknownStep(l.target)}`);
       if (l.kind === 'db') {
         const [db, entry] = l.target.split('/');
         const d = dbs.find((x) => x.id === db);
@@ -387,23 +465,50 @@ export function compilePack(dir: string): CompiledPack {
         else if (anchor && !hs.has(anchor)) errors.push(`${file}: handbook "${topic}" has no section "#${anchor}"`);
       }
     }
-    for (const of of ctx.skipnotes) if (!steps[of]) errors.push(`${file}: skipnote of unknown step "${of}"`);
+    for (const of of ctx.skipnotes) if (!steps[of]) errors.push(`${file}: skipnote of: ${unknownStep(of)}`);
     for (const w of ctx.whens) checkWhen(w, file);
   }
   for (const s of Object.values(steps)) {
-    for (const t of [...(s.affects ?? []), ...(s.requires ?? [])]) if (!steps[t]) errors.push(`step "${s.id}": references unknown step "${t}"`);
+    // Skip warnings and prerequisites only apply where both steps exist.
+    for (const k of ['affects', 'requires'] as const) {
+      const kept = s[k]?.filter((t) => !droppedCopy(t));
+      if (kept?.length) s[k] = kept; else delete s[k];
+    }
+    for (const t of [...(s.affects ?? []), ...(s.requires ?? [])]) if (!steps[t]) errors.push(`step "${s.id}": affects/requires: ${unknownStep(t)}`);
   }
-  for (const h of handbook) if (h.firstSeen && !phaseIds.includes(h.firstSeen)) errors.push(`handbook "${h.id}": firstSeen "${h.firstSeen}" is not a phase`);
+  for (const [i, ph] of phases.entries()) {
+    if (!ph.opensAfter) continue;
+    const target = steps[ph.opensAfter];
+    if (!target) errors.push(`phase "${ph.id}": opensAfter: ${unknownStep(ph.opensAfter)}`);
+    else if (phases.findIndex((x) => x.id === target.phase) >= i) errors.push(`phase "${ph.id}": opensAfter "${ph.opensAfter}" must be a step in an earlier phase`);
+  }
+  // firstSeen may name a phase file (its first copy) or one copy ("02-act-1@elite").
+  const phaseRef = (id: string) => phases.find((x) => x.id === id || x.base === id)?.id;
+  for (const h of handbook) {
+    if (!h.firstSeen) continue;
+    const ref = phaseRef(h.firstSeen);
+    if (!ref) errors.push(`handbook "${h.id}": firstSeen "${h.firstSeen}" is not a phase`);
+    else h.firstSeen = ref;
+  }
   for (const d of dbs) for (const e of d.entries) {
-    if (e.firstSeen && !phaseIds.includes(e.firstSeen)) errors.push(`db ${d.id}/${e.id}: firstSeen "${e.firstSeen}" is not a phase`);
+    if (e.firstSeen) {
+      const ref = phaseRef(e.firstSeen);
+      if (!ref) errors.push(`db ${d.id}/${e.id}: firstSeen "${e.firstSeen}" is not a phase`);
+      else e.firstSeen = ref;
+    }
     for (const [when, v] of Object.entries(e.variants ?? {})) {
       const fs = v.firstSeen;
-      if (fs !== undefined && (typeof fs !== 'string' || !phaseIds.includes(fs))) errors.push(`db ${d.id}/${e.id}: variant "${when}" firstSeen "${fs}" is not a phase`);
+      if (fs === undefined) continue;
+      const ref = typeof fs === 'string' ? phaseRef(fs) : undefined;
+      if (!ref) errors.push(`db ${d.id}/${e.id}: variant "${when}" firstSeen "${fs}" is not a phase`);
+      else v.firstSeen = ref;
     }
   }
   for (const { when, where } of allWhens) {
     try {
-      for (const m of modsInWhen(parseWhen(when))) if (!modIds.has(m)) errors.push(`${where}: when="${when}" references undeclared mod "${m}"`);
+      const ast = parseWhen(when);
+      for (const m of modsInWhen(ast)) if (!modIds.has(m)) errors.push(`${where}: when="${when}" references undeclared mod "${m}"`);
+      if (passesInWhen(ast).length) errors.push(`${where}: when="${when}": pass: terms only work inside phases with repeat`);
     } catch (e) {
       errors.push(`${where}: ${(e as Error).message}`);
     }
@@ -444,8 +549,9 @@ export function compilePack(dir: string): CompiledPack {
   for (const m of media) if (!referenced.has(m)) warnings.push(`${P(`media/${m}`)}: not referenced anywhere`);
 
   // ---- ID lock (permanence)
+  // Every copy of a written phase file is published.
   const writtenIdx = g.writtenThrough ? phaseIds.indexOf(g.writtenThrough) : -1;
-  const publishedStepIds = phases.slice(0, writtenIdx + 1).flatMap((p) => p.steps);
+  const publishedStepIds = phases.filter((p) => phaseIds.indexOf(p.base ?? p.id) <= writtenIdx).flatMap((p) => p.steps);
   const lockFile = path.join(dir, 'ids.lock.json');
   if (fs.existsSync(lockFile)) {
     const locked: string[] = JSON.parse(fs.readFileSync(lockFile, 'utf8')).steps ?? [];
@@ -479,19 +585,22 @@ export function compilePack(dir: string): CompiledPack {
     }
   }
 
+  // The app shows the last copy of the written-through phase file.
+  const writtenThroughCopy = [...phases].reverse().find((p) => (p.base ?? p.id) === g.writtenThrough)?.id ?? g.writtenThrough ?? null;
   const manifest: GameManifest = {
     schemaVersion: 1,
     id: gameId, title: g.title, series: g.series, platform, edition: g.edition,
-    status: g.status, demo: g.demo || undefined, writtenThrough: g.writtenThrough ?? null, goal: g.goal,
+    status: g.status, demo: g.demo || undefined, writtenThrough: writtenThroughCopy, goal: g.goal,
     device: g.device, difficulty: g.difficulty, permadeath: g.permadeath,
     theme: g.theme ?? { family: 'default' }, variant: g.variant, cover,
-    characters: g.characters ? {} : undefined,
+    characters: g.characters ? (passes.length ? { passes } : {}) : undefined,
     // odin/thor fields are deprecated research records: validated above, never shipped to the app.
     mods: mods.map(({ odinCompat, thorCompat, ...m }) => m), glossary: g.glossary ?? {},
     databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, phases, handbook, steps, coverage, media,
     builtAt: new Date().toISOString(),
   };
-  return { dir, manifest, phases: compiledPhases, handbook: compiledHb, dbs, search, errors, warnings, publishedStepIds };
+  // Repeated phases report the same problem once per copy.
+  return { dir, manifest, phases: compiledPhases, handbook: compiledHb, dbs, search, errors: [...new Set(errors)], warnings: [...new Set(warnings)], publishedStepIds };
 }
 
 /** Checks game.json matchups: each chart lists its types and only multipliers between them. */

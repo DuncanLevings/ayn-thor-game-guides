@@ -32,6 +32,10 @@ export interface RenderContext {
   tiers: string[];
   inStep: boolean;
   spoilerCount: number;
+  /** In a copy of a repeated phase: resolves pass: terms (true = always, false = never, else the mod-only rest). */
+  resolveWhen?: (when: string) => string | boolean;
+  /** In a copy of a repeated phase: bare step ids resolve to this pass's copy. */
+  resolveStep?: (id: string) => string;
 }
 
 /** Help ladder for tough fights: prep is the step body, these tiers are hidden until revealed or the help level allows. */
@@ -87,9 +91,10 @@ function transform(tree: Root, ctx: RenderContext): void {
         return;
       }
       if (n.name === 'skipnote') {
-        if (!attrs.of) ctx.errors.push(`${ctx.file}: ::skipnote missing of=`);
-        else ctx.skipnotes.push(attrs.of);
-        n.data = { hName: 'div', hProperties: { className: ['skipnote'], 'data-of': attrs.of ?? '', hidden: true } };
+        const of = attrs.of && ctx.resolveStep ? ctx.resolveStep(attrs.of) : attrs.of;
+        if (!of) ctx.errors.push(`${ctx.file}: ::skipnote missing of=`);
+        else ctx.skipnotes.push(of);
+        n.data = { hName: 'div', hProperties: { className: ['skipnote'], 'data-of': of ?? '', hidden: true } };
       } else if (n.name === 'callout') {
         const type = attrs.type ?? 'tip';
         if (!CALLOUT_TYPES.has(type)) ctx.errors.push(`${ctx.file}: callout type "${type}" invalid`);
@@ -145,8 +150,14 @@ function transform(tree: Root, ctx: RenderContext): void {
         return;
       }
       if (!attrs.when) ctx.errors.push(`${ctx.file}: :::variant missing when=`);
-      else ctx.whens.push(attrs.when);
-      n.data = { hName: 'div', hProperties: { className: ['variant'], 'data-when': attrs.when ?? '' } };
+      // A variant that only depends on the pass is plain text in the copies it applies to, and gone from the rest.
+      const when = attrs.when && ctx.resolveWhen ? ctx.resolveWhen(attrs.when) : attrs.when;
+      if (typeof when === 'boolean') {
+        (parent as Parent).children.splice(index!, 1, ...(when ? (n.children ?? []) : []) as never[]);
+        return index;
+      }
+      if (when) ctx.whens.push(when);
+      n.data = { hName: 'div', hProperties: { className: ['variant'], 'data-when': when ?? '' } };
       return;
     }
 
@@ -155,7 +166,7 @@ function transform(tree: Root, ctx: RenderContext): void {
       const m = /^(db|step|hb):(.+)$/.exec(link.url);
       if (m) {
         const kind = m[1] as LinkRef['kind'];
-        const target = m[2];
+        const target = kind === 'step' && ctx.resolveStep ? ctx.resolveStep(m[2]) : m[2];
         ctx.links.push({ kind, target });
         const route =
           kind === 'db' ? `#/g/${ctx.gameId}/db/${target}` :

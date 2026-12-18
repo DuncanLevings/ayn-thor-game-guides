@@ -102,6 +102,7 @@ export function HelpView() {
           <h2>Characters</h2>
           <p>Games you replay with different characters keep separate progress for each one. The <Icon name="user" size={14} /> chip in the top bar shows who you're playing as. Tap it, or open <strong>More → Characters</strong>, to switch, add, rename, retire or remove a character. Switching takes you back to where that character left off.</p>
           <p>Mods, notes, pins and revealed spoilers are shared by every character of a game, so a new character never hides phases you've already seen. Removing a character removes its progress on every synced device; a copy stays in <strong>Settings → Recovery history</strong>. <strong>Reset progress</strong> clears every character.</p>
+          <p>Some games are played through again on harder difficulties. Their route lists each difficulty under its own heading, and phases that repeat show the difficulty after their name, like <em>Act 1 · Elite</em>. Each copy keeps its own checkmarks. A phase can open early once the step it depends on is done, even if earlier phases aren't finished.</p>
         </section>
 
         <section>

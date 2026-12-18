@@ -1,4 +1,5 @@
 // Route tab: game overview + list of phases with progress, locked phases showing only their spoiler title.
+import { Fragment } from 'preact';
 import type { PhaseMeta } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
@@ -34,10 +35,20 @@ export function RouteIndex({ m, prog }: GameViewProps) {
       </section>
 
       <ol class="phase-list">
-        {phases.map((p) => <PhaseRow key={p.id} p={p} m={m} prog={prog} />)}
+        {phases.map((p, i) => (
+          <Fragment key={p.id}>
+            {p.pass && p.pass !== phases[i - 1]?.pass && <li class="pass-heading section-title">{passLabel(m, p.pass)}</li>}
+            <PhaseRow p={p} m={m} prog={prog} />
+          </Fragment>
+        ))}
       </ol>
     </GamePage>
   );
+}
+
+/** Copies of repeated phases are grouped under their pass (difficulty) in the list. */
+function passLabel(m: GameViewProps['m'], pass: string) {
+  return m.characters?.passes?.find((x) => x.id === pass)?.label ?? pass;
 }
 
 function PhaseRow({ m, prog, p }: GameViewProps & { p: PhaseMeta }) {

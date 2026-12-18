@@ -156,7 +156,7 @@ interface CharacterProgress {
 Each part is usable on its own and leaves packs without `characters` unchanged. Content may use a feature once its part has landed; update this list as parts land.
 
 1. **Characters and progress v2** (built 2026-12-18): migration, character list (`#/g/:game/characters`), top-bar chip, per-character progress, sync, export and import. `game.json` takes `"characters": {}` only. Older app versions refuse v2 cloud saves ("Update the app") instead of overwriting them.
-2. **Passes:** `repeat`, pass-suffixed IDs, `opensAfter`, `pass:` terms.
+2. **Passes** (built 2026-12-18): `characters.passes`, `repeat`, pass-suffixed IDs, `opensAfter`, `pass:` terms (resolved at build time, so the app never evaluates them), pass headings in the route list. The demo pack's `03-trial-caves` exercises all of it.
 3. **Builds, part 1:** build files, `order`, inserted steps, `skip`, choice steps and picks, `build:`/`opt:`/`pick:` terms, Build badge.
 4. **Builds, part 2:** stages, brackets, goals, gear plan, build view, catch-up list.
 5. **Account coverage:** `scope`, dashboard totals.
