@@ -291,6 +291,7 @@ p, li, dd { overflow-wrap: anywhere; }
 /* Controller or arrow-key selection: a ring distinct from the accent "you are here" border. */
 .step[data-selected] { outline: 3px solid var(--text); outline-offset: -3px; }
 .step[data-selected] .step-title-area:focus-visible { outline: none; }
+.next-phase[data-selected] { outline: 3px solid var(--text); outline-offset: 3px; }
 /* Every other closed step is a plain row, so the open card stands out; settled ones shrink to their title. */
 .step:not(.is-current):not(.is-open):not(.is-target),
 .step.is-target:is(.is-done, .is-skipped):not(.is-open) { margin: 0; border-color: transparent transparent var(--border); border-radius: 0; background: transparent; }

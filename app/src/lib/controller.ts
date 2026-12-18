@@ -14,6 +14,8 @@ const REPEAT_DELAY = 350;
 const REPEAT_EVERY = 120;
 // A data attribute, because Preact rewrites the class list when a step re-renders.
 const SELECTED = 'data-selected';
+// Shown once the phase is complete; the selection moves to it after the last step.
+const NEXT_PHASE = '.next-phase';
 
 let selected: HTMLElement | null = null;
 
@@ -22,11 +24,14 @@ function steps() {
   return [...document.querySelectorAll<HTMLElement>('.step')].filter(el => el.getClientRects().length);
 }
 
+const nextPhase = () => document.querySelector<HTMLElement>(NEXT_PHASE);
+const isNextPhase = (el: HTMLElement | null) => !!el?.matches(NEXT_PHASE);
+
 function select(el: HTMLElement) {
   selected?.removeAttribute(SELECTED);
   selected = el;
   el.setAttribute(SELECTED, '');
-  el.querySelector<HTMLElement>('.step-title-area')?.focus({ preventScroll: true });
+  (isNextPhase(el) ? el : el.querySelector<HTMLElement>('.step-title-area'))?.focus({ preventScroll: true });
   el.scrollIntoView({ block: 'nearest' });
 }
 
@@ -48,13 +53,15 @@ function page(dir: 1 | -1) {
 function move(dir: 1 | -1) {
   const list = steps();
   if (!list.length) return scrollBy({ top: dir * innerHeight * 0.3 });
+  // From the next-phase button, Up goes back to the last step.
+  if (isNextPhase(selected) && selected!.isConnected) return dir < 0 ? select(list[list.length - 1]) : undefined;
   const at = current(list);
   if (at !== selected) return select(at);
   // Read through a long open step before jumping past it.
   const rect = at.getBoundingClientRect();
   const top = parseFloat(getComputedStyle(at).scrollMarginTop) || 0; // clears the sticky bars
   if (dir > 0 ? rect.bottom > innerHeight - 8 : rect.top < top - 8) return scrollBy({ top: dir * innerHeight * 0.4 });
-  const next = list[list.indexOf(at) + dir];
+  const next = list[list.indexOf(at) + dir] ?? (dir > 0 ? nextPhase() : null);
   if (next) select(next);
   else scrollBy({ top: dir * innerHeight * 0.4 }); // reach the page's header or footer
 }
@@ -67,6 +74,10 @@ function run(action: Action) {
   if (action === 'pageUp' || action === 'pageDown') return page(action === 'pageUp' ? -1 : 1);
   if (action === 'prev' || action === 'next') return move(action === 'prev' ? -1 : 1);
   if (action === 'back') return;
+  if (isNextPhase(selected) && selected!.isConnected) {
+    if (action === 'tick') selected!.click();
+    return;
+  }
   const list = steps();
   if (!list.length) return;
   const at = current(list);
@@ -76,7 +87,8 @@ function run(action: Action) {
   else at.querySelector('.step-title-area')?.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }));
 }
 
-/** Ticking opens the next unfinished step, so the selection follows it; an untick stays put. */
+/** Ticking opens the next unfinished step, so the selection follows it; after the phase's last
+ * step it moves to the Continue button. An untick stays put. */
 function tick(at: HTMLElement) {
   const wasDone = at.classList.contains('is-done');
   at.querySelector<HTMLElement>('.check')?.click();
@@ -86,7 +98,16 @@ function tick(at: HTMLElement) {
     const following = steps().filter(el => at.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING);
     const next = following.find(el => el.classList.contains('is-open')) ?? following.find(el => !el.classList.contains('is-done'));
     if (next) select(next);
+    else selectContinue(performance.now() + CONTINUE_WAIT);
   }));
+}
+
+// The phase is complete: Continue is the next thing to press. It renders a little after the tick.
+const CONTINUE_WAIT = 600;
+function selectContinue(until: number) {
+  const button = nextPhase();
+  if (button) select(button);
+  else if (performance.now() < until && selected?.isConnected) requestAnimationFrame(() => selectContinue(until));
 }
 
 const held = new Map<Action, number>();
