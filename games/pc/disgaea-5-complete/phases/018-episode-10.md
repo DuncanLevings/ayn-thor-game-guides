@@ -78,56 +78,82 @@ Done when: the Data Shop shows **50+ Allies Defeated** and that progress is save
 
 ::area[10-1 Tranquil Castle Wall]{ends="you clear 10-1"}
 
-:::step{#018-episode-10-map-10-1 at="Whole map" kind=story priority=required est=8m learn="hb:02-battle"}
+::::step{#018-episode-10-map-10-1 at="Whole map" kind=story priority=required est=8m learn="hb:02-battle"}
 ### Clear 10-1 Tranquil Castle Wall
-At default strength: **24 Ghouls (Lv 30)**, **14 Corpses (Lv 40)** and **2 Resheps (Lv 51)**. Your 6★ enemies will be higher; inspect their actual stats.
+At default strength: **24 Ghouls (Lv 30)**, **14 Corpses (Lv 40)** and **2 Resheps (Lv 51)**. Your 6★ enemies will be higher; inspect their actual stats. At the Dimension Guide, choose **Toto Bunny → Tranquil Castle Wall**. Keep Poison Vaccine equipped.
 
-1. At the Dimension Guide, choose **Toto Bunny → Tranquil Castle Wall**. Fight from the **three-square-wide passage near the Base Panel**, with durable attackers in front and healers behind.
+:::threats
+- Poison, together with incoming attacks, can finish a unit.
+:::
+
+:::plan
+1. Fight from the **three-square-wide passage near the Base Panel**, with durable attackers in front and healers behind.
 2. Use area attacks on the packed Undead. Their fire resistance is low; check your fire skill's damage preview and target several together.
-3. Keep Poison Vaccine equipped. Heal before ending a turn if poison and incoming attacks could finish a unit; advance only after the nearby group is down.
+3. Heal before ending a turn if poison and incoming attacks could finish a unit; advance only after the nearby group is down.
+:::
 
 Done when: 10-1 is cleared. The One Time Bonus is a **Workshop Intern scroll**; claim it now if the Bonus Gauge reaches 9, otherwise leave it for the bonus cleanup.
-:::
+::::
 
 ::area[10-2 Carrot Garden]{ends="you clear 10-2"}
 
-:::step{#018-episode-10-map-10-2 at="Whole map" kind=story priority=required est=8m}
+::::step{#018-episode-10-map-10-2 at="Whole map" kind=story priority=required est=8m}
 ### Clear 10-2 Carrot Garden
-At default strength: **3 Gray Cells (Lv 53)**, **11 Corpses** and **7 Watchers (Lv 45)**.
+At default strength: **3 Gray Cells (Lv 53)**, **11 Corpses** and **7 Watchers (Lv 45)**. Enter **Toto Bunny → Carrot Garden**.
 
-1. Enter **Toto Bunny → Carrot Garden**. Remove the Watchers near the Base Panel first; they can inflict poison and paralysis.
-2. Keep your healer behind the attackers. Poison Vaccine stops poison, not paralysis; avoid exposing the whole group to the same enemies.
-3. Burn down the Undead with area attacks, then close on the three Professors (**Gray Cells**) and finish them. Do not spend turns trading weak attacks while their support skills strengthen the survivors.
+:::threats
+- **Watchers** can inflict poison and paralysis. Poison Vaccine stops poison, not paralysis.
+- The three Professors (**Gray Cells**) have support skills that strengthen the survivors.
+:::
+
+:::plan
+1. Remove the Watchers near the Base Panel first.
+2. Keep your healer behind the attackers; avoid exposing the whole group to the same enemies.
+3. Burn down the Undead with area attacks, then close on the three Professors and finish them. Do not spend turns trading weak attacks.
+:::
 
 Done when: 10-2 is cleared. Its One Time Bonus is a **Mega Star scroll**.
-:::
+::::
 
 ::area[10-3 Compassion Street]{ends="you clear 10-3"}
 
-:::step{#018-episode-10-map-10-3 at="Whole map" kind=story priority=required est=10m}
+::::step{#018-episode-10-map-10-3 at="Whole map" kind=story priority=required est=10m}
 ### Clear 10-3 Compassion Street
-At default strength: **3 Rogues (Lv 53)** and **9 Corpses (Lv 50)**, with **two more Corpses spawning each turn**. **Group Activity** boosts the stats of the unit with the most influence; inspect boosted units before committing an attack.
+At default strength: **3 Rogues (Lv 53)** and **9 Corpses (Lv 50)**, with **two more Corpses spawning each turn**. Defeating only the initial nine Corpses is not enough; keep clearing the portal reinforcements until the map ends. Enter **Toto Bunny → Compassion Street**.
 
-1. Enter **Toto Bunny → Compassion Street**. Hold the narrow path into the larger section while the first wave comes into reach.
-2. Keep the healer out of the front rank and defeat enemies in groups. Rogues can throw Undead across gaps, so check newly landed enemies before ending your turn.
-3. Advance as the nearby enemies fall and defeat the Rogues. Keep clearing the portal reinforcements until the map ends; defeating only the initial nine Corpses is not enough.
+:::threats
+- **Group Activity** boosts the stats of the unit with the most influence; inspect boosted units before committing an attack.
+- Rogues can throw Undead across gaps.
+:::
+
+:::plan
+1. Hold the narrow path into the larger section while the first wave comes into reach.
+2. Keep the healer out of the front rank and defeat enemies in groups. Check newly landed enemies before ending your turn.
+3. Advance as the nearby enemies fall and defeat the Rogues.
+:::
 
 Done when: 10-3 is cleared. Its One Time Bonus is a **legendary Mysterious Blade**.
-:::
+::::
 
 ::area[10-4 Cooperation Plaza]{ends="you clear 10-4"}
 
-:::step{#018-episode-10-map-10-4 at="Whole map" kind=story priority=required est=9m learn="hb:03-geo-panels"}
+::::step{#018-episode-10-map-10-4 at="Whole map" kind=story priority=required est=9m learn="hb:03-geo-panels"}
 ### Clear 10-4 Cooperation Plaza
-**23 Rabbit Corpses**: at default strength, **18 Lv 50**, **4 Lv 52** and **1 Lv 54**. They cannot be captured. **Group Activity** is active here too.
+**23 Rabbit Corpses**: at default strength, **18 Lv 50**, **4 Lv 52** and **1 Lv 54**. They cannot be captured. **Group Activity** is active here too. Enter **Toto Bunny → Cooperation Plaza**.
 
-1. Enter **Toto Bunny → Cooperation Plaza**. Clear the rabbits occupying the **3×3 red panel area near the Base Panel**.
+:::threats
+- Their **Benefits of Gaea** rewards attacks from higher ground, so a fragile unit left below a rabbit is at risk.
+:::
+
+:::plan
+1. Clear the rabbits occupying the **3×3 red panel area near the Base Panel**.
 2. Move your attackers onto those **ATK +50%** panels. Keep enemies off the remaining boosted squares as you defeat the approaching groups.
 3. Lift the **green DEF +50% Geo Symbol** and throw it onto a red panel to add defence to the area. Keep the **Null ATK +50% symbol** intact.
-4. Hold the area and heal between waves. Avoid leaving a fragile unit below a rabbit: their **Benefits of Gaea** rewards attacks from higher ground.
+4. Hold the area and heal between waves.
+:::
 
 Done when: 10-4 is cleared. Its One Time Bonus is a **legendary Spirit Pike**. The EXP +50% setup is on the revisit, not this first battle.
-:::
+::::
 
 ::area[10-5 Toto Castle Gate]{ends="you clear 10-5"}
 

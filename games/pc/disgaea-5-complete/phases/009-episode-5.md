@@ -73,55 +73,82 @@ Done when: :spoiler[Usalia] is in your army and 5-1 is selectable.
 
 ::area[5-1 Freezing Tundra]{ends="you clear 5-1"}
 
-:::step{#009-episode-5-map-5-1 at="Whole map" kind=story priority=required est=10m}
+::::step{#009-episode-5-map-5-1 at="Whole map" kind=story priority=required est=10m}
 ### Clear 5-1 Freezing Tundra
-2 Gunners, 5 Mischiefs (Imps), 3 Good Skulls and 3 Lady Warriors, all Lv 20. On the enemy's first turn two Mischiefs Magichange into weapons for the Gunners. The three Skulls stand on a high platform.
+2 Gunners, 5 Mischiefs (Imps), 3 Good Skulls and 3 Lady Warriors, all Lv 20. Beat at least 3 Mischiefs here for **"Serious Warrior"**.
 
+:::threats
+- On the enemy's first turn two Mischiefs Magichange into weapons for the Gunners.
+- The three Skulls stand on a high platform.
+:::
+
+:::plan
 1. Thin out the Gunners and Lady Warriors near you first.
 2. Reach the Skulls with spells, guns or bows, or stack the ice blocks as stairs and climb up.
-3. Beat at least 3 Mischiefs for **"Serious Warrior"**.
+:::
 
 Done when: 5-1 is cleared. Its One Time Bonus is a Braveheart scroll.
-:::
+::::
 
 ::area[5-2 Cold-Blooded Dew]{ends="you clear 5-2"}
 
-:::step{#009-episode-5-map-5-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
+::::step{#009-episode-5-map-5-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
 ### Clear 5-2 Cold-Blooded Dew
-2 Anubis (Lv 21), 6 Ghouls and 4 Red Blobs (Lv 20). Purple portals add one Zombie each at the end of a turn for four turns (8 in all). A green **Recovery 20%** symbol sits behind one Anubis.
+2 Anubis (Lv 21), 6 Ghouls and 4 Red Blobs (Lv 20).
 
+:::threats
+- Purple portals add one Zombie each at the end of a turn for four turns (8 in all).
+- Physical attacks barely hurt the Red Blobs.
+- A green **Recovery 20%** symbol sits behind one Anubis.
+:::
+
+:::plan
 1. Take the Recovery 20% symbol early and throw it onto the red panels around your Base Panel, so your team heals each turn.
 2. Hold the entrances to your area (five of them) and let the Zombies come to you. A unit standing on a purple portal stops it spawning, so park a sturdy unit on any portal near your fort.
-3. **Spells for the Red Blobs.** Physical attacks barely hurt them.
+3. **Spells for the Red Blobs.**
+:::
 
 Done when: 5-2 is cleared. Its One Time Bonus is a Dark Orb (Legendary).
-:::
+::::
 
 ::area[5-3 Winter General]{ends="you clear 5-3"}
 
-:::step{#009-episode-5-map-5-3 at="Whole map" kind=story priority=required est=12m}
+::::step{#009-episode-5-map-5-3 at="Whole map" kind=story priority=required est=12m}
 ### Clear 5-3 Winter General
-An Au Pair and 5 Maids (Lv 23), 5 Ghouls and 2 Rabbit Corpses (Lv 22), and 3 Snowmen (Lv 20). Many of them stand on high ground. Coloured ice blocks are scattered around the map.
+An Au Pair and 5 Maids (Lv 23), 5 Ghouls and 2 Rabbit Corpses (Lv 22), and 3 Snowmen (Lv 20). Coloured ice blocks are scattered around the map.
 
+:::threats
+- Many of the enemies stand on high ground.
+- The Maids cast **Mega Ice**, which hurts more under Snow.
+:::
+
+:::plan
 1. Lift and stack the ice blocks into stairs to reach the high ground, or throw units up.
-2. The Maids cast **Mega Ice**, which hurts more under Snow. Spread out and don't cluster under them.
+2. Spread out and don't cluster under the Maids.
 3. Clear the high ground group by group.
+:::
 
 Done when: 5-3 is cleared. Its One Time Bonus is a Top Hat (Legendary).
-:::
+::::
 
 ::area[5-4 Class-A Frozen Soil]{ends="you clear 5-4"}
 
-:::step{#009-episode-5-map-5-4 at="Whole map" kind=story priority=required est=12m learn="hb:03-geo-panels"}
+::::step{#009-episode-5-map-5-4 at="Whole map" kind=story priority=required est=12m learn="hb:03-geo-panels"}
 ### Clear 5-4 Class-A Frozen Soil
-A Zealot and 2 Sets (Lv 23), 8 Ghouls and 4 Red Blobs (Lv 20). A **Null** symbol gives the **yellow** panels **DEF +50%**; a **yellow** symbol gives the **blue** panels **ATK +50%**.
+A Zealot and 2 Sets (Lv 23), 8 Ghouls and 4 Red Blobs (Lv 20). To fill the Bonus Gauge, attack with combos and team attacks.
 
+:::threats
+- A **Null** symbol gives the **yellow** panels **DEF +50%**; a **yellow** symbol gives the **blue** panels **ATK +50%**.
+- Physical attacks barely hurt the Red Blobs.
+:::
+
+:::plan
 1. Lift the Null symbol and throw it onto the blue panels, then destroy the yellow symbol.
 2. Spells for the Red Blobs.
-3. To fill the Bonus Gauge, attack with combos and team attacks.
+:::
 
 Done when: 5-4 is cleared. Its One Time Bonus is a Mana Potion II (Legendary).
-:::
+::::
 
 ::area[4-6 Mushroom King]{ends="you clear 4-6"}
 

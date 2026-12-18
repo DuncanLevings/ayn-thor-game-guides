@@ -5,7 +5,7 @@ summary: "The DLC scenarios, how guests join, and the bonus-content NPC."
 firstSeen: 001-episode-1
 ---
 
-Disgaea 5 Complete includes every piece of the original game's DLC: guest characters from earlier Nippon Ichi games, three extra generic classes, and eight short bonus scenarios. All of it is available from the start of a new game.
+Disgaea 5 Complete includes every piece of the original game's DLC: guest characters from earlier Nippon Ichi games, three extra generic classes, and eight short bonus scenarios. Nearly all of it is available from the start of a new game; the three classes appear once you've created units at the Recruiter.
 
 ## What it is
 
@@ -13,7 +13,7 @@ Everything comes from the base's **Special Content Shop**, under **Receive**. It
 
 - **Join at once**: Girl Laharl, Metallia, Nisa, Magical Prinny and eight Helper Prinnys.
 - **Gift of Hell** (1,000,000 HL) and the **Weapon Starter Set** (one weapon of each of the 9 types): a big head start on gear.
-- **Extra generic classes**: claim Kunoichi, Sorcerer and Celestial Hostess, then create them at the Recruiter like any other class.
+- **Extra generic classes**: Kunoichi, Sorcerer and Celestial Hostess join the list after you've created units at the Recruiter (after 1-1). Claim them, then create them at the Recruiter like any other class.
 - **Eight bonus scenarios** of 3 maps each. Claiming one adds its Netherworld at the **Dimension Guide**. Clearing all three maps of a scenario recruits its characters.
 - **Pleinair**: pass three Dark Assembly bills (100, 1,000 and 10,000 Mana) once the Assembly is open, then claim her in the shop.
 

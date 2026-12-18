@@ -78,30 +78,42 @@ Done when: 6-1 is cleared. Its One Time Bonus is an Assassin's Soul scroll. Repl
 
 ::area[6-2 Demon Mansion]{ends="you clear 6-2"}
 
-:::step{#011-episode-6-map-6-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
+::::step{#011-episode-6-map-6-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
 ### Clear 6-2 Demon Mansion
 6 Diabolists (Lady Samurai) and 5 Chunin, all Lv 25. Two **red No Entry** symbols block the yellow and the aqua panels. A **Null** symbol gives the red panels **Enemy Boost +50%**.
 
+:::threats
+- Breaking a No Entry symbol while the Null symbol is still up turns its pathway panels into Enemy Boost +50% panels. Stay off those panels.
+:::
+
+:::plan
 1. Beat the three sword Diabolists near your Base Panel first.
-2. The **Enemy Boost +50%** symbol sits behind the No Entry areas, so the **No Entry** symbols have to go first. Breaking one turns its pathway panels into Enemy Boost +50% panels while the Null symbol is still up, so stay off those panels.
+2. The **Enemy Boost +50%** symbol sits behind the No Entry areas, so the **No Entry** symbols have to go first.
 3. Best: line up units and break **both No Entry symbols and the Null symbol in the same turn** for the biggest Bonus Gauge gain. Otherwise break them one at a time, the Null as soon as you can reach it.
 4. Clear the rest.
+:::
 
 Done when: 6-2 is cleared. Its One Time Bonus is a Massager (Legendary). Replays add Lanterns.
-:::
+::::
 
 ::area[6-3 Relaxation Shrine]{ends="you clear 6-3"}
 
-:::step{#011-episode-6-map-6-3 at="Whole map" kind=story priority=required est=12m}
+::::step{#011-episode-6-map-6-3 at="Whole map" kind=story priority=required est=12m}
 ### Clear 6-3 Relaxation Shrine
-About 12 Chunin and Genin (Lv 25–27), 2 Mythic Foxes (Lv 27) and 8 Warcats (Lv 20). The map is two halves joined by two bridges, with the same number of enemies on each side. On their first turn the Mythic Foxes Magichange with the Chunin next to them.
+About 12 Chunin and Genin (Lv 25–27), 2 Mythic Foxes (Lv 27) and 8 Warcats (Lv 20). The map is two halves joined by two bridges, with the same number of enemies on each side.
 
+:::threats
+- On their first turn the Mythic Foxes Magichange with the Chunin next to them.
+:::
+
+:::plan
 1. Take your whole team to one side; don't split up.
 2. Use ranged attacks on the Chunin. The Warcats are weak.
 3. Clear that side, then cross over for the other.
+:::
 
 Done when: 6-3 is cleared. Its One Time Bonus is an Orb Scepter (Legendary).
-:::
+::::
 
 ::area[6-4 Sharp Fang Shrine]{ends="you clear 6-4"}
 

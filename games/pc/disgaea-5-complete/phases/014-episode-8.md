@@ -88,17 +88,24 @@ Done when: Bear can be created at the Recruiter.
 
 ::area[8-1 Escort Fleet Messier]{ends="you clear 8-1"}
 
-:::step{#014-episode-8-map-8-1 at="Whole map" kind=story priority=required est=10m}
+::::step{#014-episode-8-map-8-1 at="Whole map" kind=story priority=required est=10m}
 ### Clear 8-1 Escort Fleet Messier
 2 Magic Knights (Lv 36), 4 Head Orcs and 4 Champinions (both Lv 35).
 
 This map's Netherworld Effect, **Out of Bounds!**, removes anyone thrown off the edge from the battle. Keep your units away from the edges, and feel free to throw an enemy overboard to remove it, though you get no EXP for it.
 
-1. Go for the **Magic Knights** first. They cast Fire, Ice and Wind spells and use elemental sword skills, and their Evility boosts all of it.
-2. The Head Orcs and Champinions are straightforward after that. Keep female units away from the Champinions: like the Matangos on 7-2, standing next to one costs them stats.
+:::threats
+- **Magic Knights** cast Fire, Ice and Wind spells and use elemental sword skills, and their Evility boosts all of it.
+- **Champinions**: like the Matangos on 7-2, a female unit standing next to one loses stats.
+:::
+
+:::plan
+1. Go for the **Magic Knights** first.
+2. The Head Orcs and Champinions are straightforward after that. Keep female units away from the Champinions.
+:::
 
 Done when: 8-1 is cleared. Its One Time Bonus is an Iron Mask (Legendary).
-:::
+::::
 
 ::area[8-2 Zodiac Airframe]{ends="you clear 8-2"}
 

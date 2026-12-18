@@ -75,59 +75,92 @@ Done when: Brave is on the roster and Prideful King is completed. The recruitmen
 
 ::area[13-1 Field of Winds]{ends="you clear 13-1"}
 
-:::step{#021-episode-13-map-13-1 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::::step{#021-episode-13-map-13-1 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear 13-1 Field of Winds
-At **0★**: **2 Fairies**, **4 Cath Palugs**, **4 Belladonnas (Lv 65)** and **5 Fungi (Lv 60)**. **Gale Force Winds** reduces wind resistance by **50%**; the enemies carry Windy Body.
+At **0★**: **2 Fairies**, **4 Cath Palugs**, **4 Belladonnas (Lv 65)** and **5 Fungi (Lv 60)**. **Gale Force Winds** reduces wind resistance by **50%**; the enemies carry Windy Body. Enter **Flowerful → Field of Winds**.
 
-1. Enter **Flowerful → Field of Winds**. Prefer your effective physical attacks or Fire/Ice/Star spells over Wind; check the damage preview.
-2. Clear the nearest group without putting your healer within enemy spell range. Hit the **Fungi** with **male** units: they take 30% less damage from female units. Target a reachable **Belladonna** before it can stand next to other enemies (it raises their elemental resistances).
+:::threats
+- Enemies' **Windy Body** makes Wind attacks a poor choice.
+- **Fungi** take 30% less damage from female units.
+- **Belladonnas** raise nearby enemies' elemental resistances.
+- Enemy spellcasters threaten a healer left in range.
+:::
+
+:::plan
+1. Prefer your effective physical attacks or Fire/Ice/Star spells over Wind; check the damage preview.
+2. Clear the nearest group without putting your healer within enemy spell range. Hit the **Fungi** with **male** units. Target a reachable **Belladonna** before it can stand next to other enemies.
 3. At **Bonus Gauge 1**, use **Y → Summon** to replace the harmful Netherworld Effect. Keep wounded units healed until it is removed.
 4. Advance together through the remaining groups. Cure an ailment before relying on the affected unit's next action.
+:::
 
 Done when: 13-1 is cleared. Its One Time Bonus is **legendary Electric Pulse**; missing the bonus leaves it for later cleanup.
-:::
+::::
 
 ::area[13-2 Fairy's Prank]{ends="you clear 13-2"}
 
-:::step{#021-episode-13-map-13-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
+::::step{#021-episode-13-map-13-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
 ### Clear 13-2 Fairy's Prank
-At **0★**: **2 Bandits**, **2 Sylphs**, **2 Observers (Lv 67)**, **2 Belladonnas (Lv 65)**, **3 Fairies** and **2 Watchers (Lv 62)**. There is no Gale Force Winds, but **green panels have Wind Element −50%** and **red panels have Silence**.
+At **0★**: **2 Bandits**, **2 Sylphs**, **2 Observers (Lv 67)**, **2 Belladonnas (Lv 65)**, **3 Fairies** and **2 Watchers (Lv 62)**. There is no Gale Force Winds, but **green panels have Wind Element −50%** and **red panels have Silence**. Enter **Flowerful → Fairy's Prank**. Bring **Fairy Dust**.
 
-1. Enter **Flowerful → Fairy's Prank**. Keep spellcasters on **green panels** so they can use Specials; Silence on red blocks them. Green still lowers wind resistance, so avoid ending a turn in range of several wind casters.
-2. Defeat reachable **Winged Warriors** first to reduce Paralysis risk, then Belladonnas that support the other enemies. Fairies can inflict Sleep. Have an unaffected ally use **Item → Fairy Dust** when needed.
-3. Win by clearing enemies; the Geo chain is optional. **Do not destroy the red symbol in its initial position just to remove the wind penalty**: the resulting color change can spread Silence across the map.
-4. If you choose the bonus puzzle, first **throw the null symbol onto green**, move allies off the colored panels, then **destroy the red symbol**. Check the remaining panel effects before moving casters back in.
+Win by clearing enemies; the Geo chain is optional. **Do not destroy the red symbol in its initial position just to remove the wind penalty**: the resulting color change can spread Silence across the map.
+
+:::threats
+- Silence on red panels blocks Specials; green panels still lower wind resistance.
+- **Winged Warriors** can inflict Paralysis, and Fairies can inflict Sleep.
+- Several wind casters can punish units left in range.
+:::
+
+:::plan
+1. Keep spellcasters on **green panels** so they can use Specials. Avoid ending a turn in range of several wind casters.
+2. Defeat reachable **Winged Warriors** first to reduce Paralysis risk, then Belladonnas that support the other enemies. Have an unaffected ally use **Item → Fairy Dust** when needed.
+3. If you choose the bonus puzzle, first **throw the null symbol onto green**, move allies off the colored panels, then **destroy the red symbol**. Check the remaining panel effects before moving casters back in.
+:::
 
 Done when: 13-2 is cleared. Its One Time Bonus is **legendary Flower Wreath**.
-:::
+::::
 
 ::area[13-3 Road of Bewilderment]{ends="you clear 13-3"}
 
-:::step{#021-episode-13-map-13-3 at="Whole map" kind=story priority=required est=10m}
+::::step{#021-episode-13-map-13-3 at="Whole map" kind=story priority=required est=10m}
 ### Clear 13-3 Road of Bewilderment
-At **0★**: **3 Dinasy (Lv 67)** and **9 Grimalkin (Lv 57)**. The enemy portal can add **one Grimalkin each turn, up to six**. Gale Force Winds is absent.
+At **0★**: **3 Dinasy (Lv 67)** and **9 Grimalkin (Lv 57)**. The enemy portal can add **one Grimalkin each turn, up to six**. Gale Force Winds is absent. Enter **Flowerful → Road of Bewilderment**. Bring **Fairy Dust**.
 
-1. Enter **Flowerful → Road of Bewilderment**. Prioritize reachable **Dinasy**: their Slumber sets up the cats' extra damage against sleeping targets.
+:::threats
+- **Dinasy** Slumber sets up the cats' extra damage against sleeping targets.
+- The enemy portal keeps adding Grimalkin.
+:::
+
+:::plan
+1. Prioritize reachable **Dinasy**.
 2. If an ally falls asleep, cure it with another unit's **Item → Fairy Dust** before leaving it within a cat's reach. Keep the healer behind your attackers.
 3. Advance toward the enemy portal as a group and defeat the reinforcements. Use the shoes already prepared for Episode 12 to help your lead unit reach elevated ground; no new equipment purchase is required.
 4. Clear the surviving enemies without leaving a lone support ahead of the main team.
+:::
 
 Done when: 13-3 is cleared. Its One Time Bonus is a **legendary Lunar Orb**, another qualifying orb for Treasure & Dragons if you earn it and do not need it equipped.
-:::
+::::
 
 ::area[13-4 Hill of Loneliness]{ends="you clear 13-4"}
 
-:::step{#021-episode-13-map-13-4 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::::step{#021-episode-13-map-13-4 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear 13-4 Hill of Loneliness
-At **0★**: **1 Dinasy (Lv 69)**, **2 Observers**, **5 Belladonnas**, **4 Cath Palugs (Lv 68)** and **4 Ochre Jellies (Lv 62)**. Gale Force Winds returns, reducing wind resistance by **50%**.
+At **0★**: **1 Dinasy (Lv 69)**, **2 Observers**, **5 Belladonnas**, **4 Cath Palugs (Lv 68)** and **4 Ochre Jellies (Lv 62)**. Gale Force Winds returns, reducing wind resistance by **50%**. Enter **Flowerful → Hill of Loneliness**. Bring **Fairy Dust**.
 
-1. Enter **Flowerful → Hill of Loneliness**. Use elemental spells from a distance against the **Ochre Jellies**; their Poison Gel punishes adjacent non-elemental attacks.
-2. Keep poisoned allies healed and use **Fairy Dust** to remove the ailment. Prioritize reachable Observers, whose Poison Accelerator makes poison more dangerous, then Belladonnas supporting the group.
-3. At **Bonus Gauge 1**, use **Y → Summon** to replace Gale Force Winds. Check resistance and damage previews when choosing your elemental spell; Windy Body makes Wind a poor default.
+:::threats
+- **Ochre Jellies'** Poison Gel punishes adjacent non-elemental attacks.
+- **Observers'** Poison Accelerator makes poison more dangerous.
+- Windy Body makes Wind a poor default element.
+:::
+
+:::plan
+1. Use elemental spells from a distance against the **Ochre Jellies**.
+2. Keep poisoned allies healed and use **Fairy Dust** to remove the ailment. Prioritize reachable Observers, then Belladonnas supporting the group.
+3. At **Bonus Gauge 1**, use **Y → Summon** to replace Gale Force Winds. Check resistance and damage previews when choosing your elemental spell.
 4. Clear the remaining enemies together, then return to base to heal and save before 13-5.
+:::
 
 Done when: 13-4 is cleared. Its One Time Bonus is a **Mega Heal scroll**.
-:::
+::::
 
 ::area[13-5 Beast Claw Tip]{ends="you clear 13-5"}
 

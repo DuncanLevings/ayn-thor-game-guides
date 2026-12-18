@@ -34,16 +34,23 @@ Done when: all three are open.
 
 ::area[14-1 Flattering Beauty]{ends="you clear 14-1"}
 
-:::step{#023-episode-14-map-14-1 at="Whole map" kind=story priority=required est=10m}
+::::step{#023-episode-14-map-14-1 at="Whole map" kind=story priority=required est=10m}
 ### Clear 14-1 Flattering Beauty
 At **0★**: a **Heavyweight** and **2 Middleweights (Lv 71)**, all Wrestlers, and **7 Gladiators (Lv 70)**. The Gladiators carry axes, and **Power Axe** gives them 10% more power.
 
-1. Keep your units together. A Wrestler **lifts** a lone unit and slams it the next turn, and the held unit can't act until that Wrestler falls.
-2. Wrestlers also throw their allies next to your units, so check where enemies could land before ending a turn.
-3. Kill the three Wrestlers first, then the Gladiators. Don't let a group of Gladiators surround one unit.
+:::threats
+- A Wrestler **lifts** a lone unit and slams it the next turn, and the held unit can't act until that Wrestler falls.
+- Wrestlers also throw their allies next to your units.
+- A group of Gladiators can surround one unit.
+:::
+
+:::plan
+1. Keep your units together, and check where enemies could land before ending a turn.
+2. Kill the three Wrestlers first, then the Gladiators. Don't let a group of Gladiators surround one unit.
+:::
 
 Done when: 14-1 is cleared. Its One Time Bonus is an **Evil Edge** (Legendary).
-:::
+::::
 
 ::area[14-2 Inviolable Entrance]{ends="you clear 14-2"}
 

@@ -43,6 +43,10 @@ A skill counts only once you **watch it used**. Turn skill animations on for thi
 3. For those two, find the ordinary **Baal** in an **Item World secret room**. He's only reported there after [Call of Hell](step:065-baal-call-of-hell) is cleared. A low-rank item such as a **Gold Bar** at low stars keeps him weak enough to use his lower skills. Let him act for a turn or two before you kill him.
 4. Check the Data Shop list after each batch and work down the gaps.
 
+:::variant{when="mod:overlord-v3"}
+Overlord Edition V3 skips skill animations whatever the setting says, so use the quest hint's button for every skill in this round.
+:::
+
 :::variant{when="mod:classic-enhanced"}
 CD5E removes playable Overloads but retains enemy Overloads. Removed Evilities do not establish how many watched-skill entries are missing. Its reachable percentage remains unknown; fill the available entries and record the percentage and missing names.
 :::

@@ -67,54 +67,80 @@ Done when: 4-1 is selectable at the Dimension Guide.
 
 ::area[4-1 Baptism of Spores]{ends="you clear 4-1"}
 
-:::step{#007-episode-4-map-4-1 at="Whole map" kind=story priority=required est=8m}
+::::step{#007-episode-4-map-4-1 at="Whole map" kind=story priority=required est=8m}
 ### Clear 4-1 Baptism of Spores
-12 Curry Thief Prinnies (Lv 15), one of them the boss. These don't explode when thrown. Their Prinny Barrage hits one target up to 3 squares away, and they support each other's attacks.
+12 Curry Thief Prinnies (Lv 15), one of them the boss. These don't explode when thrown.
 
+:::threats
+- Their Prinny Barrage hits one target up to 3 squares away, and they support each other's attacks.
+:::
+
+:::plan
 1. Pull them toward your Base Panel a few at a time rather than walking into the group.
 2. Combo the boss down once its escorts are thinned out.
+:::
 
 Done when: 4-1 is cleared. Its One Time Bonus is a Paralysis Vaccine scroll.
-:::
+::::
 
 ::area[4-2 Rustling Bacteria]{ends="you clear 4-2"}
 
-:::step{#007-episode-4-map-4-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
+::::step{#007-episode-4-map-4-2 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
 ### Clear 4-2 Rustling Bacteria
-7 Orc Captains, 2 Nemophilas, 2 Fight Artists and 3 Mischiefs (Lv 16). Three Orc Captains guard a blue **ATK +50%** symbol in front of your Base Panel.
+7 Orc Captains, 2 Nemophilas, 2 Fight Artists and 3 Mischiefs (Lv 16).
 
+:::threats
+- Three Orc Captains guard a blue **ATK +50%** symbol in front of your Base Panel.
+:::
+
+:::plan
 1. Beat the three Orc Captains by the symbol first.
 2. Throw the ATK +50% symbol onto panels your team will stand on, or break it if enemies would gain from it.
 3. Clear the rest.
+:::
 
 Done when: 4-2 is cleared. Its One Time Bonus is Binoculars (Legendary).
-:::
+::::
 
 ::area[4-3 Mischievous Hyphae]{ends="you clear 4-3"}
 
-:::step{#007-episode-4-map-4-3 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
+::::step{#007-episode-4-map-4-3 at="Whole map" kind=story priority=required est=10m learn="hb:03-geo-panels"}
 ### Clear 4-3 Mischievous Hyphae
-2 Pixies (Lv 18) and 4 Red Blobs (Lv 16). A blue **Clone** symbol and a **Null Silence** symbol both sit on the red panels. Silence blocks skills.
+2 Pixies (Lv 18) and 4 Red Blobs (Lv 16).
 
-1. **Spells for the Red Blobs.** Physical attacks barely hurt them.
+:::threats
+- A blue **Clone** symbol and a **Null Silence** symbol both sit on the red panels. Silence blocks skills.
+- Physical attacks barely hurt the Red Blobs.
+- The Pixies stand off the red panels and cast debuffs and Amnesia.
+:::
+
+:::plan
+1. **Spells for the Red Blobs.**
 2. Throw a unit up to the top of the map to break a symbol early, or fight through with normal attacks while Silenced.
-3. The Pixies stand off the red panels and cast debuffs and Amnesia. Rush them once the Blobs are thinned out.
+3. Rush the Pixies once the Blobs are thinned out.
+:::
 
 Done when: 4-3 is cleared. Its One Time Bonus is a Kung-Fu Muscle (Legendary).
-:::
+::::
 
 ::area[4-4 Slime Hell]{ends="you clear 4-4"}
 
-:::step{#007-episode-4-map-4-4 at="Whole map" kind=story priority=required est=10m}
+::::step{#007-episode-4-map-4-4 at="Whole map" kind=story priority=required est=10m}
 ### Clear 4-4 Slime Hell
-2 Fairies, 5 Hunters (Archers) and 3 Orc Captains (Lv 18). Gaps and ledges block some paths.
+2 Fairies, 5 Hunters (Archers) and 3 Orc Captains (Lv 18). Defeating a Hunter here counts as beating an Archer for **"No Ordinary Bug!"**.
 
-1. Beat the **Fairies** and **Hunters** first; their ranged attacks pick off stragglers. Throw units onto the high ledges to reach them.
-2. This beats an Archer for **"No Ordinary Bug!"**.
-3. Then the Orc Captains.
+:::threats
+- Gaps and ledges block some paths.
+- The Fairies' and Hunters' ranged attacks pick off stragglers.
+:::
+
+:::plan
+1. Beat the **Fairies** and **Hunters** first. Throw units onto the high ledges to reach them.
+2. Then the Orc Captains.
+:::
 
 Done when: 4-4 is cleared. Its One Time Bonus is a Fairy Arch (Legendary).
-:::
+::::
 
 ::area[4-5 Dreaming Mushroom]{ends="you clear 4-5"}
 

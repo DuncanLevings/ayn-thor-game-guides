@@ -38,16 +38,6 @@ Cards: [Female Laharl](db:characters/char-550), [Metallia](db:characters/char-69
 Done when: everything except Pleinair shows as Received.
 :::
 
-:::step{#001-episode-1-dlc-classes at="Same shop visit" kind=unlock priority=recommended est=2m learn="hb:20-dlc-characters" collects="class-kunoichi,class-sorcerer,class-celestial-hostess"}
-### Claim the three DLC classes
-1. In the same **Special Content Shop** list, claim **Kunoichi**, **Sorcerer** and **Celestial Hostess**. The game confirms each one "can now be recruited".
-2. They then appear at the **Recruiter** (which opens after 1-1). You don't need to create any of them yet.
-
-Cards: [Kunoichi](db:classes/class-1250), [Sorcerer](db:classes/class-1260), [Celestial Hostess](db:classes/class-1240).
-
-Done when: all three show as Received.
-:::
-
 ::::step{#001-episode-1-cd5e-shop at="Same shop visit, before any battle" kind=recruit priority=required est=10m when="mod:classic-enhanced" collects="cd5e-tyrant-valvatorez,cd5e-pure-flonne,cd5e-awakened-killia,cd5e-usalia-variant,cd5e-rozalin,cd5e-pricurry"}
 ### Recruit the six CD5E shop characters
 1. CD5E puts **Pure Flonne**, **Tyrant Valvatorez**, **Awakened Killia**, **Awakened Usalia**, the alternate **Rozalin** (listed as "Rozalin?") and **Pricurry** into the Special Content Shop, in place of six of the Prinnys. They're free like everything else there; claim all six.
@@ -88,19 +78,35 @@ Cards: [class database](db:classes).
 Done when: both are in the roster with weapons equipped.
 :::
 
+:::step{#001-episode-1-dlc-classes at="Right after creating your healer and mage" kind=unlock priority=recommended est=2m learn="hb:20-dlc-characters" collects="class-kunoichi,class-sorcerer,class-celestial-hostess"}
+### Claim the three DLC classes
+These three entries aren't in the Special Content Shop list on your first visit. They show up once you've created units at the Recruiter.
+
+1. Go back to the **Special Content Shop**, choose **Receive**, and claim **Kunoichi**, **Sorcerer** and **Celestial Hostess**. The game confirms each one "can now be recruited".
+2. They're now at the **Recruiter**. You don't need to create any of them yet.
+
+Cards: [Kunoichi](db:classes/class-1250), [Sorcerer](db:classes/class-1260), [Celestial Hostess](db:classes/class-1240).
+
+Done when: all three show as Received.
+:::
+
 ::area[1-2 Shriveled Vein]{ends="you clear 1-2"}
 
-:::step{#001-episode-1-map-1-2 at="Whole map" kind=story priority=required est=5m}
+::::step{#001-episode-1-map-1-2 at="Whole map" kind=story priority=required est=5m}
 ### Clear 1-2 Shriveled Vein
 Logan (Lv 2) with 2 Fighters and 2 Fury Fatalists, who have bows and guns. The tutorial teaches Lift and Throw.
 
+Break the **treasure chest** on this map (attack it) while Logan still stands. The quest **"Love Treasures"** later asks for a treasure chest, and this is the nearest one; replays of 1-2 have it again.
+
+:::plan
 1. Put **Seraphina** on the barrel just ahead of the Base Panel to shoot the Fighter on the ledge.
 2. Send the rest right to beat the second Fighter, then up to the Fury Fatalists.
-3. Break the **treasure chest** on this map (attack it) while Logan still stands. The quest **"Love Treasures"** later asks for a treasure chest, and this is the nearest one; replays of 1-2 have it again.
+3. Break the chest.
 4. Finish with Logan.
+:::
 
 Done when: 1-2 is cleared and the Quest Shop has opened. Its One Time Bonus is a **Brawny Muscle** (Legendary).
-:::
+::::
 
 ::area[Base after 1-2]{ends="you start 1-3"}
 
@@ -117,13 +123,23 @@ Done when: the class quests on offer are accepted.
 
 ::area[1-3 and 1-4]{ends="you clear 1-4"}
 
-:::step{#001-episode-1-maps-1-3-1-4 at="Both maps, in order" kind=story priority=required est=10m}
+::::step{#001-episode-1-maps-1-3-1-4 at="Both maps, in order" kind=story priority=required est=10m}
 ### Clear 1-3 and 1-4
-- **1-3 Arid Blood Zone**: 2 Imps, 4 Petite Orcs, 1 Healer (Lv 2). Beat the Orc and Imp near your Base Panel first, then clear the top left. The Imps know **Fire**; the Healer can only hit with her staff.
-- **1-4 Immovable Atrium**: 5 Petite Orcs, 2 Imps, 1 Lady Fighter with a bow (Lv 2–3). Enemies hit a little harder now; keep the healer behind the front line.
+- **1-3 Arid Blood Zone**: 2 Imps, 4 Petite Orcs, 1 Healer (Lv 2).
+- **1-4 Immovable Atrium**: 5 Petite Orcs, 2 Imps, 1 Lady Fighter with a bow (Lv 2–3).
+
+:::threats
+- **1-3**: the Imps know **Fire**; the Healer can only hit with her staff.
+- **1-4**: enemies hit a little harder now.
+:::
+
+:::plan
+- **1-3**: beat the Orc and Imp near your Base Panel first, then clear the top left.
+- **1-4**: keep the healer behind the front line.
+:::
 
 Done when: both maps are cleared. One Time Bonuses: **Dress Gloves** on 1-3 and a **Wood Cutter's Axe** on 1-4 (both Legendary).
-:::
+::::
 
 ::area[1-5 Sterile Atrium]{ends="you clear 1-5"}
 
@@ -145,11 +161,17 @@ Done when: the ending credits finish and you're back before 1-5.
 ### Clear 1-5 Sterile Atrium
 5 Petite Orcs, 2 Imps and 1 Fighter (Lv 4), plus :spoiler[Red Magnus] (Lv 5, neutral) in Revenge Mode with his Overload active. He attacks anyone who comes close, enemies included. The map is won when the regular enemies are gone; he doesn't need to die.
 
-1. Stay out of his reach the whole battle.
-2. Beat the Orc in front of you first, then pull the others down toward your Base Panel.
-3. Don't line your units up: the Fighter's **Blade Rush** hits several squares in a row.
-
 Cards: [Killia](db:characters/char-10), [Seraphina](db:characters/char-40), :spoiler[[Red Magnus](db:characters/char-50)].
+
+:::threats
+- He attacks anyone who comes close, so stay out of his reach the whole battle.
+- The Fighter's **Blade Rush** hits several squares in a row.
+:::
+
+:::plan
+1. Beat the Orc in front of you first, then pull the others down toward your Base Panel.
+2. Don't line your units up, because of Blade Rush.
+:::
 
 Done when: Episode 1 is cleared ("The First Alliance") and :spoiler[Red Magnus joins]. Give him an axe and a pair of **Glasses** to offset the axe's accuracy loss. Its One Time Bonus is an **Imperial Seal** (Legendary), worth having: chain weak units' attacks into big combos to fill the gauge.
 ::::

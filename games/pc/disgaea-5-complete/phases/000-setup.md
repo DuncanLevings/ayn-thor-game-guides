@@ -28,7 +28,7 @@ Done when: the game reaches the title screen with the frame rate uncapped.
 Retired: this step set up GameNative on Android. On the Steam Deck there is nothing to configure here.
 :::
 
-:::step{#000-setup-switching kind=prep priority=required est=3m verify="R4 with the guide and Disgaea was checked on the Deck (2026-12-17), but sleep and wake with Disgaea running has not been. To be confirmed while playing"}
+:::step{#000-setup-switching kind=prep priority=required est=3m}
 ### Bring this guide up with R4
 **R4** (the upper right back button) shows this guide over the game, and **R4** again goes back to the game. This needs the Deck setup from this app's **Help → Using it alongside a game**: the Game Guides shortcut running and the Game Guides Switcher plugin installed.
 
@@ -36,7 +36,7 @@ Retired: this step set up GameNative on Android. On the Steam Deck there is noth
 2. Press **R4**. The guide comes up, and in Gaming Mode Disgaea is paused (its music stops), so your button presses only reach the guide.
 3. Press **R4** again. Disgaea carries on from the same moment.
 4. Never use the Steam menu's **Exit Game** to switch: it closes the game.
-5. Before putting the Deck to sleep, save at the base first. If the game ever comes back frozen or silent after sleep, that save means you lose nothing.
+5. Putting the Deck to sleep with Disgaea running is fine: it wakes where it was. Saving at the base first is still a good habit.
 
 Done when: you've pressed R4 to bring the guide up in the game and again to go back, and the game carried on where it was.
 :::

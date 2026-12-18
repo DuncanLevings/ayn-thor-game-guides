@@ -64,61 +64,82 @@ Done when: Sludge and Undead can be created at the Recruiter.
 
 ::area[3-1 Poison Beach]{ends="you clear 3-1"}
 
-:::step{#004-episode-3-map-3-1 at="Whole map" kind=story priority=required est=10m}
+::::step{#004-episode-3-map-3-1 at="Whole map" kind=story priority=required est=10m}
 ### Clear 3-1 Poison Beach
-3 Mischiefs, 4 Alraunes, 5 Catsabers (Lv 10). Zeroken (Lv 10) is a neutral and isn't yours to protect. Most of the map is a **poison sea** that hurts anyone standing in it.
+3 Mischiefs, 4 Alraunes, 5 Catsabers (Lv 10). Zeroken (Lv 10) is a neutral and isn't yours to protect.
 
-1. Optional but useful: at the **Skill Shop**, have your frontline units learn the common Evility **Poison Vaccine** (1 Evility slot; pay the displayed Mana) and equip it. It blocks poison entirely.
-2. Beat the two Catsabers near the Base Panel first.
-3. Lure the Alraunes out one or two at a time instead of walking into the group.
-4. Let Zeroken soak hits while you clean up.
+Optional but useful: at the **Skill Shop**, have your frontline units learn the common Evility **Poison Vaccine** (1 Evility slot; pay the displayed Mana) and equip it. It blocks poison entirely.
+
+:::threats
+- Most of the map is a **poison sea** that hurts anyone standing in it.
+:::
+
+:::plan
+1. Beat the two Catsabers near the Base Panel first.
+2. Lure the Alraunes out one or two at a time instead of walking into the group.
+3. Let Zeroken soak hits while you clean up.
+:::
 
 Done when: 3-1 is cleared. Its [One Time Bonus](hb:02-battle) (clear with the Bonus Gauge at 9) is a Poison Vaccine scroll (it teaches the same Evility for free).
-:::
+::::
 
 ::area[3-2 Toxic Depot]{ends="you clear 3-2"}
 
-:::step{#004-episode-3-map-3-2 at="Whole map" kind=story priority=required est=10m}
+::::step{#004-episode-3-map-3-2 at="Whole map" kind=story priority=required est=10m}
 ### Clear 3-2 Toxic Depot
 A Fighter and a Lady Fighter (Lv 12) by your Base Panel, 8 Catsabers and 5 Mischiefs (Lv 11).
 
+:::plan
 1. Beat the **Fighter** and **Lady Fighter** first. They only counterattack, so they're free damage.
 2. Bring out a sturdy unit to lure the Catsabers off their rafts and out of the poison.
 3. Reach the Mischiefs across the water by raft, or by throwing units across.
+:::
 
 Done when: 3-2 is cleared and the Interrogation Room opens. Its One Time Bonus is a Bardiche (a Legendary spear; keep it).
-:::
+::::
 
 ::area[3-3 Hole-in-the-Wall]{ends="you clear 3-3"}
 
-:::step{#004-episode-3-map-3-3 at="Whole map" kind=story priority=required est=10m learn="hb:14-prisoners-extracts"}
+::::step{#004-episode-3-map-3-3 at="Whole map" kind=story priority=required est=10m learn="hb:14-prisoners-extracts"}
 ### Clear 3-3 Hole-in-the-Wall
 4 Catsabers (Lv 13), 4 Mischiefs (Lv 10), 2 Archers and 2 Warriors (Lv 13). The game explains capturing here.
 
-1. Beat the **Archers** early: they add Support Attacks to their allies' hits.
+:::threats
+- The Archers add Support Attacks to their allies' hits.
+:::
+
+:::plan
+1. Beat the **Archers** early.
 2. Weaken a Warrior and **capture** it with your Capture Squad member for your first prisoner.
 3. Clear the rest.
+:::
 
 If an enemy surrenders at the end, the Cheat Shop gains a **No Surrender** toggle.
 
 Done when: 3-3 is cleared. Its One Time Bonus is a Longbow (Legendary).
-:::
+::::
 
 ::area[3-4 Hazardous Highway 4]{ends="you clear 3-4"}
 
-:::step{#004-episode-3-map-3-4 at="Whole map" kind=story priority=required est=12m learn="hb:03-geo-panels"}
+::::step{#004-episode-3-map-3-4 at="Whole map" kind=story priority=required est=12m learn="hb:03-geo-panels"}
 ### Clear 3-4 Hazardous Highway 4
-3 Nemophilas, 4 Warriors, 4 Orc Captains, 4 Lady Warriors and an Acolyte (Lv 13). A **Null Enemy Boost +50%** sits under the **3 Nemophilas** in front of your Base Panel; the rest aren't boosted. There's a green **ATK −50%** and a yellow **DEF +50%**. One bridge connects the two sides.
+3 Nemophilas, 4 Warriors, 4 Orc Captains, 4 Lady Warriors and an Acolyte (Lv 13). There's a green **ATK −50%** and a yellow **DEF +50%** symbol. One bridge connects the two sides.
 
+The game explains **Squad Attacks** here: a captain in Revenge Mode can use one, once per map.
+
+:::threats
+- A **Null Enemy Boost +50%** sits under the **3 Nemophilas** in front of your Base Panel; the rest aren't boosted.
+:::
+
+:::plan
 1. Optional bonus chain: throw the green **ATK −50%** symbol onto a blue panel, then break it. Otherwise beat the Nemophilas first, since they're the boosted ones.
 2. Stand your team on the **DEF +50%** panels and hold there.
 3. Lure the Warriors onto the **ATK −50%** panels before you fight them, or throw them there and block the way back to the DEF panels.
 4. Pull enemies across the bridge a few at a time; don't cross into the boosted group.
-
-The game explains **Squad Attacks** here: a captain in Revenge Mode can use one, once per map.
+:::
 
 Done when: 3-4 is cleared. Its One Time Bonus is a Jellyfish Stinger (Legendary).
-:::
+::::
 
 ::area[Base after 3-4]{ends="you leave for 1-6"}
 

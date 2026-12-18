@@ -90,16 +90,22 @@ Every story Combo Skill opens at the start of Episode 9; the user needs the list
 Done when: Killia has used Cryo Heartbreaker with Seraphina (the Teamwork step above covers it).
 :::
 
-:::step{#016-episode-9-map-9-1 at="Through to the clear" kind=story priority=required est=12m}
+::::step{#016-episode-9-map-9-1 at="Through to the clear" kind=story priority=required est=12m}
 ### Clear 9-1 Land of Rush
 4 Lightweights (Lv 46), 5 Champs of Fighters and 3 Thunder Fists (Lv 45). The Lightweights are Wrestlers, the best throwers in the game.
 
-1. Don't leave a unit alone within a Lightweight's reach. It lifts that unit with **Heroic Backbreaker**, which takes it out of action until it's freed, then finishes it with **Super Piledriver** the next turn.
-2. Lightweights also throw their allies at you, so expect enemies to land in your lines.
-3. Kill the Lightweights first, with Ice and Wind attacks.
+:::threats
+- A Lightweight lifts a lone unit within its reach with **Heroic Backbreaker**, which takes it out of action until it's freed, then finishes it with **Super Piledriver** the next turn.
+- Lightweights also throw their allies at you, so expect enemies to land in your lines.
+:::
+
+:::plan
+1. Don't leave a unit alone within a Lightweight's reach.
+2. Kill the Lightweights first, with Ice and Wind attacks.
+:::
 
 Done when: 9-1 is cleared. Its One Time Bonus is a Dangerous Medal (Legendary).
-:::
+::::
 
 ::area[9-2 Dissolving Wasteland]{ends="you clear 9-2"}
 

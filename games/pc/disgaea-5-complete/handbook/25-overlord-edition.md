@@ -63,4 +63,5 @@ Reported by players on V3; the author lists the first two as fixed for V4.
 - **Scroll creation**: the button shown may not be the one that works. One player found it on **J**; also make sure the Evility isn't equipped.
 - **An old game executable** can break the mod's hooks: scroll creation, the Innocent Shop and the new Evilities. Keep the game updated through Steam.
 - **Enlarged skill ranges** with full animations on can miss targets in the extra area. Turn skill animations off for those skills.
+- **Skill animations always skip** on the Deck with V3 (owner check, 2026-12-18): turning the game's effects setting on or off changes nothing. Not yet tested without the mod. Skills still work; to watch one for the watched-skill list, use the button the Data Shop quest hint names for skipped skills.
 - **Hellfire Shot** may not hit 3×3 as the changelog says. Check the range before you rely on it.

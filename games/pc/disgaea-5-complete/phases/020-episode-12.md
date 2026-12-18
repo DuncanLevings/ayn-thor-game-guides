@@ -82,46 +82,69 @@ Done when: the two units have **Jump 24+** for the yellow-panel ledge route.
 
 ::area[12-1 Burnt Out Spirit]{ends="you clear 12-1"}
 
-:::step{#020-episode-12-map-12-1 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle,hb:03-geo-panels#jump-panels"}
+::::step{#020-episode-12-map-12-1 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle,hb:03-geo-panels#jump-panels"}
 ### Clear 12-1 Burnt Out Spirit
-At **0★**: **2 Hydras**, **5 Spandules** and **4 Orc Masters**, all **Lv 60**. **Bombing Run** damages units at turn boundaries.
+At **0★**: **2 Hydras**, **5 Spandules** and **4 Orc Masters**, all **Lv 60**. **Bombing Run** damages units at turn boundaries. Enter **Fortress de Gaulle → Burnt Out Spirit**. Bring two attackers with **Jump 24+**.
 
-1. Enter **Fortress de Gaulle → Burnt Out Spirit**. Take the open path from the Base Panel; leave the **green No Entry panels** alone.
-2. Defeat the Hydras as they approach. **Twin Heads** lets a dragon attack twice if it has not moved, so finish a reachable dragon before leaving someone beside it for an enemy turn.
+:::threats
+- **Twin Heads** lets a Hydra attack twice if it has not moved.
+- Bombing Run damages units at turn boundaries.
+:::
+
+:::plan
+1. Take the open path from the Base Panel; leave the **green No Entry panels** alone.
+2. Defeat the Hydras as they approach. Finish a reachable dragon before leaving someone beside it for an enemy turn.
 3. Once the **Bonus Gauge reaches 1**, press **Y** for the battle menu → **Summon**. Spend one bar to replace Bombing Run with your Netherworld's effect, or with none if you have no effect equipped.
 4. Move your **Jump 24+** attackers onto the **yellow Jumping Power +50% panels** below the ledge. Defend and start their next turn there to receive the jump boost, then move onto the ledge and attack the elevated Imps.
 5. Clear the Orcs and remaining Imps, keeping the healer within reach of your attackers. If the ledge is still unavailable, check that the unit began this turn on yellow and still has the shoes equipped.
+:::
 
 Done when: 12-1 is cleared. Its One Time Bonus is **legendary Opera Glasses**, awarded at Bonus Gauge 9; otherwise leave it for bonus cleanup.
-:::
+::::
 
 ::area[12-2 Ghost Guardrail]{ends="you clear 12-2"}
 
-:::step{#020-episode-12-map-12-2 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
+::::step{#020-episode-12-map-12-2 at="Whole map" kind=story priority=required est=10m learn="hb:17-nether-research#your-netherworld-in-battle"}
 ### Clear 12-2 Ghost Guardrail
-At **0★**: a **Hitman (Lv 62)**, **3 Zmeus**, **4 Orc Masters** and **3 Spandules (Lv 61)**, plus **6 Lost Army Boxes**. Bombing Run is active again.
+At **0★**: a **Hitman (Lv 62)**, **3 Zmeus**, **4 Orc Masters** and **3 Spandules (Lv 61)**, plus **6 Lost Army Boxes**. Bombing Run is active again. Enter **Fortress de Gaulle → Ghost Guardrail**.
 
-1. Enter **Fortress de Gaulle → Ghost Guardrail**. Attack the **Lost Army Boxes** blocking the normal path and move the team through together.
+:::threats
+- Stationary **Twin Dragons** repeatedly attack your frontline.
+- Bombing Run is active until you replace it with a Summon at Bonus Gauge 1.
+:::
+
+:::plan
+1. Attack the **Lost Army Boxes** blocking the normal path and move the team through together.
 2. Prioritize the Zmeus within reach; do not let stationary Twin Dragons repeatedly attack your frontline. Keep your healer behind the damage dealers.
 3. At **Bonus Gauge 1**, open **Y → Summon** again to replace Bombing Run. Until then, heal before ending a turn with an injured unit exposed.
 4. Finish the Hitman, Orcs and Imps as you advance. Use spells or ranged attacks when moving into melee would expose a unit to several enemies.
+:::
 
 Done when: 12-2 is cleared. Its One Time Bonus is a **legendary Ace Muscle**.
-:::
+::::
 
 ::area[12-3 Scar of the Warriors]{ends="you clear 12-3"}
 
-:::step{#020-episode-12-map-12-3 at="Whole map" kind=story priority=required est=12m}
+::::step{#020-episode-12-map-12-3 at="Whole map" kind=story priority=required est=12m}
 ### Clear 12-3 Scar of the Warriors
-At **0★**: **2 Rune Knights**, **2 Shooters** and **2 Succubi (Lv 62)**; **4 Cath Palugs (2 Lv 62, 2 Lv 60)**, **3 Tailrings (Lv 60)** and **4 Emerald Knights (Lv 58)**. There is **no Bombing Run** here.
+At **0★**: **2 Rune Knights**, **2 Shooters** and **2 Succubi (Lv 62)**; **4 Cath Palugs (2 Lv 62, 2 Lv 60)**, **3 Tailrings (Lv 60)** and **4 Emerald Knights (Lv 58)**. There is **no Bombing Run** here. Enter **Fortress de Gaulle → Scar of the Warriors**. Bring **Fairy Dust**.
 
-1. Enter **Fortress de Gaulle → Scar of the Warriors**. Fight the nearest group together instead of spreading across the map.
+:::threats
+- **Emerald Knights** intercept attacks for other enemies.
+- **Succubi** can Charm your units.
+- The Felynns' **Final Blow** can follow up against targets left below 10% HP.
+- The Shooters can inflict ailments with **Strange Shot**.
+:::
+
+:::plan
+1. Fight the nearest group together instead of spreading across the map.
 2. Defeat **Emerald Knights** that intercept attacks for other enemies. Watch the target after an interception: the Knight and the protected enemy can change places.
 3. Remove reachable **Succubi** early to reduce Charm risk. If a unit is charmed, have an unaffected ally use **Item → Fairy Dust** on it before committing more attacks. Keep your healer back from the enemy group.
-4. Use the damage preview to choose attacks against the Rune Knights. Keep wounded units healed: the Felynns' **Final Blow** can follow up against targets left below 10% HP. The Shooters can inflict ailments with **Strange Shot**.
+4. Use the damage preview to choose attacks against the Rune Knights. Keep wounded units healed.
+:::
 
 Done when: 12-3 is cleared. Its One Time Bonus is **legendary Scale Mail**. Return to base to heal and save before the next linked pair.
-:::
+::::
 
 ::area[12-4 and 12-5]{ends="you clear 12-5"}
 
@@ -145,18 +168,20 @@ Done when: 12-3 is cleared. Its One Time Bonus is **legendary Scale Mail**. Retu
 Done when: 12-4 is cleared and the next battle begins. Its One Time Bonus is a **Windy Body scroll**.
 ::::
 
-::::step{#020-episode-12-map-12-5 at="Straight after 12-4" kind=story priority=required est=4m achievement="among-the-flowers"}
+:::::step{#020-episode-12-map-12-5 at="Straight after 12-4" kind=story priority=required est=4m achievement="among-the-flowers"}
 ### Clear 12-5 Pride of a Rebel
-This begins immediately after 12-4 on your first visit. You control the scenario's :spoiler[Tyrant Overlord Killidia], rather than deploying your normal team.
+This begins immediately after 12-4 on your first visit. You control the scenario's :spoiler[Tyrant Overlord Killidia], rather than deploying your normal team. This first-visit scenario allows repeated actions without **End Turn**; it is not ordinary replay farming. At default strength, the roster is **7 Orc Masters**, **2 Spandules**, **3 Zmeus** and **1 giant Amphisbaena**, all **Lv 65**. After a defeat, load the in-game save made before 12-4; you may need to repeat both maps.
 
+::::plan
 1. Inspect the controlled unit's **Move**, **Attack** and **Special** options. Move into range of a nearby enemy, queue a strong attack and **Execute**.
-2. After execution, move and attack again. This first-visit scenario allows repeated actions without **End Turn**; keep executing attacks until the enemies are defeated.
-3. At default strength, the roster is **7 Orc Masters**, **2 Spandules**, **3 Zmeus** and **1 giant Amphisbaena**, all **Lv 65**. Work through the reachable groups, then finish the giant dragon. This repeat-action setup is for the scripted first visit, not ordinary replay farming.
-4. After the episode clear, return to base, heal and save. If the controlled unit cannot take another action, inspect its available commands before ending the turn; heal with an owned restorative if needed and continue normally. After a defeat, load the in-game save made before 12-4; you may need to repeat both maps.
+2. After execution, move and attack again; keep executing attacks until the enemies are defeated.
+3. Work through the reachable groups, then finish the giant dragon.
+4. After the episode clear, return to base, heal and save. If the controlled unit cannot take another action, inspect its available commands before ending the turn; heal with an owned restorative if needed and continue normally.
 
 :::variant{when="mod:classic-enhanced"}
 CD5E removes player Overloads. Use the scenario unit's available ordinary attacks and Specials; this route does not require an Overload command.
 :::
+::::
 
 Done when: Episode 12 is cleared and **Among the Flowers** unlocks. Its One Time Bonus is a **legendary Vice Indicator**.
-::::
+:::::

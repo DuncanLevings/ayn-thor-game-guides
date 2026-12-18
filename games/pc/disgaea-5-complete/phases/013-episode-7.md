@@ -63,16 +63,24 @@ Done when: 7-1 is cleared and you've summoned your Netherworld ("Netherworld in 
 
 ::area[7-2 Flaming Balance Beam]{ends="you clear 7-2"}
 
-:::step{#013-episode-7-map-7-2 at="Whole map" kind=story priority=required est=10m}
+::::step{#013-episode-7-map-7-2 at="Whole map" kind=story priority=required est=10m}
 ### Clear 7-2 Flaming Balance Beam
 5 Matangos, 3 Mischiefs and 4 Orc Captains, all Lv 30, along a narrow bridge.
 
-1. Use ranged units on the **Mischiefs**: they cast Stone from up to 4 panels away.
-2. Keep female units away from the **Matangos**: standing next to one costs them 20% of their stats.
-3. The Orc Captains reach up to 3 panels; fight them from further away, or take them one at a time.
+:::threats
+- **Mischiefs** cast Stone from up to 4 panels away.
+- **Matangos**: a female unit standing next to one loses 20% of its stats.
+- **Orc Captains** reach up to 3 panels.
+:::
+
+:::plan
+1. Use ranged units on the **Mischiefs**.
+2. Keep female units away from the **Matangos**.
+3. Fight the Orc Captains from further away, or take them one at a time.
+:::
 
 Done when: 7-2 is cleared. Its One Time Bonus is a **Bewitched Axe**.
-:::
+::::
 
 ::area[7-3 Furious Heatwave]{ends="you clear 7-3"}
 

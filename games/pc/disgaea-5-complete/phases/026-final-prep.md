@@ -39,12 +39,14 @@ Done when: all four achievements are unlocked, or the missing ones are saved for
 
 ::::step{#026-final-prep-combo at="First replay, on an early map" kind=achievement priority=required est=15m learn="hb:02-battle#combos-and-team-attacks" achievement="would-you-like-the-combo"}
 ### Land a 20-hit combo
-The achievement text says "20 combos", but it needs **one combo of 20 hits**.
+The achievement text says "20 combos", but it needs **one combo of 20 hits**. Guides disagree here: two say one 20-hit combo, one reads it as using **Combo Skills** (the story pair skills) 20 times. If the 20-hit chain doesn't unlock it, use a [Combo Skill](step:016-episode-9-combo) in every battle and count to 20; otherwise save this step for later.
 
+:::plan
 1. At the **Recruiter**, create **8 Archers** at the lowest rank. At the **Weapon Shop**, give each the weakest bow.
 2. Revisit an early story map where your main attackers one-shot enemies, for example **1-1** through the Dimension Guide.
 3. Surround one enemy with the Archers. Queue an **Attack** from each Archer on that enemy, then queue your strongest attacker last to finish it. Execute once.
-4. If the achievement doesn't unlock, check the combo count shown during the attack, add another weak attacker to the chain and try again on the next enemy. Guides disagree here: two say one 20-hit combo, one reads it as using **Combo Skills** (the story pair skills) 20 times. If the 20-hit chain doesn't unlock it, use a [Combo Skill](step:016-episode-9-combo) in every battle and count to 20; otherwise save this step for later.
+4. If the achievement doesn't unlock, check the combo count shown during the attack, add another weak attacker to the chain and try again on the next enemy.
+:::
 
 Done when: "Would You Like the Combo?" unlocks.
 ::::

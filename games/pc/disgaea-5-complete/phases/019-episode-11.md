@@ -52,30 +52,43 @@ Done when: **Second Trial** is listed at the Dimension Guide.
 
 ::area[11-1 Tolerance Hall]{ends="you clear 11-1"}
 
-:::step{#019-episode-11-map-11-1 at="Whole map" kind=story priority=required est=7m learn="hb:22-magichange"}
+::::step{#019-episode-11-map-11-1 at="Whole map" kind=story priority=required est=7m learn="hb:22-magichange"}
 ### Clear 11-1 Tolerance Hall
-At **0★**: **6 Maids**, **4 Au Pairs**, **2 Between Maids**, **2 Resheps** and **2 Champinions**, all **Lv 55**. Inspect the actual stats at your story setting.
+At **0★**: **6 Maids**, **4 Au Pairs**, **2 Between Maids**, **2 Resheps** and **2 Champinions**, all **Lv 55**. Inspect the actual stats at your story setting. Enter **Toto Bunny Castle → Tolerance Hall**.
 
-1. Enter **Toto Bunny Castle → Tolerance Hall**. Advance with a durable attacker in front and the healer behind.
-2. Check the four monsters and the Maids near them. After **Magichange**, prioritize the Maids carrying the **Resheps**: their **Evil Eye** still affects your nearby units.
+:::threats
+- After **Magichange**, the Maids carrying the **Resheps** keep their **Evil Eye**, which still affects your nearby units.
+:::
+
+:::plan
+1. Advance with a durable attacker in front and the healer behind.
+2. Check the four monsters and the Maids near them. After **Magichange**, prioritize the Maids carrying the **Resheps**.
 3. Finish the bow, spear and staff users in reachable groups. Keep injured units out of the next group's attack range while your healer catches up.
+:::
 
 Done when: 11-1 is cleared. Its One Time Bonus is a **legendary Witch's Hat**; claim it at Bonus Gauge 9 if possible, otherwise leave it for bonus cleanup.
-:::
+::::
 
 ::area[11-2 Kind Circuit]{ends="you clear 11-2"}
 
-:::step{#019-episode-11-map-11-2 at="Whole map" kind=story priority=required est=8m}
+::::step{#019-episode-11-map-11-2 at="Whole map" kind=story priority=required est=8m}
 ### Clear 11-2 Kind Circuit
-At **0★**: **2 Middleweights**, **2 Rabbit Corpses**, **4 Maids** and **2 Au Pairs**, all **Lv 55**. The upper ledge needs **Jump 60** to climb directly; this route waits for enemies to descend.
+At **0★**: **2 Middleweights**, **2 Rabbit Corpses**, **4 Maids** and **2 Au Pairs**, all **Lv 55**. The upper ledge needs **Jump 60** to climb directly; this route waits for enemies to descend. Enter **Toto Bunny Castle → Kind Circuit**.
 
-1. Enter **Toto Bunny Castle → Kind Circuit**. Keep the team near the Base Panel rather than chasing the rabbits into the center beneath the bombs.
-2. Defeat the Maids as they jump down. Check behind the frontline too: a second group can approach from the other side.
-3. Heal between groups and keep units apart. The two Wrestlers throw bomb barrels from above for several turns; avoid gathering the whole team under them.
+:::threats
+- The two Wrestlers throw bomb barrels from above for several turns.
+- A second group of enemies can approach from behind your frontline.
+:::
+
+:::plan
+1. Keep the team near the Base Panel rather than chasing the rabbits into the center beneath the bombs.
+2. Defeat the Maids as they jump down. Check behind the frontline too.
+3. Heal between groups and keep units apart; avoid gathering the whole team under the bombs.
 4. Defeat the remaining rabbits and the Wrestlers when they descend. Use ranged attacks if a safe shot reaches an enemy still on the ledge; no new shoes or Thief skill is required.
+:::
 
 Done when: 11-2 is cleared. Its One Time Bonus is a **legendary Skogsra**.
-:::
+::::
 
 ::area[11-3 Bunny Hop Stairs]{ends="you clear 11-3"}
 

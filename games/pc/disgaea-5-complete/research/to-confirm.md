@@ -14,11 +14,11 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Tried**: device-compat.md SD-12; the CD5E thread [S18] has no Linux notes, and no Proton report was found.
 - **Blocked**: none. Only a run on the device can answer this.
 
-### 000-setup-switching (device test only)
-- **Question**: Does the game keep its picture, sound and controls after the Deck sleeps and wakes?
-- **Settled 2026-12-17**: R4 brings the guide up and returns to the game, with the game paused and resumed by the Game Guides Switcher plugin (owner check on the Deck).
-- **Tried**: Valve's Deck report [S88], ProtonDB summary [S89] and the 2022 Deck thread [S90]; none covers overlays or sleep for this title.
-- **Blocked**: ProtonDB report text and PCGamingWiki were not fetchable (JS-rendered / 403). Only a run on the device can settle it.
+### overlord-skill-animations (device test)
+- **Question**: Is Overlord Edition V3 what makes skill animations always skip, and does the quest hint's button still let a skipped skill count as watched?
+- **Seen 2026-12-18**: on the Deck with V3, animations always skip and the effects setting has no effect (owner).
+- **Tried**: the V3 loader ini files and changelog have no animation or speed option; the only documented change is that imported characters' specials have no animations. The Reddit V3 thread [S5] reports no global skip.
+- **Unchecked**: one battle with the launch option cleared (mod off); one skill watched with the hint's button, then the Data Shop list checked.
 
 ### 095-records-2-index (finite 100%?)
 - **Question**: Does the Netherworld index have a finite 100%, and how does the Data Shop show it?
@@ -75,6 +75,13 @@ Low priority: the owner parked these. They won't be chased by research or relay;
 - **Blocked**: Draken70 (security check). Test: note the bonus points offered on later reincarnations against the unit's stored levels. Not route-critical until the post-game cycles.
 
 ## Resolved
+
+### 000-setup-switching (device test only)
+- **Question**: Does the game keep its picture, sound and controls after the Deck sleeps and wakes?
+- **Settled 2026-12-18**: sleep and wake with Disgaea running work (owner check on the Deck).
+- **Earlier, 2026-12-17**: R4 brings the guide up and returns to the game, with the game paused and resumed by the Game Guides Switcher plugin (owner check on the Deck).
+- **Tried**: Valve's Deck report [S88], ProtonDB summary [S89] and the 2022 Deck thread [S90]; none covers overlays or sleep for this title.
+- **Blocked**: ProtonDB report text and PCGamingWiki were not fetchable (JS-rendered / 403). Only a run on the device can settle it.
 
 ### data-01 (base-game data values) — resolved 2026-12-17
 The owner installed the Steam base game (data.md D03). `nispack.cjs` unpacked its `Database_0.dat`; `gen.cjs` now takes base values from it. 129 resolved fields were corrected in data/ (data.md → Base install check); 0 provisional fields remain. No step text depended on a changed value.
@@ -179,6 +186,7 @@ Voice Language is in the Options list after Auto-Scroll Speed and before BGM Vol
 The Special Content Shop's **Receive** list is free (each entry shows Received or Not Received). It holds Girl Laharl, Nisa, Metallia, Magical Prinny, eight Helper Prinnys, the eight scenarios, Gift of Hell (1,000,000 HL), the Weapon Starter Set (9 weapons) and Pleinair (after her three bills). Sources: SPC_Shop.dat (the Complete shop table), DLC_ShopDataBase.dat and StringListDataBase.dat decoded from the CD5E `database_0.dat`, plus TV Tropes (the Complete edition's 1 million HL bag).
 
 ### 001-episode-1-dlc-classes — 2026-12-06
+**Correction 2026-12-18 (owner, on the Deck):** the three class entries were not in the shop list on the first visit; they appeared after creating the Cleric and Magician at the Recruiter. Step moved after `001-episode-1-starter-team`.
 Kunoichi, Sorcerer and Celestial Hostess are claimed in the Special Content Shop ("can now be recruited"), then created at the Recruiter. Sources: DLC_ShopDataBase.dat, plus Gamer Guides class pages ("head to the DLC NPC").
 
 ### 001-episode-1-cd5e-shop — 2026-12-06
