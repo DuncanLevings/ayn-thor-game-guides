@@ -9,6 +9,6 @@ Setup instructions are pending Steam Deck research for this edition.
 
 <!-- Setup research
 - Confirm the Windows build and test the SteamOS launch method.
-- Verify controller input, switching to the guide and returning to the game.
+- Verify controller input, and R4 bringing the guide up and returning to the game (guide-authoring.md → "Bring this guide up with R4").
 - Test in-game saving and clean shutdown, then locate the build’s save files.
 -->

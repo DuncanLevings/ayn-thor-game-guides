@@ -101,15 +101,18 @@ The game has no soft-reset button combo. Its own tools, and the emulator's resta
 Done when: you've opened the **+** menu in a battle once and found Reset Turn, Exit Map and Yield (do it in [Field Training](step:01-field-training-troop-orders) if you like).
 :::
 
-:::step{#00-setup-guide-switch kind=prep priority=required est=5m verify="Nobody has reported on switching windows or suspending the Deck mid-battle with Eden. To be confirmed while playing."}
-### Check that switching to the guide and back resumes cleanly
-1. Launch **Game Guides** from Steam first, then launch **Eden** and start the game.
-2. At the title screen, press the **Steam button**, select **Game Guides**, read a step, then select **Eden** again. If Steam asks whether to quit an app, choose **Cancel**.
-3. Do the same once in the middle of a battle (Field Training is fine). The battle must carry on from the same moment, with sound.
-4. Press the **power button** to suspend the Deck mid-battle, wake it, and check the battle again.
-5. If the game freezes or goes black after either test, restart it (**L4** → **Emulation** → **Restart**) and avoid that kind of switch: use Exit Map before suspending, for example.
+:::step{#00-setup-guide-switch kind=prep priority=required est=5m verify="R4 switching and pausing were checked on the Deck with Disgaea 5 Complete on 2026-12-17, not yet with Eden, and sleep and wake with it running has not been checked. To be confirmed while playing"}
+### Bring this guide up with R4
+**R4** (the upper right back button) shows this guide over the game, and **R4** again goes back to it. This needs the Deck setup in this app's **Help → Using it alongside a game**: the Game Guides shortcut running and the Game Guides Switcher plugin installed.
 
-Done when: you've switched to the guide and back twice and the game resumed each time.
+1. Start the **Game Guides** shortcut first, then **Eden**, and start the game. If Steam asks to quit an app, choose **Cancel**.
+2. At the title screen, press **R4**. The guide comes up, and in Gaming Mode Eden is paused, so your buttons only reach the guide. Press **R4** again: the game carries on from the same moment.
+3. Do the same once in the middle of a battle (Field Training is fine). The battle must carry on from the same moment, with sound.
+4. Never use the Steam menu's **Exit Game** to switch: it closes Eden without saving.
+5. Press the **power button** to suspend the Deck mid-battle, wake it, and check the battle again.
+6. If the game freezes or goes black after any of these, restart it (**L4** → **Emulation** → **Restart**) and avoid that kind of switch: use Exit Map before suspending, for example.
+
+Done when: you've pressed R4 to bring the guide up and go back twice, once in a battle, and the game resumed each time.
 :::
 
 :::step{#00-setup-new-campaign kind=prep priority=required est=5m verify="The exact menu wording for starting the campaign and choosing a save slot is unconfirmed. To be confirmed while playing." learn="hb:06-campaigns#the-challenge-campaigns"}

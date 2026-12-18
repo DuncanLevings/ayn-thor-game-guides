@@ -23,13 +23,12 @@ Researched 2026-12-13, when the target device changed to the Steam Deck (LCD or 
 
 ## Mods
 
-- **SD-11 Overlord Edition V3** loads through `dinput8.dll`. Proton loads the game's own `dinput8.dll` only with the DLL override; the standard Steam launch option is `WINEDLLOVERRIDES="dinput8=n,b" %command%`. This exact method is documented for another `dinput8` mod of this game on the Deck/Linux (Lyall's Disgaea5Fix) [S92]. No report of Overlord itself on Proton was found. Files go next to `disgaea5.exe` in `steamapps/common/Disgaea 5 Complete/` [S92] (folder name confirmed there). **Device test.**
+- **SD-11 Overlord Edition V3** loads through `dinput8.dll`. Proton loads the game's own `dinput8.dll` only with the DLL override; the standard Steam launch option is `WINEDLLOVERRIDES="dinput8=n,b" %command%`. This exact method is documented for another `dinput8` mod of this game on the Deck/Linux (Lyall's Disgaea5Fix) [S92]. No report of Overlord itself on Proton was found. **Owner check on the Deck, 2026-12-17: the hook loads with this override**; Return to Stage Select appeared, on the Give Up screen rather than directly in the battle menu as the mod notes suggest. Files go next to `disgaea5.exe` in `steamapps/common/Disgaea 5 Complete/` [S92] (folder name confirmed there). **Device test.**
 - **SD-12 Classic Disgaea 5 Enhanced** replaces `disgaea5.exe` and `Data/Database/database_0.dat` [S18]. Plain file replacement, so Proton should run the replaced exe like the original; no Linux report exists. **Device test.**
 - File access on the Deck: Desktop Mode, Steam → the game → Manage → Browse local files opens the install folder in Dolphin. The Proton prefix sits under a hidden folder (`.local`); Dolphin shows hidden files with Ctrl+H. Edits use any text editor (KDE's Kate ships with SteamOS).
 
 ## Remaining gaps (to-confirm.md, device tests only)
 
 - 000-setup-switching: the game survives sleep and wake with picture, sound and controller intact (R4 switching confirmed 2026-12-17).
-- 000-setup-overlord: Overlord's hook loads under Proton with the override.
 - 000-setup-cd5e: CD5E's exe runs under Proton.
 - Not checked (blocked fetches): ProtonDB report text, PCGamingWiki (403), SteamDB depot size (403). Install size uses the store's 20 GB requirement.

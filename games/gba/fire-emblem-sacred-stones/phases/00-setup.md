@@ -108,17 +108,18 @@ Done when: Reset Content shows R3.
 Done when: you've reset once with R3, once with the button combo, and quit once through Close Content.
 :::
 
-:::step{#00-setup-app-switching kind=prep priority=recommended est=4m verify="RetroArch pauses content that loses focus by default (pause_nonactive), but no report says whether bringing up the Steam menu or a guide tab over it in Gaming Mode counts as losing focus. To be confirmed while playing"}
-### Bring this guide up safely
-You'll bring this guide up over the game many times a session. On your own turn the map waits for you, so that's the time to do it.
+:::step{#00-setup-app-switching kind=prep priority=recommended est=4m verify="R4 switching and pausing were checked on the Deck with Disgaea 5 Complete on 2026-12-17, not yet with RetroArch, and sleep and wake with it running has not been checked. To be confirmed while playing"}
+### Bring this guide up with R4
+**R4** (the upper right back button) shows this guide over the game, and **R4** again goes back to it. This needs the Deck setup in this app's **Help → Using it alongside a game**: the Game Guides shortcut running and the Game Guides Switcher plugin installed.
 
-1. Load the game and wait for the title screen. Bring this guide up, then go back to the game.
-2. The game should carry on from the same screen, with sound and buttons working.
-3. In a chapter, bring the guide up only during your own turn, never during the enemy phase or a battle animation. If RetroArch keeps running behind the guide, the enemy phase would play out unseen.
-4. Before putting the Deck to sleep, save or choose **Suspend** on the map menu, then wait about 10 seconds so RetroArch writes it to storage.
-5. If the game ever comes back frozen or silent, press **R3** and continue from the suspend or your last save.
+1. Start the **Game Guides** shortcut first, then the game. If Steam asks to quit an app, choose **Cancel**.
+2. At the title screen, press **R4**. The guide comes up, and in Gaming Mode the game is paused, so your buttons only reach the guide. Press **R4** again: the game carries on from the same screen, with sound and buttons working.
+3. In a chapter, bring the guide up during your own turn, never during the enemy phase or a battle animation. In Desktop Mode the game isn't paused, so the enemy phase would play out unseen.
+4. Never use the Steam menu's **Exit Game** to switch: it closes RetroArch and can lose unsaved progress.
+5. Before putting the Deck to sleep, save or choose **Suspend** on the map menu, then wait about 10 seconds so RetroArch writes it to storage.
+6. If the game ever comes back frozen or silent, press **R3** and continue from the suspend or your last save.
 
-Done when: you've brought the guide up once and gone back, and the game carried on where it was.
+Done when: you've pressed R4 to bring the guide up in the game and again to go back, and the game carried on where it was.
 :::
 
 :::step{#00-setup-sound-room-unlocked kind=collect priority=optional est=1m collects="sound-room-unlocked" when="mod:sacred-stones-plus"}

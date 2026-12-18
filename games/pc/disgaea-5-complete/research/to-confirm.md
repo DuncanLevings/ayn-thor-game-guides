@@ -8,10 +8,6 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 
 ## Open
 
-### 000-setup-overlord (device test only)
-- **Question**: Does Overlord V3's `dinput8.dll` hook load under Proton on the Steam Deck with the launch option `WINEDLLOVERRIDES="dinput8=n,b" %command%`?
-- **Tried**: device-compat.md SD-11. The same override is documented on the Deck for another `dinput8` mod of this game, Lyall's Disgaea5Fix [S92]. No report of Overlord itself on Proton was found.
-- **Blocked**: none. Only a run on the device can answer this.
 
 ### 000-setup-cd5e (device test only)
 - **Question**: Does CD5E's modified `disgaea5.exe` run under Proton on the Steam Deck?
@@ -160,6 +156,9 @@ On the table in Seraphina's room; beside Pleinair (the Strategy Assembly NPC); a
 
 ### 002-episode-2-geo-master — 2026-12-06
 Six symbols, bottom to top: red Move +1, green Move +1, blue Ally Boost +50%, yellow Move +1, purple Move +1, Null EXP +50%. The stair panels are all cyan; the symbols start on plain landings. Move each onto nearby cyan stairs in the same order, Null last at the top, keep an enemy alive, then break the red one from the Base Panel. Sources: RenamonFOX section 1.027, Gamer Guides trophy guide, and Drake's video (inspected), via Codex [S39]. Resolves relay R09.
+
+### 000-setup-overlord — 2026-12-17
+The Overlord V3 hook loads under Proton on the Deck with `WINEDLLOVERRIDES="dinput8=n,b" %command%`: Return to Stage Select showed up on the Give Up screen (owner check). The step's done condition now points there.
 
 ### 000-setup-container — 2026-12-06
 GameNative 1.4.1 labels, by tab: General → Wine Version and Exec Arguments; Emulation → FEXCore Version (the 64-bit emulator row follows the Wine build); Graphics → DX Wrapper; Controller → Use Steam Input; Advanced → Processor Affinity. Source: Codex check of GameNative's source code [S38].

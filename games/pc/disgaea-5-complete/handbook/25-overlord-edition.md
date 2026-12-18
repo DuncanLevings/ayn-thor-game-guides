@@ -43,7 +43,7 @@ Their detailed recruitment and build steps belong at their unlock points. These 
 ## Quality-of-life
 
 - **Skill Shop**: Convert Evility can make an Evility scroll for Mana. The price is the Evility's Mana cost, shown before you confirm.
-- **Battle menu**: **Return to Stage Select**. Kill With Fire, Wind and Water now hit enemies only.
+- **Battle menu**: **Give Up** now also offers **Return to Stage Select**. Kill With Fire, Wind and Water now hit enemies only.
 - **Innocent Shop**: train Innocents for HL.
 - **Class tab**: switch subclasses straight from the character screen.
 - **Hotkeys** for most base facilities (keyboard; the keys are set in the loader's ini files).

@@ -28,7 +28,8 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Re-tried 2026-12-13**: retroachievements.org blocks the agent; the owner pasted the achievement page: description only ("Fully furnish your Secret Base"), no comments. Still open: the step places the most decorations the base allows alone.
 
 ### 00-setup-app-switching (PD-19)
-- **Question**: whether bringing up the Steam menu or the guide over RetroArch in Gaming Mode pauses the game cleanly (pause_nonactive is on by default) and returns with sound and controls.
+- **Question**: Does the game survive the Deck sleeping and waking with RetroArch running, and does RetroArch resume cleanly after the Game Guides Switcher freezes it while the guide is up?
+- **Settled 2026-12-17**: R4 brings the guide up and returns, with the game frozen and resumed by the plugin in Gaming Mode (owner check on the Deck with Disgaea 5 Complete; not yet with RetroArch).
 - **Tried**: RetroArch defaults (GBA SD-12), libretro/desmume issues (none about focus), Steam Deck searches (nothing for this core).
 - **Left**: a test on the Deck.
 

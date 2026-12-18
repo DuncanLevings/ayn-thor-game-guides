@@ -85,7 +85,7 @@ Steam Cloud is your data-safety backup, nothing more. It's never used to undo an
 Done when: the first save has synced.
 :::
 
-:::step{#000-setup-overlord kind=prep priority=required est=20m when="mod:overlord-v3" verify="Proton loads a game's own dinput8.dll with this launch option, and another dinput8 mod for Disgaea 5 uses the same method on the Deck, but no one has reported Overlord Edition's hook running under Proton. To be confirmed while playing"}
+:::step{#000-setup-overlord kind=prep priority=required est=20m when="mod:overlord-v3"}
 ### Install Overlord Edition V3
 The mod loads through its own `dinput8.dll`, and Proton ignores that file unless a launch option tells it to use it.
 
@@ -96,7 +96,7 @@ The mod loads through its own `dinput8.dll`, and Proton ignores that file unless
 5. Optional: the mod fixes the intro movie only with `MovieType=1` in `config.ini` (its folder is in the install step's black-screen note). Set that only if the movie misbehaves with the mod. If the game hangs, set `SkipMovie=1` instead.
 6. Launch and load into the base.
 
-Done when: an Overlord-only feature shows up, such as **Return to Stage Select** in the battle menu of the first map.
+Done when: an Overlord-only feature shows up: in the first map, choose **Give Up** from the battle menu and check that the screen that opens offers **Return to Stage Select**, then back out without giving up.
 :::
 
 :::step{#000-setup-cd5e kind=prep priority=required est=15m when="mod:classic-enhanced" verify="CD5E is a plain file replacement, so Proton should run its executable like the original, but no one has reported CD5E on Linux or the Steam Deck. To be confirmed while playing"}

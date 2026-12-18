@@ -164,16 +164,17 @@ Done when: the `.dsv` file exists and Continue puts you back in your bedroom.
 Done when: you've reset once with R3, once with the button combo, and quit once through Close Content.
 :::
 
-:::step{#00-setup-app-switching kind=prep priority=recommended est=4m verify="RetroArch pauses a game that loses focus by default, but no report says whether bringing up the Steam menu or a guide tab over it in Gaming Mode counts as losing focus, for this core or any other. To be confirmed while playing"}
-### Bring this guide up safely
-You'll bring this guide up over the game many times a session. Standing still in the field or waiting on the battle menu, nothing happens until you press a button, so those are the moments to do it.
+:::step{#00-setup-app-switching kind=prep priority=recommended est=4m verify="R4 switching and pausing were checked on the Deck with Disgaea 5 Complete on 2026-12-17, not yet with RetroArch, and sleep and wake with it running has not been checked. To be confirmed while playing"}
+### Bring this guide up with R4
+**R4** (the upper right back button) shows this guide over the game, and **R4** again goes back to it. This needs the Deck setup in this app's **Help → Using it alongside a game**: the Game Guides shortcut running and the Game Guides Switcher plugin installed.
 
-1. Load the game, continue your file and stand still. Bring this guide up, then go back to the game.
-2. The game should carry on from the same screen, with sound and buttons working.
-3. Bring the guide up only while standing still or at the battle menu, never while the game is saving.
-4. If the game ever comes back frozen or silent, press **R3** and continue from your last save.
+1. Start the **Game Guides** shortcut first, then the game. If Steam asks to quit an app, choose **Cancel**.
+2. Continue your file and stand still. Press **R4**. The guide comes up, and in Gaming Mode the game is paused, so your buttons only reach the guide. Press **R4** again: the game carries on from the same screen, with sound and buttons working.
+3. Bring the guide up while standing still or at the battle menu, never while the game is saving. In Desktop Mode the game isn't paused, so pick those moments there too.
+4. Never use the Steam menu's **Exit Game** to switch: it closes RetroArch and can lose unsaved progress.
+5. If the game ever comes back frozen or silent, press **R3** and continue from your last save.
 
-Done when: you've brought the guide up once and gone back, and the game carried on where it was.
+Done when: you've pressed R4 to bring the guide up in the game and again to go back, and the game carried on where it was.
 :::
 
 :::step{#00-setup-touch kind=prep priority=required est=3m}

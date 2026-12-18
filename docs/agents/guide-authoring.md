@@ -40,9 +40,18 @@ Steps and handbook text say exactly this: "soft reset (combo) and load the save 
 
 **Clean exits.** Emulators (RetroArch especially, possibly others) may not flush buffered SRAM writes if they are killed (for example with Steam's Exit Game) instead of quit, so the save can be lost. Assume the owner always quits via the emulator's Close Content / Quit, and tell them to in `00-setup`.
 
-**Hotkeys must not collide with the reset combos.** No emulator hotkey or menu-toggle combo may use Start + Select, L + R + Start + Select, or any other soft-reset combo above (or the current game's own reset combo). Research a combo or dedicated button that's free for that emulator on the Steam Deck (Steam Input can remap back paddles for this).
+**Hotkeys must not collide with the reset combos.** No emulator hotkey or menu-toggle combo may use Start + Select, L + R + Start + Select, or any other soft-reset combo above (or the current game's own reset combo). Research a combo or dedicated button that's free for that emulator on the Steam Deck (Steam Input can remap back paddles for this). **R4 is reserved for the guide toggle**: never bind it in a game or emulator layout, and never route a hotkey to it.
 
 **`00-setup` for every emulated game** includes a lockdown step: unbind every save-state, load-state, slot and rewind hotkey; turn rewind and auto save/load state off; hide those entries from the emulator's menus where it allows (e.g. menu-visibility settings). It also includes a step to learn the game's reset method and the clean-exit routine. Research the exact settings for that emulator; don't guess menu paths.
+
+**`00-setup` for every game has a "Bring this guide up with R4" step** (owner, 2026-12-17). Keep the pack's existing step ID if it has one (`00-setup-app-switching`, `000-setup-switching`, `00-setup-guide-switch`); new packs use `00-setup-app-switching`. The step says, in this order:
+
+1. Start the **Game Guides** shortcut first, then the game or emulator. If Steam asks to quit an app, choose **Cancel**. Point to the app's **Help → Using it alongside a game** for the one-time Deck setup (shortcut, KWin script, Game Guides Switcher plugin).
+2. **R4** shows the guide; **R4** again returns to the game. In Gaming Mode the plugin pauses the game while the guide is up, so button presses reach only the guide. Desktop Mode doesn't pause it, so the game-specific "when it's safe" line still matters there.
+3. Never use the Steam menu's **Exit Game** to switch: it closes the game.
+4. The game-specific part: when to bring the guide up (your own turn, standing still, not while saving), what to do before sleep, and the reset or restart if the game comes back frozen or silent.
+
+Done when: the player has pressed R4 to bring the guide up in the game and again to go back, and the game carried on where it was. R4 switching and pausing were checked on the Deck with Disgaea 5 Complete (Proton); flag `verify` only for what that doesn't cover for this runtime, such as sleep and wake or an emulator not yet tried.
 
 **Grey areas: ask at intake, don't decide.** Game-native undo mechanics (a limited-use in-game turn rewind, for example) are part of the game, not the emulator. Ask whether the owner wants to use them. For non-emulated games (native PC), ask whether restoring backed-up save files to undo an outcome is off-limits too. Backups for data safety are always fine.
 

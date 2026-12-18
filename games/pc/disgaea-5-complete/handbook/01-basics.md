@@ -27,7 +27,7 @@ The game shows a button prompt for every action, so learn the few that aren't ob
 A unit can move, and then cancel its move with **B** as long as it hasn't acted. That lets you walk someone next to an attacker to set up a team attack and then walk them back.
 
 :::variant{when="mod:overlord-v3"}
-Overlord Edition adds a **Return to Stage Select** option to the battle menu. It follows the same rule as Give Up: only once a battle is clearly lost ([Saves, retries and quitting](hb:21-saves-and-retries#after-a-lost-battle)).
+Overlord Edition adds a **Return to Stage Select** option to the Give Up screen. It follows the same rule as Give Up: only once a battle is clearly lost ([Saves, retries and quitting](hb:21-saves-and-retries#after-a-lost-battle)).
 :::
 
 ## The base and its shops

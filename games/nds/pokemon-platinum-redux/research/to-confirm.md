@@ -4,7 +4,7 @@ Everything the game files can settle has been settled (see the phase notes for t
 
 ## 00-setup-app-switching
 
-Shared Platinum device research does not establish whether Gaming Mode pauses the DS core behind the guide. Test switching while standing still after saving. Check audio, input and position on return. To be confirmed while playing
+R4 and the Game Guides Switcher's pause were checked on the Deck with Disgaea 5 Complete (2026-12-17), not yet with RetroArch's DS core, and sleep and wake has not been checked. Test switching while standing still after saving. Check audio, input and position on return. To be confirmed while playing
 
 ## s31-redux-move-1
 

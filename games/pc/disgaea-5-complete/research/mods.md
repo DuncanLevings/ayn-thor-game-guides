@@ -86,7 +86,7 @@ A post-game rebalance: fewer shortcuts, harder Item World, more distinct classes
 - **Generic changes**: Dragon King, Horseman, Bear, Shroom specials; Sage's Land Decimator capped at 75% accuracy (matters for Item World and prisoner-farm plans); Gun/Spear/Bow weapon skills; about 60 Evility cost/effect buffs.
 - **QoL/economy**:
   - The Skill Shop's Convert Evility can create scrolls for Mana.
-  - "Return to Stage Select" in the battle menu, and Kill With Fire/Wind/Water now hits enemies only.
+  - "Return to Stage Select" (on the Give Up screen, owner check 2026-12-17), and Kill With Fire/Wind/Water now hits enemies only.
   - Innocent Shop: train Innocents for HL.
   - Subclasses can be switched from the class tab.
   - Facility hotkeys.
