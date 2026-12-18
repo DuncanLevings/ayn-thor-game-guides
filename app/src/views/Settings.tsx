@@ -10,6 +10,7 @@ import {
   settings, updateSettings, makeBackup, parseBackup, mergeBackup, storagePersisted, saveFailed, saving, type Backup,
 } from '../lib/store';
 import { online, openSheet, showToast } from '../lib/ui';
+import { gamepadNames } from '../lib/controller';
 import { checkForUpdates, checkOfflineFiles, lifecycle, offlineFiles, returns, updateStatus } from '../lib/device';
 
 declare const __BUILD_TIME__: string;
@@ -84,18 +85,21 @@ function DeviceInfo() {
   const read = () => ({
     w: window.innerWidth, h: window.innerHeight, dpr: window.devicePixelRatio,
     mode: ['fullscreen', 'standalone', 'minimal-ui'].find((m) => matchMedia(`(display-mode: ${m})`).matches) ?? 'browser tab',
+    pads: gamepadNames(),
   });
   const [info, setInfo] = useState(read);
   useEffect(() => {
     const on = () => setInfo(read());
-    window.addEventListener('resize', on);
-    return () => window.removeEventListener('resize', on);
+    const events = ['resize', 'gamepadconnected', 'gamepaddisconnected'];
+    for (const e of events) window.addEventListener(e, on);
+    return () => { for (const e of events) window.removeEventListener(e, on); };
   }, []);
   return (
     <dl class="fields">
       <div class="field"><dt>Viewport</dt><dd>{info.w} × {info.h} CSS px</dd></div>
       <div class="field"><dt>Pixel ratio</dt><dd>{info.dpr} ({Math.round(info.w * info.dpr)} × {Math.round(info.h * info.dpr)} px)</dd></div>
       <div class="field"><dt>Display mode</dt><dd>{info.mode}</dd></div>
+      <div class="field"><dt>Controller</dt><dd>{info.pads.join(', ') || 'None seen. Press a button; if still none, Chrome cannot read the controller and only key presses work.'}</dd></div>
       <div class="field"><dt>Site</dt><dd>{location.origin}{location.pathname}</dd></div>
       <div class="field"><dt>Connection</dt><dd>{online.value ? 'Online' : 'Offline'}</dd></div>
       <div class="field"><dt>Service worker</dt><dd>{navigator.serviceWorker?.controller ? 'Controlling this page' : 'No controller'}</dd></div>

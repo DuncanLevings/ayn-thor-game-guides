@@ -1,6 +1,7 @@
 // Steam Deck controller (Gamepad API, standard mapping) and arrow keys for the route.
 // D-pad or left stick moves between steps, reading through long open steps first.
 // A ticks the selected step, X opens or closes it, L1/R1 page, B closes a sheet.
+// Keyboard equivalents: arrows, Enter, Space, Page Up/Down (native), Escape (Sheets).
 import { closeSheet, sheet } from './ui';
 
 type Action = 'prev' | 'next' | 'tick' | 'open' | 'pageUp' | 'pageDown' | 'back';
@@ -127,11 +128,25 @@ export function watchController() {
   addEventListener('gamepadconnected', startPolling);
   if (navigator.getGamepads().some(Boolean)) startPolling();
   addEventListener('pointerdown', clearSelection, { passive: true });
-  // Arrow keys move between steps on route pages; elsewhere they scroll as usual.
+  // Keys for a Steam Input layout that sends keyboard presses, so nothing depends on Chrome
+  // seeing the controller. Capture phase, so Enter ticks instead of the title area opening.
   addEventListener('keydown', (e) => {
-    if ((e.key !== 'ArrowDown' && e.key !== 'ArrowUp') || e.altKey || e.ctrlKey || e.metaKey) return;
+    const action = KEYS[e.key];
+    // Untrusted events include the Enter that run('open') sends to the title area.
+    if (!action || !e.isTrusted || e.altKey || e.ctrlKey || e.metaKey) return;
     if (sheet.value || isTyping(e.target) || !steps().length) return;
+    // Enter and Space act on a selection only while focus sits in it; otherwise they keep their usual meaning.
+    if ((action === 'tick' || action === 'open') && !(selected?.isConnected && selected.contains(document.activeElement))) return;
     e.preventDefault();
-    move(e.key === 'ArrowUp' ? -1 : 1);
-  });
+    e.stopPropagation();
+    run(action);
+  }, true);
+}
+
+const KEYS: Record<string, Action> = { ArrowUp: 'prev', ArrowDown: 'next', Enter: 'tick', ' ': 'open' };
+
+/** For Settings → Device info: the controllers Chrome can read, if any. */
+export function gamepadNames() {
+  if (!('getGamepads' in navigator)) return [];
+  return navigator.getGamepads().filter(p => p !== null).map(p => `${p.id} (${p.mapping || 'no standard mapping'})`);
 }
