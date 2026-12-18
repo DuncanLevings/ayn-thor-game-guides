@@ -113,7 +113,7 @@ export function HelpView() {
 
         <section>
           <h2>Using it alongside a game</h2>
-          <p>Install the guide in Desktop Chrome with <strong>Cast, save, and share → Install page as app</strong>. In Gaming Mode, open the same app through its Steam shortcut. Keep it running. <strong>R4</strong> shows or hides it in both modes through the Game Guides Switcher Decky plugin (in Desktop Mode it runs the Game Guides window script). The Steam menu still works too. Pause first if the game keeps running in the background.</p>
+          <p>Install the guide in Desktop Chrome with <strong>Cast, save, and share → Install page as app</strong>. In Gaming Mode, open the same app through its Steam shortcut. Keep it running. <strong>R4</strong> shows or hides it in both modes through the Game Guides Switcher Decky plugin (in Desktop Mode it runs the Game Guides window script). In Gaming Mode the plugin also pauses the game while the guide is up, so the game ignores your buttons; it resumes when you press R4 again or switch with the Steam menu. You can turn pausing off in the plugin's Quick Access panel. The Steam menu still works too. Pause first if the game keeps running in the background.</p>
           <p><strong>Continue</strong> restores the last route, including scroll position on route lists, phases and handbook articles. Phases also remember expanded steps and area choices. <strong>Next</strong> takes you to the current step.</p>
           <p><strong>Settings → Device info</strong> shows the screen size and storage status. <strong>Switch diagnostics</strong> keeps recent visibility and focus events and browser frame timings in memory. Clear them to start another trial. A restart clears them too.</p>
         </section>
