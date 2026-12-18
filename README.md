@@ -16,8 +16,7 @@ Offline, step-by-step game guides built for the **Steam Deck** (7" 1280×800 lan
 | `npm run build` | Validate → compile content → production build into `dist/` |
 | `npm run preview` | Serve the production build (http://localhost:4173) |
 | `npm run test:offline` | After building, run an isolated Chrome test of the installed PWA, offline content, state restoration and storage failures. Requires local Google Chrome. |
-| `npm ci --prefix deck/decky` | Install the separate Deck kit build tools |
-| `npm run build:deck` | Create `deck/dist/GameGuides-Deck.zip` with launch instructions, the KWin toggle and the optional Decky switcher |
+| `npm run build:deck` | Create `deck/dist/GameGuides-Deck.zip` with launch instructions and the KWin toggle. The Gaming Mode R4 plugin is released from [decky-game-guides-switcher](https://github.com/DuncanLevings/decky-game-guides-switcher) |
 | `npm run test:deck` | Simulate focus transitions and window selection. Run `bash tests/launcher.sh` to check launcher arguments. |
 
 Desktop preview of the device screen: open the app with `?preview=deck`.

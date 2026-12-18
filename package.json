@@ -13,7 +13,7 @@
     "test:progress": "tsx --test tests/progress.test.ts",
     "test:sync": "tsx --test tests/sync.test.ts",
     "test:offline": "node --test tests/offline.test.mjs",
-    "build:deck": "npm --prefix deck/decky run build && node deck/decky/package.mjs",
+    "build:deck": "node deck/package.mjs",
     "test:deck": "tsx --test tests/deck.test.mjs",
     "raw-map": "tsx scripts/raw-map.ts"
   },
@@ -27,6 +27,7 @@
   "devDependencies": {
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.11",
+    "fflate": "^0.8.4",
     "mdast-util-to-string": "^4.0.0",
     "playwright-core": "^1.62.1",
     "rehype-raw": "^7.0.0",

@@ -26,7 +26,7 @@ Read the [kit instructions](../../deck/README.md), [delivery research and device
 | Offline files and switch diagnostics | [worker](../../app/sw.js), [device.ts](../../app/src/lib/device.ts). Cache checks compare revision keys. Browser frame timing excludes the Steam menu and return to game input. |
 | Shared Chrome entry point | [game-guides.sh](../../deck/game-guides.sh). Configure with the actual profile folder from chrome://version and optionally the installed PWA ID. Name the Steam shortcut **Game Guides**. |
 | Desktop focus toggle | [Plasma 6 script](../../deck/kwin/contents/code/main.js). Match one guide window, minimize it on return and restore the previous window. Test keyboard first, then both Steam Input layouts. |
-| Gaming Mode | Stock Steam menu first. [Optional Decky plugin](../../deck/decky/src/index.tsx) uses focus events and RaiseWindowForGame. Quick Access still takes menu actions. No global grip listener or independent save store. |
+| Gaming Mode | Stock Steam menu first. [Optional Decky plugin](https://github.com/DuncanLevings/decky-game-guides-switcher/blob/main/src/index.tsx) uses focus events and RaiseWindowForGame. Quick Access still takes menu actions. No global grip listener or independent save store. |
 
 ## Verification and rebuild
 
@@ -41,7 +41,6 @@ npm run test:progress
 npm run test:sync
 npm run build
 npm run test:offline
-npm ci --prefix deck/decky
 npm run build:deck
 npm run test:deck
 bash tests/launcher.sh
