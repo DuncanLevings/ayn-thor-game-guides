@@ -20,7 +20,7 @@ No source reports what a Chromium browser reports on the Deck. The presets assum
 
 ### How it's used: switching between game and guide
 
-The game runs full screen. The owner's rule: the guide stays running in the background and **R4 shows or hides it instantly** in both modes (the Decky switcher reads R4 in both modes: Desktop Mode runs the KWin script over D-Bus, Gaming Mode sets gamescope's base-layer window; see `deck/README.md`). The player brings it up, reads, maybe marks a step, then goes back. Both modes must use the same progress offline. The wrapper is still open; see [Steam Deck delivery](../research/steam-deck-delivery.md). Design for **many short visits**:
+The game runs full screen. The owner's rule: the guide stays running in the background and **R4 shows or hides it instantly** in both modes (the Decky switcher reads R4 in both modes: Desktop Mode runs the KWin script over D-Bus, Gaming Mode reorders Steam's gamescope app list; see `deck/README.md`). The player brings it up, reads, maybe marks a step, then goes back. Both modes must use the same progress offline. The wrapper is still open; see [Steam Deck delivery](../research/steam-deck-delivery.md). Design for **many short visits**:
 
 - **Reopen exactly where it was**: same route, scroll position and expanded step. Never reload or reset state when the app becomes visible again. If the app was closed, cold start shows the library, whose **Continue** card is one tap from the game's last route (`lastRoute`).
 - **The current step is visible without scrolling or tapping** on reopen whenever possible. Next must always be one tap away from any page other than the current step's phase.
