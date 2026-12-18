@@ -32,10 +32,10 @@ export function Html({ html, m, prog, class: cls, inline }: Props) {
     if (!el) return;
     el.querySelectorAll<HTMLElement>('.variant').forEach((v) => {
       const when = v.dataset.when ?? '';
-      v.hidden = !evalWhen(when, prog.activeMods);
+      v.hidden = !evalWhen(when, prog.terms);
       // Only active mods are named; a box that applies because a mod is off names your current setup instead.
       const current = m.mods.filter((d) => prog.activeMods.includes(d.id)).map((d) => d.name).join(' + ');
-      v.dataset.label = modLabel(m, when, prog.activeMods) ?? (current || 'Vanilla');
+      v.dataset.label = modLabel(m, when, prog.terms) ?? (current || 'Vanilla');
     });
     el.querySelectorAll<HTMLElement>('.skipnote').forEach((n) => {
       n.hidden = prog.steps[n.dataset.of ?? '']?.status !== 'skipped';

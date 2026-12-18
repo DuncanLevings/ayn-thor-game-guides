@@ -27,7 +27,7 @@ export function SearchView({ m, prog }: GameViewProps) {
     if (!fuse || q.trim().length < 2) return [];
     return fuse.search(q.trim(), { limit: 60 })
       .map((r) => r.item)
-      .filter((d) => evalWhen(d.when, prog.activeMods) && gateOpen(m, prog, modGate(d.gate, d.gateWhen, prog.activeMods)));
+      .filter((d) => evalWhen(d.when, prog.terms) && gateOpen(m, prog, modGate(d.gate, d.gateWhen, prog.terms)));
   }, [fuse, q, prog]);
 
   const open = (d: SearchDoc) => {

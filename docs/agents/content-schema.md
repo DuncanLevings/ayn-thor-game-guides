@@ -156,7 +156,7 @@ No `when` = always shown. `when` is allowed on: phase frontmatter, handbook fron
 
 For replayable build-driven games (action RPGs such as Grim Dawn): several characters per game, each following a **build** that adjusts one shared route. Approved by the owner 2026-12-17; evidence in [the Grim Dawn build survey](../research/grim-dawn-build-survey.md). Every part is opt-in through `game.json` `characters`; packs without it work exactly as before.
 
-> **Status: parts 1–2 of 5 built.** `"characters": {}` in `game.json` turns on the character list and per-character progress, and `characters.passes`, `repeat`, `opensAfter` and `pass:` terms work. Everything else in this section (options, choices, builds, account coverage) is specified but not built; the validator rejects any other key inside `characters` until its rollout part lands (`app-architecture.md` → Characters and builds rollout).
+> **Status: parts 1–3 of 5 built.** Characters, passes, options, choices and choice steps, and build files with `order`, `picks`, `skip` and inserted steps work. Not built yet: build `stages`, `goals`, `gear` and `::::bracket` blocks (part 4) and coverage `scope` (part 5); the validator rejects them until their rollout part lands (`app-architecture.md` → Characters and builds rollout).
 
 | Concept | What it is |
 |---|---|
@@ -224,7 +224,10 @@ What each side offers, and what you lose.
 :::
 ```
 
-The app shows one button per option. Picking one marks the step done and records the pick for the character (and pass). A build's pick is pre-selected, and the step shows the build's reason. Steps of the unpicked branch carry `when="pick:<other>"` and are hidden.
+The app shows one button per option. Picking one marks the step done and records the pick for the character (and pass). Until the player picks, the build's pick applies; its button is marked with the build's name and comes first. Steps of the unpicked branch carry `when="pick:<other>"` and are hidden.
+
+- In a repeated phase, a bare `pick:<option>` of a per-pass choice means this pass's pick. Elsewhere it needs the pass: `pick:kymon@elite`. A per-character choice's option never takes `@pass`.
+- A per-pass choice's step must be in a repeated phase. `kind=choice` and `choice=` go together.
 
 ### Build files (`builds/<id>.md`)
 
@@ -286,7 +289,9 @@ Rules:
 - Every ID in a build (steps, brackets, goals) starts with `<build-id>-` and is **permanent**, like any step ID. Build steps don't repeat per pass; give the pass in their anchors.
 - Inserted steps MUST have `after=` and/or `before=`, each a full step or phase ID (with pass suffix where it has one). The step goes right after `after`; with only `before`, right before it. Several steps on one anchor keep file order. Build steps follow every step rule (kinds, `grants`, `Done when`, help ladder).
 - A grind for a random drop MUST accept the fallback in its `Done when`, so a bad drop never blocks the route.
-- `order` MUST be legal: every phase's `opensAfter` step comes earlier in the resulting order.
+- `order` moves the listed phases as one run, in the listed order, starting where the first of them sits by default; every other phase keeps its default place. It MUST be legal: each moved phase comes after the phase holding its `opensAfter` step, or, without `opensAfter`, after the phase before it in default order.
+- `picks`: `{ <choice>: <option> }` for a per-character choice, `{ <choice>: { <pass>: <option> } }` for a per-pass one.
+- `sources` is required (at least one, with an https `url`). The body holds only `:::step` blocks until brackets land (part 4).
 - A build never hides a shared step. It lists ones it doesn't need under `skip` with a reason; skip propagation (`affects`, `ifSkipped`) works as usual once the player skips them.
 - Readiness checks before a new pass (resistances, gear) are ordinary inserted `prep` steps with `before=` the pass's first phase.
 - Brackets: one per level band per stage, in order. Sections are optional; keep each line short.

@@ -7,9 +7,10 @@ import type { RootContent, Heading } from 'mdast';
 import {
   STEP_KINDS, PRIORITIES, COMPAT, DEATH_RISK,
   type GameManifest, type MatchupChart, type StepMeta, type PhaseMeta, type HandbookMeta, type CompiledPhase,
-  type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock, type PassDef,
+  type CompiledHandbook, type CompiledDb, type DbEntry, type SearchDoc, type CoverageItem, type PhaseBlock, type CompiledBuild,
 } from '../../app/src/content-types.ts';
-import { parseWhen, modsInWhen, passesInWhen, specializePass, whenToString } from '../../app/src/lib/when.ts';
+import { parseWhen, modsInWhen, passesInWhen, termsInWhen, specializePass, whenToString } from '../../app/src/lib/when.ts';
+import { readCharacters, compileBuilds } from './builds.ts';
 import { modMentionChecker } from './mod-mentions.ts';
 import { parseMarkdown, renderNodes, renderInline, slugify, toString, HELP_TIERS, type RenderContext } from './markdown.ts';
 
@@ -25,6 +26,7 @@ export interface CompiledPack {
   dir: string;
   manifest: GameManifest;
   phases: CompiledPhase[];
+  builds: CompiledBuild[];
   handbook: CompiledHandbook[];
   dbs: CompiledDb[];
   search: SearchDoc[];
@@ -96,23 +98,20 @@ export function compilePack(dir: string): CompiledPack {
       if (v.order !== undefined && typeof v.order !== 'number') errors.push(`${P('game.json')}: variant.order must be a number`);
     }
   }
-  // Characters (content-schema.md → Characters, passes and builds). Built so far: the switch itself and passes;
-  // options, choices and builds come with later rollout parts (app-architecture.md).
-  const passes: PassDef[] = [];
-  if (g.characters !== undefined) {
-    const c = g.characters;
-    if (!c || typeof c !== 'object' || Array.isArray(c)) errors.push(`${P('game.json')}: characters must be an object, like {}`);
-    else for (const [k, v] of Object.entries(c as Record<string, any>)) {
-      if (k !== 'passes') { errors.push(`${P('game.json')}: characters.${k} is not supported yet (see app-architecture.md → Characters and builds rollout)`); continue; }
-      if (!Array.isArray(v) || !v.length) { errors.push(`${P('game.json')}: characters.passes must be a non-empty list of { id, label }`); continue; }
-      for (const ps of v) {
-        if (!ps?.id || !ID_RE.test(ps.id)) errors.push(`${P('game.json')}: pass id "${ps?.id}" must be kebab-case`);
-        else if (passes.some((x) => x.id === ps.id)) errors.push(`${P('game.json')}: duplicate pass "${ps.id}"`);
-        else if (!ps.label || typeof ps.label !== 'string') errors.push(`${P('game.json')}: pass "${ps.id}" needs a label`);
-        else passes.push({ id: ps.id, label: ps.label });
-      }
-    }
-  }
+  // Characters (content-schema.md → Characters, passes and builds). Built so far: passes, options, choices
+  // and builds without stages, brackets, goals or gear (later rollout parts, app-architecture.md).
+  const chars = readCharacters(g.characters, P('game.json'), errors);
+  const { passes, options, choices } = chars;
+  const choiceOf = new Map(choices.flatMap((c) => c.options.map((o) => [o.id, c] as const)));
+  const perPassPicks = new Set(choices.filter((c) => c.per === 'pass').flatMap((c) => c.options.map((o) => o.id)));
+  // kind=choice needs choice=, and a per-pass choice only makes sense in a repeated phase.
+  const checkChoiceStep = (a: Record<string, string>, sw: string, pass?: string) => {
+    if ((a.kind === 'choice') !== !!a.choice) errors.push(`${sw}: kind=choice and choice= go together`);
+    if (!a.choice) return;
+    const c = choices.find((x) => x.id === a.choice);
+    if (!c) errors.push(`${sw}: choice "${a.choice}" is not in game.json characters.choices`);
+    else if (c.per === 'pass' && !pass) errors.push(`${sw}: choice "${a.choice}" is per pass, so its step must be in a phase with repeat`);
+  };
   if (!g.theme?.family) errors.push(`${P('game.json')}: theme.family required`);
   else if (!fs.existsSync(path.join(THEMES_DIR, `${g.theme.family}.json`))) errors.push(`${P('game.json')}: theme family "${g.theme.family}" not found in app/src/themes/families/`);
   else {
@@ -197,9 +196,69 @@ export function compilePack(dir: string): CompiledPack {
     let ast;
     try { ast = parseWhen(String(src)); } catch (e) { errors.push(`${where}: ${(e as Error).message}`); return undefined; }
     for (const x of passesInWhen(ast)) if (!passes.some((ps) => ps.id === x)) errors.push(`${where}: when="${src}" names unknown pass "${x}"`);
-    const r = specializePass(ast, pass);
+    const r = specializePass(ast, pass, perPassPicks);
     if (r === true) return undefined;
     return r === false ? false : checkWhen(whenToString(r), where);
+  };
+
+  // One step: meta into steps, search text into searchHtml, and the block to render. Shared by phases and builds.
+  interface StepOpts {
+    id: string; phaseId: string; sw: string; ctx: RenderContext; quiet: RenderContext;
+    when: string | undefined; verifyWhen: string | false | undefined; resolveStep: (id: string) => string; pass?: string;
+  }
+  const compileStep = (n: any, { id, phaseId, sw, ctx: stepCtx, quiet, when, verifyWhen, resolveStep, pass }: StepOpts) => {
+    const a: Record<string, string> = n.attributes ?? {};
+    allRefs.push({ ctx: stepCtx, file: sw });
+    if (!STEP_KINDS.includes(a.kind as never)) errors.push(`${sw}: kind "${a.kind}" invalid`);
+    if (!PRIORITIES.includes(a.priority as never)) errors.push(`${sw}: priority "${a.priority}" invalid`);
+    if (a.est && !EST_RE.test(a.est)) errors.push(`${sw}: est "${a.est}" invalid`);
+    checkChoiceStep(a, sw, pass);
+
+    const children: RootContent[] = n.children ?? [];
+    const hIdx = children.findIndex((c) => c.type === 'heading' && (c as Heading).depth === 3);
+    if (hIdx !== 0) errors.push(`${sw}: body must start with a ### title`);
+    const bodyNodes = children.filter((_, i) => i !== hIdx);
+    const bodyText = bodyNodes.map((c) => toString(c)).join('\n');
+    const titleHtml = hIdx >= 0
+      ? renderNodes([{ type: 'paragraph', children: (children[hIdx] as Heading).children } as RootContent], stepCtx).replace(/^<p>([\s\S]*)<\/p>$/, '$1')
+      : id;
+    // Spoiler-safe plain title for lists/banners/search.
+    const title = stripHtml(titleHtml);
+    const html = renderNodes(bodyNodes, stepCtx);
+
+    const s: StepMeta = {
+      id, phase: phaseId, title, choice: a.choice,
+      kind: a.kind as StepMeta['kind'], priority: a.priority as StepMeta['priority'],
+      est: a.est, missable: a.missable, grants: a.grants, ifSkipped: a.ifSkipped,
+      affects: list(a.affects)?.map(resolveStep), requires: list(a.requires)?.map(resolveStep), learn: list(a.learn),
+      achievement: list(a.achievement), collects: list(a.collects),
+      verify: verifyWhen === false ? undefined : a.verify, verifyWhen: verifyWhen || undefined, when, risk: a.risk, deprecated: a.deprecated,
+      at: a.at,
+    };
+    if (s.kind === 'grind') {
+      if (!s.est) errors.push(`${sw}: grind needs est=`);
+      if (!/^\s*Done when:/m.test(bodyText)) doneWhenMissing.push(sw);
+      if (s.priority !== 'required' && !s.grants) errors.push(`${sw}: optional/recommended grind needs grants=`);
+    }
+    if (s.affects?.length && s.priority !== 'required' && !s.ifSkipped) errors.push(`${sw}: affects= requires ifSkipped=`);
+    if (s.risk && !g.permadeath?.enabled) warnings.push(`${sw}: risk= set but game has no permadeath`);
+    // The app already renders missable= as a callout at the top of the step; a second one just repeats it.
+    if (s.missable && stepCtx.callouts.includes('missable')) errors.push(`${sw}: missable= is shown automatically; remove the ::callout{type=missable} (put all the missable detail in missable=)`);
+    // Help ladder: prep = body, then at most one :::threats and one :::plan, in that order. Bosses need both.
+    const tiers = stepCtx.tiers;
+    if (tiers.join() !== [...new Set(tiers)].join() || (tiers.includes('plan') && tiers.indexOf('plan') < tiers.indexOf('threats'))) {
+      errors.push(`${sw}: use at most one :::threats then one :::plan, in that order`);
+    }
+    if (s.kind === 'boss' && !(tiers.includes('threats') && tiers.includes('plan'))) errors.push(`${sw}: boss steps need a :::threats and a :::plan section (the body is the prep)`);
+    // Search must not leak hidden help: index the body without the tiers.
+    const isTier = (c: RootContent) => c.type === 'containerDirective' && HELP_TIERS.includes((c as { name: string }).name as never);
+    searchHtml[id] = tiers.length ? renderNodes(bodyNodes.filter((c) => !isTier(c)), quiet) : html;
+    for (const l of s.learn ?? []) stepCtx.links.push({ kind: 'hb', target: l.replace(/^hb:/, '') });
+    if (s.learn?.some((l) => !l.startsWith('hb:'))) errors.push(`${sw}: learn= entries must start with hb:`);
+
+    // drop undefined keys to keep the manifest small
+    steps[id] = Object.fromEntries(Object.entries(s).filter(([, v]) => v !== undefined)) as unknown as StepMeta;
+    return { type: 'step' as const, id, titleHtml, html };
   };
 
   for (const { pid, pass } of copies) {
@@ -289,59 +348,10 @@ export function compilePack(dir: string): CompiledPack {
       const stepWhen = whenFor(a.when, pass, sw);
       if (stepWhen === false) continue; // a step for other passes only
       const verifyWhen = whenFor(a.verifyWhen, pass, sw);
-      if (!STEP_KINDS.includes(a.kind as never)) errors.push(`${sw}: kind "${a.kind}" invalid`);
-      if (!PRIORITIES.includes(a.priority as never)) errors.push(`${sw}: priority "${a.priority}" invalid`);
-      if (a.est && !EST_RE.test(a.est)) errors.push(`${sw}: est "${a.est}" invalid`);
-
-      const children: RootContent[] = n.children ?? [];
-      const hIdx = children.findIndex((c) => c.type === 'heading' && (c as Heading).depth === 3);
-      if (hIdx !== 0) errors.push(`${sw}: body must start with a ### title`);
-      const bodyNodes = children.filter((_, i) => i !== hIdx);
-      const bodyText = bodyNodes.map((c) => toString(c)).join('\n');
-      const stepCtx = withPass(newCtx(gameId, sw, id, errors, true));
-      allRefs.push({ ctx: stepCtx, file: sw });
-      const titleHtml = hIdx >= 0
-        ? renderNodes([{ type: 'paragraph', children: (children[hIdx] as Heading).children } as RootContent], stepCtx).replace(/^<p>([\s\S]*)<\/p>$/, '$1')
-        : id;
-      // Spoiler-safe plain title for lists/banners/search.
-      const title = stripHtml(titleHtml);
-      const html = renderNodes(bodyNodes, stepCtx);
-
-      const s: StepMeta = {
-        id, phase: phaseId, title,
-        kind: a.kind as StepMeta['kind'], priority: a.priority as StepMeta['priority'],
-        est: a.est, missable: a.missable, grants: a.grants, ifSkipped: a.ifSkipped,
-        affects: list(a.affects)?.map(resolveStep), requires: list(a.requires)?.map(resolveStep), learn: list(a.learn),
-        achievement: list(a.achievement), collects: list(a.collects),
-        verify: verifyWhen === false ? undefined : a.verify, verifyWhen: verifyWhen || undefined, when: stepWhen, risk: a.risk, deprecated: a.deprecated,
-        at: a.at,
-      };
+      const step = compileStep(n, { id, phaseId, sw, ctx: withPass(newCtx(gameId, sw, id, errors, true)), quiet: withPass(newCtx(gameId, sw, id, [], true)), when: stepWhen, verifyWhen, resolveStep, pass });
       if (areaSteps >= 0) areaSteps++;
-      if (s.kind === 'grind') {
-        if (!s.est) errors.push(`${sw}: grind needs est=`);
-        if (!/^\s*Done when:/m.test(bodyText)) doneWhenMissing.push(sw);
-        if (s.priority !== 'required' && !s.grants) errors.push(`${sw}: optional/recommended grind needs grants=`);
-      }
-      if (s.affects?.length && s.priority !== 'required' && !s.ifSkipped) errors.push(`${sw}: affects= requires ifSkipped=`);
-      if (s.risk && !g.permadeath?.enabled) warnings.push(`${sw}: risk= set but game has no permadeath`);
-      // The app already renders missable= as a callout at the top of the step; a second one just repeats it.
-      if (s.missable && stepCtx.callouts.includes('missable')) errors.push(`${sw}: missable= is shown automatically; remove the ::callout{type=missable} (put all the missable detail in missable=)`);
-      // Help ladder: prep = body, then at most one :::threats and one :::plan, in that order. Bosses need both.
-      const tiers = stepCtx.tiers;
-      if (tiers.join() !== [...new Set(tiers)].join() || (tiers.includes('plan') && tiers.indexOf('plan') < tiers.indexOf('threats'))) {
-        errors.push(`${sw}: use at most one :::threats then one :::plan, in that order`);
-      }
-      if (s.kind === 'boss' && !(tiers.includes('threats') && tiers.includes('plan'))) errors.push(`${sw}: boss steps need a :::threats and a :::plan section (the body is the prep)`);
-      // Search must not leak hidden help: index the body without the tiers.
-      const isTier = (c: RootContent) => c.type === 'containerDirective' && HELP_TIERS.includes((c as { name: string }).name as never);
-      searchHtml[id] = tiers.length ? renderNodes(bodyNodes.filter((c) => !isTier(c)), withPass(newCtx(gameId, sw, id, [], true))) : html;
-      for (const l of s.learn ?? []) stepCtx.links.push({ kind: 'hb', target: l.replace(/^hb:/, '') });
-      if (s.learn?.some((l) => !l.startsWith('hb:'))) errors.push(`${sw}: learn= entries must start with hb:`);
-
-      // drop undefined keys to keep the manifest small
-      steps[id] = Object.fromEntries(Object.entries(s).filter(([, v]) => v !== undefined)) as unknown as StepMeta;
       meta.steps.push(id);
-      blocks.push({ type: 'step', id, titleHtml, html });
+      blocks.push(step);
     }
     flush();
     closeArea();
@@ -349,6 +359,17 @@ export function compilePack(dir: string): CompiledPack {
     phases.push(meta);
     compiledPhases.push({ id: phaseId, introHtml: intro.length ? renderNodes(intro, ctx) : '', blocks });
   }
+  // ---- builds (after the phases, so anchors and order can be checked)
+  const { metas: builds, compiled: compiledBuilds } = compileBuilds({
+    dir, P, errors, chars, phases, steps, read: (f) => splitFrontmatter(fs.readFileSync(f, 'utf8')),
+    compileStep: (node, id, phaseId, sw) => {
+      const a: Record<string, string> = node.attributes ?? {};
+      return compileStep(node, {
+        id, phaseId, sw, ctx: newCtx(gameId, sw, id, errors, true), quiet: newCtx(gameId, sw, id, [], true),
+        when: checkWhen(a.when, sw), verifyWhen: checkWhen(a.verifyWhen, sw), resolveStep: (x) => x,
+      });
+    },
+  });
   for (const w of doneWhenMissing) errors.push(`${w}: grind must contain a "Done when:" line`);
 
   // ---- handbook
@@ -509,6 +530,16 @@ export function compilePack(dir: string): CompiledPack {
       const ast = parseWhen(when);
       for (const m of modsInWhen(ast)) if (!modIds.has(m)) errors.push(`${where}: when="${when}" references undeclared mod "${m}"`);
       if (passesInWhen(ast).length) errors.push(`${where}: when="${when}": pass: terms only work inside phases with repeat`);
+      for (const b of termsInWhen(ast, 'build')) if (!chars.builds.includes(b)) errors.push(`${where}: when="${when}" names unknown build "${b}"`);
+      for (const o of termsInWhen(ast, 'opt')) if (!options.some((x) => x.id === o)) errors.push(`${where}: when="${when}" names unknown option "${o}"`);
+      for (const t of termsInWhen(ast, 'pick')) {
+        const [opt, ps] = t.split('@');
+        const c = choiceOf.get(opt);
+        if (!c) errors.push(`${where}: when="${when}" names unknown choice option "${opt}"`);
+        else if (c.per === 'pass' && !ps) errors.push(`${where}: when="${when}": "${opt}" is picked per pass; outside a repeated phase write pick:${opt}@<pass>`);
+        else if (c.per === 'character' && ps) errors.push(`${where}: when="${when}": "${opt}" is picked once per character, so it takes no @pass`);
+        else if (ps && !passes.some((x) => x.id === ps)) errors.push(`${where}: when="${when}" names unknown pass "${ps}"`);
+      }
     } catch (e) {
       errors.push(`${where}: ${(e as Error).message}`);
     }
@@ -551,7 +582,7 @@ export function compilePack(dir: string): CompiledPack {
   // ---- ID lock (permanence)
   // Every copy of a written phase file is published.
   const writtenIdx = g.writtenThrough ? phaseIds.indexOf(g.writtenThrough) : -1;
-  const publishedStepIds = phases.filter((p) => phaseIds.indexOf(p.base ?? p.id) <= writtenIdx).flatMap((p) => p.steps);
+  const publishedStepIds = [...phases.filter((p) => phaseIds.indexOf(p.base ?? p.id) <= writtenIdx).flatMap((p) => p.steps), ...builds.flatMap((b) => b.steps)];
   const lockFile = path.join(dir, 'ids.lock.json');
   if (fs.existsSync(lockFile)) {
     const locked: string[] = JSON.parse(fs.readFileSync(lockFile, 'utf8')).steps ?? [];
@@ -568,6 +599,12 @@ export function compilePack(dir: string): CompiledPack {
       if (s.deprecated) continue;
       search.push({ type: 'step', id: s.id, title: s.title, text: stripHtml(searchHtml[b.id]), context: p.title, gate: p.id, when: s.when ?? p.when });
     }
+  }
+  for (const b of builds) for (const id of b.steps) {
+    const s = steps[id];
+    const p = phases.find((x) => x.id === s.phase);
+    const when = [`build:${b.id}`, s.when, p?.when].filter(Boolean).map((w) => `(${w})`).join(' & ');
+    if (!s.deprecated) search.push({ type: 'step', id, title: s.title, text: stripHtml(searchHtml[id]), context: p?.title ?? b.title, gate: s.phase, when });
   }
   for (const h of handbook) {
     const ch = compiledHb.find((c) => c.id === h.id)!;
@@ -593,14 +630,14 @@ export function compilePack(dir: string): CompiledPack {
     status: g.status, demo: g.demo || undefined, writtenThrough: writtenThroughCopy, goal: g.goal,
     device: g.device, difficulty: g.difficulty, permadeath: g.permadeath,
     theme: g.theme ?? { family: 'default' }, variant: g.variant, cover,
-    characters: g.characters ? (passes.length ? { passes } : {}) : undefined,
+    characters: g.characters ? Object.fromEntries(Object.entries({ passes, options, choices, builds }).filter(([, v]) => v.length)) : undefined,
     // odin/thor fields are deprecated research records: validated above, never shipped to the app.
     mods: mods.map(({ odinCompat, thorCompat, ...m }) => m), glossary: g.glossary ?? {},
     databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, phases, handbook, steps, coverage, media,
     builtAt: new Date().toISOString(),
   };
   // Repeated phases report the same problem once per copy.
-  return { dir, manifest, phases: compiledPhases, handbook: compiledHb, dbs, search, errors: [...new Set(errors)], warnings: [...new Set(warnings)], publishedStepIds };
+  return { dir, manifest, phases: compiledPhases, builds: compiledBuilds, handbook: compiledHb, dbs, search, errors: [...new Set(errors)], warnings: [...new Set(warnings)], publishedStepIds };
 }
 
 /** Checks game.json matchups: each chart lists its types and only multipliers between them. */

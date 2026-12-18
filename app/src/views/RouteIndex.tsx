@@ -16,7 +16,7 @@ export function RouteIndex({ m, prog }: GameViewProps) {
   useReadingPlace(m.id, true);
   const stats = gameStats(m, prog);
   const next = nextStep(m, prog);
-  const phases = m.phases.filter((p) => phaseVisible(p, prog.activeMods));
+  const phases = m.phases.filter((p) => phaseVisible(p, prog.terms));
   const orn = ornament(m.theme);
 
   return (

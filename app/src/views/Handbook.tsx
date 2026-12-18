@@ -9,7 +9,7 @@ import { evalWhen } from '../lib/when';
 import { useReadingPlace } from '../lib/reading';
 
 export function HandbookIndex({ m, prog }: GameViewProps) {
-  const topics = m.handbook.filter((h) => evalWhen(h.when, prog.activeMods));
+  const topics = m.handbook.filter((h) => evalWhen(h.when, prog.terms));
   return (
     <GamePage m={m} prog={prog} title="Handbook" fab>
       <p class="muted">How this game works: mechanics, stats and systems, unlocked as you progress.</p>

@@ -11,6 +11,7 @@ import { Html } from './Html';
 import { EntryCard } from './EntryCard';
 import { Icon } from './Icon';
 import { Loading } from './Chrome';
+import { routeFor } from '../lib/route';
 
 export function SheetHost() {
   const s = sheet.value;
@@ -86,9 +87,9 @@ function HandbookSheet({ game, topic, anchor }: { game: string; topic: string; a
     if (anchor && res.data) body.current?.querySelector(`#${CSS.escape(anchor)}`)?.scrollIntoView({ block: 'start' });
   }, [res.data, anchor]);
   if (!res.data) return <Loading />;
-  const [m, hb] = res.data;
+  const [shared, hb] = res.data;
+  const { m, prog } = routeFor(shared, getProgress(game));
   const meta = m.handbook.find((h) => h.id === topic);
-  const prog = getProgress(game);
   return (
     <div class="sheet-pad" ref={body}>
       <p class="eyebrow">Handbook</p>
@@ -102,11 +103,11 @@ function HandbookSheet({ game, topic, anchor }: { game: string; topic: string; a
 function DbSheet({ game, db, entry }: { game: string; db: string; entry: string }) {
   const res = useAsync(() => Promise.all([loadManifest(game), loadDb(game, db)]), [game, db]);
   if (!res.data) return <Loading />;
-  const [m, data] = res.data;
+  const [shared, data] = res.data;
+  const { m, prog } = routeFor(shared, getProgress(game));
   const def = m.databases.find((d) => d.id === db);
   const e = data.entries.find((x) => x.id === entry);
   if (!def || !e) return <p class="sheet-pad">Entry not found.</p>;
-  const prog = getProgress(game);
   return (
     <div class="sheet-pad">
       <p class="eyebrow">{def.title}</p>
@@ -119,10 +120,10 @@ function DbSheet({ game, db, entry }: { game: string; db: string; entry: string 
 function StepActionsSheet({ game, step }: { game: string; step: string }) {
   const res = useAsync(() => loadManifest(game), [game]);
   if (!res.data) return <Loading />;
-  const m = res.data;
+  const { m, prog } = routeFor(res.data, getProgress(game));
   const s = m.steps[step];
-  const status = getProgress(game).steps[step]?.status;
-  const previous = m.phases.flatMap(phase => visibleSteps(m, phase, getProgress(game).activeMods));
+  const status = prog.steps[step]?.status;
+  const previous = m.phases.flatMap(phase => visibleSteps(m, phase, prog.terms));
   const eligible = previous.slice(0, Math.max(0, previous.findIndex(item => item.id === step)))
     .filter(item => item.priority === 'required' && !item.missable && !getProgress(game).steps[item.id]);
   function catchUp() {
@@ -131,9 +132,9 @@ function StepActionsSheet({ game, step }: { game: string; step: string }) {
       confirmLabel: 'Mark ' + eligible.length + ' done',
       onConfirm: () => {
         checkpoint(game, 'Before catch-up');
-        const current = getProgress(game);
+        const current = routeFor(m, getProgress(game)).prog;
         for (const item of eligible) {
-          if (!current.steps[item.id] && stepVisible(m, item, current.activeMods)) setStepStatus(game, item.id, 'done', item.phase);
+          if (!current.steps[item.id] && stepVisible(m, item, current.terms)) setStepStatus(game, item.id, 'done', item.phase);
         }
       },
     });

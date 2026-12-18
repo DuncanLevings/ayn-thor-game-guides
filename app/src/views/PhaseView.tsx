@@ -7,20 +7,22 @@ import { AreaBand, AreaStrip } from '../components/AreaBand';
 import { Html } from '../components/Html';
 import { Icon } from '../components/Icon';
 import { Loading, ErrorView } from '../components/Chrome';
-import { loadPhase, useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes, groupAreas, nextStep, type AreaGroup } from '../lib/content';
+import { useAsync, phaseOpen, phaseStats, visibleSteps, phaseVisible, parseEst, fmtMinutes, groupAreas, nextStep, type AreaGroup } from '../lib/content';
 import type { PhaseBlock, StepMeta } from '../content-types';
 import { markPhaseReached, revealSpoilers } from '../lib/store';
 import { navigate } from '../lib/router';
 import { savedPlace, useReadingPlace } from '../lib/reading';
+import { loadRoutedPhase } from '../lib/route';
 
 export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseId: string; stepId?: string }) {
   const phase = m.phases.find((p) => p.id === phaseId);
-  const res = useAsync(() => loadPhase(m.id, phaseId), [m.id, phaseId]);
+  // Keyed on the step list too: a build change inserts or removes steps here.
+  const res = useAsync(() => loadRoutedPhase(m, phaseId), [m.id, phaseId, phase?.steps.join()]);
   const [expanded, setExpanded] = useState(() => new Set(savedPlace(m.id)?.expanded));
   // Areas the player opened or closed by hand; cleared when the route moves into another area.
   const [areaOverride, setAreaOverride] = useState(() => new Map(savedPlace(m.id)?.areas));
 
-  const visible = phase ? visibleSteps(m, phase, prog.activeMods) : [];
+  const visible = phase ? visibleSteps(m, phase, prog.terms) : [];
   const currentId = visible.find((s) => !prog.steps[s.id])?.id;
   const focusId = stepId ?? currentId;
   const groups = res.data ? groupAreas(m, prog, res.data.blocks, visible, currentId) : [];
@@ -55,7 +57,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     if (stepId && !atStart) requestAnimationFrame(() => document.getElementById(`step-${focusId}`)?.scrollIntoView({ block: 'start' }));
   }, [res.data, phaseId, stepId]);
 
-  if (!phase || !phaseVisible(phase, prog.activeMods)) {
+  if (!phase || !phaseVisible(phase, prog.terms)) {
     return <GamePage m={m} prog={prog} title="Not found" back={`/g/${m.id}/route`}><p>This phase isn't part of your current mod setup.</p></GamePage>;
   }
 
@@ -119,7 +121,7 @@ export function PhaseView({ m, prog, phaseId, stepId }: GameViewProps & { phaseI
     );
   };
   const idx = m.phases.indexOf(phase);
-  const nextPhase = m.phases.slice(idx + 1).find((p) => phaseVisible(p, prog.activeMods));
+  const nextPhase = m.phases.slice(idx + 1).find((p) => phaseVisible(p, prog.terms));
   // A finished phase shows its own "Continue" button, so the floating Next would be redundant.
   const showContinue = st.complete && !!nextPhase;
 

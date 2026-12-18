@@ -1,7 +1,7 @@
 // Compiled content format: what scripts/build-content.ts writes to app/public/content
 // and what the app reads at runtime. Shared by build scripts and app.
 
-export const STEP_KINDS = ['story', 'prep', 'grind', 'collect', 'boss', 'recruit', 'unlock', 'achievement', 'info'] as const;
+export const STEP_KINDS = ['story', 'prep', 'grind', 'collect', 'boss', 'recruit', 'unlock', 'achievement', 'info', 'choice'] as const;
 export const PRIORITIES = ['required', 'recommended', 'optional'] as const;
 export const COMPAT = ['unknown', 'great', 'good', 'playable', 'poor', 'broken'] as const;
 export const DEATH_RISK = ['low', 'medium', 'high'] as const;
@@ -82,6 +82,12 @@ export interface StepMeta {
   deprecated?: string;
   /** When in the area's play this step happens ("Turns 1–5"), shown under the title. */
   at?: string;
+  /** kind=choice: the choice it decides; picks are keyed "<choice>@<pass>" for per-pass choices. */
+  choice?: string;
+  /** A step a build inserts: the build, and its anchor (a step or phase id). phase is where it lands. */
+  build?: string;
+  after?: string;
+  before?: string;
 }
 
 export interface PhaseMeta {
@@ -134,9 +140,43 @@ export interface MatchupChart {
 /** One run of the campaign at one difficulty (e.g. Normal, Elite, Ultimate). */
 export interface PassDef { id: string; label: string }
 
-/** Per-character play. Later rollout parts add options, choices and builds. */
+/** A per-character toggle, used as opt:<id> in when. */
+export interface OptionDef { id: string; label: string }
+
+/** An exclusive decision. Option ids are unique across the pack, so pick:<option> is unambiguous. */
+export interface ChoiceDef {
+  id: string;
+  label: string;
+  per: 'pass' | 'character';
+  options: OptionDef[];
+}
+
+/** A build file (builds/<id>.md), structured parts. Its inserted steps are in the manifest's steps; their HTML is in builds/<id>.json. */
+export interface BuildMeta {
+  id: string;
+  title: string;
+  summary?: string;
+  masteries?: string[];
+  sources: { title: string; url: string; patch?: string }[];
+  online?: string;
+  /** Phases moved together: they run back to back from where the first of them sits by default. */
+  order: string[];
+  /** "<choice>@<pass>" or "<choice>" → option id, used until the player picks. */
+  picks: Record<string, string>;
+  /** Shared steps this build doesn't need, shown as suggested skips. */
+  skip: { step: string; why: string }[];
+  /** Inserted steps, in file order. */
+  steps: string[];
+}
+
+export interface CompiledBuild { id: string; blocks: PhaseBlock[] }
+
+/** Per-character play. Later rollout parts add stages, brackets, goals and the gear plan. */
 export interface CharactersConfig {
   passes?: PassDef[];
+  options?: OptionDef[];
+  choices?: ChoiceDef[];
+  builds?: BuildMeta[];
 }
 
 export interface GameManifest {

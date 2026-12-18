@@ -157,7 +157,7 @@ Each part is usable on its own and leaves packs without `characters` unchanged. 
 
 1. **Characters and progress v2** (built 2026-12-18): migration, character list (`#/g/:game/characters`), top-bar chip, per-character progress, sync, export and import. `game.json` takes `"characters": {}` only. Older app versions refuse v2 cloud saves ("Update the app") instead of overwriting them.
 2. **Passes** (built 2026-12-18): `characters.passes`, `repeat`, pass-suffixed IDs, `opensAfter`, `pass:` terms (resolved at build time, so the app never evaluates them), pass headings in the route list. The demo pack's `03-trial-caves` exercises all of it.
-3. **Builds, part 1:** build files, `order`, inserted steps, `skip`, choice steps and picks, `build:`/`opt:`/`pick:` terms, Build badge.
+3. **Builds, part 1** (built 2026-12-18): `characters.options`, `choices` and `builds`; build files with `order`, `picks`, `skip` and inserted steps (compiled to `builds/<id>.json`); choice steps; `build:`/`opt:`/`pick:` terms; Build badge, build and option pickers in the character list. `lib/route.ts` turns the shared manifest into the active character's route (the build's order and steps, the build's picks under the player's) and `App` hands that to every view, so route logic needs no build awareness. `lib/build-route.ts` holds the order and insert rules, shared with the validator. The demo pack's `slime-slayer` build exercises it.
 4. **Builds, part 2:** stages, brackets, goals, gear plan, build view, catch-up list.
 5. **Account coverage:** `scope`, dashboard totals.
 

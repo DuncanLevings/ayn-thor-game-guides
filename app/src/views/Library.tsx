@@ -10,6 +10,7 @@ import { progress, settings, getProgress } from '../lib/store';
 import { navigate } from '../lib/router';
 import { getFamily, tileStyle } from '../lib/theme';
 import { platformLabel } from '../lib/platforms';
+import { routeFor } from '../lib/route';
 
 /** The guide's writing status (not the player's progress), so it's labelled as such. Complete guides show nothing. */
 const GUIDE_STATUS: Record<LibraryEntry['status'], string> = { draft: 'Guide draft', 'in-progress': 'Guide in progress', complete: '' };
@@ -158,7 +159,9 @@ function usePercents(games: LibraryEntry[]) {
   );
   return (g: LibraryEntry) => {
     const m = manifests.data?.get(g.id);
-    return m ? gameStats(m, getProgress(g.id)).pct : 0;
+    if (!m) return 0;
+    const r = routeFor(m, getProgress(g.id));
+    return gameStats(r.m, r.prog).pct;
   };
 }
 

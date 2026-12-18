@@ -70,6 +70,22 @@ export interface GameProgress extends SharedProgress {
   steps: Record<string, StepState>;
   reachedPhases: string[];
   lastRoute: string;
+  /** The active character's build, options and player picks (read-only here; set with the character functions). */
+  build?: string;
+  options: string[];
+  picks: Record<string, string>;
+  /** Active when-terms: mods, then "build:x", "opt:x", "pick:x[@pass]". route.ts adds the build's default picks. */
+  terms: string[];
+}
+
+/** When-terms for a character, from its own state (the build's default picks come from route.ts). */
+export function characterTerms(mods: readonly string[], c: Pick<CharacterProgress, 'build' | 'options' | 'picks'>, picks = c.picks): string[] {
+  return [
+    ...mods,
+    ...(c.build ? [`build:${c.build}`] : []),
+    ...c.options.map((o) => `opt:${o}`),
+    ...Object.entries(picks).map(([key, option]) => `pick:${option}${key.includes('@') ? key.slice(key.indexOf('@')) : ''}`),
+  ];
 }
 
 /** Device-local layout snapshot, separate from portable progress. */
@@ -155,7 +171,10 @@ export function viewOf(game: GameSave): GameProgress {
   const { account, characters, activeCharacter: _, removedCharacters, ...shared } = game;
   const c = activeCharacter(game);
   const reached = new Set(Object.values(characters).flatMap((x) => x.reachedPhases));
-  v = { ...shared, steps: c.steps, lastRoute: c.lastRoute, reachedPhases: [...reached] };
+  v = {
+    ...shared, steps: c.steps, lastRoute: c.lastRoute, reachedPhases: [...reached],
+    build: c.build, options: c.options, picks: c.picks, terms: characterTerms(shared.activeMods, c),
+  };
   views.set(game, v);
   return v;
 }
@@ -346,7 +365,7 @@ export function switchCharacter(gameId: string, id: string) {
   updateCharacters(gameId, (g) => (g.characters[id] ? { ...g, activeCharacter: id } : g));
 }
 
-export function editCharacter(gameId: string, id: string, patch: Partial<Pick<CharacterProgress, 'name' | 'state'>>) {
+export function editCharacter(gameId: string, id: string, patch: Partial<Pick<CharacterProgress, 'name' | 'state' | 'build' | 'options'>>) {
   updateCharacters(gameId, (g) => (g.characters[id] ? { ...g, characters: { ...g.characters, [id]: { ...g.characters[id], ...patch } } } : g));
 }
 
@@ -370,6 +389,18 @@ export function setStepStatus(gameId: string, stepId: string, status: StepState[
     else delete steps[stepId];
     const reachedPhases = phaseId && status && !p.reachedPhases.includes(phaseId) ? [...p.reachedPhases, phaseId] : p.reachedPhases;
     return { ...p, steps, reachedPhases };
+  });
+}
+
+/** Records the player's pick at a choice step (null clears it) and settles the step with it. */
+export function setPick(gameId: string, key: string, option: string | null, step: { id: string; phase: string }, status: StepState['status'] | null) {
+  setStepStatus(gameId, step.id, status, step.phase);
+  updateCharacters(gameId, (g) => {
+    const c = activeCharacter(g);
+    const picks = { ...c.picks };
+    if (option) picks[key] = option;
+    else delete picks[key];
+    return { ...g, characters: { ...g.characters, [c.id]: { ...c, picks } } };
   });
 }
 

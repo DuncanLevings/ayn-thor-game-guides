@@ -12,6 +12,7 @@ import {
 import { loadManifest, useAsync, nextStep } from './lib/content';
 import { applyTheme } from './lib/theme';
 import { stepPath } from './lib/actions';
+import { routeFor } from './lib/route';
 import { registrationFailed, updateReady, watchInstallation } from './lib/device';
 import { SheetHost } from './components/Sheets';
 import { ToastHost, Celebration, Loading, ErrorView } from './components/Chrome';
@@ -106,7 +107,9 @@ function GameRoute({ id }: { id: string }) {
   return renderGameView(m, prog);
 }
 
-function renderGameView(m: GameManifest, prog: GameProgress): VNode {
+function renderGameView(shared: GameManifest, saved: GameProgress): VNode {
+  // The active character's route: the build's order and steps, and its picks (route.ts).
+  const { m, prog } = routeFor(shared, saved);
   const { name, params } = route.value;
   const props = { m, prog };
   switch (name) {

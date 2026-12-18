@@ -20,7 +20,19 @@
     "passes": [
       { "id": "normal", "label": "Normal" },
       { "id": "hard", "label": "Hard mode" }
-    ]
+    ],
+    "options": [
+      { "id": "fast", "label": "Fast route (skip side chests)" }
+    ],
+    "choices": [
+      { "id": "cave-path", "label": "Which cave path to take", "per": "pass",
+        "options": [ { "id": "left-path", "label": "Left path: the shrine" },
+                     { "id": "right-path", "label": "Right path: the fountain" } ] },
+      { "id": "patron", "label": "Who sponsors your climb", "per": "character",
+        "options": [ { "id": "patron-smith", "label": "The smith" },
+                     { "id": "patron-mage", "label": "The mage" } ] }
+    ],
+    "builds": ["slime-slayer"]
   },
   "mods": [
     {

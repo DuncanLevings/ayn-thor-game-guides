@@ -24,7 +24,7 @@ function togglePin(gameId: string, key: string) {
 }
 
 function visibleEntries(m: GameManifest, prog: GameProgress, entries: DbEntry[]) {
-  return entries.filter((e) => evalWhen(e.when, prog.activeMods) && gateOpen(m, prog, entryGate(e, prog.activeMods)));
+  return entries.filter((e) => evalWhen(e.when, prog.terms) && gateOpen(m, prog, entryGate(e, prog.terms)));
 }
 
 export function DbIndex({ m, prog }: GameViewProps) {
@@ -73,7 +73,7 @@ export function DbList({ m, prog, db }: GameViewProps & { db: string }) {
   const [limit, setLimit] = useState(PAGE_SIZE);
   if (!def) return <GamePage m={m} prog={prog} title="Data" back={`/g/${m.id}/db`}><p>Unknown database.</p></GamePage>;
 
-  const all = res.data ? res.data.entries.filter((e) => evalWhen(e.when, prog.activeMods)) : [];
+  const all = res.data ? res.data.entries.filter((e) => evalWhen(e.when, prog.terms)) : [];
   const shown = visibleEntries(m, prog, all);
   const hidden = all.length - shown.length;
   const needle = q.trim().toLowerCase();
@@ -87,7 +87,7 @@ export function DbList({ m, prog, db }: GameViewProps & { db: string }) {
       {!res.data ? !res.error && <Loading /> : (
         <>
           <ul class="card-list">
-            {filtered.slice(0, limit).map((e) => <EntryRow key={e.id} m={m} prog={prog} def={def} e={resolveEntry(e, prog.activeMods)} />)}
+            {filtered.slice(0, limit).map((e) => <EntryRow key={e.id} m={m} prog={prog} def={def} e={resolveEntry(e, prog.terms)} />)}
           </ul>
           {filtered.length > limit && <button class="btn block" onClick={() => setLimit(limit + PAGE_SIZE)}>Show more ({filtered.length - limit})</button>}
           {hidden > 0 && <p class="muted small"><Icon name="lock" size={13} /> {hidden} more unlock as you progress.</p>}
@@ -119,7 +119,7 @@ export function DbEntryView({ m, prog, db, entry }: GameViewProps & { db: string
   const res = useAsync(() => loadDb(m.id, db), [m.id, db]);
   const e = res.data?.entries.find((x) => x.id === entry);
   const key = `${db}/${entry}`;
-  const locked = e && !gateOpen(m, prog, entryGate(e, prog.activeMods));
+  const locked = e && !gateOpen(m, prog, entryGate(e, prog.terms));
 
   return (
     <GamePage m={m} prog={prog} title={def?.title ?? 'Data'} back={`/g/${m.id}/db/${db}`} fab>

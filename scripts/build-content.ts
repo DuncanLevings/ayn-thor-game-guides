@@ -28,6 +28,7 @@ for (const dir of findPacks()) {
   const out = path.join(OUT, m.id);
   write(path.join(out, 'manifest.json'), m);
   for (const p of pack.phases) write(path.join(out, 'phases', `${p.id}.json`), p);
+  for (const b of pack.builds) write(path.join(out, 'builds', `${b.id}.json`), b);
   for (const h of pack.handbook) write(path.join(out, 'handbook', `${h.id}.json`), h);
   for (const d of pack.dbs) write(path.join(out, 'data', `${d.id}.json`), d);
   const keys = ['title', 'text', 'context'];

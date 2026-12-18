@@ -15,14 +15,14 @@ export function fieldText(e: DbEntry, key: string): string {
 }
 
 export function EntryCard({ m, prog, def, entry }: { m: GameManifest; prog: GameProgress; def: DbDef; entry: DbEntry }) {
-  const e = resolveEntry(entry, prog.activeMods);
+  const e = resolveEntry(entry, prog.terms);
   // A variant that only moves firstSeen changes nothing on the card, so it isn't an adjustment.
   const varied = Object.entries(entry.variants ?? {})
-    .find(([when, patch]) => evalWhen(when, prog.activeMods) && Object.keys(patch).some((k) => k !== 'firstSeen'))?.[0];
+    .find(([when, patch]) => evalWhen(when, prog.terms) && Object.keys(patch).some((k) => k !== 'firstSeen'))?.[0];
   return (
     <div class="entry-card">
       <h2 class="entry-name">{e.name}</h2>
-      {varied && <p class="entry-variant">Adjusted for {modLabel(m, varied, prog.activeMods) ?? 'vanilla'}</p>}
+      {varied && <p class="entry-variant">Adjusted for {modLabel(m, varied, prog.terms) ?? 'vanilla'}</p>}
       {e.tags?.length ? <div class="tags">{e.tags.map((t) => <span key={t} class="tag">{t}</span>)}</div> : null}
       <dl class="fields">
         {def.fields.map((f) => {

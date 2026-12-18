@@ -4,7 +4,11 @@ import { test } from 'node:test';
 import type { GameManifest, StepMeta } from '../app/src/content-types.ts';
 import type { GameProgress } from '../app/src/lib/store.ts';
 import { coverageStatus, coverageStats, gameStats, progressTasks, filterProgressTasks, phaseOpen } from '../app/src/lib/content.ts';
-import { parseWhen, specializePass, whenToString } from '../app/src/lib/when.ts';
+import { evalWhen, parseWhen, specializePass, whenToString } from '../app/src/lib/when.ts';
+import { buildPhases, orderPhases } from '../app/src/lib/build-route.ts';
+import { characterTerms } from '../app/src/lib/store.ts';
+import { routeFor } from '../app/src/lib/route.ts';
+import type { BuildMeta } from '../app/src/content-types.ts';
 
 function fixture() {
   const steps: StepMeta[] = [
@@ -21,7 +25,7 @@ function fixture() {
     steps: Object.fromEntries(steps.map((s) => [s.id, s])),
     coverage: { achievements: [{ id: 'goal', name: 'Goal', steps: ['start', 'mod', 'old'] }], collectibles: [] },
   };
-  const prog: GameProgress = { progressSchemaVersion: 1, gameId: 'test', activeMods: [], modsChosen: true, steps: {}, revealedSpoilers: [], reachedPhases: [], pinned: [], lastRoute: '', notes: '' };
+  const prog: GameProgress = { progressSchemaVersion: 1, gameId: 'test', activeMods: [], modsChosen: true, steps: {}, revealedSpoilers: [], reachedPhases: [], pinned: [], lastRoute: '', notes: '', options: [], picks: {}, terms: [] };
   return { m, prog, item: m.coverage.achievements[0] };
 }
 
@@ -46,7 +50,7 @@ test('completion considers applicable tasks and changes with active mods', () =>
   prog.steps.start = { status: 'done', at: '' };
   assert.equal(coverageStatus(m, prog, item), 'done');
   assert.equal(coverageStats(m, prog).achievements.got, 1);
-  prog.activeMods = ['extra'];
+  prog.activeMods = prog.terms = ['extra'];
   assert.equal(coverageStatus(m, prog, item), 'unfinished');
   prog.steps.mod = { status: 'done', at: '' };
   assert.equal(coverageStatus(m, prog, item), 'done');
@@ -93,4 +97,51 @@ test('pass: terms resolve per pass and leave the mod part', () => {
   assert.equal(spec('pass:hard & mod:x', 'normal'), false);
   assert.equal(spec('pass:hard | mod:x', 'normal'), 'mod:x');
   assert.equal(spec('!(pass:hard & vanilla)', 'hard'), '!vanilla');
+});
+
+test('per-pass picks get the pass; character terms evaluate', () => {
+  const spec = (w: string) => { const r = specializePass(parseWhen(w), 'hard', new Set(['left'])); return typeof r === 'boolean' ? r : whenToString(r); };
+  assert.equal(spec('pick:left'), 'pick:left@hard');
+  assert.equal(spec('pick:smith'), 'pick:smith');
+  const terms = characterTerms(['extra'], { build: 'b', options: ['fast'], picks: { 'path@hard': 'left', patron: 'smith' } });
+  assert.deepEqual(terms, ['extra', 'build:b', 'opt:fast', 'pick:left@hard', 'pick:smith']);
+  assert.equal(evalWhen('mod:extra & build:b & opt:fast', terms), true);
+  assert.equal(evalWhen('pick:left@hard & pick:smith', terms), true);
+  assert.equal(evalWhen('pick:left@normal', terms), false);
+  assert.equal(evalWhen('vanilla', terms), false);
+  assert.equal(evalWhen('vanilla', ['build:b']), true, 'character terms are not mods');
+});
+
+test('a build moves phases as one run and inserts its steps at their anchors', () => {
+  const { m } = fixture();
+  assert.deepEqual(orderPhases(m.phases, ['p0', 'p2', 'p1']).map((p) => p.id), ['p0', 'p2', 'p1', 'p3']);
+  assert.deepEqual(orderPhases(m.phases, ['p3', 'p1']).map((p) => p.id), ['p0', 'p3', 'p1', 'p2']);
+  const add = (id: string, at: { after?: string; before?: string }, phase: string) => { m.steps[id] = { id, phase, title: id, kind: 'grind', priority: 'optional', build: 'b', ...at }; };
+  add('b-1', { after: 'start' }, 'p0');
+  add('b-2', { after: 'start' }, 'p0');
+  add('b-3', { before: 'next' }, 'p1');
+  add('b-4', { before: 'p2' }, 'p2');
+  add('b-5', { after: 'p2' }, 'p2');
+  const build: BuildMeta = { id: 'b', title: 'B', sources: [], order: [], picks: {}, skip: [], steps: ['b-1', 'b-2', 'b-3', 'b-4', 'b-5'] };
+  const routed = buildPhases(m.phases, m.steps, build);
+  assert.deepEqual(routed[0].steps, ['start', 'b-1', 'b-2', 'mod', 'old'], 'several steps on one anchor keep file order');
+  assert.deepEqual(routed[1].steps, ['b-3', 'next']);
+  assert.deepEqual(routed[2].steps, ['b-4', 'future', 'b-5']);
+  assert.equal(m.phases[0].steps.length, 3, 'the shared manifest is untouched');
+});
+
+test('routeFor applies the build and lets the player override its picks', () => {
+  const { m, prog } = fixture();
+  m.steps['b-1'] = { id: 'b-1', phase: 'p1', title: 'B', kind: 'prep', priority: 'optional', build: 'b', before: 'next' };
+  m.characters = { builds: [{ id: 'b', title: 'B', sources: [], order: ['p2', 'p1'], picks: { patron: 'smith' }, skip: [], steps: ['b-1'] }] };
+  const plain = routeFor(m, prog);
+  assert.equal(plain.m, m, 'no build: the shared route');
+  const withBuild = { ...prog, build: 'b', terms: ['build:b'] };
+  const r = routeFor(m, withBuild);
+  assert.deepEqual(r.m.phases.map((p) => p.id), ['p0', 'p2', 'p1', 'p3']);
+  assert.deepEqual(r.m.phases[2].steps, ['b-1', 'next']);
+  assert.ok(r.prog.terms.includes('pick:smith'), "the build's pick applies until the player picks");
+  assert.equal(routeFor(r.m, withBuild).m, r.m, 'routing a routed manifest changes nothing');
+  const own = routeFor(m, { ...withBuild, picks: { patron: 'mage' } });
+  assert.ok(own.prog.terms.includes('pick:mage') && !own.prog.terms.includes('pick:smith'));
 });

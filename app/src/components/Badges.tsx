@@ -5,10 +5,10 @@ import { activeVerify } from '../lib/content';
 
 const KIND_LABEL: Record<StepMeta['kind'], string> = {
   story: 'Story', prep: 'Prep', grind: 'Grind', collect: 'Collect', boss: 'Boss',
-  recruit: 'Recruit', unlock: 'Unlock', achievement: 'Achievement', info: 'Info',
+  recruit: 'Recruit', unlock: 'Unlock', achievement: 'Achievement', info: 'Info', choice: 'Choice',
 };
 
-/** Names of the active mods a `when` condition mentions. An inactive mod's name is never shown. */
+/** Names of the active mods a `when` condition mentions. An inactive mod's name is never shown. `mods` may hold other active terms. */
 export function modLabel(m: GameManifest, when: string | undefined, mods: readonly string[]): string | null {
   const names = m.mods.filter((d) => mods.includes(d.id) && (when ?? '').includes(`mod:${d.id}`)).map((d) => d.name);
   return names.length ? names.join(' + ') : null;
@@ -19,8 +19,10 @@ function IconBadge({ cls, icon, label }: { cls: string; icon: string; label: str
   return <span class={`badge ${cls}`} role="img" aria-label={label} title={label}><Icon name={icon} size={14} /></span>;
 }
 
-export function Badges({ m, s, status, mods }: { m: GameManifest; s: StepMeta; status?: string; mods: readonly string[] }) {
-  const mod = modLabel(m, s.when, mods);
+/** `terms`: the active when-terms (mods and the character's), route.ts → whenTerms. */
+export function Badges({ m, s, status, terms }: { m: GameManifest; s: StepMeta; status?: string; terms: readonly string[] }) {
+  const mod = modLabel(m, s.when, terms);
+  const build = s.build && m.characters?.builds?.find((b) => b.id === s.build);
   return (
     <span class="badges">
       {status === 'skipped' && <span class="badge b-skipped">Skipped</span>}
@@ -30,7 +32,8 @@ export function Badges({ m, s, status, mods }: { m: GameManifest; s: StepMeta; s
       {s.est && <span class="badge b-est">{s.est}</span>}
       {s.missable && <IconBadge cls="b-missable" icon="warn" label="Missable" />}
       {s.risk && <IconBadge cls="b-risk" icon="skull" label="Death risk" />}
-      {activeVerify(s, mods) && <IconBadge cls="b-verify" icon="help" label="Unverified" />}
+      {activeVerify(s, terms) && <IconBadge cls="b-verify" icon="help" label="Unverified" />}
+      {build && <span class="badge b-build" title={`Added by the ${build.title} build`}><Icon name="user" size={13} /> Build</span>}
       {mod && <span class="badge b-mod"><Icon name="mod" size={13} /> {mod}</span>}
     </span>
   );

@@ -76,6 +76,7 @@ export function HelpView() {
             <li>Beside a phase's title, <span class="warn-text"><Icon name="warn" size={14} /> 2</span> counts its open missable steps, and <span class="risk-high"><Icon name="skull" size={14} /> high</span> is its death risk (low, medium or high).</li>
             <li><span class="badge b-verify"><Icon name="help" size={14} /></span> Unverified: the guide isn't fully sure. Open the step and tap the dashed <em>Unverified</em> box to read what's uncertain. A doubt that only concerns one mod shows only while that mod is on.</li>
             <li><span class="badge b-mod"><Icon name="mod" size={13} /> Mod</span> Only applies with a mod you have on. Mods you have off are never named; a boxed note that only applies with a mod off is labelled with your current setup.</li>
+            <li><span class="badge b-build"><Icon name="user" size={13} /> Build</span> Added by your character's build, on top of the shared route.</li>
             <li><span class="badge b-skipped">Skipped</span> You skipped this step.</li>
             <li><span class="badge b-later">Later</span> You saved this step for later. It still counts as unfinished.</li>
           </ul>
@@ -103,6 +104,8 @@ export function HelpView() {
           <p>Games you replay with different characters keep separate progress for each one. The <Icon name="user" size={14} /> chip in the top bar shows who you're playing as. Tap it, or open <strong>More → Characters</strong>, to switch, add, rename, retire or remove a character. Switching takes you back to where that character left off.</p>
           <p>Mods, notes, pins and revealed spoilers are shared by every character of a game, so a new character never hides phases you've already seen. Removing a character removes its progress on every synced device; a copy stays in <strong>Settings → Recovery history</strong>. <strong>Reset progress</strong> clears every character.</p>
           <p>Some games are played through again on harder difficulties. Their route lists each difficulty under its own heading, and phases that repeat show the difficulty after their name, like <em>Act 1 · Elite</em>. Each copy keeps its own checkmarks. A phase can open early once the step it depends on is done, even if earlier phases aren't finished.</p>
+          <p>Where a guide offers builds, pick one for the character you're playing as under <strong>More → Characters</strong>. A build can put phases in a different order, add its own steps (marked <span class="badge b-build"><Icon name="user" size={13} /> Build</span>), and suggest shared steps to skip with a <strong>Build: skip</strong> note; skipping stays your call. Changing or clearing the build keeps every checkmark. The same page has per-character options, such as a faster route.</p>
+          <p>A choice step shows one button per option. The build's pick has its name beside it and comes first. Tapping an option records your pick and marks the step done; the steps of the other branch disappear. Undo in the toast takes the pick back. Until you pick, the route follows the build's pick.</p>
         </section>
 
         <section>

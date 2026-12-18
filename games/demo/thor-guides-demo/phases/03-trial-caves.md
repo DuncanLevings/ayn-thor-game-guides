@@ -14,7 +14,7 @@ The caves open once the village boss falls, so you can clear them before the tow
 
 ::area[The Trial Caves]{ends="you leave the caves"}
 
-::::step{#03-trial-caves-chest kind=collect priority=optional est=10m at="On arrival" grants="A Potion stash"}
+::::step{#03-trial-caves-chest kind=collect priority=optional est=10m at="On arrival" grants="A Potion stash" when="!opt:fast"}
 ### Open the chest at the entrance
 Take the right fork and open the chest at its end.
 
@@ -24,6 +24,21 @@ On Hard mode the chest is guarded by two slimes. Clear them first.
 
 Done when: the chest is open.
 ::::
+
+:::step{#03-trial-caves-fork kind=choice choice=cave-path priority=required est=1m at="At the fork"}
+### Pick a path at the fork
+The left path leads to a healing shrine; the right path to a fountain that raises defence. Only one stays open per visit.
+:::
+
+:::step{#03-trial-caves-shrine kind=collect priority=optional est=5m at="Left path" when="pick:left-path" grants="Full heal before the warden"}
+### Pray at the shrine
+Done when: the shrine glows blue.
+:::
+
+:::step{#03-trial-caves-fountain kind=collect priority=optional est=5m at="Right path" when="pick:right-path" grants="Defence up for the warden fight"}
+### Drink from the fountain
+Done when: your party's defence shows the up arrow.
+:::
 
 ::::step{#03-trial-caves-warden kind=boss priority=optional est=15m at="Deepest room" affects="03-trial-caves-relic" ifSkipped="Without the warden down, the relic room stays sealed."}
 ### Defeat the cave warden

@@ -1,7 +1,7 @@
 // Content loading (with in-memory cache) and derived game logic.
 import { useEffect, useState } from 'preact/hooks';
 import type {
-  CoverageItem, Library, GameManifest, CompiledPhase, CompiledHandbook, CompiledDb, SearchDoc, StepMeta, PhaseMeta, DbEntry,
+  CoverageItem, Library, GameManifest, CompiledPhase, CompiledHandbook, CompiledDb, CompiledBuild, SearchDoc, StepMeta, PhaseMeta, DbEntry,
   AreaBlock, PhaseBlock,
 } from '../content-types';
 import { evalWhen } from './when';
@@ -25,6 +25,7 @@ function load<T>(path: string): Promise<T> {
 export const loadLibrary = () => load<Library>('library.json');
 export const loadManifest = (g: string) => load<GameManifest>(`${g}/manifest.json`);
 export const loadPhase = (g: string, p: string) => load<CompiledPhase>(`${g}/phases/${p}.json`);
+export const loadBuild = (g: string, b: string) => load<CompiledBuild>(`${g}/builds/${b}.json`);
 export const loadHandbook = (g: string, t: string) => load<CompiledHandbook>(`${g}/handbook/${t}.json`);
 export const loadDb = (g: string, d: string) => load<CompiledDb>(`${g}/data/${d}.json`);
 export const loadSearch = (g: string) => load<{ docs: SearchDoc[]; index: unknown }>(`${g}/search.json`);
@@ -102,13 +103,13 @@ export function isSettled(prog: GameProgress, stepId: string): boolean {
 
 export function nextStep(m: GameManifest, prog: GameProgress): StepMeta | undefined {
   for (const p of m.phases) {
-    for (const s of visibleSteps(m, p, prog.activeMods)) if (!prog.steps[s.id]) return s;
+    for (const s of visibleSteps(m, p, prog.terms)) if (!prog.steps[s.id]) return s;
   }
   return undefined;
 }
 
 export function phaseStats(m: GameManifest, prog: GameProgress, p: PhaseMeta) {
-  const steps = visibleSteps(m, p, prog.activeMods);
+  const steps = visibleSteps(m, p, prog.terms);
   let done = 0, skipped = 0, later = 0, openMissables = 0;
   for (const s of steps) {
     const st = prog.steps[s.id]?.status;
@@ -186,7 +187,7 @@ export function gameComplete(m: GameManifest, prog: GameProgress): boolean {
 /** Skipped steps whose `affects` includes this step. */
 export function skipImpacts(m: GameManifest, prog: GameProgress, stepId: string): StepMeta[] {
   return Object.values(m.steps).filter(
-    (s) => prog.steps[s.id]?.status === 'skipped' && s.affects?.includes(stepId) && stepVisible(m, s, prog.activeMods),
+    (s) => prog.steps[s.id]?.status === 'skipped' && s.affects?.includes(stepId) && stepVisible(m, s, prog.terms),
   );
 }
 
@@ -196,7 +197,7 @@ export function unmetRequires(m: GameManifest, prog: GameProgress, s: StepMeta):
 
 export function coverageStats(m: GameManifest, prog: GameProgress) {
   const calc = (items: GameManifest['coverage']['achievements']) => {
-    const vis = items.filter((i) => evalWhen(i.when, prog.activeMods));
+    const vis = items.filter((i) => evalWhen(i.when, prog.terms));
     const counted = vis.filter((i) => !i.excluded);
     const got = counted.filter((i) => coverageStatus(m, prog, i) === 'done');
     return { total: counted.length, got: got.length, excluded: vis.length - counted.length, items: vis };
@@ -241,7 +242,7 @@ export function fmtMinutes(min: number): string {
 
 /** Only current-mod tasks contribute to an outcome; deprecated and hidden tasks never block it. */
 export function coverageSteps(m: GameManifest, prog: GameProgress, item: CoverageItem): StepMeta[] {
-  return (item.steps ?? []).map((id) => m.steps[id]).filter((s): s is StepMeta => !!s && stepVisible(m, s, prog.activeMods));
+  return (item.steps ?? []).map((id) => m.steps[id]).filter((s): s is StepMeta => !!s && stepVisible(m, s, prog.terms));
 }
 
 export function coverageStatus(m: GameManifest, prog: GameProgress, item: CoverageItem): 'done' | 'later' | 'skipped' | 'unfinished' | 'excluded' {
@@ -258,7 +259,7 @@ export type ProgressFilter = 'attention' | 'missables' | 'later' | 'skipped' | '
 
 /** Task review never exposes locked phases or inactive-mod tasks. */
 export function progressTasks(m: GameManifest, prog: GameProgress): StepMeta[] {
-  return m.phases.flatMap((p) => phaseOpen(m, prog, p.id) ? visibleSteps(m, p, prog.activeMods) : []);
+  return m.phases.flatMap((p) => phaseOpen(m, prog, p.id) ? visibleSteps(m, p, prog.terms) : []);
 }
 
 export function filterProgressTasks(tasks: StepMeta[], prog: GameProgress, filter: ProgressFilter): StepMeta[] {

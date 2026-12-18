@@ -4,7 +4,8 @@ import { useEffect, useRef } from 'preact/hooks';
 import type { GameManifest, StepMeta } from '../content-types';
 import { received, type GameProgress } from '../lib/store';
 import { activeVerify, skipImpacts, unmetRequires } from '../lib/content';
-import { changeStepStatus, stepPath } from '../lib/actions';
+import { changeStepStatus, pickOption, stepPath } from '../lib/actions';
+import { buildOf, pickKey } from '../lib/route';
 import { useGestures, SWIPE_THRESHOLD } from '../lib/gestures';
 import { openSheet } from '../lib/ui';
 import { Html } from './Html';
@@ -76,7 +77,7 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
           <h3 class="step-title"><Html inline html={titleHtml} m={m} prog={prog} /></h3>
           {endsArea && <p class="step-ends"><Icon name="pin" size={13} /> Last step in {endsArea}</p>}
           {at && <p class="step-at"><Icon name="clock" size={13} /> {at}</p>}
-          <Badges m={m} s={s} status={status} mods={prog.activeMods} />
+          <Badges m={m} s={s} status={status} terms={prog.terms} />
         </div>
         <button class="icon-btn step-more" aria-label="Step actions" onClick={openActions}>
           <Icon name="more" />
@@ -90,8 +91,10 @@ export function StepCard({ m, prog, s, titleHtml, html, expanded, onToggle, onFi
 function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GameProgress; s: StepMeta; html: string; status?: string }) {
   const impacts = skipImpacts(m, prog, s.id);
   const missingReqs = unmetRequires(m, prog, s);
-  const verify = activeVerify(s, prog.activeMods);
+  const verify = activeVerify(s, prog.terms);
   const showIfSkipped = s.ifSkipped && s.priority !== 'required';
+  const build = buildOf(m, prog.build);
+  const suggestedSkip = !status && build?.skip.find((x) => x.step === s.id);
 
   return (
     <div class="step-body">
@@ -107,6 +110,7 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
       )}
       {s.missable && <div class="callout callout-missable"><strong>Missable:</strong> {s.missable}</div>}
       {s.risk && <div class="callout callout-danger"><strong>Risk:</strong> {s.risk}</div>}
+      {suggestedSkip && <div class="callout callout-tip"><strong>Build: skip.</strong> {suggestedSkip.why}</div>}
       {verify && (
         <details class="verify-note">
           <summary><Icon name="help" size={16} /> Unverified<span class="verify-hint">: tap for details</span></summary>
@@ -115,6 +119,7 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
       )}
       {s.learn?.length ? <LearnChips m={m} learn={s.learn} /> : null}
       <Html html={html} m={m} prog={prog} />
+      {s.choice && <ChoiceButtons m={m} prog={prog} s={s} />}
       {(s.grants || showIfSkipped) && (
         <dl class="step-meta">
           {s.grants && <><dt>Gives</dt><dd>{s.grants}</dd></>}
@@ -125,8 +130,29 @@ function StepBody({ m, prog, s, html, status }: { m: GameManifest; prog: GamePro
         {!status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, 'skipped')}>Skip</button>}
         {!status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, 'later')}>Later</button>}
         {status && <button class="btn quiet" onClick={() => changeStepStatus(m, s, null)}>{status === 'later' ? 'Resume' : 'Reset'}</button>}
-        {status !== 'done' && <button class="btn primary" onClick={() => changeStepStatus(m, s, 'done')}><Icon name="check" size={18} /> Done</button>}
+        {status !== 'done' && !s.choice && <button class="btn primary" onClick={() => changeStepStatus(m, s, 'done')}><Icon name="check" size={18} /> Done</button>}
       </div>
+    </div>
+  );
+}
+
+/** One full-width button per option; the build's pick is marked and comes first. */
+function ChoiceButtons({ m, prog, s }: { m: GameManifest; prog: GameProgress; s: StepMeta }) {
+  const choice = m.characters?.choices?.find((c) => c.id === s.choice);
+  const key = pickKey(m, s);
+  if (!choice || !key) return null;
+  const build = buildOf(m, prog.build);
+  const suggested = build?.picks[key];
+  const picked = prog.steps[s.id]?.status === 'done' ? prog.picks[key] : undefined;
+  const options = [...choice.options].sort((a, b) => Number(b.id === suggested) - Number(a.id === suggested));
+  return (
+    <div class="choice-options" role="group" aria-label={choice.label}>
+      {options.map((o) => (
+        <button key={o.id} class={`btn block choice-option ${picked === o.id ? 'primary' : ''}`} aria-pressed={picked === o.id} onClick={() => pickOption(m, s, o.id)}>
+          {picked === o.id && <Icon name="check" size={18} />} {o.label}
+          {o.id === suggested && <span class="badge b-build"><Icon name="user" size={13} /> {build!.title}</span>}
+        </button>
+      ))}
     </div>
   );
 }
