@@ -19,7 +19,8 @@ Facts research couldn't settle, each flagged `verify` in its step. The owner may
 - **Blocked**: none. Only a run on the device can answer this.
 
 ### 000-setup-switching (device test only)
-- **Question**: Does the game keep its picture, sound and controls after the Steam menu or a guide tab is brought up over it, and after the Deck sleeps and wakes?
+- **Question**: Does the game keep its picture, sound and controls after the Deck sleeps and wakes?
+- **Settled 2026-12-17**: R4 brings the guide up and returns to the game, with the game paused and resumed by the Game Guides Switcher plugin (owner check on the Deck).
 - **Tried**: Valve's Deck report [S88], ProtonDB summary [S89] and the 2022 Deck thread [S90]; none covers overlays or sleep for this title.
 - **Blocked**: ProtonDB report text and PCGamingWiki were not fetchable (JS-rendered / 403). Only a run on the device can settle it.
 

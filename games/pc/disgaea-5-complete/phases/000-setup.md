@@ -6,7 +6,7 @@ summary: "Get the game running on the Steam Deck, set options and mods, and lear
 est: 40m
 ---
 
-Everything that has to be right before the first battle: the install, the intro-movie fix, bringing this guide up over the game, voices and the save routine.
+Everything that has to be right before the first battle: the install, the frame rate, bringing this guide up with R4, voices, the display warning and the save routine.
 
 :::step{#000-setup-install-game kind=prep priority=required est=15m}
 ### Install Disgaea 5 Complete
@@ -15,8 +15,12 @@ The game is **Steam Deck Verified**: Valve checked that it runs, reads the Deck'
 1. In Gaming Mode, open **Library**, find **Disgaea 5 Complete** and install it. Steam asks for about **20 GB** of free space.
 2. Leave **Properties → Compatibility** as it is: don't force a Proton version. Players report stock Proton works and that Proton-GE breaks the intro movie.
 3. Leave **Properties → General → Launch Options** empty, unless the Overlord step below adds one.
+4. Launch it once. The intro movie plays normally with stock Proton, so nothing needs changing.
+5. In **Quick Access (…) → Performance**, leave **Framerate Limit** off. The game is built for 60 FPS and holds it on the Deck with only occasional dips. Don't cap it at 30 or 45: a lower cap hasn't been checked with this game, and the first Disgaea PC port tied its game speed to the frame rate, so a cap could slow everything down.
 
-Done when: Disgaea 5 Complete shows as installed.
+If the intro movie ever shows a black screen with sound instead: close the game, then in Desktop Mode edit `config.ini` in `~/.local/share/Steam/steamapps/compatdata/803600/pfx/drive_c/users/steamuser/AppData/Roaming/Nippon Ichi Software, Inc/Disgaea 5 Complete/<number>/` (show hidden folders in Dolphin with **☰ → Show Hidden Files**) and change `SkipMovie=0` to `SkipMovie=1`.
+
+Done when: the game reaches the title screen with the frame rate uncapped.
 :::
 
 :::step{#000-setup-container kind=prep priority=required est=10m deprecated="Android-only (GameNative container settings for the Odin 3 Portal); the Steam Deck uses Steam's default Proton, see 000-setup-install-game"}
@@ -24,18 +28,20 @@ Done when: Disgaea 5 Complete shows as installed.
 Retired: this step set up GameNative on Android. On the Steam Deck there is nothing to configure here.
 :::
 
-:::step{#000-setup-switching kind=prep priority=required est=3m verify="No Steam Deck report covers bringing up the Steam menu or another tab over Disgaea 5, or sleep and resume with it. Valve's checks and the Proton reports cover normal play only. To be confirmed while playing"}
-### Bring this guide up safely
-You'll bring this guide up over the game many times a session. Disgaea is turn-based: nothing happens until you press a button, so the game waiting behind the guide costs nothing.
+:::step{#000-setup-switching kind=prep priority=required est=3m verify="R4 with the guide and Disgaea was checked on the Deck (2026-12-17), but sleep and wake with Disgaea running has not been. To be confirmed while playing"}
+### Bring this guide up with R4
+**R4** (the upper right back button) shows this guide over the game, and **R4** again goes back to the game. This needs the Deck setup from this app's **Help → Using it alongside a game**: the Game Guides shortcut running and the Game Guides Switcher plugin installed.
 
-1. Bring the guide up at the base, in a menu, or on your turn in battle. Not during an attack animation or a cutscene.
-2. Go back to the game and check that the picture, sound and controls all respond.
-3. Before putting the Deck to sleep, or before a long read, save at the base first. If the game ever comes back frozen or silent after the guide or after sleep, that save is what you lose nothing from.
+1. Start the **Game Guides** shortcut first, then Disgaea. If Steam asks to quit an app, choose **Cancel**.
+2. Press **R4**. The guide comes up, and in Gaming Mode Disgaea is paused (its music stops), so your button presses only reach the guide.
+3. Press **R4** again. Disgaea carries on from the same moment.
+4. Never use the Steam menu's **Exit Game** to switch: it closes the game.
+5. Before putting the Deck to sleep, save at the base first. If the game ever comes back frozen or silent after sleep, that save means you lose nothing.
 
-Done when: you've brought the guide up once in the game and gone back, and the game carried on where it was.
+Done when: you've pressed R4 to bring the guide up in the game and again to go back, and the game carried on where it was.
 :::
 
-:::step{#000-setup-skip-intro kind=prep priority=required est=10m}
+:::step{#000-setup-skip-intro kind=prep priority=required est=10m deprecated="The intro movie plays normally on the Deck with stock Proton (owner check, 2026-12-17); the black-screen fallback is in 000-setup-install-game"}
 ### Turn off the intro movie
 On the Deck the intro movie can play as a black screen with sound, so the game looks stuck after the logos. Turning the movie off fixes it, and it's the game's only video.
 
@@ -53,9 +59,9 @@ Done when: the game reaches the title screen.
 1. On the title screen, open **Options**.
 2. Scroll to **Voice Language** (just below Auto-Scroll Speed, above BGM Volume) and set it to **Japanese**. Text stays English.
 3. **Autosave** (further down the list) can stay on: it saves when you return to the base, which fits the save rules.
-4. Leave the display mode and resolution as the game starts them on the Deck. Changing them can freeze the game or black out the screen under Proton.
+4. **Don't change the display mode (windowed or fullscreen) or the resolution.** On the Deck, switching the window mode makes the screen blink on and off and the game has to be restarted. Leave both exactly as the game starts them. If it happens anyway, quit from the game's own menu if you can, then start the game again.
 
-Done when: a character speaks in Japanese with English text on screen.
+Done when: a character speaks in Japanese with English text on screen, and the display settings are untouched.
 :::
 
 :::step{#000-setup-save-rules kind=info priority=required est=5m learn="hb:21-saves-and-retries"}
@@ -87,7 +93,7 @@ The mod loads through its own `dinput8.dll`, and Proton ignores that file unless
 2. In **Desktop Mode**, open Steam → **Disgaea 5 Complete** → **Manage** → **Browse local files**. That opens the game folder, where `disgaea5.exe` is.
 3. Unzip the mod so that `dinput8.dll` and `d5_runtime_core.dll` sit right next to `disgaea5.exe`, with the `plugins` and `mods` folders beside them and no extra wrapper folder.
 4. In the game's **Properties → General → Launch Options**, enter exactly: `WINEDLLOVERRIDES="dinput8=n,b" %command%`
-5. Optional: to see the intro movie again, set `MovieType=1` in `config.ini` (see the intro-movie step). The mod fixes the movie only in that mode. If the game hangs, put `SkipMovie=1` back.
+5. Optional: the mod fixes the intro movie only with `MovieType=1` in `config.ini` (its folder is in the install step's black-screen note). Set that only if the movie misbehaves with the mod. If the game hangs, set `SkipMovie=1` instead.
 6. Launch and load into the base.
 
 Done when: an Overlord-only feature shows up, such as **Return to Stage Select** in the battle menu of the first map.

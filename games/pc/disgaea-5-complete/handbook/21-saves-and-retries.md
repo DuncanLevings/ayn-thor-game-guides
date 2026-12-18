@@ -43,4 +43,4 @@ Steam's **Exit Game** force-closes the game, so a save still being written can b
 1. Save at the base.
 2. Quit from the game's own menu (return to the title, then exit).
 3. Let Steam finish syncing the cloud save before you power the Deck off.
-4. Bringing this guide up over the game is fine: Disgaea waits for your input. Do it at the base, in a menu or on your turn, not mid-animation. Save before putting the Deck to sleep, and never close the running game with **Exit Game**.
+4. Bring this guide up with **R4** and press **R4** again to go back. In Gaming Mode the game is paused while the guide is up, so it's safe at any moment. Save before putting the Deck to sleep, and never close the running game with **Exit Game**.
