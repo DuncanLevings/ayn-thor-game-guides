@@ -126,6 +126,9 @@ export interface MatchupChart {
   maxDefenders?: number;
 }
 
+/** Per-character play. Later rollout parts add passes, options, choices and builds. */
+export type CharactersConfig = Record<string, never>;
+
 export interface GameManifest {
   schemaVersion: 1;
   id: string;
@@ -148,6 +151,8 @@ export interface GameManifest {
   mods: ModDef[];
   glossary: Record<string, string>;
   databases: DbDef[];
+  /** Several characters per game, each with its own progress (content-schema.md → Characters, passes and builds). */
+  characters?: CharactersConfig;
   /** Interactive matchup lookups (e.g. a type chart), placed in content with ::matchup{id=…}. */
   matchups?: MatchupChart[];
   phases: PhaseMeta[];

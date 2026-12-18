@@ -99,6 +99,12 @@ export function HelpView() {
         </section>
 
         <section>
+          <h2>Characters</h2>
+          <p>Games you replay with different characters keep separate progress for each one. The <Icon name="user" size={14} /> chip in the top bar shows who you're playing as. Tap it, or open <strong>More → Characters</strong>, to switch, add, rename, retire or remove a character. Switching takes you back to where that character left off.</p>
+          <p>Mods, notes, pins and revealed spoilers are shared by every character of a game, so a new character never hides phases you've already seen. Removing a character removes its progress on every synced device; a copy stays in <strong>Settings → Recovery history</strong>. <strong>Reset progress</strong> clears every character.</p>
+        </section>
+
+        <section>
           <h2>Backups and offline use</h2>
           <p>Keep one guide window open during play. Switch back to the game to keep your place. After a restart, tap <strong>Continue</strong> to reopen your last guide.</p>
           <p>Install from the guide site and use the same Chrome profile in both modes. The site and installed app share progress there, even offline. Stay online until <strong>Settings → Offline files</strong> reports Ready offline. This includes all guides and maps. Tap <strong>Check offline files</strong> to verify the cached build again. Test reopening offline before you travel.</p>

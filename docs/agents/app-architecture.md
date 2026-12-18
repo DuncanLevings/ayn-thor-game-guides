@@ -102,7 +102,7 @@ interface GameProgress {
 - Batch synchronous changes by key in a microtask and start one IndexedDB transaction before the next input event. Never depend on a timer or a visibility event for the last edit. Transaction completion is asynchronous. Test immediate closure separately from hiding a live window.
 - The GitHub Pages tab and the installed offline PWA must use the same origin and browser profile. Progress lives in IndexedDB independently of cached app files. Never clear progress during a worker update.
 
-### Characters (planned: progress schema v2)
+### Characters (progress schema v2)
 
 Games with `characters` (`content-schema.md` → Characters, passes and builds) store progress per character. Owner decisions 2026-12-17: mods and revealed spoilers stay per game; the player ticks brackets instead of entering a level.
 
@@ -153,9 +153,9 @@ interface CharacterProgress {
 
 ## Characters and builds rollout
 
-Specified, not yet built. Each part is usable on its own and leaves packs without `characters` unchanged. Content may use a feature once its part has landed; update this list as parts land.
+Each part is usable on its own and leaves packs without `characters` unchanged. Content may use a feature once its part has landed; update this list as parts land.
 
-1. **Characters and progress v2:** migration, character list, per-character progress, sync and export.
+1. **Characters and progress v2** (built 2026-12-18): migration, character list (`#/g/:game/characters`), top-bar chip, per-character progress, sync, export and import. `game.json` takes `"characters": {}` only. Older app versions refuse v2 cloud saves ("Update the app") instead of overwriting them.
 2. **Passes:** `repeat`, pass-suffixed IDs, `opensAfter`, `pass:` terms.
 3. **Builds, part 1:** build files, `order`, inserted steps, `skip`, choice steps and picks, `build:`/`opt:`/`pick:` terms, Build badge.
 4. **Builds, part 2:** stages, brackets, goals, gear plan, build view, catch-up list.

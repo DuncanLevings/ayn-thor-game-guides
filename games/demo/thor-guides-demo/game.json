@@ -16,6 +16,7 @@
   "permadeath": { "enabled": true, "policy": "zero-loss", "rewind": "Time Crystal" },
   "theme": { "family": "default" },
   "cover": "media/cover.svg",
+  "characters": {},
   "mods": [
     {
       "id": "rebalance-plus",

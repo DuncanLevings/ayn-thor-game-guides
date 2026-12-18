@@ -96,6 +96,13 @@ export function compilePack(dir: string): CompiledPack {
       if (v.order !== undefined && typeof v.order !== 'number') errors.push(`${P('game.json')}: variant.order must be a number`);
     }
   }
+  // Characters (content-schema.md → Characters, passes and builds). Only the empty switch is built so far;
+  // passes, options, choices and builds come with later rollout parts (app-architecture.md).
+  if (g.characters !== undefined) {
+    const c = g.characters;
+    if (!c || typeof c !== 'object' || Array.isArray(c)) errors.push(`${P('game.json')}: characters must be an object, like {}`);
+    else for (const k of Object.keys(c)) errors.push(`${P('game.json')}: characters.${k} is not supported yet (see app-architecture.md → Characters and builds rollout)`);
+  }
   if (!g.theme?.family) errors.push(`${P('game.json')}: theme.family required`);
   else if (!fs.existsSync(path.join(THEMES_DIR, `${g.theme.family}.json`))) errors.push(`${P('game.json')}: theme family "${g.theme.family}" not found in app/src/themes/families/`);
   else {
@@ -478,6 +485,7 @@ export function compilePack(dir: string): CompiledPack {
     status: g.status, demo: g.demo || undefined, writtenThrough: g.writtenThrough ?? null, goal: g.goal,
     device: g.device, difficulty: g.difficulty, permadeath: g.permadeath,
     theme: g.theme ?? { family: 'default' }, variant: g.variant, cover,
+    characters: g.characters ? {} : undefined,
     // odin/thor fields are deprecated research records: validated above, never shipped to the app.
     mods: mods.map(({ odinCompat, thorCompat, ...m }) => m), glossary: g.glossary ?? {},
     databases: g.databases ?? [], matchups: matchups.length ? matchups : undefined, phases, handbook, steps, coverage, media,

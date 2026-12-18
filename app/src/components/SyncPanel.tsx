@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'preact/hooks';
-import { history, restore } from '../lib/store';
+import { activeCharacter, history, restore, stepCount } from '../lib/store';
 import { openSheet, showToast } from '../lib/ui';
 import { busy, conflicts, device, devices, enabled, label, lastSync, pause, pendingCount, prepareAuth,
   problem, ready, renameDevice, resolve, schedule, signIn, signOut, start, status, uid, type Result } from '../lib/sync';
@@ -7,8 +7,8 @@ import type { Choices, Conflict, Save } from '../lib/reconcile';
 
 function describe(kind: Conflict, save: Save) {
   if (kind === 'mods') return save.game.activeMods.join(', ') || 'Vanilla';
-  if (kind === 'position') return [save.game.lastRoute, save.place?.anchor].filter(Boolean).join(' · ') || 'Start';
-  return Object.keys(save.game.steps).length + ' recorded steps';
+  if (kind === 'position') return [Object.keys(save.game.characters).length > 1 ? activeCharacter(save.game).name : '', activeCharacter(save.game).lastRoute, save.place?.anchor].filter(Boolean).join(' · ') || 'Start';
+  return stepCount(save.game) + ' recorded steps';
 }
 
 function Decision({ entry }: { entry: Result['games'][number] }) {
@@ -71,7 +71,7 @@ export function SyncPanel() {
     <details><summary>Recovery history ({history.value.length})</summary>
       <p class="small">Snapshots are local. Restoring replaces that game on all synced devices.</p>
       {history.value.map(item => <div key={item.id + item.at + item.reason}>
-        <p>{item.id} · {item.reason} · {new Date(item.at).toLocaleString()} · {Object.keys(item.save.game.steps).length} steps</p>
+        <p>{item.id} · {item.reason} · {new Date(item.at).toLocaleString()} · {stepCount(item.save.game)} steps</p>
         <button class="btn" onClick={() => openSheet({ kind: 'confirm', danger: true, title: 'Restore ' + item.id + '?',
           body: 'Replace current progress with this snapshot, including notes and mods. This change will sync.',
           confirmLabel: 'Restore', onConfirm: () => { restore(item); showToast('Snapshot restored'); } })}>Restore</button>

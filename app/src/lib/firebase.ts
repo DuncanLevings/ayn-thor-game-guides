@@ -2,6 +2,7 @@ import { initializeApp } from 'firebase/app';
 import { getAuth, GoogleAuthProvider, onAuthStateChanged, signInWithPopup, signOut } from 'firebase/auth';
 import { doc, getFirestore, onSnapshot, runTransaction, serverTimestamp } from 'firebase/firestore';
 import { equal, initial, reconcile, type Choices, type Save } from './reconcile';
+import { activeCharacter, migrateSave, PROGRESS_SCHEMA } from './store';
 import type { Input, Result, Head } from './sync';
 
 const app = initializeApp({
@@ -53,8 +54,10 @@ export async function exchange(uid: string, input: Input): Promise<Result> {
         if (snap.get('revision') !== rev) throw Error('Missing cloud revision');
         livePosition = snap.get('livePosition') === true;
         if (livePosition) liveCursors.add(id);
-        remote = JSON.parse(snap.get('payload')) as Save;
-        if (remote.game.gameId !== id || remote.game.progressSchemaVersion !== 1) throw Error('Incompatible cloud save');
+        const raw = JSON.parse(snap.get('payload')) as Save;
+        const version = raw.game.progressSchemaVersion ?? 1;
+        if (raw.game.gameId !== id || version > PROGRESS_SCHEMA) throw Error('Incompatible cloud save. Update the app.');
+        remote = migrateSave(raw);
       }
       const decision = input.decisions.get(id);
       const choices: Choices = decision?.revision === rev && equal(decision.local, local) ? decision.choices : {};
@@ -73,7 +76,8 @@ export async function exchange(uid: string, input: Input): Promise<Result> {
       const payload = JSON.stringify(result.save);
       if (new TextEncoder().encode(payload).length > 1000000) throw Error('Game too large to sync. Export a backup.');
       const moved = !equal(result.remote.place, result.save.place) ||
-        result.remote.game.lastRoute !== result.save.game.lastRoute;
+        activeCharacter(result.remote.game).lastRoute !== activeCharacter(result.save.game).lastRoute ||
+        result.remote.game.activeCharacter !== result.save.game.activeCharacter;
       const livePosition = moved ? input.active : liveCursors.has(result.id);
       tx.set(doc(ref, 'games', result.id), { revision, payload, livePosition });
       head.games[result.id] = revision;

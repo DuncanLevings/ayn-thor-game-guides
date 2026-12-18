@@ -2,7 +2,7 @@
 // "Next" button (floating, or at the foot of the rail), toast and update bar.
 import type { ComponentChildren } from 'preact';
 import type { GameManifest } from '../content-types';
-import type { GameProgress } from '../lib/store';
+import { activeCharacter, getSave, type GameProgress } from '../lib/store';
 import { goBack, navigate, route } from '../lib/router';
 import { nextStep } from '../lib/content';
 import { stepPath } from '../lib/actions';
@@ -43,6 +43,7 @@ export function TopBar({ title, back, actions, meta }: TopBarProps) {
 export function GameTopActions({ m, prog }: { m: GameManifest; prog: GameProgress }) {
   return (
     <>
+      {m.characters && <CharacterChip m={m} />}
       {prog.activeMods.length > 0 && (
         <button class="mods-chip" onClick={() => navigate(`/g/${m.id}/settings`)} aria-label="Active mods">
           <Icon name="mod" size={15} /> {prog.activeMods.length}
@@ -53,12 +54,22 @@ export function GameTopActions({ m, prog }: { m: GameManifest; prog: GameProgres
   );
 }
 
+/** Games with characters: who you're playing as; opens the character list. */
+function CharacterChip({ m }: { m: GameManifest }) {
+  const name = activeCharacter(getSave(m.id)).name;
+  return (
+    <button class="mods-chip char-chip" onClick={() => navigate(`/g/${m.id}/characters`)} aria-label={`Character: ${name}. Change character`}>
+      <Icon name="user" size={15} /> <span>{name}</span>
+    </button>
+  );
+}
+
 const TABS = [
   { key: 'route', label: 'Route', icon: 'route', match: ['route', 'phase', 'game'] },
   { key: 'hb', label: 'Handbook', icon: 'book', match: ['hbIndex', 'hbTopic'] },
   { key: 'db', label: 'Data', icon: 'data', match: ['dbIndex', 'dbList', 'dbEntry'] },
   { key: 'progress', label: 'Progress', icon: 'chart', match: ['progress'] },
-  { key: 'more', label: 'More', icon: 'more', match: ['more', 'notes', 'gameSettings', 'search'] },
+  { key: 'more', label: 'More', icon: 'more', match: ['more', 'notes', 'gameSettings', 'search', 'characters'] },
 ];
 
 export function BottomNav({ gameId }: { gameId: string }) {

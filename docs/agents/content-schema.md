@@ -156,7 +156,7 @@ No `when` = always shown. `when` is allowed on: phase frontmatter, handbook fron
 
 For replayable build-driven games (action RPGs such as Grim Dawn): several characters per game, each following a **build** that adjusts one shared route. Approved by the owner 2026-12-17; evidence in [the Grim Dawn build survey](../research/grim-dawn-build-survey.md). Every part is opt-in through `game.json` `characters`; packs without it work exactly as before.
 
-> **Status: specified, not yet implemented.** The app and validator don't support any of this yet. Don't write content that uses it until its rollout part has landed (`app-architecture.md` → Characters and builds rollout).
+> **Status: part 1 of 5 built.** `"characters": {}` in `game.json` works now: it turns on the character list and per-character progress. Everything else in this section (passes, options, choices, builds, account coverage) is specified but not built; the validator rejects any key inside `characters` until its rollout part lands (`app-architecture.md` → Characters and builds rollout).
 
 | Concept | What it is |
 |---|---|

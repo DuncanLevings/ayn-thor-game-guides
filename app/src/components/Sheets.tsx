@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'preact/hooks';
 import type { ComponentChildren } from 'preact';
 import { openSheet, sheet, closeSheet, type Sheet } from '../lib/ui';
-import { checkpoint, setStepStatus, progress, getProgress, updateProgress } from '../lib/store';
+import { checkpoint, setStepStatus, getProgress, updateProgress } from '../lib/store';
 import { visibleSteps, stepVisible, loadManifest, loadHandbook, loadDb, useAsync } from '../lib/content';
 import { changeStepStatus, copyLink, stepPath } from '../lib/actions';
 import { navigate } from '../lib/router';
@@ -88,7 +88,7 @@ function HandbookSheet({ game, topic, anchor }: { game: string; topic: string; a
   if (!res.data) return <Loading />;
   const [m, hb] = res.data;
   const meta = m.handbook.find((h) => h.id === topic);
-  const prog = progress.value[game] ?? getProgress(game);
+  const prog = getProgress(game);
   return (
     <div class="sheet-pad" ref={body}>
       <p class="eyebrow">Handbook</p>
@@ -106,7 +106,7 @@ function DbSheet({ game, db, entry }: { game: string; db: string; entry: string 
   const def = m.databases.find((d) => d.id === db);
   const e = data.entries.find((x) => x.id === entry);
   if (!def || !e) return <p class="sheet-pad">Entry not found.</p>;
-  const prog = progress.value[game] ?? getProgress(game);
+  const prog = getProgress(game);
   return (
     <div class="sheet-pad">
       <p class="eyebrow">{def.title}</p>
@@ -121,7 +121,7 @@ function StepActionsSheet({ game, step }: { game: string; step: string }) {
   if (!res.data) return <Loading />;
   const m = res.data;
   const s = m.steps[step];
-  const status = (progress.value[game] ?? getProgress(game)).steps[step]?.status;
+  const status = getProgress(game).steps[step]?.status;
   const previous = m.phases.flatMap(phase => visibleSteps(m, phase, getProgress(game).activeMods));
   const eligible = previous.slice(0, Math.max(0, previous.findIndex(item => item.id === step)))
     .filter(item => item.priority === 'required' && !item.missable && !getProgress(game).steps[item.id]);

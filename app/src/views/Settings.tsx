@@ -7,7 +7,7 @@ import { HelpLevelPicker } from '../components/HelpLevelPicker';
 import { FontSizePicker } from '../components/FontSizePicker';
 import { CardSizePicker } from '../components/CardSizePicker';
 import {
-  settings, updateSettings, makeBackup, parseBackup, mergeBackup, storagePersisted, saveFailed, saving, type Backup,
+  settings, updateSettings, makeBackup, parseBackup, mergeBackup, storagePersisted, saveFailed, saving, stepCount, type Backup,
 } from '../lib/store';
 import { online, openSheet, showToast } from '../lib/ui';
 import { gamepadNames } from '../lib/controller';
@@ -129,7 +129,7 @@ async function importBackup(input: HTMLInputElement) {
     return;
   }
   const games = Object.values(backup.games);
-  const steps = games.reduce((n, g) => n + Object.keys(g.steps).length, 0);
+  const steps = games.reduce((n, g) => n + stepCount(g), 0);
   const summary = `${games.length} game(s), ${steps} step records, exported ${new Date(backup.exportedAt).toLocaleString()}.`;
   openSheet({
     kind: 'confirm', title: 'Import backup?', confirmLabel: 'Merge',

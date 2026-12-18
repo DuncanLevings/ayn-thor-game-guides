@@ -1,7 +1,7 @@
 import { signal, computed } from '@preact/signals';
-import { acceptLastGame, acknowledge, applySave, bases, changed, checkpoint, lastCloudGame,
-  localSave, persistChanges, progress, saveFailed, saving, settings, storageReady } from './store';
-import { equal, initial, reconcile, type Choices, type Conflict, type Save, type Version } from './reconcile';
+import { acceptLastGame, acknowledge, activeCharacter, applySave, bases, changed, checkpoint, lastCloudGame,
+  localSave, persistChanges, progress, saveFailed, saving, settings, stepCount, storageReady } from './store';
+import { equal, initial, reconcile, sameProgress, type Choices, type Conflict, type Save, type Version } from './reconcile';
 import { online } from './ui';
 import { navigate, route } from './router';
 
@@ -72,7 +72,7 @@ const pending = computed(() => {
     if (equal(local, base)) continue;
     count++;
     // Scrolling, expanding sections and following links can wait longer than edits.
-    if (local.epoch !== base.epoch || !equal(local.game, { ...base.game, lastRoute: local.game.lastRoute })) {
+    if (local.epoch !== base.epoch || !sameProgress(local.game, base.game)) {
       progressEdit = true;
     }
   }
@@ -207,17 +207,19 @@ async function sync() {
       decisions.delete(game);
       if (!equal(current, merged.save)) {
         const previous = input.bases.get(game)?.save ?? initial(game);
-        const count = Object.keys(current.game.steps).length;
+        const count = stepCount(current.game);
         if (!equal(previous, current) || current.epoch !== save.epoch ||
-            Math.abs(count - Object.keys(save.game.steps).length) >= 5 ||
+            Math.abs(count - stepCount(save.game)) >= 5 ||
             (current.game.notes && current.game.notes !== save.game.notes)) {
           checkpoint(game, 'Before cloud merge', current);
         }
-        const move = !equal(current.place, merged.save.place) || current.game.lastRoute !== merged.save.game.lastRoute;
+        const resumePath = activeCharacter(merged.save.game).lastRoute;
+        const move = !equal(current.place, merged.save.place) || activeCharacter(current.game).lastRoute !== resumePath ||
+          current.game.activeCharacter !== merged.save.game.activeCharacter;
         applySave(game, merged.save);
         if (route.peek().params.game === game && move && ['phase', 'hbTopic','dbEntry'].includes(route.peek().name)) {
           viewRevision.value++;
-          navigate(merged.save.game.lastRoute || '/g/' + game + '/route', { replace: true });
+          navigate(resumePath || '/g/' + game + '/route', { replace: true });
         }
       }
       if (entry.write && !equal(remote, input.bases.get(game)?.save ?? initial(game))) {

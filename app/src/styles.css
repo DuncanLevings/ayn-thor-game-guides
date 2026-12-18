@@ -96,6 +96,10 @@ p, li, dd { overflow-wrap: anywhere; }
   display: inline-flex; align-items: center; gap: 4px; min-height: 36px; padding: 0 10px;
   border: 1px solid var(--accent); border-radius: 999px; background: none; color: var(--accent); font-size: 14px;
 }
+/* Active character (games with characters): truncated so the top bar never wraps. */
+.char-chip { max-width: 11rem; color: var(--text); border-color: var(--border); }
+.char-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.field-label { display: block; margin-bottom: 0.3rem; font-size: 0.85rem; color: var(--text-muted); }
 
 .bottomnav {
   position: fixed; inset: auto 0 0 0; z-index: 20; display: grid; grid-template-columns: repeat(5, 1fr);
@@ -134,7 +138,7 @@ p, li, dd { overflow-wrap: anywhere; }
   border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--accent); font-size: 0.85rem;
 }
 
-.filter, .notes {
+.filter, .notes, .text-input {
   width: 100%; padding: 0.7rem 0.85rem; margin-bottom: 0.75rem;
   border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface);
 }

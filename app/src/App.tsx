@@ -26,9 +26,10 @@ import { DbIndex, DbList, DbEntryView } from './views/Data';
 import { SearchView } from './views/Search';
 import { ProgressView } from './views/Progress';
 import { NotesView, MoreView, GameSettingsView } from './views/GameMisc';
+import { CharactersView } from './views/Characters';
 
 /** Routes not worth resuming to. */
-const NO_RESUME = new Set(['game', 'step', 'search', 'gameSettings']);
+const NO_RESUME = new Set(['game', 'step', 'search', 'gameSettings', 'characters']);
 
 export function App() {
   const s = settings.value;
@@ -126,6 +127,7 @@ function renderGameView(m: GameManifest, prog: GameProgress): VNode {
     case 'notes': return <NotesView {...props} />;
     case 'more': return <MoreView {...props} />;
     case 'gameSettings': return <GameSettingsView {...props} />;
+    case 'characters': return m.characters ? <CharactersView {...props} /> : <Redirect to={`/g/${m.id}/route`} />;
     default: return <Redirect to={`/g/${m.id}/route`} />;
   }
 }
