@@ -7,6 +7,7 @@ Committed:
 - source-manifest.md: source IDs, metadata, capture/review status, missing sections and private-library restore instructions.
 - Original research: data.md (first: what game data was read, from which build, and how each table was validated), device-compat.md, systems.md, difficulty.md, missables.md, endgame.md, mods.md, stages.md, rates.md, gate.md.
 - phase-notes/<phase-id>.md: coverage audit, decisions and gaps, linking to existing claim evidence.
+- Replayable build-driven games: builds.md (build-guide survey and the chosen builds) and build-notes/<build-id>.md (each build's research pass: patch differences, data checks).
 - relay/requests.md and R##-<topic>.prompt.md: targeted questions and request tracking.
 
 Private and git-ignored:

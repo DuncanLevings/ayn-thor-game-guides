@@ -10,6 +10,7 @@ How to create (or extend) a game guide. Follow the stages in order. **Stages 1, 
 - **The player has never played the game (owner rule, 2026-12-10).** Every handbook teaches from scratch, for every game and every version pack, whatever the owner's real experience. See `writing-style.md` → Handbook topics.
 - **Permadeath games: zero-loss.** Every death means a reset to the last in-game save, because a dead unit usually locks out recruits, supports or endings.
 - **Save discipline: in-game saves only.** No emulator save states or rewind, ever. See the next section; it applies to every game.
+- **Replayable build-driven games** (action RPGs such as Grim Dawn, where each playthrough follows a build): **one shared route** written once, adjusted per character by **build files** (`content-schema.md` → Characters, passes and builds). Builds come only from build guides or planner links the owner brings; never invent one. No Hardcore character mode: the owner never plays one (2026-12-17).
 - **Achievement sets are checklist content only (owner, 2026-12-09).** For emulated games, the RetroAchievements set (or a similar community set) is a *source* for the 100% checklist: its achievements go into `coverage.json` and map to steps the owner ticks off in the app. The owner never uses the integration: no RetroAchievements account or login, no Hardcore mode, no automatic unlocks or pop-ups, and the setup never depends on the ROM hash the set supports. Pick the ROM for the game and its mods, not for the set. Achievements whose conditions read emulator data still map to in-game actions.
 
 ## Save discipline (owner rule, every game)
@@ -60,7 +61,8 @@ Done when: the player has pressed R4 to bring the guide up in the game and again
 1. Copy `templates/game-pack/` to `games/<platform>/<slug>/`.
 2. Fill the obvious `game.json` fields (`id`, `title`, `series`, `platform`, `edition`, `theme.family`). Set `status: "draft"`. Keep `"cover"` only once `media/cover.webp` exists (see Cover art below); delete the line until then.
 3. If no theme family exists for the series, add one to the app (see `ui-guidelines.md` → Themes). Same series = same family.
-4. Reuse the existing `series` slug across platforms and variants. The library groups distinct games with that slug on each platform as soon as there is more than one title.
+4. Replayable build-driven games: add `"characters": {}` to `game.json` and an empty `builds/` folder. Passes, options, choices and the build list are filled in after the Stage 3 checkpoint. Start each build from `templates/build.md` (kept outside `game-pack/`, because the validator rejects build files not listed in `characters.builds`).
+5. Reuse the existing `series` slug across platforms and variants. The library groups distinct games with that slug on each platform as soon as there is more than one title.
 
 ## Stage 1 — Intake interview ⛔ checkpoint
 
@@ -73,6 +75,11 @@ Ask the owner (batch the questions, offer defaults) and record answers in `intak
 - **Permadeath** (if the game has it): confirm the zero-loss policy.
 - **Save discipline grey areas** (see Save discipline): game-native undo/rewind mechanics, and for native PC games, save-file restores.
 - **Skip tolerance**: grind types the owner already knows they dislike.
+- **Replayable, build-driven?** If the game is played many times with different builds, say so and ask:
+  - **Builds**: which builds to write first. The owner supplies a build guide or planner link for each; it may be "later", in which case the shared route is written first.
+  - **Difficulty passes**: whether the full route covers each campaign difficulty in turn (Normal, then Elite, then Ultimate), and which of them count towards 100%.
+  - **Second characters**: whether a per-character option such as a fast route (main quests and bosses only) is wanted for alts.
+  - **Account-wide vs per-character 100%**: propose which coverage items count once per game (achievements, account-wide unlocks such as blueprints) and which per character.
 - **Exploit policy**: fixed by the owner, no need to ask. Only **actual exploits and bugs** are excluded (glitches, unintended behaviour the game was never meant to allow, things a patch fixed or would fix). Everything reached through intended systems is fair game, however extreme the result: formula quirks hit through normal settings, Evility/skill stacking, AFK or auto-battle loops. Route the fastest method that qualifies.
 - **Prior experience** with this game or series: for context only. It never reduces handbook depth (Owner defaults: the player has never played the game).
 - **Starting point**: new game, or already partway (where)?
@@ -94,6 +101,7 @@ Follow `research-and-sourcing.md`. **Build the source library and manifest first
 - `endgame.md`: what "strongest possible state" concretely means (stat caps, gear targets, key unlocks) and the known efficient routes to it.
 - `mods.md`: for each chosen mod, what it adds, removes or changes relative to vanilla, mapped to the systems and phases it affects.
 - `stages.md`: every story and optional map in order (chapter/episode, map name, enemy levels, what it unlocks, who joins, bosses, chests and one-off events), from **at least two complete walkthroughs** cross-checked. This is what makes "nothing missed" checkable.
+- `builds.md` (replayable build-driven games only): how build guides for this game change the route, from a survey of **6–10 build guides of different kinds** (starter, gear-dependent, endgame farmer) in the source library. Record, with source IDs: which parts of the campaign are fixed and which can be reordered, with their entry conditions (`opensAfter`); per-pass and per-character choices; detours for key items and their fallbacks; how builds stage themselves (levelling, budget, final); background goals such as reputation; what spans characters (account-wide unlocks, shared stash). Then one section per build the owner chose: its guide's patch, stages, brackets, goals, gear, picks and the route changes it needs. [The Grim Dawn build survey](../research/grim-dawn-build-survey.md) is the worked example.
 - `rates.md`: every grind the route will use, its setup and done condition, and a sourced rate when available. Otherwise record an explicitly labelled planning budget and its assumptions. Derive phase estimates from this file and preserve the distinction between measured rates and budgets.
 - `source-manifest.md`: committed source IDs, metadata, capture/review status, precise evidence locations and private-library restore instructions.
 - `state.md`: a short committed handoff: scope/version, current stage, completed work, open claim IDs, relevant files and next bounded tasks. Link to evidence rather than repeating it.
@@ -112,6 +120,7 @@ Write `research/gate.md` with this checklist, each item ticked or listed as an o
 - [ ] Every recruitable character and unlockable class/job has a known condition and timing
 - [ ] Every coverage item (achievements, collectibles, records) has a known method and the phase it fits in
 - [ ] Every missable has a deadline from a reliable source (or is flagged `verify` with what's uncertain)
+- [ ] Replayable build-driven games: `builds.md` has the survey, the route's fixed and reorderable parts with their entry conditions, every choice, and every account-wide item; each chosen build's guide is in the manifest with its patch, and patch differences from the owner's version are noted
 - [ ] Every grind the route needs is in `rates.md` with a sourced rate and derived time, or an explicitly labelled planning budget and assumptions
 - [ ] Post-game is mapped to its end: every unlock chain, every superboss, the strongest-state targets
 - [ ] Each chosen mod's changes come from its own changelog or files, mapped to systems and phases
@@ -134,6 +143,11 @@ Present to the owner:
 - How the chosen mods change the route
 - Device compatibility findings and the planned `00-setup`
 - Any coverage items you intend to exclude, and why
+- Replayable build-driven games:
+  - which phases repeat per pass (`repeat`), and which can be reordered and what opens them (`opensAfter`)
+  - the choices (per pass or per character) and options
+  - which coverage items are account-wide (`scope: account`)
+  - for each chosen build: its stages, its phase order if it differs, the detours it inserts and the shared steps it suggests skipping
 
 Get explicit approval. Adjust and re-present if asked.
 
@@ -145,6 +159,7 @@ Get explicit approval. Adjust and re-present if asked.
 - **Interleave.** Don't stack 6 hours of grind in one phase. Break it into commute-sized phases.
 - **Post-game is phases too**, ordered by power curve and ending with the hardest content and the final "strongest state" targets.
 - **Every optional grind is skippable** without breaking the route; later steps carry `::skipnote` advice.
+- **Build-driven games: the shared route is build-neutral.** It covers the world (campaign, quests, areas, bosses, factions, endgame unlocks) in the default order, with no build's skills or gear. Anything only some builds want goes in those build files: detours, extra farming, reorders. Steps that every build needs stay shared, even if a build would do them sooner; the build reorders phases instead.
 - **Teach before you test.** A mechanic gets its handbook topic (`firstSeen`) and a `learn=` chip on the first step that needs it.
 
 ## Stage 4 — Write the handbook, then the phases
@@ -161,9 +176,10 @@ Get explicit approval. Adjust and re-present if asked.
 3. Write phases in order, **one or a few per session**. Update `writtenThrough`, set `status: "in-progress"`, and refresh `research/state.md`. Phase notes link to existing claim evidence and record new decisions or gaps; don't repeat the full research.
 4. Follow `writing-style.md` and `content-schema.md` exactly. Steps go in **play order** inside `::area` bands, each step with an `at=` (omit the bands only when the steps have no logical place in the game, such as device setup) (`writing-style.md` → Play order and areas). Split by stretches of play, not by topic.
 5. Fill the `coverage.json` step mappings as you go.
-6. Where `data.md` has decoded tables, generate the reference databases from them by script and link them from the steps and topics that use them (`content-schema.md` → Databases). Without game data, add database entries only when something links to them.
-7. Add a `::video` only for real-time or precision content where text can't carry the strategy alone. Add images only where the media rules allow.
-8. Run `npm run validate` after each phase. Fix all errors.
+6. **Builds** (replayable build-driven games): write the shared phases first; write a build file once every phase its anchors and `order` name is written. Do a research pass per build in `research/build-notes/<build-id>.md` (as for phases), checking each allocation, item and place against game data where it can be read, and noting where the guide's patch differs from the owner's version. Follow `writing-style.md` → Builds.
+7. Where `data.md` has decoded tables, generate the reference databases from them by script and link them from the steps and topics that use them (`content-schema.md` → Databases). Without game data, add database entries only when something links to them.
+8. Add a `::video` only for real-time or precision content where text can't carry the strategy alone. Add images only where the media rules allow.
+9. Run `npm run validate` after each phase. Fix all errors.
 
 ## Stage 5 — Review pass
 
@@ -178,6 +194,7 @@ Before setting `status: "complete"`:
 - [ ] Every skippable step that affects others has `ifSkipped` and `affects`
 - [ ] Every missable has `missable=` and sits before its deadline
 - [ ] Every phase's steps sit in `::area` bands in play order (phases with no logical in-game place, such as device setup, may omit areas), each area has `ends=`, each step inside one has `at=`, and no step ends an area while a later step in it still has work
+- [ ] Build-driven games: every build has sources with their patch, its brackets cover every stage it lists, every random-drop detour accepts a fallback, every goal with a deadline has `by`, and the build is checked in the app (route order, inserts, current bracket, goals) with the build chosen
 - [ ] Permadeath games: every phase has `deathRisk`; recruit dependencies on survival are linked
 - [ ] Every mechanic referenced in a step has a handbook topic or a database entry
 - [ ] Where game data was decoded: databases are generated from it, and the data audit was re-run after the last edit with its counts in `research/audit.md`
@@ -195,3 +212,4 @@ Before setting `status: "complete"`:
 - Another agent settles items in `research/to-confirm.md` → check its sources, update the steps, remove `verify`, and move the items to Resolved.
 - Owner confirms performance on the device → update `device.compat` and `device.verified`, then adjust `00-setup`.
 - New DLC/patch/mod → append phases or add steps with new IDs. Never renumber existing IDs.
+- New build → a new build file, with the Stage 3 build summary shown to the owner first. A patch that changes a build → update its `sources` patch and the affected brackets, gear and steps; keep their IDs, and add new IDs for new content.

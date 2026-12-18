@@ -118,6 +118,26 @@ Owner rule (2026-12-13), every Pokémon guide and version pack. The player picks
 - **Utility is not a team slot.** Field-move helpers (HM users) are suggested as a sixth slot or a box swap, never as a core member.
 - **Endgame**: once most species are owned (post-game, the Battle Frontier), a full suggested core team is fine, still with alternatives per slot.
 
+## Builds (replayable build-driven games)
+
+Format and rules: `content-schema.md` → Characters, passes and builds. A build file is read in short glances between fights, like a step.
+
+- **Shared or build?** Write it in the shared route if every character does it whatever their build (campaign, quests, faction unlocks, bosses). Write it in a build if only builds like this one want it, or want it at this point: a detour for a key item, extra farming, a reorder. Shared steps never mention skills, masteries or gear choices that only some builds use; build text never repeats a shared step's instructions, it links to the step.
+- **Summary**: one or two lines on how the build plays and when it comes online ("Bleed melee in werewolf form; strong from the start, peaks with a crafted set"). `online` is the concrete point it becomes strong.
+- **Brackets** are checklists, not prose. One list item per section, bold label first, about one line each:
+  - **Skills:** what to put points into, in order, with targets ("Blade Spirit to 10, then Amarasta's Quick Cut to max").
+  - **Devotion** (or talents, perks): which nodes, in order.
+  - **Attributes:** where points go.
+  - **Gear check:** what the character should be wearing by the end of the bracket, by slot or by stat.
+  Use the game's exact names and link them to the databases. A respec is called out as its own item.
+- **Brackets match the level bands the build guide uses**, about 5–15 levels each; the player ticks one off when they reach its top level.
+- **Goal targets** read as a finished state: "Black Legion: Respected", "500 Aether Crystals", "[Bloodmane set](db:sets/bloodmane), upgraded". `unlocks` says what reaching it gives the build. Set `by` to the step or phase the build needs it before; leave it out when there is no deadline.
+- **Gear tiers**: per slot, one tier per stage, each with where it comes from (`via`) and a `fallback` the player can get without luck. Never leave a slot whose only source is a rare drop without a fallback.
+- **Detours** are ordinary steps and follow the step anatomy. A random-drop farm names the place and enemy, gives a time budget (`est`), and its `Done when` accepts the fallback: "Done when: the Scarab Shell drops, or after about 30 minutes, equip the fallback shield instead."
+- **Suggested skips** give the reason in the build's terms ("No crafted gear before level 90").
+- **Choice steps** explain what each option gives and what it locks out, in a few lines, without telling the player which to pick; the build's pick is shown on its button. Choice titles start with a verb: "Side with one of the witch gods".
+- **Names**: a build is never named outside its own file or a `build:` condition (as with mods). Credit the build's author in `sources` only, never in the text.
+
 ## Spoilers
 
 - Phase titles past the current phase show `spoilerTitle` — keep it neutral ("Chapter 6").

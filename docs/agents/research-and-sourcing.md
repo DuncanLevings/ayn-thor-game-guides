@@ -111,6 +111,16 @@ Don't let a blocked source become a silent gap: either a relay response (or an o
 4. **Community routes**: forum, Reddit and Steam guide discussions of efficient grinding and post-game routes.
 5. **Videos**: useful for confirming a strategy works; cite the timestamp if you rely on one.
 
+### Build guides (replayable build-driven games)
+
+A build guide is the source for one build file. The owner chooses the builds and brings the guide or planner link (`guide-authoring.md` → Stage 1).
+
+- **Patch first.** Builds go out of date with balance patches. Record the patch each guide was written for in the manifest and in the build's `sources`. If it is older than the owner's version, check the patch notes since then for every skill, item and set the build uses, and note each change in `research/build-notes/<build-id>.md`. A change that breaks the build goes to the owner before writing.
+- **Check against game data.** Where the game's data can be read, check every skill, node, item, set, recipe and vendor the guide names against the decoded tables (names, level requirements, where it drops or is sold). The data wins on facts; the guide supplies the allocations and the order.
+- **Planner links** (build calculators such as Grim Tools) hold the exact allocation per level when the author saved several. Record the link per stage; read it like any source, and capture only what is needed into the private library.
+- **Forum threads change.** Authors edit the first post as patches land; capture the version you used with its date, and read the thread's later replies for known problems with the build.
+- **The survey is separate.** The 6–10 guide survey in `builds.md` (`guide-authoring.md` → Stage 2) studies how builds change the route; it doesn't make those builds part of the guide.
+
 ### Other versions of the same game
 
 Many games exist on several platforms (e.g. Disgaea 5 on PC, Switch and PS4). Sources written for **other versions are fair game**, and often the richest ones (older GameFAQs walkthroughs, for example), **as long as they don't contradict the target version**:
@@ -196,3 +206,4 @@ Steps don't cite inline, because it clutters a tiny screen. `sources.md` lists r
 - Facts decoded from the game's data (numbers, names, lists, rosters) may be published as databases. Descriptions are written fresh; never paste in-game descriptions or dialogue.
 - No images from other sites. See the media rules in `content-schema.md`.
 - Video links are fine (linking is not copying). Credit the creator in the `::video` directive.
+- **Build guides**: a build file states the build's facts (allocations, items, places, order) in original words. Never copy the guide's explanations, tables or level-by-level layout. Every build lists its guides in `sources`.
