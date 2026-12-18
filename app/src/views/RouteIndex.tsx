@@ -4,7 +4,10 @@ import type { PhaseMeta } from '../content-types';
 import { GamePage, type GameViewProps } from '../components/GamePage';
 import { Icon } from '../components/Icon';
 import { ProgressBar } from '../components/ProgressBar';
-import { phaseOpen, phaseStats, phaseVisible, gameStats, nextStep, parseEst, fmtMinutes } from '../lib/content';
+import { phaseOpen, phaseStats, phaseVisible, gameStats, nextStep, parseEst, fmtMinutes, loadBuild, useAsync } from '../lib/content';
+import { buildOf } from '../lib/route';
+import { currentBracket } from '../lib/build-plan';
+import { BracketRow } from './BuildView';
 import { markPhaseReached } from '../lib/store';
 import { navigate } from '../lib/router';
 import { openSheet } from '../lib/ui';
@@ -34,6 +37,8 @@ export function RouteIndex({ m, prog }: GameViewProps) {
         )}
       </section>
 
+      <CurrentBracket m={m} prog={prog} />
+
       <ol class="phase-list">
         {phases.map((p, i) => (
           <Fragment key={p.id}>
@@ -43,6 +48,20 @@ export function RouteIndex({ m, prog }: GameViewProps) {
         ))}
       </ol>
     </GamePage>
+  );
+}
+
+/** The build's current bracket: one row above the route that opens in place; its check circle ticks it. */
+function CurrentBracket({ m, prog }: GameViewProps) {
+  const build = buildOf(m, prog.build);
+  const b = build && currentBracket(build, prog);
+  const res = useAsync(() => (build && b ? loadBuild(m.id, build.id) : Promise.resolve(undefined)), [m.id, build?.id, !!b]);
+  if (!build || !b) return null;
+  const stage = build.stages.find((s) => s.id === b.stage)?.title;
+  return (
+    <section class="current-bracket" aria-label="Current bracket">
+      <BracketRow key={b.id} m={m} prog={prog} b={b} sub={`${build.title}${stage ? ` · ${stage}` : ''}`} html={res.data?.brackets.find((x) => x.id === b.id)?.html} />
+    </section>
   );
 }
 

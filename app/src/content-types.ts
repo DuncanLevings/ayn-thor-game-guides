@@ -123,6 +123,8 @@ export interface CoverageItem {
   steps?: string[];
   excluded?: string;
   when?: string;
+  /** Games with characters: "account" = done once any character completes one of its steps; default "character". */
+  scope?: 'account' | 'character';
 }
 
 /** A matchup lookup: which attacking type beats which defending type, and by how much. */
@@ -167,11 +169,29 @@ export interface BuildMeta {
   skip: { step: string; why: string }[];
   /** Inserted steps, in file order. */
   steps: string[];
+  /** Parts of the build with their own plan, in order. from: free text ("level 90") or "goal:<goal-id>". */
+  stages: { id: string; title: string; from: string }[];
+  /** Level bands, in order; ticked like steps (their ids live in the character's steps). HTML in builds/<id>.json. */
+  brackets: { id: string; stage: string; levels: string }[];
+  goals: BuildGoal[];
+  gear: { slot: string; tiers: { stage: string; item: string; via?: string; fallback?: string }[] }[];
 }
 
-export interface CompiledBuild { id: string; blocks: PhaseBlock[] }
+/** Something that builds up beside the route. target, unlocks and gear text are inline HTML. */
+export interface BuildGoal {
+  id: string;
+  kind: 'rep' | 'item' | 'currency' | 'other';
+  target: string;
+  /** Phase or step id: the goal is overdue once the route passes it unticked. */
+  by?: string;
+  unlocks?: string;
+  /** Build steps that work towards it. */
+  steps?: string[];
+}
 
-/** Per-character play. Later rollout parts add stages, brackets, goals and the gear plan. */
+export interface CompiledBuild { id: string; blocks: PhaseBlock[]; brackets: { id: string; html: string }[] }
+
+/** Per-character play. Account-scope coverage comes with the last rollout part. */
 export interface CharactersConfig {
   passes?: PassDef[];
   options?: OptionDef[];

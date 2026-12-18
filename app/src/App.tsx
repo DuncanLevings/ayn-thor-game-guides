@@ -28,6 +28,7 @@ import { SearchView } from './views/Search';
 import { ProgressView } from './views/Progress';
 import { NotesView, MoreView, GameSettingsView } from './views/GameMisc';
 import { CharactersView } from './views/Characters';
+import { BuildView } from './views/BuildView';
 
 /** Routes not worth resuming to. */
 const NO_RESUME = new Set(['game', 'step', 'search', 'gameSettings', 'characters']);
@@ -131,6 +132,7 @@ function renderGameView(shared: GameManifest, saved: GameProgress): VNode {
     case 'more': return <MoreView {...props} />;
     case 'gameSettings': return <GameSettingsView {...props} />;
     case 'characters': return m.characters ? <CharactersView {...props} /> : <Redirect to={`/g/${m.id}/route`} />;
+    case 'build': return m.characters ? <BuildView {...props} /> : <Redirect to={`/g/${m.id}/route`} />;
     default: return <Redirect to={`/g/${m.id}/route`} />;
   }
 }

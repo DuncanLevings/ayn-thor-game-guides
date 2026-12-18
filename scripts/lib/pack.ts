@@ -359,18 +359,6 @@ export function compilePack(dir: string): CompiledPack {
     phases.push(meta);
     compiledPhases.push({ id: phaseId, introHtml: intro.length ? renderNodes(intro, ctx) : '', blocks });
   }
-  // ---- builds (after the phases, so anchors and order can be checked)
-  const { metas: builds, compiled: compiledBuilds } = compileBuilds({
-    dir, P, errors, chars, phases, steps, read: (f) => splitFrontmatter(fs.readFileSync(f, 'utf8')),
-    compileStep: (node, id, phaseId, sw) => {
-      const a: Record<string, string> = node.attributes ?? {};
-      return compileStep(node, {
-        id, phaseId, sw, ctx: newCtx(gameId, sw, id, errors, true), quiet: newCtx(gameId, sw, id, [], true),
-        when: checkWhen(a.when, sw), verifyWhen: checkWhen(a.verifyWhen, sw), resolveStep: (x) => x,
-      });
-    },
-  });
-  for (const w of doneWhenMissing) errors.push(`${w}: grind must contain a "Done when:" line`);
 
   // ---- handbook
   const hbIds: string[] = g.handbook ?? [];
@@ -446,6 +434,37 @@ export function compilePack(dir: string): CompiledPack {
     }
   }
 
+  // A bare reference's display name, for build gear plans: db entry name, step title or handbook topic title.
+  const refLabel = (ref: string): string | undefined => {
+    const [, kind, target] = /^(db|step|hb):(.+)$/.exec(ref) ?? [];
+    if (kind === 'step') return steps[target]?.title;
+    if (kind === 'hb') return handbook.find((h) => h.id === target.split('#')[0])?.title;
+    if (kind === 'db') { const [d, e] = target.split('/'); return dbs.find((x) => x.id === d)?.entries.find((x) => x.id === e)?.name; }
+    return undefined;
+  };
+  // ---- builds (after the phases and databases, so anchors, order and refs can be checked)
+  const { metas: builds, compiled: compiledBuilds } = compileBuilds({
+    dir, P, errors, chars, phases, steps, refLabel, read: (f) => splitFrontmatter(fs.readFileSync(f, 'utf8')),
+    compileStep: (node, id, phaseId, sw) => {
+      const a: Record<string, string> = node.attributes ?? {};
+      return compileStep(node, {
+        id, phaseId, sw, ctx: newCtx(gameId, sw, id, errors, true), quiet: newCtx(gameId, sw, id, [], true),
+        when: checkWhen(a.when, sw), verifyWhen: checkWhen(a.verifyWhen, sw), resolveStep: (x) => x,
+      });
+    },
+    render: (md, where, prefix) => {
+      const ctx = newCtx(gameId, where, prefix, errors);
+      allRefs.push({ ctx, file: where });
+      return renderInline(md, ctx);
+    },
+    renderBody: (nodes, where, prefix) => {
+      const ctx = newCtx(gameId, where, prefix, errors);
+      allRefs.push({ ctx, file: where });
+      return renderNodes(nodes, ctx);
+    },
+  });
+  for (const w of doneWhenMissing) errors.push(`${w}: grind must contain a "Done when:" line`);
+
   // ---- coverage
   const cov = readJson<{ achievements?: CoverageItem[]; collectibles?: CoverageItem[] }>(path.join(dir, 'coverage.json'), errors) ?? {};
   const coverage = { achievements: cov.achievements ?? [], collectibles: cov.collectibles ?? [] };
@@ -458,6 +477,9 @@ export function compilePack(dir: string): CompiledPack {
   for (const item of [...coverage.achievements, ...coverage.collectibles]) {
     const cw = `${P('coverage.json')} "${item.id}"`;
     checkWhen(item.when, cw);
+    if (item.scope !== undefined && item.scope !== 'account' && item.scope !== 'character') errors.push(`${cw}: scope must be "account" or "character"`);
+    if (item.scope && !g.characters) errors.push(`${cw}: scope only applies in games with characters`);
+    if (item.scope === 'character') delete item.scope; // the default; keep the manifest small
     if (!item.steps?.length && !item.excluded) {
       (g.status === 'complete' ? errors : warnings).push(`${cw}: not mapped to any step and not excluded`);
     }
@@ -582,11 +604,13 @@ export function compilePack(dir: string): CompiledPack {
   // ---- ID lock (permanence)
   // Every copy of a written phase file is published.
   const writtenIdx = g.writtenThrough ? phaseIds.indexOf(g.writtenThrough) : -1;
-  const publishedStepIds = [...phases.filter((p) => phaseIds.indexOf(p.base ?? p.id) <= writtenIdx).flatMap((p) => p.steps), ...builds.flatMap((b) => b.steps)];
+  const publishedStepIds = [...phases.filter((p) => phaseIds.indexOf(p.base ?? p.id) <= writtenIdx).flatMap((p) => p.steps), ...builds.flatMap((b) => [...b.steps, ...b.brackets.map((x) => x.id), ...b.goals.map((x) => x.id)])];
   const lockFile = path.join(dir, 'ids.lock.json');
   if (fs.existsSync(lockFile)) {
     const locked: string[] = JSON.parse(fs.readFileSync(lockFile, 'utf8')).steps ?? [];
-    for (const id of locked) if (!steps[id]) errors.push(`${P('ids.lock.json')}: published step "${id}" was removed or renamed — restore it and use deprecated= instead`);
+    // Build brackets and goals are permanent too: progress is keyed on them.
+    const buildIds = new Set(builds.flatMap((b) => [...b.brackets.map((x) => x.id), ...b.goals.map((x) => x.id)]));
+    for (const id of locked) if (!steps[id] && !buildIds.has(id)) errors.push(`${P('ids.lock.json')}: published step "${id}" was removed or renamed — restore it and use deprecated= instead`);
   }
 
   // ---- search docs

@@ -156,7 +156,7 @@ No `when` = always shown. `when` is allowed on: phase frontmatter, handbook fron
 
 For replayable build-driven games (action RPGs such as Grim Dawn): several characters per game, each following a **build** that adjusts one shared route. Approved by the owner 2026-12-17; evidence in [the Grim Dawn build survey](../research/grim-dawn-build-survey.md). Every part is opt-in through `game.json` `characters`; packs without it work exactly as before.
 
-> **Status: parts 1–3 of 5 built.** Characters, passes, options, choices and choice steps, and build files with `order`, `picks`, `skip` and inserted steps work. Not built yet: build `stages`, `goals`, `gear` and `::::bracket` blocks (part 4) and coverage `scope` (part 5); the validator rejects them until their rollout part lands (`app-architecture.md` → Characters and builds rollout).
+> **Status: built (all 5 parts, 2026-12-18).** Characters, passes, options, choices and choice steps, complete build files (order, picks, skip, inserted steps, stages, brackets, goals, gear) and account-scope coverage all work (`app-architecture.md` → Characters and builds rollout).
 
 | Concept | What it is |
 |---|---|
@@ -272,10 +272,10 @@ gear:
 ---
 
 ::::bracket{#bleed-reaver-l-01-10 stage=levelling levels="1–10"}
-**Skills:** …
-**Devotion:** …
-**Attributes:** …
-**Gear check:** …
+- **Skills:** …
+- **Devotion:** …
+- **Attributes:** …
+- **Gear check:** …
 ::::
 
 :::step{#bleed-reaver-scarab-shell kind=grind priority=recommended est=30m after=01-act-1-krieg@normal before=11-fg-act-2@normal grants="Scarab Shell, needed for Blade Spirit"}
@@ -291,10 +291,13 @@ Rules:
 - A grind for a random drop MUST accept the fallback in its `Done when`, so a bad drop never blocks the route.
 - `order` moves the listed phases as one run, in the listed order, starting where the first of them sits by default; every other phase keeps its default place. It MUST be legal: each moved phase comes after the phase holding its `opensAfter` step, or, without `opensAfter`, after the phase before it in default order.
 - `picks`: `{ <choice>: <option> }` for a per-character choice, `{ <choice>: { <pass>: <option> } }` for a per-pass one.
-- `sources` is required (at least one, with an https `url`). The body holds only `:::step` blocks until brackets land (part 4).
+- `sources` is required (at least one, with an https `url`). The body holds only `::::bracket` and `:::step` blocks.
 - A build never hides a shared step. It lists ones it doesn't need under `skip` with a reason; skip propagation (`affects`, `ifSkipped`) works as usual once the player skips them.
 - Readiness checks before a new pass (resistances, gear) are ordinary inserted `prep` steps with `before=` the pass's first phase.
-- Brackets: one per level band per stage, in order. Sections are optional; keep each line short.
+- Brackets: one per level band per stage, in order (the validator checks they follow the order of `stages`). `stage=` names a stage and `levels=` is required. Write sections as list items (plain lines run together into one paragraph). Sections are optional; keep each line short.
+- Stage ids are short and unprefixed (`levelling`, `final`); `from` is free text or `goal:<goal-id>`. A stage that starts at a goal stays closed until the goal is ticked.
+- Goals: `kind` is `rep`, `item`, `currency` or `other`; `target` and `unlocks` are Markdown; `by` is a step or phase ID; `steps` lists this build's steps that work towards it.
+- Gear `item`, `via` and `fallback` are Markdown, or a bare `db:`, `step:` or `hb:` reference that becomes a link named after its target.
 - Copyright: builds hold facts (allocations, items, places) in original words, with every source in `sources`. Items, skills and masteries link to databases generated from the game's data.
 - Builds are written when the owner brings a build guide or planner link; don't invent builds.
 
@@ -549,7 +552,7 @@ The 100% checklist. Every item MUST map to at least one step or be excluded with
 }
 ```
 
-In games with `characters`, each item may set `"scope": "account"` (achievements, account-wide unlocks such as blueprints): it is tracked once per game and done when any character completes a linked step. The default, `"character"`, is tracked per character. The dashboard shows both totals.
+In games with `characters`, each item may set `"scope": "account"` (achievements, account-wide unlocks such as blueprints): it is tracked once per game and done when any character has done **any one** of its linked steps, on whatever route that character took. Removing a character keeps its completions for this. The default, `"character"`, is tracked per character and needs all its visible linked steps done, as in games without characters. The dashboard shows both totals. `scope` in a game without `characters` is an error.
 
 The validator fails if an item has neither `steps` nor `excluded`, or if a step references an unknown coverage ID.
 

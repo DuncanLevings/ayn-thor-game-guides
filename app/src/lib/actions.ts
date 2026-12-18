@@ -1,6 +1,6 @@
 // User actions that combine a state change with feedback (haptics + undo toast).
 import type { GameManifest, StepMeta } from '../content-types';
-import { setStepStatus, setPick, getProgress, type StepState } from './store';
+import { setStepStatus, setPick, setGoal, getProgress, type StepState } from './store';
 import { haptic, showToast, celebration } from './ui';
 import { gameComplete, gameStats } from './content';
 import { routeFor, pickKey } from './route';
@@ -38,6 +38,16 @@ export function pickOption(m: GameManifest, s: StepMeta, option: string) {
   setPick(m.id, key, option, s, 'done');
   haptic(18);
   showToast('Picked', 'Undo', () => setPick(m.id, key, prevPick, s, prevStatus));
+}
+
+/** Ticks or unticks a build bracket (kept with the character's steps) or goal, with undo. */
+export function togglePlanItem(gameId: string, kind: 'bracket' | 'goal', id: string) {
+  const p = getProgress(gameId);
+  const prev = (kind === 'goal' ? p.goals : p.steps)[id]?.status ?? null;
+  const set = (status: StepState['status'] | null) => (kind === 'goal' ? setGoal(gameId, id, status) : setStepStatus(gameId, id, status));
+  set(prev === 'done' ? null : 'done');
+  haptic(prev ? 10 : 18);
+  showToast(prev ? 'Reset' : LABEL.done, 'Undo', () => set(prev));
 }
 
 export const stepPath = (m: GameManifest, s: StepMeta) => `/g/${m.id}/p/${s.phase}/s/${s.id}`;

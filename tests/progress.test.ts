@@ -6,9 +6,13 @@ import type { GameProgress } from '../app/src/lib/store.ts';
 import { coverageStatus, coverageStats, gameStats, progressTasks, filterProgressTasks, phaseOpen } from '../app/src/lib/content.ts';
 import { evalWhen, parseWhen, specializePass, whenToString } from '../app/src/lib/when.ts';
 import { buildPhases, orderPhases } from '../app/src/lib/build-route.ts';
-import { characterTerms } from '../app/src/lib/store.ts';
+import { accountDone, characterTerms, emptyProgress, newCharacter } from '../app/src/lib/store.ts';
 import { routeFor } from '../app/src/lib/route.ts';
+import { catchUp, currentBracket, goalOverdue } from '../app/src/lib/build-plan.ts';
 import type { BuildMeta } from '../app/src/content-types.ts';
+
+const emptyBuild: BuildMeta = { id: 'b', title: 'B', sources: [], order: [], picks: {}, skip: [], steps: [], stages: [], brackets: [], goals: [], gear: [] };
+const done = { status: 'done' as const, at: '' };
 
 function fixture() {
   const steps: StepMeta[] = [
@@ -25,7 +29,7 @@ function fixture() {
     steps: Object.fromEntries(steps.map((s) => [s.id, s])),
     coverage: { achievements: [{ id: 'goal', name: 'Goal', steps: ['start', 'mod', 'old'] }], collectibles: [] },
   };
-  const prog: GameProgress = { progressSchemaVersion: 1, gameId: 'test', activeMods: [], modsChosen: true, steps: {}, revealedSpoilers: [], reachedPhases: [], pinned: [], lastRoute: '', notes: '', options: [], picks: {}, terms: [] };
+  const prog: GameProgress = { progressSchemaVersion: 1, gameId: 'test', activeMods: [], modsChosen: true, steps: {}, revealedSpoilers: [], reachedPhases: [], pinned: [], lastRoute: '', notes: '', options: [], picks: {}, goals: {}, accountSteps: {}, terms: [] };
   return { m, prog, item: m.coverage.achievements[0] };
 }
 
@@ -122,7 +126,7 @@ test('a build moves phases as one run and inserts its steps at their anchors', (
   add('b-3', { before: 'next' }, 'p1');
   add('b-4', { before: 'p2' }, 'p2');
   add('b-5', { after: 'p2' }, 'p2');
-  const build: BuildMeta = { id: 'b', title: 'B', sources: [], order: [], picks: {}, skip: [], steps: ['b-1', 'b-2', 'b-3', 'b-4', 'b-5'] };
+  const build: BuildMeta = { ...emptyBuild, steps: ['b-1', 'b-2', 'b-3', 'b-4', 'b-5'] };
   const routed = buildPhases(m.phases, m.steps, build);
   assert.deepEqual(routed[0].steps, ['start', 'b-1', 'b-2', 'mod', 'old'], 'several steps on one anchor keep file order');
   assert.deepEqual(routed[1].steps, ['b-3', 'next']);
@@ -133,7 +137,7 @@ test('a build moves phases as one run and inserts its steps at their anchors', (
 test('routeFor applies the build and lets the player override its picks', () => {
   const { m, prog } = fixture();
   m.steps['b-1'] = { id: 'b-1', phase: 'p1', title: 'B', kind: 'prep', priority: 'optional', build: 'b', before: 'next' };
-  m.characters = { builds: [{ id: 'b', title: 'B', sources: [], order: ['p2', 'p1'], picks: { patron: 'smith' }, skip: [], steps: ['b-1'] }] };
+  m.characters = { builds: [{ ...emptyBuild, order: ['p2', 'p1'], picks: { patron: 'smith' }, steps: ['b-1'] }] };
   const plain = routeFor(m, prog);
   assert.equal(plain.m, m, 'no build: the shared route');
   const withBuild = { ...prog, build: 'b', terms: ['build:b'] };
@@ -144,4 +148,51 @@ test('routeFor applies the build and lets the player override its picks', () => 
   assert.equal(routeFor(r.m, withBuild).m, r.m, 'routing a routed manifest changes nothing');
   const own = routeFor(m, { ...withBuild, picks: { patron: 'mage' } });
   assert.ok(own.prog.terms.includes('pick:mage') && !own.prog.terms.includes('pick:smith'));
+});
+
+test('the current bracket waits for a stage that starts at a goal', () => {
+  const { prog } = fixture();
+  const build: BuildMeta = {
+    ...emptyBuild,
+    stages: [{ id: 'lv', title: 'Levelling', from: 'level 1' }, { id: 'end', title: 'Final', from: 'goal:g' }],
+    brackets: [{ id: 'b-1', stage: 'lv', levels: '1–10' }, { id: 'b-2', stage: 'end', levels: '50+' }],
+    goals: [{ id: 'g', kind: 'item', target: 'Sword' }],
+  };
+  assert.equal(currentBracket(build, prog)?.id, 'b-1');
+  prog.steps['b-1'] = done;
+  assert.equal(currentBracket(build, prog), undefined, 'the final stage has not started');
+  prog.goals.g = done;
+  assert.equal(currentBracket(build, prog)?.id, 'b-2');
+});
+
+test('a goal is overdue once the route passes its point; catch-up lists build steps left behind', () => {
+  const { m, prog } = fixture();
+  m.steps['b-1'] = { id: 'b-1', phase: 'p0', title: 'B', kind: 'prep', priority: 'optional', build: 'b', after: 'start' };
+  m.phases[0] = { ...m.phases[0], steps: ['start', 'b-1', 'mod', 'old'] };
+  const goal = { id: 'g', kind: 'rep' as const, target: 'Friendly', by: 'p0' };
+  const build = { ...emptyBuild, steps: ['b-1'], goals: [goal] };
+  assert.equal(goalOverdue(m, prog, goal), false);
+  assert.deepEqual(catchUp(m, prog, build), []);
+  prog.steps.next = done; // the player is past phase p0
+  assert.equal(goalOverdue(m, prog, goal), true);
+  assert.deepEqual(catchUp(m, prog, build).map((s) => s.id), ['b-1']);
+  prog.goals.g = done;
+  assert.equal(goalOverdue(m, prog, goal), false);
+});
+
+test('account-scope goals count any character, including removed ones; character goals count the active one', () => {
+  const { m, prog } = fixture();
+  const shared = { id: 'boss-all', name: 'Boss', scope: 'account' as const, steps: ['next'] };
+  const own = { id: 'boss-me', name: 'Boss (me)', steps: ['next'] };
+  m.characters = {};
+  m.coverage.achievements = [shared, own];
+  const game = emptyProgress('test');
+  game.characters.alt = { ...newCharacter('alt', 'Alt', ''), steps: { next: { status: 'done', at: '2026-01-02' } } };
+  game.account.steps = { future: { status: 'done', at: '2026-01-01' } };
+  prog.accountSteps = accountDone(game);
+  assert.deepEqual(Object.keys(prog.accountSteps).sort(), ['future', 'next']);
+  assert.equal(coverageStatus(m, prog, shared), 'done', 'another character earned it');
+  assert.equal(coverageStatus(m, prog, own), 'unfinished', 'per character');
+  const stats = coverageStats(m, prog);
+  assert.deepEqual([stats.account, stats.character], [{ total: 1, got: 1 }, { total: 1, got: 0 }]);
 });

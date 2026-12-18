@@ -10,6 +10,8 @@ import { useEffect, useMemo } from 'preact/hooks';
 import { toast, dismissToast, celebration } from '../lib/ui';
 import { enabled, status } from '../lib/sync';
 import { Icon } from './Icon';
+import { buildOf } from '../lib/route';
+import { goalCounts } from '../lib/build-plan';
 
 interface TopBarProps {
   title: string;
@@ -44,6 +46,7 @@ export function GameTopActions({ m, prog }: { m: GameManifest; prog: GameProgres
   return (
     <>
       {m.characters && <CharacterChip m={m} />}
+      {m.characters && <GoalsChip m={m} prog={prog} />}
       {prog.activeMods.length > 0 && (
         <button class="mods-chip" onClick={() => navigate(`/g/${m.id}/settings`)} aria-label="Active mods">
           <Icon name="mod" size={15} /> {prog.activeMods.length}
@@ -51,6 +54,20 @@ export function GameTopActions({ m, prog }: { m: GameManifest; prog: GameProgres
       )}
       <button class="icon-btn" aria-label="Search" onClick={() => navigate(`/g/${m.id}/search`)}><Icon name="search" /></button>
     </>
+  );
+}
+
+/** Open build goals, in the warning colour (with an icon) when one is overdue. Opens the build view. */
+function GoalsChip({ m, prog }: { m: GameManifest; prog: GameProgress }) {
+  const build = buildOf(m, prog.build);
+  if (!build?.goals.length) return null;
+  const { open, overdue } = goalCounts(m, prog, build);
+  if (!open) return null;
+  const label = `${open} open build goal${open === 1 ? '' : 's'}${overdue ? `, ${overdue} overdue` : ''}`;
+  return (
+    <button class={`mods-chip goals-chip ${overdue ? 'is-warn' : ''}`} aria-label={label} title={label} onClick={() => navigate(`/g/${m.id}/build`)}>
+      <Icon name={overdue ? 'warn' : 'trophy'} size={15} /> {open}
+    </button>
   );
 }
 
@@ -69,7 +86,7 @@ const TABS = [
   { key: 'hb', label: 'Handbook', icon: 'book', match: ['hbIndex', 'hbTopic'] },
   { key: 'db', label: 'Data', icon: 'data', match: ['dbIndex', 'dbList', 'dbEntry'] },
   { key: 'progress', label: 'Progress', icon: 'chart', match: ['progress'] },
-  { key: 'more', label: 'More', icon: 'more', match: ['more', 'notes', 'gameSettings', 'search', 'characters'] },
+  { key: 'more', label: 'More', icon: 'more', match: ['more', 'notes', 'gameSettings', 'search', 'characters', 'build'] },
 ];
 
 export function BottomNav({ gameId }: { gameId: string }) {

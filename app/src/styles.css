@@ -99,6 +99,7 @@ p, li, dd { overflow-wrap: anywhere; }
 /* Active character (games with characters): truncated so the top bar never wraps. */
 .char-chip { max-width: 11rem; color: var(--text); border-color: var(--border); }
 .char-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.goals-chip.is-warn { color: var(--warn); border-color: var(--warn); }
 .field-label { display: block; margin-bottom: 0.3rem; font-size: 0.85rem; color: var(--text-muted); }
 
 .bottomnav {
@@ -611,3 +612,24 @@ label.btn { position: relative; }
 .sync-panel, .sync-panel .btn { overflow-wrap: anywhere; white-space: normal; max-width: 100%; }
 .sync-panel details { margin-block: .6rem; }
 .sync-panel input { max-width: 100%; font: inherit; box-sizing: border-box; }
+
+/* Build plan: bracket and goal rows, stages, gear cards (ui-guidelines.md → Characters and builds). */
+.plan-row { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.plan-row + .plan-row { margin-top: 0.4rem; }
+.plan-row.is-warn { border-color: var(--warn); }
+.plan-row.is-warn .ll-title .icon { color: var(--warn); }
+.plan-head { display: flex; align-items: center; }
+.plan-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.1rem; min-height: var(--tap); padding: 0.5rem 0.75rem 0.5rem 0.25rem; background: none; border: 0; color: var(--text); text-align: left; cursor: pointer; }
+.plan-title:disabled { cursor: default; color: var(--text); }
+.plan-body { padding: 0 0.85rem 0.6rem; }
+.current-bracket { margin: 0 0 0.75rem; }
+.stage { margin-top: 0.5rem; }
+.stage > summary { display: flex; flex-direction: column; justify-content: center; min-height: var(--tap); cursor: pointer; list-style: none; }
+.stage > summary::-webkit-details-marker { display: none; }
+.gear-card { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: 0.5rem 0.85rem; }
+.gear-card + .gear-card { margin-top: 0.5rem; }
+.gear-card h3 { margin: 0.2rem 0; font-size: 1rem; }
+.gear-tier { padding: 0.35rem 0 0.35rem 0.6rem; border-left: 3px solid var(--border); }
+.gear-tier + .gear-tier { margin-top: 0.35rem; }
+.gear-tier.is-current { border-left-color: var(--accent); }
+.gear-tier p { margin: 0.1rem 0; }

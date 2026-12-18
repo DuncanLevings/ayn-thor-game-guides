@@ -74,6 +74,10 @@ export interface GameProgress extends SharedProgress {
   build?: string;
   options: string[];
   picks: Record<string, string>;
+  /** The active character's build goals. */
+  goals: Record<string, StepState>;
+  /** Done steps of every character, plus those kept from removed ones: what account-scope coverage counts. */
+  accountSteps: Record<string, StepState>;
   /** Active when-terms: mods, then "build:x", "opt:x", "pick:x[@pass]". route.ts adds the build's default picks. */
   terms: string[];
 }
@@ -163,6 +167,15 @@ export function stepCount(game: GameSave): number {
   return Object.values(game.characters).reduce((n, c) => n + Object.keys(c.steps).length, 0);
 }
 
+/** Done steps across every character and the account record (earliest completion kept). */
+export function accountDone(game: GameSave): Record<string, StepState> {
+  const out: Record<string, StepState> = {};
+  for (const steps of [game.account.steps, ...Object.values(game.characters).map((c) => c.steps)]) {
+    for (const [id, st] of Object.entries(steps)) if (st.status === 'done' && (!out[id] || st.at < out[id].at)) out[id] = st;
+  }
+  return out;
+}
+
 // Views are cached per saved object, so an unchanged game keeps the same identity between renders.
 const views = new WeakMap<GameSave, GameProgress>();
 export function viewOf(game: GameSave): GameProgress {
@@ -173,7 +186,7 @@ export function viewOf(game: GameSave): GameProgress {
   const reached = new Set(Object.values(characters).flatMap((x) => x.reachedPhases));
   v = {
     ...shared, steps: c.steps, lastRoute: c.lastRoute, reachedPhases: [...reached],
-    build: c.build, options: c.options, picks: c.picks, terms: characterTerms(shared.activeMods, c),
+    build: c.build, options: c.options, picks: c.picks, goals: c.goals, accountSteps: accountDone(game), terms: characterTerms(shared.activeMods, c),
   };
   views.set(game, v);
   return v;
@@ -376,8 +389,10 @@ export function removeCharacter(gameId: string, id: string) {
   if (!game.characters[id] || !rest.length) return;
   checkpoint(gameId, 'Before removing a character');
   const { [id]: _, ...characters } = game.characters;
+  // Its completions still count for account-scope coverage (achievements stay earned in the game).
+  const account = { steps: accountDone({ ...game, characters: { [id]: game.characters[id] } }) };
   setSave(gameId, {
-    ...game, characters, removedCharacters: union(game.removedCharacters, [id]),
+    ...game, characters, account, removedCharacters: union(game.removedCharacters, [id]),
     activeCharacter: game.activeCharacter === id ? rest[0] : game.activeCharacter,
   });
 }
@@ -401,6 +416,17 @@ export function setPick(gameId: string, key: string, option: string | null, step
     if (option) picks[key] = option;
     else delete picks[key];
     return { ...g, characters: { ...g.characters, [c.id]: { ...c, picks } } };
+  });
+}
+
+/** Ticks (or clears) a build goal for the active character. */
+export function setGoal(gameId: string, goalId: string, status: StepState['status'] | null) {
+  updateCharacters(gameId, (g) => {
+    const c = activeCharacter(g);
+    const goals = { ...c.goals };
+    if (status) goals[goalId] = { status, at: new Date().toISOString() };
+    else delete goals[goalId];
+    return { ...g, characters: { ...g.characters, [c.id]: { ...c, goals } } };
   });
 }
 

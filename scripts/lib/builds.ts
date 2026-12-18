@@ -1,7 +1,7 @@
 // game.json → characters, and build files (builds/<id>.md): parsing and validation (content-schema.md → Characters, passes and builds).
 import fs from 'node:fs';
 import path from 'node:path';
-import type { BuildMeta, ChoiceDef, CompiledBuild, OptionDef, PassDef, PhaseBlock, PhaseMeta, StepMeta } from '../../app/src/content-types.ts';
+import type { BuildGoal, BuildMeta, ChoiceDef, CompiledBuild, OptionDef, PassDef, PhaseBlock, PhaseMeta, StepMeta } from '../../app/src/content-types.ts';
 import { buildPhases } from '../../app/src/lib/build-route.ts';
 import { parseMarkdown } from './markdown.ts';
 
@@ -71,10 +71,15 @@ export interface BuildsInput {
   read: (file: string) => { fm: Record<string, unknown>; body: string };
   /** Compiles one :::step node that lands in phaseId; returns its block. */
   compileStep: (node: any, id: string, phaseId: string, sw: string) => PhaseBlock;
+  /** Markdown → inline HTML / block HTML, with links checked like any other content. */
+  render: (md: string, where: string, prefix: string) => string;
+  renderBody: (nodes: any[], where: string, prefix: string) => string;
+  /** Display name of a bare "db:", "step:" or "hb:" reference. */
+  refLabel: (ref: string) => string | undefined;
 }
 
-const LATER = ['stages', 'goals', 'gear'];
-const KNOWN = new Set(['id', 'title', 'summary', 'masteries', 'sources', 'online', 'order', 'picks', 'skip', ...LATER]);
+const KNOWN = new Set(['id', 'title', 'summary', 'masteries', 'sources', 'online', 'order', 'picks', 'skip', 'stages', 'goals', 'gear']);
+const GOAL_KINDS = ['rep', 'item', 'currency', 'other'];
 
 /** Compiles every build listed in game.json. Build steps go into `steps`; their HTML into the returned blocks. */
 export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compiled: CompiledBuild[] } {
@@ -92,10 +97,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     const { fm, body } = input.read(path.join(folder, `${id}.md`));
     if (fm.id !== id) errors.push(`${where}: frontmatter id "${fm.id}" must equal "${id}"`);
     if (!fm.title) errors.push(`${where}: title required`);
-    for (const k of Object.keys(fm)) {
-      if (LATER.includes(k)) errors.push(`${where}: ${k} is not supported yet (see app-architecture.md → Characters and builds rollout)`);
-      else if (!KNOWN.has(k)) errors.push(`${where}: unknown frontmatter key "${k}"`);
-    }
+    for (const k of Object.keys(fm)) if (!KNOWN.has(k)) errors.push(`${where}: unknown frontmatter key "${k}"`);
     const sources = Array.isArray(fm.sources) ? fm.sources as BuildMeta['sources'] : [];
     if (!sources.length) errors.push(`${where}: sources must list the build guide(s) it comes from`);
     for (const s of sources) if (!s?.title || !/^https:\/\//.test(String(s?.url))) errors.push(`${where}: each source needs a title and an https url`);
@@ -111,6 +113,7 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
       masteries: Array.isArray(fm.masteries) ? fm.masteries.map(String) : undefined,
       sources, online: fm.online ? String(fm.online) : undefined,
       order, picks: readPicks(fm.picks, where, errors, chars), skip: [], steps: [],
+      stages: [], brackets: [], goals: [], gear: [],
     };
     for (const x of Array.isArray(fm.skip) ? fm.skip as any[] : []) {
       if (!x?.step || !steps[x.step] || steps[x.step].build) errors.push(`${where}: skip names unknown shared step "${x?.step}"`);
@@ -119,11 +122,28 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
     }
     if (fm.skip !== undefined && !Array.isArray(fm.skip)) errors.push(`${where}: skip must be a list of { step, why }`);
 
-    // Body: inserted steps only, for now.
+    // Body: brackets and inserted steps.
     const blocks: PhaseBlock[] = [];
+    const brackets: CompiledBuild['brackets'] = [];
+    const ids = new Set<string>();
+    const ownId = (x: unknown, what: string) => {
+      const ok = typeof x === 'string' && x.startsWith(`${id}-`) && ID_RE.test(x) && !steps[x] && !ids.has(x);
+      if (!ok) errors.push(`${where}: ${what} id "${x}" must be "<build-id>-<kebab-slug>" and unique`);
+      else ids.add(x);
+      return ok;
+    };
+    readStages(input, fm, meta, where);
     for (const node of parseMarkdown(body).children as any[]) {
-      if (node.type === 'containerDirective' && node.name === 'bracket') { errors.push(`${where}: brackets are not supported yet (see app-architecture.md → Characters and builds rollout)`); continue; }
-      if (node.type !== 'containerDirective' || node.name !== 'step') { errors.push(`${where}: a build file's body holds only :::step blocks for now`); continue; }
+      if (node.type === 'containerDirective' && node.name === 'bracket') {
+        const a: Record<string, string> = node.attributes ?? {};
+        if (!ownId(a.id, 'bracket')) continue;
+        if (!meta.stages.some((x) => x.id === a.stage)) errors.push(`${where} bracket "${a.id}": stage "${a.stage}" is not in stages`);
+        if (!a.levels) errors.push(`${where} bracket "${a.id}": needs levels= (e.g. levels="30–40")`);
+        meta.brackets.push({ id: a.id, stage: a.stage, levels: a.levels ?? '' });
+        brackets.push({ id: a.id, html: input.renderBody(node.children ?? [], `${where} bracket "${a.id}"`, a.id) });
+        continue;
+      }
+      if (node.type !== 'containerDirective' || node.name !== 'step') { errors.push(`${where}: a build file's body holds only ::::bracket and :::step blocks`); continue; }
       const a: Record<string, string> = node.attributes ?? {};
       const sid = a.id;
       const sw = `${where} step "${sid ?? '?'}"`;
@@ -138,9 +158,14 @@ export function compileBuilds(input: BuildsInput): { metas: BuildMeta[]; compile
       Object.assign(steps[sid], { build: id }, a.after ? { after: a.after } : {}, a.before ? { before: a.before } : {});
       meta.steps.push(sid);
     }
+    // Stages follow their brackets' order.
+    const stageAt = (x: string) => meta.stages.findIndex((st) => st.id === x);
+    if (meta.brackets.some((b, i) => i > 0 && stageAt(b.stage) < stageAt(meta.brackets[i - 1].stage))) errors.push(`${where}: brackets must follow the order of stages`);
+    readGoals(input, fm, meta, where, ownId, phaseIds);
+    readGear(input, fm, meta, where);
     checkRoute(meta, phases, steps, where, errors);
     metas.push(meta);
-    compiled.push({ id, blocks });
+    compiled.push({ id, blocks, brackets });
   }
   return { metas, compiled };
 }
@@ -187,5 +212,73 @@ function checkRoute(build: BuildMeta, phases: PhaseMeta[], steps: Record<string,
   for (const id of build.steps) {
     const before = steps[id].before;
     if (before && steps[id].after && flat.indexOf(before) <= flat.indexOf(id)) errors.push(`${where} step "${id}": after= puts it later than before= "${before}"`);
+  }
+}
+
+type OwnId = (x: unknown, what: string) => boolean;
+const list = (v: unknown, what: string, where: string, errors: string[]): any[] => {
+  if (v === undefined) return [];
+  if (!Array.isArray(v)) { errors.push(`${where}: ${what} must be a list`); return []; }
+  return v;
+};
+
+function readStages({ errors }: BuildsInput, fm: Record<string, unknown>, meta: BuildMeta, where: string) {
+  for (const x of list(fm.stages, 'stages', where, errors)) {
+    // Stage ids are short (levelling, final): they're only used inside the build, so no prefix.
+    if (!x?.id || !ID_RE.test(x.id) || meta.stages.some((st) => st.id === x.id)) { errors.push(`${where}: stage id "${x?.id}" must be kebab-case and unique`); continue; }
+    if (!x.title || !x.from) errors.push(`${where}: stage "${x.id}" needs title and from`);
+    meta.stages.push({ id: x.id, title: String(x.title ?? x.id), from: String(x.from ?? '') });
+  }
+}
+
+function readGoals(input: BuildsInput, fm: Record<string, unknown>, meta: BuildMeta, where: string, ownId: OwnId, phaseIds: Set<string>) {
+  const { errors, steps } = input;
+  for (const x of list(fm.goals, 'goals', where, errors)) {
+    if (!ownId(x?.id, 'goal')) continue;
+    const gw = `${where} goal "${x.id}"`;
+    if (!GOAL_KINDS.includes(x.kind)) errors.push(`${gw}: kind must be one of ${GOAL_KINDS.join(', ')}`);
+    if (!x.target) errors.push(`${gw}: needs target`);
+    if (x.by !== undefined && !steps[x.by] && !phaseIds.has(x.by)) errors.push(`${gw}: by "${x.by}" is not a step or phase (repeated phases take a pass suffix)`);
+    const goalSteps = list(x.steps, 'steps', gw, errors).map(String);
+    for (const st of goalSteps) if (!meta.steps.includes(st)) errors.push(`${gw}: steps "${st}" is not a step of this build`);
+    const goal: BuildGoal = {
+      id: x.id, kind: x.kind, target: input.render(String(x.target ?? ''), gw, x.id),
+      by: x.by, unlocks: x.unlocks ? input.render(String(x.unlocks), gw, `${x.id}-unlocks`) : undefined,
+      steps: goalSteps.length ? goalSteps : undefined,
+    };
+    meta.goals.push(Object.fromEntries(Object.entries(goal).filter(([, v]) => v !== undefined)) as unknown as BuildGoal);
+  }
+  for (const st of meta.stages) {
+    const goal = /^goal:(.+)$/.exec(st.from)?.[1];
+    if (goal && !meta.goals.some((x) => x.id === goal)) errors.push(`${where}: stage "${st.id}" starts at unknown goal "${goal}"`);
+  }
+}
+
+/** Gear text: Markdown, or a bare "db:"/"step:"/"hb:" reference that becomes a link named after its target. */
+function gearText(input: BuildsInput, v: unknown, where: string, prefix: string): string | undefined {
+  if (v === undefined || v === '') return undefined;
+  const text = String(v);
+  if (!/^(db|step|hb):\S+$/.test(text)) return input.render(text, where, prefix);
+  const label = input.refLabel(text);
+  if (!label) { input.errors.push(`${where}: "${text}" doesn't name anything`); return text; }
+  return input.render(`[${label}](${text})`, where, prefix);
+}
+
+function readGear(input: BuildsInput, fm: Record<string, unknown>, meta: BuildMeta, where: string) {
+  const { errors } = input;
+  for (const x of list(fm.gear, 'gear', where, errors)) {
+    if (!x?.slot) { errors.push(`${where}: each gear entry needs a slot`); continue; }
+    const sw = `${where} gear "${x.slot}"`;
+    const tiers = list(x.tiers, 'tiers', sw, errors).map((t: any, i: number) => {
+      if (!meta.stages.some((st) => st.id === t?.stage)) errors.push(`${sw}: tier stage "${t?.stage}" is not in stages`);
+      if (!t?.item) errors.push(`${sw}: each tier needs an item`);
+      const prefix = `${meta.id}-gear-${x.slot}-${i}`;
+      return Object.fromEntries(Object.entries({
+        stage: String(t?.stage ?? ''), item: gearText(input, t?.item, sw, prefix) ?? '',
+        via: gearText(input, t?.via, sw, `${prefix}-via`), fallback: gearText(input, t?.fallback, sw, `${prefix}-fb`),
+      }).filter(([, v]) => v !== undefined)) as BuildMeta['gear'][number]['tiers'][number];
+    });
+    if (!tiers.length) errors.push(`${sw}: needs at least one tier`);
+    meta.gear.push({ slot: String(x.slot), tiers });
   }
 }

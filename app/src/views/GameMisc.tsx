@@ -21,7 +21,8 @@ export function NotesView({ m, prog }: GameViewProps) {
 
 export function MoreView({ m, prog }: GameViewProps) {
   const items = [
-    ...(m.characters ? [{ href: `#/g/${m.id}/characters`, icon: 'user', label: 'Characters', sub: 'Switch, add, rename or retire characters' }] : []),
+    ...(m.characters ? [{ href: `#/g/${m.id}/characters`, icon: 'user', label: 'Characters', sub: 'Switch, add, rename or retire characters; pick a build' }] : []),
+    ...(prog.build ? [{ href: `#/g/${m.id}/build`, icon: 'trophy', label: 'Build', sub: 'Stages, brackets, goals, gear plan and catch-up' }] : []),
     { href: `#/g/${m.id}/notes`, icon: 'note', label: 'Notes', sub: 'Your personal notes for this game' },
     { href: `#/g/${m.id}/search`, icon: 'search', label: 'Search', sub: 'Steps, handbook and data' },
     { href: `#/g/${m.id}/settings`, icon: 'mod', label: 'Game settings', sub: m.mods.length ? 'Font size, mods, boss help, offline media, reset' : 'Font size, boss help, offline media, reset' },

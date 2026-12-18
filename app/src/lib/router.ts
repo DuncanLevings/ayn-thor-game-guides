@@ -75,13 +75,14 @@ const patterns: [string, RegExp][] = [
   ['gameSettings', /^\/g\/([^/]+)\/settings$/],
   ['more', /^\/g\/([^/]+)\/more$/],
   ['characters', /^\/g\/([^/]+)\/characters$/],
+  ['build', /^\/g\/([^/]+)\/build$/],
 ];
 
 const paramNames: Record<string, string[]> = {
   platform: ['platform'], series: ['platform', 'series'], versions: ['platform', 'group'], game: ['game'], route: ['game'], phase: ['game', 'phase', 'step'], step: ['game', 'step'],
   hbIndex: ['game'], hbTopic: ['game', 'topic', 'anchor'], dbIndex: ['game'], dbList: ['game', 'db'],
   dbEntry: ['game', 'db', 'entry'], search: ['game'], progress: ['game'], notes: ['game'],
-  gameSettings: ['game'], more: ['game'], characters: ['game'],
+  gameSettings: ['game'], more: ['game'], characters: ['game'], build: ['game'],
 };
 
 export const route = computed<Route>(() => {

@@ -202,7 +202,13 @@ export function coverageStats(m: GameManifest, prog: GameProgress) {
     const got = counted.filter((i) => coverageStatus(m, prog, i) === 'done');
     return { total: counted.length, got: got.length, excluded: vis.length - counted.length, items: vis };
   };
-  return { achievements: calc(m.coverage.achievements), collectibles: calc(m.coverage.collectibles) };
+  const achievements = calc(m.coverage.achievements), collectibles = calc(m.coverage.collectibles);
+  // Games with characters: account-scope items count once per game, the rest per character.
+  const split = (scope: 'account' | 'character') => {
+    const items = [...achievements.items, ...collectibles.items].filter((i) => !i.excluded && (i.scope ?? 'character') === scope);
+    return { total: items.length, got: items.filter((i) => coverageStatus(m, prog, i) === 'done').length };
+  };
+  return { achievements, collectibles, account: split('account'), character: split('character') };
 }
 
 /** Resolve a db entry with mod variants applied. */
@@ -247,6 +253,8 @@ export function coverageSteps(m: GameManifest, prog: GameProgress, item: Coverag
 
 export function coverageStatus(m: GameManifest, prog: GameProgress, item: CoverageItem): 'done' | 'later' | 'skipped' | 'unfinished' | 'excluded' {
   if (item.excluded) return 'excluded';
+  // Account scope: done once any character (current, other or removed) has done one of its steps, on any route.
+  if (item.scope === 'account' && item.steps?.some((id) => prog.accountSteps[id])) return 'done';
   const steps = coverageSteps(m, prog, item);
   if (!steps.length) return 'unfinished';
   if (steps.every((s) => prog.steps[s.id]?.status === 'done')) return 'done';

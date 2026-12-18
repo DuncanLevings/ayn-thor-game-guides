@@ -36,9 +36,13 @@ export function ProgressView({ m, prog }: GameViewProps) {
         <ProgressBar pct={stats.pct} />
         <p class="muted small">Route handled: {stats.done + stats.skipped}/{stats.total} · {stats.skipped} skipped</p>
         <p><strong>{earned}/{goals}</strong> collection goals completed</p>
+        {m.characters && cov.account.total > 0 && (
+          <p class="muted small">Account-wide: {cov.account.got}/{cov.account.total} · This character: {cov.character.got}/{cov.character.total}</p>
+        )}
         <details class="progress-explanation">
           <summary>How totals work</summary>
           <p class="muted small">Skipped and saved-for-later tasks do not earn collection goals. Totals follow your active mods.</p>
+          {m.characters && cov.account.total > 0 && <p class="muted small">Account-wide goals, such as achievements, count once for the game: any character can earn them, and they stay earned if that character is removed. The other goals count for the character you're playing as.</p>}
           {m.status !== 'complete' && <p class="muted small">Guide in progress: step totals will grow as more of the route is written.</p>}
         </details>
       </section>
@@ -112,7 +116,8 @@ function CoverageGroup({ title, items, m, prog }: GameViewProps & { title: strin
     const status = coverageStatus(m, prog, i);
     return filter === 'all' || (filter === 'completed' ? status === 'done' : filter === 'deferred' ? status === 'later' || status === 'skipped' : status !== 'done' && status !== 'excluded');
   });
-  const available = filtered.filter((i) => coverageSteps(m, prog, i).length || i.excluded);
+  // An account-wide goal another character earned stays listed even if its steps aren't on this character's route.
+  const available = filtered.filter((i) => coverageSteps(m, prog, i).length || i.excluded || coverageStatus(m, prog, i) === 'done');
   const unwritten = filtered.length - available.length;
   return (
     <details class="coverage" onToggle={(e) => setOpen(e.currentTarget.open)}>
@@ -134,7 +139,7 @@ function CoverageGroup({ title, items, m, prog }: GameViewProps & { title: strin
               <span class="cov-mark" aria-hidden="true">{item.excluded ? '–' : status === 'done' ? <Icon name="check" size={16} /> : '○'}</span>
               <span class="cov-text">
                 {locked ? <span class="muted">Hidden until later</span> : target ? <a href={`#${stepPath(m, target)}`}>{item.name}</a> : item.name}
-                <span class="ll-sub">{item.excluded ? `Excluded: ${item.excluded}` : status === 'done' ? 'Completed' : status === 'later' ? 'Saved for later' : status === 'skipped' ? 'Skipped task — goal still unfinished' : 'Unfinished'}</span>
+                <span class="ll-sub">{item.excluded ? `Excluded: ${item.excluded}` : status === 'done' ? 'Completed' : status === 'later' ? 'Saved for later' : status === 'skipped' ? 'Skipped task — goal still unfinished' : 'Unfinished'}{m.characters && item.scope === 'account' && !item.excluded ? ' · account-wide' : ''}</span>
               </span>
             </li>;
           })}
