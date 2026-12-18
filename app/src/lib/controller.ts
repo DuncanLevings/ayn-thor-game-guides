@@ -71,9 +71,22 @@ function run(action: Action) {
   if (!list.length) return;
   const at = current(list);
   if (at !== selected) select(at);
-  if (action === 'tick') at.querySelector<HTMLElement>('.check')?.click();
+  if (action === 'tick') tick(at);
   // The title area opens on Enter, the same path as a keyboard user.
   else at.querySelector('.step-title-area')?.dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true }));
+}
+
+/** Ticking opens the next unfinished step, so the selection follows it; an untick stays put. */
+function tick(at: HTMLElement) {
+  const wasDone = at.classList.contains('is-done');
+  at.querySelector<HTMLElement>('.check')?.click();
+  if (wasDone) return;
+  // Wait for the re-render: the finished step closes, the next one opens, a finished area may fold.
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const following = steps().filter(el => at.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const next = following.find(el => el.classList.contains('is-open')) ?? following.find(el => !el.classList.contains('is-done'));
+    if (next) select(next);
+  }));
 }
 
 const held = new Map<Action, number>();
