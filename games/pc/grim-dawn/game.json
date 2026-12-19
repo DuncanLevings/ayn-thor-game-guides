@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "grim-dawn",
+  "title": "Grim Dawn",
+  "series": "grim-dawn",
+  "platform": "pc",
+  "edition": "Steam, Definitive Edition: all expansions and DLC (REPLACE exact version at intake)",
+  "status": "draft",
+  "writtenThrough": null,
+  "goal": "full-100",
+  "device": {
+    "runsVia": "Steam (Proton)",
+    "compat": "unknown",
+    "notes": "",
+    "verified": false
+  },
+  "difficulty": {
+    "setting": "REPLACE (research: Ultimate, Veteran)",
+    "notes": ""
+  },
+  "theme": {
+    "family": "grim-dawn"
+  },
+  "cover": "media/cover.webp",
+  "mods": [],
+  "phases": [
+    "00-setup"
+  ],
+  "handbook": [
+    "01-basics"
+  ],
+  "databases": [],
+  "glossary": {},
+  "characters": {}
+}

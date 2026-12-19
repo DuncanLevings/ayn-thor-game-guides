@@ -1,0 +1,11 @@
+{
+  "name": "Grim Dawn",
+  "accent": "#e8a54b",
+  "accentAlt": "#e07a5a",
+  "surface": "#14100c",
+  "surfaceAlt": "#201812",
+  "headingFont": "Georgia, 'Times New Roman', serif",
+  "radius": "sharp",
+  "ornament": "<svg viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' fill='none' stroke='currentColor' stroke-width='1.6'/><circle cx='12' cy='12' r='2' fill='currentColor'/></svg>",
+  "libraryTile": "linear-gradient(135deg, #4a2410 0%, #1a100a 60%, #080504 100%)"
+}

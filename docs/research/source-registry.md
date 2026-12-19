@@ -26,7 +26,7 @@ Entry format: `- **Site** — URL — what it's good for — caveats (last used:
 - **SteamPeaks** — https://steampeaks.com/app/<appid>/<slug>/achievements — full Steam achievement list incl. hidden ones with descriptions; Steam's own stats page truncates and SteamHunters returns 403 (last used: disgaea-5-complete, 2026-12)
 - **Steam Community guides** — https://steamcommunity.com/app/<appid>/guides — PC-specific routes and achievement guides
 - **TrueAchievements / TrueTrophies / PSNProfiles** — https://www.trueachievements.com, https://www.truetrophies.com, https://psnprofiles.com — achievement/trophy roadmaps, missable lists, difficulty and time estimates — map to the target platform's achievement list
-- **Nexus Mods** — https://www.nexusmods.com — mod pages, changelogs and compatibility notes — WebFetch gets 403
+- **Nexus Mods** — https://www.nexusmods.com — mod pages, changelogs and compatibility notes — WebFetch gets 403, but the built-in browser reads mod pages and the Files tab (versions, dates, file notes); the Logs tab loads empty (last used: Grim Dawn intake, 2026-12-18)
 - **YouTube transcripts** — https://www.youtube-transcript.io — fallback for reading video transcripts
 
 ## Steam Deck delivery
